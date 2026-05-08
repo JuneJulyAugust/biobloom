@@ -4,7 +4,7 @@
 
 Durable knowledge layer that converts the 2003-2024 Open Exam Markdown corpus and the first-round consolidated analysis into a reviewable map of exam style, topic distribution, reasoning patterns, difficulty signals, and reusable archetypes.
 
-The wiki is a **prioritization and calibration tool**, not an answer key or full topic encyclopedia. Official question stems are not copied here. Calibration entries reference questions only by `YYYY-QNN` and point back to `raw/markdown/` for private review.
+The wiki is a **prioritization and calibration tool**, not a final answer key or full topic encyclopedia. This repository is private, so generated per-question records may include full official question text for local review. Public or shareable outputs must still use only paraphrased calibration notes and original generated questions.
 
 Design source: [docs/usabo-calibration-wiki-design.md](../../docs/usabo-calibration-wiki-design.md). Companion designs: [Concept Wiki](../../docs/concept-wiki-design.md) and [Calibration + Concept Integration](../../docs/calibration-concept-wiki-design.md). Project context: [proposal.md](../../docs/proposal.md).
 
@@ -18,6 +18,7 @@ Start with the question you want answered, then jump to the matching page family
 | Which year cluster best calibrates this style? | `stages/` and `years/` |
 | What task forms raise difficulty? | `reasoning-patterns/` |
 | What recurring template does this question instantiate? | `archetypes/` |
+| Where is the full private record for a specific official question? | `questions/YYYY/QNN.md` |
 | How should the student attack each item type? | `strategies/` |
 | Which curated slice should I sample for practice generation? | `calibration-sets/` |
 | What is the schema for a per-question record? | [schema.md](schema.md) |
@@ -34,6 +35,7 @@ wiki/usabo-open-exam/
   audit-queue.md        known data-quality gaps and open decisions
   stages/               Early, Middle, Late, Recent stage pages
   years/                per-year summaries (no full stems)
+  questions/            private per-question full-text records
   subtopics/            one page per subtopic in the consolidated taxonomy
   reasoning-patterns/   reasoning and format tag pages
   archetypes/           reusable problem templates
@@ -74,6 +76,7 @@ Per [§13 of the design doc](../../docs/usabo-calibration-wiki-design.md#13-buil
 - [x] Reasoning/format scaffolds (split into `quantitative_data_interpretation`, `visual_spatial`, plus `cross_topic_integration`, `clinical_pathogen_narrative`, `distractor_taxonomy`).
 - [x] Archetype scaffolds, one per archetype from §7 of the design doc plus `pathway_directionality_inverse`.
 - [x] Year stub pages, 2003-2024.
+- [x] Private per-question full-text pages generated under `questions/`.
 - [x] Calibration-set scaffolds.
 - [x] Strategies/solving-protocols page.
 - [ ] **Calibration anchors are unpopulated.** Every subtopic, archetype, and reasoning page lists `_pending review_` rows. The wiki has structural readiness only; it does not yet have anchored calibration content. Promotion from "scaffold built" to "calibration anchored" is the next milestone.

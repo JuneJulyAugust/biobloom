@@ -36,7 +36,7 @@ The first-pass content here is **directional** unless explicitly marked.
 ## Authoring Rules
 
 1. Write Markdown-first. Tables and short prose, not generated artifacts.
-2. Reference official questions only as `YYYY-QNN`. Do not paste full stems, distractors, or figures.
+2. For private local review, use generated full-text records in `questions/YYYY/QNN.md`. For aggregate pages and any shareable output, reference official questions only as `YYYY-QNN` and use paraphrased notes.
 3. Every claim that depends on counts or shares should cite the analysis source so it can be re-checked when the data is regenerated.
 4. Spell terms out the first time on each page; allow short forms only when they are external standards (PCR, BLAST, ATP, etc.).
 5. Keep stage/subtopic/reasoning vocabularies aligned with [schema.md](schema.md). Add a new value only after updating the schema.
@@ -49,8 +49,10 @@ The first-pass content here is **directional** unless explicitly marked.
 2. Confirm the answer key against `raw/markdown/{year}/{year}_answer_key.json` (or `answer_key.json` for 2019-2024).
 3. Tag subtopic, reasoning tags, format tags, situational tags, archetype, difficulty band, and the five-axis difficulty vector (R/C/D/E/I) per [schema.md](schema.md). Score the vector explicitly; the band is derived from it.
 4. Add a row to the relevant subtopic, archetype, and year pages using the `YYYY-QNN` reference.
-5. Write a short, paraphrased calibration note. Never copy the stem.
+5. Write a short, paraphrased calibration note for aggregate pages. Full stems may remain in private per-question records only.
 6. Set `manual_status: reviewed`. Promote to `validated` only after a second reviewer agrees.
+
+For the three-model review workflow, use [Three-Model Calibration Review Design](../../docs/three-model-calibration-review-design.md).
 
 ## Workflow For An Unclassified Question
 
@@ -73,5 +75,5 @@ Counts, stage shares, and reasoning rates in the wiki are snapshots from the ana
 
 - Full per-question curation across all 1082 questions.
 - Campbell concept linking. Wait for the [Concept Wiki](../../docs/concept-wiki-design.md) to land.
-- Public redistribution decisions about paraphrased stems. Tracked in [audit-queue.md](audit-queue.md).
+- Public redistribution decisions. Private full-text per-question records are allowed in this repo, but public/shareable artifacts must remain paraphrased or original. Tracked in [audit-queue.md](audit-queue.md).
 - Difficulty modeling beyond the four bands defined in [schema.md](schema.md).

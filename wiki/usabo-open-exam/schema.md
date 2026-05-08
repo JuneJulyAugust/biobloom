@@ -14,7 +14,9 @@ stage: Recent
 source_markdown: raw/markdown/2024/2024_OpenExam.md
 answer_key_status: normal
 official_answer_ref: raw/markdown/2024/answer_key.json
-include_full_text: false
+answer_key: C
+content_policy: private_full_text_allowed
+include_full_text: true
 knowledge_pillars:
   - Molecular/Cell
 subtopics:
@@ -52,7 +54,9 @@ calibration_note: "Tests interpretation of protein assay evidence rather than re
 manual_status: needs_review
 ```
 
-`include_full_text` must remain `false` in this repository. Calibration notes are paraphrased.
+`include_full_text: true` is allowed only because this repository is private and the pages are for local calibration review. Do not copy these full-text records into public docs, prompts, releases, screenshots, or generated study material. Public/shareable artifacts should use paraphrased calibration notes and original generated questions.
+
+Per-question records are generated under `questions/YYYY/QNN.md` and are the preferred place to perform review. Aggregate pages should link to those records rather than duplicate full question text.
 
 ## Field Vocabularies
 
@@ -246,6 +250,11 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 - `or_answer`
 - `multi_answer`
 - `needs_verification`
+
+### `content_policy`
+
+- `private_full_text_allowed` — full official question text is present for private local review only.
+- `paraphrase_only` — no official stem or choices should be copied into the record.
 
 ### `source_anchors`
 

@@ -20,10 +20,10 @@ Known data-quality gaps, pending decisions, and unresolved items. Update entries
 
 | Decision | Tradeoff | Status |
 | --- | --- | --- |
-| Per-question record location | Inline Markdown vs. structured YAML/JSON generating Markdown. | undecided |
-| Paraphrase policy for private docs | How much paraphrase is acceptable while avoiding redistribution risk. | undecided |
+| Per-question record location | Generated Markdown pages under `questions/YYYY/QNN.md`; aggregate pages link to these pages. | decided |
+| Paraphrase policy for private docs | Private per-question pages may include full official text. Aggregate pages and public/shareable outputs must stay paraphrased or original. | decided |
 | Validation threshold | Define when an entry promotes from `reviewed` to `validated`. Two-reviewer rule recommended; needs sign-off. | undecided |
-| Concept Wiki integration | When to populate `campbell_links` fields. Blocked on the [Concept Wiki](../../docs/concept-wiki-design.md). | blocked |
+| Concept Wiki integration | When to populate `source_anchors` fields. Blocked on the [Concept Wiki](../../docs/concept-wiki-design.md). | blocked |
 
 ## Subtopic Coverage
 

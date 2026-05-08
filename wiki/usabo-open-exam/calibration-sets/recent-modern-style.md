@@ -33,7 +33,9 @@ stage: Recent
 source_markdown: raw/markdown/YYYY/YYYY_OpenExam.md
 answer_key_status: normal
 official_answer_ref: raw/markdown/YYYY/answer_key.json
-include_full_text: false
+answer_key: pending
+content_policy: private_full_text_allowed
+include_full_text: true
 knowledge_pillars:
   - ...
 subtopics:
@@ -45,8 +47,17 @@ format_tags:
 difficulty_band: modern_medium
 archetypes:
   - ...
-campbell_links:
-  - pending
+source_anchors:
+  campbell:
+    - pending
+  alberts:
+    - pending
+  vanders:
+    - pending
+  raven:
+    - pending
+  other:
+    - pending
 calibration_note: "Paraphrased one-line description, focused on what makes this Recent-style."
 manual_status: needs_review
 ```
