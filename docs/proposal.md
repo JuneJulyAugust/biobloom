@@ -88,22 +88,26 @@ Generated MCQs should imitate mechanism patterns, distractor styles, and difficu
 
 ## 5. Calibration Findings To Preserve
 
-The first-round Open Exam analysis identified these high-priority subtopics:
+The first-round Open Exam analysis surfaced 32 subtopics across all four stages. The calibration wiki covers every one of them; pruning to a top-N list is rejected because lower-frequency subtopics still appear on the exam and modern differentiators (lab methods, immunology, plant transport, development) under-rank by raw hits while over-indexing in Recent style.
 
-| Rank | Subtopic | Calibration value |
-| ---: | --- | --- |
-| 1 | Cardiovascular, respiratory, and renal systems | pressure-flow, gas exchange, renal transport, homeostasis |
-| 2 | Mendelian genetics and probability | crosses, carrier risk, conditional probability |
-| 3 | Microbiology, viruses, bacteria, and pathogens | pathogen scenarios, plasmids, genetic exchange, resistance |
-| 4 | Population/community ecology and biodiversity | population models, community inference, diversity metrics |
-| 5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios |
-| 6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function |
-| 7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants |
-| 8 | Neurophysiology, muscle, and sensory systems | action potentials, synapses, muscle mechanism |
-| 9 | Lab methods, biotechnology, and molecular tools | PCR, gels, blots, sequencing, CRISPR, method choice |
-| 10 | Development, reproduction, and embryology | fate maps, morphogens, developmental perturbation |
-| 11 | Endocrine feedback and homeostasis | axis feedback, perturbation prediction |
-| 12 | Immunology, inflammation, and host defense | immune cells, antibodies, pathogen response |
+The 12 highest-frequency subtopics are kept here as **build-order guidance** for the calibration wiki, not as a coverage filter:
+
+| Rank | Subtopic                                         | Calibration value                                          |
+| ---: | ------------------------------------------------ | ---------------------------------------------------------- |
+|    1 | Cardiovascular, respiratory, and renal systems   | pressure-flow, gas exchange, renal transport, homeostasis  |
+|    2 | Mendelian genetics and probability               | crosses, carrier risk, conditional probability             |
+|    3 | Microbiology, viruses, bacteria, and pathogens   | pathogen scenarios, plasmids, genetic exchange, resistance |
+|    4 | Population/community ecology and biodiversity    | population models, community inference, diversity metrics  |
+|    5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios           |
+|    6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function        |
+|    7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants      |
+|    8 | Neurophysiology, muscle, and sensory systems     | action potentials, synapses, muscle mechanism              |
+|    9 | Lab methods, biotechnology, and molecular tools  | PCR, gels, blots, sequencing, CRISPR, method choice        |
+|   10 | Development, reproduction, and embryology        | fate maps, morphogens, developmental perturbation          |
+|   11 | Endocrine feedback and homeostasis               | axis feedback, perturbation prediction                     |
+|   12 | Immunology, inflammation, and host defense       | immune cells, antibodies, pathogen response                |
+
+The full subtopic list (including biomolecules/tests, protein structure/enzymes, photosynthesis, transcription/translation, phylogeny, ecosystems, pedigrees, membrane transport, organelles, DNA replication, cell cycle/cancer, behavior/ethology, digestion/metabolism, plant hormones, Hardy-Weinberg, membrane structure, cell signaling, linkage/recombination, polygenic traits) lives in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and is mirrored in the wiki's `schema.md`.
 
 Important task-form findings:
 
@@ -186,7 +190,7 @@ A question is accepted only when the review record explains why it is biological
 ## 9. Near-Term Plan
 
 1. Clean stale extraction scaffold: completed. The failed automatic extraction modules and tests were removed from `src/biobloom` and `tests`.
-2. Build the USABO calibration wiki skeleton under `docs/wiki/usabo-open-exam/`, following [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md).
+2. Build the USABO calibration wiki skeleton under `wiki/usabo-open-exam/`, following [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md). Cover every subtopic in the consolidated taxonomy, not just a top-N slice.
 3. Hand-label a stratified gold calibration sample instead of attempting all 1082 questions in one pass.
 4. Build a Campbell concept/source wiki for one high-yield pilot area, following [Concept Wiki Design](concept-wiki-design.md).
 5. Create the first concept-pattern map and 5-10 archetype-backed blueprints, following [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
