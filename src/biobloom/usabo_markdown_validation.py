@@ -79,10 +79,13 @@ def extract_question_blocks(markdown: str) -> list[QuestionBlock]:
     """Extract question blocks from converted Open Exam Markdown."""
     matches = list(QUESTION_HEADING_RE.finditer(markdown))
     blocks: list[QuestionBlock] = []
+    answer_key_start = _answer_key_start(markdown)
 
     for index, match in enumerate(matches):
         start = match.start()
         end = matches[index + 1].start() if index + 1 < len(matches) else len(markdown)
+        if answer_key_start is not None and end > answer_key_start:
+            end = answer_key_start
         text = markdown[start:end]
         blocks.append(
             QuestionBlock(
@@ -260,6 +263,11 @@ def _find_exam_markdown(exam_dir: Path, year: int) -> Path:
     return candidates[0]
 
 
+def load_answer_key_for_exam(exam_dir: Union[str, Path], markdown: str) -> AnswerKey:
+    """Load a year directory's answer key, falling back to an embedded table."""
+    return _load_answer_key_for_exam(Path(exam_dir), markdown)
+
+
 def _load_answer_key_for_exam(exam_dir: Path, markdown: str) -> AnswerKey:
     candidates = sorted(exam_dir.glob("*answer_key*.json")) + sorted(exam_dir.glob("answer_key.json"))
     # Preserve order but remove duplicate paths when answer_key.json matches both patterns.
@@ -269,6 +277,11 @@ def _load_answer_key_for_exam(exam_dir: Path, markdown: str) -> AnswerKey:
 
     embedded_answers = extract_embedded_answer_key(markdown)
     return AnswerKey(path="", answers=embedded_answers, notes=["embedded Markdown answer table"])
+
+
+def _answer_key_start(markdown: str) -> Optional[int]:
+    match = re.search(r"(?m)^##\s+Answer Key\b", markdown)
+    return match.start() if match else None
 
 
 def _duplicates(values: Iterable[int]) -> list[int]:

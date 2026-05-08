@@ -31,6 +31,26 @@ def test_extract_question_blocks_tracks_numbers_options_and_images():
     assert blocks[1].choices == ["A"]
 
 
+def test_extract_question_blocks_stops_last_block_before_answer_key():
+    markdown = """# Exam
+
+### 1. First question
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+## Answer Key
+
+| # | Answer |
+| 1 | A |
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    assert len(blocks) == 1
+    assert "## Answer Key" not in blocks[0].text
+
+
 def test_load_answer_key_accepts_flat_and_nested_json(tmp_path):
     flat_path = tmp_path / "answer_key.json"
     flat_path.write_text(json.dumps({"1": "A", "2": "B"}), encoding="utf-8")
