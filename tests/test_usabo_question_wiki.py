@@ -1,0 +1,48 @@
+import json
+
+from biobloom.usabo_question_wiki import generate_question_pages
+
+
+def test_generate_question_pages_writes_full_text_question_page(tmp_path):
+    corpus_root = tmp_path / "raw" / "markdown"
+    year_dir = corpus_root / "2024"
+    image_dir = year_dir / "images"
+    image_dir.mkdir(parents=True)
+    (image_dir / "q1.png").write_bytes(b"image")
+    (year_dir / "2024_OpenExam.md").write_text(
+        """# Exam
+
+### 1. First question with figure
+
+![Figure](images/q1.png)
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+- [ ] **C.** Gamma
+- [ ] **D.** Delta
+- [ ] **E.** Epsilon
+
+## Answer Key
+
+| Question | Answer |
+| --- | --- |
+| 1 | A |
+""",
+        encoding="utf-8",
+    )
+    (year_dir / "answer_key.json").write_text(json.dumps({"1": "A"}), encoding="utf-8")
+
+    wiki_root = tmp_path / "wiki" / "usabo-open-exam"
+    result = generate_question_pages(corpus_root, wiki_root)
+
+    assert result == {"year_count": 1, "question_count": 1}
+    page = wiki_root / "questions" / "2024" / "Q01.md"
+    text = page.read_text(encoding="utf-8")
+    assert "# 2024-Q01" in text
+    assert "content_policy: private_full_text_allowed" in text
+    assert "include_full_text: true" in text
+    assert "answer_key: A" in text
+    assert "answer_key_status: normal" in text
+    assert "### 1. First question with figure" in text
+    assert "../../../../raw/markdown/2024/images/q1.png" in text
+    assert "## Answer Key" not in text

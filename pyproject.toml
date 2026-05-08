@@ -17,6 +17,7 @@ dependencies = [
 
 [project.scripts]
 usabo-validate-markdown = "biobloom.usabo_markdown_validation:main"
+usabo-generate-question-wiki = "biobloom.usabo_question_wiki:main"
 
 [project.optional-dependencies]
 dev = [
