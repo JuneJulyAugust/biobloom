@@ -141,36 +141,51 @@ Lab methods, immunology/pathogens, development, and plant transport deserve earl
 
 ---
 
-## 6. Reasoning And Format Tags
+## 6. Reasoning, Format, And Situational Tags
 
-Reasoning and format tags should be stored separately from topic labels.
+Reasoning, format, and situational tags should be stored separately from topic labels. The 2026-05-08 audit (`docs/audit/wiki-audit-deep-2026-05-08.md`) split the legacy `data_figure_table` tag into two distinct competencies and added integration, distractor, and clinical-skin pages; the current schema reflects that split.
 
-Core tags:
+Reasoning tags (one page per tag in `reasoning-patterns/`):
 
 - `negation_trap`
 - `quantitative_calculation`
-- `data_figure_table`
+- `quantitative_data_interpretation` (graphs, tables, traces)
+- `visual_spatial` (micrographs, cross-sections, gels/blots, pedigree topology, cladogram topology)
 - `experimental_control`
 - `roman_statements`
-- `select_all_multi_answer`
-- `single_answer`
-- `long_stem`
-- `shared_stem`
 - `mechanism_perturbation`
 - `cross_topic_integration`
+- `pathway_directionality` (forward + inverse cascade reasoning)
+
+A `distractor-taxonomy` reasoning-pattern page captures the ten distractor roles used during practice generation.
+
+Legacy aggregate tag `data_figure_table` is retained on the analysis CSVs and on a hub page until the keyword pipeline is regenerated; new per-question records use the split tags.
+
+Format tags:
+
+- `single_answer`
+- `select_all_multi_answer`
+- `long_stem`
+- `shared_stem`
+- `tf_subbubbled`
+
+Situational tags (surface format that does not change reasoning class):
+
+- `clinical_narrative_skin`
+- `published_literature_skin`
+- `applied_field_scenario`
 
 Important first-round rates:
 
 - Negation traps: 288 questions, about 27%.
 - Quantitative/calculation cues: 167 questions, about 15%.
-- Data/figure/table reasoning: 159 questions, about 15%.
+- Data/figure/table reasoning (legacy aggregate): 159 questions, about 15%.
 - Experimental/control reasoning: 96 questions, about 9%.
 - Roman/multi-statement prompts: 53 questions, about 5%, rising in Recent.
-- Select-all/multi-answer format: concentrated in 2010-2017 and absent in parsed 2019-2024 files.
+- Select-all/multi-answer format: concentrated in 2010-2017 and absent in parsed 2019-2024 files. Cognitive load migrated into Roman items in 2019-2024.
+- Stem length collapses in 2023-2024 to ~66-69 wc, comparable to 2003-2007. Stem-length is itself an era-distinguishing parameter.
 
 Reasoning pages should define what the student must do, how the format raises difficulty, common failure modes, common topic pairings, and generation constraints for original MCQs.
-
-Example: `data-figure-table.md` should distinguish graph reading, table lookup, experimental comparison, gel/blot interpretation, pedigree/cladogram reading, and physiological trace interpretation.
 
 ---
 
@@ -190,6 +205,7 @@ The first archetype library should include:
 - Modern molecular tool selection.
 - Experimental control and mutant-phenotype inference.
 - Ecology population/community model interpretation.
+- Pathway directionality and inverse problems (added per the 2026-05-08 audit; recurring across signaling, regulation, endocrine, and respiration pillars).
 
 Each archetype page should include:
 
@@ -197,10 +213,10 @@ Each archetype page should include:
 - required prior knowledge
 - typical prompt setup
 - correct-answer logic
-- distractor families
+- distractor families (referencing the `distractor-taxonomy` page)
 - difficulty knobs
 - safe original variants
-- related Campbell concept targets
+- related source anchors (Campbell, Alberts, Vander, Raven, or other), not Campbell alone
 - official calibration anchors by `YYYY-QNN`
 
 Archetype pages are the bridge from calibration to future question blueprints.
@@ -272,20 +288,47 @@ knowledge_pillars:
 subtopics:
   - lab_methods_biotechnology_molecular_tools
 reasoning_tags:
-  - data_figure_table
+  - quantitative_data_interpretation
   - experimental_control
 format_tags:
   - single_answer
+situational_tags:
+  - clinical_narrative_skin
+distractor_roles:
+  - half_mechanism
+  - vocab_swap
 difficulty_band: modern_medium
+difficulty_axes:
+  recall: 4
+  conceptual: 4
+  data: 3
+  experimental: 3
+  integration: 3
+stem_word_count: 95
 archetypes:
   - western_nativepage_blot
-campbell_links:
-  - pending
+source_anchors:
+  campbell:
+    - pending
+  alberts:
+    - pending
+  vanders:
+    - pending
+  raven:
+    - pending
 calibration_note: "Tests interpretation of protein assay evidence rather than recall of a named method."
 manual_status: needs_review
 ```
 
 The record should point back to raw files for private review, but the durable note should stay paraphrased.
+
+Per the 2026-05-08 audit, every record carries:
+
+- a five-axis difficulty vector (R/C/D/E/I, 1-5 each), in addition to the coarse `difficulty_band`. The band is derived from the vector; the vector is the load-bearing field.
+- `stem_word_count` so era-faithful practice generation can match observed stem-length signatures (40-69 wc for 2003-2007 / 2023-2024; 80-95 wc for 2014-2018; 110-120 wc for 2020-2021).
+- `source_anchors` with one slot per upstream textbook (Campbell, Alberts, Vander, Raven). The earlier `campbell_links` field is retained on legacy records and migrated during review; new records do not collapse all sources into Campbell because the modern Open Exam regularly tests material beyond Campbell's depth.
+- Optional `distractor_roles` listing one role per non-key option, drawn from `reasoning-patterns/distractor-taxonomy.md`.
+- Optional `situational_tags` for surface format (clinical / pathogen / published-literature / applied-field skins).
 
 Recommended `manual_status` values:
 
@@ -314,8 +357,8 @@ Each subtopic page should include:
 - stage trajectory
 - common task forms
 - recurring mechanism templates
-- common traps and distractors
-- Campbell concept targets to link later
+- common traps and distractors (referencing the `reasoning-patterns/distractor-taxonomy.md` taxonomy)
+- source anchors (Campbell, Alberts, Vander, Raven) to link later, not Campbell alone
 - blueprint ideas for original questions
 - reviewed official-question IDs used only as calibration anchors
 
@@ -388,6 +431,10 @@ Start with a stratified set rather than all 1082 questions:
 - Resolve the 2013 answer-key gap.
 - Normalize answer-key statuses for disregarded, `OR`, and multi-answer cases.
 - Classify the 98 unclassified questions in `raw/markdown/analysis/data/open_exam_unclassified_questions.csv`.
+- Patch `raw/markdown/analysis/code/generate_consolidated_subtopic_analysis.py` to recognize `Recent 2019-2024` (currently hardcoded to 3 stages and crashes on years ≥ 2019).
+- Migrate per-question records from legacy `data_figure_table` reasoning tag to `quantitative_data_interpretation` plus `visual_spatial`.
+- Migrate per-question records from legacy `campbell_links` field to structured `source_anchors` (Campbell, Alberts, Vander, Raven).
+- Extend the keyword set so Recent counts capture lipid nanoparticles, NativePAGE, Cre-Lox, hyperactive transposon screens, and modern sequencing workflows.
 - Decide whether per-question records should live directly in Markdown, JSON/YAML files, or generated Markdown from structured data.
 - Decide how much official-question paraphrase is acceptable in private docs while avoiding public redistribution risk.
 
@@ -396,14 +443,15 @@ Start with a stratified set rather than all 1082 questions:
 ## 13. Build Sequence
 
 1. Create `wiki/usabo-open-exam/index.md`, `methodology.md`, `schema.md`, and `audit-queue.md`.
-2. Create stage pages for Early, Middle, Late, and Recent.
+2. Create stage pages for Early, Middle, Late, and Recent. The Recent page must capture the stem-length collapse (2023-2024) and the select-all → Roman cognitive-load transfer.
 3. Create one first-pass page for every subtopic in the consolidated taxonomy. Walk the analysis from highest to lowest hits, but stop at coverage of every subtopic, not at the top 12.
-4. Create first-pass pages for core reasoning/format tags.
-5. Create one first-pass page for every archetype listed in §7. Coverage of all twelve archetypes is required at this milestone, not deferred until reviewed anchors land.
-6. Build `gold-stratified-sample.md` with a small reviewed set spanning every subtopic.
-7. Use the reviewed sample to validate schema fields before scaling.
+4. Create first-pass pages for every reasoning, format, and situational tag in §6. The legacy `data-figure-table.md` is split into `quantitative-data-interpretation.md` and `visual-spatial-reasoning.md`. Add `cross-domain-integration.md`, `clinical-pathogen-narrative.md`, and `distractor-taxonomy.md`.
+5. Create one first-pass page for every archetype listed in §7 (twelve archetypes). Coverage of all archetypes is required at this milestone, not deferred until reviewed anchors land.
+6. Create `strategies/solving-protocols.md` capturing time triage, item-type tactics, and per-domain solving algorithms (genetics, evolution, ecology, behavior). Source: `raw/markdown/analysis/open_exam_analysis_claude.md` §6 and `open_exam_analysis_gemini.md` §5.
+7. Build `gold-stratified-sample.md` with a small reviewed set spanning every subtopic. Each record carries the five-axis difficulty vector and `source_anchors`, not a single Campbell pointer.
+8. Use the reviewed sample to validate schema fields before scaling.
 
-Do not attempt full per-question curation in one pass. The useful first milestone is a small, accurate calibration set that proves the wiki structure works while still touching every subtopic.
+Do not attempt full per-question curation in one pass. The useful first milestone is a small, accurate calibration set that proves the wiki structure works while still touching every subtopic. Crucially, "first-pass page exists" is not the same as "calibration anchored." Promotion from scaffold to anchored content is a separate milestone (`gold-stratified-sample` populated).
 
 ---
 

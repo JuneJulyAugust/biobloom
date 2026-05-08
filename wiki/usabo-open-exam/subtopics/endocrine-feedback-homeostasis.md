@@ -56,6 +56,9 @@ Stable representation across stages. Items map cleanly onto feedback-loop logic 
 - Roman-statement item across positive vs negative feedback claims.
 - Diabetic ketoacidosis-style scenario tying insulin loss to integrated renal and respiratory effects.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

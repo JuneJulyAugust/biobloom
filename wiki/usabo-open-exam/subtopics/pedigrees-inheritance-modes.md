@@ -53,6 +53,9 @@ Recent count of 16 outpaces every earlier stage. Tree-reading skill (`data_figur
 - Conditional probability item asking next-child risk given an unaffected sibling.
 - Roman item over four mode-elimination claims for the same pedigree.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

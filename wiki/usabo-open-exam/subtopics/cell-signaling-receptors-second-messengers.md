@@ -53,6 +53,9 @@ Modern share above 60%. Recent items use signaling cascades as a differentiator 
 - Pathway-lesion scenario asking which step is intact given a paraphrased phospho panel.
 - Roman item over four claims about receptor-tyrosine-kinase activation.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

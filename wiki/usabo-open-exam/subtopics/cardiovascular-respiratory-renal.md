@@ -59,6 +59,9 @@ Add `YYYY-QNN` references after manual review. Do not paste full stems; paraphra
 - Build a Roman-statement item where each statement targets a distinct nephron segment.
 - Pair a paraphrased oxygen dissociation curve with a clinical context unrelated to any official stem.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

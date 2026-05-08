@@ -53,6 +53,9 @@ Late-heavy distribution. Replication-fork mechanics and telomere biology reward 
 - Telomerase-deficient cell-line scenario predicting per-division effect on chromosome ends.
 - Roman item over four claims about leading vs lagging strand mechanism.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

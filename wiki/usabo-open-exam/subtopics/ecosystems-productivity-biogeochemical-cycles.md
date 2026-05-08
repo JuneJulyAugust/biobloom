@@ -53,6 +53,9 @@ Strong Early baseline followed by a Recent rebound. Trophic-efficiency arithmeti
 - Trophic-efficiency arithmetic across a four-level chain.
 - Roman item over four claims about a paraphrased carbon-flux diagram.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

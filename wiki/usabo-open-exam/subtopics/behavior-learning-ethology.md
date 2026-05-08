@@ -55,6 +55,9 @@ Stable across all four stages. Items reward separating proximate from ultimate e
 - Roman-statement item over four learning paradigms, only one of which fits the description.
 - Optimal foraging scenario asking which patch a forager should leave first under stated returns.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

@@ -56,6 +56,9 @@ Evergreen content with stable distribution across stages. Recent items lean into
 - Roman-statement item testing four selection modes against a fictional trait distribution.
 - Multi-generation selection arithmetic that requires correctly applying the breeder's equation.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

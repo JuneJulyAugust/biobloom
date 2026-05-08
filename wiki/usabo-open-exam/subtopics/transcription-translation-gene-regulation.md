@@ -54,6 +54,9 @@ Strong Early presence followed by a Middle dip and steady Late/Recent rebound. O
 - Roman item over four claims about miRNA-mediated repression.
 - Lac- or trp-style operon scenario with a paraphrased growth condition.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

@@ -54,6 +54,9 @@ Stable mechanism content; perturbation of ETC components is a high-yield format 
 - Uncoupler scenario asking whether body temperature rises or falls and why.
 - Roman item over four claims about ATP yield under stated substrate sources.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

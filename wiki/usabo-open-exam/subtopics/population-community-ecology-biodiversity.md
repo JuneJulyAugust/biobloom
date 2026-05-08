@@ -57,6 +57,9 @@ High-frequency, broadly distributed across stages. Roughly a third of items pair
 - Diversity-metric Roman item where each statement compares two communities.
 - Trophic cascade with paraphrased data, asking which trophic level absorbs the perturbation.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

@@ -55,6 +55,9 @@ Middle-heavy distribution; serves as a quantitative-reasoning anchor through enz
 - Residue-substitution scenario asking which structure level is most disrupted.
 - Allosteric scenario with a sigmoid binding curve; ask the effect of a positive modulator.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

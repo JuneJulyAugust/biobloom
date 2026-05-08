@@ -57,6 +57,9 @@ Mechanism-rich subtopic with consistent presence across stages. Recent items lea
 - Roman-statement item over four steps of excitation-contraction coupling.
 - Synaptic-pharmacology scenario testing pre- vs post-synaptic effects against a paraphrased EPSP recording.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

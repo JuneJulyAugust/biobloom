@@ -18,6 +18,7 @@ Start with the question you want answered, then jump to the matching page family
 | Which year cluster best calibrates this style? | `stages/` and `years/` |
 | What task forms raise difficulty? | `reasoning-patterns/` |
 | What recurring template does this question instantiate? | `archetypes/` |
+| How should the student attack each item type? | `strategies/` |
 | Which curated slice should I sample for practice generation? | `calibration-sets/` |
 | What is the schema for a per-question record? | [schema.md](schema.md) |
 | What process produced this content? | [methodology.md](methodology.md) |
@@ -36,6 +37,7 @@ wiki/usabo-open-exam/
   subtopics/            one page per subtopic in the consolidated taxonomy
   reasoning-patterns/   reasoning and format tag pages
   archetypes/           reusable problem templates
+  strategies/           solving protocols (time, item-type tactics)
   calibration-sets/     curated slices for practice generation
 ```
 
@@ -60,7 +62,7 @@ Source: `raw/markdown/{2003..2024}` plus `raw/markdown/analysis/`.
 | Late | 2014-2018 | 250 | 220 | 30 | 349 | 1.40 |
 | Recent | 2019-2024 | 297 | 282 | 15 | 484 | 1.63 |
 
-Caveats are repeated on every page that depends on them. The taxonomy is keyword-based and directional, not ground truth. 98 questions remain unclassified. 2003 is missing an answer key. 2013 has a known answer-key gap at Q33. 2019 has 47 parsed questions despite source notes suggesting 50.
+Caveats are repeated on every page that depends on them. The taxonomy is keyword-based and directional, not ground truth. 98 questions remain unclassified. 2003 answer key added from Markdown table. 2013 has a known answer-key gap at Q33. 2019 has 47 parsed questions despite source notes suggesting 50.
 
 ## Initial Build Status
 
@@ -69,12 +71,15 @@ Per [§13 of the design doc](../../docs/usabo-calibration-wiki-design.md#13-buil
 - [x] Top-level pages (`index`, `methodology`, `schema`, `audit-queue`).
 - [x] Stage pages (Early, Middle, Late, Recent).
 - [x] First-pass subtopic pages, one per subtopic in the consolidated taxonomy.
-- [x] First-pass reasoning/format pages.
-- [x] First-pass archetype pages, one per archetype from §7 of the design doc.
+- [x] Reasoning/format scaffolds (split into `quantitative_data_interpretation`, `visual_spatial`, plus `cross_topic_integration`, `clinical_pathogen_narrative`, `distractor_taxonomy`).
+- [x] Archetype scaffolds, one per archetype from §7 of the design doc plus `pathway_directionality_inverse`.
 - [x] Year stub pages, 2003-2024.
 - [x] Calibration-set scaffolds.
+- [x] Strategies/solving-protocols page.
+- [ ] **Calibration anchors are unpopulated.** Every subtopic, archetype, and reasoning page lists `_pending review_` rows. The wiki has structural readiness only; it does not yet have anchored calibration content. Promotion from "scaffold built" to "calibration anchored" is the next milestone.
 - [ ] Reviewed gold-stratified sample populated with calibration anchors.
-- [ ] Per-question records validated against `schema.md`.
-- [ ] Campbell concept page links wired in (depends on Concept Wiki).
+- [ ] Per-question records validated against `schema.md` (including the five-axis difficulty vector).
+- [ ] Source anchor links wired in (depends on Concept Wiki and on whether Alberts/Vander/Raven get their own concept pages).
+- [ ] Migration from legacy `data_figure_table` reasoning tag to split `quantitative_data_interpretation` and `visual_spatial` tags.
 
 The next milestone is a small reviewed `calibration-sets/gold-stratified-sample.md` that proves the schema works before scaling per-question curation.

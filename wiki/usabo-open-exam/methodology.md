@@ -40,13 +40,14 @@ The first-pass content here is **directional** unless explicitly marked.
 3. Every claim that depends on counts or shares should cite the analysis source so it can be re-checked when the data is regenerated.
 4. Spell terms out the first time on each page; allow short forms only when they are external standards (PCR, BLAST, ATP, etc.).
 5. Keep stage/subtopic/reasoning vocabularies aligned with [schema.md](schema.md). Add a new value only after updating the schema.
-6. When a page references a Campbell concept page that does not yet exist, write the link target with `pending` status rather than inventing a path.
+6. When a page references a source-anchor that does not yet exist (Campbell, Alberts, Vander, Raven, or other), write the link target with `pending` status rather than inventing a path.
+7. Source coverage. Campbell is the baseline pillar but is insufficient for the modern Open Exam. Cell/molecular method depth → Alberts (*Molecular Biology of the Cell*); animal-physiology depth → *Vander's Human Physiology*; plant depth → *Raven Biology of Plants*. Per-question records expose `source_anchors` with one slot per textbook; do not collapse all sources into Campbell.
 
 ## Workflow For A New Calibration Anchor
 
 1. Open the source year file (`raw/markdown/{year}/{year}_OpenExam.md`) and locate the question.
 2. Confirm the answer key against `raw/markdown/{year}/{year}_answer_key.json` (or `answer_key.json` for 2019-2024).
-3. Tag subtopic, reasoning tags, format tags, archetype, difficulty band per [schema.md](schema.md).
+3. Tag subtopic, reasoning tags, format tags, situational tags, archetype, difficulty band, and the five-axis difficulty vector (R/C/D/E/I) per [schema.md](schema.md). Score the vector explicitly; the band is derived from it.
 4. Add a row to the relevant subtopic, archetype, and year pages using the `YYYY-QNN` reference.
 5. Write a short, paraphrased calibration note. Never copy the stem.
 6. Set `manual_status: reviewed`. Promote to `validated` only after a second reviewer agrees.

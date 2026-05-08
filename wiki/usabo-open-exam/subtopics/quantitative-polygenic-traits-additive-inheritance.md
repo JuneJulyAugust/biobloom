@@ -52,6 +52,9 @@ Lowest-frequency genetics subtopic in the corpus. Still earns a page because pol
 - Breeder's-equation scenario with stated heritability and selection differential.
 - Roman item over four claims comparing additive and dominance variance.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

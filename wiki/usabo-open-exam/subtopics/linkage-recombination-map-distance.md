@@ -53,6 +53,9 @@ Low raw count but high modern share. Recent items use linkage when they want to 
 - Map-distance arithmetic with corrected double-crossover handling.
 - Roman item over four claims about interference values.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

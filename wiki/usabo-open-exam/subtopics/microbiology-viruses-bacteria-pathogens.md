@@ -56,6 +56,9 @@ Modern differentiator. Recent count (30) outpaces all earlier stages and combine
 - Roman-statement item over four candidate gene-transfer mechanisms.
 - Drug-mechanism choice forced by a paraphrased mass-spec or assay output rather than a named drug.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

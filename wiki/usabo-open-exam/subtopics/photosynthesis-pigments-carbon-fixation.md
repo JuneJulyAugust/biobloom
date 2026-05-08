@@ -53,6 +53,9 @@ Steady representation across stages. Action-spectrum interpretation and C3/C4/CA
 - Photosystem-inhibitor scenario asking which downstream products fall.
 - Roman item over four claims about Calvin cycle ATP/NADPH ratios.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

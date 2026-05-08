@@ -53,6 +53,9 @@ Mid-frequency anchor with strong Middle-stage representation. Reagent and functi
 - Roman item over four functional-group claims on the same molecule.
 - pH-titration scenario for an amino-acid mixture asking which ionic form dominates.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

@@ -53,6 +53,9 @@ Recurs in every stage. Pairs cleanly with biochemistry and endocrine pages becau
 - Vitamin K antagonism scenario predicting clotting-factor changes.
 - Roman item across four enzyme-substrate pairings, one wrong.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

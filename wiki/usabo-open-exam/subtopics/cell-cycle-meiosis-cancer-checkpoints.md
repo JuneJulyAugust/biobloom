@@ -53,6 +53,9 @@ Highest modern share among Molecular/Cell subtopics (72%). Late and Recent exams
 - Tumor-suppressor scenario forcing distinction between haploinsufficiency and loss-of-heterozygosity.
 - Roman item over four claims about meiosis I segregation.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

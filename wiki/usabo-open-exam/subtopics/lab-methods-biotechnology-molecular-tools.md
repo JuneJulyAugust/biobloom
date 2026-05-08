@@ -62,6 +62,9 @@ Strongest modern differentiator by share. 71% of hits sit in Recent, and 26 of 4
 - [western-nativepage-blot](../archetypes/western-nativepage-blot.md)
 - [molecular-tool-selection](../archetypes/molecular-tool-selection.md)
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

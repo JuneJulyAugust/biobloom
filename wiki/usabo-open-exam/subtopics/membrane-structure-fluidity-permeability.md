@@ -52,6 +52,9 @@ Early- and Middle-weighted. Modern share is low; do not generate modern practice
 - Roman item across four claims about cholesterol's effect.
 - Permeability ranking item across charged, polar, and nonpolar species.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

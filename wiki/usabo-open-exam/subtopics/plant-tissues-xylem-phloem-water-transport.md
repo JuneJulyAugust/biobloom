@@ -57,6 +57,9 @@ A modern differentiator. Recent count (25) is the largest of any plant subtopic,
 - Source-sink scenario with a paraphrased ringing experiment; ask which tissue accumulates labelled sucrose.
 - Stomatal-mutant scenario testing ABA and blue-light pathways against a paraphrased gas-exchange trace.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

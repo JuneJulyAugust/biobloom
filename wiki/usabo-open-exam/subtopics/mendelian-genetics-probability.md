@@ -57,9 +57,12 @@ Cross-era anchor with the highest Recent count among genetics subtopics. Direct 
 - Recent-style Roman item where each statement is a separate probability assertion under independent vs linked loci.
 - Carrier-risk scenario tied to a paraphrased population frequency, requiring Bayesian update from a healthy sibling.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending
 
 ## Related Archetypes
 

@@ -54,6 +54,9 @@ Low raw count but very high modern share. Recent items use hormone scenarios as 
 - Phytochrome-mutant scenario testing red/far-red reversal logic.
 - Roman item over four hormone-role claims, only one wrong.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

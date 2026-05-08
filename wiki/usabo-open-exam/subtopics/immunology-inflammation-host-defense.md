@@ -56,6 +56,9 @@ Largest Recent jump of any subtopic (+18 vs Early). Modern Open Exams use immuno
 - Roman-statement item over four cytokines and their downstream class-switch effects.
 - Paraphrased flow-cytometry pair distinguishing CD4 vs CD8 deficits.
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending
