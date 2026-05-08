@@ -57,6 +57,9 @@ Under Hardy-Weinberg equilibrium, allele and genotype frequencies are linked by 
 | --- | --- | --- | --- |
 | _pending review_ | | | needs_review |
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

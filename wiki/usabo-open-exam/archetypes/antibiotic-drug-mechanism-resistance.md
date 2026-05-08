@@ -62,6 +62,9 @@ Match a drug to its molecular target, then predict how resistance emerges from a
 | --- | --- | --- | --- |
 | _pending review_ | | | needs_review |
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

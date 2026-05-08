@@ -20,15 +20,34 @@ knowledge_pillars:
 subtopics:
   - lab_methods_biotechnology_molecular_tools
 reasoning_tags:
-  - data_figure_table
+  - quantitative_data_interpretation
   - experimental_control
 format_tags:
   - single_answer
+situational_tags:
+  - clinical_narrative_skin
+distractor_roles:
+  - half_mechanism
+  - vocab_swap
 difficulty_band: modern_medium
+difficulty_axes:
+  recall: 4
+  conceptual: 4
+  data: 3
+  experimental: 3
+  integration: 3
+stem_word_count: 95
 archetypes:
   - western_nativepage_blot
-campbell_links:
-  - pending
+source_anchors:
+  campbell:
+    - pending
+  alberts:
+    - pending
+  vanders:
+    - pending
+  raven:
+    - pending
 calibration_note: "Tests interpretation of protein assay evidence rather than recall of a named method."
 manual_status: needs_review
 ```
@@ -99,15 +118,23 @@ Every subtopic in the consolidated analysis (`raw/markdown/analysis/data/open_ex
 
 A new subtopic slug must be added to [audit-queue.md](audit-queue.md) before it appears on per-question records, so the keyword taxonomy and wiki stay in sync.
 
+**Caveat on Recent (2019-2024) counts.** The keyword set under-represents modern method vocabulary (Cre-Lox, lipid nanoparticles, NativePAGE, hyperactive transposon screens, modern sequencing workflows). Recent counts on this page should therefore be treated as lower bounds, not authoritative shares. Tracked in [audit-queue.md](audit-queue.md).
+
 ### `reasoning_tags`
 
-- `data_figure_table`
-- `experimental_control`
-- `negation_trap`
-- `roman_statements`
-- `quantitative_calculation`
-- `mechanism_perturbation`
-- `cross_topic_integration`
+Reasoning patterns describe how a question must be solved. Each tag maps to a page in `reasoning-patterns/`.
+
+- `quantitative_data_interpretation` — graphs, tables, traces, calculations from numerical figures (formerly part of `data_figure_table`)
+- `visual_spatial` — micrographs, anatomical cross-sections, gels/blots, pedigree topology, cladogram topology (formerly part of `data_figure_table`)
+- `experimental_control` — control selection, mutant-phenotype inference
+- `negation_trap` — NOT/EXCEPT/FALSE/LEAST cues
+- `roman_statements` — Roman-numeral combination items
+- `quantitative_calculation` — arithmetic on a stated formula
+- `mechanism_perturbation` — predict downstream effect of a lesion or activator
+- `cross_topic_integration` — combine ≥2 pillars or mechanism domains in one stem
+- `pathway_directionality` — directed-graph reasoning over a cascade, including inverse problems
+
+Legacy aggregate tag `data_figure_table` is retained on existing analysis CSVs and reasoning-page references; new per-question records should prefer the split tags `quantitative_data_interpretation` and `visual_spatial`. Migration tracked in [audit-queue.md](audit-queue.md).
 
 ### `format_tags`
 
@@ -115,17 +142,73 @@ A new subtopic slug must be added to [audit-queue.md](audit-queue.md) before it 
 - `select_all_multi_answer`
 - `long_stem`
 - `shared_stem`
+- `tf_subbubbled`
+
+### `situational_tags`
+
+Optional tags for surface features that change practice generation without changing reasoning class.
+
+- `clinical_narrative_skin` — biological mechanism wrapped in a paraphrased clinical or pathogen scenario
+- `published_literature_skin` — stem mirrors a paraphrased research-paper figure or table
+- `applied_field_scenario` — agricultural, conservation, or biomedical applied context
+
+### `distractor_roles`
+
+One role per non-key option per generated item. Drawn from the distractor taxonomy in [reasoning-patterns/distractor-taxonomy.md](reasoning-patterns/distractor-taxonomy.md).
+
+- `vocab_swap`
+- `direction_reversal`
+- `magnitude_sign_flip`
+- `all_of_the_above_bait`
+- `scope_wrong`
+- `spurious_causation`
+- `negation_flip`
+- `unit_dimension_trap`
+- `synonym_for_right_answer`
+- `half_mechanism`
 
 ### `difficulty_band`
 
-Four coarse bands. The current model is feature-based and does not directly measure conceptual depth, so bands are directional until validated against a reviewed sample.
+Coarse band used as a single label. The band is derived from the multi-axis vector below; it is not a substitute for it.
 
 | Band | Use |
 | --- | --- |
 | `core_recall` | direct recall or one-step application |
 | `applied_medium` | mechanism reasoning, modest data or calculation |
 | `modern_medium` | Recent-style single-answer with figure or Roman elements |
-| `upper_bound_hard` | long stems, dense data, multi-statement select-all, mechanism perturbation |
+| `upper_bound_hard` | long stems, dense data, multi-statement Roman, mechanism perturbation |
+
+### `difficulty_axes`
+
+Five-axis vector adopted from `raw/markdown/analysis/open_exam_analysis_claude.md` §3. Each axis is integer 1-5; 1 = trivial for a strong student, 5 = expert/olympiad final.
+
+| Axis | Field name | What it measures |
+| --- | --- | --- |
+| R | `recall` | factual recall: single named fact, structure, term, or pathway step |
+| C | `conceptual` | applying a mechanism (charge → membrane crossing; gradient → flux direction) |
+| D | `data` | extracting a numeric or visual signal from a figure or table |
+| E | `experimental` | control selection, mutant interpretation, "which test would answer this" |
+| I | `integration` | combining ≥2 pillars or ≥2 mechanism steps in one chain |
+
+Composite difficulty is the mean of the five axes when a single-number summary is needed. The vector is the load-bearing field; the band is a derived label.
+
+Reference year scores from Claude's analysis (use as anchors when scoring new items):
+
+| Year cluster | Composite | Notes |
+| --- | --- | --- |
+| 2003-2008 | 1.9-2.4 | Early, definition-heavy, short stems |
+| 2009-2013 | 2.5-2.9 | Middle, calculation peak, multi-select introduced |
+| 2014-2018 | 3.0-3.7 | Late, peak D and E load; 2016 hardest by composite |
+| 2019-2022 | 3.4-3.8 | Recent peak; 2021 second-hardest year |
+| 2023-2024 | 2.9-3.1 | Recent reset; stem length collapses (~66-69 wc) |
+
+### `stem_word_count`
+
+Integer count of words in the official stem (excluding answer choices). Stem length is now an era-distinguishing parameter:
+
+- 2003-2007 / 2023-2024: 40-69 wc.
+- 2014-2018: 80-95 wc.
+- 2020-2021: 110-120 wc.
 
 ### `archetypes`
 
@@ -143,6 +226,7 @@ Every archetype from [§7 of the design doc](../../docs/usabo-calibration-wiki-d
 - `molecular_tool_selection`
 - `experimental_control_mutant_phenotype`
 - `ecology_population_community_model`
+- `pathway_directionality_inverse`
 
 A new archetype slug must be added to this list and to [audit-queue.md](audit-queue.md) before it appears on per-question records.
 
@@ -163,9 +247,27 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 - `multi_answer`
 - `needs_verification`
 
-### `campbell_links`
+### `source_anchors`
 
-List of Campbell concept page slugs. Use `pending` while the [Concept Wiki](../../docs/concept-wiki-design.md) is not yet populated.
+Source pointers into upstream reference texts. Replaces the earlier `campbell_links` field because the modern Open Exam regularly tests material that lies beyond Campbell's depth (see `raw/markdown/analysis/open_exam_analysis_gemini.md` §6).
+
+```yaml
+source_anchors:
+  campbell:           # Campbell Biology, baseline
+    - pending
+  alberts:            # Molecular Biology of the Cell, advanced cell/molecular
+    - pending
+  vanders:            # Vander's Human Physiology, animal physiology depth
+    - pending
+  raven:              # Raven Biology of Plants, plant depth
+    - pending
+  other:              # Optional free-form pointer when nothing fits
+    - pending
+```
+
+Use `pending` while the [Concept Wiki](../../docs/concept-wiki-design.md) is not yet populated. Each non-pending entry should resolve to a Concept Wiki slug or a chapter/figure citation.
+
+The legacy field name `campbell_links` is still valid in older records but should be migrated to `source_anchors.campbell` during review.
 
 ## Aggregate Tables
 

@@ -63,9 +63,12 @@ The skill is logic over a tree, not memorization of mode names.
 | --- | --- | --- | --- |
 | _pending review_ | | | needs_review |
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending
 
 ## Related Archetypes
 

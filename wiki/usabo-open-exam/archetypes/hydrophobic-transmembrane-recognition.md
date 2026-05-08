@@ -58,6 +58,9 @@ Predict which segment of a protein crosses the lipid bilayer by recognizing a st
 | --- | --- | --- | --- |
 | _pending review_ | | | needs_review |
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending

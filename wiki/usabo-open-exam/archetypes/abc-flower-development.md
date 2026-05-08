@@ -63,6 +63,9 @@ A and C are mutually antagonistic: loss of A expands C; loss of C expands A.
 | --- | --- | --- | --- |
 | _pending review_ | | | needs_review |
 
-## Campbell Concept Targets
+## Source Anchors
 
-- pending
+- campbell: pending
+- alberts: pending
+- vanders: pending
+- raven: pending
