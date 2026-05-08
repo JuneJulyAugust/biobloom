@@ -1,0 +1,409 @@
+# USABO Calibration Wiki Design
+
+## 1. Purpose
+
+The USABO calibration wiki is the first durable knowledge layer in BioBloom. It converts the 2003-2024 Open Exam Markdown corpus and first-round analysis into a structured, reviewable map of exam style, topic distribution, reasoning patterns, difficulty signals, and reusable problem archetypes.
+
+The wiki should help future work answer:
+
+- What does a real Open Exam question in this subtopic usually require?
+- Which stage or year cluster best calibrates this style?
+- What task forms raise difficulty?
+- What distractors are realistic and diagnostic?
+- Which Campbell concepts are needed to solve it?
+- How can BioBloom generate an original variant without copying the official item?
+
+This document describes the wiki structure and calibration workflow. The broader project proposal remains in [proposal.md](proposal.md). The companion source-wiki and integration designs are [Concept Wiki Design](concept-wiki-design.md) and [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
+
+---
+
+## 2. Source Inputs
+
+Primary source material:
+
+- `raw/markdown/{2003..2024}`: converted Open Exam Markdown files, answer keys, and extracted images.
+- `raw/markdown/analysis/open_exam_consolidated_subtopic_analysis.md`: consolidated prioritization memo.
+- `raw/markdown/analysis/open_exam_analysis_claude.md`: mechanism-oriented practitioner analysis.
+- `raw/markdown/analysis/open_exam_analysis_chatgpt.md`: question structure and trend analysis.
+- `raw/markdown/analysis/open_exam_analysis_gemini.md`: broad exam-pattern summary.
+- `raw/markdown/analysis/data/*`: CSV/JSON/JSONL data tables for subtopic summaries, reasoning tags, year counts, and unclassified questions.
+
+Important caveats to preserve:
+
+- The current taxonomy is keyword-based and directional.
+- The analysis is strong enough for prioritization, not final ground truth.
+- 2019 currently has 47 parsed questions and needs verification.
+- 2013 has a known answer-key gap.
+- Some years include disregarded questions, `OR` answers, or multi-answer keys.
+- 98 questions remain unclassified and should become an explicit audit queue.
+
+---
+
+## 3. Wiki Location
+
+The wiki should live under:
+
+```text
+docs/wiki/usabo-open-exam/
+```
+
+Recommended structure:
+
+```text
+docs/wiki/usabo-open-exam/
+  index.md
+  methodology.md
+  schema.md
+  audit-queue.md
+  stages/
+    early-2003-2008.md
+    middle-2009-2013.md
+    late-2014-2018.md
+    recent-2019-2024.md
+  years/
+    2003.md
+    ...
+    2024.md
+  subtopics/
+    cardiovascular-respiratory-renal.md
+    mendelian-genetics-probability.md
+    lab-methods-biotechnology-molecular-tools.md
+    ...
+  reasoning-patterns/
+    data-figure-table.md
+    experimental-control.md
+    negation-trap.md
+    roman-statements.md
+    quantitative-calculation.md
+  archetypes/
+    hardy-weinberg-carrier-frequency.md
+    abc-flower-development.md
+    western-nativepage-blot.md
+    molecular-tool-selection.md
+  calibration-sets/
+    gold-stratified-sample.md
+    recent-modern-style.md
+    upper-bound-difficulty.md
+```
+
+The structure should remain Markdown-first so local agents and humans can review it easily. Structured data files can be added later if the wiki needs generated tables or validation.
+
+---
+
+## 4. Stage Model
+
+The wiki should preserve stage labels because the same biology appears under different task pressure across time.
+
+| Stage | Years | Main calibration use |
+| --- | --- | --- |
+| Early | 2003-2008 | baseline recall and one-step application |
+| Middle | 2009-2013 | transition into figures, calculations, and statement precision |
+| Late | 2014-2018 | long stems, select-all pressure, experiments, high negation rate |
+| Recent | 2019-2024 | modern single-answer items with figures, Roman statements, and lab/biomedical contexts |
+
+Practice generation should not overfit one stage. Late and Recent should anchor advanced practice, while Early and Middle identify stable core templates.
+
+---
+
+## 5. Priority Subtopics
+
+First-pass subtopic pages should cover the top calibration targets from the consolidated analysis:
+
+| Rank | Subtopic | Calibration value |
+| ---: | --- | --- |
+| 1 | Cardiovascular, respiratory, and renal systems | pressure-flow, gas exchange, renal transport, homeostasis |
+| 2 | Mendelian genetics and probability | crosses, carrier risk, conditional probability |
+| 3 | Microbiology, viruses, bacteria, and pathogens | pathogen scenarios, plasmids, genetic exchange, resistance |
+| 4 | Population/community ecology and biodiversity | population models, community inference, diversity metrics |
+| 5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios |
+| 6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function |
+| 7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants |
+| 8 | Neurophysiology, muscle, and sensory systems | action potentials, synapses, muscle mechanism |
+| 9 | Lab methods, biotechnology, and molecular tools | PCR, gels, blots, sequencing, CRISPR, method choice |
+| 10 | Development, reproduction, and embryology | fate maps, morphogens, developmental perturbation |
+| 11 | Endocrine feedback and homeostasis | axis feedback, perturbation prediction |
+| 12 | Immunology, inflammation, and host defense | immune cells, antibodies, pathogen response |
+
+`Lab methods`, `immunology/pathogens`, `development`, and `plant transport` deserve early attention because Recent exams make them differentiators even when raw counts are lower than broad physiology or genetics.
+
+---
+
+## 6. Reasoning And Format Tags
+
+Reasoning and format tags should be stored separately from topic labels.
+
+Core tags:
+
+- `negation_trap`
+- `quantitative_calculation`
+- `data_figure_table`
+- `experimental_control`
+- `roman_statements`
+- `select_all_multi_answer`
+- `single_answer`
+- `long_stem`
+- `shared_stem`
+- `mechanism_perturbation`
+- `cross_topic_integration`
+
+Important first-round rates:
+
+- Negation traps: 288 questions, about 27%.
+- Quantitative/calculation cues: 167 questions, about 15%.
+- Data/figure/table reasoning: 159 questions, about 15%.
+- Experimental/control reasoning: 96 questions, about 9%.
+- Roman/multi-statement prompts: 53 questions, about 5%, rising in Recent.
+- Select-all/multi-answer format: concentrated in 2010-2017 and absent in parsed 2019-2024 files.
+
+Reasoning pages should define what the student must do, how the format raises difficulty, common failure modes, common topic pairings, and generation constraints for original MCQs.
+
+Example: `data-figure-table.md` should distinguish graph reading, table lookup, experimental comparison, gel/blot interpretation, pedigree/cladogram reading, and physiological trace interpretation.
+
+---
+
+## 7. Archetype Library
+
+The first archetype library should include:
+
+- Hardy-Weinberg and carrier-frequency inference.
+- Pedigree mode-of-inheritance elimination.
+- Mendelian and conditional probability.
+- Linkage/recombination map reasoning.
+- ABC flower-development mutants.
+- Membrane potential, water potential, and transport direction.
+- Hydrophobic transmembrane sequence recognition.
+- Western/NativePAGE/blot interpretation.
+- Antibiotic/drug mechanism plus resistance.
+- Modern molecular tool selection.
+- Experimental control and mutant-phenotype inference.
+- Ecology population/community model interpretation.
+
+Each archetype page should include:
+
+- abstract mechanism
+- required prior knowledge
+- typical prompt setup
+- correct-answer logic
+- distractor families
+- difficulty knobs
+- safe original variants
+- related Campbell concept targets
+- official calibration anchors by `YYYY-QNN`
+
+Archetype pages are the bridge from calibration to future question blueprints.
+
+---
+
+## 8. Per-Year Pages
+
+Each year page should summarize the exam without copying full stems:
+
+- source Markdown path
+- answer-key source path
+- question count
+- known answer-key irregularities
+- stage label
+- broad topic distribution
+- format/reasoning pressure
+- notable calibration examples by question ID
+- manual-review status
+
+Example page outline:
+
+```markdown
+# 2024 USABO Open Exam
+
+## Source
+
+- Exam Markdown: `raw/markdown/2024/2024_OpenExam.md`
+- Answer key: `raw/markdown/2024/answer_key.json`
+- Stage: Recent
+- Question count: 50
+
+## Format Notes
+
+- Single-answer A-E.
+- High figure density relative to 2023.
+- Roman statements present.
+
+## Calibration Anchors
+
+| Question | Subtopic | Reasoning tags | Archetype | Status |
+| --- | --- | --- | --- | --- |
+| 2024-Q02 | Molecular tools | data_figure_table, experimental_control | western_nativepage_blot | needs review |
+
+## Audit Notes
+
+- Pending manual verification.
+```
+
+---
+
+## 9. Per-Question Record
+
+The wiki can use compact records per question, either embedded in year pages or generated from a later structured file.
+
+Recommended schema:
+
+```yaml
+question_id: 2024-Q02
+year: 2024
+number: 2
+stage: Recent
+source_markdown: raw/markdown/2024/2024_OpenExam.md
+answer_key_status: normal
+official_answer_ref: answer_key.json
+include_full_text: false
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+reasoning_tags:
+  - data_figure_table
+  - experimental_control
+format_tags:
+  - single_answer
+difficulty_band: modern_medium
+archetypes:
+  - western_nativepage_blot
+campbell_links:
+  - pending
+calibration_note: "Tests interpretation of protein assay evidence rather than recall of a named method."
+manual_status: needs_review
+```
+
+The record should point back to raw files for private review, but the durable note should stay paraphrased.
+
+Recommended `manual_status` values:
+
+- `needs_review`
+- `reviewed`
+- `needs_answer_key_check`
+- `needs_topic_check`
+- `excluded`
+
+Recommended `answer_key_status` values:
+
+- `normal`
+- `missing`
+- `disregarded`
+- `or_answer`
+- `multi_answer`
+- `needs_verification`
+
+---
+
+## 10. Subtopic Pages
+
+Each subtopic page should include:
+
+- why this subtopic matters for USABO
+- stage trajectory
+- common task forms
+- recurring mechanism templates
+- common traps and distractors
+- Campbell concept targets to link later
+- blueprint ideas for original questions
+- reviewed official-question IDs used only as calibration anchors
+
+Example outline:
+
+```markdown
+# Mendelian Genetics And Probability
+
+## Why It Matters
+
+High-frequency, cross-era anchor. Appears as direct crosses in earlier years and as conditional probability or embedded genetics in later years.
+
+## Stage Trajectory
+
+| Stage | Calibration notes |
+| --- | --- |
+| Early | direct crosses and simple probability |
+| Middle | linkage and conditional probability pressure |
+| Late | multi-step and select-all variants |
+| Recent | Roman statement and applied scenario variants |
+
+## Common Task Forms
+
+- cross setup
+- carrier risk
+- pedigree inference
+- Roman statement evaluation
+- quantitative calculation
+
+## Distractor Families
+
+- unconditional vs conditional probability
+- genotype/phenotype ratio swap
+- autosomal vs X-linked scope error
+- independent assortment assumed when linkage is present
+
+## Calibration Anchors
+
+Use `YYYY-QNN` references only; avoid copying full official stems.
+```
+
+---
+
+## 11. Calibration Sets
+
+Calibration sets should provide curated slices of the corpus for downstream work.
+
+Initial sets:
+
+- `gold-stratified-sample.md`: manually reviewed questions spanning stages, subtopics, reasoning tags, and irregular answer-key statuses.
+- `recent-modern-style.md`: reviewed Recent items that represent current single-answer, figure/Roman/lab style.
+- `upper-bound-difficulty.md`: anchors from 2016, 2017, 2020, and 2021.
+
+Start with a stratified set rather than all 1082 questions:
+
+- all 98 unclassified questions
+- high-priority examples from the top 12 subtopics
+- representative Early, Middle, Late, and Recent items
+- upper-bound difficulty anchors from 2016, 2017, 2020, and 2021
+- recent-style anchors from 2023 and 2024
+- answer-key irregularity examples
+
+---
+
+## 12. Audit Queue
+
+`audit-queue.md` should track known data-quality issues:
+
+- Verify whether 2019 truly has 47 questions in the source Markdown.
+- Resolve the 2013 answer-key gap.
+- Normalize answer-key statuses for disregarded, `OR`, and multi-answer cases.
+- Classify the 98 unclassified questions in `raw/markdown/analysis/data/open_exam_unclassified_questions.csv`.
+- Decide whether per-question records should live directly in Markdown, JSON/YAML files, or generated Markdown from structured data.
+- Decide how much official-question paraphrase is acceptable in private docs while avoiding public redistribution risk.
+
+---
+
+## 13. Build Sequence
+
+1. Create `docs/wiki/usabo-open-exam/index.md`, `methodology.md`, `schema.md`, and `audit-queue.md`.
+2. Create stage pages for Early, Middle, Late, and Recent.
+3. Create first-pass pages for the top 12 subtopics.
+4. Create first-pass pages for core reasoning/format tags.
+5. Create first-pass pages for recurrent archetypes.
+6. Build `gold-stratified-sample.md` with a small reviewed set.
+7. Use the reviewed sample to validate schema fields before scaling.
+
+Do not attempt full per-question curation in one pass. The useful first milestone is a small, accurate calibration set that proves the wiki structure works.
+
+---
+
+## 14. Success Criteria
+
+The calibration wiki is useful when it can answer these questions without rereading every raw exam:
+
+- What knowledge target is being tested?
+- What task form makes the question USABO-like?
+- What stage or year cluster is the best calibration reference?
+- What recurring archetype does the question instantiate?
+- What distractor family is most relevant?
+- What Campbell concept page should eventually ground this pattern?
+- What would be a safe original variant?
+
+The wiki is ready to feed question blueprints when its reviewed calibration entries are consistent enough that two reviewers would assign the same subtopic, reasoning tags, difficulty band, and archetype for most sampled questions.
