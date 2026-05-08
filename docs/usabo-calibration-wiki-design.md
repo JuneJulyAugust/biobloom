@@ -55,6 +55,10 @@ wiki/usabo-open-exam/
   methodology.md
   schema.md
   audit-queue.md
+  questions/
+    2003/
+      Q01.md
+      ...
   stages/
     early-2003-2008.md
     middle-2009-2013.md
@@ -225,7 +229,7 @@ Archetype pages are the bridge from calibration to future question blueprints.
 
 ## 8. Per-Year Pages
 
-Each year page should summarize the exam without copying full stems:
+Each year page should summarize the exam without duplicating full stems. Full official text belongs in private per-question pages under `questions/YYYY/QNN.md`; year pages should link to those records.
 
 - source Markdown path
 - answer-key source path
@@ -282,7 +286,9 @@ stage: Recent
 source_markdown: raw/markdown/2024/2024_OpenExam.md
 answer_key_status: normal
 official_answer_ref: answer_key.json
-include_full_text: false
+answer_key: C
+content_policy: private_full_text_allowed
+include_full_text: true
 knowledge_pillars:
   - Molecular/Cell
 subtopics:
@@ -320,7 +326,7 @@ calibration_note: "Tests interpretation of protein assay evidence rather than re
 manual_status: needs_review
 ```
 
-The record should point back to raw files for private review, but the durable note should stay paraphrased.
+The generated per-question record may include full official text for private local review. Aggregate pages and any public/shareable outputs should use only `YYYY-QNN` references plus paraphrased calibration notes.
 
 Per the 2026-05-08 audit, every record carries:
 

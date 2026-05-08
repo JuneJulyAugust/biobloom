@@ -34,6 +34,7 @@ Detailed design docs:
 - [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md)
 - [Concept Wiki Design](concept-wiki-design.md)
 - [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md)
+- [Three-Model Calibration Review Design](three-model-calibration-review-design.md)
 
 ---
 
@@ -61,9 +62,9 @@ The calibration layer should preserve uncertainty instead of pretending the corp
 
 The failed automatic PDF/question extraction path has been removed. The next phase should treat the converted Markdown and analysis reports as source material for manual, LLM-assisted curation.
 
-### Metadata over copied content
+### Private full-text review, public-safe outputs
 
-Official USABO materials and Campbell content are proprietary. BioBloom should use them privately for study and calibration, while durable project docs emphasize metadata, paraphrased templates, source pointers, and original generated content.
+Official USABO materials and Campbell content are proprietary. BioBloom can use full official question text inside this private repository for local calibration review, but aggregate pages and any public/shareable outputs should emphasize metadata, paraphrased templates, source pointers, and original generated content.
 
 ### Separate content from task form
 
