@@ -41,16 +41,16 @@ Important caveats to preserve:
 
 ## 3. Wiki Location
 
-The wiki should live under:
+The wiki lives at the project root, not under `docs/`, so design documents and the wiki itself can evolve independently:
 
 ```text
-docs/wiki/usabo-open-exam/
+wiki/usabo-open-exam/
 ```
 
 Recommended structure:
 
 ```text
-docs/wiki/usabo-open-exam/
+wiki/usabo-open-exam/
   index.md
   methodology.md
   schema.md
@@ -65,10 +65,7 @@ docs/wiki/usabo-open-exam/
     ...
     2024.md
   subtopics/
-    cardiovascular-respiratory-renal.md
-    mendelian-genetics-probability.md
-    lab-methods-biotechnology-molecular-tools.md
-    ...
+    one page per subtopic in the consolidated analysis
   reasoning-patterns/
     data-figure-table.md
     experimental-control.md
@@ -77,9 +74,17 @@ docs/wiki/usabo-open-exam/
     quantitative-calculation.md
   archetypes/
     hardy-weinberg-carrier-frequency.md
+    pedigree-inheritance-mode.md
+    mendelian-conditional-probability.md
+    linkage-recombination-map.md
     abc-flower-development.md
+    membrane-water-potential-transport.md
+    hydrophobic-transmembrane-recognition.md
     western-nativepage-blot.md
+    antibiotic-drug-mechanism-resistance.md
     molecular-tool-selection.md
+    experimental-control-mutant-phenotype.md
+    ecology-population-community-model.md
   calibration-sets/
     gold-stratified-sample.md
     recent-modern-style.md
@@ -94,37 +99,45 @@ The structure should remain Markdown-first so local agents and humans can review
 
 The wiki should preserve stage labels because the same biology appears under different task pressure across time.
 
-| Stage | Years | Main calibration use |
-| --- | --- | --- |
-| Early | 2003-2008 | baseline recall and one-step application |
-| Middle | 2009-2013 | transition into figures, calculations, and statement precision |
-| Late | 2014-2018 | long stems, select-all pressure, experiments, high negation rate |
+| Stage  | Years     | Main calibration use                                                                   |
+| ------ | --------- | -------------------------------------------------------------------------------------- |
+| Early  | 2003-2008 | baseline recall and one-step application                                               |
+| Middle | 2009-2013 | transition into figures, calculations, and statement precision                         |
+| Late   | 2014-2018 | long stems, select-all pressure, experiments, high negation rate                       |
 | Recent | 2019-2024 | modern single-answer items with figures, Roman statements, and lab/biomedical contexts |
 
 Practice generation should not overfit one stage. Late and Recent should anchor advanced practice, while Early and Middle identify stable core templates.
 
 ---
 
-## 5. Priority Subtopics
+## 5. Subtopic Coverage
 
-First-pass subtopic pages should cover the top calibration targets from the consolidated analysis:
+The wiki must give every subtopic in the consolidated taxonomy its own page. The full list lives in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and is mirrored in [schema.md](../wiki/usabo-open-exam/schema.md). Pruning by raw frequency is rejected because:
 
-| Rank | Subtopic | Calibration value |
-| ---: | --- | --- |
-| 1 | Cardiovascular, respiratory, and renal systems | pressure-flow, gas exchange, renal transport, homeostasis |
-| 2 | Mendelian genetics and probability | crosses, carrier risk, conditional probability |
-| 3 | Microbiology, viruses, bacteria, and pathogens | pathogen scenarios, plasmids, genetic exchange, resistance |
-| 4 | Population/community ecology and biodiversity | population models, community inference, diversity metrics |
-| 5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios |
-| 6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function |
-| 7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants |
-| 8 | Neurophysiology, muscle, and sensory systems | action potentials, synapses, muscle mechanism |
-| 9 | Lab methods, biotechnology, and molecular tools | PCR, gels, blots, sequencing, CRISPR, method choice |
-| 10 | Development, reproduction, and embryology | fate maps, morphogens, developmental perturbation |
-| 11 | Endocrine feedback and homeostasis | axis feedback, perturbation prediction |
-| 12 | Immunology, inflammation, and host defense | immune cells, antibodies, pathogen response |
+- low-frequency subtopics still appear on the exam and still need calibration anchors when they do;
+- modern differentiators (lab methods, immunology, plant transport, development) under-rank by hits but over-index in Recent style;
+- a reviewer should be able to look up any subtopic the analysis surfaces and find a page rather than a missing link.
 
-`Lab methods`, `immunology/pathogens`, `development`, and `plant transport` deserve early attention because Recent exams make them differentiators even when raw counts are lower than broad physiology or genetics.
+Priority and modern-share remain visible. Build sequence and reviewer attention should walk the subtopic list from highest to lowest hits, but coverage is non-negotiable.
+
+The highest-frequency subtopics from the consolidated analysis, kept here for build-order guidance only:
+
+| Rank | Subtopic                                         | Calibration value                                          |
+| ---: | ------------------------------------------------ | ---------------------------------------------------------- |
+|    1 | Cardiovascular, respiratory, and renal systems   | pressure-flow, gas exchange, renal transport, homeostasis  |
+|    2 | Mendelian genetics and probability               | crosses, carrier risk, conditional probability             |
+|    3 | Microbiology, viruses, bacteria, and pathogens   | pathogen scenarios, plasmids, genetic exchange, resistance |
+|    4 | Population/community ecology and biodiversity    | population models, community inference, diversity metrics  |
+|    5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios           |
+|    6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function        |
+|    7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants      |
+|    8 | Neurophysiology, muscle, and sensory systems     | action potentials, synapses, muscle mechanism              |
+|    9 | Lab methods, biotechnology, and molecular tools  | PCR, gels, blots, sequencing, CRISPR, method choice        |
+|   10 | Development, reproduction, and embryology        | fate maps, morphogens, developmental perturbation          |
+|   11 | Endocrine feedback and homeostasis               | axis feedback, perturbation prediction                     |
+|   12 | Immunology, inflammation, and host defense       | immune cells, antibodies, pathogen response                |
+
+Lab methods, immunology/pathogens, development, and plant transport deserve early reviewer attention even when their raw counts are lower than broad physiology or genetics, because Recent exams use them as differentiators. Lower-frequency subtopics (Hardy-Weinberg, linkage/recombination, polygenic traits, plant hormones, cell signaling, membrane structure) still get pages; they enter mixed review after the higher-frequency core is reviewed.
 
 ---
 
@@ -228,8 +241,8 @@ Example page outline:
 
 ## Calibration Anchors
 
-| Question | Subtopic | Reasoning tags | Archetype | Status |
-| --- | --- | --- | --- | --- |
+| Question | Subtopic        | Reasoning tags                          | Archetype               | Status       |
+| -------- | --------------- | --------------------------------------- | ----------------------- | ------------ |
 | 2024-Q02 | Molecular tools | data_figure_table, experimental_control | western_nativepage_blot | needs review |
 
 ## Audit Notes
@@ -317,11 +330,11 @@ High-frequency, cross-era anchor. Appears as direct crosses in earlier years and
 
 ## Stage Trajectory
 
-| Stage | Calibration notes |
-| --- | --- |
-| Early | direct crosses and simple probability |
-| Middle | linkage and conditional probability pressure |
-| Late | multi-step and select-all variants |
+| Stage  | Calibration notes                             |
+| ------ | --------------------------------------------- |
+| Early  | direct crosses and simple probability         |
+| Middle | linkage and conditional probability pressure  |
+| Late   | multi-step and select-all variants            |
 | Recent | Roman statement and applied scenario variants |
 
 ## Common Task Forms
@@ -359,7 +372,7 @@ Initial sets:
 Start with a stratified set rather than all 1082 questions:
 
 - all 98 unclassified questions
-- high-priority examples from the top 12 subtopics
+- at least one calibration anchor from every subtopic in the consolidated taxonomy, sampling weighted by hits so high-frequency subtopics carry more anchors but rare ones still appear
 - representative Early, Middle, Late, and Recent items
 - upper-bound difficulty anchors from 2016, 2017, 2020, and 2021
 - recent-style anchors from 2023 and 2024
@@ -382,15 +395,15 @@ Start with a stratified set rather than all 1082 questions:
 
 ## 13. Build Sequence
 
-1. Create `docs/wiki/usabo-open-exam/index.md`, `methodology.md`, `schema.md`, and `audit-queue.md`.
+1. Create `wiki/usabo-open-exam/index.md`, `methodology.md`, `schema.md`, and `audit-queue.md`.
 2. Create stage pages for Early, Middle, Late, and Recent.
-3. Create first-pass pages for the top 12 subtopics.
+3. Create one first-pass page for every subtopic in the consolidated taxonomy. Walk the analysis from highest to lowest hits, but stop at coverage of every subtopic, not at the top 12.
 4. Create first-pass pages for core reasoning/format tags.
-5. Create first-pass pages for recurrent archetypes.
-6. Build `gold-stratified-sample.md` with a small reviewed set.
+5. Create one first-pass page for every archetype listed in §7. Coverage of all twelve archetypes is required at this milestone, not deferred until reviewed anchors land.
+6. Build `gold-stratified-sample.md` with a small reviewed set spanning every subtopic.
 7. Use the reviewed sample to validate schema fields before scaling.
 
-Do not attempt full per-question curation in one pass. The useful first milestone is a small, accurate calibration set that proves the wiki structure works.
+Do not attempt full per-question curation in one pass. The useful first milestone is a small, accurate calibration set that proves the wiki structure works while still touching every subtopic.
 
 ---
 
