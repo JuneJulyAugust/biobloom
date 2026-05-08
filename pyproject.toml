@@ -15,6 +15,9 @@ dependencies = [
   "urllib3<2",
 ]
 
+[project.scripts]
+usabo-validate-markdown = "biobloom.usabo_markdown_validation:main"
+
 [project.optional-dependencies]
 dev = [
   "pytest>=8,<9",
