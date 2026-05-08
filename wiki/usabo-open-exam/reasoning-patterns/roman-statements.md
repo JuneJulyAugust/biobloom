@@ -23,6 +23,23 @@ Evaluate two to four independent statements (often labelled I, II, III, IV) and 
 
 Roman statements are the fastest-growing difficulty signal in Recent. They preserve a single-answer format while raising cognitive load: getting four out of four right requires both content mastery and careful elimination.
 
+## Select-All To Roman Transfer
+
+Per `raw/markdown/analysis/open_exam_analysis_claude.md` §2, the cognitive load that "select all that apply" carried during 2010-2017 has migrated almost entirely into Roman items in 2019-2024. Mechanism of difficulty did not disappear — it changed format.
+
+| Year cluster | Select-all rate | Roman rate |
+| --- | --- | --- |
+| 2010-2017 | up to 8.4% | low |
+| 2019-2024 | 0% in parsed files | 6-14% per year, peaks 2021 ~14% and 2024 ~10% |
+
+Practice generation for 2019+ should drop select-all entirely and replace its load with Roman items. Practice for 2010-2017 emulation should still use select-all.
+
+## Solving Procedure
+
+1. Evaluate the easiest or most obvious statement first. If it is definitively false, eliminate every option that includes it.
+2. Two definitive judgments usually pin the answer; do not test all four statements when two suffice.
+3. Treat ambiguous statements as suspect; the keyed answer rarely depends on a single tenuous claim.
+
 ## Failure Modes
 
 - Answering on the first true statement without testing the others.
