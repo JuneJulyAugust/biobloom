@@ -1,200 +1,173 @@
-# Three-Model Calibration Review Design
+# Three-Model Calibration Review Workflow
 
-## 1. Purpose
+## Purpose
 
-Use ChatGPT, Claude, and Gemini as independent reviewers to populate calibration anchors for USABO Open Exam questions. The goal is not model voting by popularity. The goal is to expose agreement, disagreement, and uncertainty so a human reviewer can promote records from `needs_review` to `reviewed` or `validated`.
+Use Codex, Claude CLI, and Gemini CLI as independent local reviewers for private USABO Open Exam calibration records. The workflow should be automated, resumable, and logged. Human review happens after the consensus report, focused on disagreements and answer-key concerns.
 
-This workflow operates on private per-question pages under:
-
-```text
-wiki/usabo-open-exam/questions/YYYY/QNN.md
-```
-
-The first target set is:
+Batch 1 source:
 
 ```text
 wiki/usabo-open-exam/calibration-sets/gold-stratified-sample.md
 ```
 
----
-
-## 2. Inputs Per Question
-
-Give each model the same packet:
-
-- the full private question page content
-- the relevant schema vocabulary from `wiki/usabo-open-exam/schema.md`
-- the current subtopic/archetype/reasoning page list
-- the answer key and answer-key status
-- the requested output schema below
-
-For private review, full official question text is allowed inside this repository. When sending to external AI tools, keep batches small and use the content only for private calibration. Do not ask models to reproduce full exams, produce answer-key compilations, or generate public derivative datasets from official content.
-
----
-
-## 3. Model Prompt Template
-
-Use this prompt with each model independently:
+Prompt template:
 
 ```text
-You are reviewing one private USABO Open Exam calibration record for BioBloom.
-
-Task:
-Assign calibration metadata according to the provided schema. Use the official question text only to classify the item. Do not rewrite the question. Do not generate a new question.
-
-Return only YAML with these fields:
-
-model_name: ChatGPT|Claude|Gemini
-question_id: YYYY-QNN
-answer_check:
-  selected_answer: ...
-  agrees_with_key: true|false|uncertain
-  note: "short note"
-knowledge_pillars:
-  - ...
-subtopics:
-  - ...
-reasoning_tags:
-  - ...
-format_tags:
-  - ...
-situational_tags:
-  - ...
-difficulty_band: core_recall|applied_medium|modern_medium|upper_bound_hard
-difficulty_axes:
-  recall: 1-5
-  conceptual: 1-5
-  data: 1-5
-  experimental: 1-5
-  integration: 1-5
-archetypes:
-  - ...
-distractor_roles:
-  A: ...
-  B: ...
-  C: ...
-  D: ...
-  E: ...
-calibration_note: "one sentence: what this official item calibrates"
-uncertainties:
-  - "list real doubts; leave empty if none"
-recommended_manual_status: reviewed|needs_topic_check|needs_answer_key_check|needs_review
-
-Rules:
-- Use only schema-approved tags unless you explicitly add an uncertainty.
-- If no archetype fits, use an empty list and explain why under uncertainties.
-- If the answer key seems wrong or missing, set recommended_manual_status accordingly.
-- Prefer one or two subtopics. Add more only when the question genuinely crosses domains.
-- The calibration_note must be paraphrased and should not copy the official wording.
+docs/three-model-calibration-prompt-template.md
 ```
 
----
+## Batch Layout
 
-## 4. Consensus Record
-
-After collecting three model reviews, create or update a consensus block on the question page:
-
-```yaml
-model_reviews:
-  chatgpt:
-    status: complete
-    file: pending
-  claude:
-    status: complete
-    file: pending
-  gemini:
-    status: complete
-    file: pending
-consensus:
-  agreement_level: full|partial|low
-  agreed_fields:
-    - subtopics
-    - reasoning_tags
-  disputed_fields:
-    - difficulty_band
-  final_decision:
-    knowledge_pillars:
-      - ...
-    subtopics:
-      - ...
-    reasoning_tags:
-      - ...
-    format_tags:
-      - ...
-    situational_tags:
-      - ...
-    difficulty_band: ...
-    difficulty_axes:
-      recall: ...
-      conceptual: ...
-      data: ...
-      experimental: ...
-      integration: ...
-    archetypes:
-      - ...
-    calibration_note: "paraphrased final note"
-  human_reviewer: pending
-  manual_status: reviewed
+```text
+wiki/usabo-open-exam/model-reviews/batch-001/
+  prompts/
+    pack-001.md
+    pack-002.md
+  codex/
+    raw/
+      pack-001.yaml
+    logs/
+    failures/
+  claude/
+    raw/
+    logs/
+    failures/
+  gemini/
+    raw/
+    logs/
+    failures/
+  consensus-report.md
 ```
 
-The model raw outputs can be pasted under a collapsible Markdown section on the question page or stored later in a structured review folder. Keep the final consensus block compact.
+Raw YAML files are prompt-pack outputs. They may contain multiple YAML documents, one per question. The consensus report reads these raw packs directly; do not split them by hand for normal use.
 
----
+Per-question YAML files under `codex/`, `claude/`, or `gemini/` are still supported as an override/debug format, but they are not the default workflow.
 
-## 5. Agreement Rules
+## Automated Workflow
 
-Use these rules for promotion:
+Use the installed console scripts. They create prompts, run each reviewer, validate raw YAML, write logs, and skip completed packs on rerun.
 
-| Pattern | Action |
+Set up the shell once per workspace:
+
+```bash
+source .venv/bin/activate
+pip install -e .
+```
+
+After activation, use `python` and the `usabo-*` scripts directly. Do not repeat `PYTHONPATH=src` or `./.venv/bin/python` in normal workflow commands.
+
+```bash
+BATCH=wiki/usabo-open-exam/model-reviews/batch-001
+
+usabo-review-consensus prepare_from_set \
+  --calibration-set wiki/usabo-open-exam/calibration-sets/gold-stratified-sample.md \
+  --batch-root "$BATCH" \
+  --prompt-template docs/three-model-calibration-prompt-template.md \
+  --schema wiki/usabo-open-exam/schema.md \
+  --questions-per-prompt 5
+
+usabo-run-model-reviews run_model \
+  --batch-root "$BATCH" \
+  --model codex \
+  --provider-models gpt-5.5 \
+  --max-attempts 2 \
+  --retry-seconds 60
+
+usabo-run-model-reviews run_model \
+  --batch-root "$BATCH" \
+  --model claude \
+  --provider-models opus \
+  --max-attempts 2 \
+  --retry-seconds 60
+
+usabo-run-model-reviews run_model \
+  --batch-root "$BATCH" \
+  --model gemini \
+  --provider-models gemini-3.1-pro-preview \
+  --max-attempts 1 \
+  --retry-seconds 300 \
+  --cooldown-seconds 30
+
+usabo-review-consensus report \
+  --reviews-root "$BATCH" \
+  --output "$BATCH/consensus-report.md" \
+  --batch-name "$(basename "$BATCH")"
+```
+
+The runner disables agent plugins inside reviewer subprocesses by default to keep review prompts lean. This does not change normal Codex, Claude, or Gemini startup outside the runner.
+
+## Logs And Reruns
+
+Each reviewer writes:
+
+- `raw/pack-NNN.yaml`: validated YAML used by consensus
+- `logs/pack-NNN.<provider>.attempt-N.log`: full stdout/stderr for audit
+- `failures/pack-NNN.txt`: final error if all attempts fail
+
+Rerun the same `run_model` command after capacity or rate-limit failures. Valid raw packs are skipped automatically. If a model returns one YAML stream inside a Markdown fence, the runner strips the fence before validation.
+
+Gemini preview capacity failures are server-side. Rerun later, or use an explicit fallback provider list only after deciding the model change is acceptable:
+
+```bash
+--provider-models gemini-3.1-pro-preview,<fallback-gemini-model>
+```
+
+## Consensus Report
+
+`calibration_review_consensus report` loads both:
+
+- default raw pack streams: `<batch>/<model>/raw/*.yaml`
+- optional per-question overrides: `<batch>/<model>/<question_id>.yaml`
+
+The report summarizes:
+
+- missing model outputs
+- full, partial, low, or incomplete agreement
+- disputed fields
+- majority values
+- suggested manual status
+
+It does not write decisions back to question pages.
+
+## Human Review
+
+Use the report as a triage queue:
+
+| Report state | Action |
 | --- | --- |
-| All three agree on subtopic, reasoning tags, difficulty band, and archetype | Set `manual_status: reviewed`; candidate for `validated` after human spot-check |
-| Two agree and one differs slightly | Human reviewer chooses final tags; set `manual_status: reviewed` if rationale is clear |
-| Models agree on subtopic but disagree on difficulty | Use five-axis scores to derive final band; keep note in consensus |
-| Models disagree on subtopic | Set `manual_status: needs_topic_check` |
-| Any model flags answer-key mismatch | Set `manual_status: needs_answer_key_check` until resolved |
-| No archetype fits | Leave `archetypes: []`; add uncertainty and consider whether schema needs a new archetype |
+| Full agreement | Spot-check and promote if the rationale is sound |
+| Partial agreement | Review disputed fields only |
+| Low agreement | Keep `needs_review` or route to topic audit |
+| Missing model | Rerun that reviewer before finalizing |
+| Answer-key concern | Set or keep `needs_answer_key_check` until resolved |
 
-Do not promote a record to `validated` only because models agree. `validated` requires a second human or later audit pass.
+Do not promote a record to `validated` only because models agree. `validated` requires a separate human or later audit pass.
 
----
+## Quality Checks
 
-## 6. Batch Workflow
+Before accepting a final calibration record:
 
-For `gold-stratified-sample.md` Batch 1:
+- answer-key status matches `schema.md`
+- `format_tags` describe answer format
+- `reasoning_tags` describe the solving process
+- `difficulty_axes` support the chosen `difficulty_band`
+- `archetypes` are schema-approved and useful for future blueprints
+- `calibration_note` is paraphrased and does not copy official wording
+- real uncertainty is captured in `uncertainties`
 
-1. Open each linked question page.
-2. Copy the full page and schema vocabulary into ChatGPT, Claude, and Gemini separately.
-3. Paste each model's YAML output into the question page under `## Calibration Review`.
-4. Compare the three outputs.
-5. Write the consensus block.
-6. Update the top YAML metadata on the question page with the final consensus fields.
-7. Add a compact row in `gold-stratified-sample.md` under `Reviewed Records`.
-8. If the item becomes a useful anchor, add `YYYY-QNN` to the relevant subtopic, reasoning-pattern, archetype, and year pages.
+## Scaling
 
-Review one batch before scaling. Do not ask models to label all 1082 questions until the first batch has exposed schema gaps and recurring disagreements.
+After Batch 1, generate sharded batches from all question pages:
 
----
+```bash
+usabo-review-consensus prepare_from_questions \
+  --questions-root wiki/usabo-open-exam/questions \
+  --model-reviews-root wiki/usabo-open-exam/model-reviews \
+  --prompt-template docs/three-model-calibration-prompt-template.md \
+  --schema wiki/usabo-open-exam/schema.md \
+  --shard-size 50 \
+  --questions-per-prompt 5 \
+  --batch-prefix full
+```
 
-## 7. Quality Checks
-
-Before accepting a consensus:
-
-- The answer-key status matches `schema.md`.
-- `format_tags` reflect answer-key format, not just stem style.
-- `reasoning_tags` describe the solving process, not the biological topic.
-- `difficulty_axes` support the chosen `difficulty_band`.
-- `archetypes` are specific enough to guide blueprints.
-- `calibration_note` explains what the official item calibrates without copying wording.
-- Any uncertain field is explicitly listed.
-
----
-
-## 8. Expected Outcomes
-
-After the first batch:
-
-- `gold-stratified-sample.md` has reviewed rows.
-- Several subtopic, reasoning, and archetype pages have real calibration anchors.
-- The team has examples of full, partial, and low model agreement.
-- Schema gaps are visible before the full corpus is reviewed.
-- Future concept-pattern maps have trustworthy calibration targets.
+Then run the same automated model and report commands per shard. Review one shard before scaling to the next so schema or prompt issues are caught early.
