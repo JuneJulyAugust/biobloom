@@ -1,0 +1,175 @@
+model_name: claude
+question_id: 2005-Q07
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Oxidizing atmosphere blocks spontaneous polymerization; matches Miller-Urey reducing-atmosphere reasoning."
+knowledge_pillars:
+  - Genetics/Evolution
+subtopics:
+  - evolution_selection_adaptation_speciation
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: half_mechanism
+  B: scope_wrong
+  C: spurious_causation
+  D: spurious_causation
+  E: half_mechanism
+calibration_note: "Tests recall that early reducing atmosphere is required for prebiotic synthesis; modern oxidizing conditions prevent it."
+uncertainties:
+  - "No subtopic slug covers origin-of-life directly; using closest evolution slug."
+  - "No archetype matches origin-of-life prompt."
+recommended_manual_status: needs_topic_check
+---
+model_name: claude
+question_id: 2006-Q02
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Ribose 2'-OH enables intramolecular hydrolysis; deoxyribose lacks it. Core stability rationale."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - biomolecules_macromolecules_biochemical_tests
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: half_mechanism
+  B: scope_wrong
+  C: vocab_swap
+  D: scope_wrong
+  E: spurious_causation
+calibration_note: "Tests recall that the 2'-hydroxyl on ribose drives RNA hydrolytic instability versus DNA."
+uncertainties:
+  - "No archetype slug covers nucleic acid chemistry recall."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2006-Q24
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Free-running period in constant darkness lacks zeitgeber entrainment; endogenous period ~23.5 h."
+knowledge_pillars:
+  - Animal Physiology
+subtopics:
+  - behavior_learning_ethology
+  - neurophysiology_muscle_sensory
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 2
+  integration: 2
+archetypes: []
+distractor_roles:
+  A: spurious_causation
+  B: half_mechanism
+  C: vocab_swap
+  D: scope_wrong
+  E: direction_reversal
+calibration_note: "Tests circadian entrainment concept: endogenous period drifts without light cue."
+uncertainties:
+  - "No archetype for circadian/zeitgeber reasoning."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2007-Q14
+answer_check:
+  selected_answer: uncertain
+  agrees_with_key: uncertain
+  note: "Pedigree image required; key flagged DISREGARDED so official answer not authoritative."
+knowledge_pillars:
+  - Genetics/Evolution
+subtopics:
+  - pedigrees_inheritance_modes
+reasoning_tags:
+  - visual_spatial
+  - roman_statements
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 2
+  conceptual: 3
+  data: 2
+  experimental: 1
+  integration: 2
+archetypes:
+  - pedigree_inheritance_mode
+distractor_roles:
+  A: scope_wrong
+  B: scope_wrong
+  C: scope_wrong
+  D: all_of_the_above_bait
+  E: negation_flip
+calibration_note: "Tests enumeration of compatible inheritance modes from a pedigree under full penetrance."
+uncertainties:
+  - "Pedigree figure not parsed; cannot verify compatible modes."
+  - "Key marked DISREGARDED upstream."
+recommended_manual_status: needs_answer_key_check
+---
+model_name: claude
+question_id: 2008-Q44
+answer_check:
+  selected_answer: B
+  agrees_with_key: uncertain
+  note: "Biological species concept: fertile hybrid offspring indicates same species, hence subspecies. D (overlapping range) is neither necessary nor sufficient, so E is wrong. Key 'B OR E' likely a grading concession."
+knowledge_pillars:
+  - Genetics/Evolution
+subtopics:
+  - evolution_selection_adaptation_speciation
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes: []
+distractor_roles:
+  A: scope_wrong
+  B: half_mechanism
+  C: scope_wrong
+  D: spurious_causation
+  E: all_of_the_above_bait
+calibration_note: "Tests biological species concept: interfertility marks subspecies, not species boundary."
+uncertainties:
+  - "Official key lists 'B OR E'; E logically incorrect because D is not required for subspecies status."
+  - "No archetype slug for species-concept reasoning."
+recommended_manual_status: needs_answer_key_check

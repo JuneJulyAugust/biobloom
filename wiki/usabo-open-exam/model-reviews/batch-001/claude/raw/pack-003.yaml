@@ -1,0 +1,175 @@
+model_name: claude
+question_id: 2009-Q21
+answer_check:
+  selected_answer: A or B
+  agrees_with_key: true
+  note: "Question ambiguous on whether given strand is template or coding. If template, miRNA is UAAGCGAUCUGG (A). If coding, miRNA is AUUCGCUAGACC (B). Key correctly recognizes both."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: synonym_for_right_answer
+  B: synonym_for_right_answer
+  C: vocab_swap
+  D: vocab_swap
+  E: scope_wrong
+calibration_note: "Tests transcription complementarity but suffers from undefined template/coding strand convention; calibrates the OR-answer pattern."
+uncertainties:
+  - "No archetype matches a pure complement-the-strand drill."
+  - "Stem does not specify miRNA biogenesis (pri/pre-miRNA, Dicer); answer treats miRNA as direct transcript."
+recommended_manual_status: needs_answer_key_check
+---
+model_name: claude
+question_id: 2010-Q01
+answer_check:
+  selected_answer: C and E
+  agrees_with_key: true
+  note: "C: amino acids contain N in amine group; nucleotides contain N in bases. E: peptides synthesized from mRNA template; nucleic acids from DNA template. A wrong (no phosphate in peptide chain). B wrong (peptide bonds only in proteins). D wrong (trypsin cleaves peptides, not nucleic acids)."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - biomolecules_macromolecules_biochemical_tests
+  - protein_structure_amino_acids_enzymes
+reasoning_tags:
+  - cross_topic_integration
+format_tags:
+  - select_all_multi_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes: []
+distractor_roles:
+  A: scope_wrong
+  B: vocab_swap
+  C: synonym_for_right_answer
+  D: scope_wrong
+  E: synonym_for_right_answer
+calibration_note: "Tests recognition of shared elemental and templated-synthesis features across protein and nucleic acid polymers in select-all format."
+uncertainties:
+  - "E phrasing 'preexisting templates' is loose; one could argue self-replicating RNA edge cases, but standard answer is templated."
+  - "No archetype slug for pure macromolecule-comparison recall."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2011-Q08
+answer_check:
+  selected_answer: C and D both fail
+  agrees_with_key: true
+  note: "C describes mitochondria (cristae). D says 'one membrane' which is wrong (chloroplast has two) and 'stoma' is incorrect (stroma is not a folded membrane). Both options fail to apply to chloroplast. Disregard is appropriate."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - organelles_cytoskeleton_intracellular_trafficking
+  - photosynthesis_pigments_carbon_fixation
+reasoning_tags:
+  - negation_trap
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: synonym_for_right_answer
+  B: synonym_for_right_answer
+  C: vocab_swap
+  D: vocab_swap
+  E: synonym_for_right_answer
+calibration_note: "Negation-trap on chloroplast structure undermined by two simultaneously-false options; calibrates a disregarded item."
+uncertainties:
+  - "D's 'stoma' may be a typo for 'stroma' but neither reading saves it."
+  - "No archetype slug for organelle-feature recall."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2013-Q33
+answer_check:
+  selected_answer: C
+  agrees_with_key: uncertain
+  note: "Dog forms association between neutral stimulus (food clink) and food itself, producing anticipatory response. Classic Pavlovian classical conditioning. Key is missing in source so cannot confirm."
+knowledge_pillars:
+  - Ecology/Behavior
+subtopics:
+  - behavior_learning_ethology
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: vocab_swap
+  B: vocab_swap
+  C: synonym_for_right_answer
+  D: vocab_swap
+  E: vocab_swap
+calibration_note: "Tests discrimination between learning categories using a household scenario; canonical classical-conditioning vignette."
+uncertainties:
+  - "Could be argued as operant if dog's bounding is the operant response reinforced by food, but the cue-response framing fits classical conditioning better."
+  - "Answer key missing in source; manual confirmation required."
+recommended_manual_status: needs_answer_key_check
+---
+model_name: claude
+question_id: 2014-Q14
+answer_check:
+  selected_answer: A and B true; C and D false
+  agrees_with_key: true
+  note: "ABC model: C-knockout lets A expand into all four whorls. Whorl 1 (A) → sepals (calyx normal, A true). Whorl 2 (A+B) → petals (corolla normal, B true). Whorl 3 (A+B) → petals not stamens (androecium abnormal, D false). Whorl 4 (A) → sepals not carpels (gynoecium abnormal, C false)."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_reproduction_development_life_cycles
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - tf_subbubbled
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 4
+  data: 1
+  experimental: 2
+  integration: 2
+archetypes:
+  - abc_flower_development
+distractor_roles:
+  A: synonym_for_right_answer
+  B: synonym_for_right_answer
+  C: half_mechanism
+  D: half_mechanism
+  E: scope_wrong
+calibration_note: "Anchors the ABC-knockout reasoning archetype using the C-class loss case where A expands into all whorls."
+uncertainties: []
+recommended_manual_status: reviewed

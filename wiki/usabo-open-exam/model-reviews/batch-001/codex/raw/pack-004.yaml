@@ -1,0 +1,184 @@
+model_name: codex
+question_id: 2016-Q36
+answer_check:
+  selected_answer: A+C+D
+  agrees_with_key: true
+  note: "Viability requires a trans-supplied functional regulator and a cis-intact P/O operon copy."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - experimental_control
+  - mechanism_perturbation
+format_tags:
+  - select_all_multi_answer
+  - long_stem
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 3
+  conceptual: 5
+  data: 2
+  experimental: 4
+  integration: 3
+archetypes:
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  A: null
+  B: half_mechanism
+  C: null
+  D: null
+  E: half_mechanism
+calibration_note: "Calibrates cis-trans reasoning for operon activation in a diploid mutant survival assay."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2017-Q37
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "One origin gives two replication forks, so genome size is 2 x 10000 x 20 bp."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - dna_replication_chromosomes_telomeres
+reasoning_tags:
+  - quantitative_calculation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: null
+  B: half_mechanism
+  C: unit_dimension_trap
+  D: half_mechanism
+calibration_note: "Calibrates recognition that bacterial chromosome replication proceeds bidirectionally from one origin."
+uncertainties:
+  - "No listed archetype cleanly matches this simple bidirectional replication rate calculation."
+  - "The supplied record text includes the next shared stem after Q37; classification treats only Q37 and its answer choices."
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2018-Q11
+answer_check:
+  selected_answer: E
+  agrees_with_key: uncertain
+  note: "Official key is E, but ethylene receptor loss-of-function and inhibitor consequences are biologically pathway-sensitive."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_hormones_tropisms_environmental_responses
+reasoning_tags:
+  - roman_statements
+  - mechanism_perturbation
+  - pathway_directionality
+  - visual_spatial
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 4
+  conceptual: 4
+  data: 2
+  experimental: 1
+  integration: 2
+archetypes:
+  - pathway_directionality_inverse
+distractor_roles:
+  A: half_mechanism
+  B: direction_reversal
+  C: half_mechanism
+  D: direction_reversal
+  E: null
+calibration_note: "Calibrates plant hormone pathway directionality for ethylene receptor perturbation and triple-response behavior."
+uncertainties:
+  - "The official key may need checking because plant ethylene receptors are negative regulators, making the AVG and loss-of-function statements potentially ambiguous."
+recommended_manual_status: needs_answer_key_check
+---
+model_name: codex
+question_id: 2019-Q06
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "RNAi knockdown is incomplete and conventionally uses double-stranded RNA rather than the stated single-stranded RNA."
+knowledge_pillars:
+  - Molecular/Methods
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - roman_statements
+  - experimental_control
+format_tags:
+  - single_answer
+  - long_stem
+situational_tags:
+  - applied_field_scenario
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 4
+  integration: 3
+archetypes:
+  - molecular_tool_selection
+distractor_roles:
+  A: vocab_swap
+  B: half_mechanism
+  C: all_of_the_above_bait
+  D: half_mechanism
+  E: null
+calibration_note: "Calibrates critique of RNAi experimental claims, including reagent form and knockdown efficiency."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2020-Q39
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "The true statement is the practical comparison between limited analyte mass spectrometry and whole-genome sequencing."
+knowledge_pillars:
+  - Molecular/Cell
+  - Molecular/Methods
+subtopics:
+  - cell_cycle_meiosis_cancer_checkpoints
+  - lab_methods_biotechnology_molecular_tools
+reasoning_tags:
+  - cross_topic_integration
+format_tags:
+  - single_answer
+  - long_stem
+situational_tags:
+  - clinical_narrative_skin
+  - applied_field_scenario
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 4
+  data: 1
+  experimental: 2
+  integration: 4
+archetypes:
+  - molecular_tool_selection
+distractor_roles:
+  A: scope_wrong
+  B: spurious_causation
+  C: spurious_causation
+  D: null
+  E: scope_wrong
+calibration_note: "Calibrates evaluation of cancer-risk assay logic across heredity, environment, and diagnostic technology."
+uncertainties: []
+recommended_manual_status: reviewed

@@ -1,0 +1,187 @@
+model_name: claude
+question_id: 2016-Q36
+answer_check:
+  selected_answer: A, C, D
+  agrees_with_key: true
+  note: "Trans-complementation of pacR+ plus cis P+O+ on same copy required; A/C/D each have one copy with P+O+ and pacR+ available in trans."
+knowledge_pillars:
+  - Molecular/Cell
+  - Genetics/Evolution
+subtopics:
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - mechanism_perturbation
+  - roman_statements
+  - cross_topic_integration
+format_tags:
+  - select_all_multi_answer
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 3
+  conceptual: 5
+  data: 1
+  experimental: 4
+  integration: 4
+archetypes:
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  A: synonym_for_right_answer
+  B: half_mechanism
+  C: synonym_for_right_answer
+  D: synonym_for_right_answer
+  E: half_mechanism
+calibration_note: "Cis/trans complementation logic on inducer-activated positive operon; tests which diploid genotypes restore promoter-plus-operator on one copy with trans pacR+."
+uncertainties:
+  - "Operon described as alcohol-activated activator (positive regulation), so analysis differs from classic lac repressor logic; confirmed key consistent with activator model."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2017-Q37
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Bidirectional replication from single ori: 2 forks * 10,000 bp/min * 20 min = 4e5 bp. C/D use wrong unit (base vs base pair)."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - dna_replication_chromosomes_telomeres
+reasoning_tags:
+  - quantitative_calculation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes: []
+distractor_roles:
+  A: synonym_for_right_answer
+  B: magnitude_sign_flip
+  C: unit_dimension_trap
+  D: unit_dimension_trap
+calibration_note: "Bidirectional replication arithmetic from a single origin, with unit traps swapping base pairs for bases."
+uncertainties:
+  - "No archetype slug for replication-rate calculation; consider new archetype."
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2018-Q11
+answer_check:
+  selected_answer: E
+  agrees_with_key: uncertain
+  note: "Question wording 'NOT being related to triple response' is ambiguous. If LOF = null receptor, kinase CTR1 is inactivated and triple response is constitutive (statements I, III plausible); statement V's claim that AVG prevents triple response conflicts with constitutive activation. Trusting key as E."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_hormones_tropisms_environmental_responses
+  - cell_signaling_receptors_second_messengers
+reasoning_tags:
+  - mechanism_perturbation
+  - roman_statements
+  - pathway_directionality
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 4
+  conceptual: 5
+  data: 2
+  experimental: 3
+  integration: 4
+archetypes:
+  - pathway_directionality_inverse
+distractor_roles:
+  A: half_mechanism
+  B: direction_reversal
+  C: half_mechanism
+  D: half_mechanism
+  E: synonym_for_right_answer
+calibration_note: "Predicting phenotype of an ethylene-receptor loss-of-function across a CTR1 kinase pathway, including pharmacological perturbation with a synthesis inhibitor."
+uncertainties:
+  - "Stem phrasing 'NOT being related to triple response' is unclear; meaning of 'loss of function' (null vs. ethylene-binding-dead like etr1-1) changes which Roman statements should be true."
+recommended_manual_status: needs_answer_key_check
+---
+model_name: claude
+question_id: 2019-Q06
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "RNAi requires dsRNA not ssRNA (IV) and is never 100% efficient (III). 'DNA interference' and 'protein interference' are not established techniques."
+knowledge_pillars:
+  - Molecular/Methods
+  - Molecular/Cell
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - experimental_control
+  - roman_statements
+format_tags:
+  - single_answer
+situational_tags:
+  - published_literature_skin
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 4
+  integration: 3
+archetypes:
+  - molecular_tool_selection
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  A: vocab_swap
+  B: vocab_swap
+  C: all_of_the_above_bait
+  D: half_mechanism
+  E: synonym_for_right_answer
+calibration_note: "Critique of an RNAi knockdown design: tests recognition that siRNA must be double-stranded and that knockdown is never complete."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: claude
+question_id: 2020-Q39
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "D is a defensible practical claim (targeted mass-spec panel cheaper than whole-genome sequencing). A ignores somatic mutation, B ignores HPV/EBV cancers in developed countries, C overstates methylation, E ignores environment."
+knowledge_pillars:
+  - Molecular/Methods
+  - Molecular/Cell
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - cell_cycle_meiosis_cancer_checkpoints
+reasoning_tags:
+  - experimental_control
+  - cross_topic_integration
+format_tags:
+  - single_answer
+  - long_stem
+situational_tags:
+  - clinical_narrative_skin
+  - applied_field_scenario
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 4
+  data: 1
+  experimental: 3
+  integration: 4
+archetypes: []
+distractor_roles:
+  A: half_mechanism
+  B: scope_wrong
+  C: spurious_causation
+  D: synonym_for_right_answer
+  E: scope_wrong
+calibration_note: "Evaluate the soundness of a proposed clinical assay design pitch by isolating the only argument that survives basic scrutiny on cancer biology and assay practicality."
+uncertainties:
+  - "No archetype slug fits 'critique-the-pitch' style argument-evaluation; consider adding one."
+recommended_manual_status: reviewed

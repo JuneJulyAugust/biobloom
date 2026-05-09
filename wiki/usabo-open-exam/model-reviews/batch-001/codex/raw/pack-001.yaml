@@ -1,0 +1,163 @@
+model_name: codex
+question_id: 2003-Q05
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Adenine equals thymine, leaving 64% for guanine plus cytosine."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - biomolecules_macromolecules_biochemical_tests
+reasoning_tags:
+  - quantitative_calculation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: scope_wrong
+  B: scope_wrong
+  C: scope_wrong
+calibration_note: "Calibrates one-step use of base-pair equivalence to infer total GC content from adenine percentage."
+uncertainties:
+  - "No listed archetype specifically covers Chargaff-rule base composition arithmetic."
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2004-Q17
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "The keyed epoch matches standard placement of Homo sapiens emergence in the Pleistocene."
+knowledge_pillars:
+  - Genetics/Evolution
+subtopics:
+  - evolution_selection_adaptation_speciation
+reasoning_tags: []
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 1
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: vocab_swap
+  B: vocab_swap
+  D: vocab_swap
+  E: vocab_swap
+calibration_note: "Calibrates recall of human evolutionary timing within the geologic time scale."
+uncertainties:
+  - "No listed archetype matches direct geologic-epoch recall."
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2004-Q36
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Phytoplankton are most abundant in the open, light-penetrated lake water."
+knowledge_pillars:
+  - Ecology/Behavior
+subtopics:
+  - ecosystems_productivity_biogeochemical_cycles
+reasoning_tags: []
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 1
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: vocab_swap
+  B: vocab_swap
+  D: scope_wrong
+  E: vocab_swap
+calibration_note: "Calibrates recall of lake zonation and where photosynthetic plankton are concentrated."
+uncertainties:
+  - "No listed archetype matches direct aquatic-zone vocabulary recall."
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2004-Q43
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Some plants, including many herbaceous plants and most monocots, lack secondary growth."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_tissues_xylem_phloem_water_transport
+reasoning_tags: []
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: scope_wrong
+  B: scope_wrong
+  C: spurious_causation
+  D: scope_wrong
+calibration_note: "Calibrates recognition of primary versus secondary growth limits across plant groups."
+uncertainties:
+  - "No listed archetype specifically covers plant primary and secondary growth concepts."
+recommended_manual_status: reviewed
+---
+model_name: codex
+question_id: 2005-Q01
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Golden rice is engineered for elevated beta-carotene, a vitamin A precursor."
+knowledge_pillars:
+  - Molecular/Methods
+  - Plant
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - digestion_nutrition_vitamins_metabolism
+reasoning_tags:
+  - cross_topic_integration
+format_tags:
+  - single_answer
+situational_tags:
+  - applied_field_scenario
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes:
+  - molecular_tool_selection
+distractor_roles:
+  A: spurious_causation
+  B: scope_wrong
+  C: vocab_swap
+  E: vocab_swap
+calibration_note: "Calibrates recall of the nutritional purpose of a genetically engineered crop."
+uncertainties: []
+recommended_manual_status: reviewed

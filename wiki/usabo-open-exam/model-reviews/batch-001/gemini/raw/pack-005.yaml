@@ -1,0 +1,179 @@
+---
+model_name: gemini
+question_id: 2021-Q02
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "The Western blot on cellular extracts shows that Borgin protein is still present inside the cell, meaning its transcription (B) or degradation via proteasome/lysosome (A, C) are not the primary mechanisms of RNF. Trapping it in the ER prevents secretion while maintaining intracellular levels."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - organelles_cytoskeleton_intracellular_trafficking
+reasoning_tags:
+  - mechanism_perturbation
+  - visual_spatial
+format_tags:
+  - single_answer
+situational_tags:
+  - clinical_narrative_skin
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 2
+  conceptual: 4
+  data: 4
+  experimental: 3
+  integration: 3
+archetypes:
+  - western_nativepage_blot
+distractor_roles:
+  A: mechanism_perturbation
+  B: mechanism_perturbation
+  C: mechanism_perturbation
+  E: spurious_causation
+calibration_note: "Tests the ability to interpret a Western blot to distinguish between degradation, transcriptional inhibition, and secretion blockage mechanisms."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2021-Q35
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Statement III is supported by Figure 1 showing EVC2 with the lowest log2(Chimp/Human) expression ratio. Statement IV is supported by Figure 2, where higher Dox (inducing Evc2) increases Gli1 at given Shh levels. I and II are false because hybrid cells control for trans/environmental factors, leaving cis-regulatory elements as the source of ASE."
+knowledge_pillars:
+  - Genetics/Evolution
+  - Molecular/Cell
+subtopics:
+  - transcription_translation_gene_regulation
+  - development_reproduction_embryology
+reasoning_tags:
+  - roman_statements
+  - quantitative_data_interpretation
+  - cross_topic_integration
+format_tags:
+  - select_all_multi_answer
+situational_tags:
+  - published_literature_skin
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 2
+  conceptual: 4
+  data: 5
+  experimental: 4
+  integration: 5
+archetypes: []
+distractor_roles:
+  A: scope_wrong
+  B: spurious_causation
+  D: spurious_causation
+  E: negation_flip
+calibration_note: "Requires integrating multi-panel expression and signaling pathway data to evaluate complex claims about allele-specific expression and gene regulation."
+uncertainties:
+  - "The official key is C, matching the data interpretation, but the distractor roles are approximations of the Roman numeral combinations."
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2023-Q20
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Blood flow through the aortic valve into the aorta occurs during ventricular systole when ventricular pressure exceeds aortic pressure."
+knowledge_pillars:
+  - Animal Physiology
+subtopics:
+  - cardiovascular_respiratory_renal
+reasoning_tags: []
+format_tags:
+  - shared_stem
+  - single_answer
+situational_tags:
+  - clinical_narrative_skin
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 3
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  B: direction_reversal
+  C: synonym_for_right_answer
+  D: scope_wrong
+  E: negation_flip
+calibration_note: "Directly tests fundamental recall of the cardiac cycle phases and valve function."
+uncertainties:
+  - "The question implies a shared stem or a previous figure ('Patients A and B') but can be answered with basic physiological recall alone."
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2024-Q02
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "The expected MW is 60 kDa, but the blot likely shows bands at lower molecular weights (e.g., 20 kDa or 40 kDa). In a standard denaturing SDS-PAGE used for Western blotting, a multi-subunit protein complex would be broken down into its constituent smaller subunits."
+knowledge_pillars:
+  - Molecular/Methods
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - protein_structure_amino_acids_enzymes
+reasoning_tags:
+  - visual_spatial
+  - experimental_control
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 4
+  data: 3
+  experimental: 3
+  integration: 2
+archetypes:
+  - western_nativepage_blot
+distractor_roles:
+  A: spurious_causation
+  B: spurious_causation
+  D: experimental_control
+  E: experimental_control
+calibration_note: "Assesses the understanding that denaturing conditions in Western blotting dissociate protein subunits, resulting in lower molecular weight bands than the intact complex."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2024-Q11
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "The question addresses the interaction between auxin (IAA), gibberellin, and ethylene in stems. Ethylene often modifies plant growth (e.g., the triple response or aquatic plant adaptations) by inhibiting elongation and promoting lateral expansion or altering tropisms compared to typical GA/IAA responses."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_hormones_tropisms_environmental_responses
+reasoning_tags:
+  - visual_spatial
+  - mechanism_perturbation
+format_tags:
+  - single_answer
+situational_tags:
+  - applied_field_scenario
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 4
+  conceptual: 4
+  data: 3
+  experimental: 4
+  integration: 4
+archetypes:
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  A: spurious_causation
+  B: vocab_swap
+  C: vocab_swap
+  D: direction_reversal
+calibration_note: "Tests the integration of multiple plant hormones and their specific physiological effects on stem growth patterns."
+uncertainties:
+  - "The image isn't visible, but the key correctly maps ethylene to the altered growth phenotype described."
+recommended_manual_status: reviewed

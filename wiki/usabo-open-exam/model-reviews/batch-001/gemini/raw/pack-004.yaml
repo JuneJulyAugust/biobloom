@@ -1,0 +1,167 @@
+---
+model_name: gemini
+question_id: 2016-Q36
+answer_check:
+  selected_answer: A, C, D
+  agrees_with_key: true
+  note: "Identified trans-complementation of the activator pacR allowing expression from functional promoters."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - transcription_translation_gene_regulation
+reasoning_tags:
+  - experimental_control
+  - mechanism_perturbation
+format_tags:
+  - select_all_multi_answer
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 2
+  conceptual: 4
+  data: 2
+  experimental: 4
+  integration: 3
+archetypes:
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  B: direction_reversal
+  E: half_mechanism
+calibration_note: "Tests trans/cis complementation logic in a diploid positive-inducible operon system."
+uncertainties:
+  - "Assumption made that O- in a positive-inducible system renders the operator unbindable by the activator."
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2017-Q37
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Calculated genome size based on bidirectional replication (20,000 bp/min total rate over 20 mins)."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - dna_replication_chromosomes_telomeres
+reasoning_tags:
+  - quantitative_calculation
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes: []
+distractor_roles:
+  B: magnitude_sign_flip
+  C: unit_dimension_trap
+  D: unit_dimension_trap
+calibration_note: "Tests calculation of genome size requiring the recall that bacterial replication is bidirectional."
+uncertainties:
+  - "The markdown source includes a leakage of the next question's text (Q38-41 NGS table), which was ignored."
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2018-Q11
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Analyzed ethylene receptor pathway logic; a mutant failing to show a triple response indicates an ethylene-insensitive (gain-of-function/dominant negative) mutation that constitutively activates the CTR1 kinase repressor."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_hormones_tropisms_environmental_responses
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - roman_statements
+situational_tags: []
+difficulty_band: upper_bound_hard
+difficulty_axes:
+  recall: 4
+  conceptual: 5
+  data: 2
+  experimental: 4
+  integration: 3
+archetypes:
+  - experimental_control_mutant_phenotype
+distractor_roles:
+  A: half_mechanism
+  B: direction_reversal
+  C: half_mechanism
+  D: direction_reversal
+calibration_note: "Tests the negative-regulation logic of the ethylene signaling pathway and interpreting complex mutant phenotypes."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2019-Q06
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Identified the requirements and limitations of RNAi, specifically the need for dsRNA and that it creates a knockdown rather than a true knockout."
+knowledge_pillars:
+  - Molecular/Methods
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+reasoning_tags:
+  - experimental_control
+format_tags:
+  - roman_statements
+situational_tags:
+  - clinical_narrative_skin
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 4
+  conceptual: 3
+  data: 1
+  experimental: 4
+  integration: 2
+archetypes:
+  - molecular_tool_selection
+distractor_roles:
+  A: half_mechanism
+  B: half_mechanism
+  C: all_of_the_above_bait
+  D: half_mechanism
+calibration_note: "Tests understanding of RNA interference mechanisms, specifically the dsRNA requirement and its limitation as a knockdown tool."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2020-Q39
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Identified the only factually true statement regarding the medical and economic practicality of diagnostic techniques."
+knowledge_pillars:
+  - Molecular/Methods
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+reasoning_tags:
+  - cross_topic_integration
+format_tags:
+  - single_answer
+  - long_stem
+situational_tags:
+  - clinical_narrative_skin
+difficulty_band: modern_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 3
+  data: 1
+  experimental: 2
+  integration: 3
+archetypes:
+  - molecular_tool_selection
+distractor_roles:
+  A: scope_wrong
+  B: scope_wrong
+  C: spurious_causation
+  E: scope_wrong
+calibration_note: "Evaluates practical limitations of current clinical diagnostics compared to theoretical multi-omic approaches in a narrative format."
+uncertainties: []
+recommended_manual_status: reviewed

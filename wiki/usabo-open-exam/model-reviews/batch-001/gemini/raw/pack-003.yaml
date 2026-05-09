@@ -1,0 +1,167 @@
+---
+model_name: gemini
+question_id: 2009-Q21
+answer_check:
+  selected_answer: "A OR B"
+  agrees_with_key: true
+  note: "Because the DNA sequence directionality is not specified, it could represent the template strand read 3' to 5' (yielding A) or the coding strand read 5' to 3' (yielding B)."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - transcription_translation_gene_regulation
+reasoning_tags: []
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 2
+  conceptual: 3
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: null
+  B: null
+  C: vocab_swap
+  D: half_mechanism
+  E: scope_wrong
+calibration_note: "Tests the basic transcription pairing rules of DNA to RNA, identifying an ambiguity in strand directionality."
+uncertainties:
+  - "The question does not specify 5' or 3' ends, resulting in two valid answers."
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2010-Q01
+answer_check:
+  selected_answer: "C, E"
+  agrees_with_key: true
+  note: "Both contain nitrogen (amino group in amino acids, nitrogenous base in nucleotides) and form from preexisting templates (mRNA for translation, DNA/RNA templates for replication/transcription)."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - biomolecules_macromolecules_biochemical_tests
+reasoning_tags:
+  - cross_topic_integration
+format_tags:
+  - select_all_multi_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 2
+archetypes: []
+distractor_roles:
+  A: half_mechanism
+  B: half_mechanism
+  C: null
+  D: half_mechanism
+  E: null
+calibration_note: "Tests comparative knowledge of the chemical properties and synthesis mechanisms of polypeptides and nucleic acids."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2011-Q08
+answer_check:
+  selected_answer: "C, D"
+  agrees_with_key: uncertain
+  note: "Both C and D are false statements about the chloroplast (cristae are in mitochondria, and chloroplasts have two membranes, not one), making both technically correct answers for a 'does not apply' question. This explains the DISREGARDED key."
+knowledge_pillars:
+  - Molecular/Cell
+subtopics:
+  - organelles_cytoskeleton_intracellular_trafficking
+reasoning_tags:
+  - negation_trap
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 1
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: negation_flip
+  B: negation_flip
+  C: null
+  D: null
+  E: negation_flip
+calibration_note: "Tests foundational recall of chloroplast structure and endosymbiotic origins."
+uncertainties:
+  - "The official key disregarded this question because both C and D are factually incorrect regarding chloroplasts."
+recommended_manual_status: excluded
+---
+model_name: gemini
+question_id: 2013-Q33
+answer_check:
+  selected_answer: "C"
+  agrees_with_key: true
+  note: "The dog learns to associate a neutral stimulus (the sound of dog food) with an unconditioned stimulus (food), which is the definition of classical conditioning."
+knowledge_pillars:
+  - Ecology/Behavior
+subtopics:
+  - behavior_learning_ethology
+reasoning_tags: []
+format_tags:
+  - single_answer
+situational_tags: []
+difficulty_band: core_recall
+difficulty_axes:
+  recall: 2
+  conceptual: 2
+  data: 1
+  experimental: 1
+  integration: 1
+archetypes: []
+distractor_roles:
+  A: vocab_swap
+  B: vocab_swap
+  C: null
+  D: vocab_swap
+  E: vocab_swap
+calibration_note: "Tests ability to identify classical conditioning from a simple real-world scenario."
+uncertainties: []
+recommended_manual_status: reviewed
+---
+model_name: gemini
+question_id: 2014-Q14
+answer_check:
+  selected_answer: "A, B"
+  agrees_with_key: true
+  note: "In a class C mutant, whorls 1 and 2 develop normally (sepals and petals driven by A and A+B), but whorls 3 and 4 become petals and sepals due to A spreading into C's domain. Thus, the calyx and corolla are normal, while the gynoecium and androecium are abnormal."
+knowledge_pillars:
+  - Plant
+subtopics:
+  - plant_reproduction_development_life_cycles
+reasoning_tags:
+  - mechanism_perturbation
+format_tags:
+  - select_all_multi_answer
+  - tf_subbubbled
+situational_tags: []
+difficulty_band: applied_medium
+difficulty_axes:
+  recall: 3
+  conceptual: 4
+  data: 1
+  experimental: 3
+  integration: 1
+archetypes:
+  - abc_flower_development
+distractor_roles:
+  A: null
+  B: null
+  C: direction_reversal
+  D: direction_reversal
+  E: null
+calibration_note: "Tests knowledge of the ABC model of flower development by asking for phenotypic predictions of a C gene mutation."
+uncertainties: []
+recommended_manual_status: reviewed
