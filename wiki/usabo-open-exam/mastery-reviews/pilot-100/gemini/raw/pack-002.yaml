@@ -1,0 +1,178 @@
+---
+model_name: gemini
+question_id: 2005-Q07
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Matches official key."
+correct_answer_explanation: "The early Earth atmosphere was likely reducing or neutral. A reducing atmosphere allows simple molecules to combine to form complex organic compounds. Today's atmosphere is oxidizing (contains abundant free oxygen), which rapidly degrades or prevents the spontaneous formation of complex organic molecules."
+distractor_analysis:
+  A: "Incorrect. The availability of molten surfaces is not the primary limiting factor; it is the atmospheric chemistry that prevents the accumulation of complex molecules."
+  B: "Incorrect. Carrying capacity does not prevent the abiotic chemical processes that lead to the origin of life."
+  C: "Incorrect. The amount of visible light reaching Earth has not decreased significantly enough to explain the lack of abiotic origin of life."
+  D: "Incorrect. Lightning is still abundant and provides sufficient energy; the problem is the oxidizing nature of the atmosphere."
+  E: "Correct. Free oxygen in the modern atmosphere oxidizes and degrades newly formed organic molecules, preventing their accumulation."
+hint_ladder:
+  - "Think about the differences between the early Earth's atmosphere and the modern atmosphere."
+  - "What highly reactive gas is abundant today that was absent when life first originated?"
+  - "Consider how an oxidizing environment affects the stability of complex organic molecules."
+core_concepts:
+  - "Origin of life"
+  - "Reducing vs. oxidizing atmosphere"
+source_anchors:
+  campbell:
+    - "pending"
+misconception_tags:
+  - "Confusing biological competition with abiotic chemical stability"
+reasoning_pattern: "factual recall of atmospheric chemistry constraints"
+generalization_note: "Always consider how the presence of highly reactive substances, like oxygen, limits the spontaneous assembly or persistence of complex organic molecules."
+similar_questions: []
+mastery_checklist:
+  - "Can I explain why early Earth's atmosphere was conducive to the formation of organic molecules?"
+  - "Can I describe how the Great Oxidation Event changed the possibilities for abiotic synthesis?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2006-Q02
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Matches official key."
+correct_answer_explanation: "RNA contains the sugar ribose, which has a hydroxyl (-OH) group at the 2' position. This 2'-OH group is susceptible to nucleophilic attack, making the phosphodiester backbone of RNA prone to spontaneous hydrolysis, especially under alkaline conditions, and generally less stable than DNA (which lacks this 2'-OH) even at physiological pH."
+distractor_analysis:
+  A: "Correct. The 2'-OH group on the ribose sugar of RNA makes it chemically less stable and more susceptible to hydrolysis than DNA's deoxyribose."
+  B: "Incorrect. RNA can form complex secondary structures (like tRNA or rRNA) and is not always linear."
+  C: "Incorrect. The presence of uracil instead of thymine does not significantly affect the chemical stability of the sugar-phosphate backbone."
+  D: "Incorrect. While being single-stranded exposes the molecule to some nucleases, the fundamental chemical instability is due to the ribose sugar."
+  E: "Incorrect. While RNases are abundant and stable, the question specifically asks about the intrinsic stability of the isolated molecules, not enzymatic degradation."
+hint_ladder:
+  - "What is the key structural difference between the sugar in DNA and the sugar in RNA?"
+  - "Consider the 2' carbon on the pentose sugar. What functional group is attached to it in RNA vs. DNA?"
+  - "How does the presence of an extra hydroxyl (-OH) group on the sugar ring affect the chemical stability of the phosphodiester backbone?"
+core_concepts:
+  - "RNA vs DNA structure"
+  - "Chemical stability of nucleic acids"
+  - "Ribose 2'-OH group"
+source_anchors:
+  campbell:
+    - "pending"
+misconception_tags:
+  - "Assuming single-strandedness is the primary chemical reason for RNA instability"
+  - "Confusing enzymatic degradation with intrinsic chemical stability"
+reasoning_pattern: "molecular structure-property deduction"
+generalization_note: "When comparing the chemical stability of macromolecules, look for structural differences that introduce reactive functional groups (like the 2'-OH in RNA)."
+similar_questions: []
+mastery_checklist:
+  - "Can I draw the structural difference between ribose and deoxyribose?"
+  - "Can I explain how the 2'-hydroxyl group contributes to RNA hydrolysis?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2006-Q24
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Matches official key."
+correct_answer_explanation: "The mouse's endogenous circadian clock (its 'free-running' period) is naturally slightly less than 24 hours. Under normal environmental conditions, daily exposure to cues like light (zeitgebers) entrains or resets this clock to an exact 24-hour cycle. In constant darkness, these cues are absent, so the rest-activity cycle reverts to the innate, unentrained length."
+distractor_analysis:
+  A: "Incorrect. Constant darkness does not cause harmful mutations in clock genes; it merely removes the external entrainment cue."
+  B: "Correct. The intrinsic clock relies on daily environmental cues (like light) to entrain it to a strict 24-hour cycle. Without them, it runs on its endogenous period."
+  C: "Incorrect. Circannual rhythms are yearly cycles, not daily (circadian) rest-activity cycles."
+  D: "Incorrect. While melatonin is involved in sleep-wake cycles and secreted in the dark, the shortening of the cycle is due to the unmasking of the endogenous free-running period."
+  E: "Incorrect. Darkness does not over-stimulate the suprachiasmatic nuclei; rather, the absence of light removes the stimulus needed for entrainment."
+hint_ladder:
+  - "Think about the difference between an organism's internal biological clock and external environmental time."
+  - "What role does the 12-hour light cycle play in regulating the mouse's internal clock?"
+  - "If the internal clock naturally runs slightly short, what happens when you remove the daily signal that 'corrects' it?"
+core_concepts:
+  - "Circadian rhythms"
+  - "Entrainment and Zeitgebers"
+  - "Free-running period"
+source_anchors:
+  campbell:
+    - "pending"
+misconception_tags:
+  - "Assuming biological clocks are perfectly 24 hours without environmental input"
+reasoning_pattern: "mechanism perturbation (removing an environmental cue)"
+generalization_note: "When an environmental entrainment cue (like light) is removed, biological rhythms revert to their endogenous, 'free-running' period, revealing their true intrinsic length."
+similar_questions: []
+mastery_checklist:
+  - "Can I define 'entrainment' and 'free-running period'?"
+  - "Can I explain the role of light in resetting the circadian clock via the suprachiasmatic nucleus?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2007-Q14
+student_use: excluded
+answer_check:
+  selected_answer: DISREGARDED
+  agrees_with_key: uncertain
+  note: "Item is officially disregarded; excluded from student use."
+correct_answer_explanation: "This item was officially disregarded. Since the pedigree image is also unavailable in the text, no definitive explanation can be provided."
+distractor_analysis:
+  A: "Unverifiable without pedigree image."
+  B: "Unverifiable without pedigree image."
+  C: "Unverifiable without pedigree image."
+  D: "Unverifiable without pedigree image."
+  E: "Unverifiable without pedigree image."
+hint_ladder:
+  - "This item is excluded."
+  - "This item is excluded."
+  - "This item is excluded."
+core_concepts:
+  - "Pedigree analysis"
+source_anchors:
+  campbell:
+    - "pending"
+misconception_tags:
+  - "Assuming a single mode of inheritance without systematically testing all possibilities against the pedigree"
+reasoning_pattern: "pedigree_inheritance_mode"
+generalization_note: "Systematically test and exclude each possible mode of inheritance by looking for contradictions in parent-offspring transmission."
+similar_questions: []
+mastery_checklist:
+  - "Excluded item."
+uncertainties:
+  - "Pedigree image is missing, and the item was disregarded by the official key."
+recommended_mastery_status: excluded
+---
+model_name: gemini
+question_id: 2008-Q44
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Matches the biologically clean anchor from the OR-answer key."
+correct_answer_explanation: "Under the biological species concept, a species is a group of populations whose members have the potential to interbreed in nature and produce viable, fertile offspring. If the purple ants can produce fertile offspring when crossed with Solenopsis geminata, they are not reproductively isolated and therefore would be classified as the same species (or a subspecies/strain), not a new distinct species."
+distractor_analysis:
+  A: "Incorrect. Many distinct species share highly conserved enzymes like DNA polymerase, so this similarity does not prevent them from being classified as different species."
+  B: "Correct. The ability to produce fertile offspring with the existing species demonstrates a lack of reproductive isolation, which is the defining criterion for being the same species."
+  C: "Incorrect. Ribosomal subunit size is highly conserved across all eukaryotes, so it does not distinguish between closely related species."
+  D: "Incorrect. Different species can inhabit similar areas (sympatry). Co-occurrence does not define them as the same species."
+  E: "Incorrect. The official key allowed B OR E, but inhabiting similar areas (D) is not a necessary characteristic to classify them as the same species, making E an unsafe choice."
+hint_ladder:
+  - "Recall the primary definition of the biological species concept."
+  - "What is the main criterion used to determine if two populations are part of the same species or different species?"
+  - "Look for the option that directly addresses reproductive isolation and the ability to interbreed."
+core_concepts:
+  - "Biological species concept"
+  - "Reproductive isolation"
+source_anchors:
+  campbell:
+    - "pending"
+misconception_tags:
+  - "Using morphological or molecular similarity rather than reproductive isolation to define species boundaries"
+reasoning_pattern: "negation_trap"
+generalization_note: "When a question asks about classifying species in a general context, apply the biological species concept by evaluating reproductive isolation and the production of viable, fertile offspring."
+similar_questions: []
+mastery_checklist:
+  - "Can I define the biological species concept?"
+  - "Can I explain why molecular similarity or geographic co-occurrence does not necessarily mean two organisms are the same species?"
+uncertainties:
+  - "The official key allowed B OR E. E incorrectly asserts that inhabiting similar areas is a necessary characteristic. B is the clean biological anchor."
+recommended_mastery_status: drafted

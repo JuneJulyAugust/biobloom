@@ -1,0 +1,181 @@
+---
+model_name: gemini
+question_id: 2021-Q05
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key is D. The source text merged options D and E due to an OCR/formatting error, but the intended text for each option is clear."
+correct_answer_explanation: "Metabolic toxins often disrupt cellular energy production (e.g., by uncoupling the electron transport chain or inhibiting respiration). Because transcription and translation are highly energy-dependent processes, an energy-depleted cell will be unable to synthesize GFP, even if the genetic circuit's promoter is successfully activated by the toxin. This results in a false negative (low fluorescence despite the presence of the toxin)."
+distractor_analysis:
+  A: "Incorrect. A repressible promoter utilizing the toxin as a co-repressor would turn GFP expression off when the toxin is present. This contradicts the design goal of having high GFP expression in the presence of toxins."
+  B: "Incorrect. A constitutive promoter is continuously active regardless of environmental conditions. It would not act as a sensor because GFP levels would remain high whether the toxin is present or absent."
+  C: "Incorrect. While GFP is a eukaryotic protein originally isolated from jellyfish, it folds correctly without a rough ER or eukaryotic post-translational modifications. It is routinely and efficiently expressed in prokaryotes like E. coli."
+  E: "Incorrect. While E. coli is Gram-negative, it can easily be made competent to take up foreign genetic material (plasmids) via transformation. The introduction of genetic circuits into E. coli is standard practice."
+hint_ladder:
+  - "Think about the biological processes required for a cell to produce a new protein from a DNA template."
+  - "What do metabolic toxins typically do to a cell's available energy (ATP)?"
+  - "If the toxin destroys the cell's ability to do cellular work, can the cell still synthesize the reporter protein even if the sensor detects the toxin?"
+core_concepts:
+  - "Protein synthesis energy requirements"
+  - "Biosensor and genetic circuit design"
+  - "Inducible vs. constitutive promoters"
+source_anchors:
+  campbell:
+    - "Chapter 18: Regulation of Gene Expression"
+misconception_tags:
+  - "Transcription and translation are passive processes"
+  - "Eukaryotic proteins cannot be expressed or folded in prokaryotes"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When designing biological reporters, consider the physiological state of the chassis organism; severe physiological distress (like energy depletion) can override local genetic regulation and prevent reporter expression."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why a cell with depleted ATP cannot fluoresce even if a toxin activates the GFP promoter?"
+  - "Can you explain the difference between an inducible and a constitutive promoter?"
+uncertainties:
+  - "The raw markdown had a formatting error merging options D and E, but the text was easily separated for analysis."
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2016-Q37
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key is C (II and IV)."
+correct_answer_explanation: "The X chromosome has lower nucleotide diversity than autosomes for two primary reasons. First, because males are XY and females are XX, there are only 3 X chromosomes for every 4 autosomes in a breeding population. This lower effective population size (Ne) makes the X chromosome more susceptible to genetic drift, which reduces diversity (Statement II). Second, the X chromosome is hemizygous in males, meaning recessive deleterious alleles are exposed to selection and more rapidly eliminated (purifying selection), which removes linked variation and decreases overall diversity (Statement IV)."
+distractor_analysis:
+  A: "Incorrect. Statement I is false; balancing selection maintains or increases genetic diversity rather than decreasing it. Statement II is true."
+  B: "Incorrect. Statement I is false. Statement III is false because there are fewer X chromosomes (3 per mating pair) than autosomes (4 per mating pair), meaning the effective population size is lower, not higher."
+  D: "Incorrect. Includes false Statement I. Statement IV is true."
+  E: "Incorrect. Includes false Statement I."
+hint_ladder:
+  - "Count the number of X chromosomes versus autosomes in a typical male-female breeding pair."
+  - "How does a smaller effective population size (Ne) affect genetic diversity over time?"
+  - "Consider what happens to a recessive lethal mutation on the X chromosome in a male versus on an autosome."
+core_concepts:
+  - "Effective population size (Ne)"
+  - "Hemizygosity and purifying selection"
+  - "Nucleotide diversity and genetic drift"
+source_anchors:
+  campbell:
+    - "Chapter 23: The Evolution of Populations"
+misconception_tags:
+  - "Balancing selection decreases diversity"
+  - "All chromosomes have the same effective population size"
+reasoning_pattern: "theoretical model application"
+generalization_note: "In any diploid organism with XY sex determination, the sex chromosomes will have a smaller effective population size than autosomes and will experience stronger purifying selection due to hemizygosity in the heterogametic sex."
+similar_questions: []
+mastery_checklist:
+  - "Can you calculate the ratio of X chromosomes to autosomes in a 1:1 male:female population?"
+  - "Can you explain why hemizygosity accelerates the purging of deleterious recessive alleles?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q33
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key is B (I, II)."
+correct_answer_explanation: "According to Emlen's evolutionary theory of family (and the ecological constraints model), family groups form when there is a shortage of high-quality territories, leading offspring to stay and help rear kin to maximize inclusive fitness. These non-breeding helpers provide protection and care (Statement I). However, these families are inherently unstable; they will dissolve when new reproductive opportunities (like vacancies in surrounding territories) open up, prompting the helpers to leave and breed independently (Statement II)."
+distractor_analysis:
+  A: "Incorrect. Fails to include true Statement II, which accurately describes the ecological constraints model of family dissolution."
+  C: "Incorrect. Includes false statements III and IV. Placing more food at natal territories (III) would increase territory quality, encouraging males to stay, not vacate. Replacing parents with stepparents (IV) increases family conflict, prompting helpers to leave rather than increasing the proportion of breeding males in the existing nest."
+  D: "Incorrect. Includes false Statement IV."
+  E: "Incorrect. Includes false Statements III and IV."
+hint_ladder:
+  - "Why would a bird stay at home to help raise siblings instead of going off to have its own chicks?"
+  - "What would happen to the family structure if a bunch of empty, high-quality nests suddenly became available nearby?"
+  - "If you artificially increase the resources at the home nest, does that make a helper more or less likely to leave?"
+core_concepts:
+  - "Kin selection and inclusive fitness"
+  - "Ecological constraints model"
+  - "Cooperative breeding"
+source_anchors:
+  campbell:
+    - "Chapter 51: Animal Behavior"
+misconception_tags:
+  - "Animals always maximize direct reproduction immediately"
+  - "Resource abundance causes dispersal"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "Animal families held together by ecological constraints (like lack of breeding territories) will dissolve when those constraints are lifted. Helpers stay when staying maximizes their inclusive fitness."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain how kin selection explains why non-breeding males stay to help?"
+  - "Can you predict the effect of increasing territory availability on cooperative breeding behavior?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2021-Q16
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key is B (I, II, IV). The image is missing from the source text, but the anatomical features can be deduced from the correct statements."
+correct_answer_explanation: "Based on the correct statements (I, II, IV), the missing images depict a monocot leaf with Kranz anatomy and xerophytic adaptations. Kranz anatomy, characterized by prominent bundle sheath cells surrounding the vascular tissue, indicates a C4 plant (Statement I). The lack of differentiation into distinct palisade and spongy mesophyll, along with parallel venation, is characteristic of monocot leaves (Statement II). A thick cuticle is a classic adaptation for limiting water loss in arid climates (Statement IV). Statement III is false; while monocot grass leaves often have bulliform cells that lose turgidity to roll the leaf in dry conditions, they are large specialized epidermal cells, not typical thin-walled parenchyma, or label A points to rigid structural cells (like sclerenchyma) that do not lose turgidity."
+distractor_analysis:
+  A: "Incorrect. Includes false Statement III and misses true Statement IV."
+  D: "Incorrect. Misses true Statement I and includes false Statement III."
+  E: "Incorrect. Includes false Statement III."
+hint_ladder:
+  - "What anatomical features distinguish a C4 leaf (Kranz anatomy) from a typical C3 leaf?"
+  - "How do the vascular bundles and mesophyll differentiation of monocot leaves differ from those of dicot leaves?"
+  - "Which leaf structures are specifically adapted to limit water loss in arid environments?"
+core_concepts:
+  - "Kranz anatomy (C4 photosynthesis)"
+  - "Monocot vs. dicot leaf anatomy"
+  - "Xerophytic plant adaptations"
+source_anchors:
+  campbell:
+    - "Chapter 35: Plant Structure, Growth, and Development"
+misconception_tags:
+  - "All plant leaves have distinct palisade and spongy mesophyll"
+  - "C4 photosynthesis is exclusive to dicots"
+reasoning_pattern: "visual_spatial"
+generalization_note: "When identifying leaf cross-sections, look for bundle sheath cells surrounding veins (Kranz anatomy = C4), a lack of distinct palisade/spongy mesophyll (monocot), and thick cuticles or bulliform cells (arid adaptation)."
+similar_questions: []
+mastery_checklist:
+  - "Can you identify Kranz anatomy in a leaf cross-section?"
+  - "Can you list three anatomical differences between a typical monocot leaf and a dicot leaf?"
+uncertainties:
+  - "[Missing Image] The images for this question were not provided in the text. The explanation is inferred backward from the correct answer key. The exact nature of label A in Statement III cannot be visually confirmed."
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2017-Q26
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key is E."
+correct_answer_explanation: "The sliding filament model posits that muscle contraction occurs via the sliding of thick (myosin) and thin (actin) filaments past one another within discrete, repeating structural units called sarcomeres. These filaments are relatively short and localized; they do not span the entire length of the myofibril. Observing continuous actin and myosin filaments throughout the entire myofibril (Option E) would directly contradict the model's fundamental premise of repeating, overlapping, and sliding distinct functional units."
+distractor_analysis:
+  A: "Incorrect. This is consistent with the model; as the sarcomere shortens longitudinally during contraction, the muscle fiber must bulge out radially to conserve volume."
+  B: "Incorrect. This is consistent with the model; an in vitro motility assay directly demonstrates the fundamental sliding mechanism driven by myosin heads acting on actin."
+  C: "Incorrect. This is perfectly consistent with the model; the I band (containing only thin filaments) shortens as actin slides over myosin towards the M-line, while the A band (defined by the absolute length of the thick myosin filaments) remains constant."
+  D: "Incorrect. This is consistent with the model; the hexagonal arrangement accurately describes the highly organized 3D spatial overlap of thick and thin filaments in a relaxed sarcomere."
+hint_ladder:
+  - "What does the 'sliding filament' model imply about the lengths of the individual proteins themselves?"
+  - "What happens to the Z-lines and the I-band during contraction?"
+  - "If actin and myosin ran uninterrupted through the entire length of the muscle, could they slide past each other in repeating functional units?"
+core_concepts:
+  - "Sliding filament model"
+  - "Sarcomere structure (A band, I band, Z line)"
+  - "Myofibril organization"
+source_anchors:
+  campbell:
+    - "Chapter 50: Sensory and Motor Mechanisms"
+misconception_tags:
+  - "Actin and myosin filaments span the entire muscle length"
+  - "Myosin filaments themselves shorten during contraction"
+reasoning_pattern: "negation_trap"
+generalization_note: "In the sliding filament model, the filaments themselves never change length. Only the degree of overlap changes, altering the width of the I band and H zone, while the A band remains constant."
+similar_questions: []
+mastery_checklist:
+  - "Can you draw a sarcomere and label the A band, I band, Z line, actin, and myosin?"
+  - "Can you explain why the A band does not change length during contraction?"
+uncertainties: []
+recommended_mastery_status: student_ready

@@ -1,0 +1,186 @@
+---
+model_name: gemini
+question_id: 2016-Q36
+student_use: mastery
+answer_check:
+  selected_answer: "A, C, D"
+  agrees_with_key: true
+  note: "Matches the multi-answer key precisely based on trans-acting positive regulation."
+correct_answer_explanation: "The pacR protein is a trans-acting transcription factor that must bind the O sequence to activate transcription. Because it is trans-acting, a functional pacR+ gene on either chromosome can supply the activator protein. The operon itself requires both a functional promoter (P+) and a functional operator (O+) in cis to be transcribed. Therefore, any diploid that has at least one functional pacR+ allele and at least one chromosome with both P+ and O+ in cis will successfully express the enzymes and survive. Mutants A, C, and D all meet this requirement."
+distractor_analysis:
+  A: "Correct. The first chromosome has a functional operon (P+O+) and the second provides the functional trans-acting activator (pacR+)."
+  B: "Incorrect. The first chromosome has an operator mutation (O-), preventing activator binding. The second has a promoter mutation (P-), preventing RNA polymerase binding. Neither chromosome can transcribe."
+  C: "Correct. The first chromosome provides the activator (pacR+), and the second chromosome has an intact operon (P+O+) to receive it."
+  D: "Correct. The first chromosome has a fully functional wild-type allele (pacR+P+O+), which is sufficient for survival."
+  E: "Incorrect. While pacR+ is present, neither chromosome has a fully functional cis-regulatory region. The first is missing a functional operator (O-) and the second is missing a functional promoter (P-)."
+hint_ladder:
+  - "Is pacR acting as an activator or a repressor in this system?"
+  - "Does pacR need to be on the same chromosome as the operon it regulates (cis), or can it diffuse across the cell (trans)?"
+  - "For transcription to occur, do the promoter (P) and operator (O) need to be functional on the same chromosome (in cis)?"
+core_concepts:
+  - "Operon regulation"
+  - "Cis-acting versus trans-acting elements"
+  - "Positive regulation (activator proteins)"
+source_anchors:
+  campbell:
+    - "Chapter 18: Regulation of Gene Expression"
+misconception_tags:
+  - "Cis/trans regulatory confusion"
+reasoning_pattern: "experimental_control"
+generalization_note: "Always separate regulatory proteins (which act in trans and can be supplied by any chromosome) from regulatory DNA sequences (which act in cis and must be adjacent to the genes they regulate)."
+similar_questions:
+  - question_id: 2018-Q11
+    relationship: same_archetype
+    reason: "Both require interpreting the phenotypic outcome of a genetic mutation in a regulatory pathway."
+mastery_checklist:
+  - "I can distinguish between trans-acting factors (proteins) and cis-acting elements (DNA sequences)."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2017-Q37
+student_use: mastery
+answer_check:
+  selected_answer: "A"
+  agrees_with_key: true
+  note: "Matches the expected calculation for bidirectional replication from a single origin."
+correct_answer_explanation: "Bacterial genomes replicate bidirectionally from a single origin of replication, creating two replication forks. If DNA polymerase adds nucleotides at a rate of 10,000 base pairs per minute at each fork, the total rate of genome replication is 20,000 base pairs per minute. Multiplying this by the total replication time of 20 minutes yields a total genome size of 400,000, or 4 x 10^5 base pairs."
+distractor_analysis:
+  A: "Correct. Two forks each moving at 10,000 bp/min for 20 minutes replicate 400,000 base pairs."
+  B: "Incorrect. This represents the calculation for a single replication fork moving in one direction (10,000 * 20), ignoring the bidirectional nature of bacterial replication."
+  C: "Incorrect. This omits the word 'pairs' from the units; DNA replication size is typically measured in base pairs, not single bases."
+  D: "Incorrect. This makes the single-fork error and also omits the word 'pairs' from the units."
+hint_ladder:
+  - "How many replication forks are created when a circular bacterial chromosome begins replication at its single origin?"
+  - "If replication is bidirectional, what is the effective total rate of base pairs added per minute across the whole chromosome?"
+  - "Multiply the combined rate of both replication forks by the total time taken."
+core_concepts:
+  - "Bidirectional DNA replication"
+  - "Bacterial genome structure"
+source_anchors:
+  campbell:
+    - "Chapter 16: The Molecular Basis of Inheritance"
+misconception_tags:
+  - "Assuming unidirectional replication"
+reasoning_pattern: "quantitative_calculation"
+generalization_note: "When calculating replication speeds or genome sizes from a single origin, always remember to account for the two replication forks moving in opposite directions."
+similar_questions: []
+mastery_checklist:
+  - "I remember that circular bacterial chromosomes replicate bidirectionally."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2018-Q11
+student_use: excluded
+answer_check:
+  selected_answer: "E"
+  agrees_with_key: uncertain
+  note: "The question uses biologically contradictory language regarding the ethylene receptor mutation and the kinase activity."
+correct_answer_explanation: "The official answer key selects E (I, III, V). However, the biology presented is flawed. The ethylene receptor (ETR1) is a negative regulator of the ethylene response; a true 'loss of function' mutation leads to a constitutive triple response. The question seems to describe an ethylene-insensitive mutant (which typically results from a gain-of-function mutation). The statements regarding kinase activity (CTR1) contradict the established negative-regulation pathway of ethylene signaling."
+distractor_analysis:
+  A: "Matches statement I, but omits III and V according to the key."
+  B: "Statements II and IV are incorrect under the key's logic. A mutant that cannot undergo the triple response would be insensitive to an ethylene synthesis inhibitor."
+  C: "Matches III and V, but misses I."
+  D: "Matches I but includes incorrect statements II and IV."
+  E: "The officially keyed answer. Assumes the mutant is permanently insensitive to ethylene (I), implies a confusing kinase mechanism (III), and correctly notes that an ethylene synthesis inhibitor won't change an already insensitive phenotype (V)."
+hint_ladder:
+  - "Review the ethylene signaling pathway: does the receptor activate or repress the downstream response?"
+  - "What is the phenotype of a true loss-of-function ethylene receptor mutant versus a gain-of-function mutant?"
+  - "Consider the role of the CTR1 kinase in this pathway."
+core_concepts:
+  - "Ethylene signaling pathway"
+  - "Triple response in seedlings"
+  - "Negative regulation in signal transduction"
+source_anchors:
+  campbell:
+    - "Chapter 39: Plant Responses to Internal and External Signals"
+misconception_tags:
+  - "Loss-of-function versus gain-of-function mutations in negative regulators"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When analyzing signaling pathways, always identify whether the receptor acts as a positive or negative regulator of the final phenotype."
+similar_questions:
+  - question_id: 2016-Q36
+    relationship: same_archetype
+    reason: "Both involve predicting phenotypes based on mutations in a regulatory mechanism."
+mastery_checklist:
+  - "I can explain why the ethylene receptor is considered a negative regulator."
+uncertainties:
+  - "The official question describes a 'loss of function' but implies an 'ethylene insensitive' phenotype, which are contradictory for ETR1."
+recommended_mastery_status: excluded
+---
+model_name: gemini
+question_id: 2019-Q06
+student_use: mastery
+answer_check:
+  selected_answer: "E"
+  agrees_with_key: true
+  note: "Matches the expected critique of an RNAi experimental design."
+correct_answer_explanation: "RNA interference (RNAi) is a post-transcriptional gene silencing mechanism that uses double-stranded RNA (dsRNA), such as siRNA or shRNA, to target specific mRNA for degradation. The graduate student incorrectly used synthetic single-stranded RNA, which is not the standard or effective trigger for the RNA-induced silencing complex (RISC) in this context (Statement IV is true). Furthermore, RNAi is considered a 'knockdown' rather than a complete 'knockout', because it rarely achieves 100% degradation of the target mRNA; some functional protein may still be produced (Statement III is true). Therefore, both III and IV are valid critiques."
+distractor_analysis:
+  A: "Incorrect. 'DNA interference' is not a standard technique, and protein interference via inhibitory peptides is not a direct substitute for fixing an RNAi protocol."
+  B: "Incorrect. Includes the invalid critiques I and II."
+  C: "Incorrect. Assumes all statements are valid."
+  D: "Incorrect. Includes the invalid statement II."
+  E: "Correct. Highlights the incomplete nature of RNAi (III) and the need for double-stranded RNA (IV)."
+hint_ladder:
+  - "Does RNAi typically result in a complete gene knockout or a partial gene knockdown?"
+  - "What type of RNA molecule is recognized and processed by Dicer to load into the RISC complex?"
+  - "Evaluate whether single-stranded or double-stranded RNA is the correct starting material for an RNAi experiment."
+core_concepts:
+  - "RNA interference (RNAi) mechanism"
+  - "Knockout vs. Knockdown techniques"
+  - "Experimental design critique"
+source_anchors:
+  campbell:
+    - "Chapter 18: Regulation of Gene Expression"
+misconception_tags:
+  - "Equating RNAi knockdown with complete genetic knockout"
+reasoning_pattern: "experimental_control"
+generalization_note: "Always distinguish between methods that eliminate a gene entirely (like CRISPR knockouts) and methods that reduce gene expression levels (like RNAi knockdowns), as this affects how you interpret residual activity in an assay."
+similar_questions: []
+mastery_checklist:
+  - "I know that RNAi requires double-stranded RNA."
+  - "I understand why RNAi is called a 'knockdown' rather than a 'knockout'."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q39
+student_use: mastery
+answer_check:
+  selected_answer: "D"
+  agrees_with_key: true
+  note: "Correctly identifies the true statement regarding the practicality of diagnostic technologies."
+correct_answer_explanation: "Statement D is the only true statement. While whole-genome sequencing has become cheaper, implementing a mass spectrometry-based assay to screen for a specific set of protein or metabolite analytes (as is currently done in newborn screening for metabolic disorders) remains far more practical, scalable, and resource-efficient for medical centers than sequencing, storing, and analyzing the entire genome of every newborn. The other statements contain significant biological or epidemiological inaccuracies."
+distractor_analysis:
+  A: "Incorrect. Most cancers arise from somatic mutations accumulated over a lifetime, not just genetic damage present at birth."
+  B: "Incorrect. Pathogens like HPV and Epstein-Barr virus are still prevalent in developed countries and contribute to cancer incidence."
+  C: "Incorrect. While epigenetics (like DNA methylation) is important, proteins are not inherently 'more reliable' indicators than DNA, as protein levels fluctuate dynamically and may not predict future long-term risk as directly as a germline mutation."
+  D: "Correct. Mass spectrometry is an established, high-throughput, and cost-effective screening tool for specific analytes compared to universal newborn whole-genome sequencing."
+  E: "Incorrect. Cancer risk is highly dependent on environmental factors, diet, and lifestyle, which can alter the penetrance of genetic predispositions."
+hint_ladder:
+  - "Evaluate the biological accuracy of statements A, B, C, and E. Are they universally true?"
+  - "Does all genetic damage that causes cancer exist at birth, or do somatic mutations accumulate?"
+  - "Consider the logistical and financial resources required to perform mass spectrometry on a blood spot versus performing whole-genome sequencing."
+core_concepts:
+  - "Cancer biology and somatic vs. germline mutations"
+  - "Environmental factors in cancer risk"
+  - "Diagnostic assay practicality (Mass Spectrometry vs. Whole Genome Sequencing)"
+source_anchors:
+  campbell:
+    - "Chapter 18: Regulation of Gene Expression"
+misconception_tags:
+  - "Assuming all cancer is purely hereditary"
+  - "Ignoring environmental impact on disease risk"
+reasoning_pattern: "cross_topic_integration"
+generalization_note: "When evaluating new diagnostic proposals, integrate your knowledge of molecular biology (how diseases develop) with the practical realities of laboratory techniques."
+similar_questions:
+  - question_id: 2019-Q06
+    relationship: same_skill
+    reason: "Both require critically evaluating a scientific or diagnostic claim based on experimental realities and method limitations."
+mastery_checklist:
+  - "I can explain why cancer is considered a disease of accumulated somatic mutations rather than just a hereditary trait."
+  - "I understand the practical differences between protein/metabolite screening and genomic sequencing."
+uncertainties: []
+recommended_mastery_status: student_ready

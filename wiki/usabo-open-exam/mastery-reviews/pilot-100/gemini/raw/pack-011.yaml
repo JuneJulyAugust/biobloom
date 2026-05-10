@@ -1,0 +1,177 @@
+---
+model_name: gemini
+question_id: 2019-Q40
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Standard ABC model logic."
+correct_answer_explanation: "In the ABC model of flower development, A specifies sepals, A+B specifies petals, B+C specifies stamens, and C specifies carpels. A and C normally mutually inhibit each other. When genes A and B are inactivated by CRISPR/Cas9, only gene C remains active. Without A to restrict it, C activity expands into all four whorls. Since C alone specifies carpel identity, the flower will consist entirely of carpels."
+distractor_analysis:
+  A: "Incorrect. The lack of A and B genes does not lead to a lack of floral components; gene C remains and specifies floral organs (carpels)."
+  B: "Incorrect. This would imply all other whorls form normally except petals, but lack of A and B affects sepals and stamens as well."
+  D: "Incorrect. There is no partial B function to specify partial petals. The complete absence of A and B leads to carpels in all whorls."
+  E: "Incorrect. Floral genes do not have complementary interactions that restore wild-type function when A and B are knocked out; they are homeotic genes that dictate specific organ identities."
+hint_ladder:
+  - "Recall the ABC model of flower development: which genes determine which whorls?"
+  - "Gene C alone determines carpels. What happens to the expression domain of C when A is missing?"
+  - "If both A and B are knocked out, C is the only active homeotic gene across all whorls. What floral organ will form in every whorl?"
+core_concepts:
+  - "ABC model of flower development"
+  - "Homeotic gene function"
+source_anchors:
+  campbell:
+    - "Chapter 35: Plant Structure, Growth, and Development (ABC hypothesis)"
+misconception_tags:
+  - "genetic knockout yields missing organs instead of homeotic transformation"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "For ABC model mutations, always determine which genes remain active and whether their domains expand (e.g., A and C mutually repress each other), then apply the remaining identities to the whorls."
+similar_questions: []
+mastery_checklist:
+  - "Can you list the organ specified by each combination of ABC genes?"
+  - "Do you understand the mutual antagonism between A and C genes?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2015-Q42
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Clear phenotypic plasticity concept."
+correct_answer_explanation: "The study observed anatomical and behavioral changes within a single generation of fish when raised in a different environment (land vs. water). Because these changes occurred during the lifetime of the individuals in response to environmental cues without genetic changes, this is an example of developmental or phenotypic plasticity, not evolutionary change across generations."
+distractor_analysis:
+  A: "Incorrect. The study looked at a single generation, which demonstrates developmental plasticity, not population-level evolutionary change over multiple generations."
+  C: "Incorrect. The study shows that modern Polypterus can exhibit plasticity; it does not prove they are the direct ancestors of tetrapods (they are a modern analog)."
+  D: "Incorrect. Evolution occurs across populations over generations; this study induced changes within the lifespan of individuals."
+  E: "Incorrect. Assuming offspring would inherit environmentally acquired traits is an example of Lamarckian inheritance, which is not supported here."
+hint_ladder:
+  - "Notice the timeframe of the study: the changes were observed within a single generation of land-raised fish."
+  - "What is the biological term for an organism changing its physical traits or behavior during its own lifetime in response to the environment?"
+  - "Distinguish between evolutionary adaptation (which requires multiple generations and genetic shifts) and phenotypic plasticity."
+core_concepts:
+  - "Phenotypic/Developmental plasticity"
+  - "Evolutionary timescales vs. individual development"
+source_anchors:
+  campbell:
+    - "Chapter 23: The Evolution of Populations (Plasticity vs Evolution)"
+    - "Chapter 34: The Origin and Evolution of Vertebrates"
+misconception_tags:
+  - "confusing phenotypic plasticity with evolutionary adaptation"
+  - "Lamarckian inheritance assumption"
+reasoning_pattern: "experimental_control"
+generalization_note: "When a question emphasizes changes occurring within a single generation or individual's lifespan, look for 'plasticity' or 'acclimation' rather than 'evolution' or 'adaptation'."
+similar_questions: []
+mastery_checklist:
+  - "Can you define phenotypic plasticity and distinguish it from evolutionary adaptation?"
+  - "Can you explain why traits acquired during an organism's lifetime are generally not passed to offspring?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2013-Q10
+student_use: calibration_only
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "The answer key selects E, but biologically, extreme recombinant protein expression usually imposes a metabolic burden, lowering growth efficiency. Kept as calibration_only."
+correct_answer_explanation: "The official answer key selects choice E, suggesting that the genetically engineered strain producing neurotoxins has the same growth efficiency as the wild-type control. In standard textbook simplifications, this might be a trap to test if students assume all 'Escherichia sp.' grow identically unless told otherwise. However, real-world metabolic burden typically reduces growth efficiency."
+distractor_analysis:
+  A: "Biologically plausible. Producing large amounts of a non-native protein (neurotoxin) requires significant ATP and amino acids, which normally results in a metabolic burden and lower growth efficiency compared to a wild-type strain. However, it is not the keyed answer."
+  B: "Incorrect. Producing a non-native protein would not increase growth efficiency; it drains resources."
+  C: "Biologically plausible (same logic as A, just a different line). Not the keyed answer."
+  D: "Incorrect. Similar to B, growth efficiency would not increase."
+  E: "This is the keyed answer. It suggests that despite the massive protein production, the growth efficiency remains unchanged, possibly treating the bacteria's baseline efficiency as theoretically constant."
+hint_ladder:
+  - "Consider what the bacteria are doing: one is growing normally, and the other is spending resources to produce large amounts of a toxin."
+  - "Usually, expressing high levels of an unnecessary recombinant protein creates a 'metabolic burden' on the cell."
+  - "However, what does the official key assume about the inherent growth rates of identical species in a simplified problem?"
+core_concepts:
+  - "Metabolic burden of recombinant protein expression"
+  - "Bacterial growth efficiency"
+source_anchors:
+  campbell:
+    - "Chapter 20: DNA Tools and Biotechnology"
+misconception_tags:
+  - "assuming biological reality overrides test-writer simplification"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "Be cautious with questions involving metabolic burden. While real biology says recombinant expression lowers growth, some simplified exam questions may treat identical species as having identical growth curves regardless of engineered plasmids."
+similar_questions: []
+mastery_checklist:
+  - "Do you understand why producing a novel protein costs the cell energy?"
+  - "Can you identify situations where an exam might oversimplify biological reality?"
+uncertainties:
+  - "The biological reality strongly points to A or C (lower efficiency), making the key (E) questionable. Recommended for exclusion from direct student testing without heavy caveats."
+recommended_mastery_status: calibration_only
+---
+model_name: gemini
+question_id: 2022-Q08
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Standard application of receptor tyrosine kinase dimerization and NativePAGE principles."
+correct_answer_explanation: "Receptor tyrosine kinases (RTKs) generally exist as monomers that dimerize upon ligand binding to become active. NativePAGE separates proteins by their native size and shape, preserving complexes like dimers. A dimer will be larger and thus migrate slower, appearing as the top band on the gel, while the monomer appears as the faster-migrating bottom band. Because the drug MIT prevents ligand binding and stops activation, it prevents dimerization. Therefore, in the presence of MIT, the amount of dimer decreases, meaning the top band becomes less intense."
+distractor_analysis:
+  A: "Incorrect. The bottom band represents the smaller monomer. If dimerization is disrupted, the monomer band would likely increase in intensity, not decrease."
+  B: "Incorrect. The top and bottom bands represent the dimer and monomer forms, not folded vs. unfolded forms. NativePAGE maintains folded states."
+  C: "Incorrect. The top band is the dimer, and the issue is loss of dimerization, not a change in basic protein folding."
+  E: "Incorrect. The presence of the inhibitor changes the activation state (dimerization), which is a protein-protein interaction that NativePAGE is explicitly designed to detect."
+hint_ladder:
+  - "Recall how receptor tyrosine kinases (RTKs) are activated. What structural change occurs when a ligand binds?"
+  - "Ligand binding induces RTKs to form dimers. In a NativePAGE gel, which preserves protein complexes, would a dimer be the top band or the bottom band?"
+  - "The dimer is larger and moves slower (top band). If the drug prevents ligand binding, what happens to the dimer, and therefore what happens to the top band?"
+core_concepts:
+  - "Receptor Tyrosine Kinase (RTK) activation via dimerization"
+  - "NativePAGE electrophoresis"
+source_anchors:
+  campbell:
+    - "Chapter 11: Cell Communication (RTK activation)"
+    - "Chapter 20: DNA Tools and Biotechnology (Gel electrophoresis concepts)"
+misconception_tags:
+  - "confusing NativePAGE with SDS-PAGE (which denatures complexes)"
+  - "misidentifying gel band migration direction (larger complexes migrate slower/stay higher)"
+reasoning_pattern: "visual_spatial"
+generalization_note: "For NativePAGE questions, remember that protein complexes remain intact. Larger complexes (like dimers or tetramers) will run higher on the gel (closer to the well) than their constituent monomers."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the mechanism of activation for receptor tyrosine kinases?"
+  - "Can you contrast what a NativePAGE gel shows versus an SDS-PAGE gel?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2021-Q25
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Direct connection between anaerobic conditions, glycolysis, and lactate production."
+correct_answer_explanation: "During states of inadequate tissue oxygenation (septic shock), aerobic cellular respiration (Krebs cycle and oxidative phosphorylation) cannot proceed because oxygen is the final electron acceptor in the electron transport chain. To continue producing ATP, cells rely on glycolysis. However, glycolysis requires a constant supply of NAD+. To regenerate NAD+ in the absence of oxygen, cells convert the end-product of glycolysis (pyruvate) into lactate (lactic acid fermentation). Therefore, the cellular process that ultimately leads to this lactate production is glycolysis (and its associated fermentation step)."
+distractor_analysis:
+  B: "Incorrect. Oxidative phosphorylation requires oxygen and shuts down during hypoxia. It does not produce lactate."
+  C: "Incorrect. The Krebs cycle requires oxygen (indirectly, as it needs NAD+ and FAD regenerated by the ETC) and does not produce lactate."
+  D: "Incorrect. Lipolysis is the breakdown of lipids and does not directly produce lactate."
+  E: "Incorrect. The Pentose Phosphate Pathway generates NADPH and ribose-5-phosphate, not lactate."
+hint_ladder:
+  - "When oxygen is low, which major pathway of cellular respiration shuts down first?"
+  - "Without oxidative phosphorylation, cells must rely on an anaerobic process to generate ATP. What is this process?"
+  - "Glycolysis produces pyruvate. What happens to pyruvate in human cells when oxygen is absent in order to regenerate NAD+?"
+core_concepts:
+  - "Anaerobic metabolism / Lactic acid fermentation"
+  - "Glycolysis"
+  - "Hypoxia / Septic shock physiology"
+source_anchors:
+  campbell:
+    - "Chapter 9: Cellular Respiration and Fermentation"
+misconception_tags:
+  - "confusing the site of lactate production with other metabolic pathways"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "Any time a patient or cell culture lacks oxygen (hypoxia, ischemia, heavy exercise), expect oxidative phosphorylation to halt and lactate to rise as a byproduct of glycolysis and fermentation."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why glycolysis requires NAD+ to continue?"
+  - "Can you describe how lactic acid fermentation allows glycolysis to proceed without oxygen?"
+uncertainties: []
+recommended_mastery_status: student_ready

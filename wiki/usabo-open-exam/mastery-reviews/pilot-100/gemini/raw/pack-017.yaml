@@ -1,0 +1,178 @@
+---
+model_name: gemini
+question_id: 2007-Q44
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "The question uses 'vernalization' (technically cold-induced flowering) to refer to cold stratification for seed germination."
+correct_answer_explanation: "Many seeds from temperate climates require a period of cold treatment to break dormancy and germinate. This prevents them from germinating in the autumn right before winter. Although 'vernalization' technically refers to the induction of flowering by cold, the question uses the term to describe this cold-induced seed germination (more accurately called stratification)."
+distractor_analysis:
+  A: "While photoperiodism affects some seeds, the prompt states seeds germinated under 24h light, 24h dark, or both. A strict 12h/12h requirement is possible but less broadly applicable than cold-induced dormancy breaking."
+  B: "While possible, it is biologically trivial and does not test a physiological mechanism of seed dormancy."
+  C: "Elevated temperature typically induces secondary dormancy or damages seeds; most seeds require moderate temperatures or a preceding cold period."
+  D: "Correct, representing the need for a cold period (stratification, though termed vernalization here) to break dormancy."
+  E: "Incorrect, as D provides a valid physiological reason."
+hint_ladder:
+  - "Think about the ecological challenges seeds face in nature. Why might a seed wait to germinate until after a specific environmental cue?"
+  - "If seeds in a temperate climate germinated immediately in the autumn, the delicate seedlings might not survive the winter freezing."
+  - "What term describes a cold-temperature requirement to break dormancy or induce physiological plant processes?"
+core_concepts:
+  - "Seed dormancy"
+  - "Stratification and Vernalization"
+source_anchors:
+  campbell:
+    - "Chapter 39: Plant Responses to Internal and External Signals"
+misconception_tags:
+  - "confusing_vernalization_and_stratification"
+reasoning_pattern: "experimental_control"
+generalization_note: "When a question describes seeds failing to germinate under otherwise optimal lab conditions (like room temperature), consider natural dormancy mechanisms like the requirement for cold (stratification), specific light wavelengths, or physical scarification."
+similar_questions: []
+mastery_checklist:
+  - "I can explain the ecological purpose of seed dormancy."
+  - "I know the difference between stratification (seed germination) and vernalization (flowering), even if older exams sometimes blur the terms."
+uncertainties:
+  - "The question uses 'vernalization' instead of the more accurate 'stratification' for seeds, which might slightly confuse students. Added a note to clarify this."
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2006-Q08
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Straightforward recall of organelle membrane structure."
+correct_answer_explanation: "Lipases are enzymes that catalyze the hydrolysis of lipids (fats). Therefore, organelles bounded by lipid bilayer membranes will be damaged by lipases. Ribosomes are non-membranous organelles composed entirely of ribosomal RNA (rRNA) and proteins, making them immune to lipid-dissolving enzymes."
+distractor_analysis:
+  A: "The endoplasmic reticulum is an extensive network of lipid bilayer membranes, so it would be heavily damaged by a lipase."
+  B: "Mitochondria have both an inner and an outer lipid bilayer membrane."
+  C: "Correct. Ribosomes are large macromolecular complexes of RNA and protein, lacking any lipid membrane."
+  D: "The nucleus is enclosed by the nuclear envelope, which consists of two distinct lipid bilayer membranes."
+  E: "The plasma membrane is the primary lipid bilayer defining the cell boundary."
+hint_ladder:
+  - "Lipases dissolve lipids. What cellular structures are primarily made of lipids?"
+  - "Think about the boundary that encloses most organelles. What is it made of?"
+  - "Which of the listed organelles is considered 'non-membranous' and is instead made of RNA and protein?"
+core_concepts:
+  - "Organelle structure"
+  - "Lipid bilayers"
+  - "Enzyme specificity"
+source_anchors:
+  campbell:
+    - "Chapter 6: A Tour of the Cell"
+misconception_tags:
+  - "assuming_all_organelles_have_membranes"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "Enzyme perturbation questions require mapping the enzyme's target (e.g., lipids, proteins, nucleic acids) to the biochemical composition of cellular structures. Always check for non-membranous structures (ribosomes, cytoskeleton) when lipases or detergents are used."
+similar_questions: []
+mastery_checklist:
+  - "I can categorize major cellular organelles into membranous and non-membranous."
+  - "I know the biochemical composition (rRNA and protein) of a ribosome."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2009-Q24
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Classic mitochondrial inheritance pattern."
+correct_answer_explanation: "The pedigree information perfectly describes mitochondrial (maternal) inheritance. The disease is passed from the maternal grandmother, to the mother and uncles, and then from the mother to Jane and all her siblings. Affected males (uncles) do not pass it on (as the grandfather didn't), but affected females pass it to 100% of their offspring. Since Jane is an affected female, she will pass her mitochondria—and therefore the disease—to all of her children, including her son."
+distractor_analysis:
+  A: "Correct. Jane will pass her mutant mitochondria to 100% of her offspring."
+  B: "This would be the case for an autosomal dominant trait if Jane were heterozygous, but it doesn't fit the 'all siblings have it' and 'uncles have it but didn't get it from the grandfather' pattern as cleanly as mitochondrial."
+  C: "This would be the case for autosomal recessive if Joe were a carrier, but Joe has no family history."
+  D: "Incorrect probability."
+  E: "Incorrect probability."
+hint_ladder:
+  - "Map out the affected individuals: Grandmother -> Mother & Uncles. Mother -> Jane & all siblings."
+  - "Notice that the trait is passed from mothers to ALL their children, but never passed from fathers. What kind of genome is inherited strictly maternally?"
+  - "Since Jane has the disease and it is maternally inherited via the mitochondria, what percentage of her eggs will carry the trait?"
+core_concepts:
+  - "Mitochondrial inheritance"
+  - "Pedigree analysis"
+source_anchors:
+  campbell:
+    - "Chapter 15: The Chromosomal Basis of Inheritance"
+misconception_tags:
+  - "confusing_mitochondrial_with_X_linked"
+reasoning_pattern: "visual_spatial"
+generalization_note: "When a trait is passed from a mother to ALL of her offspring (both male and female), and affected fathers pass it to NONE of their offspring, immediately suspect mitochondrial inheritance."
+similar_questions: []
+mastery_checklist:
+  - "I can distinguish mitochondrial inheritance from X-linked and autosomal patterns on a pedigree."
+  - "I know that all mitochondria in a zygote are contributed by the ovum (mother)."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2010-Q31
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Despite the 'Select ALL' phrasing, only E is inaccurate. Format tagged as single_answer as per the key."
+correct_answer_explanation: "The spinal cord is responsible for transmitting neural signals between the brain and the rest of the body, and for independently controlling simple reflexes (like the patellar reflex). It is not responsible for the memory of motor functions. Motor memory (muscle memory) is primarily coordinated by the cerebellum, basal ganglia, and motor cortex."
+distractor_analysis:
+  A: "Accurate. The cerebellum coordinates voluntary movements, posture, and balance."
+  B: "Accurate. The limbic system (specifically the hippocampus within the cerebrum) is crucial for consolidating long-term memories."
+  C: "Accurate. The hypothalamus contains the suprachiasmatic nucleus (SCN), which regulates circadian rhythms."
+  D: "Accurate. The medulla oblongata controls autonomic, life-sustaining functions such as breathing and heart rate."
+  E: "Inaccurate (and therefore the correct answer). The spinal cord does not store motor memory."
+hint_ladder:
+  - "Review the basic functions of major central nervous system structures."
+  - "Which structure is famous for 'muscle memory' and coordinating fine motor skills? (Hint: it's not in the spine)."
+  - "The spinal cord handles simple reflex arcs and signal relay. Does it have the complex neural networks required to store memories?"
+core_concepts:
+  - "Neuroanatomy"
+  - "Brain structure and function"
+source_anchors:
+  campbell:
+    - "Chapter 49: Nervous Systems"
+misconception_tags:
+  - "assigning_higher_order_functions_to_spinal_cord"
+reasoning_pattern: "negation_trap"
+generalization_note: "For neuroanatomy matching questions, ensure you know the distinct autonomic roles of the brainstem (medulla/pons), the coordinating role of the cerebellum, and the homeostatic role of the hypothalamus."
+similar_questions: []
+mastery_checklist:
+  - "I can map basic functions (breathing, circadian rhythms, motor coordination) to their specific brain regions."
+  - "I understand the functional limits of the spinal cord."
+uncertainties:
+  - "The question asks to 'Select ALL' but provides only one correct answer (E) in the options. This is a common quirk of older exams."
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2012-Q03
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Requires identifying the only polar/hydrophilic amino acid from the given structures/names."
+correct_answer_explanation: "The prompt states that the gecko's toe hairs are made of 'hydrophobic keratin' and rely on van der Waals interactions, which are weak forces prevalent between nonpolar molecules. Therefore, you are LEAST likely to find a polar, hydrophilic amino acid at this interface. Looking at the options, serine has a hydroxyl (-OH) group on its side chain, making it polar and capable of hydrogen bonding, rather than relying solely on van der Waals forces like the other nonpolar aliphatic and aromatic amino acids listed."
+distractor_analysis:
+  A: "Isoleucine has a hydrocarbon side chain, making it highly nonpolar and hydrophobic."
+  B: "Leucine has a hydrocarbon side chain, making it highly nonpolar and hydrophobic."
+  C: "Valine has a hydrocarbon side chain, making it highly nonpolar and hydrophobic."
+  D: "Phenylalanine has a bulky aromatic hydrocarbon ring, making it highly nonpolar and hydrophobic."
+  E: "Correct. Serine has a polar hydroxyl (-OH) group, making it hydrophilic and the least likely to be enriched in a strictly hydrophobic interface."
+hint_ladder:
+  - "The question explicitly mentions 'hydrophobic keratin' and 'van der Waals interactions'."
+  - "To find the LEAST likely amino acid in this environment, look for the one that is NOT hydrophobic."
+  - "Examine the side chains of the listed amino acids. Which one contains an electronegative oxygen atom that makes it polar?"
+core_concepts:
+  - "Amino acid side chain properties"
+  - "Hydrophobic interactions and van der Waals forces"
+source_anchors:
+  campbell:
+    - "Chapter 5: The Structure and Function of Large Biological Molecules"
+misconception_tags:
+  - "failing_to_recognize_polar_functional_groups"
+reasoning_pattern: "visual_spatial"
+generalization_note: "When asked to predict amino acid placement based on environment (e.g., transmembrane domains, hydrophobic pockets, or exterior surfaces), immediately classify the given options into nonpolar, polar uncharged, and electrically charged."
+similar_questions: []
+mastery_checklist:
+  - "I can classify the standard amino acids into nonpolar, polar, and charged categories based on their structures."
+  - "I know that hydroxyl groups (-OH) impart polarity to amino acid side chains."
+uncertainties: []
+recommended_mastery_status: student_ready

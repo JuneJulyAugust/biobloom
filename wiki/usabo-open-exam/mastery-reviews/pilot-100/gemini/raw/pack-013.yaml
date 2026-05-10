@@ -1,0 +1,179 @@
+---
+model_name: gemini
+question_id: 2020-Q10
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Safe"
+correct_answer_explanation: "Lowering the pH increases the concentration of protons, which protonates amino acid side chains and increases the net positive charge of proteins. In cation exchange chromatography, the stationary phase is negatively charged to bind positively charged proteins. Making a protein more positively charged would cause it to bind more tightly, not elute. To elute proteins from a cation exchange column by changing pH, you would raise the pH to deprotonate the proteins and reduce their positive charge."
+distractor_analysis:
+  A: "Correct statement. Cation exchange refers to exchanging cations, so the stationary phase is negatively charged to attract positively charged proteins."
+  C: "Correct statement. Aspartic acid has a negatively charged side chain at physiological pH. Therefore, a protein rich in aspartic acid will have a net negative charge and will bind to a positively charged stationary phase in anion exchange chromatography."
+  D: "Correct statement. A salt gradient elutes proteins by outcompeting them for binding sites on the stationary phase. Proteins with a lower net charge bind less tightly and are outcompeted (eluted) at lower salt concentrations."
+  E: "Correct statement. To achieve binding, the pH must be below the protein's isoelectric point (pI) so it carries a positive charge, but above the pKa of the stationary phase's functional groups so they remain deprotonated and negatively charged."
+hint_ladder:
+  - "Think about how pH affects the protonation state of amino acid side chains."
+  - "In cation exchange, what is the charge of the stationary phase, and what must be the charge of the protein to bind?"
+  - "If you lower the pH, does the protein become more positive or more negative? Will this make it bind tighter or looser to a negatively charged column?"
+core_concepts:
+  - "Ion-exchange chromatography"
+  - "Isoelectric point (pI) and pH"
+  - "Protein charge and elution"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing cation and anion exchange stationary phase charges"
+  - "Misunderstanding the relationship between pH, pI, and net charge"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "Whenever analyzing ion exchange chromatography, establish the charge of the stationary phase first (cation exchange = negative resin, anion exchange = positive resin), then determine how pH shifts will alter the net charge of the analyte relative to its pI."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why raising the pH, rather than lowering it, is used to elute proteins from a cation exchange column?"
+  - "Can you predict the binding behavior of a protein given its pI, the column type, and the buffer pH?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q43
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Safe"
+correct_answer_explanation: "Amensalism is a biological interaction where one species is harmed while the other is completely unaffected (a -/0 relationship). In the case of nectar robbing, the bird (Diglossa) benefits by obtaining food (+), while the flower is harmed because it loses nectar without receiving pollination services (-). This represents parasitism (+/-), not amensalism. Therefore, statement B is false."
+distractor_analysis:
+  A: "Correct statement. The typical relationship where a pollinator gets nectar and a plant gets pollinated benefits both parties, which is the definition of mutualism (+/+)."
+  C: "Correct statement. Investing resources into tougher sepals is an evolutionary response to punish or prevent cheating (nectar robbing), which fits the definition of enforcement in evolutionary game theory."
+  D: "Correct statement. Evolving tougher sepals manipulates the behavior of the bird, forcing it to either abandon the flower or attempt legitimate pollination, which is a form of partner manipulation."
+  E: "Correct statement. This algebraic expression correctly models the trade-off: fitness is reduced by the cost of making tougher sepals (1 - C * a) and by the loss due to nectar robbers that still manage to pierce the flower (1 - (1 - a) * Z)."
+hint_ladder:
+  - "Review the definitions of different symbiotic relationships: mutualism, commensalism, amensalism, and parasitism."
+  - "What are the fitness outcomes (positive, negative, or neutral) for the bird and the flower during nectar robbing?"
+  - "Amensalism requires one species to be unaffected (0). Is the bird unaffected when it gets a free meal of nectar?"
+core_concepts:
+  - "Symbiotic relationships (mutualism, amensalism, parasitism)"
+  - "Coevolution and evolutionary game theory"
+  - "Fitness trade-offs"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing amensalism with parasitism or competition"
+reasoning_pattern: "negation_trap"
+generalization_note: "Always map out the fitness effects (+, -, or 0) for both interacting species to properly classify their ecological relationship. Never guess based just on the fact that one is harmed."
+similar_questions: []
+mastery_checklist:
+  - "Can you confidently assign (+, -, 0) notation to amensalism, commensalism, mutualism, and parasitism?"
+  - "Can you explain why nectar robbing is an evolutionary pressure that could drive the natural selection of tougher sepals?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q27
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Safe"
+correct_answer_explanation: "Macrophages can take up soluble antigens like ovalbumin through several fluid-phase and receptor-mediated mechanisms. The question notes that uptake is enhanced by LPS (which strongly stimulates macropinocytosis, an actin-dependent process) but is not completely abolished by an actin inhibitor. This means an actin-independent pathway is also contributing to the uptake. Pinocytosis (specifically small-vesicle fluid-phase endocytosis) can occur independently of massive actin rearrangements, unlike macropinocytosis or phagocytosis. Therefore, adding a pinocytosis inhibitor alongside the actin inhibitor would be necessary to completely abolish the uptake of the soluble ovalbumin."
+distractor_analysis:
+  A: "Incorrect. Microtubules are primarily involved in the intracellular trafficking of vesicles after they are internalized, not the initial invagination and pinching off at the plasma membrane."
+  C: "Incorrect. Clathrin-mediated endocytosis is generally receptor-mediated. While it might play a minor role, non-specific pinocytosis is the broader mechanism for soluble antigen uptake that remains when macropinocytosis is blocked."
+  D: "Incorrect. V-SNAREs are required for vesicle fusion with target membranes (like endosomes or lysosomes), not for the initial uptake/endocytosis of fluid from the extracellular space."
+  E: "Incorrect. T-SNAREs, like V-SNAREs, are involved in vesicle fusion, not the formation of the endocytic vesicle at the plasma membrane."
+hint_ladder:
+  - "The actin inhibitor stops large-scale membrane movements like phagocytosis and macropinocytosis, but ovalbumin is still getting in. How else can cells take up fluid and small soluble molecules?"
+  - "SNARE proteins and microtubules function after a vesicle has already been formed and is inside the cell. We need an inhibitor that blocks formation at the membrane."
+  - "What is the general term for 'cell drinking' or the non-specific uptake of extracellular fluid and soluble antigens that can occur even when large actin protrusions are blocked?"
+core_concepts:
+  - "Mechanisms of endocytosis (phagocytosis, macropinocytosis, pinocytosis)"
+  - "Cytoskeleton roles in membrane dynamics"
+  - "SNARE protein function"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing the roles of actin and microtubules in vesicle formation vs trafficking"
+  - "Applying SNARE fusion functions to the initial endocytosis step"
+reasoning_pattern: "experimental_control"
+generalization_note: "When an inhibitor only partially blocks a cellular process, look for an alternative, parallel pathway that achieves the same result (e.g., small-scale pinocytosis continuing when large-scale macropinocytosis is blocked)."
+similar_questions: []
+mastery_checklist:
+  - "Can you distinguish between the roles of actin and microtubules in endocytosis and vesicle trafficking?"
+  - "Can you explain why SNARE inhibitors would not prevent the initial internalization of an antigen?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2018-Q38
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Safe"
+correct_answer_explanation: "The ratio ω = dN/dS measures selective pressure. An ω = 1 implies neutral evolution (nonsynonymous mutations are tolerated exactly as well as synonymous ones). However, most functional protein-coding genes are subject to purifying (negative) selection, meaning that changes to the amino acid sequence are generally deleterious and are selected against. As a result, nonsynonymous mutations accumulate more slowly than synonymous mutations, leading to an ω < 1 for the vast majority of genes. Therefore, statement D is false."
+distractor_analysis:
+  A: "Correct statement. Viral proteins targeted by the immune system are under strong positive selection to mutate and evade recognition, resulting in more nonsynonymous changes being fixed (ω > 1)."
+  B: "Correct statement. The genetic code is degenerate, but any random nucleotide substitution is mathematically more likely to change an amino acid (nonsynonymous) than to leave it unchanged (synonymous), assuming no selection is acting."
+  C: "Correct statement. A pseudogene (unexpressed paralog) is not subject to functional constraints. Without selection, mutations accumulate neutrally, so dN and dS accumulate at their expected background rates, giving ω = 1."
+  E: "Correct statement. Housekeeping genes are essential and highly conserved, meaning any amino acid change is likely deleterious. They experience strong purifying selection, leading to ω < 1."
+hint_ladder:
+  - "Think about what the dN/dS ratio (ω) represents: ω < 1 is purifying selection, ω = 1 is neutral, ω > 1 is positive selection."
+  - "If most mutations that change a protein's sequence are harmful, what kind of selection do most functional genes experience?"
+  - "If most genes experience purifying selection to maintain their function, should their dN/dS ratio be 1 (neutral) or less than 1?"
+core_concepts:
+  - "dN/dS ratio (ω) and molecular evolution"
+  - "Purifying (negative) selection vs positive selection"
+  - "Neutral theory of molecular evolution"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming most genes evolve neutrally (ω = 1)"
+  - "Confusing mutation rate with substitution/fixation rate under selection"
+reasoning_pattern: "negation_trap"
+generalization_note: "Always link the dN/dS ratio to the functional constraint on the protein: essential = highly constrained (ω < 1), useless/pseudogene = unconstrained (ω = 1), and arms-race/immune-evasion = positively selected (ω > 1)."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why a randomly generated mutation in a coding region is more likely to be nonsynonymous than synonymous?"
+  - "Can you map the values of ω (<1, =1, >1) to purifying selection, neutral evolution, and positive selection?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2018-Q44
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Safe"
+correct_answer_explanation: "The question describes a classic logistic growth curve. During the first day, the yeast population doubles every hour, which is exponential growth. On a graph with a linear scale on the y-axis, exponential growth produces an upward-curving line with a continuously increasing slope. A constant slope on a linear graph would represent linear, not exponential, growth. Therefore, statement E is false."
+distractor_analysis:
+  A: "Correct statement. As yeast metabolize sugars, they produce ethanol and other metabolic wastes. Accumulation of these toxic byproducts can limit growth, contributing to the plateau."
+  B: "Correct statement. A population that doubles at regular intervals (every hour) is, by definition, undergoing exponential growth."
+  C: "Correct statement. At 36 hours, the population size remains steady, meaning births equal deaths (or division equals death/arrest), resulting in zero population growth."
+  D: "Correct statement. The plateau indicates the population has reached its carrying capacity due to density-dependent factors like nutrient depletion or waste accumulation."
+hint_ladder:
+  - "Sketch a graph of a population that doubles every hour (1, 2, 4, 8, 16...). What does the curve look like?"
+  - "Does an upward-curving exponential line have a constant slope?"
+  - "Remember the difference between a linear scale and a logarithmic scale. Exponential growth only looks like a straight line (constant slope) on a logarithmic scale."
+core_concepts:
+  - "Exponential and logistic population growth"
+  - "Carrying capacity and density-dependent regulation"
+  - "Interpreting graphs with linear vs logarithmic scales"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing linear growth with exponential growth on a graph"
+  - "Failing to distinguish between linear and logarithmic axes when evaluating slope"
+reasoning_pattern: "quantitative_data_interpretation"
+generalization_note: "Always check the axes of a graph. Exponential growth curves upward on a linear y-axis (increasing slope) but appears as a straight line on a logarithmic y-axis (constant slope)."
+similar_questions: []
+mastery_checklist:
+  - "Can you draw exponential and logistic growth curves on both linear and logarithmic axes?"
+  - "Can you list two common density-dependent factors that cause a yeast culture in a closed flask to reach carrying capacity?"
+uncertainties: []
+recommended_mastery_status: student_ready

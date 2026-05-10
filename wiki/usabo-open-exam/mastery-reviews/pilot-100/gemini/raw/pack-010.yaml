@@ -1,0 +1,180 @@
+---
+model_name: gemini
+question_id: 2019-Q22
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Standard experimental perturbation question on amphibian development."
+correct_answer_explanation: "In amphibians, cortical rotation establishes the dorsal-ventral axis by moving determinants to form the Nieuwkoop center. If a normal cortical rotation occurs and is followed by a forced opposite rotation (e.g., by centrifuging or tipping the egg), a second Nieuwkoop center is established. This does not cancel out the first one, but rather results in an embryo with two dorsal axes (a two-headed embryo). Therefore, statement D is FALSE."
+distractor_analysis:
+  A: "UV light crosslinks microtubules, preventing normal cortical rotation. This results in an embryo that lacks dorsal structures (ventralized axis defects). This statement is true."
+  B: "As explained, forcing an opposite rotation after a normal one distributes determinants to two opposite sides, creating two organizers and leading to a two-headed embryo. This statement is true."
+  C: "Nocodazole depolymerizes microtubules, blocking cortical rotation similar to UV treatment. This leads to a ventralized embryo with excess ventral and posterior structures. This statement is true."
+  E: "Cortical rotation involves movement of the cortex relative to the cytoplasm. If fluorescent spots on the egg surface move systematically after fertilization, it indicates cortical rotation is occurring, regardless of whether a gray crescent is visibly pigmented. This statement is true."
+hint_ladder:
+  - "Think about what specific structure is established by cortical rotation in frog embryos."
+  - "Cortical rotation localizes determinants that form the Nieuwkoop center and subsequently the Spemann organizer."
+  - "Consider what happens if you have two independent rotation events in different directions. Do they erase each other, or do they both move distinct pools of determinants to their respective sides?"
+core_concepts:
+  - "Cortical rotation"
+  - "Dorsal-ventral axis specification"
+  - "Microtubule dynamics"
+  - "Nieuwkoop center"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "developmental_determinants_cancel_out"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When evaluating experimental manipulations in development, trace the physical or chemical perturbation directly to its effect on structural determinants (like microtubules) and the downstream axis organizers they position."
+similar_questions: []
+mastery_checklist:
+  - "I can explain the role of microtubules in amphibian cortical rotation."
+  - "I understand how UV light and nocodazole affect microtubule function and embryo dorsalization."
+  - "I can predict the phenotypic outcome of an embryo forced to undergo two separate cortical rotations."
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2021-Q24
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Evaluates the definition of clonality and specific immunophenotypic markers in leukemia."
+correct_answer_explanation: "Chronic Lymphocytic Leukemia (CLL) is a clonal malignancy derived from mature B-cells. 'Clonal' means all cancer cells originate from a single progenitor, meaning they will all express the exact same immunoglobulin gene rearrangement (showing light chain restriction to either kappa or lambda, not both). Additionally, neoplastic B-cells often display aberrant marker expression, such as expressing the T-cell marker CD5 alongside normal B-cell markers (CD19, CD20, CD22). Therefore, statement D is the most true."
+distractor_analysis:
+  A: "CLL cells derive from B lymphocytes and still retain many of their normal markers (like CD19, CD20) as well as light chains. They do not lose all normal antigens."
+  B: "Because CLL is a clonal expansion of a single cell, the population will express exclusively kappa OR exclusively lambda light chains, not a mixture (which would imply a polyclonal, normal reactive population). It also characteristically expresses CD5."
+  C: "Surface immunoglobulins on CLL cells can easily and routinely be assessed using fluorescently conjugated artificial antibodies via flow cytometry. This is standard diagnostic practice."
+  E: "Observation of surface proteins (immunophenotyping via flow cytometry) is a primary and highly sufficient tool for diagnosing CLL because the specific pattern of co-expression and light chain restriction is diagnostic."
+hint_ladder:
+  - "What does the term 'clonal' mean in the context of a B-cell malignancy?"
+  - "If all cancer cells come from one original B-cell, what does that mean for the light chain (kappa vs lambda) expressed on their surface?"
+  - "Neoplastic cells often have abnormal expression profiles. Knowing this, how might a B-cell leukemia interact with a T-cell marker like CD5?"
+core_concepts:
+  - "Clonal expansion in neoplasia"
+  - "B lymphocyte maturation and light chain restriction"
+  - "Immunophenotyping and flow cytometry"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "cancer_cells_lose_all_original_markers"
+  - "clonal_populations_express_mixed_antibodies"
+reasoning_pattern: "cross_topic_integration"
+generalization_note: "For hematopoietic malignancies, remember that 'clonal' equals 'restricted' (e.g., only one light chain type), and that cancers often aberrantly express markers from other cell lineages."
+similar_questions: []
+mastery_checklist:
+  - "I understand the difference between clonal and polyclonal lymphocyte populations."
+  - "I can explain why light chain restriction is a hallmark of B-cell malignancies."
+  - "I recognize that neoplastic cells can aberrantly express markers of other lineages."
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2017-Q15
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Classic historical experiment interpretation (Ruben and Kamen)."
+correct_answer_explanation: "This experiment traces the source of the oxygen gas released during photosynthesis. In Group A, when water is labeled with oxygen-18, the collected gas (O2) is enriched with oxygen-18. In Group B, when CO2 is labeled, the collected gas is not enriched. This definitively shows that the oxygen gas (O2) produced by plants is derived from the splitting of water, not from carbon dioxide."
+distractor_analysis:
+  A: "Group B shows that labeled CO2 results in labeled plant tissue (sugars), which means oxygen atoms in sugars come from CO2, not water. Thus, this statement is false based on the data."
+  B: "The experiment collects gas produced by photosynthesis in the light, not respiration, and the labeled collected gas comes from labeled water, demonstrating O2 production from water."
+  C: "While Group B shows oxygen from CO2 is incorporated into plant tissue, it is too strong to say it is incorporated 'only' into sugars based purely on the table, and it misses the main conclusion regarding O2 generation."
+  E: "Group B explicitly shows a lack of oxygen-18 enrichment in the collected gas, meaning the oxygen in the labeled CO2 was NOT released as O2 gas."
+hint_ladder:
+  - "Look at the columns in the data table. What does 'collected gas' represent in the context of a plant?"
+  - "The collected gas is oxygen (O2). In which group does the oxygen-18 end up in the collected gas?"
+  - "Since Group A (labeled water) produced labeled gas, and Group B (labeled CO2) did not, where must the O2 be coming from?"
+core_concepts:
+  - "Photosynthesis light reactions"
+  - "Photolysis of water"
+  - "Isotope tracing experiments"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "photosynthetic_oxygen_comes_from_CO2"
+reasoning_pattern: "quantitative_data_interpretation"
+generalization_note: "When analyzing isotope tracing experiments, directly map the input source (labeled reactant) to the output sink (labeled product) to determine the chemical origin of the product."
+similar_questions: []
+mastery_checklist:
+  - "I can interpret isotope tracing data to track the flow of atoms through a biochemical pathway."
+  - "I can explain that the oxygen released during photosynthesis comes from the photolysis of water."
+  - "I know that the carbon and oxygen in glucose synthesized during photosynthesis come from carbon dioxide."
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2020-Q42
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Standard application of maternal effect inheritance."
+correct_answer_explanation: "In maternal effect inheritance, the phenotype of the offspring is determined entirely by the nuclear genotype of the mother, regardless of the offspring's own genotype or the father's genotype. An F1 female from this cross has a heterozygous genotype (Dd) because she received a dextral allele (D) from the father and a sinistral allele (d) from the mother. Because she possesses the dominant dextral allele (D), ALL of her offspring will have the dextral phenotype. Therefore, the ratio of sinistral to dextral offspring would be 0:1, making statement C false."
+distractor_analysis:
+  A: "The inheritance pattern described, where the mother's genotype dictates the offspring's phenotype (seen in Lymnaea peregra shell coiling), is the definition of maternal effect. This statement is true."
+  B: "A cross between true-breeding sinistral and dextral produces an F1 that has both alleles. When the F1 self-crosses, the offspring are dextral, indicating the F1's genotype produces a dextral phenotype in her offspring. This shows dextral is dominant. This statement is true."
+  D: "In maternal effect, the father's genotype contributes to the offspring's genotype, but it does not affect the offspring's phenotype. The offspring's phenotype relies strictly on the mother's genotype. This statement is true."
+  E: "The F2 generation has a 1 DD : 2 Dd : 1 dd genotype ratio. If randomly self-crossed, the dd individuals (1/4 of the population) will produce 100% sinistral offspring because their maternal genotype is dd. This statement is true."
+hint_ladder:
+  - "Review the definition of maternal effect inheritance. What specifically determines the phenotype of the offspring?"
+  - "The offspring's phenotype is determined by the mother's genotype. What is the genotype of the F1 female?"
+  - "The F1 female is heterozygous (Dd). If a Dd mother produces offspring, what phenotype will all of those offspring have under a maternal effect model?"
+core_concepts:
+  - "Maternal effect inheritance"
+  - "Genotype vs. phenotype determination"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "maternal_effect_is_maternal_inheritance"
+  - "offspring_phenotype_matches_offspring_genotype_in_maternal_effect"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "For maternal effect problems, always separate the generation producing the egg from the generation growing from the egg. Calculate the mother's genotype first, and apply that dominant/recessive logic directly to determine 100% of the offspring's phenotype."
+similar_questions: []
+mastery_checklist:
+  - "I can distinguish between maternal effect inheritance and mitochondrial (maternal) inheritance."
+  - "I can predict the phenotype of offspring based solely on the mother's genotype in a maternal effect scenario."
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2016-Q20
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Basic nutritional biology recall."
+correct_answer_explanation: "Vitamins are organic compounds required by the body in small amounts for metabolic processes, often acting as coenzymes. However, they do not provide energy (calories). Energy is derived from macronutrients: carbohydrates, lipids, and proteins. Therefore, stating that vitamins are important sources of energy is incorrect."
+distractor_analysis:
+  A: "Essential minerals cannot be synthesized by the body and must be obtained through the diet. This statement is true."
+  B: "Vitamins are defined as essential organic molecules, whereas minerals are inorganic elements. This statement is true."
+  D: "Iron, Fluorine, Calcium, and Sodium are all inorganic elements classified as dietary minerals. This statement is true."
+  E: "Trace minerals (like iron, zinc, iodine) make up a very tiny fraction of total body weight (far less than 10%). Major minerals (like calcium and phosphorus) are more abundant but total mineral content is still a small percentage. This statement is true."
+hint_ladder:
+  - "Think about the biological definition of 'energy' in human nutrition. What molecules provide calories?"
+  - "Carbohydrates, fats, and proteins provide ATP/energy. What role do vitamins play?"
+  - "Vitamins act as coenzymes to help enzymes function, but are they themselves broken down to yield ATP?"
+core_concepts:
+  - "Macronutrients vs. Micronutrients"
+  - "Sources of biological energy"
+  - "Vitamins and minerals"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "vitamins_provide_energy"
+reasoning_pattern: "negation_trap"
+generalization_note: "Always distinguish between molecules that act as structural components or metabolic facilitators (like vitamins and minerals) and molecules that are oxidized to produce ATP (macronutrients)."
+similar_questions: []
+mastery_checklist:
+  - "I can differentiate between organic vitamins and inorganic minerals."
+  - "I know which dietary components yield biological energy (calories) and which do not."
+uncertainties: []
+recommended_mastery_status: drafted

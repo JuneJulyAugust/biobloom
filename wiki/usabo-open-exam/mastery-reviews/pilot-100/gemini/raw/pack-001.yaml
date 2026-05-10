@@ -1,0 +1,182 @@
+---
+model_name: gemini
+question_id: 2003-Q05
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Agrees with official key."
+correct_answer_explanation: "According to Chargaff's rules, the percentage of adenine (A) equals thymine (T), and guanine (G) equals cytosine (C). If A = 18%, then T = 18%. Together, A + T = 36%. The remaining 64% must be G + C. Therefore, the G + C content is 64%."
+distractor_analysis:
+  A: "18% is the percentage of adenine, not the combined G + C content."
+  B: "32% is the percentage of either guanine or cytosine individually (64% / 2), not their sum."
+  C: "36% is the combined percentage of adenine and thymine (18% + 18%)."
+  D: "64% is the correct sum of guanine and cytosine percentages (100% - 36%)."
+hint_ladder:
+  - "Recall Chargaff's rules regarding base pairing in double-stranded DNA."
+  - "If adenine is 18%, what percentage is thymine? What is the sum of A + T?"
+  - "Subtract the A + T percentage from 100% to find the total percentage of G + C."
+core_concepts:
+  - "Chargaff's rules"
+  - "DNA base pairing"
+  - "Base composition percentages"
+source_anchors:
+  campbell:
+    - "Chapter 16: The Molecular Basis of Inheritance"
+misconception_tags:
+  - "Confusing individual base percentage with combined pairs"
+  - "Confusing A+T content with G+C content"
+reasoning_pattern: "quantitative_calculation"
+generalization_note: "Always calculate the A+T sum first from a single given base percentage, then subtract from 100% to find G+C, or divide that remainder by 2 to find a single G or C percentage."
+similar_questions: []
+mastery_checklist:
+  - "Can you state Chargaff's rules for base pairing?"
+  - "If given the percentage of cytosine, can you calculate the percentage of adenine?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2004-Q17
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Agrees with official key."
+correct_answer_explanation: "Early Homo sapiens are documented to have appeared during the Pleistocene epoch, which spans from about 2.58 million to 11,700 years ago and is characterized by repeated glaciations and the emergence of modern humans."
+distractor_analysis:
+  A: "The Miocene epoch predates hominins; it is known for the divergence of early apes."
+  B: "The Paleocene epoch occurred shortly after the dinosaur extinction and featured early mammalian radiations, long before primates evolved."
+  C: "Homo sapiens evolved during the Pleistocene epoch."
+  D: "The Pliocene epoch saw the emergence of early hominins like Australopithecus, but not Homo sapiens."
+  E: "The Eocene epoch featured early primates, but predates any hominins."
+hint_ladder:
+  - "Think about the major geological epochs and when modern humans evolved."
+  - "Recall the epoch often associated with the 'Ice Age' and the major radiations of the genus Homo."
+  - "The correct epoch immediately precedes the Holocene and spans from about 2.6 million to 11,700 years ago."
+core_concepts:
+  - "Geological time scale"
+  - "Human evolution"
+source_anchors:
+  campbell:
+    - "Chapter 34: The Origin and Evolution of Vertebrates"
+misconception_tags:
+  - "Confusing epochs of early primate evolution with human evolution"
+reasoning_pattern: "recall"
+generalization_note: "Memorize the sequence of Cenozoic epochs (Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene) and align them with key events in hominin evolution."
+similar_questions: []
+mastery_checklist:
+  - "Can you order the epochs of the Cenozoic era?"
+  - "Do you know which hominins lived during the Pliocene vs. Pleistocene?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2004-Q36
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Agrees with official key."
+correct_answer_explanation: "The limnetic zone is the well-lit, open surface waters of a lake, away from the shore. Because it receives ample sunlight, it supports the highest concentration of phytoplankton, which are photosynthetic and require light."
+distractor_analysis:
+  A: "The aphotic zone is the deep water layer that receives insufficient sunlight for photosynthesis, meaning phytoplankton cannot thrive there."
+  B: "The benthic zone is the bottom substrate of a lake or ocean, home to benthos (bottom-dwellers) and detritivores, but lacks the light necessary for dense phytoplankton populations."
+  C: "The limnetic zone is the open-water photic zone where light penetrates, making it ideal for phytoplankton."
+  D: "An oligotrophic lake is a nutrient-poor, oxygen-rich lake type, not a spatial zone within a lake."
+  E: "The profundal zone is the deep, aphotic region of a lake where light does not reach, making it unsuitable for phytoplankton."
+hint_ladder:
+  - "Phytoplankton are photosynthetic organisms. What environmental factor do they require most?"
+  - "Consider which zone of a lake receives the most sunlight and is located in open water."
+  - "Differentiate between the littoral (near shore) and the open, sunlit surface waters."
+core_concepts:
+  - "Aquatic biomes"
+  - "Lake zonation"
+  - "Photosynthesis requirements"
+source_anchors:
+  campbell:
+    - "Chapter 52: An Introduction to Ecology and the Biosphere"
+misconception_tags:
+  - "Confusing lake classification types with lake zones"
+  - "Misidentifying the aphotic or benthic zones as productive for photosynthesis"
+reasoning_pattern: "recall"
+generalization_note: "Link aquatic zones to their defining physical features (light availability, distance from shore, depth) to predict what types of organisms can survive there."
+similar_questions: []
+mastery_checklist:
+  - "Can you draw and label the distinct zones of a freshwater lake (littoral, limnetic, profundal, benthic)?"
+  - "Can you explain why phytoplankton are restricted to the photic zone?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2004-Q43
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Agrees with official key."
+correct_answer_explanation: "Secondary growth, which adds girth or thickness to the plant body, is produced by lateral meristems (vascular and cork cambium). It is characteristic of gymnosperms and many eudicots (dicots), but is generally absent in most monocots and some herbaceous dicots. Thus, it is true that some plants lack secondary growth."
+distractor_analysis:
+  A: "False. Both primary and secondary growth are localized in meristems (apical meristems for primary, lateral meristems for secondary)."
+  B: "False. Secondary growth occurs in roots as well as stems of woody plants."
+  C: "False. Primary growth produces the primary plant body, including reproductive structures like flowers."
+  D: "False. While monocots generally lack secondary growth, not all dicots have secondary growth (many are herbaceous)."
+  E: "True. Many plants, such as most monocots and herbaceous eudicots, undergo only primary growth and lack secondary growth."
+hint_ladder:
+  - "Review the difference between primary growth (length) and secondary growth (girth)."
+  - "Do all plants grow woody tissue? Think about grasses or small herbaceous plants."
+  - "Consider the types of meristems involved and whether every plant possesses lateral meristems."
+core_concepts:
+  - "Plant primary vs. secondary growth"
+  - "Meristems (apical vs. lateral)"
+  - "Monocot vs. dicot characteristics"
+source_anchors:
+  campbell:
+    - "Chapter 35: Plant Structure, Growth, and Development"
+misconception_tags:
+  - "Assuming all plants undergo secondary growth"
+  - "Thinking only stems, not roots, have secondary growth"
+  - "Failing to recognize that reproductive structures arise from primary growth"
+reasoning_pattern: "evaluating_statements"
+generalization_note: "Be cautious of absolute words like 'only' in multiple-choice questions. Evaluate whether biological exceptions exist (e.g., herbaceous dicots or roots)."
+similar_questions: []
+mastery_checklist:
+  - "Can you identify which types of plants typically undergo secondary growth?"
+  - "Do you know which meristems are responsible for primary versus secondary growth?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2005-Q01
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Agrees with official key."
+correct_answer_explanation: "'Golden rice' was genetically engineered to synthesize high levels of beta-carotene, a precursor to vitamin A, in the edible endosperm of the rice grain. This is particularly important for populations in developing nations where vitamin A deficiency is a leading cause of preventable blindness and weakened immune systems."
+distractor_analysis:
+  A: "The yellow color is a byproduct of the beta-carotene, but aesthetic preference is not the functional reason it was developed."
+  B: "Golden rice is engineered for nutritional enhancement, not specifically for lower cultivation or harvesting costs."
+  C: "While some crops are engineered for herbicide resistance (like 'Roundup Ready' crops), golden rice was specifically engineered for nutrient content (beta-carotene)."
+  D: "Golden rice contains genes that enable the synthesis of beta-carotene, addressing dietary vitamin A deficiency."
+  E: "While plants have been experimentally engineered to produce biodegradable plastics, this is not the purpose of golden rice."
+hint_ladder:
+  - "Think about the nutritional deficiencies common in populations relying heavily on standard white rice."
+  - "What pigment gives carrots and golden rice their characteristic orange-yellow color?"
+  - "Consider the role of this pigment as a precursor to a vital vitamin necessary for vision and immune health."
+core_concepts:
+  - "Genetic engineering in agriculture"
+  - "Biofortification"
+  - "Vitamin A deficiency and beta-carotene"
+source_anchors:
+  campbell:
+    - "Chapter 38: Angiosperm Reproduction and Biotechnology"
+misconception_tags:
+  - "Confusing biofortification with traits engineered for agricultural efficiency (like herbicide resistance)"
+reasoning_pattern: "recall"
+generalization_note: "When evaluating genetically modified crops in exams, categorize them by their primary engineered trait: nutritional enhancement (e.g., golden rice), pest resistance (e.g., Bt cotton), or herbicide tolerance."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the specific nutritional goal behind the development of golden rice?"
+  - "Do you understand the relationship between beta-carotene and vitamin A?"
+uncertainties: []
+recommended_mastery_status: student_ready

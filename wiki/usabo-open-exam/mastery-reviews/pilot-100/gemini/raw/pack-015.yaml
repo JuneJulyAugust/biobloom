@@ -1,0 +1,190 @@
+---
+model_name: gemini
+question_id: 2014-Q27
+student_use: mastery
+answer_check:
+  selected_answer: B+C
+  agrees_with_key: true
+  note: "Multi-select format where statements B and C are True, and A and D are False."
+correct_answer_explanation: "The J chain is required for the multimerization of IgA (into dimers) and IgM (into pentamers). Without it, these antibodies are secreted as monomers. This decreases their avidity (overall binding strength due to fewer binding sites) but not their affinity. Membrane-bound B-cell receptors (BCRs) are monomers that do not require the J chain, so their levels remain normal."
+distractor_analysis:
+  A: "False. The J chain is only required for multimeric antibodies (IgA, IgM). Other classes like IgG and IgE are naturally secreted as monomers and will still be produced."
+  B: "True. IgA and IgM can still be produced but fail to form dimers and pentamers. The reduction in the number of binding sites per molecule results in lower overall avidity."
+  C: "True. B-cell receptors are membrane-bound monomeric forms of immunoglobulins (mostly IgM and IgD) and do not require the J chain for their structural integrity or membrane insertion."
+  D: "False. IgG is naturally secreted as a monomer, so a J chain knockout does not affect its secretion or structural assembly."
+hint_ladder:
+  - "Think about the structural difference between secreted IgA/IgM and other antibody classes like IgG."
+  - "The J chain joins monomers together. How does multimerization affect the number of antigen-binding sites, and what is the term for this overall binding strength?"
+  - "Consider whether membrane-bound antibodies (BCRs) are secreted multimers or membrane-anchored monomers."
+core_concepts:
+  - "Antibody structure and classes"
+  - "Avidity vs. affinity"
+  - "B-cell receptor (BCR) structure"
+source_anchors:
+  campbell:
+    - "Chapter 43: Immune System"
+misconception_tags:
+  - "confusing avidity and affinity"
+  - "assuming all antibodies are multimers"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When predicting the phenotype of a knockout, isolate the exact function of the missing protein and evaluate its necessity for each specific molecular pathway or structure."
+similar_questions: []
+mastery_checklist:
+  - "Can you distinguish between antibody affinity and avidity?"
+  - "Do you know which antibody classes form dimers and pentamers?"
+  - "Can you explain the structural difference between a secreted antibody and a B-cell receptor?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2017-Q09
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Clean single-answer conceptual application regarding the HIV life cycle."
+correct_answer_explanation: "HIV is a retrovirus that integrates its reverse-transcribed DNA genome into the host cell's DNA as a provirus. This provirus can remain latent in CD4+ T cells for years, evading immune detection until it is activated to produce new virions."
+distractor_analysis:
+  A: "False. Viral surface glycoproteins are destined for the membrane/envelope and are therefore translated by ribosomes docked on the rough endoplasmic reticulum, not free cytosolic ribosomes."
+  B: "False. The mature HIV virion must package reverse transcriptase within its capsid because the host cell does not contain this enzyme, and it is needed immediately upon entry to convert the RNA genome into DNA."
+  C: "False. Injecting naked HIV RNA into a human cell would not lead to integration because reverse transcriptase and integrase (proteins packaged in the virion) are required to create and integrate the DNA provirus."
+  D: "True. The integrated viral DNA (provirus) can lie dormant within the host CD4+ cell's genome for long periods before being transcribed."
+  E: "False. While reverse transcriptase has a high error rate leading to immune evasion, circulating antibodies target exposed surface glycoproteins (like env/gp120), not internal capsid proteins hidden inside the viral envelope."
+hint_ladder:
+  - "Review the steps of the retroviral life cycle: entry, reverse transcription, integration, transcription, assembly."
+  - "Where do proteins destined for the plasma membrane or viral envelope get synthesized in a eukaryotic cell?"
+  - "Does a host cell naturally have the machinery to reverse-transcribe RNA into DNA? If not, how does the virus ensure this happens?"
+core_concepts:
+  - "Retrovirus life cycle"
+  - "Provirus latency"
+  - "Secretory pathway for viral glycoproteins"
+source_anchors:
+  campbell:
+    - "Chapter 19: Viruses"
+misconception_tags:
+  - "assuming host cells can process naked viral RNA without packaged viral enzymes"
+  - "confusing cytosolic vs. rough ER translation targets"
+  - "misidentifying targets of neutralizing antibodies"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "For viral life cycles, always track the origin of the required enzymes (host vs. packaged) and the cellular location of translation for specific viral proteins."
+similar_questions: []
+mastery_checklist:
+  - "Can you list the viral enzymes packaged inside an HIV virion?"
+  - "Can you explain why viral envelope glycoproteins are translated on the rough ER?"
+  - "Can you define a provirus and explain its role in viral latency?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2008-Q31
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Clean organelle marker enzyme question. Ignoring the stray text about questions 32-34 at the end of the prompt."
+correct_answer_explanation: "Peroxisomes and glyoxysomes are specialized metabolic compartments that produce toxic hydrogen peroxide as a by-product of their oxidative reactions. They contain the enzyme catalase, which converts hydrogen peroxide into water and oxygen. Assaying for catalase is a classic way to selectively identify these organelles in a fractionated mixture."
+distractor_analysis:
+  A: "False. Succinate dehydrogenase is an enzyme of the citric acid cycle and serves as a marker for the inner mitochondrial membrane, not peroxisomes."
+  B: "False. Unlike mitochondria and chloroplasts, peroxisomes and glyoxysomes do not contain their own nucleic acids (DNA or RNA)."
+  C: "True. Catalase is highly abundant in and functionally characteristic of peroxisomes and glyoxysomes."
+  D: "False. Peroxisomes and glyoxysomes are bounded by a single membrane, whereas mitochondria, chloroplasts, and the nucleus are double-membrane-bound."
+  E: "False. Subcellular fractionation and subsequent enzyme marker assays are standard experimental techniques for isolating and identifying organelles."
+hint_ladder:
+  - "Think about the primary metabolic function of peroxisomes and the toxic byproduct they inherently generate."
+  - "What specific enzyme is necessary to break down hydrogen peroxide into water and oxygen?"
+  - "Consider whether peroxisomes have single or double membranes, and whether they contain their own genomes."
+core_concepts:
+  - "Organelle marker enzymes"
+  - "Peroxisome and glyoxysome function"
+  - "Subcellular fractionation"
+source_anchors:
+  campbell:
+    - "Chapter 6: A Tour of the Cell"
+misconception_tags:
+  - "assuming all metabolic organelles are double-membrane-bound"
+  - "assuming all cellular organelles contain DNA"
+reasoning_pattern: "experimental_control"
+generalization_note: "In cell fractionation, specific organelles are identified by their unique 'marker' enzymes or structural features. Memorize the signature markers for major organelles (e.g., catalase for peroxisomes, acid hydrolases for lysosomes)."
+similar_questions: []
+mastery_checklist:
+  - "Do you know the specific marker enzymes for mitochondria, lysosomes, and peroxisomes?"
+  - "Can you list the single-membrane vs. double-membrane organelles?"
+  - "Can you explain the function of glyoxysomes in plant seeds?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2020-Q14
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Roman numeral format evaluating multiple plant hormone functions."
+correct_answer_explanation: "Statement I is true: Auxin maintains apical dominance (repressing lateral shoots) and mediates gravitropism. Statement II is true: In tissue culture, cytokinin alone does not induce cell division or differentiation; a specific ratio of auxin and cytokinin is required. Statement III is true: Gibberellins from the embryo signal the aleurone to secrete alpha-amylase during seed germination. Statement V is true: ABA is the primary stress hormone that closes stomata during water deficit. Statement IV is false, meaning any option containing IV is incorrect."
+distractor_analysis:
+  A: "False. It omits statement II, which correctly states that cytokinin alone fails to elicit a growth response in callus tissue without auxin."
+  B: "False. It includes statement IV, which incorrectly claims all hormones travel via xylem or phloem. Ethylene is a gas and auxin moves via polar cell-to-cell transport."
+  C: "False. It omits statements I and II, which are both true."
+  D: "True. Statements I, II, III, and V are all correct biological principles regarding plant hormone action."
+  E: "False. It includes statement IV."
+hint_ladder:
+  - "Evaluate each Roman numeral independently to find one definitively false statement to help eliminate choices."
+  - "Think about how auxin moves through a plant—is it strictly through vascular tissue, or does it move cell-to-cell? What about the gaseous hormone ethylene?"
+  - "Recall the classical tissue culture experiments: what happens to a callus when exposed to just cytokinin versus both auxin and cytokinin?"
+core_concepts:
+  - "Plant hormone functions (Auxin, Cytokinin, Gibberellin, ABA)"
+  - "Hormone transport mechanisms"
+  - "Seed germination signaling"
+source_anchors:
+  campbell:
+    - "Chapter 39: Plant Responses to Internal and External Signals"
+misconception_tags:
+  - "assuming all plant hormones use systemic vascular transport"
+  - "misunderstanding the synergistic requirement of auxin and cytokinin in tissue culture"
+reasoning_pattern: "roman_statements"
+generalization_note: "For Roman numeral questions, identify the definitively false statements first to eliminate choices quickly. Always verify the transport mechanisms of molecules, not just their physiological effects."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the roles of auxin and cytokinin in apical dominance and tissue culture?"
+  - "Do you know the signaling pathway for seed germination involving gibberellin and the aleurone layer?"
+  - "Can you describe how abscisic acid mediates drought response at the stomata?"
+uncertainties: []
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2022-Q29
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Tests physiological responses and osmoregulation following fluid intake."
+correct_answer_explanation: "Coffee contains caffeine, which acts as a diuretic by inhibiting ADH (vasopressin) release or action and increasing glomerular filtration rate, leading to the highest volume of dilute urine. Drinking a concentrated salt solution strongly increases blood osmolarity, triggering the release of ADH to maximize water reabsorption in the collecting ducts, thus producing the smallest volume of concentrated urine. Drinking water produces an intermediate volume of urine by naturally suppressing ADH, but without the active forced diuresis caused by caffeine."
+distractor_analysis:
+  A: "False. While coffee produces the most urine, water produces an intermediate amount. The salt solution produces the least."
+  B: "True. Coffee actively promotes water loss via diuresis (most urine), while a hypertonic salt solution triggers maximal water retention via ADH (least urine)."
+  C: "False. A concentrated salt solution increases blood osmolarity, leading to ADH release and water conservation, not diuresis."
+  D: "False. This reverses the physiological responses. Salt conserves water, whereas coffee promotes its loss."
+  E: "False. The kidneys actively regulate water reabsorption based on blood osmolarity and the presence of diuretic substances, leading to vastly different urine volumes."
+hint_ladder:
+  - "Consider the direct effect of each beverage on blood osmolarity and the endocrine system."
+  - "How does caffeine affect the kidneys? How does a high salt intake affect Antidiuretic Hormone (ADH) secretion from the posterior pituitary?"
+  - "High ADH levels increase aquaporin insertion in the collecting duct. Will this lead to more or less urine production?"
+core_concepts:
+  - "Osmoregulation and tonicity"
+  - "Antidiuretic Hormone (ADH) function"
+  - "Diuretics and renal physiology"
+source_anchors:
+  campbell:
+    - "Chapter 44: Osmoregulation and Excretion"
+misconception_tags:
+  - "assuming fluid intake always linearly increases urine output regardless of solute concentration"
+  - "misunderstanding the active mechanism of diuretics"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When evaluating physiological inputs (like ingested substances), trace the primary effect on homeostasis (e.g., blood osmolarity) through sensory and endocrine pathways (e.g., osmoreceptors and ADH) to determine the final effector response."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the mechanism of action of ADH on the collecting duct?"
+  - "Do you understand the difference in physiological response between drinking isotonic, hypotonic, and hypertonic fluids?"
+  - "Can you define what a diuretic does at the renal level?"
+uncertainties: []
+recommended_mastery_status: drafted

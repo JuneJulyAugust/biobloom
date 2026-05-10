@@ -1,0 +1,187 @@
+---
+model_name: gemini
+question_id: 2021-Q01
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key is correct; transposase accessibility assays (like ATAC-seq) only target open euchromatin."
+correct_answer_explanation: "The hyperactive transposon method described (conceptually identical to ATAC-seq) inserts sequencing adaptors into open, physically accessible regions of chromatin. Deacetylated histones are a hallmark of condensed, closed chromatin (heterochromatin). Because this region is tightly packed, it is physically inaccessible to the transposase enzyme and would be sequenced least effectively."
+distractor_analysis:
+  A: "Incorrect. Acetylated histones are a hallmark of open, transcriptionally active euchromatin, which would be highly accessible to the transposon and sequenced effectively."
+  B: "Correct. Deacetylated histones are associated with closed chromatin (heterochromatin), physically blocking the transposon from inserting its adaptors."
+  C: "Incorrect. High transcriptional activity, even in noncoding regions (such as active promoters or enhancers), requires open chromatin, making these regions highly accessible."
+  D: "Incorrect. High transcriptional activity in a protein-coding gene necessitates open chromatin, allowing the transcription machinery—and the transposon—access to the DNA."
+  E: "Incorrect. A high rate of spontaneous mutation does not inherently cause chromatin to condense into heterochromatin. Open chromatin can sometimes be more vulnerable to certain types of damage, meaning it would still be accessible."
+hint_ladder:
+  - "What physical property of DNA does a bulky transposase enzyme need in order to cut and insert tags into the genome?"
+  - "The enzyme requires physical accessibility, meaning the chromatin must be unwound or 'open' (euchromatin) rather than tightly packed (heterochromatin)."
+  - "Which of the answer choices describes a biochemical histone modification that causes chromatin to become tightly packed and closed?"
+core_concepts:
+  - "Chromatin state (euchromatin vs. heterochromatin)"
+  - "Histone modifications (acetylation vs. deacetylation)"
+  - "Transposase accessibility assays (e.g., ATAC-seq)"
+source_anchors:
+  campbell:
+    - "Chapter 18: Regulation of Gene Expression (Chromatin Modification)"
+misconception_tags:
+  - "confusing_acetylation_with_methylation"
+  - "assuming_noncoding_means_heterochromatin"
+reasoning_pattern: "molecular_tool_selection"
+generalization_note: "When an experimental method relies on an enzyme physically interacting with the DNA genome (like DNase I hypersensitivity or transposase assays), always translate the question into one about chromatin accessibility: active/acetylated = open, inactive/deacetylated = closed."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the structural difference between euchromatin and heterochromatin?"
+  - "Do you know the specific effects of histone acetylation and deacetylation on chromatin condensation?"
+  - "Can you deduce why a bulky enzyme complex would only cut DNA in certain regions?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q35
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key is correct. Individual II-1 is an obligate carrier whose premutation puts her at risk."
+correct_answer_explanation: "Individual III-2 is a male with Fragile X Syndrome (FXS), meaning he has a full mutation (>200 repeats) on his single X chromosome. Because fathers pass their Y chromosome to their sons, III-2 must have inherited his mutated X chromosome from his mother, II-1. The pedigree shows II-1 as an open circle (clinically normal), meaning she likely carries a premutation that expanded into a full mutation when passed to her son. The prompt explicitly states that people with premutations are at risk for the adult-onset disorder FXTAS, making statement E correct."
+distractor_analysis:
+  A: "Incorrect. We have no phenotypic or molecular data for I-1's parents, nor do we know for sure if the mutation originated from I-1 or I-2, so we cannot determine the exact probability that I-1 inherited it from her mother."
+  B: "Incorrect. III-1 is female, so she inherits one X chromosome from her mother and one from her father. Her father (II-2) is phenotypically normal (open square), meaning his single X chromosome does not have the mutation. Thus, the chance of III-1 inheriting it from him is 0%."
+  C: "Incorrect. Because III-2 is male, he inherited his single Y chromosome from his father and his single X chromosome from his mother. The chance that his mutated FMR1 came from his mother is 100%, not 75%."
+  D: "Incorrect. III-3 is a male and therefore inherits a Y chromosome from his father. The chance of him inheriting a mutated FMR1 (an X-linked gene) from his father is 0%."
+  E: "Correct. II-1 has a son with a full mutation, making her an obligate carrier of an expanded allele (a premutation, given her clinically normal status). Premutation carriers are at risk for developing FXTAS in middle age."
+hint_ladder:
+  - "How are X-linked traits inherited by sons versus daughters?"
+  - "Look at individual III-2. He is a male with a full mutation. Which parent must have given him his mutated X chromosome?"
+  - "Since II-1 must have passed the mutated X chromosome to her son, what is her genetic status? Based on the prompt's explicit text definitions, what are people with that status at risk for?"
+core_concepts:
+  - "X-linked inheritance patterns"
+  - "Trinucleotide repeat expansion disorders"
+  - "Pedigree inference"
+source_anchors:
+  campbell:
+    - "Chapter 15: The Chromosomal Basis of Inheritance"
+misconception_tags:
+  - "misassigning_x_chromosome_origin_in_males"
+  - "ignoring_text_definitions_in_data_interpretation"
+reasoning_pattern: "pedigree_inheritance_mode"
+generalization_note: "Always trace the obligate path of sex chromosomes in a pedigree: fathers pass Y to sons and X to daughters; mothers pass one X to all children. Use a passage's explicit clinical definitions strictly without making outside assumptions."
+similar_questions: []
+mastery_checklist:
+  - "Can you confidently state which parent a male inherits his X chromosome from?"
+  - "Can you use an offspring's phenotype to determine the obligate genotype of a parent in a pedigree?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2016-Q12
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key is correct. Beta-carotene reflects red light, providing no advantage under a red lightsaber."
+correct_answer_explanation: "Beta-carotene is an orange/yellow accessory pigment, meaning it primarily absorbs blue and green light while reflecting yellow, orange, and red light. Because it does not significantly absorb red wavelengths, overexpressing beta-carotene will not increase the plant's ability to harvest energy from an exclusively red light source (the red lightsaber). Therefore, the engineered kale will not gain a photosynthetic advantage and will have approximately the same photosynthetic rate as the wild-type."
+distractor_analysis:
+  A: "Incorrect. Beta-carotene reflects, rather than absorbs, red light. It would not increase the photosynthetic rate under these specific conditions."
+  B: "Incorrect. While beta-carotene does not absorb red light, it does not physically block or interfere with the native chlorophyll's ability to absorb it."
+  C: "Incorrect. The rate would not be significantly lower because the native chlorophyll molecules (which successfully absorb red light) are still present and functioning normally."
+  D: "Correct. The photosynthetic rate remains the same because the overexpressed extra pigment cannot absorb the available red light, but it also doesn't impede the existing chlorophyll."
+  E: "Incorrect. Beta-carotene is indeed an accessory pigment in real biology; the reason the rate remains the same is due to its specific absorption spectrum, not a lack of accessory function."
+hint_ladder:
+  - "What color does beta-carotene appear to the human eye, and what does that tell you about the wavelengths of light it absorbs versus reflects?"
+  - "If a pigment reflects red and orange light, how useful will it be for powering photosynthesis under a purely red light source?"
+  - "Will adding more of a pigment that cannot absorb the available light change the overall photosynthetic rate compared to wild-type kale?"
+core_concepts:
+  - "Photosynthetic pigments and absorption spectra"
+  - "Accessory pigments (carotenoids)"
+  - "Relationship between reflected color and absorbed wavelengths"
+source_anchors:
+  campbell:
+    - "Chapter 10: Photosynthesis (Photosynthetic Pigments: The Light Receptors)"
+misconception_tags:
+  - "confusing_reflected_color_with_absorbed_color"
+reasoning_pattern: "mechanism_perturbation"
+generalization_note: "When evaluating the effect of a specific light source on photosynthesis, always align the emission spectrum of the light with the absorption spectrum of the plant's pigments. Remember that objects reflect the color they appear to the eye."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why a plant looks green?"
+  - "Can you predict the photosynthetic efficiency of a plant exposed exclusively to green light?"
+  - "Do you know the primary absorption ranges for chlorophyll a, chlorophyll b, and carotenoids?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2014-Q42
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key perfectly matches the classic 2:1 ratio signature of a recessive lethal allele."
+correct_answer_explanation: "The combined data shows a phenotypic ratio of 1063 yellow to 535 gray mice, which simplifies to almost exactly 2:1. A 2:1 ratio among living offspring from a cross between two individuals with identical phenotypes (Yellow x Yellow) is the classic hallmark of a recessive lethal allele. The yellow parents must be heterozygous (Yy). The Mendelian expectation is a 1 YY : 2 Yy : 1 yy ratio. However, if the homozygous dominant condition (YY) is lethal during embryonic development, those offspring are never born. The surviving offspring will be 2/3 heterozygous yellow (Yy) and 1/3 homozygous recessive gray (yy), perfectly matching the observed 2:1 ratio."
+distractor_analysis:
+  A: "Incorrect. Epistasis typically produces altered dihybrid ratios (such as 9:3:4, 9:7, or 12:3:1), not a 2:1 ratio in a simple monohybrid cross."
+  B: "Incorrect. If yellow could be homozygous, a cross between two yellow heterozygotes would yield a standard 3:1 ratio (1 homozygous yellow : 2 heterozygous yellow : 1 homozygous gray). This contradicts the observed 2:1 data."
+  C: "Correct. If yellow is a heterozygous condition and the homozygous yellow genotype is lethal, the surviving offspring from a heterozygote cross will be 2/3 yellow and 1/3 gray."
+  D: "Incorrect. An X-linked recessive trait would show a strong sex bias depending on the parents, but it would not intrinsically produce a 2:1 ratio in total offspring without more complex, less likely conditions (like male lethality)."
+  E: "Incorrect. Double crossovers affect recombination frequencies between three linked genes on the same chromosome; they do not dictate the fundamental Mendelian ratio of a single-gene trait."
+hint_ladder:
+  - "Calculate the approximate phenotypic ratio of yellow to gray offspring from the combined data table."
+  - "The ratio is 1063 to 535, which is roughly 2:1. In a standard Mendelian monohybrid cross (Aa x Aa), you expect a 3:1 ratio. What genetic phenomenon could cause one expected offspring class to be missing?"
+  - "If the 'AA' genotype causes the embryo to die before birth, what phenotypic ratio is observed among the living offspring?"
+core_concepts:
+  - "Mendelian genetics extensions"
+  - "Recessive lethal alleles"
+  - "Modified phenotypic ratios (2:1)"
+source_anchors:
+  campbell:
+    - "Chapter 14: Mendel and the Gene Idea"
+misconception_tags:
+  - "assuming_all_monohybrid_crosses_yield_3_1"
+  - "failing_to_recognize_lethal_allele_ratios"
+reasoning_pattern: "quantitative_data_interpretation"
+generalization_note: "Whenever a cross between two identically affected individuals consistently produces viable offspring in a 2:1 ratio, immediately suspect a dominant trait that is lethal when homozygous (a recessive lethal allele)."
+similar_questions: []
+mastery_checklist:
+  - "Can you mathematically derive a 2:1 ratio from a Punnett square of a recessive lethal allele?"
+  - "Why does a recessive lethal allele persist in a population if it causes death?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2016-Q41
+student_use: calibration_only
+answer_check:
+  selected_answer: A
+  agrees_with_key: false
+  note: "Official key is B, but mathematically the probability of extinction is higher in the larger population (A), so p_A > p_B. The official key is biologically incorrect."
+correct_answer_explanation: "For a single, new, selectively neutral mutation, the probability of eventual fixation in a diploid population is equal to its initial allele frequency, which is 1/(2N). Because the allele must eventually either fix or go extinct, the probability of eventual extinction is 1 - 1/(2N). In the larger population A (N=1000), the initial frequency is 1/2000, making the probability of extinction p_A = 1999/2000. In the smaller population B (N=100), the initial frequency is 1/200, making the probability of extinction p_B = 199/200. Comparing the two, 1999/2000 (0.9995) > 199/200 (0.995). Therefore, p_A > p_B. The official answer key incorrectly asserts p_A < p_B, likely conflating the *time* to extinction (which is longer in large populations) with the *eventual probability* of extinction (which is higher)."
+distractor_analysis:
+  A: "Correct biologically and mathematically, though marked incorrect by the official key. A larger population has a lower initial allele frequency for a single new mutation, meaning its chance of drifting to fixation is lower, and its chance of extinction is higher."
+  B: "This is the official key, but it is mathematically incorrect. It stems from a common misconception that a larger population 'protects' a new allele from extinction via genetic drift, which conflates the rate of drift (time to extinction) with the final outcome probabilities."
+  C: "Incorrect. The probabilities are not equal because the population sizes (and therefore the initial allele frequencies) differ."
+  D: "Incorrect. In finite populations, neutral alleles do not have a 0% chance of extinction; they are almost certain to go extinct unless they drift to fixation."
+  E: "Incorrect. The chance of extinction is very close to 1, but it is not exactly 1, because there is a small mathematical chance (1/2N) of fixation."
+hint_ladder:
+  - "What are the only two eventual fates of a neutral allele in a finite population without ongoing mutation?"
+  - "The probability that a neutral allele eventually becomes fixed is exactly equal to its initial allele frequency. What is the initial frequency of a single new mutation in a diploid population of size N?"
+  - "Calculate the probability of fixation for both populations. The probability of extinction is 1 minus the probability of fixation. Which population has the higher extinction probability?"
+core_concepts:
+  - "Genetic drift"
+  - "Probability of fixation"
+  - "Neutral theory of molecular evolution"
+source_anchors:
+  campbell:
+    - "Chapter 23: The Evolution of Populations (Genetic Drift)"
+misconception_tags:
+  - "conflating_time_to_extinction_with_probability_of_extinction"
+  - "misunderstanding_initial_allele_frequency"
+reasoning_pattern: "quantitative_calculation"
+generalization_note: "Always remember that the probability of fixation for a neutral allele is simply its current frequency in the population. For a single new diploid mutation, this is 1/(2N). Thus, its probability of extinction is 1 - 1/(2N)."
+similar_questions: []
+mastery_checklist:
+  - "Can you state the formula for the probability of fixation of a new neutral mutation?"
+  - "Do you understand the difference between the *rate* at which drift occurs and the *final outcome probabilities* of drift?"
+uncertainties:
+  - "The official key is undeniably mathematically incorrect based on standard population genetics. We must exclude this from student mastery to avoid teaching a false concept."
+recommended_mastery_status: calibration_only

@@ -1,0 +1,186 @@
+---
+model_name: gemini
+question_id: 2015-Q20
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Clear physiology question testing axon diameter and myelination principles."
+correct_answer_explanation: "Statement III is correct because the squid giant axon achieves high propagation speeds by having a very large diameter, which significantly reduces axial (longitudinal) resistance. Statement IV is correct because mammalian CNS axons (like the mouse neuron) achieve high speeds via myelination, which insulates the axon and enables saltatory conduction. Therefore, E (III and IV) is the correct answer."
+distractor_analysis:
+  A: "Statement I is false because the squid giant axon is unmyelinated. Statement II is false because voltage-gated ion channels in myelinated axons are concentrated at the nodes of Ranvier, not spread continuously throughout the myelinated segments."
+  B: "Statement I is false, making this option incorrect even though III is true."
+  C: "Statement II is false (channels are at nodes, not throughout myelin), making this option incorrect."
+  D: "Statement II is false, making this option incorrect even though IV is true."
+  E: "Statements III and IV are both accurate descriptions of invertebrate and vertebrate action potential propagation strategies."
+hint_ladder:
+  - "Consider how invertebrates and vertebrates differ in their anatomical strategies for speeding up action potentials."
+  - "Recall the relationship between axon diameter and axial resistance. Then, think about the distribution of ion channels in a myelinated axon."
+  - "The squid giant axon is completely unmyelinated but very wide. In contrast, the mouse axon uses myelin and concentrates its ion channels at the nodes of Ranvier for saltatory conduction."
+core_concepts:
+  - "Action potential propagation velocity"
+  - "Myelination and saltatory conduction"
+  - "Axon diameter and axial resistance"
+source_anchors:
+  campbell:
+    - "Chapter 48: Neurons, Synapses, and Signaling"
+misconception_tags:
+  - "voltage_gated_channels_under_myelin"
+  - "squid_giant_axon_is_myelinated"
+reasoning_pattern: "mechanism_comparison"
+generalization_note: "When comparing nerve conduction speeds, remember that invertebrates primarily increase axon diameter to reduce resistance, while vertebrates primarily use myelination to increase membrane resistance and decrease capacitance."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain why increasing axon diameter increases conduction velocity?"
+  - "Can you define saltatory conduction and identify where ion channels are located in a myelinated axon?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2016-Q16
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Data interpretation question; figure is missing from prompt, but logical inference of plant physiology supports the key."
+correct_answer_explanation: "The question asks for the FALSE statement based on the data graph. The key is B, meaning that significant color changes WERE detected before the first frost. This aligns with plant physiology: deciduous trees initiate senescence and color change (chlorophyll breakdown unmasking carotenoids, and new anthocyanin synthesis) primarily in response to photoperiod (shortening days), which begins well before freezing temperatures occur."
+distractor_analysis:
+  A: "This is a true statement describing typical leaf senescence; as chlorophyll (green pigment) breaks down, carotenoids (yellow pigments) are unmasked or become more prominent."
+  B: "This is the FALSE statement, making it the correct answer. Color changes in autumn foliage begin before the first frost due to photoperiodic cues."
+  C: "This is a true statement based on the provided figure, indicating anthocyanin (red) production peaks early in the studied timeline."
+  D: "This is a true statement describing the relative levels of pigments at the point when green color reaches its minimum."
+  E: "Since statement B is false, not all statements are correct."
+hint_ladder:
+  - "The question asks you to identify the FALSE statement about autumn leaf color changes."
+  - "Think about the environmental cues that trigger leaf senescence. Is it strictly temperature (frost), or is day length the primary driver?"
+  - "Leaf color changes begin well before the first frost because plants rely on the highly predictable cue of shortening photoperiod. Therefore, stating that no changes occur until after frost is false."
+core_concepts:
+  - "Plant senescence"
+  - "Photoperiodism"
+  - "Leaf pigments (chlorophyll, carotenoids, anthocyanins)"
+source_anchors:
+  campbell:
+    - "Chapter 39: Plant Responses to Internal and External Signals"
+misconception_tags:
+  - "frost_causes_autumn_colors"
+reasoning_pattern: "graph_interpretation"
+generalization_note: "Always verify if a statement contradicts fundamental biological principles (like photoperiod driving seasonal changes) even when interpreting a specific graph."
+similar_questions: []
+mastery_checklist:
+  - "Do you understand why plants use photoperiod rather than temperature as a primary seasonal cue?"
+  - "Can you identify the distinct roles and appearances of chlorophyll, carotenoids, and anthocyanins during senescence?"
+uncertainties:
+  - "Figure 1 is missing from the provided prompt, so the exact shapes of the curves confirming A, C, and D are inferred from typical plant physiology and the known answer key."
+recommended_mastery_status: drafted
+---
+model_name: gemini
+question_id: 2016-Q38
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Excellent molecular evolution question testing multiple hypotheses for genetic diversity."
+correct_answer_explanation: "All four factors (I, II, III, and IV) could explain why the Adh locus shows higher nucleotide diversity than control genes. I: If there are two paralogous copies of Adh and they are sequenced together, the divergence between the paralogs will be misidentified as allelic diversity. II: Balancing selection actively maintains multiple alleles in the population, increasing nucleotide diversity. III: If the control genes underwent recent directional selection (a selective sweep), their diversity would be severely reduced, making Adh's baseline diversity appear comparatively high. IV: If Adh is under weaker purifying selection (less functional constraint), it will accumulate neutral mutations at a faster rate."
+distractor_analysis:
+  A: "Incorrect because it fails to recognize that factors I, III, and IV also validly explain the relative difference in mutation accumulation."
+  B: "Incorrect because balancing selection (II) and relaxed constraint (IV) are also standard explanations for elevated diversity."
+  C: "Incorrect because while a sweep at control loci explains relative differences, the other factors are equally valid hypotheses."
+  D: "Incorrect because it excludes balancing selection (II), a classic mechanism for maintaining high genetic variation."
+  E: "Correct because all four scenarios independently provide a biologically sound explanation for the observed pattern."
+hint_ladder:
+  - "Consider all the ways a specific gene might appear to have more mutations than others. This can be due to true higher mutation rate, different selection pressures, or experimental artifacts."
+  - "Evaluate how balancing selection versus directional selection affects nucleotide diversity in a population."
+  - "A relative difference can be caused by the test gene having elevated diversity (balancing selection, relaxed constraint, paralog interference) OR the control genes having reduced diversity (directional selection sweep)."
+core_concepts:
+  - "Balancing selection vs. directional selection"
+  - "Nucleotide diversity and selective sweeps"
+  - "Paralogous genes"
+  - "Purifying selection and evolutionary constraint"
+source_anchors:
+  campbell:
+    - "Chapter 23: The Evolution of Populations"
+misconception_tags:
+  - "selection_only_decreases_diversity"
+  - "directional_selection_increases_mutations"
+reasoning_pattern: "multiple_hypothesis_evaluation"
+generalization_note: "When evaluating relative differences in genetic diversity, always consider factors that increase diversity at the locus of interest AND factors that might decrease diversity at the control loci."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain how a selective sweep reduces genetic diversity?"
+  - "Can you define balancing selection and give an example of how it maintains alleles?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2020-Q26
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Tests the relationship between cell lifespan and steady-state precursor populations."
+correct_answer_explanation: "The ratio of precursors in the bone marrow reflects both the required steady-state number of mature cells in the blood and their lifespan (turnover rate). Red blood cells live for approximately 120 days in circulation, whereas neutrophils live for only a few hours to a few days. Because neutrophils die so quickly, the bone marrow must constantly produce a massive number of them just to maintain a normal, relatively low blood concentration. Thus, neutrophil precursors outnumber RBC precursors in the marrow despite RBCs vastly outnumbering WBCs in circulation."
+distractor_analysis:
+  A: "Incorrect because erythropoiesis takes place primarily in the red bone marrow in healthy adults, not the liver and spleen (which are fetal sites of erythropoiesis)."
+  B: "Incorrect because the marrow composition described (high neutrophil to RBC precursors) is a normal physiological state due to differing cell lifespans, not a consequence of lymphoma metastasis."
+  C: "Correct because the rapid turnover of neutrophils requires a massive, continuous production effort in the bone marrow compared to the long-lived red blood cells."
+  D: "Incorrect because fingerstick blood is perfectly valid for WBC and RBC counts; capillaries are large enough for white blood cells to pass through."
+  E: "Incorrect because a high ratio of myeloid (neutrophil) precursors in the marrow is a normal finding (myeloid:erythroid ratio is typically 2:1 to 4:1) and does not inherently indicate cancer involvement."
+hint_ladder:
+  - "Think about the relationship between how many cells are in the blood versus how fast they need to be replaced."
+  - "If a cell type lives a very short time, the factory (bone marrow) needs a much larger assembly line (precursors) to maintain a steady supply."
+  - "RBCs circulate for about 4 months, while neutrophils last only hours. Therefore, a massive proportion of the bone marrow is dedicated to constantly replacing dying neutrophils."
+core_concepts:
+  - "Hematopoiesis and bone marrow cell turnover"
+  - "Erythrocyte and leukocyte lifespans"
+  - "Steady-state kinetics"
+source_anchors:
+  campbell:
+    - "Chapter 42: Circulation and Gas Exchange"
+misconception_tags:
+  - "blood_ratio_equals_marrow_ratio"
+  - "liver_spleen_adult_erythropoiesis"
+reasoning_pattern: "steady_state_kinetics_reasoning"
+generalization_note: "In any steady-state biological system, the size of a precursor pool depends on both the target population size and the degradation/turnover rate of the mature product."
+similar_questions: []
+mastery_checklist:
+  - "Can you state the approximate lifespans of human red blood cells and neutrophils?"
+  - "Can you explain why the myeloid-to-erythroid ratio in normal bone marrow is greater than 1 despite blood having vastly more RBCs than WBCs?"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: gemini
+question_id: 2024-Q38
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Pedigree image is missing, but logic heavily supports E based on the text."
+correct_answer_explanation: "SABOU is an autosomal sex-influenced trait (recessive in females, dominant in males). The question states individual II-4 has no family history, meaning II-4 is homozygous for the normal allele (ss). Because II-3 and II-4 have a child, we assume one is male and the other is female. If II-3 expresses SABOU or is a carrier, their genotype is likely Ss. A cross between Ss and ss yields 50% Ss and 50% ss offspring. In males, Ss expresses SABOU (dominant), so 1/2 of males are affected. In females, Ss does not express SABOU (recessive), so 0% of females are affected. The overall probability of a child NOT expressing SABOU is the average of the male and female non-expression probabilities: (1/2 * 1/2) + (1 * 1/2) = 0.75. Since 0.75 is greater than 0.5, the correct answer is E."
+distractor_analysis:
+  A: "Incorrect calculation of offspring probabilities."
+  B: "Incorrect calculation of offspring probabilities."
+  C: "Incorrect calculation of offspring probabilities."
+  D: "Incorrect calculation of offspring probabilities; 0.5 would only apply if both sexes expressed the trait equally and II-3 was heterozygous."
+  E: "Correct, because the probability is 0.75, which is strictly greater than 0.5."
+hint_ladder:
+  - "Determine the genotype of II-4 based on the 'no family history' clue. Then consider the likely genotype of II-3."
+  - "If II-4 is ss and II-3 is Ss, calculate the probability of getting an Ss or ss child. Then evaluate expression based on the child's sex."
+  - "An Ss male will express SABOU, but an Ss female will not. Combine the probabilities of an unaffected male and an unaffected female child to get 0.75."
+core_concepts:
+  - "Sex-influenced traits"
+  - "Autosomal inheritance"
+  - "Pedigree probability calculation"
+source_anchors:
+  campbell:
+    - "Chapter 15: The Chromosomal Basis of Inheritance"
+misconception_tags:
+  - "sex_influenced_equals_sex_linked"
+reasoning_pattern: "conditional_probability_calculation"
+generalization_note: "For sex-influenced traits, always calculate the genotypic probabilities first, then apply the differing phenotypic expression rules separately for male and female offspring before averaging them."
+similar_questions: []
+mastery_checklist:
+  - "Can you explain the difference between a sex-linked trait and a sex-influenced trait?"
+  - "Can you confidently calculate offspring probabilities when a trait has different dominance patterns depending on sex?"
+uncertainties:
+  - "The pedigree image is missing, so II-3's exact genotype (Ss vs SS) is inferred. Given the options, an Ss genotype yields a 0.75 probability which fits E flawlessly, indicating this is the intended path."
+recommended_mastery_status: drafted
