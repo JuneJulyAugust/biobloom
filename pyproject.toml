@@ -19,6 +19,7 @@ dependencies = [
 [project.scripts]
 usabo-validate-markdown = "biobloom.usabo_markdown_validation:main"
 usabo-generate-question-wiki = "biobloom.usabo_question_wiki:main"
+usabo-mastery-pilot = "biobloom.usabo_mastery_pilot:main"
 usabo-review-consensus = "biobloom.calibration_review_consensus:main"
 usabo-run-model-reviews = "biobloom.model_review_runner:main"
 
