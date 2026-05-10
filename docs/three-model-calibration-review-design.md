@@ -126,20 +126,33 @@ The report summarizes:
 - disputed fields
 - majority values
 - suggested manual status
+- final human decisions read back from per-question pages, when present
 
-It does not write decisions back to question pages.
+It does not write decisions back to question pages. It only reports model consensus and, after you update per-question records, reflects those final page-level decisions.
 
 ## Human Review
 
-Use the report as a triage queue:
+Use the report as a triage queue. The report now includes a recommended review order so you can work from the highest-risk disagreements down to simple spot checks:
 
 | Report state | Action |
 | --- | --- |
+| Model-flagged answer-key issues | Resolve first, then classify as `answer_key_missing`, `answer_key_biology_ambiguous`, `excluded`, or `reviewed` |
+| Low agreement | Review next; these need the most manual attention |
+| Subtopic / archetype disputes | Check taxonomy and topic placement |
+| Metadata-only disagreements | Usually accept the majority unless the rationale is weak |
 | Full agreement | Spot-check and promote if the rationale is sound |
-| Partial agreement | Review disputed fields only |
-| Low agreement | Keep `needs_review` or route to topic audit |
 | Missing model | Rerun that reviewer before finalizing |
-| Answer-key concern | Set or keep `needs_answer_key_check` until resolved |
+
+Use precise final `manual_status` values:
+
+| Final status | Meaning |
+| --- | --- |
+| `reviewed` | Human accepted the metadata for calibration use |
+| `needs_review` | Not yet manually reviewed |
+| `needs_topic_check` | Biology/key are acceptable, but taxonomy is still uncertain |
+| `answer_key_missing` | Local or official key is absent |
+| `answer_key_biology_ambiguous` | A key exists, but wording or biology makes the keyed answer unsafe |
+| `excluded` | Do not use as a clean calibration anchor |
 
 Do not promote a record to `validated` only because models agree. `validated` requires a separate human or later audit pass.
 

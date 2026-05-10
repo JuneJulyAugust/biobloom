@@ -338,11 +338,12 @@ Per the 2026-05-08 audit, every record carries:
 
 Recommended `manual_status` values:
 
-- `needs_review`
-- `reviewed`
-- `needs_answer_key_check`
-- `needs_topic_check`
-- `excluded`
+- `needs_review` — not yet manually reviewed.
+- `reviewed` — human accepted the metadata for calibration use.
+- `needs_topic_check` — biology/key are acceptable, but topic taxonomy is still uncertain.
+- `answer_key_missing` — local or official answer key is absent.
+- `answer_key_biology_ambiguous` — a key exists, but wording or biology makes the keyed answer unsafe.
+- `excluded` — do not use as a clean calibration anchor.
 
 Recommended `answer_key_status` values:
 

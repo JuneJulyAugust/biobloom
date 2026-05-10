@@ -236,11 +236,12 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 
 ### `manual_status`
 
-- `needs_review`
-- `reviewed`
-- `needs_answer_key_check`
-- `needs_topic_check`
-- `excluded`
+- `needs_review` — not yet manually reviewed.
+- `reviewed` — human accepted the metadata for calibration use.
+- `needs_topic_check` — biology/key are acceptable, but topic taxonomy is still uncertain.
+- `answer_key_missing` — local or official answer key is absent; do not finalize answer-key metadata yet.
+- `answer_key_biology_ambiguous` — a key exists, but the stem/options/biology make the keyed answer unsafe as a clean calibration anchor.
+- `excluded` — do not use as a clean calibration anchor, usually because the official source disregarded the item or the item is otherwise invalid.
 
 ### `answer_key_status`
 

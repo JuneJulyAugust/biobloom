@@ -146,6 +146,55 @@ recommended_manual_status: reviewed
     assert comparison.suggested_status == "reviewed"
 
 
+def test_compare_question_reviews_uses_specific_answer_key_statuses(tmp_path):
+    body = """
+question_id: 2024-Q02
+subtopics: []
+reasoning_tags: []
+format_tags:
+  - single_answer
+difficulty_band: modern_medium
+archetypes: []
+answer_check:
+  selected_answer: A
+  agrees_with_key: false
+recommended_manual_status: reviewed
+"""
+    reviews = {
+        "codex": {"model_name": "codex", **collect_one(body)},
+        "claude": {"model_name": "claude", **collect_one(body)},
+        "gemini": {"model_name": "gemini", **collect_one(body)},
+    }
+
+    comparison = compare_question_reviews("2024-Q02", reviews)
+
+    assert comparison.suggested_status == "answer_key_biology_ambiguous"
+    assert comparison.review_bucket == "answer-key"
+
+
+def test_compare_question_reviews_maps_legacy_answer_key_status(tmp_path):
+    body = """
+question_id: 2024-Q02
+subtopics: []
+reasoning_tags: []
+format_tags:
+  - single_answer
+difficulty_band: modern_medium
+archetypes: []
+recommended_manual_status: needs_answer_key_check
+"""
+    reviews = {
+        "codex": {"model_name": "codex", **collect_one(body)},
+        "claude": {"model_name": "claude", **collect_one(body)},
+        "gemini": {"model_name": "gemini", **collect_one(body)},
+    }
+
+    comparison = compare_question_reviews("2024-Q02", reviews)
+
+    assert comparison.suggested_status == "model_flagged_answer_key_issue"
+    assert comparison.review_bucket == "answer-key"
+
+
 def test_build_batch_report_surfaces_disputed_fields(tmp_path):
     common = """
 question_id: 2024-Q02
@@ -201,13 +250,60 @@ archetypes: []
     report = build_batch_report(tmp_path, batch_name="batch-001")
 
     assert "# Calibration Review Consensus: batch-001" in report
-    assert "| 2024-Q02 | partial | subtopics, difficulty_band, archetypes | needs_review |" in report
+    assert "## Recommended Review Order" in report
+    assert "- 2024-Q02: partial, subtopics, difficulty_band, archetypes, `needs_review`" in report
+    assert "| 2024-Q02 | partial | content-dispute | subtopics, difficulty_band, archetypes |" in report
+    assert "subtopics: codex, claude -> `lab_methods_biotechnology_molecular_tools` / gemini -> `immunology_inflammation_host_defense`" in report
     assert "Model choices for disputed fields:" in report
     assert "- `subtopics`:" in report
     assert "  - `lab_methods_biotechnology_molecular_tools`: codex, claude" in report
     assert "  - `immunology_inflammation_host_defense`: gemini" in report
     assert "  - `modern_medium`: codex, claude" in report
     assert "  - `applied_medium`: gemini" in report
+
+
+def test_build_batch_report_can_include_final_question_decisions(tmp_path):
+    body = """
+question_id: 2024-Q02
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+reasoning_tags: []
+format_tags:
+  - single_answer
+difficulty_band: modern_medium
+archetypes: []
+recommended_manual_status: reviewed
+"""
+    for model in ["codex", "claude", "gemini"]:
+        write_review(tmp_path / "reviews", model, "2024-Q02", body)
+
+    question_page = tmp_path / "questions" / "2024" / "Q02.md"
+    question_page.parent.mkdir(parents=True)
+    question_page.write_text(
+        """
+# 2024-Q02
+
+```yaml
+question_id: 2024-Q02
+manual_status: reviewed
+subtopics:
+  - lab_methods_biotechnology_molecular_tools
+  - protein_structure_amino_acids_enzymes
+archetypes:
+  - western_nativepage_blot
+```
+""",
+        encoding="utf-8",
+    )
+
+    report = build_batch_report(
+        tmp_path / "reviews",
+        batch_name="batch-001",
+        questions_root=tmp_path / "questions",
+    )
+
+    assert "## Human Review Decisions" in report
+    assert "| 2024-Q02 | reviewed | lab_methods_biotechnology_molecular_tools, protein_structure_amino_acids_enzymes | western_nativepage_blot |" in report
 
 
 def test_prepare_prompts_from_calibration_set_reads_question_links(tmp_path):

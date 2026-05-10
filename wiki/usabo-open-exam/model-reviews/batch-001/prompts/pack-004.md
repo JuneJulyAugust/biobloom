@@ -43,7 +43,7 @@ distractor_roles:
 calibration_note: "one sentence: what this official item calibrates"
 uncertainties:
   - "list real doubts; leave empty if none"
-recommended_manual_status: reviewed|needs_topic_check|needs_answer_key_check|needs_review|excluded
+recommended_manual_status: reviewed|needs_topic_check|answer_key_missing|answer_key_biology_ambiguous|needs_review|excluded
 ```
 
 ## Rules
@@ -51,7 +51,9 @@ recommended_manual_status: reviewed|needs_topic_check|needs_answer_key_check|nee
 - Use only schema-approved tags unless you explicitly add an uncertainty.
 - Use only the schema and question content included in this prompt. Do not inspect local files, search the repository, browse the web, or call tools.
 - If no archetype fits, use an empty list and explain why under uncertainties.
-- If the answer key seems wrong or missing, set `recommended_manual_status` accordingly. Use `excluded` only when the source record says the official item is disregarded or excluded.
+- Use `answer_key_missing` only when the source record has no usable answer key.
+- Use `answer_key_biology_ambiguous` only when a key exists but the biology, wording, or answer choices make the keyed answer unsafe.
+- Use `excluded` only when the source record says the official item is disregarded or excluded.
 - Prefer one or two subtopics. Add more only when the question genuinely crosses domains.
 - The `calibration_note` must be paraphrased and should not copy the official wording.
 - Return plain YAML only. Do not wrap the YAML in Markdown fences.
@@ -307,7 +309,8 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 
 - `needs_review`
 - `reviewed`
-- `needs_answer_key_check`
+- `answer_key_missing` — source answer key is absent.
+- `answer_key_biology_ambiguous` — key exists, but wording or biology makes the keyed answer unsafe.
 - `needs_topic_check`
 - `excluded`
 

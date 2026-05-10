@@ -17,6 +17,11 @@ import yaml
 
 
 MODEL_NAMES = ("codex", "claude", "gemini")
+ANSWER_KEY_REVIEW_STATUSES = {
+    "answer_key_missing",
+    "answer_key_biology_ambiguous",
+    "model_flagged_answer_key_issue",
+}
 COMPARE_FIELDS = (
     "subtopics",
     "reasoning_tags",
@@ -35,6 +40,7 @@ class QuestionComparison:
     agreement_level: str
     disputed_fields: list[str]
     suggested_status: str
+    review_bucket: str
     majority_values: dict[str, Any]
     field_value_groups: dict[str, list[tuple[Any, list[str]]]]
 
@@ -100,18 +106,25 @@ def compare_question_reviews(
         agreement_level=agreement_level,
         disputed_fields=disputed_fields,
         suggested_status=suggested_status,
+        review_bucket=_review_bucket(agreement_level, disputed_fields, suggested_status),
         majority_values=majority_values,
         field_value_groups=field_value_groups,
     )
 
 
-def build_batch_report(reviews_root: Union[str, Path], *, batch_name: str = "batch") -> str:
+def build_batch_report(
+    reviews_root: Union[str, Path],
+    *,
+    batch_name: str = "batch",
+    questions_root: Optional[Union[str, Path]] = None,
+) -> str:
     """Build a Markdown comparison report for a batch of model reviews."""
     grouped = collect_reviews(reviews_root)
     comparisons = [
         compare_question_reviews(question_id, reviews)
         for question_id, reviews in grouped.items()
     ]
+    final_records = _collect_question_records(comparisons, questions_root) if questions_root else {}
 
     lines = [
         f"# Calibration Review Consensus: {batch_name}",
@@ -126,18 +139,63 @@ def build_batch_report(reviews_root: Union[str, Path], *, batch_name: str = "bat
         f"- Low agreement: {sum(c.agreement_level == 'low' for c in comparisons)}",
         f"- Incomplete: {sum(c.agreement_level == 'incomplete' for c in comparisons)}",
         "",
+        "Suggested statuses come from model outputs only. Final page-level statuses, when available, are listed under Human Review Decisions.",
+        "",
+        "## Recommended Review Order",
+        "",
+    ]
+
+    for heading, bucket in (
+        ("1. Model-flagged answer-key issues", "answer-key"),
+        ("2. Low agreement", "low-agreement"),
+        ("3. Subtopic / archetype disputes", "content-dispute"),
+        ("4. Metadata-only disagreements", "metadata-dispute"),
+        ("5. Full agreement spot-checks", "full-agreement"),
+    ):
+        lines.extend([f"### {heading}", ""])
+        bucket_items = [comparison for comparison in comparisons if comparison.review_bucket == bucket]
+        if not bucket_items:
+            lines.extend(["- None", ""])
+            continue
+        for comparison in bucket_items:
+            disputed = ", ".join(comparison.disputed_fields) if comparison.disputed_fields else "-"
+            lines.append(
+                f"- {comparison.question_id}: {comparison.agreement_level}, "
+                f"{disputed}, `{comparison.suggested_status}`"
+            )
+        lines.append("")
+
+    lines.extend([
         "## Question Comparison",
         "",
-        "| Question | Agreement | Disputed fields | Suggested status |",
-        "| --- | --- | --- | --- |",
-    ]
+        "| Question | Agreement | Review bucket | Disputed fields | Model split | Suggested status |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ])
 
     for comparison in comparisons:
         disputed = ", ".join(comparison.disputed_fields) if comparison.disputed_fields else "-"
+        model_split = _format_model_split(comparison)
         lines.append(
-            f"| {comparison.question_id} | {comparison.agreement_level} | "
-            f"{disputed} | {comparison.suggested_status} |"
+            f"| {comparison.question_id} | {comparison.agreement_level} | {comparison.review_bucket} | "
+            f"{disputed} | {model_split} | {comparison.suggested_status} |"
         )
+
+    if final_records:
+        lines.extend([
+            "",
+            "## Human Review Decisions",
+            "",
+            "| Question | Final status | Final subtopics | Final archetypes |",
+            "| --- | --- | --- | --- |",
+        ])
+        for comparison in comparisons:
+            record = final_records.get(comparison.question_id)
+            if not record:
+                continue
+            lines.append(
+                f"| {comparison.question_id} | {record.get('manual_status', '-')} | "
+                f"{_format_value(record.get('subtopics'))} | {_format_value(record.get('archetypes'))} |"
+            )
 
     lines.extend(["", "## Details", ""])
     for comparison in comparisons:
@@ -340,9 +398,10 @@ class CalibrationReviewConsensusCli:
         reviews_root: str = "wiki/usabo-open-exam/model-reviews/batch-001",
         output: str = "wiki/usabo-open-exam/model-reviews/batch-001/consensus-report.md",
         batch_name: str = "batch-001",
+        questions_root: Optional[str] = "wiki/usabo-open-exam/questions",
     ) -> str:
         """Read model YAML outputs and write a Markdown consensus report."""
-        report = build_batch_report(reviews_root, batch_name=batch_name)
+        report = build_batch_report(reviews_root, batch_name=batch_name, questions_root=questions_root)
         output_path = Path(output)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(report, encoding="utf-8")
@@ -420,6 +479,27 @@ def _load_yaml_documents(path: Path) -> list[dict[str, Any]]:
     return documents
 
 
+def _collect_question_records(
+    comparisons: list[QuestionComparison],
+    questions_root: Union[str, Path],
+) -> dict[str, dict[str, Any]]:
+    root = Path(questions_root)
+    records: dict[str, dict[str, Any]] = {}
+    for comparison in comparisons:
+        year, number = comparison.question_id.split("-Q", maxsplit=1)
+        path = root / year / f"Q{number}.md"
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        match = re.search(r"^```yaml\n(.*?)\n```", text, flags=re.S | re.M)
+        if not match:
+            continue
+        record = yaml.safe_load(match.group(1))
+        if isinstance(record, dict):
+            records[comparison.question_id] = record
+    return records
+
+
 def _add_review(
     grouped: dict[str, dict[str, dict[str, Any]]],
     review: dict[str, Any],
@@ -479,13 +559,51 @@ def _suggested_status(
         for review in reviews.values()
         if isinstance(review.get("answer_check"), dict)
     }
-    if "false" in answer_flags or "needs_answer_key_check" in recommended:
-        return "needs_answer_key_check"
+    if "answer_key_missing" in recommended:
+        return "answer_key_missing"
+    if "answer_key_biology_ambiguous" in recommended or "false" in answer_flags:
+        return "answer_key_biology_ambiguous"
+    if "needs_answer_key_check" in recommended:
+        return "model_flagged_answer_key_issue"
     if "subtopics" in disputed_fields:
         return "needs_review"
     if agreement_level == "full":
         return "reviewed"
     return "needs_review"
+
+
+def _review_bucket(
+    agreement_level: str,
+    disputed_fields: list[str],
+    suggested_status: str,
+) -> str:
+    if suggested_status in ANSWER_KEY_REVIEW_STATUSES:
+        return "answer-key"
+    if agreement_level == "low":
+        return "low-agreement"
+    if agreement_level == "full":
+        return "full-agreement"
+    if any(field in {"subtopics", "archetypes"} for field in disputed_fields):
+        return "content-dispute"
+    return "metadata-dispute"
+
+
+def _format_model_split(comparison: QuestionComparison) -> str:
+    if not comparison.disputed_fields:
+        return "-"
+
+    field_summaries: list[str] = []
+    for field in comparison.disputed_fields:
+        value_groups = comparison.field_value_groups.get(field, [])
+        if not value_groups:
+            continue
+        group_summaries = [
+            f"{', '.join(models)} -> `{_format_value(value)}`"
+            for value, models in value_groups
+        ]
+        field_summaries.append(f"{field}: " + " / ".join(group_summaries))
+
+    return "; ".join(field_summaries) if field_summaries else "-"
 
 
 def _comparison_detail_lines(comparison: QuestionComparison) -> list[str]:
