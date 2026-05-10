@@ -1,0 +1,208 @@
+---
+model_name: codex
+question_id: 2021-Q01
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key is consistent with the method preferentially sampling accessible chromatin."
+correct_answer_explanation: "The described transposase-based sequencing approach works best where genomic DNA is physically accessible. Histone deacetylation is associated with compact, transcriptionally repressed chromatin, so nearby DNA is less available for transposase insertion and adaptor tagging."
+distractor_analysis:
+  A: "Wrong; histone acetylation generally loosens chromatin and makes DNA more accessible, so this region should be sampled relatively well."
+  B: "Correct; deacetylated histones are associated with condensed chromatin, making the DNA least accessible to the transposase."
+  C: "Wrong; a highly active gene often has accessible regulatory/noncoding regions such as promoters or enhancers."
+  D: "Wrong; active transcription generally correlates with open chromatin across relevant gene regions, though accessibility may vary locally."
+  E: "Wrong; spontaneous mutation rate does not by itself determine whether chromatin is accessible to this assay."
+hint_ladder:
+  - "Ask what physical feature the method needs before sequencing can happen."
+  - "The transposon can only tag DNA it can reach."
+  - "Choose the region most associated with compact, transcriptionally inactive chromatin."
+core_concepts:
+  - "chromatin accessibility"
+  - "histone acetylation and deacetylation"
+  - "transposase-accessible sequencing logic"
+  - "relationship between transcriptional activity and open chromatin"
+source_anchors:
+  campbell:
+    - "eukaryotic gene regulation; chromatin modification and histone acetylation"
+misconception_tags:
+  - "assuming all genomic regions are equally accessible to sequencing enzymes"
+  - "confusing mutation rate with assay accessibility"
+  - "reversing the effect of histone acetylation on chromatin openness"
+reasoning_pattern: "map each genomic context to chromatin accessibility, then select the condition that blocks enzyme access most strongly"
+generalization_note: "For chromatin-accessibility assays, first identify whether the enzyme, antibody, or nuclease needs open DNA; then rank answer choices by how permissive the chromatin state is, not by whether the DNA is coding or noncoding."
+similar_questions: []
+mastery_checklist:
+  - "I can explain why acetylated histones usually correlate with accessible DNA."
+  - "I can distinguish chromatin accessibility from DNA sequence features such as mutation rate."
+  - "I can recognize transposase-accessibility logic without needing the assay name."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2020-Q35
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key is consistent with X-linked FMR1 inheritance and premutation-associated adult-onset risk."
+correct_answer_explanation: "The mother of a child with Fragile X must carry an altered FMR1 allele unless a very unusual new event is invoked. A premutation carrier can be clinically normal at age 30 yet still be at risk for later Fragile X-associated tremor/ataxia syndrome, so the statement about II-1's future risk is the safe true statement."
+distractor_analysis:
+  A: "Wrong; the pedigree evidence does not support assigning this exact maternal-inheritance probability to I-1, and X-linked transmission must be tracked through the specific parental line shown."
+  B: "Wrong; a father passes his Y chromosome, not his X chromosome, to sons, so a male child cannot inherit an X-linked FMR1 allele from his father."
+  C: "Wrong; a son of a carrier mother has a 50% Mendelian chance of receiving her altered X chromosome; the fact that he is affected is evidence of inheritance, not a 75% prior probability."
+  D: "Wrong; a son does not inherit his father's X chromosome, so this paternal X-linked inheritance probability is not 25%."
+  E: "Correct; II-1 is an obligate or strongly supported FMR1 mutation carrier through her affected child and therefore may be at risk for premutation-associated adult-onset disease."
+hint_ladder:
+  - "Track which parent gives an X chromosome to a son versus a daughter."
+  - "A male's X chromosome comes from his mother, not his father."
+  - "The clinically normal mother of an affected son can still carry a premutation and have adult-onset risk."
+core_concepts:
+  - "X-linked inheritance"
+  - "trinucleotide repeat expansion"
+  - "premutation versus full mutation"
+  - "obligate carrier reasoning from pedigree data"
+source_anchors:
+  campbell:
+    - "Mendelian inheritance; sex-linked genes and human genetic disorders"
+misconception_tags:
+  - "forgetting that fathers pass Y chromosomes to sons"
+  - "treating an already affected child as if their genotype is still probabilistic"
+  - "assuming clinically normal carriers have no genetic or future medical risk"
+reasoning_pattern: "pedigree inheritance tracking with sex-specific chromosome transmission and carrier-risk inference"
+generalization_note: "For X-linked pedigree questions, write the parental source of each child's X chromosome before calculating probabilities; then separate current phenotype from carrier status and age-dependent risk."
+similar_questions:
+  - question_id: 2014-Q42
+    relationship: same_skill
+    reason: "Both require inferring genotype structure from offspring patterns rather than applying a memorized phenotype label."
+mastery_checklist:
+  - "I can state which parent gives an X chromosome to sons and daughters."
+  - "I can distinguish premutation carriers from individuals with a full-mutation phenotype."
+  - "I can use an affected child to infer likely carrier status in a parent."
+uncertainties:
+  - "The pedigree image is not available in this prompt text, so some distractor explanations rely on the keyed answer and standard X-linked FMR1 logic."
+recommended_mastery_status: needs_human_review
+---
+model_name: codex
+question_id: 2016-Q12
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key is consistent with beta-carotene absorbing mainly blue/blue-green wavelengths rather than red."
+correct_answer_explanation: "Red light is already efficiently used by chlorophylls. Overexpressing beta-carotene should not substantially increase photosynthesis under a red-only light source because beta-carotene does not significantly expand red-light absorption."
+distractor_analysis:
+  A: "Wrong; beta-carotene is not better than chlorophyll at absorbing red light."
+  B: "Wrong; the added pigment is not expected to block red-light absorption strongly enough to lower photosynthesis."
+  C: "Wrong; the reason about weak red absorption is right, but the predicted lower photosynthetic rate is not."
+  D: "Correct; beta-carotene contributes little under red light, so engineered and wild-type plants should have similar photosynthetic rates."
+  E: "Wrong; beta-carotene is an accessory pigment, but its absorption spectrum does not make it useful for this red-light condition."
+hint_ladder:
+  - "Focus on the wavelength of light, not just the amount of pigment."
+  - "Ask whether the engineered pigment absorbs the provided light better than existing chlorophylls."
+  - "If the added pigment does not absorb much red light, it should not greatly change photosynthesis under red illumination."
+core_concepts:
+  - "photosynthetic pigment absorption spectra"
+  - "chlorophyll absorption of red light"
+  - "accessory pigments and wavelength specificity"
+source_anchors:
+  campbell:
+    - "photosynthesis; light reactions and photosynthetic pigments"
+misconception_tags:
+  - "assuming more accessory pigment always means higher photosynthesis"
+  - "forgetting that pigment benefit depends on wavelength"
+  - "thinking beta-carotene is not an accessory pigment"
+reasoning_pattern: "match pigment absorption spectrum to the supplied wavelength, then predict whether extra pigment changes energy capture"
+generalization_note: "When a question changes pigment abundance, first ask which wavelengths are available and which pigments absorb them; extra pigment only helps if it captures light that is otherwise limiting."
+similar_questions: []
+mastery_checklist:
+  - "I can identify the major wavelengths absorbed by chlorophylls versus carotenoids."
+  - "I can explain why an accessory pigment may have no effect under a particular light color."
+  - "I can separate pigment identity from functional effect under a given spectrum."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2014-Q42
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key is consistent with the surviving offspring ratio expected from a dominant visible allele that is lethal when homozygous."
+correct_answer_explanation: "A cross between two yellow mice repeatedly gives about two yellow offspring for every one gray offspring among the living young. That pattern is explained if yellow mice are heterozygotes, gray mice are homozygous for the non-yellow allele, and homozygosity for the yellow allele is lethal before counting."
+distractor_analysis:
+  A: "Wrong; two-gene recessive epistasis would not naturally give the repeated two-to-one living-offspring ratio from yellow-by-yellow crosses."
+  B: "Wrong; if yellow could be homozygous or heterozygous with no lethality, two yellow parents would not consistently produce gray offspring in this ratio."
+  C: "Correct; heterozygote yellow parents produce one lethal homozygous-yellow class, leaving two yellow heterozygotes for every one gray homozygote among survivors."
+  D: "Wrong; an X-linked recessive explanation does not fit the simple recurring autosomal-like two-to-one offspring ratio."
+  E: "Wrong; double crossing over is a linkage mapping issue and does not explain a distorted coat-color ratio in this cross."
+hint_ladder:
+  - "Compare the observed surviving offspring ratio to classic Mendelian ratios."
+  - "A three-to-one ratio becomes two-to-one if one genotype class is missing."
+  - "Ask which genotype could produce yellow when heterozygous but fail to survive when homozygous."
+core_concepts:
+  - "dominant phenotype with homozygous lethality"
+  - "Mendelian segregation ratios"
+  - "using distorted offspring ratios to infer missing genotypes"
+source_anchors:
+  campbell:
+    - "Mendelian genetics; extensions to Mendel including lethal alleles"
+misconception_tags:
+  - "forcing every dominant phenotype into a standard three-to-one ratio"
+  - "ignoring missing lethal genotype classes"
+  - "confusing linkage phenomena with viability selection"
+reasoning_pattern: "infer a hidden lethal genotype by comparing observed living-offspring ratios to expected Mendelian segregation"
+generalization_note: "When a monohybrid-looking cross gives about two affected for every one unaffected among surviving offspring, test whether a normally expected genotype class is lethal or uncounted."
+similar_questions:
+  - question_id: 2020-Q35
+    relationship: same_skill
+    reason: "Both use family or offspring patterns to infer hidden genotypes rather than relying only on visible phenotype."
+mastery_checklist:
+  - "I can derive the two-to-one survivor ratio from a heterozygote-by-heterozygote cross with one lethal class."
+  - "I can distinguish homozygous lethality from ordinary dominant inheritance."
+  - "I can use aggregate offspring counts to choose the most plausible genetic model."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2016-Q41
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key is consistent with neutral allele extinction probability decreasing as initial allele frequency increases."
+correct_answer_explanation: "For a neutral new allele, eventual fixation probability is approximately its initial frequency, so extinction probability is one minus that frequency. One mutant individual represents a larger initial allele frequency in the smaller population, making extinction less likely there than in the larger population."
+distractor_analysis:
+  A: "Wrong; the allele starts at lower frequency in the larger population, so it is more likely, not less likely, to be lost there."
+  B: "Correct; the larger population has a lower initial mutant allele frequency, so extinction probability is higher in A than in B under neutral drift."
+  C: "Wrong; the probabilities are both between zero and one but are not equal because the initial allele frequencies differ."
+  D: "Wrong; neutral alleles are not guaranteed to persist or fix."
+  E: "Wrong; neutral alleles are very likely to be lost when rare, but extinction is not guaranteed."
+hint_ladder:
+  - "Treat the mutation as neutral; selection is not driving the result."
+  - "For a neutral allele, fixation probability depends on starting frequency."
+  - "The same one mutant individual is a larger fraction of the smaller population, so it has a better chance to avoid loss there."
+core_concepts:
+  - "genetic drift"
+  - "neutral allele fixation probability"
+  - "population size and initial allele frequency"
+  - "allele extinction probability"
+source_anchors:
+  campbell:
+    - "population genetics; genetic drift and neutral variation"
+misconception_tags:
+  - "assuming neutral means equal outcome in all populations"
+  - "thinking larger populations always preserve every new mutation better"
+  - "confusing absolute number of mutants with allele frequency"
+reasoning_pattern: "convert the same mutant count into different initial allele frequencies, then use neutral-drift fixation and extinction logic"
+generalization_note: "For neutral-drift problems, start by calculating or comparing initial allele frequency; fixation probability tracks that frequency, while extinction probability moves in the opposite direction."
+similar_questions:
+  - question_id: 2014-Q42
+    relationship: same_reasoning
+    reason: "Both require translating counts or ratios into genotype or allele-frequency probabilities before evaluating the answer choices."
+mastery_checklist:
+  - "I can explain why a single mutant has a higher starting frequency in a smaller population."
+  - "I can relate neutral fixation probability to initial allele frequency."
+  - "I can distinguish extinction probability from selection against an allele."
+uncertainties: []
+recommended_mastery_status: student_ready

@@ -1,0 +1,204 @@
+---
+model_name: codex
+question_id: 2019-Q13
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Keyed answer is biologically consistent: impaired chloroplast energy/redox chemistry would leave the oxidized photosynthetic electron acceptor elevated."
+correct_answer_explanation: "The clues point to disruption of chloroplast photosynthetic function. If light-reaction output is impaired, ADP accumulates because less ATP is being made, and the oxidized electron carrier used at the end of photosynthetic electron transport accumulates because it is not being efficiently reduced to NADPH."
+distractor_analysis:
+  A: "Wrong. Oxaloacetate is more tied to carbon shuttling and C4-related metabolism than to the immediate light-reaction redox clue."
+  B: "Wrong. Rubisco abundance is not the most direct prediction from high ADP in chloroplasts; the stem points to energy/redox state rather than loss of this Calvin-cycle enzyme."
+  C: "Wrong. NAD+ is not the main terminal electron acceptor of the chloroplast light reactions; confusing NAD+ with NADP+ is the trap."
+  D: "Correct. NADP+ would remain high if photosynthetic electron transport is not reducing it efficiently to NADPH."
+  E: "Wrong. RuBP regeneration requires ATP, so high ADP does not predict a buildup of RuBP as the best answer."
+hint_ladder:
+  - "Focus on what high ADP says about ATP production in the chloroplast."
+  - "Ask which photosynthetic molecule is reduced by electrons from the light reactions."
+  - "If the light reactions are failing, the oxidized form of the chloroplast electron acceptor should accumulate."
+core_concepts:
+  - "Light reactions produce ATP and NADPH."
+  - "NADP+ is reduced to NADPH in chloroplast electron transport."
+  - "ATP and NADPH support the Calvin cycle."
+source_anchors:
+  campbell:
+    - "Photosynthesis: light reactions, chemiosmosis, and NADP+ reduction"
+misconception_tags:
+  - "Treating NAD+ and NADP+ as interchangeable electron carriers"
+  - "Assuming any chloroplast problem must primarily lower Rubisco"
+  - "Ignoring oxidized versus reduced carrier directionality"
+reasoning_pattern: "mechanism perturbation from an energy/redox clue to the molecule expected to accumulate"
+generalization_note: "When a question gives high ADP in chloroplasts, translate that into reduced ATP output, then track which light-reaction products and oxidized precursors should rise or fall."
+similar_questions: []
+mastery_checklist:
+  - "I can distinguish NAD+ from NADP+ in cellular respiration versus photosynthesis."
+  - "I can predict whether NADP+ or NADPH rises when chloroplast electron transport is blocked."
+  - "I can connect ADP accumulation to reduced ATP synthesis."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2010-Q04
+student_use: mastery
+answer_check:
+  selected_answer: "A+D"
+  agrees_with_key: true
+  note: "Multi-answer key is internally consistent: both major neurotransmitter receptor classes are represented."
+correct_answer_explanation: "Neurotransmitter receptors are commonly grouped into metabotropic receptors, which signal through intracellular pathways and act more slowly, and ionotropic receptors, which are ligand-gated ion channels that can change membrane potential very rapidly."
+distractor_analysis:
+  A: "Correct. Metabotropic receptors do not themselves form the ion channel; they signal through intracellular transduction pathways and often have slower, longer-lasting effects."
+  B: "Wrong. Receptor tyrosine kinases are important signaling receptors, but they are not one of the two standard synaptic neurotransmitter receptor classes in this context."
+  C: "Wrong. Ionotropic receptors are defined by being directly associated with an ion channel or pore; this choice swaps the ionotropic and metabotropic properties."
+  D: "Correct. Ionotropic receptors are ligand-gated ion channels that can open quickly after neurotransmitter binding."
+  E: "Wrong. Steroid hormone receptors regulate transcription over longer timescales, but they are not synaptic neurotransmitter receptor classes."
+hint_ladder:
+  - "Separate receptors by speed and whether they directly gate ions."
+  - "One class is a channel; the other works through intracellular signaling."
+  - "Choose the option for the slower signaling receptor and the option for the fast ligand-gated ion channel."
+core_concepts:
+  - "Ionotropic receptors are ligand-gated ion channels."
+  - "Metabotropic receptors use signal transduction pathways."
+  - "Synaptic signaling can be fast electrical signaling or slower modulatory signaling."
+source_anchors:
+  campbell:
+    - "Nervous systems: synapses, neurotransmitters, ionotropic and metabotropic receptors"
+misconception_tags:
+  - "Confusing metabotropic and ionotropic receptor definitions"
+  - "Classifying any signal-transduction receptor as a neurotransmitter receptor class"
+  - "Equating long-term transcriptional effects with synaptic receptor identity"
+reasoning_pattern: "classification by defining mechanism and timescale"
+generalization_note: "For receptor-class questions, identify the physical coupling first: direct ion channel means ionotropic and fast; second-messenger signaling means metabotropic and slower."
+similar_questions: []
+mastery_checklist:
+  - "I can state why ionotropic receptors act within milliseconds."
+  - "I can explain why metabotropic receptors can have longer-lasting effects."
+  - "I can reject receptor types that are real but not synaptic neurotransmitter receptor classes."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2008-Q36
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Keyed answer matches natural selection on preexisting heritable variation rather than acquired resistance."
+correct_answer_explanation: "The best explanation is that viral mortality initially reduced the rabbit population, but rabbits with preexisting heritable resistance survived at higher rates and produced resistant descendants, allowing population recovery."
+distractor_analysis:
+  A: "Wrong. This invents a predator-rainfall explanation that is not the most direct fit to the introduced viral selection pressure."
+  B: "Wrong. It incorrectly says survivors acquired resistance because of exposure; natural selection acts on variation already present or arising independently, not need-based acquired traits."
+  C: "Wrong. Viral attenuation can occur in real systems, but the strongest textbook explanation here is host resistance increasing through selection."
+  D: "Wrong. Rainfall or drought may influence population size, but this does not explain the recovery pattern as well as selection after viral introduction."
+  E: "Correct. A small resistant fraction surviving and leaving more offspring is the natural-selection explanation."
+hint_ladder:
+  - "Ask whether the change is better explained by the environment changing or by differential survival."
+  - "Resistance in evolution questions is usually selected from existing heritable variation."
+  - "The option should say that resistant individuals were already present and then contributed more offspring."
+core_concepts:
+  - "Natural selection acts on heritable variation."
+  - "Disease can impose strong selection on host populations."
+  - "Population recovery after a mortality event can reflect increased frequency of resistant genotypes."
+source_anchors:
+  campbell:
+    - "Evolution: natural selection and adaptation in populations"
+misconception_tags:
+  - "Believing individuals acquire adaptive traits because they need them"
+  - "Attributing evolutionary recovery only to pathogen weakening"
+  - "Overreading correlation with rainfall as causation"
+reasoning_pattern: "evolutionary causal inference from population change after a selective pressure"
+generalization_note: "When a population rebounds after a disease or pesticide pressure, prefer explanations based on preexisting heritable resistance unless the evidence specifically shows acquired immunity, migration, or weakening of the agent."
+similar_questions:
+  - question_id: 2006-Q17
+    relationship: same_reasoning
+    reason: "Both require explaining a phenotype after a perturbation by choosing the causal mechanism that best matches the observed condition, rather than accepting distractors that invoke unrelated regulatory or environmental causes."
+mastery_checklist:
+  - "I can distinguish acquired resistance in an individual from inherited resistance in a population."
+  - "I can explain why selection changes genotype frequencies across generations."
+  - "I can avoid treating a correlated environmental variable as the main cause without direct support."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2006-Q17
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Keyed answer fits the temperature-sensitive phenotype and the gene location clue."
+correct_answer_explanation: "The mutant can metabolize lactose at the lower temperature but not the higher temperature, so the affected function is conditional rather than absent. A mutation near the beta-galactosidase gene that disrupts lactose use only at high temperature is best explained by a temperature-sensitive lactose-transport protein."
+distractor_analysis:
+  A: "Wrong. The data do not require dismissing the sequencing result; they can be explained by a conditional mutant phenotype."
+  B: "Wrong. A regulatory mutation would more likely alter expression patterns, but the temperature-specific loss points more directly to protein instability or function at high temperature."
+  C: "Correct. A temperature-sensitive transport enzyme would allow lactose metabolism at one temperature and fail at the higher temperature."
+  D: "Wrong. Promoters are DNA sequences, not proteins that denature; this wording signals a category error."
+  E: "Wrong. An operator mutation would affect regulation of the operon, not specifically cause a high-temperature failure of lactose transport."
+hint_ladder:
+  - "Compare the mutant at the two temperatures rather than only mutant versus normal."
+  - "A function present at one temperature but absent at another often points to temperature-sensitive protein function."
+  - "Use the gene-location clue to connect lactose metabolism failure with lactose entry into the cell."
+core_concepts:
+  - "Temperature-sensitive mutations can impair protein function only under restrictive conditions."
+  - "Lactose metabolism in bacteria depends on lactose transport and enzymatic breakdown."
+  - "Regulatory DNA elements differ from proteins and enzymes."
+source_anchors:
+  campbell:
+    - "Gene regulation in bacteria: lac operon and lactose metabolism"
+misconception_tags:
+  - "Treating promoter or operator DNA as denaturable protein"
+  - "Assuming any lac-system mutation must be regulatory"
+  - "Ignoring conditional phenotypes across temperatures"
+reasoning_pattern: "conditional phenotype interpretation using permissive versus restrictive temperature"
+generalization_note: "When a mutant works under one condition but fails under another, first consider whether the mutation makes a protein condition-sensitive before jumping to a complete loss-of-function or regulatory explanation."
+similar_questions:
+  - question_id: 2008-Q36
+    relationship: same_reasoning
+    reason: "Both ask for the causal explanation that best fits observed change after a selective or experimental perturbation, while rejecting plausible but unsupported alternatives."
+mastery_checklist:
+  - "I can recognize a temperature-sensitive mutant from a two-condition table."
+  - "I can separate structural gene effects from promoter/operator regulatory effects."
+  - "I can explain why DNA regulatory sites do not denature like proteins."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2004-Q11
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Keyed answer is consistent with an inverted biomass pyramid, especially in aquatic systems with rapidly turning-over producers."
+correct_answer_explanation: "An inverted biomass pyramid can occur when producers have low standing biomass at a given moment but very high productivity and turnover. Rapid producer reproduction combined with rapid consumption can support a larger consumer biomass than the instantaneous producer biomass suggests."
+distractor_analysis:
+  A: "Correct. Fast producer turnover explains how a small standing producer biomass can support higher consumer biomass."
+  B: "Wrong. Biomass often decreases at higher trophic levels, but the figure is asking about an exception rather than the usual upright pyramid."
+  C: "Wrong. Humans are consumers, not producers at the base of a trophic pyramid."
+  D: "Wrong. An algal bloom would imply unusually high producer biomass, not the classic explanation for low standing producer biomass with rapid turnover."
+  E: "Wrong. Inverted biomass pyramids are possible, especially in plankton-based aquatic food webs."
+hint_ladder:
+  - "Do not assume every biomass pyramid must be upright."
+  - "Think about standing biomass versus rate of production."
+  - "A small producer layer can support consumers if producer cells reproduce quickly and are eaten quickly."
+core_concepts:
+  - "Biomass pyramids show standing biomass, not productivity rate."
+  - "Aquatic producer populations can have rapid turnover."
+  - "Trophic structure can differ between biomass and energy/productivity pyramids."
+source_anchors:
+  campbell:
+    - "Ecosystems: trophic structure, biomass pyramids, and primary production"
+misconception_tags:
+  - "Believing inverted biomass pyramids are impossible"
+  - "Confusing standing biomass with productivity"
+  - "Assuming the usual biomass pattern has no exceptions"
+reasoning_pattern: "interpreting an ecological diagram by distinguishing stock from flow"
+generalization_note: "For pyramid questions, first identify what the pyramid measures. Biomass is a snapshot of standing mass, so high turnover can make the producer level look small even when productivity is high."
+similar_questions:
+  - question_id: 2008-Q36
+    relationship: same_skill
+    reason: "Both require interpreting population or ecosystem patterns from a visual/data context and choosing the biological mechanism that explains the observed pattern."
+mastery_checklist:
+  - "I can define standing biomass and distinguish it from productivity."
+  - "I can explain how an inverted biomass pyramid can occur in aquatic food webs."
+  - "I can reject the claim that all biomass pyramids must decrease upward."
+uncertainties: []
+recommended_mastery_status: student_ready

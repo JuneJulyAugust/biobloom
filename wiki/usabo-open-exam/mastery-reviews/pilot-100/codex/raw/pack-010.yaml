@@ -1,0 +1,215 @@
+---
+model_name: codex
+question_id: 2019-Q22
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Keyed false statement is biologically consistent with classic cortical-rotation perturbation logic."
+correct_answer_explanation: "The first rotation can establish dorsal-axis information; forcing an opposite rotation afterward does not simply erase the original dorsal specification. It can create competing or duplicated dorsalizing information, which explains why a duplicated anterior/dorsal outcome is plausible rather than simple cancellation."
+distractor_analysis:
+  A: "True. UV treatment can disrupt the microtubule-dependent movement needed after fertilization, producing axis-patterning defects."
+  B: "True. A second forced rotation in the opposite direction can create duplicated dorsal-axis signaling, consistent with a two-axis or two-headed outcome."
+  C: "True in the intended logic. Disrupting microtubules early interferes with normal dorsal determinant movement, causing abnormal axis patterning biased away from normal dorsal development."
+  D: "False. Opposite forced rotation is not best understood as canceling the first rotation; it can impose an additional axis-organizing cue."
+  E: "True. Surface-marker movement in a species without an obvious gray crescent would still be evidence that cortical rotation occurs."
+hint_ladder:
+  - "Ask what physical process moves dorsal determinants after fertilization."
+  - "Separate blocking rotation from adding a second, experimentally forced rotation."
+  - "If two rotations can specify two dorsal regions, the wrong statement is the one claiming simple cancellation."
+core_concepts:
+  - "Amphibian cortical rotation"
+  - "Microtubule-dependent dorsal determinant movement"
+  - "Embryonic axis specification"
+  - "Perturbation prediction in developmental biology"
+source_anchors:
+  campbell:
+    - "Animal development; amphibian fertilization and body-axis formation"
+misconception_tags:
+  - "Assuming opposite experimental perturbations always cancel exactly"
+  - "Treating dorsal-axis specification as reversible physical displacement only"
+  - "Forgetting that microtubules are required for cortical rotation"
+reasoning_pattern: "mechanism perturbation: predict developmental axis outcomes from physical or drug disruption of cortical rotation"
+generalization_note: "For embryo-patterning questions, identify the normal determinant movement, then ask whether the manipulation blocks it, redirects it, or creates an extra organizing signal."
+similar_questions:
+  - question_id: 2017-Q15
+    relationship: same_skill
+    reason: "Both require inferring a biological mechanism from experimental manipulations rather than recalling a single definition."
+mastery_checklist:
+  - "I can explain how cortical rotation contributes to dorsal-axis formation."
+  - "I can predict the effect of disrupting microtubules shortly after fertilization."
+  - "I can distinguish loss of axis information from duplicated or redirected axis information."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2021-Q24
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key matches standard immunology: clonal B-cell malignancy with aberrant marker expression and light-chain restriction."
+correct_answer_explanation: "A clonal B-cell cancer can retain B-cell markers while also showing aberrant expression of a marker usually associated with another lymphocyte lineage. Because the malignant cells descend from one rearranged B cell, their surface immunoglobulin light chain is restricted to one type rather than a mixed population."
+distractor_analysis:
+  A: "Wrong. Malignant lymphocytes do not lose all lineage markers, and clonal B cells usually show one light-chain type rather than neither."
+  B: "Wrong. A clonal B-cell population is not expected to show a normal mixture of both light-chain types, and CLL can aberrantly express CD5."
+  C: "Wrong. Diagnostic antibodies can bind patient-cell surface proteins; using artificial antibodies in flow cytometry is not inherently a false-positive artifact."
+  D: "Correct. It combines B-cell lineage markers, aberrant CD5 expression, and kappa-or-lambda restriction."
+  E: "Wrong. Sequencing can be useful, but surface-marker flow cytometry is a central diagnostic tool for this kind of malignancy."
+hint_ladder:
+  - "Focus on what clonality predicts about receptor diversity."
+  - "A cancer cell can keep lineage markers while gaining an abnormal marker pattern."
+  - "One clone of mature B cells should show one light-chain type, not a balanced mixture."
+core_concepts:
+  - "B-cell clonality"
+  - "Immunoglobulin light-chain restriction"
+  - "Flow cytometry surface-marker diagnosis"
+  - "Aberrant antigen expression in malignancy"
+source_anchors:
+  campbell:
+    - "Immune system; B-cell receptors and clonal selection"
+misconception_tags:
+  - "Thinking cancer cells must lose all normal identity markers"
+  - "Assuming B-cell tumors cannot express a T-cell-associated marker"
+  - "Confusing clonal light-chain restriction with normal polyclonal diversity"
+reasoning_pattern: "diagnostic marker interpretation: combine cell lineage, clonality, and aberrant expression to identify the most consistent phenotype"
+generalization_note: "When a question describes a clonal lymphoid malignancy, expect uniform receptor features from the founding cell plus possible abnormal marker co-expression."
+similar_questions:
+  - question_id: 2020-Q42
+    relationship: same_reasoning
+    reason: "Both turn on recognizing how a population-level pattern follows from an inherited or clonal source rather than from each individual cell or offspring independently."
+mastery_checklist:
+  - "I can explain why a clonal B-cell population shows light-chain restriction."
+  - "I can distinguish lineage markers from aberrantly expressed diagnostic markers."
+  - "I can justify why antibody-based surface-marker assays can diagnose cell populations."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2017-Q15
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key is consistent with isotope-tracing evidence for the source of released molecular oxygen."
+correct_answer_explanation: "When labeled water is supplied, the collected gas becomes labeled; when labeled carbon dioxide is supplied, the collected gas does not. That pattern supports the conclusion that the oxygen gas released during photosynthesis comes from water, while atoms from carbon dioxide end up in plant organic matter."
+distractor_analysis:
+  A: "Wrong. The dried tissue is labeled when carbon dioxide is labeled, not when water is labeled, so organic compounds are not shown to get their oxygen atoms from water in this setup."
+  B: "Wrong. The experiment tracks gas released during photosynthesis and plant tissue labeling; it does not directly establish the source of oxygen atoms in respiratory carbon dioxide."
+  C: "Wrong. Labeled carbon dioxide appears in both plant tissue and dried tissue, but the word 'only' overstates the conclusion because the setup does not fully partition all possible compounds or processes."
+  D: "Correct. The labeled water condition labels the released gas, showing that photosynthetic oxygen gas originates from water."
+  E: "Wrong. Labeled carbon dioxide does not label the collected oxygen gas."
+hint_ladder:
+  - "Track where the heavy oxygen label appears in each treatment."
+  - "The source that labels the collected gas is the source of released oxygen gas."
+  - "Water label appears in gas; carbon dioxide label appears in plant matter."
+core_concepts:
+  - "Photosynthetic oxygen source"
+  - "Isotope tracing"
+  - "Light reactions and water splitting"
+  - "Carbon fixation into organic molecules"
+source_anchors:
+  campbell:
+    - "Photosynthesis; light reactions and Calvin cycle"
+misconception_tags:
+  - "Assuming oxygen gas released by plants comes from carbon dioxide"
+  - "Ignoring the difference between wet tissue and dried organic matter"
+  - "Overgeneralizing beyond what isotope data directly show"
+reasoning_pattern: "isotope-tracing data interpretation: map labeled atoms from input molecules to measured output pools"
+generalization_note: "For tracer experiments, follow the label, not the familiar equation; the labeled product identifies the molecular source of that atom."
+similar_questions:
+  - question_id: 2019-Q22
+    relationship: same_skill
+    reason: "Both ask for a conclusion from experimental manipulation, requiring mechanism inference from altered conditions and outcomes."
+mastery_checklist:
+  - "I can state that photosynthetic O2 comes from water, not carbon dioxide."
+  - "I can use isotope enrichment patterns to infer molecular sources."
+  - "I can avoid conclusions not directly tested by the measured outputs."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2020-Q42
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key matches maternal-effect inheritance: offspring phenotype follows the mother's genotype, not the offspring's own genotype."
+correct_answer_explanation: "In maternal-effect inheritance, the phenotype of offspring is determined by the genotype of the mother through egg cytoplasm or maternal gene products. An F1 female from the stated cross has the genotype that produces dextral offspring, so crossing her to a sinistral male would not yield a 1:1 phenotypic ratio among immediate offspring."
+distractor_analysis:
+  A: "True. The cross pattern is characteristic of a maternal effect because the offspring phenotype reflects the maternal genotype."
+  B: "True. The F1 genotype reveals that the dextral allele is dominant, even though the phenotype can be delayed by maternal effect."
+  C: "False. An F1 female would produce offspring with the phenotype determined by her genotype, not a 1:1 split based on the offspring genotypes."
+  D: "True. The father can contribute alleles to offspring genotypes, but he does not determine the immediate offspring phenotype in a maternal-effect trait."
+  E: "True. In the F2 generation, one quarter of females are homozygous for the sinistral allele, and selfing those females would produce all sinistral immediate offspring."
+hint_ladder:
+  - "Do not score the offspring phenotype directly from the offspring genotype."
+  - "In a maternal effect, ask for the mother's genotype first."
+  - "The F1 female's genotype determines the phenotype of all her immediate offspring."
+core_concepts:
+  - "Maternal-effect inheritance"
+  - "Dominance versus phenotype timing"
+  - "Mendelian genotype ratios"
+  - "Parent-of-origin effects on offspring phenotype"
+source_anchors:
+  campbell:
+    - "Mendelian genetics; extensions of inheritance including maternal effect"
+misconception_tags:
+  - "Using ordinary Mendelian phenotypic ratios for a maternal-effect trait"
+  - "Confusing maternal genotype with maternal phenotype"
+  - "Assuming the father's phenotype affects immediate offspring phenotype"
+reasoning_pattern: "inheritance-model application: infer maternal-effect rules, then predict offspring phenotypes from the mother's genotype"
+generalization_note: "For maternal-effect problems, calculate genotypes normally, but assign each brood's phenotype from the mother's genotype rather than from each offspring's genotype."
+similar_questions:
+  - question_id: 2021-Q24
+    relationship: same_reasoning
+    reason: "Both require interpreting an observed population pattern from its source genotype or clone, rather than applying a surface-level mixed-population expectation."
+mastery_checklist:
+  - "I can distinguish maternal-effect inheritance from cytoplasmic inheritance and ordinary dominance."
+  - "I can predict offspring phenotypes from the mother's genotype."
+  - "I can explain why the father affects later genotypes but not the immediate phenotype."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: codex
+question_id: 2016-Q20
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key is straightforward: vitamins support metabolism but are not energy-yielding fuels."
+correct_answer_explanation: "Vitamins are organic micronutrients needed in small amounts for normal metabolism, often as coenzymes or regulatory molecules. They do not provide meaningful caloric energy the way carbohydrates, fats, and proteins do."
+distractor_analysis:
+  A: "Correct statement. Essential minerals cannot be synthesized by the body and must come from intake."
+  B: "Correct statement. Vitamins are organic compounds, unlike minerals, which are inorganic elements."
+  C: "Incorrect statement. Vitamins help metabolic processes but are not major energy sources."
+  D: "Correct statement. The listed elements are dietary minerals."
+  E: "Correct statement in the broad nutrition sense. Trace minerals are required in very small amounts and make up far less than a large fraction of body mass."
+hint_ladder:
+  - "Separate micronutrients from calorie-providing macronutrients."
+  - "Organic does not mean energy-yielding in nutrition."
+  - "The incorrect option treats vitamins like carbohydrates or fats."
+core_concepts:
+  - "Vitamins versus minerals"
+  - "Micronutrients"
+  - "Dietary energy sources"
+  - "Essential nutrients"
+source_anchors:
+  campbell:
+    - "Animal nutrition; essential nutrients, vitamins, and minerals"
+misconception_tags:
+  - "Thinking all nutrients supply energy"
+  - "Confusing vitamins with macronutrient fuels"
+  - "Confusing organic vitamins with inorganic minerals"
+reasoning_pattern: "definition discrimination: identify the nutrition statement that violates the distinction between micronutrient function and energy supply"
+generalization_note: "When nutrition questions contrast vitamins, minerals, and energy, remember that vitamins and minerals are required for function but calories come mainly from carbohydrates, lipids, and proteins."
+similar_questions:
+  - question_id: 2021-Q24
+    relationship: same_skill
+    reason: "Both test careful classification of biological categories and rejection of overbroad absolute claims."
+mastery_checklist:
+  - "I can define vitamins as organic micronutrients rather than fuels."
+  - "I can distinguish minerals from vitamins."
+  - "I can name the main nutrient classes that provide energy."
+uncertainties: []
+recommended_mastery_status: student_ready
