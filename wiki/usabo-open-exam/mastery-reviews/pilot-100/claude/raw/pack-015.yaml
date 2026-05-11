@@ -1,0 +1,215 @@
+---
+model_name: claude
+question_id: 2014-Q27
+student_use: mastery
+answer_check:
+  selected_answer: B+C
+  agrees_with_key: true
+  note: "Multi-answer scoring: bubble each TRUE statement. Key marks B and C TRUE; A and D FALSE."
+correct_answer_explanation: "J chain links IgA monomers into dimers and IgM monomers into pentamers for secretion. Without J chain: secreted IgA and IgM exist as monomers with fewer antigen-binding sites, lowering avidity (B TRUE). Membrane-bound B-cell receptors are monomeric and never require J chain, so BCR levels are unchanged (C TRUE). Other isotypes (IgG, IgD, IgE) and monomeric IgM/IgA still produced (A FALSE). IgG is a monomer; J chain irrelevant (D FALSE)."
+distractor_analysis:
+  A: "FALSE. J chain only required for polymeric IgA/IgM assembly. Heavy/light chain genes intact, so IgG, IgD, IgE, and monomeric IgM/IgA still produced."
+  B: "TRUE. Avidity = functional affinity from multivalent binding. Pentameric IgM has 10 binding sites, dimeric IgA has 4. Knockout collapses these to monomers with 2 sites each, dropping avidity."
+  C: "TRUE. Membrane-bound antibody = BCR, always a monomer anchored by transmembrane region. J chain is only added during secretory polymerization, so BCR expression and surface levels are unaffected."
+  D: "FALSE. IgG circulates as a monomer with no J chain involvement. Knockout has no direct effect on IgG secretion."
+hint_ladder:
+  - "What role does the J chain actually play — is it required for every antibody, or only specific isotypes in specific forms?"
+  - "Distinguish membrane-bound (BCR, monomeric) from secreted forms. Which isotypes are normally polymeric when secreted?"
+  - "If IgM secreted as monomer instead of pentamer, what happens to the number of antigen-binding sites per molecule — and what does that do to avidity?"
+core_concepts:
+  - "Antibody isotypes and their secreted oligomeric states (IgM pentamer, IgA dimer, IgG/IgD/IgE monomer)"
+  - "J chain function in polymeric immunoglobulin assembly"
+  - "BCR (membrane-bound antibody) is monomeric regardless of isotype"
+  - "Avidity vs affinity: multivalency increases functional binding strength"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Thinking J chain is required for all antibody production"
+  - "Confusing affinity (per-site) with avidity (multivalent total)"
+  - "Forgetting BCRs are monomeric membrane proteins"
+reasoning_pattern: "Knockout perturbation: identify the single molecular role of the missing gene, then propagate the consequence only to processes that depend on it."
+generalization_note: "For any 'gene X knockout' question, first state X's precise function, then check each listed phenotype: does that phenotype actually require X? Phenotypes downstream of X's specific role change; parallel pathways do not."
+similar_questions:
+  - question_id: 2017-Q09
+    relationship: same_reasoning
+    reason: "Both require tracing a specific molecular component (J chain / reverse transcriptase) to which downstream events depend on it and which do not."
+mastery_checklist:
+  - "Can state J chain's exact role in one sentence"
+  - "Can list which Ig isotypes are polymeric when secreted and which are monomeric"
+  - "Can explain why avidity drops when pentamer becomes monomer"
+  - "Knows BCRs are monomeric regardless of isotype class"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2017-Q09
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D is consistent with standard HIV virology."
+correct_answer_explanation: "HIV integrates as provirus into CD4+ T cell genome. Long-lived resting memory CD4+ T cells harbor latent provirus for years — this latent reservoir is why HIV cannot be cured by current antiretrovirals, which only block active replication."
+distractor_analysis:
+  A: "False. Envelope glycoproteins (gp120/gp41) are transmembrane proteins synthesized on rough ER ribosomes, glycosylated through ER/Golgi, then trafficked to plasma membrane for budding — not free cytosolic ribosomes."
+  B: "False. Reverse transcriptase is packaged inside the mature virion. It must act immediately on entry because the RNA genome cannot be translated into RT before RT itself is needed (chicken-and-egg). Capsid carries RT, integrase, and protease."
+  C: "False. Naked HIV RNA injected into a cell lacks RT and integrase. Without reverse transcription to dsDNA and integrase-mediated insertion, the RNA cannot become a provirus — it would be translated/degraded as ordinary RNA at best."
+  D: "True. Latent provirus in resting CD4+ memory T cells persists for years and is the basis of the latent reservoir problem."
+  E: "False. RT's high error rate drives antigenic variation in surface envelope proteins (gp120 especially), which antibodies actually see. The internal capsid (p24) is relatively conserved and is not the antibody-evasion target."
+hint_ladder:
+  - "Which HIV proteins must be carried inside the virion versus made later by the host cell?"
+  - "If you inject only the RNA genome into a cell, what enzymes would be missing that the virion normally supplies?"
+  - "Which HIV proteins do circulating antibodies actually see — internal capsid or surface envelope?"
+core_concepts:
+  - "HIV virion composition: RT, integrase, protease packaged inside capsid"
+  - "Retrovirus replication cycle: RNA → dsDNA via RT → integration via integrase → provirus"
+  - "Latent reservoir in resting memory CD4+ T cells"
+  - "Antigenic variation targets surface env, not internal capsid"
+  - "Membrane protein synthesis occurs on rough ER, not free cytosolic ribosomes"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Thinking RT is translated after entry"
+  - "Confusing internal capsid antigens with surface envelope antigens for antibody evasion"
+  - "Believing naked viral RNA alone can establish infection"
+reasoning_pattern: "Sequential dependency check: walk through the replication cycle step by step and identify which proteins must pre-exist (carried in virion) versus which can be made later."
+generalization_note: "For retrovirus or any virus life-cycle question, identify the bootstrapping problem: enzymes required before the genome can be translated must be packaged in the virion. Apply same logic to negative-sense RNA viruses (carry RdRp), retroviruses (carry RT), etc."
+similar_questions:
+  - question_id: 2014-Q27
+    relationship: same_reasoning
+    reason: "Both require pinpointing the precise molecular role of one component and judging which dependent steps fail when that component is absent or supplied separately."
+mastery_checklist:
+  - "Can list which enzymes HIV virions carry pre-packaged and why"
+  - "Knows latency site is resting memory CD4+ T cells"
+  - "Distinguishes env (variable, antibody target) from gag/capsid (conserved)"
+  - "Understands membrane glycoproteins go through ER, not free cytosol"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2008-Q31
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Catalase is the canonical biochemical marker for peroxisomes and glyoxysomes."
+correct_answer_explanation: "Peroxisomes and glyoxysomes both house oxidative reactions that generate H2O2 and use catalase to decompose it to water and O2. A catalase enzyme assay on the suspension confirms the presence of these organelles."
+distractor_analysis:
+  A: "Wrong. Succinate dehydrogenase is a mitochondrial inner-membrane enzyme of the TCA cycle / Complex II — a mitochondrial marker, not peroxisomal."
+  B: "Wrong. Nucleic acids would indicate nuclei, mitochondria, or chloroplasts (organelles with their own DNA/RNA). Peroxisomes/glyoxysomes lack DNA."
+  C: "Correct. Catalase is the diagnostic enzyme of both peroxisomes and glyoxysomes."
+  D: "Wrong. Peroxisomes and glyoxysomes are single-membrane organelles. Double-membrane structures would indicate mitochondria, chloroplasts, or nuclei."
+  E: "Wrong. Enzyme assays for organelle-specific markers are a routine and reliable confirmation method."
+hint_ladder:
+  - "What biochemical reaction is most characteristic of peroxisomes that distinguishes them from other organelles?"
+  - "Peroxisomes generate hydrogen peroxide during fatty acid β-oxidation — what enzyme detoxifies it?"
+  - "Are peroxisomes single- or double-membraned? Which choice would falsely identify mitochondria instead?"
+core_concepts:
+  - "Peroxisome and glyoxysome biology: single membrane, oxidative reactions, H2O2 generation"
+  - "Catalase as peroxisome/glyoxysome marker enzyme"
+  - "Organelle-specific marker enzymes (succinate dehydrogenase = mitochondria, etc.)"
+  - "Differential centrifugation principles and validation"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Treating peroxisomes as double-membrane organelles (confusing with mitochondria)"
+  - "Confusing peroxisomal catalase with mitochondrial succinate dehydrogenase as markers"
+reasoning_pattern: "Marker selection: match the diagnostic biomolecule to the organelle of interest while ruling out markers diagnostic of other organelles."
+generalization_note: "Any cell-fractionation purity question reduces to: name a molecule unique to target organelle. Build a marker table — catalase (peroxisome), SDH/cytochrome oxidase (mitochondria), Na+/K+ ATPase (plasma membrane), G6Pase (ER), galactosyl transferase (Golgi)."
+similar_questions: []
+mastery_checklist:
+  - "Knows catalase is the peroxisome marker and why (H2O2 detoxification)"
+  - "Can list at least three other organelle marker enzymes"
+  - "Knows peroxisomes/glyoxysomes are single-membrane"
+  - "Can explain why DNA content would not confirm peroxisome presence"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2020-Q14
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "D corresponds to TRUE statements I, II, III, V."
+correct_answer_explanation: "I, II, III, V are all true plant-hormone facts; IV is false because many plant hormones move cell-to-cell (e.g., polar auxin transport via PIN proteins) or as gases (ethylene), not exclusively through xylem/phloem."
+distractor_analysis:
+  A: "Wrong. Drops II, which is true — callus on cytokinin alone shows no organogenesis response without auxin co-treatment."
+  B: "Wrong. Includes IV (false: not all hormones travel via vascular tissue) and drops V."
+  C: "Wrong. Drops true statements I and II."
+  D: "Correct. I, II, III, V all true; IV correctly excluded."
+  E: "Wrong. Includes false statement IV."
+hint_ladder:
+  - "Which plant hormone is a gas, and does that fit 'travels via xylem or phloem'?"
+  - "Recall the auxin:cytokinin ratio in tissue culture — what does cytokinin alone produce on a callus?"
+  - "During cereal seed germination, what does the embryo release to trigger aleurone amylase secretion?"
+core_concepts:
+  - "Auxin: apical dominance (represses lateral buds), gravitropism via differential elongation"
+  - "Tissue culture: auxin:cytokinin ratio determines shoot vs root vs callus fate; cytokinin alone insufficient"
+  - "Gibberellin signaling in cereal germination: embryo GA → aleurone → α-amylase → starch hydrolysis"
+  - "Ethylene is a gas — moves by diffusion, not vasculature; auxin uses polar cell-to-cell transport"
+  - "ABA: water stress signal, closes stomata"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming all plant hormones move systemically through xylem/phloem"
+  - "Forgetting that callus needs both auxin and cytokinin for differentiation"
+  - "Confusing which hormone (GA, not auxin) triggers aleurone amylase release"
+reasoning_pattern: "Roman-numeral truth filtering: evaluate each statement independently against memorized hormone facts, then choose the option whose set exactly matches the TRUE subset."
+generalization_note: "For multi-statement plant-hormone Roman questions, anchor on a small set of canonical facts (auxin transport mode, GA/aleurone, ABA/water stress, ethylene/gas, cytokinin/auxin ratio in culture) and check each statement against them — one falsifying detail flips a whole statement."
+similar_questions: []
+mastery_checklist:
+  - "Knows polar auxin transport is cell-to-cell, not vascular"
+  - "Can describe GA → aleurone → α-amylase pathway in germination"
+  - "Knows ABA mediates water-stress responses including stomatal closure"
+  - "Recalls auxin:cytokinin ratio outcomes in tissue culture"
+  - "Knows ethylene moves as a gas"
+uncertainties:
+  - "Statement II hinges on the exact wording 'no response' — strictly, cytokinin alone may still trigger some cell division on certain explants; question expects the standard Campbell framing"
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2022-Q29
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Coffee group highest urine output, salt-solution group lowest."
+correct_answer_explanation: "Coffee delivers a water load plus caffeine, which acts as a diuretic (inhibits ADH action and increases GFR), producing the greatest urine volume. The hypertonic salt solution raises plasma osmolality, stimulating ADH release; the kidneys reabsorb water to dilute plasma, producing the least urine. Plain water sits between: it lowers plasma osmolality enough to suppress ADH but lacks the additional diuretic kick of caffeine."
+distractor_analysis:
+  A: "Wrong on the 'least' end. Plain water suppresses ADH and produces substantial urine, more than the salt group. Salt solution, not water, gives the lowest volume."
+  B: "Correct. Coffee = water load + caffeine diuresis → most. Salt solution → ADH-driven water retention → least."
+  C: "Wrong direction on both ends. Salt raises osmolality and triggers water retention (low urine), not high urine; water alone is not the lowest."
+  D: "Wrong direction. Salt solution does not maximize urine output; it minimizes it."
+  E: "Wrong. Tonicity differences drive measurably different ADH responses and urine volumes."
+hint_ladder:
+  - "What does plasma osmolality do to ADH secretion, and what does ADH do to urine volume?"
+  - "Caffeine has an additional pharmacological effect on the kidney beyond just adding water — what is it?"
+  - "Rank by ADH activity: which drink raises plasma osmolality (high ADH), which lowers it (low ADH), and which adds a diuretic on top of lowering it?"
+core_concepts:
+  - "Osmoreceptor → ADH → collecting duct aquaporin insertion → water reabsorption"
+  - "Hypertonic intake raises plasma osmolality, increases ADH, decreases urine output"
+  - "Hypotonic/water intake lowers plasma osmolality, suppresses ADH, increases urine output"
+  - "Caffeine: diuretic via ADH antagonism and increased GFR — adds to a water load"
+source_anchors:
+  vanders:
+    - pending
+  campbell:
+    - pending
+misconception_tags:
+  - "Believing salt intake causes increased urine output (confusing solute load with osmotic diuresis vs ADH-driven retention)"
+  - "Ignoring caffeine's diuretic effect and treating coffee as plain water"
+reasoning_pattern: "Perturbation prediction along the osmoreceptor-ADH-kidney axis: for each input, predict plasma osmolality change → ADH change → urine volume change, then add any pharmacological effects."
+generalization_note: "For any fluid-balance scenario, classify the input by tonicity relative to plasma (hypo/iso/hyper) and check for added pharmacology (caffeine, alcohol = diuretics; vasopressin analogs = antidiuretic). The ADH axis explains the baseline; drug effects shift the answer."
+similar_questions: []
+mastery_checklist:
+  - "Can state the ADH response to high vs low plasma osmolality"
+  - "Knows caffeine is a diuretic and why coffee > water for urine output"
+  - "Can predict urine concentration and volume from solute load"
+  - "Distinguishes osmotic diuresis (e.g., glucose, mannitol) from ADH-driven retention with salt"
+uncertainties:
+  - "At very high salt loads, eventual osmotic diuresis can raise urine output; question assumes physiological range and short timescale where ADH-driven retention dominates"
+recommended_mastery_status: student_ready
