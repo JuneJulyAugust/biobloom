@@ -10,33 +10,12 @@ This report summarizes model-produced mastery notes for the 100-question pilot u
 | --- | ---: | ---: | --- | --- |
 | Codex | 20 | 100 | None | Pass |
 | Gemini | 20 | 100 | None | Pass |
-| Claude | 17 | 85 | `pack-014`, `pack-015`, `pack-020` | Pass for present files |
+| Claude | 20 | 100 | None | Pass |
 
 Coverage by question:
 
-- 85 questions currently have three-model mastery notes.
-- 15 questions currently have Codex + Gemini only.
-- The 15 questions missing Claude are the questions contained in `pack-014`, `pack-015`, and `pack-020`.
-
-Missing-Claude question IDs:
-
-```text
-2015-Q20
-2016-Q16
-2016-Q38
-2020-Q26
-2024-Q38
-2014-Q27
-2017-Q09
-2008-Q31
-2020-Q14
-2022-Q29
-2009-Q45
-2011-Q04
-2010-Q25
-2004-Q21
-2010-Q49
-```
+- 100 questions currently have three-model mastery notes.
+- No pilot question is missing Codex, Gemini, or Claude output.
 
 ## Model Output Profile
 
@@ -56,10 +35,10 @@ Missing-Claude question IDs:
 
 ### Claude
 
-- `student_use`: 75 mastery, 8 calibration-only, 2 excluded across the 85 present documents.
-- `recommended_mastery_status`: 72 student-ready, 7 needs-human-review, 4 calibration-only, 2 excluded.
-- Similar-question links: 25 total links across 23 documents.
-- Pattern: strongest at flagging biological/key ambiguity, but currently incomplete because of usage limits.
+- `student_use`: 88 mastery, 10 calibration-only, 2 excluded.
+- `recommended_mastery_status`: 84 student-ready, 9 needs-human-review, 5 calibration-only, 2 excluded.
+- Similar-question links: 27 total links across 25 documents.
+- Pattern: strongest at flagging biological/key ambiguity.
 
 ## High-Risk Human Review Queue
 
@@ -68,15 +47,15 @@ These items should be reviewed before any student-ready consolidation. They eith
 | Question | Risk | Current model signal |
 | --- | --- | --- |
 | `2016-Q41` | Official key likely conflicts with neutral-theory math | Gemini and Claude say the mathematically correct comparison differs from the key; Codex follows key. |
-| `2009-Q45` | Conditional probability dispute | Codex and Gemini flag key concern; Claude is missing until `pack-020` backfill. |
+| `2009-Q45` | Conditional probability dispute | Codex and Gemini flag key concern; Claude now provides a third review in `pack-020`. |
 | `2010-Q35` | Multi-answer/key incompleteness | All models flag that the official key may omit an additional incorrect statement. |
 | `2019-Q05` | Pathway/figure-dependent biochemical interpretation | Codex follows key; Gemini disputes; Claude flags uncertainty. |
 | `2010-Q44` | Polygenic calculation disagreement | Codex follows key, Claude disputes, Gemini follows key; requires manual recalculation. |
 | `2018-Q11` | Plant hormone receptor logic ambiguity | Models keep it calibration-only or excluded because canonical ethylene signaling may conflict with keyed logic. |
 | `2021-Q36` | Tetrad wording/interpretation risk | Models flag wording as difficult or image-dependent; keep human review before student-ready. |
 | `2013-Q10` | Growth-efficiency biology/key concern | Models accept the key only cautiously; biology is debatable. |
-| `2016-Q16` | Image-dependent plant anatomy | Codex requires image-level verification; Claude missing until `pack-014` backfill. |
-| `2024-Q38` | Image-dependent pedigree probability | Codex requires image-level verification; Claude missing until `pack-015` backfill. |
+| `2016-Q16` | Image-dependent plant anatomy | Codex requires image-level verification; Claude now provides a third review in `pack-014`. |
+| `2024-Q38` | Image-dependent pedigree probability | Codex requires image-level verification; Claude now provides a third review in `pack-014`. |
 
 ## Selected-Answer Disagreement Review
 
@@ -101,38 +80,9 @@ Recommended consolidation rule:
 - Require human review before showing a link to Cindy.
 - Keep the relationship label only when the reason clearly distinguishes `same_concept`, `same_reasoning`, `same_skill`, `same_misconception`, or `same_archetype`.
 
-## Backfill Plan
+## Validation Command
 
-Claude still needs:
-
-```text
-pack-014
-pack-015
-pack-020
-```
-
-Claude account limit blocked these packs on 2026-05-11. Retry after the reset window with:
-
-```bash
-.venv/bin/python - <<'PY'
-from biobloom.model_review_runner import run_prompt_pack
-
-for pack in ["014", "015", "020"]:
-    result = run_prompt_pack(
-        prompt_path=f"wiki/usabo-open-exam/mastery-reviews/pilot-100/prompts/pack-{pack}.md",
-        batch_root="wiki/usabo-open-exam/mastery-reviews/pilot-100",
-        model="claude",
-        provider_models=["opus"],
-        max_attempts=1,
-        retry_seconds=0,
-        skip_existing=False,
-        disable_agent_plugins=False,
-    )
-    print(result)
-PY
-```
-
-Then validate all Claude files:
+Validate all Claude files:
 
 ```bash
 .venv/bin/python - <<'PY'
@@ -149,7 +99,7 @@ PY
 
 ## Next Implementation Step
 
-After Claude backfill completes, build a consolidation report that compares model notes per question and emits:
+Build a consolidation report that compares model notes per question and emits:
 
 - answer-key safety status,
 - best correct-answer explanation,
