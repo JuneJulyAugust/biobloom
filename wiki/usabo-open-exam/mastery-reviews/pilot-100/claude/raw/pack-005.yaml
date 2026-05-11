@@ -1,0 +1,196 @@
+---
+model_name: claude
+question_id: 2021-Q02
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches; cellular extract retains Borgin signal, ruling out degradation/transcriptional loss."
+correct_answer_explanation: "Western blot on cellular extracts shows Borgin still present in RNF-treated cells, yet production (secretion) is reduced. ER retention by an RNF-Borgin complex keeps Borgin intracellular and prevents export, consistent with both observations."
+distractor_analysis:
+  A: "Proteasomal targeting would degrade Borgin, lowering the cellular band — inconsistent with blot."
+  B: "Transcriptional block lowers Borgin mRNA and protein in cell extract — inconsistent with retained band."
+  C: "Lysosomal vesicle targeting degrades Borgin, again lowering cellular signal."
+  D: "ER lumen sequestration blocks secretion while protein remains intracellular — fits blot plus reduced secretion."
+  E: "Mitochondrial-membrane killing would eliminate producing cells, ablating signal entirely."
+hint_ladder:
+  - "Where is the blot sampling Borgin: inside cells or outside?"
+  - "If cellular Borgin is unchanged but secreted Borgin drops, what compartment problem fits?"
+  - "Pick mechanism that traps Borgin pre-secretion without degrading it."
+core_concepts:
+  - "Secretory pathway: ER → Golgi → vesicle → extracellular"
+  - "Difference between protein production, degradation, and retention"
+  - "Western blot reads steady-state protein in the sampled fraction"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing 'reduced production' with reduced cellular protein level"
+  - "Treating any 'reduces protein' drug as a degrader"
+reasoning_pattern: "Compartment-aware perturbation: match observed steady-state pool to a mechanism that lowers the unsampled pool while preserving the sampled pool."
+generalization_note: "When a drug reduces a secreted/exported product but the intracellular blot is unchanged, suspect a trafficking/retention block rather than degradation or transcription."
+similar_questions:
+  - question_id: 2024-Q02
+    relationship: same_archetype
+    reason: "Both use Western blot evidence to infer protein-level mechanism, requiring careful read of what the blot does and doesn't show."
+mastery_checklist:
+  - "Can name compartment sampled by blot"
+  - "Can rule out degradation/transcription mechanisms from band presence"
+  - "Can articulate ER retention as a secretion block"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2021-Q35
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C (III, IV) matches Roman-statement evaluation."
+correct_answer_explanation: "III is read directly from Fig 1 (EVC2 has the most extreme chimp/human ASE ratio among skeleton genes). IV is read from Fig 2: Gli1 induction by Shh is amplified when Dox induces Evc2, so Evc2 promotes Shh→Gli1 signaling. I, II, V are unsupported."
+distractor_analysis:
+  A: "Includes I and II. I is false — alleles in a hybrid share one cellular environment. II is false — cis-regulatory divergence also produces ASE."
+  B: "Adds II (false, ignores cis-regulation) to the correct III, IV."
+  C: "III and IV only — matches what figures actually support."
+  D: "Adds I (wrong environment claim) and V (no feedback data shown)."
+  E: "Adds V — figures show no Gli1→Evc2 feedback, only Dox→Evc2→Gli1."
+hint_ladder:
+  - "For each Roman statement, ask which figure (or neither) it relies on."
+  - "Hybrid cells share cytoplasm — what does that imply about 'environment' and trans factors?"
+  - "Fig 2 is dose-response; look at Gli1 response to Shh at low vs high Dox to decide IV and V."
+core_concepts:
+  - "Allele-specific expression in interspecies hybrids isolates cis-regulatory differences"
+  - "Shh→Gli1 signaling and Evc2 as a ciliary modulator"
+  - "Reading multi-panel perturbation figures"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming ASE in hybrids reflects trans/epigenetic differences (ignores cis)"
+  - "Inferring feedback from a single direction of perturbation"
+reasoning_pattern: "Roman-statement triage: map each claim to the specific figure feature that would prove or disprove it; reject claims with no supporting panel."
+generalization_note: "For multi-figure 'choose ALL true' items, evaluate each Roman independently against one specific panel before combining; suspect any claim that requires a panel not shown (e.g., feedback)."
+similar_questions:
+  - question_id: 2021-Q02
+    relationship: same_reasoning
+    reason: "Both demand mapping a perturbation/signal mechanism onto a specific experimental readout rather than naming the topic."
+mastery_checklist:
+  - "Can state why cis-regulatory differences explain ASE in hybrids"
+  - "Can identify which panel supports IV and which would be needed for V"
+  - "Can rule out 'differential environment' across alleles in one cell"
+uncertainties:
+  - "Exact magnitude ordering in Fig 1 depends on figure; assuming EVC2 bar is the most extreme."
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2023-Q20
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Aortic valve opens during ventricular systole; key A correct."
+correct_answer_explanation: "Aortic valve opens when left ventricular pressure exceeds aortic pressure, which is ventricular systole. Blood ejects into aorta only during this phase."
+distractor_analysis:
+  A: "Systole — correct; ventricular contraction drives flow through open aortic valve."
+  B: "Diastole — ventricle relaxes/fills; aortic valve is closed."
+  C: "Relaxation — synonym for diastole at ventricular level; valve closed."
+  D: "Continuously — flow is pulsatile; aortic valve closes each diastole."
+  E: "No flow — contradicts normal circulation in either patient."
+hint_ladder:
+  - "When is the aortic valve open?"
+  - "Open valve requires ventricular pressure > aortic pressure."
+  - "That pressure crossover defines which phase of the cardiac cycle?"
+core_concepts:
+  - "Cardiac cycle phases: systole vs diastole"
+  - "Valve timing driven by pressure gradients"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Treating aortic flow as continuous because aortic pressure never reaches zero"
+reasoning_pattern: "Direct recall of valve-phase mapping in the cardiac cycle."
+generalization_note: "For any 'when does flow through valve X occur' question, ask which chamber is contracting and whether that drives pressure above the downstream chamber."
+similar_questions: []
+mastery_checklist:
+  - "Can state pressure condition that opens aortic valve"
+  - "Can map each valve (mitral, aortic, tricuspid, pulmonary) to its open phase"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2024-Q02
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Multiple subunits explain band at unexpected MW on denaturing Western."
+correct_answer_explanation: "Western blot uses SDS-PAGE, which denatures and dissociates non-covalently bound subunits. A 60 kDa native protein composed of smaller subunits would migrate as bands at the subunit MW(s), not at 60 kDa. The observed deviation from 60 kDa fits subunit composition."
+distractor_analysis:
+  A: "Nonspecific secondary antibody usually gives diffuse background, not a defined wrong-MW band; secondary doesn't choose protein identity."
+  B: "Nonspecific primary could blot wrong protein, but the key word 'could' competes with C; C is the cleaner mechanism that explains a predictable shift below 60 kDa and is the keyed answer."
+  C: "Subunit dissociation under SDS reveals lower-MW bands — matches expected pattern."
+  D: "Failure to block produces high background, not a band at the wrong MW."
+  E: "Insufficient transfer reduces signal intensity, not band position."
+hint_ladder:
+  - "What does SDS do to quaternary structure?"
+  - "If a 60 kDa complex falls apart on the gel, where do its pieces run?"
+  - "Pick the mechanism that predicts a defined band away from 60 kDa, not just background."
+core_concepts:
+  - "SDS-PAGE denaturation and subunit dissociation"
+  - "Distinguishing band position artifacts from band intensity artifacts"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Blaming nonspecific antibody for any unexpected band"
+  - "Conflating block/transfer issues (intensity) with MW shifts (position)"
+reasoning_pattern: "Match each Western-blot pathology to whether it perturbs band position vs band intensity vs background."
+generalization_note: "For Western anomalies, first classify the symptom (wrong MW vs background vs faint signal); only mechanisms that fit the symptom class are candidates."
+similar_questions:
+  - question_id: 2021-Q02
+    relationship: same_archetype
+    reason: "Both require reading Western evidence to infer a protein-handling mechanism rather than recalling a fact."
+mastery_checklist:
+  - "Can explain why SDS-PAGE separates subunits"
+  - "Can list which blot pathologies shift band MW vs intensity vs background"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2024-Q11
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Submerged 'floater' shows ethylene-driven elongation beyond gibberellin/IAA baseline."
+correct_answer_explanation: "When a stem is submerged, ethylene gas cannot diffuse away and accumulates in tissue. In aquatic/semi-aquatic plants (e.g., deepwater rice), trapped ethylene amplifies internode elongation, often by enhancing gibberellin responsiveness. The hormone directly responsible for floater's extra growth versus diver is ethylene, matching image E."
+distractor_analysis:
+  A: "Image A with 'none' denies any growth difference — contradicts the submerged-elongation response."
+  B: "Abscisic acid generally inhibits growth; doesn't explain enhanced elongation."
+  C: "Same ABA issue; ABA promotes dormancy/closure, not stem elongation."
+  D: "Ethylene is the right hormone but image D misrepresents the growth pattern."
+  E: "Image E plus ethylene matches submergence-trapped ethylene driving elongation."
+hint_ladder:
+  - "What changes when a stem sits underwater versus in air?"
+  - "Which gaseous hormone cannot escape submerged tissue?"
+  - "Link trapped ethylene to enhanced internode elongation in aquatic plants."
+core_concepts:
+  - "Ethylene as a gaseous hormone and submergence response"
+  - "Hormone interactions: ethylene amplifying gibberellin-driven elongation"
+  - "Auxin (IAA) transport and stem growth baseline"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming ABA controls all stress-related growth changes"
+  - "Treating ethylene only as a ripening/abscission hormone, ignoring elongation in aquatic plants"
+reasoning_pattern: "Environmental-perturbation prediction: identify which hormone's diffusion or accumulation changes under the new condition, then predict the morphological consequence."
+generalization_note: "Whenever a plant is placed in a condition that traps a gas or blocks transport, ask which hormone's local concentration shifts and what tissue response it triggers."
+similar_questions: []
+mastery_checklist:
+  - "Can name ethylene as the submergence-trapped hormone"
+  - "Can describe ethylene-gibberellin synergy in aquatic stem elongation"
+  - "Can distinguish ABA, ethylene, IAA, gibberellin roles in stem growth"
+uncertainties:
+  - "Exact image-letter mapping not visible to reviewer; relying on key E."
+recommended_mastery_status: student_ready

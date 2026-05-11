@@ -1,0 +1,195 @@
+---
+model_name: claude
+question_id: 2005-Q07
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Matches official key E; biology sound."
+correct_answer_explanation: "Modern Earth atmosphere rich in O2. Free oxygen oxidizes organic precursors and prevents accumulation of reduced complex molecules needed for abiogenesis. Prebiotic Earth had reducing or neutral atmosphere allowing polymerization."
+distractor_analysis:
+  A: "Wrong. Molten surfaces not the standard requirement; Miller-Urey style abiogenesis needs reducing atmosphere plus energy, not lava. Misstates the chemistry."
+  B: "Wrong. Habitat saturation argument is ecological, not chemical. Even empty niches would not allow abiotic synthesis under oxidizing atmosphere."
+  C: "Wrong. Visible light flux roughly comparable; UV flux was higher in past due to no ozone, but visible-light decrease is not the limiting factor."
+  D: "Wrong. Lightning still abundant. Energy availability is not the bottleneck; redox chemistry of atmosphere is."
+  E: "Correct. Oxidizing O2-rich atmosphere prevents spontaneous formation and accumulation of reduced organics; also any organics formed get rapidly consumed by extant life."
+hint_ladder:
+  - "Compare composition of prebiotic atmosphere to today's."
+  - "What property of O2 makes it hostile to building up reduced organic molecules?"
+  - "Modern atmosphere is oxidizing; abiotic synthesis required reducing conditions."
+core_concepts:
+  - "Reducing vs oxidizing prebiotic atmosphere"
+  - "Miller-Urey synthesis requirements"
+  - "Why free O2 blocks accumulation of organics"
+source_anchors:
+  campbell:
+    - "Origin of life chapter, early Earth atmosphere"
+misconception_tags:
+  - "Belief that lightning or energy is the limiting factor"
+  - "Confusing ecological saturation with chemical conditions"
+reasoning_pattern: "Recall of the redox-state argument: identify which environmental variable changed between prebiotic and modern Earth that blocks abiotic chemistry."
+generalization_note: "When a question asks why a historical process no longer occurs, look for a changed environmental boundary condition (atmospheric composition, temperature, biota presence) rather than a change in the underlying physics."
+similar_questions: []
+mastery_checklist:
+  - "Can state that early atmosphere was reducing/neutral, modern is oxidizing"
+  - "Can explain why O2 prevents accumulation of complex organics"
+  - "Can rule out the lightning, habitat, and visible-light distractors"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2006-Q02
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Matches official key A."
+correct_answer_explanation: "Ribose carries 2'-OH group. At physiological pH the 2'-OH attacks adjacent phosphodiester bond, causing intramolecular cleavage. DNA's 2'-deoxyribose lacks this group, so DNA backbone resists hydrolysis."
+distractor_analysis:
+  A: "Correct. 2'-OH on ribose enables base-catalyzed self-cleavage of phosphodiester backbone."
+  B: "Wrong. RNA is often folded/structured, not strictly linear; and linearity does not determine chemical stability."
+  C: "Wrong. U vs T differs only by a methyl group on the base, not on the sugar-phosphate backbone where hydrolysis happens."
+  D: "Wrong. Single-strandedness affects nuclease access and secondary structure but is not the intrinsic chemical reason; even dsRNA is less stable than dsDNA due to 2'-OH."
+  E: "Wrong. RNases are abundant but the question specifies isolated RNA at physiological pH — intrinsic chemistry, not enzymes."
+hint_ladder:
+  - "Compare sugars in RNA vs DNA at the 2' position."
+  - "What functional group on ribose can attack the phosphate backbone?"
+  - "2'-OH attacks neighboring phosphodiester — intramolecular transesterification cleaves backbone."
+core_concepts:
+  - "Ribose 2'-OH vs deoxyribose 2'-H"
+  - "Base-catalyzed RNA hydrolysis mechanism"
+  - "Phosphodiester backbone chemistry"
+source_anchors:
+  campbell:
+    - "Nucleic acid structure chapter"
+  alberts:
+    - "DNA and RNA chemistry"
+misconception_tags:
+  - "Attributing RNA instability to single-strandedness"
+  - "Attributing instability to U vs T base difference"
+  - "Conflating RNase digestion with intrinsic chemical instability"
+reasoning_pattern: "Map a macroscopic property (instability) to the smallest molecular difference between two related polymers."
+generalization_note: "When comparing stability of two biopolymers, look for the chemically reactive group present in one and absent in the other; for RNA vs DNA this is always the 2'-OH."
+similar_questions: []
+mastery_checklist:
+  - "Can draw 2'-OH attacking phosphodiester bond"
+  - "Can explain why dsRNA is still less stable than dsDNA"
+  - "Can distinguish intrinsic chemistry from enzymatic degradation"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2006-Q24
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Matches official key B."
+correct_answer_explanation: "Circadian clock is endogenous with free-running period close to but not exactly 24 hours (in mouse, slightly under 24 h). Light is the zeitgeber that entrains the clock to environmental 24-h cycle. In constant darkness, no entrainment cue, so clock runs at its intrinsic period (~23.5 h), shortening the cycle."
+distractor_analysis:
+  A: "Wrong. Removing light does not induce mutations in clock genes (per2, bmal1, etc.); the clock machinery is intact."
+  B: "Correct. Endogenous clock has free-running period <24 h in mice; light pulses normally reset it daily. Without light cue, it runs at its intrinsic shorter period."
+  C: "Wrong. Circannual rhythms operate over year-long scales (e.g., hibernation, reproduction), irrelevant to daily activity cycle change."
+  D: "Wrong. Melatonin is output of clock, not its pacemaker; constant darkness would actually shift melatonin pattern, not 'over-secrete' it as cause of period shortening."
+  E: "Wrong. SCN drives the rhythm; darkness reduces, not over-stimulates, photic input to SCN via retinohypothalamic tract."
+hint_ladder:
+  - "Is the circadian clock learned from the environment or built-in?"
+  - "What does 'free-running period' mean for a clock without light cues?"
+  - "Endogenous mouse period is just under 24 h; without daily light reset, you see the true intrinsic period."
+core_concepts:
+  - "Endogenous circadian rhythm vs entrained rhythm"
+  - "Zeitgeber (light) entrainment"
+  - "Free-running period in constant darkness"
+  - "SCN as master pacemaker; melatonin as output"
+source_anchors:
+  campbell:
+    - "Animal behavior chapter; biological rhythms"
+  vanders:
+    - "Circadian rhythms and SCN"
+misconception_tags:
+  - "Thinking circadian rhythm is purely externally driven"
+  - "Confusing melatonin as cause vs output of clock"
+  - "Conflating circannual with circadian"
+reasoning_pattern: "Perturbation prediction: remove an input (light) from a regulated system and predict that the system reverts to its intrinsic uncorrected behavior."
+generalization_note: "When an organism shows period drift after removing an environmental cue, infer endogenous oscillator plus entrainment cue. Direction of drift reveals whether intrinsic period is shorter or longer than environmental cycle."
+similar_questions: []
+mastery_checklist:
+  - "Can define free-running period and zeitgeber"
+  - "Can predict drift direction given intrinsic period"
+  - "Can place SCN and melatonin in the correct causal order"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2007-Q14
+student_use: excluded
+answer_check:
+  selected_answer: none
+  agrees_with_key: uncertain
+  note: "Official record disregarded this item; do not anchor mastery on it."
+correct_answer_explanation: "Item disregarded by official scoring. Not safe as mastery anchor. Pedigree-mode reasoning generally requires checking each mode against affected/unaffected pattern, sex distribution, and required carrier states."
+distractor_analysis:
+  A: "Excluded — disregarded item; analysis not asserted."
+  B: "Excluded — disregarded item; analysis not asserted."
+  C: "Excluded — disregarded item; analysis not asserted."
+  D: "Excluded — disregarded item; analysis not asserted."
+  E: "Excluded — disregarded item; analysis not asserted."
+hint_ladder:
+  - "Item disregarded; no hints provided."
+core_concepts:
+  - "Pedigree mode-of-inheritance exclusion (general skill, not anchored on this item)"
+source_anchors:
+  campbell:
+    - "Mendelian genetics, pedigrees"
+misconception_tags: []
+reasoning_pattern: "Not anchored — item excluded."
+generalization_note: "Use unaffected-parents-with-affected-child to rule in recessive; use affected-father-to-all-daughters pattern to test X-linked dominant; etc. Apply on a clean retained pedigree question instead."
+similar_questions: []
+mastery_checklist:
+  - "Do not use this item for mastery"
+uncertainties:
+  - "Official disregard rationale not stated in record; biology validity unverified"
+recommended_mastery_status: excluded
+---
+model_name: claude
+question_id: 2008-Q44
+student_use: calibration_only
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Official key is 'B OR E' (or_answer status). B is the biologically clean anchor; E folds in geographic overlap which is not required by the biological species concept."
+correct_answer_explanation: "Biological species concept defines species as reproductively isolated groups. Subspecies/strains within one species can still interbreed and produce fertile offspring. Therefore producing fertile offspring with S. geminata classifies the purple ants as a subspecies, not a new species. Choice B captures this cleanly. Choice E adds sympatric range (D), which is not necessary — geographic overlap is not part of the biological species definition, though officially also accepted."
+distractor_analysis:
+  A: "Wrong. Similar DNA polymerase sequence is shared broadly across taxa and does not address reproductive isolation."
+  B: "Correct (clean anchor). Fertile hybrid offspring violates reproductive isolation, so populations are conspecific — subspecies status."
+  C: "Wrong. Ribosomal subunit size is conserved across most eukaryotes; not a species-level discriminator."
+  D: "Wrong. Sympatric distribution alone does not establish conspecificity; many distinct species share habitat."
+  E: "Officially also accepted but biologically weaker. Requiring both fertile offspring (B) AND sympatry (D) overconstrains the biological species concept, which needs only reproductive compatibility."
+hint_ladder:
+  - "What is the operational definition of a biological species?"
+  - "Which of these traits actually tests reproductive isolation?"
+  - "Producing fertile offspring with the known species means they are not reproductively isolated — same species, different subspecies."
+core_concepts:
+  - "Biological species concept"
+  - "Reproductive isolation vs morphological similarity"
+  - "Subspecies vs species distinction"
+source_anchors:
+  campbell:
+    - "Speciation chapter, species concepts"
+misconception_tags:
+  - "Treating molecular similarity as species-level evidence"
+  - "Treating geographic overlap as required for conspecificity"
+reasoning_pattern: "Apply the defining criterion of the biological species concept (fertile hybrid offspring → same species) and reject distractors that test irrelevant similarity."
+generalization_note: "For species-definition questions, anchor on reproductive isolation; range, morphology, and molecular similarity are secondary and frequently distractor-bait."
+similar_questions:
+  - question_id: 2005-Q07
+    relationship: same_skill
+    reason: "Both are short-stem recall items testing a single defining concept (origin-of-life redox state; biological species concept)."
+mastery_checklist:
+  - "Can state biological species concept in one sentence"
+  - "Can explain why fertile offspring implies conspecificity"
+  - "Can reject DNA pol/ribosome/habitat distractors"
+  - "Aware that official key accepts E; understands why B is the cleaner answer"
+uncertainties:
+  - "Official OR-answer acceptance of E suggests the writers permitted sympatry as a co-criterion; for strict BSC, B alone suffices."
+recommended_mastery_status: calibration_only

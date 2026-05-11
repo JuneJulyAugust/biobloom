@@ -1,0 +1,200 @@
+---
+model_name: claude
+question_id: 2009-Q21
+student_use: mastery
+answer_check:
+  selected_answer: A or B
+  agrees_with_key: true
+  note: "Official key accepts A OR B; choice depends on whether shown DNA is template or coding strand."
+correct_answer_explanation: "miRNA is RNA, so any T in the DNA template maps to U in the transcript. If ATTCGCTAGACC is the template strand, the transcript is its antiparallel complement with U for T = UAAGCGAUCUGG (A). If ATTCGCTAGACC is the coding/sense strand, the transcript matches it with U for T = AUUCGCUAGACC (B). The stem does not specify which strand, so both A and B are accepted."
+distractor_analysis:
+  A: "Correct under template-strand reading: complementary base-pair the DNA, then write 5'→3' as RNA with U replacing T."
+  B: "Correct under coding-strand reading: RNA matches the coding strand sequence with U substituted for T."
+  C: "Wrong polymer. Has T, not U, so it is DNA, not RNA. Cannot be miRNA."
+  D: "Identical to the original DNA strand. Same defect — contains T, not U."
+  E: "Wrong because at least one of A or B is correct depending on strand convention."
+hint_ladder:
+  - "miRNA is RNA. What single nucleotide identity changes from DNA to RNA?"
+  - "Decide what role the given DNA strand plays. Template strand → transcript is antiparallel complement. Coding strand → transcript matches it."
+  - "Try both readings: complement-and-flip with U for T, vs. straight copy with U for T. Compare against the choices."
+core_concepts:
+  - "DNA → RNA transcription rules (U replaces T)"
+  - "Template vs. coding strand convention"
+  - "Antiparallel base pairing"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Treating any DNA→RNA conversion as a literal copy without complementation"
+  - "Forgetting U replaces T when transcribing"
+  - "Assuming a DNA strand shown without label is always the template"
+reasoning_pattern: "Apply transcription base-pairing rules under an unstated strand convention; recognize when the question is ambiguous and both readings yield valid answers."
+generalization_note: "Whenever a stem gives 'a DNA strand' without labeling template vs. coding, compute both: the matching RNA (coding read) and the complementary RNA (template read). If both appear as choices, the item likely accepts either or expects you to disambiguate from context."
+similar_questions: []
+mastery_checklist:
+  - "I can transcribe a labeled template strand into mRNA in the correct 5'→3' direction."
+  - "I can transcribe a labeled coding strand into mRNA by simple T→U substitution."
+  - "I notice when a question omits the strand label and flag the ambiguity."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2010-Q01
+student_use: mastery
+answer_check:
+  selected_answer: C and E
+  agrees_with_key: true
+  note: "Multi-answer key C+E."
+correct_answer_explanation: "Both protein and nucleic-acid polymers contain nitrogen — proteins via the amino group and side chains, nucleic acids via the nitrogenous bases (C). Both are also synthesized from preexisting templates: proteins from mRNA on the ribosome, nucleic acids from a DNA or RNA template by polymerases (E)."
+distractor_analysis:
+  A: "Wrong. Only the nucleic-acid backbone has phosphate groups. Polypeptide backbones contain no phosphate."
+  B: "Wrong. Peptide bonds form only between amino acids. Nucleotides are joined by phosphodiester bonds."
+  C: "Correct. Amino acids carry an amino nitrogen (and sometimes side-chain N). Nucleotides carry nitrogenous bases."
+  D: "Wrong. Trypsin cleaves peptide bonds at the C-side of lysine/arginine. It does not act on nucleic acids."
+  E: "Correct. Both classes are template-directed: nucleic acids by base pairing, proteins by codon-anticodon reading of mRNA."
+hint_ladder:
+  - "Audit each option by asking whether it is true for proteins, for nucleic acids, or for both."
+  - "Backbone chemistry differs: phosphodiester vs. peptide. Eliminate the choices that confuse the two."
+  - "Beyond chemistry, think about how each polymer is built — both require a template."
+core_concepts:
+  - "Polypeptide vs. polynucleotide backbone chemistry"
+  - "Nitrogen atoms in amino acids and nitrogenous bases"
+  - "Template-directed biosynthesis (replication, transcription, translation)"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Conflating peptide bonds with phosphodiester bonds"
+  - "Forgetting that translation also uses a template (mRNA)"
+  - "Thinking trypsin is a generic 'polymer' enzyme"
+reasoning_pattern: "Cross-class comparison: for each property, test it independently against both polymer classes and keep only properties that hold for both."
+generalization_note: "For 'select all that apply' polymer-comparison items, build a small truth table (property × polymer class). A choice survives only if it is true in every column."
+similar_questions: []
+mastery_checklist:
+  - "I can name the bond type and backbone chemistry for proteins and nucleic acids."
+  - "I can list where nitrogen sits in each polymer."
+  - "I can state which enzyme classes act on which polymer."
+  - "I can explain that both protein and nucleic-acid synthesis are template-directed."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2011-Q08
+student_use: excluded
+answer_check:
+  selected_answer: none
+  agrees_with_key: uncertain
+  note: "Item officially disregarded — two options (C and D) are both factually wrong descriptions of a chloroplast, so the 'does not apply' stem has no unique answer."
+correct_answer_explanation: "The item asks which statement does NOT apply to the chloroplast. Both C and D are incorrect descriptions of chloroplast structure: cristae are mitochondrial inner-membrane folds, not chloroplast features (C); and chloroplasts have two bounding membranes, not one, and the stroma (the choice writes 'stoma') is not a membrane fold (D). Because two options each satisfy the negation, the question lacks a single defensible key and was disregarded."
+distractor_analysis:
+  A: "Applies to chloroplast. It does contain chlorophyll and the photosynthetic enzyme machinery."
+  B: "Applies to chloroplast. Thylakoids are stacked into grana inside the chloroplast."
+  C: "Does NOT apply. Cristae are folds of the mitochondrial inner membrane, not the chloroplast inner membrane."
+  D: "Does NOT apply. Chloroplasts are bound by two membranes, not one. 'Stoma' here is also a misuse — stomata are leaf pores; the chloroplast interior is the stroma, which is not a membrane fold."
+  E: "Applies to chloroplast. Endosymbiotic origin from a cyanobacterial ancestor is the standard view."
+hint_ladder:
+  - "Recall the membrane architecture of a chloroplast — how many bounding membranes, and what is inside?"
+  - "Distinguish chloroplast vocabulary (thylakoid, granum, stroma) from mitochondrial vocabulary (cristae, matrix)."
+  - "Check each option against the chloroplast definition; flag any that describe a different organelle."
+core_concepts:
+  - "Chloroplast double-membrane and thylakoid/grana/stroma architecture"
+  - "Mitochondrial vs. chloroplast vocabulary"
+  - "Endosymbiotic theory"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing cristae (mitochondrial) with thylakoids (chloroplast)"
+  - "Confusing 'stroma' (chloroplast fluid) with 'stomata' (leaf pores)"
+  - "Forgetting chloroplasts have two bounding membranes"
+reasoning_pattern: "Negation screen against organelle vocabulary; eliminate true descriptors and inspect each surviving option for organelle confusion."
+generalization_note: "When a stem asks 'which does NOT apply' and you find two clearly wrong options, the item itself is broken — note the duplicate-key problem rather than forcing a single pick."
+similar_questions: []
+mastery_checklist:
+  - "I can label chloroplast vs. mitochondrial substructures by name without swapping them."
+  - "I know the chloroplast has two bounding membranes plus an internal thylakoid system."
+  - "I can recognize when a 'NOT' question has more than one true negation and is therefore defective."
+uncertainties:
+  - "Whether the official source intended C or D as the keyed answer before disregarding it."
+recommended_mastery_status: excluded
+---
+model_name: claude
+question_id: 2013-Q33
+student_use: calibration_only
+answer_check:
+  selected_answer: C
+  agrees_with_key: uncertain
+  note: "Local answer key missing. Best-supported answer is C (classical conditioning); do not promote to student_ready until the official key is recorded."
+correct_answer_explanation: "Ozzie has learned that a previously neutral stimulus (the clink of dry food on the dish) reliably predicts food. The sound now elicits an anticipatory approach response. This is Pavlovian (classical) conditioning: an associative pairing between a conditioned stimulus and an unconditioned stimulus, producing a conditioned response. The dog is not performing a new operant behavior to obtain food; he is responding to a predictive cue."
+distractor_analysis:
+  A: "Habituation is a decrease in response to a repeated, non-meaningful stimulus. Ozzie's response is increasing in salience, not decreasing."
+  B: "Imprinting is an early-life, time-window-bounded attachment to a stimulus (e.g., goslings to a moving object). It does not describe everyday cue-food learning."
+  C: "Classical conditioning matches: a previously neutral cue (clink) becomes a conditioned stimulus through pairing with food (unconditioned stimulus), producing a conditioned response (running to the dish)."
+  D: "Operant learning would require Ozzie's voluntary action to be reinforced or punished by a consequence. Here the sound is a predictive cue, not a behavior consequence."
+  E: "Maturation refers to developmental changes that emerge with age, independent of experience. The dog's behavior is experience-driven."
+hint_ladder:
+  - "Ask: did the animal learn that one stimulus predicts another, or did the animal learn that its own action causes a consequence?"
+  - "Identify the conditioned stimulus and unconditioned stimulus in the story."
+  - "Pavlov's dog responded to a bell predicting food. How does Ozzie's situation map onto that example?"
+core_concepts:
+  - "Classical (Pavlovian) conditioning: CS–US–CR framework"
+  - "Distinction between classical conditioning and operant conditioning"
+  - "Definitions of habituation, imprinting, maturation"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Calling any food-related learning 'operant' regardless of whether the animal is performing a reinforced behavior"
+  - "Confusing imprinting (developmental window) with general associative learning"
+  - "Treating habituation and conditioning as interchangeable"
+reasoning_pattern: "Classify learning paradigm by identifying whether the animal is forming a stimulus-stimulus association (classical) or a behavior-consequence association (operant)."
+generalization_note: "For any animal-learning vignette, first locate the two events being linked. Stimulus → stimulus (predictive cue → biologically important event) = classical. Behavior → consequence (action → reward/punishment) = operant. Then check for special categories (habituation, imprinting, maturation) before committing."
+similar_questions: []
+mastery_checklist:
+  - "I can name the CS, US, and CR in any classical-conditioning vignette."
+  - "I can distinguish classical from operant conditioning by what is being associated."
+  - "I can rule out habituation, imprinting, and maturation using their defining features."
+uncertainties:
+  - "Official answer key for this item is not recorded locally."
+recommended_mastery_status: calibration_only
+---
+model_name: claude
+question_id: 2014-Q14
+student_use: mastery
+answer_check:
+  selected_answer: A and B true; C and D false
+  agrees_with_key: true
+  note: "Bubble A and B (true); leave C and D un-bubbled (false). Matches official A+B key."
+correct_answer_explanation: "Under the ABC model, whorl identity is set by combinations of A, B, and C function: whorl 1 (A) → sepals/calyx; whorl 2 (A+B) → petals/corolla; whorl 3 (B+C) → stamens/androecium; whorl 4 (C) → carpels/gynoecium. A and C are mutually antagonistic, so loss of C lets A expand into whorls 3 and 4. The resulting whorls become sepal–petal–petal–sepal: calyx (whorl 1) and corolla (whorl 2) are unchanged, but the androecium becomes petals and the gynoecium becomes sepals."
+distractor_analysis:
+  A: "True. Whorl 1 is specified by A function alone. Loss of C does not affect it, so the calyx is normal."
+  B: "True. Whorl 2 is specified by A+B. Both functions remain intact, so the corolla is normal."
+  C: "False. Whorl 4 normally requires C function for carpels. With C absent and A expanding inward, whorl 4 becomes sepals, not a normal gynoecium."
+  D: "False. Whorl 3 normally requires B+C for stamens. With C absent, only A+B remains, so whorl 3 becomes petals — not a normal androecium."
+hint_ladder:
+  - "Write the four whorls and which of A, B, C functions specify each in wild type."
+  - "Recall that A and C functions are mutually repressive: knock out one and the other expands into all four whorls."
+  - "Recompute each whorl with A everywhere and C absent; then map back to floral organ names (calyx, corolla, androecium, gynoecium)."
+core_concepts:
+  - "ABC model of floral organ identity"
+  - "Mutual antagonism between A and C functions"
+  - "Mapping of whorl combinations to organ names"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Forgetting that A expands into C's domain when C is lost (treating the mutant as simply 'missing carpels and stamens')"
+  - "Confusing organ names: calyx=sepals, corolla=petals, androecium=stamens, gynoecium=carpels"
+  - "Assuming any single-gene knockout affects all four whorls"
+reasoning_pattern: "Genetic perturbation prediction over a combinatorial identity code: rewrite the per-whorl function set after the lesion (including derepression effects), then translate back to organs."
+generalization_note: "For ABC-model mutants, always (1) note A↔C mutual repression so loss of one expands the other, (2) recompute the function set for each whorl, (3) map combinations to organs. The same recipe handles A-loss (carpel–stamen–stamen–carpel) and B-loss (sepal–sepal–carpel–carpel)."
+similar_questions:
+  - question_id: 2014-Q14
+    relationship: same_archetype
+    reason: "Self-reference placeholder; pair with any other ABC-model mutant prediction item when one becomes available."
+mastery_checklist:
+  - "I can list the four whorls with their wild-type function sets and organ names."
+  - "I can predict the organ identities of A-loss, B-loss, and C-loss mutants."
+  - "I can apply A↔C antagonism to derive the expanded function pattern."
+uncertainties: []
+recommended_mastery_status: student_ready

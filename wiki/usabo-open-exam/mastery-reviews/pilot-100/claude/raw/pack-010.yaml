@@ -1,0 +1,199 @@
+---
+model_name: claude
+question_id: 2019-Q22
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches; question asks which statement is FALSE."
+correct_answer_explanation: "Forcing an opposite rotation after the normal cortical rotation does not cancel the first axis — it sets up a second site of dorsal determinant accumulation, producing a duplicated (two-headed) embryo. So D is the FALSE statement and therefore the correct choice."
+distractor_analysis:
+  A: "TRUE. UV disrupts the subcortical microtubule array required for cortical rotation, blocking dorsal determinant transport; embryos are ventralized/axis-defective. Not the FALSE statement."
+  B: "TRUE. A second forced rotation establishes a second dorsal organizer, yielding a two-axis (two-headed) embryo. Consistent with classic rotation-rescue experiments. Not FALSE."
+  C: "TRUE. Nocodazole depolymerizes the microtubule parallel array, preventing cortical rotation; dorsal determinants stay at the vegetal pole, giving ventralized/posteriorized embryos. Not FALSE."
+  D: "FALSE (the answer). The second rotation adds a new dorsal axis rather than canceling the first — dorsal determinants already deposited are not reversed by counter-rotation."
+  E: "TRUE. Surface-spot tracking in a non-frog amphibian is the canonical way to detect cortical rotation when no gray crescent is visible. Not FALSE."
+hint_ladder:
+  - "Think about what cortical rotation actually delivers to the future dorsal side, and whether removing or duplicating that delivery cancels or adds an axis."
+  - "Each manipulation either prevents rotation (no axis), duplicates rotation (two axes), or visualizes it (tracking). Classify each option against those three outcomes."
+  - "Three of the answer choices map cleanly to standard rotation experiments. One claims that a second opposite rotation 'cancels' the first — but classical rescue/duplication experiments show added rotation produces added axes."
+core_concepts:
+  - "Cortical rotation moves dorsal determinants (β-catenin stabilizers) toward the future dorsal side."
+  - "Microtubule parallel array drives the rotation; UV or microtubule poisons block it."
+  - "A second/ectopic rotation creates a second dorsal organizer, producing axis duplication."
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Believing opposing manipulations 'cancel' in development the way they do in mechanics."
+  - "Confusing 'no rotation' (ventralized) with 'reversed rotation' (duplicated axis)."
+reasoning_pattern: "Mechanism perturbation: map each experimental manipulation to its downstream developmental phenotype, then pick the option whose predicted outcome contradicts the established mechanism."
+generalization_note: "When a stem lists several experimental perturbations on a polarity- or gradient-establishing process, classify each as block, duplicate, or visualize. Block → loss of structure; duplicate → ectopic structure; visualize → reports presence. Statements claiming that two opposing manipulations cancel are almost always the false one."
+similar_questions:
+  - question_id: 2020-Q42
+    relationship: same_archetype
+    reason: "Both are 'FALSE statement' developmental-genetics items where the trap option misapplies a simple cancellation/inheritance rule to a process governed by a special mechanism (cortical rotation; maternal effect)."
+mastery_checklist:
+  - "I can predict the phenotype of UV-treated, nocodazole-treated, and counter-rotated amphibian zygotes."
+  - "I can explain why forcing a second cortical rotation duplicates rather than cancels the dorsal axis."
+  - "I can describe how surface markers reveal cortical rotation in species without a visible gray crescent."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2021-Q24
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches; standard CLL immunophenotype."
+correct_answer_explanation: "CLL is a monoclonal B-cell neoplasm. It retains pan-B markers (CD19, CD20, CD22), aberrantly co-expresses the T-cell marker CD5, and — because it is clonal — every cell expresses the same single light chain (kappa OR lambda, not both). D captures all three features."
+distractor_analysis:
+  A: "Wrong. CLL retains B-lineage antigens and expresses one (not zero) light chain; loss of all lymphocyte antigens is not the CLL pattern."
+  B: "Wrong on two counts: clonality means a single light chain (not a mixture), and CLL famously DOES express CD5 aberrantly."
+  C: "Wrong. Surface immunoglobulin on the tumor cell does not block detection by fluorescent anti-CD19/CD20/CD22/CD5/anti-light-chain antibodies; flow cytometry routinely diagnoses CLL."
+  D: "Correct. Co-expression of B markers + CD5, with light-chain restriction (kappa or lambda), is the classic CLL flow signature."
+  E: "Wrong. Surface immunophenotyping by flow cytometry is in fact sufficient and standard for CLL diagnosis; DNA sequencing is prognostic, not required for diagnosis."
+hint_ladder:
+  - "What does 'clonal malignancy of B cells' predict about light-chain expression across the tumor population?"
+  - "CLL is notorious for expressing one marker it 'shouldn't' — which lineage does that marker normally belong to?"
+  - "Combine two ideas: clonality forces a single light chain (κ or λ, not both), and CLL aberrantly co-expresses CD5 alongside normal B markers."
+core_concepts:
+  - "B-cell light-chain restriction as a marker of clonality (κ:λ skewing)."
+  - "Aberrant CD5 co-expression on neoplastic B cells in CLL."
+  - "Flow cytometry surface immunophenotyping for hematologic malignancy diagnosis."
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Thinking malignant cells lose all lineage markers."
+  - "Assuming surface immunoglobulin on tumor cells blocks antibody-based detection."
+  - "Treating 'B-cell' and 'CD5-negative' as synonymous."
+reasoning_pattern: "Concept integration: combine the definition of clonality (one light chain) with the known aberrant marker (CD5) and rule out options that violate either constraint."
+generalization_note: "For 'which is MOST TRUE about a clonal lymphoid neoplasm' questions: (1) clonality ⇒ single light chain, single rearrangement; (2) malignant cells usually retain most lineage markers; (3) aberrant lineage-crossing markers (like CD5 on B cells) are diagnostically useful. Eliminate options that violate clonality or claim loss of all lineage identity."
+similar_questions: []
+mastery_checklist:
+  - "I can state the canonical CLL immunophenotype (CD19+, CD20+ dim, CD22+, CD5+, light-chain restricted)."
+  - "I can explain why light-chain restriction implies clonality."
+  - "I can justify why flow cytometry alone diagnoses CLL without requiring DNA sequencing."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2017-Q15
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches; classic Ruben/Hill isotope experiment."
+correct_answer_explanation: "Labeled H₂¹⁸O produces labeled O₂ in the collected gas (Group A: gas +), while labeled C¹⁸O₂ produces label in plant tissue and dried tissue (Group B: tissue + and dried tissue +). The simplest conclusion supported by both rows is that photosynthetic O₂ originates from water, not from CO₂."
+distractor_analysis:
+  A: "Wrong direction. Group A (water-labeled) shows NO label in dried tissue, so water oxygen does NOT end up in sugars. Group B shows tissue-label coming from CO₂, the opposite of A."
+  B: "Wrong. The experiment collects photosynthetic gas, not respired CO₂, and label in collected gas (Group A) is O₂, not CO₂. The data say nothing about respiratory CO₂ origin."
+  C: "Wrong because of 'only'. Group B shows ¹⁸O in tissue (sugars and other compounds) but the data don't exclude other fates; the safer, fully supported conclusion is D. C also ignores the Group A gas result."
+  D: "Correct. Water-derived ¹⁸O appears in collected O₂; therefore O₂ is produced by splitting water. This is the textbook Ruben conclusion."
+  E: "Wrong. Group B's labeled CO₂ produces NO label in the collected gas — so CO₂ oxygen was not released as O₂."
+hint_ladder:
+  - "Track each labeled oxygen atom: which column has a '+' in each row, and what does that location physically represent?"
+  - "Group A (water labeled) → label appears in gas only. Group B (CO₂ labeled) → label appears in tissue only. What does that pairing imply about the source of photosynthetic O₂?"
+  - "If labeled water yields labeled O₂ but labeled CO₂ does not, then the oxygen in O₂ must come from water-splitting. Match that exact statement to one of the answer choices."
+core_concepts:
+  - "Photolysis of water in PSII produces O₂."
+  - "Carbon fixation incorporates CO₂ carbon (and its oxygen) into sugars."
+  - "Isotope tracer logic: a label appears only where the source atoms end up."
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming photosynthetic O₂ comes from CO₂ (the pre-Ruben default)."
+  - "Conflating respiratory CO₂ with photosynthetic O₂ in tracer reasoning."
+  - "Overreading data with 'only' when the experiment doesn't exclude other fates."
+reasoning_pattern: "Quantitative/visual data interpretation with isotope tracing: identify which compartment retains the label in each treatment, then pick the conclusion that fits BOTH rows of the table."
+generalization_note: "For ¹⁸O / ¹⁴C tracer tables: a '+' means the atoms from the labeled source ended up in that pool. A valid conclusion must be consistent with EVERY row simultaneously; options that fit only one row, or that add 'only' beyond the data, are traps."
+similar_questions: []
+mastery_checklist:
+  - "I can predict each cell of the Ruben-style table from the photosynthesis equation."
+  - "I can explain why the water-splitting conclusion follows from Group A's gas label."
+  - "I can reject 'CO₂ → O₂' and 'water → sugar oxygens' using the corresponding negative cells."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2020-Q42
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C matches; classic Lymnaea maternal-effect cross."
+correct_answer_explanation: "Chirality in Lymnaea is a maternal-effect trait: offspring phenotype is determined by the MOTHER'S nuclear genotype, not the offspring's own. An F1 female is Dd (D = dextral, dominant). Crossed with a true-breeding sinistral male (dd), the offspring are 1 Dd : 1 dd genotypically — but every offspring takes its phenotype from the F1 mother (Dd, which expresses dextral). So all offspring are dextral, not 1:1. C is therefore the FALSE statement."
+distractor_analysis:
+  A: "TRUE. The defining feature — phenotype set by mother's genotype, with a generation lag — is the textbook maternal-effect pattern. Not FALSE."
+  B: "TRUE. The cross dd ♀ × DD ♂ → F1 Dd showing dextral in the next generation (F2 all dextral) confirms D dominant over d. Not FALSE."
+  C: "FALSE (the answer). The offspring phenotype is set by the F1 mother (Dd → dextral), so all offspring are dextral; the genotypic 1:1 does not translate to a 1:1 phenotypic ratio."
+  D: "TRUE. In maternal effect, the father contributes alleles but his genotype/phenotype does not determine the immediate offspring's phenotype. Not FALSE."
+  E: "TRUE. F2 genotypes are 1 DD : 2 Dd : 1 dd. If F2 females are selfed, 1/4 are dd mothers, and dd mothers produce all-sinistral offspring. Not FALSE."
+hint_ladder:
+  - "Whose genotype controls each offspring's chirality phenotype — the offspring's, or the mother's?"
+  - "Write the F1 female's genotype. Then ask: regardless of the father's alleles, what phenotype does HER genotype dictate for her offspring?"
+  - "F1 mother is Dd, so her offspring all express dextral (D dominant), even though half are dd genotypically. A 1:1 phenotypic prediction confuses genotype ratio with phenotype under maternal effect."
+core_concepts:
+  - "Maternal-effect inheritance: phenotype determined by maternal nuclear genotype with one-generation lag."
+  - "Dominance relationship (D dextral > d sinistral) acting in the mother's cells."
+  - "Distinguishing offspring genotype ratios from offspring phenotype ratios."
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Treating maternal effect as ordinary Mendelian (using offspring genotype to predict offspring phenotype)."
+  - "Confusing maternal effect with maternal/cytoplasmic (mitochondrial) inheritance."
+  - "Forgetting the one-generation lag that hides dominance for a generation."
+reasoning_pattern: "Inheritance-mode reasoning with a twist: identify the special inheritance rule (maternal effect) and apply phenotype = function(mother's genotype) to every cross in the option set."
+generalization_note: "Whenever a cross shows F1 resembling the mother and F2 resembling the father (or vice versa) despite a 'normal' Mendelian setup, suspect maternal effect. Then for every later cross, look up the MOTHER'S genotype, not the offspring's, to predict phenotype ratios."
+similar_questions:
+  - question_id: 2019-Q22
+    relationship: same_archetype
+    reason: "Both are 'which is FALSE' developmental items where the trap answer applies ordinary intuition (cancellation; Mendelian ratios) to a process governed by a special rule (cortical rotation; maternal effect)."
+mastery_checklist:
+  - "I can derive F1 and F2 phenotypes in Lymnaea from each parent's genotype."
+  - "I can explain why a Dd × dd cross under maternal effect gives all dextral offspring."
+  - "I can distinguish maternal effect from mitochondrial/cytoplasmic inheritance."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2016-Q20
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C matches; vitamins are not energy sources."
+correct_answer_explanation: "Vitamins are organic micronutrients required in small amounts, typically functioning as coenzymes or precursors. They are NOT oxidized for ATP yield — they contribute essentially zero kcal. Energy in the diet comes from carbohydrates, fats, and proteins. C is therefore the incorrect statement."
+distractor_analysis:
+  A: "Correct statement. Essential minerals (e.g., Fe, Ca, Na, I) cannot be synthesized and must come from diet. Not the incorrect one."
+  B: "Correct statement. Vitamins are by definition organic compounds, distinguishing them from minerals (inorganic). Not incorrect."
+  C: "INCORRECT (the answer). Vitamins are not energy substrates; they act catalytically as cofactors, not as fuel."
+  D: "Correct statement. Fe, F, Ca, and Na are all dietary minerals (inorganic elements). Not incorrect."
+  E: "Correct statement. Trace minerals together make up well under 10% of body mass — they are needed only in tiny amounts. Not incorrect."
+hint_ladder:
+  - "Which macronutrient classes actually supply calories — and is 'vitamin' on that list?"
+  - "Sort the statements into definitions (what vitamins/minerals ARE) versus functions (what they DO). One function claim is wrong."
+  - "Vitamins act as coenzymes, not fuel. The statement that calls them 'important sources of energy' is the incorrect one."
+core_concepts:
+  - "Vitamins as organic coenzymes/precursors, not energy substrates."
+  - "Minerals as inorganic essential nutrients (macro- and trace)."
+  - "Energy-yielding macronutrients: carbohydrates, fats, proteins (and alcohol)."
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Conflating 'essential for metabolism' with 'source of energy'."
+  - "Believing vitamin supplements provide calories."
+reasoning_pattern: "Definitional negation trap: scan each statement for one that misclassifies the FUNCTION of vitamins, given correct definitions in the others."
+generalization_note: "For 'which is incorrect about vitamins/minerals' items, separate identity claims (organic vs inorganic, essential vs not) from functional claims (cofactor vs fuel vs structural). The trap is usually a functional claim that promotes vitamins/minerals to energy substrates or demotes them below their true role."
+similar_questions: []
+mastery_checklist:
+  - "I can state that vitamins yield ~0 kcal and explain why."
+  - "I can list which macronutrients actually supply energy."
+  - "I can classify Fe, Ca, Na, F as minerals and identify them as essential."
+uncertainties: []
+recommended_mastery_status: student_ready

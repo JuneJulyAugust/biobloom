@@ -1,0 +1,196 @@
+---
+model_name: claude
+question_id: 2017-Q20
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key B matches biology — steroid receptors are intracellular, not in membrane fraction."
+correct_answer_explanation: "Testosterone is a lipophilic steroid that diffuses across the plasma membrane and binds an intracellular (cytosolic/nuclear) receptor. Isolating the membrane fraction discards the compartment where the receptor lives, so the radiolabeled hormone-receptor complex won't be captured. The epinephrine protocol works because epinephrine is a hydrophilic catecholamine bound by a membrane-embedded GPCR."
+distractor_analysis:
+  A: "Wrong. Radiolabels (³H, ¹²⁵I) on steroids are stable across normal experiment timescales; not a limiting factor."
+  B: "Correct. Steroid hormones cross the membrane; receptor is intracellular, so membrane-fraction isolation misses it."
+  C: "Wrong. Testosterone-androgen receptor binding is high-affinity and not characterized by fast dissociation in this context; even if true, this would not be the defining flaw."
+  D: "Wrong. Trace radiolabel on hormone does not kill cells at receptor-binding doses."
+  E: "Wrong. B is a real reason, so 'none of the above' fails."
+hint_ladder:
+  - "What chemical class is testosterone, and where does its receptor live?"
+  - "Steroids are lipophilic. Compare where the epinephrine receptor sits vs. where a steroid receptor sits."
+  - "If receptor is cytosolic/nuclear, which subcellular fraction would actually contain the labeled complex?"
+core_concepts:
+  - "Hydrophilic vs lipophilic hormone signaling"
+  - "GPCR (membrane) vs nuclear receptor (intracellular) localization"
+  - "Subcellular fractionation logic"
+source_anchors:
+  campbell:
+    - "Ch. 45 Hormones and the Endocrine System — lipid-soluble vs water-soluble hormones"
+misconception_tags:
+  - "All hormone receptors live in the plasma membrane"
+  - "Protocol that works for one hormone class transfers to another"
+reasoning_pattern: "Map molecule property (lipophilicity) onto subcellular location of its target, then check whether the proposed isolation step keeps that compartment."
+generalization_note: "When a protocol is reused across a new ligand, first ask whether the ligand's physicochemistry (charged/polar vs lipophilic) puts its receptor in the same compartment. Steroid, thyroid, retinoid, and vitamin D receptors are intracellular; peptide and catecholamine receptors are membrane-bound."
+similar_questions: []
+mastery_checklist:
+  - "I can name two steroid hormones and state their receptor compartment."
+  - "I can explain why epinephrine receptors must be membrane-bound."
+  - "I can pick the correct fractionation step (cytosol vs membrane vs nuclear) for a given hormone."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2022-Q06
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Logic of repression by both nutrient and end-product matches key D."
+correct_answer_explanation: "AL-2 is the fallback product made only when nutrient X is scarce. When X is present, the plant should suppress AL-2 biosynthesis (X represses AL-2 enzymes) — X is a corepressor, and a strong one because abundance of X reliably shuts AL-2 down. The stem also says production halts at a threshold concentration, i.e. end-product feedback: AL-2 itself represses its own biosynthetic enzymes, making AL-2 a corepressor too. AL-2 is the weaker corepressor because it only damps its own pathway as it accumulates, while X dominantly redirects flux to AL-1."
+distractor_analysis:
+  A: "Wrong. Inducers turn enzymes on; presence of X would increase AL-2 — contradicts the substitution logic."
+  B: "Wrong. X as inducer is backwards; AL-2 as corepressor is consistent but pairing is incoherent."
+  C: "Wrong. Same flaw — X cannot induce the fallback pathway it displaces."
+  D: "Correct. X represses AL-2 enzymes strongly (preferred metabolite available); AL-2 represses its own enzymes weakly via product feedback."
+  E: "Wrong. Reverses both roles."
+hint_ladder:
+  - "When X is around, is AL-2 made more or less?"
+  - "If a molecule's presence shuts a pathway off, is it acting as inducer or corepressor?"
+  - "Rank: which signal dominates AL-2 enzyme levels — the upstream nutrient or the end-product feedback?"
+core_concepts:
+  - "Inducer vs corepressor in gene/enzyme regulation"
+  - "End-product (negative feedback) repression"
+  - "Metabolic substitution under nutrient limitation"
+source_anchors:
+  campbell:
+    - "Ch. 18 Regulation of Gene Expression — trp operon as corepressor archetype"
+misconception_tags:
+  - "Substrate of a pathway always induces its enzymes"
+  - "Confusing inducer/corepressor directionality"
+reasoning_pattern: "Map causal direction (presence → up or down) onto regulator class, then rank two regulators by which dominates flux."
+generalization_note: "Whenever a metabolite's presence DECREASES enzyme activity for a pathway, it acts as corepressor (or feedback inhibitor at protein level). Dominant nutrient cues > end-product cues when ranking strength."
+similar_questions: []
+mastery_checklist:
+  - "I can define inducer and corepressor with one operon example each."
+  - "I can decide repressor vs inducer from a presence/absence experiment."
+  - "I can identify end-product feedback in a branched biosynthetic network."
+uncertainties:
+  - "Stem says X is a component of AL-1 yet 'regulates AL-2 enzymes' — this regulation is by X-availability acting through repression machinery, not by X chemically binding the enzymes."
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2019-Q05
+student_use: calibration_only
+answer_check:
+  selected_answer: B
+  agrees_with_key: uncertain
+  note: "Key B says 'toluene is reduced,' but standard toluene degradation pathways oxidize the methyl group (toluene → benzyl alcohol → benzaldehyde → benzoate). Without seeing the official figure, the keyed direction conflicts with canonical biochemistry. Treat as calibration-only until image is verified."
+correct_answer_explanation: "Per the keyed answer, step #1 is shown as a redox reaction in which toluene is reduced. In standard aerobic toluene catabolism, monooxygenase oxidizes the methyl group; in anaerobic benzylsuccinate-synthase routes, the first step is a radical addition, not a classic redox. The keyed framing therefore requires the specific pathway in the figure to depict reduction (e.g., a dearomatizing reductase) — students should verify against the printed pathway."
+distractor_analysis:
+  A: "Wrong as stated — the first activation step of toluene degradation consumes reducing equivalents/O2 rather than generating ATP."
+  B: "Keyed correct. Step labeled #1 is a redox reaction; per key, toluene is the species reduced."
+  C: "Wrong. Toluene's aromatic ring catabolism funnels into TCA-cycle intermediates (e.g., acetyl-CoA, succinyl-CoA), not glycolysis."
+  D: "Wrong. β-oxidation processes fatty acyl-CoAs, not aromatic ring-cleavage products."
+  E: "Wrong. Many bacteria (e.g., Pseudomonas) use toluene catabolism precisely for bioremediation; the claim about anabolic polymerization is fabricated."
+hint_ladder:
+  - "Classify the listed downstream pathways — which substrates do glycolysis and β-oxidation actually accept?"
+  - "Toluene degradation funnels carbon into the TCA cycle; rule out options pointing elsewhere."
+  - "Focus on step #1 — does the arrow add oxygen, remove hydrogen, or transfer electrons? Decide redox vs ATP-generating."
+core_concepts:
+  - "Aromatic catabolism funnels into TCA, not glycolysis or β-oxidation"
+  - "Redox bookkeeping at activation steps"
+  - "Substrate specificity of glycolysis vs β-oxidation"
+source_anchors:
+  campbell:
+    - "Ch. 9 Cellular Respiration — substrate entry points"
+  other:
+    - "Microbial aromatic catabolism (Pseudomonas TOL pathway) — outside Campbell depth"
+misconception_tags:
+  - "Any carbon catabolism flows through glycolysis"
+  - "Confusing oxidation with reduction at activation steps"
+reasoning_pattern: "Eliminate distractors by checking substrate-class compatibility with named downstream pathways, then assign redox direction to the first step using the figure."
+generalization_note: "When a pathway dumps a product into central metabolism, ask which entry points are biochemically valid: glycolysis needs hexose/triose phosphates, β-oxidation needs acyl-CoA. Aromatics typically converge on acetyl-CoA via TCA intermediates."
+similar_questions: []
+mastery_checklist:
+  - "I can list the substrate classes accepted by glycolysis, β-oxidation, and the TCA cycle."
+  - "I can identify oxidation vs reduction from a structural change."
+  - "I can explain why bacterial toluene degradation supports bioremediation."
+uncertainties:
+  - "Cannot directly inspect the pathway image. Keyed direction of redox at step #1 must be verified against the figure before treating as student-ready."
+recommended_mastery_status: needs_human_review
+---
+model_name: claude
+question_id: 2020-Q08
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Net charge analysis at cytosolic pH confirms D."
+correct_answer_explanation: "BRNB33 binds two strongly negative proteins in the cytosol (pH ≈ 7.2). To make stable electrostatic contacts, BRNB33 itself must carry net positive charge at neutral pH — i.e., be rich in Lys/Arg with few Asp/Glu. Sequence D (GPFMILKCRYTK) carries two Lys and one Arg, zero acidic residues, giving a clearly basic peptide. The other sequences either include acidic residues that neutralize charge (A, B, E) or rely on histidine, whose side chain (pKa ~6.0) is mostly deprotonated at cytosolic pH (C)."
+distractor_analysis:
+  A: "Wrong. Two Asp + one Glu plus only one positive (none) → net negative; would repel HNKY7/PNKY3."
+  B: "Wrong. Two Asp + two Glu vs one Arg + one Lys → net negative."
+  C: "Wrong. Histidine-rich but His pKa3 ≈ 6.0 means only ~10% protonated at pH 7.2; net charge near zero, not strongly positive."
+  D: "Correct. 2 Lys + 1 Arg, no acidic residues → strong positive charge, ideal for binding negatively charged partners."
+  E: "Wrong. One Glu + one Asp counter the Arg/Arg/Lys; weaker net positive than D, plus less compact basic patch."
+hint_ladder:
+  - "Like charges repel — what net charge must BRNB33 carry?"
+  - "Use the pI table: count basic (K, R, H) vs acidic (D, E) residues at pH ~7."
+  - "Remember His pKa3 ≈ 6 — it is only partially protonated at cytosolic pH, so don't count it as a full positive."
+core_concepts:
+  - "Side-chain pKa and net charge at physiological pH"
+  - "Electrostatic protein-protein interactions"
+  - "Why histidine ≠ lysine for net charge near pH 7"
+source_anchors:
+  campbell:
+    - "Ch. 5 Macromolecules — amino acid side-chain chemistry"
+  other:
+    - "Lehninger Ch. 3 — Henderson-Hasselbalch and peptide net charge"
+misconception_tags:
+  - "Histidine always counts as a positive residue at pH 7"
+  - "Counting only one type of charged residue without subtracting the opposite"
+reasoning_pattern: "Compute approximate net charge of each candidate at the stated compartment pH, then match charge to interaction partner."
+generalization_note: "For 'which peptide binds X' problems: identify the pH of the compartment, classify each residue as +/−/neutral using pKa cutoffs (Asp/Glu negative; Lys/Arg positive; His ambiguous near pH 7), and pick the sequence with the required net sign and magnitude."
+similar_questions: []
+mastery_checklist:
+  - "I can list which side chains are charged at pH 7 and explain the histidine exception."
+  - "I can compute the approximate net charge of a short peptide from its sequence."
+  - "I can connect compartmental pH to expected protonation state."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2015-Q46
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Description matches tropical savanna."
+correct_answer_explanation: "Warm year-round with a pronounced dry season of up to nine months defines the tropical savanna. Savannas are characterized by scattered trees (often acacia) over a grass-dominated understory at variable tree densities, and they support large herds of grazing/browsing mammals. Row C captures both signatures: scattered trees at different densities and large plant-eating mammals."
+distractor_analysis:
+  A: "Tropical rainforest. Vertically layered forests with the highest terrestrial animal diversity; lacks the long dry season."
+  B: "Desert. Low, widely scattered vegetation with nocturnal animals — dry but not 'warm year-round with a dry season,' rather arid throughout, and the descriptor focuses on sparse vegetation, not tree-grass mosaic."
+  C: "Correct. Savanna — scattered trees, large herbivores, warm with extended dry season."
+  D: "Taiga/boreal forest. Cone-bearing trees and diverse mammals; cold, not warm year-round."
+  E: "Temperate deciduous forest. Stratified canopy with hibernating mammals; strong seasonality, not a long dry season."
+hint_ladder:
+  - "Which biomes are warm year-round? Narrow to tropical."
+  - "Of the tropical biomes, which has an extended dry season instead of constant rainfall?"
+  - "Picture a landscape with grasses, scattered acacias, and large herbivores."
+core_concepts:
+  - "Biome classification by temperature and precipitation regime"
+  - "Tree-grass mosaic of savannas"
+  - "Indicator fauna and vegetation per biome"
+source_anchors:
+  campbell:
+    - "Ch. 52 Introduction to Ecology and the Biosphere — terrestrial biomes"
+misconception_tags:
+  - "Confusing savanna with desert or tropical dry forest"
+  - "Assuming all warm biomes are rainforests"
+reasoning_pattern: "Match a two-axis climate description (temperature + seasonality of precipitation) to a biome, then verify with biotic indicators."
+generalization_note: "For biome identification, first fix the climate (temperature regime, precipitation seasonality), then use vegetation structure (canopy, layering, scattering) and characteristic fauna as confirming evidence."
+similar_questions: []
+mastery_checklist:
+  - "I can sketch a climate diagram (temp × precip) and place the major biomes."
+  - "I can name one indicator plant and one indicator animal per major biome."
+  - "I can distinguish savanna, tropical dry forest, and desert by precipitation pattern."
+uncertainties: []
+recommended_mastery_status: student_ready
