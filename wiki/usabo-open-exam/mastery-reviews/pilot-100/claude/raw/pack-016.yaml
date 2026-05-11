@@ -1,0 +1,188 @@
+---
+model_name: claude
+question_id: 2019-Q13
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches. Translucent leaves indicate bleached chloroplasts; light reactions cannot regenerate NADPH from NADP+, so NADP+ accumulates alongside high ADP."
+correct_answer_explanation: "Isoxazolidinones disrupt carotenoid biosynthesis. Without carotenoids, chlorophyll is photo-oxidized and leaves become translucent. Light reactions stall: ATP synthase has no proton gradient (so ADP accumulates) and ferredoxin-NADP+ reductase cannot reduce NADP+ to NADPH. Therefore NADP+ pool stays high."
+distractor_analysis:
+  A: "Wrong. Oxaloacetate is a TCA/C4 intermediate not directly tied to chloroplast electron transport. No mechanism predicts a sharp drop from this herbicide."
+  B: "Wrong. Rubisco is an abundant pre-existing enzyme; its protein level does not crash on the timescale of acute herbicide action. The block is upstream electron flow, not Calvin enzyme synthesis."
+  C: "Wrong. NAD+/NADH operates in mitochondrial respiration and cytosolic glycolysis. Chloroplast light reactions use the NADP+/NADPH pair. Wrong cofactor compartment."
+  D: "Correct. Stalled light reactions = NADPH not produced = NADP+ pool stays oxidized and high, mirroring the high-ADP observation."
+  E: "Wrong. RuBP regeneration in the Calvin cycle requires ATP and NADPH. With both depleted, RuBP would fall, not rise."
+hint_ladder:
+  - "Translucent leaves means lost pigments and thus crippled light reactions."
+  - "If light reactions cannot run, what happens to the redox cofactor pool that should be getting reduced?"
+  - "ADP is high because ATP synthase has no proton gradient. By the same stalled electron transport, NADP+ cannot be reduced to NADPH."
+core_concepts:
+  - "Photosynthetic light reactions reduce NADP+ to NADPH and phosphorylate ADP to ATP"
+  - "Carotenoid loss leads to chlorophyll photodestruction and bleaching"
+  - "Cofactor compartmentalization: NADP+/NADPH in chloroplast, NAD+/NADH in respiration"
+source_anchors:
+  campbell:
+    - "Photosynthesis chapter, light reactions and Calvin cycle"
+misconception_tags:
+  - "Confusing NAD+/NADH (respiration) with NADP+/NADPH (photosynthesis)"
+  - "Assuming Calvin cycle intermediates accumulate when light reactions fail"
+reasoning_pattern: "Mechanism perturbation: trace a known lesion (bleached chloroplast, stalled electron transport) to predicted cofactor pool shifts."
+generalization_note: "When a photosynthesis lesion blocks light reactions, both ATP and NADPH production drop; the oxidized partners (ADP, Pi, NADP+) accumulate and downstream Calvin intermediates that need ATP/NADPH for regeneration also fall."
+similar_questions: []
+mastery_checklist:
+  - "Can state which cofactor pair belongs to chloroplast vs mitochondrion"
+  - "Can predict ADP/ATP and NADP+/NADPH ratios when light reactions are blocked"
+  - "Can explain why bleached leaves implicate carotenoid loss"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2010-Q04
+student_use: mastery
+answer_check:
+  selected_answer: A and D
+  agrees_with_key: true
+  note: "Multi-answer item. Key A+D matches the standard two-class split of postsynaptic neurotransmitter receptors: metabotropic (GPCR) and ionotropic (ligand-gated ion channel)."
+correct_answer_explanation: "Fast neurotransmitter signaling uses ionotropic receptors that ARE the ion channel and open in milliseconds (D). Slow modulation uses metabotropic receptors that lack a pore and act through G-protein cascades over seconds to minutes (A)."
+distractor_analysis:
+  A: "Correct. Defines metabotropic receptors accurately: no pore, transduction-linked, slow timescale."
+  B: "Wrong. Receptor tyrosine kinases handle growth-factor signaling, not the canonical fast/slow neurotransmitter receptor pair."
+  C: "Wrong by self-contradiction. Ionotropic receptors DO form an ion pore by definition; saying they do not is the contradiction trap."
+  D: "Correct. Defines ionotropic receptors accurately: directly form/contain a pore, gated in milliseconds by ligand binding."
+  E: "Wrong. Steroid hormone receptors bind lipophilic hormones intracellularly, not neurotransmitters at the synapse."
+hint_ladder:
+  - "There are two postsynaptic receptor classes distinguished by speed and mechanism."
+  - "One class is the channel itself; the other works through a second-messenger cascade."
+  - "Read each option for an internal contradiction (e.g., 'ionotropic' paired with 'no ion pore')."
+core_concepts:
+  - "Ionotropic vs metabotropic neurotransmitter receptors"
+  - "Timescales: ms gating vs seconds-to-minutes modulation"
+  - "G-protein-coupled signal transduction at synapses"
+source_anchors:
+  campbell:
+    - "Neuron signaling chapter, postsynaptic receptor types"
+misconception_tags:
+  - "Confusing receptor tyrosine kinases or nuclear steroid receptors with synaptic neurotransmitter receptors"
+  - "Forgetting that ionotropic = the channel itself"
+reasoning_pattern: "Definition matching with contradiction-spotting in the distractors."
+generalization_note: "For 'select all correct' receptor questions, first identify the two canonical classes, then scan each option for definitional self-contradictions or wrong receptor families substituted in."
+similar_questions: []
+mastery_checklist:
+  - "Can name and contrast ionotropic and metabotropic receptors with example neurotransmitters"
+  - "Can spot a 'ionotropic without pore' or 'metabotropic with pore' contradiction"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2008-Q36
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key E matches. Classic Australian myxomatosis case: rabbit population recovers because pre-existing genetic variation included resistant individuals selected for after the crash."
+correct_answer_explanation: "Population rebound after a virus crash is explained by natural selection acting on standing genetic variation. A small subset of rabbits had heritable resistance before the virus arrived; these survived, reproduced, and passed resistance to offspring, repopulating over generations."
+distractor_analysis:
+  A: "Wrong. Adds an unobserved fox population and reverses cause and effect; the data show virus introduction, not predator dynamics."
+  B: "Wrong because of 'acquired resistance.' Resistance is not acquired by exposure and then inherited (Lamarckian); it must pre-exist as genetic variation. Wording trap distinguishes B from E."
+  C: "Wrong as the best explanation. Viral attenuation does occur in this system but is secondary; the question's framing of trait inheritance points to host selection. Also, accumulated mutations more often inactivate than gently weaken in this scenario."
+  D: "Wrong. Drought would not match the timing or selectivity of a virus-driven crash, and rainfall data on the figure does not support drought as the driver."
+  E: "Correct. Pre-existing resistance plus heritability is the mechanism of natural selection that fits the recovery."
+hint_ladder:
+  - "Population crashes after virus, then partial recovery: think evolutionary, not ecological."
+  - "Distinguish 'acquired during life and inherited' (Lamarck) from 'pre-existing variation selected for' (Darwin)."
+  - "Choose the option that says some rabbits already had resistance before the virus arrived."
+core_concepts:
+  - "Natural selection on standing genetic variation"
+  - "Lamarckian vs Darwinian inheritance distinction"
+  - "Host-pathogen coevolution (myxomatosis case study)"
+source_anchors:
+  campbell:
+    - "Evolution chapter, mechanisms of natural selection"
+misconception_tags:
+  - "Believing exposure to a stressor causes heritable resistance to appear"
+  - "Attributing recovery to pathogen attenuation when host selection is the cleaner mechanism"
+reasoning_pattern: "Hypothesis selection: pick the explanation that invokes pre-existing heritable variation, not exposure-induced change."
+generalization_note: "When a population crashes from a selective agent and then recovers, the textbook answer invokes pre-existing genetic variation under selection. Watch for 'acquired' wording as a Lamarckian distractor."
+similar_questions: []
+mastery_checklist:
+  - "Can state why 'acquired resistance' wording is wrong even when the outcome looks similar"
+  - "Can describe the myxomatosis case as a real example of host-pathogen coevolution"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2006-Q17
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C matches. Mutation adjacent to lacZ (β-galactosidase) most plausibly hits lacY (lactose permease). Temperature-sensitive loss of function at 42 C blocks lactose uptake."
+correct_answer_explanation: "The lac operon order is lacZ-lacY-lacA. A mutation adjacent to β-galactosidase most likely lies in lacY, encoding the lactose permease. Temperature sensitivity (function at 37 C, loss at 42 C) is a hallmark of a missense mutation that destabilizes the protein at higher temperature, here preventing lactose transport into the cell."
+distractor_analysis:
+  A: "Wrong. Discarding the data is not warranted; the phenotype has a clean biological explanation."
+  B: "Wrong. lacI (regulatory) sits upstream of the operon, not adjacent to lacZ in the structural cluster. Adjacency points to lacY/lacA, not to a regulator."
+  C: "Correct. lacY permease, temperature-sensitive allele, lactose cannot enter at 42 C, so metabolism fails."
+  D: "Wrong on basics. A promoter is a DNA sequence, not a protein. It cannot be denatured by temperature."
+  E: "Wrong on basics. The operator is a DNA sequence (binding site for repressor), not a protein, so temperature denaturation does not apply."
+hint_ladder:
+  - "Temperature-sensitive phenotype almost always means a protein that misfolds at higher temperature."
+  - "Which gene encodes a protein and lies adjacent to lacZ in the lac operon?"
+  - "lacY codes for the lactose permease; if it cannot fold at 42 C, lactose never enters the cell."
+core_concepts:
+  - "lac operon structure: promoter, operator (DNA) and lacZ, lacY, lacA (proteins)"
+  - "Temperature-sensitive alleles target proteins, not DNA elements"
+  - "Substrate transport as a prerequisite for metabolism"
+source_anchors:
+  campbell:
+    - "Prokaryotic gene regulation chapter, lac operon"
+misconception_tags:
+  - "Treating promoter or operator as proteins that can denature"
+  - "Confusing regulatory genes (lacI) with adjacent structural genes (lacY)"
+reasoning_pattern: "Map a phenotype (temperature-sensitive function loss) onto the only candidate that is a protein and is adjacent to the cited gene."
+generalization_note: "Temperature-sensitive phenotypes always implicate a protein. Combine that filter with positional information ('adjacent to gene X') to identify the lesion."
+similar_questions: []
+mastery_checklist:
+  - "Can list lac operon components and label which are DNA vs protein"
+  - "Can explain why a ts allele cannot lie in a promoter or operator"
+  - "Can predict the metabolic phenotype of a permease-loss mutant"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2004-Q11
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Key A matches. The figure shows an inverted biomass pyramid (producers smaller than consumers); this is real in aquatic systems where producers turn over fast."
+correct_answer_explanation: "An inverted biomass pyramid arises when producers (e.g., phytoplankton) have very high turnover: they reproduce and are grazed quickly, so standing biomass at any moment is low even though productivity is high enough to support a larger consumer biomass. Energy still flows producer to consumer; only the snapshot of biomass is inverted."
+distractor_analysis:
+  A: "Correct. Captures the high-turnover mechanism that makes inverted biomass pyramids possible."
+  B: "Wrong for this figure. The general rule (biomass decreases with trophic level) describes a normal pyramid; here the pyramid is inverted, so the statement does not match the diagram shown."
+  C: "Wrong. Humans are top consumers, not producers; producers occupy the bottom rectangle by definition."
+  D: "Wrong. An algal bloom is a surge in producer biomass and would give a normal (wide-base) pyramid, not an inverted one."
+  E: "Wrong. Inverted biomass pyramids are well documented in aquatic ecosystems; this configuration is possible."
+hint_ladder:
+  - "Look at the relative sizes of the rectangles: which trophic level is smallest here?"
+  - "If producers have less standing biomass than consumers, what about their reproductive and turnover rate must be true to sustain the system?"
+  - "Inverted biomass pyramids occur when producers turn over fast (e.g., phytoplankton grazed by zooplankton)."
+core_concepts:
+  - "Difference between biomass (standing stock) and productivity (rate)"
+  - "Inverted biomass pyramids in aquatic ecosystems"
+  - "Trophic level ordering: producer at base, consumers above"
+source_anchors:
+  campbell:
+    - "Ecosystems chapter, ecological pyramids"
+misconception_tags:
+  - "Assuming biomass always decreases with trophic level"
+  - "Confusing energy/productivity pyramids (always upright) with biomass pyramids (can invert)"
+reasoning_pattern: "Figure interpretation plus mechanism: explain a structural anomaly (inverted pyramid) by appealing to producer turnover rate."
+generalization_note: "When a biomass pyramid looks inverted, do not call it impossible. Distinguish standing biomass from productivity, and recall aquatic phytoplankton-zooplankton systems as the canonical example."
+similar_questions: []
+mastery_checklist:
+  - "Can distinguish biomass pyramid from energy/productivity pyramid"
+  - "Can give an aquatic example where biomass pyramid is inverted"
+  - "Can explain why fast turnover allows low biomass to support higher consumer biomass"
+uncertainties: []
+recommended_mastery_status: student_ready

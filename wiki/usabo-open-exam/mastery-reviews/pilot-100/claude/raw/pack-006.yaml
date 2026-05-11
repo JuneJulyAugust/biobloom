@@ -1,0 +1,207 @@
+---
+model_name: claude
+question_id: 2021-Q05
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Option D/E text is split mid-sentence in source; D's complete claim is the energy-dependence false-negative concern."
+correct_answer_explanation: "GFP folding and chromophore maturation, plus transcription/translation of GFP itself, require ATP and reducing power. A metabolic toxin disrupts cellular energy state, so cells may fail to produce or mature GFP even when the toxin is present — yielding a false negative. This is a valid design caveat for any energy-dependent reporter system."
+distractor_analysis:
+  A: "Repressible promoter with toxin as co-repressor inverts the desired logic: toxin present → repressor binds → GFP OFF. Designer wants toxin → GFP ON, which calls for a toxin-inducible (de-repressed or activated) promoter."
+  B: "Constitutive promoter gives GFP ON always, regardless of toxin. No dynamic response, no diagnostic value."
+  C: "False premise. GFP requires no rough ER; it folds autocatalytically and is routinely expressed in E. coli. Prokaryotic expression of GFP is standard."
+  D: "Correct. Energy-dependent reporter + energy-disrupting analyte = systematic false-negative risk worth designing around (e.g., ratiometric or constitutive control reporter)."
+  E: "False. E. coli is the workhorse of transformation; uptake of plasmids via heat shock or electroporation is routine. Gram-negative status does not block transformation."
+hint_ladder:
+  - "Map the desired logic: toxin → GFP up. Which promoter type accomplishes that?"
+  - "Beyond promoter logic, what cellular resource does GFP production and maturation depend on, and what does a metabolic toxin do to that resource?"
+  - "If your sensor's reporter shuts off for the same reason your analyte is present, what kind of error do you get?"
+correct_answer_explanation_short: "Energy-dependent reporter under metabolic stress yields false negatives."
+core_concepts:
+  - "Promoter logic: inducible vs repressible vs constitutive"
+  - "Reporter assay design and false-negative modes"
+  - "GFP biology: autocatalytic chromophore, ATP-independent folding but ATP-dependent synthesis"
+  - "E. coli transformation as routine"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing repressible with inducible promoter logic"
+  - "Believing GFP needs ER or eukaryotic machinery"
+  - "Assuming Gram-negative implies poor transformability"
+reasoning_pattern: "Evaluate each option for self-consistency with desired circuit logic AND for biological factual correctness; pick the only option that is both factually true and a real design caveat."
+generalization_note: "For any biosensor question, separate two checks: (1) does the proposed regulatory wiring give the desired input→output direction, and (2) is the reporter measurement robust to side effects of the analyte itself? An analyte that perturbs the same machinery that produces the readout is a classic false-negative trap."
+similar_questions: []
+mastery_checklist:
+  - "Can state which promoter class gives 'analyte present → reporter ON'."
+  - "Can name two independent failure modes of a fluorescent reporter sensor."
+  - "Knows GFP requires O2 for chromophore maturation but not ER or eukaryotic machinery."
+uncertainties:
+  - "Source formatting splits D and E mid-sentence; mastery note assumes D is the energy/false-negative claim per answer key."
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2016-Q37
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C = II and IV."
+correct_answer_explanation: "Two independent forces lower X-linked nucleotide diversity. (II) Ne(X) = 3/4 Ne(autosome) because males carry one X but two of each autosome; smaller Ne → stronger drift → less standing variation. (IV) Purifying selection removes deleterious alleles more efficiently on the X because hemizygous males expose recessive deleterious alleles directly to selection, reducing linked diversity (background selection). Both predict reduced X diversity."
+distractor_analysis:
+  A: "Includes I. Balancing selection MAINTAINS polymorphism (heterozygote advantage, frequency-dependent selection); it raises, not lowers, diversity. Eliminate any option containing I."
+  B: "Contains I (wrong, see A) and III (wrong, see C below)."
+  C: "Correct: II and IV are the two valid mechanisms."
+  D: "Contains I — eliminated."
+  E: "Contains I — eliminated."
+hint_ladder:
+  - "Balancing selection and purifying selection have opposite effects on diversity. Which does what?"
+  - "Count X chromosomes vs autosomes in a population with equal sex ratio. Compute the ratio of effective population sizes."
+  - "Hemizygosity in males changes how visible recessive alleles are to selection — does that raise or lower diversity around selected sites on the X?"
+core_concepts:
+  - "Effective population size scaling: Ne(X)/Ne(A) = 3/4 under equal sex ratio"
+  - "Balancing vs purifying vs directional selection effects on π"
+  - "Hemizygosity and exposure of recessive alleles in males"
+  - "Background selection / linked selection reducing neutral diversity"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Thinking balancing selection reduces diversity"
+  - "Forgetting Ne(X) is 3/4 of autosomal Ne, not 1/2"
+  - "Conflating purifying with directional selection"
+reasoning_pattern: "Roman-numeral elimination: identify any statement that is biologically false in direction; any answer choice containing it is dead. Then verify remaining statements with quantitative reasoning (Ne ratio) and selection logic (hemizygous exposure)."
+generalization_note: "For X vs autosome comparison problems, always (a) compute Ne ratio from sex-chromosome dosage, and (b) ask how hemizygosity changes the efficacy of selection on recessive alleles. For Roman-numeral questions, kill answer choices via a single wrong statement before evaluating the rest."
+similar_questions: []
+mastery_checklist:
+  - "Can derive Ne(X) = 3/4 Ne(A) from chromosome counts."
+  - "Knows balancing selection increases, purifying selection decreases, π."
+  - "Can explain why X-linked recessive deleterious alleles are more efficiently purged."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2020-Q33
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key B = I and II."
+correct_answer_explanation: "Pattern describes cooperative breeding / helpers-at-the-nest, explained by Hamilton's kin selection. (I) Non-breeding males stay and help (protect/feed) close relatives, gaining indirect fitness — standard kin selection prediction. (II) When non-breeders eventually disperse to reproduce, the original family unit dissolves; cooperative breeding groups are temporary across generations. (III) and (IV) make predictions inconsistent with kin-selection and ecological-constraints theory."
+distractor_analysis:
+  A: "Too narrow — II is also a valid expected outcome (family eventually breaks up as helpers disperse to breed)."
+  B: "Correct."
+  C: "Includes III (false) and IV (false), omits I (true)."
+  D: "Includes IV. Replacing parents with stepparents reduces relatedness (r) between helpers and brood, eliminating the indirect fitness payoff of helping — predicts FEWER, not more, breeding/helping males. Wrong direction."
+  E: "Includes III. Ecological-constraints hypothesis predicts that abundant local resources actually promote philopatry (staying at natal site), not dispersal. Adding food at the nest would encourage males to stay, not leave."
+hint_ladder:
+  - "What evolutionary theory explains non-breeding adults helping at a nest? Whose fitness benefits?"
+  - "For each Roman statement, ask whether it follows from kin selection (Hamilton's rule) or contradicts it."
+  - "Stepparents change relatedness r; abundant food changes ecological constraints on dispersal. Which directions do those manipulations actually push behavior?"
+core_concepts:
+  - "Kin selection / Hamilton's rule (rB > C)"
+  - "Cooperative breeding and helpers-at-the-nest"
+  - "Ecological constraints hypothesis for philopatry"
+  - "Indirect vs direct fitness"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Thinking added resources at natal site encourage dispersal (opposite of ecological constraints)"
+  - "Ignoring that stepparents lower relatedness and undercut kin selection"
+  - "Treating cooperative-breeding families as permanent units"
+reasoning_pattern: "Identify the underlying evolutionary framework (kin selection + ecological constraints) from the behavioral pattern, then test each Roman statement against that framework's directional predictions."
+generalization_note: "When a question describes non-breeding adults helping relatives, anchor on Hamilton's rule. Test each option by asking how it changes r, B, or C, and whether the predicted direction matches. For dispersal/philopatry, recall that resource abundance at home usually favors staying."
+similar_questions: []
+mastery_checklist:
+  - "Can state Hamilton's rule and apply it to helpers-at-the-nest."
+  - "Knows that lowering relatedness (e.g., stepparents) reduces helping behavior."
+  - "Knows ecological-constraints hypothesis: scarce external openings → stay and help."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2021-Q16
+student_use: mastery
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key B = I, II, IV. Images not directly inspectable here; analysis follows from the keyed answer and standard C4-monocot anatomy."
+correct_answer_explanation: "Cross-section shows Kranz anatomy (bundle sheath cells with concentric mesophyll ring) — diagnostic of C4 photosynthesis (I). Scattered vascular bundles indicate monocot stem/leaf anatomy (II). A thick cuticle plus C4 metabolism is characteristic of plants adapted to hot, arid, high-light environments (IV). Statement III about cells labeled A losing turgidity is inconsistent with the keyed answer — the cells labeled A are most likely thick-walled bundle sheath cells (C4 signature), not thin-walled parenchyma that would lose turgor."
+distractor_analysis:
+  A: "Includes III. The cells labeled A are bundle sheath cells with thickened, often suberized walls — they do not behave as flaccid thin-walled parenchyma."
+  B: "Correct: C4 + monocot + arid adaptation."
+  C: "Listed as blank/null option in source; not selectable."
+  D: "Drops I (the C4 identification, supported by Kranz anatomy), keeping the incorrect III."
+  E: "Includes III, which contradicts the identification of A as bundle sheath cells."
+hint_ladder:
+  - "What anatomical signature in a leaf cross-section identifies a C4 plant?"
+  - "Distinguish monocot vs dicot from vascular bundle arrangement in the stem or scattered/parallel veins."
+  - "Look carefully at the cells labeled A. Are their walls thick (bundle sheath) or thin (typical parenchyma/bulliform)? That choice gates statement III."
+core_concepts:
+  - "Kranz anatomy and C4 photosynthesis"
+  - "Monocot vs dicot anatomy: scattered vs ringed vascular bundles, parallel vs net venation"
+  - "Xerophyte adaptations: thick cuticle, sunken stomata, C4/CAM"
+  - "Bundle sheath vs mesophyll vs bulliform cell identification"
+source_anchors:
+  campbell:
+    - pending
+  raven:
+    - pending
+misconception_tags:
+  - "Mistaking bundle sheath cells for thin-walled parenchyma"
+  - "Forgetting that C4 plants often have thick cuticles and arid-zone adaptations"
+  - "Confusing monocot scattered bundles with dicot ringed bundles"
+reasoning_pattern: "Visual-spatial identification of diagnostic anatomical features (Kranz, scattered bundles), then verify each Roman statement against that identification."
+generalization_note: "For plant micrograph questions, first commit to monocot vs dicot and C3/C4/CAM from anatomy. Then evaluate each labeled structure by wall thickness and position before accepting functional claims about turgor, transport, or photosynthesis."
+similar_questions: []
+mastery_checklist:
+  - "Can identify Kranz anatomy as evidence of C4."
+  - "Can identify scattered vascular bundles as monocot."
+  - "Can distinguish bundle sheath cells from mesophyll/parenchyma/bulliform cells by wall thickness."
+uncertainties:
+  - "Images not directly visible to reviewer; identification of cells A as bundle sheath is inferred from the keyed elimination of III."
+recommended_mastery_status: needs_human_review
+---
+model_name: claude
+question_id: 2017-Q26
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "NOT-question; key E is the observation INCONSISTENT with sliding filament model."
+correct_answer_explanation: "Sliding filament model: thick (myosin) and thin (actin) filaments occupy distinct, partially overlapping zones within each sarcomere. The A band is the full length of myosin; the I band contains only actin; the H zone contains only myosin. Actin and myosin are NOT uniformly distributed along the entire myofibril. Observation E contradicts this organization, so E is the inconsistent result."
+distractor_analysis:
+  A: "Consistent. Sarcomere shortens during contraction; near-constant volume means slight diameter increase. Matches sliding filament geometry."
+  B: "Consistent. The in vitro motility assay (Spudich and colleagues) — myosin pulls actin past it in the presence of ATP — directly demonstrates sliding."
+  C: "Consistent and diagnostic. I band shortens (actin slides inward) while A band stays the same length (myosin length unchanged). This is the canonical experimental observation supporting the model (H. E. Huxley & Hanson)."
+  D: "Consistent. End-on X-ray of muscle shows a hexagonal lattice with thick and thin filaments at distinct positions, supporting two filament types with regular spacing."
+  E: "Inconsistent. Claims both actin and myosin extend along the entire myofibril uniformly, denying the sarcomeric organization with discrete I bands and H zones."
+hint_ladder:
+  - "Recall the sarcomere band pattern: which regions contain only actin, only myosin, or both?"
+  - "Under the sliding filament model, which band's length changes during contraction and which stays fixed?"
+  - "Reread each option asking whether it agrees with discrete, non-uniform filament zones — the one denying that distinction is the answer."
+core_concepts:
+  - "Sarcomere structure: A band, I band, H zone, Z disc, M line"
+  - "Sliding filament model: filament length constant, overlap changes"
+  - "Classical evidence: Huxley/Hanson band measurements, in vitro motility assay, X-ray diffraction"
+  - "NOT-question elimination strategy"
+source_anchors:
+  campbell:
+    - pending
+  vanders:
+    - pending
+misconception_tags:
+  - "Believing actin or myosin filaments themselves shorten during contraction"
+  - "Thinking both filament types are uniformly distributed throughout the myofibril"
+  - "Confusing A band (myosin length, constant) with I band (actin-only, shortens)"
+reasoning_pattern: "NOT/EXCEPT elimination on a mechanism: identify the one observation that contradicts the established structural prediction; the other four must each match a known piece of supporting evidence."
+generalization_note: "For NOT questions about a well-supported model, list the model's core structural and dynamical predictions first, then check each option for a violation. For sliding filament specifically: filament lengths constant, overlap changes, distinct band/zone organization, hexagonal lattice in cross-section."
+similar_questions: []
+mastery_checklist:
+  - "Can label A band, I band, H zone, Z disc on a sarcomere diagram."
+  - "Knows that during contraction, I and H shorten but A stays the same."
+  - "Can name at least two independent experiments supporting the sliding filament model."
+uncertainties: []
+recommended_mastery_status: student_ready

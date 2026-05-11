@@ -1,0 +1,198 @@
+---
+model_name: claude
+question_id: 2007-Q44
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Key D matches. Only option naming a known dormancy-breaking requirement absent from the experiment."
+correct_answer_explanation: "Experiment varied only light vs dark at 23°C, one week after collection. Some seeds need vernalization (prolonged cold) to break dormancy before they will germinate under any light regime. Without that cold treatment, those seeds remain dormant regardless of light/dark, matching the observed outcome."
+distractor_analysis:
+  A: "Wrong. Photoperiod (12L/12D) controls flowering, not germination. Germination responses to light are phytochrome-mediated red/far-red triggers, not day-length cycling. Also unlikely after only 24 h."
+  B: "Wrong. Possible but not 'logical hypothesis consistent with the data' — biologist collected from healthy plants under optimal storage; dead-seed claim is unsupported speculation, not inference from the experimental design."
+  C: "Plausible but weaker. 23°C is room temperature; many seeds germinate at this temperature. Some require higher temps, but no positive feature of the data points to thermal requirement. Vernalization (cold) is the canonical untreated variable."
+  D: "Correct. Vernalization (cold stratification) is a well-known dormancy-breaking requirement not provided in the protocol. Its absence cleanly explains failure under both light regimes."
+  E: "Wrong. D is logical, so 'none of the above' fails."
+hint_ladder:
+  - "What environmental variables did the experiment NOT manipulate?"
+  - "Some temperate seeds will not germinate until they have experienced an extended cold period — what is that called?"
+  - "Light/dark and 23°C were tested. Cold treatment was not. Which option names the cold-requirement process?"
+core_concepts:
+  - "Seed dormancy mechanisms"
+  - "Vernalization / cold stratification"
+  - "Phytochrome light-triggered germination"
+  - "Distinguishing dormancy cues: light, temperature, cold, scarification"
+source_anchors:
+  campbell:
+    - "Plant responses / seed dormancy chapter (pending exact section)"
+misconception_tags:
+  - "Confusing vernalization (germination/flowering cold cue) with photoperiodism (day-length cue)"
+  - "Assuming light/dark are the only germination cues"
+  - "Defaulting to 'seeds were dead' instead of biological hypothesis"
+reasoning_pattern: "Identify uncontrolled variable: list what the protocol varied, then find which answer names a germination requirement the protocol failed to provide."
+generalization_note: "When an experiment yields a null result, enumerate variables the protocol fixed or omitted. The correct hypothesis usually names an omitted requirement, not an unfalsifiable claim like 'all dead'."
+similar_questions: []
+mastery_checklist:
+  - "Can define vernalization and distinguish it from photoperiodism"
+  - "Can list at least three dormancy-breaking cues (cold, light, scarification, fire/smoke, leaching)"
+  - "Can reject 'dead seeds' as a hypothesis when biological alternatives exist"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2006-Q08
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Key C matches. Ribosomes lack lipid membranes."
+correct_answer_explanation: "Lipase digests lipids. Ribosomes are ribonucleoprotein particles (rRNA + protein) with no lipid bilayer, so a lipid-dissolving enzyme has nothing to attack. All other listed structures are bounded or composed of lipid membranes."
+distractor_analysis:
+  A: "Endoplasmic reticulum is an extensive membranous network (phospholipid bilayer). Lipase would dissolve it."
+  B: "Mitochondria have a double phospholipid membrane (outer + inner with cristae). Highly vulnerable."
+  C: "Correct. Ribosomes = rRNA + protein, no membrane, no lipid component."
+  D: "Nuclei are bounded by the nuclear envelope (double phospholipid membrane). Vulnerable."
+  E: "Plasma membrane is by definition a phospholipid bilayer. Most directly damaged."
+hint_ladder:
+  - "What does lipase specifically break down?"
+  - "Which of the listed structures has no membrane?"
+  - "Ribosomes are made of RNA and protein — no lipid bilayer to digest."
+core_concepts:
+  - "Enzyme substrate specificity (lipase → lipids)"
+  - "Membrane-bound vs membrane-less organelles"
+  - "Ribosome composition (rRNA + protein)"
+source_anchors:
+  campbell:
+    - "Cell structure / organelles chapter (pending)"
+misconception_tags:
+  - "Treating ribosomes as membrane-bound organelles"
+  - "Confusing rough-ER-associated ribosomes (still membrane-less themselves) with the ER membrane"
+reasoning_pattern: "Substrate-targeted elimination: match enzyme specificity to structural composition, exclude any structure lacking the target substrate."
+generalization_note: "For 'which structure is LEAST damaged by enzyme X' questions, identify enzyme's substrate, then find the structure that does not contain that substrate. Membrane-less organelles (ribosomes, nucleolus) survive lipases; nucleic-acid-free structures survive nucleases; etc."
+similar_questions: []
+mastery_checklist:
+  - "Lists which organelles have phospholipid membranes vs not"
+  - "Knows ribosome = rRNA + protein"
+  - "Can apply same logic to nuclease, protease, amylase scenarios"
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2009-Q24
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Key A (100%) matches mitochondrial inheritance interpretation."
+correct_answer_explanation: "Pedigree signature: affected mother, all her siblings affected, both maternal uncles affected, maternal grandmother affected; father and maternal grandfather unaffected; trait passes only through the maternal line and to all offspring of affected females. This is mitochondrial (maternally inherited) inheritance. Jane is affected, so all her mitochondria carry the mutant mtDNA; her son inherits mitochondria from her, so probability ≈ 100%."
+distractor_analysis:
+  A: "Correct. Mitochondrial inheritance — affected mothers pass to all offspring."
+  B: "50% would fit autosomal dominant from a heterozygous parent. Inconsistent with 'all siblings affected' and strict maternal pattern."
+  C: "25% fits autosomal recessive with two carrier parents. Rules out — father and his family have no history; Jane is affected but Joe is not a known carrier of a rare allele."
+  D: "12.5% would require chained low-probability carrier states; no model fits the described uniform maternal-line transmission."
+  E: "6.25% similarly unsupported; no inheritance mode produces this from the given pedigree."
+hint_ladder:
+  - "Trace which relatives are affected: are they all on one parental side?"
+  - "Affected mothers transmitting to ALL children, fathers never transmitting — what inheritance mode is this?"
+  - "Mitochondrial DNA passes from mother to all offspring. If Jane is affected, what fraction of her sons inherit the mutant mtDNA?"
+core_concepts:
+  - "Mitochondrial (maternal) inheritance"
+  - "Pedigree pattern recognition: maternal-line-only transmission"
+  - "Distinguishing mitochondrial from X-linked dominant (both affect both sexes but X-linked dominant fathers transmit to all daughters)"
+source_anchors:
+  campbell:
+    - "Extranuclear inheritance / mitochondrial DNA section (pending)"
+misconception_tags:
+  - "Confusing mitochondrial with X-linked dominant inheritance"
+  - "Assuming autosomal dominant gives 50% when stem says 'all siblings affected' (which forces near-100%)"
+  - "Forgetting that mitochondria come solely from the egg"
+reasoning_pattern: "Pedigree mode identification: scan for sex-of-transmission asymmetry and offspring-affection completeness, then apply the transmission rule of the identified mode."
+generalization_note: "Maternal-only transmission + all offspring of affected females affected + no paternal transmission = mitochondrial. Probability for any child of an affected mother ≈ 100% (ignoring heteroplasmy nuance the exam doesn't test)."
+similar_questions: []
+mastery_checklist:
+  - "Can distinguish mitochondrial, X-linked dominant, X-linked recessive, autosomal dominant/recessive from a pedigree"
+  - "Knows mtDNA is inherited only from the mother"
+  - "Recognizes 'all siblings affected from affected mother' as a mitochondrial signature"
+uncertainties:
+  - "Heteroplasmy can in principle modify expressivity, but the question's 'Most likely 100%' wording accommodates this."
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2010-Q31
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key E matches. Select-all-multi-answer phrasing but only E is inaccurate per key."
+correct_answer_explanation: "The spinal cord mediates reflexes and conducts signals; it does not store short-term memory of motor functions. Motor learning/short-term motor memory is handled by cerebellum, motor cortex, and basal ganglia. The other four pairings are textbook-correct."
+distractor_analysis:
+  A: "Accurate. Cerebellum coordinates motor function, balance, and fine movement."
+  B: "Accurate. Limbic system (hippocampus especially) is central to memory consolidation including long-term memory."
+  C: "Accurate. Hypothalamus houses the suprachiasmatic nucleus, the master circadian pacemaker."
+  D: "Accurate. Medulla oblongata controls autonomic respiratory rhythm."
+  E: "Inaccurate (the answer). Spinal cord handles reflex arcs and signal conduction, not memory storage."
+hint_ladder:
+  - "Which CNS structures store memory vs merely conduct or reflex signals?"
+  - "The spinal cord performs reflexes; does it learn and remember motor sequences?"
+  - "Motor memory lives in cerebellum and motor cortex; the spinal cord pairing is the wrong one."
+core_concepts:
+  - "CNS functional anatomy: cerebellum, limbic system, hypothalamus, medulla, spinal cord"
+  - "Distinction between reflex circuitry and memory storage"
+  - "Circadian control localization (SCN in hypothalamus)"
+source_anchors:
+  campbell:
+    - "Nervous system organization chapter (pending)"
+misconception_tags:
+  - "Conflating spinal reflex (rapid stereotyped response) with motor memory"
+  - "Believing motor learning occurs at the spinal level rather than cerebellum/cortex"
+reasoning_pattern: "Pair-mismatch screening: evaluate each structure–function pairing against canonical anatomy and flag any miss."
+generalization_note: "For 'select all inaccurate' anatomy pairings, run each pair through the standard textbook function. The one wrong pair usually attributes a cortical/cerebellar function to a lower CNS structure (or vice versa)."
+similar_questions: []
+mastery_checklist:
+  - "Can list canonical function of cerebellum, limbic system, hypothalamus, medulla, spinal cord"
+  - "Knows SCN is in hypothalamus"
+  - "Distinguishes reflex arcs (spinal) from motor learning (cerebellum/cortex)"
+uncertainties:
+  - "Stem phrased 'Select ALL' but key lists only E; treating as single-answer per official key."
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2012-Q03
+student_use: mastery
+answer_check:
+  selected_answer: E
+  agrees_with_key: true
+  note: "Key E matches. Serine is the only polar residue listed."
+correct_answer_explanation: "Gecko adhesion uses van der Waals contacts between hydrophobic keratin surfaces and the substrate. At the contact interface you expect hydrophobic side chains. Isoleucine, leucine, valine, and phenylalanine are all hydrophobic (aliphatic or aromatic). Serine has a polar hydroxyl (–OH) side chain, making it the LEAST likely residue at a hydrophobic contact interface."
+distractor_analysis:
+  A: "Isoleucine — branched aliphatic, hydrophobic. Expected at the interface."
+  B: "Leucine — branched aliphatic, hydrophobic. Expected."
+  C: "Valine — branched aliphatic, hydrophobic. Expected."
+  D: "Phenylalanine — aromatic, hydrophobic. Expected (and aromatic ring contributes to van der Waals contact area)."
+  E: "Correct (least likely). Serine's –CH2OH side chain is polar and hydrogen-bonding, energetically unfavorable on a hydrophobic surface."
+hint_ladder:
+  - "What side-chain property maximizes van der Waals contact with a hydrophobic surface?"
+  - "Sort the five amino acids by hydrophobicity — which is the odd one out?"
+  - "Serine's hydroxyl group makes it polar; the other four are hydrophobic."
+core_concepts:
+  - "Amino acid side-chain polarity / hydrophobicity classification"
+  - "Van der Waals interactions require nonpolar contact surfaces"
+  - "Gecko keratin adhesion mechanism"
+source_anchors:
+  campbell:
+    - "Protein structure / amino acid properties chapter (pending)"
+misconception_tags:
+  - "Classifying serine as nonpolar (its small size can mislead)"
+  - "Believing van der Waals forces work equally well between polar and nonpolar surfaces"
+reasoning_pattern: "Property-match elimination: identify the chemical property required by the context (hydrophobic contact), classify each option by that property, pick the outlier."
+generalization_note: "When a question ties an amino acid to a physical interaction (membrane interior, hydrophobic core, van der Waals contact, hydrogen bonding, ionic bridge), classify side chains by polarity/charge/size and pick the one that violates the required property."
+similar_questions:
+  - question_id: 2012-Q03
+    relationship: same_concept
+    reason: "self-reference placeholder; no other amino-acid-property questions in this pack"
+mastery_checklist:
+  - "Can classify the 20 amino acids into nonpolar, polar uncharged, acidic, basic"
+  - "Knows serine, threonine, tyrosine have hydroxyl groups (polar)"
+  - "Understands why van der Waals adhesion needs hydrophobic / large nonpolar surfaces"
+uncertainties: []
+recommended_mastery_status: student_ready

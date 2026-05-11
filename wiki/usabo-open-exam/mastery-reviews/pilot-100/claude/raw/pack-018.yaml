@@ -1,0 +1,189 @@
+---
+model_name: claude
+question_id: 2009-Q48
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Standard directional selection interpretation."
+correct_answer_explanation: "Frequency of phenotype expressing allele a rose over generations. With population genetics framing and no other forces noted, rising frequency of a recessive phenotype across 10 generations implies allele a confers higher relative fitness, i.e., increased adaptive value."
+distractor_analysis:
+  A: "Population size change does not directly shift allele frequencies in the directional way shown; drift would be random, not monotonic."
+  B: "Same reasoning as A; growth alone does not favor one allele."
+  C: "Opposite of observed direction; if a's adaptive value fell, its phenotype frequency would drop."
+  D: "Correct; rising frequency of a-phenotype implies selection favoring allele a."
+  E: "Mutation rate changes act too slowly to produce visible phenotype shifts in 10 generations; magnitude wrong."
+hint_ladder:
+  - "Which evolutionary force changes allele frequency fastest and directionally over a few generations?"
+  - "Identify which allele's phenotype is increasing in the figure; that allele is gaining frequency."
+  - "Directional rise in one allele's frequency under selection means its relative fitness rose."
+core_concepts:
+  - "Directional natural selection"
+  - "Allele frequency change vs. evolutionary force timescales"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing population-size change with allele-frequency change"
+  - "Treating mutation rate as fast enough to shift phenotype frequencies in 10 generations"
+reasoning_pattern: "Identify which evolutionary force can produce observed directional allele-frequency change on short timescale."
+generalization_note: "When phenotype frequency shifts monotonically over few generations, suspect selection on the rising allele; mutation and drift are eliminated by speed/direction arguments."
+similar_questions:
+  - question_id: 2008-Q32
+    relationship: same_concept
+    reason: "Both interpret allele/phenotype frequency stability or change under Hardy-Weinberg assumptions and reason about adaptive value."
+mastery_checklist:
+  - "Can distinguish selection, drift, and mutation by timescale and directionality."
+  - "Can map rising recessive-phenotype frequency to allele fitness change."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2009-Q19
+student_use: mastery
+answer_check:
+  selected_answer: A
+  agrees_with_key: true
+  note: "Matches standard ecology figure: oceans ~half global NPP despite low per-area productivity."
+correct_answer_explanation: "Open-ocean NPP per unit area is low (desert-like), but oceans cover ~70% of Earth's surface, so total contribution to global NPP is large (~half). Both statements reconcile via area × per-area rate."
+distractor_analysis:
+  A: "Correct; resolves paradox via large area offsetting low per-area productivity."
+  B: "True statement about ocean turnover but does not explain global-scale importance, which is about total NPP, not P:B."
+  C: "True per area but does not by itself explain global significance; needs the area argument."
+  D: "Plankton photosynthesis per cell is not lower than terrestrial; rate per area is lower due to nutrient/light limits, not intrinsic rate."
+  E: "Nitrogen in ocean sediments is a real limitation but does not address why oceans still matter globally."
+hint_ladder:
+  - "Two true facts must coexist: low productivity per area AND high global importance."
+  - "What multiplies a small per-area rate into a large total?"
+  - "Total NPP = per-area NPP × area; oceans dominate surface area."
+core_concepts:
+  - "Net Primary Productivity"
+  - "Per-area vs. total productivity"
+  - "Earth surface area distribution"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Equating per-area productivity with global contribution"
+  - "Assuming plankton have lower intrinsic photosynthetic rate than land plants"
+reasoning_pattern: "Resolve apparent paradox by separating intensive (rate per area) from extensive (total) quantities."
+generalization_note: "When two true claims seem contradictory, check whether one is intensive and the other extensive; multiply by the relevant extent (area, time, mass) to reconcile."
+similar_questions: []
+mastery_checklist:
+  - "Distinguish per-area NPP from total NPP."
+  - "Recall that open oceans contribute roughly half of global NPP."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2003-Q35
+student_use: mastery
+answer_check:
+  selected_answer: D
+  agrees_with_key: true
+  note: "Standard fern life-cycle fact."
+correct_answer_explanation: "In ferns (and most vascular plants), the sporophyte (2n) is the large, conspicuous, long-lived generation. The gametophyte is the small prothallus."
+distractor_analysis:
+  A: "Haploid gametophyte is dominant in bryophytes (mosses), not ferns."
+  B: "Gametophytes are haploid by definition; diploid gametophyte is nonsense."
+  C: "Sporophytes are diploid by definition; haploid sporophyte is nonsense."
+  D: "Correct; fern sporophyte is diploid and dominant."
+hint_ladder:
+  - "Which plant group has dominant gametophyte vs. dominant sporophyte?"
+  - "Ferns are vascular; what ploidy is the vascular generation?"
+  - "Sporophyte is 2n and dominant in all vascular plants including ferns."
+core_concepts:
+  - "Alternation of generations"
+  - "Ploidy of sporophyte vs. gametophyte"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Confusing fern (sporophyte-dominant) with moss (gametophyte-dominant)"
+  - "Mixing up which generation is haploid"
+reasoning_pattern: "Apply definitional rule: sporophyte = 2n, gametophyte = n; recall plant-group dominance."
+generalization_note: "For any plant group, ask: vascular or not? Vascular → sporophyte dominant and diploid. Bryophyte → gametophyte dominant and haploid."
+similar_questions: []
+mastery_checklist:
+  - "State ploidy of sporophyte and gametophyte."
+  - "Match dominant generation to plant group."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2008-Q32
+student_use: mastery
+answer_check:
+  selected_answer: C
+  agrees_with_key: true
+  note: "Hardy-Weinberg equilibrium implies no selection."
+correct_answer_explanation: "If recessive-trait frequency is stable across generations under lab conditions, Hardy-Weinberg conditions effectively hold. The most parsimonious conclusion is that the two phenotypes have equal fitness; otherwise frequencies would drift toward the favored allele."
+distractor_analysis:
+  A: "Drift would change frequencies randomly, not hold them constant; also drift acts strongly in small populations."
+  B: "If AA were lethal, recessive-allele frequency would rise quickly, not stay constant."
+  C: "Correct; equal adaptive value = no selection pressure = frequencies remain stable."
+  D: "High mutation A→a would increase a frequency over time, not hold steady."
+  E: "Sexual selection on the recessive allele would shift frequency upward, not maintain it."
+hint_ladder:
+  - "Stable allele/phenotype frequencies across generations point to which equilibrium?"
+  - "List Hardy-Weinberg assumptions; which one matches 'frequencies do not change'?"
+  - "No selection means both phenotypes equally fit under the test conditions."
+core_concepts:
+  - "Hardy-Weinberg equilibrium"
+  - "Conditions for allele-frequency stability"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Invoking mutation or selection when stability is observed"
+  - "Treating drift as a stabilizing force"
+reasoning_pattern: "Map observed stability to absence of evolutionary forces via Hardy-Weinberg logic."
+generalization_note: "Stable frequencies → eliminate selection, mutation, drift, migration, non-random mating as active forces; pick the option asserting equal fitness or HWE."
+similar_questions:
+  - question_id: 2009-Q48
+    relationship: same_concept
+    reason: "Both questions reason from observed allele/phenotype-frequency dynamics to the operating (or absent) evolutionary force."
+mastery_checklist:
+  - "Recite the five HWE assumptions."
+  - "Predict frequency dynamics under each violation."
+uncertainties: []
+recommended_mastery_status: student_ready
+---
+model_name: claude
+question_id: 2010-Q44
+student_use: calibration_only
+answer_check:
+  selected_answer: D
+  agrees_with_key: false
+  note: "Key says C (56/256), but standard polygenic analysis with 4 gene pairs gives 9 phenotype classes spaced by 3.5 cm (12, 15.5, 19, 22.5, 26, 29.5, 33, 36.5, 40); 28 cm is not in the set, so answer should be D (None). Treat as calibration_only pending key verification."
+correct_answer_explanation: "F2 extremes 4/1000 ≈ 1/256 = (1/4)^4 implies n=4 additive gene pairs (8 alleles). Range 40-12 = 28 cm across 8 plus-alleles gives 3.5 cm per allele. Phenotype classes: 12, 15.5, 19, 22.5, 26, 29.5, 33, 36.5, 40 cm. 28 cm does not occur, so the fraction is zero → D (None)."
+distractor_analysis:
+  A: "3/4 is a Mendelian monohybrid ratio, not a polygenic class frequency."
+  B: "9/16 is dihybrid F2 ratio; not applicable to 4-gene additive model."
+  C: "56/256 = C(8,3)/256 corresponds to a binomial class (3 or 5 plus-alleles) under n=4. With 3.5 cm per allele, those classes are 22.5 cm and 29.5 cm, not 28 cm."
+  D: "Correct under standard interpretation; 28 cm is not a producible phenotype class."
+  E: "Information is sufficient: extremes give n, range gives per-allele increment."
+hint_ladder:
+  - "Use the rare-extreme frequency to deduce the number of gene pairs."
+  - "Compute the per-allele height increment from total range divided by total plus-alleles."
+  - "List all reachable phenotype classes and check whether 28 cm appears."
+core_concepts:
+  - "Polygenic additive inheritance"
+  - "(1/4)^n rule for extreme F2 frequency"
+  - "Binomial distribution of additive allele dosage"
+source_anchors:
+  campbell:
+    - pending
+misconception_tags:
+  - "Assuming any integer height between extremes is reachable"
+  - "Picking a binomial coefficient without checking the corresponding phenotype value"
+reasoning_pattern: "Quantitative-genetics deduction: extreme frequency → n, range/2n → increment, enumerate classes."
+generalization_note: "For additive polygenic problems, derive n from extreme F2 frequency, derive per-allele effect from range, then check whether the target phenotype is on the lattice before assigning a binomial frequency."
+similar_questions: []
+mastery_checklist:
+  - "Derive number of gene pairs from F2 extreme frequency."
+  - "List all reachable phenotype values for a given n and range."
+  - "Match binomial coefficients to specific allele-dosage classes."
+uncertainties:
+  - "Answer key records C but standard analysis yields D; flagging for human key audit."
+recommended_mastery_status: needs_human_review
