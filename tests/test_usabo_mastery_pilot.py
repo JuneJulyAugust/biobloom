@@ -219,7 +219,7 @@ similar_questions:
 mastery_checklist:
   - "Can explain the defining property without using the option letter."
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review
 """,
         encoding="utf-8",
     )
@@ -276,7 +276,7 @@ similar_questions:
 mastery_checklist:
   - "Can explain the defining property."
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review
 """,
         encoding="utf-8",
     )

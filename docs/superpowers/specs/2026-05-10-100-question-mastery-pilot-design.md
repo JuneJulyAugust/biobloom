@@ -62,9 +62,21 @@ Required fields:
 
 The learning note should be explanatory and student-useful, but it should remain private if it depends on full official question text.
 
+Status semantics:
+
+- `student_use: mastery` means the question is eligible to become a student practice/mastery item if the explanations are accepted.
+- `student_use: calibration_only` means the item is useful for understanding exam style, traps, or answer-key problems, but should not be presented as a clean mastery exercise until a human resolves the issue.
+- `student_use: excluded` means the item should not be used for student mastery because the official item is disregarded, biologically unsafe, or otherwise not a clean anchor.
+- `mastery_status: drafted` means a model or script has produced a draft note. It is not a quality judgment.
+- `mastery_status: model_reviewed` means at least one model output passed schema validation.
+- `mastery_status: human_reviewed` means a human has checked answer safety, explanation quality, and similar-question links.
+- `mastery_status: student_ready` means a human accepted the note for Cindy-facing use.
+
+Model outputs should not mark a note `student_ready`. Models may recommend `ready_for_human_review`, `needs_human_review`, `calibration_only`, or `excluded`; only the consolidation/human-review step can promote an item to `student_ready`.
+
 ## Similar-Question Association
 
-Similar-question links are first-class pilot output, not optional metadata.
+Similar-question links are first-class pilot output, but they should be high-precision rather than high-volume.
 
 Each selected question should link to related questions through at least one of these relationship types:
 
@@ -74,7 +86,7 @@ Each selected question should link to related questions through at least one of 
 - `same_misconception`: questions where the same wrong idea causes common errors.
 - `same_archetype`: questions matching an existing calibration archetype.
 
-For each similar-question link, the record should include a short reason. A useful link says why the questions belong together, not just that they share a tag.
+For each similar-question link, the record should include a short reason. A useful link says why the questions belong together, not just that they share a tag. Model drafts should propose at most two high-confidence links per question; the consolidation step can expand the graph later from reviewed links and metadata.
 
 Example shape:
 
@@ -174,7 +186,7 @@ Validation should cover:
 - All included question IDs resolve to existing per-question pages.
 - Every selected question has a `student_use` value.
 - Every `student_ready` question has all required mastery-note fields.
-- Every `student_ready` question has at least one reviewed similar-question link.
+- Every `student_ready` question has either at least one reviewed high-confidence similar-question link or an explicit `similar_questions: []` decision.
 - Similar-question links resolve to existing question IDs.
 - Unsafe answer-key statuses cannot be marked `student_ready` without an explicit human override.
 

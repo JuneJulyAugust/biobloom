@@ -44,7 +44,7 @@ mastery_checklist:
   - "student-facing check for crystal-clear understanding"
 uncertainties:
   - "real doubts; use [] if none"
-recommended_mastery_status: drafted|needs_human_review|student_ready|calibration_only|excluded
+recommended_mastery_status: ready_for_human_review|needs_human_review|calibration_only|excluded
 ```
 
 ## Rules
@@ -54,10 +54,14 @@ recommended_mastery_status: drafted|needs_human_review|student_ready|calibration
 - Explain every answer choice that appears in the question. If a question has fewer than five choices, omit nonexistent choices.
 - Use `student_use: calibration_only` for answer-key irregularities unless the record clearly supports safe student use.
 - Use `student_use: excluded` for disregarded or biologically unsafe questions.
+- Do not use `student_ready`. Only human review can promote a note to student-ready. Use `ready_for_human_review` for clean model drafts.
+- Use `needs_human_review` when the key, biology, figure/image dependence, wording, or your own reasoning is uncertain.
 - The hint ladder must progress from gentle nudge to near-solution.
 - `reasoning_pattern` must describe the thinking move, such as conditional probability, perturbation prediction, graph interpretation, or experimental control selection.
 - `generalization_note` must help transfer to a new question with different surface wording.
-- Include at least one `similar_questions` entry when the prompt pack contains a related question. Use `[]` only if no useful relationship is visible from the included questions.
-- Similar-question reasons must be specific. Do not say only "same topic".
+- Include at most two `similar_questions` entries.
+- Prefer `similar_questions: []` unless the relationship would directly improve transfer practice.
+- Do not add broad topical links. A useful link must share a concrete concept, reasoning move, test-taking skill, misconception, or archetype.
+- Similar-question reasons must be specific and actionable. Do not say only "same topic".
 - Do not browse the web, inspect local files, or call tools. Use only this prompt, the schema, and the included question records.
 - For prompt packs with multiple questions, return one YAML document per question in the same order as the prompt. Put `---` before each document, including the first document, and never omit a question.
