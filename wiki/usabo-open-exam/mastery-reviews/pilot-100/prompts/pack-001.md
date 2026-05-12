@@ -16,6 +16,9 @@ answer_check:
   selected_answer: ...
   agrees_with_key: true|false|uncertain
   note: "short answer-key safety note"
+key_biology_confidence: 0.00-1.00
+confidence_reason: "why you assigned this key-correctness confidence"
+caution_note: "student-visible caveat if the key, wording, image, or biology is imperfect; otherwise empty string"
 correct_answer_explanation: "why the keyed answer is correct"
 distractor_analysis:
   A: "why this option is correct or wrong"
@@ -57,6 +60,13 @@ recommended_mastery_status: ready_for_human_review|needs_human_review|calibratio
 - Never use `drafted` anywhere in the output.
 - Do not use `student_ready`. Only human review can promote a note to student-ready. Use `ready_for_human_review` for clean model drafts.
 - Use `needs_human_review` when the key, biology, figure/image dependence, wording, or your own reasoning is uncertain.
+- Set `key_biology_confidence` from 0.00 to 1.00 for whether the official key is biologically correct and safe to teach as-is.
+- Use `key_biology_confidence >= 0.85` only when the key is biologically solid and wording/image interpretation is not a meaningful concern.
+- Use `0.65-0.84` when the key is probably correct but a student-visible caution is useful.
+- Use `0.35-0.64` when the item is disputed or should mainly teach exam ambiguity.
+- Use `< 0.35` for disregarded, excluded, or likely wrong-key items.
+- `confidence_reason` must name the concrete evidence for the score, not just say "high confidence" or "low confidence".
+- `caution_note` should be short and student-visible. It may say why the question/key is imperfect without requiring expert review.
 - If the question is clean and your answer agrees with the key, use `recommended_mastery_status: ready_for_human_review`; do not use a lifecycle label such as `drafted`.
 - The correct-answer explanation must state the biological mechanism or quantitative rule, then show why that rule selects the keyed answer.
 - Distractor analysis must identify the specific misconception, wrong assumption, or calculation error for each option. Do not merely say an option is incorrect.

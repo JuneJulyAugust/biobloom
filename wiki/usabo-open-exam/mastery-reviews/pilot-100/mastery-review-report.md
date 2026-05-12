@@ -4,9 +4,17 @@ Generated: 2026-05-11
 
 This report reviews the model-produced mastery notes for the 100-question pilot under `wiki/usabo-open-exam/mastery-reviews/pilot-100/`. Codex and Gemini were regenerated after the prompt update; Claude was intentionally not regenerated because its output quality was already acceptable and usage was constrained.
 
+Selection update: use `consolidation-report.md` and `consolidation-scores.csv` for student subset selection. The older `student_use` and `recommended_mastery_status` fields are now treated as model evidence for the confidence score, not as the primary parent-facing decision system.
+
+Practical threshold:
+
+- `key_biology_confidence >= 0.85`: first core-practice subset.
+- `0.65-0.84`: practice only with a visible caution note.
+- `< 0.65`: do not use as normal mastery practice; keep for exam ambiguity or exclude.
+
 ## Executive Decision
 
-The pilot is ready for a consolidation pass, not direct student use.
+The confidence-selection layer is now available, but the pilot is not direct student use yet.
 
 Current state:
 
@@ -15,14 +23,15 @@ Current state:
 - Claude remains the reference-quality skeptic output, but its legacy `student_ready` labels should still be normalized during consolidation.
 - 72 questions have clean three-model signals: all models use `student_use: mastery`, all agree with the key, and no model recommends `needs_human_review`.
 - 28 questions should enter the human-review queue before any student-facing note is created.
+- `consolidation-report.md` and `consolidation-scores.csv` provide the simpler score-based selection layer.
 - Raw model outputs should remain audit artifacts. Do not hand-edit model YAML to create final notes; write a consolidated reviewed layer.
 
 Recommended next step:
 
-1. Build a consolidation layer that reads all three model drafts per question.
-2. Normalize legacy Claude `student_ready` to `ready_for_human_review`.
-3. Emit a safe-first queue, a high-risk queue, and per-question model disagreement summaries.
-4. Human-review the high-risk queue before exposing those questions to Cindy.
+1. Choose a `key_biology_confidence` threshold for the first student subset.
+2. Use the existing model explanations, distractor analysis, hint ladders, and caution notes for that subset.
+3. Keep lower-confidence questions as ambiguity examples or exclude them from the first practice set.
+4. Rerun Gemini only later if we want model-authored confidence fields instead of derived confidence scores.
 
 ## Status Taxonomy
 
