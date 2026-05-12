@@ -14,11 +14,11 @@
 
 This plan originally produced model mastery-note drafts and validation. The downstream decision system has since been simplified:
 
-- `student_use` and `recommended_mastery_status` are supporting model signals, not the primary parent-facing selection mechanism.
 - `key_biology_confidence` is the primary selector for whether a question enters the student practice subset.
 - `confidence_reason` explains the score.
 - `caution_note` carries student-visible ambiguity or key-quality caveats.
 - Parent workflow should choose a threshold, for example `key_biology_confidence >= 0.85`, instead of manually reviewing biological correctness.
+- Mastery prompts should not request readiness/status labels.
 
 Follow-up implementation lives in:
 
@@ -26,7 +26,7 @@ Follow-up implementation lives in:
 docs/superpowers/plans/2026-05-11-mastery-confidence-consolidation.md
 ```
 
-Do not rerun Codex or Claude for the current 100-question set unless the scoring design changes materially. Gemini can be rerun later to test explicit confidence fields after the confidence schema is stable.
+Rerun all three models with the label-free confidence prompt when the user is ready to refresh the 100-question set.
 
 ## File Structure
 
@@ -91,7 +91,7 @@ Expected: FAIL because `validate_mastery_review_file` does not exist.
 
 - [ ] **Step 3: Implement validation**
 
-Implement required-field checks for mastery-note YAML documents, including `model_name`, `question_id`, `student_use`, `correct_answer_explanation`, `distractor_analysis`, `hint_ladder`, `core_concepts`, `misconception_tags`, `reasoning_pattern`, `generalization_note`, `similar_questions`, and `mastery_checklist`.
+Implement required-field checks for mastery-note YAML documents, including `model_name`, `question_id`, `answer_check`, `key_biology_confidence`, `confidence_reason`, `caution_note`, `correct_answer_explanation`, `distractor_analysis`, `hint_ladder`, `core_concepts`, `misconception_tags`, `reasoning_pattern`, `generalization_note`, `similar_questions`, and `mastery_checklist`.
 
 - [ ] **Step 4: Run focused tests**
 

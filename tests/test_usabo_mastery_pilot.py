@@ -187,11 +187,13 @@ def test_validate_mastery_review_file_accepts_required_learning_note_fields(tmp_
         """
 model_name: codex
 question_id: 2024-Q01
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
   note: "key is safe"
+key_biology_confidence: 1.0
+confidence_reason: "All evidence supports the official key."
+caution_note: ""
 correct_answer_explanation: "The correct option matches the relevant cell structure."
 distractor_analysis:
   A: "Wrong structure."
@@ -219,7 +221,6 @@ similar_questions:
 mastery_checklist:
   - "Can explain the defining property without using the option letter."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 """,
         encoding="utf-8",
     )
@@ -233,7 +234,6 @@ def test_validate_mastery_review_file_rejects_missing_required_field(tmp_path):
         """
 model_name: codex
 question_id: 2024-Q01
-student_use: mastery
 """,
         encoding="utf-8",
     )
@@ -248,11 +248,13 @@ def test_validate_mastery_review_file_rejects_invalid_similar_question_entry(tmp
         """
 model_name: codex
 question_id: 2024-Q01
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
   note: "key is safe"
+key_biology_confidence: 1.0
+confidence_reason: "All evidence supports the official key."
+caution_note: ""
 correct_answer_explanation: "The correct option matches the relevant cell structure."
 distractor_analysis:
   A: "Wrong structure."
@@ -276,7 +278,6 @@ similar_questions:
 mastery_checklist:
   - "Can explain the defining property."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 """,
         encoding="utf-8",
     )

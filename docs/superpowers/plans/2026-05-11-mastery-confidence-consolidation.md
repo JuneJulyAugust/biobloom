@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Replace the confusing readiness-label decision path with a model-derived `key_biology_confidence` score and threshold-selectable student subsets.
+**Goal:** Use a model-derived `key_biology_confidence` score and threshold-selectable student subsets.
 
 **Architecture:** Keep raw Codex/Gemini/Claude YAML as audit artifacts. Add a derived consolidation utility that reads those outputs, computes one score per question, writes a Markdown report and CSV, and leaves model reruns optional.
 
@@ -13,7 +13,7 @@
 ## File Structure
 
 - Create `src/biobloom/usabo_mastery_consolidation.py`: load model outputs, compute confidence rows, render Markdown and CSV reports, and expose a CLI.
-- Create `tests/test_usabo_mastery_consolidation.py`: TDD coverage for clean agreement, disputed keys, excluded questions, Markdown rendering, and CSV rendering.
+- Create `tests/test_usabo_mastery_consolidation.py`: TDD coverage for clean agreement, disputed keys, explicit model confidence, Markdown rendering, and CSV rendering.
 - Modify `pyproject.toml`: add `usabo-mastery-consolidation` console script.
 - Modify `docs/three-model-mastery-note-prompt-template.md`: add future explicit confidence fields for model reruns.
 - Regenerate `wiki/usabo-open-exam/mastery-reviews/pilot-100/prompts/*.md`: keep saved prompt packs aligned with the prompt template.
@@ -33,7 +33,7 @@ Test these behaviors:
 
 - clean three-model agreement scores `1.00` and maps to `core_practice`,
 - one model key dispute caps confidence at `0.55` and maps to `exam_ambiguity`,
-- all-model excluded questions score `0.00` and map to `exclude_from_core`.
+- explicit low model confidence scores map to `exclude_from_core`.
 
 - [x] **Step 2: Run focused tests and verify red**
 
@@ -58,10 +58,8 @@ Scoring inputs:
 
 - `answer_check.agrees_with_key`,
 - selected-answer disagreement,
-- `student_use`,
-- `recommended_mastery_status`,
 - `uncertainties`,
-- excluded/disregarded signals.
+- model-provided `key_biology_confidence`.
 
 - [x] **Step 4: Run focused tests and verify green**
 

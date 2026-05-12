@@ -55,6 +55,11 @@ def confidence_row_for_question(question_id: str, model_reviews: dict[str, dict[
     }
     model_scores = {model: _model_confidence(model_reviews[model]) for model in MODEL_ORDER}
     score = round(sum(model_scores.values()) / len(model_scores), 2)
+    explicit_scores = {
+        model: _explicit_confidence(model_reviews[model])
+        for model in MODEL_ORDER
+        if _explicit_confidence(model_reviews[model]) is not None
+    }
 
     vote_values = set(votes.values())
     false_count = list(votes.values()).count("false")
@@ -63,19 +68,16 @@ def confidence_row_for_question(question_id: str, model_reviews: dict[str, dict[
         len({answer for answer in selected_answers.values() if answer}) > 1
         and set(votes.values()) != {"true"}
     )
-    any_excluded = any(_is_excluded(review) for review in model_reviews.values())
-    all_excluded = all(_is_excluded(review) for review in model_reviews.values())
 
-    if all_excluded:
-        score = 0.0
-    elif any_excluded:
-        score = min(score, 0.2)
-    elif false_count >= 2:
-        score = min(score, 0.35)
-    elif false_count == 1 and true_count >= 1:
-        score = min(score, 0.55)
-    elif "uncertain" in vote_values and true_count >= 1:
-        score = min(score, 0.75)
+    if explicit_scores:
+        score = round(sum(explicit_scores.values()) / len(explicit_scores), 2)
+    else:
+        if false_count >= 2:
+            score = min(score, 0.35)
+        elif false_count == 1 and true_count >= 1:
+            score = min(score, 0.55)
+        elif "uncertain" in vote_values and true_count >= 1:
+            score = min(score, 0.75)
 
     score = round(max(0.0, min(1.0, score)), 2)
     return {
@@ -90,6 +92,7 @@ def confidence_row_for_question(question_id: str, model_reviews: dict[str, dict[
             model_reviews=model_reviews,
             selected_answer_disagreement=selected_answer_disagreement,
             score=score,
+            used_explicit_scores=bool(explicit_scores),
         ),
         "caution_note": _caution_note(votes, model_reviews),
     }
@@ -102,7 +105,9 @@ def render_confidence_report(rows: list[dict[str, Any]]) -> str:
     lines = [
         "# 100-Question Mastery Consolidation Report",
         "",
-        "Generated from existing Codex, Gemini, and Claude mastery-note YAML. No model rerun is required for this report.",
+        "Generated from the current Codex, Gemini, and Claude mastery-note YAML. Regenerate this report after any model rerun.",
+        "",
+        "If model outputs include `key_biology_confidence`, the report averages those model-provided scores. If they do not, the report falls back to key-agreement votes and uncertainty notes.",
         "",
         "## Selection Rule",
         "",
@@ -222,8 +227,9 @@ def main(argv: Optional[list[str]] = None) -> int:
 
 
 def _model_confidence(review: dict[str, Any]) -> float:
-    if _is_excluded(review):
-        return 0.0
+    explicit = _explicit_confidence(review)
+    if explicit is not None:
+        return explicit
 
     vote = _vote(review)
     if vote == "true":
@@ -233,17 +239,20 @@ def _model_confidence(review: dict[str, Any]) -> float:
     else:
         score = 0.15
 
-    student_use = str(review.get("student_use", ""))
-    status = str(review.get("recommended_mastery_status", ""))
-    if student_use == "calibration_only":
-        score = min(score, 0.6)
-    if status == "calibration_only":
-        score = min(score, 0.6)
-    if status == "needs_human_review":
-        score = min(score, 0.7)
     if _uncertainties(review):
         score = min(score, 0.85)
     return score
+
+
+def _explicit_confidence(review: dict[str, Any]) -> Optional[float]:
+    value = review.get("key_biology_confidence")
+    if value is None:
+        return None
+    try:
+        score = float(value)
+    except (TypeError, ValueError):
+        return None
+    return max(0.0, min(1.0, score))
 
 
 def _vote(review: dict[str, Any]) -> str:
@@ -258,10 +267,6 @@ def _vote(review: dict[str, Any]) -> str:
     if text == "false":
         return "false"
     return "uncertain"
-
-
-def _is_excluded(review: dict[str, Any]) -> bool:
-    return review.get("student_use") == "excluded" or review.get("recommended_mastery_status") == "excluded"
 
 
 def _uncertainties(review: dict[str, Any]) -> list[Any]:
@@ -288,7 +293,11 @@ def _confidence_reason(
     model_reviews: dict[str, dict[str, Any]],
     selected_answer_disagreement: bool,
     score: float,
+    used_explicit_scores: bool,
 ) -> str:
+    if used_explicit_scores:
+        return f"Model-provided confidence scores averaged to {score:.2f}."
+
     true_models = [_model_label(model) for model, vote in votes.items() if vote == "true"]
     false_models = [_model_label(model) for model, vote in votes.items() if vote == "false"]
     uncertain_models = [_model_label(model) for model, vote in votes.items() if vote == "uncertain"]
@@ -302,17 +311,8 @@ def _confidence_reason(
     caution_models = [
         _model_label(model)
         for model, review in model_reviews.items()
-        if review.get("student_use") == "calibration_only"
-        or review.get("recommended_mastery_status") in {"needs_human_review", "calibration_only"}
-        or _uncertainties(review)
+        if _uncertainties(review) or str(review.get("caution_note", "")).strip()
     ]
-    excluded_models = [
-        _model_label(model)
-        for model, review in model_reviews.items()
-        if _is_excluded(review)
-    ]
-    if excluded_models:
-        concerns.append(f"{', '.join(excluded_models)} mark the question excluded")
     if caution_models:
         concerns.append(f"{', '.join(caution_models)} flag caution")
     if not concerns:
@@ -329,11 +329,12 @@ def _caution_note(votes: dict[str, str], model_reviews: dict[str, dict[str, Any]
         model_concerns = []
         if votes[model] != "true":
             model_concerns.append(f"vote={votes[model]}")
-        if review.get("student_use") != "mastery":
-            model_concerns.append(f"student_use={review.get('student_use')}")
-        status = review.get("recommended_mastery_status")
-        if status in {"needs_human_review", "calibration_only", "excluded"}:
-            model_concerns.append(f"status={status}")
+        explicit = _explicit_confidence(review)
+        if explicit is not None and explicit < 0.85:
+            model_concerns.append(f"confidence={explicit:.2f}")
+        caution_note = str(review.get("caution_note", "")).strip()
+        if caution_note:
+            model_concerns.append(f"caution={caution_note}")
         if _uncertainties(review):
             model_concerns.append("has uncertainty note")
         if model_concerns:

@@ -7,23 +7,25 @@ def review(
     model_name: str,
     *,
     agrees=True,
-    student_use: str = "mastery",
-    status: str = "ready_for_human_review",
+    confidence=None,
     selected_answer: str = "C",
     uncertainties=None,
 ):
-    return {
+    data = {
         "model_name": model_name,
         "question_id": "2024-Q01",
-        "student_use": student_use,
         "answer_check": {
             "selected_answer": selected_answer,
             "agrees_with_key": agrees,
             "note": f"{model_name} note",
         },
-        "recommended_mastery_status": status,
+        "confidence_reason": f"{model_name} confidence reason",
+        "caution_note": "",
         "uncertainties": [] if uncertainties is None else uncertainties,
     }
+    if confidence is not None:
+        data["key_biology_confidence"] = confidence
+    return data
 
 
 def test_confidence_row_scores_clean_three_model_agreement_as_core_practice():
@@ -32,7 +34,7 @@ def test_confidence_row_scores_clean_three_model_agreement_as_core_practice():
         {
             "codex": review("codex"),
             "gemini": review("gemini"),
-            "claude": review("claude", status="student_ready"),
+            "claude": review("claude"),
         },
     )
 
@@ -48,7 +50,7 @@ def test_confidence_row_caps_disputed_key_below_practice_threshold():
         {
             "codex": review("codex"),
             "gemini": review("gemini", agrees=False, selected_answer="D"),
-            "claude": review("claude", status="student_ready"),
+            "claude": review("claude"),
         },
     )
 
@@ -58,19 +60,19 @@ def test_confidence_row_caps_disputed_key_below_practice_threshold():
     assert "Gemini" in row["caution_note"]
 
 
-def test_confidence_row_scores_excluded_question_as_zero():
+def test_confidence_row_uses_explicit_model_confidence_scores():
     row = confidence_row_for_question(
         "2024-Q01",
         {
-            "codex": review("codex", student_use="excluded", status="excluded"),
-            "gemini": review("gemini", student_use="excluded", status="excluded"),
-            "claude": review("claude", student_use="excluded", status="excluded"),
+            "codex": review("codex", confidence=0.1),
+            "gemini": review("gemini", confidence=0.2),
+            "claude": review("claude", confidence=0.0),
         },
     )
 
-    assert row["key_biology_confidence"] == 0.0
+    assert row["key_biology_confidence"] == 0.1
     assert row["student_subset"] == "exclude_from_core"
-    assert "excluded" in row["confidence_reason"]
+    assert "Model-provided confidence scores" in row["confidence_reason"]
 
 
 def test_render_confidence_report_lists_threshold_bands():

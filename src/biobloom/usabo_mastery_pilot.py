@@ -20,8 +20,10 @@ MODEL_NAMES = ("codex", "claude", "gemini")
 REQUIRED_MASTERY_FIELDS = (
     "model_name",
     "question_id",
-    "student_use",
     "answer_check",
+    "key_biology_confidence",
+    "confidence_reason",
+    "caution_note",
     "correct_answer_explanation",
     "distractor_analysis",
     "hint_ladder",
@@ -33,7 +35,6 @@ REQUIRED_MASTERY_FIELDS = (
     "similar_questions",
     "mastery_checklist",
     "uncertainties",
-    "recommended_mastery_status",
 )
 SIMILAR_QUESTION_RELATIONSHIPS = {
     "same_concept",

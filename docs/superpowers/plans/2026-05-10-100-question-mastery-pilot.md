@@ -17,7 +17,7 @@ This first-slice plan remains valid for manifest creation and validation. The do
 - the 100-question manifest feeds model-produced mastery notes,
 - model notes feed `usabo_mastery_consolidation`,
 - `consolidation-report.md` and `consolidation-scores.csv` provide `key_biology_confidence`,
-- parent/student subset selection should use confidence thresholds instead of manual review of `student_use` or `recommended_mastery_status` labels.
+- parent/student subset selection should use confidence thresholds, not readiness/status labels.
 
 The confidence consolidation plan lives in:
 

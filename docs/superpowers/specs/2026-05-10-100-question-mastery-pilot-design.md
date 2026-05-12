@@ -47,8 +47,6 @@ Each selected question will receive a mastery learning note. The note may live i
 
 Required fields:
 
-- `mastery_status`: `not_started`, `drafted`, `model_reviewed`, `human_reviewed`, or `student_ready`.
-- `student_use`: `mastery`, `calibration_only`, or `excluded`.
 - `key_biology_confidence`: 0.00-1.00 confidence that the official key is biologically correct and safe to teach as-is.
 - `confidence_reason`: compact explanation of why the confidence score was assigned.
 - `caution_note`: student-visible caveat when the key, wording, figure, or biology is imperfect.
@@ -65,24 +63,16 @@ Required fields:
 
 The learning note should be explanatory and student-useful, but it should remain private if it depends on full official question text.
 
-Status and selection semantics:
+Selection semantics:
 
-The original status fields are supporting evidence, not the primary selection system. The primary selector is `key_biology_confidence`.
+The primary selector is `key_biology_confidence`.
 
 - `key_biology_confidence >= 0.85` means the item can enter the first core-practice subset.
 - `key_biology_confidence 0.65-0.84` means the item may be used with a visible caution note.
 - `key_biology_confidence 0.35-0.64` means the item should be used only as an exam-ambiguity example.
-- `key_biology_confidence < 0.35` means the item should be excluded from normal practice.
+- `key_biology_confidence < 0.35` means the item should be left out of normal practice.
 
-- `student_use: mastery` means the question is eligible to become a student practice/mastery item if the explanations are accepted.
-- `student_use: calibration_only` means the item is useful for understanding exam style, traps, or answer-key problems, but should not be presented as a clean mastery exercise until a human resolves the issue.
-- `student_use: excluded` means the item should not be used for student mastery because the official item is disregarded, biologically unsafe, or otherwise not a clean anchor.
-- `mastery_status: drafted` means a model or script has produced a draft note. It is not a quality judgment.
-- `mastery_status: model_reviewed` means at least one model output passed schema validation.
-- `mastery_status: human_reviewed` means a human has checked answer safety, explanation quality, and similar-question links.
-- `mastery_status: student_ready` means a human accepted the note for Cindy-facing use.
-
-Model outputs should not mark a note `student_ready`. Models may recommend `ready_for_human_review`, `needs_human_review`, `calibration_only`, or `excluded`; the consolidation step should convert those labels into confidence evidence instead of asking the parent to adjudicate biology manually.
+Model outputs should not emit readiness/status labels for mastery selection. Models should express key quality through `key_biology_confidence`, `confidence_reason`, `caution_note`, and `uncertainties`.
 
 ## Confidence-Based Selection
 
@@ -90,10 +80,10 @@ The project should not depend on expert human review before selecting a useful s
 
 - model agreement with the official key,
 - selected-answer agreement or disagreement,
+- model-provided `key_biology_confidence` when present,
 - uncertainty notes,
-- `student_use` recommendations,
-- `recommended_mastery_status` recommendations,
-- excluded/disregarded-answer signals.
+- student-visible caution notes,
+- disregarded or invalid source-record signals.
 
 The confidence layer emits:
 
@@ -109,7 +99,7 @@ confidence_reason: "why the score was assigned"
 caution_note: "student-visible caveat, or empty string"
 ```
 
-The initial confidence scores can be derived from existing model outputs without rerunning models. Future model prompts may ask Gemini, Codex, or Claude to emit explicit `key_biology_confidence`, but reruns should wait until the scoring schema is stable.
+The initial confidence scores can be derived from existing model outputs without rerunning models. Future model prompts should ask Gemini, Codex, and Claude to emit explicit `key_biology_confidence` directly.
 
 ## Similar-Question Association
 
@@ -210,7 +200,7 @@ Answer-key irregularities should be explicit:
 
 - `normal` questions can become student mastery items.
 - `missing`, `disregarded`, `or_answer`, `multi_answer`, and `needs_verification` questions require special handling.
-- A question with unresolved answer-key or biology ambiguity should be marked `calibration_only` or `excluded`, not `student_ready`.
+- A question with unresolved answer-key or biology ambiguity should receive a lower `key_biology_confidence` and a clear `caution_note`.
 
 Source copyright boundaries remain unchanged:
 
@@ -224,14 +214,13 @@ Validation should cover:
 
 - The pilot manifest contains exactly 100 unique question IDs.
 - All included question IDs resolve to existing per-question pages.
-- Every selected question has a `student_use` value.
 - Every confidence row has `question_id`, `key_biology_confidence`, `student_subset`, model key votes, `confidence_reason`, and `caution_note`.
 - `key_biology_confidence` values are between 0.00 and 1.00.
 - Confidence reports include threshold bands and one row per pilot question.
-- Every `student_ready` question has all required mastery-note fields.
-- Every `student_ready` question has either at least one reviewed high-confidence similar-question link or an explicit `similar_questions: []` decision.
+- Every generated mastery-note document has all required explanation and confidence fields.
+- Every selected practice question has either at least one reviewed high-confidence similar-question link or an explicit `similar_questions: []` decision.
 - Similar-question links resolve to existing question IDs.
-- Unsafe answer-key statuses cannot be marked `student_ready` without an explicit human override.
+- Unsafe answer-key statuses should lower confidence unless model evidence strongly explains why the key is still safe.
 
 Initial implementation can use lightweight Markdown/YAML validation before any database or web UI exists.
 
