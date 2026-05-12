@@ -1,196 +1,201 @@
 ---
 model_name: claude
 question_id: 2019-Q40
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches ABC model logic; safe anchor."
-correct_answer_explanation: "ABC model: A alone → sepals (whorl 1), A+B → petals (whorl 2), B+C → stamens (whorl 3), C alone → carpels (whorl 4). A and C are mutually antagonistic: knock out A and C expands into whorls 1 and 2. With both A and B inactivated, only C is expressed across all four whorls, producing carpels everywhere."
+  note: "ABC model: knocking out A and B leaves only C activity in all whorls → carpels everywhere."
+key_biology_confidence: 0.95
+confidence_reason: "Standard ABC model from Coen & Meyerowitz: A alone→sepals, A+B→petals, B+C→stamens, C alone→carpels. Loss of A and B leaves C active in every whorl, producing all carpels. Textbook result."
+caution_note: ""
+correct_answer_explanation: "ABC model: sepals need A only, petals need A+B, stamens need B+C, carpels need C only. If A and B are both inactivated, only C activity remains, and C is expressed (or in A-mutants ectopically expressed) across all four whorls. Every whorl therefore develops as carpel."
 distractor_analysis:
-  A: "Wrong. C still functions, so carpels still form; flower is not empty."
-  B: "Wrong. Loss of B alone would give sepals + carpels (no petals, no stamens). Here A is also gone, so sepals are also lost."
-  C: "Correct. Only C active → carpels in all whorls."
-  D: "Wrong. B is required for petals; with B inactivated, no petal structures (even partial) form."
-  E: "Wrong. There are no redundant complementary genes in the basic ABC model that rescue loss of A and B."
+  A: "Wrong. Loss of A and B does not eliminate C; floral organs still form. 'No floral components' would require loss of all ABC."
+  B: "Wrong. Without A, sepals cannot form; without B, stamens cannot form. Only carpels remain, not 'everything except petals'."
+  C: "Correct. Only C activity remains, expressed in every whorl → all carpels."
+  D: "Wrong. Petals need B, which is inactivated; no petal structures, even partial, are expected."
+  E: "Wrong. ABC genes are not redundant — A, B, C have distinct identities; no complementary rescue."
 hint_ladder:
-  - "Recall which whorl identity each combination of A, B, C specifies."
-  - "Consider what happens to whorls 1 and 2 when A is lost, given A–C antagonism."
-  - "If only C is active in every whorl, what organ forms in every whorl?"
+  - "Recall what each whorl needs: which gene combinations specify sepal, petal, stamen, carpel?"
+  - "If A and B are gone, which class is still active, and where is it expressed?"
+  - "C alone, expressed in every whorl (because A normally restricts C), gives what organ identity everywhere?"
 core_concepts:
-  - "ABC floral organ identity model"
-  - "Mutual antagonism between class A and class C genes"
-  - "Loss-of-function reasoning via CRISPR knockout"
+  - "ABC model of floral organ identity"
+  - "A and C mutual antagonism — loss of A expands C"
+  - "Combinatorial transcription factor logic"
 source_anchors:
   campbell:
     - "Plant development: ABC model of flower formation"
 misconception_tags:
-  - "Thinking loss of A and B silences C too"
-  - "Forgetting A–C antagonism causes C expansion when A is lost"
-reasoning_pattern: "Perturbation prediction on a combinatorial gene-identity model"
-generalization_note: "For any ABC-model knockout question, write the active set per whorl, then apply A↔C antagonism. Whorls with no class gene active default to leaf-like; whorls with only C give carpels; only A gives sepals."
+  - "Thinking ABC genes are redundant or additive rather than combinatorial"
+  - "Forgetting that loss of A allows C to expand into outer whorls"
+reasoning_pattern: "Apply a combinatorial gene-activity rule (A, A+B, B+C, C → four organ identities) and predict which identity survives when specified genes are knocked out."
+generalization_note: "When a question gives a combinatorial identity model and removes one or more inputs, list the remaining active combinations per region/whorl, then map each to its identity. Watch for mutual-antagonism rules that cause one gene to expand when another is lost."
 similar_questions: []
 mastery_checklist:
-  - "Can state organ identity for each whorl under wild-type and any single/double knockout."
-  - "Can explain why A loss causes C expansion into outer whorls."
+  - "Can state the four ABC combinations and the organ each specifies."
+  - "Can predict phenotype of A−, B−, C−, and double mutants."
+  - "Knows A–C mutual repression rule."
 uncertainties: []
-recommended_mastery_status: student_ready
+
 ---
 model_name: claude
 question_id: 2015-Q42
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Stem says 'select ALL'; key lists only B. Treat as single-correct multi-select."
-correct_answer_explanation: "A single generation of land-raised fish developing altered gait and bone shape is a within-lifetime phenotypic (developmental) plastic response to environment, not heritable evolutionary change. Statement B is the only one the data support."
+  note: "Select-all: only B is unambiguously accurate; A/C/D/E overstate."
+key_biology_confidence: 0.9
+confidence_reason: "B is a clean restatement of developmental (phenotypic) plasticity demonstrated in one generation. A, C, D, E each overclaim — single-generation environmental induction is not evolution, not proof of ancestry, and offspring performance is not given."
+caution_note: "Select-ALL format: confirm answer key lists B only (and not, e.g., B plus another). If the key allows additional options, revisit."
+correct_answer_explanation: "Standen et al. showed that environment (land-rearing) induced anatomical and behavioral changes within one generation. By definition, that is phenotypic/developmental plasticity — a non-heritable, environmentally induced change in phenotype. B states exactly that."
 distractor_analysis:
-  A: "Wrong. The study shows plasticity that parallels fossil changes; it does not demonstrate the actual evolutionary transition occurred this way. It is suggestive, not a record of evolution happening."
-  B: "Correct. Environmentally induced developmental change within one generation is the definition of phenotypic plasticity."
-  C: "Wrong. Polypterus is a modern analogue, not the ancestor of tetrapods."
-  D: "Wrong. Evolution requires heritable change in allele frequencies across generations; one generation of plastic response is not evolution."
-  E: "Wrong. Not supported without evidence that the trait is heritable or that selection acted on offspring."
+  A: "Wrong. The study models a developmental analogue of changes seen in the fossil record but does not show evolution occurring; no allele-frequency change is demonstrated."
+  B: "Correct. Single-generation environmentally induced anatomical/behavioral change is the definition of plasticity."
+  C: "Wrong. Polypterus is a living relative, not the ancestor of tetrapods; no phylogenetic proof is offered."
+  D: "Wrong. The study describes plastic response, not evolutionary change; no heritable change demonstrated."
+  E: "Wrong. Offspring performance was not measured; assuming inheritance of acquired walking ability is Lamarckian and unsupported."
 hint_ladder:
-  - "Distinguish change within one organism's lifetime from change across generations."
-  - "Ask: did allele frequencies shift, or did the same genotype express a different phenotype?"
-  - "Only one option describes a within-generation, environmentally induced anatomical change."
+  - "Distinguish heritable evolutionary change from within-lifetime environmental response."
+  - "Ask which option restricts its claim to what one generation can show."
+  - "Eliminate any option claiming ancestry, evolution-in-action, or offspring inheritance — none are demonstrated."
 core_concepts:
-  - "Phenotypic plasticity vs evolutionary change"
-  - "Heritability requirement for evolution"
-  - "Analogue species vs ancestral species"
+  - "Phenotypic/developmental plasticity"
+  - "Evolution vs. plasticity distinction"
+  - "Scope of inference from a single-generation experiment"
 source_anchors:
   campbell:
-    - "Evolution: mechanisms; phenotypic plasticity sidebar"
+    - "Evolution: phenotypic plasticity and the genotype–phenotype map"
 misconception_tags:
   - "Conflating plasticity with evolution"
-  - "Treating a modern analogue as a literal ancestor"
-  - "Assuming acquired traits are inherited (Lamarckian slip)"
-reasoning_pattern: "Concept discrimination: separating plasticity, heredity, evolution, and ancestry"
-generalization_note: "When a study shows trait change in one generation tied to environment, default to plasticity. Evolution claims need cross-generation allele-frequency or selection evidence; ancestry claims need phylogenetic data, not analogy."
+  - "Lamarckian inheritance of acquired traits"
+  - "Treating extant relatives as ancestors"
+reasoning_pattern: "For each option, check whether the claim exceeds what a single-generation environmental manipulation can demonstrate; keep only the option whose scope matches the data."
+generalization_note: "On select-all items about evolution/plasticity studies, accept only statements about within-lifetime, non-heritable phenotypic change unless cross-generation or genetic data are provided. Reject ancestry, 'evolution occurred', and offspring-trait extrapolations by default."
 similar_questions: []
 mastery_checklist:
-  - "Can define phenotypic plasticity and contrast with evolution."
-  - "Can explain why a modern walking fish is not the tetrapod ancestor."
-  - "Can identify Lamarckian inheritance error in option E."
+  - "Can define phenotypic plasticity vs. evolution."
+  - "Recognizes that extant species are cousins, not ancestors."
+  - "Rejects Lamarckian inheritance claims unless data show transgenerational effect."
 uncertainties:
-  - "Stem says select ALL but only B is keyed; treating as single correct."
-recommended_mastery_status: student_ready
+  - "Whether the official key marks any additional letters beyond B (select-all format)."
+
 ---
 model_name: claude
 question_id: 2013-Q10
-student_use: calibration_only
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Cannot see figure clearly; keyed answer E says strain 1 has same growth efficiency as wild type despite producing toxins. Biologically debatable — exporting large amounts of neurotoxin imposes metabolic burden, which usually reduces yield/efficiency. Flag as calibration_only."
-correct_answer_explanation: "Per official key: both strains map onto the same E. coli line, implying growth efficiency is unchanged by the toxin-producing transgene. The intended reasoning is likely that the chart plots a property (e.g., substrate-to-biomass conversion under defined conditions) independent of the secondary product, so engineering toxin export does not shift the curve."
+  note: "Need to see chart to fully verify; key E implies engineered strain producing neurotoxins has growth efficiency similar to control because cost depends on context."
+key_biology_confidence: 0.45
+confidence_reason: "Without seeing the chart, intuition says engineering a strain to produce large amounts of secreted neurotoxin imposes a metabolic burden → lower growth efficiency (favoring A or C). Key E ('same as normal') is non-obvious and depends on chart specifics not visible here."
+caution_note: "Answer depends on a figure not interpretable in text. Treat key as provisional; verify against the actual chart axes and Strain 2 reference line."
+correct_answer_explanation: "If the key is E, the chart presumably shows that growth efficiency (e.g., yield per substrate) of the engineered strain overlaps the control across the measured range, implying neurotoxin production does not measurably alter growth efficiency under the assayed conditions. Both lines collapse onto the E. coli reference."
 distractor_analysis:
-  A: "Wrong per key. Assumes engineered strain grows worse; key rejects this."
-  B: "Wrong. Adding biosynthetic load should not raise efficiency."
-  C: "Wrong per key. Same lower-efficiency assumption as A on the other line."
-  D: "Wrong. Higher efficiency from extra toxin production is not expected."
-  E: "Keyed correct. Both strains share the same growth-efficiency line; engineering toxin export does not change the plotted growth-efficiency metric."
+  A: "Plausible biological intuition — diverting carbon/energy to toxin synthesis lowers growth yield — but rejected if chart shows no efficiency difference."
+  B: "Engineered toxin production would not improve growth efficiency; no mechanism supports higher yield."
+  C: "Same intuition as A with different line; rejected if chart shows overlap with control."
+  D: "Higher growth efficiency from engineering toxin export is not biologically supported."
+  E: "Keyed: chart presumably shows engineered strain's growth efficiency matches wild-type E. coli reference, so both lines represent it."
 hint_ladder:
-  - "Ask what metric the chart actually plots and whether toxin production should change that metric."
-  - "Consider whether 'growth efficiency' under the chart's conditions depends on the secondary product."
-  - "If neither faster nor slower growth is justified, one option says both strains coincide."
+  - "Identify what 'growth efficiency' means on the chart's axes before picking a line."
+  - "Ask whether the chart actually shows a divergence between strain 1 and the E. coli control, or overlap."
+  - "If strain 1 tracks the control within error, the question is testing that engineering ≠ automatic fitness cost."
 core_concepts:
-  - "Metabolic burden of recombinant protein/toxin production"
-  - "Distinguishing growth rate, yield, and efficiency"
+  - "Metabolic cost of recombinant protein/toxin production"
+  - "Reading growth-curve / yield charts"
+  - "Distinguishing observed data from a priori expectation"
 source_anchors:
   campbell:
-    - "Microbial growth and recombinant expression (Alberts more relevant)"
-  alberts:
-    - "Recombinant protein expression cost in bacteria"
+    - "Microbiology: bacterial growth and metabolic burden"
 misconception_tags:
-  - "Assuming any added burden visibly changes a growth curve"
-  - "Ignoring what specific axis a chart actually measures"
-reasoning_pattern: "Map a perturbation onto the specific quantity plotted, not a generic intuition"
-generalization_note: "Before predicting which curve a perturbed strain follows, identify exactly what the axes measure. Toxin export changes byproduct yield but may leave a strict growth-efficiency metric unchanged."
+  - "Assuming engineered strains always pay a fitness cost without checking the data"
+  - "Picking an answer from intuition rather than the figure"
+reasoning_pattern: "Read the figure first to see whether strain 1 actually deviates from control; let the data override the 'engineering costs growth' prior."
+generalization_note: "On figure-based questions, resist the textbook prior and pick the line that matches what the chart actually shows. 'No difference from control' is a legitimate, often-correct option when the figure shows overlap."
 similar_questions: []
 mastery_checklist:
-  - "Can articulate what 'growth efficiency' could mean and when toxin production would or would not shift it."
-  - "Can distinguish growth rate from biomass yield from carbon-conversion efficiency."
+  - "Can interpret a growth-efficiency chart with strain vs. control lines."
+  - "Knows metabolic-burden hypothesis but does not apply it without evidence."
 uncertainties:
-  - "Cannot view the chart; the biological reasonableness of key E depends on the exact axes shown."
-recommended_mastery_status: needs_human_review
+  - "Cannot see the figure; key E depends on chart showing strain 1 overlapping the E. coli control."
+
 ---
 model_name: claude
 question_id: 2022-Q08
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D matches RTK dimerization biology and NativePAGE band logic."
-correct_answer_explanation: "Receptor tyrosine kinases dimerize upon ligand binding. On NativePAGE (native conditions, larger complexes migrate less and stay near the top), the two bands correspond to monomer (lower, runs further) and dimer (higher MW, near the top). MIT blocks ligand binding, so dimerization is prevented; the dimer band (top) loses intensity. Therefore: top band decreases; MIT disrupts dimerization."
+  note: "Receptor tyrosine kinases dimerize upon ligand binding; NativePAGE preserves dimers. Two bands = monomer (faster, bottom) and dimer (slower, top). MIT blocks ligand → blocks dimerization → top band fades."
+key_biology_confidence: 0.92
+confidence_reason: "RTK biology: ligand binding induces dimerization; NativePAGE separates by size/shape with larger complexes migrating less (higher = top of gel). MIT blocking ligand binding therefore reduces the dimer (top) band. Standard mechanism."
+caution_note: ""
+correct_answer_explanation: "On NativePAGE, larger native complexes migrate more slowly and stay near the top. Two bands without MIT correspond to monomer (bottom) and ligand-induced dimer (top). MIT prevents ligand binding, which prevents receptor dimerization, so the top (dimer) band loses intensity."
 distractor_analysis:
-  A: "Wrong. Bottom band is the monomer; preventing dimerization should not reduce monomer — if anything, it accumulates."
-  B: "Wrong. NativePAGE preserves folding; MIT blocks ligand-induced dimerization, not folding."
-  C: "Wrong. Top band intensity is correct, but MIT's mechanism is blocking dimerization, not folding."
-  D: "Correct. Top (dimer) band weakens because MIT prevents ligand-induced dimerization."
-  E: "Wrong. A change is observed and protein–protein interaction (dimerization) is exactly what MIT disrupts."
+  A: "Wrong location. Loss of dimer reduces the top band, not the bottom; the monomer band would, if anything, increase."
+  B: "NativePAGE preserves folding; MIT is described as blocking ligand binding, not folding. No basis for misfolding."
+  C: "Top band is correct, but the disruption is dimerization, not folding (see B)."
+  D: "Correct: top band (dimer) decreases because MIT prevents ligand-induced dimerization."
+  E: "Wrong. The blot does change — MIT disrupts a protein–protein interaction (dimerization itself), so 'no change' is false."
 hint_ladder:
-  - "On NativePAGE, where does a larger complex sit relative to a smaller one?"
-  - "What is the first event after ligand binding for a canonical RTK?"
-  - "If ligand binding is blocked, which oligomeric form decreases?"
+  - "On NativePAGE, which band — top or bottom — corresponds to the larger complex?"
+  - "What activation step do canonical tyrosine kinases undergo on ligand binding?"
+  - "If ligand binding is blocked, which oligomeric state is depleted, and where does its band sit?"
 core_concepts:
-  - "RTK ligand-induced dimerization"
-  - "NativePAGE: complexes preserved; migration by size/shape, not denatured MW"
-  - "Reading band intensity changes as shifts in equilibrium between species"
+  - "Receptor tyrosine kinase activation by ligand-induced dimerization"
+  - "NativePAGE: migration reflects native size/shape; bigger = slower = higher band"
 source_anchors:
-  alberts:
-    - "Signal transduction: receptor tyrosine kinase activation"
   campbell:
-    - "Cell signaling: receptor activation and dimerization"
+    - "Cell communication: receptor tyrosine kinases and ligand-induced dimerization"
+  biochemistry_text:
+    - "Native gel electrophoresis: separation of intact protein complexes by size and shape"
 misconception_tags:
-  - "Confusing SDS-PAGE (denaturing) with NativePAGE"
-  - "Assuming ligand-blocking drugs disrupt folding"
-  - "Reversing which band is monomer vs dimer"
-reasoning_pattern: "Map a molecular perturbation onto an oligomeric-state readout"
-generalization_note: "For any native gel + drug question: identify each band's oligomeric state by size, identify which state the drug's mechanism prevents, then predict which band fades."
+  - "Confusing NativePAGE with SDS-PAGE (denaturing) and predicting unfolding"
+  - "Inverting the size/position rule on gels"
+reasoning_pattern: "Map each band to an oligomeric state using the gel's migration rule, then predict which state is lost when a specified upstream step (ligand binding → dimerization) is blocked."
+generalization_note: "For native-gel perturbation problems, identify which band = which complex by size, then trace the perturbation through the activation mechanism to predict band intensity change."
 similar_questions: []
 mastery_checklist:
-  - "Can label monomer vs dimer bands on a NativePAGE blot of an RTK."
-  - "Can state that ligand-binding blockers reduce dimer, not folding."
-  - "Can distinguish NativePAGE from SDS-PAGE interpretations."
+  - "Knows RTKs activate by ligand-induced dimerization and trans-autophosphorylation."
+  - "Knows NativePAGE preserves complexes; larger species migrate less (top)."
+  - "Can predict band changes from mechanistic perturbations."
 uncertainties: []
-recommended_mastery_status: student_ready
+
 ---
 model_name: claude
 question_id: 2021-Q25
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key A; lactate is end product of anaerobic glycolysis."
-correct_answer_explanation: "When oxygen is insufficient, the electron transport chain stalls and NADH accumulates. Cells regenerate NAD+ by reducing pyruvate to lactate via lactate dehydrogenase, allowing glycolysis to continue producing ATP. Lactate is therefore generated as the terminal step of anaerobic glycolysis."
+  note: "Lactate is produced when pyruvate from glycolysis is reduced under low-O2 conditions; the ATP-yielding step is glycolysis itself."
+key_biology_confidence: 0.95
+confidence_reason: "Standard biochemistry: under hypoxia, pyruvate from glycolysis is reduced to lactate by LDH to regenerate NAD+, sustaining glycolytic ATP. Lactate accumulation is therefore a direct read-out of anaerobic glycolysis."
+caution_note: ""
+correct_answer_explanation: "When O2 is insufficient, the ETC stalls and NADH accumulates. To regenerate NAD+ so glycolysis can continue, pyruvate is reduced to lactate by lactate dehydrogenase. The ATP-producing cellular process driving this is glycolysis; lactate is its anaerobic end-product."
 distractor_analysis:
-  A: "Correct. Anaerobic glycolysis culminates in pyruvate→lactate to regenerate NAD+ so glycolysis can keep producing ATP."
-  B: "Wrong. Oxidative phosphorylation requires O2 and is exactly what is failing here; it does not produce lactate."
-  C: "Wrong. The Krebs cycle needs NAD+/FAD turnover via the ETC; under hypoxia it slows and does not yield lactate."
-  D: "Wrong. Lipolysis releases fatty acids and glycerol, not lactate."
-  E: "Wrong. The PPP generates NADPH and ribose-5-P, not lactate."
+  A: "Correct. Glycolysis yields pyruvate and reduces NAD+→NADH; under hypoxia, pyruvate is converted to lactate to recycle NAD+, sustaining glycolytic flux."
+  B: "Wrong. Oxidative phosphorylation requires O2 and is inhibited here; it does not produce lactate."
+  C: "Wrong. The Krebs cycle requires NAD+/FAD recycled by the ETC; it stalls under hypoxia and does not generate lactate."
+  D: "Wrong. Lipolysis releases fatty acids and glycerol; it does not generate lactate."
+  E: "Wrong. PPP produces NADPH and ribose-5-P, not lactate."
 hint_ladder:
-  - "Which pathway can still make ATP when O2 is scarce?"
-  - "How do cells regenerate NAD+ when the ETC is stalled?"
-  - "Pyruvate is reduced to what, by which enzyme, under hypoxia?"
+  - "Which metabolite is the direct precursor of lactate?"
+  - "Which pathway produces that precursor and can run without O2?"
+  - "Identify the only O2-independent ATP-yielding pathway among the options."
 core_concepts:
   - "Anaerobic glycolysis and lactate fermentation"
-  - "NAD+ regeneration as the bottleneck under hypoxia"
-  - "ATP yield differences between aerobic and anaerobic metabolism"
+  - "NAD+ regeneration via lactate dehydrogenase"
+  - "Oxygen dependence of OXPHOS and Krebs"
 source_anchors:
   campbell:
-    - "Cellular respiration: fermentation and lactate"
-  vanders:
-    - "Tissue hypoxia and lactic acidosis"
+    - "Cellular respiration: fermentation and anaerobic metabolism"
 misconception_tags:
-  - "Believing lactate is a Krebs cycle product"
-  - "Confusing lipolysis (fat breakdown) with anaerobic energy metabolism"
-reasoning_pattern: "Map a clinical sign (lactate rise) to the specific metabolic pathway that produces it"
-generalization_note: "Whenever a stem features hypoxia + rising lactate, attribute lactate to glycolysis with LDH-driven NAD+ regeneration; ETC-dependent pathways are inhibited, not the source."
+  - "Thinking lactate is a Krebs or OXPHOS byproduct"
+  - "Confusing fermentation with the pathway that follows it"
+reasoning_pattern: "Identify the O2-independent ATP-yielding pathway whose end-product (pyruvate) is rerouted to lactate when the ETC stalls."
+generalization_note: "When a clinical scenario flags hypoxia plus rising lactate, anchor on glycolysis as the ATP source and LDH as the NAD+-regenerating step; OXPHOS-dependent pathways are excluded by definition."
 similar_questions: []
 mastery_checklist:
-  - "Can write pyruvate + NADH → lactate + NAD+ and explain why this sustains glycolysis."
-  - "Can explain why Krebs and OxPhos halt under hypoxia."
+  - "Can write pyruvate + NADH → lactate + NAD+ and explain why it sustains glycolysis."
+  - "Knows which pathways require O2 and which do not."
 uncertainties: []
-recommended_mastery_status: student_ready

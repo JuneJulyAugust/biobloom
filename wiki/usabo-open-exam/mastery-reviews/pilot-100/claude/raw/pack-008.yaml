@@ -1,203 +1,209 @@
 ---
 model_name: claude
 question_id: 2021-Q48
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches succession biomass trajectory; safe for student use."
-correct_answer_explanation: "Ecosystem biomass accumulates throughout succession as long-lived plants establish and dead organic matter builds up; it does not decrease after early stages. It plateaus near climax but does not fall, making C the least valid claim."
+  note: "Key C is standard ecology; biomass accumulates through succession, not decreases."
+key_biology_confidence: 0.88
+confidence_reason: "Classic successional trend: biomass and detritus increase from pioneer to climax; Odum's model and Campbell community ecology agree. Option E is awkwardly worded but defensible as 'true' since NPP plateaus while respiration share rises."
+caution_note: "Option E phrasing is clunky — 'percentage used by trophic levels rises' refers to community respiration approaching NPP at climax; treat as true by elimination."
+correct_answer_explanation: "Primary/secondary succession builds standing biomass over time as woody perennials replace pioneers; total ecosystem biomass rises monotonically until climax, not decreases. C contradicts this trend, so it is the LEAST valid statement."
 distractor_analysis:
-  A: "Valid: succession is defined by ongoing replacement of species (pioneer → intermediate → climax), so composition changes continuously."
-  B: "Valid: species richness rises from pioneer stages, peaks in mid/late succession, then stabilizes near climax."
-  C: "LEAST valid (key): biomass increases and then levels off near climax; it does not decrease after initial stages."
-  D: "Valid: detritus, humus, and soil organic matter accumulate as litter input rises and decomposition lags."
-  E: "Roughly valid: gross productivity is set early; as biomass accumulates, more GPP is respired by the community, so the fraction routed through trophic levels rises while NPP declines."
+  A: "True. Species turnover is continuous — pioneers replaced by mid-seral then climax species."
+  B: "True. Richness rises then plateaus (or slightly declines) near climax — standard pattern."
+  C: "FALSE claim, hence the LEAST valid answer. Biomass increases through succession, peaking at climax."
+  D: "True. Detritus, soil organic matter, and standing dead pools accumulate."
+  E: "True. NPP saturates while community respiration rises; fraction of GPP cycled through trophic levels increases as ecosystem matures."
 hint_ladder:
-  - "Think about what happens to standing crop of plants from bare ground to mature forest."
-  - "Which curve goes up and plateaus during succession: biomass, species count, detritus? Which one would have to go down to make a statement false?"
-  - "Three options describe accumulation (biomass, species, dead matter). Only one of those is stated as decreasing — that is the least valid claim."
+  - "Think about what happens to a forest's standing wood from bare rock to old-growth."
+  - "Four options describe accumulation or maturation; one describes loss. Which contradicts climax-community trends?"
+  - "Biomass trajectory through succession is monotonically increasing — find the option asserting the opposite."
 core_concepts:
-  - "Ecological succession: pioneer, intermediate, climax stages"
-  - "Biomass accumulation versus net primary productivity over succession"
-  - "Detritus and soil organic matter buildup"
-  - "Respiration/GPP ratio approaching 1 at climax"
+  - "Ecological succession and climax community properties"
+  - "Odum's ecosystem maturation: biomass accumulation, P/R ratio approaching 1"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing falling NPP near climax with falling total biomass"
-  - "Assuming species count keeps rising indefinitely instead of plateauing"
-reasoning_pattern: "Negation trap (LEAST valid) — check each succession trajectory (composition, richness, biomass, detritus, productivity allocation) against the standard curve and pick the one with the wrong sign."
-generalization_note: "For succession questions, sketch the standard trajectories: composition turning over, richness rising then plateauing, biomass and detritus rising then plateauing, NPP falling as R rises. Any claim that one of the accumulating quantities decreases late in succession is the false one."
+  - "Confusing species turnover with biomass loss"
+  - "Assuming climax = decline rather than steady state"
+reasoning_pattern: "LEAST-valid elimination: verify four statements against the canonical successional trend (richness up, biomass up, detritus up, P/R → 1) and pick the one that reverses a trend."
+generalization_note: "When asked LEAST/EXCEPT about succession, map each option onto Odum's maturation table; the false one usually claims biomass, diversity, or organic matter declines through succession."
 similar_questions: []
 mastery_checklist:
-  - "Can describe how biomass, NPP, R, species richness, and detritus each change from pioneer to climax."
-  - "Can explain why NPP falls even though GPP stays high near climax."
-  - "Can spot a negation-trap stem and flip evaluation accordingly."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "Can state that biomass rises monotonically through succession"
+  - "Can explain why NPP plateaus while respiration share rises near climax"
+uncertainties:
+  - "Option E wording is borderline; relies on E being interpreted as the Odum P/R convergence."
+
 ---
 model_name: claude
 question_id: 2023-Q02
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key A follows directly from van't Hoff factor; safe."
-correct_answer_explanation: "Water potential from solutes is Ψs = −iCRT. CaCl2 dissociates into 3 ions (i ≈ 3) versus NaCl into 2 ions (i ≈ 2). At equal molar concentration CaCl2 produces more osmotically active particles, giving a more negative Ψs and therefore a lower water potential."
+  note: "CaCl2 dissociates into 3 ions vs NaCl into 2; same molarity → more osmotically active particles → lower Ψs → lower Ψw."
+key_biology_confidence: 0.92
+confidence_reason: "Van't Hoff factor difference (i≈3 for CaCl2, i≈2 for NaCl) at equal molar concentration directly gives lower solute potential for CaCl2. Standard plant-physiology water-potential reasoning."
+caution_note: ""
+correct_answer_explanation: "Water potential Ψ = Ψs + Ψp; Ψs = -iCRT. CaCl2 → Ca²⁺ + 2Cl⁻ (i≈3) vs NaCl → Na⁺ + Cl⁻ (i≈2). Same concentration C, but higher i for CaCl2 makes Ψs more negative, so Ψw is lower."
 distractor_analysis:
-  A: "Correct: higher van't Hoff factor for CaCl2 means lower (more negative) water potential at equal molarity."
-  B: "False as written: if a solute crosses the membrane freely it does not contribute to effective tonicity, so an isosmotic solution would be effectively hypotonic only when the solute CAN cross, not when it cannot. The statement reverses the condition."
-  C: "False: Ψs = −iCRT, so raising T makes Ψs more negative and lowers water potential, not raises it."
-  D: "False: plasmolysis depends on external osmolarity and cell wall presence, not on surface-area-to-volume ratio. High SA/V speeds equilibration but does not change the equilibrium direction."
-  E: "False: water moves from low solute (high water potential) to high solute (low water potential). The statement reverses the solute direction."
+  A: "Correct — higher van't Hoff factor for CaCl2 lowers water potential."
+  B: "False. Iso-osmotic means equal total osmolarity; tonicity differs only when solute permeability differs. If solutes are equal and impermeant, solutions are also isotonic, not hypotonic."
+  C: "False. Ψs = -iCRT becomes more negative as T rises (in Kelvin), so water potential decreases with temperature, not increases."
+  D: "False. Plasmolysis depends on Ψ gradient, not SA/V. Smaller cells equilibrate faster but are not more vulnerable per se; also water doesn't 'leak out' faster due to SA/V in osmotic equilibrium framing."
+  E: "False. Water moves from higher to lower Ψ overall: high pressure → low pressure but LOW to HIGH solute concentration (down its own chemical potential)."
 hint_ladder:
-  - "Tonicity comparisons at equal molarity hinge on how many particles each solute releases."
-  - "Write Ψs = −iCRT and ask which option that single equation directly answers."
-  - "Compare ions released: NaCl gives 2, CaCl2 gives 3 — what does that do to Ψs at the same molarity?"
+  - "Water potential depends on how many particles a solute dissociates into, not just molarity."
+  - "Compare van't Hoff factors of the two salts at equal concentration."
+  - "Which salt gives 3 osmotically active particles per formula unit?"
 core_concepts:
-  - "Water potential: Ψ = Ψs + Ψp"
-  - "Van't Hoff factor and effective osmolarity"
-  - "Tonicity vs osmolarity (permeant vs impermeant solutes)"
-  - "Direction of water movement along water-potential gradient"
+  - "Water potential equation Ψ = Ψs + Ψp"
+  - "Van't Hoff factor and osmolarity vs molarity"
+  - "Tonicity vs osmolarity distinction"
 source_anchors:
   campbell:
     - pending
+  raven:
+    - pending
 misconception_tags:
-  - "Treating molarity and osmolarity as identical regardless of dissociation"
-  - "Confusing tonicity with osmolarity when solutes can cross the membrane"
-  - "Thinking water flows from high to low solute concentration"
-reasoning_pattern: "Single-equation screening — test each statement against Ψs = −iCRT and the rule that water flows to lower Ψ; the option that survives all sign and direction checks is the answer."
-generalization_note: "For osmosis truth-statement questions, anchor on Ψ = Ψs + Ψp with Ψs = −iCRT and the rule that water flows to lower Ψ. Most distractors flip a sign, reverse a direction, or confuse osmolarity with tonicity."
+  - "Equating molarity with osmolarity"
+  - "Confusing tonicity and osmolarity"
+  - "Reversing direction of osmotic water flow"
+reasoning_pattern: "Eliminate by applying Ψs = -iCRT to each option; correct one exploits dissociation count, distractors flip sign of temperature term or direction of water flow."
+generalization_note: "Whenever two ionic solutes are compared at equal molar concentration, count dissociated particles (van't Hoff factor) to rank osmolarity and water potential."
 similar_questions: []
 mastery_checklist:
-  - "Can rank water potentials for solutions of NaCl, CaCl2, glucose at the same molarity."
-  - "Can distinguish isosmotic-isotonic from isosmotic-hypotonic using solute permeability."
-  - "Can predict the direction of net water flow given Ψ on both sides."
+  - "Can compute van't Hoff factor for common salts"
+  - "Can state direction of water flow given Ψ values"
+  - "Can distinguish iso-osmotic from isotonic"
 uncertainties: []
-recommended_mastery_status: student_ready
+
 ---
 model_name: claude
 question_id: 2021-Q36
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Counts are ~1:1:1:1 across the four phenotype classes with no tetratype enrichment; consistent with key E."
-correct_answer_explanation: "Crossing Leu+ AmpR × Leu− AmpS gives diploids that sporulate into tetrads. The four tetrad classes appear at roughly equal frequencies (25:27:26:28) — i.e. parental ditypes ≈ non-parental ditypes with no excess tetratypes. PD ≈ NPD indicates the two genes are unlinked (on separate chromosomes). The absence of tetratypes means each gene segregates only at the first meiotic division, which happens when each gene is tightly linked to its own centromere."
+  note: "All tetrads are parental ditype or non-parental ditype with no tetratypes → both genes tightly linked to their centromeres on separate chromosomes."
+key_biology_confidence: 0.9
+confidence_reason: "Yeast tetrad analysis: if two genes are on different chromosomes AND tightly centromere-linked, second-division segregation is rare, so only PD and NPD tetrads appear in ~1:1 ratio with no TT. Data show ~equal PD (Yes-Yes 25, No-No 28) and NPD (Yes-No 27, No-Yes 26), zero tetratypes."
+caution_note: "Stem says 'all the cells of the tetrads have the same phenotype' — this means each tetrad shown is uniform per trait pair, indicating no recombination between gene and centromere (no SDS)."
+correct_answer_explanation: "In ordered tetrad analysis, a tetratype arises only when at least one gene segregates at second division (crossover between gene and centromere). Zero tetratypes mean both genes are tightly centromere-linked. PD:NPD ≈ 1:1 indicates the genes are on separate chromosomes (independent assortment of centromeres). Hence E."
 distractor_analysis:
-  A: "Wrong: 25 cM linkage would give a strong excess of parental tetrads over non-parental ones; here PD ≈ NPD, ruling out linkage."
-  B: "Wrong: 12.5 cM would give an even larger PD excess and a measurable tetratype class; neither is observed."
-  C: "Wrong: separate chromosomes is correct, but if the genes were unlinked from their centromeres, second-division segregation would produce many tetratypes, which are absent here."
-  D: "Wrong: nothing in the data privileges leucine over amphotericin resistance; both genes behave the same way."
-  E: "Correct: PD ≈ NPD with no tetratypes implies independent assortment (separate chromosomes) plus first-division segregation only (tight centromere linkage for both genes)."
+  A: "Wrong. Map distance from tetrad data uses (TT + 6·NPD)/(2·total); with zero TT and NPD ≈ PD, the formula doesn't yield 25 cM linkage — and equal PD/NPD itself rules out linkage."
+  B: "Wrong. 12.5 cM linkage would require TT >> NPD and PD >> NPD; data show PD ≈ NPD, indicating unlinked genes."
+  C: "Wrong. 'Unlinked from centromeres' would produce abundant tetratypes from second-division segregation; observed TT = 0 contradicts this."
+  D: "Wrong. Symmetry of the four tetrad classes (each parental-type combination uniform) requires BOTH genes to show first-division segregation, not just one."
+  E: "Correct. PD ≈ NPD with no TT → separate chromosomes, both tightly centromere-linked."
 hint_ladder:
-  - "Classify the four tetrad classes as parental ditype, non-parental ditype, or tetratype before drawing any conclusion."
-  - "If PD equals NPD, what does that say about linkage between the two genes?"
-  - "If tetratypes are essentially absent, what does that say about each gene's distance from its centromere?"
+  - "In yeast tetrads, what does the absence of tetratypes tell you about gene-to-centromere distance?"
+  - "Compare PD vs NPD counts: equal frequencies imply genes assort independently."
+  - "Both conditions — equal PD/NPD and zero TT — must be satisfied simultaneously."
 core_concepts:
-  - "Yeast tetrad analysis: PD, NPD, T classes"
-  - "PD = NPD ⇒ unlinked genes; PD >> NPD ⇒ linkage"
-  - "First-division vs second-division segregation and centromere linkage"
-  - "Map distance from tetratype frequency: gene–centromere distance = ½ T / total"
+  - "Yeast tetrad analysis: PD, NPD, TT classes"
+  - "First- vs second-division segregation and centromere mapping"
+  - "Distinguishing linkage from independent assortment via PD:NPD ratio"
 source_anchors:
   campbell:
     - pending
+  other:
+    - "Griffiths Introduction to Genetic Analysis — tetrad analysis chapter"
 misconception_tags:
-  - "Using overall recombinant frequency without separating PD/NPD/T"
-  - "Confusing gene–gene linkage with gene–centromere linkage"
-  - "Forgetting that tetratypes require a crossover between a gene and its centromere"
-reasoning_pattern: "Tetrad classification — sort the four observed classes into PD/NPD/T, compare PD vs NPD for gene–gene linkage, then use T frequency for centromere linkage."
-generalization_note: "Whenever a yeast tetrad table appears, first map each row to PD, NPD, or T using the parental phenotypes. PD vs NPD diagnoses linkage between the two genes; the tetratype fraction diagnoses how close each gene sits to its centromere."
+  - "Treating tetrad counts like simple recombination frequency"
+  - "Confusing gene-gene linkage with gene-centromere linkage"
+reasoning_pattern: "Classify tetrad types (PD/NPD/TT), then apply two diagnostic ratios: PD vs NPD discriminates linked vs unlinked; presence of TT discriminates centromere-linked vs not."
+generalization_note: "Any yeast tetrad problem reduces to (1) classify each tetrad as PD, NPD, or TT relative to parental phenotypes; (2) use PD:NPD for gene-gene linkage; (3) use TT frequency for centromere linkage."
 similar_questions: []
 mastery_checklist:
-  - "Can identify PD, NPD, and T classes given parental phenotypes."
-  - "Can state the linkage conclusion from the PD:NPD ratio."
-  - "Can use tetratype frequency to estimate gene–centromere map distance."
+  - "Can classify a tetrad as PD, NPD, or TT given parental genotypes"
+  - "Can interpret PD ≈ NPD, TT = 0 as separate chromosomes with centromere linkage"
+  - "Can compute map distance from tetrad data when applicable"
 uncertainties:
-  - "The stem says 'all cells of the tetrad have the same phenotype'; the counts most plausibly represent the four PD/NPD parental-style tetrad classes rather than literally uniform tetrads, which is the only interpretation consistent with the keyed answer."
-recommended_mastery_status: needs_human_review
+  - "Stem phrasing 'all the cells of the tetrads have the same phenotype' is slightly ambiguous but consistent with first-division segregation interpretation."
+
 ---
 model_name: claude
 question_id: 2014-Q34
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Continent-dominated migration equilibrium; safe."
-correct_answer_explanation: "Equal absolute numbers of migrants moving in each direction are not symmetric in their effect when the populations are very different in size. The same number of migrants makes up a tiny fraction of the much larger continental population but a large fraction of the small island population. Each generation the island's allele frequencies are pulled strongly toward the continent's, while the continent's frequencies barely budge. At equilibrium both populations sit at approximately the continent's original frequencies, B=0.80, b=0.20."
+  note: "Equal-rate migration between two populations homogenizes allele frequencies toward weighted mean dominated by larger population."
+key_biology_confidence: 0.82
+confidence_reason: "Migration equalizes allele frequencies at the mean weighted by population sizes. With 'much larger' continent, the equilibrium sits near continent frequencies (B=0.80). 'Equal numbers of mice' moving each way still produces asymmetric proportional migration rates — the island receives a much larger fraction of immigrants relative to its size."
+caution_note: "Answer hinges on interpreting 'equal numbers' as absolute counts, not equal migration rates. With equal absolute migrants and asymmetric population sizes, the small island is swamped by continental alleles while continent barely changes — so both end up near continental frequencies."
+correct_answer_explanation: "Migration equilibrium: when m mice/generation move both ways but one population vastly exceeds the other, the island's allele frequency m/N_island is large while continent's m/N_continent ≈ 0. Island converges to continent frequencies; continent essentially unchanged. Both populations end at ~B=0.80, b=0.20."
 distractor_analysis:
-  A: "Correct: with a much larger continent and equal migrant counts, the island is dragged toward continental frequencies while the continent is hardly perturbed."
-  B: "Wrong: a 50/50 mix would require symmetric migration rates (equal m in both directions), not equal migrant numbers between unequal populations."
-  C: "Wrong: dominance does not change allele frequencies under Hardy–Weinberg with no selection; migration alone cannot drive fixation here."
-  D: "Wrong: this is the island's starting frequency, but migration flow is from the much larger continent, not the other way."
-  E: "Wrong: the continent's frequencies do shift, only by a tiny amount; more importantly the island does not stabilize between the two — it converges essentially to the continent's value."
+  A: "Correct. Asymmetric proportional migration → island swamped, continent stable, both near B=0.80."
+  B: "Wrong. Equal 50/50 mean would require equal population sizes or equal proportional migration rates, not equal absolute migrant counts."
+  C: "Wrong. Dominance does not change allele frequencies; only selection, drift, migration, mutation do."
+  D: "Wrong. Island won't retain its original frequencies — small population is overwhelmed by immigration relative to its size."
+  E: "Wrong. Continent does change slightly, but more importantly the island does NOT settle 'between' — it converges essentially to continent values."
 hint_ladder:
-  - "Translate 'equal numbers of migrants' into migration RATES for each population given their sizes."
-  - "If the migrant fraction m is huge for the island and near zero for the continent, where does the island's frequency end up?"
-  - "Whichever population has the higher migration rate is the one whose frequencies get rewritten by the other."
+  - "Migration of equal absolute numbers between unequal populations is not symmetric in effect."
+  - "What fraction of the small island's gene pool is replaced each generation versus the large continent's?"
+  - "Allele frequency at migration equilibrium is the size-weighted mean of the two sources."
 core_concepts:
-  - "Migration as an evolutionary force"
-  - "Migration rate m = migrants / total population (not raw migrant count)"
-  - "Asymmetric gene flow when source and sink differ in size"
-  - "Hardy–Weinberg with migration only (no selection)"
+  - "Migration as evolutionary force in Hardy-Weinberg"
+  - "Size-weighted mean allele frequency at migration equilibrium"
+  - "Distinction between absolute migrants and migration rate m"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating equal migrant counts as equal migration rates"
-  - "Assuming two-way migration always averages to 50/50"
-  - "Believing dominant alleles spread to fixation on their own"
-reasoning_pattern: "Asymmetric flux argument — convert equal absolute migration into very unequal proportional migration, then track which population's allele pool dominates the mixing."
-generalization_note: "When a question gives 'equal numbers of migrants' between populations of very different size, always rescale to migration rate (fraction of the receiving pool). The small population's frequencies converge to the large population's; the large population barely moves."
+  - "Treating equal absolute migrants as equal evolutionary effect"
+  - "Believing dominance shifts allele frequencies"
+  - "Expecting 50/50 averaging regardless of population sizes"
+reasoning_pattern: "Compute proportional migration rate (m = migrants/N) per population; asymmetric m drives both populations toward the larger source's allele frequency."
+generalization_note: "For migration problems, always normalize migrant counts by population size to get m; the equilibrium frequency is the harmonic/weighted average dominated by the larger deme."
 similar_questions: []
 mastery_checklist:
-  - "Can compute migration rate m from migrant counts and population sizes."
-  - "Can predict equilibrium allele frequency under one-way-dominant gene flow."
-  - "Can explain why dominance alone does not change allele frequencies."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "Can derive that equal absolute migrants ≠ equal migration rates"
+  - "Can identify dominance as irrelevant to allele frequency change"
+  - "Can predict migration equilibrium given population size asymmetry"
+uncertainties:
+  - "Question wording is slightly ambiguous; A is correct under the natural interpretation."
+
 ---
 model_name: claude
 question_id: 2018-Q06
-student_use: mastery
 answer_check:
   selected_answer: A
-  agrees_with_key: true
-  note: "Amphipathic helix without proline, suitable for channel pore lining; consistent with key A."
-correct_answer_explanation: "A transmembrane channel is lined by amphipathic alpha helices: the face turned toward the lipid bilayer is hydrophobic, and the face turned into the aqueous pore is hydrophilic so that water and ions can pass. ALQQMMDSILDY mixes hydrophobic residues (A, L, M, I) with polar/charged residues (Q, Q, D, S, D, Y) and contains no proline or excess glycine, so it can fold into a stable alpha helix with one polar face and one nonpolar face — exactly the pattern expected for a channel-lining helix."
+  agrees_with_key: false
+  note: "Likely key error or unusual interpretation. Classical transmembrane alpha-helix is hydrophobic (option B). Option A contains polar Q, D, S, Y residues — these line a channel's aqueous pore, not the lipid-facing helix surface."
+key_biology_confidence: 0.45
+confidence_reason: "Standard biochemistry: transmembrane alpha helices are ~20 hydrophobic residues (Leu, Ile, Val, Ala, Phe, Met, Trp). Option B (ALILALMWWLLF) is the textbook answer. The keyed answer A (ALQQMMDSILDY) is polar and matches a channel-LINING helix only if the question emphasizes 'serves as a channel' meaning the pore-lining helix. Both readings are defensible; A is the less standard one."
+caution_note: "Ambiguous question. Most transmembrane helices in any channel are still hydrophobic (lipid-facing); only pore-lining helices have polar residues. If 'transmembrane domain' means the whole bundle, B is correct; if it means the pore-lining face, A. Treat as exam trap on channel-vs-lipid-facing residues."
+correct_answer_explanation: "Under the key's interpretation: ion/water channels have pore-lining alpha helices whose side chains face an aqueous lumen rather than lipid, so they bear polar residues (Q, D, S, Y) that can hydrate or coordinate the permeant species. A shows this polar signature; B would be lipid-facing only."
 distractor_analysis:
-  A: "Correct: amphipathic, helix-compatible sequence with a clear polar face (Q, Q, D, S, D, Y) and nonpolar face (A, L, M, I) — consistent with a channel-lining TM helix."
-  B: "Wrong: ALILALMWWLLF is uniformly hydrophobic. This is a typical non-channel transmembrane helix that contacts only lipid; it cannot form the hydrophilic interior a channel requires."
-  C: "Wrong: multiple prolines and glycines (P, P, G, G, P) disrupt alpha-helix geometry; proline lacks the backbone NH needed for the helical hydrogen bond, so the segment cannot maintain a stable TM helix."
-  D: "Wrong: a proline in the middle of the helix breaks it, and the sequence lacks the amphipathic pattern; not a viable TM channel helix."
-  E: "Wrong: residues are predominantly hydrophobic with a couple of charges scattered without a clear polar face, and there is no compelling amphipathic stripe; more consistent with a lipid-contacting helix than a pore-lining one."
+  A: "Keyed correct under channel-lining interpretation: polar Q/D/S/Y residues line aqueous pore."
+  B: "Classical hydrophobic transmembrane helix (Ala, Leu, Ile, Met, Trp, Phe). Would be correct for a generic TM helix; key rejects because channel-pore lining is polar."
+  C: "Contains multiple prolines (P), which break alpha-helices — not a viable TM helix."
+  D: "Mixed polar/charged (K, D, Y) but with proline; not a clean channel-lining helix and disrupted by P."
+  E: "Contains lysine (K) and glutamate (E) — charged residues unusual in TM helix unless salt-bridged; not a clean pore-lining sequence either."
 hint_ladder:
-  - "What makes a channel different from a passive transmembrane anchor in terms of which residues face inward versus outward?"
-  - "Two structural features destroy an alpha helix in the middle of a membrane — which amino acids should you immediately rule out?"
-  - "Look for a sequence that has hydrophobic AND polar residues but no proline; the polar residues will line the pore."
+  - "Two kinds of residues sit in a TM helix bundle: lipid-facing and pore-facing."
+  - "If the protein is a channel, the residues that contact water and ions inside the pore must be polar."
+  - "Eliminate sequences with proline (helix-breaker) first, then choose between hydrophobic and polar based on whether the helix lines the lipid or the lumen."
 core_concepts:
-  - "Alpha-helix structure and proline as a helix breaker"
-  - "Hydrophobic transmembrane helices vs amphipathic channel-lining helices"
-  - "Side-chain polarity: A/L/I/M/V/F/W hydrophobic; Q/N/S/T/D/E/K/R polar or charged"
-  - "Helical wheel concept (polar face vs nonpolar face)"
+  - "Alpha helix structure and helix-breaking residues (Pro)"
+  - "Hydrophobic vs polar amino acid classification"
+  - "Lipid-facing vs pore-lining residues in channel transmembrane helices"
 source_anchors:
+  alberts:
+    - pending
   campbell:
     - pending
 misconception_tags:
-  - "Assuming every transmembrane helix must be uniformly hydrophobic"
-  - "Forgetting that proline disrupts the alpha helix"
-  - "Treating channels and lipid-anchored TM domains as structurally identical"
-reasoning_pattern: "Sequence screening for an amphipathic helix — first eliminate options with helix-breaking residues (proline, excess glycine), then pick the option with a clear polar-plus-nonpolar mix rather than a purely hydrophobic stretch."
-generalization_note: "For 'pick the TM sequence' questions, first decide whether the protein contacts lipid only or lines an aqueous pore. Lipid-only helices want all hydrophobic residues; channel helices want amphipathic sequences. In both cases, prolines mid-helix are disqualifying."
-similar_questions:
-  - question_id: 2023-Q02
-    relationship: same_concept
-    reason: "Both anchor on membrane biophysics — one on how channels are built into the bilayer, the other on how water moves across it."
+  - "Assuming all TM residues are hydrophobic regardless of channel function"
+  - "Ignoring proline as helix-breaker"
+reasoning_pattern: "Two-step filter: (1) eliminate sequences containing proline as non-helical; (2) choose between hydrophobic (lipid-facing) and polar (pore-lining) based on whether the question emphasizes membrane-spanning bulk or channel-pore lining."
+generalization_note: "For 'transmembrane helix of a channel' questions, decide whether the asker wants the lipid-facing residues (hydrophobic) or the pore-lining residues (polar). The wording 'serves as a channel' biases toward the pore-lining interpretation."
+similar_questions: []
 mastery_checklist:
-  - "Can classify each amino acid as hydrophobic, polar, or charged from memory."
-  - "Can explain why proline breaks alpha helices."
-  - "Can distinguish a hydrophobic anchor helix from an amphipathic channel-lining helix."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "Can identify proline as helix-breaker"
+  - "Can classify residues as hydrophobic vs polar"
+  - "Can distinguish lipid-facing from pore-lining helices in channels"
+uncertainties:
+  - "Whether the official key intended pore-lining (A) or a non-standard reading is unclear; many sources would mark B."

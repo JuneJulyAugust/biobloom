@@ -78,7 +78,7 @@ def build_model_command(
         argv = ["claude", "--print"]
         if provider_model != "default":
             argv.extend(["--model", provider_model])
-        argv.extend(["--effort", "high"])
+        argv.extend(["--effort", "medium"])
         if disable_agent_plugins:
             argv.extend(["--bare", "--disable-slash-commands"])
         return ModelCommand(

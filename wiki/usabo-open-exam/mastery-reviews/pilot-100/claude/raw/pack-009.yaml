@@ -1,207 +1,204 @@
 ---
 model_name: claude
 question_id: 2022-Q04
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key A is the only therapeutic strategy that downregulates an oncogenic pathway."
-correct_answer_explanation: "Hh signaling drives tumor growth, so therapy must shut the pathway down. Blocking protein-protein interactions between Hh pathway components (e.g., Smoothened-Patched, GLI complexes) is a standard, druggable way to interrupt signal flow without nonspecifically harming all cells."
+  note: "Key A aligns with real Hh-pathway drugs (e.g., vismodegib blocks Smoothened-PTCH/SUFU interactions)."
+key_biology_confidence: 0.88
+confidence_reason: "Inhibiting protein-protein interactions is the established therapeutic strategy for Hh; other options are biologically untenable or pro-tumorigenic."
+caution_note: "Stem wording is loose ('primary targets') but only A survives elimination."
+correct_answer_explanation: "Signal transduction proceeds through cascades of protein-protein interactions (ligand-receptor, receptor-effector, effector-transcription factor). Blocking these interactions halts signal propagation. Approved Hh inhibitors target the Smoothened receptor to disrupt downstream interactions, validating A."
 distractor_analysis:
-  A: "Correct. Disrupting interactions among pathway proteins inhibits signal propagation, the desired outcome for an oncogenic pathway."
-  B: "Wrong. 'Irreversibly binding genes' is mechanistically vague and would not selectively shut down Hh; DNA-binding drugs are typically nonspecific and toxic."
-  C: "Wrong. Mimicking the ligand would constitutively activate Hh, accelerating tumor growth instead of treating it."
-  D: "Wrong. Boosting receptor (Patched/Smoothened) levels would amplify signaling, opposite of the therapeutic goal."
-  E: "Wrong. Blocking ribosomes halts all protein synthesis, killing healthy cells too; not a pathway-specific target."
+  A: "Correct: blocking interactions in the cascade shuts off pathway output; matches real drugs targeting Smoothened/GLI."
+  B: "Wrong: 'irreversibly binding genes' is not a feasible, specific therapeutic mechanism, and the pathway's pathology is overactivation — locking gene targets on/off this way would worsen, not fix, the problem."
+  C: "Wrong: mimicking ligand keeps the pathway constitutively on, which drives tumorigenesis rather than treating it — direction reversal."
+  D: "Wrong: more receptor amplifies signaling, not suppresses it; opposite of therapeutic goal."
+  E: "Wrong: ribosome inhibition is nonspecific and kills all cells; not a pathway-targeted strategy."
 hint_ladder:
-  - "Therapy must reduce, not increase, Hh activity."
-  - "Look for an answer that selectively interrupts a step inside the cascade rather than hitting a universal cellular machine."
-  - "Signal transduction relies on protein-protein binding events; blocking those is a classic targeted-drug approach."
+  - "What is being asked: how do you stop a signaling cascade from firing?"
+  - "Signal transduction = chain of protein interactions; therapeutics usually interrupt one link."
+  - "Eliminate any option that turns the pathway on or that affects every gene/protein nonspecifically."
 core_concepts:
-  - "Signal transduction cascades rely on sequential protein-protein interactions"
-  - "Oncogenic pathway therapy aims to inhibit, not activate, the pathway"
-  - "Drug specificity vs. broad cytotoxicity"
+  - "Signal transduction cascade as chain of protein-protein interactions"
+  - "Therapeutic logic: block, not amplify, an oncogenic pathway"
+  - "Hh pathway overactivation in tumorigenesis"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing pathway activation with pathway treatment"
-  - "Believing more receptor always means more therapeutic benefit"
-  - "Treating ribosome inhibitors as targeted therapy"
-reasoning_pattern: "Goal-directed mechanism selection: pick the intervention whose direction of effect matches the therapeutic goal (downregulation of an oncogenic cascade)."
-generalization_note: "When asked to design therapy against a pro-growth pathway, eliminate any choice that activates, mimics, or amplifies the pathway, and any choice that hits a universal target (ribosome, all DNA). Favor selective inhibition of a specific step."
+  - "Thinking 'targeting' a pathway means amplifying receptor or ligand"
+  - "Confusing pathway activation with pathway inhibition in cancer therapy"
+reasoning_pattern: "Eliminate options that either activate the pathway or act nonspecifically, leaving the one mechanism that selectively breaks signal flow."
+generalization_note: "When a pathway drives disease via overactivity, therapeutic targets are nodes whose disruption reduces flux — typically PPIs or kinase activity — not nodes that amplify it."
 similar_questions: []
 mastery_checklist:
-  - "Can state direction of intervention required (inhibit vs. activate) given disease context"
-  - "Can distinguish targeted (pathway-specific) from nonspecific (global machinery) drug strategies"
-  - "Can explain why activating a tumorigenic pathway is therapeutically wrong"
+  - "Can name at least one Hh pathway component (Shh, PTCH, SMO, GLI)"
+  - "Can explain why mimicking ligand is therapeutically wrong here"
+  - "Can articulate why ribosome targeting is too broad"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2022-Q37
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "F1xF1 in coupling phase; double-recessive class gives clean RF estimate."
-correct_answer_explanation: "F1 (BbHh) is in coupling phase: parental gametes BH and bh (each frequency (1-r)/2), recombinant gametes Bh and bH (each r/2). The double-recessive Green Angry (bbhh) class arises only from bh × bh gametes, so its frequency = ((1-r)/2)^2. Observed: 19/100 = 0.19. Solve: (1-r)/2 = sqrt(0.19) ≈ 0.436, so r ≈ 0.128, closest to 0.12."
+  note: "Recombination frequency from F1 selfed cis-dihybrid; ~0.12."
+key_biology_confidence: 0.92
+confidence_reason: "Quantitative derivation from cis-linkage gamete frequencies yields r ≈ 0.128, matching B."
+caution_note: ""
+correct_answer_explanation: "True-breeding BBHH × bbhh gives F1 BbHh in coupling (cis). F1 gamete frequencies: BH = bh = (1−r)/2; Bh = bH = r/2. The double-recessive F2 phenotype (Green, Angry = bbhh) arises only from bh × bh, with frequency ((1−r)/2)^2. Observed 19/100 ⇒ (1−r)/2 = √0.19 ≈ 0.436 ⇒ r ≈ 0.128 ≈ 0.12."
 distractor_analysis:
-  A: "0.06 — too low; would predict >22 green-angry offspring."
-  B: "Correct. r ≈ 0.12 fits the 19/100 double-recessive count."
-  C: "0.18 — would predict ~17 green-angry; but doesn't fit the recombinant phenotype counts (5+6=11) as well as 0.12."
-  D: "0.24 — would predict ~14 green-angry; too low for observed 19."
-  E: "0.30 — would predict ~12 green-angry; far too low."
+  A: "0.06: would require ((1−r)/2)^2 ≈ 0.22, giving green-angry ~22; underestimates r by treating recombinants as half."
+  B: "0.12: matches √0.19 calculation from double-recessive class — correct."
+  C: "0.18: comes from naive (Bh+bH)/total = 11/100 ≈ 0.11 or simple misapplication; not consistent with cis-linkage F2 algebra."
+  D: "0.24: doubles the naive recombinant count; treats F1×F1 as if it were a testcross."
+  E: "0.30: independent assortment baseline-ish; ignores linkage signal in the data."
 hint_ladder:
-  - "F1 × F1 is not a testcross; you can't just sum recombinant phenotypes and divide by total."
-  - "Identify which F2 phenotype class arises from a unique gametic combination (the double recessive)."
-  - "Use frequency of bbhh = ((1-r)/2)^2 and solve for r."
+  - "Note this is F1 × F1, not a testcross — recombinant gametes do not appear 1:1 in phenotype counts."
+  - "In a cis-linked dihybrid self, the double-recessive phenotype frequency equals ((1−r)/2)^2."
+  - "Set ((1−r)/2)^2 = 19/100 and solve for r."
 core_concepts:
-  - "Coupling vs. repulsion phase in F1"
-  - "Gamete frequencies under linkage: parental (1-r)/2, recombinant r/2"
-  - "Recovering recombination frequency from F2 double-recessive class"
+  - "Cis vs trans linkage from true-breeding parents"
+  - "Gamete frequencies under linkage: parental (1−r)/2, recombinant r/2"
+  - "Double-recessive class as anchor in F1 selfed dihybrid"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating F1×F1 like a testcross"
-  - "Summing all 'recombinant-looking' phenotypes (11/100) and calling that RF"
-  - "Forgetting that intermediate phenotypic classes are mixtures of parental and recombinant origins"
-reasoning_pattern: "Identify the unambiguous gametic class in an F2 cross, write its expected frequency in r, and back-solve."
-generalization_note: "For any two-gene F1×F1 with linkage in coupling phase, the double-recessive F2 frequency equals ((1-r)/2)^2. In repulsion phase, it equals (r/2)^2. Recognize the phase from the original P cross before applying the formula."
+  - "Treating F1×F1 as a testcross"
+  - "Adding minority phenotypes as direct recombination percentage"
+reasoning_pattern: "Identify cis-phase F1, then use the double-recessive frequency = ((1−r)/2)^2 to algebraically solve for r."
+generalization_note: "Whenever a question gives F2 phenotype counts from a cis-linked dihybrid self, anchor on the homozygous recessive class — it isolates r cleanly via a square root."
 similar_questions:
-  - question_id: 2022-Q04
-    relationship: same_archetype
-    reason: "Both Recent-era single-answer items, but this one is a quantitative linkage problem rather than a mechanism/strategy question — limited overlap."
+  - question_id: 2018-Q13
+    relationship: same_concept
+    reason: "Both probe inference from genotype-phenotype counts; not strong transfer."
 mastery_checklist:
-  - "Can determine coupling vs. repulsion phase from the parental cross"
-  - "Can write expected frequency of each F2 phenotype class in terms of r"
-  - "Can solve ((1-r)/2)^2 = observed/total for r"
+  - "Can derive gamete frequencies for cis-linked F1"
+  - "Can solve ((1−r)/2)^2 = observed bbhh fraction"
+  - "Recognizes F1×F1 ≠ testcross"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2018-Q13
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "tb1 is required for ears; deleting it abolishes ear production, which teosinte still has."
-correct_answer_explanation: "The stem states tb1 is required for ear development and that teosinte (low tb1 expression) still produces ears. Therefore tb1 is needed at some baseline level; complete deletion of tb1 from corn would eliminate ears entirely, producing a plant unlike teosinte (which has ears plus heavy branching). C overstates the effect of deletion."
+  note: "C is the NOT-true statement: deletion eliminates ear production."
+key_biology_confidence: 0.9
+confidence_reason: "Stem explicitly states tb1 is required for ear development in both corn and teosinte; full deletion removes ears, so the plant cannot resemble teosinte 'in production'."
+caution_note: "Hinges on reading 'shape AND production' — deletion may mimic teosinte shape (branched) but not its ear production."
+correct_answer_explanation: "tb1 is required for ear development. A deletion abolishes tb1 protein entirely. The plant would be branched (loss of tb1 axillary-bud repression) but would also lack ears — unlike teosinte, which still produces ears. So the resemblance claim fails on the 'production' half, making C not true."
 distractor_analysis:
-  A: "True. The mutation distinguishing corn from teosinte is in regulatory DNA, not coding sequence; swapping coding regions still gives functional tb1 protein expressed at corn's high level — ears still form."
-  B: "True. Synonymous substitutions don't change the protein, so tb1 function is preserved and ears form."
-  C: "Not true (the answer). Deleting tb1 removes ear production, so the plant cannot resemble teosinte, which still makes ears."
-  D: "True. Early nonsense mutation truncates tb1 protein → loss of function → axillary buds no longer suppressed → branching increases (teosinte-like branching)."
-  E: "True. Missense leading to nonfunctional protein is by definition loss-of-function."
+  A: "True: swapping the protein-coding sequence keeps regulatory DNA of corn (high expression) and a functional tb1 protein (teosinte's works since teosinte makes ears) — ears still produced."
+  B: "True: synonymous substitution leaves protein unchanged, so ears still produced."
+  C: "Not true (answer): full deletion removes tb1 protein, blocking ear development; plant cannot match teosinte's ear production."
+  D: "True: nonsense early → truncated/nonfunctional tb1 → loss of axillary-bud repression → branching like teosinte."
+  E: "True: a missense yielding nonfunctional protein is by definition loss-of-function."
 hint_ladder:
-  - "Read carefully what tb1 does: it suppresses branching AND is required for ear formation."
-  - "Compare 'low tb1' (teosinte: branched + ears) with 'no tb1' (deletion: ?). Are these the same?"
-  - "Teosinte still expresses tb1 at low level, so it has ears. A deletion mutant has zero tb1 — ears can't form."
+  - "List exactly what tb1 does: represses branching AND enables ears."
+  - "For each option, ask whether tb1 protein remains functional and how expression changes."
+  - "Find the option that breaks ear production — teosinte still makes ears, so a plant without ears cannot 'resemble' teosinte fully."
 core_concepts:
-  - "Regulatory vs. coding mutations"
-  - "Loss-of-function vs. complete knockout: dose matters when a gene has multiple roles"
-  - "Pleiotropy: one gene controls branching AND ear development"
+  - "Regulatory vs coding mutations"
+  - "Loss-of-function classes: nonsense, missense, deletion, synonymous"
+  - "Pleiotropy: one gene affecting branching and ear development"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Equating 'low expression' with 'no expression'"
-  - "Assuming a knockout reproduces an evolutionary ancestor"
-  - "Ignoring pleiotropic roles when predicting deletion phenotypes"
-reasoning_pattern: "Negation-trap mechanism prediction: enumerate each manipulation, predict its phenotype from the stated gene functions, and find the one that contradicts the stem."
-generalization_note: "When a gene is described as 'required for X' AND 'represses Y', deletion abolishes X (not just enhances Y). Don't conflate reduced-expression alleles with null alleles, especially when the gene is pleiotropic."
+  - "Conflating 'resembles teosinte in branching' with 'resembles teosinte overall'"
+  - "Treating synonymous mutations as loss-of-function"
+reasoning_pattern: "Map each mutation type to its effect on tb1 protein function and expression, then test against both phenotypes (branching, ears) the stem ties to tb1."
+generalization_note: "For NOT-true questions about gene function, check each option against every phenotype the gene controls; pleiotropic genes break candidate answers that satisfy only one phenotype."
 similar_questions:
   - question_id: 2018-Q14
     relationship: same_reasoning
-    reason: "Both are negation-trap items asking which manipulation/explanation is NOT consistent with stated molecular roles; both require step-by-step prediction of each option's phenotype."
+    reason: "Both require mapping a molecular change to expected expression/phenotype and selecting the one inconsistent option."
 mastery_checklist:
-  - "Can list every function of tb1 stated in the stem"
-  - "Can predict the phenotype of each mutation type (synonymous, missense, nonsense, deletion, regulatory)"
-  - "Can distinguish 'reduced expression' from 'no expression' phenotypes"
+  - "Distinguishes regulatory vs coding mutation outcomes"
+  - "Classifies synonymous, missense, nonsense, deletion correctly"
+  - "Tracks both phenotypes (branching and ears) when evaluating tb1 perturbations"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2021-Q31
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Helpers laying their own eggs is direct (personal) fitness, not kin selection."
-correct_answer_explanation: "Kin selection acts via inclusive fitness: helpers raise non-descendant kin, gaining indirect fitness through shared genes. If helpers gain the ability to lay their own eggs in the host nest, they obtain direct reproductive fitness — that supports a direct-benefit (e.g., reciprocity, parasitism) hypothesis, not kin selection."
+  note: "D describes direct fitness, not kin selection."
+key_biology_confidence: 0.9
+confidence_reason: "Kin selection requires indirect fitness gain via relatives; helpers laying their own eggs is direct reproduction, undermining a kin-selection-only explanation."
+caution_note: ""
+correct_answer_explanation: "Kin selection explains altruism through indirect fitness: helpers raise relatives' offspring, increasing copies of shared alleles. Supporting evidence must show (i) relatedness (monogamy, kin recognition), (ii) fitness benefit to relatives, or (iii) lack of alternative direct-fitness routes. D shows helpers gaining direct reproductive output, which is direct (not kin) selection and weakens the kin-selection hypothesis."
 distractor_analysis:
-  A: "Supports kin selection. Monogamy raises average relatedness among siblings to r=0.5, increasing the indirect-fitness benefit of helping."
-  B: "Supports kin selection. Helping raises the productivity of the nest, increasing the kin's reproductive output (the B in Hamilton's rB > C)."
-  C: "Supports kin selection. Kin recognition is required to direct help toward relatives rather than unrelated individuals."
-  D: "Does NOT support (the answer). Laying own eggs converts helping into direct reproduction, removing the indirect-fitness rationale."
-  E: "Supports kin selection. Lifetime helpers gain no direct fitness, so any evolutionary maintenance must come from indirect (kin) benefits."
+  A: "Supports: monogamy raises relatedness among nestmates, increasing inclusive-fitness payoff for helping."
+  B: "Supports: helping increases survival of relatives' offspring — indirect fitness benefit."
+  C: "Supports: kin recognition is a prerequisite to preferentially help relatives."
+  D: "Does NOT support (answer): laying own eggs converts the behavior into direct reproduction, an alternative explanation that does not require kin selection."
+  E: "Supports: lifelong non-breeding means helpers' fitness comes entirely through relatives — pure indirect fitness."
 hint_ladder:
-  - "Recall Hamilton's rule: kin selection requires indirect (not direct) reproductive benefit."
-  - "Which option lets helpers reproduce themselves rather than only helping relatives reproduce?"
-  - "Direct egg-laying = personal fitness, not inclusive fitness via kin."
+  - "Recall Hamilton's rule: rB > C — what variables must each observation address?"
+  - "Distinguish indirect fitness (helping relatives breed) from direct fitness (own offspring)."
+  - "Find the observation where the helper still reproduces directly — that bypasses the need for kin selection."
 core_concepts:
-  - "Hamilton's rule: rB > C"
-  - "Direct vs. indirect (inclusive) fitness"
-  - "Kin recognition and relatedness as preconditions"
+  - "Inclusive fitness and Hamilton's rule"
+  - "Direct vs indirect fitness"
+  - "Kin recognition and relatedness"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating any helping behavior as kin selection without checking the fitness route"
-  - "Confusing cooperative breeding with reproductive parasitism"
-  - "Overlooking that direct reproduction defeats the kin-selection rationale"
-reasoning_pattern: "EXCEPT-style hypothesis testing: classify each observation as supporting indirect fitness (kin selection) or direct fitness; pick the direct-fitness one."
-generalization_note: "For kin-selection questions, check whether the behavior gives the actor (1) personal offspring (direct) or (2) more relative-offspring (indirect). Anything granting direct reproduction undercuts kin selection as the explanation."
+  - "Confusing any cooperative behavior with kin selection"
+  - "Missing that direct reproduction by helpers undermines an altruism explanation"
+reasoning_pattern: "Test each observation against whether it raises indirect fitness; eliminate the one that instead provides direct fitness."
+generalization_note: "For EXCEPT-style kin-selection items, look for the option that gives the 'altruist' direct reproductive output — that's the spoiler."
 similar_questions: []
 mastery_checklist:
-  - "Can state Hamilton's rule and identify each variable"
-  - "Can classify a behavior as direct- vs. indirect-fitness benefit"
-  - "Can explain why monogamy and kin recognition are kin-selection enablers"
+  - "States Hamilton's rule"
+  - "Distinguishes indirect vs direct fitness"
+  - "Identifies kin recognition as a necessary mechanism"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2018-Q14
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Microarray measures mRNA, not protein; a post-translational mechanism cannot directly explain reduced mRNA."
-correct_answer_explanation: "RNA microarrays detect mRNA abundance. In the X-deletion, mRNA levels of A, B, C drop, so X normally maintains their mRNA levels. Option C has X acting on the proteins of A, B, C (via a ubiquitin ligase / proteasome), which would change protein levels but leave mRNA levels unchanged. So C is not directly consistent with the microarray result."
+  note: "Microarrays measure mRNA; only C operates post-translationally."
+key_biology_confidence: 0.93
+confidence_reason: "RNA microarray signal reflects transcript abundance. C acts on protein degradation and would not alter mRNA levels for A/B/C, making it inconsistent with reduced mRNA signal."
+caution_note: ""
+correct_answer_explanation: "An RNA microarray reports mRNA abundance. The data show mRNA of genes A, B, C drop in the gene-X deletion. Any consistent mechanism must reduce transcription or mRNA stability of A/B/C. C affects proteasomal degradation of A/B/C proteins — it changes protein levels, not mRNA — so it cannot explain reduced microarray signal."
 distractor_analysis:
-  A: "Consistent. X as a transcription factor activator binding promoters: loss of X → reduced transcription → reduced mRNA detected on the array."
-  B: "Consistent. Distance is irrelevant; enhancer-binding activator behavior gives the same prediction as A."
-  C: "Inconsistent (the answer). Effect is on protein turnover; mRNA levels would be unchanged on the microarray."
-  D: "Consistent. Stabilizing 3' UTR binding: loss of X → faster mRNA degradation → reduced mRNA on array."
-  E: "Consistent. X inhibits a repressor → loss of X de-represses the repressor → repressed transcription → reduced mRNA on array. Net effect matches data."
+  A: "Consistent: loss of an activating transcription factor (X) reduces transcription of A/B/C → lower mRNA."
+  B: "Consistent: loss of distal enhancer-binding activator reduces transcription → lower mRNA."
+  C: "Inconsistent (answer): regulates protein turnover via ubiquitin ligase; does not change mRNA levels detected by microarray."
+  D: "Consistent: X stabilizes A/B/C mRNAs via 3′ UTR binding; without X, mRNAs degrade faster → lower steady-state mRNA."
+  E: "Consistent: X inhibits a repressor; without X, repressor is active and transcription of A/B/C drops → lower mRNA."
 hint_ladder:
-  - "What molecule does a microarray actually measure?"
-  - "Which proposed mechanism affects something other than mRNA abundance?"
-  - "Ubiquitin/proteasome acts on proteins, not transcripts — so it can't directly change microarray signal."
+  - "What does an RNA microarray actually measure?"
+  - "Translate each option's mechanism into 'does this change mRNA levels?'"
+  - "One option only changes protein abundance — that's the inconsistent one."
 core_concepts:
-  - "RNA microarray measures mRNA abundance"
-  - "Transcriptional vs. post-transcriptional vs. post-translational regulation"
-  - "Double-negative logic in regulatory cascades (inhibitor of an inhibitor = activator)"
+  - "RNA microarray measures transcript abundance"
+  - "Transcription vs mRNA stability vs protein degradation as regulatory layers"
+  - "Mapping molecular mechanism to assay readout"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Conflating protein abundance with mRNA abundance"
-  - "Forgetting that proteasomal degradation does not change transcript levels"
-  - "Mishandling double-negative regulation (E)"
-reasoning_pattern: "Map each candidate mechanism to the level of regulation it acts at (transcription, mRNA stability, translation, protein stability), then check whether that level is detectable by the assay used."
-generalization_note: "Whenever an experiment measures one molecular layer (mRNA, protein, activity), eliminate explanations that perturb only a different layer. Microarrays/RNA-seq → mRNA layer; Western blot → protein layer; activity assay → functional layer."
+  - "Assuming any regulatory mechanism shows up on a transcript-level assay"
+  - "Conflating protein-level and mRNA-level regulation"
+reasoning_pattern: "Match each proposed mechanism to whether it perturbs the specific quantity the assay measures; eliminate mechanisms acting downstream of the readout."
+generalization_note: "Whenever a stem fixes an assay (microarray, Western, qPCR, ChIP), candidate mechanisms must act at or upstream of that readout's measured quantity — post-readout effects are the inconsistent options."
 similar_questions:
   - question_id: 2018-Q13
     relationship: same_reasoning
-    reason: "Both are NOT-consistent / NOT-true items requiring per-option mechanism mapping; both reward distinguishing the level at which a perturbation acts."
-  - question_id: 2022-Q04
-    relationship: same_concept
-    reason: "Both rely on signal/regulation pathway logic; mastering layer-of-action thinking carries across."
+    reason: "Both require mapping molecular perturbations to a specific measurable phenotype and finding the one that fails to fit."
 mastery_checklist:
-  - "Can state which molecular layer a microarray reports"
-  - "Can classify each option by whether it acts on transcription, mRNA stability, or protein stability"
-  - "Can resolve double-negative regulatory logic (X inhibits a repressor)"
+  - "States that microarrays quantify mRNA, not protein"
+  - "Lists at least three regulatory layers (transcription, mRNA stability, protein degradation)"
+  - "Identifies which layer each option targets"
 uncertainties: []
-recommended_mastery_status: student_ready

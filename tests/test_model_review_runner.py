@@ -71,7 +71,7 @@ def test_build_model_command_can_use_claude_default_model(tmp_path):
         disable_agent_plugins=False,
     )
 
-    assert command.argv == ["claude", "--print", "--effort", "high"]
+    assert command.argv == ["claude", "--print", "--effort", "medium"]
 
 
 def test_build_model_command_can_leave_agent_plugins_enabled(tmp_path):

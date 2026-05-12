@@ -1,188 +1,196 @@
 ---
 model_name: claude
 question_id: 2019-Q13
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D matches. Translucent leaves indicate bleached chloroplasts; light reactions cannot regenerate NADPH from NADP+, so NADP+ accumulates alongside high ADP."
-correct_answer_explanation: "Isoxazolidinones disrupt carotenoid biosynthesis. Without carotenoids, chlorophyll is photo-oxidized and leaves become translucent. Light reactions stall: ATP synthase has no proton gradient (so ADP accumulates) and ferredoxin-NADP+ reductase cannot reduce NADP+ to NADPH. Therefore NADP+ pool stays high."
+  note: "Key D consistent with isoxazolidinone mechanism blocking carotenoid biosynthesis → photobleaching → light reactions stall."
+key_biology_confidence: 0.78
+confidence_reason: "Isoxazolidinones (e.g., clomazone) inhibit carotenoid biosynthesis, causing photobleaching (translucent leaves). Without carotenoids, chlorophyll is photo-oxidized, light reactions fail, so NADPH cannot be regenerated from NADP+ and ATP synthesis stalls (high ADP). NADP+ accumulates. Logic is sound but indirect — stem gives downstream symptoms, not mechanism."
+caution_note: "Stem reasons backward from symptoms. Students should know that high ADP + bleached leaves implies stalled light reactions, hence oxidized electron carrier (NADP+) accumulates; the herbicide's actual target is carotenoid synthesis upstream."
+correct_answer_explanation: "Light reactions reduce NADP+ to NADPH and phosphorylate ADP to ATP. Translucent leaves mean pigments are destroyed, so light reactions cannot proceed. ATP synthesis halts (ADP stays high, as given) and NADP+ cannot be reduced, so NADP+ accumulates."
 distractor_analysis:
-  A: "Wrong. Oxaloacetate is a TCA/C4 intermediate not directly tied to chloroplast electron transport. No mechanism predicts a sharp drop from this herbicide."
-  B: "Wrong. Rubisco is an abundant pre-existing enzyme; its protein level does not crash on the timescale of acute herbicide action. The block is upstream electron flow, not Calvin enzyme synthesis."
-  C: "Wrong. NAD+/NADH operates in mitochondrial respiration and cytosolic glycolysis. Chloroplast light reactions use the NADP+/NADPH pair. Wrong cofactor compartment."
-  D: "Correct. Stalled light reactions = NADPH not produced = NADP+ pool stays oxidized and high, mirroring the high-ADP observation."
-  E: "Wrong. RuBP regeneration in the Calvin cycle requires ATP and NADPH. With both depleted, RuBP would fall, not rise."
+  A: "Oxaloacetate is a C4/TCA intermediate, unrelated to light-reaction redox state; no direct prediction from the symptoms."
+  B: "Rubisco protein levels are not acutely regulated by photobleaching on the timescale implied; enzyme abundance is not the readout."
+  C: "NAD+ is the cytosolic/mitochondrial coenzyme, not the chloroplast light-reaction acceptor. Wrong cofactor."
+  D: "Correct — light reactions blocked → NADPH cannot form → oxidized NADP+ pool builds up, paralleling the high-ADP observation."
+  E: "RuBP would be consumed by Calvin cycle only if CO2 fixation continued; without NADPH/ATP, Calvin cycle stops, but RuBP regeneration also requires ATP/NADPH, so RuBP would not accumulate — it would deplete."
 hint_ladder:
-  - "Translucent leaves means lost pigments and thus crippled light reactions."
-  - "If light reactions cannot run, what happens to the redox cofactor pool that should be getting reduced?"
-  - "ADP is high because ATP synthase has no proton gradient. By the same stalled electron transport, NADP+ cannot be reduced to NADPH."
+  - "What do the light reactions produce besides ATP?"
+  - "If ADP is high because ATP is not being made, what is happening to the other light-reaction product's precursor?"
+  - "Translucent leaves = no functional pigments = no electron flow to NADP+. What happens to NADP+ pool?"
 core_concepts:
-  - "Photosynthetic light reactions reduce NADP+ to NADPH and phosphorylate ADP to ATP"
-  - "Carotenoid loss leads to chlorophyll photodestruction and bleaching"
-  - "Cofactor compartmentalization: NADP+/NADPH in chloroplast, NAD+/NADH in respiration"
+  - "Light reactions reduce NADP+ → NADPH and phosphorylate ADP → ATP"
+  - "Photobleaching destroys photosynthetic pigments"
+  - "Coupling of ATP and NADPH production in thylakoids"
 source_anchors:
   campbell:
-    - "Photosynthesis chapter, light reactions and Calvin cycle"
+    - "Chapter 10: Photosynthesis (light reactions, NADP+/NADPH)"
 misconception_tags:
-  - "Confusing NAD+/NADH (respiration) with NADP+/NADPH (photosynthesis)"
-  - "Assuming Calvin cycle intermediates accumulate when light reactions fail"
-reasoning_pattern: "Mechanism perturbation: trace a known lesion (bleached chloroplast, stalled electron transport) to predicted cofactor pool shifts."
-generalization_note: "When a photosynthesis lesion blocks light reactions, both ATP and NADPH production drop; the oxidized partners (ADP, Pi, NADP+) accumulate and downstream Calvin intermediates that need ATP/NADPH for regeneration also fall."
+  - "Confusing NAD+ (respiration) with NADP+ (photosynthesis)"
+  - "Assuming Calvin-cycle intermediates accumulate when light reactions fail"
+reasoning_pattern: "Perturbation prediction: identify which biochemical pathway is blocked by the symptom (no light reactions), then predict which substrate pool accumulates as its consumer step is shut off."
+generalization_note: "When a stem reports one accumulated substrate of a coupled pathway (high ADP), the coupled substrate (NADP+) accumulates symmetrically. Recognize co-produced/co-consumed pairs."
 similar_questions: []
 mastery_checklist:
-  - "Can state which cofactor pair belongs to chloroplast vs mitochondrion"
-  - "Can predict ADP/ATP and NADP+/NADPH ratios when light reactions are blocked"
-  - "Can explain why bleached leaves implicate carotenoid loss"
+  - "I can state that light reactions reduce NADP+ and phosphorylate ADP"
+  - "I can predict that blocking the light reactions causes both ADP and NADP+ to accumulate"
+  - "I distinguish NAD+ (respiration) from NADP+ (photosynthesis)"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2010-Q04
-student_use: mastery
 answer_check:
   selected_answer: A and D
   agrees_with_key: true
-  note: "Multi-answer item. Key A+D matches the standard two-class split of postsynaptic neurotransmitter receptors: metabotropic (GPCR) and ionotropic (ligand-gated ion channel)."
-correct_answer_explanation: "Fast neurotransmitter signaling uses ionotropic receptors that ARE the ion channel and open in milliseconds (D). Slow modulation uses metabotropic receptors that lack a pore and act through G-protein cascades over seconds to minutes (A)."
+  note: "Key A+D matches standard neurotransmitter receptor taxonomy: metabotropic (GPCR, slow) and ionotropic (ligand-gated ion channel, fast)."
+key_biology_confidence: 0.92
+confidence_reason: "A correctly defines metabotropic receptors (G-protein-coupled, signal transduction, slow). D correctly defines ionotropic receptors (ligand-gated ion pore, ms timescale). C is internally contradictory ('ionotropic … do not form an ion pore'). B and E describe receptors not classically activated by fast synaptic neurotransmitters."
+caution_note: "A says metabotropic receptors 'do not form an ion pore' — true for the receptor itself, though downstream effectors can open channels. Read carefully."
+correct_answer_explanation: "Synaptic neurotransmitter receptors fall into two classes: ionotropic (ligand-gated ion channels, e.g., nAChR, GABA_A) that open ion pores in milliseconds, and metabotropic (GPCRs, e.g., mAChR, GABA_B) that activate intracellular signaling cascades over seconds to minutes. A and D give the textbook definitions."
 distractor_analysis:
-  A: "Correct. Defines metabotropic receptors accurately: no pore, transduction-linked, slow timescale."
-  B: "Wrong. Receptor tyrosine kinases handle growth-factor signaling, not the canonical fast/slow neurotransmitter receptor pair."
-  C: "Wrong by self-contradiction. Ionotropic receptors DO form an ion pore by definition; saying they do not is the contradiction trap."
-  D: "Correct. Defines ionotropic receptors accurately: directly form/contain a pore, gated in milliseconds by ligand binding."
-  E: "Wrong. Steroid hormone receptors bind lipophilic hormones intracellularly, not neurotransmitters at the synapse."
+  A: "Correct definition of metabotropic receptors — no ion pore, G-protein/second-messenger linked, slow effects."
+  B: "Receptor tyrosine kinases are activated by growth factors (insulin, EGF), not by fast synaptic neurotransmitters; wrong receptor family."
+  C: "Internally contradictory: ionotropic receptors by definition form ion pores. This is a vocabulary trap swapping the metabotropic description onto the ionotropic name."
+  D: "Correct definition of ionotropic receptors — intrinsic ion pore, millisecond gating."
+  E: "Steroid hormone receptors are intracellular nuclear receptors bound by lipophilic hormones, not by synaptic neurotransmitters at the synapse."
 hint_ladder:
-  - "There are two postsynaptic receptor classes distinguished by speed and mechanism."
-  - "One class is the channel itself; the other works through a second-messenger cascade."
-  - "Read each option for an internal contradiction (e.g., 'ionotropic' paired with 'no ion pore')."
+  - "How many classes of postsynaptic neurotransmitter receptors are there, and what distinguishes their timescales?"
+  - "One class IS an ion channel; the other recruits G-proteins. Match each to its timescale."
+  - "Find the two options whose definitions are internally consistent and match fast vs. slow synaptic action."
 core_concepts:
-  - "Ionotropic vs metabotropic neurotransmitter receptors"
-  - "Timescales: ms gating vs seconds-to-minutes modulation"
-  - "G-protein-coupled signal transduction at synapses"
+  - "Ionotropic receptors: ligand-gated ion channels, ms timescale"
+  - "Metabotropic receptors: GPCRs, signal transduction, seconds to minutes"
+  - "Receptor tyrosine kinases and steroid receptors are not classical synaptic neurotransmitter receptors"
 source_anchors:
   campbell:
-    - "Neuron signaling chapter, postsynaptic receptor types"
+    - "Chapter 48: Neurons, Synapses, Signaling"
 misconception_tags:
-  - "Confusing receptor tyrosine kinases or nuclear steroid receptors with synaptic neurotransmitter receptors"
-  - "Forgetting that ionotropic = the channel itself"
-reasoning_pattern: "Definition matching with contradiction-spotting in the distractors."
-generalization_note: "For 'select all correct' receptor questions, first identify the two canonical classes, then scan each option for definitional self-contradictions or wrong receptor families substituted in."
+  - "Conflating ionotropic with metabotropic"
+  - "Treating RTKs or nuclear receptors as synaptic neurotransmitter receptors"
+reasoning_pattern: "Definition-matching with internal-consistency check: scan each option for a vocabulary swap that contradicts the named receptor class."
+generalization_note: "For 'select all correct' definitional questions, eliminate options whose own description is self-contradictory or whose receptor family does not match the named ligand class."
 similar_questions: []
 mastery_checklist:
-  - "Can name and contrast ionotropic and metabotropic receptors with example neurotransmitters"
-  - "Can spot a 'ionotropic without pore' or 'metabotropic with pore' contradiction"
+  - "I can define ionotropic vs. metabotropic receptors and their timescales"
+  - "I can recognize that RTKs and steroid receptors are not synaptic neurotransmitter receptors"
+  - "I catch the 'ionotropic that does not form an ion pore' contradiction"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2008-Q36
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key E matches. Classic Australian myxomatosis case: rabbit population recovers because pre-existing genetic variation included resistant individuals selected for after the crash."
-correct_answer_explanation: "Population rebound after a virus crash is explained by natural selection acting on standing genetic variation. A small subset of rabbits had heritable resistance before the virus arrived; these survived, reproduced, and passed resistance to offspring, repopulating over generations."
+  note: "Classic myxomatosis/rabbit case study — natural selection on pre-existing resistance variation."
+key_biology_confidence: 0.9
+confidence_reason: "E is the textbook explanation of the Australian myxoma-rabbit case: pre-existing genetic variation for resistance, virus selects for resistant individuals, population recovers. B is wrong because resistance was not 'acquired' after exposure — variation pre-existed. Distinction between B and E is the core Lamarck-vs-Darwin teaching point."
+caution_note: "B and E differ only in whether resistance was acquired (Lamarckian) or pre-existing (Darwinian). Read both options carefully."
+correct_answer_explanation: "Natural selection acts on pre-existing heritable variation. A small fraction of rabbits carried alleles conferring myxoma resistance before viral introduction; the virus killed susceptibles, resistant individuals reproduced, allele frequency rose, population recovered. Co-evolution of attenuated virus strains also contributed historically but is not the option offered."
 distractor_analysis:
-  A: "Wrong. Adds an unobserved fox population and reverses cause and effect; the data show virus introduction, not predator dynamics."
-  B: "Wrong because of 'acquired resistance.' Resistance is not acquired by exposure and then inherited (Lamarckian); it must pre-exist as genetic variation. Wording trap distinguishes B from E."
-  C: "Wrong as the best explanation. Viral attenuation does occur in this system but is secondary; the question's framing of trait inheritance points to host selection. Also, accumulated mutations more often inactivate than gently weaken in this scenario."
-  D: "Wrong. Drought would not match the timing or selectivity of a virus-driven crash, and rainfall data on the figure does not support drought as the driver."
-  E: "Correct. Pre-existing resistance plus heritability is the mechanism of natural selection that fits the recovery."
+  A: "Fox predation is not indicated by the graph and does not explain the cycling — adds an unsupported predator."
+  B: "Lamarckian wording: 'acquired resistance to the virus and passed this trait on.' Resistance must be heritable variation already present, not acquired upon exposure."
+  C: "Viral attenuation by deleterious mutations would not be selected for; in fact attenuated strains transmit better, but the stem's phrasing 'accumulation of deleterious mutations' is mechanistically wrong and not the best fit."
+  D: "Drought is contradicted by the rainfall data shown; the population decline correlates with virus introduction, not rainfall."
+  E: "Correct — pre-existing heritable resistance variation selected by viral pressure; standard natural-selection narrative."
 hint_ladder:
-  - "Population crashes after virus, then partial recovery: think evolutionary, not ecological."
-  - "Distinguish 'acquired during life and inherited' (Lamarck) from 'pre-existing variation selected for' (Darwin)."
-  - "Choose the option that says some rabbits already had resistance before the virus arrived."
+  - "What is the key difference between Lamarckian 'acquired' inheritance and Darwinian selection on existing variation?"
+  - "Did the resistant rabbits become resistant because of the virus, or were they already resistant?"
+  - "Find the option that places heritable variation before the selective event."
 core_concepts:
-  - "Natural selection on standing genetic variation"
-  - "Lamarckian vs Darwinian inheritance distinction"
-  - "Host-pathogen coevolution (myxomatosis case study)"
+  - "Natural selection acts on pre-existing variation"
+  - "Lamarckian vs. Darwinian inheritance"
+  - "Host-pathogen coevolution"
 source_anchors:
   campbell:
-    - "Evolution chapter, mechanisms of natural selection"
+    - "Chapter 22-23: Evolution and natural selection"
 misconception_tags:
-  - "Believing exposure to a stressor causes heritable resistance to appear"
-  - "Attributing recovery to pathogen attenuation when host selection is the cleaner mechanism"
-reasoning_pattern: "Hypothesis selection: pick the explanation that invokes pre-existing heritable variation, not exposure-induced change."
-generalization_note: "When a population crashes from a selective agent and then recovers, the textbook answer invokes pre-existing genetic variation under selection. Watch for 'acquired' wording as a Lamarckian distractor."
+  - "Lamarckian thinking: traits acquired in response to environment are heritable"
+  - "Confusing post-hoc selection with directed adaptation"
+reasoning_pattern: "Distinguish Darwinian selection on standing variation from Lamarckian acquisition by checking the temporal order of variation and selective pressure in each option."
+generalization_note: "Whenever a population recovers after a selective sweep, the correct mechanism phrases variation as pre-existing and heritable, not as induced by the stressor."
 similar_questions: []
 mastery_checklist:
-  - "Can state why 'acquired resistance' wording is wrong even when the outcome looks similar"
-  - "Can describe the myxomatosis case as a real example of host-pathogen coevolution"
+  - "I can articulate that selection requires pre-existing heritable variation"
+  - "I can identify Lamarckian phrasing ('acquired resistance') as the wrong-mechanism distractor"
+  - "I use graph data (rainfall) to rule out alternative explanations"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2006-Q17
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches. Mutation adjacent to lacZ (β-galactosidase) most plausibly hits lacY (lactose permease). Temperature-sensitive loss of function at 42 C blocks lactose uptake."
-correct_answer_explanation: "The lac operon order is lacZ-lacY-lacA. A mutation adjacent to β-galactosidase most likely lies in lacY, encoding the lactose permease. Temperature sensitivity (function at 37 C, loss at 42 C) is a hallmark of a missense mutation that destabilizes the protein at higher temperature, here preventing lactose transport into the cell."
+  note: "Temperature-sensitive (ts) mutation in a structural gene adjacent to β-galactosidase — likely lacY (permease) — fits the phenotype."
+key_biology_confidence: 0.7
+confidence_reason: "Stem says the mutation is adjacent to β-galactosidase (lacZ); adjacent genes in the lac operon are lacY (permease) and lacI (repressor, upstream). A ts mutation that abolishes lactose metabolism at 42°C but not 37°C is a classic temperature-sensitive missense in a structural protein. C names lactose transport (permease) specifically. However, the stem does not exclude lacZ itself as the ts target, and a ts repressor (B) would not fit because loss of repressor function increases, not decreases, lac expression. Wording is imprecise."
+caution_note: "Stem is ambiguous about which adjacent gene is mutated. The answer hinges on recognizing that a ts loss-of-function in a structural transport/enzyme gene matches the phenotype, while a ts regulator (B) or operator (E) would not produce a clean temperature-dependent loss of metabolism."
+correct_answer_explanation: "Temperature-sensitive mutations typically alter protein folding so the protein is functional at permissive temperature (37°C) and non-functional at restrictive temperature (42°C). A ts mutation in lactose transport (lac permease, encoded by lacY, adjacent to lacZ) would let cells metabolize lactose at 37°C but not at 42°C, matching the table."
 distractor_analysis:
-  A: "Wrong. Discarding the data is not warranted; the phenotype has a clean biological explanation."
-  B: "Wrong. lacI (regulatory) sits upstream of the operon, not adjacent to lacZ in the structural cluster. Adjacency points to lacY/lacA, not to a regulator."
-  C: "Correct. lacY permease, temperature-sensitive allele, lactose cannot enter at 42 C, so metabolism fails."
-  D: "Wrong on basics. A promoter is a DNA sequence, not a protein. It cannot be denatured by temperature."
-  E: "Wrong on basics. The operator is a DNA sequence (binding site for repressor), not a protein, so temperature denaturation does not apply."
+  A: "Sequencing data being incorrect is a non-explanation; the phenotype is real and reproducible across temperatures."
+  B: "A regulatory-gene mutation (lacI repressor) typically gives constitutive expression or no expression regardless of temperature, not a clean ts loss; also does not explain temperature dependence directly."
+  C: "Correct — a ts lesion in lac permease (adjacent gene) renders the transport protein non-functional at 42°C, abolishing lactose uptake/metabolism."
+  D: "There is no separate 'promoter protein' in the lac operon; promoters are DNA sequences, not proteins. Mechanistically incoherent."
+  E: "Operator mutations affect repressor binding (typically constitutive expression), not temperature sensitivity of metabolism."
 hint_ladder:
-  - "Temperature-sensitive phenotype almost always means a protein that misfolds at higher temperature."
-  - "Which gene encodes a protein and lies adjacent to lacZ in the lac operon?"
-  - "lacY codes for the lactose permease; if it cannot fold at 42 C, lactose never enters the cell."
+  - "What does a temperature-sensitive mutation usually do to a protein's structure?"
+  - "Which lac-operon protein is needed for lactose to enter the cell, and where is its gene located?"
+  - "Identify the option that names a structural protein whose ts loss would directly block lactose metabolism at 42°C."
 core_concepts:
-  - "lac operon structure: promoter, operator (DNA) and lacZ, lacY, lacA (proteins)"
-  - "Temperature-sensitive alleles target proteins, not DNA elements"
-  - "Substrate transport as a prerequisite for metabolism"
+  - "Temperature-sensitive missense mutations destabilize protein folding"
+  - "lac operon structure: lacZ (β-gal), lacY (permease), lacA"
+  - "Distinguish regulatory mutations (constitutive/uninducible) from structural ts mutations"
 source_anchors:
   campbell:
-    - "Prokaryotic gene regulation chapter, lac operon"
+    - "Chapter 18: Gene regulation in bacteria — lac operon"
 misconception_tags:
-  - "Treating promoter or operator as proteins that can denature"
-  - "Confusing regulatory genes (lacI) with adjacent structural genes (lacY)"
-reasoning_pattern: "Map a phenotype (temperature-sensitive function loss) onto the only candidate that is a protein and is adjacent to the cited gene."
-generalization_note: "Temperature-sensitive phenotypes always implicate a protein. Combine that filter with positional information ('adjacent to gene X') to identify the lesion."
+  - "Confusing promoter (DNA) with a 'promoter protein'"
+  - "Assuming any lac mutation is regulatory"
+reasoning_pattern: "Map the phenotype (ts loss of function) to the protein class whose disruption directly produces it, then check which option names that protein."
+generalization_note: "For temperature-sensitive phenotypes, look for an option naming a structural protein (enzyme, transporter) whose folding could be heat-labile, not a regulatory element."
 similar_questions: []
 mastery_checklist:
-  - "Can list lac operon components and label which are DNA vs protein"
-  - "Can explain why a ts allele cannot lie in a promoter or operator"
-  - "Can predict the metabolic phenotype of a permease-loss mutant"
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "I can define a temperature-sensitive mutation"
+  - "I can name lac operon components and their functions"
+  - "I can distinguish ts structural mutations from constitutive regulatory mutations"
+uncertainties:
+  - "Stem does not unambiguously identify which adjacent gene is mutated; answer assumes lacY rather than lacZ itself."
 ---
 model_name: claude
 question_id: 2004-Q11
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key A matches. The figure shows an inverted biomass pyramid (producers smaller than consumers); this is real in aquatic systems where producers turn over fast."
-correct_answer_explanation: "An inverted biomass pyramid arises when producers (e.g., phytoplankton) have very high turnover: they reproduce and are grazed quickly, so standing biomass at any moment is low even though productivity is high enough to support a larger consumer biomass. Energy still flows producer to consumer; only the snapshot of biomass is inverted."
+  note: "Inverted biomass pyramid (producers small, consumers large) is characteristic of aquatic systems with high producer turnover."
+key_biology_confidence: 0.85
+confidence_reason: "Inverted biomass pyramids occur when producers (e.g., phytoplankton) have very high turnover rates — they reproduce and are consumed quickly, so standing biomass is low even though productivity supports larger consumer biomass. A captures this. D (algal bloom) is the opposite scenario: blooms produce large producer biomass, which would not invert the pyramid."
+caution_note: "Distinguish standing biomass (snapshot) from productivity (flow). High turnover means low standing biomass despite high productivity."
+correct_answer_explanation: "In some aquatic ecosystems, phytoplankton biomass at any moment is smaller than the zooplankton biomass that feeds on them because phytoplankton reproduce and are consumed rapidly. High turnover rate of producers sustains larger consumer biomass — exactly what A describes."
 distractor_analysis:
-  A: "Correct. Captures the high-turnover mechanism that makes inverted biomass pyramids possible."
-  B: "Wrong for this figure. The general rule (biomass decreases with trophic level) describes a normal pyramid; here the pyramid is inverted, so the statement does not match the diagram shown."
-  C: "Wrong. Humans are top consumers, not producers; producers occupy the bottom rectangle by definition."
-  D: "Wrong. An algal bloom is a surge in producer biomass and would give a normal (wide-base) pyramid, not an inverted one."
-  E: "Wrong. Inverted biomass pyramids are well documented in aquatic ecosystems; this configuration is possible."
+  A: "Correct — fast producer reproduction with fast consumption explains low standing producer biomass alongside larger consumer biomass."
+  B: "True as a general rule but contradicts the inverted pyramid in the figure; describes the normal upright pyramid, not this one."
+  C: "Humans are top consumers; placing them at the bottom (producer level) is biologically wrong."
+  D: "An algal bloom produces large producer biomass, which would create an upright (not inverted) pyramid."
+  E: "Inverted biomass pyramids are possible and documented in aquatic systems; the statement is false."
 hint_ladder:
-  - "Look at the relative sizes of the rectangles: which trophic level is smallest here?"
-  - "If producers have less standing biomass than consumers, what about their reproductive and turnover rate must be true to sustain the system?"
-  - "Inverted biomass pyramids occur when producers turn over fast (e.g., phytoplankton grazed by zooplankton)."
+  - "What is the difference between biomass (standing stock) and productivity (rate of production)?"
+  - "How can consumers have more biomass than producers without violating energy conservation?"
+  - "Identify the option that reconciles low producer biomass with high producer turnover."
 core_concepts:
-  - "Difference between biomass (standing stock) and productivity (rate)"
-  - "Inverted biomass pyramids in aquatic ecosystems"
-  - "Trophic level ordering: producer at base, consumers above"
+  - "Biomass vs. productivity"
+  - "Turnover rate of producers in aquatic ecosystems"
+  - "Inverted biomass pyramids"
 source_anchors:
   campbell:
-    - "Ecosystems chapter, ecological pyramids"
+    - "Chapter 55: Ecosystems — trophic structure and biomass pyramids"
 misconception_tags:
-  - "Assuming biomass always decreases with trophic level"
-  - "Confusing energy/productivity pyramids (always upright) with biomass pyramids (can invert)"
-reasoning_pattern: "Figure interpretation plus mechanism: explain a structural anomaly (inverted pyramid) by appealing to producer turnover rate."
-generalization_note: "When a biomass pyramid looks inverted, do not call it impossible. Distinguish standing biomass from productivity, and recall aquatic phytoplankton-zooplankton systems as the canonical example."
+  - "Assuming biomass pyramids must always be upright"
+  - "Confusing biomass with productivity or energy flow"
+reasoning_pattern: "Reconcile a counterintuitive figure (inverted pyramid) with energy-flow rules by invoking turnover rate as the hidden variable."
+generalization_note: "When a pyramid looks inverted, ask whether the lower trophic level has high turnover (rapid reproduction and consumption) so standing biomass underestimates productivity."
 similar_questions: []
 mastery_checklist:
-  - "Can distinguish biomass pyramid from energy/productivity pyramid"
-  - "Can give an aquatic example where biomass pyramid is inverted"
-  - "Can explain why fast turnover allows low biomass to support higher consumer biomass"
+  - "I can distinguish biomass from productivity"
+  - "I can explain how inverted biomass pyramids arise in aquatic systems"
+  - "I recognize that energy flow, not standing biomass, follows the 10% rule"
 uncertainties: []
-recommended_mastery_status: student_ready

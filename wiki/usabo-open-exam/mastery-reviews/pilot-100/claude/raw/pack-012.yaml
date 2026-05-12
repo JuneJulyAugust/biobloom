@@ -1,201 +1,198 @@
 ---
 model_name: claude
 question_id: 2021-Q01
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key B matches standard ATAC-seq biology (Tn5-style hyperactive transposon prefers open chromatin)."
-correct_answer_explanation: "Hyperactive transposons used for tagmentation (Tn5 / ATAC-seq style) insert preferentially into accessible chromatin. Deacetylated histones mark closed, condensed chromatin, which physically blocks transposon access, so those regions are sequenced least effectively."
+  note: "Key B matches ATAC-seq logic: hyperactive Tn5 transposon cuts accessible chromatin."
+key_biology_confidence: 0.92
+confidence_reason: "Describes ATAC-seq. Tn5 inserts preferentially into nucleosome-free, accessible DNA. Deacetylated histones mark closed heterochromatin, least accessible to transposase."
+caution_note: ""
+correct_answer_explanation: "Hyperactive transposon (Tn5) requires accessible DNA to insert adaptors. Histone deacetylation produces compact heterochromatin that excludes Tn5. So deacetylated-histone regions sequence least efficiently."
 distractor_analysis:
-  A: "Acetylated histones loosen chromatin and make DNA accessible; the transposon inserts well here, so this is sequenced effectively (not least)."
-  B: "Correct. Deacetylated histones produce compact chromatin; transposon cannot access DNA, giving the lowest read coverage."
-  C: "High transcriptional activity correlates with open chromatin even in noncoding regulatory regions (promoters/enhancers), so they are sequenced effectively."
-  D: "Actively transcribed coding regions are in open chromatin and well accessed by the transposon."
-  E: "Mutation rate does not directly determine chromatin accessibility; nothing forces these regions to be inaccessible to the transposon."
+  A: "Acetylated histones = open euchromatin = highly accessible to Tn5. Sequenced well, not least."
+  B: "Deacetylated histones = condensed chromatin = inaccessible to Tn5. Lowest sequencing yield. Correct."
+  C: "Noncoding region of actively transcribed gene sits in open chromatin (promoter/enhancer accessibility). Well sequenced."
+  D: "Active coding region also in open chromatin during transcription. Well sequenced."
+  E: "Mutation rate independent of chromatin accessibility for Tn5 insertion. Not the limiting factor."
 hint_ladder:
-  - "Think about what hyperactive transposon insertion assays measure besides sequence content."
-  - "Insertion efficiency depends on chromatin accessibility, not raw DNA sequence presence."
-  - "Which histone modification state physically blocks transposon entry into the DNA?"
+  - "Recognize the method: hyperactive transposon tagmentation = ATAC-seq."
+  - "ATAC-seq signal scales with chromatin accessibility, not transcription rate per se."
+  - "Which option describes the most condensed, transposase-inaccessible chromatin state?"
 core_concepts:
-  - "Chromatin accessibility and histone acetylation"
-  - "Tagmentation / ATAC-seq principle (Tn5 transposase)"
-  - "Open vs. closed chromatin and transcription"
+  - "Tn5 transposase tagmentation (ATAC-seq)"
+  - "Histone acetylation opens chromatin; deacetylation closes it"
+  - "Chromatin accessibility vs transcription"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Believing transposon insertion depends on transcription rate per se rather than chromatin openness"
-  - "Confusing acetylated (open) with deacetylated (closed) histone states"
-reasoning_pattern: "Map an experimental method onto its rate-limiting physical step (accessibility) and ask which condition violates that step."
-generalization_note: "When a method requires physical access to DNA (transposon insertion, DNase, MNase, CUT&RUN), the worst-performing target is whichever option is most compacted or protected — typically heterochromatin / deacetylated histones."
+  - "Conflating transcriptional activity with sequencing accessibility in ATAC-seq"
+  - "Assuming mutation rate affects transposon insertion"
+reasoning_pattern: "Identify assay readout (chromatin accessibility), then pick option describing closed chromatin since assay fails there."
+generalization_note: "When method depends on physical access to DNA (transposase, DNase, MNase), rank options by chromatin compaction, not transcription or sequence content."
 similar_questions: []
 mastery_checklist:
-  - "Can state that hyperactive Tn5 inserts preferentially into open chromatin."
-  - "Can rank chromatin states by accessibility: acetylated > active gene bodies > deacetylated/heterochromatin."
-  - "Can explain why mutation rate is irrelevant to insertion efficiency."
+  - "Can name ATAC-seq from a Tn5-tagmentation description"
+  - "Know acetylation→open, deacetylation→closed"
+  - "Distinguish accessibility from transcription activity"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2020-Q35
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "FMR1 is X-linked; pedigree-specific options A–D assessed from generation/sex logic without re-deriving image."
-correct_answer_explanation: "III-2 has FXS, so his only X carries a full mutation inherited from his mother II-1. II-1 must therefore carry at least a premutation/full-mutation FMR1 allele, placing her at risk for FXTAS (the premutation-associated adult-onset disorder). Even a full-mutation female carrier can develop FXTAS-spectrum issues, but the premutation route is the canonical FXTAS risk."
+  note: "Without pedigree image, inferring: II-1 carries premutation (mother of FXS child III-2), so at FXTAS risk."
+key_biology_confidence: 0.7
+confidence_reason: "FXTAS risk in premutation carriers is well established. Without seeing pedigree image, exact probability claims in A-D can't be independently verified, but E is the canonical correct genetics-of-FX statement."
+caution_note: "Pedigree image required for full verification; answer relies on standard FXS inheritance: mother of FXS child must carry at least a premutation."
+correct_answer_explanation: "FMR1 premutation carriers (55-200 CGG) are at risk for FXTAS in middle age. II-1, as mother of an FXS-affected son (III-2), must carry a mutated FMR1 allele (premutation expanded to full mutation in transmission). She is therefore at FXTAS risk."
 distractor_analysis:
-  A: "Wrong probability framing: I-1 is in generation I; her transmission risk to descendants is not '50% from her mother' as stated, and the pedigree-defined status of I-1 does not match a 50% inheritance claim."
-  B: "FMR1 is X-linked. A father transmits his single X to every daughter with probability 1, not 50%. If the father carries a mutated FMR1, III-1 (female) inherits it with certainty."
-  C: "III-2 is male and receives his X solely from his mother. A carrier mother transmits the mutated X with probability 50%, not 75%. The fact that III-2 is affected is observation, not prior probability."
-  D: "Males inherit their X from the mother, not the father, so a father cannot transmit FMR1 to a son. Probability is 0%, not 25%."
-  E: "Correct. II-1 must carry a premutation or full mutation (her son has FXS), so she is at risk of FXTAS."
+  A: "50% inheritance probability ignores observed phenotypes that update prior; also depends on I-1's parents' status which the pedigree constrains."
+  B: "III-1's probability depends on father's genotype and X-linked transmission rules; flat 50% misapplies autosomal logic to X-linked inheritance."
+  C: "75% figure has no Mendelian basis for single X-linked locus from heterozygous mother; should be 50% per X transmitted, and III-2 is affected so posterior is 1, not 0.75."
+  D: "FMR1 is X-linked; father transmits Y to sons. III-3 (male) cannot inherit father's FMR1. Probability is 0."
+  E: "Mother of FXS child carries expanded FMR1 (premutation that expanded). Premutation carriers are at FXTAS risk. Correct."
 hint_ladder:
-  - "Which chromosome is FMR1 on, and how does that constrain father-to-son vs father-to-daughter transmission?"
-  - "If a son has FXS, what does that force about his mother's FMR1 alleles?"
-  - "Premutation carriers are the population at risk for which adult-onset syndrome named in the stem?"
+  - "FMR1 is X-linked; track which parent transmits X to whom."
+  - "A mother of an FXS-affected son must carry an expanded allele on at least one X."
+  - "Premutation-range expansions confer adult-onset FXTAS risk independent of FXS status."
 core_concepts:
-  - "X-linked inheritance"
-  - "FMR1 CGG repeat expansion (premutation vs full mutation)"
-  - "FXTAS as a premutation-carrier phenotype"
-  - "Obligate carrier reasoning from affected offspring"
+  - "X-linked inheritance of FMR1"
+  - "CGG repeat expansion through generations (premutation→full)"
+  - "FXTAS as premutation-carrier phenotype"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Applying autosomal 50% transmission to X-linked father→daughter (actually 100%)"
-  - "Forgetting fathers cannot transmit X to sons"
-  - "Treating premutation as harmless to the carrier"
-reasoning_pattern: "Obligate-carrier inference plus X-linked transmission rules, then map carrier status onto the named adult-onset risk."
-generalization_note: "For X-linked repeat-expansion disorders, anchor on the affected individual, walk backward to force the obligate-carrier parent, then check which adult-onset syndrome that carrier state predicts."
-similar_questions:
-  - question_id: 2014-Q42
-    relationship: same_skill
-    reason: "Both require translating an observed offspring phenotype into a constrained parental genotype using inheritance logic."
+  - "Treating X-linked locus as autosomal (flat 50% to either sex)"
+  - "Assuming fathers transmit X to sons"
+  - "Conflating FXS risk with FXTAS risk"
+reasoning_pattern: "Use affected-offspring phenotype to update parent's carrier status, then map carrier status to associated adult-onset syndrome."
+generalization_note: "For trinucleotide-repeat or X-linked disorders, work from affected child backward: obligate carriers are deducible, and carrier status may carry its own phenotype distinct from the full-mutation disease."
+similar_questions: []
 mastery_checklist:
-  - "Can state that fathers transmit X to all daughters and to no sons."
-  - "Can identify obligate FMR1 premutation/full-mutation carriers from affected descendants."
-  - "Can distinguish FXS (full mutation) from FXTAS (premutation, adult-onset)."
+  - "Know FMR1 sits on X chromosome"
+  - "Premutation (55-200 CGG) → FXTAS risk; full (>200) → FXS risk"
+  - "Mother of FXS son is obligate carrier of expanded allele"
 uncertainties:
-  - "Exact pedigree structure not re-derived from image; option A/D wording depends on the figure's I-1 and III-3 positions."
-recommended_mastery_status: needs_human_review
+  - "Pedigree image not directly visible; relying on standard interpretation that II-1 is mother of FXS individual III-2"
 ---
 model_name: claude
 question_id: 2016-Q12
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D consistent with carotenoid absorption spectrum (blue/green, ~400–500 nm), not red."
-correct_answer_explanation: "Beta-carotene absorbs primarily in the blue and green range (~400–500 nm). It absorbs very little red light. Overexpressing it therefore does not add meaningful red-light capture, so photosynthetic rate under a red light source is essentially unchanged versus wild type."
+  note: "Beta-carotene absorbs blue/green, not red. Overexpression doesn't help under red light; rate unchanged."
+key_biology_confidence: 0.88
+confidence_reason: "Beta-carotene absorption peaks ~450-500 nm (blue-green). Red light (~660 nm) is absorbed by chlorophyll a/b directly, bypassing carotenoid accessory function. Engineered overexpression irrelevant under pure red."
+caution_note: ""
+correct_answer_explanation: "Carotenoids absorb in blue-green range and funnel energy to chlorophyll. Under red light, chlorophyll absorbs directly; beta-carotene contributes negligibly because it doesn't absorb red. Overexpression therefore leaves photosynthetic rate ≈ wild type."
 distractor_analysis:
-  A: "False premise: beta-carotene does not absorb red light better than chlorophyll. Chlorophyll a/b have strong red peaks (~660–680 nm)."
-  B: "Beta-carotene does not competitively block chlorophyll's red absorption; it operates in a different spectral window and funnels energy to chlorophyll."
-  C: "Correct direction on beta-carotene's absorption (it does not absorb red well), but wrong magnitude prediction: lacking extra red absorption gives no change, not a significant decrease."
-  D: "Correct. Beta-carotene does not significantly absorb red light, so overexpression has no significant effect under a red source."
-  E: "Beta-carotene IS an accessory pigment to chlorophyll. The reasoning is biologically wrong even though the 'no change' direction is right."
+  A: "Reverses absorption spectrum: beta-carotene does NOT absorb red better than chlorophyll. Chlorophyll a peaks in red (~660 nm)."
+  B: "Beta-carotene doesn't interfere with red-light absorption by chlorophyll; no quenching mechanism stated."
+  C: "Correct reason (no red absorption) paired with wrong outcome (significantly lower). If pigment doesn't absorb red, overexpressing it has no effect, not a negative effect."
+  D: "Correct: same rate because beta-carotene doesn't absorb red, so adding more changes nothing."
+  E: "False premise: beta-carotene IS an accessory pigment to chlorophyll. Right outcome, wrong reason."
 hint_ladder:
-  - "What wavelengths does beta-carotene actually absorb?"
-  - "If a pigment doesn't absorb the incident wavelength, can more of it help photosynthesis?"
-  - "Compare beta-carotene's absorption peak to the wavelength of red laser light."
+  - "Recall the absorption spectrum of carotenoids vs chlorophylls."
+  - "If a pigment doesn't absorb the wavelength supplied, increasing its amount changes nothing."
+  - "Distinguish 'no effect because irrelevant' from 'negative effect because interfering'."
 core_concepts:
-  - "Pigment absorption spectra (chlorophyll a/b vs carotenoids)"
-  - "Accessory pigment function and energy transfer to chlorophyll"
-  - "Action spectrum vs absorption spectrum"
+  - "Pigment absorption spectra"
+  - "Carotenoids as accessory pigments (blue-green absorbers)"
+  - "Chlorophyll a/b absorbance in red and blue"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Assuming any accessory pigment broadly boosts photosynthesis regardless of light wavelength"
-  - "Confusing beta-carotene's blue/green absorption with red absorption"
-  - "Denying carotenoids are accessory pigments"
-reasoning_pattern: "Match pigment absorption spectrum against incident light wavelength to predict effect of overexpression."
-generalization_note: "For 'overexpress pigment X under light Y' problems, first locate X's absorption peak; if Y is outside that peak, overexpression yields ~no rate change."
+  - "Assuming any accessory pigment helps under any wavelength"
+  - "Confusing 'no effect' with 'negative effect' when a component is irrelevant"
+reasoning_pattern: "Match light wavelength to pigment absorption spectrum, then conclude that overexpressing a non-absorbing pigment is neutral."
+generalization_note: "For pigment-engineering questions, first ask which wavelengths each pigment absorbs. If the supplied light misses the engineered pigment's band, rate is unchanged regardless of expression level."
 similar_questions: []
 mastery_checklist:
-  - "Can sketch chlorophyll a/b and beta-carotene absorption spectra qualitatively."
-  - "Can predict photosynthetic response when pigment expression and light source are mismatched."
-  - "Can name beta-carotene as an accessory pigment that funnels energy and provides photoprotection."
+  - "Know chlorophyll a/b absorb red (~660) and blue (~430)"
+  - "Know carotenoids absorb blue-green (~450-500), reflect orange/red"
+  - "Reason from absorption spectrum to predicted rate under monochromatic light"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2014-Q42
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Yellow×Yellow ≈ 2:1 yellow:gray matches classic A^y lethal-allele inheritance in mice."
-correct_answer_explanation: "The observed ratio is ~2 yellow : 1 gray, not the 3:1 expected from a simple dominant cross. This is the signature of a dominant allele that is lethal in homozygotes: A^y/A^y embryos die in utero, removing one quarter of the offspring. Survivors are 2 A^y/a (yellow) : 1 a/a (gray). So gray is the homozygous recessive viable class, yellow is obligate heterozygous, and the yellow allele is homozygous-lethal."
+  note: "Classic yellow-lethal allele in mice (A^Y). 2:1 yellow:gray from Yy×Yy with YY lethal matches 66.5% observed."
+key_biology_confidence: 0.97
+confidence_reason: "Observed 1063:535 ≈ 2:1 ratio matches lethal-dominant model exactly. Expected Mendelian 3:1 would give 75% yellow; observed 66.5% is the 2/3 expected when YY embryos die. Textbook agouti A^Y case."
+caution_note: ""
+correct_answer_explanation: "If yellow (Y) is dominant but YY is embryonic-lethal, only Yy and yy survive. Yy×Yy gives 1 YY (dies) : 2 Yy (yellow) : 1 yy (gray) → surviving 2:1 yellow:gray = 66.7% yellow. Matches 66.52% observed."
 distractor_analysis:
-  A: "Two-gene recessive epistasis would not produce a 2:1 surviving ratio from a single cross type; expected ratios (9:7, 9:3:4, etc.) do not fit."
-  B: "Standard dominant-recessive without lethality predicts 3:1 yellow:gray from Yy×Yy, not 2:1. It also fails to explain why yellow×yellow never breeds true."
-  C: "Correct. Lethal homozygote of the dominant yellow allele converts 3:1 → 2:1 among live births and explains why yellow parents always segregate gray."
-  D: "X-linked recessive yellow would make yellow rarer in females and not produce a stable 2:1 yellow:gray from yellow×yellow crosses; sex distribution would differ."
-  E: "Double crossover applies to linked loci, not single-gene coat color; it cannot generate a systematic 2:1 deviation in a one-locus cross."
+  A: "Two-gene epistasis predicts different ratios (9:7, 13:3, etc.), not 2:1. Doesn't fit data."
+  B: "Standard dominant-yellow / recessive-gray Yy×Yy gives 3:1 = 75%. Cuenot saw 72%, but combined 66.5% is clearly below 75% and matches 2:1 better."
+  C: "Lethal homozygote yields 2:1 surviving ratio = 66.7%. Matches data. Correct."
+  D: "X-linked recessive yellow would give sex-biased ratios and not 2:1 from yellow×yellow. Data shows no sex bias mentioned, and ratio wrong."
+  E: "Double crossover doesn't apply to a single-gene coat-color cross; invokes linkage irrelevantly."
 hint_ladder:
-  - "Compare 2:1 to the Mendelian ratio you'd expect from a heterozygote × heterozygote cross."
-  - "What if one genotype class is missing from the live offspring?"
-  - "Which genotype would have to be inviable to convert 1:2:1 into 2:1 among survivors?"
+  - "Compute the observed ratio: 1063/535 ≈ 2.0."
+  - "A 2:1 surviving ratio is the signature of one genotype being inviable."
+  - "Which class is missing if yellow×yellow gives 2 yellow : 1 gray instead of 3:1?"
 core_concepts:
-  - "Mendelian segregation ratios"
-  - "Lethal alleles and modified ratios (2:1 survivor ratio)"
-  - "Why a 'dominant' phenotype may never breed true"
+  - "Lethal alleles and modified Mendelian ratios"
+  - "2:1 surviving ratio as homozygous-lethal signature"
+  - "Agouti yellow (A^Y) classic example"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Forcing every deviation from 3:1 into epistasis or linkage rather than lethality"
-  - "Assuming dominant phenotypes can be homozygous viable by default"
-reasoning_pattern: "Detect missing genotype class from a modified Mendelian ratio (1:2:1 → 2:1) and infer homozygous lethality."
-generalization_note: "Any cross where two same-phenotype parents give a 2:1 survivor ratio and never breed true points to a dominant allele lethal when homozygous."
-similar_questions:
-  - question_id: 2020-Q35
-    relationship: same_skill
-    reason: "Both demand inferring parental genotype constraints from offspring phenotype ratios under a non-standard inheritance mode."
+  - "Forcing 3:1 onto any monohybrid cross"
+  - "Invoking epistasis or linkage when a simpler lethal-allele model fits"
+reasoning_pattern: "Compute observed phenotype ratio, compare to standard Mendelian expectations, then infer hidden genotype class (lethal) when ratio is 2:1 instead of 3:1."
+generalization_note: "Whenever a cross of two phenotypically identical heterozygotes yields a 2:1 instead of 3:1 ratio, suspect homozygous lethality of the dominant allele."
+similar_questions: []
 mastery_checklist:
-  - "Can derive 2:1 survivor ratio from 1:2:1 with homozygous-lethal class."
-  - "Can recognize 'never breeds true' as a diagnostic for heterozygous-only viable dominants."
-  - "Can rule out epistasis and linkage on ratio grounds."
+  - "Recognize 2:1 ratio as lethal-allele fingerprint"
+  - "Set up Yy×Yy with YY removed and recompute"
+  - "Distinguish lethal-allele model from epistasis and X-linkage"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2016-Q41
-student_use: calibration_only
 answer_check:
-  selected_answer: A
-  agrees_with_key: false
-  note: "Answer key lists B (p_A < p_B), but standard neutral theory gives P(fixation)=1/(2N), so P(extinction)=1−1/(2N) is LARGER in the larger population. Larger N=1000 → p_A≈0.9995; N=100 → p_B≈0.995, so p_A > p_B (option A). Flag for human review."
-correct_answer_explanation: "For a single new neutral mutation in a diploid Wright–Fisher population of size N, initial allele frequency is 1/(2N) and the fixation probability equals this initial frequency. Therefore extinction probability = 1 − 1/(2N), which increases with N. Population A (N=1000) has higher extinction probability than population B (N=100), giving p_A > p_B."
+  selected_answer: B
+  agrees_with_key: true
+  note: "Neutral allele fixation probability = 1/(2N). Larger N → lower fixation → higher extinction. p_A > p_B, not <."
+key_biology_confidence: 0.4
+confidence_reason: "Population-genetics theory: fixation probability of a new neutral allele = 1/(2N), so extinction probability = 1 - 1/(2N). Population A (N=1000) has HIGHER extinction probability than population B (N=100). So p_A > p_B, which is option A, not B. Keyed answer B appears biologically wrong."
+caution_note: "Likely answer-key error. Standard neutral theory gives p_A > p_B (option A), because larger populations make a single new neutral allele more likely to be lost to drift. Treat this item as exam-ambiguity practice rather than a clean anchor."
+correct_answer_explanation: "For a new neutral mutation in a diploid population of size N, fixation probability is 1/(2N) and extinction probability is 1 - 1/(2N). With N_A = 1000: p_A = 1 - 1/2000 = 0.9995. With N_B = 100: p_B = 1 - 1/200 = 0.995. So p_A > p_B. The keyed B (p_A < p_B) contradicts neutral theory."
 distractor_analysis:
-  A: "Matches the neutral-theory derivation: p_A = 1 − 1/2000 ≈ 0.9995 > p_B = 1 − 1/200 ≈ 0.995."
-  B: "Stated as keyed answer but contradicts P(extinction) = 1 − 1/(2N); would require smaller populations to retain neutral mutations more often, opposite of drift theory at the single-allele scale."
-  C: "Equal nonzero-and-less-than-one extinction probabilities would require N-independence, which is false: 1/(2N) depends on N."
-  D: "Zero extinction probability would mean guaranteed fixation of every new neutral mutation, which contradicts drift."
-  E: "Probability of 1 would mean neutral mutations can never fix, contradicting the 1/(2N) fixation probability."
+  A: "p_A > p_B: matches neutral theory (1/(2N) fixation). Biologically correct answer."
+  B: "p_A < p_B: keyed but contradicts 1/(2N) result. May reflect intuition that small populations lose alleles faster, ignoring that fixation chance is what differs."
+  C: "Equal nonzero probability ignores N-dependence of drift outcomes."
+  D: "Zero extinction probability would require selection or guaranteed fixation; neutral allele has 1 - 1/(2N) extinction, not 0."
+  E: "Certain extinction (p=1) ignores nonzero fixation chance 1/(2N) for any finite N."
 hint_ladder:
-  - "What is the initial frequency of a single new allele in a diploid population of size N?"
-  - "For a neutral allele, how does fixation probability relate to that initial frequency?"
-  - "Compute 1 − 1/(2N) for N=1000 vs N=100 and compare."
+  - "Recall fixation probability of a new neutral allele in a diploid population."
+  - "Express it in terms of N, then take 1 minus that for extinction."
+  - "Compare 1 - 1/2000 vs 1 - 1/200 numerically."
 core_concepts:
-  - "Genetic drift and neutral theory"
-  - "Fixation probability of a new neutral mutation: 1/(2N)"
-  - "Effect of population size on drift outcomes"
+  - "Neutral theory: P(fixation) = 1/(2N) for new neutral allele in diploid"
+  - "Genetic drift in finite populations"
+  - "Initial allele frequency = 1/(2N)"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Believing small populations preserve neutral mutations better (confusing 'drift is stronger' with 'extinction is less likely')"
-  - "Conflating 'rate of drift' with 'ultimate probability of loss'"
-reasoning_pattern: "Apply the neutral fixation-probability formula P(fix)=1/(2N) and compare 1−P(fix) across two N values."
-generalization_note: "For any new neutral mutation, fixation chance scales as 1/(2N); larger populations make any single new neutral allele LESS likely to fix and MORE likely to be lost."
+  - "Intuition that small populations preserve new alleles better than large ones"
+  - "Confusing 'drift acts faster in small populations' with 'fixation more likely in large populations'"
+reasoning_pattern: "Apply 1/(2N) fixation rule to compute extinction probability for each N, then compare."
+generalization_note: "For new neutral mutations, fixation probability scales as 1/(2N): larger populations → lower per-allele fixation → higher extinction probability of any specific new neutral allele."
 similar_questions: []
 mastery_checklist:
-  - "Can state initial allele frequency of a new mutation as 1/(2N)."
-  - "Can derive P(extinction) = 1 − 1/(2N) for a neutral allele."
-  - "Can articulate that drift acts faster in small populations but fixation probability of a single new neutral allele is higher there."
+  - "Know P(fix) = initial frequency = 1/(2N) for neutral allele"
+  - "Compute P(extinct) = 1 - 1/(2N)"
+  - "Compare ordering of p_A, p_B from N alone"
 uncertainties:
-  - "Answer key marks B, but standard population-genetics derivation supports A. Either the key is wrong or the intended interpretation differs from neutral Wright–Fisher (e.g., time-to-extinction rather than ultimate probability)."
-recommended_mastery_status: needs_human_review
+  - "Keyed answer B appears to contradict standard neutral theory; either the key is wrong or the question intends a non-standard interpretation not visible in the stem"

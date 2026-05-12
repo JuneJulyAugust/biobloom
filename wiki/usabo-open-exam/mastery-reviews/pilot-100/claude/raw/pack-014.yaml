@@ -1,201 +1,195 @@
 ---
 model_name: claude
 question_id: 2015-Q20
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key E (III and IV) consistent with standard axon conduction physiology."
-correct_answer_explanation: "Squid giant axon achieves fast conduction via large diameter (lower axial/internal resistance, length constant scales with sqrt(diameter)). Mouse CNS axons use myelin with voltage-gated Na+ channels clustered at nodes of Ranvier, producing saltatory conduction. III and IV both correct."
+  note: "Key E matches standard axon-conduction biology."
+key_biology_confidence: 0.95
+confidence_reason: "Squid giant axon is the textbook example of unmyelinated, large-diameter fast conduction; mouse CNS axons are myelinated with saltatory conduction. Statements III and IV are unambiguously correct; I and II contain factual errors."
+caution_note: ""
+correct_answer_explanation: "Conduction velocity rises with axon diameter (lower axial resistance, larger length constant) and with myelination (saltatory conduction between nodes of Ranvier). Squid lacks myelin and compensates with a giant-diameter axon (III). Mammalian CNS axons are myelinated and conduct by saltatory propagation (IV)."
 distractor_analysis:
-  A: "Wrong. I is false: invertebrate squid axons are unmyelinated; squid evolved giant diameter as alternative speed strategy. II is false: voltage-gated channels sit at nodes, not throughout myelin sheath."
-  B: "Wrong. Includes I (squid not myelinated)."
-  C: "Wrong. II misstates channel distribution under myelin."
-  D: "Wrong. II misstates channel distribution."
-  E: "Correct. III (diameter reduces axial resistance) and IV (myelin enables saltatory conduction) both hold."
+  A: "I is wrong: the squid giant axon is unmyelinated; speed comes from diameter, not myelin."
+  B: "I is still wrong despite III being correct."
+  C: "II misstates myelin biology — voltage-gated Na+ channels cluster at nodes of Ranvier, not throughout the myelinated segments."
+  D: "II is wrong as in C."
+  E: "III (diameter lowers axial resistance) and IV (myelin → saltatory conduction) are both correct."
 hint_ladder:
-  - "Two independent evolutionary strategies exist for fast axonal conduction. Identify each."
-  - "Invertebrates lack myelin; how do they speed conduction? Mammals myelinate; where are the ion channels?"
-  - "Squid: big diameter lowers internal resistance. Mouse: nodes of Ranvier concentrate channels for saltatory jumps. Eliminate any statement that contradicts these."
+  - "Two independent factors set axon conduction speed; name both."
+  - "Which species relies on diameter and which on myelin?"
+  - "Eliminate any statement that places ion channels under the myelin sheath."
 core_concepts:
-  - "Cable theory: axial resistance scales inversely with cross-sectional area; conduction velocity rises with diameter."
-  - "Myelination clusters voltage-gated Na+ channels at nodes of Ranvier enabling saltatory conduction."
-  - "Invertebrates use giant axons; vertebrates use myelin."
+  - "Axon diameter and axial resistance"
+  - "Myelination and nodes of Ranvier"
+  - "Saltatory conduction"
 source_anchors:
   campbell:
-    - "Neuron signaling chapter, action potential propagation"
+    - "Neuron signaling: action potential propagation"
 misconception_tags:
-  - "Belief that voltage-gated channels are spread under myelin"
-  - "Belief that invertebrates can be myelinated"
-  - "Confusing membrane resistance with axial resistance"
-reasoning_pattern: "Roman-numeral elimination grounded in mechanism: test each claim against cable theory and saltatory conduction model, then pick the option containing only true statements."
-generalization_note: "When a stem compares conduction speeds across taxa, anchor on two levers: axon diameter (lowers axial resistance) and myelin with nodal channels (enables saltation). Any statement placing channels throughout myelin, or myelinating invertebrates, is wrong."
+  - "Belief that squid giant axon is myelinated"
+  - "Belief that voltage-gated channels lie under myelin rather than at nodes"
+reasoning_pattern: "Evaluate each Roman statement against two independent conduction-speed mechanisms (diameter, myelin) and discard any statement that misplaces ion channels or assigns the wrong mechanism to the wrong organism."
+generalization_note: "When a stem compares conduction speeds across taxa, separately check (1) which axon is myelinated and (2) which has larger diameter; statements that conflate these or place channels under myelin are distractors."
 similar_questions: []
 mastery_checklist:
-  - "Can explain why diameter increases velocity using axial resistance."
-  - "Can locate voltage-gated Na+ channels at nodes of Ranvier, not under myelin."
-  - "Can state that squid giant axon is unmyelinated."
+  - "Can state why squid evolved giant axons instead of myelin."
+  - "Can locate voltage-gated Na+ channels at nodes of Ranvier."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2016-Q16
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Question asks for FALSE statement; B contradicts the time course shown in Schaberg et al. figure."
-correct_answer_explanation: "Leaf color in sugar maples shifts gradually through autumn senescence; green declines and yellow/red rise well before the first frost. The figure shows significant color change beginning in early autumn, so the claim that no significant change occurs until after first frost is false."
+  note: "Key B identifies the false statement; depends on figure showing color shifts before first frost."
+key_biology_confidence: 0.7
+confidence_reason: "Schaberg et al. data show pigment changes (green decline, anthocyanin/carotenoid rise) starting in September, before the first frost in 1999. Statement B is therefore false. Confidence limited because verification requires the figure, which is image-based."
+caution_note: "Answer depends on reading figure axes; verify frost-date marker on the published figure."
+correct_answer_explanation: "Senescence pigment shifts (chlorophyll loss, carotenoid unmasking, anthocyanin synthesis) begin with photoperiod/temperature cues in early autumn, well before the first hard frost. The figure shows green declining and yellow/red rising prior to the frost annotation, so 'no significant change until after first frost' is false."
 distractor_analysis:
-  A: "True per figure: yellow rises as green falls (chlorophyll degradation unmasks carotenoids)."
-  B: "FALSE (the answer). Color shifts begin pre-frost; frost is not the trigger threshold in the data."
-  C: "True per figure: red anthocyanin peak precedes yellow carotenoid peak."
-  D: "True per figure: at green minimum the yellow signal exceeds the red signal."
-  E: "Wrong: B is false, so not all are correct."
+  A: "True per figure — yellow rises as green falls (chlorophyll loss unmasks carotenoids)."
+  B: "False — significant changes occur before the first frost; this is the keyed answer."
+  C: "True — red (anthocyanin) peaks earlier than yellow in the dataset."
+  D: "True — at minimum green, yellow exceeds red on the figure."
+  E: "Cannot be correct if B is false."
 hint_ladder:
-  - "Re-read the prompt: it asks which statement is FALSE."
-  - "Check the time axis carefully. When do the color curves begin to change relative to first frost?"
-  - "Significant changes start in early autumn before frost; that pins down which claim is contradicted."
+  - "Which statement makes a timing claim that the figure can directly refute?"
+  - "Look at where pigment curves begin diverging relative to the frost marker."
+  - "Find the statement that says 'nothing happens until after frost' and check the September data."
 core_concepts:
-  - "Autumn leaf senescence: chlorophyll breakdown unmasks carotenoids; anthocyanins synthesized de novo."
-  - "Figure interpretation: separate timing of red vs yellow maxima."
-  - "Negation traps: identifying FALSE statement in a list."
+  - "Leaf senescence pigment dynamics"
+  - "Chlorophyll degradation vs anthocyanin synthesis timing"
+  - "Reading time-series figures with event markers"
 source_anchors:
   campbell:
-    - "Plant physiology, senescence and pigments"
+    - "Plant biology: leaf senescence and pigments"
 misconception_tags:
-  - "Assuming frost triggers all color change"
-  - "Conflating anthocyanin and carotenoid timing"
-reasoning_pattern: "Visual data interpretation with negation: read curves for relative timing and amplitude, then flip to find the one statement that contradicts the plot."
-generalization_note: "On FALSE-statement figure questions, verify each true-looking claim against the axes; the wrong answer typically misstates timing, threshold, or ordering."
+  - "Assuming frost is the trigger for fall color (photoperiod is primary)"
+reasoning_pattern: "Match each verbal claim to a specific feature on the time-series figure (peak time, ordering, pre/post-frost change) and eliminate the one that contradicts the plotted timing."
+generalization_note: "FALSE-statement figure questions reward checking the most quantitative claim first (timing, ordering, magnitude) against the plotted curve."
 similar_questions: []
 mastery_checklist:
-  - "Can extract peak ordering of red vs yellow from a time-series plot."
-  - "Can distinguish frost-driven from photoperiod/temperature-gradient senescence cues."
-  - "Reads the negation cue (FALSE) before evaluating options."
+  - "Can describe why fall color begins before frost (photoperiod, temperature)."
+  - "Can read pigment time-series and identify peak ordering."
 uncertainties:
-  - "Exact figure not visible to reviewer; reasoning depends on standard Schaberg 2003 curves."
-recommended_mastery_status: needs_human_review
+  - "Exact frost-date placement on the figure not visible here."
 ---
 model_name: claude
 question_id: 2016-Q38
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Each Roman statement is a biologically plausible cause of elevated nucleotide diversity at one locus relative to controls; all four 'might explain'."
-correct_answer_explanation: "Question asks which factors MIGHT explain elevated polymorphism at Adh. (I) Hidden paralog/duplication inflates apparent SNP count when reads from two loci collapse. (II) Balancing selection (classic for Adh in Drosophila, Kreitman 1983) maintains multiple alleles and elevates diversity. (III) Strong directional selection on controls (selective sweeps) depresses their diversity, making Adh look relatively high. (IV) Relaxed purifying selection at Adh allows neutral mutations to accumulate. All four are valid candidate explanations."
+  note: "All four mechanisms can elevate apparent polymorphism at Adh relative to controls."
+key_biology_confidence: 0.8
+confidence_reason: "Adh is the textbook balancing-selection locus (Fast/Slow polymorphism), so II is clearly valid. I (hidden paralog inflating SNP count), III (selective sweeps reducing control diversity), and IV (relaxed constraint at Adh) are each biologically plausible explanations for 2× polymorphism. The question asks which 'might' explain, so all four qualify."
+caution_note: "Statement IV (relaxed constraint) is in tension with the textbook view that Adh is under balancing selection, but 'might explain' permits alternative hypotheses."
+correct_answer_explanation: "Elevated polymorphism at one locus relative to controls can arise from (I) cryptic paralog/duplication misassembled as one locus, (II) balancing selection maintaining variants, (III) sweeps at the control loci depleting their diversity, or (IV) relaxed purifying selection at the focal locus. Since the stem asks which 'might' contribute, every mechanism is admissible."
 distractor_analysis:
-  A: "Incomplete: II alone ignores duplication, sweep-on-controls, and relaxed constraint, which are equally valid."
-  B: "Incomplete and misses II (balancing selection is the textbook Adh story)."
-  C: "Incomplete: III alone."
-  D: "Excludes II, but balancing selection is precisely the canonical Adh explanation."
-  E: "Correct: all four mechanisms can produce the observed pattern."
+  A: "Excludes I, III, IV which are all plausible drivers of elevated SNP counts."
+  B: "Omits balancing selection (II), the canonical Adh story."
+  C: "Omits balancing selection and duplication and relaxed constraint."
+  D: "Omits II despite Adh being the classic balancing-selection example."
+  E: "Correct — all four mechanisms can produce the observed pattern."
 hint_ladder:
-  - "Reframe: anything that raises Adh diversity OR lowers control diversity fits the observation."
-  - "List mechanisms that elevate within-locus polymorphism (balancing selection, relaxed constraint, hidden paralogy) and mechanisms that depress it (sweeps, strong purifying selection)."
-  - "Check each Roman against that two-sided list; none is biologically excluded."
+  - "List every process that can raise SNP density at one locus relative to others."
+  - "Remember that 'controls' can themselves be biased by selection."
+  - "The question asks which factors 'might' explain — be inclusive, not exclusive."
 core_concepts:
-  - "Neutral theory and signatures of selection on nucleotide diversity."
-  - "Balancing selection elevates diversity (Adh, MHC classics)."
-  - "Selective sweeps reduce diversity at and near the swept locus."
-  - "Paralogy/gene duplication can inflate variant calls."
+  - "Balancing selection and nucleotide diversity"
+  - "Selective sweeps reducing diversity"
+  - "Gene duplication confounding SNP counts"
+  - "Relaxed purifying selection"
 source_anchors:
   campbell:
-    - "Population genetics, molecular evolution"
-  other:
-    - "Kreitman 1983 Adh polymorphism; Hartl & Clark Principles of Population Genetics"
+    - "Population genetics: selection and nucleotide diversity"
 misconception_tags:
-  - "Believing only balancing selection can raise diversity"
-  - "Ignoring that control denominator can be depressed by sweeps"
-  - "Forgetting bioinformatic artifacts from duplications"
-reasoning_pattern: "Roman-statement screening on a ratio: enumerate causes that change numerator vs denominator separately, then accept any biologically valid mechanism."
-generalization_note: "When a locus shows anomalous diversity, ask both 'why is this locus high?' and 'why are the controls low?' Plus consider artifacts (paralogy, mapping). Most well-written 'which might explain' items accept multiple mechanisms."
+  - "Treating control loci as neutral by assumption"
+  - "Forgetting that paralogs can inflate apparent polymorphism"
+reasoning_pattern: "Enumerate every process — at the focal locus and at controls — that can shift relative polymorphism, then accept any Roman statement consistent with elevated focal diversity."
+generalization_note: "When comparing a focal locus to controls, ask whether the signal could come from the focal locus rising OR the controls falling; both directions are valid explanations."
 similar_questions: []
 mastery_checklist:
-  - "Can name balancing selection as canonical Adh story."
-  - "Can distinguish elevated-diversity vs depressed-diversity mechanisms."
-  - "Recognizes paralogy as a bioinformatic confound."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "Can list four mechanisms that change relative SNP counts between loci."
+  - "Knows Adh as the classic balancing-selection example."
+uncertainties:
+  - "Tension between II (balancing) and IV (relaxed constraint) — both accepted under 'might'."
 ---
 model_name: claude
 question_id: 2020-Q26
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard hematology fact: RBC lifespan ~120 days vs neutrophil ~6-12 h in circulation."
-correct_answer_explanation: "Steady-state circulating count = production rate × lifespan. Bone marrow output of neutrophil precursors is 3x RBC precursors, but mature neutrophils survive only hours in blood while RBCs persist ~120 days. The ~1000-fold longer RBC residence time dominates the ratio, yielding ~1000:1 RBC:WBC in circulation despite higher granulocyte production."
+  note: "Steady-state cell counts equal production rate × lifespan."
+key_biology_confidence: 0.95
+confidence_reason: "RBC lifespan ~120 days vs neutrophil ~6–10 hours gives ~300–500× lifespan ratio. Bone marrow production ratio (neutrophil:RBC = 3:1) combined with this lifespan difference yields circulating RBC:WBC ≈ 1000:1. Math and biology both clean."
+caution_note: ""
+correct_answer_explanation: "At steady state, circulating cell count = production rate × circulating lifespan. Even though neutrophils are produced 3× faster than RBCs, RBCs persist ~120 days while neutrophils circulate only hours. The lifespan ratio (~300–500×) divided by the production ratio (~3×) gives a circulating RBC:neutrophil ratio of roughly 1000:1, matching the observed blood counts."
 distractor_analysis:
-  A: "Wrong. Adult erythropoiesis occurs in bone marrow, not liver/spleen (those are fetal/extramedullary sites). Spleen filters senescent RBCs, does not produce them in health."
-  B: "Wrong. No such selective replacement order; fabricated mechanism."
-  C: "Correct. Lifespan difference (months vs hours) reconciles production-vs-circulation discrepancy."
-  D: "Wrong. Fingerstick is a routine valid CBC sample; lancet pore size does not size-sort cells."
-  E: "Wrong. The question asks about a normal ratio observation, not cancer involvement; bone marrow precursor ratios shown are within normal range."
+  A: "False — in healthy adults, erythropoiesis occurs in bone marrow, not liver/spleen (those are fetal sites or sites of extramedullary hematopoiesis in disease)."
+  B: "Fabricated mechanism — lymphoma infiltration does not selectively replace erythroid before myeloid precursors."
+  C: "Correct — lifespan disparity explains why few short-lived neutrophils accumulate in blood despite high production."
+  D: "Nonsense — lancet diameter does not size-select cells; WBC and RBC diameters are comparable (~7–15 µm)."
+  E: "The biopsy data are normal trilineage hematopoiesis; nothing here indicates marrow involvement."
 hint_ladder:
-  - "Steady-state count depends on two factors, not one. What are they?"
-  - "Count = production rate × lifespan. Production favors neutrophils, but what about lifespan?"
-  - "Neutrophils live hours, RBCs live ~4 months. Multiply 3x production by 1/1000x lifespan."
+  - "Circulating count depends on more than production rate."
+  - "What is the residence time of a neutrophil versus an RBC in blood?"
+  - "Apply: steady-state count = production × lifespan."
 core_concepts:
-  - "Steady-state population = flux × residence time (Little's law applied to hematology)."
-  - "Neutrophil circulating half-life ~6-8 h; RBC lifespan ~120 d."
-  - "Adult hematopoiesis is bone-marrow-based."
+  - "Steady-state population: production rate × lifespan"
+  - "Hematopoiesis location in adults"
+  - "Neutrophil vs erythrocyte lifespan"
 source_anchors:
   vanders:
-    - "Blood and hematopoiesis chapter"
+    - "Hematology: blood cell lifespans"
   campbell:
-    - "Circulatory system, blood cells"
+    - "Circulatory system: blood composition"
 misconception_tags:
-  - "Equating production rate with steady-state abundance"
-  - "Believing adult RBCs are made in liver/spleen"
-  - "Assuming finger-prick samples differ qualitatively from venous samples"
-reasoning_pattern: "Apply steady-state mass balance: standing stock = inflow rate × mean residence time. Reconcile two ratios by recognizing lifespan as the dominant lever."
-generalization_note: "Whenever a stem juxtaposes production ratio with circulating ratio (or compartment vs flux), invoke standing-stock = rate × lifespan. The same logic applies to platelets, hormones, mRNAs, and protein turnover."
+  - "Equating production rate with circulating abundance"
+  - "Believing adult erythropoiesis is hepatic/splenic"
+reasoning_pattern: "Apply the steady-state identity (count = flux × lifetime) to reconcile a production-rate ratio with a circulating-pool ratio."
+generalization_note: "Whenever a stem mismatches a production rate against a pool size, invoke steady-state = rate × residence time and identify which factor differs."
 similar_questions: []
 mastery_checklist:
-  - "Can write standing-stock = production × lifespan."
-  - "Knows order-of-magnitude lifespans: neutrophil hours, platelet ~10 d, RBC ~120 d."
-  - "Locates adult erythropoiesis in bone marrow."
+  - "Knows RBC lifespan ~120 days, neutrophil lifespan ~hours."
+  - "Can write count = production × lifespan and apply it."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2024-Q38
-student_use: calibration_only
 answer_check:
   selected_answer: E
-  agrees_with_key: true
-  note: "Keyed answer E (>0.5). Numerical verification requires the pedigree image, which is not loaded; reasoning sketch below is general."
-correct_answer_explanation: "Sex-influenced autosomal trait: expressed when aa in females and when Aa or aa in males (recessive in females, dominant in males). Given II-4 enters from outside the family (no SABOU history → treat as AA), and II-3's genotype distribution comes from the pedigree, compute P(child genotype) × P(expression | sex). Summing over child sex and genotype gives P(unaffected) > 0.5, matching band E."
+  agrees_with_key: uncertain
+  note: "Answer depends on pedigree topology not fully visible; trust key conditionally."
+key_biology_confidence: 0.55
+confidence_reason: "Sex-influenced inheritance with dominance flipping by sex is a standard pedigree archetype, but the numerical answer hinges on the exact genotypes of II-3 and II-4 implied by parents in generation I plus II-4's clean family history. Without confirming the pedigree image, the >0.5 result cannot be independently verified, only sanity-checked."
+caution_note: "Solution requires careful pedigree reading: A is dominant in males (Aa, AA affected) and recessive in females (only AA affected). Verify II-3 and II-4's inferred genotype distributions before trusting the numeric range."
+correct_answer_explanation: "Let A = SABOU allele. Males: Aa or AA affected; aa unaffected. Females: AA affected; Aa or aa unaffected. Use the pedigree to infer the genotype-probability distributions of II-3 and II-4 (II-4 has no family history → assume aa or strongly biased toward aa). Combine to get P(child unaffected) by summing over child's sex (½ each) and genotype, applying the sex-specific dominance rule. The keyed answer >0.5 is consistent with II-4 contributing mostly 'a' alleles, since unaffected outcomes dominate when one parent is aa."
 distractor_analysis:
-  A: "Wrong. Too low; would require II-3 to be aa with high penetrance in both sexes."
-  B: "Wrong band; underestimates unaffected probability."
-  C: "Wrong band."
-  D: "Wrong band; close but below the correct half-population threshold."
-  E: "Correct. Outside-marriage AA partner dilutes risk; female offspring largely unaffected because recessive in females; male offspring affected only if inherit a from II-3."
+  A: "Would require both parents to push child genotypes heavily into the affected category for whichever sex."
+  B: "Plausible only if II-3 is AA with high probability and II-4 contributes 'A' nontrivially — not supported by 'no family history'."
+  C: "Middle range; would need balanced Aa contributions."
+  D: "Close to the threshold; requires specific mixed genotype probabilities."
+  E: "Correct per key — II-4 ≈ aa makes most children either aa (unaffected in both sexes) or Aa (unaffected in females, affected in males), giving P(unaffected) > 0.5."
 hint_ladder:
-  - "Translate 'sex-influenced, recessive in females, dominant in males' into genotype-by-sex expression table."
-  - "II-4 has no family history → treat as homozygous unaffected (AA). Pedigree determines II-3's genotype distribution."
-  - "Compute P(unaffected child) = sum over sex×genotype. Females need not be aa; males need not be Aa or aa."
+  - "Write the affected genotype set separately for males and females."
+  - "Use II-4's clean family history to fix his/her likely genotype."
+  - "Average over the child's sex AND genotype to combine sex-specific dominance rules."
 core_concepts:
-  - "Sex-influenced (not sex-linked) inheritance: dominance depends on sex."
-  - "Pedigree-derived prior on parental genotype."
-  - "Conditional probability across child sex and genotype."
+  - "Sex-influenced (sex-conditional dominance) inheritance"
+  - "Conditional genotype probability from pedigree"
+  - "Law of total probability over child sex"
 source_anchors:
   campbell:
-    - "Mendelian genetics, sex-influenced traits"
+    - "Mendelian inheritance: sex-influenced traits"
 misconception_tags:
-  - "Confusing sex-influenced with sex-linked"
-  - "Forgetting to weight by child sex (1/2 each)"
-  - "Assuming II-4 carries the allele despite 'no family history'"
-reasoning_pattern: "Two-stage conditional probability: derive parental genotype distribution from pedigree, then marginalize over child sex × genotype with sex-dependent penetrance."
-generalization_note: "Sex-influenced trait problems collapse to a 2x3 penetrance table (sex × {AA, Aa, aa}). Build that table first, then run a standard Punnett with weights from parental genotype priors."
+  - "Confusing sex-influenced with sex-linked inheritance"
+  - "Forgetting to average over the child's sex"
+reasoning_pattern: "Build genotype-probability vectors for each parent from pedigree evidence, take the cross-product to get child-genotype probabilities, then partition by child sex and apply the sex-specific affected/unaffected rule."
+generalization_note: "Sex-influenced trait problems require two separate dominance tables (male vs female) and a final sum over child sex; never collapse the two rules into one."
 similar_questions: []
 mastery_checklist:
-  - "Can write sex×genotype penetrance table for sex-influenced traits."
-  - "Treats 'no family history' partner as homozygous wild-type unless allele frequency is given."
-  - "Weights child outcomes by P(sex)=1/2."
+  - "Can state affected-genotype set for each sex under sex-influenced dominance."
+  - "Can compute P(unaffected child) by marginalizing over sex and genotype."
 uncertainties:
-  - "Pedigree image not inspected; numerical answer trusted from key but full arithmetic not reproduced here."
-recommended_mastery_status: needs_human_review
+  - "Pedigree image not directly read here; numeric verification depends on parental genotypes in generation I."

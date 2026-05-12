@@ -1,195 +1,199 @@
 ---
 model_name: claude
 question_id: 2020-Q10
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key B matches. Stem asks which is FALSE; B is the false claim."
-correct_answer_explanation: "Cation exchange: stationary phase is negative (e.g., sulfonate/carboxylate), bound protein is positive (pH < pI). Lowering pH protonates the protein further or, for weak-acid resin, protonates resin and disrupts the negative stationary charge — but either way, the standard elution moves toward neutralizing the protein's positive charge by RAISING pH past its pI, or by adding salt. Lowering mobile-phase pH does not elute a bound positively charged protein in cation exchange; it typically tightens binding (protein stays positive) until pH drops below resin pKa. Statement B is therefore false."
+  note: "Lowering pH in cation exchange protonates the protein further, increasing its positive charge and tightening binding rather than eluting it."
+key_biology_confidence: 0.92
+confidence_reason: "Standard ion-exchange chromatography rules: elution from a cation exchanger requires raising pH (to drop protein charge below pI) or raising ionic strength, not lowering pH."
+caution_note: ""
+correct_answer_explanation: "In cation exchange, the resin is negatively charged and binds protein when the protein is net positive (pH < pI). Lowering pH protonates more side chains, increasing net positive charge, so binding gets stronger. Elution requires raising pH toward/above pI or competing with salt."
 distractor_analysis:
-  A: "True. Cation exchange means the exchangeable ion is a cation; the resin carries fixed negative groups that attract positively charged proteins."
-  B: "False (= correct answer). Lowering pH keeps the protein positive and does not elute it; elution in cation exchange uses higher pH or salt."
-  C: "True. Aspartate side chain is acidic (negative at neutral pH), so the protein binds a positively charged (anion exchange) resin."
-  D: "True. Salt screens electrostatic binding; weakly charged proteins are displaced first as ionic strength rises."
-  E: "True. The buffer pH must keep the stationary phase ionized (pH > pKa of acidic resin group) and the protein oppositely charged (pH < pI for cation exchange), so pH sits between pKa(resin) and pI(protein)."
+  A: "Correct definition: cation exchangers carry fixed negative groups that retain positively charged analytes."
+  B: "FALSE and the key. Lowering pH makes the bound protein more positive, tightening binding instead of eluting it."
+  C: "True. Aspartate-rich proteins are acidic (low pI), net negative near neutral pH, and bind anion exchangers."
+  D: "True. Salt screens electrostatic interactions; weakly charged proteins are displaced first by a rising salt gradient."
+  E: "True. For binding you need the protein and resin to carry opposite charges, so the running pH must sit between the resin's pKa and the protein's pI."
 hint_ladder:
-  - "Recall the sign convention: in cation exchange, what charge is the resin and what charge is the protein?"
-  - "Think about what changing pH does to the protein's net charge relative to its pI, and what direction of pH change would weaken binding."
-  - "Standard cation-exchange elution raises pH past the protein's pI or adds salt; lowering pH usually tightens binding — find the option that reverses this."
+  - "Think about how protonation state of the protein changes when you change buffer pH."
+  - "In cation exchange the protein must stay positively charged to remain bound; what does lowering pH do to net charge?"
+  - "Elution from a cation exchanger requires reducing protein positive charge or screening with salt — which option claims the opposite move releases it?"
 core_concepts:
-  - "Ion-exchange chromatography mechanics"
-  - "Isoelectric point (pI) and protein net charge vs pH"
-  - "Elution strategies: pH shift past pI, salt gradient"
+  - "Relationship between pI, buffer pH, and protein net charge"
+  - "Cation vs anion exchange resin chemistry"
+  - "Mechanisms of elution: pH shift vs salt gradient"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing direction of pH shift needed for elution"
-  - "Thinking salt always elutes high-charge proteins first"
-reasoning_pattern: "Sign-and-direction check across a charge-based separation: track protein charge, resin charge, and elution-trigger direction simultaneously."
-generalization_note: "For any charge-based separation question, write down (1) sign of stationary phase, (2) sign of analyte at working pH relative to pI, (3) what perturbation reduces electrostatic attraction. Elution = neutralize one of the two charges or screen the interaction."
+  - "Confusing direction of pH change needed for elution"
+  - "Assuming lowering pH always weakens interactions"
+reasoning_pattern: "Eliminate by mechanism check: translate each statement into a charge-state prediction at the stated pH and verify it is consistent with binding vs elution on the named resin."
+generalization_note: "When a question lists several rules about a chromatography mode, convert each rule into 'what is the protein's net charge here and what is the resin's charge?' Any statement whose pH/salt change moves charges in the wrong direction for the desired binding/elution event is the false one."
 similar_questions: []
 mastery_checklist:
-  - "Can state which charge the resin and protein carry in cation vs anion exchange."
-  - "Can predict elution direction (pH up or down) given protein pI."
-  - "Can explain why salt gradient elutes weakly bound proteins first."
+  - "Can state the charge of cation vs anion exchange resins"
+  - "Can predict whether raising or lowering pH elutes a bound protein on each resin type"
+  - "Can explain why salt gradients elute lower-charge proteins first"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2020-Q43
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key B matches. Nectar robbing is not amensalism."
-correct_answer_explanation: "Amensalism = one party harmed, the other unaffected (benefit = 0). Nectar robbing benefits the robber (gains nectar) and harms the plant (no pollination, physical damage). That is exploitation/parasitism (+/-), not amensalism (0/-). B's definition is internally inconsistent — it states the actor benefits, which already disqualifies amensalism."
+  note: "Nectar robbing benefits the robber and harms the plant, which is exploitation/parasitism, not amensalism."
+key_biology_confidence: 0.9
+confidence_reason: "Amensalism is defined as 0/− (one party unaffected, the other harmed). Nectar robbing is +/−, so labeling it amensalism is incorrect by definition."
+caution_note: ""
+correct_answer_explanation: "Symbiosis types are classified by signed fitness effects on each partner. Nectar robbing gives the bird nectar (benefit, +) and damages the flower without pollination (harm, −), making it +/− exploitation/parasitism. Amensalism requires 0/−, where the actor gains nothing."
 distractor_analysis:
-  A: "True. Pollination services + nectar reward = classic mutualism (+/+)."
-  B: "False (= correct answer). Robbing is +/- (parasitism), not 0/- (amensalism)."
-  C: "True. Tougher sepals impose a cost on defectors (robbers), pushing pollinators toward legitimate visits — textbook enforcement."
-  D: "True. Same trait can also be framed as partner manipulation: plant alters pollinator behavior by changing payoffs. C and D are compatible descriptions, not contradictions."
-  E: "True. Equation form: cost term (1 - C*a) for sepal investment × benefit term (1 - (1-a)*Z) where (1-a) is robbing probability not blocked, Z is average robbing rate. Plausible fitness model."
+  A: "True. Legitimate visits give pollinator nectar and plant pollen transfer, classic +/+ mutualism."
+  B: "FALSE and the key. Robbing is +/−, not 0/−, so it is not amensalism."
+  C: "True. Enforcement = costly trait that punishes defectors; tougher sepals impose a cost on robbers, stabilizing cooperation."
+  D: "True. Partner manipulation = one partner alters the other's behavior to extract more cooperation; tougher sepals push pollinators toward legitimate visits."
+  E: "True. The product form captures (cost of defense)·(probability of successful pollination given robbing rate); algebra is consistent with the verbal model."
 hint_ladder:
-  - "Recall the symbiosis sign chart: mutualism, commensalism, amensalism, parasitism — what are the (+,0,-) signs for each?"
-  - "Identify which option mislabels a (+/-) interaction."
-  - "Amensalism requires zero effect on the actor; check whether nectar robbing fits that constraint."
+  - "Recall the sign chart for symbiosis types (+/+, +/−, +/0, −/−, 0/−)."
+  - "Map nectar robbing onto that chart: who gains and who loses?"
+  - "Find the option whose interaction label disagrees with the signed effects you assigned."
 core_concepts:
-  - "Symbiosis classification by fitness sign on each partner"
-  - "Coevolution and enforcement mechanisms in mutualism"
+  - "Symbiosis classification by signed fitness effects"
+  - "Enforcement and partner manipulation in coevolution"
+  - "Fitness modeling of defense-cooperation trade-offs"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing amensalism with parasitism"
-  - "Treating enforcement and partner manipulation as mutually exclusive"
-reasoning_pattern: "Definition check: map each interaction to the (+/0/-) fitness-sign pair and find the mismatched label."
-generalization_note: "When an ecology question labels an interaction with a technical term, immediately assign the (+, -, or 0) sign to each party from the described payoffs; the wrong option will violate one of the signs in the definition."
+  - "Confusing amensalism with parasitism/exploitation"
+  - "Treating 'harm to one party' as sufficient evidence of amensalism"
+reasoning_pattern: "Definition-match elimination: assign a sign pair (gain/loss) to each interaction described, then flag the option whose named category does not match that sign pair."
+generalization_note: "Coevolution questions that label interactions can be solved by ignoring narrative dress and reducing to who-benefits/who-is-harmed. Any +/− interaction is parasitism or exploitation, never amensalism, commensalism, or mutualism."
 similar_questions: []
 mastery_checklist:
-  - "Can list the five sign-pair categories: mutualism (+/+), commensalism (+/0), amensalism (0/-), parasitism/predation (+/-), competition (-/-)."
-  - "Can distinguish enforcement (punishing defection) from partner choice and partner manipulation."
+  - "Can list the sign pairs for mutualism, commensalism, amensalism, parasitism, competition"
+  - "Can distinguish enforcement from partner manipulation"
+  - "Can interpret a fitness equation in terms of cost and probability terms"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2020-Q27
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key B matches. Macropinocytosis is the dominant LPS-enhanced soluble-antigen uptake route."
-correct_answer_explanation: "Soluble ovalbumin is taken up by macrophages mainly through macropinocytosis (a form of pinocytosis), which LPS strongly stimulates in activated macrophages. Macropinocytosis depends heavily on actin, so an actin inhibitor reduces uptake but does not fully abolish it because clathrin- and caveolin-independent fluid-phase pinocytic routes still operate. A pinocytosis inhibitor blocks the remaining fluid-phase route, abolishing uptake."
+  note: "LPS-induced ovalbumin uptake in macrophages occurs largely by macropinocytosis (a form of pinocytosis); residual uptake after actin block is via other pinocytic routes, so a pinocytosis inhibitor closes that gap."
+key_biology_confidence: 0.7
+confidence_reason: "Macrophage soluble-antigen uptake under LPS is dominated by macropinocytosis, which is a pinocytosis subtype. Actin inhibitors blunt macropinocytosis but other pinocytic modes can persist; a broader pinocytosis inhibitor is the most general block. Clathrin (C) is a defensible alternative for the actin-independent residual, which lowers confidence."
+caution_note: "The keyed answer treats macropinocytosis as the dominant route and bundles residual uptake under 'pinocytosis'; a strong case can also be made for clathrin-mediated endocytosis as the actin-independent residual, so this item is best used to teach the uptake-pathway taxonomy rather than as a clean recall anchor."
+correct_answer_explanation: "Macrophages take up soluble antigen primarily by macropinocytosis, a non-selective, actin-driven bulk-fluid uptake that is strongly upregulated by LPS via TLR4 signaling. Because macropinocytosis is one form of pinocytosis but not the only one, blocking actin polymerization eliminates macropinosome formation yet leaves smaller pinocytic vesicles intact; a pinocytosis-wide inhibitor abolishes the remaining bulk uptake."
 distractor_analysis:
-  A: "Wrong. Microtubules support intracellular vesicle trafficking after internalization, not the plasma-membrane uptake step itself; inhibiting them does not stop antigen entry."
-  B: "Correct. Pinocytosis (especially macropinocytosis) accounts for the residual fluid-phase ovalbumin uptake; blocking it removes the remaining route."
-  C: "Wrong. Clathrin-mediated endocytosis handles receptor-specific cargo; ovalbumin is a soluble antigen taken up nonspecifically by fluid phase, so blocking clathrin has limited effect."
-  D: "Wrong. v-SNAREs mediate vesicle fusion downstream of uptake, not the internalization step."
-  E: "Wrong. t-SNAREs likewise act at target-membrane fusion after the antigen is already inside."
+  A: "Microtubule polymerization drives vesicle transport, not formation, so inhibiting it would not stop antigen internalization at the plasma membrane."
+  B: "Correct. A pinocytosis inhibitor blocks both actin-driven macropinocytosis and residual actin-independent pinocytic uptake."
+  C: "Clathrin assembly inhibition blocks receptor-mediated endocytosis, but bulk-phase ovalbumin uptake under LPS is not predominantly clathrin-mediated, so this would not be expected to fully abolish uptake."
+  D: "V-SNAREs mediate vesicle fusion with target membranes downstream of internalization; blocking them does not prevent antigen entry into the cell."
+  E: "T-SNAREs are the target-membrane partners of V-SNAREs and act in vesicle fusion, again downstream of uptake."
 hint_ladder:
-  - "Ask: which endocytic route in macrophages is fluid-phase, LPS-inducible, and takes up soluble antigens?"
-  - "If actin inhibition leaves some uptake intact, what actin-light or actin-independent fluid-phase route remains?"
-  - "Distinguish uptake steps (membrane internalization) from post-uptake trafficking (SNARE fusion); the answer must target an internalization route."
+  - "List the distinct routes by which a macrophage can internalize soluble extracellular material."
+  - "Which of those routes is enhanced by LPS, and which subset of them depends on actin?"
+  - "If actin inhibition only partly blocked uptake, the remaining route must be a non-actin form of the same broad category — which inhibitor targets the whole category?"
 core_concepts:
-  - "Endocytosis subtypes: phagocytosis, macropinocytosis, clathrin- and caveolin-mediated, fluid-phase pinocytosis"
-  - "Role of actin vs microtubules in uptake vs trafficking"
-  - "SNARE function in vesicle fusion (post-uptake)"
+  - "Macropinocytosis vs clathrin-mediated endocytosis vs phagocytosis"
+  - "LPS/TLR4 signaling and induced bulk antigen uptake"
+  - "Role of actin in vesicle formation vs SNAREs in vesicle fusion"
 source_anchors:
   campbell:
     - pending
   alberts:
     - pending
 misconception_tags:
-  - "Assuming SNAREs act at the plasma-membrane uptake step"
-  - "Equating all endocytosis with clathrin-mediated endocytosis"
-  - "Confusing microtubule role (trafficking) with actin role (membrane deformation at uptake)"
-reasoning_pattern: "Mechanism perturbation with residual pathway: identify the parallel pathway not blocked by the first inhibitor, and target it."
-generalization_note: "When an inhibitor only partially blocks a process, list every parallel mechanism that could carry the residual flux; the answer adds an inhibitor of the remaining mechanism, not of a downstream or unrelated step."
+  - "Treating all endocytosis as clathrin-mediated"
+  - "Confusing vesicle-formation machinery (actin) with fusion machinery (SNAREs)"
+  - "Assuming any actin block fully abolishes pinocytosis"
+reasoning_pattern: "Mechanism-perturbation: enumerate uptake routes, mark which the first inhibitor disables, and pick the intervention whose target category includes the remaining route."
+generalization_note: "When a partial inhibitor leaves residual signal, the next intervention should target a parent category that includes the remaining mechanism, not a sibling pathway with no evidence of involvement (microtubules) or a downstream step (SNAREs)."
 similar_questions: []
 mastery_checklist:
-  - "Can name which endocytic routes are actin-dependent vs actin-independent."
-  - "Can separate internalization steps from vesicle-fusion (SNARE) steps."
-  - "Can explain why LPS upregulates macropinocytosis in macrophages."
+  - "Can distinguish macropinocytosis, clathrin-mediated endocytosis, caveolae, and phagocytosis by size, machinery, and selectivity"
+  - "Knows which uptake modes are actin-dependent"
+  - "Can separate uptake (entry) from trafficking (SNARE-mediated fusion)"
 uncertainties:
-  - "Macropinocytosis is itself actin-driven, so 'pinocytosis' here likely refers to broader fluid-phase pinocytic routes; wording is slightly loose."
-recommended_mastery_status: student_ready
+  - "Whether the residual actin-independent uptake is best described as 'other pinocytosis' or clathrin-mediated endocytosis depends on cell state and reagent; the question forces the broader-category answer."
 ---
 model_name: claude
 question_id: 2018-Q38
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D matches. Most genes are under purifying selection (ω < 1), not ω = 1."
-correct_answer_explanation: "Across genomes, the dominant evolutionary force on protein-coding genes is purifying (negative) selection: nonsynonymous changes that alter protein function are removed, so dN < dS and ω < 1. Only a small minority of genes show ω ≈ 1 (neutral, e.g., pseudogenes) or ω > 1 (positive selection, e.g., immune-evasion loci). Stating that ω = 1 for most genes inverts this baseline."
+  note: "Most protein-coding genes are under purifying selection, so ω is typically well below 1, not equal to 1."
+key_biology_confidence: 0.95
+confidence_reason: "Genome-wide dN/dS scans consistently show ω ≪ 1 for the majority of protein-coding genes because nonsynonymous changes are usually deleterious. The statement 'for most genes ω = 1' contradicts this standard result."
+caution_note: ""
+correct_answer_explanation: "ω = dN/dS contrasts the per-site rate of nonsynonymous to synonymous substitutions. Synonymous sites are approximately neutral, so under purifying selection nonsynonymous changes are removed and ω < 1. Across genomes, most genes encode functional proteins under purifying selection, yielding ω values typically in the 0.05–0.3 range — not 1."
 distractor_analysis:
-  A: "True. Host immune pressure drives recurrent amino-acid changes in viral surface proteins → ω > 1 (positive selection)."
-  B: "True. Roughly 75% of single-nucleotide changes in random codons are nonsynonymous; without selection, nonsyn changes occur more often per codon site."
-  C: "True. A no-longer-expressed paralog (pseudogene) evolves neutrally, so dN ≈ dS and ω ≈ 1."
-  D: "False (= correct answer). Most functional genes are conserved, giving ω < 1, not ω = 1."
-  E: "True. Strong functional constraint removes nonsynonymous substitutions → ω < 1 (purifying selection)."
+  A: "True. Host immune pressure drives positive selection on viral surface proteins, producing ω > 1."
+  B: "True. About 75% of random single-nucleotide changes in coding sequence are nonsynonymous because of codon structure, so in the absence of selection nonsynonymous changes dominate per codon."
+  C: "True. A non-expressed paralog/pseudogene experiences no selection on protein function, so nonsynonymous and synonymous rates equalize and ω ≈ 1."
+  D: "FALSE and the key. Most functional genes are conserved by purifying selection, giving ω < 1."
+  E: "True. Housekeeping genes are highly conserved, with strong purifying selection and ω well below 1."
 hint_ladder:
-  - "Recall the three regimes of ω and which one corresponds to functional, conserved genes."
-  - "Ask which regime the average protein-coding gene in a genome actually sits in."
-  - "ω = 1 is the neutral expectation; functional genes deviate downward — find the option that assigns ω = 1 to typical genes."
+  - "Recall what dN/dS measures and what 'neutral' means in this ratio."
+  - "Decide the typical selective regime acting on a functional protein-coding gene."
+  - "Match each option's claimed ω to its claimed selective regime and find the mismatch."
 core_concepts:
   - "Synonymous vs nonsynonymous substitutions"
-  - "Selection regimes via ω = dN/dS"
-  - "Neutral theory baseline for pseudogenes"
+  - "Purifying, neutral, and positive selection in terms of dN/dS"
+  - "Pseudogene evolution and relaxation of selection"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating ω = 1 as the typical case rather than the neutral null"
-  - "Conflating 'no selection' with 'no constraint on most genes'"
-reasoning_pattern: "Map each scenario to a selection regime (purifying / neutral / positive) and check the predicted ω value."
-generalization_note: "For any dN/dS question, anchor on three benchmarks: ω < 1 = purifying (default for functional genes), ω = 1 = neutral (pseudogenes), ω > 1 = positive selection (immune/host-pathogen arms races). The wrong statement will swap one of these regimes."
+  - "Assuming ω = 1 is the typical case rather than the neutral baseline"
+  - "Confusing 'no selection' with 'most genes'"
+reasoning_pattern: "Regime-matching: assign each scenario to a selection regime (purifying / neutral / positive), translate that regime to a predicted ω range, and identify the option that pairs them incorrectly."
+generalization_note: "Whenever a question lists scenarios and a population-genetic statistic, build a small lookup table (scenario → expected statistic) and flag the option that violates the mapping. For dN/dS: positive selection → >1, neutral → ≈1, purifying → <1, and most functional genes sit in the last bucket."
 similar_questions: []
 mastery_checklist:
-  - "Can state the three ω regimes and an example of each."
-  - "Can explain why random mutations produce more nonsynonymous than synonymous changes per codon."
-  - "Can identify pseudogenes as the canonical ω = 1 case."
+  - "Can interpret ω values >1, =1, and <1 in terms of selection"
+  - "Can explain why pseudogenes drift toward ω = 1"
+  - "Knows that most genome-wide ω estimates are well below 1"
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2018-Q44
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key E matches. Exponential growth is curved on a linear scale, not constant slope."
-correct_answer_explanation: "If population doubles every hour, N(t) = N0 · 2^t, which on a linear (not log) axis is an upward-curving exponential — slope itself grows over time. Constant slope on a linear plot would require linear (arithmetic) growth, not exponential. E claims constant slope for the first 24 hours on a linear scale, which contradicts exponential doubling. (On a log-scale plot the slope would be constant.)"
+  note: "Exponential growth on a linear axis has an increasing slope, not a constant one; constant slope on a linear plot would imply linear growth."
+key_biology_confidence: 0.95
+confidence_reason: "By definition, doubling every hour gives N(t) = N₀·2^t, whose linear-scale slope dN/dt = N·ln2 grows with N. A constant slope on linear axes is mathematically incompatible with exponential growth."
+caution_note: ""
+correct_answer_explanation: "Exponential growth produces a straight line only on a semi-log plot; on a linear scale the slope itself rises exponentially. So describing the first 24 hours as 'constant slope on a linear scale' contradicts the stated doubling-every-hour dynamics, making E the false statement."
 distractor_analysis:
-  A: "True. Yeast ferment glucose to ethanol; accumulated ethanol becomes toxic and halts growth, a plausible cause of the plateau."
-  B: "True. Doubling each hour for 24 h is the definition of exponential growth."
-  C: "True. A flat population from 36–42 h means dN/dt ≈ 0, i.e., zero population growth."
-  D: "True. In a closed flask, the plateau (carrying capacity) is set by density-dependent factors: nutrient depletion, waste/ethanol buildup, space."
-  E: "False (= correct answer). Exponential growth on a linear axis is curved, not a straight line; only the log-transformed plot has constant slope during exponential phase."
+  A: "True. Yeast fermentation accumulates ethanol, which becomes toxic and can halt growth in a closed flask."
+  B: "True. Doubling every hour for the first day is exponential growth by definition."
+  C: "True. A population whose size is steady over 6 hours has approximately zero net growth rate."
+  D: "True. In a closed flask, slowdown and plateau reflect resource limitation and waste accumulation, both density-dependent effects."
+  E: "FALSE and the key. Exponential growth on linear axes has an ever-increasing slope, not a constant one."
 hint_ladder:
-  - "Sketch N(t) = N0 · 2^t on linear axes and ask whether the curve is a straight line."
-  - "Distinguish what 'constant slope' means on linear vs semilog axes."
-  - "The plot shape claim is the one to scrutinize; linear-axis exponential growth is not a line."
+  - "Sketch N(t) = N₀·2^t on a linear scale and look at how steep it gets over time."
+  - "Decide which option talks about the shape of a graph rather than biology, then test it against the math of exponential growth."
+  - "Distinguish what a semi-log vs linear plot of exponential growth looks like."
 core_concepts:
-  - "Exponential vs logistic growth"
-  - "Density-dependent regulation and carrying capacity"
-  - "Linear vs semilog plotting of growth curves"
+  - "Exponential vs linear growth and their graph shapes"
+  - "Logistic growth and density-dependent regulation"
+  - "Closed-system limits: substrate depletion and toxic byproducts (e.g., ethanol)"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing semilog appearance of exponential growth with linear-axis appearance"
-  - "Treating 'exponential' as synonymous with 'constant rate of increase in N' rather than constant per-capita rate"
-reasoning_pattern: "Functional-form check: translate the verbal description into N(t), then test whether the claimed graph shape matches on the specified axis."
-generalization_note: "Whenever an option describes a graph shape, write the underlying equation and the axis type; exponential = straight line only on a semilog plot, logistic = S-curve on linear axes."
-similar_questions:
-  - question_id: 2020-Q43
-    relationship: same_skill
-    reason: "Both require checking a quantitative model statement (fitness equation in 2020-Q43, growth-curve shape here) against the verbal mechanism for internal consistency."
+  - "Confusing exponential growth on linear axes with linear growth"
+  - "Forgetting that 'constant slope' on a semi-log plot is what indicates exponential growth"
+reasoning_pattern: "Translate-the-graph: convert each verbal claim about a curve into a property of N(t) or dN/dt and discard the claim whose math contradicts the stated growth law."
+generalization_note: "For any growth-curve question, separate biology claims (resource limits, density dependence) from graph-shape claims, and check graph-shape claims by writing the underlying function and its derivative. Constant slope ⇔ linear growth, constant slope on log axes ⇔ exponential growth."
+similar_questions: []
 mastery_checklist:
-  - "Can sketch exponential and logistic curves on linear and semilog axes."
-  - "Can name at least two density-dependent factors limiting yeast in closed culture."
-  - "Can compute N(t) doublings: 2^24 starting cells after 24 h of hourly doubling."
+  - "Can sketch exponential and logistic growth on both linear and semi-log axes"
+  - "Can identify density-dependent vs density-independent limiting factors"
+  - "Can connect 'zero population growth' to flat segment of N(t)"
 uncertainties: []
-recommended_mastery_status: student_ready
