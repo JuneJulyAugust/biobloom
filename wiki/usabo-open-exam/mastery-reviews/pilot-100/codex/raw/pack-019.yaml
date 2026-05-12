@@ -3,204 +3,189 @@ model_name: codex
 question_id: 2010-Q35
 student_use: calibration_only
 answer_check:
-  selected_answer: "B and E"
+  selected_answer: B and E
   agrees_with_key: false
-  note: "Official key gives B, but E is also biologically incorrect because calcitonin is not a parathyroid hormone."
-correct_answer_explanation: "The hypothalamus produces oxytocin, which is released from the posterior pituitary and mainly acts in uterine contraction and milk ejection, not ovarian follicular growth. The parathyroid association is also incorrect because parathyroid glands secrete parathyroid hormone, whereas calcitonin is secreted by thyroid C cells and lowers blood calcium partly by favoring bone deposition."
+  note: "Keyed B is incorrect, but E also appears incorrect because calcitonin is not a parathyroid hormone."
+correct_answer_explanation: "Oxytocin is synthesized in the hypothalamus and released from the posterior pituitary, but its major reproductive targets are uterine contraction and milk ejection, not ovarian follicle growth; follicular growth is mainly controlled by anterior pituitary FSH. The keyed answer is therefore biologically wrong as an association, but the item is unsafe because another choice also misassigns a hormone source."
 distractor_analysis:
-  A: "Correct association: the pineal gland secretes melatonin, which helps regulate circadian rhythms tied to light-dark cycles."
-  B: "Incorrect association: oxytocin is released by the posterior pituitary but is not the hormone responsible for ovarian follicular growth."
-  C: "Mostly correct association: adrenal cortex hormones, especially glucocorticoids, participate in stress responses, raising blood glucose and suppressing immune activity; mineralocorticoids can affect blood pressure."
-  D: "Correct association: pancreatic alpha cells secrete glucagon, which raises blood glucose."
-  E: "Incorrect association: calcitonin is produced by the thyroid, not the parathyroid; parathyroid hormone has the opposite general role of increasing blood calcium."
+  A: "This is a correct association: the pineal gland secretes melatonin, which helps regulate circadian and light-dark rhythms."
+  B: "This is incorrect: it confuses posterior pituitary oxytocin with anterior pituitary gonadotropin control of ovarian follicle development."
+  C: "This is broadly acceptable: adrenal cortex corticosteroids participate in stress responses, raise blood glucose, influence blood pressure, and suppress immune activity, although the wording is imprecise."
+  D: "This is correct: pancreatic alpha cells secrete glucagon, which raises blood glucose."
+  E: "This is also incorrect: calcitonin is secreted mainly by thyroid parafollicular cells, while parathyroid hormone has nearly opposite calcium-homeostasis effects."
 hint_ladder:
-  - "Separate each chain into organ, hormone, and main target effect."
-  - "Ask whether the named gland actually secretes the named hormone."
-  - "Two associations fail: one assigns oxytocin the wrong reproductive role, and one assigns calcitonin to the wrong gland."
+  - "Separate each endocrine association into gland, hormone, and main physiological target."
+  - "Check whether the named hormone actually comes from the named gland before judging its effect."
+  - "One option confuses oxytocin with follicle-stimulating hormonal control, and another confuses thyroid calcitonin with parathyroid hormone."
 core_concepts:
   - "Endocrine gland-hormone-target matching"
   - "Posterior pituitary hormone functions"
   - "Calcium homeostasis hormones"
 source_anchors:
   campbell:
-    - "Animal hormones and endocrine signaling; calcium homeostasis"
+    - "Animal form and function; endocrine signaling and hormone function"
 misconception_tags:
-  - "Confusing posterior pituitary release with all reproductive hormone control"
-  - "Confusing parathyroid hormone with calcitonin"
-reasoning_pattern: "association audit by checking each gland-hormone-function link independently"
-generalization_note: "For endocrine matching questions, verify the source gland first, then the hormone's primary target and physiological effect; one correct-looking term in a chain does not make the whole chain correct."
-similar_questions:
-  - question_id: 2010-Q48
-    relationship: same_skill
-    reason: "Both require checking whether a stated biological association follows from the underlying physiology rather than accepting nearby familiar terms."
+  - "Posterior pituitary hormones regulate all reproductive processes"
+  - "Parathyroid gland secretes calcitonin"
+reasoning_pattern: "Audit each association by tracing source gland to hormone to target effect, then flag any link where either secretion source or physiological action fails."
+generalization_note: "For endocrine matching questions, do not rely on broad anatomical proximity or reproductive wording; verify the exact hormone source and the specific target process."
+similar_questions: []
 mastery_checklist:
-  - "I can name the posterior pituitary hormones and their main effects."
-  - "I can distinguish parathyroid hormone from calcitonin by source gland and calcium effect."
-  - "I can test every link in a multi-part association."
+  - "I can name the main hormones released by the posterior pituitary and their primary effects."
+  - "I can distinguish thyroid calcitonin from parathyroid hormone in calcium regulation."
+  - "I can test a multi-part endocrine association one link at a time."
 uncertainties:
-  - "The official key appears incomplete because both B and E are not correct."
+  - "Official key lists only B, but E also appears biologically incorrect."
 recommended_mastery_status: calibration_only
 ---
 model_name: codex
 question_id: 2012-Q02
 student_use: mastery
 answer_check:
-  selected_answer: "C"
+  selected_answer: C
   agrees_with_key: true
-  note: "Key is biologically consistent; isoelectric focusing separates proteins by pI when size-based SDS-PAGE does not resolve them."
-correct_answer_explanation: "SDS-PAGE mainly separates denatured proteins by molecular mass. If two proteins have nearly the same mass and appear as one band, separating them by isoelectric point on a pH gradient adds an independent property, allowing the proteins to resolve."
+  note: "Key is consistent with using isoelectric focusing to separate similarly sized proteins by charge."
+correct_answer_explanation: "SDS-PAGE primarily separates denatured proteins by molecular mass, so two proteins with nearly identical mass may migrate together. Isoelectric focusing separates proteins by isoelectric point on a pH gradient, adding a charge-based separation dimension that can distinguish proteins with similar molecular weights."
 distractor_analysis:
-  A: "Wrong: changing acrylamide concentration changes size resolution, but a lower percentage is not the right general fix for two similarly sized proteins around this range."
-  B: "Wrong: non-ionic detergents are milder and do not provide the same denaturing, charge-normalizing effect as SDS."
-  C: "Correct: isoelectric focusing separates proteins by pI rather than by molecular mass."
-  D: "Wrong: removing reducing agents may preserve disulfide-linked structure, but it does not reliably distinguish two proteins of similar mass."
-  E: "Wrong: reversing electrodes would disrupt normal migration rather than improve resolution."
+  A: "Lower acrylamide changes pore size but does not add a new separation property; it is not the best fix when the proteins are already similar in size."
+  B: "A nonionic detergent is milder and preserves more native structure; it does not provide the SDS-PAGE mass-independent separation needed here."
+  C: "This is correct because isoelectric focusing separates proteins by pI rather than molecular weight."
+  D: "Removing reducing agents can preserve disulfide-linked structure, but that only helps if the proteins differ in disulfide-dependent mobility; it does not generally resolve same-size proteins."
+  E: "Reversing electrodes would disrupt migration direction rather than improve protein resolution."
 hint_ladder:
-  - "Think about what property SDS-PAGE primarily uses to separate proteins."
-  - "If mass is too similar, choose a method that separates by a different protein property."
-  - "A pH gradient lets each protein stop where its net charge is zero."
+  - "Ask what physical property SDS-PAGE is mainly using to separate proteins."
+  - "If mass is too similar, use a second property such as net charge at different pH values."
+  - "The useful modification separates proteins by their pH at zero net charge rather than by size."
 core_concepts:
-  - "SDS-PAGE separates primarily by molecular mass"
-  - "Isoelectric focusing separates by isoelectric point"
-  - "Two-dimensional gel electrophoresis logic"
+  - "SDS-PAGE separates mainly by molecular weight"
+  - "Isoelectric focusing separates proteins by isoelectric point"
+  - "Two-dimensional gel electrophoresis"
 source_anchors:
   campbell:
-    - "Protein analysis and gel electrophoresis methods"
+    - "Biotechnology and molecular biology methods; protein separation by electrophoresis"
 misconception_tags:
-  - "Assuming all electrophoresis changes improve size resolution"
-  - "Confusing detergent denaturation with pI-based separation"
-reasoning_pattern: "method selection by matching the unresolved variable to an orthogonal separation property"
-generalization_note: "When two molecules overlap under one assay dimension, ask what property that assay measures and choose a second method that separates by a different property."
+  - "Changing gel concentration always resolves proteins of the same size"
+  - "All electrophoresis modifications improve resolution in the same way"
+reasoning_pattern: "Identify the separation variable already being used, then choose the assay modification that introduces an independent biochemical property."
+generalization_note: "When two molecules overlap in one separation method, look for a technique that separates by a different property such as charge, binding specificity, sequence, or shape."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why SDS gives proteins a roughly uniform charge-to-mass ratio."
-  - "I can distinguish size-based electrophoresis from isoelectric focusing."
-  - "I can choose a protein separation method based on the property that differs between proteins."
+  - "I can explain why SDS gives proteins similar charge-to-mass ratios."
+  - "I can state what isoelectric focusing measures."
+  - "I can choose a second-dimension separation when size alone is insufficient."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2010-Q48
 student_use: mastery
 answer_check:
-  selected_answer: "E"
+  selected_answer: E
   agrees_with_key: true
-  note: "Despite awkward wording, the +58 mV value matches the sodium equilibrium potential from the given concentrations."
-correct_answer_explanation: "For a monovalent cation at 25°C, the Nernst relationship gives about +58 mV for a tenfold higher outside concentration than inside. Sodium is listed as much higher outside than inside, so its equilibrium potential is positive and near +58 mV."
+  note: "Key matches the Nernst calculation for a monovalent cation with a tenfold higher extracellular concentration."
+correct_answer_explanation: "For a monovalent cation at 25°C, the Nernst equation gives about +58 mV for each tenfold ratio of outside concentration to inside concentration. Sodium has an extracellular-to-intracellular ratio of 140/14 = 10, so its equilibrium potential is approximately +58 mV."
 distractor_analysis:
-  A: "Wrong: calcium concentrations are not provided, and calcium is divalent, so the numerical relationship would differ."
-  B: "Wrong: chloride is an anion, so the sign convention differs, and chloride concentrations are not supplied."
-  C: "Wrong: membrane potential depends on multiple ions and their relative permeabilities, not only one ion's concentration ratio."
-  D: "Wrong: potassium is higher inside than outside, so its equilibrium potential would be negative, not +58 mV."
-  E: "Correct: sodium is tenfold higher outside than inside, giving a positive equilibrium potential near +58 mV."
+  A: "Calcium is divalent and no calcium concentrations are provided, so this cannot be identified from the given tenfold monovalent-cation calculation."
+  B: "Chloride is an anion, so the sign convention differs from a cation calculation; the provided concentrations also do not describe chloride."
+  C: "Membrane potential depends on multiple ion permeabilities, not just one ion's equilibrium potential; the stated +58 mV is for a specific ion."
+  D: "Potassium has a much higher intracellular than extracellular concentration, giving a negative equilibrium potential rather than +58 mV."
+  E: "This is correct because sodium is tenfold higher outside than inside, giving a positive equilibrium potential near +58 mV."
 hint_ladder:
-  - "Use the concentration ratio outside over inside and watch the sign."
-  - "A cation with a higher outside concentration gives a positive equilibrium potential."
-  - "Look for the ion with about a tenfold outside-to-inside ratio."
+  - "Use the ratio of outside concentration to inside concentration."
+  - "For a monovalent cation, a tenfold outside-over-inside gradient gives a positive value near the stated number."
+  - "Find the ion whose extracellular concentration is exactly ten times its intracellular concentration."
 core_concepts:
   - "Nernst equation"
   - "Ion concentration gradients"
-  - "Equilibrium potential sign conventions"
+  - "Equilibrium potential versus membrane potential"
 source_anchors:
   campbell:
-    - "Neurons, membrane potentials, and ion gradients"
+    - "Neurons, membranes, and electrochemical gradients"
 misconception_tags:
-  - "Confusing membrane potential with a single-ion equilibrium potential"
-  - "Ignoring whether an ion is higher inside or outside"
-  - "Forgetting that anion valence changes sign"
-reasoning_pattern: "quantitative formula interpretation using ion gradient direction and sign"
-generalization_note: "For Nernst problems, identify ion charge, compute or estimate outside-to-inside ratio, then infer whether the equilibrium potential is positive or negative before comparing choices."
-similar_questions:
-  - question_id: 2010-Q35
-    relationship: same_skill
-    reason: "Both require validating a named biological label against the mechanism or numerical relationship behind it."
+  - "Membrane potential is the same as any one ion's equilibrium potential"
+  - "Ignoring ion charge and gradient direction in Nernst calculations"
+reasoning_pattern: "Map the numerical ratio and ion charge into the Nernst sign and magnitude, then match the calculated equilibrium potential to the ion."
+generalization_note: "For equilibrium-potential items, first determine charge, then compute outside/inside ratio; the sign and log magnitude usually identify the ion before full arithmetic is needed."
+similar_questions: []
 mastery_checklist:
-  - "I can estimate equilibrium potential direction from concentration gradients."
-  - "I can explain why sodium and potassium usually have opposite-sign equilibrium potentials."
-  - "I can distinguish membrane potential from an individual ion's equilibrium potential."
-uncertainties:
-  - "The stem wording is corrupted, but the intended calculation is still recoverable."
-recommended_mastery_status: student_ready
+  - "I can distinguish an ion's equilibrium potential from the whole-cell membrane potential."
+  - "I can predict the sign of a Nernst potential from gradient direction and charge."
+  - "I can recognize that a tenfold monovalent cation gradient gives about 58 mV at room temperature."
+uncertainties: []
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2012-Q48
 student_use: mastery
 answer_check:
-  selected_answer: "B"
+  selected_answer: B
   agrees_with_key: true
-  note: "Key is consistent: reproductive organs are primary, not secondary, sexual characteristics."
-correct_answer_explanation: "Secondary sexual characteristics are traits that influence mating success but are not the reproductive organs themselves. Structures directly involved in gamete production or reproduction are primary sexual characteristics, so the statement identifying reproductive organs as secondary is not correct."
+  note: "Key is consistent with the distinction between primary reproductive organs and secondary sexual characteristics."
+correct_answer_explanation: "Secondary sexual characteristics are traits that influence mating success but are not the reproductive organs themselves. Reproductive organs are primary sexual structures, so calling them secondary sexual characteristics is incorrect."
 distractor_analysis:
-  A: "Correct statement: ornamental display traits can be secondary sexual characteristics."
-  B: "Incorrect statement: reproductive organs are primary sexual characteristics, not secondary ones."
-  C: "Correct statement: vocal or acoustic signals can function in mate attraction."
-  D: "Correct statement: mating calls or displays in mammals can be sexually selected signals."
-  E: "Correct statement: sexual selection can favor traits that improve mating success even if they reduce survival."
+  A: "This is a classic example of a sexually selected display trait, so it is not the incorrect statement."
+  B: "This is the incorrect statement because reproductive organs are primary sexual characteristics, not secondary sexual characteristics."
+  C: "This is correct: vocal signals can function in mate attraction and be shaped by sexual selection."
+  D: "This is correct: mating calls or roars can advertise condition, territory, or competitive ability."
+  E: "This is correct: sexually selected traits can reduce survival while increasing mating success."
 hint_ladder:
-  - "Separate traits used for mating success from organs directly involved in reproduction."
-  - "Secondary sexual traits are not the same as primary reproductive anatomy."
-  - "The wrong statement treats reproductive organs as if they were secondary display traits."
+  - "Focus on the word secondary: these traits are not the gamete-producing or copulatory organs themselves."
+  - "Sexual selection can favor signals, ornaments, or behaviors even if they carry survival costs."
+  - "Separate primary reproductive anatomy from display or attraction traits."
 core_concepts:
   - "Sexual selection"
-  - "Primary versus secondary sexual characteristics"
+  - "Secondary sexual characteristics"
   - "Survival-reproduction tradeoffs"
 source_anchors:
   campbell:
-    - "Sexual selection and mate choice"
+    - "Evolution; sexual selection and mate choice"
 misconception_tags:
-  - "Equating all sex-related traits with secondary sexual characteristics"
-  - "Assuming natural selection always maximizes survival rather than reproductive success"
-reasoning_pattern: "negation-trap classification by applying a definition to each option"
-generalization_note: "In NOT questions about definitions, first state the boundary of the category, then test each option against that boundary rather than relying on whether the example sounds familiar."
-similar_questions:
-  - question_id: 2004-Q38
-    relationship: same_reasoning
-    reason: "Both require identifying the limiting or defining category after comparing several plausible biological statements."
+  - "Any sex-specific trait is a secondary sexual characteristic"
+  - "Natural selection cannot favor traits with survival costs"
+reasoning_pattern: "Apply the definition of secondary sexual traits by excluding primary reproductive anatomy and retaining traits that affect mating success."
+generalization_note: "In sexual-selection questions, classify traits by function: reproductive organs are primary, while ornaments, signals, weapons, and courtship behaviors are secondary."
+similar_questions: []
 mastery_checklist:
-  - "I can define sexual selection in terms of differential reproductive success."
-  - "I can distinguish primary reproductive anatomy from secondary display or competition traits."
-  - "I can explain why a costly trait can still be favored by selection."
+  - "I can distinguish primary from secondary sexual characteristics."
+  - "I can explain why mate-attraction traits may lower survival but still spread."
+  - "I can recognize behavioral signals as possible sexually selected traits."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2004-Q38
 student_use: mastery
 answer_check:
-  selected_answer: "D"
+  selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent with limiting-factor logic in photosynthesis."
-correct_answer_explanation: "At first, increasing light raises oxygen production, showing that light is limiting. Once oxygen production plateaus under the original carbon dioxide condition, another factor has become limiting. When extra carbon dioxide allows production to rise further under the same light regimen, carbon dioxide is identified as the later limiting factor."
+  note: "Key matches limiting-factor reasoning from the two photosynthesis treatments."
+correct_answer_explanation: "Photosynthetic oxygen production rises with light when light is limiting, but once another required input becomes limiting, extra light no longer increases output. Raising carbon dioxide allows oxygen production to continue increasing at higher light, showing that light limited production at first and carbon dioxide limited it after the first plateau."
 distractor_analysis:
-  A: "Wrong: if light were the only limiting factor, extra carbon dioxide would not allow further oxygen production after the plateau."
-  B: "Wrong: if carbon dioxide were the only limiting factor throughout, increasing light would not initially increase oxygen production."
-  C: "Wrong: both factors are not limiting throughout; the limiting factor changes over the course of the experiment."
-  D: "Correct: light limits photosynthesis initially, then carbon dioxide becomes limiting once light is sufficient."
-  E: "Wrong: oxygen production changes when light and carbon dioxide are changed, so at least one of them is limiting at different stages."
+  A: "This ignores the second treatment: increasing carbon dioxide changed the plateau, so light cannot be the only limiting factor."
+  B: "This ignores the initial rise with increasing light, which shows light was limiting at lower intensities."
+  C: "This overstates the result; both factors are not limiting throughout because the limiting factor changes with conditions."
+  D: "This is correct because the plateau under low carbon dioxide and its shift under higher carbon dioxide show a transition from light limitation to carbon dioxide limitation."
+  E: "This contradicts the observed changes in oxygen production when light and carbon dioxide are varied."
 hint_ladder:
-  - "A limiting factor is the variable that prevents further increase at that moment."
-  - "Ask what variable explains the first rise, then what variable explains the plateau."
-  - "The second experiment reveals what was holding the first experiment back after light was no longer enough."
+  - "A limiting factor is the variable that prevents output from increasing further."
+  - "When increasing light stops helping, ask what other photosynthesis input may now be limiting."
+  - "The higher-carbon-dioxide treatment moving the plateau shows that carbon dioxide caused the first plateau."
 core_concepts:
   - "Limiting factors in photosynthesis"
-  - "Light reactions and oxygen production"
-  - "Carbon dioxide availability and photosynthetic rate"
+  - "Light reactions and carbon fixation dependence"
+  - "Experimental comparison across treatments"
 source_anchors:
   campbell:
-    - "Photosynthesis and limiting factors"
+    - "Photosynthesis; environmental factors affecting photosynthetic rate"
 misconception_tags:
-  - "Assuming one limiting factor must apply for the whole experiment"
-  - "Confusing correlation with the current limiting variable"
-  - "Ignoring the comparison between experimental conditions"
-reasoning_pattern: "limiting-factor inference from a perturbation and plateau pattern"
-generalization_note: "When a response curve plateaus, identify what variable was increased before the plateau and what new manipulation restores the increase; the restored response reveals the new limiting factor."
-similar_questions:
-  - question_id: 2012-Q48
-    relationship: same_reasoning
-    reason: "Both ask for a category judgment based on applying a definition across multiple options rather than recalling a single isolated fact."
+  - "Only one factor can limit a process across all conditions"
+  - "A plateau means the manipulated variable was never limiting"
+reasoning_pattern: "Compare response curves across treatments to identify when the limiting factor switches from the manipulated variable to another required input."
+generalization_note: "For rate-versus-input experiments, a plateau means some other factor has become limiting; if changing that second factor raises the plateau, it identifies the new bottleneck."
+similar_questions: []
 mastery_checklist:
-  - "I can define a limiting factor operationally from a response curve."
-  - "I can explain why a plateau means another requirement may now be limiting."
-  - "I can use a second experimental condition to infer which factor caused the first plateau."
+  - "I can define a limiting factor from a response curve."
+  - "I can explain why photosynthetic rate can plateau even as light increases."
+  - "I can use a second treatment to identify which input caused a plateau."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

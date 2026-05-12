@@ -5,42 +5,38 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key is biologically consistent: lowering pH would generally increase positive protein charge and strengthen cation-exchange binding rather than elute."
-correct_answer_explanation: "In cation exchange, the resin is negatively charged and binds proteins with net positive charge. Lowering buffer pH tends to protonate ionizable groups on the protein, making many proteins more positively charged and more tightly retained. Elution by pH is usually achieved by moving the pH so the protein loses the charge that lets it bind, often by raising pH toward or above its pI for a cation exchanger."
+  note: "Key is consistent: lowering pH would generally increase cationic protein binding rather than elute it."
+correct_answer_explanation: "Ion-exchange separation depends on matching analyte charge to an oppositely charged resin, then weakening that interaction by changing charge state or competing with salt ions. In cation exchange, the resin is negatively charged and binds positively charged proteins; lowering pH usually protonates proteins further, increasing positive charge and strengthening binding, so the keyed statement is false."
 distractor_analysis:
-  A: "Correct statement: cation exchangers bind positively charged analytes using negatively charged resin groups."
-  B: "False statement and therefore the keyed answer: lowering pH usually increases positive charge on the protein and does not favor release from a cation exchanger."
-  C: "Correct statement: a protein enriched in acidic residues is likely net negative at many working pH values, so it can bind an anion exchanger."
-  D: "Correct statement: increasing salt competes for ionic interactions, and weakly bound proteins elute before strongly charged or strongly bound proteins."
-  E: "Correct statement in the intended sense: the working pH must keep both the resin functional group and the target molecule in the charge states needed for binding."
+  A: "Correct statement: cation exchangers bind cations, so positively charged proteins interact with negatively charged stationary groups."
+  B: "False statement: lowering pH tends to make a protein more positively charged, which would strengthen rather than disrupt binding to a negative cation-exchange resin."
+  C: "Correct statement: an aspartate-rich protein is likely net negative at suitable pH and would bind a positively charged anion-exchange resin."
+  D: "Correct statement: increasing salt competes with charged proteins for resin binding; weaker or lower-net-charge proteins are displaced earlier."
+  E: "Correct statement in principle: the buffer pH must keep both the resin functional group and the target molecule in the charge states needed for binding."
 hint_ladder:
-  - "Track the sign of the resin and the sign of the protein separately."
-  - "Ask what lowering pH does to ionizable groups on a protein."
-  - "For a cation exchanger, a condition that makes the protein more positive should strengthen binding, not release it."
+  - "Ask which charge the resin has in cation exchange."
+  - "Then ask whether a lower pH makes most proteins more positive or more negative."
+  - "A bound positive protein on a negative resin will not elute if the condition makes it even more positive."
 core_concepts:
-  - "ion-exchange chromatography"
-  - "protein net charge and pI"
-  - "pH effects on protonation"
-  - "salt-gradient elution"
+  - "Ion-exchange chromatography separates molecules by net charge."
+  - "Protein net charge depends on pH relative to pI."
+  - "Salt gradients elute bound proteins by ionic competition."
 source_anchors:
   campbell:
-    - "protein structure and charge; chromatography/lab methods"
+    - "protein charge, pI, and chromatography/lab separation methods"
 misconception_tags:
-  - "thinking cation exchange resin is positively charged"
-  - "assuming lower pH always weakens protein-resin binding"
+  - "assuming any pH change promotes elution"
   - "confusing cation exchange with anion exchange"
-reasoning_pattern: "charge-state perturbation: predict how pH changes alter protein binding to an oppositely charged stationary phase"
-generalization_note: "For any ion-exchange problem, first identify what charge the resin binds, then use pH relative to pI and resin pKa to decide whether binding strengthens or weakens."
-similar_questions:
-  - question_id: 2020-Q27
-    relationship: same_skill
-    reason: "Both require choosing the intervention that changes the relevant physical or cellular mechanism rather than matching surface vocabulary."
+  - "forgetting that lower pH protonates proteins"
+reasoning_pattern: "Track the sign of each charged component and predict how changing pH alters protein charge before deciding whether binding is strengthened or weakened."
+generalization_note: "For chromatography questions, identify the resin charge, the analyte charge at the stated pH, and whether the proposed elution condition reduces attraction or adds competition."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why cation exchangers bind cations even though the resin itself is negatively charged."
-  - "I can predict whether raising or lowering pH will increase a protein's net positive charge."
-  - "I can explain why salt gradients elute weakly bound proteins before strongly bound proteins."
+  - "I can state which charge binds to cation and anion exchangers."
+  - "I can predict whether a protein is net positive or negative from pH versus pI."
+  - "I can explain why salt gradients elute weaker-binding proteins first."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q43
@@ -48,42 +44,41 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key is safe: the described interaction benefits the robber and harms the plant, so it is not amensalism."
-correct_answer_explanation: "Amensalism is an interaction in which one species is harmed while the other is essentially unaffected. Nectar robbing gives the pollinator a food benefit while reducing the plant's pollination benefit or damaging the flower, so the interaction is better classified as exploitation or parasitism-like antagonism, not amensalism."
+  note: "Key is consistent: the described interaction benefits the actor and harms the flower, so it is not amensalism."
+correct_answer_explanation: "Amensalism is an interaction in which one organism is harmed while the other is essentially unaffected. Nectar robbing benefits the pollinator while reducing the plant's reproductive payoff, so the interaction is better described as exploitation or antagonism; therefore the keyed statement is false."
 distractor_analysis:
-  A: "Correct statement: ordinary pollination visits can benefit both plant and pollinator, fitting mutualism."
-  B: "False statement and therefore the keyed answer: the robber benefits, so the interaction is not amensalism."
-  C: "Correct statement: defensive floral investment can act as enforcement by making cheating less profitable."
-  D: "Correct statement: changing floral traits can alter partner behavior, so it can be interpreted as partner manipulation."
-  E: "Correct statement in the model's logic: plant fitness is represented as a cost of defense multiplied by the remaining expected success after reduced robbing."
+  A: "Correct statement: legitimate pollination benefits both plant and pollinator, matching mutualism."
+  B: "False statement: the actor gains nectar, so the interaction is not amensalism; the misconception is treating any harm to one partner as amensalism."
+  C: "Correct statement: a defensive plant trait can reduce the payoff of cheating behavior, functioning as enforcement that favors cooperative visitation."
+  D: "Correct statement: changing floral traits can shift partner behavior, so it can be interpreted as partner manipulation."
+  E: "Correct statement: the expression combines a cost of tougher sepals with a reduction in expected damage from robbing."
 hint_ladder:
-  - "Classify the interaction by the sign of the effect on each participant."
-  - "Ask whether the nectar robber is neutral, harmed, or helped."
-  - "If one side gains and the other loses, the label cannot be amensalism."
+  - "Classify the interaction by the fitness effect on each participant."
+  - "Do not focus only on the plant; ask whether the pollinator gains, loses, or is unaffected."
+  - "If one side gains nectar and the other loses reproductive benefit, the label cannot be the one where the actor is unaffected."
 core_concepts:
-  - "mutualism"
-  - "antagonistic interactions"
-  - "coevolution and cheating in mutualisms"
-  - "ecological payoff models"
+  - "Ecological interaction classifications by fitness effect"
+  - "Mutualism, exploitation, and amensalism"
+  - "Partner choice, partner manipulation, and enforcement in cooperation"
 source_anchors:
   campbell:
-    - "community ecology; interspecific interactions and mutualism"
+    - "community ecology: species interactions and mutualism"
 misconception_tags:
-  - "calling every harmful interaction amensalism"
-  - "ignoring the fitness benefit to the cheating partner"
-  - "treating defense against cheating as unrelated to cooperation"
-reasoning_pattern: "interaction-sign classification plus model interpretation: assign plus, minus, or zero effects to each species and test each statement against that payoff structure"
-generalization_note: "When ecological interaction labels appear, translate the scenario into signs first: +/+, +/-, -/0, or 0/-. The name follows from the signs."
+  - "calling any harmful interaction amensalism"
+  - "ignoring the sign of the actor's payoff"
+  - "confusing enforcement with ordinary defense"
+reasoning_pattern: "Classify the interaction by assigning plus, minus, or zero fitness effects to both species, then eliminate labels whose payoff signs do not match."
+generalization_note: "When a question asks for an ecological interaction label, translate the story into payoff signs first; the correct label follows from the signs, not from the organisms involved."
 similar_questions:
   - question_id: 2018-Q44
-    relationship: same_concept
-    reason: "Both involve ecology statements where the correct move is to classify population or interaction behavior from the scenario rather than rely on a memorized phrase alone."
+    relationship: same_skill
+    reason: "Both require translating an ecological scenario into formal population or interaction concepts rather than relying on surface wording."
 mastery_checklist:
-  - "I can distinguish mutualism, parasitism/exploitation, commensalism, and amensalism using effect signs."
-  - "I can explain why cheating can evolve inside a mutualistic system."
-  - "I can interpret a simple fitness expression as cost terms multiplied by benefit or survival terms."
+  - "I can distinguish mutualism, parasitism/exploitation, commensalism, and amensalism by payoff signs."
+  - "I can explain why nectar robbing is not a legitimate mutualistic visit."
+  - "I can interpret a simple fitness expression as cost multiplied by benefit retention."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q27
@@ -91,42 +86,39 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key is plausible because residual soluble-antigen uptake after actin inhibition points to pinocytic uptake routes."
-correct_answer_explanation: "Macrophages can internalize soluble extracellular antigen through pinocytic pathways as well as actin-dependent uptake. If blocking actin polymerization does not eliminate ovalbumin uptake, then another uptake route must remain active. Adding a pinocytosis inhibitor targets that remaining route most directly among the choices."
+  note: "Key is plausible: residual soluble antigen uptake after actin inhibition points to pinocytotic uptake not eliminated by the actin inhibitor alone."
+correct_answer_explanation: "Macrophages can internalize soluble extracellular antigen through fluid-phase uptake pathways such as pinocytosis in addition to actin-dependent phagocytic or macropinocytic mechanisms. Because blocking actin polymerization does not fully stop ovalbumin uptake, adding a direct pinocytosis inhibitor best targets the remaining uptake route and would be expected to abolish uptake."
 distractor_analysis:
-  A: "Wrong: microtubules help intracellular transport and organization, but adding a microtubule polymerization inhibitor does not most directly block the residual antigen entry mechanism."
-  B: "Correct: residual uptake of soluble extracellular antigen is consistent with pinocytosis, so inhibiting that pathway is the best way to abolish uptake."
-  C: "Wrong: clathrin-mediated endocytosis is one route for receptor-mediated uptake, but the stem points more broadly to fluid-phase antigen uptake by macrophages."
-  D: "Wrong: V-SNAREs function in vesicle fusion after vesicles form; inhibiting them would disrupt trafficking but is not the most direct explanation for residual uptake at the plasma membrane."
-  E: "Wrong: T-SNAREs also mediate membrane fusion events, not the primary alternate internalization route implied by the result."
+  A: "Wrong because microtubules support intracellular transport and organization, but the residual uptake described is more directly explained by an endocytic fluid-phase pathway."
+  B: "Correct because pinocytosis is a major route for uptake of soluble extracellular proteins such as ovalbumin."
+  C: "Wrong because clathrin-mediated endocytosis is receptor-mediated and cargo-specific; the stem points more broadly to fluid-phase antigen uptake."
+  D: "Wrong because V-SNAREs function mainly in vesicle fusion/trafficking after vesicles form, not as the primary membrane uptake mechanism."
+  E: "Wrong because T-SNAREs are target-membrane fusion proteins, so inhibiting them does not specifically identify the remaining route of antigen internalization."
 hint_ladder:
-  - "Focus on how extracellular soluble antigen enters macrophages."
-  - "If one cytoskeletal mechanism is blocked but uptake remains, ask what uptake pathway is still available."
-  - "The best intervention should target the remaining endocytic route, not later vesicle-fusion machinery."
+  - "Focus on what kind of cargo ovalbumin is in this experiment: a soluble extracellular protein."
+  - "If actin-dependent uptake is blocked but uptake persists, look for another endocytic route rather than cytoskeletal transport."
+  - "The remaining uptake route is fluid-phase internalization of extracellular medium and dissolved antigen."
 core_concepts:
-  - "macrophage antigen uptake"
-  - "pinocytosis and endocytosis"
-  - "actin-dependent uptake"
-  - "vesicle trafficking versus vesicle formation"
+  - "Macrophage antigen uptake"
+  - "Pinocytosis and endocytosis"
+  - "Distinguishing uptake mechanisms from vesicle trafficking machinery"
 source_anchors:
   campbell:
-    - "endocytosis and immune cell antigen presentation"
+    - "endocytosis, phagocytosis, and pinocytosis"
 misconception_tags:
-  - "treating all endocytosis as actin-dependent phagocytosis"
-  - "confusing vesicle uptake with later SNARE-mediated trafficking"
-  - "assuming any cytoskeletal inhibitor should fully block antigen entry"
-reasoning_pattern: "residual-pathway inference: use incomplete inhibition to identify an alternate mechanism that must also be blocked"
-generalization_note: "When an inhibitor only partially reduces a process, infer that parallel mechanisms contribute; the next inhibitor should target the remaining route, not a downstream step unless the question asks about trafficking."
-similar_questions:
-  - question_id: 2020-Q10
-    relationship: same_reasoning
-    reason: "Both ask which intervention changes the system in the direction needed, requiring mechanism prediction rather than term recognition."
+  - "equating all antigen uptake with actin-dependent phagocytosis"
+  - "confusing vesicle fusion machinery with cargo uptake mechanisms"
+  - "assuming microtubules directly substitute for actin in endocytosis"
+reasoning_pattern: "Use the inhibitor result as a perturbation clue: if blocking one uptake mechanism leaves residual uptake, identify the alternative pathway that can internalize the same cargo."
+generalization_note: "For inhibitor-combination questions, first name the biological process that remains after the first inhibitor, then choose the intervention that targets that remaining process most directly."
+similar_questions: []
 mastery_checklist:
   - "I can distinguish phagocytosis, pinocytosis, and receptor-mediated endocytosis."
-  - "I can separate vesicle formation at the membrane from later vesicle fusion and trafficking."
-  - "I can interpret partial inhibition as evidence for more than one contributing pathway."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "I can explain why soluble antigen can enter cells by fluid-phase uptake."
+  - "I can separate vesicle formation from later vesicle fusion events."
+uncertainties:
+  - "Exact dependence of the remaining ovalbumin uptake route on actin versus pinocytosis subtype is somewhat simplified by the item."
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2018-Q38
@@ -134,42 +126,38 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is safe: most functional protein-coding genes are under purifying selection, so omega is usually below 1, not equal to 1."
-correct_answer_explanation: "Omega compares nonsynonymous substitutions to synonymous substitutions after normalizing by site type. Values above 1 suggest positive selection for amino acid change, values near 1 suggest neutral evolution, and values below 1 suggest purifying selection. Most functional genes cannot tolerate arbitrary amino acid changes, so most have omega less than 1."
+  note: "Key is consistent: most functional genes are under purifying selection, so omega is usually below 1."
+correct_answer_explanation: "The dN/dS ratio compares amino-acid-changing substitutions to silent substitutions after normalizing by available sites. Values above 1 suggest positive selection, values near 1 suggest neutral evolution, and values below 1 suggest purifying selection. Most functional genes experience constraint against amino acid changes, so most genes have omega below 1 rather than equal to 1."
 distractor_analysis:
-  A: "Correct statement: immune pressure can favor amino acid-changing substitutions in exposed pathogen proteins, producing omega above 1 at selected sites or regions."
-  B: "Correct statement in the intended neutral-mutation sense: many single-nucleotide changes at codons would alter the amino acid, so nonsynonymous possibilities are often more numerous before selection acts."
-  C: "Correct statement: a nonexpressed duplicate can lose functional constraint and drift closer to neutral evolution, giving omega near 1."
-  D: "Not correct and therefore the keyed answer: most functional genes are constrained by purifying selection, so omega is generally below 1."
-  E: "Correct statement: a conserved essential gene should reject many amino acid-changing substitutions, producing omega below 1."
+  A: "Correct statement: immune pressure can favor amino acid changes in viral proteins, producing elevated nonsynonymous substitution rates."
+  B: "Correct statement: at the level of possible single-nucleotide changes, many codon changes are nonsynonymous; dN/dS corrects by counting per site."
+  C: "Correct statement: an unexpressed nonfunctional paralog can evolve neutrally, making nonsynonymous and synonymous changes fix at similar normalized rates."
+  D: "False statement: most genes are constrained by protein function, so purifying selection usually makes nonsynonymous changes less likely to persist."
+  E: "Correct statement: a conserved housekeeping gene is under strong purifying selection against amino acid changes."
 hint_ladder:
-  - "Remember what nonsynonymous changes do to proteins."
-  - "Ask what selection usually does to random amino acid changes in functional genes."
-  - "Omega near 1 is the neutral benchmark; most working proteins are not evolving neutrally across their whole sequence."
+  - "Recall what omega compares: amino-acid-changing substitutions versus silent substitutions."
+  - "Ask what selection does to amino acid changes in a functional protein."
+  - "Neutral sequences approach 1, but functional constrained genes usually fall below that value."
 core_concepts:
   - "dN/dS ratio"
-  - "purifying selection"
-  - "positive selection"
-  - "neutral evolution"
+  - "Purifying selection, neutral evolution, and positive selection"
+  - "Protein-coding sequence constraint"
 source_anchors:
   campbell:
-    - "molecular evolution; natural selection at the DNA sequence level"
+    - "molecular evolution and selection on protein-coding genes"
 misconception_tags:
-  - "thinking omega equals 1 is the default for functional genes"
-  - "confusing mutation opportunity with fixed substitutions"
-  - "assuming all viral genes have uniformly elevated omega"
-reasoning_pattern: "benchmark comparison: map omega greater than, equal to, or less than 1 onto positive, neutral, or purifying selection"
-generalization_note: "For dN/dS questions, first identify whether amino acid changes are favored, tolerated, or removed. Then compare omega to the neutral value of 1."
-similar_questions:
-  - question_id: 2020-Q43
-    relationship: same_skill
-    reason: "Both require matching a biological scenario to the correct conceptual category and rejecting a statement with the wrong label."
+  - "thinking neutral evolution is the default for most functional genes"
+  - "confusing mutation occurrence with fixation under selection"
+  - "forgetting that dN/dS is normalized per site"
+reasoning_pattern: "Map each omega value to an evolutionary regime, then test whether the described gene should be under positive selection, neutral drift, or purifying constraint."
+generalization_note: "For dN/dS items, translate the biological scenario into expected selection on amino acid changes: favored gives above 1, neutral gives about 1, and constrained gives below 1."
+similar_questions: []
 mastery_checklist:
-  - "I can state what omega above 1, equal to 1, and below 1 imply."
-  - "I can explain why housekeeping genes tend to show purifying selection."
-  - "I can distinguish mutation occurrence from substitution fixation."
+  - "I can define dN, dS, and omega."
+  - "I can match omega greater than, equal to, or less than 1 to selection type."
+  - "I can explain why most functional proteins show purifying selection."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2018-Q44
@@ -177,39 +165,39 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is safe: doubling each hour is exponential growth, which is not a straight line on a linear population-time plot."
-correct_answer_explanation: "During the first 24 hours, the yeast population doubles at regular time intervals, so its absolute increase per hour gets larger as the population gets larger. On a linear-scale population graph, that produces an increasing slope, not a constant slope. Constant slope would describe linear growth, not exponential growth."
+  note: "Key is consistent: doubling each hour gives an increasing linear-scale slope, not a constant one."
+correct_answer_explanation: "Exponential growth means the population increases by a constant multiplicative factor per unit time, so on a linear population-versus-time graph the absolute increase per hour gets larger as the population grows. The first day therefore would not have a constant slope on a linear scale; the statement describing a constant initial slope is false."
 distractor_analysis:
-  A: "Correct statement: waste products such as ethanol can accumulate in a closed culture and inhibit further growth."
-  B: "Correct statement: repeated doubling over equal time intervals is exponential growth."
-  C: "Correct statement: a stable population size over the later interval means births and deaths approximately balance, giving near-zero net growth."
-  D: "Correct statement: crowding, resource depletion, and waste accumulation are density-dependent factors that can produce a plateau."
-  E: "Not true and therefore the keyed answer: exponential growth has increasing slope on a linear graph; the slope is not constant during the doubling phase."
+  A: "Correct statement: in a closed yeast culture, waste products such as ethanol can accumulate and inhibit growth."
+  B: "Correct statement: hourly doubling is exponential growth because the population changes by a constant factor over equal time intervals."
+  C: "Correct statement: a steady population size indicates births plus growth are balanced by deaths or limits, giving approximately zero net population growth."
+  D: "Correct statement: crowding, resource depletion, and waste buildup intensify with population density, matching density-dependent regulation."
+  E: "False statement: exponential growth has an increasing slope on a linear graph; the error is confusing constant doubling time with constant absolute increase."
 hint_ladder:
-  - "Translate 'doubling every hour' into the shape of a population curve."
-  - "Ask whether the same number of cells is added each hour, or the same fraction."
-  - "On a linear y-axis, exponential growth curves upward because the absolute increase grows over time."
+  - "Distinguish constant percent increase from constant absolute increase."
+  - "Imagine values doubling: 1, 2, 4, 8. Are the added amounts equal each hour?"
+  - "On a linear graph, exponential growth curves upward because each interval adds more individuals than the last."
 core_concepts:
-  - "exponential growth"
-  - "logistic growth"
-  - "density-dependent regulation"
-  - "zero population growth"
+  - "Exponential growth"
+  - "Logistic growth and carrying capacity"
+  - "Density-dependent population regulation"
+  - "Interpreting slope on linear population graphs"
 source_anchors:
   campbell:
-    - "population ecology; exponential and logistic growth"
+    - "population ecology: exponential and logistic growth"
 misconception_tags:
-  - "confusing constant doubling time with constant linear slope"
-  - "thinking a plateau means no cells are born or die"
-  - "missing density-dependent effects in closed cultures"
-reasoning_pattern: "graph-shape translation: convert verbal growth-rate information into slope behavior on a linear population-time plot"
-generalization_note: "Whenever a population grows by a constant percentage or doubling interval, expect exponential curvature on a linear graph; constant slope only occurs when a constant number is added per time."
+  - "confusing constant doubling time with constant slope"
+  - "thinking a plateau means no individual births or deaths occur"
+  - "overlooking density-dependent limits in closed cultures"
+reasoning_pattern: "Convert the verbal growth description into graph behavior by distinguishing multiplicative change from additive change on a linear scale."
+generalization_note: "When a population doubles at regular intervals, expect a J-shaped curve on linear axes and a straight line only on a logarithmic scale."
 similar_questions:
   - question_id: 2020-Q43
-    relationship: same_concept
-    reason: "Both ecology questions test whether a verbal biological scenario is translated into the correct formal category or model behavior."
+    relationship: same_skill
+    reason: "Both ask the student to translate an ecology scenario into the correct formal concept instead of trusting intuitive wording."
 mastery_checklist:
-  - "I can distinguish constant absolute growth from constant proportional growth."
-  - "I can explain why exponential growth curves upward on a linear-scale graph."
-  - "I can identify density-dependent causes of slowing and plateauing in a closed culture."
+  - "I can tell exponential growth from linear growth."
+  - "I can explain why a linear-scale exponential graph has increasing slope."
+  - "I can identify density-dependent causes of a population plateau in a closed culture."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

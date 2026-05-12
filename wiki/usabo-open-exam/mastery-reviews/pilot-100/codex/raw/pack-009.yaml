@@ -5,41 +5,36 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is biologically reasonable, though the item is broad and conceptual rather than pathway-specific."
-correct_answer_explanation: "A growth-promoting signaling pathway that contributes to cancer is often targeted by blocking key pathway interactions, preventing the signal from being passed through the cascade."
+  note: "Key is biologically reasonable; broad wording makes this a general signal-transduction item."
+correct_answer_explanation: "Cancer therapeutics aimed at an overactive signaling pathway commonly try to block pathway-specific molecular interactions, such as ligand-receptor binding or downstream protein-protein contacts. Because abnormal Hedgehog signaling contributes to tumor behavior, disrupting interactions among pathway proteins is the option most directly tied to selectively reducing pathway activity."
 distractor_analysis:
-  A: "Correct. Disrupting interactions among pathway components can reduce inappropriate pathway activation."
-  B: "Wrong. Irreversibly binding regulated genes would be nonspecific, potentially damaging, and not the normal therapeutic logic for modulating a signaling pathway."
-  C: "Wrong. Mimicking the ligand would tend to activate the pathway, which is the opposite of what is wanted for an overactive tumor-promoting pathway."
-  D: "Wrong. Increasing receptor production would often increase sensitivity to the signal rather than inhibit signaling."
-  E: "Wrong. Blocking ribosomes would broadly inhibit protein synthesis in many cells, not specifically target this pathway."
+  A: "Correct; blocking specific interactions in the pathway can reduce signal transmission without globally damaging all cellular processes."
+  B: "Wrong; irreversible binding to regulated genes would be nonspecific, potentially mutagenic, and downstream of the signaling logic rather than a clean pathway target."
+  C: "Wrong; mimicking the signal would tend to activate the pathway, which is the opposite of treating tumors driven by excess pathway activity."
+  D: "Wrong; increasing receptor production could increase pathway responsiveness rather than inhibit abnormal signaling."
+  E: "Wrong; blocking ribosomes would broadly suppress protein synthesis in many cells, not specifically target the Hedgehog pathway."
 hint_ladder:
-  - "Think about where a signal transduction pathway can be interrupted."
-  - "For a cancer-associated pathway, ask whether the proposed treatment turns signaling down or up."
-  - "The best target blocks pathway transmission without globally shutting down all gene expression or protein synthesis."
+  - "Ask whether the therapy should increase or decrease signaling through an abnormal pathway."
+  - "The best target is usually a pathway-specific step, not a global cellular process."
+  - "Look for the choice that interferes with communication among signaling components before transcriptional effects occur."
 core_concepts:
-  - "signal transduction pathways"
-  - "therapeutic inhibition of overactive signaling"
-  - "protein-protein interactions in signaling cascades"
+  - "signal transduction pathways use specific molecular interactions"
+  - "targeted therapeutics often inhibit pathway-specific proteins"
+  - "oncogenic pathway activation can be treated by blocking signal propagation"
 source_anchors:
   campbell:
     - "cell communication and signal transduction"
 misconception_tags:
-  - "assuming any pathway component is equally safe to target"
-  - "confusing pathway inhibition with pathway activation"
-  - "treating global protein synthesis blockade as pathway-specific therapy"
-reasoning_pattern: "mechanism perturbation: choose the intervention that would reduce an overactive signaling cascade"
-generalization_note: "For disease questions involving excessive signaling, classify each intervention as pathway-activating, pathway-inhibiting, or nonspecific; the best answer usually selectively reduces the abnormal signal."
-similar_questions:
-  - question_id: 2018-Q14
-    relationship: same_reasoning
-    reason: "Both require predicting whether a molecular intervention affects the relevant regulatory pathway directly or through an unrelated nonspecific process."
+  - "assuming any disruption of cellular activity is an appropriate cancer therapy"
+  - "confusing pathway activation with therapeutic inhibition"
+reasoning_pattern: "Use perturbation prediction to choose the intervention that would specifically reduce transmission through an abnormally active signaling pathway."
+generalization_note: "When a disease is caused by excessive pathway activity, look for interventions that block pathway-specific activation steps rather than choices that activate the pathway or shut down essential cell-wide machinery."
+similar_questions: []
 mastery_checklist:
-  - "I can identify whether a proposed drug target would activate or inhibit a signaling pathway."
-  - "I can distinguish pathway-specific inhibition from broad cellular toxicity."
-  - "I can explain why increasing ligand or receptor activity can worsen overactive signaling."
+  - "I can distinguish pathway-specific inhibition from nonspecific cellular toxicity."
+  - "I can predict whether a proposed treatment would increase or decrease signaling output."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2022-Q37
@@ -47,42 +42,38 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key matches the linked-gene F2 data; sampling noise makes 0.12 the closest option."
-correct_answer_explanation: "The high-frequency phenotypes are the parental combinations, and the two low-frequency classes are recombinant combinations. In an F1 self-cross, the observed class counts are consistent with a recombination fraction near 0.12, with the double-recessive parental class also giving about the same estimate."
+  note: "Key is consistent with estimating recombination from the double-recessive F2 class in a linked cis-phase cross."
+correct_answer_explanation: "For two linked loci in coupling phase, the F1 produces the two parental gametes at frequency (1-r)/2 each and recombinant gametes at r/2 each. The double-recessive F2 phenotype comes from two recessive parental gametes, so its frequency is ((1-r)/2)^2. Setting this near 0.19 gives (1-r)/2 about 0.436, so r is about 0.13, closest to 0.12."
 distractor_analysis:
-  A: "Wrong. This is close to using only one recombinant class and forgetting that reciprocal recombinant classes both count."
-  B: "Correct. The two rare recombinant classes together, and the full F2 linkage model, point to a recombination frequency around 0.11-0.13."
-  C: "Wrong. This overestimates the recombination rate relative to the rare recombinant classes and the double-recessive parental class."
-  D: "Wrong. This would predict substantially more recombinant offspring than observed."
-  E: "Wrong. This would make linkage much weaker than the data show; the parental classes would not be so enriched."
+  A: "Wrong; this is too low and would predict too many double-recessive offspring because parental gametes would be even more frequent."
+  B: "Correct; it is closest to the recombination estimate obtained from the linked-locus F2 double-recessive frequency."
+  C: "Wrong; this overestimates recombination, likely from treating only some rare recombinant phenotypes as a direct recombination fraction without accounting for F2 genotype combinations."
+  D: "Wrong; this is too high and would make the parental double-recessive class less common than observed."
+  E: "Wrong; this greatly overestimates recombination and approaches a much weaker linkage than the data show."
 hint_ladder:
-  - "First identify which phenotype combinations came from the original parental chromosomes."
-  - "The rare reciprocal classes are the recombinant types."
-  - "Use both recombinant classes, then choose the closest recombination fraction rather than treating one rare class alone as the whole answer."
+  - "The F2 phenotype counts are not gamete counts directly."
+  - "Use the double-recessive class because its genotype reveals both gametes."
+  - "Solve the double-recessive frequency as the square of the recessive parental gamete frequency, then convert that gamete frequency into r."
 core_concepts:
-  - "linked genes"
-  - "recombination frequency"
-  - "parental versus recombinant phenotypes"
-  - "F1 coupling-phase self-cross"
+  - "linked genes and recombination frequency"
+  - "coupling-phase heterozygotes"
+  - "inferring gamete frequencies from F2 phenotypes"
 source_anchors:
   campbell:
-    - "linkage and genetic mapping"
+    - "linked genes, recombination, and genetic mapping"
 misconception_tags:
-  - "counting only one recombinant class"
-  - "treating linked genes as independently assorting"
-  - "confusing phenotype ratios from an F2 with gamete frequencies without checking linkage"
-reasoning_pattern: "linkage inference from offspring counts: identify parental and recombinant classes, then estimate recombination frequency"
-generalization_note: "In linked-gene crosses, the most common classes usually identify parental chromosome arrangements, while rare reciprocal classes identify crossovers; always combine reciprocal recombinant information."
-similar_questions:
-  - question_id: 2018-Q13
-    relationship: same_skill
-    reason: "Both require inferring genetic mechanism from phenotype consequences rather than memorizing a named fact."
+  - "treating recombinant F2 phenotypes as direct gamete frequencies"
+  - "forgetting that self-cross offspring receive two gametes"
+  - "assuming a dihybrid F2 ratio when loci are linked"
+reasoning_pattern: "Infer the hidden gamete recombination frequency by using the diagnostic double-recessive F2 class and solving backward from phenotype frequency to gamete frequency."
+generalization_note: "For linked-gene self-crosses, avoid counting phenotypes as gametes; identify a phenotype with an unambiguous genotype and use probability rules to work back to the recombinant gamete frequency."
+similar_questions: []
 mastery_checklist:
-  - "I can identify parental and recombinant phenotype classes from offspring counts."
-  - "I can explain why reciprocal recombinant classes should both be included."
-  - "I can tell when linked genes deviate from a 9:3:3:1 independent assortment pattern."
+  - "I can identify parental and recombinant gametes from the original true-breeding cross."
+  - "I can explain why the double-recessive F2 class equals a squared gamete frequency."
+  - "I can convert between recombination fraction and parental gamete frequency."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2018-Q13
@@ -90,42 +81,41 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is safe; the NOT cue depends on separating regulatory expression changes from loss of gene function."
-correct_answer_explanation: "The described evolutionary difference is mainly regulatory: modern corn has higher expression of a gene whose product suppresses branching, while the gene is still needed for ear development. Deleting the gene would remove its function, causing increased branching but also disrupting ear development, so it would not simply recreate the ancestral plant’s form and productivity."
+  note: "Key is consistent with the distinction between regulatory expression change and loss of required protein function."
+correct_answer_explanation: "The stem separates regulatory change from coding-sequence function: high tb1 expression suppresses branching, while tb1 function is also required for ear development. Deleting the gene would remove tb1 function, so the plant might show increased branching but would not retain normal ear production; therefore the statement claiming a teosinte-like plant in both shape and production is not true."
 distractor_analysis:
-  A: "Wrong as the NOT answer. The coding sequence from the ancestral plant should still make a functional protein, so ear production would be expected."
-  B: "Wrong as the NOT answer. A synonymous change usually preserves the amino acid sequence, so it should not eliminate the protein function needed for ears."
-  C: "Correct. Complete deletion removes gene function, whereas the ancestral condition described involves lower expression of a functional gene."
-  D: "Wrong as the NOT answer. An early stop codon would likely be a loss-of-function mutation, reducing branch suppression and increasing branching."
-  E: "Wrong as the NOT answer. A missense change that destroys protein function is a standard loss-of-function case."
+  A: "Wrong as the NOT choice; teosinte has functional tb1 because it produces ears, so substituting its coding sequence should still allow ear development."
+  B: "Wrong as the NOT choice; a synonymous substitution usually leaves the amino acid sequence unchanged, so tb1 protein function and ear production would likely remain."
+  C: "Correct; deletion removes tb1 function, and the prompt states tb1 is required for ear development, so the plant would not simply resemble teosinte in both architecture and production."
+  D: "Wrong as the NOT choice; an early nonsense mutation would likely eliminate tb1 function, reducing branch inhibition and increasing branching."
+  E: "Wrong as the NOT choice; a missense mutation that makes the protein nonfunctional is a standard loss-of-function allele."
 hint_ladder:
-  - "Separate a change in expression level from a change in the protein’s function."
-  - "Ask which options preserve a functional protein and which remove it."
-  - "The false statement treats low expression of a working gene as equivalent to deleting the gene entirely."
+  - "Separate changes in gene regulation from changes in protein function."
+  - "Low expression and complete deletion do not have identical consequences if the gene has an essential role."
+  - "Find the statement that forgets tb1 is needed for ear development, not just branch suppression."
 core_concepts:
-  - "regulatory mutations"
-  - "gene expression level"
-  - "loss-of-function mutations"
-  - "plant developmental genetics"
+  - "regulatory mutations versus coding mutations"
+  - "loss-of-function alleles"
+  - "pleiotropic gene function in plant development"
 source_anchors:
   campbell:
-    - "gene expression and regulation in development"
+    - "gene regulation and evolutionary developmental biology"
 misconception_tags:
-  - "equating regulatory change with coding-sequence loss"
-  - "assuming ancestral phenotype means gene deletion"
-  - "forgetting pleiotropic effects of developmental genes"
-reasoning_pattern: "mechanism perturbation with a NOT cue: distinguish regulatory-expression effects from complete loss of gene product"
-generalization_note: "When a trait difference is caused by altered regulation, do not assume the protein itself is defective; predict separately what happens to expression, protein function, and each phenotype the gene controls."
+  - "equating low expression with complete gene deletion"
+  - "ignoring pleiotropy when predicting mutant phenotypes"
+  - "assuming synonymous mutations usually change protein function"
+reasoning_pattern: "Use counterexample reasoning by tracking each proposed mutation through both stated functions of the gene: branch inhibition and ear development."
+generalization_note: "When a stem gives one gene multiple roles, test every answer against all roles; an option can be wrong if it matches one phenotype but violates another required function."
 similar_questions:
   - question_id: 2018-Q14
-    relationship: same_concept
-    reason: "Both center on how gene regulation changes downstream expression or phenotype, and both require distinguishing direct regulatory effects from other molecular effects."
+    relationship: same_reasoning
+    reason: "Both require distinguishing regulatory effects on expression from downstream effects on protein function or abundance."
 mastery_checklist:
-  - "I can explain why a regulatory mutation can change phenotype without changing protein sequence."
-  - "I can distinguish synonymous, missense, nonsense, and deletion effects."
-  - "I can track multiple phenotypic roles of one gene."
+  - "I can explain why a regulatory mutation can change expression without changing protein sequence."
+  - "I can distinguish reduced expression from complete loss of gene function."
+  - "I can evaluate mutant phenotypes across multiple stated gene roles."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2021-Q31
@@ -133,42 +123,38 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is safe; the EXCEPT answer points to direct fitness rather than kin-selected indirect fitness."
-correct_answer_explanation: "Kin selection explains helping behavior when individuals increase the reproductive success of relatives, thereby gaining indirect fitness. If helpers are able to add their own offspring to the nest, that supports a direct reproductive benefit instead of the kin-selection hypothesis."
+  note: "Key is consistent with distinguishing indirect fitness from direct reproductive benefit."
+correct_answer_explanation: "Kin selection favors behavior that increases inclusive fitness by helping genetic relatives reproduce, especially when helpers are related to the offspring and improve their survival. If helpers gain the ability to place their own eggs in the helped nest, the benefit is direct reproduction rather than kin-selected indirect fitness, so that observation would not support the kin-selection hypothesis."
 distractor_analysis:
-  A: "Wrong as the EXCEPT answer. Monogamy increases relatedness among nestmates, making indirect fitness benefits more plausible."
-  B: "Wrong as the EXCEPT answer. If helpers improve offspring survival, helping can increase relatives’ reproductive success."
-  C: "Wrong as the EXCEPT answer. Kin recognition would allow helpers to preferentially aid relatives."
-  D: "Correct. Producing their own offspring in the helped nest is a direct fitness benefit, not evidence that helping evolved primarily through kin selection."
-  E: "Wrong as the EXCEPT answer. If failed breeders are unlikely to reproduce later, indirect fitness through relatives becomes a more plausible route for fitness gain."
+  A: "Wrong as the EXCEPT choice; monogamy tends to increase relatedness among siblings, making helping relatives more favorable under kin selection."
+  B: "Wrong as the EXCEPT choice; increased offspring survival shows that helping can provide a real fitness benefit to the recipients."
+  C: "Wrong as the EXCEPT choice; kin recognition would let birds preferentially help relatives, a key requirement for kin-selected helping."
+  D: "Correct; laying their own eggs gives helpers direct fitness, so the behavior need not be explained by helping relatives reproduce."
+  E: "Wrong as the EXCEPT choice; if failed breeders rarely gain future direct reproduction, indirect fitness through helping relatives becomes a more plausible evolutionary route."
 hint_ladder:
-  - "Recall the difference between direct fitness and indirect fitness."
-  - "Kin selection requires benefits to relatives, especially when helpers are genetically related to the offspring they help."
-  - "The exception is the observation that gives helpers their own reproduction rather than fitness through relatives."
+  - "Kin selection is about indirect fitness, not just any benefit from cooperation."
+  - "Ask whether the helper is increasing relatives' reproduction or its own reproduction."
+  - "The unsupported observation is the one that turns helping into a direct breeding opportunity."
 core_concepts:
-  - "kin selection"
-  - "inclusive fitness"
+  - "kin selection and inclusive fitness"
   - "direct versus indirect fitness"
-  - "cooperative breeding"
+  - "Hamiltonian logic for altruistic behavior"
 source_anchors:
   campbell:
-    - "animal behavior and inclusive fitness"
+    - "animal behavior, kin selection, and inclusive fitness"
 misconception_tags:
-  - "thinking all helping behavior is automatically kin selection"
-  - "confusing direct reproductive benefit with indirect fitness"
-  - "ignoring relatedness in cooperative behavior"
-reasoning_pattern: "hypothesis support with EXCEPT cue: identify which observation supports an alternative direct-fitness explanation"
-generalization_note: "For social behavior questions, sort evidence into direct fitness, indirect fitness through relatives, and ecological constraints; kin selection is supported specifically by relatedness plus improved relative reproductive success."
-similar_questions:
-  - question_id: 2022-Q37
-    relationship: same_skill
-    reason: "Both depend on tracking genetic relatedness or inheritance consequences rather than relying on the surface story."
+  - "treating all cooperative behavior as kin selection"
+  - "confusing direct reproductive success with indirect fitness"
+  - "forgetting that relatedness matters for altruistic helping"
+reasoning_pattern: "Use hypothesis-support elimination by checking which observation specifically supports indirect fitness through relatives rather than an alternative direct-fitness explanation."
+generalization_note: "For behavior-evolution questions, classify each observation as supporting direct fitness, indirect fitness, reciprocity, or ecological constraint before deciding whether it supports kin selection."
+similar_questions: []
 mastery_checklist:
   - "I can define inclusive fitness as direct plus indirect fitness."
-  - "I can identify evidence that helpers are aiding relatives."
-  - "I can spot when a behavior is better explained by direct reproduction."
+  - "I can identify evidence for kin recognition and relatedness."
+  - "I can distinguish altruistic helping from direct reproductive parasitism."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2018-Q14
@@ -176,40 +162,38 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is safe; the microarray readout is mRNA abundance, not protein abundance."
-correct_answer_explanation: "The assay reports relative transcript levels. Most options explain why transcripts from the affected genes would decrease when gene X is deleted. The proteasome-related option instead concerns degradation of protein products, which would not directly explain lower mRNA signal in the assay."
+  note: "Key is consistent with microarray data measuring RNA abundance rather than protein degradation."
+correct_answer_explanation: "An RNA microarray measures relative mRNA abundance. Reduced mRNA levels for several genes in the mutant are directly consistent with gene X normally promoting transcription or stabilizing those mRNAs. A mechanism in which gene X affects degradation of the encoded proteins would change protein abundance, not directly explain lower RNA signal, so that option is not directly consistent with the data."
 distractor_analysis:
-  A: "Wrong as the NOT answer. A transcription factor binding near target genes could directly activate their transcription, so deleting it could lower transcript levels."
-  B: "Wrong as the NOT answer. Enhancer binding can regulate transcription over long genomic distances, so loss of that activator could reduce transcript levels."
-  C: "Correct. Regulating protein degradation affects protein abundance directly, not the mRNA levels measured by the microarray."
-  D: "Wrong as the NOT answer. Binding untranslated regions can regulate mRNA stability, so loss of stabilizing regulation could reduce transcript abundance."
-  E: "Wrong as the NOT answer. Inhibiting a transcriptional repressor would indirectly increase transcription; deleting that inhibitor could reduce expression."
+  A: "Wrong as the NOT choice; a transcription factor that activates the relevant promoters could explain reduced mRNA when gene X is deleted."
+  B: "Wrong as the NOT choice; enhancer binding can activate transcription over long genomic distances, so losing gene X could lower mRNA levels."
+  C: "Correct; inhibiting protein degradation affects protein stability, while the assay reports RNA abundance."
+  D: "Wrong as the NOT choice; binding untranslated regions to stabilize mRNAs could directly affect microarray signal."
+  E: "Wrong as the NOT choice; inhibiting a transcriptional repressor would normally increase transcription, so deleting gene X could allow repression and reduce mRNA levels."
 hint_ladder:
-  - "Ask what the assay measures before judging the mechanisms."
-  - "Mechanisms that affect transcription or mRNA stability can change the measured signal."
-  - "The inconsistent option acts after translation, on proteins rather than transcripts."
+  - "Focus on what molecule the assay measures."
+  - "Reduced RNA signal can come from less transcription or less mRNA stability."
+  - "The inconsistent mechanism acts after translation on protein abundance rather than on RNA abundance."
 core_concepts:
-  - "microarray measurement of mRNA abundance"
-  - "transcriptional regulation"
-  - "enhancers and promoters"
-  - "mRNA stability"
-  - "protein degradation by proteasomes"
+  - "RNA microarray measurement of mRNA abundance"
+  - "transcriptional activation and repression"
+  - "mRNA stability versus protein stability"
 source_anchors:
   campbell:
-    - "gene expression regulation and functional genomics"
+    - "gene expression regulation and genomic methods"
 misconception_tags:
   - "confusing mRNA abundance with protein abundance"
-  - "assuming all downstream gene-product effects appear on a transcript assay"
-  - "missing indirect activation through inhibition of a repressor"
-reasoning_pattern: "experimental readout matching: compare each proposed mechanism to what the assay directly measures"
-generalization_note: "Always identify the biological molecule measured by an experiment; explanations must change that measured molecule directly or through a clear upstream route."
+  - "assuming all gene-product effects are visible in an RNA assay"
+  - "missing that enhancers can act at long distance"
+reasoning_pattern: "Match each proposed mechanism to the measured molecular level and eliminate the mechanism that changes protein degradation rather than RNA abundance."
+generalization_note: "For molecular-method questions, first identify the assay output, then accept only mechanisms that can directly change that measured output."
 similar_questions:
   - question_id: 2018-Q13
-    relationship: same_concept
-    reason: "Both require linking gene regulation mechanisms to downstream phenotype or expression changes while avoiding overinterpretation of protein-level effects."
+    relationship: same_reasoning
+    reason: "Both require separating effects on gene expression from effects on protein coding sequence or protein function."
 mastery_checklist:
-  - "I can state what a microarray measures."
-  - "I can separate transcriptional, post-transcriptional, translational, and post-translational regulation."
-  - "I can decide whether a proposed mechanism is directly consistent with an assay readout."
+  - "I can state that microarrays report RNA levels, not protein levels."
+  - "I can distinguish transcriptional regulation from post-translational regulation."
+  - "I can evaluate whether a proposed mechanism acts at the same molecular level as the data."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

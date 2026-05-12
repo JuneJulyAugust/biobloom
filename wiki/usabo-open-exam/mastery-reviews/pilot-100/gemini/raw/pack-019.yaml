@@ -3,36 +3,37 @@ model_name: gemini
 question_id: 2010-Q35
 student_use: calibration_only
 answer_check:
-  selected_answer: B
-  agrees_with_key: true
-  note: "The question asks to 'Select ALL... not correct'. Option B is definitely incorrect. However, option E is also incorrect (calcitonin is secreted by the thyroid gland, not the parathyroid gland, and PTH from the parathyroid increases blood calcium by stimulating osteoclasts). The single answer key 'B' is flawed given the 'Select ALL' prompt and multiple wrong statements."
-correct_answer_explanation: "Option B is an incorrect association because oxytocin is produced by the hypothalamus and released by the posterior pituitary, but it stimulates uterine contractions and milk ejection. Follicular growth in the ovary is stimulated by FSH from the anterior pituitary."
+  selected_answer: B, E
+  agrees_with_key: false
+  note: "The official key only lists B, but the question asks to 'Select ALL' and option E is also an incorrect association (calcitonin is from the thyroid, not parathyroid)."
+correct_answer_explanation: "The posterior pituitary releases oxytocin, but oxytocin acts on the uterus and mammary glands, not the ovary. Ovary and follicular growth are stimulated by follicle-stimulating hormone (FSH) from the anterior pituitary. Therefore, association B is incorrect."
 distractor_analysis:
-  A: "This is a correct association; the pineal gland secretes melatonin to regulate biological rhythms."
-  B: "This is the keyed answer. It is incorrect because oxytocin is involved in labor and lactation, not follicular growth."
-  C: "This is a generally correct association; the adrenal cortex secretes cortisol in response to stress, which increases blood pressure and blood sugar while suppressing the immune system."
-  D: "This is a correct association; alpha cells of the pancreas secrete glucagon to increase blood glucose levels."
-  E: "This association is actually incorrect (calcitonin is secreted by the thyroid, not the parathyroid), making it a second valid answer to the question."
+  A: "This is a correct association; the pineal gland secretes melatonin which regulates biological rhythms and sleep-wake cycles."
+  B: "This is an incorrect association (and the keyed answer); oxytocin is released by the posterior pituitary but does not stimulate follicular growth, which is the role of anterior pituitary gonadotropins."
+  C: "This is a correct association; the adrenal cortex secretes cortisol, a glucocorticoid that manages long-term stress, increases blood glucose, and suppresses the immune response."
+  D: "This is a correct association; the pancreas (alpha cells) secretes glucagon, which raises blood glucose levels."
+  E: "This is an incorrect association (though not keyed); the parathyroid gland secretes parathyroid hormone (PTH) to raise blood calcium. Calcitonin is secreted by the thyroid gland to lower blood calcium."
 hint_ladder:
-  - "Review the hormones of the posterior and anterior pituitary."
-  - "Which hormone stimulates follicular growth in the ovaries?"
-  - "Oxytocin is known for its role in labor and lactation, not ovarian cycle regulation."
+  - "Identify the source and target of each hormone listed."
+  - "Recall which pituitary lobe controls the gonads versus which one stores hypothalamic hormones."
+  - "Where is oxytocin produced and released, and what is its primary target tissue?"
 core_concepts:
-  - "Endocrine system glands and hormones"
-  - "Hypothalamic-pituitary axis"
+  - "Endocrine gland and hormone pairings"
+  - "Anterior vs. posterior pituitary functions"
 source_anchors:
   campbell:
     - "Chapter 45: Hormones and the Endocrine System"
 misconception_tags:
-  - "anterior_vs_posterior_pituitary_hormones"
-reasoning_pattern: "negation_trap"
-generalization_note: "Always double-check both the source gland and the specific target/effect of a hormone. The posterior pituitary only releases ADH and oxytocin."
+  - "confusing anterior and posterior pituitary hormones"
+  - "confusing thyroid and parathyroid hormones"
+reasoning_pattern: "Recall endocrine gland, hormone, and target organ associations to identify false pairings by counterexample."
+generalization_note: "Questions asking for incorrect associations require verifying each component of a multi-part chain (Gland -> Hormone -> Target/Action) independently."
 similar_questions: []
 mastery_checklist:
-  - "I can list the two hormones of the posterior pituitary and their functions."
-  - "I know which gland secretes calcitonin versus parathyroid hormone."
+  - "I can list the hormones released by the posterior pituitary and their targets."
+  - "I can distinguish the origin and function of calcitonin versus parathyroid hormone."
 uncertainties:
-  - "The key only lists B, but E is also factually incorrect. The 'Select ALL' phrasing suggests there might have been a multi-answer intent that was lost in the key."
+  - "The question asks to 'Select ALL... that are not correct' but the official key only provides B, missing the fact that E is also factually incorrect."
 recommended_mastery_status: calibration_only
 ---
 model_name: gemini
@@ -41,35 +42,36 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard 2D electrophoresis logic: separate by pI if MW is identical."
-correct_answer_explanation: "Because both proteins have the same molecular weight (~50kDa), SDS-PAGE (which separates primarily by mass) cannot distinguish them. By focusing the sample isoelectrically on a pH gradient (Isoelectric Focusing), you separate the proteins based on their intrinsic net charge (isoelectric point, or pI), allowing the two distinct proteins to form separate bands."
+  note: "Clean question evaluating protein separation principles."
+correct_answer_explanation: "Because both proteins have a similar molecular weight (~50 kDa), they cannot be resolved by SDS-PAGE, which separates purely by mass. Isoelectric focusing separates proteins based on their isoelectric point (pI), which depends on their specific amino acid composition and will likely differ even if their masses are identical."
 distractor_analysis:
-  A: "Lowering acrylamide concentration improves the resolution of higher-molecular-weight proteins, but will not separate two proteins that have the exact same mass."
-  B: "Using a non-ionic detergent would result in Native PAGE, where separation is based on both folded shape and intrinsic charge, but it is less precise for analytical separation of identically sized proteins than IEF."
-  C: "This is the correct answer. Isoelectric focusing separates proteins by their isoelectric point rather than mass."
-  D: "Removing reducing agents would only help if the proteins had different masses in their native, disulfide-bonded states (e.g., one is a dimer, the other a monomer), but this is not guaranteed by the stem."
-  E: "Switching the anode and cathode would just cause the negatively charged, SDS-coated proteins to migrate out of the top of the gel into the buffer."
+  A: "Lowering acrylamide concentration increases the pore size of the gel to better resolve large proteins, but two proteins of the exact same mass will still co-migrate regardless of pore size."
+  B: "Using a non-ionic detergent would prevent proteins from having a uniform negative charge-to-mass ratio, causing them to separate unpredictably by shape and intrinsic charge rather than resolving cleanly."
+  C: "Isoelectric focusing separates proteins orthogonally by their intrinsic charge (pI) along a pH gradient, allowing differentiation of two identically sized proteins."
+  D: "Removing reducing agents preserves disulfide bonds. While this might slightly alter migration if the proteins have drastically different native folded states, it is an unreliable method compared to separating by an entirely different property like pI."
+  E: "Switching the anode and cathode would simply cause the negatively charged SDS-protein complexes to run backwards off the top of the gel."
 hint_ladder:
-  - "SDS-PAGE separates proteins based on what physical property?"
-  - "If two proteins have the same mass, what other physical property could you use to separate them?"
-  - "How can you separate proteins based on their relative acidic and basic amino acid residues?"
+  - "SDS-PAGE separates proteins based solely on what physical property?"
+  - "If two proteins share the same mass, you must separate them using a different physical characteristic."
+  - "What technique separates proteins based on their relative content of acidic and basic amino acids?"
 core_concepts:
-  - "SDS-PAGE"
+  - "Protein separation techniques"
   - "Isoelectric focusing (IEF)"
-  - "2D gel electrophoresis"
+  - "SDS-PAGE principles"
 source_anchors:
   campbell:
     - "Chapter 20: DNA Tools and Biotechnology"
 misconception_tags:
-  - "sds_page_mechanism"
-reasoning_pattern: "experimental_control"
-generalization_note: "When one dimension of separation fails (like mass in 1D gels), apply an orthogonal separation technique based on a different biochemical property (like charge/pI)."
+  - "assuming SDS-PAGE separates by intrinsic charge"
+  - "misunderstanding the limits of resolving power in gel matrices"
+reasoning_pattern: "Select an orthogonal protein separation technique to resolve molecules that co-migrate during molecular weight-based separation."
+generalization_note: "When a separation method fails to distinguish two molecules, the correct experimental modification is to switch to a method that exploits a different physical property (e.g., mass vs. charge vs. binding affinity)."
 similar_questions: []
 mastery_checklist:
-  - "I can explain what property SDS-PAGE uses to separate proteins."
-  - "I can explain what property isoelectric focusing uses to separate proteins."
+  - "I understand that SDS gives all proteins a uniform negative charge-to-mass ratio, nullifying intrinsic charge differences."
+  - "I can explain how isoelectric focusing uses a pH gradient to stop a protein at its pI."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2010-Q48
@@ -77,18 +79,18 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Stem is missing words ('the equals') but the math clearly points to sodium."
-correct_answer_explanation: "Using the simplified Nernst equation at 25°C: E = (58 mV / z) * log10([out]/[in]). For sodium, z = +1, and the ratio of extracellular (140) to intracellular (14) is 10. log10(10) = 1. Therefore, E = (58 / 1) * 1 = +58 mV. The prompt asks which equilibrium potential this matches, and it perfectly matches sodium."
+  note: "The stem contains a missing word ('the [blank] equals +58 mVs') but calculating the Nernst potential for sodium yields exactly +58 mV, matching option E."
+correct_answer_explanation: "Using the Nernst equation formula simplified for 25°C, E = 58 mV * log10([X_out] / [X_in]). For sodium, the extracellular concentration is 140 mM and intracellular is 14 mM. The ratio is 140/14 = 10. The log10 of 10 is 1. Therefore, 58 * 1 = +58 mV, which matches the value given in the prompt."
 distractor_analysis:
-  A: "Calcium has a +2 valency and different concentration gradients, which would result in a different potential."
-  B: "Chloride has a -1 valency and is typically higher outside the cell, yielding a negative equilibrium potential."
-  C: "The overall resting membrane potential is a weighted average of the equilibrium potentials of all permeable ions (calculated via the Goldman equation) and is typically around -70 mV, not +58 mV."
-  D: "For potassium, z = +1, but the ratio [out]/[in] is 4/120 = 1/30. log10(1/30) is negative, resulting in a strongly negative equilibrium potential (around -85 mV)."
-  E: "This is the correct answer. The calculated potential matches the equilibrium potential for sodium."
+  A: "Calcium concentrations are not provided in the prompt, making it impossible to calculate its equilibrium potential."
+  B: "Chloride concentrations are not provided in the prompt."
+  C: "The overall membrane potential depends on the relative permeabilities of multiple ions, requiring the Goldman-Hodgkin-Katz equation and permeability values, which are not provided."
+  D: "Calculating the potassium equilibrium potential yields 58 * log10(4 / 120) = 58 * log10(1/30), which is approximately -85 mV, not +58 mV."
+  E: "Calculating the sodium equilibrium potential yields 58 * log10(140 / 14) = +58 mV."
 hint_ladder:
-  - "What does the equation E = (58 / z) * log10([X]out / [X]in) represent?"
-  - "Calculate the log10([out]/[in]) ratio for both sodium and potassium using the provided concentrations."
-  - "Which ion gives a log10 ratio of exactly 1, resulting in E = +58 mV?"
+  - "The question provides the Nernst equation and a final value of +58 mV. Try calculating the potential for the given ions."
+  - "For potassium, what is 58 * log10(4 / 120)?"
+  - "For sodium, what is 58 * log10(140 / 14)?"
 core_concepts:
   - "Nernst equation"
   - "Equilibrium potential"
@@ -97,16 +99,17 @@ source_anchors:
   campbell:
     - "Chapter 48: Neurons, Synapses, and Signaling"
 misconception_tags:
-  - "nernst_equation_application"
-reasoning_pattern: "quantitative_calculation"
-generalization_note: "You can quickly estimate Nernst potentials if you know the typical 10:1 concentration ratios: a 10-fold gradient of a monovalent cation gives an equilibrium potential of about 60 mV (or 58 mV at 25C) towards the side with lower concentration."
+  - "confusing equilibrium potential with resting membrane potential"
+  - "inverting the intra/extracellular ratio in the Nernst equation"
+reasoning_pattern: "Calculate the equilibrium potential for specific ions using the Nernst equation to identify which ion matches a given target value."
+generalization_note: "When given a formula and a target value, plug in the provided data pairs one by one to see which data set satisfies the equation."
 similar_questions: []
 mastery_checklist:
-  - "I can identify the standard intracellular and extracellular concentrations of Na+ and K+."
-  - "I can use the Nernst equation to calculate the equilibrium potential of a single ion."
+  - "I can apply the Nernst equation to calculate the equilibrium potential for a monovalent ion."
+  - "I understand the difference between the equilibrium potential of a single ion and the resting membrane potential of the whole cell."
 uncertainties:
-  - "The prompt has a typo ('the equals +58 mVs') but the intent is obvious."
-recommended_mastery_status: student_ready
+  - "There is a missing word in the final sentence ('the equals +58 mVs'), likely due to a typo in the original exam, but the calculation clearly resolves the ambiguity."
+recommended_mastery_status: needs_human_review
 ---
 model_name: gemini
 question_id: 2012-Q48
@@ -114,34 +117,36 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Direct definitional question about sexual selection terminology."
-correct_answer_explanation: "Reproductive organs (like ovaries and testes) are considered primary sexual characteristics because they are directly involved in the act of reproduction and gamete production. Secondary sexual characteristics are traits that distinguish the sexes but are not directly part of the reproductive system itself."
+  note: "Clean conceptual question on sexual selection terminology."
+correct_answer_explanation: "Primary sexual characteristics are the anatomical structures directly involved in reproduction (e.g., ovaries, testes, genitalia). Secondary sexual characteristics are traits that emerge during puberty and assist in mate attraction or intrasexual competition but are not part of the fundamental reproductive machinery."
 distractor_analysis:
-  A: "The peacock's tail is a classic example of a secondary sexual character used for mate attraction."
-  B: "This is the correct answer (the statement is NOT correct). Reproductive organs are primary sexual characteristics."
-  C: "Bird song is a behavioral secondary sexual character used to attract mates."
-  D: "The roaring of deer is a behavioral/acoustic secondary sexual character used in male-male competition and mate attraction."
-  E: "This is a true statement; sexual selection can favor exaggerated traits (like a massive tail or bright plumage) that make the individual more vulnerable to predators but are strongly favored for reproductive success."
+  A: "The peacock's tail is a classic example of a secondary sexual characteristic used to attract females; this is a correct statement."
+  B: "Reproductive organs are primary sexual characteristics, not secondary. Because the question asks for the NOT correct statement, this is the answer."
+  C: "Bird song is a behavioral secondary sexual characteristic used to establish territory and attract mates; this is a correct statement."
+  D: "The roaring of deer is used in intrasexual competition and mate attraction, functioning as a secondary sexual characteristic; this is a correct statement."
+  E: "Sexual selection often selects for exaggerated secondary traits (like bright plumage or heavy antlers) that improve mating success even though they may decrease survival by increasing visibility to predators; this is a correct statement."
 hint_ladder:
-  - "What is the difference between primary and secondary sexual characteristics?"
-  - "Which anatomical structures are fundamentally required for reproduction to occur at all?"
-  - "Gonads and genitalia are primary sexual traits; adornments and mating behaviors are secondary."
+  - "What is the biological difference between primary and secondary characteristics?"
+  - "Primary characteristics are the structures required to physically reproduce."
+  - "Are reproductive organs used to attract a mate, or are they the essential machinery for reproduction itself?"
 core_concepts:
   - "Sexual selection"
   - "Primary vs. secondary sexual characteristics"
+  - "Fitness tradeoffs"
 source_anchors:
   campbell:
     - "Chapter 23: The Evolution of Populations"
 misconception_tags:
-  - "primary_vs_secondary_sex_characteristics"
-reasoning_pattern: "negation_trap"
-generalization_note: "Always distinguish between traits that produce/deliver gametes (primary) and traits that merely secure the opportunity to mate through attraction or competition (secondary)."
+  - "conflating primary reproductive anatomy with secondary mating traits"
+  - "assuming all selected traits must improve survival"
+reasoning_pattern: "Distinguish between primary anatomical machinery and secondary physiological/behavioral traits to identify the false classification."
+generalization_note: "Any trait that directly produces gametes or facilitates fertilization is a primary characteristic; traits that only improve the odds of mating are secondary."
 similar_questions: []
 mastery_checklist:
-  - "I can define and provide examples of primary sexual characteristics."
-  - "I can define and provide examples of secondary sexual characteristics."
+  - "I can define the difference between primary and secondary sexual characteristics."
+  - "I can explain how sexual selection can act in opposition to natural selection for survival."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q38
@@ -149,31 +154,33 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Classic limiting factor experimental interpretation."
-correct_answer_explanation: "Liebig's Law of the Minimum states that a process is limited by the scarcest resource. In the first experiment, increasing light increases O2 production, meaning light is the limiting factor. When O2 production levels off despite further light increases, a different resource has become limiting. The second experiment proves this new limiting factor is CO2, because adding more CO2 allows O2 production to increase again."
+  note: "Classic rate-limiting factor interpretation."
+correct_answer_explanation: "According to Liebig's Law of the Minimum, a biological process is limited by the scarcest resource. Initially, increasing light increases oxygen production, proving light is the limiting factor. When the curve plateaus, adding more light has no effect, meaning something else is now limiting. The second experiment proves that adding CO2 raises the plateau, identifying CO2 as the new limiting factor at high light levels."
 distractor_analysis:
-  A: "Light is not the only limiting factor, because adding more light eventually stops increasing O2, while adding CO2 at that point does increase it."
-  B: "CO2 is not the only limiting factor, because at low light intensities, adding light increases O2 production."
-  C: "They are not both limiting simultaneously; light is limiting at first, and then CO2 becomes the bottleneck once light is abundant."
-  D: "This is the correct answer. As shown in the experiments, light is limiting initially until the plateau, at which point CO2 becomes limiting."
-  E: "Both are limiting factors at different stages of the experiment, as shown by the fact that supplementing them increases the reaction rate."
+  A: "If light were the only limiting factor, the curve would never plateau as long as light was increased, and adding CO2 would have no effect."
+  B: "If CO2 were the only limiting factor, the rate would not increase initially when light was increased."
+  C: "They are not both limiting simultaneously; light is limiting on the upward slope, and CO2 is limiting on the plateau."
+  D: "This correctly matches the data: light limits the rate during the initial increase, and CO2 limits the rate once the plateau is reached."
+  E: "If neither were limiting, the reaction would run at an infinite rate or be constrained by an unmentioned third variable from the start, contradicting the evidence that manipulating these two variables alters the rate."
 hint_ladder:
-  - "In the first experiment, what is holding back O2 production at the very beginning when the line goes up?"
-  - "Why does O2 production flatline in the first experiment even when you add more light?"
-  - "If adding CO2 makes the line go up again, what does that tell you about what was holding the reaction back?"
+  - "In the first experiment, why does the oxygen production eventually stop increasing even as light gets brighter?"
+  - "If adding light no longer helps, but adding CO2 does help, what does that say about the availability of CO2 at the plateau?"
+  - "A process is constrained by the resource in shortest supply. Match the parts of the curve to the resource that restricts it."
 core_concepts:
-  - "Limiting factors"
-  - "Photosynthesis rate requirements"
+  - "Limiting factors (Liebig's Law)"
+  - "Photosynthetic rate curves"
+  - "Experimental variable manipulation"
 source_anchors:
   campbell:
     - "Chapter 10: Photosynthesis"
 misconception_tags:
-  - "limiting_factor_identification"
-reasoning_pattern: "quantitative_data_interpretation"
-generalization_note: "In any rate-of-reaction graph with a plateau, the variable on the x-axis is limiting the reaction during the upward slope, but some other variable is limiting the reaction during the plateau."
+  - "assuming a reaction can only have one fixed limiting factor"
+  - "misinterpreting a plateau as the reaction stopping completely"
+reasoning_pattern: "Interpret a two-variable rate graph to identify which reactant serves as the limiting factor at different points along the curve."
+generalization_note: "When a rate-versus-concentration graph plateaus, the variable on the x-axis is no longer the limiting factor; the system is now bottlenecked by a different resource."
 similar_questions: []
 mastery_checklist:
-  - "I can identify the limiting factor from a graph of reaction rate versus substrate/resource concentration."
-  - "I can predict what will happen to a plateaued reaction curve if the limiting factor is supplemented."
+  - "I can explain why a photosynthetic rate curve plateaus as light intensity increases."
+  - "I can identify the limiting factor on any part of a classic saturation curve."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

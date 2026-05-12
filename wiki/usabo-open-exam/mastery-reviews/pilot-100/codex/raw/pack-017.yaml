@@ -1,41 +1,41 @@
 ---
 model_name: codex
 question_id: 2007-Q44
-student_use: mastery
+student_use: calibration_only
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Keyed answer is biologically plausible; no answer-key concern from the provided record."
-correct_answer_explanation: "The non-germinating seed set was stored briefly and then tested only under two light regimes at one moderate temperature. A requirement for a cold-period dormancy break would explain why otherwise viable seeds failed under both tested light conditions."
+  note: "Keyed answer is biologically plausible, but the wording permits multiple hypotheses consistent with failed germination."
+correct_answer_explanation: "Vernalization is a cold-treatment requirement that can break seed dormancy in some plant species; seeds held only at room temperature under light or dark conditions could fail to germinate if they first require a prolonged cold cue. This rule supports the keyed choice because the experiment varied light but did not provide cold exposure."
 distractor_analysis:
-  A: "Wrong because the experiment did not test alternating light cycles, but the data do not specifically point to that requirement over other untested conditions."
-  B: "Wrong as a less useful hypothesis because complete seed death is possible but not the most logical physiological inference from a dormancy/germination setup under limited environmental treatments."
-  C: "Wrong because temperature was unvaried, so warmer conditions are possible, but this is less specifically tied to seed dormancy biology than cold exposure."
-  D: "Correct because some seeds require a cold treatment before they become competent to germinate."
-  E: "Wrong because at least one listed hypothesis is logical and consistent with the observations."
+  A: "A mixed light/dark photoperiod could also be consistent with the observed failure, so it is not cleanly eliminated by the data; treating light as the only possible cue is too narrow."
+  B: "Dead seeds would fail under both light treatments, so this is logically consistent with the observation even though it is less mechanistically tied to dormancy."
+  C: "A higher-temperature requirement would also explain failure at room temperature; rejecting it requires information not given in the stem."
+  D: "This is a correct dormancy mechanism: some seeds require cold exposure before germination, and that condition was not tested."
+  E: "At least one biological hypothesis is logical, so saying none are logical is not supported."
 hint_ladder:
-  - "Separate failure to germinate from failure to be alive."
-  - "Ask what important dormancy-breaking condition was not included in the lab treatment."
-  - "Many temperate seeds need a period of cold before favorable light and moisture can trigger germination."
+  - "Ask which environmental variable was never tested, even though it can control dormancy."
+  - "Some seeds do not respond to light alone because they require a seasonal cue before germination."
+  - "The keyed mechanism is a cold-period requirement that would not be satisfied by constant room-temperature incubation."
 core_concepts:
   - "seed dormancy"
-  - "vernalization or cold stratification"
-  - "environmental cues for germination"
+  - "vernalization as cold-dependent developmental cue"
+  - "experimental variables and untested alternative hypotheses"
 source_anchors:
   campbell:
-    - "Plant responses to environmental cues; seed dormancy and germination"
+    - "Plant development; seed dormancy and germination cues"
 misconception_tags:
-  - "assuming no germination means dead seeds"
-  - "treating light as the only relevant germination cue"
-reasoning_pattern: "experimental condition gap identification: infer an untested environmental requirement consistent with a negative result"
-generalization_note: "When an organism fails under all tested treatments, look for a missing required condition before concluding that the organism is nonviable."
+  - "assuming no germination under two light regimes rules out all other germination requirements"
+  - "confusing a plausible biological mechanism with the only logical hypothesis"
+reasoning_pattern: "Use elimination by untested condition: identify which germination requirement was absent from the setup, while recognizing that the broad wording leaves other consistent explanations."
+generalization_note: "When a biology experiment varies one factor but a result is negative in all tested treatments, look for a missing environmental or physiological requirement, but be cautious if the prompt asks for any logical hypothesis rather than the best-supported one."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish seed dormancy from seed death."
-  - "I can name environmental cues that can break dormancy."
-  - "I can identify which variable was not tested in a germination experiment."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "I can explain why cold exposure can be required before some seeds germinate."
+  - "I can distinguish a hypothesis that is biologically plausible from one uniquely supported by an experiment."
+uncertainties:
+  - "The answer key favors vernalization, but other choices are also logically consistent with the stated data."
+recommended_mastery_status: calibration_only
 ---
 model_name: codex
 question_id: 2006-Q08
@@ -43,40 +43,36 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key matches the organelle-composition logic."
-correct_answer_explanation: "A lipase would most strongly affect structures rich in membrane lipids. Ribosomes are ribonucleoprotein particles rather than membrane-bound organelles, so they would be least directly damaged."
+  note: "Key is safe: ribosomes lack lipid membranes, unlike the other listed structures."
+correct_answer_explanation: "Lipases hydrolyze lipids, so cellular structures rich in phospholipid membranes would be vulnerable. Ribosomes are ribonucleoprotein complexes rather than membrane-bound organelles, so they would be least directly damaged by a lipid-dissolving enzyme."
 distractor_analysis:
-  A: "Wrong because the endoplasmic reticulum is an extensive membrane system with lipid bilayers."
-  B: "Wrong because mitochondria have inner and outer lipid membranes."
-  C: "Correct because ribosomes lack a surrounding lipid membrane."
-  D: "Wrong because nuclei are bounded by a double membrane called the nuclear envelope."
-  E: "Wrong because the plasma membrane is a phospholipid bilayer and would be highly vulnerable."
+  A: "Endoplasmic reticulum is an extensive membrane system, so assuming all organelles resist lipase ignores its phospholipid bilayer structure."
+  B: "Mitochondria have inner and outer membranes, so they contain major lipid targets for lipase damage."
+  C: "Ribosomes are made mainly of rRNA and proteins and are not enclosed by a lipid bilayer, making this the least damaged choice."
+  D: "Nuclei have a double-membrane nuclear envelope, so they would not be spared from lipid-targeting damage."
+  E: "The plasma membrane is a lipid bilayer, so it is one of the most directly vulnerable structures."
 hint_ladder:
-  - "Think about which cell structures are membrane-bound."
-  - "A lipid-digesting enzyme mainly threatens phospholipid bilayers."
-  - "Choose the structure made mainly of RNA and protein rather than a lipid membrane."
+  - "Focus on which structures are membrane-bound."
+  - "A lipase attacks lipids, especially membrane lipids."
+  - "The least affected structure is the one built from RNA and protein rather than a lipid bilayer."
 core_concepts:
-  - "membrane-bound organelles"
-  - "phospholipid bilayer"
+  - "phospholipid bilayer membranes"
+  - "membrane-bound versus non-membrane-bound cellular structures"
   - "ribosome composition"
 source_anchors:
   campbell:
-    - "Eukaryotic cell structure; membranes and organelles"
+    - "Cell structure and organelles; membrane structure and function"
 misconception_tags:
-  - "assuming all organelles are membrane-bound"
-  - "confusing ribosomes with membrane compartments"
-reasoning_pattern: "structure-composition matching: predict vulnerability from whether the structure contains lipid membranes"
-generalization_note: "For damage-by-enzyme questions, identify the enzyme substrate first, then rank choices by how much of that substrate they contain."
-similar_questions:
-  - question_id: 2012-Q03
-    relationship: same_concept
-    reason: "Both require recognizing hydrophobic lipid-like chemistry versus polar biomolecular features."
+  - "thinking all organelles are membrane-bound"
+  - "confusing ribosomes with membrane-enclosed organelles"
+reasoning_pattern: "Classify each structure by whether it depends on lipid bilayers, then choose the one whose composition makes it least vulnerable to lipid digestion."
+generalization_note: "For enzyme-damage questions, match the enzyme substrate to the macromolecule that dominates each structure; lipase points to membranes, protease to proteins, and nuclease to DNA or RNA."
+similar_questions: []
 mastery_checklist:
-  - "I can identify which organelles are bounded by membranes."
-  - "I can explain why ribosomes are not lipid-bilayer compartments."
-  - "I can predict which cell structures a lipase would affect most."
+  - "I can identify which major cell structures are bounded by lipid membranes."
+  - "I can explain why ribosomes are not considered membrane-bound organelles."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2009-Q24
@@ -84,37 +80,39 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is consistent with the pedigree pattern pointing to maternal inheritance."
-correct_answer_explanation: "The affected pattern follows the maternal line: affected females pass the condition to all children, while unaffected males in the pedigree do not explain transmission. That is most consistent with mitochondrial inheritance, so an affected mother would be expected to pass the trait to all offspring, including a son."
+  note: "Pedigree pattern strongly supports maternal, likely mitochondrial, inheritance; all children of an affected mother are expected to inherit the condition."
+correct_answer_explanation: "Mitochondrial traits are transmitted through the egg cytoplasm, so affected mothers can pass the trait to all offspring, while affected fathers do not transmit it. The family pattern follows the maternal line, and Jane is affected; therefore her son would most likely inherit the disease."
 distractor_analysis:
-  A: "Correct because maternal inheritance predicts that all children of an affected mother inherit the relevant cytoplasmic genetic factor."
-  B: "Wrong because 50% would fit a heterozygous Mendelian parent, not the all-offspring maternal-line pattern described."
-  C: "Wrong because 25% would require an additional Mendelian segregation step not supported by the pedigree."
-  D: "Wrong because 12.5% compounds unsupported probability reductions."
-  E: "Wrong because 6.25% is far too low for a trait repeatedly transmitted through affected females to all children."
+  A: "This matches maternal inheritance: an affected mother is expected to pass mitochondrial variants to all of her children, including sons."
+  B: "A 50% estimate would fit a heterozygous autosomal dominant parent or carrier mother for an X-linked trait, but it misses the all-maternal-line pattern."
+  C: "A 25% estimate would fit some autosomal recessive carrier-pair scenarios, but there is no evidence Joe is a carrier and the pedigree is not autosomal recessive."
+  D: "A 12.5% estimate reflects multiplying extra carrier probabilities, which is not appropriate when the transmission pattern is already visible through affected maternal relatives."
+  E: "A 6.25% estimate overcomplicates the pedigree with unsupported multi-generation carrier assumptions."
 hint_ladder:
-  - "Track whether transmission follows affected males, affected females, or both."
-  - "Notice that the affected mother’s children are all affected, while the unaffected father does not block the pattern."
-  - "A cytoplasmic maternal trait is inherited from the mother by sons and daughters."
+  - "Look for whether affected fathers transmit the trait and whether affected mothers transmit it."
+  - "A trait appearing through the maternal line in both males and females suggests a cytoplasmic inheritance pattern."
+  - "If the mother is affected under mitochondrial inheritance, the relevant probability for a son is not halved by his sex."
 core_concepts:
   - "mitochondrial inheritance"
-  - "pedigree interpretation"
   - "maternal transmission"
+  - "pedigree pattern recognition"
 source_anchors:
   campbell:
-    - "Non-Mendelian inheritance; extranuclear genes"
+    - "Non-Mendelian inheritance; mitochondrial and chloroplast inheritance"
 misconception_tags:
-  - "forcing every pedigree into autosomal dominant or recessive inheritance"
-  - "forgetting that sons inherit mitochondria from their mother"
-reasoning_pattern: "pedigree-pattern recognition: identify maternal-line transmission before calculating offspring risk"
-generalization_note: "When all children of affected mothers are affected and affected fathers do not define transmission, consider mitochondrial inheritance before applying Mendelian fractions."
+  - "treating every pedigree as autosomal dominant or recessive"
+  - "assuming sons inherit maternal-line traits with only 50% probability"
+  - "confusing X-linked inheritance with mitochondrial inheritance"
+reasoning_pattern: "Infer the inheritance mode from the pedigree transmission pattern, then apply the mode-specific rule to the particular child rather than multiplying generic Mendelian ratios."
+generalization_note: "When a pedigree shows affected mothers passing a trait through the maternal line while unaffected fathers do not explain transmission, test mitochondrial inheritance before applying autosomal or X-linked probability shortcuts."
 similar_questions: []
 mastery_checklist:
-  - "I can recognize a maternal inheritance pedigree."
-  - "I can distinguish mitochondrial inheritance from X-linked inheritance."
-  - "I can explain why an affected mother can transmit a mitochondrial trait to a son."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "I can recognize maternal inheritance from a pedigree."
+  - "I can explain why mitochondrial traits can affect sons but are transmitted through mothers."
+  - "I can avoid applying Mendelian fractions before identifying the inheritance mode."
+uncertainties:
+  - "Mitochondrial heteroplasmy can make real disease penetrance less than absolute, but the exam-level pedigree supports the keyed probability."
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2010-Q31
@@ -122,37 +120,39 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Although phrased as select-all, the provided choices appear to contain one clearly inaccurate relationship."
-correct_answer_explanation: "The spinal cord conducts sensory and motor signals and mediates reflexes, but short-term memory for motor function is not its standard CNS role. Motor coordination and motor learning are more closely associated with cerebellar and higher brain circuits."
+  note: "Key is acceptable: despite the 'select all' wording, only the spinal cord-memory pairing is clearly inaccurate."
+correct_answer_explanation: "Short-term memory and learned motor-memory functions are associated with brain regions such as cerebral cortex, hippocampal/limbic circuits, basal ganglia, and cerebellum, not the spinal cord as a primary memory center. The spinal cord mainly handles conduction pathways, reflexes, and local motor circuits, so pairing it with short-term memory of motor functions is the inaccurate relationship."
 distractor_analysis:
-  A: "Wrong as a selected answer because the cerebellum is strongly involved in motor control and coordination."
-  B: "Wrong as a selected answer because limbic-associated brain regions contribute to memory formation and long-term memory processes."
-  C: "Wrong as a selected answer because hypothalamic nuclei regulate circadian rhythms."
-  D: "Wrong as a selected answer because the medulla contains respiratory control centers."
-  E: "Correct because short-term memory is not a standard primary function of the spinal cord."
+  A: "The cerebellum coordinates movement and motor learning, so calling this inaccurate would confuse motor control with voluntary command initiation."
+  B: "The limbic system, especially hippocampal circuitry, is important for long-term memory formation, so this pairing is broadly acceptable."
+  C: "The hypothalamus contains the suprachiasmatic nucleus, a major circadian rhythm regulator; the misspelling does not make the biology wrong."
+  D: "The medulla contains respiratory control centers, so breathing is an accurate function."
+  E: "The spinal cord supports reflexes and motor pathways, but short-term memory is not its standard CNS function; this is the inaccurate pairing."
 hint_ladder:
-  - "Match each CNS region with its best-known basic role."
-  - "Most listed brain regions have classic functions in movement, memory, rhythms, or breathing."
-  - "The odd pairing assigns a memory function to a structure mainly associated with reflexes and signal conduction."
+  - "Separate reflex and conduction functions from memory functions."
+  - "Most listed pairings are standard brain-region functions."
+  - "The wrong pairing assigns a memory role to the structure best known for spinal reflexes and pathways."
 core_concepts:
-  - "CNS functional anatomy"
-  - "brain region specialization"
-  - "spinal cord reflexes and conduction"
+  - "central nervous system regional functions"
+  - "cerebellar motor coordination"
+  - "hypothalamic circadian control"
+  - "medullary respiratory control"
 source_anchors:
   campbell:
-    - "Nervous system organization; vertebrate brain regions"
+    - "Nervous systems; vertebrate brain structure and function"
 misconception_tags:
-  - "assigning memory broadly to any motor pathway"
-  - "confusing motor reflex circuits with motor memory"
-reasoning_pattern: "anatomy-function matching with negation: find the region-function pair that violates standard CNS localization"
-generalization_note: "For nervous-system matching items, first eliminate canonical pairings, then scrutinize any answer that assigns a higher cognitive function to a primarily relay or reflex structure."
+  - "assigning memory broadly to any neural tissue"
+  - "confusing spinal reflex circuits with memory systems"
+  - "overinterpreting minor wording or spelling errors as biological errors"
+reasoning_pattern: "Check each anatomy-function pairing against standard CNS regional specialization, then select the one whose function belongs to higher brain memory circuits rather than the named structure."
+generalization_note: "For structure-function matching questions, first validate the obvious canonical pairings, then focus on any option that relocates a specialized function to a region known for a different role."
 similar_questions: []
 mastery_checklist:
-  - "I can state the major roles of cerebellum, hypothalamus, medulla, and spinal cord."
-  - "I can handle a negatively worded structure-function question."
-  - "I can distinguish motor control from memory of motor skills."
-uncertainties: []
-recommended_mastery_status: student_ready
+  - "I can match cerebellum, hypothalamus, medulla, and spinal cord to their major functions."
+  - "I can explain why memory is not a primary spinal cord function."
+uncertainties:
+  - "The prompt says 'Select ALL,' but the official key gives a single inaccurate pairing."
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2012-Q03
@@ -160,37 +160,35 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key matches amino-acid polarity and the hydrophobic-interface clue."
-correct_answer_explanation: "The interface described is hydrophobic, so amino acids with nonpolar side chains are favored there. Serine has a polar hydroxyl-containing side chain, making it the least expected among the listed residues."
+  note: "Key is safe: serine is the only polar side chain among the listed options."
+correct_answer_explanation: "Hydrophobic keratin-surface contact regions should be enriched for nonpolar side chains that avoid water and support close packing and weak dispersion interactions. Isoleucine, leucine, valine, and phenylalanine are nonpolar, whereas serine has a polar hydroxyl group, making it least likely at a hydrophobic interface."
 distractor_analysis:
-  A: "Wrong because isoleucine has a nonpolar hydrophobic side chain."
-  B: "Wrong because leucine has a nonpolar hydrophobic side chain."
-  C: "Wrong because valine has a nonpolar hydrophobic side chain."
-  D: "Wrong because phenylalanine has a largely hydrophobic aromatic side chain."
-  E: "Correct because serine is polar and less compatible with a hydrophobic contact surface."
+  A: "Isoleucine is nonpolar and hydrophobic, so rejecting it would confuse branched aliphatic structure with polarity."
+  B: "Leucine is nonpolar and hydrophobic, fitting the interface rather than being least likely."
+  C: "Valine is nonpolar and hydrophobic, so it is compatible with a hydrophobic contact surface."
+  D: "Phenylalanine is aromatic but still nonpolar and hydrophobic; aromaticity does not make it polar."
+  E: "Serine contains a hydroxyl group, making its side chain polar and less favored in a hydrophobic keratin contact interface."
 hint_ladder:
-  - "Focus on the chemical environment at the contact surface."
-  - "Hydrophobic surfaces usually favor nonpolar side chains."
-  - "Look for the amino acid with a polar hydroxyl group rather than a hydrocarbon-like side chain."
+  - "Classify the side chains by polarity, not by size."
+  - "A hydrophobic interface favors nonpolar amino acids."
+  - "Find the only listed residue with a polar hydroxyl-containing side chain."
 core_concepts:
-  - "amino acid polarity"
+  - "amino acid side-chain polarity"
   - "hydrophobic interactions"
-  - "protein surface chemistry"
+  - "protein surface composition"
 source_anchors:
   campbell:
     - "Protein structure; amino acid side-chain properties"
 misconception_tags:
-  - "memorizing amino acids without linking side chains to polarity"
-  - "thinking all small amino acids behave similarly at hydrophobic interfaces"
-reasoning_pattern: "chemical-property filtering: use the environmental clue to choose the side chain least compatible with that environment"
-generalization_note: "When a question describes a hydrophobic protein surface, classify answer choices by side-chain polarity before considering any biological context."
-similar_questions:
-  - question_id: 2006-Q08
-    relationship: same_concept
-    reason: "Both hinge on hydrophobic lipid/nonpolar chemistry rather than on memorizing the surface scenario."
+  - "thinking aromatic residues are automatically hydrophilic"
+  - "classifying amino acids by name familiarity instead of side-chain chemistry"
+  - "missing that hydroxyl groups increase polarity"
+reasoning_pattern: "Map each amino acid to its side-chain polarity, then choose the residue chemically mismatched to a hydrophobic protein-surface interface."
+generalization_note: "For protein-interface questions, translate the described environment into a side-chain property requirement, then classify each residue by polarity, charge, aromaticity, and hydrophobicity."
+similar_questions: []
 mastery_checklist:
-  - "I can classify common amino acids as polar or nonpolar."
-  - "I can identify serine’s hydroxyl group as polar."
+  - "I can identify serine as polar because of its hydroxyl group."
+  - "I can classify isoleucine, leucine, valine, and phenylalanine as hydrophobic."
   - "I can connect side-chain chemistry to where residues are likely to appear in a protein."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

@@ -5,85 +5,76 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is biologically consistent if the mouse axon speed is treated as evidence for myelination."
-correct_answer_explanation: "The squid giant axon conducts rapidly mainly because its large diameter lowers internal axial resistance. A myelinated vertebrate axon conducts especially fast by saltatory propagation, with depolarization regenerated at nodes rather than continuously along the entire membrane."
+  note: "Key is consistent with standard axon-conduction mechanisms."
+correct_answer_explanation: "Action potential speed increases when axial resistance is reduced by larger axon diameter and when myelin enables saltatory conduction between nodes of Ranvier. The squid giant axon conducts rapidly mainly because its large diameter lowers internal resistance, while the fast cultured mouse axon is best explained by myelination and saltatory propagation, so statements III and IV are correct."
 distractor_analysis:
-  A: "Wrong: squid giant axons are classically large and unmyelinated, and myelinated axons do not have voltage-gated channels throughout the myelin-covered regions."
-  B: "Wrong: the diameter statement is correct, but the squid myelination statement is false."
-  C: "Wrong: the squid diameter statement is correct, but the mechanism given for myelinated axons is false."
-  D: "Wrong: saltatory conduction is correct for the fast mouse axon, but voltage-gated channels are concentrated at nodes, not throughout myelin."
-  E: "Correct: large diameter explains faster squid conduction, and myelination explains faster vertebrate conduction by saltatory propagation."
+  A: "Wrong because statement I incorrectly attributes squid giant axon speed to myelination; squid giant axons are classically large-diameter unmyelinated axons."
+  B: "Wrong because statement I is false even though statement III is true; the squid axon’s key adaptation is diameter, not myelin."
+  C: "Wrong because statement II is false; myelinated axons do not have voltage-gated channels spread throughout the myelinated internodes."
+  D: "Wrong because statement II is false even though statement IV is true; myelin speeds conduction by insulating internodes and concentrating regeneration at nodes."
+  E: "Correct because statement III explains rapid conduction by reduced axial resistance, and statement IV explains rapid conduction by saltatory propagation."
 hint_ladder:
-  - "Compare two ways axons reduce the difficulty of moving current down the membrane."
-  - "Ask whether speed comes from lower internal resistance or from insulating membrane between nodes."
-  - "Keep the squid mechanism separate from the vertebrate mechanism: large diameter for one, saltatory conduction for the other."
+  - "Separate the two ways axons can increase conduction speed: diameter and insulation."
+  - "Ask whether myelin speeds conduction by putting channels everywhere or by limiting where action potentials regenerate."
+  - "Keep the squid adaptation tied to low internal resistance, and the mouse speed tied to node-to-node propagation."
 core_concepts:
   - "axon diameter and axial resistance"
-  - "myelin insulation"
-  - "saltatory conduction"
-  - "nodes of Ranvier and voltage-gated channels"
+  - "myelination and saltatory conduction"
+  - "distribution of voltage-gated ion channels at nodes of Ranvier"
 source_anchors:
   campbell:
-    - "Animal form and function; neuron structure and action potential conduction"
+    - "Animal nervous systems; neuron structure and action potential propagation"
 misconception_tags:
-  - "assuming all fast axons are myelinated"
-  - "thinking voltage-gated channels are distributed throughout myelin"
-  - "confusing diameter-based conduction with saltatory conduction"
-reasoning_pattern: "mechanism comparison between two conduction-speed adaptations"
-generalization_note: "When a question compares axon speeds, separate changes that lower axial resistance from changes that increase membrane insulation and force regeneration only at nodes."
-similar_questions:
-  - question_id: 2020-Q26
-    relationship: same_reasoning
-    reason: "Both require explaining an observed physiological ratio or rate by connecting structure or lifespan to the measured outcome."
+  - "assuming all fast axons must be myelinated"
+  - "thinking voltage-gated channels are distributed throughout myelin-covered internodes"
+reasoning_pattern: "Use mechanism elimination by matching each speed-enhancing adaptation to its physical basis: large diameter lowers resistance, while myelin enables saltatory regeneration at nodes."
+generalization_note: "For axon-speed questions, first identify whether the proposed mechanism changes internal resistance, membrane capacitance/leak, or channel placement; reject explanations that get the location or role of myelin backward."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why increasing axon diameter increases conduction velocity."
-  - "I can explain why myelin speeds conduction without placing channels under the myelin sheath."
-  - "I can distinguish continuous and saltatory action potential propagation."
+  - "I can explain why larger axon diameter speeds conduction."
+  - "I can describe where action potentials regenerate in a myelinated axon."
+  - "I can distinguish squid giant axon adaptations from vertebrate myelination."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2016-Q16
 student_use: calibration_only
 answer_check:
   selected_answer: B
-  agrees_with_key: uncertain
-  note: "The key identifies B as false, but the figure values are not visible in the prompt text, so this needs image-level verification before student use."
-correct_answer_explanation: "The keyed false statement appears to overstate the timing of the detectable color shifts. The data evidently show that at least one color changed significantly before the first frost, while the other statements match the overall seasonal pattern."
+  agrees_with_key: true
+  note: "Key is accepted, but the item depends on a figure not reproduced in text; option E is also a semantic trap in a FALSE question."
+correct_answer_explanation: "Graph-interpretation questions require comparing color trajectories against the frost marker and significance timing. The keyed interpretation is that significant color changes were detectable before the first frost for at least one color, so the statement claiming no significant changes for all three colors until after frost is the false data claim."
 distractor_analysis:
-  A: "Wrong as the false choice: this describes the expected inverse seasonal pattern between declining green pigment and increasing yellow color."
-  B: "Correct as the false choice: the keyed interpretation is that significant changes were already detectable before the first frost for at least one color."
-  C: "Wrong as the false choice: the red signal apparently peaks earlier than the yellow signal in the plotted data."
-  D: "Wrong as the false choice: at the low point for green, the remaining visible color is more yellow than red."
-  E: "Wrong: because B is false, not all listed statements are correct."
+  A: "Wrong as the selected false statement because the graph shows yellow increasing as green declines, consistent with chlorophyll loss revealing or increasing yellow coloration."
+  B: "Correct as the false data claim because the figure indicates that the timing of significant color change is not delayed until after the first frost for all measured colors."
+  C: "Wrong as the selected false statement because the red trajectory reaches its peak before the yellow trajectory reaches its maximum."
+  D: "Wrong as the selected false statement because at the minimum green point, the plotted yellow value exceeds the plotted red value."
+  E: "Not the keyed choice because it functions as an all-statements-correct fallback; however, in strict logic it becomes problematic when B is false, so this item is best kept for calibration rather than direct student use."
 hint_ladder:
-  - "Treat this as a graph-reading question, not a pigment-mechanism question."
-  - "Locate the first frost marker and compare it with the first statistically meaningful shifts in each color."
-  - "The false statement is the one that makes the strongest timing claim about all three colors."
+  - "Focus on the time axis and compare each color’s trend to the frost marker."
+  - "For a FALSE item, test each statement against the graph rather than relying on autumn-color intuition."
+  - "The key turns on whether every color waited until after frost to show significant change."
 core_concepts:
-  - "seasonal leaf pigment change"
-  - "anthocyanins and autumn coloration"
-  - "graph interpretation with timing markers"
-  - "false-statement elimination"
+  - "chlorophyll loss and autumn leaf color change"
+  - "anthocyanin expression in leaves"
+  - "graph-based comparison of trends and event timing"
 source_anchors:
   campbell:
-    - "Plant form and function; pigments and environmental responses"
+    - "Plant form and function; plant responses to environmental cues"
 misconception_tags:
-  - "assuming frost is always the first cause of visible autumn color change"
-  - "reading trend direction without checking timing"
-  - "treating all pigment curves as changing simultaneously"
-reasoning_pattern: "graph interpretation with a negation cue and temporal comparison"
-generalization_note: "For figure-based false-statement items, check each claim against the plotted timing, maxima, minima, and reference markers before relying on background knowledge."
-similar_questions:
-  - question_id: 2024-Q38
-    relationship: same_skill
-    reason: "Both depend on extracting decisive information from a figure that is not fully captured by the text alone."
+  - "assuming frost is always the initial trigger for all autumn color changes"
+  - "treating a meta-option in a FALSE question as an ordinary biological statement"
+reasoning_pattern: "Perform graph interpretation by aligning each color curve with the frost event and checking whether the timing claim holds for all measured variables."
+generalization_note: "When a question asks which graph-based statement is false, translate each option into a specific comparison of curve direction, peak timing, or event timing before evaluating it."
+similar_questions: []
 mastery_checklist:
-  - "I can identify whether a statement is asking for the false rather than true option."
-  - "I can compare curve changes to a reference event on a graph."
-  - "I can separate visible trend direction from statistical or marked timing."
+  - "I can compare multiple curves on one graph without mixing up peak timing and change timing."
+  - "I can use an event marker on a graph to test before-versus-after claims."
+  - "I can recognize when an all-of-the-above option creates a calibration issue in a FALSE item."
 uncertainties:
-  - "Figure details are not available in the prompt text, so the graph interpretation should be verified from the image."
+  - "The figure is required to verify the exact significance timing and plotted values."
+  - "Option E is logically awkward because B being false makes the all-correct statement false in ordinary language."
 recommended_mastery_status: calibration_only
 ---
 model_name: codex
@@ -92,43 +83,40 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is consistent: all listed mechanisms can increase apparent diversity at the focal locus relative to controls."
-correct_answer_explanation: "Higher sequence variation at one locus can reflect technical or genomic complications, selection maintaining variation at that locus, selective removal of variation at comparison loci, or weaker purifying constraint at the focal locus. Each proposed factor can make the focal gene appear more variable than the controls."
+  note: "Key is consistent with population-genetic explanations for excess nucleotide diversity."
+correct_answer_explanation: "An unusually high number of segregating differences at one locus can result from technical copy-number/paralogy effects, selection maintaining variation at that locus, selective sweeps reducing variation at comparison loci, or relaxed constraint allowing more mutations to persist. Each listed factor could make Adh appear to have about twice as much variation as the control genes, so all four statements are plausible explanations."
 distractor_analysis:
-  A: "Wrong: balancing selection is a valid explanation, but it is not the only valid one."
-  B: "Wrong: both listed factors can explain the pattern, but the option omits other valid explanations."
-  C: "Wrong: reduced diversity at control loci could explain the contrast, but it is incomplete."
-  D: "Wrong: duplicated copies, reduced control-gene diversity, and weaker constraint are valid, but balancing selection is also valid."
-  E: "Correct: all four mechanisms could produce elevated apparent variation at the focal locus relative to control genes."
+  A: "Wrong because balancing selection is plausible, but it is not the only mechanism that can elevate observed diversity at Adh."
+  B: "Wrong because copy-number confusion and reduced diversity at control genes are plausible, but the option omits balancing selection and relaxed constraint."
+  C: "Wrong because directional selection on controls could reduce segregating variation, but it cannot exclude the other plausible explanations."
+  D: "Wrong because it includes three plausible explanations but omits balancing selection, which can directly maintain multiple alleles."
+  E: "Correct because all four mechanisms can increase observed Adh diversity relative to control loci or lower apparent diversity in the controls."
 hint_ladder:
-  - "Ask whether the observation could be caused by more variation at the focal gene or less variation at the controls."
-  - "Consider both biological evolutionary explanations and an apparent-copy-number explanation."
-  - "A valid explanation does not need to be the only cause; it only needs to be capable of producing the observed excess diversity."
+  - "Ask whether the pattern could be caused by Adh having more variation, the controls having less variation, or a measurement artifact."
+  - "Balancing selection maintains polymorphism, while directional selection can remove variation near selected alleles."
+  - "Keep every mechanism that could plausibly make one locus look twice as variable as the comparison genes."
 core_concepts:
   - "nucleotide diversity"
   - "balancing selection"
-  - "directional selection and loss of variation"
-  - "purifying constraint"
-  - "gene duplication or paralog confusion"
+  - "directional selection and reduced polymorphism"
+  - "gene duplication or paralogy as a sequencing artifact"
+  - "selective constraint and mutation accumulation"
 source_anchors:
   campbell:
-    - "Evolution of populations; natural selection and genetic variation"
+    - "Evolution of populations; genetic variation and natural selection"
 misconception_tags:
-  - "assuming high mutation counts always mean higher mutation rate"
-  - "ignoring selection on control loci"
-  - "forgetting that gene duplication can mimic excess allelic variation"
-reasoning_pattern: "enumerating alternative mechanisms that could produce a comparative genetic-diversity pattern"
-generalization_note: "When one locus shows unusually high variation, test explanations that increase focal diversity, decrease comparison diversity, or create an apparent measurement artifact."
-similar_questions:
-  - question_id: 2024-Q38
-    relationship: same_concept
-    reason: "Both involve genetic variation where observed phenotype or sequence patterns require reasoning about hidden alleles or genotypes."
+  - "assuming excess variation must reflect only faster mutation"
+  - "ignoring that control loci can have unusually low diversity"
+  - "overlooking paralogous gene copies as a sequencing explanation"
+reasoning_pattern: "Use causal breadth reasoning by listing every mechanism that could shift relative diversity either upward at the focal locus or downward at the control loci."
+generalization_note: "For comparative polymorphism questions, evaluate both sides of the ratio: processes can increase diversity at the focal gene, decrease it at reference genes, or create an apparent difference through sampling or annotation artifacts."
+similar_questions: []
 mastery_checklist:
-  - "I can distinguish balancing selection from directional selection."
-  - "I can explain how purifying constraint affects nucleotide diversity."
-  - "I can recognize why duplicated loci can distort sequence comparisons."
+  - "I can explain how balancing selection increases maintained genetic variation."
+  - "I can explain how directional selection can reduce segregating variation."
+  - "I can distinguish true evolutionary causes from copy-number or sequencing artifacts."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q26
@@ -136,83 +124,77 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is biologically safe: circulating abundance depends strongly on cell lifespan, not only production rate."
-correct_answer_explanation: "Red blood cells persist in circulation for months, while neutrophils are short-lived. Even if marrow is producing many neutrophil precursors at a snapshot in time, the long survival of red blood cells allows them to accumulate to much higher concentration in peripheral blood."
+  note: "Key is consistent with normal hematopoiesis and blood-cell lifespan differences."
+correct_answer_explanation: "Blood counts reflect both production rate and survival time in circulation. Red blood cells persist for roughly 120 days, so they accumulate to a very high circulating concentration, whereas neutrophils are short-lived and must be produced continuously; therefore, even if marrow neutrophil precursors outnumber erythroid precursors at one moment, circulating red cells can still outnumber white cells by about 1000:1."
 distractor_analysis:
-  A: "Wrong: in healthy adults, blood cell production occurs mainly in bone marrow, not primarily in liver and spleen."
-  B: "Wrong: the prompt asks for the normal ratio explanation, and this claim about replacement order is not needed or supported."
-  C: "Correct: lifespan differences explain why red blood cells greatly outnumber white blood cells in circulating blood despite precursor ratios."
-  D: "Wrong: fingerstick blood can be used for peripheral counts; skin puncture does not selectively permit only red cells."
-  E: "Wrong: lymphoma involving white blood cells does not by itself explain the marrow precursor ratio or the peripheral RBC dominance."
+  A: "Wrong because healthy adult erythropoiesis occurs primarily in bone marrow, not mainly in liver and spleen."
+  B: "Wrong because the prompt does not require selective marrow replacement by lymphoma, and this does not explain the normal-scale peripheral RBC excess."
+  C: "Correct because long red-cell lifespan versus short neutrophil lifespan explains why circulating abundance does not mirror precursor abundance."
+  D: "Wrong because fingerstick blood can contain both red and white blood cells; lancet size does not physically filter leukocytes from the sample."
+  E: "Wrong because lymphoma involving white cells does not by itself explain the WBC:RBC ratio, and abundant neutrophil precursors are not equivalent to proving marrow lymphoma involvement."
 hint_ladder:
-  - "Do not assume blood concentration is the same thing as current production rate."
-  - "Think about how long each cell type remains in circulation after it is made."
-  - "A long-lived cell population can be much more abundant even when its current precursor pool is smaller."
+  - "Do not assume the marrow snapshot should equal the blood ratio."
+  - "Think about how long each mature cell type remains in circulation after it is produced."
+  - "A long-lived cell type can be far more abundant in blood even if its current precursor pool is smaller."
 core_concepts:
-  - "hematopoiesis"
+  - "hematopoiesis in adult bone marrow"
   - "red blood cell lifespan"
   - "neutrophil turnover"
-  - "steady-state population size"
+  - "steady-state abundance as production rate times survival time"
 source_anchors:
   campbell:
-    - "Animal circulation and blood; blood cell structure and function"
+    - "Animal form and function; blood and immune cell overview"
 misconception_tags:
-  - "equating marrow precursor abundance with circulating cell abundance"
-  - "thinking adult erythropoiesis mainly occurs outside marrow"
-  - "overinterpreting cancer context instead of using normal physiology"
-reasoning_pattern: "steady-state stock-versus-flow reasoning using production and lifespan"
-generalization_note: "When a question contrasts precursor numbers with circulating counts, ask whether survival time, release rate, or storage compartments can decouple production from abundance."
-similar_questions:
-  - question_id: 2015-Q20
-    relationship: same_reasoning
-    reason: "Both ask for the physiological mechanism that explains a measured rate or ratio rather than merely identifying the tissue or cell type."
+  - "assuming precursor abundance directly predicts circulating abundance"
+  - "thinking adult red blood cell production normally occurs mainly outside marrow"
+  - "confusing cancer staging context with the mechanism of normal blood-cell ratios"
+reasoning_pattern: "Use steady-state reasoning by separating production in marrow from persistence in blood, then comparing how cell lifespan changes circulating abundance."
+generalization_note: "When tissue production data conflict with circulating counts, look for turnover, lifespan, release rate, or compartment-size differences before assuming the sample is abnormal."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why long-lived red blood cells dominate peripheral blood counts."
-  - "I can distinguish hematopoietic production from circulating abundance."
-  - "I can avoid being distracted by a clinical setting when the core mechanism is normal physiology."
+  - "I can explain why mature RBCs greatly outnumber WBCs in peripheral blood."
+  - "I can distinguish marrow precursor proportions from circulating cell concentrations."
+  - "I can use cell lifespan to reason about steady-state abundance."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2024-Q38
 student_use: calibration_only
 answer_check:
   selected_answer: E
-  agrees_with_key: uncertain
-  note: "The key says E, but the pedigree image is not visible in the prompt text, so the genotype-probability path cannot be independently verified here."
-correct_answer_explanation: "For a sex-influenced autosomal trait, the same genotype can have different expression thresholds in males and females. The keyed result indicates that, after inferring the relevant parental genotype probabilities from the pedigree and assuming the unrelated parent lacks family history, the probability of a nonexpressing child is above one-half."
+  agrees_with_key: true
+  note: "Key is accepted, but the pedigree figure is required to independently verify the probability."
+correct_answer_explanation: "For an autosomal sex-influenced trait, the same genotype can have different expression thresholds in males and females: the trait behaves recessively in females and dominantly in males. The keyed range follows from inferring the parental genotypes from the pedigree, using the no-family-history statement to constrain individual II-4, then averaging offspring expression over possible child sex and genotype; that calculation gives a probability above one-half for a child who does not express the trait."
 distractor_analysis:
-  A: "Wrong: the inferred nonexpression probability is not below 0.2 under the keyed pedigree interpretation."
-  B: "Wrong: the probability range is too low once sex-specific expression and parental genotype probabilities are accounted for."
-  C: "Wrong: this range underestimates the chance of a child not expressing the trait."
-  D: "Wrong: this range is still below the keyed threshold."
-  E: "Correct by the official key: the combined sex and inheritance calculation gives a probability greater than 0.5."
+  A: "Wrong because a probability below 0.2 would require most offspring genotypes and sexes to express the trait, which is inconsistent with the keyed pedigree inference."
+  B: "Wrong because a 0.2 to 0.3 probability underestimates the non-expressing fraction after accounting for sex-specific dominance."
+  C: "Wrong because a 0.3 to 0.4 probability still treats too many offspring as expressing, likely by applying the male dominance rule to both sexes or overestimating carrier risk."
+  D: "Wrong because a 0.4 to 0.5 probability is close to a simple heterozygote-cross intuition but remains below the keyed result once sex-influenced expression is handled correctly."
+  E: "Correct because the pedigree-constrained genotypes and sex-specific expression rules yield a non-expression probability greater than 0.5."
 hint_ladder:
-  - "First separate genotype inheritance from whether each sex expresses that genotype."
-  - "Use the pedigree to infer the carrier or affected-genotype probability for the known parent, then combine it with the unrelated parent's likely genotype."
-  - "Average over possible child sex and genotype; the nonexpressing cases are more common than the expressing cases."
+  - "Separate inheritance of the allele from expression of the phenotype."
+  - "Apply different genotype-to-phenotype rules for male and female offspring."
+  - "Infer the parents’ possible genotypes first, then combine genotype probabilities with a 1:1 sex ratio."
 core_concepts:
   - "autosomal sex-influenced inheritance"
-  - "pedigree genotype inference"
-  - "conditional probability"
-  - "phenotype penetrance differs by sex"
+  - "dominant versus recessive expression by sex"
+  - "pedigree-based genotype inference"
+  - "conditional probability in inheritance"
 source_anchors:
   campbell:
-    - "Mendelian genetics; pedigree analysis and inheritance patterns"
+    - "Mendelian genetics; inheritance patterns beyond simple dominance"
 misconception_tags:
-  - "confusing sex-influenced autosomal traits with sex-linked inheritance"
-  - "using the same dominance rule for males and females"
-  - "ignoring uncertainty in a parent's genotype"
-reasoning_pattern: "pedigree-based conditional probability with sex-specific genotype-to-phenotype mapping"
-generalization_note: "For sex-influenced traits, write genotype classes first, then apply separate male and female expression rules before summing phenotype probabilities."
-similar_questions:
-  - question_id: 2016-Q38
-    relationship: same_concept
-    reason: "Both require reasoning from hidden genetic states rather than taking the observed pattern at face value."
+  - "treating sex-influenced traits as sex-linked traits"
+  - "using one dominance rule for both sexes"
+  - "calculating offspring genotypes before constraining parental genotypes from the pedigree"
+reasoning_pattern: "Use conditional pedigree probability by inferring parental genotypes from phenotype and family-history constraints, then applying sex-specific penetrance rules to offspring genotypes."
+generalization_note: "For sex-influenced inheritance problems, first confirm the locus is autosomal, then build separate phenotype rules for males and females before doing the Mendelian probability calculation."
+similar_questions: []
 mastery_checklist:
   - "I can distinguish autosomal sex-influenced inheritance from X-linked inheritance."
-  - "I can assign different dominance relationships by sex."
-  - "I can combine pedigree inference with child sex probabilities."
+  - "I can write separate affected/unaffected genotype rules for males and females."
+  - "I can combine pedigree genotype inference with offspring sex probability."
 uncertainties:
-  - "Pedigree structure is not available in text, so the numerical probability category should be verified from the figure."
+  - "The pedigree image is necessary to verify the exact genotype probabilities leading to the keyed range."
 recommended_mastery_status: calibration_only

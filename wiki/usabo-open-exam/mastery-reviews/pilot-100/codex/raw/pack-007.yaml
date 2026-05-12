@@ -5,40 +5,37 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Keyed answer is biologically standard: steroid hormone receptors are not isolated by a membrane-receptor protocol."
-correct_answer_explanation: "The protocol assumes the hormone receptor is associated with the plasma membrane. Testosterone is lipid-soluble, crosses the membrane, and binds intracellular androgen receptors rather than the kind of cell-surface receptor used for epinephrine signaling."
+  note: "Key is biologically consistent: the attempted membrane-fraction strategy mismatches steroid-hormone receptor localization."
+correct_answer_explanation: "Steroid hormones are small hydrophobic signaling molecules that cross the plasma membrane and bind intracellular receptors, often in the cytosol or nucleus. Because testosterone is a steroid, purifying radiolabeled complexes from an isolated membrane fraction would miss the relevant receptor class, selecting the keyed answer."
 distractor_analysis:
-  A: "Wrong. Radioactive labels can be designed to persist long enough for binding and purification experiments; label lifetime is not the central failure."
-  B: "Correct. Testosterone is a steroid hormone, so its receptor is generally intracellular, making a membrane-fraction purification strategy inappropriate."
-  C: "Wrong. Steroid hormone-receptor binding is not defined by extremely transient dissociation in a way that would explain failure of this protocol."
-  D: "Wrong. Radiolabeled ligand binding assays can be done without inherently killing cells; toxicity is not the key issue."
-  E: "Wrong because there is a real mechanistic reason the experiment would fail."
+  A: "Wrong: isotope stability is not the conceptual failure; radiolabeling can be used for steroid-binding studies if the receptor fraction is appropriate."
+  B: "Correct: testosterone is membrane-permeable, so its receptor is not expected to be isolated by copying a membrane-receptor protocol."
+  C: "Wrong: transient binding is not the defining reason this protocol fails; many ligand-receptor interactions can still be captured with appropriate assay design."
+  D: "Wrong: radiolabeling a ligand does not inherently kill cells, and the described problem is receptor localization rather than cell viability."
+  E: "Wrong: there is a specific mechanistic failure in the proposed protocol."
 hint_ladder:
-  - "Ask whether the two hormones use the same broad class of receptor."
-  - "Water-soluble hormones usually signal through surface receptors; lipid-soluble hormones usually enter cells."
-  - "A membrane fraction will miss the receptor class expected for a steroid hormone."
+  - "Compare the chemical properties of catecholamine and steroid hormones."
+  - "Ask where a hydrophilic hormone receptor is usually found versus where a lipid-soluble hormone receptor is usually found."
+  - "A protocol that enriches membranes works for surface receptors, but the relevant testosterone-binding proteins are expected inside the cell."
 core_concepts:
-  - "Steroid hormones are hydrophobic and diffuse across membranes."
-  - "Peptide and catecholamine hormones commonly use plasma membrane receptors."
-  - "Experimental fraction choice must match receptor localization."
+  - "Steroid hormones diffuse across membranes."
+  - "Hydrophilic hormones often signal through cell-surface receptors."
+  - "Receptor purification strategy must match receptor localization."
 source_anchors:
   campbell:
-    - "Animal hormones and endocrine signaling: lipid-soluble versus water-soluble hormone receptor localization"
+    - "Animal hormones: water-soluble versus lipid-soluble hormone signaling"
 misconception_tags:
-  - "assuming all hormones bind plasma membrane receptors"
-  - "confusing hormone labeling feasibility with receptor localization"
-reasoning_pattern: "experimental protocol validation by matching ligand chemical properties to receptor localization"
-generalization_note: "When a protocol is copied between signaling molecules, first classify the ligand by polarity and membrane permeability, then predict where its receptor should be before choosing the cellular fraction."
-similar_questions:
-  - question_id: 2020-Q08
-    relationship: same_skill
-    reason: "Both require using molecular chemical properties to infer biological behavior rather than relying on surface context."
+  - "Assuming all hormone receptors are membrane proteins"
+  - "Confusing radiolabel feasibility with receptor localization"
+reasoning_pattern: "Classify the ligand by chemical permeability, then infer receptor localization and test whether the proposed fractionation protocol would capture that receptor."
+generalization_note: "When a question transfers a protocol from one hormone to another, first classify the hormone as hydrophilic or lipid-soluble; that usually predicts whether the receptor should be at the membrane or inside the cell."
+similar_questions: []
 mastery_checklist:
   - "I can explain why epinephrine and testosterone use different receptor locations."
-  - "I can predict which cellular fraction should contain a receptor from the ligand's polarity."
-  - "I can separate irrelevant experimental concerns from the mechanism-breaking flaw."
+  - "I can predict whether a membrane fraction should contain the relevant receptor for a given hormone."
+  - "I can distinguish a protocol-design failure from irrelevant concerns about labeling or toxicity."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2022-Q06
@@ -46,85 +43,78 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent with negative regulation by both the preferred nutrient and the accumulated fallback product."
-correct_answer_explanation: "When Nutrient X is available, the plant can make the more effective metabolite, so X should shut down the fallback pathway for AL-2. That makes X a strong corepressor of AL-2 biosynthesis. AL-2 also stops further production after accumulating, which is product feedback repression; because it permits enough AL-2 to accumulate first, it is best described as weaker repression."
+  note: "Key is consistent with feedback logic: the nutrient suppresses the fallback pathway, and the product weakly shuts itself off."
+correct_answer_explanation: "If Nutrient X is available, the plant should favor the more effective metabolite and repress the less effective backup pathway. Therefore X should act as a strong corepressor of the backup metabolite's biosynthetic enzymes. As the backup metabolite accumulates, it should also reduce its own synthesis by negative feedback, but only weakly relative to X, selecting the keyed combination."
 distractor_analysis:
-  A: "Wrong. If X induced AL-2 synthesis, AL-2 would be favored when X is present, opposite the described switch."
-  B: "Wrong. AL-2 as a weak corepressor fits feedback control, but X should be a strong corepressor rather than a weak inducer."
-  C: "Wrong. AL-2 feedback is plausible, but X is assigned the wrong direction of regulation."
-  D: "Correct. X strongly represses the alternative pathway, and AL-2 weakly represses its own production once enough product has accumulated."
-  E: "Wrong. X has the right broad sign as a corepressor but is too weak for the major nutrient-dependent switch, and AL-2 should not induce its own limiting pathway."
+  A: "Wrong: treating X as an inducer reverses the logic; X availability should reduce the need for the alternative pathway."
+  B: "Wrong: AL-2 as a weak corepressor fits feedback inhibition, but X is described with too little strength and the wrong regulatory emphasis."
+  C: "Wrong: AL-2 as a weak corepressor is plausible, but X as an inducer would increase production of the backup compound when the preferred nutrient is present."
+  D: "Correct: X strongly represses the alternative pathway, while AL-2 weakly represses its own pathway once enough product has accumulated."
+  E: "Wrong: it reverses the main roles by making the backup product promote its own synthesis and making X only weakly repressive."
 hint_ladder:
-  - "Decide whether each regulator should turn AL-2 synthesis up or down."
-  - "If X is present, the plant does not need the inferior fallback metabolite."
-  - "X should strongly shut off AL-2 production; accumulated AL-2 should provide feedback shutoff."
+  - "Decide whether the fallback metabolite should be made when the nutrient for the better metabolite is present."
+  - "A molecule that reduces enzyme production in a biosynthetic pathway acts like a corepressor, not an inducer."
+  - "The nutrient should strongly shut down the backup pathway; the backup product should provide weaker end-product feedback."
 core_concepts:
-  - "Inducers increase expression or activity of biosynthetic enzymes."
-  - "Corepressors decrease expression or activity, often when a pathway product or preferred alternative is present."
-  - "End-product feedback prevents overproduction."
+  - "Induction versus corepression in metabolic regulation"
+  - "Negative feedback in biosynthetic pathways"
+  - "Resource-dependent switching between alternative metabolic products"
 source_anchors:
   campbell:
-    - "Regulation of metabolic pathways and gene expression: feedback inhibition, inducers, and corepressors"
+    - "Gene regulation and feedback control of metabolic pathways"
 misconception_tags:
-  - "treating a required nutrient as an inducer for the alternative pathway"
-  - "missing end-product negative feedback"
-  - "ignoring relative strength implied by a pathway switch"
-reasoning_pattern: "regulatory sign inference from presence-absence conditions and product feedback"
-generalization_note: "For pathway regulation questions, map each condition to whether the pathway should be on or off, then assign inducer or corepressor by direction and strength."
-similar_questions:
-  - question_id: 2019-Q05
-    relationship: same_skill
-    reason: "Both ask for pathway-level reasoning from a biochemical scenario rather than simple vocabulary recall."
+  - "Thinking substrate availability always induces every related pathway"
+  - "Ignoring end-product feedback"
+  - "Reversing inducer and corepressor effects"
+reasoning_pattern: "Translate the ecological-metabolic scenario into pathway-control logic by asking which molecule should turn the fallback pathway on or off under nutrient-rich and product-accumulated conditions."
+generalization_note: "For regulatory-combination questions, identify the desired pathway state in each environmental condition, then map molecules that increase expression to inducers and molecules that decrease expression to corepressors."
+similar_questions: []
 mastery_checklist:
-  - "I can distinguish an inducer from a corepressor using pathway output."
-  - "I can identify feedback repression by an accumulated product."
-  - "I can justify regulator strength from how strongly a condition changes pathway choice."
+  - "I can define inducer and corepressor in terms of enzyme production."
+  - "I can infer whether a fallback biosynthetic pathway should be active when a preferred pathway is available."
+  - "I can recognize product accumulation as a cue for negative feedback."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2019-Q05
 student_use: calibration_only
 answer_check:
-  selected_answer: B
-  agrees_with_key: true
-  note: "Selected answer matches the key, but the pathway image is not visible in this prompt, so the mechanistic review should be checked against the figure."
-correct_answer_explanation: "The keyed interpretation is that the first labeled transformation is a redox step in which toluene gains reducing equivalents. That fits a metabolic degradation pathway better than direct ATP generation, glycolytic use of an aromatic compound, or beta-oxidation of a fatty acid."
+  selected_answer: uncertain
+  agrees_with_key: uncertain
+  note: "The item depends on an unseen pathway image, and the keyed statement may hinge on exactly what transformation is labeled as step #1."
+correct_answer_explanation: "The intended rule appears to be that early degradation of an aromatic hydrocarbon involves electron transfer rather than direct ATP production. If the diagram labels step #1 as the specific redox transformation indicated by the answer key, then the keyed option is selected because the pathway begins with a redox change rather than a substrate-level phosphorylation step; however, without inspecting the figure, the oxidation-state direction is not fully safe."
 distractor_analysis:
-  A: "Wrong. Initial chemical modification of an aromatic pollutant is not typically a direct ATP-producing step."
-  B: "Correct according to the key: the first labeled reaction is a redox transformation involving reduction of toluene."
-  C: "Wrong. Glycolysis degrades sugars and related intermediates, not the immediate aromatic product of toluene breakdown as stated here."
-  D: "Wrong. Beta-oxidation is the standard pathway for fatty acid breakdown, not the direct fate of this aromatic degradation product."
-  E: "Wrong. A microbe that catabolizes toxic pollutants can be useful for bioremediation; the option reverses the applied significance."
+  A: "Wrong if step #1 is an activation or oxidation step: degradation pathways usually harvest energy through later central metabolism, not by directly generating ATP at the first transformation."
+  B: "Keyed as correct: it identifies step #1 as a redox transformation, though the direction of reduction versus oxidation is image-dependent and should be checked against the drawn structures."
+  C: "Likely wrong: aromatic degradation products typically enter central metabolism after ring-cleavage processing rather than being directly treated as glycolytic sugars."
+  D: "Likely wrong: beta-oxidation is the standard pathway for fatty acyl chains, not the default route for aromatic-ring degradation products."
+  E: "Wrong: using microbes to break down toxic organic compounds is the basis of bioremediation; anabolism into toxic polymers is not the general inference from such a degradation pathway."
 hint_ladder:
-  - "Classify what kind of metabolic step is being shown before thinking about ATP yield."
-  - "Aromatic pollutant degradation often begins with chemical modification, not direct entry into central carbon pathways."
-  - "Eliminate glycolysis and beta-oxidation unless the product clearly resembles a sugar intermediate or fatty acid."
+  - "Separate the first chemical transformation from the later route by which carbon enters central metabolism."
+  - "Look at whether step #1 changes electron density or oxidation state rather than producing ATP directly."
+  - "The best-supported option should describe redox chemistry at the labeled first step, not glycolysis, beta-oxidation, or rejection of bioremediation."
 core_concepts:
-  - "Redox reactions are central to catabolic metabolism."
-  - "Aromatic compound degradation often requires preparatory reactions before central metabolism."
-  - "Bioremediation can use organisms that catabolize pollutants."
+  - "Redox reactions in microbial catabolism"
+  - "Aromatic hydrocarbon degradation"
+  - "Bioremediation by pollutant-degrading microorganisms"
 source_anchors:
   campbell:
-    - "Cellular respiration and redox reactions in metabolism"
-    - "Microbial metabolism and bioremediation applications"
+    - "Microbial metabolism and bioremediation"
 misconception_tags:
-  - "assuming every catabolic pathway directly generates ATP at each step"
-  - "forcing all degradation products into glycolysis or beta-oxidation"
-  - "confusing catabolism of pollutants with harmful anabolism"
-reasoning_pattern: "pathway interpretation by matching reaction type and product class to central metabolic routes"
-generalization_note: "When a metabolic pathway shows an unfamiliar substrate, first identify the chemistry of each labeled step and ask whether the product structurally fits glycolysis, beta-oxidation, the citric acid cycle, or a preparatory catabolic route."
-similar_questions:
-  - question_id: 2022-Q06
-    relationship: same_skill
-    reason: "Both require interpreting biochemical pathway logic from context rather than recognizing a memorized named pathway."
+  - "Assuming every catabolic step directly makes ATP"
+  - "Confusing aromatic compound degradation with glycolysis"
+  - "Applying beta-oxidation to non-fatty-acid substrates"
+reasoning_pattern: "Interpret a pathway diagram by matching each labeled transformation to a broad metabolic category, especially redox chemistry versus ATP generation or entry into a named central pathway."
+generalization_note: "For degradation-pathway questions, inspect the chemical structure changes at the labeled step first; only then decide whether the step is redox, ATP-producing, ring-cleaving, or entry into a central metabolic route."
+similar_questions: []
 mastery_checklist:
-  - "I can distinguish ATP-generating steps from preparatory redox chemistry."
-  - "I can decide whether a molecule plausibly enters glycolysis or beta-oxidation."
-  - "I can explain why pollutant catabolism is relevant to bioremediation."
+  - "I can identify redox transformations from structural changes in an organic molecule."
+  - "I can distinguish direct ATP production from catabolic preparation steps."
+  - "I can explain why pollutant-degrading microbes can be useful in bioremediation."
 uncertainties:
-  - "The pathway image was not available in the prompt text, so the explanation should be verified against the actual labeled figure."
-recommended_mastery_status: needs_human_review
+  - "The pathway image is required to verify whether the keyed statement's reduction/oxidation direction is chemically correct."
+recommended_mastery_status: calibration_only
 ---
 model_name: codex
 question_id: 2020-Q08
@@ -132,41 +122,38 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent with choosing the most positively charged peptide at cytosolic pH among the listed options."
-correct_answer_explanation: "A peptide that binds strongly negative proteins in the cytosol should have a favorable positive charge at cytosolic pH without being dominated by acidic residues. Option D contains multiple strongly basic residues and lacks acidic side chains, giving it the best electrostatic match."
+  note: "Key is consistent with selecting a cytosolic peptide likely to bind strongly negative proteins through net positive charge without excessive histidine dependence."
+correct_answer_explanation: "At cytosolic pH, lysine and arginine side chains are strongly positively charged, acidic residues are negatively charged, and histidine is only partially protonated. A peptide that binds very negatively charged proteins should have a high net positive charge under cytosolic conditions. The keyed sequence contains multiple basic residues and relatively few acidic residues, making it the best electrostatic match."
 distractor_analysis:
-  A: "Wrong. It has acidic residues and several histidines, whose side chains are only partly protonated near cytosolic pH, so it is not the strongest cationic match."
-  B: "Wrong. Several acidic residues make this peptide net negative or much less favorable for binding highly negative partners."
-  C: "Wrong. It is rich in histidine, but histidine is not strongly protonated at normal cytosolic pH; it lacks enough reliably basic residues."
-  D: "Correct. Lysine and arginine residues give a strong positive charge, supporting electrostatic binding to negatively charged proteins."
-  E: "Wrong. It has basic residues, but also acidic residues that reduce net positive charge compared with the keyed peptide."
+  A: "Wrong: it contains acidic residues and several histidines, giving weaker and less reliable positive charge at cytosolic pH than a lysine/arginine-rich peptide."
+  B: "Wrong: multiple acidic residues make this peptide relatively negative, which would repel rather than favor binding to strongly negative proteins."
+  C: "Wrong: it is histidine-rich, but histidine is near its side-chain pKa at cytosolic pH and is not as consistently cationic as lysine or arginine."
+  D: "Correct: it has several reliably basic residues and limited acidic charge, fitting attraction to strongly negative binding partners in the cytosol."
+  E: "Wrong: it has several basic residues, but also enough acidic residues and hydrophobic/neutral content that its net positive character is less compelling than the keyed option."
 hint_ladder:
-  - "Focus on charge at cytosolic pH, not just the number of polar-looking residues."
-  - "Lysine and arginine are reliably positive; aspartate and glutamate are negative."
-  - "Choose the sequence with the strongest net positive character and fewest acidic penalties."
+  - "At cytosolic pH, focus on side chains whose pKa values make them charged."
+  - "A very negatively charged binding partner should favor a peptide with reliable positive side chains."
+  - "Count lysine and arginine as strong positives, count aspartate and glutamate as negatives, and treat histidine as only partly positive."
 core_concepts:
-  - "Amino acid side-chain charge depends on pKa and pH."
-  - "Lysine and arginine are strongly basic near physiological pH."
-  - "Oppositely charged protein surfaces can bind through electrostatic interactions."
+  - "Amino acid side-chain charge at physiological pH"
+  - "Isoelectric point and net peptide charge"
+  - "Electrostatic protein-protein interactions"
 source_anchors:
   campbell:
-    - "Protein structure: amino acid side chains, charge, pKa, and ionic interactions"
+    - "Protein structure: amino acid side chains and charge"
 misconception_tags:
-  - "counting histidine as fully positive at cytosolic pH"
-  - "ignoring acidic residues when estimating net peptide charge"
-  - "using pI values without considering the actual environmental pH"
-reasoning_pattern: "charge-state estimation from amino acid composition and physiological pH"
-generalization_note: "For peptide-binding questions, translate the sequence into charged side chains at the stated pH, estimate net charge, then match that charge to the interaction partner."
-similar_questions:
-  - question_id: 2017-Q20
-    relationship: same_skill
-    reason: "Both require converting molecular properties into a prediction about biological localization or interaction."
+  - "Using pI alone without considering cytosolic pH and residue composition"
+  - "Counting histidine as always strongly positive"
+  - "Ignoring acidic residues when judging binding to negative proteins"
+reasoning_pattern: "Estimate net peptide charge at cytosolic pH by counting ionizable side chains, then choose the sequence most likely to electrostatically bind strongly negative proteins."
+generalization_note: "For peptide-choice questions with pKa or pI data, translate the environment's pH into side-chain charge states and compare net charge to the charge of the binding partner."
+similar_questions: []
 mastery_checklist:
-  - "I can identify which amino acids are positive, negative, or mostly neutral at cytosolic pH."
-  - "I can estimate relative net charge without doing a full titration curve."
-  - "I can connect electrostatic complementarity to protein-peptide binding."
+  - "I can identify which amino acids are strongly positive, strongly negative, or conditionally charged near neutral pH."
+  - "I can estimate net peptide charge from a sequence without doing a full titration curve."
+  - "I can connect opposite-charge attraction to protein binding."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2015-Q46
@@ -174,35 +161,35 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Keyed answer matches the tropical savanna description."
-correct_answer_explanation: "Warm conditions throughout the year combined with a long dry season point to tropical savanna. Savannas characteristically have grasses with scattered trees and support large grazing or browsing mammals."
+  note: "Key matches the tropical savanna description."
+correct_answer_explanation: "Tropical savannas have warm temperatures throughout the year, pronounced dry seasons, grasses with scattered trees, and many large grazing or browsing mammals. The keyed biome description matches scattered trees and large herbivores, so it corresponds to the requested biome."
 distractor_analysis:
-  A: "Wrong. High vertical layering and exceptionally high terrestrial animal diversity point to tropical rainforest, which is wetter than the target biome."
-  B: "Wrong. Sparse low vegetation and nocturnal animals describe desert adaptations, not a warm seasonal grassland with scattered trees."
-  C: "Correct. Scattered trees and large herbivores fit tropical savanna, which has warm temperatures and a pronounced dry season."
-  D: "Wrong. Cone-bearing forests indicate boreal forest or taiga, associated with cold climates rather than year-round warmth."
-  E: "Wrong. Layered broadleaf forest with winter hibernation fits temperate deciduous forest, not a tropical biome with a long dry season."
+  A: "Wrong: vertically layered forest with exceptionally high animal diversity points to tropical rainforest, which is warm but not defined by a long dry season."
+  B: "Wrong: sparse low vegetation and nocturnal animals indicate desert, where dryness is extreme but year-round warmth is not the defining biome pattern."
+  C: "Correct: scattered trees plus large herbivores are characteristic of savanna, which can have a long dry season despite warm temperatures."
+  D: "Wrong: cone-bearing dominance indicates boreal forest or taiga, a cold-climate biome rather than a warm year-round biome."
+  E: "Wrong: layered closed-canopy forest with winter hibernation points to temperate deciduous forest, which has seasonal cold rather than year-round warmth."
 hint_ladder:
-  - "Use climate first, then confirm with plants and animals."
-  - "Warm year-round plus a long dry season rules out temperate and boreal forests."
-  - "The biome should have scattered trees and large herbivores rather than closed rainforest canopy."
+  - "Match the climate clue to a biome before using the plant and animal clues."
+  - "Warm all year plus a long dry season suggests a tropical biome that is not rainforest."
+  - "Look for scattered trees and large herbivores rather than closed canopy, conifers, or sparse desert plants."
 core_concepts:
-  - "Biome classification uses temperature and precipitation patterns."
-  - "Tropical savannas are warm with pronounced seasonal drought."
-  - "Vegetation structure reflects water availability."
+  - "Terrestrial biome climate patterns"
+  - "Savanna vegetation structure"
+  - "Biome-associated animal communities"
 source_anchors:
   campbell:
-    - "Ecology: terrestrial biomes, climate diagrams, and savanna characteristics"
+    - "Ecology: terrestrial biomes and climate"
 misconception_tags:
-  - "confusing savanna with desert because both have dry periods"
-  - "using animal diversity alone instead of climate"
-  - "confusing tropical dry season with temperate winter seasonality"
-reasoning_pattern: "biome identification by matching climate constraints to vegetation and animal indicators"
-generalization_note: "For biome questions, prioritize temperature and precipitation seasonality, then use vegetation structure as confirmation."
+  - "Equating any dry biome with desert"
+  - "Confusing tropical rainforest with tropical savanna"
+  - "Ignoring temperature seasonality when identifying biomes"
+reasoning_pattern: "Use climate constraints first, then confirm with diagnostic vegetation structure and animal community clues."
+generalization_note: "For biome-identification questions, start with temperature and precipitation seasonality, then use plants and animals as confirmation rather than as isolated memorized labels."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish savanna, desert, tropical rainforest, taiga, and temperate deciduous forest from short descriptors."
-  - "I can explain why a long dry season does not automatically mean desert."
-  - "I can use plant structure as evidence for water availability."
+  - "I can distinguish savanna from tropical rainforest, desert, taiga, and temperate deciduous forest."
+  - "I can use dry-season length as a biome clue."
+  - "I can connect scattered trees and large herbivores to savanna ecology."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

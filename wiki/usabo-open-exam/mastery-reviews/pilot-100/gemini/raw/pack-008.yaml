@@ -5,35 +5,32 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard successional theory clearly supports C as the false statement."
-correct_answer_explanation: "During ecological succession, the total biomass of the ecosystem typically increases as larger plants and more complex communities develop, eventually stabilizing at the climax stage. It does not decrease after the initial stages."
+  note: "Key is correct; biomass typically increases and then stabilizes during succession."
+correct_answer_explanation: "During primary or secondary ecological succession, gross primary productivity (GPP) and ecosystem biomass consistently increase as larger plants with greater structural tissue (like trees) establish and replace smaller pioneers. Therefore, it is incorrect to state that total ecosystem biomass decreases after the initial stages."
 distractor_analysis:
-  A: "This is a true statement, so it is incorrect for a LEAST likely question. Species composition continuously changes as early colonizers are replaced by later successional species."
-  B: "This is a true statement. Species richness usually increases during succession and stabilizes in the climax community."
-  C: "This is the LEAST likely valid statement (the correct answer). Biomass increases and stabilizes rather than decreasing."
-  D: "This is a true statement. Nonliving organic matter (like dead wood, leaf litter, and soil humus) accumulates over time."
-  E: "This is a true statement. Gross primary productivity may stabilize, but as community respiration increases, the percentage of energy used by trophic levels rises, leading to a decline in net primary productivity."
+  A: "This is a correct characteristic of succession; pioneer species are continually outcompeted and replaced by intermediate and then climax species."
+  B: "This is a correct characteristic; species richness typically increases rapidly during early and intermediate stages before leveling off or slightly declining at the climax stage."
+  D: "This is a correct characteristic; as biomass increases and organisms die, soil organic matter, litter, and woody debris (nonliving matter) accumulate."
+  E: "This is a correct characteristic; early on, GPP is high but respiration is low, while later in succession, total GPP may level off while a greater percentage is consumed by increased consumer and decomposer respiration (the P/R ratio approaches 1)."
 hint_ladder:
-  - "Recall the difference between a barren field and a mature forest. What happens to the total amount of living material?"
-  - "Evaluate each statement to see if it describes a recognized trend in ecological succession. You are looking for the false statement."
-  - "Think about the total weight of living organisms (biomass). Does it shrink as a forest matures?"
+  - "Think about the physical size and lifespan of plants in early succession versus late succession."
+  - "Consider the transition from small grasses to shrubs to large hardwood trees. What does this mean for the total physical weight of living material in the area?"
+  - "If larger, heavier organisms are moving in and establishing themselves over time, does the total amount of biological material decrease?"
 core_concepts:
-  - "Ecological succession trends"
-  - "Ecosystem biomass"
-  - "Gross vs. Net primary productivity"
+  - "Ecological succession"
+  - "Ecosystem biomass and productivity trends"
 source_anchors:
   campbell:
     - "Chapter 55: Ecosystems and Restoration Ecology"
 misconception_tags:
-  - "Confusing net primary productivity (which can decline late in succession) with total ecosystem biomass (which generally increases or stabilizes)"
-reasoning_pattern: "negation_trap (evaluating multiple true statements to find the false one)"
-generalization_note: "For questions about succession trends, remember: total biomass, species diversity, and soil organic matter typically increase and plateau. Net primary production peaks mid-succession and then declines as respiration catches up to gross production."
+  - "Succession reduces overall productivity"
+reasoning_pattern: "Evaluate ecosystem-level trends over time by applying the general rules of ecological succession to rule out the false statement."
+generalization_note: "Questions about succession trends almost always test the transition from r-selected, fast-growing, low-biomass pioneers to K-selected, slow-growing, high-biomass climax species."
 similar_questions: []
 mastery_checklist:
-  - "I can explain how total ecosystem biomass changes during ecological succession."
-  - "I can distinguish between the trends of gross primary productivity, respiration, and net primary productivity over successional time."
+  - "Can you list how biomass, biodiversity, and the production-to-respiration ratio change as a community moves toward a climax state?"
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2023-Q02
@@ -41,36 +38,33 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Requires calculation of solute potential using the van't Hoff factor."
-correct_answer_explanation: "Water potential depends on solute potential, which is calculated as Ψs = -iCRT. CaCl2 dissociates into 3 ions (i=3), while NaCl dissociates into 2 ions (i=2). At the same concentration (C), CaCl2 will have a more negative solute potential, and therefore a lower overall water potential than NaCl."
+  note: "Key is correct. CaCl2 dissociates into 3 ions, NaCl into 2. More ions = lower solute potential = lower water potential."
+correct_answer_explanation: "Water potential relies heavily on solute potential, calculated by the formula Ψs = -iCRT. Calcium chloride (CaCl2) has a van 't Hoff factor (i) of 3 because it dissociates into one Ca2+ and two Cl- ions. Sodium chloride (NaCl) has an i of 2. At the same molar concentration (C), the CaCl2 solution will have a more negative solute potential, which lowers the overall water potential."
 distractor_analysis:
-  A: "Correct statement. The van't Hoff factor (i) is higher for CaCl2, leading to a more negative solute potential and lower water potential."
-  B: "Incorrect. If a solute cannot pass freely through the membrane, it is an effective osmole. In this case, isosmotic solutions are also isotonic, not hypotonic."
-  C: "Incorrect. Raising the temperature (T) increases the magnitude of the negative solute potential (Ψs = -iCRT), making the solute potential more negative and thus decreasing the water potential."
-  D: "Incorrect. Plasmolysis is driven by the water potential gradient across the membrane, not by the cell's surface area to volume ratio."
-  E: "Incorrect. Water moves from higher to lower water potential. This means it moves from higher to lower pressure, but from LOWER to HIGHER solute concentration."
+  B: "This is incorrect because isosmotic solutions have identical osmolarities. Hypotonicity refers to the swelling response of a cell; if a solute cannot cross the membrane, an isosmotic solution behaves as an isotonic solution, not hypotonic."
+  C: "This is incorrect because increasing temperature (T) makes the solute potential (Ψs = -iCRT) a larger negative number, thereby decreasing the overall water potential."
+  D: "This is incorrect because plasmolysis is driven strictly by the water potential gradient across the membrane (osmotic pressure), not by the surface area to volume ratio of the cell."
+  E: "This is incorrect because water moves via osmosis from a region of lower solute concentration (higher water potential) to a region of higher solute concentration (lower water potential)."
 hint_ladder:
   - "Recall the formula for solute potential: Ψs = -iCRT."
-  - "Consider how many particles CaCl2 and NaCl each dissociate into when dissolved in water."
-  - "A higher number of dissociated particles (i) makes the solute potential more negative, which lowers the total water potential."
+  - "Compare the van 't Hoff factor (i), which represents the number of particles a molecule dissociates into, for CaCl2 versus NaCl."
+  - "Since CaCl2 breaks into more particles than NaCl, how does that affect the solute potential, and consequently, the water potential?"
 core_concepts:
-  - "Water potential"
-  - "Solute potential (Ψs = -iCRT)"
-  - "van't Hoff factor (i)"
-  - "Osmosis and Tonicity"
+  - "Water potential and solute potential"
+  - "Osmolarity and van 't Hoff factor"
 source_anchors:
   campbell:
     - "Chapter 36: Resource Acquisition and Transport in Vascular Plants"
 misconception_tags:
-  - "Forgetting to account for the dissociation factor (i) when comparing the solute potential of different ionic compounds"
-reasoning_pattern: "quantitative_calculation (applying the van't Hoff factor to the solute potential formula)"
-generalization_note: "When comparing the water potential of different salt solutions, always multiply the molar concentration by the number of ions the salt dissociates into (the van't Hoff factor). More total particles means lower (more negative) water potential."
+  - "Temperature increases water potential"
+  - "Higher concentration means higher water potential"
+reasoning_pattern: "Calculate relative solute potentials by comparing the dissociation constants (i) of different salts to determine the lower water potential."
+generalization_note: "When comparing the osmotic effect of equimolar salt solutions, always count the number of dissociated ions (e.g., NaCl = 2, CaCl2 = 3, glucose = 1)."
 similar_questions: []
 mastery_checklist:
-  - "I can calculate the relative solute potential of different ionic solutions using the van't Hoff factor."
-  - "I can explain the direction of water movement in terms of both pressure potential and solute concentration."
+  - "Do you automatically apply the van 't Hoff factor when calculating solute potential for ionic compounds versus covalent compounds?"
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2021-Q36
@@ -78,36 +72,34 @@ student_use: calibration_only
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "The question text is flawed ('all the cells of the tetrads have the same phenotype' is biologically impossible for a heterozygous cross), but the ~1:1:1:1 ratio is intended to indicate independent assortment, and the key points to tight centromere linkage."
-correct_answer_explanation: "In tetrad analysis, if two genes are unlinked, parental ditype (PD) and non-parental ditype (NPD) tetrads appear in equal frequency. The 1:1:1:1 ratio of the four combinations suggests the genes are on separate chromosomes. The complete lack of tetratype (TT) tetrads indicates that neither gene crosses over with its centromere, meaning they are tightly linked to their centromeres."
+  note: "Key is E, but the wording 'all the cells of the tetrads have the same phenotype' makes the question biologically impossible if read literally. Assumed meaning is 'Four types of tetrads exist' and the numbers represent *spores* or unordered tetrad classes."
+correct_answer_explanation: "In yeast tetrad analysis, if two genes are located on separate chromosomes, they will assort independently to produce a 1:1 ratio of Parental Dithiotype (PD) and Non-parental Dithiotype (NPD) tetrads. Tetratypes (TT) are produced only when there is a crossover between a gene and its centromere. The lack of tetratype tetrads (implied by the presence of only pure parental/non-parental spore groupings) indicates that neither gene crosses over with its centromere, meaning both genes are tightly linked to their respective centromeres."
 distractor_analysis:
-  A: "Incorrect. The equal frequency of all four phenotypic combinations (~25 each) indicates independent assortment, not linkage on the same chromosome."
-  B: "Incorrect. A 12.5 cM distance would require a high frequency of parental types and fewer recombinants, contradicting the equal frequencies observed."
-  C: "Incorrect. If they were unlinked from their centromeres, crossovers would occur between the genes and centromeres, producing a high frequency of tetratype tetrads."
-  D: "Incorrect. Both genes must be tightly linked to their centromeres to produce zero tetratypes when located on separate chromosomes."
-  E: "Correct. The equal segregation ratio implies they are on separate chromosomes, and the complete absence of tetratype tetrads indicates they are tightly linked to their respective centromeres."
+  A: "This is incorrect because linked genes on the same chromosome would produce a vast excess of parental dithiotype (PD) over non-parental dithiotype (NPD) tetrads, rather than an equal assortment."
+  B: "This is incorrect because linked genes would not yield an independent assortment ratio."
+  C: "This is incorrect because if the genes were unlinked to their centromeres, crossing over would produce a high frequency of tetratype (TT) tetrads, which are apparently absent from the table data."
+  D: "This is incorrect because if only one gene was tightly linked to the centromere and the other was unlinked, crossovers in the unlinked gene would still produce tetratypes."
 hint_ladder:
-  - "Look at the frequencies of the four possible trait combinations. Are they roughly equal, or are parental types more common?"
-  - "An equal frequency of parental and recombinant combinations indicates independent assortment (separate chromosomes)."
-  - "Consider what happens if genes cross over with their centromeres. This produces tetratypes. If there are no tetratypes, what does that say about centromere linkage?"
+  - "In tetrad analysis, what does an equal ratio of parental and non-parental allele combinations tell you about linkage?"
+  - "If two genes are on separate chromosomes, they will produce PD and NPD tetrads. What type of tetrad is formed when a crossover occurs between a gene and the centromere?"
+  - "If there are no tetratype tetrads formed, what must be true about the distance between these genes and their centromeres?"
 core_concepts:
   - "Tetrad analysis in yeast"
-  - "Parental vs. Non-parental ditypes"
-  - "Tetratypes and centromere linkage"
+  - "Centromere linkage"
+  - "Parental vs. Non-parental dithiotypes and Tetratypes"
 source_anchors:
   campbell:
-    - "Chapter 15: The Chromosomal Basis of Inheritance"
+    - "pending"
 misconception_tags:
-  - "Failing to recognize that the absence of tetratype tetrads in a dihybrid cross indicates tight centromere linkage for both genes"
-reasoning_pattern: "quantitative_data_interpretation (interpreting tetrad frequencies to deduce linkage and centromere distance)"
-generalization_note: "In yeast tetrad analysis, PD = NPD indicates genes are on separate chromosomes. A lack of tetratypes (TT = 0) indicates that both genes are so close to their centromeres that no crossovers occur between the gene and the centromere."
+  - "Misinterpreting tetrad classes"
+reasoning_pattern: "Deduce chromosomal location and centromere distance by identifying a 1:1 PD:NPD ratio and observing an absence of tetratype crossover events."
+generalization_note: "In unordered tetrad analysis, an absence of tetratypes (TT = 0) specifically implies that both genes are perfectly linked to their centromeres (no crossovers between the gene and the centromere)."
 similar_questions: []
 mastery_checklist:
-  - "I can determine if genes are linked or unlinked based on the ratio of PD to NPD tetrads."
-  - "I can explain how tetratypes form and what their absence implies about centromere linkage."
+  - "Can you explain why tetratypes require at least one crossover between a gene and its centromere?"
 uncertainties:
-  - "The official question text 'all the cells of the tetrads have the same phenotype' makes no biological sense for a heterozygous cross and misrepresents tetrad data. It should likely have been a table of tetrad types (PD, NPD), but is presented as distinct homogeneous groups."
-recommended_mastery_status: calibration_only
+  - "The question explicitly states 'all the cells of the tetrads have the same phenotype'. This is biologically impossible for a diploid heterozygote, as it implies 4:0 segregation in every tetrad. The table likely represents unordered spores or is severely mistranslated. It is flagged for calibration_only."
+recommended_mastery_status: needs_human_review
 ---
 model_name: gemini
 question_id: 2014-Q34
@@ -115,36 +107,33 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Standard population genetics migration model (island-continent model)."
-correct_answer_explanation: "In an island-continent migration model where there is continuous, equal numerical exchange, the allele frequencies of the smaller population (the island) will be overwhelmed by the influx of alleles from the much larger population (the continent). The continent's allele frequencies will remain effectively unchanged because the incoming island mice represent a negligible fraction of its massive population, drawing the island's frequency to match the continent's (B=0.80, b=0.20)."
+  note: "Key is correct. Asymmetric population sizes mean the larger source population drives the allele frequency of the smaller sink population."
+correct_answer_explanation: "This scenario describes gene flow between two populations of vastly different sizes. Because the continent population is 'much larger,' the equal number of migrating mice constitutes a tiny fraction of the continent's gene pool, barely affecting its allele frequencies. However, the exact same number of mice migrating to the small island represents a huge influx of continent alleles. Over time, this asymmetric effective gene flow will cause the island's allele frequencies to shift and eventually match the continent's frequencies (B=0.80, b=0.20)."
 distractor_analysis:
-  A: "Correct. The massive continent population buffers its own allele frequencies against the small influx, while the island's small population is overwhelmed by the continent influx, causing both to stabilize at the continent's original frequencies."
-  B: "Incorrect. The populations do not average out at 0.50 because the absolute size of the continent population is much larger; migration is equal in number, not proportional to population size."
-  C: "Incorrect. Dominance does not cause an allele to move to fixation in a Hardy-Weinberg or purely migration-driven population."
-  D: "Incorrect. This would imply the island's frequencies overwhelm the continent's, which is impossible given the continent's much larger population size."
-  E: "Incorrect. Because migration is continuous and equal, the island will not just settle 'somewhere between'; it will eventually be driven entirely to the continent's frequency as its original genetic contribution is diluted to zero."
+  B: "This is incorrect because it assumes both populations have equal sizes and are equally affected by the migration, which would lead to an average of the two."
+  C: "This is incorrect because migration, not natural selection, is driving the change, and dominant alleles do not inherently move to fixation simply by being dominant."
+  D: "This is incorrect because it implies the island's small population could somehow overwrite the massive continent population's genetics, which is mathematically backwards."
+  E: "This is incorrect because continuous migration from an infinitely large source to a small sink will not settle at an intermediate equilibrium; the sink will eventually match the source."
 hint_ladder:
-  - "Think about the relative impact of 100 mice moving into a population of 1,000 versus 100 mice moving into a population of 10,000,000."
-  - "If the same number of mice move both ways, which population's overall allele frequency will be significantly altered?"
-  - "The small island population will eventually be entirely swamped by the genetics of the massive continent population."
+  - "Think about the relative impact of 10 new mice arriving in a population of 100 versus a population of 1,000,000."
+  - "Because the continent population is so large, its allele frequencies effectively will not change. What happens to the island population as it continually receives mice from the continent?"
+  - "If the island is constantly flooded with continent alleles, what will its final allele frequency look like?"
 core_concepts:
   - "Gene flow and migration"
-  - "Island-continent model in population genetics"
-  - "Allele frequency stabilization"
+  - "Source-sink population dynamics"
 source_anchors:
   campbell:
     - "Chapter 23: The Evolution of Populations"
 misconception_tags:
-  - "Assuming that equal numerical migration between two unequal populations results in an arithmetic average of their allele frequencies"
-  - "Confusing allele dominance with an increase in allele frequency"
-reasoning_pattern: "mechanism_perturbation (predicting long-term equilibrium in an unequal two-way gene flow model)"
-generalization_note: "In migration scenarios where a small population exchanges individuals with a massive population, the smaller population's allele frequencies will eventually match the large population's frequencies, while the large population remains practically unchanged."
+  - "Equal migration means intermediate equilibrium"
+  - "Dominant alleles drive fixation"
+reasoning_pattern: "Predict equilibrium allele frequencies by recognizing that asymmetric population sizes cause asymmetric gene flow impact (source-sink dynamics)."
+generalization_note: "When a massive population exchanges migrants with a tiny population, the small population's allele frequencies will always eventually mirror the large population's frequencies, assuming no other evolutionary forces are at play."
 similar_questions: []
 mastery_checklist:
-  - "I can explain how population size dictates the impact of gene flow."
-  - "I can predict the equilibrium allele frequencies in an island-continent migration model."
+  - "Can you explain why absolute migration numbers have different evolutionary impacts depending on the receiving population's size?"
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2018-Q06
@@ -152,34 +141,32 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Requires recognizing the amphipathic pattern of an alpha helix forming a membrane channel."
-correct_answer_explanation: "Transmembrane proteins that form channels typically do so by assembling multiple alpha helices. To form an aqueous pore, these helices must be amphipathic: one face of the helix must be hydrophobic (to interact with the lipid bilayer) and the opposite face must be hydrophilic (to line the aqueous pore). An alpha helix has about 3.6 amino acids per turn, meaning polar and nonpolar residues should alternate roughly every 2 residues. Option A (AL-QQ-MM-DS-IL-DY) perfectly exhibits this alternating hydrophobic-hydrophilic pattern."
+  note: "Key is correct. Amphipathic alpha-helices lining an aqueous channel must have polar residues every 3-4 positions."
+correct_answer_explanation: "A transmembrane channel formed by alpha helices requires those helices to be amphipathic: they must have a hydrophobic face to interact with the lipid bilayer and a hydrophilic face to line the aqueous pore. Because an alpha helix has 3.6 amino acids per turn, placing a polar or charged amino acid every 3 or 4 positions ensures they all align on the same side of the helix. Sequence A (ALQQMMDSILDY) contains polar/charged residues (Q, Q, D, S, D) at positions 3, 4, 7, 8, and 11, perfectly matching the periodicity required for an amphipathic helix without containing any helix-breaking prolines."
 distractor_analysis:
-  A: "Correct. The sequence alternates pairs of hydrophobic (A, L, M, I) and hydrophilic (Q, D, S, Y) residues, creating an amphipathic helix with one nonpolar face and one polar face suitable for a channel pore."
-  B: "Incorrect. This sequence is almost entirely hydrophobic. While it could form a single-pass transmembrane anchor, it lacks the hydrophilic face necessary to line an aqueous channel."
-  C: "Incorrect. This sequence contains multiple Proline (P) residues. Proline is a known 'helix breaker' and is generally incompatible with a stable transmembrane alpha helix."
-  D: "Incorrect. Like C, this sequence contains multiple Proline (P) residues, which would disrupt the alpha helical structure."
-  E: "Incorrect. This sequence contains hydrophilic residues (K, E) but they are not spaced appropriately to align on a single face of the helix. Their positions would expose hydrophilic side chains to the hydrophobic lipid bilayer."
+  B: "This is incorrect because it is entirely composed of hydrophobic residues. It would form a single-pass transmembrane domain, but not an amphipathic aqueous pore."
+  C: "This is incorrect because it contains multiple Proline (P) residues. Proline's rigid ring structure introduces kinks that break alpha helices."
+  D: "This is incorrect because, although it contains some polar residues, it contains Proline (P) which disrupts stable alpha-helical structure."
+  E: "This is incorrect because the polar residues (K, E, K) are at positions 2, 4, and 7. The spacing does not consistently match the ~3.6 residues per turn periodicity needed to form a single continuous hydrophilic face."
 hint_ladder:
-  - "Think about the environment of a transmembrane channel. What does the outside of the channel touch, and what does the inside of the channel touch?"
-  - "An alpha helix has about 3.6 amino acids per turn. If a helix is half in the membrane and half facing a water-filled pore, how should the hydrophobic and hydrophilic amino acids be patterned?"
-  - "Look for an amino acid sequence that has a repeating pattern of roughly two hydrophobic residues followed by two hydrophilic residues to create distinct faces on the helix."
+  - "A transmembrane channel must allow water or ions to pass through its center, while its outside sits safely in the hydrophobic lipid bilayer."
+  - "To form this channel, the alpha helix must be amphipathic. This means polar amino acids must line up vertically on one side of the helix."
+  - "Since an alpha helix has 3.6 amino acids per turn, look for a sequence that places a polar or charged amino acid every 3 or 4 positions, and avoid helix-breakers like Proline."
 core_concepts:
-  - "Amphipathic alpha helices"
-  - "Transmembrane channel structure"
-  - "Amino acid properties (hydrophobic vs. hydrophilic)"
-  - "Alpha helix geometry (3.6 residues per turn)"
+  - "Protein secondary structure (alpha helix periodicity)"
+  - "Amphipathic molecules"
+  - "Transmembrane channel properties"
 source_anchors:
   campbell:
+    - "Chapter 5: The Structure and Function of Large Biological Molecules"
     - "Chapter 7: Membrane Structure and Function"
 misconception_tags:
-  - "Assuming all transmembrane domains must be exclusively hydrophobic, forgetting that channel pores require a hydrophilic lining"
-reasoning_pattern: "visual_spatial (mapping 1D sequence periodicity to 3D amphipathic helix faces)"
-generalization_note: "When identifying the sequence of a transmembrane channel pore, look for an amphipathic alpha helix pattern where polar and nonpolar residues alternate approximately every 2 residues to form distinct faces, and avoid sequences with helix-breaking prolines."
+  - "All transmembrane domains are purely hydrophobic"
+reasoning_pattern: "Identify an amphipathic alpha helix by verifying a 3-to-4 spacing periodicity of polar amino acids and ensuring the absence of helix-breaking residues like proline."
+generalization_note: "Whenever a question asks for a pore-lining alpha helix, eliminate sequences with proline (a helix breaker), eliminate purely hydrophobic sequences, and choose the option with polar amino acids spaced ~3.5 residues apart."
 similar_questions: []
 mastery_checklist:
-  - "I can identify the amino acids that are hydrophobic, polar, and charged."
-  - "I can explain why an ion channel requires amphipathic alpha helices."
-  - "I can recognize the sequence pattern that corresponds to an amphipathic alpha helix."
+  - "Can you explain why a purely hydrophobic alpha helix cannot form an aqueous ion channel on its own?"
+  - "Do you know why proline is generally excluded from the middle of alpha helices?"
 uncertainties: []
-recommended_mastery_status: drafted
+recommended_mastery_status: ready_for_human_review

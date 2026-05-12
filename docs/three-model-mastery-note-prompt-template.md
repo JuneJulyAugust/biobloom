@@ -54,14 +54,29 @@ recommended_mastery_status: ready_for_human_review|needs_human_review|calibratio
 - Explain every answer choice that appears in the question. If a question has fewer than five choices, omit nonexistent choices.
 - Use `student_use: calibration_only` for answer-key irregularities unless the record clearly supports safe student use.
 - Use `student_use: excluded` for disregarded or biologically unsafe questions.
+- Never use `drafted` anywhere in the output.
 - Do not use `student_ready`. Only human review can promote a note to student-ready. Use `ready_for_human_review` for clean model drafts.
 - Use `needs_human_review` when the key, biology, figure/image dependence, wording, or your own reasoning is uncertain.
-- The hint ladder must progress from gentle nudge to near-solution.
-- `reasoning_pattern` must describe the thinking move, such as conditional probability, perturbation prediction, graph interpretation, or experimental control selection.
-- `generalization_note` must help transfer to a new question with different surface wording.
+- If the question is clean and your answer agrees with the key, use `recommended_mastery_status: ready_for_human_review`; do not use a lifecycle label such as `drafted`.
+- The correct-answer explanation must state the biological mechanism or quantitative rule, then show why that rule selects the keyed answer.
+- Distractor analysis must identify the specific misconception, wrong assumption, or calculation error for each option. Do not merely say an option is incorrect.
+- The hint ladder must progress from gentle nudge to stronger reasoning cue to near-solution, without naming the answer letter.
+- `reasoning_pattern` must be a complete solving-strategy sentence, not a topic label. Name the cognitive move, such as conditional probability, perturbation prediction, graph interpretation, experimental control selection, pathway tracing, or elimination by counterexample.
+- `generalization_note` must explain how to recognize the same problem type in a new question with different surface wording.
 - Include at most two `similar_questions` entries.
 - Prefer `similar_questions: []` unless the relationship would directly improve transfer practice.
 - Do not add broad topical links. A useful link must share a concrete concept, reasoning move, test-taking skill, misconception, or archetype.
-- Similar-question reasons must be specific and actionable. Do not say only "same topic".
+- Similar-question reasons must be specific and actionable. Do not say only "same topic", "same concept", or "similar biology".
+- If no high-confidence transfer link is visible inside the prompt pack, write `similar_questions: []` rather than forcing a weak link.
 - Do not browse the web, inspect local files, or call tools. Use only this prompt, the schema, and the included question records.
 - For prompt packs with multiple questions, return one YAML document per question in the same order as the prompt. Put `---` before each document, including the first document, and never omit a question.
+- Before final output, verify each YAML document contains every top-level field shown in the template, especially `mastery_checklist`, `uncertainties`, and `recommended_mastery_status`. Missing fields make the output unusable.
+
+## Gemini-Specific Quality Guardrails
+
+If `model_name` is `gemini`, apply these extra checks before finalizing:
+
+- Replace any planned `drafted` status with `ready_for_human_review`, `needs_human_review`, `calibration_only`, or `excluded`.
+- Make `reasoning_pattern` as detailed as Claude's style: one compact sentence that names the exact solving move and why that move works.
+- Keep your normally strong explanations, but make the final fields operational for consolidation: decisive status, concrete reasoning pattern, and high-precision similar-question links.
+- Do not under-link by default. Add a similar question only when the link teaches transfer, but do not leave `similar_questions` empty just because the relationship is not identical.

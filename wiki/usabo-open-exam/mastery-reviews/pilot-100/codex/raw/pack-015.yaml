@@ -3,203 +3,200 @@ model_name: codex
 question_id: 2014-Q27
 student_use: mastery
 answer_check:
-  selected_answer: "B+C"
+  selected_answer: B+C
   agrees_with_key: true
-  note: "Multi-bubble true/false key is biologically consistent; minor wording issue in B is interpretable."
-correct_answer_explanation: "J chain is needed for polymeric secreted IgA and IgM, so knocking it out reduces the multivalent binding strength of those secreted antibody classes. Membrane-bound immunoglobulins used as B-cell receptors do not require J chain assembly, so they can remain normal."
+  note: "Keyed true statements B and C are biologically consistent with loss of J-chain-dependent secreted polymeric antibody forms."
+correct_answer_explanation: "The J chain is needed for secreted polymeric IgA and IgM, which increases functional avidity by linking antigen-binding units together. Removing J chain should impair the multimeric secreted IgA/IgM forms and lower their avidity, while membrane-bound immunoglobulins used as B-cell receptors do not require J-chain polymerization; therefore B and C are the true statements."
 distractor_analysis:
-  A: "Wrong. A J-chain knockout affects polymerization/secretion properties of specific antibody classes, not the ability to make all antibodies."
-  B: "Correct. Without J chain, secreted IgA and IgM lose normal dimeric or pentameric assembly, lowering avidity."
-  C: "Correct. B-cell receptors are membrane-bound immunoglobulins and do not depend on J chain-mediated multimerization."
-  D: "Wrong. IgG is secreted mainly as a monomer and does not require J chain in the same way as IgA or IgM."
+  A: "Wrong because loss of J chain does not eliminate antibody gene rearrangement, B-cell receptor expression, or all antibody production; it specifically affects polymeric secreted IgA and IgM."
+  B: "Correct because secreted IgA and IgM lose J-chain-dependent multimerization, reducing the number of linked antigen-binding sites and therefore functional avidity."
+  C: "Correct because membrane-bound antibody on B cells is produced as a receptor form and is not dependent on the J chain used for secreted IgA/IgM multimers."
+  D: "Wrong because IgG is normally secreted as a monomer and does not require the J chain for secretion, so a J-chain knockout should not specifically lower secreted IgG."
 hint_ladder:
-  - "Ask which antibody classes normally use J chain and which do not."
-  - "Separate antibody production from antibody multimer assembly."
-  - "The mutation should affect secreted polymeric IgA/IgM, but not all antibody classes or membrane B-cell receptors."
+  - "Focus on what the missing protein links together, not on antibody production in general."
+  - "Ask which antibody forms depend on polymerization and which forms are monomeric or membrane-bound."
+  - "The mutation should affect secreted multimeric IgA/IgM avidity, but not B-cell receptor levels or monomeric IgG secretion."
 core_concepts:
-  - "Antibody classes differ in quaternary structure and secretion form."
-  - "IgA and IgM can require J chain for polymeric secreted forms."
-  - "B-cell receptors are membrane-bound immunoglobulins."
+  - "J chain function in polymeric antibody secretion"
+  - "Difference between antibody avidity and affinity"
+  - "Secreted immunoglobulins versus membrane-bound B-cell receptors"
 source_anchors:
   campbell:
-    - "Immune system; B cells, antibodies, and immunoglobulin classes"
+    - "Immune system; B cells and antibody structure"
 misconception_tags:
-  - "Assuming a defect in one accessory protein eliminates all antibodies"
-  - "Confusing secreted antibodies with membrane-bound B-cell receptors"
-  - "Assuming IgG depends on the same polymerization machinery as IgM"
-reasoning_pattern: "mechanism perturbation: predict which antibody phenotypes change when a protein needed for specific multimeric secreted forms is removed"
-generalization_note: "For knockout questions, identify the molecule's direct role first, then affect only structures or processes that require that role rather than the entire pathway."
-similar_questions:
-  - question_id: 2017-Q09
-    relationship: same_concept
-    reason: "Both require distinguishing specific immune-system molecular states rather than treating an immune-related process as globally disrupted."
+  - "Assuming a defect in one antibody accessory protein eliminates all antibodies"
+  - "Confusing secreted antibody forms with membrane-bound B-cell receptors"
+  - "Assuming IgG requires the same polymerization machinery as IgA and IgM"
+reasoning_pattern: "Use mutation-phenotype reasoning by restricting the knockout effect to the antibody forms that require the missing linking protein."
+generalization_note: "For knockout questions, identify the exact molecular role of the missing component, then predict only the phenotypes downstream of that role rather than broad failure of the entire system."
+similar_questions: []
 mastery_checklist:
-  - "I can name which antibody classes commonly form polymeric secreted structures."
-  - "I can explain avidity as multivalent binding strength, not just affinity at one binding site."
-  - "I can distinguish secreted immunoglobulin from membrane-bound B-cell receptor function."
+  - "I can distinguish antibody avidity from affinity."
+  - "I can identify which immunoglobulin classes are secreted as multimers."
+  - "I can explain why membrane-bound B-cell receptors are not affected by loss of J-chain-mediated secretion."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2017-Q09
 student_use: mastery
 answer_check:
-  selected_answer: "D"
+  selected_answer: D
   agrees_with_key: true
-  note: "Keyed answer matches core HIV biology."
-correct_answer_explanation: "HIV is a retrovirus that can integrate a DNA copy of its genome into host-cell DNA. In infected people, integrated proviral DNA can persist latently in CD4-positive cells for long periods, forming a major reservoir."
+  note: "Key D matches the established biology of latent HIV provirus in CD4-positive cells."
+correct_answer_explanation: "HIV is a retrovirus: its RNA genome is reverse-transcribed into DNA, and integrase inserts that DNA into the host genome as a provirus. Integrated provirus can persist latently in long-lived CD4-positive cells for years, which selects D."
 distractor_analysis:
-  A: "Wrong. Envelope glycoproteins enter the secretory pathway and are processed through ER/Golgi-associated machinery, not simply made as mature envelope proteins free in the cytosol."
-  B: "Wrong. Retroviral particles carry reverse transcriptase so reverse transcription can begin after entry."
-  C: "Wrong. Naked viral RNA alone lacks the packaged viral enzymes and structures needed to make and integrate proviral DNA efficiently."
-  D: "Correct. Latent integrated provirus in CD4-positive cells is a defining feature of HIV persistence."
-  E: "Wrong. Reverse transcriptase errors promote antigenic variation, but antibody evasion mainly concerns exposed viral surface antigens, not internal capsid protein."
+  A: "Wrong because viral envelope glycoproteins enter the secretory pathway and are made on ribosomes associated with the rough ER, not as finished envelope proteins freely in the cytosol."
+  B: "Wrong because HIV virions carry reverse transcriptase so reverse transcription can begin after entry; the host cell does not first translate reverse transcriptase from naked incoming RNA."
+  C: "Wrong because isolated HIV RNA alone lacks packaged reverse transcriptase, integrase, and capsid-associated entry machinery needed for normal reverse transcription and integration."
+  D: "Correct because integrated HIV DNA can remain latent in CD4-positive cells long after the initial infection."
+  E: "Wrong because immune escape mainly depends on antigenic changes in exposed viral proteins such as envelope glycoproteins; antibodies do not primarily target an internal capsid protein on intact virions."
 hint_ladder:
-  - "Focus on what a retrovirus must bring with it versus what the host supplies later."
-  - "Integration requires a DNA copy and viral machinery, not just naked RNA."
-  - "The most accurate statement is the one about long-term latent provirus in CD4-positive cells."
+  - "Think through what a retrovirus must carry into the cell before its genome can integrate."
+  - "Separate exposed envelope antigens from internal proteins, and separate incoming virion enzymes from later host-cell translation."
+  - "The most accurate statement is the one that follows from reverse transcription, integration, and long-term latent proviral persistence in CD4-positive cells."
 core_concepts:
-  - "Retroviral reverse transcription and integration"
-  - "HIV latency in CD4-positive cells"
-  - "Viral envelope protein processing"
-  - "Antigenic variation and immune evasion"
+  - "Retroviral life cycle"
+  - "HIV reverse transcriptase and integrase"
+  - "Latent provirus in CD4-positive cells"
+  - "Envelope glycoprotein processing through the secretory pathway"
 source_anchors:
   campbell:
-    - "Viruses; retroviruses and HIV life cycle"
+    - "Viruses; retrovirus replication cycle"
 misconception_tags:
-  - "Thinking retroviruses do not package reverse transcriptase"
-  - "Assuming naked viral RNA is fully infectious like an intact virion"
-  - "Confusing internal viral proteins with antibody-exposed surface antigens"
-reasoning_pattern: "statement evaluation by checking each claim against required steps in the retroviral life cycle"
-generalization_note: "For virus life-cycle questions, track the order of entry, packaged enzymes, genome conversion, integration, gene expression, assembly, and immune-facing structures."
-similar_questions:
-  - question_id: 2014-Q27
-    relationship: same_concept
-    reason: "Both involve immune biology where the correct answer depends on identifying the exact molecule or cell state affected."
+  - "Thinking retroviral RNA alone is immediately infectious without virion enzymes"
+  - "Confusing cytosolic protein synthesis with ER synthesis of membrane and secreted proteins"
+  - "Assuming antigenic variation of internal proteins explains antibody escape"
+reasoning_pattern: "Trace the viral life cycle step by step and eliminate statements that put a required enzyme, cellular compartment, or immune target in the wrong place."
+generalization_note: "For virus life-cycle questions, map each claim onto entry, genome replication, protein synthesis, assembly, and latency; precise timing and compartment often determine the correct answer."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why HIV virions need reverse transcriptase."
-  - "I can distinguish viral RNA, proviral DNA, and integrated latent provirus."
-  - "I can identify which viral components are exposed to circulating antibodies."
+  - "I can explain why HIV virions package reverse transcriptase."
+  - "I can describe how proviral latency differs from active viral production."
+  - "I can identify why envelope proteins, not internal capsid proteins, are major antibody-facing antigens."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2008-Q31
 student_use: mastery
 answer_check:
-  selected_answer: "C"
+  selected_answer: C
   agrees_with_key: true
-  note: "Keyed answer is the standard marker-enzyme logic for peroxisomes and glyoxysomes."
-correct_answer_explanation: "Peroxisomes and glyoxysomes contain oxidative enzymes that generate or process hydrogen peroxide, and catalase is a characteristic enzyme used to identify these organelles in a fraction."
+  note: "Key C is the standard marker-enzyme logic for identifying peroxisomes and glyoxysomes."
+correct_answer_explanation: "Peroxisomes and glyoxysomes contain oxidative enzymes that generate or process hydrogen peroxide, including catalase, which breaks hydrogen peroxide into water and oxygen. Detecting catalase activity is therefore a functional marker for these organelles, selecting C."
 distractor_analysis:
-  A: "Wrong. Succinate dehydrogenase is associated with mitochondria, so it would indicate mitochondrial contamination rather than peroxisomes or glyoxysomes."
-  B: "Wrong. Nucleic acids point toward nuclei, mitochondria, chloroplasts, ribosomes, or contamination, not specifically these organelles."
-  C: "Correct. Catalase activity is a useful biochemical marker for peroxisomes and related microbodies such as glyoxysomes."
-  D: "Wrong. These organelles are single-membrane bound, so looking for double membranes would target organelles such as mitochondria or chloroplasts."
-  E: "Wrong. Organelle identity can be tested experimentally with marker enzymes and microscopy."
+  A: "Wrong because succinate dehydrogenase is a mitochondrial inner-membrane enzyme, so this assay would indicate mitochondrial contamination rather than peroxisomes or glyoxysomes."
+  B: "Wrong because peroxisomes and glyoxysomes do not contain their own genomes, so nucleic acid detection is not a specific marker for them."
+  C: "Correct because catalase is a characteristic enzyme of peroxisomes and related microbodies, including glyoxysomes."
+  D: "Wrong because these organelles are single-membrane-bound; looking for double membranes would point toward organelles such as mitochondria or chloroplasts."
+  E: "Wrong because organelle enrichment can be tested experimentally using marker enzymes, microscopy, and biochemical assays."
 hint_ladder:
-  - "Think of a marker enzyme rather than just size or shape."
-  - "Which organelles detoxify hydrogen peroxide?"
-  - "A fraction containing these organelles should show catalase activity."
+  - "Use a marker that is characteristic of the organelles being enriched."
+  - "Ask which enzyme is associated with hydrogen peroxide metabolism."
+  - "The right assay detects a peroxisome/glyoxysome enzyme, not a mitochondrial enzyme, DNA/RNA, or a double membrane."
 core_concepts:
-  - "Organelle fraction identification by marker enzymes"
-  - "Peroxisome function in hydrogen peroxide metabolism"
-  - "Glyoxysomes as specialized plant peroxisomes"
+  - "Peroxisome marker enzymes"
+  - "Glyoxysomes as specialized peroxisomes in plants"
+  - "Differential centrifugation and organelle identification"
+  - "Single-membrane versus double-membrane organelles"
 source_anchors:
   campbell:
-    - "Eukaryotic cells; peroxisomes and organelle fractionation"
+    - "Eukaryotic cell structure; peroxisomes"
 misconception_tags:
-  - "Confusing mitochondrial marker enzymes with peroxisomal markers"
-  - "Assuming all organelles can be identified by nucleic acids"
-  - "Misremembering peroxisomes as double-membrane organelles"
-reasoning_pattern: "experimental marker selection: choose the assay that specifically identifies the target organelle in a cell fraction"
-generalization_note: "For organelle-isolation questions, match the fraction to a distinctive enzyme, membrane feature, or molecule that is enriched in the target organelle but not common contaminants."
+  - "Using any metabolic enzyme as a nonspecific organelle marker"
+  - "Assuming all organelles contain nucleic acids"
+  - "Confusing peroxisomes with double-membrane organelles"
+reasoning_pattern: "Select the biochemical marker whose presence is diagnostic for the target organelle and reject markers that identify other organelles."
+generalization_note: "For organelle-isolation questions, match the fraction to a marker enzyme, membrane property, or molecule uniquely enriched in that organelle."
 similar_questions: []
 mastery_checklist:
-  - "I can connect catalase with peroxisomal hydrogen peroxide breakdown."
-  - "I can distinguish single-membrane microbodies from mitochondria and chloroplasts."
-  - "I can choose a marker assay that identifies a specific organelle fraction."
+  - "I can name catalase as a peroxisome-associated enzyme."
+  - "I can explain why succinate dehydrogenase marks mitochondria instead."
+  - "I can distinguish single-membrane microbodies from double-membrane organelles."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q14
 student_use: mastery
 answer_check:
-  selected_answer: "D"
+  selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent if the cytokinin-only callus statement is interpreted relative to organ differentiation."
-correct_answer_explanation: "Auxin regulates apical dominance and tropic growth, gibberellin from the embryo induces aleurone amylase during germination, and abscisic acid increases during water stress. Plant hormones need not all move through xylem or phloem; some act locally or move cell-to-cell. The cytokinin-only callus statement is keyed true in this item, likely meaning it will not produce the organ-patterning response that requires an auxin-cytokinin balance."
+  note: "Key D is consistent with the intended plant-hormone set, though statement II is phrased broadly and merits routine human review."
+correct_answer_explanation: "Auxin maintains apical dominance and contributes to differential growth in tropic responses; gibberellin from the embryo stimulates the aleurone layer to release enzymes that mobilize seed reserves; abscisic acid rises during water stress and promotes drought responses. Hormone movement is not limited to xylem and phloem because some hormones act locally or move cell-to-cell, so IV is false; the keyed set is I, II, III, and V."
 distractor_analysis:
-  A: "Wrong. It omits statement II, which the key treats as true."
-  B: "Wrong. It includes statement IV, which is false because not all plant hormones travel only by vascular tissues."
-  C: "Wrong. It omits statement I and statement II, both treated as true."
-  D: "Correct. It includes I, II, III, and V while excluding the false vascular-transport universal."
-  E: "Wrong. It includes statement IV, the overgeneralized transport claim."
+  A: "Wrong because it omits statement II, which the key treats as true in the context of callus response requiring an appropriate auxin-cytokinin balance."
+  B: "Wrong because it includes statement IV, incorrectly assuming all plant hormones must be transported through vascular tissue."
+  C: "Wrong because it omits auxin's roles in apical dominance and tropic growth, and also omits the keyed callus-cytokinin statement."
+  D: "Correct because it includes the intended true statements I, II, III, and V while excluding the overgeneralized transport statement IV."
+  E: "Wrong because IV is false; plant hormones can act locally and are not universally delivered only through xylem or phloem."
 hint_ladder:
-  - "Look for the statement with an absolute transport claim."
-  - "Recall that hormone effects can be local, directional, or vascular depending on the hormone."
-  - "Keep the true auxin, gibberellin, ABA, and keyed cytokinin-callus statements, but reject the universal vascular-transport statement."
+  - "Check each Roman statement independently before looking at the answer combinations."
+  - "The broadest transport claim should be tested carefully because plant hormones can act locally."
+  - "Keep the statements about auxin, gibberellin, abscisic acid, and the intended auxin-cytokinin callus requirement; exclude the all-hormones vascular-transport claim."
 core_concepts:
   - "Auxin in apical dominance and tropisms"
   - "Cytokinin and auxin balance in plant tissue culture"
-  - "Gibberellin induction of aleurone amylase"
-  - "Abscisic acid in water-stress responses"
-  - "Plant hormone transport mechanisms"
+  - "Gibberellin signaling during seed germination"
+  - "Abscisic acid response to water stress"
+  - "Plant hormone transport modes"
 source_anchors:
   campbell:
-    - "Plant hormones; auxin, cytokinin, gibberellin, and abscisic acid"
+    - "Plant hormones and signal transduction"
 misconception_tags:
-  - "Treating all plant hormones as vascularly transported"
-  - "Forgetting that hormone ratios, not just presence, control callus differentiation"
-  - "Confusing germination gibberellin effects with ABA stress responses"
-reasoning_pattern: "roman-statement elimination: evaluate each biological claim independently, then choose the option set that includes all true statements and excludes the overgeneralization"
-generalization_note: "For Roman-numeral plant hormone items, reject absolute claims first, then verify each hormone by its classic physiological context: auxin for polarity/tropism, cytokinin for cell division and shoot balance, gibberellin for germination, ABA for stress."
+  - "Assuming every plant hormone travels only through vascular tissue"
+  - "Forgetting auxin's role in apical dominance"
+  - "Confusing gibberellin and abscisic acid functions in seeds and stress"
+  - "Treating cytokinin effects without considering hormonal balance in callus culture"
+reasoning_pattern: "Evaluate each Roman statement as a biological rule, then use the answer combinations to exclude the one overgeneralized transport claim."
+generalization_note: "For Roman-numeral hormone questions, watch for absolute words such as all or only, then match each hormone to its hallmark developmental or stress response."
 similar_questions: []
 mastery_checklist:
-  - "I can state one major role each for auxin, cytokinin, gibberellin, and ABA."
-  - "I can explain why hormone ratios matter in tissue culture."
-  - "I can recognize when an answer choice is false because it uses an overbroad universal."
+  - "I can state auxin's roles in apical dominance and tropic curvature."
+  - "I can explain how gibberellin activates aleurone enzyme secretion."
+  - "I can identify abscisic acid as a drought-stress hormone."
+  - "I can explain why plant hormone transport is not always vascular."
 uncertainties:
-  - "Statement II is somewhat compressed; cytokinin can have cellular effects, so the safest interpretation is lack of organogenic response when cytokinin acts alone."
+  - "Statement II is terse; cytokinin-alone effects can be context-dependent in tissue culture, so the keyed intent should be checked by a human reviewer."
 recommended_mastery_status: needs_human_review
 ---
 model_name: codex
 question_id: 2022-Q29
 student_use: mastery
 answer_check:
-  selected_answer: "B"
+  selected_answer: B
   agrees_with_key: true
-  note: "Key matches expected renal response to caffeine diuresis and salt-induced water conservation."
-correct_answer_explanation: "Coffee tends to increase urine production through caffeine's diuretic effect. A concentrated salt solution raises osmolarity, promoting water conservation through osmoregulatory responses such as increased ADH effect, so that group should produce the least urine."
+  note: "Key B matches the expected renal response to caffeine diuresis versus hypertonic salt intake."
+correct_answer_explanation: "Urine volume depends strongly on water balance, osmolarity, and antidiuretic hormone effects. Caffeine promotes diuresis, increasing urine output, while concentrated salt raises extracellular osmolarity, stimulates water retention through ADH, and reduces urine volume; therefore the coffee group should produce the most urine and the salt-solution group the least."
 distractor_analysis:
-  A: "Wrong. Water intake increases urine output relative to salt loading, but coffee is expected to produce the most; salt solution, not water, should produce the least."
-  B: "Correct. Caffeine promotes diuresis, while concentrated salt promotes water retention and lower urine volume."
-  C: "Wrong. A concentrated salt solution should not cause the greatest urine volume because it increases the need to conserve water."
-  D: "Wrong. It reverses both the likely high-output and low-output groups."
-  E: "Wrong. The drinks differ in osmotic and diuretic effects, so urine volume should differ."
+  A: "Wrong because water intake should increase urine volume compared with salt loading; it should not produce the least urine."
+  B: "Correct because caffeine increases diuresis, while a concentrated salt load promotes renal water conservation and low urine output."
+  C: "Wrong because salt loading does not maximize urine volume; it creates an osmotic need to conserve water."
+  D: "Wrong because it reverses both effects, treating salt as diuretic and coffee as water-conserving."
+  E: "Wrong because the drinks differ in osmotic and hormonal effects, so urine volume should not be the same across groups."
 hint_ladder:
-  - "Separate fluid volume from solute concentration and diuretic effect."
-  - "High blood osmolarity promotes water retention; caffeine tends to increase urine output."
-  - "The most urine should follow the diuretic drink, and the least should follow the concentrated salt load."
+  - "Compare how each drink changes water balance and plasma osmolarity."
+  - "High solute intake triggers water conservation, while caffeine tends to increase urine production."
+  - "The largest output comes from the diuretic drink; the smallest comes from the hypertonic salt load."
 core_concepts:
-  - "Tonicity and osmolarity effects on renal water handling"
-  - "ADH-mediated water conservation"
+  - "Renal water balance"
+  - "Tonicity and plasma osmolarity"
+  - "Antidiuretic hormone response to salt loading"
   - "Caffeine as a diuretic"
-  - "Urine volume as an output of homeostatic regulation"
 source_anchors:
   campbell:
-    - "Animal osmoregulation and excretion; kidney regulation of water balance"
+    - "Osmoregulation and excretion; mammalian kidney function"
 misconception_tags:
-  - "Assuming the same ingested volume always produces the same urine volume"
-  - "Thinking salt water directly increases urine volume because it contains more dissolved material"
-  - "Ignoring diuretic effects of caffeine"
-reasoning_pattern: "physiological perturbation prediction: compare how different ingested fluids shift osmolarity, hormone response, and urine output"
-generalization_note: "For renal homeostasis questions, predict the body-fluid change first, then infer ADH/water reabsorption and only then compare urine volume."
+  - "Assuming all one-liter drinks produce equal urine volume"
+  - "Treating salt solution as if it simply adds excretable fluid"
+  - "Ignoring ADH-mediated water conservation after increased osmolarity"
+reasoning_pattern: "Predict renal output by ranking each intake condition by diuretic effect and osmotic drive for water conservation."
+generalization_note: "For tonicity and urine-volume questions, separate fluid volume from solute load: dilute intake favors excretion, hypertonic intake favors water retention, and diuretics shift output upward."
 similar_questions: []
 mastery_checklist:
-  - "I can predict how high osmolarity affects ADH and water reabsorption."
-  - "I can explain why caffeine-containing drinks can increase urine output."
-  - "I can compare urine volume outcomes from hypotonic, diuretic, and hypertonic intake."
+  - "I can predict how high plasma osmolarity affects ADH release."
+  - "I can explain why a concentrated salt drink lowers urine volume."
+  - "I can distinguish drinking volume from effective osmotic load."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

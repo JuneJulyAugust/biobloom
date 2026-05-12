@@ -5,36 +5,39 @@ student_use: calibration_only
 answer_check:
   selected_answer: D
   agrees_with_key: false
-  note: "Key is B (1/4), but correctly applying conditional probability gives D (1/6). Joan's probability of being a carrier given she does not have CF is 2/3. The probability of the child being CC is 1/3, and the probability of being a son is 1/2. 1/3 * 1/2 = 1/6."
-correct_answer_explanation: "To find the probability of a son who is not a carrier and does not have CF (genotype CC), we must determine the parents' genotypes. Claude had a child with CF, so he must be a carrier (Cc) and passes the dominant C allele with a probability of 1/2. Joan's brother had CF (cc), meaning Joan's parents were both carriers (Cc). Since Joan does not have CF, she has a 2/3 chance of being a carrier (Cc) and a 1/3 chance of being homozygous dominant (CC). The probability that Joan passes the C allele is therefore (1/3 * 1) + (2/3 * 1/2) = 2/3. The probability of their child being CC is 2/3 (from Joan) * 1/2 (from Claude) = 1/3. The probability of the child being a son is 1/2. Therefore, the overall probability is 1/3 * 1/2 = 1/6 (Option D)."
+  note: "The key is B (1/4), but rigorous math yields D (1/6). Claude is definitively a carrier (P=1). Joan has a 2/3 chance of being a carrier. The child must be CC (P=1/3) and male (P=1/2), making the joint probability 1/6."
+correct_answer_explanation: "To have a child who is neither a carrier nor affected (genotype CC), both parents must pass the dominant C allele. Claude had an affected child but is unaffected, so he must be a carrier (Cc); his probability of passing C is 1/2. Joan's brother had CF, meaning her parents were carriers. Since Joan is unaffected, she has a 2/3 chance of being a carrier (Cc) and a 1/3 chance of being homozygous dominant (CC). Joan's overall probability of passing C is (1/3 * 1) + (2/3 * 1/2) = 2/3. The probability of their child being CC is 1/2 * 2/3 = 1/3. The probability of this child being male is 1/2. The total joint probability is 1/3 * 1/2 = 1/6."
 distractor_analysis:
-  A: "1/2: Incorrectly calculated. Could be derived if one assumed Joan was definitively CC and forgot to multiply by the 1/2 probability for gender."
-  B: "1/4: This is the official key, which is mathematically flawed. It is commonly derived if a student completely forgets to condition Joan's genotype probabilities on her being healthy (treating her carrier probability as 1/2 instead of 2/3) and then incorrectly calculates the subsequent probabilities, or forgets the gender probability entirely."
-  C: "1/12: Incorrect calculation, possibly resulting from multiplying an extra 1/2 into the correct equation."
-  D: "1/6: This is the mathematically correct probability. 1/3 chance of CC genotype multiplied by 1/2 chance of being male."
-  E: "1/8: Derived if one assumes Joan's carrier probability is 1/2 (unconditioned Punnett square), making P(child is CC) = 1/4, and then multiplies by 1/2 for the son."
+  A: "Incorrectly calculated the probability, likely by assuming Joan is definitively CC (probability 1) and ignoring the probability of having a son, thus P = 1/2 * 1 = 1/2."
+  B: "This is the official answer key, but it relies on faulty math. It could be obtained by incorrectly assuming Joan's probability of passing C is 1/2 instead of 2/3, making P(child is CC) = 1/4 without multiplying by 1/2 for the son, or vice versa."
+  C: "Incorrectly calculating the joint probability, perhaps by arbitrarily multiplying Joan's carrier probability (2/3) with the son probability (1/2) and a 1/4 segregation ratio."
+  D: "This is the actual correct answer based on the rigorous conditional probability of Joan being a carrier and the requested male, non-carrier offspring."
+  E: "Likely obtained by multiplying the probability of a son (1/2) by an incorrect assumption that the child has a 1/4 chance of being CC."
 hint_ladder:
-  - "What is Claude's genotype based on his previous child having CF?"
-  - "Since Joan's brother had CF, what are her parents' genotypes? Given that Joan is a living adult who does not have CF, what is the probability she is a carrier?"
-  - "Calculate the probability that both Joan and Claude pass on the normal (C) allele to their child, then multiply by the probability of the child being male."
+  - "First, determine Claude's exact genotype since he already has a child with the recessive condition."
+  - "Next, calculate the probability that Joan is a carrier, keeping in mind that you already know she does not have cystic fibrosis (eliminating the cc genotype from her Punnett square)."
+  - "Calculate the probability that both parents pass on the dominant allele, and finally multiply by the probability of the child being a boy."
 core_concepts:
-  - "Mendelian genetics"
+  - "Mendelian inheritance"
   - "Conditional probability in pedigrees"
-  - "Independent assortment and product rule"
+  - "Autosomal recessive diseases"
 source_anchors:
   campbell:
-    - "Chapter 14: Mendel and the Gene Idea"
+    - "Chapter 14: Mendel and the Gene Idea - Pedigree Analysis"
 misconception_tags:
-  - "unconditioned_carrier_probability"
-reasoning_pattern: "quantitative_calculation"
-generalization_note: "Always remember that if an individual is known to NOT express a recessive trait, their probability of being a carrier from two heterozygous parents is 2/3, not 1/2."
+  - "ignoring conditional probability for unaffected siblings"
+  - "forgetting to multiply by sex probability"
+reasoning_pattern: "Calculate conditional probability of a parental genotype from pedigree data, then compute joint probability of independent offspring traits."
+generalization_note: "When a sibling has an autosomal recessive condition but the individual in question does not, their chance of being a carrier is 2/3, not 1/2 or 1. Always check if the question specifies the sex of the future child, which adds a 1/2 multiplier."
 similar_questions: []
 mastery_checklist:
-  - "Can the student identify when conditional probability applies (e.g., healthy sibling of an affected individual)?"
-  - "Can the student correctly multiply independent probabilities (genotype and sex)?"
+  - "Did you determine Claude's genotype with certainty?"
+  - "Did you use 2/3 for Joan's probability of being a carrier?"
+  - "Did you calculate the probability of the offspring being CC, rather than just not having the disease?"
+  - "Did you include the 1/2 probability for the child being male?"
 uncertainties:
-  - "The official key is B (1/4), but the correct calculation yields D (1/6). Given the mathematically verifiable answer key error, this item is flagged for calibration_only."
-recommended_mastery_status: calibration_only
+  - "The official key B is mathematically incorrect under standard pedigree assumptions. A flag has been raised."
+recommended_mastery_status: needs_human_review
 ---
 model_name: gemini
 question_id: 2011-Q04
@@ -42,35 +45,35 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Direct application of the Beer-Lambert law proportionality."
-correct_answer_explanation: "According to the Beer-Lambert Law, absorbance ($A$) is directly proportional to concentration ($c$), as expressed by the equation $A = \\epsilon \\cdot c \\cdot l$. Therefore, if the concentration of the sample is doubled while the path length and molar absorptivity remain constant, the absorbance of the sample will also double. This makes statement B true."
+  note: "Clean application of the Beer-Lambert law."
+correct_answer_explanation: "According to the Beer-Lambert law (A = εbc), absorbance (A) is directly and linearly proportional to the concentration (c) of the absorbing species. Therefore, if the concentration is doubled, the absorbance of the sample will exactly double."
 distractor_analysis:
-  A: "The percent transmission of the first sample will be two times greater than the second sample: Transmission is non-linear with respect to concentration ($T = 10^{-A}$). If concentration doubles, the new transmission is $T_{old}^2$, not simply halved."
-  B: "The absorbance, Aλ, of the second sample will be twice the absorbance of the first sample: Correct. Absorbance scales perfectly linearly with concentration."
-  C: "The increase in concentration will shift the wavelength of maximum absorbance to a longer wavelength: The wavelength of maximum absorbance ($\\lambda_{max}$) is an intrinsic property of the molecule's electronic structure and does not shift simply by changing the sample's concentration."
-  D: "The percent transmission of the second sample will be twice the first sample: Incorrect. As with A, transmission does not scale linearly. Doubling concentration squares the fractional transmittance."
-  E: "There is insufficient information to determine the correct answer: Incorrect. Sufficient information is provided by the standard assumptions of the Beer-Lambert law to determine the relationship."
+  A: "Transmission (T) is related to absorbance logarithmically by A = -log(T). Doubling absorbance squares the transmission fraction, rather than halving or doubling the percentage."
+  C: "The wavelength of maximum absorbance is an intrinsic physical property of the molecule's electronic structure, not a function of its concentration."
+  D: "Transmission relates logarithmically to concentration, not linearly, so doubling concentration does not double transmission."
+  E: "The provided information is sufficient because the linear relationship between absorbance and concentration is a universal principle of spectrophotometry."
 hint_ladder:
-  - "What is the relationship between absorbance, concentration, and path length in a spectrophotometer?"
-  - "Recall the Beer-Lambert Law formula ($A = \\epsilon cl$)."
-  - "If absorbance is directly proportional to concentration, what happens to A if c is doubled? What is the mathematical relationship between absorbance and percent transmission?"
+  - "Recall the mathematical relationship between absorbance and concentration."
+  - "The Beer-Lambert law states that Absorbance = ε * b * c. How does A change if c doubles?"
+  - "How is percent transmission mathematically related to absorbance? Is it linear or logarithmic?"
 core_concepts:
   - "Beer-Lambert Law"
   - "Spectrophotometry"
-  - "Mathematical relationship between absorbance and transmittance"
+  - "Relationship between absorbance and transmission"
 source_anchors:
   campbell:
-    - "Chapter 10: Photosynthesis (spectrophotometer design box)"
+    - "Chapter 10: Photosynthesis - Spectrophotometers"
 misconception_tags:
-  - "linear_transmittance"
-reasoning_pattern: "mechanism_perturbation"
-generalization_note: "Always convert transmittance to absorbance when doing concentration calculations, because absorbance is linear while transmittance is exponential."
+  - "assuming transmission scales linearly with concentration"
+  - "confusing intrinsic properties (absorption max) with extrinsic properties (concentration)"
+reasoning_pattern: "Apply the linear formula mapping concentration to absorbance (Beer-Lambert law) and distinguish it from the logarithmic relationship with transmission."
+generalization_note: "Whenever spectrophotometry is tested, remember that absorbance scales linearly with concentration and path length, while transmission scales logarithmically."
 similar_questions: []
 mastery_checklist:
-  - "Can the student articulate the difference between absorbance and transmittance?"
-  - "Can the student state the Beer-Lambert law and identify its linear components?"
+  - "Can you state the Beer-Lambert law?"
+  - "Do you understand why transmission does not scale linearly with concentration?"
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2010-Q25
@@ -78,38 +81,37 @@ student_use: mastery
 answer_check:
   selected_answer: A, B, C, D, E
   agrees_with_key: true
-  note: "All statements correctly describe the structural and chemical properties of these amino acids."
-correct_answer_explanation: "All of the given associations are correct. Aromatic amino acids (Trp, Tyr, Phe) have conjugated ring systems that absorb UV light near 280 nm. Isoleucine has a bulky, branched aliphatic side chain, making it one of the most highly hydrophobic amino acids. Histidine's imidazole side chain has a pKa near 6.0, allowing it to easily shift between acting as a proton donor or acceptor at physiological pH. Lysine has a long hydrophobic aliphatic chain terminating in a highly polar, positively charged primary amine, giving it an amphipathic character. Proline's cyclic structure introduces restricted phi angles and lacks an amide hydrogen for backbone hydrogen bonding, making it a classic 'alpha-helix breaker' that is frequently found in tight beta turns."
+  note: "Multi-select item where all statements accurately describe standard amino acid properties."
+correct_answer_explanation: "All five statements correctly describe the biochemical properties of these amino acids. Tryptophan, tyrosine, and phenylalanine have conjugated aromatic rings that absorb UV light (A). Isoleucine has a bulky, branched aliphatic side chain, making it highly hydrophobic (B). Histidine's imidazole ring has a pKa near physiological pH (~6.0), allowing it to dynamically act as a proton donor or acceptor in enzyme active sites (C). Lysine has a long aliphatic chain terminating in a highly polar, positively charged amino group, making it amphipathic (D). Proline's cyclic side chain restricts its phi/psi dihedral angles, introducing kinks that break alpha-helices and facilitate tight beta-turns (E)."
 distractor_analysis:
-  A: "Tryptophan, tyrosine and phenylalanine: This is a correct statement, so it should be selected. These three are the canonical UV-absorbing aromatic amino acids used for quantifying protein concentration."
-  B: "L-Isoleucine: This is a correct statement, so it should be selected. Isoleucine has the highest or near-highest hydrophobicity score on standard scales like Kyte-Doolittle."
-  C: "L-Histidine: This is a correct statement, so it should be selected. Histidine is crucial in enzyme active sites specifically because of this near-neutral pKa."
-  D: "L-Lysine: This is a correct statement, so it should be selected. The aliphatic carbon chain of lysine is hydrophobic, while the terminal amino group is hydrophilic."
-  E: "L-Proline: This is a correct statement, so it should be selected. Proline forces a kink in the polypeptide backbone, destabilizing regular alpha helices."
+  A: "This is a correct statement, not a distractor. Aromatic side chains absorb UV light strongly at 280 nm."
+  B: "This is a correct statement. Isoleucine is consistently ranked among the most hydrophobic amino acids on hydropathy plots."
+  C: "This is a correct statement. Histidine's pKa of ~6 is uniquely suited for acid-base catalysis near pH 7.4."
+  D: "This is a correct statement. The methylene groups provide hydrophobic character while the terminal amine is hydrophilic, creating an amphipathic residue."
+  E: "This is a correct statement. Proline's rigid ring structure lacks an amide proton for hydrogen bonding, disrupting standard alpha-helices."
 hint_ladder:
-  - "Review the structural properties of the R-groups for each of these specific amino acids."
-  - "Which amino acids are typically responsible for absorbing UV light at 280 nm in protein assays? What makes an amino acid hydrophobic versus amphipathic?"
-  - "Consider the pKa of histidine's side chain and the unique ring structure of proline's backbone connection."
+  - "Evaluate each statement individually against standard amino acid properties."
+  - "Consider the structure of each side chain: which are aromatic, which are aliphatic, and what are their specific pKa values?"
+  - "Histidine is famous in active sites for a specific reason, and proline's unique ring structure severely limits its backbone flexibility."
 core_concepts:
-  - "Amino acid structures and chemical properties"
-  - "Protein secondary structure (alpha helices and beta turns)"
-  - "Acid-base buffering properties of amino acid side chains"
+  - "Amino acid side chain structures"
+  - "Hydrophobicity and hydropathy"
+  - "Acid-base catalysis and pKa"
+  - "Protein secondary structure constraints"
 source_anchors:
   campbell:
-    - "Chapter 5: The Structure and Function of Large Biological Molecules"
-  alberts:
-    - "Chapter 3: Protein Structure and Function"
+    - "Chapter 5: The Structure and Function of Large Biological Molecules - Amino Acids"
 misconception_tags:
-  - "lysine_purely_hydrophilic"
-reasoning_pattern: "fact_recall"
-generalization_note: "Memorizing the unique functional extremes of specific amino acids (proline as a helix-breaker, histidine as a physiological pH buffer, aromatic rings as UV absorbers) is high-yield for interpreting structural biology questions."
+  - "assuming multiple-choice questions must have false options"
+reasoning_pattern: "Evaluate a series of independent biochemical statements for factual accuracy."
+generalization_note: "When dealing with amino acid properties, always link the chemical structure (e.g., ring constraint, aliphatic chain length, pKa) directly to its functional role in proteins (e.g., helix breaking, amphipathic domains, catalysis)."
 similar_questions: []
 mastery_checklist:
-  - "Can the student classify amino acids by side chain properties (hydrophobic, polar, charged, aromatic)?"
-  - "Does the student know the typical pKa of histidine and why it is physiologically relevant in active sites?"
-  - "Does the student know the structural impact of proline on a polypeptide backbone?"
+  - "Can you identify which amino acids absorb UV light at 280 nm?"
+  - "Do you understand why histidine is uniquely suited for enzymatic acid-base catalysis at physiological pH?"
+  - "Can you explain why proline disrupts alpha-helices?"
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q21
@@ -117,34 +119,34 @@ student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Directly tests the misconception that dominant alleles are naturally more frequent."
-correct_answer_explanation: "The Hardy-Weinberg equilibrium principle predicts that allele and genotype frequencies will remain constant across generations in the absence of evolutionary forces. It absolutely does not dictate or assume that dominant alleles must be more frequent than recessive alleles. An allele's dominance refers only to its phenotypic expression in a heterozygote masking the recessive allele; it has no bearing on its prevalence or selective advantage in a population. Many dominant traits, such as Huntington's disease or achondroplasia, are rare in human populations, meaning the recessive allele is far more frequent."
+  note: "Classic HW conceptual question testing the misconception that dominant alleles must be more frequent."
+correct_answer_explanation: "The Hardy-Weinberg equilibrium assumes that allele frequencies do not change across generations, but it places no constraints on the initial or relative frequencies of dominant versus recessive alleles. A dominant allele can be very rare in a population (e.g., Huntington's disease or polydactyly). Dominance only dictates how alleles interact to produce a phenotype in a heterozygote, not their overall prevalence in the gene pool."
 distractor_analysis:
-  A: "the proportion of alleles in a population tends to remain stable: This is a true statement about HW equilibrium; it is the fundamental definition of the principle."
-  B: "the frequencies of dominant and recessive alleles for a given trait in a gene pool of a large population can be determined mathematically: This is a true statement; HW equilibrium allows the mathematical determination of allele frequencies ($p+q=1$)."
-  C: "genotype frequencies in a large population are unaffected by Mendelian segregation and recombination of alleles: This is a true statement; HW mathematically proves that Mendelian segregation alone does not alter population allele frequencies."
-  D: "for a given trait the frequency of dominant alleles is greater than that of recessive alleles: This is the FALSE statement. HW does not assume or require that the dominant allele is more frequent. Since the question asks for the EXCEPT option, this is the correct choice."
-  E: "for a given trait the frequency of the genotype of the heterozygous population can be determined mathematically: This is a true statement; the frequency of the heterozygote genotype is represented mathematically as $2pq$."
+  A: "This is a core result of Hardy-Weinberg equilibrium: in the absence of evolutionary forces, allele proportions remain stable across generations."
+  B: "This is true; the Hardy-Weinberg equations (p + q = 1 and p² + 2pq + q² = 1) allow mathematical determination of these frequencies."
+  C: "This is a fundamental tenet of the principle: Mendelian segregation and recombination merely reshuffle alleles but do not alter their overall frequencies in the gene pool."
+  E: "This is true; the frequency of the heterozygous genotype in a large equilibrium population is mathematically defined as 2pq."
 hint_ladder:
-  - "What does the Hardy-Weinberg equilibrium state about allele frequencies from one generation to the next?"
-  - "Does the genetic term 'dominant' mean that an allele is fundamentally better, stronger, or more common in a population?"
-  - "Think about rare dominant diseases like Huntington's disease. In the general population, is the dominant disease allele more frequent than the recessive healthy allele?"
+  - "Review the foundational assumptions and equations of Hardy-Weinberg equilibrium."
+  - "Does the term 'dominant' mean that an allele is better, more common, or just that it masks a recessive allele in a heterozygote?"
+  - "Consider a rare dominant trait like having extra fingers (polydactyly). Is the dominant allele for this trait more common than the recessive one?"
 core_concepts:
-  - "Hardy-Weinberg Equilibrium assumptions"
-  - "Definition of genetic dominance vs. population allele frequency"
+  - "Hardy-Weinberg equilibrium"
+  - "Allele frequency"
+  - "Dominance vs. prevalence"
 source_anchors:
   campbell:
-    - "Chapter 23: The Evolution of Populations"
+    - "Chapter 23: The Evolution of Populations - The Hardy-Weinberg Equation"
 misconception_tags:
-  - "dominant_means_common"
-reasoning_pattern: "negation_trap"
-generalization_note: "Never conflate the mechanism of genetic expression (dominant/recessive) with population-level frequency. Rare dominant alleles and overwhelmingly common recessive alleles frequently exist."
+  - "assuming dominant alleles are always more frequent than recessive alleles"
+reasoning_pattern: "Eliminate factual statements about an equilibrium model to identify the false premise about allele dominance."
+generalization_note: "Always separate the concept of genetic dominance (phenotypic expression in a heterozygote) from population frequency. Dominance provides no inherent frequency advantage."
 similar_questions: []
 mastery_checklist:
-  - "Can the student explain why dominant alleles are not necessarily the most common alleles in a population?"
-  - "Can the student list the required assumptions for a population to remain in Hardy-Weinberg equilibrium?"
+  - "Can you state the five conditions required for Hardy-Weinberg equilibrium?"
+  - "Can you explain why a dominant allele can be extremely rare in a population?"
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2010-Q49
@@ -152,32 +154,31 @@ student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Classic ABC flower development model application requiring understanding of mutual repression."
-correct_answer_explanation: "In the ABC model of floral development, organ identity in the four whorls is determined by three classes of genes. Whorl 1 (sepals) relies on Gene A. Whorl 2 (petals) relies on Genes A + B. Whorl 3 (stamens) relies on Genes B + C. Whorl 4 (carpels) relies on Gene C. Crucially, Genes A and C mutually repress each other's spatial domains. If Gene C is mutated and inactive, Gene A is no longer repressed in whorls 3 and 4, and its expression domain expands into these regions. Consequently, Whorl 3 will now express both A + B (which directs the formation of petals), and Whorl 4 will express only A (which directs the formation of sepals). The resulting floral pattern is Sepals - Petals - Petals - Sepals."
+  note: "Classic ABC model perturbation item."
+correct_answer_explanation: "In the ABC model of flower development, genes A and C mutually repress each other. Normal expression in whorls 1 to 4 is A, AB, BC, C. If gene C is mutated and inactive, gene A is no longer repressed in whorls 3 and 4, so it expands to be expressed across all four whorls. Gene B's expression in whorls 2 and 3 remains unchanged. The resulting gene expression by whorl becomes A (whorl 1), AB (whorl 2), AB (whorl 3), and A (whorl 4). Based on the provided table, this pattern translates to the development of Sepals (A), Petals (AB), Petals (AB), and Sepals (A)."
 distractor_analysis:
-  A: "Sepals-Petals-Stamen-Carpels: Incorrect. This is the wild-type phenotype, which would only occur if Gene C were fully functional."
-  B: "Sepals-Petals-Petals: Incorrect. This describes an incomplete flower missing the fourth whorl entirely. While the third whorl correctly becomes petals, the fourth whorl still develops into organs (sepals) due to the spatial expansion of Gene A."
-  C: "Sepals-Petals-Petals-Sepals: Correct. The expansion of A into the domains previously occupied by C turns whorl 3 into petals (A+B) and whorl 4 into sepals (A)."
-  D: "Sepals-Petals-Petals-Carpels: Incorrect. Without functional Gene C, carpels absolutely cannot form, as C is strictly required for carpel identity."
-  E: "Sepals-Petals-Stamen: Incorrect. Without C, stamens cannot form in Whorl 3, and the fourth whorl is missing from this sequence."
+  A: "This is the wild-type floral pattern, which occurs when genes A, B, and C are all functioning normally."
+  B: "This pattern is incomplete, representing only three whorls. All four whorls will still develop, just with altered identities."
+  D: "This assumes that carpels can still form without gene C, but gene C is strictly required to specify both stamens and carpels."
+  E: "This pattern is incomplete and incorrectly includes a stamen, which cannot form without gene C expression."
 hint_ladder:
-  - "Recall the combination of genes needed for each whorl: A=sepal, A+B=petal, B+C=stamen, C=carpel."
-  - "The prompt states that Genes A and C mutually repress each other. What happens to the expression domain of Gene A when its mutually repressive partner, Gene C, is missing?"
-  - "If Gene A's expression expands into all four whorls, what final gene combinations are present in Whorl 3 and Whorl 4? What organs do those new combinations produce?"
+  - "Recall what happens to gene A when its mutual repressor, gene C, is knocked out."
+  - "If gene A expands into whorls 3 and 4, write down the new combination of active genes for each of the four whorls."
+  - "Translate the new gene combinations (A, A+B, A+B, A) back into the corresponding flower organs based on the table."
 core_concepts:
   - "ABC model of flower development"
-  - "Mutual repression and spatial gene expression domains"
+  - "Mutual repression"
+  - "Homeotic mutations"
 source_anchors:
   campbell:
-    - "Chapter 35: Plant Structure, Growth, and Development"
+    - "Chapter 35: Plant Structure, Growth, and Development - Flower Formation"
 misconception_tags:
-  - "loss_of_function_means_empty_whorl"
-reasoning_pattern: "mechanism_perturbation"
-generalization_note: "In developmental biology systems with mutual repression (like the ABC model or certain embryonic segmentation networks), a loss-of-function mutation in one repressor inevitably leads to the spatial expansion of the other."
+  - "failing to apply the mutual repression rule when a repressor is removed"
+reasoning_pattern: "Predict the downstream effect of a mutation (loss of a repressor) on spatial gene expression, and translate the new expression domains into phenotypic structures."
+generalization_note: "In biological network models with mutual repression, removing one component automatically causes the domain of the other to expand. Always remap the physical domains before re-translating them into phenotypes."
 similar_questions: []
 mastery_checklist:
-  - "Can the student draw the wild-type ABC model domains mapped to the four whorls?"
-  - "Can the student predict the phenotype for an 'A' gene loss-of-function mutation?"
-  - "Can the student explain how mutual repression establishes sharp boundaries between developmental zones?"
+  - "Can you list the organ identities produced by A, AB, BC, and C gene combinations?"
+  - "Do you understand the spatial expansion that occurs when a mutual repressor is knocked out?"
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review

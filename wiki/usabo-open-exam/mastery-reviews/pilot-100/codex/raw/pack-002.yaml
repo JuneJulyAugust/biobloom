@@ -5,40 +5,35 @@ student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Normal key; keyed choice matches standard origin-of-life reasoning."
-correct_answer_explanation: "The early origin-of-life models require conditions that allow reduced organic molecules to accumulate and react. Modern Earth's oxygen-rich atmosphere promotes oxidation and breakdown of many spontaneously formed organic compounds, making ongoing abiotic accumulation of complex molecules unlikely."
+  note: "Official key is normal, and the keyed choice matches standard origin-of-life reasoning."
+correct_answer_explanation: "Complex organic molecules accumulate most readily under reducing or weakly oxidizing conditions because oxidation tends to break down or chemically modify reduced organic compounds. Modern Earth's oxygen-rich atmosphere therefore makes ongoing abiotic accumulation of complex prebiotic molecules unlikely, selecting the keyed answer."
 distractor_analysis:
-  A: "Wrong. Hot mineral surfaces can still exist, and surface-catalyzed polymerization is not the main modern barrier."
-  B: "Wrong. Occupied habitats and biological competition matter, but the chemical environment is the central explanation."
-  C: "Wrong. Solar energy is still abundant enough; reduced-light availability is not the key difference."
-  D: "Wrong. Electrical energy sources still occur, and lightning frequency is not the main limiting factor."
-  E: "Correct. An oxidizing atmosphere interferes with the spontaneous formation and persistence of complex reduced organic molecules."
+  A: "Wrong because polymerization surfaces may matter in origin-of-life hypotheses, but their absence is not the main modern barrier."
+  B: "Wrong because ecological occupancy by current life does not explain the chemical difficulty of spontaneous abiotic synthesis."
+  C: "Wrong because reduced visible light is not the key contrast between early Earth and modern Earth for prebiotic chemistry."
+  D: "Wrong because lightning or other energy sources still exist; energy availability alone is not the limiting factor."
+  E: "Correct because an oxidizing atmosphere disfavors the spontaneous formation and persistence of complex reduced organic molecules."
 hint_ladder:
-  - "Compare the chemistry of early Earth with modern Earth."
-  - "Ask whether complex organic molecules would tend to accumulate or be chemically degraded today."
-  - "The key issue is the oxygen-rich atmosphere, which favors oxidation rather than buildup of reduced organic compounds."
+  - "Compare the chemical environment of early Earth with modern Earth."
+  - "Ask what oxygen does to reduced organic molecules over time."
+  - "The best answer identifies a chemical condition that prevents complex prebiotic molecules from accumulating today."
 core_concepts:
-  - "Origin-of-life hypotheses"
-  - "Reducing versus oxidizing atmospheres"
-  - "Abiotic synthesis of organic molecules"
+  - "Reducing versus oxidizing atmospheres in origin-of-life chemistry"
+  - "Abiotic synthesis and persistence of organic molecules"
 source_anchors:
   campbell:
-    - "Origin of life; early Earth conditions and abiotic synthesis"
+    - "origin of life; early Earth atmosphere and prebiotic chemistry"
 misconception_tags:
-  - "thinking lack of energy sources is the main barrier to modern abiogenesis"
-  - "confusing ecological occupancy with chemical feasibility"
-reasoning_pattern: "compare historical and modern Earth conditions to identify the chemical constraint on abiotic organic synthesis"
-generalization_note: "For origin-of-life questions, first ask what environmental condition allowed organic molecules to accumulate before cells existed; oxygen-rich, biologically active modern Earth usually works against that accumulation."
-similar_questions:
-  - question_id: 2008-Q44
-    relationship: same_concept
-    reason: "Both require applying evolutionary biology concepts to distinguish broad biological explanations from tempting but non-defining surface features."
+  - "Assuming life no longer originates only because habitats are already occupied"
+  - "Confusing energy source availability with chemical stability"
+reasoning_pattern: "Use environmental comparison by identifying which early-Earth condition needed for prebiotic synthesis is absent or reversed on modern Earth."
+generalization_note: "When a question asks why abiotic origin is not continuing today, look for a modern chemical or physical condition that would prevent organic monomers and polymers from forming or persisting."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why a reducing atmosphere favors abiotic organic synthesis."
-  - "I can state why modern atmospheric oxygen makes spontaneous buildup of complex organic molecules unlikely."
-  - "I can separate chemical feasibility from habitat availability or energy-source distractors."
+  - "I can explain why oxygen-rich conditions make prebiotic organic accumulation difficult."
+  - "I can distinguish chemical barriers to abiogenesis from ecological competition."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2006-Q02
@@ -46,38 +41,36 @@ student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Normal key; keyed choice reflects the chemical instability caused by ribose."
-correct_answer_explanation: "RNA contains ribose, whose 2-prime hydroxyl group makes the sugar-phosphate backbone more vulnerable to hydrolysis under physiological conditions. DNA lacks that 2-prime hydroxyl, so its backbone is generally more chemically stable."
+  note: "Official key is normal, and the keyed choice matches RNA backbone chemistry."
+correct_answer_explanation: "RNA contains ribose, whose 2-prime hydroxyl group can participate in base-catalyzed cleavage of the phosphodiester backbone. DNA lacks this 2-prime hydroxyl, so its backbone is generally more chemically stable at physiological pH; that mechanism selects the keyed answer."
 distractor_analysis:
-  A: "Correct. Ribose contains the reactive 2-prime hydroxyl group that contributes to RNA backbone instability."
-  B: "Wrong. Linearity is not the defining stability difference, and the option appears to contain a wording error."
-  C: "Wrong. Uracil versus thymine affects base identity and repair logic, but it is not the main reason RNA is less chemically stable."
-  D: "Wrong. Single-stranded structure can make RNA more exposed, but the core chemical reason is the ribose sugar."
-  E: "Wrong. RNases can degrade RNA biologically, but the question asks about general molecular stability at physiological pH."
+  A: "Correct because ribose has a 2-prime hydroxyl group that makes RNA more vulnerable to hydrolysis."
+  B: "Wrong because linearity is not the relevant chemical distinction, and the wording appears to contain a typo rather than a meaningful stability mechanism."
+  C: "Wrong because uracil versus thymine affects information handling and repair, but the major general instability mechanism is the ribose hydroxyl."
+  D: "Wrong because single-strandedness can affect susceptibility to enzymes and secondary structure, but it is not the core chemical reason isolated RNA is less stable."
+  E: "Wrong because RNases can degrade RNA in biological samples, but the question asks about intrinsic stability at physiological pH."
 hint_ladder:
-  - "Focus on a chemical difference in the backbone, not just the bases."
-  - "Compare the sugar in RNA with the sugar in DNA."
-  - "The extra hydroxyl on RNA's sugar can participate in backbone cleavage."
+  - "Focus on the sugar-phosphate backbone, not just the bases."
+  - "Ask what functional group RNA has that DNA lacks."
+  - "The relevant group can attack or destabilize the phosphodiester backbone under physiological conditions."
 core_concepts:
-  - "RNA versus DNA structure"
-  - "Ribose 2-prime hydroxyl chemistry"
+  - "Ribose versus deoxyribose chemistry"
+  - "2-prime hydroxyl and RNA hydrolysis"
   - "Nucleic acid backbone stability"
 source_anchors:
   campbell:
-    - "Nucleic acid structure; DNA and RNA chemical differences"
+    - "nucleic acid structure; RNA versus DNA"
 misconception_tags:
-  - "attributing RNA instability mainly to being single-stranded"
-  - "confusing enzymatic degradation with intrinsic chemical stability"
-  - "overemphasizing uracil versus thymine"
-reasoning_pattern: "identify the structural chemical feature that directly explains a macromolecule stability difference"
-generalization_note: "When asked why RNA and DNA behave differently, check sugar chemistry first, then base differences, strand structure, and enzyme effects only if the question points there."
+  - "Attributing RNA instability mainly to uracil"
+  - "Confusing enzymatic degradation with intrinsic chemical instability"
+reasoning_pattern: "Identify the structural difference between RNA and DNA that directly changes backbone chemistry, then connect that group to hydrolysis susceptibility."
+generalization_note: "For questions comparing RNA and DNA stability, check whether the explanation is chemical, enzymatic, or informational; intrinsic chemical stability usually turns on the 2-prime hydroxyl."
 similar_questions: []
 mastery_checklist:
-  - "I can name the sugar in RNA and the sugar in DNA."
-  - "I can explain why the 2-prime hydroxyl makes RNA more hydrolysis-prone."
-  - "I can distinguish intrinsic chemical instability from RNase-mediated degradation."
+  - "I can identify the 2-prime hydroxyl as the key chemical difference that destabilizes RNA."
+  - "I can separate intrinsic hydrolysis from RNase contamination."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2006-Q24
@@ -85,76 +78,73 @@ student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Normal key; keyed choice matches circadian entrainment principles."
-correct_answer_explanation: "Circadian rhythms are generated internally, but environmental signals such as light entrain or reset the clock to a 24-hour day. In constant darkness, the mouse expresses its endogenous free-running period, which can differ slightly from 24 hours."
+  note: "Official key is normal, and the keyed choice matches circadian entrainment."
+correct_answer_explanation: "Circadian clocks have endogenous free-running periods that are adjusted by external zeitgebers, especially light. In constant darkness, the mouse's internal oscillator is no longer reset to the 24-hour light-dark cycle, so its natural period appears; because that free-running period is slightly shorter than 24 hours, the observed cycle shortens."
 distractor_analysis:
-  A: "Wrong. A rapid shift in rhythm under constant darkness does not imply new harmful mutations in clock genes."
-  B: "Correct. Light-dark cues normally reset the internal clock; without them, the clock free-runs at its intrinsic period."
-  C: "Wrong. Circannual rhythms are yearly cycles, not the daily rest-activity rhythm described here."
-  D: "Wrong. Melatonin is involved in light-dark signaling, but excessive secretion is not the general explanation for a free-running period."
-  E: "Wrong. Darkness does not overstimulate the suprachiasmatic nuclei; the issue is loss of entraining light input."
+  A: "Wrong because a rapid cycle change in darkness reflects loss of entrainment, not harmful mutations in clock genes."
+  B: "Correct because environmental light cues normally reset the circadian clock to match the day-night cycle."
+  C: "Wrong because circannual rhythms concern yearly timing, not daily rest-activity cycles."
+  D: "Wrong because melatonin may participate in darkness signaling, but excess secretion is not the general explanation for a free-running circadian period."
+  E: "Wrong because darkness removes photic input rather than over-stimulating the suprachiasmatic nuclei."
 hint_ladder:
-  - "Ask whether the rhythm is imposed entirely by the environment or generated internally."
-  - "Light can synchronize an internal biological clock to the outside day."
-  - "In constant darkness, the animal shows its endogenous clock period because the resetting cue is absent."
+  - "Distinguish an internal biological clock from the environmental cycle that synchronizes it."
+  - "Ask what happens to a clock when the usual light cue is removed."
+  - "In constant darkness, the animal shows its free-running period instead of a light-reset 24-hour period."
 core_concepts:
   - "Circadian rhythms"
-  - "Entrainment by environmental cues"
+  - "Entrainment by light-dark cues"
   - "Suprachiasmatic nucleus and biological clocks"
 source_anchors:
   campbell:
-    - "Animal behavior; biological clocks and circadian rhythms"
+    - "animal behavior; biological clocks and circadian rhythms"
 misconception_tags:
-  - "thinking darkness directly damages clock genes"
-  - "confusing circadian and circannual rhythms"
-  - "treating melatonin level as the primary cause rather than a signal in the pathway"
-reasoning_pattern: "predict the effect of removing an environmental entrainment cue from an endogenous rhythm"
-generalization_note: "For biological-clock questions, separate the internal oscillator from the external cue that synchronizes it; constant conditions reveal the oscillator's free-running period."
+  - "Treating circadian shifts as mutation-driven"
+  - "Confusing circadian and circannual rhythms"
+  - "Assuming darkness directly overstimulates the clock center"
+reasoning_pattern: "Predict the effect of removing an entraining cue by separating the endogenous oscillator period from the externally synchronized 24-hour cycle."
+generalization_note: "When an organism changes rhythm under constant conditions, look for a free-running biological clock whose period is normally reset by environmental cues."
 similar_questions: []
 mastery_checklist:
-  - "I can define entrainment in the context of circadian rhythms."
-  - "I can explain why an organism can keep cycling without a light-dark cycle."
-  - "I can distinguish a daily circadian rhythm from a yearly circannual rhythm."
+  - "I can explain what entrainment means for circadian clocks."
+  - "I can predict why constant darkness reveals a free-running period."
 uncertainties: []
-recommended_mastery_status: student_ready
+recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2007-Q14
 student_use: excluded
 answer_check:
   selected_answer: DISREGARDED
-  agrees_with_key: uncertain
-  note: "Official key disregards the item, so it should not be used as a clean answer-key anchor."
-correct_answer_explanation: "No student-ready keyed explanation should be attached because the official record disregards the item. The intended skill is pedigree-mode exclusion under complete penetrance, but the item is excluded from mastery use."
+  agrees_with_key: true
+  note: "Official record disregards this item, so it should not be used as a clean answer-key anchor."
+correct_answer_explanation: "No reliable keyed biological explanation should be assigned because the official answer key disregarded the pedigree item. A valid solution would require using the pedigree to eliminate inheritance modes under complete penetrance and no mutation, but the official record marks the item unsafe for calibration."
 distractor_analysis:
-  A: "Unsafe to mark as correct or wrong for student use because the official item was disregarded."
-  B: "Unsafe to mark as correct or wrong for student use because the official item was disregarded."
-  C: "Unsafe to mark as correct or wrong for student use because the official item was disregarded."
-  D: "Unsafe to mark as correct or wrong for student use because the official item was disregarded."
-  E: "Unsafe to mark as correct or wrong for student use because the official item was disregarded."
+  A: "Cannot be validated for mastery use because the item was officially disregarded; this option would depend on whether the pedigree excludes all modes except autosomal recessive."
+  B: "Cannot be validated for mastery use because the item was officially disregarded; this option would depend on whether the pedigree supports dominant inheritance but excludes recessive modes."
+  C: "Cannot be validated for mastery use because the item was officially disregarded; this option would depend on whether the pedigree supports recessive inheritance but excludes dominant modes."
+  D: "Cannot be validated for mastery use because the item was officially disregarded; this option would require all listed inheritance modes to remain possible."
+  E: "Cannot be validated for mastery use because the item was officially disregarded; this option would require every listed combination choice to fail."
 hint_ladder:
-  - "For audit only: pedigree questions usually start by checking whether each inheritance mode is impossible."
-  - "For audit only: complete penetrance lets you rule out modes when affected and unaffected patterns contradict transmission rules."
-  - "For audit only: because this item was disregarded, do not treat any option as a reliable target answer."
+  - "For a valid pedigree item, first test each inheritance mode against affected and unaffected relatives."
+  - "Use complete penetrance and no mutation to rule out modes that require impossible parent-child patterns."
+  - "Because this official item was disregarded, do not treat any inheritance-mode combination as a student-facing answer."
 core_concepts:
   - "Pedigree inheritance-mode exclusion"
-  - "Complete penetrance"
-  - "Autosomal versus X-linked inheritance"
+  - "Complete penetrance assumptions"
 source_anchors:
   campbell:
-    - "Mendelian genetics; pedigrees and inheritance patterns"
+    - "Mendelian inheritance; pedigree analysis"
 misconception_tags:
-  - "assuming a disregarded key can still be used as ordinary practice"
-  - "treating pedigree pattern recognition as valid without checking every inheritance mode"
-reasoning_pattern: "excluded audit item; intended move was visual pedigree constraint checking across inheritance models"
-generalization_note: "For valid pedigree-mode questions, test each proposed mode against the family structure and eliminate modes that require impossible parent-child transmission; disregarded items should be used only for metadata audit."
+  - "Assuming a disregarded official item can still serve as a clean practice anchor"
+  - "Overcommitting to an inheritance mode without checking every pedigree constraint"
+reasoning_pattern: "For valid pedigree questions, eliminate inheritance modes by counterexample, but here the solving process is suspended because the official item was disregarded."
+generalization_note: "If a pedigree question has an official disregard or key irregularity, keep it for audit only; otherwise solve by testing each inheritance model against every affected-parent and offspring pattern."
 similar_questions: []
 mastery_checklist:
-  - "I can identify when an item is excluded because the official key disregarded it."
-  - "I can avoid using excluded items as mastery evidence."
-  - "For valid pedigree items, I can test autosomal dominant, autosomal recessive, X-linked dominant, and X-linked recessive separately."
+  - "I can explain why disregarded questions should be excluded from mastery practice."
+  - "I can describe the normal elimination strategy for pedigree inheritance modes."
 uncertainties:
-  - "The official record disregards the item, so no reliable student-facing answer can be finalized."
+  - "The official record disregards the item, so no biological answer is safe to promote."
 recommended_mastery_status: excluded
 ---
 model_name: codex
@@ -163,39 +153,35 @@ student_use: calibration_only
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Official key accepts B or E; B is the biologically clean criterion, so keep calibration-only status for the irregular key."
-correct_answer_explanation: "Under the biological species concept, the ability to interbreed and produce fertile offspring supports classification within the same species rather than as a separate species. Shared habitat alone is not enough, so the clean biological anchor is reproductive compatibility."
+  note: "Official key accepts B or E; B is the biologically clean criterion, but the OR key makes this calibration-only."
+correct_answer_explanation: "Under the biological species concept, members of the same species are defined by the capacity to interbreed and produce viable, fertile offspring. Evidence that the unusual ants can produce fertile offspring with the comparison species supports classification below the species level rather than as a separate species, so the clean biological answer is B."
 distractor_analysis:
-  A: "Wrong. Similarity in a single conserved molecular feature does not establish subspecies or strain status."
-  B: "Correct as the clean biological criterion. Fertile offspring from a cross indicates reproductive compatibility with the reference species."
-  C: "Wrong. Similar ribosomal subunit size is too broad and conserved to define species status."
-  D: "Wrong by itself. Similar habitat does not prove reproductive compatibility or taxonomic rank."
-  E: "Accepted by the official OR key, but biologically less clean because shared habitat is not necessary in the same way reproductive compatibility is."
+  A: "Wrong because similarity in one conserved enzyme does not establish reproductive compatibility or subspecies status."
+  B: "Correct because fertile offspring with the comparison species is direct evidence against separation as a distinct biological species."
+  C: "Wrong because ribosomal subunit size similarity is too broad and conserved to diagnose species boundaries under the biological species concept."
+  D: "Wrong because living in similar areas does not show interbreeding ability and could occur among different species."
+  E: "Officially accepted as an alternate, but biologically unsafe because habitat similarity is not necessary for subspecies or strain classification under the reproductive criterion."
 hint_ladder:
   - "Focus on what separates species under the biological species concept."
-  - "Ask which evidence shows the organisms are not reproductively isolated."
-  - "Fertile offspring from crosses is the decisive clue; habitat overlap is not enough by itself."
+  - "Ask which evidence directly tests reproductive compatibility."
+  - "The clean criterion is successful production of fertile hybrid offspring, not habitat overlap or molecular similarity alone."
 core_concepts:
   - "Biological species concept"
   - "Reproductive isolation"
-  - "Subspecies and strain classification"
+  - "Subspecies or strain versus species distinction"
 source_anchors:
   campbell:
-    - "Speciation; biological species concept and reproductive isolation"
+    - "speciation; biological species concept and reproductive isolation"
 misconception_tags:
-  - "thinking shared habitat is required for same-species status"
-  - "using general molecular similarity as a species criterion"
-  - "treating an OR-answer key as equivalent to a normal single-answer item"
-reasoning_pattern: "apply a definition by identifying the criterion that distinguishes reproductive compatibility from superficial similarity"
-generalization_note: "For biological-species questions, prioritize reproductive isolation and fertility of hybrids; morphology, habitat, and broad molecular similarities are usually supporting evidence at best."
-similar_questions:
-  - question_id: 2005-Q07
-    relationship: same_concept
-    reason: "Both ask for the biologically defining explanation rather than appealing surface features such as light, habitat, or general similarity."
+  - "Using habitat overlap as a species criterion"
+  - "Treating any molecular similarity as proof of same species"
+  - "Assuming an OR-key item is automatically safe for mastery use"
+reasoning_pattern: "Apply the biological species concept by selecting the evidence that directly tests reproductive compatibility and rejecting traits that are merely correlated or non-diagnostic."
+generalization_note: "When a question asks whether organisms are separate species or lower-level variants, look for fertile interbreeding as the strongest biological-species evidence; morphology, habitat, or isolated molecular similarities are weaker unless tied to reproductive isolation."
+similar_questions: []
 mastery_checklist:
-  - "I can state the biological species concept in terms of reproductive compatibility."
-  - "I can explain why fertile offspring argue against separate-species status."
-  - "I can reject habitat overlap or broad molecular similarity as sufficient criteria."
+  - "I can state the biological species concept in terms of fertile interbreeding."
+  - "I can explain why habitat overlap is not required evidence for same-species status."
 uncertainties:
-  - "Official answer key irregularity: B OR E is accepted, but E includes a nonessential habitat condition."
+  - "Official key irregularity accepts B or E, so this should remain calibration-only despite a clean biological anchor."
 recommended_mastery_status: calibration_only
