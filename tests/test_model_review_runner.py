@@ -63,6 +63,17 @@ def test_build_model_command_disables_claude_plugins_for_reviews(tmp_path):
     assert "--disable-slash-commands" in command.argv
 
 
+def test_build_model_command_can_use_claude_default_model(tmp_path):
+    command = build_model_command(
+        model="claude",
+        provider_model="default",
+        output_path=tmp_path / "pack-001.yaml",
+        disable_agent_plugins=False,
+    )
+
+    assert command.argv == ["claude", "--print", "--effort", "high"]
+
+
 def test_build_model_command_can_leave_agent_plugins_enabled(tmp_path):
     command = build_model_command(
         model="gemini",

@@ -1,201 +1,203 @@
 ---
 model_name: codex
 question_id: 2019-Q40
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches the ABC floral organ identity model when A and B functions are absent."
-correct_answer_explanation: "In the ABC model, A activity specifies sepals, A plus B specifies petals, B plus C specifies stamens, and C alone specifies carpels; A and C also antagonize each other. If A and B are both inactive, C expands across floral whorls and no A/B combinations remain, so carpel identity is expected throughout."
+  note: "Key C matches the standard ABC floral organ identity model when A and B functions are both lost."
+key_biology_confidence: 0.90
+confidence_reason: "In the ABC model, A function specifies sepals, A+B specifies petals, B+C specifies stamens, and C specifies carpels; loss of A and B leaves C activity across floral whorls."
+caution_note: ""
+correct_answer_explanation: "ABC floral organ identity depends on combinatorial gene activity: A alone gives sepal identity, A plus B gives petal identity, B plus C gives stamen identity, and C alone gives carpel identity. If both A and B are inactivated, the remaining C-function identity dominates, so the flower is expected to form carpelloid organs rather than normal sepals, petals, or stamens."
 distractor_analysis:
-  A: "Wrong because inactivating A and B does not eliminate organ formation; it changes organ identity, mainly by allowing C-class identity to dominate."
-  B: "Wrong because petals specifically require A plus B, but losing A and B also disrupts sepal and stamen identities rather than leaving all other organs normal."
-  C: "Correct because loss of A and B leaves C-class activity as the dominant organ-identity signal, producing carpels in place of other floral organs."
-  D: "Wrong because partial petal identity would require some A plus B activity; both relevant gene functions are absent."
-  E: "Wrong because ABC floral identity is not redundant complementation that preserves a normal complete flower after losing two classes."
+  A: "Wrong because floral organ identity genes alter organ type; losing A and B does not mean the meristem cannot make floral organs at all."
+  B: "Wrong because loss of B removes both petal and stamen identities, and loss of A also removes sepal identity."
+  C: "Correct because with A and B inactive, C-function identity is the remaining ABC identity program."
+  D: "Wrong because partial petal identity requires B activity together with A; B inactivation prevents normal petal specification."
+  E: "Wrong because ABC genes are not redundant in that way; complementary interactions specify different organ identities, so removing two functions changes the flower."
 hint_ladder:
-  - "Track which gene-class combinations specify each floral organ."
-  - "Ask what remains when both A-class and B-class functions are removed."
-  - "Petals and stamens need B activity, sepals need A activity, and C identity can expand when A is absent."
+  - "Track which ABC gene activities are needed for each floral organ type."
+  - "Ask what organ identity remains in whorls when A and B functions are absent."
+  - "Petals need A+B and stamens need B+C; with B gone and C still present, the remaining identity is carpel-like."
 core_concepts:
   - "ABC model of floral organ identity"
-  - "Homeotic gene loss-of-function phenotypes"
-  - "Antagonism between A-class and C-class floral identity"
+  - "Combinatorial gene regulation in plant development"
+  - "Loss-of-function phenotype prediction"
 source_anchors:
   campbell:
-    - "Plant reproduction and development: ABC model of flower formation"
+    - "Plant reproduction and the ABC model of flower development"
 misconception_tags:
-  - "Assuming organ-identity genes are required for any floral organ to form"
-  - "Forgetting that C-class identity expands when A-class function is lost"
-reasoning_pattern: "Use pathway/identity mapping by removing the disabled gene classes from the ABC model and assigning each floral whorl according to the remaining active identity signal."
-generalization_note: "For ABC-model perturbations, write the normal gene combination for sepals, petals, stamens, and carpels, then delete or add the stated gene activity before predicting organ identities."
+  - "Assuming loss of identity genes eliminates organs rather than transforming organ identity"
+  - "Treating complementary gene action as full redundancy"
+reasoning_pattern: "Use pathway perturbation reasoning by removing the stated gene functions and mapping the remaining ABC gene activity to the organ identity it specifies."
+generalization_note: "For ABC model questions, write the gene combination for each whorl, delete the inactivated functions, then translate the remaining combination into organ identity."
 similar_questions: []
 mastery_checklist:
-  - "I can name the gene-class combination for each floral organ type."
-  - "I can predict how loss of A, B, or C changes floral organ identity."
-  - "I remember that A and C repress each other's domains."
+  - "I can name which ABC gene combinations specify sepals, petals, stamens, and carpels."
+  - "I can predict how a loss-of-function mutation transforms floral organ identity."
+  - "I do not confuse organ absence with homeotic conversion."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2015-Q42
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Although the stem says select all, only B is biologically supported by the described single-generation experiment."
-correct_answer_explanation: "Developmental plasticity is a change in phenotype caused by environmental conditions without requiring genetic change. The land-reared fish changed behavior and anatomy within one generation, so the study supports environment-induced phenotypic plasticity rather than proving evolutionary ancestry or heritable evolutionary change."
+  note: "Key B is the only option that conservatively follows from a one-generation environmental treatment."
+key_biology_confidence: 0.92
+confidence_reason: "The study describes behavior and anatomy changing within one generation after environmental exposure, which is developmental plasticity, not proof of ancestry, evolution during the experiment, or inherited improvement."
+caution_note: ""
+correct_answer_explanation: "Developmental plasticity is the ability of one genotype to produce different phenotypes under different environmental conditions. Because the land-raised fish changed walking behavior and skeletal/fin-related anatomy within a single generation, the result supports an environmentally induced plastic response."
 distractor_analysis:
-  A: "Wrong because the study models a plausible mechanism related to tetrapod origins but does not directly show the historical evolutionary transition occurring."
-  B: "Correct because different rearing environments produced different behavior and anatomy in the same organismal system within one generation."
-  C: "Wrong because a modern species with tetrapod-like plastic responses is not thereby shown to be the common ancestor of tetrapods."
-  D: "Wrong because experimentally inducing a phenotype in individuals is not the same as causing evolutionary change in a population across generations."
-  E: "Wrong because the study does not show that the acquired walking-related traits are genetically inherited or amplified in offspring."
+  A: "Wrong because the study models a possible mechanism relevant to tetrapod origins, but it does not directly show the historical evolutionary transition."
+  B: "Correct because altered rearing environment produced altered behavior and anatomy within the same generation."
+  C: "Wrong because a modern species used in an experiment is not thereby proven to be the ancestor of tetrapods."
+  D: "Wrong because the experiment induced phenotypic change; evolution requires heritable change in populations across generations."
+  E: "Wrong because better performance in offspring would require evidence of inheritance or selection, which is not shown by the single-generation result."
 hint_ladder:
-  - "Separate a within-lifetime phenotype change from a population-level genetic change."
-  - "A single-generation environmental effect is evidence for plasticity, not proof of ancestry."
-  - "Look for the option that says the environment induced a phenotypic response without claiming inheritance or evolution happened."
+  - "Focus on the timescale: the changes appeared within one generation."
+  - "Separate phenotypic plasticity from evolutionary change in allele frequencies."
+  - "The valid conclusion is environmental induction of phenotype, not proof of ancestry or inherited improvement."
 core_concepts:
   - "Developmental plasticity"
-  - "Distinction between phenotypic plasticity and evolution"
-  - "Limits of inference from experimental model organisms"
+  - "Evolution versus phenotypic change"
+  - "Limits of inference from experimental evidence"
 source_anchors:
   campbell:
-    - "Evolution: natural selection and phenotypic variation"
-    - "Animal development: environmental effects on phenotype"
+    - "Evolution, natural selection, and phenotypic plasticity"
 misconception_tags:
-  - "Equating environmentally induced traits with evolutionary change"
-  - "Assuming modern organisms are ancestors of extinct lineages"
-  - "Inferring inheritance without offspring data"
-reasoning_pattern: "Distinguish the level of biological change by asking whether the evidence shows a within-generation environmental phenotype, a heritable genetic change, or a historical ancestry claim."
-generalization_note: "When a study changes an organism's environment and observes a phenotype in the same generation, treat it as plasticity unless the problem also gives heritability, allele-frequency, or multi-generation evidence."
+  - "Equating within-generation plasticity with evolution"
+  - "Assuming a modern model organism is a direct ancestor"
+  - "Inferring heritability without offspring data"
+reasoning_pattern: "Identify the strongest conclusion supported by the experimental design by matching the observed one-generation phenotype shift to plasticity and eliminating claims requiring ancestry, selection, or inheritance data."
+generalization_note: "When a question describes an environment-induced phenotype in one generation, treat it as plasticity unless the prompt provides evidence of heritable population change across generations."
 similar_questions: []
 mastery_checklist:
-  - "I can define developmental plasticity in one sentence."
-  - "I can explain why plasticity alone is not evolution."
-  - "I can identify claims that overreach beyond the experiment's data."
+  - "I can distinguish phenotypic plasticity from evolution."
+  - "I can avoid inferring ancestry from resemblance alone."
+  - "I can state what evidence would be needed to show heritable evolutionary change."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2013-Q10
-student_use: calibration_only
 answer_check:
-  selected_answer: E
-  agrees_with_key: true
-  note: "Key E is recorded, but the item depends on an unseen chart and the biology of costly exported toxin production could invite review."
-correct_answer_explanation: "The keyed reasoning treats growth efficiency as a species-level growth curve under the same nutrient conditions rather than as a direct readout of exported product burden. Since both plates contain Escherichia under the same medium conditions, the keyed answer assigns both strains to the same E. coli reference line."
+  selected_answer: "uncertain: the lower-growth-efficiency line, not E, if toxin production is energetically costly"
+  agrees_with_key: uncertain
+  note: "Official key E conflicts with the likely metabolic-cost interpretation, but the unseen graph makes the exact line assignment uncertain."
+key_biology_confidence: 0.50
+confidence_reason: "A strain engineered to export large amounts of multiple protein toxins would normally bear a metabolic burden, lowering growth efficiency relative to a control; however, without the figure labels, the intended interpretation of the plotted lines cannot be fully checked."
+caution_note: "This item is biologically ambiguous: engineered toxin production would usually reduce growth efficiency, so the keyed answer should be treated cautiously."
+correct_answer_explanation: "The keyed answer assumes that both strains should follow the normal E. coli growth-efficiency line because they are the same species grown on the same medium. Under that assumption, the engineered toxin-production trait does not meaningfully alter growth efficiency, so both strains would be represented by the E. coli control line."
 distractor_analysis:
-  A: "Wrong under the keyed interpretation because it assumes toxin production necessarily lowers the plotted growth efficiency and also chooses a non-E. coli line."
-  B: "Wrong because exported toxin production would not reasonably imply higher growth efficiency, and the choice assigns the engineered strain to a different line."
-  C: "Wrong under the key because it assumes a metabolic burden should shift the strain away from the normal E. coli line."
-  D: "Wrong because producing exported products is not a basis for higher growth efficiency, and the answer depends on choosing a different plotted line."
-  E: "Correct according to the official key because the strain identity and medium are the same, so the engineered strain is treated as having the same growth-efficiency line as normal E. coli."
+  A: "Potentially biologically plausible if Line B is the lower-efficiency line, because toxin synthesis and export can divert energy and resources from growth."
+  B: "Wrong because toxin production would not be expected to increase growth efficiency; it usually imposes a biosynthetic burden."
+  C: "Potentially biologically plausible if Line A is the lower-efficiency line, because exported product synthesis can reduce growth yield."
+  D: "Wrong because there is no reason the engineered strain should grow more efficiently than the control when it is producing large amounts of exported products."
+  E: "Keyed as correct, but questionable because it ignores the energetic and resource cost of producing and exporting large amounts of toxins."
 hint_ladder:
-  - "First identify what the plotted lines are meant to compare."
-  - "Separate bacterial identity from whether the strain has an engineered exported product."
-  - "Under the official interpretation, the safest match is the same E. coli growth-efficiency reference line for both strains."
+  - "Ask whether producing large exported products is free for a bacterial cell."
+  - "Compare the engineered strain to the normal control in terms of energy and material allocation."
+  - "If the graph has a lower-efficiency line, the toxin-producing strain should usually map there; the official key instead assumes no efficiency difference."
 core_concepts:
-  - "Use of controls in microbial growth comparisons"
-  - "Distinguishing strain identity from engineered phenotype"
-  - "Limits of inference from a growth chart"
+  - "Metabolic cost of recombinant protein production"
+  - "Growth efficiency and resource allocation"
+  - "Experimental control comparison"
 source_anchors:
   campbell:
-    - "Prokaryotes: bacterial growth and genetic variation"
+    - "Bacterial growth and energy allocation"
 misconception_tags:
-  - "Assuming any engineered product must visibly change growth efficiency"
-  - "Inferring metabolic cost without direct data"
-  - "Choosing a graph line before identifying what the axes represent"
-reasoning_pattern: "Match the engineered strain to the appropriate control by deciding whether the measured variable is supported by the given evidence or is being inferred from an unsupported metabolic-cost assumption."
-generalization_note: "For graph-control questions, identify the measured variable and ask whether the experimental difference is known to affect that variable before assigning a new curve."
+  - "Assuming same species always means same growth performance"
+  - "Ignoring metabolic burden from engineered product expression"
+  - "Inferring enhanced growth from genetic engineering without mechanism"
+reasoning_pattern: "Compare the engineered strain against the control by asking whether the added exported-product burden should change growth efficiency, then map that predicted direction onto the plotted line."
+generalization_note: "For engineered-microbe growth questions, identify any added biosynthetic burden and predict whether it should reduce growth rate or yield before reading graph labels."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish a control strain from an engineered strain in an experiment."
-  - "I can avoid inferring a growth effect unless the data or mechanism directly supports it."
-  - "I can explain why figure-dependent items may need chart inspection before student use."
+  - "I can explain why recombinant product expression can reduce microbial growth efficiency."
+  - "I can distinguish species identity from phenotype under an engineered burden."
+  - "I can state why a control strain is needed for interpreting engineered-strain growth."
 uncertainties:
-  - "The referenced chart is not visible in the prompt, so the line labels and axis meaning cannot be independently verified."
-  - "The keyed reasoning may understate possible metabolic burden from large exported toxin production."
-recommended_mastery_status: needs_human_review
+  - "The prompt includes an image, but the line positions and labels are not visible here."
+  - "The official key may reflect an intended simplification rather than the more realistic metabolic-burden interpretation."
 ---
 model_name: codex
 question_id: 2022-Q08
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D matches NativePAGE migration of a larger receptor complex when ligand-dependent dimerization is blocked."
-correct_answer_explanation: "NativePAGE preserves intact protein complexes, so a receptor dimer has greater size than a monomer and remains closer to the top of the gel. If the drug blocks ligand binding for a receptor tyrosine kinase, it reduces ligand-induced dimerization, making the upper dimer band less intense."
+  note: "Key D matches NativePAGE interpretation if the upper band is the larger IVY complex."
+key_biology_confidence: 0.82
+confidence_reason: "NativePAGE preserves intact protein complexes, and receptor tyrosine kinases commonly dimerize after ligand binding; a less intense upper band with ligand-blocking drug is consistent with reduced dimerization, though the figure-dependent top-versus-bottom assignment depends on the gel image."
+caution_note: "The reasoning is solid if the top band represents the larger IVY complex; the item depends on interpreting the NativePAGE band positions correctly."
+correct_answer_explanation: "NativePAGE separates intact proteins or complexes without fully denaturing them, so a receptor dimer migrates differently from a monomer. Tyrosine kinase activation often involves ligand-induced dimerization. If MIT prevents ligand binding, fewer IVY dimers form, making the band for the larger dimeric complex less intense; on the shown blot, that corresponds to the top band."
 distractor_analysis:
-  A: "Wrong because the lower band would correspond to a smaller species such as monomer, not the dimer reduced by blocking ligand-dependent activation."
-  B: "Wrong because a bottom-band decrease would not indicate disrupted dimerization, and the drug target described is ligand binding rather than global folding."
-  C: "Wrong because the upper band logic fits a larger complex, but protein folding is not the best inference from a NativePAGE shift in receptor complex abundance."
-  D: "Correct because blocking ligand binding reduces receptor dimer formation, lowering the intensity of the higher-molecular-size band near the top."
-  E: "Wrong because a change in band intensity is expected if receptor-receptor interaction is disrupted; 'no change' contradicts the described drug effect."
+  A: "Wrong if the bottom band represents monomeric IVY; reduced ligand-induced dimerization should reduce the dimer band, not the monomer band."
+  B: "Wrong because NativePAGE can preserve folding, but ligand-blocked receptor activation is most directly about complex formation rather than global protein folding."
+  C: "Wrong mechanism: a top-band decrease could fit loss of a larger complex, but the drug action described is ligand-binding blockade, not misfolding."
+  D: "Correct because preventing ligand binding reduces receptor dimerization, lowering the intensity of the larger complex band."
+  E: "Wrong because a change in band intensity is expected if MIT disrupts ligand-dependent receptor interactions."
 hint_ladder:
-  - "In NativePAGE, larger intact protein complexes migrate less far."
-  - "Typical receptor tyrosine kinase activation involves ligand-dependent dimerization."
-  - "A drug that prevents ligand binding should reduce the high-molecular-size receptor complex near the top of the gel."
+  - "NativePAGE keeps protein complexes more intact than denaturing gels."
+  - "Receptor tyrosine kinases commonly signal by ligand-induced dimerization."
+  - "Blocking ligand binding should reduce the band for the larger IVY complex, not indicate no change."
 core_concepts:
-  - "NativePAGE preserves protein complexes"
-  - "Receptor tyrosine kinase ligand-induced dimerization"
-  - "Western blot band position and intensity interpretation"
+  - "NativePAGE interpretation"
+  - "Receptor tyrosine kinase dimerization"
+  - "Protein complex size and gel migration"
 source_anchors:
   campbell:
-    - "Cell communication: receptor tyrosine kinases"
-    - "Biotechnology: gel electrophoresis and protein detection"
+    - "Cell signaling by receptor tyrosine kinases"
+    - "Gel electrophoresis and protein analysis"
 misconception_tags:
-  - "Interpreting lower gel position as larger protein complex"
-  - "Confusing disrupted dimerization with disrupted protein folding"
-  - "Ignoring ligand-dependent receptor activation mechanism"
-reasoning_pattern: "Combine assay mechanics with signaling mechanism by mapping gel position to complex size and then predicting which receptor form decreases when ligand-dependent dimerization is blocked."
-generalization_note: "For native gel questions, identify whether the band represents a monomer or complex before interpreting intensity changes caused by mutations, ligands, or inhibitors."
-similar_questions:
-  - question_id: 2024-Q02
-    relationship: same_archetype
-    reason: "Both require interpreting protein assay evidence by connecting band behavior to the physical state of a protein rather than just naming the technique."
+  - "Confusing NativePAGE with denaturing SDS-PAGE"
+  - "Interpreting ligand-blocking as protein misfolding"
+  - "Assuming all Western blot band changes mean altered protein abundance"
+reasoning_pattern: "Infer the affected molecular interaction by combining the assay condition with receptor mechanism: NativePAGE reports intact complex state, so ligand blockade should reduce the dimer-associated band."
+generalization_note: "For NativePAGE Western questions, first decide whether the band shift reflects monomer versus complex, then connect the treatment to the interaction most likely to change that complex."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why larger native protein complexes stay nearer the top of a gel."
-  - "I can describe how ligand binding activates many receptor tyrosine kinases."
-  - "I can infer whether an inhibitor affects folding, abundance, or protein-protein interaction from band changes."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can explain why NativePAGE can distinguish protein complexes from monomers."
+  - "I can connect ligand binding in receptor tyrosine kinases to dimerization."
+  - "I can avoid interpreting every band-intensity change as protein folding or total expression change."
+uncertainties:
+  - "The top-versus-bottom band assignment depends on the figure; the provided text does not describe the actual band positions."
 ---
 model_name: codex
 question_id: 2021-Q25
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key A is the standard mechanism for lactate production during inadequate oxygen delivery."
-correct_answer_explanation: "When oxygen delivery is inadequate, oxidative phosphorylation cannot reoxidize NADH fast enough to sustain normal aerobic ATP production. Cells reduce pyruvate to lactate to regenerate NAD+ so glycolysis can continue producing ATP, so lactate accumulation reflects anaerobic glycolytic metabolism."
+  note: "Key A is biologically safe: lactate is produced from pyruvate generated by glycolysis under inadequate oxygen delivery."
+key_biology_confidence: 0.95
+confidence_reason: "When oxygen delivery is inadequate, oxidative phosphorylation cannot regenerate enough NAD+, so cells rely on glycolysis with fermentation to lactate to maintain ATP production."
+caution_note: ""
+correct_answer_explanation: "Lactate production occurs when pyruvate from glycolysis is reduced to lactate, regenerating NAD+ so glycolysis can continue when oxygen-dependent oxidative phosphorylation is limited. Therefore the cellular process associated with lactate accumulation is glycolysis coupled to lactic acid fermentation."
 distractor_analysis:
-  A: "Correct because lactate fermentation regenerates NAD+ from NADH, allowing glycolysis to continue under low-oxygen conditions."
-  B: "Wrong because oxidative phosphorylation requires oxygen as the terminal electron acceptor and is impaired during inadequate oxygen delivery."
-  C: "Wrong because the Krebs cycle depends on NAD+ and FAD regeneration by respiration and does not directly produce lactate."
-  D: "Wrong because lipolysis breaks down fats and does not explain acute lactate production from pyruvate."
-  E: "Wrong because the pentose phosphate pathway produces NADPH and ribose sugars, not lactate as the endpoint of anaerobic ATP production."
+  A: "Correct because glycolysis produces pyruvate, which is converted to lactate when oxygen delivery is insufficient."
+  B: "Wrong because oxidative phosphorylation requires adequate oxygen as the terminal electron acceptor and is impaired in hypoxic shock."
+  C: "Wrong because the Krebs cycle supplies reducing equivalents for aerobic respiration and slows when NAD+ regeneration by the electron transport chain is limited."
+  D: "Wrong because lipolysis releases fatty acids and glycerol; it is not the direct pathway producing lactate."
+  E: "Wrong because the pentose phosphate pathway generates NADPH and ribose sugars, not lactate as its main product."
 hint_ladder:
-  - "Ask what cells do when oxygen is too limited for normal aerobic respiration."
-  - "Lactate formation helps regenerate a molecule needed to keep glucose breakdown running."
-  - "The process tied directly to lactate production is the anaerobic continuation of glucose breakdown before mitochondrial oxidation."
+  - "Think about what cells do when oxygen is too limited for normal aerobic ATP production."
+  - "Lactate comes from pyruvate, and pyruvate is the end product of glycolysis."
+  - "The key step is regenerating NAD+ so ATP production by glycolysis can continue without enough oxidative phosphorylation."
 core_concepts:
   - "Anaerobic glycolysis"
-  - "Lactate fermentation and NAD+ regeneration"
-  - "Oxygen dependence of oxidative phosphorylation"
+  - "Lactate fermentation"
+  - "NAD+ regeneration under hypoxia"
 source_anchors:
   campbell:
     - "Cellular respiration and fermentation"
 misconception_tags:
   - "Thinking lactate is produced by the Krebs cycle"
-  - "Assuming oxidative phosphorylation increases during hypoxia"
-  - "Confusing fat metabolism or PPP with anaerobic ATP production"
-reasoning_pattern: "Trace the metabolic consequence of low oxygen by identifying which ATP-producing pathway can continue only if pyruvate is reduced to regenerate NAD+."
-generalization_note: "When a question links hypoxia, poor oxygen delivery, or intense anaerobic demand to rising lactate, connect it to glycolysis plus fermentation rather than mitochondrial respiration."
+  - "Confusing aerobic ATP production with anaerobic glycolysis"
+  - "Treating lipolysis as a direct lactate-producing pathway"
+reasoning_pattern: "Trace the metabolic consequence of low oxygen by identifying which ATP-producing pathway can continue and which fermentation product regenerates NAD+."
+generalization_note: "When a question links poor oxygen delivery to rising lactate, look for glycolysis or fermentation because lactate marks anaerobic regeneration of NAD+ from pyruvate."
 similar_questions: []
 mastery_checklist:
-  - "I can state why lactate production regenerates NAD+."
-  - "I can distinguish glycolysis from Krebs cycle and oxidative phosphorylation."
-  - "I can explain why hypoxia shifts cells toward anaerobic metabolism."
+  - "I can explain why oxygen shortage increases lactate production."
+  - "I can identify pyruvate as the precursor of lactate."
+  - "I can distinguish glycolysis from oxidative phosphorylation and the Krebs cycle."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

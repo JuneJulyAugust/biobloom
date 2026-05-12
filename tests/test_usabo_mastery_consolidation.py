@@ -82,6 +82,7 @@ def test_render_confidence_report_lists_threshold_bands():
             "key_biology_confidence": 1.0,
             "student_subset": "core_practice",
             "model_key_votes": {"codex": "true", "gemini": "true", "claude": "true"},
+            "model_score_sources": {"codex": "explicit", "gemini": "explicit", "claude": "fallback"},
             "confidence_reason": "All three models agree.",
             "caution_note": "",
         }
@@ -91,6 +92,7 @@ def test_render_confidence_report_lists_threshold_bands():
 
     assert "# 100-Question Mastery Consolidation Report" in report
     assert "`>= 0.85`" in report
+    assert "| Claude | 0 | 1 |" in report
     assert "| 2024-Q01 | 1.00 | core_practice | true / true / true |" in report
 
 

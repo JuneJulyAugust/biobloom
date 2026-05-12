@@ -1,188 +1,196 @@
 ---
 model_name: codex
 question_id: 2003-Q05
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D follows directly from Chargaff base-pair composition."
-correct_answer_explanation: "In double-stranded DNA, adenine pairs with thymine, so percent A equals percent T. If A is 18%, then T is also 18%, leaving 100% - 36% = 64% for G plus C; therefore the keyed answer is correct."
+  note: "The selected value follows directly from Chargaff's rules for double-stranded DNA."
+key_biology_confidence: 0.99
+confidence_reason: "In double-stranded DNA, A pairs with T and G pairs with C; if A is 18%, T is 18%, leaving 64% total for G plus C."
+caution_note: ""
+correct_answer_explanation: "Chargaff's rules say that in double-stranded DNA the percentage of adenine equals thymine, and guanine equals cytosine. Adenine at 18% implies thymine is also 18%, so A + T is 36%; the remaining 64% of bases must be G + C."
 distractor_analysis:
-  A: "This treats the adenine percentage as if it were also the combined G+C percentage, ignoring complementary base-pair totals."
-  B: "This likely comes from subtracting adenine alone from 50% or otherwise using only half the molecule, rather than accounting for both A and T."
-  C: "This is the combined A+T percentage, not the G+C percentage."
-  D: "This correctly subtracts the A+T fraction from 100% after using A = T."
+  A: "This confuses the adenine percentage with the combined G + C percentage."
+  B: "This appears to double neither the correct complementary-base pair nor the remaining fraction; it undercounts the non-A/T bases."
+  C: "This is A + T, not G + C, because thymine must match adenine."
+  D: "This correctly subtracts the A + T total from 100%."
 hint_ladder:
-  - "Start by pairing each base with its complement."
-  - "If one member of a base pair is 18%, the other member of that pair has the same percentage."
-  - "Find A+T first, then subtract that total from 100% to get G+C."
+  - "Start by pairing each base with its complementary base."
+  - "If one member of a base pair is 18%, the other member has the same percentage."
+  - "Find the combined A + T percentage first, then subtract from the whole genome."
 core_concepts:
-  - "Chargaff's rules for double-stranded DNA"
-  - "Complementary base pairing"
+  - "Chargaff's base-pairing rules"
+  - "Complementary base composition in double-stranded DNA"
   - "Percent composition arithmetic"
 source_anchors:
   campbell:
-    - "DNA structure and base pairing; Chargaff's rules"
+    - "DNA structure and function; nucleotide base pairing"
 misconception_tags:
-  - "confusing one base percentage with a base-pair class percentage"
-  - "forgetting that A and T occur in equal amounts"
-reasoning_pattern: "Use complementary-base equality to convert a single-base percentage into a pair-class percentage, then subtract from the whole DNA composition."
-generalization_note: "When a DNA composition question gives one base percentage, first assign its complement the same value, then use the remaining percentage for the other base pair."
+  - "Treating adenine percentage as if it directly equals G + C content"
+  - "Forgetting that thymine must equal adenine in double-stranded DNA"
+reasoning_pattern: "Use a complement-pair constraint to convert one base percentage into its paired-base total, then subtract from 100% to isolate the other base-pair class."
+generalization_note: "When a DNA base-composition question gives one base percentage, first infer its complementary base percentage, combine that pair, and use the remaining percentage for the other pair."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why percent A equals percent T in double-stranded DNA."
-  - "I can calculate A+T and G+C from one given base percentage."
+  - "I can state which DNA bases have equal percentages in double-stranded DNA."
+  - "I can calculate A + T from a given A or T percentage."
+  - "I can calculate G + C by subtracting A + T from 100%."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2004-Q17
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches the standard introductory timeline for early Homo sapiens."
-correct_answer_explanation: "The biological rule is geologic placement of human evolution: anatomically modern Homo sapiens arose during the Pleistocene epoch of the Quaternary period. Among the listed epochs, Pleistocene is therefore the keyed answer."
+  note: "The key matches the standard placement of Homo sapiens origins in the Pleistocene."
+key_biology_confidence: 0.95
+confidence_reason: "Homo sapiens fossils and the origin of anatomically modern humans fall within the Pleistocene epoch, well after the Miocene, Eocene, Paleocene, and Pliocene options."
+caution_note: ""
+correct_answer_explanation: "The relevant biological rule is matching hominin evolutionary timing to the geologic time scale. Homo sapiens originated during the Pleistocene, so the Pleistocene option is the correct match."
 distractor_analysis:
-  A: "Miocene is too early and is associated with earlier ape diversification, not the first appearance of Homo sapiens."
-  B: "Paleocene is far too early, shortly after the end-Cretaceous extinction and before hominin evolution."
-  C: "Pleistocene is correct because it contains the emergence and early spread of Homo sapiens."
-  D: "Pliocene includes earlier hominins and early members of Homo, but it predates Homo sapiens."
-  E: "Eocene is far too early and is associated with early primate evolution, not modern humans."
+  A: "The Miocene is much earlier and is associated with earlier ape diversification, not the first appearance of Homo sapiens."
+  B: "The Paleocene is far too early, shortly after the end-Cretaceous extinction and long before hominins."
+  C: "This correctly places Homo sapiens in the Pleistocene."
+  D: "The Pliocene includes earlier hominins but precedes the appearance of Homo sapiens."
+  E: "The Eocene is far too early and is associated with early primate evolution, not modern humans."
 hint_ladder:
-  - "Place Homo sapiens late in the Cenozoic, not near the origin of primates."
-  - "Separate earlier hominins from anatomically modern humans."
-  - "Choose the epoch associated with ice-age human evolution rather than Miocene or Pliocene hominin ancestors."
+  - "Place humans on the geologic time scale relative to earlier apes and earlier hominins."
+  - "Eliminate epochs that are tens of millions of years too old."
+  - "The correct epoch is the one that includes the recent ice-age interval and the origin of modern humans."
 core_concepts:
-  - "Cenozoic geologic time scale"
+  - "Geologic time scale"
   - "Timing of Homo sapiens evolution"
+  - "Hominin evolutionary history"
 source_anchors:
   campbell:
-    - "Evolutionary history of humans; Cenozoic time scale"
+    - "Evolutionary history of primates and humans"
 misconception_tags:
-  - "placing Homo sapiens too early in primate evolution"
-  - "confusing earlier hominins with modern humans"
-reasoning_pattern: "Map the taxon to its position on the geologic time scale and eliminate epochs associated with older primates or earlier hominins."
-generalization_note: "For geologic-timing questions, identify whether the organism is an early lineage, ancestor group, or modern species, then choose the matching interval rather than the broad era."
+  - "Confusing early primate or ape evolution with the origin of Homo sapiens"
+  - "Misordering Cenozoic epochs"
+reasoning_pattern: "Map the taxon to its evolutionary time interval, then eliminate epochs that are too ancient for modern human origins."
+generalization_note: "For fossil-timing questions, separate broad clade origins from species origins; earlier primates, apes, hominins, and Homo sapiens belong to different parts of the Cenozoic timeline."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish the timing of modern humans from earlier hominins."
-  - "I can order major Cenozoic epochs well enough to reject clearly too-early choices."
+  - "I can place the Pleistocene after the Pliocene and before the Holocene."
+  - "I can distinguish Homo sapiens origins from earlier ape or hominin evolution."
+  - "I can use relative geologic timing to eliminate epochs that are far too old."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2004-Q36
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C matches lake zonation: most phytoplankton occupy sunlit open water."
-correct_answer_explanation: "Phytoplankton require enough light for photosynthesis and are suspended in open water. The limnetic zone is the well-lit open-water region of a lake, so it is the zone expected to contain the greatest abundance of phytoplankton."
+  note: "The key matches the standard lake-zone association for open-water phytoplankton."
+key_biology_confidence: 0.94
+confidence_reason: "Phytoplankton are photosynthetic plankton, so they are concentrated in sunlit open water; among the listed lake terms, that is the limnetic zone."
+caution_note: ""
+correct_answer_explanation: "Phytoplankton need light for photosynthesis and are planktonic rather than bottom-dwelling. The limnetic zone is the well-lit open-water region of a lake where photosynthetic plankton are abundant, so it is the best answer."
 distractor_analysis:
-  A: "The aphotic zone lacks sufficient light for photosynthesis, so it is not where photosynthetic plankton peak."
-  B: "The benthic zone is the bottom substrate; it is not the main suspended, sunlit habitat for phytoplankton."
-  C: "The limnetic zone is correct because it is open water with enough light to support planktonic photosynthesis."
-  D: "Oligotrophic describes a nutrient-poor lake condition, not the standard lake zone where phytoplankton concentrate."
-  E: "The profundal zone is deep water below effective light penetration, so photosynthetic plankton are limited there."
+  A: "The aphotic zone lacks enough light for photosynthesis, so it is not where photosynthetic plankton are most abundant."
+  B: "The benthic zone is the bottom substrate, which fits bottom-dwelling organisms rather than suspended open-water phytoplankton."
+  C: "This correctly identifies the sunlit open-water zone where phytoplankton commonly dominate primary production."
+  D: "Oligotrophic describes a nutrient-poor lake condition, not the lake zone where phytoplankton are concentrated."
+  E: "The profundal zone is deep water below effective light penetration, making it unsuitable as the main phytoplankton zone."
 hint_ladder:
-  - "Ask where floating photosynthetic organisms can get light."
-  - "Separate lake zones by depth, light availability, and bottom versus open water."
-  - "Pick the open-water zone above the depth where light becomes limiting."
+  - "Ask which lake region has both light and open water."
+  - "Phytoplankton are photosynthetic and suspended, so avoid dark or bottom zones."
+  - "Choose the named zone for sunlit open water away from the shore."
 core_concepts:
-  - "Freshwater lake zonation"
-  - "Light requirements for photosynthesis"
-  - "Phytoplankton ecology"
+  - "Lake zonation"
+  - "Photic versus aphotic habitats"
+  - "Phytoplankton as photosynthetic plankton"
 source_anchors:
   campbell:
-    - "Aquatic biomes; lake zones and light penetration"
+    - "Aquatic biomes; lake zonation"
 misconception_tags:
-  - "confusing lake trophic status with lake zones"
-  - "assuming plankton are most abundant at the bottom"
-  - "forgetting that photosynthesis requires light"
-reasoning_pattern: "Match the organism's light-dependent lifestyle to the lake zone that provides suspended open-water habitat with sufficient sunlight."
-generalization_note: "For habitat-zone questions, first identify the organism's resource requirement, such as light or substrate, then choose the zone defined by that requirement."
+  - "Confusing lake trophic status with lake zones"
+  - "Assuming photosynthetic organisms are most common in deep or bottom regions"
+reasoning_pattern: "Match the organism's ecological requirements, light and planktonic suspension, to the physical lake zone that provides those conditions."
+generalization_note: "When asked where an aquatic photosynthetic organism is most abundant, identify whether it needs light, open water, shoreline substrate, or bottom habitat before choosing the zone."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish limnetic, benthic, profundal, and aphotic regions."
-  - "I can explain why photosynthetic plankton concentrate in sunlit open water."
+  - "I can distinguish limnetic, benthic, profundal, and aphotic zones."
+  - "I can explain why photosynthetic plankton require the photic region."
+  - "I can recognize that oligotrophic describes nutrient status rather than a location zone."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2004-Q43
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key E is biologically safe: many plants do not undergo secondary growth."
-correct_answer_explanation: "Primary growth lengthens plant bodies through apical meristems, while secondary growth thickens stems and roots through lateral meristems. Because many plants, especially most monocots and nonwoody plants, lack typical secondary growth, the statement that some plants lack secondary growth is correct."
+  note: "The selected statement is the only broadly true statement about plant growth among the options."
+key_biology_confidence: 0.96
+confidence_reason: "Primary and secondary growth both arise from meristems, secondary growth occurs in stems and roots of many woody plants, and many plants, especially most monocots and herbaceous plants, lack secondary growth."
+caution_note: ""
+correct_answer_explanation: "Plant growth occurs at meristems: apical meristems drive primary growth, while lateral meristems drive secondary growth. Because not all plants have lateral meristems or substantial secondary growth, the statement that some plants lack secondary growth is correct."
 distractor_analysis:
-  A: "This wrongly implies secondary growth is not meristem-based; secondary growth also comes from meristems, specifically lateral meristems."
-  B: "This wrongly excludes roots; secondary growth can occur in both stems and roots of woody plants."
-  C: "This confuses growth type with reproduction; reproductive structures arise from developmental changes in shoot meristems, not uniquely from secondary growth."
-  D: "This overstates the monocot-dicot contrast; monocots generally lack typical secondary growth, but dicots still have primary growth as well as possible secondary growth."
-  E: "This is correct because secondary growth is absent in many plant lineages or growth forms."
+  A: "This wrongly implies secondary growth is not meristem-based; secondary growth is localized in lateral meristems such as vascular cambium and cork cambium."
+  B: "This ignores secondary growth in roots of many woody plants."
+  C: "This confuses growth type with reproduction; reproductive structures arise from developmental changes in shoots, not specifically from secondary growth."
+  D: "This overgeneralizes monocots and dicots; many monocots lack typical secondary growth, but dicots still have primary growth and not all dicots are only secondary-growing."
+  E: "This is correct because many plants do not undergo secondary growth."
 hint_ladder:
-  - "Separate growth in length from growth in thickness."
-  - "Both primary and secondary growth depend on meristematic tissue, but not all plants have both types."
-  - "Look for the statement that avoids an absolute claim about all stems, roots, monocots, or dicots."
+  - "Compare primary versus secondary growth by the meristem type that produces each."
+  - "Check whether any option uses an absolute claim such as only or all."
+  - "The safest true statement is the one allowing that secondary growth is absent in some plant groups."
 core_concepts:
-  - "Primary growth and apical meristems"
-  - "Secondary growth and lateral meristems"
-  - "Plant body growth diversity"
+  - "Primary growth from apical meristems"
+  - "Secondary growth from lateral meristems"
+  - "Distribution of secondary growth among plant groups"
 source_anchors:
   campbell:
-    - "Plant growth; apical and lateral meristems"
+    - "Plant structure and growth; primary and secondary growth"
 misconception_tags:
-  - "thinking only primary growth uses meristems"
-  - "thinking secondary growth occurs only in stems"
-  - "assuming dicots lack primary growth"
-  - "linking reproductive structures specifically to secondary growth"
-reasoning_pattern: "Evaluate absolute statements about plant growth by checking each against the roles of apical and lateral meristems and known exceptions."
-generalization_note: "When plant-growth choices use words like only or all, test them against roots, stems, monocots, dicots, and nonwoody plants before accepting them."
+  - "Thinking secondary growth is not produced by meristems"
+  - "Assuming monocot versus dicot growth patterns are absolute"
+  - "Equating secondary growth with reproduction"
+reasoning_pattern: "Evaluate absolute plant-growth statements by checking them against meristem mechanisms and known exceptions across plant groups."
+generalization_note: "For plant-structure recall items, be cautious with absolute wording; many correct statements depend on whether the claim allows exceptions among monocots, herbaceous plants, roots, and stems."
 similar_questions: []
 mastery_checklist:
-  - "I can state what primary growth changes in a plant body."
-  - "I can state what secondary growth changes in a plant body."
-  - "I can identify which meristems drive each growth type."
+  - "I can identify apical meristems as the source of primary growth."
+  - "I can identify lateral meristems as the source of secondary growth."
+  - "I can explain why some plants lack secondary growth."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2005-Q01
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D matches the nutritional purpose of golden rice."
-correct_answer_explanation: "Golden rice was engineered to accumulate beta-carotene in the edible grain. Beta-carotene is a provitamin A compound, so increasing it can help address vitamin A deficiency in populations relying heavily on rice; this mechanism selects the keyed answer."
+  note: "The key matches the established purpose of golden rice as a provitamin A crop."
+key_biology_confidence: 0.98
+confidence_reason: "Golden rice was engineered to accumulate beta-carotene in the edible grain; beta-carotene is a vitamin A precursor, addressing vitamin A deficiency risk."
+caution_note: ""
+correct_answer_explanation: "The biological mechanism is nutritional engineering: golden rice expresses pathway components that allow beta-carotene accumulation in rice endosperm. Beta-carotene is a provitamin A carotenoid, so increased beta-carotene content is the reason the crop could help populations at risk of vitamin A deficiency."
 distractor_analysis:
-  A: "This treats grain color as a consumer-preference trait, missing that the engineered trait is nutritional."
-  B: "This assumes the benefit is agricultural cost reduction, but the classic purpose is micronutrient enrichment."
-  C: "This confuses golden rice with herbicide-resistant crop engineering."
-  D: "This is correct because increased beta-carotene provides a vitamin A precursor."
-  E: "This confuses golden rice with unrelated metabolic engineering for industrial bioproducts."
+  A: "This treats the color as a consumer-preference feature, but the important trait is nutritional carotenoid content."
+  B: "This invents an agricultural cost advantage; the classic purpose of golden rice is micronutrient enrichment, not cheaper cultivation."
+  C: "This confuses golden rice with herbicide-resistant genetically engineered crops."
+  D: "This correctly identifies increased beta-carotene content as the relevant engineered trait."
+  E: "This confuses golden rice with unrelated biotechnology efforts to produce industrial biopolymers."
 hint_ladder:
-  - "Focus on the public-health reason for engineering this crop."
-  - "The color is connected to a carotenoid pigment, not just appearance."
-  - "Identify the nutrient precursor added to rice grain to address vitamin A deficiency."
+  - "Focus on what nutritional deficiency the engineered crop was meant to address."
+  - "The color comes from a pigment that is also a vitamin precursor."
+  - "The relevant engineered change is increased provitamin A content in the edible grain."
 core_concepts:
-  - "Genetically engineered crops"
+  - "Genetic engineering of crop nutrition"
   - "Beta-carotene as a vitamin A precursor"
-  - "Micronutrient deficiency and biofortification"
+  - "Biofortification"
 source_anchors:
   campbell:
-    - "Biotechnology and genetically modified organisms; plant biofortification"
+    - "Biotechnology and genetically modified organisms; plant nutritional biofortification"
 misconception_tags:
-  - "confusing biofortification with herbicide resistance"
-  - "treating visible color as the endpoint rather than a marker of nutrient content"
-  - "mixing unrelated genetic engineering applications"
-reasoning_pattern: "Identify the engineered trait's biological function and connect that function to the human nutritional problem described in the scenario."
-generalization_note: "For biotechnology application questions, distinguish the tool or visible phenotype from the intended functional outcome, such as nutrition, pest resistance, or drug production."
+  - "Confusing different genetically engineered crop traits"
+  - "Treating visible color as the goal rather than a marker of carotenoid content"
+  - "Assuming all engineered crops are herbicide-resistant"
+reasoning_pattern: "Identify the engineered trait and connect it to the human nutritional problem the crop was designed to address."
+generalization_note: "For GMO-purpose questions, separate the method of engineering from the selected trait, then ask what biological or practical problem that trait solves."
 similar_questions: []
 mastery_checklist:
   - "I can explain why beta-carotene matters nutritionally."
-  - "I can distinguish golden rice from herbicide-resistant or industrially engineered crops."
+  - "I can distinguish biofortification from herbicide resistance."
+  - "I can state the intended public-health purpose of golden rice."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

@@ -1,176 +1,189 @@
 ---
 model_name: gemini
 question_id: 2021-Q05
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is D. Analysis agrees."
-correct_answer_explanation: "GFP expression is an energy-intensive process that relies on the cell's translational machinery and ATP. Metabolic toxins inherently disrupt cellular energy production and homeostasis. Thus, even if the toxin successfully activates the engineered promoter, the cell may lack the energy to synthesize GFP, resulting in a false-negative readout (low fluorescence despite high toxin presence)."
+  note: "The key accurately identifies the metabolic dependency of reporter gene expression."
+key_biology_confidence: 0.95
+confidence_reason: "The keyed answer is biologically sound because transcription and translation are highly energy-dependent processes; a metabolic toxin that depletes ATP will halt GFP production regardless of promoter activation."
+caution_note: "Note that the text for options D and E is improperly split in the source document, but the logic of option D is sound."
+correct_answer_explanation: "Transcription and translation of the GFP reporter require significant cellular energy (ATP and GTP). If the metabolic toxin being detected also rapidly depletes the cell's energy state or halts metabolism, the E. coli will not be able to synthesize GFP even if the genetic circuit's promoter is properly activated by the toxin. This results in no fluorescence despite the presence of the toxin, yielding a false-negative result."
 distractor_analysis:
-  A: "Incorrect. A repressible promoter with a co-repressor turns transcription off when the target ligand (toxin) is present, which is the opposite of the desired high-GFP response."
-  B: "Incorrect. A constitutive promoter is continuously active regardless of the environment, making it impossible to detect the presence versus absence of the toxin dynamically."
-  C: "Incorrect. GFP is a cytosolic protein and does not require the eukaryotic endomembrane system (rough ER) for proper folding and fluorescence; it is routinely expressed in prokaryotes like E. coli."
-  D: "Correct. GFP synthesis requires significant cellular energy; metabolic toxins deplete energy, leading to low GFP translation despite promoter activation."
-  E: "Incorrect. While E. coli is Gram-negative, it can be easily induced to take up foreign genetic material (e.g., plasmids) through standard laboratory transformation methods like heat shock or electroporation."
+  A: "A repressible promoter turns off expression when its co-repressor (the toxin) is present. This contradicts the design requirement that GFP expression should be high in the presence of the toxin."
+  B: "A constitutive promoter is always active regardless of the environment. GFP would be highly expressed even in the absence of the toxin, failing to act as a responsive sensor."
+  C: "GFP was originally isolated from eukaryotes, but it does not require a rough ER or post-translational modifications like glycosylation to fold and fluoresce; it is routinely and successfully expressed in prokaryotes."
+  E: "E. coli can easily be made competent to take up foreign plasmid DNA via transformation. While it is Gram-negative, this does not categorically prevent the introduction, maintenance, and expression of foreign genetic circuits."
 hint_ladder:
-  - "Consider what biological machinery and resources a cell needs to transcribe and translate a reporter gene like GFP."
-  - "How do metabolic toxins affect the overall health, ATP supply, and translational capacity of a bacterial cell?"
-  - "If the cell is dying or energy-depleted from the toxin, what happens to the production of the fluorescent protein even if the genetic circuit is triggered?"
+  - "Review the prompt's requirement: the circuit needs to glow ONLY when the toxin is present."
+  - "Think about what a metabolic toxin might do to a cell's overall machinery. What is required to actually produce the GFP protein once the promoter is triggered?"
+  - "If the toxin kills the cell's ability to make ATP, can the cell still synthesize a brand new reporter protein?"
 core_concepts:
-  - "Gene expression resource dependence"
+  - "Gene expression (transcription/translation) energy requirements"
+  - "Inducible vs. repressible operons"
   - "Biosensor design limitations"
 source_anchors:
   campbell:
     - "Chapter 18: Regulation of Gene Expression"
 misconception_tags:
-  - "genes_function_independently_of_metabolism"
-reasoning_pattern: "Evaluate experimental design limits by predicting how a systemic perturbation (metabolic toxin) undermines the specific readout mechanism (GFP translation)."
-generalization_note: "When designing whole-cell biosensors, always consider if the analyte itself compromises the physiological machinery required to produce the reporter signal."
+  - "Assuming genetic circuits operate independently of host cell metabolism"
+reasoning_pattern: "Identify the hidden metabolic dependency of an engineered genetic circuit to predict a physiological failure mode."
+generalization_note: "When designing biological sensors or engineered cells, always consider how the target molecule or environment will affect the host cell's fundamental viability and transcriptional/translational machinery."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain why a metabolically poisoned cell might fail to produce a reporter protein even with an activated promoter?"
+  - "I can explain the difference between inducible and repressible promoters."
+  - "I understand why protein synthesis is an energy-intensive process."
+  - "I can predict how a host cell's physiological state impacts the performance of an introduced synthetic plasmid."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2016-Q37
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is C. Analysis confirms."
-correct_answer_explanation: "The X chromosome has lower nucleotide diversity due to two primary factors. First, males are hemizygous (XY) and females are XX, meaning there are 3 X chromosomes for every 4 autosomes in the population, resulting in a lower effective population size (Ne) and thus faster loss of diversity via genetic drift (Statement II). Second, because males have only one X chromosome, recessive deleterious mutations are fully exposed to natural selection and purged (purifying selection), which also removes linked neutral variation through background selection (Statement IV)."
+  note: "Key correctly identifies population size and background selection effects on the X chromosome."
+key_biology_confidence: 0.95
+confidence_reason: "The key correctly applies foundational population genetics principles: the X chromosome has a smaller effective population size (3/4 of autosomes in a 1:1 sex ratio) and is subject to more efficient purifying selection due to male hemizygosity."
+caution_note: ""
+correct_answer_explanation: "In a population with equal numbers of males and females, for every 4 autosomes, there are only 3 X chromosomes (two in females, one in males). This lower effective population size (Statement II) increases the strength of genetic drift, which reduces genetic diversity. Furthermore, because males only have one X chromosome (hemizygosity), any recessive deleterious mutations on the X chromosome are immediately exposed to selection and purged (purifying selection, Statement IV). This removal of deleterious alleles also sweeps away linked neutral variation, further decreasing nucleotide diversity on the X chromosome relative to autosomes."
 distractor_analysis:
-  A: "Incorrect. Includes Statement I, which is false because balancing selection actively maintains multiple alleles, which would increase or preserve diversity rather than decrease it."
-  B: "Incorrect. Includes Statements I and III, which are both false (the X chromosome has a lower Ne than autosomes, not higher)."
-  C: "Correct. Both Statements II and IV accurately describe mechanisms (lower effective population size and stronger purifying selection) that reduce nucleotide diversity on the X chromosome."
-  D: "Incorrect. While IV is true, Statement I is false and contradicts the expected effect of balancing selection."
-  E: "Incorrect. Includes Statement I, which is false."
+  A: "Includes Statement I, which is incorrect because balancing selection maintains or increases genetic diversity rather than decreasing it."
+  B: "Includes Statement I and Statement III. Statement III is mathematically backward: there are fewer X chromosomes than autosomes in a typical XY mating system."
+  D: "Includes Statement I, which incorrectly attributes decreased diversity to balancing selection."
+  E: "Includes Statement I, which is false for the reasons above, and includes the incorrect balancing selection premise."
 hint_ladder:
-  - "Compare the total number of X chromosomes to the total number of autosomes in a population of 50 males and 50 females."
-  - "How does a lower effective population size affect genetic drift and genetic diversity over time?"
-  - "Consider what happens to recessive deleterious mutations on the X chromosome in males compared to those on autosomes. How does their rapid removal affect linked variation?"
+  - "Count the chromosomes: in a mating pair of fruit flies (one XX female, one XY male), how many copies of an autosome are there compared to copies of the X chromosome?"
+  - "How does a smaller population size of a chromosome affect its rate of genetic drift and overall diversity?"
+  - "Consider what happens to a recessive harmful mutation if it arises on an autosome versus the X chromosome in a male. Which one is eliminated faster by natural selection?"
 core_concepts:
-  - "Effective population size (Ne) of sex chromosomes"
-  - "Purifying selection and hemizygosity"
+  - "Effective population size (Ne)"
+  - "Genetic drift"
+  - "Purifying (negative) selection"
+  - "Hemizygosity and selection efficiency"
 source_anchors:
   campbell:
     - "Chapter 23: The Evolution of Populations"
 misconception_tags:
-  - "sex_chromosomes_have_same_Ne_as_autosomes"
-reasoning_pattern: "Combine chromosome counting (Ne calculation) with the phenotypic exposure of hemizygous alleles to explain population-level genetic diversity metrics."
-generalization_note: "Differences in genetic diversity between sex chromosomes and autosomes are driven by their relative copy numbers (effective population size) and the direct exposure of recessive alleles to selection in the heterogametic sex."
+  - "Confusing the effects of balancing selection with purifying selection"
+  - "Assuming all chromosomes have the same effective population size"
+reasoning_pattern: "Combine chromosome counting (effective population size) with the phenotypic exposure of hemizygous alleles to deduce the relative rates of genetic drift and purifying selection."
+generalization_note: "When asked about differences in evolutionary rates or diversity between sex chromosomes and autosomes, always evaluate the 3:4 ratio of effective population size and the immediate exposure of recessive alleles to selection in the heterogametic sex."
 similar_questions: []
 mastery_checklist:
-  - "Can you calculate the ratio of X chromosomes to autosomes in a sexually reproducing population?"
-  - "Can you explain why hemizygosity accelerates purifying selection and removes linked neutral diversity?"
+  - "I can calculate the relative number of X chromosomes to autosomes in a population with a 1:1 sex ratio."
+  - "I can explain why recessive deleterious mutations on the X chromosome are purged faster than those on autosomes."
+  - "I know that purifying selection decreases genetic diversity while balancing selection maintains it."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2020-Q33
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key is B. Analysis matches Emlen's evolutionary theory of the family."
-correct_answer_explanation: "In cooperative breeding systems, some individuals delay their own reproduction to remain at the nest. According to kin selection and the evolutionary theory of the family, these non-breeding helpers increase their inclusive fitness by providing care and protection to closely related offspring (Statement I). However, these families are inherently unstable; if breeding opportunities open up in surrounding territories (e.g., vacancies), helpers will leave to maximize their direct fitness, causing the original family structure to collapse (Statement II)."
+  note: "Key correctly identifies kin selection and ecological constraints on cooperative breeding."
+key_biology_confidence: 0.90
+confidence_reason: "The key accurately applies the principles of inclusive fitness (kin selection) and habitat saturation to cooperative breeding behaviors in birds."
+caution_note: ""
+correct_answer_explanation: "This scenario describes cooperative breeding, where some individuals delay their own reproduction to help raise others. According to kin selection theory, non-breeding helpers increase their inclusive fitness by providing care to closely related hatchlings (Statement I). Helpers typically delay dispersal because high-quality territories are saturated or unavailable. When new territories become available or they can successfully compete for them, they will disperse to breed, causing the original cooperative family structure to dissolve (Statement II)."
 distractor_analysis:
-  A: "Incorrect. Misses Statement II, which correctly describes family dissolution when external breeding opportunities arise."
-  B: "Correct. Statements I and II correctly describe the inclusive fitness benefits of helpers and the ecological constraints that keep them at the nest until outside opportunities appear."
-  C: "Incorrect. Misses Statement I and incorrectly includes III and IV, both of which contradict kin selection and Emlen's theory."
-  D: "Incorrect. Incorrectly includes Statement IV; unrelated stepparents would remove inclusive fitness benefits, prompting helpers to leave or compete, decreasing stability."
-  E: "Incorrect. Includes Statements III and IV, which both falsely predict the conditions under which helpers remain or leave."
+  A: "Only includes Statement I, missing the valid ecological dynamic of territory dispersal and family dissolution described in Statement II."
+  C: "Includes Statement III and Statement IV, both of which are false. Statement III is false because providing more food improves the natal territory, which reduces the ecological pressure to leave and actually encourages helpers to stay. Statement IV is false because replacing parents with stepparents eliminates the genetic relatedness between the helpers and the new hatchlings; without inclusive fitness benefits, helpers are less likely to stay and help."
+  D: "Includes Statement IV, which incorrectly assumes helpers will continue cooperating when genetic relatedness to the offspring (and thus inclusive fitness benefits) is removed by the introduction of stepparents."
+  E: "Includes all statements, but III and IV directly contradict the ecological constraints and kin selection models of cooperative breeding."
 hint_ladder:
-  - "Why would a bird sacrifice its own reproduction to stay at the nest? Think about relatedness and inclusive fitness."
-  - "Under what ecological or social conditions would a non-breeding helper finally decide to leave the nest and start its own family?"
-  - "How would introducing unrelated 'stepparents' affect the inclusive fitness payoff for the non-breeding helpers?"
+  - "Why would a bird give up its own chance to breed to help raise someone else's chicks? Think about who they are helping."
+  - "What environmental conditions force a bird to stay at home instead of finding its own nest? Think about the availability of food and space."
+  - "If you gave the birds an abundance of food at their home nest, or removed their genetic relatives (stepparents), how would the benefit of staying and helping change?"
 core_concepts:
   - "Kin selection and inclusive fitness"
-  - "Ecological constraints model of cooperative breeding"
-  - "Evolutionary theory of the family (Emlen)"
+  - "Cooperative breeding"
+  - "Habitat saturation and ecological constraints"
 source_anchors:
   campbell:
     - "Chapter 51: Animal Behavior"
 misconception_tags:
-  - "helpers_stay_for_altruism_regardless_of_relatedness"
-reasoning_pattern: "Apply kin selection and inclusive fitness cost-benefit logic to predict behavioral responses to changes in territory quality or relatedness."
-generalization_note: "In cooperative breeding scenarios, evaluate helper behavior by analyzing changes in relatedness to offspring (inclusive fitness) and the availability of outside breeding opportunities (direct fitness)."
+  - "Assuming abundant resources encourage dispersal rather than philopatry (staying home)"
+  - "Ignoring genetic relatedness as a requirement for the evolution of altruistic helping behaviors"
+reasoning_pattern: "Apply kin selection (relatedness) and ecological constraints (territory/food availability) to predict the stability of a cooperative breeding family structure."
+generalization_note: "In questions involving altruism or cooperative breeding, always identify the genetic relationship between the helper and the helped (for inclusive fitness) and evaluate environmental limits (like territory shortages) that make independent breeding costly."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain how inclusive fitness drives helper behavior at the nest?"
-  - "Can you predict how an influx of food or the loss of related parents would alter family dynamics?"
+  - "I can define inclusive fitness and explain how it drives altruistic behavior among relatives."
+  - "I understand how habitat saturation forces young adults to delay dispersal."
+  - "I can predict how changing the genetic relatedness in a nest would alter helping behavior."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2021-Q16
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key is B. Image dependencies exist, but standard C4 monocot anatomy fits."
-correct_answer_explanation: "The key indicates Statements I, II, and IV are correct. C4 plants (I) exhibit Kranz anatomy, characterized by prominent bundle-sheath cells surrounding the vascular bundles. Monocots (II) have parallel leaf venation, seen in cross-section as uniformly spaced vascular bundles of similar size. A thick cuticle (IV) is a classic morphological adaptation to arid environments to prevent water loss. Statement III is false, likely because structure A points to thick-walled bundle sheath cells or sclerenchyma, rather than the thin-walled, turgor-responsive bulliform cells that mediate leaf rolling."
+  note: "Key aligns with classical C4 monocot leaf anatomy adapted to arid environments."
+key_biology_confidence: 0.85
+confidence_reason: "While the images are missing from the prompt text, the correct statements are perfectly consistent with standard curriculum examples of Zea mays (corn) or similar arid-adapted monocots exhibiting Kranz anatomy and a thick cuticle."
+caution_note: "The actual images are missing from the text prompt, but the combination of correct statements strongly implies a typical C4 grass leaf cross-section."
+correct_answer_explanation: "Based on the correct statements, the image shows a leaf with Kranz anatomy (Statement I: C4 plant), which features distinct bundle-sheath cells surrounding the vascular tissue. It also shows parallel venation and uniform mesophyll characteristic of grasses (Statement II: monocot). Because it is a C4 plant, it is adapted for high light and arid conditions, which is corroborated by the presence of a thick cuticle to prevent excessive water loss (Statement IV)."
 distractor_analysis:
-  A: "Incorrect. Includes Statement III, which misidentifies the indicated structures as thin-walled, turgor-responsive cells."
-  B: "Correct. Statements I, II, and IV accurately identify C4 Kranz anatomy, monocot venation, and arid-climate adaptations respectively."
-  D: "Incorrect. Misses Statement I (C4 anatomy) and includes the false Statement III."
-  E: "Incorrect. Includes the false Statement III."
+  A: "Includes Statement III, which is false. While we cannot see structure A in the prompt, the key indicates it does not represent thin-walled parenchyma that lose turgidity (it likely points to a rigid structural element like sclerenchyma or the bundle sheath)."
+  D: "Misses Statement I (C4 plant) and includes the false Statement III."
+  E: "Includes the false Statement III."
 hint_ladder:
-  - "What leaf cross-section features distinguish a C4 plant from a C3 plant? Look for specialized cells tightly packed around the veins."
-  - "How do the arrangement and size of vascular bundles in a leaf cross-section differ between monocots and dicots?"
-  - "Consider the role of the cuticle in water retention. What type of cells actively lose turgidity to roll leaves in grasses, and where are they located relative to the veins?"
+  - "Look at the combination of statements: monocot, arid climate, and C4 photosynthesis often go together in common textbook examples like corn or sugarcane."
+  - "Think about the specialized anatomy required for C4 photosynthesis. What arrangement of cells around the vascular bundles would you expect to see?"
+  - "Consider what cell types are typically thin-walled and respond to water potential versus those that are structural (thick-walled) or specialized for transport."
 core_concepts:
-  - "Kranz anatomy (C4 photosynthesis)"
-  - "Monocot vs. dicot leaf anatomy"
-  - "Plant adaptations to arid environments"
+  - "C4 photosynthesis and Kranz anatomy"
+  - "Monocot versus dicot leaf structure"
+  - "Plant adaptations to arid environments (xerophytes)"
 source_anchors:
   campbell:
+    - "Chapter 10: Photosynthesis"
     - "Chapter 35: Plant Structure, Growth, and Development"
 misconception_tags:
-  - "confusing_bundle_sheath_with_bulliform_cells"
-reasoning_pattern: "Interpret visual plant anatomy data to identify photosynthetic pathway, taxonomic group, and ecological adaptations simultaneously."
-generalization_note: "Whenever a leaf cross-section shows tightly packed rings of large cells around veins (Kranz anatomy), immediately associate it with C4 photosynthesis and arid adaptations."
+  - "Failing to visually link physiological pathways (C4) with their requisite anatomical structures (Kranz anatomy)"
+reasoning_pattern: "Integrate multiple anatomical features from a micrograph to deduce the plant's broader taxonomic group, photosynthetic pathway, and ecological niche."
+generalization_note: "When presented with a plant cross-section, immediately check for the arrangement of vascular bundles (scattered vs. ring), mesophyll differentiation (spongy/palisade vs. uniform), and bundle sheath prominence (Kranz anatomy) to quickly classify its lineage and physiology."
 similar_questions: []
 mastery_checklist:
-  - "Can you visually identify Kranz anatomy and explain its role in the spatial separation of carbon fixation?"
-  - "Can you differentiate monocot and dicot leaf cross-sections based on vein layout?"
+  - "I can identify Kranz anatomy in a leaf cross-section and link it to C4 photosynthesis."
+  - "I can distinguish between monocot and dicot leaves based on mesophyll structure and vein arrangement."
+  - "I know the structural adaptations plants use to minimize water loss in arid environments."
 uncertainties:
-  - "Image dependency: I cannot see the specific images, so the exact identity of 'structure A' is inferred based on the false nature of Statement III."
-recommended_mastery_status: needs_human_review
+  - "Cannot fully verify the exact nature of distractor III's falsehood without seeing what 'structure A' specifically points to in the provided image."
 ---
 model_name: gemini
 question_id: 2017-Q26
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is E. Analysis confirms."
-correct_answer_explanation: "The sliding filament model dictates that muscle contraction occurs via the overlapping and sliding of discrete thick (myosin) and thin (actin) filaments. These filaments are relatively short and localized within specific bands of the sarcomere: actin is anchored to the Z-disc and extends into the I and A bands, while myosin spans the A band. Therefore, an observation showing that actin and myosin are single, continuous protein filaments spanning the entire length of the myofibril would completely contradict the sliding and overlapping mechanism."
+  note: "Key correctly identifies a false statement about myofibril organization."
+key_biology_confidence: 0.95
+confidence_reason: "The key accurately reflects the fundamental, discontinuous structural organization of sarcomeres, which directly contradicts the continuous filament description in the false option E."
+caution_note: ""
+correct_answer_explanation: "The sliding filament model states that muscle contraction occurs via the sliding of thin (actin) and thick (myosin) filaments past each other within discrete repeating structural units called sarcomeres. Option E is NOT consistent with this model because it claims both actin and myosin filaments run continuously throughout the 'entire length of one myofibril.' In reality, these filaments are strictly segmented: actin filaments are anchored to Z-discs, and myosin filaments are centered at the M-line. Neither spans the whole myofibril continuously without interruption."
 distractor_analysis:
-  A: "Incorrect. This observation is consistent with the model; muscle volume is conserved, so longitudinal shortening causes lateral expansion."
-  B: "Incorrect. This observation is consistent with the model; in vitro motility assays directly demonstrate ATP-dependent actin-myosin sliding."
-  C: "Incorrect. This observation is consistent with the model; the sliding mechanism intrinsically causes I bands to shorten while A bands remain constant as the overlap increases."
-  D: "Incorrect. This observation is consistent with the model; the hexagonal arrangement of thick and thin filaments provides the geometric basis for cross-bridge interactions."
-  E: "Correct. This observation contradicts the model, as actin and myosin must be discrete, overlapping segments (not entire-length filaments) to allow sliding."
+  A: "This is a true statement (consistent). When sarcomeres shorten, the constant volume of the muscle cell causes it to bulge out, slightly increasing in diameter."
+  B: "This is a true statement (consistent). In vitro motility assays directly demonstrate that myosin can move actin filaments using ATP, visually confirming the sliding mechanism."
+  C: "This is a true statement (consistent). A hallmark of the sliding filament model is that the A band (length of myosin) remains constant during contraction, while the I band (region of only actin) shortens as the filaments overlap."
+  D: "This is a true statement (consistent). An end-on view of a sarcomere in the zone of overlap reveals a highly regular hexagonal array where each thick filament is surrounded by six thin filaments."
 hint_ladder:
-  - "Review the structure of a sarcomere. Do the actin and myosin filaments run continuously from one end of the muscle to the other?"
-  - "How do the A band and I band behave during contraction according to the sliding filament model?"
-  - "If filaments spanned the entire length of the myofibril without breaks, could they physically slide past each other to cause shortening?"
+  - "Review the basic structure of a sarcomere. Are the protein filaments one giant continuous thread from one end of the muscle to the other?"
+  - "Think about what the Z-lines and M-lines represent in a muscle fiber. They are boundaries and anchor points."
+  - "If actin and myosin ran uninterrupted through the entire length of the myofibril, they wouldn't be able to slide past each other in repeating functional units."
 core_concepts:
   - "Sliding filament model of muscle contraction"
-  - "Sarcomere structure (A band, I band, Z disc)"
+  - "Sarcomere structure (A band, I band, Z disc, M line)"
+  - "Actin and myosin spatial organization"
 source_anchors:
   campbell:
     - "Chapter 50: Sensory and Motor Mechanisms"
 misconception_tags:
-  - "muscle_filaments_span_entire_muscle_length"
-reasoning_pattern: "Eliminate by counterexample: identify which physical observation logically precludes the established mechanism of overlapping, sliding subunits."
-generalization_note: "When evaluating evidence for a mechanism, look for the option that breaks a fundamental geometric or physical requirement of the model (e.g., discrete overlapping filaments vs. continuous non-sliding filaments)."
+  - "Assuming cytoskeletal filaments in muscle fibers span the entire length of the cell uninterrupted"
+reasoning_pattern: "Identify the anatomical boundary violation (continuous vs. segmented filaments) that contradicts a mechanistic model."
+generalization_note: "For questions about the sliding filament model, always remember the dimensional invariants: A bands stay the same length, while I bands, H zones, and the overall sarcomere shorten as the separate, discontinuous filaments slide."
 similar_questions: []
 mastery_checklist:
-  - "Can you map actin and myosin positions to the A and I bands of a sarcomere?"
-  - "Can you explain why the A band length remains constant during contraction while the I band shortens?"
+  - "I can draw a sarcomere and correctly label the A band, I band, Z disc, and H zone."
+  - "I know which bands change length during contraction and which do not."
+  - "I understand that myofibrils are composed of thousands of discrete, repeating sarcomeres rather than continuous unbroken filaments."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

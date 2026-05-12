@@ -1,191 +1,211 @@
 ---
 model_name: codex
 question_id: 2009-Q48
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent if the figure shows the allele-a-associated phenotype increasing across generations."
-correct_answer_explanation: "Natural selection changes phenotype and allele frequencies when a heritable variant has higher fitness in the current environment. If the phenotype associated with allele a becomes more common over generations, the best explanation is that allele a now confers greater reproductive or survival advantage, selecting the keyed option."
+  note: "Matches the official key; interpretation depends on the unseen graph showing the phenotype associated with allele a increasing."
+key_biology_confidence: 0.78
+confidence_reason: "The key is biologically plausible if the figure shows the a-associated phenotype rising across generations: increased relative fitness of allele a would increase its phenotype frequency. Confidence is reduced because the diagram itself is not available in this prompt."
+caution_note: "This conclusion depends on reading the graph as showing the allele-a phenotype becoming more common."
+correct_answer_explanation: "Natural selection changes allele and phenotype frequencies when genotypes differ in fitness. If the phenotype tied to allele a becomes more common over generations, the best explanation is that allele a has gained adaptive value under the population's conditions."
 distractor_analysis:
-  A: "A smaller total population does not by itself predict a directional increase in a particular adaptive phenotype; it could even increase drift rather than selection."
-  B: "A larger total population does not explain why one phenotype rises in frequency unless that phenotype has a fitness advantage."
-  C: "If allele a became less adaptive, its associated phenotype should generally decline, not increase."
-  D: "This matches directional selection: allele a rises because its phenotype has higher fitness under the conditions shown."
-  E: "A lower mutation rate from allele A would not directly explain a steady rise of the allele-a phenotype over multiple generations; selection is the more direct mechanism."
+  A: "A smaller total population does not by itself predict a directional increase in one phenotype; it could intensify drift, but drift is random rather than consistently adaptive."
+  B: "A larger population can change census size without changing relative phenotype frequencies; abundance alone is not evidence that one allele became fitter."
+  C: "If allele a became less adaptive, phenotypes associated with it should usually decline, the opposite of the keyed interpretation."
+  D: "This matches directional selection: a higher fitness value for allele a causes carriers or associated phenotypes to leave more descendants."
+  E: "A lower mutation rate from A would not directly explain a sustained increase of allele a; mutation pressure is usually too weak compared with selection and the direction is not sufficient here."
 hint_ladder:
-  - "Focus on change in relative frequency, not total population size."
-  - "A phenotype becoming more common over generations usually points to a heritable fitness difference."
-  - "Ask which option makes allele a more likely to leave descendants than the alternative allele."
+  - "Focus on the direction of phenotype-frequency change, not on total population size."
+  - "Ask which allele would have to produce more surviving offspring for the observed phenotype to become more common."
+  - "A directional increase across generations is best explained by higher relative fitness of the allele associated with the increasing phenotype."
 core_concepts:
-  - "Directional selection changes allele frequencies when phenotypes differ in fitness."
-  - "Adaptive value refers to survival and reproductive success in a particular environment."
+  - "directional selection changes allele frequencies"
+  - "adaptive value means relative fitness in a specific environment"
+  - "phenotype frequency trends can imply selection on underlying alleles"
 source_anchors:
   campbell:
-    - "Evolution: natural selection and adaptive evolution"
+    - "Evolution of populations; natural selection and adaptive evolution"
 misconception_tags:
-  - "Confusing population size change with allele-frequency change"
-  - "Assuming mutation rate is the main driver of short-term adaptive frequency shifts"
-reasoning_pattern: "Use graph-to-mechanism inference: identify which phenotype increased over generations, then choose the evolutionary force that directly raises that allele's fitness."
-generalization_note: "When a population graph shows one heritable phenotype increasing consistently across generations, first test whether directional selection from higher fitness explains it before invoking population size, mutation, or drift."
+  - "confusing population size with allele frequency"
+  - "treating mutation rate as the main driver of rapid adaptive change"
+  - "reversing the direction between adaptive value and phenotype frequency"
+reasoning_pattern: "Infer the selective pressure by matching the observed directional change in phenotype frequency to the allele whose relative fitness must have increased."
+generalization_note: "When a graph shows one heritable phenotype becoming more common over generations, look for the option that increases the fitness of the allele or genotype producing that phenotype."
 similar_questions:
   - question_id: 2008-Q32
-    relationship: same_concept
-    reason: "Both ask students to infer relative adaptive value from whether a trait frequency changes or stays stable over time."
+    relationship: same_reasoning
+    reason: "Both questions require inferring relative adaptive value from whether a phenotype frequency changes or remains stable over time."
 mastery_checklist:
   - "I can distinguish a change in total population size from a change in allele or phenotype frequency."
-  - "I can explain why increased adaptive value causes a heritable trait to become more common."
+  - "I can explain why increased adaptive value causes an allele to rise across generations."
+  - "I can reject mutation-rate explanations when selection more directly explains a directional trend."
 uncertainties:
-  - "The figure is image-dependent; this note assumes the diagram shows the allele-a-associated phenotype increasing."
-recommended_mastery_status: needs_human_review
+  - "The actual graph is not visible in the prompt, so the explanation assumes the keyed phenotype trend is correctly represented."
+
 ---
 model_name: codex
 question_id: 2009-Q19
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key matches the standard distinction between low per-area productivity and high global contribution due to ocean area."
-correct_answer_explanation: "Net primary productivity can be compared per unit area or as a global total. Open-ocean productivity per area is low, comparable to deserts, but oceans cover such a large fraction of Earth's surface that their summed contribution is very large, selecting the keyed answer."
+  note: "Matches the official key and the standard ecology distinction between per-area productivity and global contribution."
+key_biology_confidence: 0.88
+confidence_reason: "Open oceans have low net primary productivity per unit area, comparable to deserts in many textbook comparisons, but their enormous area makes their total contribution to global NPP very large."
+caution_note: "The wording compresses open oceans and all marine productivity; the main lesson is per-area productivity versus total global productivity."
+correct_answer_explanation: "Total contribution to global net primary productivity equals productivity per unit area multiplied by area. Even if open oceans have low productivity per unit area, their vast surface area makes their total global contribution large, so both the low local productivity claim and the global importance claim can be true."
 distractor_analysis:
-  A: "Correct: it reconciles low productivity per unit area with high total global productivity by scaling up over ocean surface area."
-  B: "Higher production-to-biomass turnover can be true for phytoplankton, but it does not directly resolve the friend's claim about desert-like productivity and global importance as cleanly as area scaling does."
-  C: "Low biomass per unit area supports why oceans may seem desert-like, but it does not explain their large global contribution."
-  D: "This overstates a lower photosynthetic rate as the explanation and does not account for why oceans are globally important."
-  E: "Nutrient limitation can restrict ocean productivity, but this explains low local productivity rather than reconciling low local productivity with high global NPP."
+  A: "This is correct because it reconciles low per-area productivity with high total global productivity through the area term."
+  B: "Higher turnover or production-to-biomass ratio helps explain how small standing biomass can sustain production, but it does not directly reconcile low per-area productivity with large global contribution."
+  C: "Low biomass per unit area supports the idea that open oceans are sparse, but it does not explain why they are globally important for NPP."
+  D: "Lower photosynthetic rate would make the friend's objection stronger and does not explain the large global contribution."
+  E: "Nutrient limitation can reduce ocean productivity, but it does not explain how oceans still contribute substantially to global NPP."
 hint_ladder:
   - "Separate productivity per square meter from total productivity across the planet."
-  - "A biome can be low per unit area but still important if it occupies a huge area."
-  - "Choose the statement that combines desert-like local productivity with a large global sum."
+  - "A biome can be weak per unit area but still matter globally if it covers enough area."
+  - "Use the rule: global contribution is approximately rate per area multiplied by total area."
 core_concepts:
-  - "Net primary productivity can be measured per unit area or as a global total."
-  - "Biome area strongly affects total contribution to global NPP."
+  - "net primary productivity"
+  - "per-area versus total ecosystem productivity"
+  - "global biome area as a scaling factor"
 source_anchors:
   campbell:
-    - "Ecology: primary production and global energy flow"
+    - "Ecology; primary production in ecosystems and global productivity patterns"
 misconception_tags:
-  - "Equating low productivity per unit area with low total global productivity"
-  - "Ignoring spatial scale when comparing ecosystems"
-reasoning_pattern: "Resolve an apparent contradiction by distinguishing rate per unit area from total global contribution after multiplying by biome area."
-generalization_note: "For ecology questions comparing local and global importance, check whether the answer requires changing scale from per-area rates to total area-integrated output."
+  - "confusing productivity per unit area with total global productivity"
+  - "equating low standing biomass with low total production"
+  - "ignoring spatial scale in ecosystem comparisons"
+reasoning_pattern: "Resolve an apparent contradiction by changing scale from per-area productivity to total global productivity, using area as the multiplier."
+generalization_note: "When a question says one ecosystem is locally unproductive but globally important, check whether the answer accounts for the size of the biome rather than only its local rate."
 similar_questions: []
 mastery_checklist:
-  - "I can define NPP and distinguish per-area productivity from total global NPP."
-  - "I can explain why a vast biome with modest local productivity can dominate global totals."
+  - "I can define NPP as energy or biomass fixed after plant respiration."
+  - "I can explain why total global NPP depends on both productivity rate and area."
+  - "I can distinguish low standing biomass from high turnover or high total contribution."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
+
 ---
 model_name: codex
 question_id: 2003-Q35
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key matches the standard land-plant life-cycle fact for ferns."
-correct_answer_explanation: "Ferns exhibit alternation of generations, but the conspicuous, independent plant is the sporophyte. Sporophytes are diploid because they develop from the zygote and produce spores by meiosis, so the dominant fern generation is the diploid sporophyte."
+  note: "Matches the official key; this is a standard plant life-cycle fact."
+key_biology_confidence: 1.00
+confidence_reason: "Ferns are seedless vascular plants whose conspicuous, independent plant body is the diploid sporophyte; the gametophyte is smaller and haploid."
+caution_note: ""
+correct_answer_explanation: "Alternation of generations switches between haploid gametophyte and diploid sporophyte phases. In ferns, the dominant visible generation is the diploid sporophyte, while the haploid gametophyte is a small prothallus."
 distractor_analysis:
-  A: "The gametophyte is haploid in ferns, but it is small and not the dominant visible generation."
-  B: "Gametophytes are not diploid; they produce gametes by mitosis from haploid tissue."
-  C: "The sporophyte is dominant in ferns, but it is diploid, not haploid."
-  D: "Correct: the dominant fern plant is the diploid sporophyte generation."
+  A: "The haploid gametophyte exists in ferns, but it is not the dominant generation."
+  B: "A gametophyte is haploid by definition because it produces gametes by mitosis; a diploid gametophyte is a category error in the standard life cycle."
+  C: "A sporophyte is diploid by definition because it develops from the zygote; a haploid sporophyte reverses the ploidy terms."
+  D: "This is correct because the fern plant most people recognize is the diploid spore-producing sporophyte."
 hint_ladder:
-  - "Ask which stage is the large leafy fern you usually recognize."
-  - "Sporophytes develop from the fertilized egg, so track the ploidy from the zygote."
-  - "The dominant stage is the spore-producing plant, and that stage has two chromosome sets."
+  - "Recall which generation is the large leafy fern."
+  - "Match the suffixes: gametophytes make gametes; sporophytes make spores."
+  - "The familiar fern plant comes from the zygote and makes spores, so identify its ploidy and generation."
 core_concepts:
-  - "Alternation of generations"
-  - "Fern sporophyte dominance"
-  - "Ploidy of gametophytes and sporophytes"
+  - "alternation of generations"
+  - "fern life cycle"
+  - "gametophyte versus sporophyte ploidy"
 source_anchors:
   campbell:
-    - "Plant diversity: seedless vascular plants and alternation of generations"
+    - "Plant diversity; seedless vascular plants and alternation of generations"
 misconception_tags:
-  - "Assuming all non-seed plants are gametophyte-dominant"
-  - "Confusing gametophyte/sporophyte names with gamete/spore ploidy"
-reasoning_pattern: "Classify the life-cycle stage by both dominance and ploidy: identify the visible fern as sporophyte, then infer diploidy from zygote origin."
-generalization_note: "For plant life-cycle questions, first identify the lineage, then pair the dominant generation with its ploidy rather than treating dominance and ploidy as separate memorized facts."
+  - "thinking all non-seed plants are gametophyte-dominant"
+  - "mixing up gametophyte and sporophyte ploidy"
+  - "confusing moss life cycles with fern life cycles"
+reasoning_pattern: "Classify the dominant life-cycle stage by linking the familiar fern body to its origin from a diploid zygote and its role in producing spores."
+generalization_note: "For plant life-cycle questions, first identify the group: bryophytes are gametophyte-dominant, while vascular plants such as ferns and seed plants are sporophyte-dominant."
 similar_questions: []
 mastery_checklist:
-  - "I can state which generation is dominant in mosses, ferns, gymnosperms, and angiosperms."
-  - "I can explain why sporophytes are diploid and gametophytes are haploid."
+  - "I can state which plant groups are gametophyte-dominant versus sporophyte-dominant."
+  - "I can assign haploid or diploid ploidy to gametophyte and sporophyte stages."
+  - "I can identify the visible fern plant as the sporophyte."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
+
 ---
 model_name: codex
 question_id: 2008-Q32
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is consistent with stable phenotype frequency under laboratory conditions."
-correct_answer_explanation: "If a heritable phenotype's frequency remains stable over time in a controlled population, there is no evidence that one phenotype has a consistent fitness advantage over the other. The most reasonable conclusion is therefore that the phenotypes have similar adaptive value under those conditions."
+  note: "Matches the official key; stable trait frequency is best interpreted as no detectable fitness difference under the stated conditions."
+key_biology_confidence: 0.90
+confidence_reason: "If a recessive phenotype's frequency remains stable across time in a controlled population, the simplest selection inference is that the phenotypes have similar relative fitness in that environment."
+caution_note: "A stable frequency supports equal fitness only under the stated laboratory conditions; other forces could be hidden without more data."
+correct_answer_explanation: "Selection changes phenotype and allele frequencies when one phenotype has higher reproductive success. If the recessive trait frequency does not change over time, the most reasonable conclusion is that neither phenotype has a strong fitness advantage under those conditions."
 distractor_analysis:
-  A: "Genetic drift causes random changes in allele frequencies, especially in small populations; unchanged frequency is not evidence for drift."
-  B: "If AA were lethal, genotype and phenotype frequencies would be strongly distorted rather than simply stable."
-  C: "Correct: stable phenotype frequency suggests no detectable selective advantage for either phenotype in the stated conditions."
-  D: "A high mutation rate from A to a would tend to increase the recessive allele or trait frequency, not keep it unchanged."
-  E: "Sexual selection favoring the recessive allele would predict an increase in that allele or trait, contradicting the stable frequency."
+  A: "Genetic drift causes random fluctuations, especially in small populations; it would not be the best explanation for a stable frequency over time."
+  B: "If AA were lethal, genotype and phenotype frequencies would be strongly distorted rather than remaining neutrally stable."
+  C: "This is correct because no directional change suggests similar relative fitness of the two phenotypes in the lab environment."
+  D: "A high mutation rate from A to a would tend to increase the recessive allele over time, not keep the recessive trait frequency unchanged."
+  E: "Sexual selection favoring the recessive allele would predict an increase in that allele or trait, not stability."
 hint_ladder:
-  - "Treat no change over time as evidence about selection pressure."
-  - "If one phenotype were more fit, its frequency should move directionally across generations."
-  - "The best conclusion is that neither phenotype is being favored under the laboratory environment."
+  - "Ask what selection would do if one phenotype had a clear advantage."
+  - "No change over time means there is no evidence for a consistent fitness difference."
+  - "The best conclusion is that the phenotypes are performing similarly in the tested environment."
 core_concepts:
-  - "Stabilized allele or phenotype frequencies suggest similar fitness in the observed environment."
-  - "Selection, mutation, and drift have different expected effects on frequency change."
+  - "relative fitness and adaptive value"
+  - "stable phenotype frequencies under similar selection"
+  - "distinguishing selection from drift and mutation"
 source_anchors:
   campbell:
-    - "Evolution: mechanisms of evolutionary change and natural selection"
+    - "Evolution of populations; natural selection, drift, and allele-frequency change"
 misconception_tags:
-  - "Assuming any population-genetics observation implies genetic drift"
-  - "Mistaking stable frequency for hidden lethal selection or mutation pressure"
-reasoning_pattern: "Infer evolutionary mechanism from the absence of directional frequency change, eliminating processes that would predict a shift."
-generalization_note: "When a trait frequency remains constant across generations, look for explanations involving equal fitness or equilibrium before choosing mechanisms that would push the frequency up or down."
+  - "assuming every recessive trait is harmful"
+  - "confusing no frequency change with genetic drift"
+  - "predicting mutation or sexual selection without a directional trend"
+reasoning_pattern: "Infer absence of strong directional selection by treating stable phenotype frequency as evidence that the compared phenotypes have similar fitness in the given environment."
+generalization_note: "When a heritable trait's frequency stays constant over generations, favor explanations involving equal fitness or equilibrium unless the stem gives evidence for mutation, migration, drift, or selection."
 similar_questions:
   - question_id: 2009-Q48
-    relationship: same_concept
-    reason: "Both require connecting phenotype-frequency trends to adaptive value: one asks about stability, the other about directional increase."
+    relationship: same_reasoning
+    reason: "Both ask students to translate phenotype-frequency trends into conclusions about adaptive value."
 mastery_checklist:
-  - "I can predict whether selection, mutation, drift, or sexual selection should change trait frequency."
-  - "I can explain why unchanged frequency supports similar adaptive value under the tested conditions."
+  - "I can predict whether selection should increase, decrease, or maintain a trait frequency."
+  - "I can explain why stability does not support a directional selective advantage."
+  - "I can separate drift, mutation, and sexual selection from equal adaptive value."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
+
 ---
 model_name: codex
 question_id: 2010-Q44
-student_use: calibration_only
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "The keyed fraction matches the classic four-locus additive-binomial answer, but the stated extreme heights appear numerically asymmetric around the reported mean."
-correct_answer_explanation: "In an additive polygenic model, if each extreme F2 phenotype occurs at about 1/256, then four independently segregating gene pairs are involved because each all-minus or all-plus extreme has probability 1/4^4. A phenotype one additive step above the central class corresponds to five height-increasing alleles out of eight, which occurs with binomial frequency C(8,5)/256 = 56/256, selecting the keyed answer."
+  note: "Matches the official key; the extreme-class frequency implies four additive loci, giving 56/256 for the specified height class."
+key_biology_confidence: 0.86
+confidence_reason: "The keyed answer follows the standard additive polygenic model: both extremes occur at about 4/1000, close to 1/256, so there are 4 segregating loci and 8 height-increasing alleles; the 28 cm class corresponds to five increasing alleles, with C(8,5)/256 = 56/256."
+caution_note: "The stated tall extreme is asymmetric with the 24 cm midpoint, so the item is best treated as a textbook additive-genetics calculation rather than a precise biological dataset."
+correct_answer_explanation: "In an equal-additive polygenic cross, the fraction in an extreme F2 class is (1/4)^n for n independently segregating loci. An extreme frequency near 4/1000 is approximately 1/256, so n = 4 loci. With 8 additive alleles total, the 28 cm class corresponds to one height-increasing allele count above the 24 cm midpoint, or 5 increasing alleles, which occurs in C(8,5) out of 2^8 allele-count combinations: 56/256."
 distractor_analysis:
-  A: "This treats the target height as a broad dominant-class outcome rather than a specific additive polygenic class."
-  B: "This resembles a two-locus Mendelian proportion and ignores that the rare extremes imply four segregating loci."
-  C: "Correct under the intended four-locus additive model: the requested height class corresponds to 56 of 256 equally likely allele-count combinations."
-  D: "This would be appropriate only if no listed fraction matched the additive-binomial prediction; the intended calculation gives 56/256."
-  E: "The number of loci can be inferred from the rare extremes, so the intended model provides enough information despite wording concerns."
+  A: "3/4 treats the problem like a one-locus dominant phenotype ratio, ignoring the rare extremes and multiple additive loci."
+  B: "9/16 resembles a two-locus dominant interaction fraction, not the binomial distribution of additive allele counts across four loci."
+  C: "This is correct under the additive model because four loci give 256 F2 allele-count combinations and the 28 cm class has 56 equivalent combinations."
+  D: "There is enough information to determine a fraction under the stated equal-contribution assumption, so 'none' is not needed if the additive model is applied."
+  E: "The extreme-class frequency and equal-effect assumption are sufficient to infer the number of loci and calculate the height-class fraction."
 hint_ladder:
-  - "Use the rarest F2 extremes to infer how many additive loci are segregating."
-  - "For n additive gene pairs, an all-one-parent extreme appears with probability 1/4^n."
-  - "After inferring four loci, count how many ways to get the allele-count class that is one step above the central height."
+  - "Use the rare extreme phenotypes to infer how many additive loci are segregating."
+  - "For n additive loci, an all-one-parent extreme in the F2 occurs with probability 1/4^n."
+  - "After finding four loci, count how many ways an F2 can inherit the number of height-increasing alleles that gives the requested height."
 core_concepts:
-  - "Additive polygenic inheritance"
-  - "Binomial distribution of additive allele counts in the F2"
-  - "Inferring number of loci from extreme phenotype frequency"
+  - "additive polygenic inheritance"
+  - "binomial distribution of allele counts"
+  - "using F2 extreme frequencies to infer number of loci"
 source_anchors:
   campbell:
-    - "Genetics: quantitative characters and polygenic inheritance"
+    - "Mendelian genetics extensions; quantitative characters and polygenic inheritance"
 misconception_tags:
-  - "Using simple Mendelian dominant ratios for quantitative traits"
-  - "Failing to infer locus number from F2 extreme-class frequency"
-  - "Assuming the mean phenotype alone determines the fraction without allele-count classes"
-reasoning_pattern: "Use inverse binomial reasoning: infer the number of additive loci from rare F2 extremes, then compute the target phenotype as a binomial allele-count class."
-generalization_note: "For additive polygenic problems with rare F2 extremes, convert the extreme frequency into the number of loci, then map the requested phenotype to a count of increasing alleles and use binomial coefficients."
+  - "using monohybrid or dihybrid dominant ratios for additive traits"
+  - "ignoring extreme-class frequency as a clue to number of loci"
+  - "treating quantitative inheritance as indeterminate despite an equal-effect assumption"
+reasoning_pattern: "Use the frequency of rare F2 extremes to infer the number of additive loci, then apply binomial counting to the allele-count class matching the requested phenotype."
+generalization_note: "For additive-trait problems with rare F2 extremes, convert the extreme fraction to 1/4^n, infer n, then count allele-dose classes with binomial coefficients."
 similar_questions: []
 mastery_checklist:
-  - "I can infer n from an F2 extreme frequency using 1/4^n."
-  - "I can build the binomial row for 2n additive alleles and match phenotype classes to allele counts."
-  - "I can recognize when a quantitative-genetics item has a wording or arithmetic inconsistency that needs review."
+  - "I can infer the number of additive loci from an F2 extreme phenotype frequency."
+  - "I can translate a quantitative phenotype into a number of height-increasing alleles."
+  - "I can use binomial coefficients to count F2 additive genotype classes."
 uncertainties:
-  - "The stated low and high extremes are not symmetric around the reported 24 cm mean, so the biology/math wording is not fully clean even though the intended keyed method is recognizable."
-recommended_mastery_status: calibration_only
+  - "The 12 cm and 40 cm extremes are not perfectly symmetric around 24 cm, so the numerical setup appears slightly inconsistent even though the intended calculation is clear."

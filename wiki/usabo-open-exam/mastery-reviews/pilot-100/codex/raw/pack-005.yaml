@@ -1,197 +1,208 @@
 ---
 model_name: codex
 question_id: 2021-Q02
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is internally consistent with the cellular-extract blot pattern indicating intracellular retention rather than reduced synthesis."
-correct_answer_explanation: "Secretory proteins enter the ER lumen and then move through the secretory pathway before release from the cell. If the drug binds the target protein in the ER and prevents secretion, the protein can remain detectable in cellular extracts while extracellular release falls; this matches the pattern needed to select the keyed mechanism."
+  note: "The keyed mechanism matches increased intracellular Borgin signal despite reduced secretion."
+key_biology_confidence: 0.90
+confidence_reason: "A Western blot of cellular extracts can distinguish reduced total synthesis/degradation from intracellular retention; ER-lumen binding that blocks secretion would leave Borgin detectable inside cells rather than eliminated."
+caution_note: "Interpret the blot as measuring cellular extract, not secreted protein in media."
+correct_answer_explanation: "A secreted protein normally passes through the ER and secretory pathway before release. If RNF binds Borgin in the ER lumen and prevents secretion, Borgin can remain inside the cell and still appear on an anti-Borgin Western blot of cellular extracts, matching an intracellular-retention mechanism rather than complete loss of production."
 distractor_analysis:
-  A: "Proteasomal targeting would lower the amount detected in cellular extract, so it fits a degradation mechanism rather than retention of an intracellular pool."
-  B: "Transcriptional inhibition would reduce mRNA production and therefore reduce total protein synthesis, which would not explain accumulation or persistence of protein inside the cell."
-  C: "Lysosomal targeting of vesicles would route the protein toward degradation, so it predicts loss of intracellular signal rather than retention in the secretory pathway."
-  D: "This is correct because ER-lumen binding can block secretion while leaving the protein present in cellular extracts."
-  E: "Killing producer cells would broadly reduce recoverable cellular protein and is not a single specific mechanism explaining retained target protein on the blot."
+  A: "Proteasome targeting would reduce intracellular Borgin abundance, so it does not explain retention of detectable Borgin in cell extracts."
+  B: "Transcriptional inhibition would lower borgin mRNA and therefore reduce total Borgin protein, not selectively block secretion while preserving intracellular protein."
+  C: "Lysosomal targeting of Borgin-containing vesicles would promote degradation of Borgin after vesicular trafficking, lowering the cellular Borgin band rather than causing ER retention."
+  D: "This matches the data because ER-lumen binding blocks secretion while allowing Borgin to remain in cellular extracts."
+  E: "Killing Borgin-producing cells would reduce or eliminate protein signal from those cells and is not a clean single mechanism for reduced secretion with intracellular protein present."
 hint_ladder:
-  - "Ask whether the blot measures protein inside cells or protein secreted outside cells."
-  - "A mechanism that reduces secretion does not have to reduce synthesis."
-  - "Choose the mechanism that keeps a secretory protein in the cell instead of destroying it or blocking its production."
+  - "Ask what sample was loaded on the blot: cell extract or extracellular medium."
+  - "A mechanism that blocks secretion can increase or preserve intracellular protein even if secreted protein falls."
+  - "Choose the mechanism that traps a secretory protein early in the secretory pathway rather than destroying it or stopping its synthesis."
 core_concepts:
-  - "Western blot interpretation from cellular extracts"
-  - "Secretory pathway trafficking through the ER"
-  - "Distinguishing reduced secretion from reduced synthesis or degradation"
+  - "Secretory proteins enter the ER before secretion."
+  - "Western blots report protein abundance in the sampled fraction."
+  - "Intracellular retention differs experimentally from transcriptional repression or degradation."
 source_anchors:
   campbell:
-    - "pending"
+    - "endomembrane system and protein secretion"
 misconception_tags:
-  - "Assuming lower extracellular protein must mean lower protein synthesis"
-  - "Confusing intracellular retention with protein degradation"
-reasoning_pattern: "Use perturbation prediction to compare how each proposed drug mechanism would change the intracellular protein band detected by a cellular-extract Western blot."
-generalization_note: "When a question pairs a localization-dependent assay with a proposed trafficking mechanism, first identify which compartment the assay samples, then reject mechanisms that predict the opposite compartmental signal."
+  - "Assuming reduced secretion always means reduced protein synthesis"
+  - "Ignoring which fraction was assayed by the Western blot"
+reasoning_pattern: "Use the measured compartment to separate mechanisms that destroy or prevent synthesis of Borgin from a mechanism that keeps a secreted protein inside the cell."
+generalization_note: "When a protein assay gives an unexpected band pattern, first identify the sampled compartment and then predict whether each proposed mechanism changes synthesis, degradation, localization, or secretion."
 similar_questions:
   - question_id: 2024-Q02
     relationship: same_skill
-    reason: "Both require interpreting a Western blot pattern mechanistically rather than treating band presence as simple protein abundance."
+    reason: "Both require interpreting a Western blot pattern mechanistically rather than treating every unexpected band as antibody failure."
 mastery_checklist:
-  - "I can tell whether a blot sample measures intracellular, extracellular, denatured, or native protein."
-  - "I can predict whether blocking secretion, transcription, or degradation would increase or decrease an intracellular band."
+  - "I can trace a secreted protein from ER to vesicles to extracellular release."
+  - "I can predict how retention, degradation, and transcriptional inhibition differ on a cellular-extract Western blot."
+  - "I check what biological fraction was measured before choosing a mechanism."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2021-Q35
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key matches the figure-based interpretation that only statements III and IV are supported."
-correct_answer_explanation: "Hybrid cells place human and chimpanzee alleles in the same shared cellular environment, so allele-specific expression differences point most cleanly to cis-regulatory differences rather than separate external pressures or shared trans effects. The expression plot identifies EVC2 as the strongest human-downregulated skeleton-related gene, and the Shh/Dox data show that induced Evc2 increases Shh-driven Gli1 expression; therefore the true statements are III and IV."
+  note: "The key is consistent with the ASE and Shh/Dox perturbation interpretations."
+key_biology_confidence: 0.88
+confidence_reason: "Hybrid-cell allele-specific expression supports cis-linked regulatory divergence, not shared environmental pressure; the figure-based extremes support EVC2 downregulation in humans and Dox-induced Evc2 enhancement of Shh-driven Gli1."
+caution_note: "This item depends on reading the figures carefully; the wording around hybrid cells and regulatory category is easy to overgeneralize."
+correct_answer_explanation: "In a human-chimp hybrid cell, alleles share the same cellular environment, so allele-specific expression mainly points to allele-linked cis regulatory differences rather than different external pressures or purely trans differences. The ASE plot identifies EVC2 as the strongest human-downregulated skeleton-related gene relative to chimpanzee, and the Shh/Dox plot shows that increasing Evc2 expression strengthens Gli1 induction by Shh. Thus statements III and IV are true."
 distractor_analysis:
-  A: "This includes two unsupported claims: hybrid alleles are not in separate cellular environments, and allele-specific expression in the same hybrid cell is not best explained by species-wide trans differences."
-  B: "It correctly includes III and IV but incorrectly includes II, which reverses the usual hybrid ASE inference by attributing within-cell allele differences to trans or broad epigenetic differences."
-  C: "This is correct because the figures support EVC2 as strongly reduced on the human side and support Evc2 as promoting Shh-induced Gli1 expression."
-  D: "This adds I and V; I ignores the shared hybrid-cell environment, and V infers feedback inhibition without direct evidence from the Dox/Shh perturbation data."
-  E: "This correctly includes III and IV but incorrectly adds V, because the data show Gli1 response as an output rather than Gli1 feeding back to inhibit Evc2."
+  A: "This includes I and II, but both misread hybrid ASE: alleles in the same cell are not exposed to different cellular environments, and ASE in hybrids is classically evidence for cis effects rather than trans-only differences."
+  B: "This correctly includes III and IV but incorrectly includes II, which confuses cis allele-linked regulation with trans or epigenetic differences between species."
+  C: "This is correct because the figures support EVC2 as human-downregulated relative to chimpanzee and show Evc2 promoting Shh-induced Gli1 expression."
+  D: "This includes the true III and IV but adds I and V; I contradicts the shared hybrid-cell environment, and V infers feedback inhibition that the experiment does not establish."
+  E: "This includes the true III and IV but adds V; the Shh/Dox data show Evc2 effects on Gli1, not Gli1 feedback inhibition of Evc2."
 hint_ladder:
-  - "In a hybrid cell, human and chimp alleles share the same trans-acting environment."
-  - "Separate the allele-expression figure from the perturbation figure: one identifies a candidate gene, the other tests pathway effect."
-  - "Keep the statements supported by direct figure trends and reject claims about feedback or environmental differences that were not tested."
+  - "In a hybrid cell, ask whether human and chimp alleles experience the same trans environment."
+  - "Separate what the ASE plot says about relative species expression from what the Shh/Dox perturbation says about pathway direction."
+  - "Keep the statements that are directly supported by an extreme ASE value and by stronger Gli1 induction when Evc2 is induced."
 core_concepts:
-  - "Allele-specific expression in hybrid cells"
-  - "Cis versus trans regulatory inference"
-  - "Shh pathway output measured through Gli1"
-  - "Perturbation with inducible gene expression"
+  - "Allele-specific expression in hybrids"
+  - "Cis versus trans regulatory effects"
+  - "Shh pathway readout using Gli1 expression"
+  - "Perturbation logic with induced gene expression"
 source_anchors:
   campbell:
-    - "pending"
+    - "gene regulation in development and evolution"
 misconception_tags:
-  - "Assuming allele-specific expression in hybrids is caused by different environments"
-  - "Confusing cis-regulatory divergence with trans-regulatory effects"
-  - "Inferring feedback regulation from a one-way perturbation readout"
-reasoning_pattern: "Combine allele-specific expression logic with perturbation-graph interpretation, accepting only statements directly supported by the shared-environment hybrid design and the dose-response trend."
-generalization_note: "For multi-statement figure questions, classify each panel by what it can prove: hybrid ASE panels test allele-intrinsic regulation, while perturbation panels test directional pathway effects."
+  - "Treating hybrid alleles as if they experience different cellular environments"
+  - "Calling allele-specific expression trans regulation without considering cis effects"
+  - "Inferring feedback from correlation without a direct perturbation test"
+reasoning_pattern: "Classify each Roman statement by the specific evidence type it needs, using the hybrid design for cis/trans logic and the perturbation graph for pathway direction."
+generalization_note: "For multi-panel gene-regulation items, first assign each figure to a claim type: comparative expression, pathway perturbation, or regulatory mechanism; then reject statements that require evidence the experiment did not measure."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why hybrid-cell ASE is especially useful for detecting cis-regulatory differences."
-  - "I can distinguish a pathway input, induced gene, and downstream readout in a perturbation experiment."
-  - "I do not infer feedback unless the experiment directly measures the upstream component after changing the downstream output."
+  - "I can explain why hybrid-cell ASE is strong evidence for allele-linked regulatory differences."
+  - "I can distinguish cis-regulatory effects from trans-environment effects."
+  - "I can infer pathway direction from an induced gene and a downstream readout."
+  - "I do not accept feedback claims unless the experiment directly tests the upstream gene after changing the downstream factor."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2023-Q20
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is consistent with standard cardiac-cycle physiology: aortic valve flow occurs during ventricular systole."
-correct_answer_explanation: "The aortic valve opens when left ventricular pressure exceeds aortic pressure, which occurs during ventricular systole. Blood is ejected from the left ventricle into the aorta during that phase, so the keyed choice is selected."
+  note: "The aortic valve is open during ventricular ejection in systole."
+key_biology_confidence: 0.95
+confidence_reason: "Aortic-valve flow occurs when left ventricular pressure exceeds aortic pressure, which is the ventricular ejection phase of systole."
+caution_note: ""
+correct_answer_explanation: "The aortic valve opens during ventricular systole, specifically when the left ventricle contracts strongly enough to push blood into the aorta. During diastole the ventricle relaxes and fills, and the aortic valve is closed to prevent backflow."
 distractor_analysis:
-  A: "This is correct because ventricular contraction creates the pressure needed to open the aortic valve and drive flow into the aorta."
-  B: "During diastole the ventricle fills and the aortic valve is closed to prevent backflow from the aorta."
-  C: "Relaxation is associated with falling ventricular pressure; it is not the ejection phase through the aortic valve."
-  D: "Flow is not continuous because heart valves open and close according to pressure differences."
-  E: "There is normal forward flow during the ejection phase, so saying no flow occurs ignores systolic valve opening."
+  A: "This is correct because ventricular contraction drives blood through the aortic valve into the systemic circulation."
+  B: "Diastole is mainly ventricular relaxation and filling; the aortic valve is closed during this period."
+  C: "Relaxation overlaps with diastole and would close rather than open the aortic valve."
+  D: "Flow is not continuous because heart valves open only when pressure gradients favor forward flow."
+  E: "There is normal flow during ventricular ejection, so saying no flow occurs ignores the systolic opening of the valve."
 hint_ladder:
-  - "Think about which chamber must contract to push blood through the aortic valve."
-  - "Aortic flow requires ventricular pressure to exceed aortic pressure."
-  - "The valve opens during the ventricular ejection phase, not during filling or relaxation."
+  - "Think about which chamber must contract to push blood into the aorta."
+  - "The aortic valve opens only when left ventricular pressure exceeds aortic pressure."
+  - "Name the phase when ventricles contract and eject blood."
 core_concepts:
   - "Cardiac cycle phases"
-  - "Aortic valve opening and ventricular ejection"
-  - "Pressure gradients across heart valves"
+  - "Aortic valve pressure gradient"
+  - "Ventricular systole and ejection"
 source_anchors:
   campbell:
-    - "pending"
+    - "vertebrate circulation and cardiac cycle"
 misconception_tags:
   - "Confusing ventricular filling with ventricular ejection"
-  - "Thinking arterial flow through a valve is continuous"
-reasoning_pattern: "Map the named valve to the chamber that drives flow through it, then match that pressure-driven event to the correct cardiac-cycle phase."
-generalization_note: "For valve-timing questions, identify the upstream chamber, ask when its pressure is highest, and use that phase to determine when forward flow occurs."
+  - "Thinking valve flow is continuous rather than pressure-gated"
+reasoning_pattern: "Map valve opening to the pressure gradient across the valve, then match that gradient to the cardiac-cycle phase."
+generalization_note: "For valve-timing questions, identify the upstream and downstream chambers or vessels and ask when pressure upstream exceeds pressure downstream."
 similar_questions: []
 mastery_checklist:
-  - "I can state when the aortic valve opens and closes relative to ventricular pressure."
-  - "I can distinguish systole, diastole, and relaxation in terms of blood flow direction."
+  - "I can state when the aortic valve opens and closes."
+  - "I can connect ventricular systole to blood ejection into the aorta."
+  - "I can use pressure gradients to predict valve flow direction."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2024-Q02
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is consistent with interpreting the unexpected band size as subunit detection under denaturing Western blot conditions."
-correct_answer_explanation: "A standard Western blot commonly separates denatured polypeptides by size, so a protein complex with a known native mass can appear as smaller component bands if it is made of multiple subunits. The observed mismatch between expected whole-protein mass and detected band position is therefore explained by subunit composition."
+  note: "The keyed answer is the cleanest explanation for a Western band pattern inconsistent with the native 60 kDa mass."
+key_biology_confidence: 0.86
+confidence_reason: "Under denaturing Western blot conditions, a multimeric 60 kDa protein can appear as smaller subunit bands; the other options mainly predict nonspecific bands, background, weak signal, or poor transfer rather than a specific subunit-size result."
+caution_note: "This explanation assumes the displayed sample band pattern is clean and subunit-sized rather than diffuse background or random extra bands."
+correct_answer_explanation: "Western blots are commonly run under denaturing conditions, so multimeric proteins can dissociate into their component polypeptide subunits. A protein with a native or reported molecular weight of 60 kDa could therefore produce bands corresponding to smaller subunits, making a multi-subunit composition a plausible explanation for the result."
 distractor_analysis:
-  A: "A nonspecific secondary antibody would usually create broader background or unrelated detection patterns, not a precise size shift that matches a plausible subunit."
-  B: "A nonspecific primary antibody could detect an unrelated protein, but that does not specifically explain why the target’s known mass would resolve as component-sized bands."
-  C: "This is correct because denaturing conditions can separate a multimeric protein into individual subunits, changing the apparent band size."
-  D: "Failure to block tends to increase nonspecific background signal rather than produce a clean, interpretable band at a different molecular weight."
-  E: "Insufficient transfer often weakens or loses bands, especially larger proteins, but it does not explain detection of a smaller band as the main result."
+  A: "A nonspecific secondary antibody would tend to create broad nonspecific detection or unexpected proteins independent of the intended primary-antigen interaction, not a clean subunit-based explanation."
+  B: "A nonspecific primary antibody could blot the wrong protein, but that explains mistaken target recognition rather than why a known protein would appear at subunit sizes."
+  C: "This is correct because denaturing conditions can separate a multimeric protein into smaller polypeptide chains detected by the antibody."
+  D: "Failure to block usually causes high background or many nonspecific signals, not a specific molecular-weight shift consistent with subunits."
+  E: "Insufficient transfer often weakens or loses bands, especially larger proteins, rather than producing a clear lower-mass band pattern."
 hint_ladder:
-  - "Ask whether the blot shows the native complex or denatured polypeptide chains."
-  - "A mismatch between known total mass and band size can occur if the detected unit is only part of the complex."
-  - "Choose the explanation that changes apparent molecular weight without requiring the antibody to be wrong."
+  - "Ask whether the listed molecular weight must be the same under native and denaturing conditions."
+  - "SDS-PAGE often separates polypeptide chains rather than preserving intact protein complexes."
+  - "A clean smaller band can mean the antibody detects a subunit of a larger protein complex."
 core_concepts:
-  - "Western blot size interpretation"
-  - "Denaturation of multimeric proteins"
-  - "Primary versus secondary antibody specificity"
+  - "Western blot interpretation"
+  - "Denaturing electrophoresis"
+  - "Protein quaternary structure and subunits"
 source_anchors:
   campbell:
-    - "pending"
+    - "protein structure and biochemical methods"
 misconception_tags:
-  - "Assuming known molecular weight always equals the Western blot band size"
-  - "Using antibody nonspecificity as a default explanation for every unexpected band"
-reasoning_pattern: "Interpret the band-size discrepancy by matching the assay’s denaturing conditions to whether it detects intact complexes or individual polypeptide subunits."
-generalization_note: "When a blot band appears at an unexpected size, distinguish technical artifacts from biochemical explanations such as subunits, cleavage, post-translational modification, or oligomerization."
+  - "Assuming protein molecular weight always refers to a single polypeptide"
+  - "Treating every unexpected Western band as antibody nonspecificity"
+  - "Confusing poor transfer or blocking failure with a shifted molecular weight"
+reasoning_pattern: "Compare the observed band pattern to the expected mass and decide whether it indicates target structure, antibody specificity, background, or transfer efficiency."
+generalization_note: "When a blot band appears at an unexpected size, distinguish clean size shifts from messy background: clean shifts often suggest processing, cleavage, subunits, or oligomer state, while messy signals suggest antibody or blocking problems."
 similar_questions:
   - question_id: 2021-Q02
     relationship: same_skill
-    reason: "Both require connecting a Western blot signal to the biological state of the protein rather than only reading band presence or absence."
+    reason: "Both require using the exact Western blot readout to choose a biological mechanism rather than defaulting to assay failure."
 mastery_checklist:
-  - "I can explain why a multimeric protein may not run at its native molecular weight on a Western blot."
-  - "I can distinguish antibody nonspecificity, blocking failure, transfer failure, and true protein-size explanations."
+  - "I can explain why SDS-PAGE may show subunits instead of an intact protein complex."
+  - "I can distinguish nonspecific antibody signal from a biologically meaningful band size."
+  - "I can predict what blocking or transfer problems usually look like on a blot."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2024-Q11
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is accepted, but the item is figure-dependent and should retain human review for visual interpretation."
-correct_answer_explanation: "Auxin supplied between cut stem ends can promote differential growth depending on transport and tissue response, while ethylene can alter stem expansion and growth orientation relative to the comparison plant. The keyed image-hormone pair identifies the growth pattern for floater and attributes the difference from diver to ethylene rather than to the externally supplied auxin or unrelated stress hormones."
+  note: "The key matches ethylene as the hormone responsible for the altered floater growth pattern."
+key_biology_confidence: 0.78
+confidence_reason: "The biology is consistent with ethylene modifying stem elongation/growth form relative to auxin and gibberellin treatment, but the exact answer depends heavily on interpreting the figure labels and growth geometry."
+caution_note: "This item is figure-dependent; focus on the hormone-linked growth pattern shown, not just memorized hormone names."
+correct_answer_explanation: "Gibberellin generally promotes stem elongation, while auxin can promote cell elongation and interact with other hormone responses. Ethylene is the hormone most directly associated with altered stem growth patterns such as inhibited elongation, swelling, or differential growth responses under stress-like conditions. The keyed figure pair indicates floater’s growth differs from diver’s in the way expected from ethylene action, so the matching image and hormone are selected."
 distractor_analysis:
-  A: "This treats the floater-diver difference as having no additional hormone cause, missing the hormone-dependent change implied by the altered growth pattern."
-  B: "This chooses abscisic acid, but ABA is mainly associated with stress responses and growth inhibition, not the direct stem-growth change shown here."
-  C: "This also misattributes the change to abscisic acid and pairs it with the wrong visual outcome for the manipulated stem."
-  D: "This identifies the relevant hormone class but pairs it with the wrong image, reflecting a mismatch between the predicted growth direction and the observed marker spacing."
-  E: "This is correct because the selected image matches floater’s predicted marker displacement and ethylene is the hormone directly responsible for the growth difference relative to diver."
+  A: "This treats floater as having no distinct hormone-driven change, but the comparison asks for the hormone directly responsible for the altered growth pattern."
+  B: "Abscisic acid is mainly associated with stress responses, dormancy, and stomatal closure; it is not the best direct explanation for the depicted stem growth change."
+  C: "This repeats the abscisic-acid misconception and also pairs it with the wrong growth image for floater."
+  D: "Ethylene is the relevant hormone, but this option pairs it with the wrong visual growth outcome."
+  E: "This is correct because it pairs the floater growth image with ethylene, the hormone responsible for the altered growth relative to diver."
 hint_ladder:
-  - "Track the marker positions rather than only the final outline of the stem."
-  - "Separate the hormone supplied in the block from the hormone responsible for the difference between the two plant types."
-  - "Choose the image whose growth pattern matches floater, then identify the hormone that changes stem expansion or orientation relative to diver."
+  - "Separate the visual prediction from the hormone identification; both parts must match."
+  - "Recall which plant hormone changes stem growth form rather than simply promoting elongation."
+  - "Use ethylene for the altered floater response, then choose the image showing that specific growth pattern."
 core_concepts:
-  - "Plant hormone effects on stem growth"
-  - "Auxin and ethylene interactions"
-  - "Using marker displacement to infer differential growth"
+  - "Plant hormone interactions"
+  - "Gibberellin and stem elongation"
+  - "Auxin-mediated growth"
+  - "Ethylene effects on stem growth form"
 source_anchors:
   campbell:
-    - "pending"
+    - "plant hormones and growth responses"
 misconception_tags:
-  - "Assuming the supplied hormone must be the direct cause of every observed difference"
-  - "Confusing abscisic acid stress responses with ethylene-driven stem growth changes"
-  - "Reading final shape without tracking growth from marker displacement"
-reasoning_pattern: "Use visual-spatial growth inference from marker displacement, then connect the altered growth pattern to the plant hormone mechanism that best explains the difference between treatments."
-generalization_note: "For plant manipulation figures, follow labeled points through time to infer where growth occurred, then match the differential growth pattern to the hormone’s known effect rather than to the most recently mentioned hormone."
+  - "Assuming gibberellin explains every stem-growth difference after treatment"
+  - "Choosing abscisic acid for any stress-like plant response without matching the growth phenotype"
+  - "Ignoring that two-part answer choices require both image and hormone to be correct"
+reasoning_pattern: "Match the observed growth geometry to a hormone-specific growth effect, then eliminate choices where either the image or hormone fails."
+generalization_note: "For plant-hormone visual questions, identify the phenotype first: elongation, inhibition, curvature, swelling, dormancy, or stress closure; then map that phenotype to the hormone rather than choosing from treatment names alone."
 similar_questions: []
 mastery_checklist:
-  - "I can use marker spacing to identify which region of a plant stem elongated."
-  - "I can distinguish auxin, ethylene, and abscisic acid effects in growth-response scenarios."
-  - "I can separate a baseline treatment from the factor responsible for a difference between two plants."
+  - "I can distinguish gibberellin-driven elongation from ethylene-altered stem growth."
+  - "I can solve two-part image-and-hormone choices by checking both halves."
+  - "I can avoid choosing a hormone solely because it appears in the setup."
 uncertainties:
-  - "The image-specific growth pattern cannot be independently verified from text alone, so the visual match should remain under human review."
-recommended_mastery_status: needs_human_review
+  - "The exact image geometry is not visible in the prompt text, so the visual portion is interpreted through the supplied key and calibration note."

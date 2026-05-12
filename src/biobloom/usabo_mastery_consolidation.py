@@ -54,6 +54,10 @@ def confidence_row_for_question(question_id: str, model_reviews: dict[str, dict[
         for model in MODEL_ORDER
     }
     model_scores = {model: _model_confidence(model_reviews[model]) for model in MODEL_ORDER}
+    model_score_sources = {
+        model: "explicit" if _explicit_confidence(model_reviews[model]) is not None else "fallback"
+        for model in MODEL_ORDER
+    }
     score = round(sum(model_scores.values()) / len(model_scores), 2)
     explicit_scores = {
         model: _explicit_confidence(model_reviews[model])
@@ -86,6 +90,7 @@ def confidence_row_for_question(question_id: str, model_reviews: dict[str, dict[
         "student_subset": _subset_for_score(score),
         "model_key_votes": votes,
         "model_scores": {model: round(value, 2) for model, value in model_scores.items()},
+        "model_score_sources": model_score_sources,
         "selected_answers": selected_answers,
         "confidence_reason": _confidence_reason(
             votes=votes,
@@ -120,11 +125,26 @@ def render_confidence_report(rows: list[dict[str, Any]]) -> str:
         "| `0.35-0.64` | `exam_ambiguity` | Use only to teach ambiguity, wording traps, or answer-key risk. |",
         "| `< 0.35` | `exclude_from_core` | Do not use in the main practice subset. |",
         "",
-        "## Subset Counts",
+        "## Model Score Coverage",
         "",
-        "| Subset | Count |",
-        "| --- | ---: |",
+        "| Model | Explicit confidence | Fallback scoring |",
+        "| --- | ---: | ---: |",
     ]
+    for model in MODEL_ORDER:
+        explicit_count = sum(
+            1 for row in rows if row.get("model_score_sources", {}).get(model) == "explicit"
+        )
+        lines.append(f"| {_model_label(model)} | {explicit_count} | {len(rows) - explicit_count} |")
+
+    lines.extend(
+        [
+            "",
+            "## Subset Counts",
+            "",
+            "| Subset | Count |",
+            "| --- | ---: |",
+        ]
+    )
     for subset in _SUBSET_ORDER:
         lines.append(f"| `{subset}` | {counts[subset]} |")
 

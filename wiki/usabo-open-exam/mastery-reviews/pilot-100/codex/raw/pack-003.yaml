@@ -1,197 +1,207 @@
 ---
 model_name: codex
 question_id: 2009-Q21
-student_use: calibration_only
 answer_check:
-  selected_answer: "A or B"
+  selected_answer: "A OR B"
   agrees_with_key: true
-  note: "Official key accepts both strand conventions, so this is not a clean single-answer mastery item."
-correct_answer_explanation: "RNA pairs with a DNA template by replacing thymine with uracil and using complementary bases, which gives the complementary RNA sequence if the provided DNA strand is treated as template. If the provided strand is instead treated as coding/sense, the RNA sequence matches it except U replaces T. The official key accepts both conventions."
+  note: "The OR key is appropriate because the stem does not specify whether the DNA strand is template or coding."
+key_biology_confidence: 0.78
+confidence_reason: "If the listed DNA is a template strand, the RNA is complementary with U replacing T; if it is a coding strand, the RNA matches it except U replaces T. Both keyed options map to one of those standard conventions."
+caution_note: "This item is strand-convention ambiguous unless the DNA strand is identified as template or coding."
+correct_answer_explanation: "RNA synthesis follows base-pairing rules against a template strand: A pairs with U, T pairs with A, C pairs with G, and G pairs with C. However, if the given DNA is instead the coding strand, the RNA sequence is the same as that strand except U replaces T. Because the stem does not state the strand convention, both accepted answers are biologically defensible."
 distractor_analysis:
-  A: "Correct under the template-strand interpretation: it applies RNA-DNA complementarity and uses uracil instead of thymine."
-  B: "Correct under the coding-strand interpretation: it matches the DNA coding strand except RNA uses uracil in place of thymine."
-  C: "Wrong because it keeps thymine rather than uracil, mixing DNA notation with an RNA product."
-  D: "Wrong because it repeats the DNA sequence with thymine still present, missing the RNA thymine-to-uracil change."
-  E: "Wrong because at least one listed sequence is valid depending on the strand convention."
+  A: "Correct if the given DNA strand is interpreted as the template strand; it applies complementary RNA base-pairing."
+  B: "Correct if the given DNA strand is interpreted as the coding strand; it keeps the same sequence except for using U in RNA."
+  C: "Wrong because it uses DNA-style T rather than RNA-style U, even though it resembles a complement."
+  D: "Wrong because it simply repeats the DNA sequence with T still present, not an RNA sequence."
+  E: "Wrong because at least one valid RNA sequence is present, and the official key accepts two due to ambiguity."
 hint_ladder:
-  - "Decide whether the DNA strand is being used as the template or coding strand."
-  - "For RNA made from a template, use complementary base pairing and replace T with U."
-  - "Because the prompt does not specify strand convention, both the complementary RNA and the coding-like RNA are defensible."
+  - "First decide whether the question tells you which DNA strand you are looking at."
+  - "RNA uses U instead of T, and template-strand transcription requires complementary pairing."
+  - "One option is the RNA complement of the DNA; another is the coding-strand version with U substituted for T."
 core_concepts:
-  - "RNA uses uracil instead of thymine."
-  - "A template DNA strand is complementary to the RNA transcript."
-  - "A coding DNA strand has the same sequence as RNA except T is replaced by U."
+  - "RNA-DNA base pairing"
+  - "Template strand versus coding strand convention"
+  - "Uracil replaces thymine in RNA"
 source_anchors:
   campbell:
-    - "DNA transcription and RNA base-pairing; pending exact chapter anchor"
+    - "DNA transcription and RNA base-pairing"
 misconception_tags:
-  - "Assuming every DNA sequence shown must be the template strand."
-  - "Forgetting that RNA contains uracil rather than thymine."
-reasoning_pattern: "Resolve a strand-convention ambiguity by testing both template-strand complementarity and coding-strand identity with uracil substitution."
-generalization_note: "For any transcription sequence item, first identify whether the provided DNA strand is template or coding; if it is unspecified, check whether the answer key allows both conventions."
+  - "Assuming every printed DNA sequence is automatically the template strand"
+  - "Forgetting that RNA contains uracil rather than thymine"
+reasoning_pattern: "Resolve a notation ambiguity by checking both possible DNA strand conventions and applying RNA base-pairing rules under each convention."
+generalization_note: "When a transcription question gives only a DNA sequence, check whether it specifies template or coding strand before choosing between a complementary RNA sequence and a same-as-coding sequence with U replacing T."
 similar_questions: []
 mastery_checklist:
-  - "I can convert a DNA template strand into a complementary RNA sequence."
-  - "I can explain why coding-strand RNA matches the DNA sequence except for U replacing T."
-  - "I can spot when an item is ambiguous because strand direction or strand identity is missing."
+  - "I can distinguish template and coding DNA strands."
+  - "I can transcribe RNA using A-U and C-G pairing."
+  - "I can explain why an unspecified DNA strand can create two defensible RNA answers."
 uncertainties: []
-recommended_mastery_status: calibration_only
+
 ---
 model_name: codex
 question_id: 2010-Q01
-student_use: mastery
 answer_check:
   selected_answer: "C+E"
   agrees_with_key: true
-  note: "Select-all key is internally consistent with core biomolecule properties."
-correct_answer_explanation: "Proteins and nucleic acids are both nitrogen-containing polymers, and biological polymer sequences are ultimately produced by template-directed information flow: nucleic acids are copied from nucleic acid templates, while protein amino acid order is specified by mRNA. Therefore the accurate shared properties are nitrogen content and template-based sequence specification."
+  note: "The keyed pair matches core properties shared by amino acids/proteins and nucleotides/nucleic acids."
+key_biology_confidence: 0.90
+confidence_reason: "Both amino acids and nucleotides contain nitrogen, and biological polymer sequences are commonly produced using existing informational templates: nucleic acids directly by base pairing and proteins indirectly from mRNA templates through translation."
+caution_note: ""
+correct_answer_explanation: "Amino acids and nucleotides are nitrogen-containing biomolecules. Their polymers also depend on template-directed biological information flow: nucleic acids are copied from nucleic acid templates, and polypeptide sequence is specified by an mRNA template during translation. Those shared properties select the keyed choices."
 distractor_analysis:
-  A: "Wrong because nucleic acid chains have phosphate groups in their sugar-phosphate backbone, but polypeptide chains do not have repeating phosphate groups."
-  B: "Wrong because peptide bonds join amino acids in proteins; nucleotides in nucleic acids are joined by phosphodiester bonds."
-  C: "Correct because amino acids contain nitrogen in their amino groups and nucleotides contain nitrogen in their bases."
-  D: "Wrong because trypsin is a protease that cleaves peptide bonds in proteins, not phosphodiester bonds in nucleic acids."
-  E: "Correct because nucleic acid sequences are copied from templates and protein sequences are specified from an mRNA template during translation."
+  A: "Wrong because nucleic acid backbones contain phosphate groups, but polypeptide chains do not have phosphate groups as their repeating backbone feature."
+  B: "Wrong because peptide bonds join amino acids in proteins; nucleotides are joined by phosphodiester bonds."
+  C: "Correct because amino acids contain an amino group and nucleotides contain nitrogenous bases."
+  D: "Wrong because trypsin cleaves peptide bonds after certain amino acids in proteins; it does not lyse nucleic acid chains."
+  E: "Correct in the broad central-dogma sense: nucleic acid sequences are copied from templates, and protein sequences are produced from mRNA templates during translation."
 hint_ladder:
-  - "Compare the chemical linkage and atoms in each polymer type."
-  - "Ask which properties apply to both a polypeptide and a nucleic acid, not just one."
-  - "Nitrogen is present in both monomer types, and sequence information is template-directed in both genetic copying and translation."
+  - "Compare the monomers first, then compare the bonds and polymers they form."
+  - "Ask which properties are shared by both classes rather than specific to proteins or nucleic acids."
+  - "Nitrogen is present in both monomer types, and biological sequence order is directed by preexisting informational templates."
 core_concepts:
-  - "Amino acids form polypeptides through peptide bonds."
-  - "Nucleotides form nucleic acids through phosphodiester bonds."
-  - "Both amino acids and nucleotides contain nitrogen."
-  - "Biological sequence information is template-directed."
+  - "Amino acid structure"
+  - "Nucleotide structure"
+  - "Peptide bonds versus phosphodiester bonds"
+  - "Template-directed information flow"
 source_anchors:
   campbell:
-    - "Macromolecules: proteins and nucleic acids; pending exact chapter anchor"
+    - "Macromolecules: proteins and nucleic acids"
+    - "Central dogma: transcription and translation"
 misconception_tags:
-  - "Confusing peptide bonds with phosphodiester bonds."
-  - "Assuming phosphate is a universal feature of biological polymers."
-  - "Applying a protein-digesting enzyme to nucleic acids."
-reasoning_pattern: "Use property intersection: test each statement against both polymer classes and keep only claims true for both."
-generalization_note: "For compare-and-contrast biomolecule questions, make a quick two-column checklist for monomers, bonds, atoms, enzymes, and information flow before selecting shared traits."
+  - "Confusing peptide bonds with phosphodiester bonds"
+  - "Thinking phosphate groups are a universal polymer feature"
+  - "Treating proteases as enzymes that digest all biological polymers"
+reasoning_pattern: "Use side-by-side feature comparison to eliminate properties unique to one polymer class and retain only properties shared by both."
+generalization_note: "For biomolecule comparison questions, separate monomer composition, bond type, backbone chemistry, enzyme specificity, and information flow before judging whether a statement applies to both groups."
 similar_questions: []
 mastery_checklist:
+  - "I can identify nitrogen-containing parts of amino acids and nucleotides."
   - "I can distinguish peptide bonds from phosphodiester bonds."
-  - "I can name which major biomolecules contain nitrogen."
-  - "I can explain how protein sequence is specified by an mRNA template."
+  - "I can explain how DNA, RNA, and proteins relate to biological templates."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
+
 ---
 model_name: codex
 question_id: 2011-Q08
-student_use: excluded
 answer_check:
   selected_answer: "DISREGARDED"
   agrees_with_key: true
-  note: "Official record disregards the item, and the options leave more than one non-applicable statement."
-correct_answer_explanation: "A chloroplast has chlorophyll, photosynthetic enzymes, thylakoid membranes, a double membrane envelope, and an endosymbiotic origin. It does not have mitochondrial cristae, and it is not bounded by only one membrane. Because more than one option fails to apply, the item is not a valid single-answer question."
+  note: "The official record disregards the item; biologically, more than one option can be read as not applying to chloroplasts."
+key_biology_confidence: 0.12
+confidence_reason: "The item asks for a single non-applicable chloroplast statement, but two choices contain non-chloroplast features: cristae belong to mitochondria, and a one-membrane organelle with folds into stoma is not a correct chloroplast description."
+caution_note: "Do not use this as a clean single-answer item; it was officially disregarded and has multiple problematic choices."
+correct_answer_explanation: "A valid chloroplast is double-membraned, contains chlorophyll and photosynthetic enzymes, has thylakoid membrane systems, and is explained by endosymbiosis. Cristae are mitochondrial inner-membrane folds, not chloroplast structures, and a one-membrane description is also inconsistent with chloroplast anatomy. Because more than one option fails, disregarding the item is the safest official treatment."
 distractor_analysis:
-  A: "Applies to chloroplasts because chlorophyll and photosynthetic enzymes are central to chloroplast function; choosing it would confuse the negation cue."
-  B: "Applies in substance because chloroplasts contain thylakoid membranes, often stacked as grana; choosing it would miss a defining internal membrane system."
-  C: "Does not apply because cristae are folds of the inner mitochondrial membrane, not chloroplast envelope structure."
-  D: "Does not apply because chloroplasts have a double membrane envelope, and the wording also appears to confuse stroma with stoma."
-  E: "Applies because chloroplasts are understood as descendants of endosymbiotic cyanobacteria."
+  A: "Applies to chloroplasts; chlorophyll and photosynthetic enzymes are central to chloroplast function, so choosing this would confuse the negation cue."
+  B: "Mostly applies to chloroplasts; thylakoids are internal chloroplast membranes, though stacked thylakoids are specifically grana."
+  C: "Does not apply; cristae are folds of the mitochondrial inner membrane, not the chloroplast inner membrane."
+  D: "Does not apply; chloroplasts are bounded by two envelope membranes, and stoma are plant surface pores rather than membrane folds."
+  E: "Applies to chloroplasts; chloroplasts are widely understood as descendants of endosymbiotic cyanobacteria."
 hint_ladder:
-  - "Track the negation: the item asks for what is not true of chloroplasts."
-  - "Separate chloroplast structures from mitochondrial structures."
-  - "Cristae belong to mitochondria, and a one-membrane description is also incompatible with chloroplasts, which is why the item was disregarded."
+  - "Watch the word asking for what does not apply."
+  - "Separate chloroplast features from mitochondrial and leaf-surface terminology."
+  - "Cristae point to mitochondria, while a one-membrane description also conflicts with chloroplast structure."
 core_concepts:
-  - "Chloroplasts contain thylakoid membranes and chlorophyll."
-  - "Chloroplasts have a double membrane envelope."
-  - "Cristae are mitochondrial, not chloroplast, structures."
-  - "Chloroplasts have an endosymbiotic origin."
+  - "Chloroplast envelope membranes"
+  - "Thylakoids and grana"
+  - "Cristae as mitochondrial structures"
+  - "Endosymbiotic origin of chloroplasts"
 source_anchors:
   campbell:
-    - "Chloroplast structure and endosymbiosis; pending exact chapter anchor"
+    - "Chloroplast structure and endosymbiosis"
 misconception_tags:
-  - "Mixing up chloroplast thylakoids with mitochondrial cristae."
-  - "Confusing stroma with stoma."
-  - "Ignoring a NOT-style prompt."
-reasoning_pattern: "Apply negation-aware elimination while checking each organelle feature against chloroplast versus mitochondrial anatomy."
-generalization_note: "For organelle structure questions, identify the organelle-specific membrane system first, then check whether any answer choice imports a structure from another organelle."
+  - "Confusing chloroplast thylakoids with mitochondrial cristae"
+  - "Confusing stoma with stroma"
+  - "Missing negation in a single-answer item"
+reasoning_pattern: "Apply negation carefully, then test each option against organelle-specific structures to detect that the item has more than one invalid single-answer target."
+generalization_note: "For organelle-structure EXCEPT questions, classify each term by organelle first; if multiple choices are false, treat the item as ambiguous rather than forcing a single answer."
 similar_questions: []
 mastery_checklist:
-  - "I can identify thylakoids, grana, and stroma as chloroplast terms."
+  - "I can identify thylakoids as chloroplast membranes."
   - "I can identify cristae as mitochondrial structures."
-  - "I can explain why this official item is excluded rather than used for mastery."
+  - "I can distinguish stoma from chloroplast stroma."
+  - "I can recognize when a negation item has more than one defensible answer."
 uncertainties: []
-recommended_mastery_status: excluded
+
 ---
 model_name: codex
 question_id: 2013-Q33
-student_use: calibration_only
 answer_check:
   selected_answer: "C"
   agrees_with_key: uncertain
-  note: "Biology strongly supports classical conditioning, but the local official answer key is missing."
-correct_answer_explanation: "Classical conditioning occurs when an initially neutral cue becomes associated with a biologically meaningful stimulus and then elicits a response. Here, a sound associated with food predicts feeding, so the learned response to that cue is best classified as classical conditioning."
+  note: "The local official key is missing, but the biology strongly supports classical conditioning."
+key_biology_confidence: 0.60
+confidence_reason: "The described behavior is an association between a neutral sound cue and food, which is the standard pattern for classical conditioning; confidence is limited because no official key is available in the record."
+caution_note: "The biology is clear, but the local answer key is missing, so treat this as provisional."
+correct_answer_explanation: "Classical conditioning occurs when an initially neutral stimulus becomes associated with a biologically meaningful stimulus and then triggers a response. Here, the sound associated with food predicts feeding, so the learned response to that cue is classical conditioning."
 distractor_analysis:
-  A: "Wrong because habituation is decreased response after repeated harmless stimulation, not a learned association between a cue and food."
-  B: "Wrong because imprinting is a sensitive-period attachment or recognition process, not a daily food-cue association."
+  A: "Wrong because habituation is decreased response after repeated harmless stimulation, not learning that a cue predicts food."
+  B: "Wrong because imprinting is a sensitive-period attachment or recognition process, not daily cue-food association."
   C: "Correct because the animal responds to a cue that has become associated with food."
-  D: "Wrong because operant learning depends on consequences of the animal's own behavior; the key feature here is cue association, not reinforcement of a voluntary action."
-  E: "Wrong because maturation is developmentally programmed change, not learning from repeated experience."
+  D: "Wrong because operant learning depends on behavior being shaped by reward or punishment; the key feature here is cue association."
+  E: "Wrong because maturation is development-driven behavioral change, not learned association."
 hint_ladder:
   - "Ask whether the behavior is innate development, reduced response, or learned association."
-  - "Classical conditioning links a cue with another stimulus that already matters to the animal."
-  - "The sound predicts food, and the animal's response follows that learned prediction rather than a rewarded action."
+  - "Identify the cue and what biologically meaningful event it predicts."
+  - "A neutral sound has become linked to food and now triggers the feeding response."
 core_concepts:
-  - "Classical conditioning involves associative learning between stimuli."
-  - "Operant conditioning involves consequences of behavior."
-  - "Habituation is reduced response to repeated stimulus."
+  - "Classical conditioning"
+  - "Associative learning"
+  - "Distinguishing classical conditioning from operant learning"
 source_anchors:
   campbell:
-    - "Animal behavior and learning; pending exact chapter anchor"
+    - "Animal behavior: learning and conditioning"
 misconception_tags:
-  - "Confusing classical conditioning with operant conditioning."
-  - "Treating any learned behavior as imprinting."
-  - "Mistaking a cue-response association for maturation."
-reasoning_pattern: "Classify the learning type by identifying whether the causal link is stimulus-stimulus association, behavior-consequence reinforcement, reduced response, or development."
-generalization_note: "When a scenario involves an animal responding to a cue that predicts food, danger, or another meaningful stimulus, test classical conditioning before considering operant learning."
+  - "Confusing classical conditioning with operant learning"
+  - "Treating any repeated behavior as habituation"
+  - "Confusing learned behavior with maturation"
+reasoning_pattern: "Classify the learning type by identifying whether a stimulus predicts an outcome or whether a behavior is modified by consequences."
+generalization_note: "When a behavior question includes a cue that predicts food, danger, or another biologically meaningful event, consider classical conditioning; when rewards or punishments shape the animal's own action, consider operant learning."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish classical conditioning from operant conditioning."
-  - "I can explain why a predictive cue can trigger a learned response."
-  - "I can avoid using this item as final mastery evidence until the official key is recovered."
+  - "I can define classical conditioning in terms of cue association."
+  - "I can distinguish classical conditioning from operant learning."
+  - "I can explain why habituation and maturation do not fit cue-food learning."
 uncertainties:
-  - "Official local answer key is missing, so agreement with key cannot be verified from the record."
-recommended_mastery_status: needs_human_review
+  - "The official answer key is absent from the local record."
+
 ---
 model_name: codex
 question_id: 2014-Q14
-student_use: mastery
 answer_check:
   selected_answer: "A+B"
   agrees_with_key: true
-  note: "Key matches standard ABC floral organ identity predictions for loss of C function."
-correct_answer_explanation: "In the ABC model, A function specifies sepals, A+B specifies petals, B+C specifies stamens, and C specifies carpels; A and C functions also repress each other. Loss of C leaves the first two whorls normal but disrupts stamen and carpel identity, so the calyx and corolla remain normal while the androecium and gynoecium do not."
+  note: "The keyed true statements match the ABC model prediction for loss of C-function."
+key_biology_confidence: 0.88
+confidence_reason: "In the ABC floral identity model, A alone specifies sepals, A+B specifies petals, B+C specifies stamens, and C alone specifies carpels; removing C leaves the first two whorls normal but disrupts stamens and carpels."
+caution_note: ""
+correct_answer_explanation: "The ABC model assigns floral organ identity by combinations of gene activity: A-function specifies sepals, A plus B specifies petals, B plus C specifies stamens, and C-function specifies carpels while also opposing A-function in inner whorls. With C genes knocked out, sepal and petal identities can remain normal in the outer whorls, but normal stamens and carpels are not produced. Therefore only the calyx and corolla statements should be marked true."
 distractor_analysis:
-  A: "Correct because the calyx consists of sepals, specified by A function, which is not knocked out."
-  B: "Correct because the corolla consists of petals, specified by A+B function, and C loss does not remove A or B from the petal whorl."
-  C: "Wrong because the gynoecium contains carpels, whose identity requires C function."
-  D: "Wrong because the androecium contains stamens, whose identity requires B+C function; without C, normal stamen identity is lost."
+  A: "Correct because the calyx consists of sepals, which are specified by A-function in the outer whorl and do not require C-function."
+  B: "Correct because the corolla consists of petals, specified by A+B function, so loss of C-function does not remove normal petal identity in the second whorl."
+  C: "Wrong because the gynoecium consists of carpels, which require C-function; a C loss mutant will not have a normal gynoecium."
+  D: "Wrong because the androecium consists of stamens, which require B+C function; without C-function, normal stamens are not specified."
 hint_ladder:
-  - "Recall which ABC gene combinations specify each floral whorl."
-  - "A loss of C mainly affects the organ identities that require C function."
-  - "Sepals and petals do not require C, but stamens and carpels do."
+  - "Map each floral organ to its ABC gene combination before judging the mutant."
+  - "C-function is needed for the inner reproductive organs."
+  - "Outer sepals and petals remain normal, while stamens and carpels lose their normal identity."
 core_concepts:
-  - "ABC model of floral organ identity."
-  - "A function specifies sepals; A+B specifies petals."
-  - "B+C specifies stamens; C specifies carpels."
-  - "C-function loss disrupts reproductive floral organs."
+  - "ABC model of flower development"
+  - "Floral whorl identity"
+  - "Loss-of-function mutant prediction"
 source_anchors:
   campbell:
-    - "Flower development and ABC model; pending exact chapter anchor"
+    - "Plant development: ABC model of floral organ identity"
 misconception_tags:
-  - "Assuming a C-gene knockout disrupts all floral whorls equally."
-  - "Forgetting that stamens require both B and C function."
-  - "Confusing calyx/corolla with reproductive whorls."
-reasoning_pattern: "Predict a mutant phenotype by mapping each floral organ to its required ABC gene combination and eliminating only organs whose required function is missing."
-generalization_note: "For ABC flower mutants, write the four whorls in order and annotate their required gene functions; then remove the knocked-out function and predict which organ identities can still form normally."
+  - "Thinking each floral organ depends on only one gene class"
+  - "Forgetting that stamens require both B and C activity"
+  - "Confusing gynoecium and androecium identities"
+reasoning_pattern: "Trace the effect of a gene-function knockout through the ABC whorl-identity map and mark only organs whose required gene combination remains intact."
+generalization_note: "For floral mutant questions, write the wild-type whorl map first, remove the missing gene function, and then compare predicted organ identities with the normal calyx, corolla, androecium, and gynoecium."
 similar_questions: []
 mastery_checklist:
-  - "I can match calyx, corolla, androecium, and gynoecium to sepals, petals, stamens, and carpels."
-  - "I can state the ABC gene combinations for all four floral whorls."
-  - "I can predict which whorls are normal after a single ABC function is lost."
+  - "I can map A, A+B, B+C, and C functions to sepals, petals, stamens, and carpels."
+  - "I can predict which floral organs remain normal after a C-function loss."
+  - "I can distinguish calyx, corolla, androecium, and gynoecium."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

@@ -1,186 +1,192 @@
 ---
 model_name: claude
 question_id: 2003-Q05
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Chargaff arithmetic confirms 64%."
-correct_answer_explanation: "Chargaff: A=T and G=C in double-stranded DNA. A=18% → T=18%, so A+T=36%. Remaining bases are G+C = 100% - 36% = 64%."
+  note: "Chargaff arithmetic gives unambiguous 64% G+C."
+key_biology_confidence: 0.98
+confidence_reason: "Direct application of Chargaff's rule with clean integer arithmetic; no ambiguity in stem or options."
+caution_note: ""
+correct_answer_explanation: "Chargaff's rule for double-stranded DNA: A = T and G = C. If A = 18%, then T = 18%, so A + T = 36% and G + C = 100% - 36% = 64%."
 distractor_analysis:
-  A: "18% repeats the given adenine value; ignores Chargaff pairing entirely."
-  B: "32% would be 2×16, a miscalculation likely from halving 64% or doubling 16%; no consistent derivation."
-  C: "36% is A+T, not G+C. Trap for students who stop after doubling adenine."
-  D: "Correct. 100% − 2(18%) = 64% for G+C."
+  A: "18% is just the adenine fraction repeated; ignores that G+C is the complementary share."
+  B: "32% would arise from doubling adenine (mistaking A+T for 2A) and then subtracting from 100, an arithmetic slip."
+  C: "36% is the A+T total; confuses A+T with G+C by skipping the final 100% - (A+T) step."
+  D: "Correct: 100% - 2(18%) = 64%."
 hint_ladder:
-  - "Recall Chargaff's base-pairing rules in double-stranded DNA."
-  - "If you know %A, you immediately know %T. What do A and T together leave for G and C?"
-  - "Compute 100% − 2 × 18% to get the combined G+C share."
+  - "Recall what relationship holds between A and T in double-stranded DNA."
+  - "If A = T, you immediately know A + T; what does that leave for G + C?"
+  - "Compute 100% minus twice the adenine percentage."
 core_concepts:
-  - "Chargaff's rules: A=T, G=C in dsDNA"
+  - "Chargaff's base-pairing rule (A = T, G = C) in double-stranded DNA"
   - "Base composition sums to 100%"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating %A as %A+T or confusing A+T with G+C"
-  - "Forgetting that A and T are equal in dsDNA"
-reasoning_pattern: "One-step Chargaff arithmetic: convert one base percentage into complement and remainder."
-generalization_note: "When given one base percentage in dsDNA, double it for A+T (or G+C), then subtract from 100 for the complementary pair."
+  - "Treating A% as already equal to A+T%"
+  - "Forgetting that G = C as well as A = T"
+reasoning_pattern: "Apply Chargaff's pairing equalities (A = T, G = C) to convert one base percentage into the complementary G+C fraction via 100% - 2A."
+generalization_note: "Whenever a dsDNA stem gives one base percentage and asks for any other base or sum, set A = T and G = C, then solve the linear equation A + T + G + C = 100%. The same template works whether you are given A, T, G, or C."
 similar_questions: []
 mastery_checklist:
-  - "Can state Chargaff's rules without prompt."
-  - "Can convert any single base % into the other three in dsDNA."
-  - "Recognizes that A+T need not equal G+C across species."
+  - "Can state Chargaff's rule from memory."
+  - "Can convert any one base % into the other three for dsDNA."
+  - "Recognizes the rule does not apply to single-stranded DNA or RNA."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2004-Q17
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Pleistocene origin of anatomically modern Homo sapiens (~300 kya)."
-correct_answer_explanation: "Homo sapiens fossils (e.g., Jebel Irhoud, Omo) date to the Pleistocene epoch (2.58 Mya – 11.7 kya). Pleistocene is when the genus Homo diversified and H. sapiens emerged."
+  note: "Pleistocene is the standard epoch for early Homo sapiens emergence."
+key_biology_confidence: 0.9
+confidence_reason: "Anatomically modern Homo sapiens fossils (~300 kya, Jebel Irhoud) fall within the Pleistocene (2.58 Mya - 11.7 kya); textbook-standard answer."
+caution_note: ""
+correct_answer_explanation: "Homo sapiens fossils first appear roughly 300,000 years ago. That date sits well inside the Pleistocene epoch (≈2.58 million to 11,700 years ago), so Pleistocene is the correct epoch of first appearance."
 distractor_analysis:
-  A: "Miocene (23–5.3 Mya) is the age of early apes and hominoid divergence, well before Homo."
-  B: "Paleocene (66–56 Mya) is just after non-avian dinosaur extinction; only early placental mammals."
-  C: "Correct. Pleistocene matches H. sapiens emergence."
-  D: "Pliocene (5.3–2.58 Mya) hosts australopithecines and earliest Homo, not H. sapiens."
-  E: "Eocene (56–34 Mya) is the age of early primates, not hominins."
+  A: "Miocene (≈23-5.3 Mya) predates the Homo genus; only early apes and hominoids such as Proconsul appear here."
+  B: "Paleocene (≈66-56 Mya) is the post-K-Pg mammalian radiation, long before any hominins."
+  C: "Correct: Pleistocene encompasses the emergence and spread of Homo sapiens."
+  D: "Pliocene (≈5.3-2.58 Mya) contains Australopithecus and early Homo (e.g., H. habilis), but not H. sapiens."
+  E: "Eocene (≈56-34 Mya) contains early primates such as adapids and omomyids, well before hominins."
 hint_ladder:
-  - "Place the epochs on a timeline from oldest to youngest."
-  - "Which epoch covers the last ~2.5 million years and includes the Ice Ages?"
-  - "Anatomically modern H. sapiens is dated to a few hundred thousand years ago — pick the matching Cenozoic epoch."
+  - "Modern humans are geologically very recent - think Quaternary, not Tertiary."
+  - "The relevant epoch is the long Ice Age epoch that ends about 11,700 years ago."
+  - "Choose the epoch that immediately precedes the Holocene."
 core_concepts:
-  - "Cenozoic epoch ordering"
-  - "Hominin fossil timeline"
+  - "Geologic epoch sequence within the Cenozoic"
+  - "Timing of hominin evolution relative to that sequence"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing Pliocene (australopiths/early Homo) with Pleistocene (H. sapiens)"
-  - "Treating Miocene apes as ancestral to H. sapiens directly"
-reasoning_pattern: "Anchor a taxon to an epoch by matching its fossil age to the epoch's date range."
-generalization_note: "For hominin-epoch questions, line up Miocene→Pliocene→Pleistocene→Holocene with apes→australopiths→Homo sapiens→modern."
+  - "Confusing Pleistocene with Pliocene (early Homo vs. H. sapiens)"
+  - "Placing all hominin events in the Holocene"
+reasoning_pattern: "Map a taxon's known first-appearance date onto the geologic time scale by selecting the epoch whose bounds enclose that date."
+generalization_note: "For any 'first appeared in which epoch' question, recall the taxon's approximate age in millions of years, then pick the epoch whose interval contains that age. Watch for the Pliocene/Pleistocene boundary at 2.58 Mya, which separates Australopithecus-era hominins from Homo sapiens."
 similar_questions: []
 mastery_checklist:
-  - "Can order Cenozoic epochs and their absolute ages."
-  - "Can pair major hominin grades with their epochs."
+  - "Can order Cenozoic epochs from Paleocene to Holocene."
+  - "Knows H. sapiens first-appearance is ~300 kya, inside the Pleistocene."
+  - "Distinguishes Pliocene (early Homo, Australopithecus) from Pleistocene (H. sapiens)."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2004-Q36
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Limnetic zone is the open, sunlit surface water where phytoplankton concentrate."
-correct_answer_explanation: "Phytoplankton are photosynthetic, so they require light. The limnetic zone is the open-water region above the compensation depth in a lake — well-lit and where free-floating phytoplankton populations are largest."
+  note: "Limnetic zone is the standard answer for open-water phytoplankton."
+key_biology_confidence: 0.95
+confidence_reason: "Lake zonation definitions are unambiguous: phytoplankton inhabit the well-lit open-water (limnetic) zone."
+caution_note: ""
+correct_answer_explanation: "Phytoplankton are photosynthetic and require light. In a lake, the limnetic zone is the open, well-lit pelagic layer above the compensation depth where photosynthesis exceeds respiration, so phytoplankton concentrate there."
 distractor_analysis:
-  A: "Aphotic zone lacks light, so photosynthesis cannot sustain phytoplankton there."
-  B: "Benthic zone is the lake bottom; sediment-associated, often low-light."
-  C: "Correct. Open, sunlit limnetic water supports phytoplankton."
-  D: "Oligotrophic describes nutrient status of a whole lake, not a zone within it."
-  E: "Profundal zone is deep, below the photic zone — too dark for phytoplankton."
+  A: "Aphotic zone lacks sufficient light for net photosynthesis, so phytoplankton cannot persist there."
+  B: "Benthic zone is the bottom substrate; it supports detritivores and benthic algae attached to substrate, not free-floating phytoplankton blooms."
+  C: "Correct: limnetic = open, light-rich water column, the phytoplankton habitat."
+  D: "Oligotrophic describes a nutrient-poor lake type, not a zone within a lake; phytoplankton biomass is actually low in oligotrophic systems."
+  E: "Profundal zone is the deep, dark layer below the limnetic; too little light for phytoplankton."
 hint_ladder:
-  - "Phytoplankton are photosynthetic. What do they need most?"
-  - "Which zone in a lake is open water and well-lit?"
-  - "Distinguish lake zones (limnetic/profundal/benthic) from lake trophic states (oligotrophic/eutrophic)."
+  - "Phytoplankton need light - eliminate any zone that is dark."
+  - "The question asks about a zone within one lake, not a lake type, so eliminate trophic-status descriptors."
+  - "Pick the open-water, well-lit pelagic layer."
 core_concepts:
-  - "Lake zonation: littoral, limnetic, profundal, benthic"
-  - "Photic vs. aphotic depth"
-  - "Trophic state vs. spatial zone"
+  - "Lake zonation: littoral, limnetic, profundal, benthic, photic/aphotic"
+  - "Light limitation of photosynthesis in aquatic systems"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Treating 'oligotrophic' as a spatial zone"
-  - "Confusing benthic with photic"
-reasoning_pattern: "Match an organism's resource requirement (light) to the abiotic zone that supplies it."
-generalization_note: "For 'where does organism X live in habitat Y' questions, identify the limiting resource and pick the zone that maximizes it."
+  - "Confusing lake-zone vocabulary (limnetic) with trophic-status vocabulary (oligotrophic/eutrophic)"
+  - "Placing free-floating plankton in the benthic zone"
+reasoning_pattern: "Match an organism's resource requirement (light for photosynthesis) to the lake zone whose physical definition supplies that resource, while filtering out terms that describe lake type rather than zone."
+generalization_note: "For lake- or ocean-zone questions, first classify each option as a zone vs. a trophic descriptor, then pick the zone whose light, nutrient, or substrate profile matches the organism's needs. Photoautotrophs always belong in the photic/limnetic/euphotic zone."
 similar_questions: []
 mastery_checklist:
-  - "Can label the four lake zones and their light/nutrient regimes."
-  - "Knows oligotrophic vs. eutrophic describe whole-lake nutrient load, not zones."
+  - "Can label littoral, limnetic, profundal, benthic, and aphotic zones on a lake cross-section."
+  - "Distinguishes oligotrophic/eutrophic (lake type) from zone names."
+  - "Predicts where photosynthesizers must live based on light penetration."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2004-Q43
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Monocots and many herbaceous plants lack secondary growth."
-correct_answer_explanation: "Secondary growth (vascular and cork cambia producing wood/bark) is restricted: most monocots and many herbaceous dicots lack it entirely. So 'some plants lack secondary growth' is true."
+  note: "Monocots and many herbaceous dicots lack secondary growth; statement E is the only true one."
+key_biology_confidence: 0.95
+confidence_reason: "Secondary growth from vascular and cork cambium is absent in most monocots and many herbaceous plants - a standard textbook fact; other four statements are demonstrably false."
+caution_note: ""
+correct_answer_explanation: "Secondary growth is produced by the vascular cambium and cork cambium, which are largely absent in monocots and many herbaceous dicots. So plants without secondary growth do exist (e.g., grasses, lilies), making 'Some plants lack secondary growth' correct."
 distractor_analysis:
-  A: "False. Both primary and secondary growth originate from meristems (apical for primary, lateral cambia for secondary)."
-  B: "False. Roots also undergo secondary growth in woody plants."
-  C: "False. Reproductive structures (flowers, cones) arise from primary growth at apical/floral meristems."
-  D: "False. Monocots generally lack secondary growth; many dicots have both primary and secondary growth."
-  E: "Correct. Monocots and herbaceous taxa lack secondary growth."
+  A: "False: both primary growth (apical meristems) and secondary growth (lateral meristems: vascular and cork cambium) are localized in meristems, not just primary."
+  B: "False: roots of woody plants also undergo secondary growth via vascular cambium and produce wood and bark."
+  C: "False: reproductive structures (flowers) arise from primary growth at floral meristems, not from secondary growth."
+  D: "False: monocots versus dicots is not a simple growth dichotomy. Many dicots have primary growth only (herbaceous dicots), and a few monocots show anomalous secondary thickening (e.g., palms via primary thickening meristem)."
+  E: "Correct: most monocots and many herbaceous dicots have only primary growth."
 hint_ladder:
-  - "Recall what tissues produce primary vs. secondary growth."
-  - "Are monocots (e.g., grasses, palms) woody in the dicot sense?"
-  - "Eliminate any 'only' statement that overgeneralizes plant growth."
+  - "Decide which lateral meristems produce secondary growth and where they occur."
+  - "Test each statement by finding a single counterexample that would falsify it."
+  - "Recall that grasses, lilies, and most herbaceous plants never produce wood."
 core_concepts:
-  - "Apical vs. lateral meristems"
-  - "Primary vs. secondary growth"
-  - "Monocot vs. dicot growth patterns"
+  - "Primary vs. secondary growth in plants"
+  - "Roles of apical, vascular, and cork cambium meristems"
+  - "Distribution of secondary growth across monocots and dicots"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Believing all plants make wood"
-  - "Thinking monocots have secondary growth like dicots"
-  - "Assuming flowers come from secondary growth"
-reasoning_pattern: "Negation/overgeneralization screening: reject every distractor that claims 'only' or universal scope, accept the one with permissive 'some'."
-generalization_note: "On 'which statement is acceptable' items, eliminate options with absolute quantifiers (only/all) and prefer statements that survive a single counterexample."
+  - "Believing monocot/dicot maps cleanly onto primary/secondary growth"
+  - "Thinking only stems undergo secondary growth"
+  - "Confusing floral development with secondary growth"
+reasoning_pattern: "Eliminate-by-counterexample: test each universal claim ('only', 'all', 'no') against a known exception, leaving the existence statement as the only survivor."
+generalization_note: "When four options use absolute qualifiers ('only', 'all') and one is an existence claim ('some'), the existence claim is often correct because a single counterexample defeats each absolute. Apply this whenever botany or physiology stems load up universal statements."
 similar_questions: []
 mastery_checklist:
-  - "Can name groups lacking secondary growth (most monocots, herbaceous dicots)."
-  - "Knows where primary vs. secondary growth originates."
-  - "Recognizes 'only/all' as a red flag in biology answer choices."
+  - "Can name the meristems that produce primary vs. secondary growth."
+  - "Can list plant groups that lack secondary growth (most monocots, herbaceous dicots)."
+  - "Recognizes that flowers develop from primary, not secondary, growth."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2005-Q01
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Golden rice was engineered to biosynthesize β-carotene (provitamin A) in the endosperm."
-correct_answer_explanation: "Golden rice carries transgenes (phytoene synthase + carotene desaturase) that direct β-carotene synthesis in the rice endosperm. Aim: reduce vitamin A deficiency, which causes childhood blindness and mortality in regions where rice is the staple."
+  note: "Golden rice was engineered to express β-carotene biosynthesis genes for vitamin A precursor production."
+key_biology_confidence: 0.97
+confidence_reason: "Golden rice's defining engineered trait is β-carotene accumulation in the endosperm to address vitamin A deficiency; well-documented and unambiguous."
+caution_note: ""
+correct_answer_explanation: "Golden rice carries transgenes (psy from daffodil/maize plus crtI from Erwinia in the original line) that reconstitute β-carotene biosynthesis in the rice endosperm. β-carotene is a provitamin A precursor, so the rice addresses vitamin A deficiency in regions where rice is the staple, which is the public-health rationale."
 distractor_analysis:
-  A: "Cultural color preference was not the engineering goal; nutrition was."
-  B: "Cost/yield was not the engineering target; in fact golden rice required licensing/regulatory effort."
-  C: "Herbicide resistance describes traits like Roundup Ready, not golden rice."
-  D: "Correct. β-carotene/provitamin A content is the defining trait."
-  E: "Biodegradable plastics (e.g., PHB in transgenic plants) is a separate engineering line, not golden rice."
+  A: "Consumer preference for yellow grain was not the engineering goal; the color is a side effect of carotenoid accumulation, not the rationale."
+  B: "Cost of cultivation is not the design target; golden rice's economic case rests on nutrition, not yield or input costs."
+  C: "Herbicide resistance describes other GM crops (e.g., Roundup Ready), not golden rice."
+  D: "Correct: β-carotene supplementation is the engineered nutritional purpose."
+  E: "Bioplastic production (e.g., PHB in transgenic plants) is a separate biotechnology project, unrelated to golden rice."
 hint_ladder:
-  - "Why is the rice called 'golden'? What pigment gives that color?"
-  - "What nutritional deficiency is endemic in rice-staple regions of South/Southeast Asia?"
-  - "Match the pigment β-carotene to its vitamin precursor role."
+  - "Ask what nutritional deficiency is common in rice-dependent populations."
+  - "Identify the pigment whose name matches the rice's color and is a vitamin A precursor."
+  - "Match the public-health goal to the engineered metabolic pathway."
 core_concepts:
-  - "β-carotene as vitamin A precursor"
-  - "Transgenic crops for nutritional fortification"
-  - "Vitamin A deficiency public-health context"
+  - "Transgenic crops and metabolic pathway engineering"
+  - "β-carotene as a provitamin A precursor"
+  - "Vitamin A deficiency as a public-health problem"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing golden rice with herbicide-resistant or Bt crops"
-  - "Thinking transgenic = pesticide/yield trait by default"
-reasoning_pattern: "Map an engineered organism to the trait it was designed to express, by recognizing its phenotypic marker."
-generalization_note: "When a transgenic crop is named, identify the trait directly from its public-health or agronomic motivation, not generic GM associations."
+  - "Confusing golden rice with herbicide-tolerant or pest-resistant GM crops"
+  - "Assuming the engineered trait is yield or cost rather than nutrition"
+reasoning_pattern: "Match an engineered organism's named trait to the specific metabolic or biochemical pathway introduced, then connect that pathway to the targeted human health outcome."
+generalization_note: "For 'why was crop X engineered' questions, recall the specific transgene/pathway (Bt toxin → insect resistance, EPSPS variant → glyphosate tolerance, psy+crtI → β-carotene). Map pathway directly to the practical benefit; ignore options that describe unrelated GM strategies."
 similar_questions: []
 mastery_checklist:
-  - "Can name β-carotene as the golden rice product."
-  - "Knows vitamin A deficiency motivated the project."
-  - "Distinguishes nutritional-fortification GMOs from herbicide/pest GMOs."
+  - "Can name the β-carotene biosynthesis transgenes used in golden rice."
+  - "Explains why β-carotene addresses vitamin A deficiency."
+  - "Distinguishes golden rice's purpose from Bt, herbicide-tolerant, and bioplastic GM crops."
 uncertainties: []
-recommended_mastery_status: student_ready

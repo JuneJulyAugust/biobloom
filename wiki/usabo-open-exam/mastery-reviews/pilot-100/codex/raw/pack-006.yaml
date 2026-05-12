@@ -1,198 +1,210 @@
 ---
 model_name: codex
 question_id: 2021-Q05
-student_use: calibration_only
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Agrees with the key, but the D/E option break appears malformed and should be checked against the source record."
-correct_answer_explanation: "Reporter readout requires transcription, translation, protein folding/chromophore maturation, and enough cellular energy/metabolic function to make GFP. A toxin that impairs metabolism could therefore suppress GFP production or fluorescence even when the toxin is present, producing a false negative; that makes the keyed design consideration biologically valid."
+  note: "Agrees with the key if D is read as the GFP-energy false-negative statement; the printed option split appears imperfect."
+key_biology_confidence: 0.76
+confidence_reason: "GFP production and fluorescence require living, metabolically active cells with transcription, translation, folding, and chromophore maturation, so metabolic toxins can plausibly cause false negatives. Confidence is reduced because the option formatting appears to merge or split D/E in a way that could make the keyed option include an incorrect transformation claim."
+caution_note: "Read D as the false-negative energy-state concern; the printed D/E split is likely a formatting issue."
+correct_answer_explanation: "A reporter circuit can fail if the reporter requires the same cellular processes that the toxin disrupts. GFP signal depends on gene expression, protein folding, and chromophore maturation in viable cells, so a toxin that damages metabolism could prevent fluorescence even when the toxin is present, producing a false negative."
 distractor_analysis:
-  A: "Wrong because a repressible promoter with toxin-bound corepressors would tend to reduce expression in the toxin's presence, the opposite of the desired high-signal response."
-  B: "Wrong because a constitutive promoter would make GFP high regardless of toxin exposure, so it would not report toxin-dependent state."
-  C: "Wrong because GFP and many other eukaryotic proteins can be expressed in bacteria if the coding sequence is usable; rough ER is not required for cytosolic GFP expression."
-  D: "Correct because metabolic inhibition can reduce the cell's ability to synthesize or mature the reporter, creating false negatives even if the regulatory logic is aimed in the right direction."
-  E: "Wrong as written because E. coli can be transformed experimentally with plasmids or engineered DNA; Gram-negative status does not by itself prevent introduction or expression of a genetic circuit."
+  A: "Wrong because a repressible promoter activated by toxin-bound corepressors would tend to lower GFP expression in the presence of toxin, reversing the desired output."
+  B: "Wrong because constitutive GFP would be high regardless of toxin presence, so it would not function as a toxin-responsive detector."
+  C: "Wrong because many eukaryotic proteins, including GFP, can be expressed in bacteria; GFP does not require rough ER processing to fluoresce."
+  D: "Correct if interpreted as the metabolic false-negative concern: reporter expression and fluorescence depend on cellular energy and viability."
+  E: "Wrong because engineered E. coli can be transformed or maintained with plasmids under laboratory conditions; poor natural uptake from the environment does not prevent construction or expression of a genetic circuit."
 hint_ladder:
-  - "Ask whether the reporter reports only the regulatory input, or also depends on the health of the cell."
-  - "A fluorescent protein signal requires gene expression and protein maturation after toxin exposure."
-  - "A toxin that damages metabolism can hide its own presence by preventing the cell from making the fluorescent readout."
+  - "Ask whether the reporter output itself depends on the cell remaining healthy."
+  - "A toxin sensor can fail if the toxin blocks the machinery needed to produce the signal."
+  - "The valid concern is that the toxin might prevent GFP synthesis or maturation, so toxin presence would not necessarily produce fluorescence."
 core_concepts:
-  - "Reporter gene circuits depend on both promoter regulation and cellular capacity for expression."
-  - "Constitutive expression cannot serve as a condition-specific biosensor output."
-  - "Bacterial transformation and plasmid expression allow foreign genes to be expressed in E. coli."
+  - "Reporter gene expression"
+  - "Synthetic genetic circuit design"
+  - "False negatives in biosensors"
+  - "Bacterial transformation and plasmid expression"
 source_anchors:
   campbell:
-    - "Gene expression and biotechnology/recombinant DNA; prokaryotic gene regulation"
+    - "Gene expression and biotechnology/recombinant DNA methods"
 misconception_tags:
-  - "Assuming reporter output is independent of cell physiology"
-  - "Confusing constitutive expression with stimulus-responsive detection"
-  - "Assuming eukaryotic proteins categorically cannot be expressed in bacteria"
-reasoning_pattern: "Evaluate each circuit design by tracing whether toxin presence would causally increase, decrease, or obscure the reporter signal."
-generalization_note: "For biosensor design questions, separate the sensing logic from the reporter's physical requirements: a correct regulatory circuit can still fail if the input disrupts transcription, translation, folding, energy supply, or cell survival."
+  - "Assuming a reporter signal is independent of cellular metabolism"
+  - "Thinking eukaryotic proteins cannot be expressed in bacteria"
+  - "Confusing constitutive expression with regulated detection"
+reasoning_pattern: "Evaluate each circuit design by tracing whether toxin presence would causally increase, decrease, or obscure GFP fluorescence."
+generalization_note: "For biosensor questions, separate the sensing logic from reporter viability: a correct design must make signal depend on the target, and the signal must still be produced under the target condition."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why a reporter gene needs both correct regulation and a viable expression system."
   - "I can distinguish inducible, repressible, and constitutive promoter logic."
-  - "I can identify false negatives caused by the assay system rather than by absence of the target."
+  - "I can explain why reporter output can give false negatives when cell metabolism is impaired."
+  - "I can identify why GFP expression in E. coli is biologically feasible."
 uncertainties:
-  - "The D/E option formatting appears corrupted in the prompt, so the exact official choice boundaries need verification."
-recommended_mastery_status: needs_human_review
+  - "The D/E answer formatting appears corrupted, so the keyed answer is only clean if D is read as the false-negative statement alone."
 ---
 model_name: codex
 question_id: 2016-Q37
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is consistent with standard effective-population-size and selection reasoning."
-correct_answer_explanation: "With equal numbers of males and females, autosomes are present as four copies per mating pair, while the X chromosome is present as three copies, so the X has a smaller effective population size and lower neutral diversity. Purifying selection can also remove deleterious variants and linked neutral variation, reducing diversity; together these support statements II and IV."
+  note: "The key is biologically consistent with X-chromosome effective population size and diversity effects of purifying selection."
+key_biology_confidence: 0.92
+confidence_reason: "With equal sex ratios, autosomes have four copies per male-female pair while the X has three, so neutral diversity is expected to be lower on the X. Purifying selection also removes deleterious alleles and linked variation, lowering diversity; balancing selection would do the opposite."
+caution_note: ""
+correct_answer_explanation: "Nucleotide diversity is roughly proportional to effective population size under neutral expectations, and the X chromosome has fewer population copies than autosomes when males are XY. Purifying selection can also reduce diversity by removing deleterious variants and nearby linked variation. Therefore the explanations that lower X diversity are lower X effective population size and purifying selection."
 distractor_analysis:
-  A: "Wrong because balancing selection usually maintains multiple alleles and increases or preserves diversity, so statement I should not be included."
-  B: "Wrong because it combines the incorrect balancing-selection claim with the reversed effective-size claim."
-  C: "Correct because the X chromosome has lower effective population size than autosomes under equal sex ratio, and purifying selection can reduce nucleotide diversity."
-  D: "Wrong because purifying selection is plausible, but balancing selection is directionally wrong for explaining reduced diversity."
-  E: "Wrong because it includes the valid lower-effective-size and purifying-selection explanations but also adds the incorrect balancing-selection explanation."
+  A: "Wrong because it includes balancing selection; balancing selection maintains multiple alleles and usually increases local diversity rather than decreasing it."
+  B: "Wrong because both included claims are directionally wrong: balancing selection tends to preserve diversity, and the X does not have higher copy number than autosomes under equal sex ratios."
+  C: "Correct because the X has a smaller effective population size than autosomes and purifying selection can reduce genetic variation."
+  D: "Wrong because purifying selection is plausible, but balancing selection is not a mechanism for reduced diversity."
+  E: "Wrong because it adds the balancing-selection statement to two valid explanations."
 hint_ladder:
-  - "Compare how many copies of each chromosome type pass through males and females."
-  - "Then ask which form of selection removes variation versus maintains variation."
-  - "The valid explanation pairs a smaller X-chromosome effective population size with selection that eliminates variants."
+  - "Compare how many chromosome copies exist per male-female pair."
+  - "Diversity usually scales with effective population size unless selection changes it."
+  - "Keep the statements that lower variation: fewer X copies and removal of deleterious variants."
 core_concepts:
-  - "X chromosomes have lower effective population size than autosomes when sex ratios are equal."
-  - "Purifying selection reduces genetic variation by removing deleterious alleles."
-  - "Balancing selection maintains polymorphism rather than decreasing diversity."
+  - "Effective population size of sex chromosomes"
+  - "Nucleotide diversity"
+  - "Purifying selection"
+  - "Balancing selection"
 source_anchors:
   campbell:
-    - "Population genetics; natural selection and genetic variation"
+    - "Population genetics and mechanisms of evolution"
 misconception_tags:
-  - "Thinking hemizygosity makes X effective population size higher"
-  - "Confusing balancing selection with purifying selection"
-  - "Treating all selection as reducing diversity in the same way"
-reasoning_pattern: "Use copy-number accounting for sex chromosomes, then classify selection modes by whether they maintain or remove nucleotide variation."
-generalization_note: "When a question asks why one genomic region has lower diversity, check both neutral demographic causes such as effective population size and selective causes such as purifying sweeps or background selection."
+  - "Thinking balancing selection decreases diversity"
+  - "Forgetting that males carry one X but two copies of each autosome"
+  - "Reversing effective population size predictions"
+reasoning_pattern: "Use copy-number accounting to predict neutral diversity, then test each selection mode by whether it maintains or removes allelic variation."
+generalization_note: "When a question compares diversity on sex chromosomes and autosomes, first count chromosome copies under the sex ratio, then separately ask whether the named selection process increases or decreases variation."
 similar_questions: []
 mastery_checklist:
-  - "I can calculate relative X and autosome copy numbers in an equal-sex population."
-  - "I can explain why lower effective population size lowers expected neutral diversity."
-  - "I can distinguish balancing selection from purifying selection by their effect on variation."
+  - "I can calculate the relative copy number of X chromosomes and autosomes in an equal-sex population."
+  - "I can explain why lower effective population size lowers neutral diversity."
+  - "I can distinguish purifying selection from balancing selection by its effect on variation."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q33
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Agrees with the key under kin-selection and cooperative-breeding logic."
-correct_answer_explanation: "Kin selection predicts that nonbreeding offspring may gain inclusive fitness by helping related breeders, and cooperative family groups can be unstable when helpers later disperse to breed elsewhere. Statements I and II fit this family-structure model, while added food is more likely to reduce dispersal pressure and stepparents would weaken kin-selected helping incentives."
+  note: "The key is plausible under cooperative-breeding and kin-selection theory, though statement II is worded less cleanly than ideal."
+key_biology_confidence: 0.74
+confidence_reason: "Statement I fits kin-selected helping behavior in animal families, and statement IV fits the prediction that lower relatedness to stepparents should reduce helping and increase independent breeding. However, the keyed answer includes II and excludes IV, while II's claim about family collapse after dispersal is not a standard or necessary conclusion from the given observations."
+caution_note: "The item is somewhat ambiguous; the standard kin-selection prediction makes helping and relatedness central."
+correct_answer_explanation: "In cooperative breeding, non-breeding offspring may gain indirect fitness by helping related breeders raise kin. The keyed answer treats the non-breeding males as helpers and predicts that family structure can change as delayed dispersers eventually leave to breed elsewhere, so it selects I and II."
 distractor_analysis:
-  A: "Wrong because it captures the helper-benefit idea but omits the likely long-term instability as nonbreeders disperse to reproduce."
-  B: "Correct because nonbreeders can help kin, and later dispersal by those helpers can break down the original family grouping."
-  C: "Wrong because it omits helper care and includes claims that reverse expected food and relatedness effects."
-  D: "Wrong because it includes the valid helper and dispersal claims but also adds the stepparent claim, which should reduce relatedness-based helping rather than increase breeding males in the nest."
-  E: "Wrong because it includes all statements, but the food-addition and stepparent predictions are not the most likely evolutionary conclusions."
+  A: "Partly right but incomplete under the official key because it recognizes helping behavior but omits the inferred later change in family structure."
+  B: "Keyed correct: it includes kin-selected helping and the proposed eventual dispersal-related breakdown of the original family grouping."
+  C: "Wrong because adding food at natal territories would not necessarily make males leave; resource abundance often supports philopatry or helping, and stepparent replacement is not paired with I."
+  D: "Biologically tempting because stepparents reduce relatedness and may increase dispersal or breeding attempts, but it is not the keyed answer; the item appears to reject IV in favor of II."
+  E: "Wrong because it accepts all claims, including the unsupported food-manipulation claim."
 hint_ladder:
-  - "Think in terms of inclusive fitness rather than only direct reproduction."
-  - "Ask what makes staying at the natal nest worthwhile, and what would make that arrangement dissolve."
-  - "Helpers are favored when they aid relatives; lowering relatedness or changing resource pressure changes the incentive to stay."
+  - "Think about why an animal might delay its own reproduction while staying near relatives."
+  - "Kin selection can make helping valuable when helpers are related to the offspring being raised."
+  - "Keep the claims about helping kin and delayed dispersal; be skeptical of claims that extra food or stepparents have a simple guaranteed effect."
 core_concepts:
-  - "Kin selection and inclusive fitness"
-  - "Cooperative breeding and helping at the nest"
-  - "Natal dispersal as a response to breeding opportunities and ecological constraints"
+  - "Kin selection"
+  - "Inclusive fitness"
+  - "Cooperative breeding"
+  - "Delayed dispersal"
 source_anchors:
   campbell:
-    - "Animal behavior; kin selection, inclusive fitness, and social behavior"
+    - "Animal behavior and inclusive fitness"
 misconception_tags:
-  - "Assuming nonbreeding individuals have zero evolutionary payoff"
-  - "Assuming more food necessarily causes dispersal"
-  - "Ignoring relatedness when predicting cooperative behavior"
-reasoning_pattern: "Apply kin-selection logic by asking whether each proposed behavior increases inclusive fitness through helping relatives or changes the incentive to remain in the natal group."
-generalization_note: "For family-behavior questions, identify who is related to whom, who breeds, who helps, and whether ecological conditions favor staying as a helper or dispersing to breed directly."
+  - "Assuming non-breeding individuals have zero evolutionary benefit"
+  - "Treating any resource increase as automatic dispersal pressure"
+  - "Ignoring relatedness in family-based helping behavior"
+reasoning_pattern: "Interpret non-breeding behavior through inclusive fitness by asking whether staying increases indirect fitness through care of relatives."
+generalization_note: "For animal-family questions, look for delayed dispersal, non-breeding helpers, and relatedness cues; these usually point to kin selection rather than simple individual reproductive failure."
 similar_questions: []
 mastery_checklist:
-  - "I can explain how a nonbreeding animal can still gain inclusive fitness."
-  - "I can predict how relatedness affects helping behavior."
-  - "I can reason about dispersal from ecological constraints and mating opportunities."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can explain how a non-breeding helper can still gain inclusive fitness."
+  - "I can predict how relatedness affects cooperative behavior."
+  - "I can separate supported evolutionary conclusions from over-specific ecological claims."
+uncertainties:
+  - "Statement II is not a clean standard prediction, and statement IV has a plausible kin-selection rationale, so the official key should be taught with caution."
 ---
 model_name: codex
 question_id: 2021-Q16
-student_use: calibration_only
 answer_check:
   selected_answer: B
-  agrees_with_key: true
-  note: "Agrees with the key, but the item is image-dependent and the prompt record includes a blank choice C."
-correct_answer_explanation: "The keyed combination implies the images show traits consistent with a C4 monocot adapted to dry conditions, such as Kranz-type leaf anatomy, monocot vascular/leaf features, and a thick cuticle. The labeled structures in statement III are therefore not correctly identified as ordinary thin-walled parenchyma cells with the stated turgor behavior, so the true set is I, II, and IV."
+  agrees_with_key: uncertain
+  note: "The key may be correct, but the image-dependent statements cannot be independently verified from the prompt text alone."
+key_biology_confidence: 0.70
+confidence_reason: "The keyed combination implies the images show C4 anatomy, monocot traits, and xerophytic cuticle features, while excluding the claim that labeled structures are thin-walled parenchyma cells that lose turgor under low external water potential. Because the essential evidence is in images not visible in the text record, confidence is limited."
+caution_note: "This item depends on interpreting the images; use the anatomy labels from the original figure when reviewing it."
+correct_answer_explanation: "The keyed answer indicates that the specimen shows C4 plant anatomy, monocot features, and a thick cuticle consistent with arid adaptation. In C4 monocots, leaf anatomy often includes bundle sheath specialization and monocot vascular/leaf organization. The statement about the labeled structures is excluded, likely because the labeled cells are not ordinary thin-walled parenchyma or because the image-based identification does not support that description."
 distractor_analysis:
-  A: "Wrong because it includes statement III; the labeled structures are not safely interpreted as the described thin-walled parenchyma cells in the keyed image interpretation."
-  B: "Correct because the keyed image interpretation supports C4 anatomy, monocot identity, and xeric adaptation, while excluding the parenchyma/turgor statement."
-  C: "Cannot be analyzed as a biological option because the prompt record shows an empty choice; this formatting defect needs source verification."
-  D: "Wrong because it excludes the C4 claim while including the unsupported statement III."
-  E: "Wrong because it includes statement III along with the otherwise supported statements."
+  A: "Wrong under the key because it includes the parenchyma/turgor statement while omitting the xerophytic cuticle statement."
+  B: "Keyed correct because it includes C4 identity, monocot identity, and arid-adaptation cuticle evidence while excluding the unsupported labeled-cell claim."
+  C: "No substantive option text is present in the record, so its biological claim cannot be evaluated."
+  D: "Wrong under the key because it includes the labeled-cell statement and excludes C4 identity."
+  E: "Wrong because it accepts all statements, including the unsupported labeled-cell claim."
 hint_ladder:
-  - "Use the image features to separate photosynthetic anatomy, monocot traits, and water-conservation traits."
-  - "A C4 monocot leaf often has distinctive bundle-sheath organization and may show xeric features such as a prominent cuticle."
-  - "The statement to reject is the one that misidentifies the labeled cells rather than the broad plant type."
+  - "Use the images to identify both photosynthetic anatomy and major plant group."
+  - "C4 leaves often show distinctive bundle-sheath organization, while monocots have characteristic vascular arrangement."
+  - "Select the set that keeps C4, monocot, and thick-cuticle/arid traits but rejects the unsupported labeled-cell claim."
 core_concepts:
-  - "C4 leaf anatomy and Kranz anatomy"
+  - "C4 leaf anatomy"
   - "Monocot structural traits"
-  - "Plant water potential, turgor, and xeric leaf adaptations"
+  - "Plant cell turgor and water potential"
+  - "Xerophyte adaptations"
 source_anchors:
   campbell:
-    - "Plant form and function; leaf anatomy, C4 photosynthesis, and plant water relations"
+    - "Plant structure, growth, and photosynthetic adaptations"
 misconception_tags:
-  - "Treating any large epidermal or leaf cell as generic parenchyma"
-  - "Separating C4 anatomy from monocot leaf structure when both may be visible"
-  - "Assuming turgor behavior alone validates a cell-type identification"
-reasoning_pattern: "Interpret the visual anatomy by matching diagnostic plant structures to statements, then eliminate the statement whose cell identity does not match the labeled feature."
-generalization_note: "For image-based plant anatomy questions, first identify high-level anatomy such as monocot versus eudicot and C3 versus C4, then test each labeled-cell claim against position, wall structure, and function."
+  - "Assuming any labeled large plant cell is thin-walled parenchyma"
+  - "Missing Kranz anatomy as evidence for C4 photosynthesis"
+  - "Confusing monocot and dicot anatomical patterns"
+reasoning_pattern: "Match visible anatomical traits to plant functional categories, then use Roman-statement elimination to keep only statements supported by the figure."
+generalization_note: "For image-based plant anatomy items, first identify vascular arrangement, bundle sheath features, and epidermal/cuticle traits before judging functional statements about photosynthesis or water stress."
 similar_questions: []
 mastery_checklist:
-  - "I can identify the anatomical signature of C4 photosynthesis in a leaf cross-section."
-  - "I can name monocot features visible in plant anatomy images."
-  - "I can distinguish cell-type identification from a generic statement about turgor."
+  - "I can recognize image evidence for C4 anatomy."
+  - "I can identify monocot traits from plant cross sections."
+  - "I can connect thick cuticle and related structures to arid-climate adaptation."
+  - "I can avoid accepting a cell-type label unless the image directly supports it."
 uncertainties:
-  - "The actual images were not available inside the prompt text, so the biological explanation relies on the keyed combination."
-  - "Choice C is blank in the prompt record and should be checked against the official source."
-recommended_mastery_status: needs_human_review
+  - "The answer depends on figures that are referenced but not visible in this text-only prompt."
+  - "Option C is blank in the provided record."
 ---
 model_name: codex
 question_id: 2017-Q26
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is consistent with sliding-filament sarcomere structure."
-correct_answer_explanation: "The sliding filament model says actin and myosin filaments slide past one another without both filament types occupying every region of the sarcomere; thin-filament-only I bands and thick-filament-containing A bands create a regular pattern. An observation that both filament types extend throughout the entire myofibril length would erase that banded organization and contradict the model."
+  note: "The key is consistent with sarcomere banding: actin and myosin are not both present along the entire myofibril length."
+key_biology_confidence: 0.94
+confidence_reason: "The sliding filament model predicts filament sliding without major filament shortening: I bands shorten, A bands stay constant, and thick and thin filaments occupy distinct but overlapping sarcomere regions. A claim that both filament types occur at all points throughout the myofibril contradicts the banded sarcomere organization."
+caution_note: ""
+correct_answer_explanation: "In the sliding filament model, actin and myosin filaments slide past one another while maintaining organized sarcomere zones. Thin actin filaments occur in I bands and overlap with myosin in parts of the A band, while myosin thick filaments define the A band and are absent from the I band. Therefore an observation showing both filament types everywhere along the myofibril would contradict the model."
 distractor_analysis:
-  A: "Wrong as a NOT choice because sarcomere shortening with slight thickening is compatible with filaments sliding and the fiber changing shape during contraction."
-  B: "Wrong as a NOT choice because purified actin and myosin gliding in ATP directly supports motor-driven sliding."
-  C: "Wrong as a NOT choice because I-band shortening with unchanged A-band length is a classic prediction of sliding filaments: overlap changes, but thick filament length does not."
-  D: "Wrong as a NOT choice because two interspersed filament diameters in a regular lattice match the ordered arrangement of thick and thin filaments."
-  E: "Correct as the inconsistent observation because actin and myosin should not both be present at every point along the sarcomere; their distribution creates distinct bands and zones."
+  A: "Consistent with the model because sarcomeres shorten during contraction, and diameter can increase slightly as volume is redistributed."
+  B: "Consistent with the model because ATP-powered relative movement of actin and myosin directly supports filament sliding."
+  C: "Consistent with the model because I bands shorten as overlap increases, while A bands remain the length of the myosin filaments."
+  D: "Consistent with the model because ordered arrays of thick and thin filaments are expected in relaxed skeletal muscle."
+  E: "Correct because uniform presence of both actin and myosin across the entire myofibril would erase the distinct I band, A band, and overlap pattern required by sarcomere organization."
 hint_ladder:
-  - "Recall which sarcomere bands change length during contraction and which do not."
-  - "Sliding changes overlap between existing filaments; it does not require filaments to shorten or fill every region."
-  - "Look for the observation that would destroy the normal alternating thick- and thin-filament pattern."
+  - "Recall which sarcomere bands change length during contraction."
+  - "The sliding filament model changes overlap, not the lengths or identities of the filaments."
+  - "Look for the observation that contradicts distinct thick-only, thin-only, and overlap regions."
 core_concepts:
-  - "Sliding filament model of muscle contraction"
-  - "Sarcomere banding: A band, I band, and filament overlap"
-  - "Actin-myosin interaction powered by ATP"
+  - "Sliding filament model"
+  - "Sarcomere banding"
+  - "Actin-myosin interaction"
+  - "Muscle contraction microscopy evidence"
 source_anchors:
   campbell:
-    - "Animal form and function; muscle contraction and sarcomere structure"
+    - "Muscle contraction and the sliding-filament model"
 misconception_tags:
-  - "Thinking contraction occurs because filaments themselves shorten"
-  - "Ignoring the spatial separation of thick and thin filaments within a sarcomere"
-  - "Confusing evidence for sliding with evidence for uniform filament distribution"
-reasoning_pattern: "Use a contradiction test: compare each observation against the model's structural prediction that overlap changes while filament lengths and band identities remain organized."
-generalization_note: "For model-consistency questions, state the model's required predictions first, then choose the observation that violates a necessary structural or mechanistic feature rather than one that merely sounds unfamiliar."
+  - "Thinking actin and myosin shorten during contraction"
+  - "Assuming both filament types occupy every sarcomere region"
+  - "Confusing A-band length with sarcomere length"
+reasoning_pattern: "Test each observation against the structural predictions of the sliding filament model, especially which bands shorten and which filament zones remain distinct."
+generalization_note: "For muscle-contraction evidence questions, map each claim onto sarcomere regions: I band, A band, H zone, Z line, and overlap; contradictions usually violate conserved filament length or band organization."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why I bands shorten but A bands remain constant during contraction."
-  - "I can describe where actin and myosin are located in a sarcomere."
-  - "I can identify experimental observations that support versus contradict a biological model."
+  - "I can state what shortens and what stays constant during sarcomere contraction."
+  - "I can explain why actin-myosin gliding supports the sliding filament model."
+  - "I can identify why uniform filament distribution contradicts sarcomere banding."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

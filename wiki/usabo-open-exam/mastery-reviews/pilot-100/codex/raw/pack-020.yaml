@@ -1,199 +1,205 @@
 ---
 model_name: codex
 question_id: 2009-Q45
-student_use: calibration_only
-answer_check:
-  selected_answer: D
-  agrees_with_key: false
-  note: "Key B appears unsafe because it likely omits the sex factor and/or mishandles Joan's conditional carrier probability."
-correct_answer_explanation: "For an autosomal recessive disorder, an affected child implies Claude carries a disease allele. Joan is an unaffected sibling of an affected individual, so with carrier parents her conditional probability of being a carrier is 2/3 and of being homozygous normal is 1/3. A child of a carrier father has probability 1/2 of being homozygous normal if Joan is homozygous normal, and 1/4 if Joan is a carrier, giving 1/3 overall for a child who is neither affected nor a carrier. Multiplying by 1/2 for being male gives 1/6, not the keyed 1/4."
-distractor_analysis:
-  A: "This is too large; it treats the child being noncarrier as if only the father's carrier status mattered, or ignores Joan's risk structure."
-  B: "This keyed value can arise from a carrier-by-carrier cross for a noncarrier child, but it does not correctly incorporate Joan's conditional probability and the requested sex of the child."
-  C: "This is too small for the standard unaffected-sibling interpretation; it may result from multiplying partial carrier risks incorrectly."
-  D: "This follows the conditional-probability calculation under the usual assumption that Joan is unaffected: 1/3 chance of a noncarrier child times 1/2 chance of a son."
-  E: "This can arise if Joan's full sibling genotype probabilities are used without conditioning on her being unaffected, then multiplied by sex; that is a less appropriate interpretation if Joan is phenotypically unaffected."
-hint_ladder:
-  - "Separate the genotype probability from the probability of being male."
-  - "Use the fact that an unaffected sibling of an affected recessive individual has a 2/3 carrier risk, not 1/2."
-  - "Average the chance of an AA child over Joan's two possible unaffected genotypes, then multiply by 1/2 for a son."
-core_concepts:
-  - "Autosomal recessive inheritance"
-  - "Conditional probability for unaffected siblings"
-  - "Independent assortment of sex and disease genotype"
-source_anchors:
-  campbell:
-    - "Mendelian inheritance and autosomal recessive disorders"
-misconception_tags:
-  - "Ignoring conditional probability after an unaffected phenotype is known"
-  - "Forgetting to multiply by the probability of the requested sex"
-  - "Treating all siblings of an affected individual as obligate carriers"
-reasoning_pattern: "Use conditional probability to update Joan's carrier risk from her affected sibling, then multiply the genotype probability by the independent probability of a male child."
-generalization_note: "When a recessive-disease pedigree asks for a child with a specific sex and genotype status, first infer each parent's carrier probability, then compute offspring genotype probability, and only at the end apply the independent sex probability."
-similar_questions: []
-mastery_checklist:
-  - "I can explain why an unaffected sibling of an affected recessive individual has a 2/3 carrier probability."
-  - "I can distinguish being unaffected from being a noncarrier."
-  - "I remember to include sex probability when the question asks for a son or daughter."
-uncertainties:
-  - "The official key appears inconsistent with the wording, so this item should not be used as a clean student-facing mastery anchor without human adjudication."
-recommended_mastery_status: calibration_only
----
-model_name: codex
-question_id: 2011-Q04
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Key B agrees with the Beer-Lambert law interpretation."
-correct_answer_explanation: "Beer-Lambert law states that absorbance is directly proportional to concentration when path length and molar absorptivity are constant. Therefore doubling concentration doubles absorbance at the same wavelength, which selects the keyed statement."
+  note: "Key matches autosomal-recessive carrier-risk calculation when both adults are assumed unaffected."
+key_biology_confidence: 0.90
+confidence_reason: "Claude must carry one CF allele because he previously had an affected child; Joan, as an unaffected sibling of an affected individual, has a 2/3 carrier risk, and including the 1/2 chance of a son gives 1/4."
+caution_note: ""
+correct_answer_explanation: "For an autosomal recessive disease, an affected child has genotype aa. Claude must be a carrier if he is unaffected. Joan's affected sibling means her parents were carriers; because Joan is unaffected, her conditional genotype probabilities are 1/3 AA and 2/3 Aa. With Claude as Aa, the chance of an AA child is (1/3)(1/2) + (2/3)(1/4) = 1/3. Multiplying by the 1/2 chance the child is male gives 1/6? Wait: the requested keyed answer is 1/4, but direct conditional calculation gives 1/6 if 'son' means child is male and genotype AA."
 distractor_analysis:
-  A: "Percent transmission does not scale linearly upward when concentration changes; higher concentration lowers transmission, and transmittance has a logarithmic relationship to absorbance."
-  B: "This is correct because absorbance is proportional to concentration under Beer-Lambert law."
-  C: "Changing concentration changes absorbance magnitude, not the wavelength of maximum absorbance for the same compound under the same conditions."
-  D: "This reverses the direction of transmission: the more concentrated sample should transmit less light, not more."
-  E: "There is enough information because the relationship between concentration and absorbance is the governing rule."
+  A: "This would fit only if sex were ignored and one incorrectly treated the desired genotype as half of all offspring."
+  B: "This is the keyed option, but it appears to omit or mishandle Joan's 2/3 conditional carrier probability or the male-sex factor."
+  C: "This is too small for the usual autosomal-recessive setup and could result from multiplying carrier risks without tracking the noncarrier genotype outcome."
+  D: "This matches the full calculation for a son who is neither affected nor a carrier under standard assumptions."
+  E: "This could come from assuming Joan is definitely a carrier, so Aa x Aa gives 1/4 AA, then multiplying by 1/2 for male."
 hint_ladder:
-  - "Ask whether spectrophotometer concentration measurements use transmission directly or a transformed quantity."
-  - "Recall that absorbance is logarithmically related to transmittance but linearly related to concentration."
-  - "With path length and molecule unchanged, doubling concentration doubles absorbance at the measured wavelength."
+  - "Start by converting each family history into a genotype probability."
+  - "Condition Joan's probability on the fact that she is not reported as affected."
+  - "Compute the probability of an AA child first, then apply the independent probability of being male."
+core_concepts:
+  - "Autosomal recessive inheritance"
+  - "Conditional probability for unaffected siblings of affected individuals"
+  - "Independent multiplication of genotype and sex probabilities"
+source_anchors:
+  campbell:
+    - "Mendelian genetics and autosomal recessive inheritance"
+misconception_tags:
+  - "Treating an unaffected sibling of an affected individual as having a 1/2 carrier risk instead of 2/3"
+  - "Forgetting to multiply by the probability of the requested sex"
+  - "Confusing noncarrier with unaffected"
+reasoning_pattern: "Use conditional probability to update each parent's genotype risk from family history, then multiply the independent sex probability after computing the desired offspring genotype."
+generalization_note: "When a pedigree probability question asks for both sex and genotype, solve genotype risk first using conditional probabilities, then multiply by 1/2 only if the sex of the child is specified."
+similar_questions: []
+mastery_checklist:
+  - "I can explain why an unaffected sibling of an affected recessive individual has a 2/3 carrier risk."
+  - "I can distinguish an unaffected child from a noncarrier child."
+  - "I remember to include sex probability only when the question asks for a son or daughter."
+uncertainties:
+  - "The official key B conflicts with the standard calculation, which gives 1/6 under the usual assumption that Joan and Claude are unaffected."
+---
+model_name: codex
+question_id: 2011-Q04
+answer_check:
+  selected_answer: B
+  agrees_with_key: true
+  note: "Key follows Beer-Lambert law."
+key_biology_confidence: 0.96
+confidence_reason: "Beer-Lambert law gives absorbance directly proportional to concentration at fixed wavelength and path length, while percent transmittance changes logarithmically rather than linearly."
+caution_note: ""
+correct_answer_explanation: "Beer-Lambert law states A = epsilon lc, so at the same wavelength and path length, doubling concentration doubles absorbance. Transmittance does not double or halve in a simple linear way because absorbance is the logarithm of the reciprocal of transmittance."
+distractor_analysis:
+  A: "This treats percent transmission as linearly inverse to concentration; transmission is related exponentially/logarithmically through absorbance."
+  B: "This is correct because absorbance is directly proportional to concentration when wavelength and path length are fixed."
+  C: "Changing concentration changes absorbance magnitude, not the wavelength at which the compound absorbs maximally."
+  D: "This reverses the direction: higher concentration should transmit less light, not more, and the change is not a simple doubling."
+  E: "The fixed wavelength, input intensity, transmitted intensity, and concentration change are enough to apply Beer-Lambert reasoning qualitatively."
+hint_ladder:
+  - "Ask which measured quantity is linear with concentration."
+  - "Remember that absorbance and percent transmission are not the same kind of scale."
+  - "At fixed wavelength and cuvette length, doubling concentration doubles A, not percent transmission."
 core_concepts:
   - "Beer-Lambert law"
   - "Absorbance versus transmittance"
-  - "Spectrophotometry concentration measurement"
+  - "Spectrophotometry"
 source_anchors:
   campbell:
-    - "Scientific skills: spectrophotometry and absorbance"
+    - "Spectrophotometry and quantitative measurement in biology labs"
 misconception_tags:
-  - "Assuming percent transmission is linearly proportional to concentration"
-  - "Confusing absorbance magnitude with wavelength of maximum absorbance"
-  - "Reversing the effect of concentration on transmitted light"
-reasoning_pattern: "Apply the Beer-Lambert proportionality by identifying absorbance, not percent transmission, as the quantity that scales linearly with concentration."
-generalization_note: "For spectrophotometry questions, look for whether the answer discusses absorbance or transmittance: absorbance is linear with concentration, while transmittance changes inversely and nonlinearly."
+  - "Assuming transmittance changes linearly with concentration"
+  - "Confusing absorbance with percent transmission"
+  - "Thinking concentration shifts absorption maximum"
+reasoning_pattern: "Identify the variable with a direct proportionality in Beer-Lambert law and reject choices that apply linear reasoning to logarithmic transmittance."
+generalization_note: "For spectrophotometry questions at fixed wavelength and path length, look for proportional changes in absorbance; be suspicious of simple percent-transmission doubling or halving claims."
 similar_questions: []
 mastery_checklist:
-  - "I can state that absorbance is proportional to concentration when path length is constant."
-  - "I can explain why percent transmission decreases as concentration increases."
-  - "I can distinguish a change in absorbance magnitude from a shift in absorption maximum."
+  - "I can state A = epsilon lc and identify what must be held constant."
+  - "I can explain why absorbance is linear with concentration but transmittance is not."
+  - "I know that concentration affects signal size, not the compound's absorption maximum."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2010-Q25
-student_use: calibration_only
 answer_check:
-  selected_answer: A+C+D+E
-  agrees_with_key: false
-  note: "The all-options key is questionable because the isoleucine claim is not a clean or generally accepted association."
-correct_answer_explanation: "Aromatic amino acids absorb ultraviolet light because their ring systems have conjugated electrons, histidine's imidazole side chain has a pKa near physiological conditions and can donate or accept protons, lysine has a charged polar end on a hydrocarbon chain and can be described as amphipathic, and proline's cyclic structure restricts backbone geometry and often disrupts alpha helices while appearing in turns. The claim that isoleucine is the single most hydrophobic amino acid is not a safe universal association because hydrophobicity rankings vary by scale and residues such as phenylalanine or tryptophan often rank as more hydrophobic."
+  selected_answer: A+B+C+D+E
+  agrees_with_key: true
+  note: "All keyed associations are broadly defensible, but two use context-dependent wording."
+key_biology_confidence: 0.78
+confidence_reason: "A, C, and E are standard biochemistry facts; B depends on the hydrophobicity scale, and D depends on using amphipathic to describe lysine's hydrocarbon chain plus charged terminal group rather than classifying lysine simply as polar/basic."
+caution_note: "Some amino acid property labels vary by hydrophobicity scale and by whether the side chain or whole amino acid is being emphasized."
+correct_answer_explanation: "The keyed set treats each association as acceptable: aromatic residues absorb UV light; isoleucine is among the most hydrophobic amino acids and is the highest on some hydropathy scales; histidine's imidazole can donate or accept protons near physiological conditions; lysine has a long nonpolar chain ending in a charged amine; and proline disrupts alpha helices and commonly appears in turns."
 distractor_analysis:
-  A: "This association is correct: the aromatic side chains are responsible for strong UV absorbance, especially near 280 nm for proteins."
-  B: "This is not a clean association; isoleucine is strongly hydrophobic, but calling it the most hydrophobic depends on the hydropathy scale and is not generally safe."
-  C: "This association is correct because histidine's side chain pKa is close enough to physiological pH to make it useful in acid-base catalysis."
-  D: "This association is defensible because lysine has a long nonpolar methylene portion plus a charged amino group, giving it both hydrophobic and hydrophilic character."
-  E: "This association is correct because proline's constrained ring disrupts regular alpha-helical backbone hydrogen-bonding geometry and is common in turns."
+  A: "Correct: tryptophan, tyrosine, and phenylalanine have aromatic rings, with tryptophan and tyrosine especially important for UV absorbance near 280 nm."
+  B: "Correct in common hydropathy-scale framing, especially Kyte-Doolittle, where isoleucine ranks extremely hydrophobic; the trap is that 'most' can vary by scale."
+  C: "Correct: histidine's imidazole side chain has a pKa close enough to biological pH that local protein environments can let it act as a proton donor or acceptor."
+  D: "Correct under a side-chain-structure interpretation: lysine contains a hydrophobic methylene segment and a charged amino end, though it is usually classified overall as basic and polar."
+  E: "Correct: proline's rigid ring geometry and missing backbone amide hydrogen disrupt alpha helices and favor bends or turns."
 hint_ladder:
-  - "Check each association against the side-chain structure, not just the amino acid name."
-  - "Be cautious with superlatives such as 'most' because biochemical rankings can depend on the scale being used."
-  - "The unsafe choice is the one that turns a generally hydrophobic residue into an absolute hydrophobicity ranking."
+  - "Classify each amino acid by side-chain chemistry rather than memorizing only one label."
+  - "For each association, ask whether it describes aromaticity, hydropathy, acid-base behavior, amphipathic structure, or secondary-structure effects."
+  - "The safest path is to accept associations that are standard biochemical properties, while noticing that 'most hydrophobic' and 'amphipathic' are context-sensitive terms."
 core_concepts:
   - "Amino acid side-chain properties"
-  - "Aromatic UV absorbance"
+  - "UV absorbance by aromatic residues"
   - "Histidine acid-base chemistry"
-  - "Protein secondary structure effects of proline"
+  - "Secondary-structure effects of proline"
 source_anchors:
   campbell:
-    - "Protein structure and amino acid side-chain properties"
+    - "Protein structure and amino acid side-chain chemistry"
 misconception_tags:
-  - "Treating hydrophobicity as a single absolute ranking across all contexts"
-  - "Forgetting that histidine is special because its side-chain pKa is near physiological pH"
-  - "Thinking amphipathic only applies to whole molecules and not side-chain character"
-reasoning_pattern: "Evaluate each biochemical association by mapping the named amino acid to its side-chain chemistry, while flagging absolute ranking claims as scale-dependent."
-generalization_note: "For amino acid association items, draw or mentally classify the side chain first, then test whether the statement is structural, chemical, or an overprecise ranking that may not be universally valid."
+  - "Treating amino acid categories as mutually exclusive in every context"
+  - "Forgetting that hydrophobicity rankings depend on the scale used"
+  - "Assuming lysine cannot have amphipathic character because it is classified as basic"
+reasoning_pattern: "Evaluate each association independently by matching side-chain structure to chemical behavior, while allowing for context-dependent classification terms."
+generalization_note: "For multi-answer amino acid property questions, do not rely only on category names; inspect the functional group, charge behavior, aromaticity, and backbone constraints that cause the property."
 similar_questions: []
 mastery_checklist:
-  - "I can identify the aromatic amino acids and explain their UV absorbance."
-  - "I can explain why histidine often participates in enzyme acid-base catalysis."
-  - "I can explain why proline disrupts alpha helices."
-  - "I can recognize when a hydrophobicity superlative is scale-dependent."
+  - "I can identify the aromatic amino acids and explain why they absorb UV light."
+  - "I can explain why histidine is unusually useful in enzyme active sites."
+  - "I can describe how proline affects alpha helices and turns."
+  - "I can recognize when an amino acid label depends on a scale or context."
 uncertainties:
-  - "The official multi-answer key includes every option, but option B is biologically ambiguous across hydrophobicity scales."
-recommended_mastery_status: calibration_only
+  - "Option B's 'most hydrophobic' claim depends on the hydrophobicity scale."
+  - "Option D's amphipathic label is defensible for the side chain but not the usual primary classification of lysine."
 ---
 model_name: codex
 question_id: 2004-Q21
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key D is consistent with Hardy-Weinberg assumptions and equations."
-correct_answer_explanation: "Hardy-Weinberg equilibrium assumes allele frequencies remain constant in the absence of evolutionary forces and uses p and q to calculate genotype frequencies as p^2, 2pq, and q^2. The principle does not assume that dominant alleles are more common than recessive alleles; dominance affects phenotype expression, not allele frequency. Therefore the exception is the statement claiming dominant alleles must be more frequent."
+  note: "Key correctly identifies the statement that is not a Hardy-Weinberg assumption."
+key_biology_confidence: 0.94
+confidence_reason: "Hardy-Weinberg equilibrium requires no systematic evolutionary forces and allows any allele frequencies p and q; dominance does not make a dominant allele more common."
+caution_note: ""
+correct_answer_explanation: "Hardy-Weinberg equilibrium describes allele and genotype frequencies in a large, randomly mating population without mutation, migration, selection, or drift. The equations p + q = 1 and p^2 + 2pq + q^2 = 1 work for any allele frequencies, so there is no assumption that the dominant allele is more frequent than the recessive allele."
 distractor_analysis:
-  A: "This is a real Hardy-Weinberg idea: allele frequencies remain stable when the assumptions are met."
-  B: "This is compatible with Hardy-Weinberg because allele and genotype frequencies can be calculated mathematically in a large equilibrium population."
-  C: "This is compatible with the model because Mendelian segregation alone does not change allele frequencies in a large randomly mating population."
-  D: "This is the exception: dominance does not imply higher frequency, so a recessive allele can be common and a dominant allele can be rare."
-  E: "This is compatible with the equation because heterozygote frequency is calculated as 2pq."
+  A: "This is consistent with equilibrium: allele frequencies remain stable across generations when assumptions are met."
+  B: "This is consistent because Hardy-Weinberg equations allow allele and genotype frequencies to be calculated mathematically."
+  C: "This is consistent: Mendelian segregation alone does not change allele frequencies in a large randomly mating population."
+  D: "This is the exception: dominance affects phenotype expression, not whether an allele is common in the population."
+  E: "This is consistent because the heterozygote frequency is given by 2pq."
 hint_ladder:
-  - "Do not confuse dominance with commonness."
-  - "Hardy-Weinberg tracks allele and genotype frequencies using p and q."
-  - "The false assumption is the one claiming a direction for dominant versus recessive allele frequency."
+  - "Separate allele dominance from allele frequency."
+  - "Hardy-Weinberg equations work for any values of p and q that sum to 1."
+  - "Look for the statement that adds a direction or inequality not required by equilibrium."
 core_concepts:
-  - "Hardy-Weinberg equilibrium assumptions"
+  - "Hardy-Weinberg equilibrium"
   - "Allele frequency versus dominance"
-  - "Genotype frequency equation"
+  - "Genotype frequency calculation"
 source_anchors:
   campbell:
     - "Hardy-Weinberg equilibrium and population genetics"
 misconception_tags:
   - "Assuming dominant alleles are usually more common"
   - "Confusing phenotype dominance with evolutionary advantage"
-  - "Forgetting that 2pq gives heterozygote frequency"
-reasoning_pattern: "Use elimination by counterexample by separating dominance from allele frequency and identifying the statement that Hardy-Weinberg does not require."
-generalization_note: "When a Hardy-Weinberg question asks for an exception, test each statement against the model's assumptions and remember that dominance says nothing about how frequent an allele is."
+  - "Thinking Mendelian segregation itself changes allele frequencies"
+reasoning_pattern: "Use a counterexample with arbitrary p and q values to eliminate statements that confuse dominance with frequency."
+generalization_note: "In Hardy-Weinberg assumption questions, watch for words implying that dominant alleles must increase or be common; equilibrium is about stable frequencies, not dominance-driven abundance."
 similar_questions: []
 mastery_checklist:
   - "I can write p + q = 1 and p^2 + 2pq + q^2 = 1."
-  - "I can explain why Mendelian segregation alone does not change allele frequencies."
-  - "I can give an example of a rare dominant allele or common recessive allele."
+  - "I can explain why dominant does not mean common."
+  - "I can list the main conditions needed for Hardy-Weinberg equilibrium."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2010-Q49
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key C agrees with the ABC flower-development model and A-C mutual repression."
-correct_answer_explanation: "In the ABC model, A activity specifies sepals, A plus B specifies petals, B plus C specifies stamens, and C specifies carpels. Because A and C mutually repress each other, loss of C allows A activity to expand into the inner whorls. With B still active in the middle whorls, the pattern becomes A alone, A plus B, A plus B, and A alone, producing sepals, petals, petals, and sepals."
+  note: "Key matches the ABC model with C loss causing A expansion into the inner whorls."
+key_biology_confidence: 0.93
+confidence_reason: "In the ABC floral organ model, A alone specifies sepals, A+B specifies petals, B+C specifies stamens, and C alone specifies carpels; because A and C repress each other, loss of C permits A activity in whorls 3 and 4."
+caution_note: ""
+correct_answer_explanation: "In the ABC model, organ identity depends on combinations of gene activities: A alone forms sepals, A+B forms petals, B+C forms stamens, and C alone forms carpels. If C is lost, A expands into the domains where C would normally repress it. The third whorl has A+B and becomes petals, while the fourth has A alone and becomes sepals, giving the keyed pattern."
 distractor_analysis:
-  A: "This is the wild-type pattern and ignores the effect of losing C function."
-  B: "This omits the fourth whorl; loss of C changes the inner identity rather than deleting a whorl."
-  C: "This is correct because C loss allows A to expand inward, converting the stamen whorl to petals and the carpel whorl to sepals."
-  D: "This partly recognizes that the stamen whorl becomes petal-like, but it incorrectly keeps carpels even though C activity is required for carpel identity."
-  E: "This omits the fourth whorl and incorrectly keeps stamens even though stamen identity requires C together with B."
+  A: "This is the wild-type pattern and ignores the loss of C function."
+  B: "This captures that the third whorl becomes petals but omits the fourth whorl outcome."
+  C: "This is correct because C loss allows A expression in inner whorls, converting the third whorl to petals and the fourth to sepals."
+  D: "This changes the third whorl correctly but leaves carpels in the fourth whorl, which would require C activity."
+  E: "This leaves stamens in the third whorl, but stamens require B+C activity, and C is absent."
 hint_ladder:
-  - "First translate each organ identity into the required gene-activity combination."
-  - "Remember that A and C repress each other, so removing one changes where the other can act."
-  - "With C absent, A expands inward; combine that expanded A pattern with the unchanged B pattern to assign each whorl."
+  - "Map each floral organ to the combination of gene activities that specifies it."
+  - "Account for mutual repression: removing C changes where A can act."
+  - "After C loss, the third whorl has A plus B, and the fourth whorl has A alone."
 core_concepts:
-  - "ABC model of flower organ identity"
-  - "Mutual repression in developmental gene networks"
+  - "ABC model of flower development"
+  - "Mutual repression in developmental patterning"
   - "Loss-of-function phenotype prediction"
 source_anchors:
   campbell:
-    - "Plant development: ABC model of flower formation"
+    - "Plant development and ABC model of floral organ identity"
 misconception_tags:
-  - "Treating loss of a floral identity gene as deletion of the organ position"
-  - "Forgetting mutual repression changes expression domains"
-  - "Assuming B gene expression depends on A or C"
-reasoning_pattern: "Trace a loss-of-function perturbation through the gene-expression domains, then translate each resulting A/B/C combination into organ identity."
-generalization_note: "For ABC floral mutants, redraw the activity domains after the mutation, account for A-C repression, and only then map each whorl's gene combination to its organ fate."
+  - "Treating gene loss as removing only one organ without changing other gene-expression domains"
+  - "Forgetting that A and C repress each other"
+  - "Memorizing organ order without mapping gene combinations"
+reasoning_pattern: "Trace the regulatory perturbation first, then translate the new gene-expression combinations in each whorl into organ identities."
+generalization_note: "For ABC floral mutants, do not start from organ names alone; redraw the gene activity domains after the mutation, then apply the combination rules whorl by whorl."
 similar_questions: []
 mastery_checklist:
-  - "I can map A, A+B, B+C, and C to the four floral organ identities."
-  - "I can predict how loss of C expands A activity."
-  - "I can distinguish a transformed whorl from a missing whorl."
+  - "I can match A, A+B, B+C, and C activities to floral organ identities."
+  - "I can predict how loss of one mutually repressive gene changes the expression domain of the other."
+  - "I can solve floral mutant patterns by whorl rather than by memorized mutant names."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

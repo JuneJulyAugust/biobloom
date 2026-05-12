@@ -1,181 +1,189 @@
 ---
 model_name: gemini
 question_id: 2005-Q07
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Agrees with the official key."
-correct_answer_explanation: "Molecular oxygen is highly electronegative and a strong oxidizing agent. It readily strips electrons from organic molecules, breaking chemical bonds and preventing the spontaneous polymerization of the complex organic compounds necessary for life. The early Earth's atmosphere was reducing or neutral, which permitted abiotic synthesis."
+  note: "Matches official key."
+key_biology_confidence: 1.00
+confidence_reason: "The current atmosphere is highly oxidizing due to biogenic oxygen, which degrades nascent organic polymers, contrasting with the presumed reducing or neutral atmosphere of early Earth; this is a standard, correct textbook principle."
+caution_note: ""
+correct_answer_explanation: "Abiotic synthesis of complex organic molecules requires a reducing or neutral environment to allow polymers to form without being immediately broken down. The modern Earth's atmosphere is rich in molecular oxygen (O2), a strong electron acceptor that readily oxidizes and degrades spontaneous organic formations, preventing the abiotic accumulation of life's building blocks."
 distractor_analysis:
-  A: "Molten surfaces would destroy delicate organic molecules due to high heat. Early polymerization is thought to have occurred on cooler surfaces like clay or rock."
-  B: "While existing life would consume newly formed organic molecules, the primary barrier to their formation is the chemical environment (the oxidizing atmosphere), not physical space."
-  C: "Visible light is not the primary limiting factor for abiotic synthesis. Energy sources such as UV radiation, lightning, and geothermal heat are still abundant."
-  D: "Lightning, a significant energy source for abiotic synthesis in the Miller-Urey experiment, still occurs frequently on modern Earth."
-  E: "Correct."
+  A: "Incorrectly assumes molten surfaces are necessary for polymerization; clay substrates or hydrothermal vents are more likely candidates, both of which still exist today."
+  B: "Applies ecological carrying capacity to abiotic synthesis; while biological competition exists, it is the chemical environment (oxidation) that prevents the initial formation of molecules, not lack of physical space."
+  C: "Factually incorrect; solar luminosity has actually increased since the origin of life."
+  D: "Factually incorrect; lightning, a source of activation energy for abiotic synthesis in Miller-Urey type scenarios, is still abundant on modern Earth."
 hint_ladder:
-  - "Think about the chemical composition of the modern atmosphere compared to the early Earth's atmosphere."
-  - "What highly reactive gas is abundant today but was absent before the evolution of oxygenic photosynthesis?"
-  - "Consider how an oxidizing environment affects the formation and stability of newly formed, complex organic polymers."
+  - "Consider the chemical difference between the atmosphere of early Earth and today's atmosphere."
+  - "Think about what plants and cyanobacteria have pumped into the atmosphere over billions of years."
+  - "How does molecular oxygen affect the stability of newly formed, complex organic molecules?"
 core_concepts:
-  - "Abiotic synthesis"
-  - "Reducing vs. oxidizing atmospheres"
-  - "Oparin-Haldane hypothesis"
+  - "Early Earth atmospheric conditions"
+  - "Oxidation-reduction environments"
+  - "Abiotic synthesis of macromolecules"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 25: The History of Life on Earth - Conditions on early Earth made the origin of life possible"
 misconception_tags:
-  - "energy_limitation_vs_chemical_limitation"
-  - "modern_vs_early_earth_conditions"
-reasoning_pattern: "Eliminate explanations based on energy or physical space by identifying the fundamental chemical constraint (molecular oxygen) that prevents spontaneous organic polymerization today."
-generalization_note: "When asked why life doesn't spontaneously arise today, always look for the chemical difference—specifically, the presence of molecular oxygen (an oxidizing atmosphere) which degrades nascent organic molecules."
+  - "confusing_ecological_space_with_chemical_possibility"
+  - "misjudging_historical_solar_luminosity"
+reasoning_pattern: "Recall the chemical constraint that biogenic oxygen creates an oxidizing environment that actively degrades spontaneously formed organic polymers, preventing new abiotic origins."
+generalization_note: "When comparing early Earth to modern Earth for prebiotic chemistry, always look for the transition from a reducing/neutral atmosphere to an oxidizing one driven by oxygenic photosynthesis."
 similar_questions: []
 mastery_checklist:
-  - "Can I explain the difference between a reducing atmosphere and an oxidizing atmosphere?"
-  - "Can I explain why the Oparin-Haldane hypothesis requires a reducing (or neutral) environment?"
+  - "I can explain why an oxidizing environment breaks down organic polymers."
+  - "I can identify the biological source of modern atmospheric oxygen."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2006-Q02
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Agrees with the official key."
-correct_answer_explanation: "Ribose has a hydroxyl (-OH) group at the 2' carbon, whereas deoxyribose has a hydrogen atom (-H). The 2'-OH group is susceptible to nucleophilic attack on the adjacent phosphodiester bond, leading to autohydrolysis of the RNA backbone, especially under slightly alkaline or physiological conditions."
+  note: "Matches official key."
+key_biology_confidence: 1.00
+confidence_reason: "The 2'-OH group on ribose makes RNA susceptible to base-catalyzed hydrolysis (auto-cleavage) at physiological pH, unlike the 2'-H of deoxyribose in DNA; this is the fundamental biochemical reason for RNA's lower stability."
+caution_note: ""
+correct_answer_explanation: "RNA contains the sugar ribose, which has a hydroxyl (-OH) group at the 2' carbon. At physiological pH, this 2'-OH can act as a nucleophile, attacking the adjacent phosphodiester bond and causing RNA to self-cleave (hydrolyze). DNA contains deoxyribose, which lacks this reactive 2'-OH group, making its phosphodiester backbone chemically stable under the same conditions."
 distractor_analysis:
-  A: "Correct."
-  B: "RNA is not always linear; it forms complex secondary and tertiary structures (e.g., tRNA, rRNA) that are critical for its function."
-  C: "The presence of uracil instead of thymine affects base pairing and mutation repair (like cytosine deamination), but does not significantly affect the thermodynamic stability of the sugar-phosphate backbone against hydrolysis."
-  D: "While double-stranded DNA is structurally more stable than single-stranded RNA, the fundamental chemical instability of isolated RNA at physiological pH is due to the reactive 2'-OH group on the ribose sugar, not merely its strandedness."
-  E: "The question specifies 'isolated RNA', implying an in vitro chemical property independent of cellular enzymes like RNases."
+  A: "Correctly identifies the presence of ribose (and its 2'-OH group) as the source of RNA's chemical instability."
+  B: "Incorrectly states RNA is always linear (it forms complex secondary structures) and uses a typo ('RNU'). Furthermore, linearity itself does not govern the intrinsic chemical instability of the backbone."
+  C: "While RNA has uracil instead of thymine, this difference affects base pairing and mutagenesis (e.g., cytosine deamination recognition), not the hydrolytic stability of the nucleic acid backbone."
+  D: "While RNA is usually single-stranded and this can expose it to degradation by nucleases in vivo, the question asks about 'isolated RNA molecules' at 'physiological pH', pointing to its intrinsic chemical lability due to the ribose sugar."
+  E: "The presence of RNases affects in vivo stability, but the question specifies 'isolated RNA molecules', asking for the intrinsic chemical reason for instability, which is the ribose sugar."
 hint_ladder:
-  - "Compare the chemical names of RNA and DNA. What does the 'D' in DNA stand for?"
-  - "Look at the sugar components of RNA and DNA. What functional group is present on the 2' carbon of ribose that is missing in deoxyribose?"
-  - "Consider how the presence of a reactive 2' hydroxyl group might allow an intramolecular reaction that breaks the sugar-phosphate backbone."
+  - "Look closely at the names: Ribonucleic Acid vs. Deoxyribonucleic Acid. What is the structural difference?"
+  - "Consider the 2' carbon on the pentose sugar in both molecules."
+  - "How does the presence of a 2'-hydroxyl group affect the nearby phosphodiester bond in an aqueous solution?"
 core_concepts:
   - "Nucleic acid structure"
-  - "Ribose vs. deoxyribose chemistry"
-  - "Phosphodiester bond hydrolysis"
+  - "Ribose vs. Deoxyribose"
+  - "Base-catalyzed RNA hydrolysis"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 5: The Structure and Function of Large Biological Molecules - Nucleic Acids"
 misconception_tags:
-  - "single_stranded_implies_chemical_instability"
-  - "base_differences_drive_backbone_stability"
-reasoning_pattern: "Distinguish between biological degradation (RNases) and intrinsic chemical instability by identifying the structural difference in the ribose sugar that enables backbone autohydrolysis."
-generalization_note: "Questions comparing DNA and RNA stability usually hinge on the 2'-OH group of ribose making RNA prone to alkaline hydrolysis. 'Isolated' points to chemical properties rather than enzymatic degradation."
+  - "confusing_single_strandedness_with_chemical_instability"
+  - "confusing_uracil_with_backbone_instability"
+reasoning_pattern: "Recall the structural difference between RNA and DNA sugars to identify that the 2'-OH group on ribose enables nucleophilic attack and strand cleavage."
+generalization_note: "Any question asking why DNA is a better long-term information storage molecule than RNA biochemically will center on the absence of the reactive 2'-OH group in deoxyribose."
 similar_questions: []
 mastery_checklist:
-  - "Can I draw the difference between ribose and deoxyribose?"
-  - "Can I explain the mechanism of base-catalyzed hydrolysis of RNA?"
+  - "I can identify the 2'-OH group on ribose as the reactive site that causes RNA hydrolysis."
+  - "I can distinguish between biological degradation (RNases) and intrinsic chemical degradation (hydrolysis)."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2006-Q24
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Agrees with the official key."
-correct_answer_explanation: "Circadian rhythms are driven by an endogenous clock that has a 'free-running' period slightly different from 24 hours. Environmental cues, called zeitgebers (such as light), are required to entrain or reset the clock daily to exactly 24 hours. Without light cues, the mouse's rhythm reverts to its natural, unentrained period."
+  note: "Matches official key."
+key_biology_confidence: 0.90
+confidence_reason: "The question effectively tests the concept of a 'free-running' circadian rhythm, which deviates from exactly 24 hours without photic entrainment (zeitgebers) to reset the suprachiasmatic nucleus clock daily."
+caution_note: ""
+correct_answer_explanation: "Biological circadian rhythms are endogenously generated but are not exactly 24 hours long; they are 'free-running' (in mice, often slightly less than 24 hours). Environmental cues, primarily light (zeitgebers), are required daily to entrain or 'reset' the internal clock (located in the suprachiasmatic nucleus) to exactly 24 hours. In constant darkness, this resetting cue is absent, so the intrinsic, slightly-less-than-24-hour cycle is revealed."
 distractor_analysis:
-  A: "A change in environment to constant darkness alters behavior physiologically; it does not cause immediate genetic mutations in clock genes."
-  B: "Correct."
-  C: "Circannual rhythms govern yearly cycles (like hibernation or migration), not daily rest-activity cycles."
-  D: "While darkness stimulates melatonin secretion, the shortening of the cycle is due to the lack of light entrainment of the suprachiasmatic nucleus, not an overproduction of melatonin."
-  E: "The suprachiasmatic nucleus (SCN) is stimulated by light via the retinohypothalamic tract, not over-stimulated by darkness. Constant darkness removes the entraining stimulus."
+  A: "Incorrectly attributes a physiological shift (free-running rhythm) to a genetic mutation; removing light does not rapidly mutate clock genes."
+  B: "Correctly identifies that the endogenous clock relies on environmental light cues for 24-hour entrainment."
+  C: "Refers to circannual (yearly) rhythms, which are irrelevant to the 24-hour daily rest-activity cycle described."
+  D: "While melatonin is secreted in the dark, asserting that it secretes 'too much' incorrectly frames the natural expression of the endogenous free-running clock as a hormonal pathology."
+  E: "Darkness represents an absence of photic stimulation to the suprachiasmatic nucleus (SCN), not over-stimulation. The SCN is stimulated by light via the retinohypothalamic tract."
 hint_ladder:
-  - "What happens to an internal biological clock if it is never synchronized with the outside world?"
-  - "Think about the difference between an endogenous 'free-running' rhythm and an 'entrained' rhythm."
-  - "The internal clock of a mouse isn't exactly 24 hours long. What role does the daily light-dark cycle play in keeping the mouse on a strict 24-hour schedule?"
+  - "Is the internal biological clock exactly 24 hours long naturally, or does it need daily adjustment?"
+  - "What is the biological term for the environmental cues (like light) that adjust the internal clock?"
+  - "If the light cue is removed, what rhythm is the mouse expressing?"
 core_concepts:
   - "Circadian rhythms"
-  - "Entrainment and zeitgebers"
-  - "Free-running period"
+  - "Entrainment and Zeitgebers"
+  - "Free-running rhythms"
+  - "Suprachiasmatic nucleus (SCN)"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 51: Animal Behavior - Behavioral Rhythms"
+    - "Chapter 49: Nervous Systems - Biological Clock Regulation"
 misconception_tags:
-  - "darkness_is_an_active_stimulus"
-  - "endogenous_clocks_are_perfectly_24_hours"
-reasoning_pattern: "Infer that a behavioral rhythm deviating from 24 hours in constant conditions reveals the organism's imperfect endogenous clock, which normally relies on light as an environmental reset cue (entrainment)."
-generalization_note: "When an organism's cycle drifts in constant conditions (continuous light or darkness), the underlying principle is that biological clocks are 'free-running' and require external cues (zeitgebers) to sync to a 24-hour earth day."
+  - "assuming_endogenous_clocks_are_perfectly_24_hours"
+  - "confusing_absence_of_stimulus_with_overstimulation"
+reasoning_pattern: "Predict the phenotypic effect of removing an environmental entrainment cue (light) by recognizing that the underlying endogenous rhythm will free-run at its intrinsic, non-24-hour period."
+generalization_note: "When an organism is placed in constant conditions (constant dark or constant light) and its daily behavioral cycle drifts, this demonstrates a 'free-running' circadian rhythm that requires environmental 'zeitgebers' to reset it to 24 hours."
 similar_questions: []
 mastery_checklist:
-  - "Can I define 'zeitgeber' and give an example?"
-  - "Can I explain the difference between a free-running circadian rhythm and an entrained one?"
+  - "I can define a free-running rhythm and explain why it deviates from 24 hours."
+  - "I can identify light as the primary zeitgeber used to entrain the suprachiasmatic nucleus."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2007-Q14
-student_use: excluded
 answer_check:
   selected_answer: E
   agrees_with_key: uncertain
-  note: "The official answer key disregards this item."
-correct_answer_explanation: "This question was officially disregarded and requires visual analysis of a missing pedigree figure. It is excluded from mastery use."
+  note: "Key is DISREGARDED. Cannot determine correct answer without image."
+key_biology_confidence: 0.00
+confidence_reason: "The item was officially disregarded by the exam authors, and the visual pedigree essential for solving the problem is not available in the text, making biological evaluation impossible."
+caution_note: "This question was officially disregarded. Additionally, the required pedigree image is missing, making it impossible to solve."
+correct_answer_explanation: "Because the pedigree image is missing and the question was officially disregarded, a definitive correct answer cannot be determined. Typically, one would test each of the four modes of inheritance (autosomal dominant/recessive, X-linked dominant/recessive) against the transmission patterns shown in the pedigree to see which are logically consistent."
 distractor_analysis:
-  A: "Cannot be evaluated without the pedigree figure."
-  B: "Cannot be evaluated without the pedigree figure."
-  C: "Cannot be evaluated without the pedigree figure."
-  D: "Cannot be evaluated without the pedigree figure."
-  E: "Cannot be evaluated without the pedigree figure."
+  A: "Cannot evaluate without the pedigree image."
+  B: "Cannot evaluate without the pedigree image."
+  C: "Cannot evaluate without the pedigree image."
+  D: "Cannot evaluate without the pedigree image."
+  E: "Cannot evaluate without the pedigree image."
 hint_ladder:
-  - "This item is excluded."
-  - "Refer to other pedigree items for practice."
-  - "Pedigree mode exclusion requires a visual chart."
+  - "In a typical pedigree problem, start by looking for two unaffected parents with an affected child (proves recessive)."
+  - "Look for an affected father with an unaffected daughter (disproves X-linked dominant)."
+  - "Look for an affected mother with an unaffected son (disproves X-linked recessive)."
 core_concepts:
   - "Pedigree analysis"
+  - "Modes of inheritance"
 source_anchors:
   campbell:
-    - "pending"
-misconception_tags: []
-reasoning_pattern: "Identify inheritance modes by testing each pattern (autosomal dominant, autosomal recessive, X-linked dominant, X-linked recessive) against the provided family tree to find contradictions."
-generalization_note: "When analyzing pedigrees, assume complete penetrance and no new mutations unless stated otherwise, and systematically attempt to falsify each inheritance mode."
+    - "Chapter 14: Mendel and the Gene Idea - Pedigree Analysis"
+misconception_tags:
+  - "confusing_autosomal_and_sex_linked_transmission_patterns"
+reasoning_pattern: "Eliminate invalid inheritance modes by testing each against necessary transmission rules (e.g., affected fathers must pass X-linked dominant traits to all daughters) using visual pedigree data."
+generalization_note: "For any pedigree question, systematically test and eliminate each mode of inheritance by looking for contradictory transmission events, such as an affected child from two unaffected parents (which rules out dominant inheritance)."
 similar_questions: []
 mastery_checklist:
-  - "Can I systematically rule out X-linked recessive inheritance in a pedigree?"
+  - "I know the transmission rule that disproves X-linked recessive inheritance."
+  - "I know the transmission rule that disproves autosomal dominant inheritance."
 uncertainties:
-  - "The official key disregards this question, and the figure is absent."
-recommended_mastery_status: excluded
+  - "The pedigree image is missing, so the specific biological relationships cannot be analyzed."
 ---
 model_name: gemini
 question_id: 2008-Q44
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Agrees with the preferred option from the 'B OR E' official key, treating B as the biologically clean anchor."
-correct_answer_explanation: "The biological species concept defines a species as a group of populations whose members have the potential to interbreed in nature and produce viable, fertile offspring. If the purple ants can produce fertile offspring with Solenopsis geminata, they are not reproductively isolated and thus belong to the same species, making them a subspecies or strain."
+  note: "Matches the biologically clean anchor of the OR-answer key."
+key_biology_confidence: 0.80
+confidence_reason: "The official key is B OR E. Option B correctly uses the Biological Species Concept (ability to interbreed and produce fertile offspring means they are not distinct species). Option E is flawed because sympatry (inhabiting similar areas) is not a necessary condition for being the same species, which likely led to the OR key. B is the solid biological anchor."
+caution_note: "The official key accepted B or E. Option B is the biologically correct application of the Biological Species Concept. Option E is flawed because organisms do not need to inhabit the same area to belong to the same species."
+correct_answer_explanation: "According to the Biological Species Concept, a species is a group of populations whose members have the potential to interbreed in nature and produce viable, fertile offspring. If the purple ants can produce fertile offspring when crossed with Solenopsis geminata, they are not reproductively isolated and therefore cannot be classified as a distinct, new biological species. They would merely be a morphological variant, strain, or subspecies."
 distractor_analysis:
-  A: "Having similar DNA polymerase is expected for closely related species or even broadly across different taxa; it does not definitively prove they are the same species."
-  B: "Correct. Producing fertile offspring indicates a lack of reproductive isolation, confirming they are the same species."
-  C: "Ribosomal subunit size is highly conserved across eukaryotes, providing no distinguishing power at the species or subspecies level."
-  D: "Inhabiting similar areas (sympatry) does not determine species status; distinct, reproductively isolated species frequently share the same habitat."
-  E: "While the official key accepted E, sympatry (D) is not a necessary characteristic to classify them as the same species under the biological species concept; reproductive compatibility (B) is the sole necessary condition."
+  A: "Having similar DNA polymerase is expected across deeply conserved taxa, not just within a single species; it does not define species boundaries."
+  C: "Ribosomal subunit size is highly conserved across all insects (and eukaryotes in general) and cannot be used to differentiate between closely related species or subspecies."
+  D: "Inhabiting similar areas (sympatry) does not define species status. Distinct species can share a habitat, and members of the same species can live in geographically separated areas."
+  E: "Asserts that inhabiting similar areas (D) is necessary to be considered the same species, which is false; geographically isolated populations can still be the same biological species if they retain the capacity to interbreed."
 hint_ladder:
-  - "Recall the biological species concept. What is the primary requirement for two populations to be considered the same species?"
-  - "Think about reproductive isolation. If two groups are different species, what should happen if they try to mate?"
-  - "Which option directly addresses the ability of the two ant populations to successfully exchange genes?"
+  - "What is the standard definition of a 'species' according to the Biological Species Concept?"
+  - "How does reproductive isolation relate to the formation of a new species?"
+  - "If two groups can successfully mate and produce healthy, reproductive offspring, are they considered different species?"
 core_concepts:
-  - "Biological species concept"
+  - "Biological Species Concept"
   - "Reproductive isolation"
+  - "Speciation vs. Subspecies"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 24: The Origin of Species - The Biological Species Concept"
 misconception_tags:
-  - "sympatry_prevents_speciation"
-  - "morphological_differences_define_species"
-reasoning_pattern: "Apply the biological species concept by selecting the option that demonstrates a lack of reproductive isolation (producing fertile offspring), which prevents the two groups from being classified as separate species."
-generalization_note: "When asked to determine if two populations are the same species or different species under the biological species concept, always evaluate their ability to interbreed and produce viable, fertile offspring."
+  - "assuming_sympatry_is_required_for_species_definition"
+  - "confusing_conserved_molecular_traits_with_species_boundaries"
+reasoning_pattern: "Apply the definition of the biological species concept by evaluating reproductive compatibility to distinguish a subspecies/strain from a true distinct species."
+generalization_note: "Whenever asked to determine if two populations are the same or different species, default to the Biological Species Concept: look for evidence of successful interbreeding and viable, fertile offspring."
 similar_questions: []
 mastery_checklist:
-  - "Can I state the biological species concept?"
-  - "Can I explain the difference between a subspecies and a separate species in terms of gene flow?"
-uncertainties:
-  - "The official key accepted 'B OR E', but D is not technically necessary for classifying them as the same species under the biological species concept. The explanation treats B as the clean anchor."
-recommended_mastery_status: ready_for_human_review
+  - "I can define a species using the Biological Species Concept."
+  - "I can explain why molecular similarities like ribosomes or DNA polymerase do not define species boundaries."
+uncertainties: []

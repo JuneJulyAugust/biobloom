@@ -1,214 +1,194 @@
 ---
 model_name: claude
 question_id: 2016-Q36
-student_use: mastery
 answer_check:
-  selected_answer: A, C, D
+  selected_answer: "A, C, D"
   agrees_with_key: true
-  note: "Matches the multi-answer key A+C+D. pacR is a diffusible activator (trans); P and O are cis-acting. Each diploid is evaluated chromosome-by-chromosome for whether at least one copy can transcribe the structural genes."
-correct_answer_explanation: "pacR encodes an alcohol-activated positive transcription factor that must bind a functional operator O next to a functional promoter P on the same chromosome. Survival on alcohol therefore requires (1) at least one chromosome that carries both P+ and O+ in cis with the structural genes, and (2) at least one pacR+ allele anywhere in the diploid (trans). A satisfies this via the P+O+ chromosome plus pacR+ on the other chromosome. C satisfies it via the P+O+ chromosome (with pacR+ supplied in trans from the other chromosome). D satisfies it on a single chromosome that is fully wild type, with pacR+ also present."
+  note: "Key A+C+D matches cis/trans operon analysis for an alcohol-activated positive regulator."
+key_biology_confidence: 0.92
+confidence_reason: "Standard positive-regulator operon logic: pacR acts in trans, P and O must be functional in cis for transcription; each surviving diploid satisfies both conditions, each failing one violates them."
+caution_note: ""
+correct_answer_explanation: "pacR is a diffusible activator, so one pacR+ allele in trans is enough. The promoter P and operator O must both be functional on the same DNA molecule, because the activator must bind O to recruit RNA polymerase at P. Surviving diploids must therefore contain at least one chromosome with P+ and O+ in cis, plus any pacR+ allele somewhere. A (pacR+ trans, P+O+ cis), C (pacR+ trans, P+O+ cis), and D (pacR+ and P+O+ on the same chromosome) all meet this; B and E lack any P+O+ cis pair."
 distractor_analysis:
-  A: "Correct. Chromosome 1 (pacR- P+ O+) provides a complete cis context for structural genes; chromosome 2 supplies pacR+ in trans. Activator binds O on chromosome 1, transcription proceeds, cells grow."
-  B: "Wrong. Chromosome 1 (P+ O-) has no operator, so the alcohol-activated pacR+ cannot bind to switch the operon on; chromosome 2 (P- O+) has no promoter. Neither chromosome can transcribe the metabolic genes, so no growth on alcohol."
-  C: "Correct. Chromosome 1 (P- O+) cannot transcribe, but chromosome 2 (pacR- P+ O+) provides full cis structure, and pacR+ from chromosome 1 supplies the activator in trans."
-  D: "Correct. Chromosome 1 is fully wild type (pacR+ P+ O+) and is competent on its own; chromosome 2 only needs to not interfere, and it cannot, because P- O+ is silent in cis."
-  E: "Wrong. Chromosome 1 (P+ O-) lacks an operator, so alcohol-activated pacR+ has no binding site upstream of the structural genes; chromosome 2 (P- O+) lacks a promoter. Both pacR+ alleles are useless because no chromosome offers a P+ and O+ pair in cis."
+  A: "Correct: the pacR+ allele on the second chromosome supplies activator in trans; the first chromosome carries P+O+ in cis so transcription can occur."
+  B: "Incorrect: neither chromosome has P+ and O+ in cis. Side 1 (P+O-) cannot recruit activator to its operator; side 2 (P-O+) has a dead promoter."
+  C: "Correct: side 2 carries P+O+ in cis and pacR+ on the same chromosome already supplies trans activator."
+  D: "Correct: side 1 is fully wild type (pacR+ P+ O+), so the operon is fully inducible by alcohol."
+  E: "Incorrect: side 1 has P+O- (no operator binding) and side 2 has P-O+ (dead promoter); no chromosome has both functional P and O."
 hint_ladder:
-  - "Which components of an operon are cis-acting (must be on the same chromosome as the genes they control) and which are trans-acting (work as diffusible products)?"
-  - "For each diploid, ask: is there at least one chromosome whose P and O are both wild type next to the structural genes? Separately, is functional pacR product available anywhere in the cell?"
-  - "Test each option by tagging the cis chromosome that could be transcribed; reject any option where neither chromosome has P+ and O+ together, even if pacR+ is present."
+  - "Which operon components must be on the same chromosome, and which can act from anywhere in the cell?"
+  - "A regulatory protein floats in the cytoplasm, but a promoter and its operator are physical neighbors on DNA."
+  - "Look for any chromosome that carries P+ and O+ together, then check whether pacR+ exists anywhere in the diploid."
 core_concepts:
-  - "Cis vs trans action in operon genetics (promoter and operator are cis; regulatory protein is trans)"
-  - "Positive inducible regulation: activator must bind operator to permit transcription"
-  - "Diploid complementation logic in partial diploid (merodiploid) analysis"
+  - "cis vs trans action of regulatory elements"
+  - "positive regulation: activator must bind operator to enable transcription"
+  - "merodiploid complementation logic"
 source_anchors:
   campbell:
-    - "Chapter on prokaryotic gene regulation: operons, activators, and trans/cis distinctions"
+    - pending
 misconception_tags:
-  - "Treating the operator as trans-acting and assuming pacR+ alone rescues any configuration"
-  - "Confusing positive (activator-dependent) regulation with negative (repressor-dependent) operons like lac"
-  - "Forgetting that P and O must be cis to the structural genes they regulate"
-reasoning_pattern: "Decompose each merodiploid into chromosomes, classify each element as cis or trans, and require a single chromosome with intact cis elements plus a trans-supplied functional activator."
-generalization_note: "For any operon problem in a diploid, list the regulatory logic (positive vs negative; inducible vs repressible), mark every element as cis (P, O, structural genes) or trans (regulator protein), then check each chromosome independently for a complete cis cassette and the cell as a whole for the needed trans factor."
-similar_questions:
-  - question_id: 2019-Q06
-    relationship: same_skill
-    reason: "Both require dissecting a regulatory or experimental setup, identifying which components are doing the work, and predicting which configurations preserve a functional output."
+  - "treating operator as trans-acting"
+  - "assuming any pacR+ rescues even a damaged promoter on the same chromosome"
+reasoning_pattern: "Classify each operon component as cis-acting (P, O) or trans-acting (pacR), then scan each diploid for at least one chromosome with all cis-acting elements functional plus any trans-acting wild-type allele."
+generalization_note: "Whenever a stem gives a diploid with mixed mutations in a regulatory protein and its DNA binding site, split the components by cis/trans, then check for one chromosome that locally satisfies the cis requirements while the trans factor is supplied from anywhere."
+similar_questions: []
 mastery_checklist:
-  - "I can state whether pacR is acting as activator or repressor and justify it from the stem."
-  - "For each diploid I can label every element as cis or trans and decide which chromosome (if any) can express the structural genes."
-  - "I can predict the survival outcome for novel diploid combinations not listed in the question."
+  - "I can label each pac component as cis or trans before testing any genotype."
+  - "I can explain why pacR+ rescues a defective pacR but not a defective operator on the same chromosome."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2017-Q37
-student_use: mastery
 answer_check:
-  selected_answer: A
+  selected_answer: "A"
   agrees_with_key: true
-  note: "Bidirectional replication from one origin replicates the whole circular genome in one round, so each fork covers half the genome in 20 minutes."
-correct_answer_explanation: "Bacterial replication is bidirectional from a single origin, so two replication forks move outward in opposite directions and meet at the terminus. Each fork advances at 10,000 bp/min for 20 minutes, covering 200,000 bp. Two forks together cover 2 × 200,000 = 400,000 = 4 × 10^5 base pairs, which equals the full genome size."
+  note: "Bidirectional replication from a single ori doubles the effective rate; 4×10^5 bp matches."
+key_biology_confidence: 0.93
+confidence_reason: "Standard bacterial replication: one ori, two replication forks proceed in opposite directions, so effective synthesis rate is 2 × 10,000 = 20,000 bp/min, and 20 min yields 4 × 10^5 bp. Options C and D additionally use the wrong unit ('base' vs 'base pairs')."
+caution_note: ""
+correct_answer_explanation: "A circular bacterial chromosome with one origin fires two replication forks that move in opposite directions, each polymerizing at 10,000 bp/min. The genome is completed when the forks meet, so total length = 2 forks × 10,000 bp/min × 20 min = 400,000 bp = 4 × 10^5 bp."
 distractor_analysis:
-  A: "Correct. 2 forks × 10,000 bp/min × 20 min = 4 × 10^5 bp, with the correct unit 'base pairs'."
-  B: "Wrong size. 2 × 10^5 bp corresponds to a single fork's distance and ignores that replication proceeds in both directions from the origin simultaneously."
-  C: "Wrong unit. Numerically matches the bidirectional answer, but 'base' (single nucleotides) is not the genome size unit for a double-stranded circular chromosome; the genome is measured in base pairs."
-  D: "Wrong on both dimensions. It ignores bidirectional replication and uses the wrong unit (base instead of base pairs)."
+  A: "Correct: uses bidirectional replication (×2) and the correct base-pair unit."
+  B: "Incorrect: forgets bidirectionality, applying a single fork rate of 10,000 bp/min × 20 min = 2 × 10^5."
+  C: "Incorrect magnitude is right for one fork but the unit 'base' (single nucleotides) is wrong for double-stranded genome size; also fails to use bidirectional replication."
+  D: "Incorrect: same magnitude error as B plus the unit 'base' rather than 'base pairs'."
 hint_ladder:
-  - "How many replication forks leave a single bacterial origin, and in which directions do they travel?"
-  - "Compute the distance one fork covers in 20 minutes, then ask how that relates to the total amount of DNA replicated."
-  - "Multiply the per-fork distance by the number of forks, then check that the unit is base pairs (double-stranded), not bases."
+  - "How many replication forks leave a single bacterial origin?"
+  - "If two forks elongate simultaneously, how does the effective genome-completion rate compare to one fork's polymerization rate?"
+  - "Multiply the polymerization rate by the number of forks, then by the cycle time, and check the unit."
 core_concepts:
-  - "Bidirectional DNA replication from a single bacterial origin"
-  - "Replication fork rate and total elongation time"
-  - "Distinction between 'base pair' (dsDNA) and 'base' (single nucleotide)"
+  - "bidirectional replication from a single bacterial ori"
+  - "distinguishing bp from base when sizing dsDNA"
 source_anchors:
   campbell:
-    - "Chapter on DNA replication: bidirectional replication forks and prokaryotic origins"
+    - pending
 misconception_tags:
-  - "Assuming only one fork emerges from the origin"
-  - "Reporting genome size in 'bases' rather than 'base pairs'"
-  - "Confusing rate per fork with rate per genome"
-reasoning_pattern: "Translate a rate-and-time scenario into total replicated DNA by multiplying rate × time × number of simultaneously active forks, then check units."
-generalization_note: "Whenever a question gives a polymerase rate and replication time, identify how many forks are operating in parallel (bidirectional → 2 per origin; eukaryotes → 2 per origin × many origins) before multiplying. Always confirm the answer's unit matches the physical quantity asked."
+  - "assuming a single replication fork per origin"
+  - "ignoring units (bp vs base)"
+reasoning_pattern: "Translate 'one ori, replicates entire genome in T minutes' into 'two forks × per-fork rate × T = genome size,' then sanity-check the unit (bp vs base)."
+generalization_note: "Any question giving a replication rate, an origin count, and a cell-cycle duration is asking for genome size = (forks per origin) × (origins) × (rate) × (time); check whether the rate is per fork or per origin."
 similar_questions: []
 mastery_checklist:
-  - "I can sketch two forks leaving a single origin and label the distance each covers in the given time."
-  - "I can multiply by the number of forks to get total replicated DNA."
-  - "I can flag wrong-unit answer choices (base vs base pairs) immediately."
+  - "I always ask whether a stated replication rate is per fork or per origin."
+  - "I distinguish 'base pairs' from 'bases' when sizing double-stranded DNA."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2018-Q11
-student_use: calibration_only
 answer_check:
-  selected_answer: E
-  agrees_with_key: true
-  note: "Key is E (I, III, V), but the keyed logic treats the receptor-CTR1 module with opposite signs from the canonical Campbell model. Useful for calibration of how this exam treats the ethylene pathway, not as a clean student-facing example."
-correct_answer_explanation: "Taking the question's own sign convention: the mutant ethylene receptor is locked into a constitutive active state that keeps a downstream kinase persistently inactivated, so the seedling cannot mount the triple response. Because the receptor itself cannot bind ethylene, adding more or removing ethylene makes no difference. Statement I (no response to ethylene under any circumstance) and Statement III (constitutive receptor activity that keeps the triple-response kinase inactive) follow directly. Statement V (blocking ethylene synthesis with aminoethoxyvinylglycine still produces no triple response) follows because the defect is downstream of ethylene availability."
+  selected_answer: "E"
+  agrees_with_key: uncertain
+  note: "Official key E (I, III, V) is internally inconsistent with the standard receptor LOF model; IV is more defensible than V."
+key_biology_confidence: 0.45
+confidence_reason: "The Arabidopsis ethylene receptor is a negative regulator: when ethylene binds, the receptor stops activating CTR1, releasing the triple response. A LOF receptor therefore produces a constitutive triple response and is unaffected by an ethylene-synthesis inhibitor (AVG). Statement IV ('inhibitor still allows triple response') is biologically correct, but the key selects V ('inhibitor blocks triple response'), which contradicts the canonical pathway. Stems with awkward negation ('NOT being related to a triple response') likely contribute to the inconsistency."
+caution_note: "Question wording with the 'NOT being related to a triple response' clause is ambiguous, and the standard ethylene receptor model predicts IV true and V false, opposite to the official key. Use this item only as a calibration anchor for pathway logic, not as authoritative."
+correct_answer_explanation: "In wild-type Arabidopsis the ethylene receptor (ETR1 family) actively signals to CTR1 kinase, which represses the EIN2/EIN3 branch that triggers the triple response. Ethylene binding inactivates the receptor, shutting off CTR1 and releasing the triple response. A loss-of-function receptor cannot activate CTR1 under any conditions, so the plant displays a constitutive triple response and cannot respond further to ethylene. The keyed combination I+III+V uses I and III correctly (no ethylene response; constitutive CTR1 inactivation), but V is inconsistent with this mechanism: blocking ethylene synthesis with AVG does not rescue a downstream-of-receptor phenotype."
 distractor_analysis:
-  A: "Incomplete. Statement I alone captures the insensitivity but ignores the mechanistic explanation in III and the inhibitor outcome in V that the key also marks true."
-  B: "Wrong because II describes the kinase as being activated by the receptor, opposite to the sign used in the keyed answer; IV predicts that an ethylene synthesis inhibitor would permit a triple response, but the mutant is ethylene-insensitive, so the inhibitor changes nothing."
-  C: "Wrong because it omits Statement I, which the keyed answer treats as true: the mutant cannot respond to ethylene under any circumstance."
-  D: "Wrong because II contradicts III on the direction of kinase regulation, and IV is inconsistent with the mutant being ethylene-insensitive."
-  E: "Correct per the key. I (no ethylene response), III (receptor constitutively keeps kinase inactive, blocking triple response), and V (synthesis inhibitor cannot rescue triple response in an ethylene-insensitive mutant) form a self-consistent set under the question's sign convention."
+  A: "Only I: misses that the mechanism also names the constitutive kinase state, which is what makes the mutant phenotype-locked."
+  B: "II + IV: II falsely says CTR1 is constitutively activated, contradicting the canonical receptor-as-negative-regulator model."
+  C: "III + V: III is correct (CTR1 constitutively off), but V incorrectly claims AVG would block the triple response in a downstream-of-receptor mutant."
+  D: "I + II + IV: includes II, which inverts CTR1 regulation."
+  E: "Keyed: pairs the correct mechanism statement III with V, whose AVG prediction conflicts with the receptor-LOF model and so cannot be defended cleanly."
 hint_ladder:
-  - "If a receptor cannot bind its ligand, what does adding or removing the ligand change about the downstream signal?"
-  - "Identify which downstream component is 'locked' by the mutant receptor and ask whether that lock favors or blocks the triple response."
-  - "Pair each statement that describes the receptor-kinase relationship with each statement that describes the inhibitor outcome, and keep only the pair that is internally consistent with ethylene-insensitivity."
+  - "Where in the ethylene cascade does the receptor sit, and is it a positive or negative regulator of triple response?"
+  - "If the receptor is lost entirely, ask what CTR1 kinase activity looks like with and without ethylene."
+  - "An inhibitor of ethylene synthesis works upstream of the receptor; does that change anything when the receptor itself is broken?"
 core_concepts:
-  - "Ethylene receptor as upstream regulator of a kinase cascade controlling the triple response"
-  - "Constitutive receptor activity and how it propagates to downstream kinases"
-  - "Effect of a synthesis inhibitor on a pathway whose downstream component is ligand-insensitive"
+  - "ethylene signaling: receptor → CTR1 kinase → EIN2 → triple response"
+  - "negative regulators and constitutive phenotypes from LOF alleles"
+  - "epistasis between upstream synthesis inhibitors and downstream pathway lesions"
 source_anchors:
   campbell:
-    - "Chapter on plant hormone signaling: ethylene, triple response, and receptor-CTR1-EIN cascade"
+    - pending
 misconception_tags:
-  - "Assuming any receptor loss-of-function automatically produces a constitutive downstream response (ignores whether the receptor is a positive or negative regulator)"
-  - "Believing that blocking hormone synthesis can rescue a defect that lies in the receptor itself"
-  - "Mixing up which kinase activity correlates with the triple response in the version of the pathway used by a given source"
-reasoning_pattern: "Trace a directed signaling pathway from receptor to phenotype, propagate a 'locked' upstream state through every node, and test each Roman statement for sign-consistency with that locked state."
-generalization_note: "For any receptor mutant, first decide whether the receptor is a positive or negative regulator of the downstream output; then propagate the locked state through the cascade and ask which perturbations (ligand, synthesis inhibitor, downstream activator) can or cannot override that lock."
+  - "treating the ethylene receptor as a positive activator of the triple response"
+  - "assuming an upstream-synthesis inhibitor can rescue a downstream pathway lesion"
+reasoning_pattern: "Build the linear cascade with explicit positive/negative signs at each step, then 'knock out' the named component and propagate the sign change through to the phenotype; finally apply any pharmacological perturbation only at its true level in the pathway."
+generalization_note: "Whenever a stem says 'loss-of-function in receptor/kinase X' plus 'treat with an upstream inhibitor,' map the pathway with signs first and ask whether the inhibitor's target is upstream or downstream of the lesion; upstream inhibitors cannot reverse downstream constitutive phenotypes."
 similar_questions:
   - question_id: 2016-Q36
     relationship: same_reasoning
-    reason: "Both require predicting a phenotypic output by tracking signal flow through a regulator-target pathway and judging which mutational combinations preserve or break that flow."
+    reason: "Both questions require predicting phenotype by propagating a single lesion through a signed regulatory pathway and distinguishing where the rescuing element acts."
 mastery_checklist:
-  - "I can state whether the ethylene receptor in the canonical model is a positive or negative regulator of the triple response, and note where this question's wording diverges."
-  - "I can predict whether an ethylene synthesis inhibitor will rescue or worsen a phenotype based on where the lesion sits in the pathway."
-  - "I can eliminate any pair of Roman statements that contradict each other on the sign of the receptor-kinase relationship."
+  - "I can draw the ethylene cascade with + and - signs at each arrow."
+  - "I can predict the triple-response phenotype for receptor LOF and explain why AVG does not change it."
 uncertainties:
-  - "The keyed answer's sign convention for the receptor-kinase link differs from the canonical CTR1-as-negative-regulator picture taught in Campbell; treat as calibration anchor only until reconciled."
-recommended_mastery_status: calibration_only
+  - "Whether the question's 'NOT being related to a triple response' clause is meant literally; this wording may flip the intended truth values of IV and V."
 ---
 model_name: claude
 question_id: 2019-Q06
-student_use: mastery
 answer_check:
-  selected_answer: E
+  selected_answer: "E"
   agrees_with_key: true
-  note: "Two valid critiques: RNAi never achieves complete knockdown, and standard RNAi requires double-stranded RNA precursors, not single-stranded RNA."
-correct_answer_explanation: "Statement III is true because RNAi reduces target mRNA but never eliminates it, so residual NOX2 mRNA and protein can still produce ROS; the student cannot conclude 'no ROS production' from a partial knockdown. Statement IV is true because canonical RNAi requires double-stranded RNA (which is processed into siRNA by Dicer and loaded onto RISC); single-stranded RNA would not engage the RNAi machinery efficiently. Statements I and II propose nonstandard or nonsensical methods and do not correct the actual experimental flaws."
+  note: "Only III and IV reflect real RNAi limitations and reagent requirements."
+key_biology_confidence: 0.9
+confidence_reason: "RNAi mechanistically requires double-stranded RNA loaded into RISC, so single-stranded RNA is the wrong reagent (IV true). RNAi knockdown also leaves residual mRNA, so 'no ROS' cannot be claimed (III true). 'DNA interference' and a 'translation-inhibiting peptide' are not standard tools, ruling out I and II."
+caution_note: ""
+correct_answer_explanation: "RNA interference works through a double-stranded RNA precursor (siRNA or shRNA) that is processed and loaded into Argonaute/RISC to cleave complementary mRNA. Using single-stranded RNA bypasses Dicer/RISC loading and is unlikely to produce efficient knockdown, making statement IV correct. Even when delivered properly, RNAi typically reduces transcript levels by 70–95% rather than abolishing them, so residual NOX2 protein is expected and the student cannot claim that NOX2 was 'functionally knocked out' or that there is 'no ROS production' (statement III correct). 'DNA interference' (I) is not a real laboratory technique, and there is no standard 'translation-inhibiting peptide' reagent specific to NOX2 (II)."
 distractor_analysis:
-  A: "Wrong. Includes I and II. 'DNA interference' is not a recognized technique, and a peptide blocking NOX2 translation is not the appropriate fix for an RNAi design problem; both miss the real issues (incompleteness of knockdown and wrong RNA form)."
-  B: "Wrong. Adds III to the invalid I and II. The presence of III alone is correct, but I and II remain wrong recommendations."
-  C: "Wrong. Includes all four; I and II remain invalid alternatives to RNAi."
-  D: "Wrong. Drops the valid critique I-versus-II distinction but still keeps II, which is an inappropriate substitute for RNAi rather than a valid critique of the experiment."
-  E: "Correct. III flags the incomplete-knockdown limitation of RNAi, and IV corrects the methodological error of using ssRNA where dsRNA is required for the RNAi machinery to engage."
+  A: "I + II: both invent non-standard techniques (DNA interference, anti-translation peptide) and miss the real issues with the experiment."
+  B: "I + II + III: III is correct but is dragged down by the two invented techniques."
+  C: "All four: adds I and II, which are not real techniques."
+  D: "II + III + IV: III and IV are correct, but II is fabricated."
+  E: "Correct: combines the two real critiques — RNAi efficiency is partial (III) and RNAi requires dsRNA, not ssRNA (IV)."
 hint_ladder:
-  - "Is RNA interference expected to abolish a target mRNA completely, or only reduce it?"
-  - "What kind of RNA molecule (single-stranded or double-stranded) is the canonical substrate for the RNAi pathway, and why?"
-  - "Separate genuine experimental flaws from suggestions that swap in techniques (DNA interference, anti-translation peptide) that are not standard or not addressing the flaw."
+  - "What kind of RNA does the RNAi machinery actually load into RISC?"
+  - "Even when RNAi is done correctly, what fraction of the target transcript usually survives, and what does that mean for 'no protein' claims?"
+  - "Separate critiques that name real, well-established limitations of RNAi from those that invent new techniques."
 core_concepts:
-  - "RNAi mechanism: dsRNA → Dicer → siRNA → RISC-mediated mRNA cleavage"
-  - "Quantitative vs qualitative interpretation of knockdown results (reduced ≠ abolished)"
-  - "Critical evaluation of loss-of-function claims based on incomplete inhibition"
+  - "RNAi mechanism: dsRNA → Dicer → siRNA → RISC → mRNA cleavage"
+  - "partial knockdown vs complete knockout"
+  - "reagent validation in molecular knockdown experiments"
 source_anchors:
   campbell:
-    - "Chapter on gene regulation: small RNAs, RNAi, and Dicer/RISC processing"
+    - pending
 misconception_tags:
-  - "Treating RNAi as a complete knockout rather than a knockdown"
-  - "Assuming any RNA species can trigger RNAi, ignoring the dsRNA precursor requirement"
-  - "Inventing techniques like 'DNA interference' or peptide 'protein interference' that are not standard equivalents"
-reasoning_pattern: "Audit an experimental claim by separating the actual methodological flaws (wrong reagent, overstated effect size) from plausible-sounding but invalid alternative methods."
-generalization_note: "For any 'critique this experiment' question, first list the technique's real limitations (efficiency, specificity, reagent requirements), then reject distractors that propose nonstandard substitutes instead of addressing those limitations."
-similar_questions:
-  - question_id: 2020-Q39
-    relationship: same_skill
-    reason: "Both questions ask the student to audit a chain of claims (an experiment or a marketing pitch) and pick out which statements survive scientific scrutiny while rejecting confidently worded but invalid ones."
-  - question_id: 2016-Q36
-    relationship: same_reasoning
-    reason: "Both reward dissecting a system into components (operon elements; RNAi reagents and outcomes) and checking each component's behavior independently before combining them."
+  - "treating RNAi knockdown as equivalent to a genetic knockout"
+  - "assuming any short RNA can trigger RNAi regardless of strandedness"
+reasoning_pattern: "Filter Roman statements by asking, in order, (1) is the proposed technique real and established? (2) does it correctly diagnose a known limitation of the actual experiment? Keep only those that pass both."
+generalization_note: "Method-critique questions about knockdowns reward you for distinguishing reagent-quality issues (wrong RNA form, missing controls) from incomplete-effect issues (partial knockdown) and for rejecting fictitious techniques offered as alternatives."
+similar_questions: []
 mastery_checklist:
-  - "I can describe the RNAi pathway from dsRNA through Dicer and RISC to mRNA cleavage."
-  - "I can explain why a knockdown can never be claimed as a complete knockout from RNAi data alone."
-  - "I can spot fictitious techniques (e.g., 'DNA interference') used as distractors."
+  - "I can explain why RNAi requires dsRNA and why partial knockdown limits 'no protein' conclusions."
+  - "I can spot fabricated techniques like 'DNA interference' in Roman-numeral critique items."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2020-Q39
-student_use: mastery
 answer_check:
-  selected_answer: D
+  selected_answer: "D"
   agrees_with_key: true
-  note: "Only D is a defensible statement; the other choices each contain a clear biological or epidemiological error."
-correct_answer_explanation: "D is correct because mass spectrometry assays measuring a small panel of analytes are far cheaper, faster, and easier to scale across newborn screening programs than whole-genome sequencing of every infant — this is a practical-throughput argument, not a claim about which method is biologically superior. The other statements all rely on biological errors: cancer requires accumulated somatic mutations over a lifetime, pathogen-driven cancers persist in developed countries, protein measurements are not generally more reliable than DNA sequencing for genetic predisposition, and environmental exposures strongly modify cancer risk."
+  note: "Only the practicality argument about a targeted mass-spec assay vs full-genome sequencing is defensible."
+key_biology_confidence: 0.88
+confidence_reason: "D is the only option that does not depend on a biologically false premise: measuring a small panel of analytes by mass spectrometry is genuinely more feasible than sequencing and analyzing each newborn's genome. The other choices each rest on a clear factual error (somatic mutation accumulation, viral oncogenesis, methylation reasoning, gene-environment interaction)."
+caution_note: ""
+correct_answer_explanation: "Cancer risk is driven by a mix of inherited variants and somatic events (mutations, epigenetic changes, infections, lifestyle), so birth-time assays of either DNA or protein cannot fully predict lifetime risk. D sidesteps this biology and makes a logistical claim that is true on its own terms: a clinical mass-spectrometry assay targeting a handful of analytes is operationally simpler and cheaper than whole-genome sequencing with full bioinformatic interpretation for every newborn."
 distractor_analysis:
-  A: "Wrong. Unlike sickle cell anemia (a single inherited point mutation present at birth), most cancers arise from accumulated somatic mutations over decades; the genetic damage is not all present at birth."
-  B: "Wrong. Pathogen-associated cancers from Epstein-Barr virus, human papillomavirus, hepatitis B/C, and Helicobacter pylori remain significant causes of cancer in developed countries; hygiene does not eliminate them."
-  C: "Wrong. Protein-level assays are not categorically more reliable than DNA sequencing for assessing inherited cancer risk, and the reasoning given (DNA methylation) does not justify this claim — methylation is itself a dynamic, tissue-specific epigenetic feature, not evidence against sequencing."
-  D: "Correct. The practicality comparison is sound: targeted mass spectrometry of a handful of analytes is operationally much lighter than sequencing and analyzing each baby's genome in routine clinical workflows."
-  E: "Wrong. Diet, lifestyle, environmental exposures, and geography all materially modify cancer risk (e.g., UV exposure, smoking, diet, infection prevalence), so a birth-time risk score is not invariant to where and how a person lives."
+  A: "False: unlike sickle cell anemia, most cancers require additional somatic mutations and epigenetic changes accumulated after birth; the genetic damage is not 'all present at birth.'"
+  B: "False: EBV and HPV remain widespread in developed countries and continue to cause cancers (nasopharyngeal, cervical, oropharyngeal); hygiene does not eliminate them."
+  C: "False: DNA methylation modulates expression but does not make protein measurement a more reliable predictor of future cancer than sequencing; protein levels also reflect transient physiological state."
+  D: "True: a focused mass-spectrometry panel is more practical for routine newborn screening than whole-genome sequencing and downstream variant interpretation for every baby."
+  E: "False: cancer risk is strongly modified by diet, lifestyle, occupational exposures, and environmental carcinogens; a birth-time risk assessment is not location-independent."
 hint_ladder:
-  - "Which of these statements is making a claim about practicality or logistics rather than about biology? Practicality claims are easier to defend."
-  - "For each biological claim, ask whether it ignores somatic mutation accumulation, pathogen-driven cancers, or environment-modified risk."
-  - "Eliminate any statement that asserts cancer risk is fully determined at birth or that proteins are universally better than DNA sequencing — both contradict standard oncology."
+  - "Which of these statements depends on a biological claim, and which depends on a logistics claim?"
+  - "For each biological claim, ask whether the named example actually behaves the way the venture capitalist implies."
+  - "Eliminate any choice that requires cancer to be either fully inherited or fully independent of environment."
 core_concepts:
-  - "Multi-hit / somatic mutation model of carcinogenesis"
-  - "Pathogen-associated cancers (EBV, HPV, HBV/HCV, H. pylori) in modern epidemiology"
-  - "Gene-environment interaction in cancer risk"
-  - "Operational tradeoffs between targeted analyte assays and whole-genome sequencing in clinical screening"
+  - "somatic vs germline contributions to cancer"
+  - "infectious oncogenesis (EBV, HPV)"
+  - "gene-environment interaction in disease risk"
+  - "clinical-assay logistics: targeted analyte panels vs whole-genome sequencing"
 source_anchors:
   campbell:
-    - "Chapter on cancer: oncogenes, tumor suppressors, multi-step carcinogenesis"
-    - "Chapter on viruses: oncogenic viruses such as HPV and EBV"
+    - pending
 misconception_tags:
-  - "Equating hereditary cancer predisposition with the disease itself being congenital"
-  - "Assuming clean environments eliminate infection-related cancers"
-  - "Treating DNA methylation as a generic reason to prefer protein assays over genetic testing"
-  - "Ignoring environmental and lifestyle modifiers of cancer risk"
-reasoning_pattern: "Evaluate a chain of expert-sounding claims by separating biologically falsifiable statements from logistical/practical ones, then verifying each biological claim against standard mechanism."
-generalization_note: "When asked which of several confident-sounding statements is true, score each statement against established biology; the surviving statement is often the one making a narrower, practical, or operational claim rather than a sweeping biological one."
-similar_questions:
-  - question_id: 2019-Q06
-    relationship: same_skill
-    reason: "Both ask the student to audit a list of plausible-sounding claims (about an experiment or a diagnostic pitch) and select the subset that withstands mechanistic scrutiny."
+  - "treating cancer as a single-gene inherited disease"
+  - "assuming protein assays always outperform genetic assays for risk prediction"
+  - "ignoring environmental modifiers of cancer risk"
+reasoning_pattern: "Evaluate each option independently against established biology and clinical practice, eliminating those resting on a factual error, and keep the one whose claim is true on its own narrow terms (here, logistical feasibility)."
+generalization_note: "When a stem asks for the 'only TRUE' statement among several plausible-sounding science-policy arguments, expect most options to embed a biology error and the correct one to make a narrower, factually defensible claim — often about feasibility, scope, or operational tradeoffs rather than mechanism."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why cancer is not fully determined at birth using the multi-hit somatic mutation model."
-  - "I can name pathogen-associated cancers that remain prevalent in developed countries."
-  - "I can articulate why targeted mass spectrometry panels scale better than whole-genome sequencing for newborn screening, without claiming sequencing is biologically inferior."
-  - "I can list environmental and lifestyle factors that modify cancer risk and explain why a birth-time score cannot be invariant to them."
+  - "I can name at least one somatic and one environmental contributor to cancer risk."
+  - "I can explain why a targeted mass-spec panel is logistically simpler than newborn whole-genome sequencing."
 uncertainties: []
-recommended_mastery_status: student_ready

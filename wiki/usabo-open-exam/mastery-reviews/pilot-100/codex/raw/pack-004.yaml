@@ -1,216 +1,199 @@
 ---
 model_name: codex
 question_id: 2016-Q36
-student_use: mastery
 answer_check:
   selected_answer: A+C+D
   agrees_with_key: true
-  note: "Multi-select key is internally consistent with cis-trans operon logic."
-correct_answer_explanation: "The regulatory protein is diffusible and acts in trans, while promoter and operator function only on the same DNA copy as the metabolic genes. A diploid survives if it has a functional activator protein somewhere in the cell and at least one operon copy with both a working promoter and operator. That rule selects A, C, and D."
+  note: "Key matches cis-trans logic for a positive operon regulator with P and O acting in cis and pacR acting in trans."
+key_biology_confidence: 0.90
+confidence_reason: "The stem defines pacR as a diffusible alcohol-activated transcription factor, while P and O must be intact on the same operon copy as the metabolic genes; A, C, and D each contain one P+O+ operon plus a pacR+ source."
+caution_note: "Assume pacR protein can act in trans and that P/O mutations affect only the linked metabolic operon copy."
+correct_answer_explanation: "A positive operon requires a functional activator protein and an intact promoter-operator region in cis with the structural genes. pacR+ can supply activator to both copies, but P- or O- disables expression only on its own DNA copy. The surviving genotypes are exactly those with at least one pacR+ allele somewhere and at least one linked P+O+ operon copy."
 distractor_analysis:
-  A: "Correct: the working regulatory protein from one chromosome can activate the intact promoter-operator region on the other chromosome."
-  B: "Wrong: each chromosome is missing a required cis element for expression, so the diffusible regulator cannot rescue a promoter/operator mismatch."
-  C: "Correct: the working regulatory protein from one copy can activate the other copy that has the required cis elements."
-  D: "Correct: one chromosome already contains the functional regulator, promoter, and operator needed for alcohol-metabolism gene expression."
-  E: "Wrong: the chromosome with a working promoter has a defective operator, so even though the regulator is present, transcriptional activation of the metabolic genes fails."
+  A: "Correct: the pacR+ copy can supply activator in trans, and the other copy has the intact P+O+ cis region needed to express metabolic genes."
+  B: "Wrong: although pacR+ is present, one operon copy has O- and the other has P-, so no linked P+O+ copy can be activated for productive transcription."
+  C: "Correct: pacR+ supplies the transcription factor, and the separate P+O+ copy can be activated even though its own pacR allele is mutant."
+  D: "Correct: the wild-type copy has pacR+, P+, and O+, so it can express the alcohol-metabolism genes under inducing conditions."
+  E: "Wrong: pacR+ is present, but the P+ copy has O- and the O+ copy has P-, reflecting the misconception that promoter and operator defects can complement across DNA molecules."
 hint_ladder:
-  - "Separate components that can diffuse through the cell from DNA sequences that affect only nearby genes."
-  - "Ask whether any copy has both required cis elements for the structural genes."
-  - "Survival requires a functional activator in trans plus a promoter and operator together in cis on at least one operon copy."
+  - "Separate the regulatory protein from the DNA sites it binds."
+  - "Ask which components are trans-acting and which must be on the same DNA copy as the structural genes."
+  - "A genotype survives only if it has a diffusible active regulator and at least one same-copy P+O+ operon."
 core_concepts:
-  - "Operon regulation"
-  - "Cis-acting promoter and operator sequences"
-  - "Trans-acting regulatory proteins"
-  - "Complementation in partial diploids"
+  - "Cis-trans complementation in operon regulation"
+  - "Positive transcriptional regulation by an activator"
+  - "Promoter and operator mutations as cis-acting defects"
 source_anchors:
   campbell:
-    - "Gene expression regulation in bacteria; operon control"
+    - "Gene expression regulation in bacteria; operons and regulatory proteins"
 misconception_tags:
-  - "Assuming the regulator must be encoded on the same DNA copy as the operon it controls"
-  - "Treating promoter and operator mutations as diffusible products"
-  - "Ignoring that activator binding is required for transcription"
-reasoning_pattern: "Classify each operon component as cis-acting or trans-acting, then test each diploid for one functional trans regulator plus one chromosome carrying all required cis elements."
-generalization_note: "For merodiploid operon questions, first identify diffusible products versus DNA binding sites, then determine whether any structural-gene copy has the necessary local control sequences and receives the needed trans factor."
-similar_questions:
-  - question_id: 2018-Q11
-    relationship: same_reasoning
-    reason: "Both require predicting phenotype from loss or rescue of a regulatory pathway component rather than just recalling pathway names."
+  - "Promoter and operator mutations on separate DNA copies can complement each other"
+  - "A mutant regulatory gene cannot be rescued by a wild-type allele in trans"
+reasoning_pattern: "Classify each operon component as cis-acting or trans-acting, then test each diploid for the minimal combination of a diffusible regulator and an intact linked promoter-operator region."
+generalization_note: "For operon merodiploid problems, first identify whether the regulator is a diffusible protein or a local DNA site; only diffusible products complement across copies."
+similar_questions: []
 mastery_checklist:
-  - "I can distinguish cis-acting DNA sequences from trans-acting gene products."
-  - "I can predict whether a mutant diploid complements a regulatory defect."
-  - "I can explain why promoter/operator defects are not rescued by a second DNA copy unless the intact cis region is on the expressed copy."
+  - "I can explain why pacR+ can rescue a pacR- copy but P+ cannot rescue a P- copy."
+  - "I can identify the one DNA copy that actually expresses the metabolic genes."
+  - "I can apply cis-trans logic to a novel operon without relying on lac-operon memorization."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2017-Q37
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is consistent if replication proceeds bidirectionally from one origin."
-correct_answer_explanation: "A circular bacterial chromosome with one origin usually replicates bidirectionally, so two replication forks synthesize DNA at the stated rate at the same time. Genome size equals rate per fork times two forks times replication time: 10,000 bp/min x 2 x 20 min = 400,000 bp, selecting A."
+  note: "Key is consistent if the stated polymerase rate applies to each replication fork and bacterial replication is bidirectional from one origin."
+key_biology_confidence: 0.88
+confidence_reason: "A single bacterial origin produces two replication forks moving in opposite directions; 10,000 bp/min/fork for 20 minutes gives 200,000 bp per fork and 400,000 bp total."
+caution_note: "The calculation depends on interpreting the rate as per direction, so two forks operate at once."
+correct_answer_explanation: "Bacterial chromosomes generally replicate bidirectionally from one origin. If each fork synthesizes 10,000 base pairs per minute for 20 minutes, each fork covers 200,000 base pairs; two forks together replicate 400,000 base pairs, so the genome size is 4 x 10^5 base pairs."
 distractor_analysis:
-  A: "Correct: it includes both replication forks and uses base pairs as the genome-size unit."
-  B: "Wrong: this uses only one direction of synthesis and misses bidirectional replication."
-  C: "Wrong: the magnitude matches the calculation, but the unit is bases rather than base pairs, which is not the requested genome-size unit."
-  D: "Wrong: this combines the one-fork calculation with the wrong unit."
+  A: "Correct: it doubles the one-direction distance because replication proceeds bidirectionally from the origin."
+  B: "Wrong: this is the amount copied by one fork only, missing the second replication fork."
+  C: "Wrong: it has the right numerical magnitude but reports units as bases rather than base pairs, which is inconsistent with the stem and genome-size convention."
+  D: "Wrong: it both misses bidirectional replication and uses bases rather than base pairs."
 hint_ladder:
-  - "A single origin does not necessarily mean a single replication fork."
-  - "For bacterial chromosome replication, think about two forks moving away from the origin."
-  - "Multiply polymerase rate by time and by two directions, then keep the unit as base pairs."
+  - "Think about how many replication forks leave a single bacterial origin."
+  - "First calculate how much one fork copies in 20 minutes, then account for the other fork."
+  - "The total genome length is twice the one-direction distance copied during the replication interval."
 core_concepts:
-  - "Bidirectional DNA replication"
-  - "Bacterial origin of replication"
-  - "Rate-time-distance calculation"
-  - "Base pairs as a genome-size unit"
+  - "Bidirectional DNA replication from a bacterial origin"
+  - "Rate-time-distance calculations in genome replication"
+  - "Base pairs as genome-size units"
 source_anchors:
   campbell:
-    - "DNA replication; bacterial chromosomes and replication origins"
+    - "DNA replication; bacterial chromosome replication from an origin"
 misconception_tags:
-  - "Equating one origin with one replication direction"
-  - "Dropping the factor of two for bidirectional replication"
-  - "Confusing bases with base pairs"
-reasoning_pattern: "Translate the biological setup into a rate calculation, add the bidirectional replication factor, and preserve the requested unit."
-generalization_note: "When a replication question gives one origin and a polymerase rate, check whether two forks are operating before multiplying rate by time."
+  - "One origin means one replication fork"
+  - "Base and base-pair units are interchangeable"
+reasoning_pattern: "Convert polymerase rate and replication time into fork distance, then multiply by the number of simultaneous replication directions."
+generalization_note: "When a replication problem mentions one origin, do not stop at one fork; ask whether replication is unidirectional or bidirectional before calculating genome size."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why bacterial replication from one origin is still bidirectional."
-  - "I can compute genome size from polymerase rate and replication time."
-  - "I can distinguish bases from base pairs in answer choices."
+  - "I can distinguish one origin from one replication fork."
+  - "I can compute distance copied from rate and time."
+  - "I can keep bases and base pairs straight in genome-size answers."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2018-Q11
-student_use: calibration_only
 answer_check:
   selected_answer: E
-  agrees_with_key: true
-  note: "Official key is E, but receptor loss-of-function wording and negation make the biology unsafe for clean student use."
-correct_answer_explanation: "Under the keyed interpretation, loss of ethylene-receptor function prevents normal ethylene perception while leaving the downstream kinase state consistent with absence of the triple-response output. A synthesis inhibitor would not restore signaling because the defect is at perception, not hormone production. That makes statements I, III, and V the keyed set."
+  agrees_with_key: uncertain
+  note: "Official key E follows the likely intended ethylene-pathway logic, but receptor loss-of-function wording and the negated stem make the item unsafe."
+key_biology_confidence: 0.58
+confidence_reason: "In the canonical pathway, ethylene receptor signaling represses the triple response through a kinase-like negative regulator, and loss of receptor function can be interpreted as constitutive downstream response; however, the stem asks about growth response not being related to triple response and mixes receptor loss, kinase activity, and inhibitor treatment ambiguously."
+caution_note: "Treat this item as an ambiguity lesson: ethylene receptor loss-of-function wording can conflict with the usual pathway shorthand."
+correct_answer_explanation: "The intended pathway logic is that the ethylene receptor normally keeps a downstream kinase-like negative regulator active in the absence of ethylene, suppressing the triple response. Loss of receptor function is therefore treated as uncoupling the plant from ethylene exposure while favoring the downstream state associated with triple-response signaling; blocking ethylene synthesis would not restore a normal ethylene-dependent response. Under that intended interpretation, statements I, III, and V are grouped together."
 distractor_analysis:
-  A: "Wrong as a complete answer because it keeps only the failure to perceive ethylene and omits the downstream kinase and inhibitor-treatment consequences used by the key."
-  B: "Wrong under the key because it assigns the opposite kinase-state logic and predicts that blocking ethylene synthesis would allow the response."
-  C: "Wrong as a complete answer because it includes the keyed downstream and treatment statements but omits the perception defect statement."
-  D: "Wrong because it combines the perception statement with the opposite kinase-state statement and the wrong prediction for synthesis inhibition."
-  E: "Keyed correct: it groups failure of ethylene response, the downstream kinase-state interpretation, and lack of rescue by blocking ethylene synthesis."
+  A: "Incomplete under the official key: failure to respond normally to ethylene exposure is part of the intended logic, but the kinase and inhibitor consequences also matter."
+  B: "Wrong under the intended pathway: it reverses the kinase logic and assumes blocking ethylene synthesis would allow the response."
+  C: "Incomplete under the official key: it captures the intended kinase/inhibitor direction but omits the claim about altered ethylene responsiveness."
+  D: "Wrong under the intended pathway: it includes the ethylene-response statement but pairs it with the opposite kinase state and an incorrect prediction for synthesis inhibition."
+  E: "Keyed correct: it combines altered ethylene responsiveness, the downstream kinase state intended by the item, and lack of rescue by ethylene synthesis inhibition."
 hint_ladder:
-  - "Separate hormone synthesis from hormone perception."
-  - "A receptor-level defect usually cannot be rescued by changing synthesis upstream."
-  - "Trace the pathway from ethylene detection to kinase regulation to the seedling response, while watching the negation in the prompt."
+  - "Map the receptor, kinase, and triple response as a pathway rather than treating each statement independently."
+  - "Ask what loss of the receptor does to downstream signaling when the ligand cannot act through that receptor."
+  - "A synthesis inhibitor should not fix a defect in the receptor-level response pathway."
 core_concepts:
-  - "Ethylene signaling"
-  - "Triple response in seedlings"
-  - "Receptor loss-of-function phenotype"
-  - "Pathway directionality"
+  - "Ethylene signaling and the seedling triple response"
+  - "Loss-of-function pathway interpretation"
+  - "Ligand synthesis inhibition versus receptor signaling defects"
 source_anchors:
   campbell:
-    - "Plant hormones; ethylene signaling and seedling triple response"
+    - "Plant hormones; ethylene signal transduction and triple response"
 misconception_tags:
-  - "Confusing ethylene synthesis defects with receptor defects"
-  - "Assuming an upstream inhibitor can rescue a downstream perception defect"
-  - "Missing negation in a Roman-statement prompt"
-  - "Treating receptor loss-of-function pathway logic as unambiguous when wording may be flawed"
-reasoning_pattern: "Trace the plant hormone pathway in directional order and test whether each perturbation acts upstream or downstream of the defective receptor."
-generalization_note: "For signaling-mutant questions, identify the broken pathway step first, then ask whether each treatment is upstream, downstream, or parallel to that step before predicting phenotype."
-similar_questions:
-  - question_id: 2016-Q36
-    relationship: same_reasoning
-    reason: "Both require predicting phenotype from regulatory-component defects by separating diffusible or upstream factors from local pathway-control logic."
+  - "Blocking hormone synthesis can rescue a receptor signaling defect"
+  - "All loss-of-function receptor mutations have the same visible phenotype regardless of pathway sign"
+  - "Negated wording can be ignored in Roman-statement items"
+reasoning_pattern: "Trace the hormone pathway by sign and intervention point, then evaluate whether each treatment acts upstream or downstream of the defective receptor."
+generalization_note: "For hormone mutant questions, locate the mutation in the pathway before judging treatments; upstream synthesis changes usually cannot restore a broken receptor response."
+similar_questions: []
 mastery_checklist:
-  - "I can distinguish hormone synthesis from hormone perception."
-  - "I can trace ethylene signaling effects on the triple response."
-  - "I can explain why a pathway question with ambiguous wording should be flagged rather than forced into mastery use."
+  - "I can describe how ethylene signaling produces the triple response."
+  - "I can distinguish a receptor defect from a hormone synthesis defect."
+  - "I can flag when a Roman-statement item is testing ambiguous wording as much as biology."
 uncertainties:
-  - "The official key can be matched under one interpretation, but the receptor loss-of-function wording is biologically ambiguous."
-  - "The prompt's negated wording makes the intended statement set less reliable."
-recommended_mastery_status: needs_human_review
+  - "The phrase about the mutant growth response not being related to a triple response is difficult to parse."
+  - "A receptor loss-of-function mutation may not cleanly imply every statement grouped in the official key without extra assumptions about the specific receptor-pathway model."
 ---
 model_name: codex
 question_id: 2019-Q06
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is consistent with standard RNAi reagent form and incomplete knockdown logic."
-correct_answer_explanation: "RNAi reduces target mRNA through double-stranded RNA-derived small interfering RNAs, but knockdown is typically incomplete rather than a true gene knockout. Therefore, the student should be corrected that some NOX2 mRNA may remain and that the reagent should be double-stranded, selecting III and IV."
+  note: "Key matches standard RNAi critique: knockdown is incomplete and canonical RNAi uses double-stranded RNA or siRNA duplexes."
+key_biology_confidence: 0.90
+confidence_reason: "RNA interference is not equivalent to a genetic knockout, residual mRNA can remain, and the usual trigger is double-stranded RNA processed into siRNA; the alternatives proposing DNA interference or protein interference are not standard replacements."
+caution_note: "RNAi supports knockdown conclusions, not complete functional knockout conclusions, unless validated by additional assays."
+correct_answer_explanation: "RNAi reduces target mRNA through small RNA-guided degradation or translational repression, but it is usually incomplete and must be delivered in a form compatible with the RNAi pathway, typically double-stranded RNA or siRNA duplexes. Therefore the correct critique is that some NOX2 mRNA may remain and that the single-stranded reagent claim is flawed."
 distractor_analysis:
-  A: "Wrong: DNA interference and a translation-blocking peptide are not the appropriate corrections to the RNAi design described."
-  B: "Wrong: it includes the valid incomplete-knockdown concern but adds two unsupported replacement-method claims."
-  C: "Wrong: it overselects by treating all proposed criticisms as valid, including inappropriate alternatives."
-  D: "Wrong: it includes the two valid RNAi criticisms but also adds an unsupported protein-interference replacement."
-  E: "Correct: it identifies both the incomplete efficiency of RNAi and the need for double-stranded RNA input."
+  A: "Wrong: DNA interference is not the standard substitute for RNAi, and a translation-blocking peptide is not a general replacement for RNAi-based knockdown."
+  B: "Wrong: it correctly includes incomplete RNAi but adds two inappropriate method substitutions."
+  C: "Wrong: it over-selects by including both unsupported alternatives along with the valid critiques."
+  D: "Wrong: it includes the two valid RNAi cautions but also endorses an unnecessary protein-interference replacement."
+  E: "Correct: it focuses on the two real experimental critiques, incomplete knockdown and the need for an appropriate double-stranded RNAi trigger."
 hint_ladder:
-  - "Ask whether RNAi eliminates a gene or reduces its transcript level."
-  - "Recall what molecular form initiates the RNAi pathway."
-  - "The valid critique is about incomplete mRNA degradation and the wrong RNA reagent, not replacing RNAi with unrelated methods."
+  - "Ask whether RNAi deletes a gene or reduces its transcript level."
+  - "Separate valid limitations of RNAi from unrelated replacement technologies."
+  - "The useful critique is about incomplete knockdown and the form of RNA that enters the pathway."
 core_concepts:
-  - "RNA interference"
-  - "Gene knockdown versus knockout"
-  - "Double-stranded RNA and siRNA"
-  - "Experimental-method critique"
+  - "RNA interference mechanism"
+  - "Knockdown versus knockout"
+  - "Experimental interpretation of residual protein function"
 source_anchors:
   campbell:
-    - "Gene regulation and biotechnology; RNA interference"
+    - "Gene regulation; RNA interference and small RNAs"
 misconception_tags:
-  - "Calling RNAi a functional knockout"
-  - "Assuming knockdown is 100% efficient"
-  - "Using single-stranded RNA as the expected RNAi trigger"
-  - "Accepting irrelevant alternative technologies as better controls"
-reasoning_pattern: "Evaluate each proposed critique against the mechanism of RNAi, separating valid limitations of the method from unsupported replacement-method claims."
-generalization_note: "For experimental-method questions, identify what the method actually changes, what it cannot prove, and whether the proposed control or correction targets the real weakness."
-similar_questions:
-  - question_id: 2020-Q39
-    relationship: same_skill
-    reason: "Both ask for critique of a biological assay claim by separating technically valid reasoning from overextended conclusions."
+  - "RNAi creates a complete functional knockout"
+  - "Any synthetic RNA strand is equally effective for RNAi"
+  - "A lower assay signal proves zero target activity"
+reasoning_pattern: "Evaluate a method claim by matching the reagent to the biological mechanism and limiting the conclusion to what the assay can actually establish."
+generalization_note: "For experimental-method critique questions, identify the technique’s mechanism, then reject conclusions that are stronger than the perturbation or readout supports."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why RNAi is a knockdown rather than a knockout."
-  - "I can identify double-stranded RNA as the relevant RNAi trigger."
-  - "I can reject method critiques that sound technical but do not address the experimental flaw."
+  - "I can explain why RNAi is a knockdown, not a gene knockout."
+  - "I can identify the RNA form normally used to trigger RNAi."
+  - "I can distinguish reduced ROS signal from proof of no ROS production."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2020-Q39
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is consistent with the only defensible practical-assay statement."
-correct_answer_explanation: "Cancer risk is shaped by inherited variants, acquired mutations, environment, infection, and lifestyle, so a newborn phenotypic assay cannot reliably capture lifelong cancer risk. The only true claim among the investor's arguments is the practical one: a focused mass-spectrometry assay is generally easier to implement clinically than sequencing and interpreting every newborn genome, selecting D."
+  note: "Key is biologically and practically sound: the true statement is about relative assay implementation burden, not lifelong cancer determinism."
+key_biology_confidence: 0.86
+confidence_reason: "Cancer risk is influenced by inherited variants, somatic mutations, infections, environment, and lifestyle, making deterministic newborn prediction flawed; among the options, only the practicality comparison between targeted analyte testing and universal genome sequencing is generally true."
+caution_note: "The keyed statement is about practical implementation, not proof that a mass-spectrometry assay could validly predict lifelong cancer risk."
+correct_answer_explanation: "A true newborn screening claim must be separated from the investor’s overbroad cancer-risk logic. Cancer is not a single deterministic inherited trait, but a targeted mass-spectrometry panel is generally easier for clinical labs to implement at scale than sequencing and interpreting every newborn genome. That practical comparison makes the keyed option the only defensible statement."
 distractor_analysis:
-  A: "Wrong: most cancers are not determined solely by genetic damage already present at birth; many driver changes are acquired over time."
-  B: "Wrong: infection-associated cancers still occur in developed countries, and hygiene does not eliminate pathogens such as oncogenic viruses."
-  C: "Wrong: protein or analyte measurement is not inherently more reliable than DNA sequencing for future disease risk, and methylation complicates rather than guarantees prediction."
-  D: "Correct: limited analyte testing is more practical for routine clinical deployment than universal genome sequencing and interpretation."
-  E: "Wrong: cancer risk can change with diet, lifestyle, exposures, infections, and geography."
+  A: "Wrong: it treats cancer like a simple inherited Mendelian disease and ignores somatic mutation, multistep progression, and environmental contributions."
+  B: "Wrong: pathogen-associated cancers still exist in developed countries; hygiene and infection control do not eliminate viruses such as HPV or EBV."
+  C: "Wrong: protein or analyte levels are not generally more reliable predictors of future cancer than DNA data, and methylation complicates rather than universally favors protein testing."
+  D: "Correct: a focused mass-spectrometry assay for limited analytes is usually more practical than whole-genome sequencing plus interpretation for every newborn."
+  E: "Wrong: cancer risk can change with diet, lifestyle, exposures, infections, and geography, so birth-time risk is not permanently fixed."
 hint_ladder:
-  - "Separate whether a statement is biologically true from whether it supports the investor's larger goal."
-  - "Cancer risk is not fixed entirely at birth."
-  - "The true statement is about practical implementation of testing technology, not about lifelong cancer determinism."
+  - "Separate whether an assay is practical from whether it predicts cancer perfectly."
+  - "Look for the one claim that does not depend on cancer being genetically predetermined."
+  - "The true statement compares laboratory implementation burden, not cancer causation."
 core_concepts:
-  - "Cancer as a multistep genetic and environmental disease"
-  - "Inherited predisposition versus acquired mutation"
-  - "Clinical assay practicality"
-  - "Limits of newborn risk prediction"
+  - "Multifactorial cancer risk"
+  - "Somatic mutation and environmental effects in cancer"
+  - "Diagnostic assay practicality versus biological validity"
 source_anchors:
   campbell:
-    - "Cell cycle regulation and cancer; genetic and environmental contributions to cancer"
+    - "Cancer biology; genetic and environmental causes of cancer"
 misconception_tags:
-  - "Treating cancer as a simple Mendelian trait"
-  - "Ignoring acquired mutations and environmental risk factors"
-  - "Assuming developed-country hygiene removes oncogenic infections"
-  - "Assuming protein measurements always outperform genomic data"
-reasoning_pattern: "Evaluate each broad assay claim by checking it against cancer biology first, then distinguish biological prediction from clinical practicality."
-generalization_note: "For biomedical-assay critique questions, do not accept a claim just because it names a real technology; test whether the biology being measured can actually support the promised prediction."
-similar_questions:
-  - question_id: 2019-Q06
-    relationship: same_skill
-    reason: "Both require identifying the one technically defensible claim while rejecting overclaims about what a molecular method proves."
+  - "Cancer risk is fixed at birth"
+  - "Hereditary predisposition means all causal damage is already present"
+  - "Phenotypic assays are always better than genetic assays"
+reasoning_pattern: "Filter each argument by whether it makes an overgeneralized causal claim about cancer, leaving only the statement that is a practical comparison of technologies."
+generalization_note: "When a question asks for the one true claim inside flawed biomedical reasoning, separate biological causality from logistics and reject deterministic claims about multifactorial disease."
+similar_questions: []
 mastery_checklist:
-  - "I can explain why cancer risk is not fixed solely by birth genotype."
-  - "I can distinguish inherited cancer predisposition from acquired cancer drivers."
-  - "I can evaluate whether an assay's practical advantages solve the biological prediction problem."
+  - "I can explain why cancer risk is not fully determined at birth."
+  - "I can distinguish inherited predisposition from somatic cancer progression."
+  - "I can identify when an assay claim is practically true but biologically insufficient."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

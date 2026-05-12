@@ -1,184 +1,185 @@
 ---
 model_name: gemini
 question_id: 2009-Q21
-student_use: calibration_only
 answer_check:
-  selected_answer: "A OR B"
+  selected_answer: A OR B
   agrees_with_key: true
-  note: "Key accepts either A or B because the stem does not specify whether the given DNA strand is the template or coding strand."
-correct_answer_explanation: "RNA is transcribed from a DNA template. If the provided sequence is the template strand, the RNA transcript is complementary and antiparallel, yielding UAAGCGAUCUGG (Option A). If the provided sequence is the non-template (coding) strand, the RNA transcript has the identical sequence but with uracil instead of thymine, yielding AUUCGCUAGACC (Option B)."
+  note: "Official key correctly accepts both interpretations of the ambiguous stem."
+key_biology_confidence: 0.80
+confidence_reason: "The biological principles in the accepted options are correct, but the stem is fundamentally ambiguous by omitting whether the sequence is the template or coding strand."
+caution_note: "The problem does not specify if the provided DNA sequence is the template or coding strand. The official key accepts both the complementary RNA and the direct RNA equivalent."
+correct_answer_explanation: "Transcription uses one DNA strand to synthesize RNA. If the given DNA sequence is the template strand, the RNA is its complement (UAAGCGAUCUGG). If the given sequence is the coding strand, the RNA matches it exactly but substitutes uracil (U) for thymine (T) (AUUCGCUAGACC). The official key accepts both."
 distractor_analysis:
-  A: "Correct if the given strand is the template strand. The RNA sequence is the complement of the template, substituting uracil for thymine."
-  B: "Correct if the given strand is the coding strand. The RNA sequence matches the coding strand, substituting uracil for thymine."
-  C: "Incorrect because it contains thymine (T), which is present in DNA, not RNA."
-  D: "Incorrect because it contains thymine (T) and is identical to the given DNA sequence, making it a DNA strand, not an RNA transcript."
-  E: "Incorrect because options A and B are both valid RNA transcripts depending on the initial strand assumption."
+  A: "Correct if the provided DNA is interpreted as the template strand, making the RNA its direct complement."
+  B: "Correct if the provided DNA is interpreted as the coding strand, making the RNA identical except for U replacing T."
+  C: "Incorrect because it contains thymine (T) instead of uracil (U), representing a complementary DNA strand rather than RNA."
+  D: "Incorrect because it is the exact DNA sequence provided and contains thymine (T), which is absent in RNA."
+  E: "Incorrect because valid options matching the RNA sequence exist."
 hint_ladder:
-  - "Does RNA transcription produce a sequence identical to the template strand or complementary to it?"
-  - "What is the key difference in nitrogenous base composition between DNA and RNA?"
-  - "Since the question does not specify which strand is given, evaluate both the template and coding strand possibilities."
+  - "Recall the difference between the template strand and the coding (non-template) strand during transcription."
+  - "What nucleotide does RNA use in place of thymine (T) when pairing with adenine (A)?"
+  - "Determine the resulting RNA sequence for both possible assumptions: if the given DNA is the template, and if it is the coding strand."
 core_concepts:
-  - "transcription"
-  - "base pairing rules"
-  - "coding versus template strands"
+  - "Transcription"
+  - "Template vs. Coding Strand"
+  - "RNA base pairing rules"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 17: Gene Expression: From Gene to Protein"
 misconception_tags:
-  - "forgetting uracil replaces thymine in RNA"
-  - "confusing coding and template strands"
-reasoning_pattern: "Evaluate conditional possibilities for DNA-to-RNA transcription by applying base-pairing rules under both template and coding strand assumptions."
-generalization_note: "When translating a given DNA sequence to RNA, first verify if it is specified as the template or coding strand, and always ensure thymines are replaced with uracils."
+  - "forgetting RNA uses uracil"
+  - "confusing template and coding strands"
+reasoning_pattern: "Deriving an RNA sequence by evaluating the two valid complementary pairing outcomes produced when the problem omits the template-versus-coding strand assignment."
+generalization_note: "When a DNA sequence is provided without a specified role, evaluate the answer choices against both the direct complement and the direct U-for-T swap to find the intended answer."
 similar_questions: []
 mastery_checklist:
-  - "I can explain the difference between a template strand and a coding strand."
-  - "I can apply complementary base pairing rules to transcribe DNA into RNA."
-  - "I know that RNA uses uracil (U) instead of thymine (T)."
+  - "Can I correctly transcribe an RNA sequence given a template DNA strand?"
+  - "Can I correctly transcribe an RNA sequence given a coding DNA strand?"
 uncertainties: []
-recommended_mastery_status: calibration_only
 ---
 model_name: gemini
 question_id: 2010-Q01
-student_use: mastery
 answer_check:
-  selected_answer: "C, E"
+  selected_answer: C, E
   agrees_with_key: true
-  note: "Agrees with the select-all key C+E."
-correct_answer_explanation: "Both amino acids and nucleotides contain nitrogen (amino acids in their amine group, nucleotides in their nitrogenous base). Additionally, the synthesis of both polymers relies on preexisting templates: DNA/RNA synthesis uses a nucleic acid template during replication and transcription, and protein synthesis uses an mRNA template during translation."
+  note: "Correctly identifies shared attributes."
+key_biology_confidence: 0.95
+confidence_reason: "The key accurately captures the shared biological properties of both polymer classes without ambiguity."
+caution_note: ""
+correct_answer_explanation: "Both amino acids and nucleotides contain nitrogen (in the amino group of amino acids and the nitrogenous base of nucleotides). Furthermore, the sequence of both biological polymers is determined by preexisting templates: DNA and RNA polymerization are directed by complementary nucleic acid templates, and protein synthesis is directed by an mRNA template."
 distractor_analysis:
-  A: "Incorrect because only nucleotides contain phosphate groups; amino acids do not."
-  B: "Incorrect because only amino acids form peptide bonds; nucleotides are linked by phosphodiester bonds."
-  C: "Correct because both monomer types contain nitrogen."
-  D: "Incorrect because trypsin is a protease that specifically cleaves peptide bonds in proteins, not phosphodiester bonds in nucleic acids."
-  E: "Correct because DNA, RNA, and protein synthesis all occur in a template-directed manner."
+  A: "Incorrect because amino acid chains (proteins) lack polar phosphate groups in their backbone, unlike the sugar-phosphate backbone of nucleic acids."
+  B: "Incorrect because nucleotides are linked by phosphodiester bonds, whereas peptide bonds exclusively link amino acids."
+  C: "Correct because both macromolecules contain nitrogen in their fundamental monomer structure."
+  D: "Incorrect because trypsin is a specific protease that cleaves peptide bonds, meaning it cannot lyse the phosphodiester bonds of nucleic acids."
+  E: "Correct because DNA, RNA, and protein synthesis all rely on reading and matching a specific sequence from a preexisting polymer template."
 hint_ladder:
-  - "Think about the elemental atomic composition of the basic monomers for both proteins and nucleic acids."
-  - "Consider the type of bonds that link amino acids versus the bonds that link nucleotides."
-  - "How is the specific sequence of a new DNA strand determined, and how is the sequence of a new polypeptide determined?"
+  - "Think about the atomic components that make up the backbone and side chains of both amino acids and nucleotides."
+  - "Consider the specific types of covalent bonds that link amino acid monomers versus nucleotide monomers."
+  - "How does the cell ensure that a new DNA strand or a new polypeptide has the correct sequence during synthesis?"
 core_concepts:
-  - "macromolecule composition"
-  - "template-directed synthesis"
-  - "protein structure"
-  - "nucleic acid structure"
+  - "Macromolecule monomer structure"
+  - "Template-directed polymerization"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 5: The Structure and Function of Large Biological Molecules"
 misconception_tags:
-  - "assuming templates only apply to nucleic acids"
-  - "overgeneralizing polymer features"
-reasoning_pattern: "Compare and contrast the structural components and synthesis mechanisms of two distinct macromolecule classes to identify shared properties."
-generalization_note: "For 'compare and contrast' macromolecule questions, systematically evaluate each choice against both molecule types, paying special attention to atomic composition (C, H, O, N, P, S) and linkage types."
+  - "conflating polymer backbone structures"
+  - "misidentifying enzyme specificity"
+reasoning_pattern: "Evaluating shared structural properties of distinct polymer classes by eliminating characteristics exclusive to either proteins or nucleic acids."
+generalization_note: "When evaluating statements about multiple distinct macromolecule classes, independently verify whether each statement is strictly true for every class mentioned."
 similar_questions: []
 mastery_checklist:
-  - "I can list the elemental composition of amino acids and nucleotides."
-  - "I can identify the types of bonds that link different biological polymers."
-  - "I understand that translation uses a template just as transcription and replication do."
+  - "Can I identify the specific covalent bonds that form the backbones of proteins and nucleic acids?"
+  - "Can I explain how templates dictate sequence order in replication, transcription, and translation?"
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2011-Q08
-student_use: excluded
 answer_check:
-  selected_answer: "C, D"
+  selected_answer: C, D
   agrees_with_key: true
-  note: "Key is DISREGARDED, likely because both options C and D are false statements about the chloroplast, creating a flawed item."
-correct_answer_explanation: "This question was disregarded because it contains multiple correct answers for a 'does not apply' prompt. Both C (cristae are in mitochondria) and D (chloroplasts have two membranes, and stroma is the fluid) are incorrect statements about chloroplasts."
+  note: "Key is officially disregarded due to multiple false statements."
+key_biology_confidence: 0.10
+confidence_reason: "The item was officially disregarded because it contains multiple fundamentally false statements (C and D), making it invalid as a single-answer question."
+caution_note: "This question was disregarded on the official exam because it contains multiple incorrect statements about chloroplasts. Both C and D do not apply."
+correct_answer_explanation: "The question asks which statement does not apply to the chloroplast, but both C and D are false. Option C incorrectly attributes mitochondrial cristae to the chloroplast. Option D is false because chloroplasts are bound by two membranes, not one, and the internal fluid is the 'stroma', whereas 'stoma' refers to a pore on a leaf surface."
 distractor_analysis:
-  A: "Incorrect as an answer because it accurately describes chloroplasts, which contain chlorophyll and photosynthetic enzymes."
-  B: "Incorrect as an answer because it accurately describes chloroplasts, which contain thylakoids."
-  C: "Correct as an answer because cristae are folds of the inner mitochondrial membrane, not the chloroplast membrane."
-  D: "Correct as an answer because chloroplasts have two outer membranes, and the stroma is an internal fluid space, not a membrane fold."
-  E: "Incorrect as an answer because the endosymbiotic theory accurately applies to the evolutionary origin of chloroplasts."
+  A: "Incorrect to select because this is a true statement; chloroplasts contain chlorophyll and the enzymes necessary for photosynthesis."
+  B: "Incorrect to select because this is a true statement; chloroplasts contain thylakoid stacks called grana."
+  C: "A valid answer because it is a false statement; chloroplasts have two membranes, but cristae are the folded inner membranes of mitochondria."
+  D: "A valid answer because it is a false statement; chloroplasts possess two membranes, and the term 'stoma' incorrectly replaces 'stroma'."
+  E: "Incorrect to select because this is a true statement; chloroplasts originated via an endosymbiotic event."
 hint_ladder:
-  - "Identify which statements describe mitochondria rather than chloroplasts."
-  - "Review the number of membranes that bound a chloroplast."
-  - "Are there multiple statements that are false regarding chloroplast structure?"
+  - "Read the prompt carefully: you are looking for the statement that is FALSE regarding chloroplasts."
+  - "Compare the internal membrane structures of a mitochondrion and a chloroplast."
+  - "Evaluate the number of membranes bounding a chloroplast and double-check the spelling of its internal fluid space."
 core_concepts:
-  - "chloroplast structure"
-  - "mitochondrial structure"
+  - "Chloroplast anatomy"
+  - "Mitochondrial anatomy"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 6: A Tour of the Cell"
 misconception_tags:
-  - "confusing chloroplast and mitochondrial anatomy"
-reasoning_pattern: "Eliminate by counterexample to identify statements that inaccurately describe the organelle, exposing a flawed question with multiple correct choices."
-generalization_note: "Always read all options in a 'NOT' question; if multiple options are false, the question may be flawed, but knowing why each is false builds robust organelle knowledge."
+  - "confusing mitochondrial and chloroplast anatomy"
+  - "confusing stroma and stoma"
+reasoning_pattern: "Identifying anatomical errors in organelle descriptions by cross-referencing mitochondrial and chloroplast structures to detect multiple false statements."
+generalization_note: "When evaluating 'EXCEPT' or 'does not apply' questions, independently verify the truth value of every option, as poorly constructed questions may contain multiple false statements."
 similar_questions: []
 mastery_checklist:
-  - "I can distinguish between the internal structures of chloroplasts (thylakoids, stroma) and mitochondria (cristae, matrix)."
-  - "I know that chloroplasts are bounded by a double membrane system."
+  - "Can I correctly label the internal membrane structures of both mitochondria and chloroplasts?"
+  - "Can I clearly distinguish between the terms stroma and stoma?"
 uncertainties: []
-recommended_mastery_status: excluded
 ---
 model_name: gemini
 question_id: 2013-Q33
-student_use: calibration_only
 answer_check:
-  selected_answer: "C"
+  selected_answer: C
   agrees_with_key: uncertain
-  note: "Key is missing in local records, but classical conditioning is the clear biological mechanism."
-correct_answer_explanation: "The scenario describes classical conditioning, where an initially neutral stimulus (the sound of the food clinking) is paired with an unconditioned stimulus (the food) to eventually trigger a conditioned response (the dog bounding down the stairs upon hearing the sound)."
+  note: "Local key is missing, but classical conditioning is the clear biological fit."
+key_biology_confidence: 0.70
+confidence_reason: "The vignette strongly aligns with classical conditioning by pairing an auditory stimulus with a food reward, but the official answer key is missing for conclusive validation."
+caution_note: "The official answer key for this question is missing, but classical conditioning is the most biologically sound interpretation of the provided behavioral vignette."
+correct_answer_explanation: "This scenario demonstrates classical conditioning. An initially neutral stimulus (the auditory sound of the dog food clinking on the dish) has been repeatedly paired with an unconditioned stimulus (the presentation of food). The dog has learned to associate the sound with the meal, triggering the behavioral response of bounding down the stairs."
 distractor_analysis:
-  A: "Incorrect because habituation is a decrease in response to a repeated, non-threatening stimulus, whereas the dog's response here is active and maintained."
-  B: "Incorrect because imprinting is rapid, phase-sensitive learning that establishes a long-lasting behavioral response to a specific individual or object, typically in early development."
-  C: "Correct because the dog has learned to associate a neutral auditory stimulus with a biologically potent stimulus (food)."
-  D: "Incorrect because operant conditioning involves an animal associating its own voluntary behavior with a reward or punishment, rather than associating two external stimuli."
-  E: "Incorrect because maturation refers to innate developmental changes over time, not learned associations."
+  A: "Incorrect because habituation involves a decrease in behavioral response to a repeated, harmless stimulus, whereas this dog exhibits a strong active response."
+  B: "Incorrect because imprinting is a rapid, phase-sensitive learning process that occurs at a specific critical period early in life, not a daily learned association."
+  C: "Correct because the dog has formed a learned association between a previously neutral auditory stimulus (clinking) and an unconditioned reward (food)."
+  D: "Incorrect because operant conditioning requires the animal to learn to associate its own voluntary behavior (trial-and-error) with a reward or punishment, rather than reacting to a paired external cue."
+  E: "Incorrect because maturation refers to innate developmental changes over time, rather than a learned response to a specific environmental stimulus."
 hint_ladder:
-  - "What type of learning involves associating an external sound with an impending meal?"
-  - "Does the dog learn to perform a new action to get food, or does it react to a sound that merely predicts food?"
-  - "Think of Pavlov's dogs associating a bell with the arrival of food."
+  - "Identify the trigger for the dog's behavior. Is it an internal developmental change, an external cue, or the dog's own trial-and-error action?"
+  - "The dog associates the sound of the dish with receiving food. Is this association based on the dog's own voluntary actions or a paired stimulus?"
+  - "Differentiate between an animal learning the consequences of its own behavior (operant) versus associating a neutral sound with an unconditioned reward (classical)."
 core_concepts:
-  - "classical conditioning"
-  - "associative learning"
+  - "Classical conditioning"
+  - "Types of associative learning"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 51: Animal Behavior"
 misconception_tags:
   - "confusing classical and operant conditioning"
-reasoning_pattern: "Classify a behavioral vignette by mapping its elements (neutral stimulus, unconditioned stimulus) to the definitions of learning types."
-generalization_note: "To distinguish classical from operant conditioning, ask whether the animal is associating two external stimuli (classical) or associating its own action with a consequence (operant)."
+reasoning_pattern: "Classifying an associative behavior by recognizing that a neutral external stimulus has been paired with an unconditioned physiological reward."
+generalization_note: "When presented with an animal learning vignette, determine if the learning pairs two external stimuli (classical) or an animal's voluntary behavior with its consequence (operant)."
 similar_questions: []
 mastery_checklist:
-  - "I can define classical conditioning and identify the conditioned and unconditioned stimuli in a scenario."
-  - "I can distinguish between classical conditioning and operant conditioning."
-uncertainties: []
-recommended_mastery_status: needs_human_review
+  - "Can I define the precise difference between classical and operant conditioning?"
+  - "Can I identify the conditioned and unconditioned stimuli in a behavioral scenario?"
+uncertainties:
+  - "Without the official answer key, there is a minor risk the intended answer was operant conditioning if the author focused heavily on the dog's action of 'bounding down the steps' to retrieve a reward, but the 'hears the first piece' cue strongly points to classical conditioning."
 ---
 model_name: gemini
 question_id: 2014-Q14
-student_use: mastery
 answer_check:
-  selected_answer: "A, B"
+  selected_answer: A, B
   agrees_with_key: true
-  note: "Agrees with key A+B; whorls 1 and 2 develop normally while whorls 3 and 4 are homeotically transformed."
-correct_answer_explanation: "According to the ABC model of flower development, A genes specify sepals (calyx), A and B specify petals (corolla), B and C specify stamens (androecium), and C specifies carpels (gynoecium). Additionally, A and C genes mutually repress each other. In a C-gene knockout, A activity expands into all whorls. Whorl 1 (A alone) forms normal sepals, and Whorl 2 (A+B) forms normal petals. However, Whorl 3 (B+A) forms petals instead of stamens, and Whorl 4 (A alone) forms sepals instead of carpels. Therefore, only the calyx and corolla develop normally."
+  note: "Correctly applies ABC model knockout logic."
+key_biology_confidence: 0.95
+confidence_reason: "The official key directly and unambiguously aligns with the standard combinatorial logic of the ABC model of floral organ identity."
+caution_note: ""
+correct_answer_explanation: "According to the ABC model of flower development, organ identity in the four whorls is determined combinatorially: A genes specify sepals (calyx), A+B genes specify petals (corolla), B+C genes specify stamens (androecium), and C genes specify carpels (gynoecium). In a mutant where the C genes are knocked out, the A and B genes still function normally in the outer two whorls, resulting in a normal calyx and corolla. The inner two whorls require C function and will therefore develop abnormally."
 distractor_analysis:
-  A: "Correct (True) because Whorl 1 relies only on gene A, which is unaffected by the loss of gene C."
-  B: "Correct (True) because Whorl 2 relies on genes A and B, which are unaffected by the loss of gene C."
-  C: "Incorrect (False) because Whorl 4 relies on gene C to form the gynoecium; without it, gene A expands and causes sepals to form."
-  D: "Incorrect (False) because Whorl 3 relies on genes B and C to form the androecium; without C, gene A expands and interacts with B to form petals."
+  A: "Correct to select (True) because the calyx (sepals) is specified solely by A genes, which remain completely unaffected by a C gene knockout."
+  B: "Correct to select (True) because the corolla (petals) is specified by A and B genes, both of which remain functional."
+  C: "Incorrect to select (False) because the gynoecium (carpels) requires C gene function, meaning it will not develop normally in this mutant."
+  D: "Incorrect to select (False) because the androecium (stamens) requires both B and C gene function, so the absence of C means it will not develop normally."
 hint_ladder:
-  - "Recall the ABC model: which specific genes govern the four floral whorls (sepals, petals, stamens, carpels)?"
-  - "Remember the mutual antagonism rule: where C is missing, A expands its domain, and vice versa."
-  - "If A expands into whorls 3 and 4 alongside the existing B expression, what organs will develop in those inner whorls?"
+  - "Recall the ABC model of floral organ development and the four concentric whorls of a flower."
+  - "Identify which specific genes determine the calyx (sepals), corolla (petals), androecium (stamens), and gynoecium (carpels)."
+  - "Determine which whorls rely on the presence of the C gene; those whorls will be abnormal, while whorls lacking C gene involvement will remain normal."
 core_concepts:
   - "ABC model of flower development"
-  - "homeotic mutations"
-  - "mutual antagonism in gene regulation"
+  - "Floral anatomy and whorl terminology"
 source_anchors:
   campbell:
-    - "pending"
+    - "Chapter 35: Plant Structure, Growth, and Development"
 misconception_tags:
-  - "forgetting A and C mutual repression"
-  - "confusing floral organ terminology (calyx/corolla/androecium/gynoecium)"
-reasoning_pattern: "Predict the downstream phenotype of a homeotic gene lesion by applying a deterministic multi-gene combinatorial model with mutual antagonism."
-generalization_note: "For ABC model questions, first map the active genes in each of the four whorls based on the mutation, apply the rule that A and C mutually exclude each other, and then translate the gene combinations back to the resulting organ types."
+  - "forgetting floral whorl terminology"
+  - "misapplying the combinatorial ABC gene model"
+reasoning_pattern: "Predicting a loss-of-function floral phenotype by applying the combinatorial ABC gene model and translating standard whorl terminology."
+generalization_note: "For any ABC model genetics problem, map the active gene classes to each whorl first, then eliminate the knocked-out genes to directly predict the missing or transformed structures."
 similar_questions: []
 mastery_checklist:
-  - "I know the botanical terms calyx (sepals), corolla (petals), androecium (stamens), and gynoecium (carpels)."
-  - "I can state the gene combinations that produce each of the four floral organs."
-  - "I can predict the homeotic transformation that results from the loss of any single A, B, or C gene."
+  - "Can I construct the ABC model overlapping diagram and assign the four floral organs to their correct gene combinations?"
+  - "Can I correctly map the botanical terms (calyx, corolla, androecium, gynoecium) to their respective floral organs (sepals, petals, stamens, carpels)?"
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

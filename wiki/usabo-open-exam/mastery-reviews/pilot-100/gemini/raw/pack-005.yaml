@@ -1,185 +1,187 @@
+---
 model_name: gemini
 question_id: 2021-Q02
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Blot clearly shows cellular retention without secretion."
-correct_answer_explanation: "The Western blot demonstrates that in the presence of RNF, the target protein Borgin is abundantly present in the cellular extract but completely absent from the secreted medium. This indicates that Borgin is still being synthesized but its progress through the secretory pathway has been halted, accumulating inside the cell (such as in the ER lumen)."
+  note: "Key is correct; ER retention prevents cleavage."
+key_biology_confidence: 0.90
+confidence_reason: "Standard application of secretory pathway processing where ER retention prevents downstream proteolytic maturation, leading to intracellular accumulation of a higher molecular weight precursor."
+caution_note: ""
+correct_answer_explanation: "Secreted proteins are often synthesized as larger precursors (pro-proteins) that are cleaved into their smaller mature forms in the Golgi network or secretory vesicles. If a drug retains the protein in the ER, it never reaches the compartments where this cleavage occurs. The Western blot of the treated cells shows a larger molecular weight band (approx 100 kDa) compared to the untreated cells (approx 75 kDa), perfectly matching the accumulation of an uncleaved precursor."
 distractor_analysis:
-  A: "If RNF caused proteasomal degradation, Borgin would be destroyed inside the cell and would not appear as a strong band in the cellular extract."
-  B: "If RNF inhibited transcription, no new Borgin mRNA would be made, resulting in an absence of Borgin in both the cellular extract and the medium."
-  C: "If vesicles were targeted to the lysosome, Borgin would be enzymatically degraded and would not yield a strong band in the cellular extract."
-  E: "Embedding into the mitochondrial membrane to kill cells would halt overall protein production, which contradicts the strong Borgin band seen in the treated cellular extract."
+  A: "Proteasomal degradation would result in a loss of signal or a multi-ubiquitinated smear, not a clean shift to a single, stable higher molecular weight band."
+  B: "A transcriptional inhibitor would decrease the overall amount of the protein (a fainter band), but it would not alter the molecular weight of the protein that is produced."
+  C: "Lysosomal targeting typically leads to degradation (loss of signal). It would not cause a discrete increase in the steady-state molecular weight of the protein."
+  D: "This is correct. Retaining the protein in the ER prevents it from reaching the Golgi, where it would normally be cleaved into its smaller mature form, explaining the larger molecular weight on the blot."
+  E: "Mitochondrial embedding and subsequent cell death would lead to a general loss of cellular material and Borgin signal, not an increase in the molecular weight of the specific protein."
 hint_ladder:
-  - "Compare the RNF-treated lanes to the untreated infected lanes. Where is the protein found, and where is it missing?"
-  - "Since Borgin is present in the cellular extract but missing from the medium, what does that tell you about its synthesis versus its secretion?"
-  - "Which answer choice describes a mechanism where a protein is successfully manufactured but trapped inside the cell?"
+  - "Compare the molecular weight of the Borgin band in the untreated versus treated lanes."
+  - "The treated band is heavier. What normally happens to secreted proteins as they travel from the ER to the cell surface?"
+  - "Think about proteolytic cleavage. Where does it happen, and what happens to the protein's size if it is trapped before reaching that compartment?"
 core_concepts:
   - "Secretory pathway"
-  - "Western blot interpretation"
-  - "Protein localization and trafficking"
+  - "Post-translational modification (proteolytic cleavage)"
+  - "SDS-PAGE / Western blotting interpretation"
 source_anchors:
   campbell:
-    - "Chapter 4: A Tour of the Cell (Endomembrane system)"
+    - pending
 misconception_tags:
-  - "confusing_degradation_with_retention"
-  - "misinterpreting_blot_compartments"
-reasoning_pattern: "Interpret the presence and absence of a protein in distinct cellular and extracellular compartments on a Western blot to localize a perturbation in the secretory pathway."
-generalization_note: "When a drug treatment shifts a protein from an extracellular fraction to an intracellular fraction without reducing its total amount, look for a block in vesicular trafficking or secretion, not a block in synthesis or an increase in degradation."
-similar_questions:
-  - question_id: 2024-Q02
-    relationship: same_archetype
-    reason: "Both questions require interpreting Western blot band locations or patterns to diagnose a disruption or underlying protein state."
+  - "assuming_inhibitors_only_decrease_band_intensity"
+  - "ignoring_precursor_processing_in_secretion"
+reasoning_pattern: "Infer the subcellular location of a protein blockade by interpreting an increase in molecular weight as a failure of downstream proteolytic maturation."
+generalization_note: "When a question shows a protein becoming heavier after a drug treatment that stops its secretion, look for answers involving ER retention or failure of Golgi-mediated cleavage."
+similar_questions: []
 mastery_checklist:
-  - "Can you identify which lane represents intracellular versus extracellular proteins?"
-  - "Can you explain why transcriptional inhibition would look fundamentally different on this blot?"
+  - "I can explain why a secreted protein might weigh more inside the cell than outside."
+  - "I can interpret the axes and bands of a Western blot to identify changes in protein size and abundance."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2021-Q35
-student_use: calibration_only
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Selected C to match key, but Statement III's wording regarding 'down-regulated' contradicts the negative log ratio convention."
-correct_answer_explanation: "In a hybrid cell containing genomes from both species, all alleles are exposed to the exact same trans-acting factors (transcription factors, environment). Therefore, any allele-specific expression (ASE) must arise from cis-regulatory differences or epigenetics, meaning Statements I and II are false. Figure 2 shows that as Evc2 is induced by Dox, the levels of Shh-induced Gli1 increase, supporting Statement IV. By elimination of I and II, the correct combination must be III and IV (Option C)."
+  note: "Key correctly identifies III and IV as the only true statements."
+key_biology_confidence: 0.90
+confidence_reason: "The question elegantly integrates cis/trans regulatory logic in a hybrid cell model with a straightforward experimental perturbation of a signaling pathway, and the options cleanly separate true from false inferences."
+caution_note: ""
+correct_answer_explanation: "Statement III is true because Figure 1 shows EVC2 with the highest chimpanzee-to-human allele expression ratio, meaning human EVC2 expression is drastically lower (down-regulated) compared to the chimp allele. Statement IV is true because Figure 2 shows that adding Dox (which induces Evc2) to Shh drastically increases Gli1 expression compared to Shh alone, indicating Evc2 promotes Shh-induced Gli1 expression. Statements I, II, and V are false based on hybrid cell genetics and the provided data."
 distractor_analysis:
-  A: "Includes Statements I and II. Statement I is false because alleles in a hybrid cell share the identical intracellular environment. Statement II is false because the identical environment means trans-regulatory factors are shared, so differences must be cis-regulatory."
-  B: "Includes Statement II, which is false because trans-regulatory elements are shared in hybrid cells."
-  D: "Includes Statement I, which is false, and Statement V, which lacks direct evidence in Figure 2 showing Gli1 inhibiting Evc2."
-  E: "Includes Statement V, which cannot be concluded from Figure 2 because the figure only shows Gli1 levels responding to Dox/Evc2, not the reverse feedback."
+  A: "Includes Statement I, which is false because alleles in a hybrid cell share the exact same intracellular environment. Statement II is false because trans-acting factors are shared in a hybrid nucleus; allele-specific differences must therefore be cis-regulatory."
+  B: "Includes Statement II, which is false because hybrid cells share a trans-regulatory environment, pointing to cis-regulatory elements as the primary cause of allele-specific expression differences."
+  C: "This is correct because it includes exactly the two statements (III and IV) supported by the allele-specific expression and signaling data."
+  D: "Includes Statement V, which is false because Figure 2 measures the effect of Dox (Evc2) on Gli1, not the effect of Gli1 on Evc2, so feedback inhibition cannot be inferred from this graph."
+  E: "Includes Statement V, which cannot be supported because the experimental setup does not measure Evc2 expression in response to varying Gli1 levels."
 hint_ladder:
-  - "Think about the environment inside a single hybrid cell. Are the chromosomes from the two species exposed to different transcription factors?"
-  - "Because the trans-acting factors are identical, what must be the source of any allele-specific expression differences?"
-  - "Look at Figure 2: As you increase Dox (which induces Evc2), what happens to the height of the bars when Shh is present?"
+  - "For Statement II, remember that in a hybrid cell, both species' chromosomes are bathed in the exact same transcription factors."
+  - "For Statement III, look at the y-axis of Figure 1. If the Chimp/Human ratio is very high, which allele is being expressed less?"
+  - "For Statement IV, compare the 'Shh' bar to the 'Shh + Dox' bar in Figure 2. Remember the prompt states Dox induces Evc2."
 core_concepts:
-  - "Cis- vs. Trans-regulation"
+  - "Cis- vs trans-regulation"
   - "Allele-specific expression"
-  - "Gene regulatory networks"
+  - "Epistasis and pathway analysis from bar graphs"
 source_anchors:
   campbell:
-    - "Chapter 18: Regulation of Gene Expression"
+    - pending
 misconception_tags:
   - "confusing_cis_and_trans_regulation"
-  - "overinterpreting_graph_feedback"
-reasoning_pattern: "Evaluate multi-panel expression data by recognizing that alleles in a hybrid cell share identical trans-environments, meaning differential expression must be cis-regulated, and correlate experimental trends to deduce regulatory interactions."
-generalization_note: "In any hybrid or heterozygous cell system, differences in the expression of the two alleles definitively prove a cis-regulatory or epigenetic mechanism, because trans-acting factors diffuse and act on both alleles equally."
+  - "inferring_feedback_without_bidirectional_data"
+reasoning_pattern: "Evaluate multiple hypotheses by mapping hybrid-cell expression ratios to cis-regulation and interpreting bar graph differences as pathway promotion."
+generalization_note: "In hybrid cell models, any difference in expression between the two species' alleles must be due to cis-regulatory sequences, because they share the same trans-acting factors in the shared nucleus."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain why a hybrid cell is the perfect control for isolating cis-regulatory differences?"
-  - "Can you map the induction pathway from Dox to Evc2 to Gli1 using Figure 2?"
-uncertainties:
-  - "Statement III claims EVC2 is the most down-regulated gene in humans. However, Figure 1 shows EVC2 has the most negative log2(Chimpanzee to Human) ratio. A negative ratio implies Chimp < Human, which would mean it is upregulated in humans, not downregulated. The key relies on III being true, requiring human review to resolve the wording contradiction."
-recommended_mastery_status: needs_human_review
+  - "I can explain why hybrid cells are the perfect experimental system to isolate cis-regulatory differences."
+  - "I can determine whether a gene promotes or inhibits a pathway by comparing its induced state to a baseline on a graph."
+uncertainties: []
 ---
 model_name: gemini
 question_id: 2023-Q20
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Direct physiological recall of the cardiac cycle."
-correct_answer_explanation: "Blood flows through the aortic valve when the pressure in the left ventricle exceeds the pressure in the aorta, forcing the valve open. This high pressure is generated exclusively during ventricular contraction, which is clinically defined as systole."
+  note: "Key is correct."
+key_biology_confidence: 0.95
+confidence_reason: "Tests a fundamental and unambiguous fact of the mammalian cardiac cycle."
+caution_note: ""
+correct_answer_explanation: "Blood flows through the aortic valve when the pressure in the left ventricle exceeds the pressure in the aorta. This occurs during ventricular systole, which is the phase of active ventricular contraction and ejection."
 distractor_analysis:
-  B: "Diastole is the relaxation and filling phase of the heart; during this time, the aortic valve is closed to prevent backflow into the ventricle."
-  C: "Relaxation corresponds to diastole, meaning ventricular pressure drops and the aortic valve closes."
-  D: "Flow is pulsatile and depends on alternating contraction and relaxation; it is not continuous through the valve."
-  E: "Flow must occur at some point in the cycle to sustain systemic circulation and life."
+  A: "This is correct. Ventricular systole provides the pressure necessary to open the aortic valve and eject blood into the aorta."
+  B: "During diastole, the ventricles relax, ventricular pressure falls below aortic pressure, and the aortic valve closes to prevent backflow."
+  C: "Relaxation corresponds to diastole, during which the aortic valve is closed."
+  D: "Blood flow through the aortic valve is pulsatile, not continuous; it stops entirely during ventricular diastole."
+  E: "Flow definitely occurs; otherwise, blood would not circulate to the systemic circuit."
 hint_ladder:
-  - "Consider what physical action of the heart pushes blood out into the body."
-  - "Does the heart eject blood when it is relaxing or when it is contracting?"
-  - "What is the specific physiological term for ventricular contraction?"
+  - "Think about the path of blood: the aortic valve separates the left ventricle from the aorta."
+  - "Does blood get pushed into the aorta when the heart is contracting or relaxing?"
+  - "What is the clinical term for the contraction phase of the cardiac cycle?"
 core_concepts:
-  - "Cardiac cycle"
-  - "Systole and diastole"
-  - "Heart valve function"
+  - "Cardiac cycle (systole and diastole)"
+  - "Heart valve mechanics"
 source_anchors:
   campbell:
-    - "Chapter 42: Circulation and Gas Exchange"
+    - pending
 misconception_tags:
   - "confusing_systole_and_diastole"
-reasoning_pattern: "Recall the mechanical phases of the cardiac cycle to identify that ventricular contraction (systole) is required to open the outflow valves and drive forward blood flow."
-generalization_note: "Whenever a question asks about ejection of blood from the ventricles into the major arteries (aorta or pulmonary artery), link it directly to ventricular systole."
+reasoning_pattern: "Map a specific anatomical blood flow event (aortic valve transit) to its corresponding temporal phase in the cardiac cycle."
+generalization_note: "Always link 'systole' to active ejection through the semilunar valves (aortic and pulmonary) and 'diastole' to filling through the atrioventricular valves (mitral and tricuspid)."
 similar_questions: []
 mastery_checklist:
-  - "Can you define systole and diastole in terms of muscle contraction?"
-  - "Can you identify which valves are open and closed during each phase?"
+  - "I can define systole and diastole."
+  - "I can state the open or closed status of all four heart valves during both main phases of the cardiac cycle."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2024-Q02
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard SDS-PAGE dissociation of a multimer."
-correct_answer_explanation: "A standard Western blot uses SDS-PAGE, which denatures proteins and breaks non-covalent interactions (and disulfide bonds, if a reducing agent is used). If a native protein has a molecular weight of 60 kDa but appears as a single 30 kDa band on a denaturing gel, the native functional protein must be a homodimer composed of two identical 30 kDa subunits that separated during sample preparation."
+  note: "Key is correct."
+key_biology_confidence: 0.95
+confidence_reason: "Standard interpretation of an SDS-PAGE/Western blot showing subunit dissociation under denaturing conditions."
+caution_note: ""
+correct_answer_explanation: "Western blotting is typically performed using SDS-PAGE, which denatures proteins and breaks non-covalent interactions (and disulfide bonds, if reducing agents are used). If a 60 kDa native protein is composed of multiple subunits (e.g., a 40 kDa and a 20 kDa subunit), these subunits will separate during the gel electrophoresis and appear as multiple distinct, smaller bands rather than a single 60 kDa band."
 distractor_analysis:
-  A: "A nonspecific secondary antibody would likely cause multiple background bands or target an unrelated protein, but it doesn't logically explain why a specific band appears at exactly half the expected target weight."
-  B: "A nonspecific primary antibody, like the secondary, would result in off-target binding of random weights rather than predictably halving the expected molecular weight."
-  D: "Forgetting to block the membrane would result in high background noise (a completely dark or smeared blot) due to antibodies binding non-specifically to the nitrocellulose, not a crisp band at the wrong size."
-  E: "An incomplete transfer would leave protein in the gel, resulting in a very faint band on the blot, but it would not alter the molecular weight of the band that did transfer."
+  A: "A nonspecific secondary antibody would likely bind randomly to many proteins, causing high background or multiple random bands, not specifically two clean bands that neatly replace the expected total molecular weight."
+  B: "A nonspecific primary antibody would also result in random bands or smears, rather than cleanly explaining the missing 60 kDa band via distinct smaller components."
+  C: "This is correct. Under denaturing conditions, the non-covalent bonds holding the subunits together break, revealing the individual smaller components."
+  D: "Forgetting to block the membrane would cause the antibodies to bind everywhere on the nitrocellulose, resulting in a completely black or highly smeary background, not distinct bands."
+  E: "Incomplete transfer would leave larger proteins in the gel, but smaller proteins would still transfer. While this could explain missing a 60 kDa band, it doesn't explain the appearance of the specific smaller bands that were detected."
 hint_ladder:
-  - "Look at the band size on the blot compared to the expected size. How do the numbers mathematically relate?"
-  - "What chemical treatment do proteins undergo before being run on a standard Western blot gel?"
-  - "If a denaturing gel breaks a 60 kDa protein into 30 kDa pieces, what does that tell you about the protein's native structure?"
+  - "The protein's known molecular weight is 60 kDa, but the blot shows two smaller bands."
+  - "Western blots use SDS, which denatures proteins and breaks them down into their primary polypeptide chains."
+  - "If a functional protein is actually a complex of several separate polypeptide chains, what happens to them on an SDS gel?"
 core_concepts:
-  - "SDS-PAGE and Western blotting"
-  - "Protein quaternary structure"
-  - "Protein denaturation"
+  - "SDS-PAGE and Western Blotting"
+  - "Quaternary protein structure"
+  - "Denaturing conditions"
 source_anchors:
   campbell:
-    - "Chapter 5: The Structure and Function of Large Biological Molecules (Protein Structure)"
+    - pending
 misconception_tags:
-  - "forgetting_denaturation_in_sds_page"
-  - "misinterpreting_blot_artifacts"
-reasoning_pattern: "Apply the biochemical principles of SDS-PAGE to deduce that a single band at half the expected molecular weight indicates a multimeric protein composed of smaller subunits dissociated by denaturing conditions."
-generalization_note: "Whenever a protein runs at a smaller molecular weight on a gel than expected from its native state, evaluate whether the native protein is a multimer that was broken into constituent monomers by denaturing agents or reduction."
-similar_questions:
-  - question_id: 2021-Q02
-    relationship: same_archetype
-    reason: "Both questions require interpreting Western blot band locations or patterns to diagnose a disruption or underlying protein state."
+  - "assuming_native_structure_in_sds_page"
+reasoning_pattern: "Interpret multiple unexpected lower-molecular-weight bands on a denaturing gel as evidence of a multi-subunit quaternary structure."
+generalization_note: "Whenever an expected large band is missing and replaced by smaller discrete bands on an SDS-PAGE gel, infer that the native protein is a multimer composed of those smaller subunits."
+similar_questions: []
 mastery_checklist:
-  - "Can you explain the purpose of SDS in protein gel electrophoresis?"
-  - "Can you distinguish between what would cause an unexpectedly small band versus a smeared or completely dark blot?"
+  - "I understand that SDS breaks non-covalent bonds, separating protein subunits."
+  - "I can explain how a heterodimer would appear differently on a native gel versus an SDS-PAGE gel."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2024-Q11
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Classic deepwater rice / aquatic plant ethylene escape response."
-correct_answer_explanation: "The 'floater' plant is adapted to aquatic environments. In such plants (like deepwater rice), submergence traps the gas ethylene within the tissues. This ethylene accumulation triggers a survival mechanism by increasing sensitivity to gibberellins, driving rapid and extreme internode elongation so the plant's leaves can stay above the rising water. Image E demonstrates this massive elongation, correctly identifying ethylene as the driving hormone for this specific escape growth."
+  note: "Key correctly identifies ethylene's role in deepwater stem elongation."
+key_biology_confidence: 0.85
+confidence_reason: "The question relies on the classic deepwater rice escape response where ethylene promotes rapid internode elongation, a well-established plant physiology mechanism, though the exact visual distinction between D and E is assumed based on the key."
+caution_note: "The visual differences between Image D and E are inaccessible here, but the core biological mechanism correctly implicates ethylene in rapid stem elongation for aquatic plants."
+correct_answer_explanation: "The 'floater' plant is adapted to aquatic environments (like deepwater rice). When submerged, ethylene accumulates in the plant tissues because it cannot easily diffuse into water. Unlike in terrestrial plants where ethylene inhibits elongation (the triple response), in aquatic species, trapped ethylene promotes rapid internode elongation (often by increasing sensitivity to gibberellin) to keep the foliage above the water surface."
 distractor_analysis:
-  A: "Image A shows little to no growth, which fails to represent the rapid elongation phenotype typical of 'floater' plants trying to escape submergence."
-  B: "Abscisic acid (ABA) typically inhibits growth and promotes dormancy. During submergence-induced elongation, ABA levels actually drop to allow gibberellin-driven growth."
-  C: "Image C shows some curving or modest growth, but incorrectly attributes the mechanism to abscisic acid, which is an inhibitor of this type of elongation."
-  D: "Image D shows a modest bending response similar to the diver plant. While it pairs with ethylene, it fails to show the dramatic internode elongation required by a floater plant to reach the water surface."
+  A: "'None' is incorrect because aquatic plants have specific hormonal adaptations to submergence that differ from terrestrial 'diver' plants."
+  B: "Abscisic acid (ABA) typically promotes dormancy and inhibits growth, which opposes the rapid elongation needed to escape submergence."
+  C: "Abscisic acid (ABA) typically promotes dormancy and inhibits growth, which opposes the rapid elongation needed to escape submergence."
+  D: "While ethylene is the correct hormone, the corresponding image (D) presumably fails to show the massive, elongated growth pattern accurately compared to Image E."
+  E: "This is correct. Ethylene is the hormone responsible for the rapid escape elongation in deepwater aquatic plants, and Image E presumably correctly depicts this extreme growth."
 hint_ladder:
-  - "Think about the ecological needs of a 'floater' plant. If water levels rise, what must the stem do to survive?"
-  - "Which image shows the most dramatic, rapid stem lengthening characteristic of plants trying to reach the water's surface?"
-  - "Which gaseous plant hormone accumulates under water and triggers this rapid elongation response in aquatic plants like rice?"
+  - "Think about the environmental challenges of a 'floater' plant. What happens if water levels rise?"
+  - "The plant needs to rapidly grow its stem to reach the surface. Which gaseous hormone gets trapped by water and triggers this escape response?"
+  - "While this hormone causes the 'triple response' in terrestrial seedlings, in aquatic plants like deepwater rice, it stimulates extreme internode elongation."
 core_concepts:
-  - "Plant hormones (Ethylene and Gibberellin)"
-  - "Submergence escape response"
-  - "Environmental adaptation"
+  - "Plant hormones (Ethylene, Gibberellin)"
+  - "Deepwater rice escape response"
+  - "Environmental adaptations in plants"
 source_anchors:
   campbell:
-    - "Chapter 39: Plant Responses to Internal and External Signals"
+    - pending
 misconception_tags:
-  - "confusing_hormone_functions"
-  - "failing_to_predict_ecological_phenotype"
-reasoning_pattern: "Integrate knowledge of plant hormone functions and ecological adaptations to deduce that an aquatic 'floater' plant uses ethylene to rapidly drive extreme internode elongation to escape submergence."
-generalization_note: "When a question pairs an aquatic or flood-prone plant with rapid upward growth, recognize the classic ethylene accumulation mechanism that drives gibberellin-mediated internode elongation."
+  - "assuming_ethylene_always_inhibits_elongation"
+reasoning_pattern: "Identify the context-dependent effect of a plant hormone by linking aquatic adaptation to ethylene-mediated stem elongation."
+generalization_note: "While ethylene usually causes the triple response (stunted growth, thickening, horizontal growth) in normal soil, remember the major exception: in aquatic/flood-tolerant plants, trapped ethylene drives extreme vertical elongation to escape submergence."
 similar_questions: []
 mastery_checklist:
-  - "Can you describe the antagonistic relationship between abscisic acid and gibberellins during stem elongation?"
-  - "Can you explain why ethylene, normally a senescence or ripening hormone, specifically drives growth in submerged aquatic plants?"
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can explain why ethylene accumulates in submerged plant tissues."
+  - "I can contrast the effect of ethylene on a terrestrial seedling versus a deepwater aquatic plant."
+uncertainties:
+  - "The specific visual differences between distractors D and E are not verifiable without the image."

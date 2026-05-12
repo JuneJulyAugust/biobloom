@@ -1,177 +1,192 @@
+---
 model_name: gemini
 question_id: 2022-Q04
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is correct; specific targeted inhibition is the required action."
-correct_answer_explanation: "To treat a cancer driven by an abnormally active signal transduction pathway, a therapeutic must reduce or block the pathway's activity. Inhibiting protein-protein interactions within the Hedgehog pathway directly interrupts the signal cascade, effectively turning the overactive pathway off."
+  note: "Correctly identifies that blocking pathway interactions treats an overactive signaling cascade."
+key_biology_confidence: 0.95
+confidence_reason: "The question tests standard logic for targeted cancer therapeutics in signal transduction pathways. Inhibiting protein-protein interactions is a standard mechanism to shut down an aberrantly active pathway."
+caution_note: ""
+correct_answer_explanation: "Because the Hedgehog pathway is overactive ('turned on') in these tumors, an effective therapeutic must antagonize or block the signaling cascade. Inhibiting the proteins in this pathway from interacting with each other breaks the signal transduction chain, preventing the oncogenic signal from reaching the nucleus."
 distractor_analysis:
-  A: "This is the correct answer because preventing signal relay proteins from interacting stops the cascade from reaching the nucleus and driving tumor growth."
-  B: "Irreversibly binding genes is highly dangerous and difficult to target specifically; targeted therapeutics typically inhibit proteins, not bind DNA permanently."
-  C: "Mimicking the signaling molecule would further activate the pathway, worsening the tumor."
-  D: "Increasing the production of the receptor protein would likely sensitize the cell to signal or increase basal activity, promoting tumor growth."
-  E: "Targeting the ribosome prevents all cellular protein synthesis, which would non-specifically kill healthy cells alongside cancer cells, making it a poor targeted therapeutic."
+  A: "Correct. Blocking interactions between signaling proteins halts the downstream propagation of the signal, countering the abnormal 'always on' state."
+  B: "Incorrect. Irreversibly binding to regulated genes (DNA) is generally non-specific and highly toxic to normal cells, making it a poor primary target compared to targeting the specific upstream signaling proteins."
+  C: "Incorrect. Mimicking the signaling molecule would further activate the pathway, exacerbating the tumorigenesis rather than treating it."
+  D: "Incorrect. Increasing the production of the receptor protein would likely sensitize the cell to more signaling, promoting rather than inhibiting the pathway."
+  E: "Incorrect. Targeting the ribosome prevents all cellular protein synthesis indiscriminately, which would be lethally toxic to healthy cells and is not specific to the Hh pathway."
 hint_ladder:
-  - "The prompt states that abnormal regulation of the Hh pathway causes tumorigenesis, meaning the pathway is likely overactive."
-  - "If the pathway is too active, what should a targeted cancer drug do to it?"
-  - "Look for an option that decreases the activity of this specific signaling cascade without shutting down the entire cell's basic life functions."
+  - "The question states that abnormal regulation of the Hh pathway causes tumors. This usually means the pathway is stuck in an 'on' state."
+  - "To treat this cancer, a drug must turn the pathway off or block the signal from traveling down the chain."
+  - "Which option describes an action that specifically interrupts a signaling cascade without indiscriminately destroying all cellular functions?"
 core_concepts:
   - "Signal transduction pathways"
   - "Targeted cancer therapeutics"
+  - "Pathway antagonism"
 source_anchors:
   campbell:
     - "Chapter 11: Cell Communication"
+    - "Chapter 18: Regulation of Gene Expression"
 misconception_tags:
-  - "pathway_overactivation_vs_inhibition"
-  - "therapeutic_specificity"
-reasoning_pattern: "Predict the required action of a targeted inhibitor to block a specific hyperactive signal transduction cascade."
-generalization_note: "When an oncogenic pathway is overactive, targeted therapeutics must interrupt a specific step in that pathway, typically by inhibiting a kinase, receptor, or protein interaction, rather than globally inhibiting cellular machinery."
+  - "confusing pathway activation with inhibition"
+reasoning_pattern: "Predict the therapeutic effect of a pathway intervention by identifying the move that specifically antagonizes an overactive signaling cascade without causing global toxicity."
+generalization_note: "Whenever a question describes an overactive signaling pathway causing a disease, look for an intervention that blocks receptors, degrades second messengers, or prevents downstream protein-protein interactions."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain why turning the pathway off treats the tumor?"
-  - "Can you identify why targeting the ribosome is too broad?"
+  - "I can explain why 'mimicking the signaling molecule' would worsen the cancer."
+  - "I can identify that general ribosome targeting is non-specific and would be highly toxic to all cells."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2022-Q37
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Calculated r is approximately 0.12 from F2 double-recessive frequency."
-correct_answer_explanation: "The cross is an F1 x F1 dihybrid cross (AaBb x AaBb) in coupling phase. The frequency of the double recessive offspring (aabb, Green Angry) is the square of the frequency of the recessive gamete (ab). Since there are 19 double recessives out of 100 offspring, the frequency of 'ab' gametes is sqrt(0.19) ≈ 0.436. The gamete 'ab' is a parental gamete, so its frequency is (1 - r) / 2. Solving (1 - r) / 2 = 0.436 gives 1 - r = 0.872, so the recombination frequency r is roughly 0.128, which is closest to 0.12."
+  note: "Correctly calculates recombination frequency using the square root of the double-recessive offspring frequency."
+key_biology_confidence: 0.95
+confidence_reason: "The mathematical deduction from an F1 dihybrid self-cross is unambiguous. The frequency of the double recessive class allows for calculating parental gamete frequencies and thereby recombination frequency."
+caution_note: ""
+correct_answer_explanation: "This is an F1 x F1 cross (BbHh x BbHh), not a testcross. The Green Angry offspring (bbhh) represent the double-recessive phenotype, which occurs when a 'bh' gamete fertilizes a 'bh' gamete. The frequency of bbhh is 19/100 = 0.19. Taking the square root gives the frequency of the 'bh' gamete: sqrt(0.19) ≈ 0.436. Because the original cross was BBHH x bbhh, 'bh' is a parental gamete. The two parental gametes ('BH' and 'bh') have a combined frequency of 2 * 0.436 = 0.872. The remaining gametes are recombinants, with a frequency of 1 - 0.872 = 0.128, which is closest to 0.12 (12%)."
 distractor_analysis:
-  A: "This represents roughly the frequency of a single recombinant gamete (0.06), not the overall recombination frequency."
-  B: "This is the correct answer based on calculating the gamete frequencies from the F2 double-recessive class."
-  C: "An incorrect value derived from a math error or misunderstanding of F2 gametic frequencies."
-  D: "This represents twice the recombination frequency (0.24)."
-  E: "An incorrect value that does not map to the phenotypic distribution."
+  A: "Incorrect. This represents approximately half the correct recombination frequency, potentially resulting from confusing the recombinant gamete frequency with the overall recombination frequency."
+  B: "Correct. A recombination frequency of ~12% mathematically fits the observed 19% double-recessive F2 phenotype."
+  C: "Incorrect. A recombination frequency of 0.18 would yield a double-recessive frequency of ((1-0.18)/2)^2 = 0.168, which is lower than the observed 0.19."
+  D: "Incorrect. A recombination frequency of 0.24 would yield a double-recessive frequency of ((1-0.24)/2)^2 = 0.144, which is significantly lower than the observed 0.19."
+  E: "Incorrect. A recombination frequency of 0.30 would yield a double-recessive frequency of 0.1225."
 hint_ladder:
-  - "This is an F1 x F1 self-cross, not a test cross; both parents are heterozygous."
-  - "In an F1 x F1 cross, the frequency of the double-recessive phenotype is the square of the frequency of the recessive gamete."
-  - "Calculate the frequency of the recessive parental gamete from the Green Angry offspring count, then use it to find the recombination frequency."
+  - "Notice that the F1 generation is crossed with itself, making this a dihybrid cross, not a testcross."
+  - "The only phenotype where you know the exact genotype is the double recessive (Green, Angry: bbhh)."
+  - "The frequency of the bbhh offspring (19/100) is equal to the probability of receiving a 'bh' gamete from the mother multiplied by the probability of receiving a 'bh' gamete from the father. What is the frequency of the 'bh' gamete?"
+  - "Since the 'bh' gamete is a parental gamete, use its frequency to find the total parental gamete frequency, and then subtract from 1 to find the recombination frequency."
 core_concepts:
+  - "Dihybrid cross"
   - "Recombination frequency"
-  - "F2 dihybrid cross genotype frequencies"
+  - "Linked genes"
+  - "Gamete frequency calculation"
 source_anchors:
   campbell:
     - "Chapter 15: The Chromosomal Basis of Inheritance"
 misconception_tags:
-  - "confusing_test_cross_with_F1_cross"
-  - "recombinant_phenotype_vs_recombinant_gamete"
-reasoning_pattern: "Calculate recombination frequency from an F2 phenotypic distribution by taking the square root of the double-recessive class to find parental gamete frequencies."
-generalization_note: "Always check if a cross is a test cross or an F1 self-cross; if it's a self-cross, use the double-recessive phenotype to work backward to the gamete frequencies before calculating the recombination frequency."
+  - "treating an F1 self-cross like a testcross"
+reasoning_pattern: "Estimate recombination frequency from an F2 dihybrid generation by taking the square root of the double-recessive phenotypic frequency to find the parental gamete frequency, then solving for the recombinant fraction."
+generalization_note: "For any unlinked or linked F1 x F1 cross, the frequency of the double recessive offspring is always the square of the recessive gamete frequency. Use this to determine if genes are linked and to calculate the distance between them."
 similar_questions: []
 mastery_checklist:
-  - "Do you recognize that the F1 x F1 cross requires working backwards through gamete frequencies, not just a direct phenotypic ratio?"
-  - "Can you derive the recombination frequency from the double-recessive class frequency?"
+  - "I can explain why I must take the square root of the double-recessive frequency in an F1 x F1 cross."
+  - "I can verify my answer by plugging the recombination frequency back into the Hardy-Weinberg-style gamete formulas to check the other phenotype frequencies."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2018-Q13
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is correct. Deleting tb1 entirely abolishes ear production."
-correct_answer_explanation: "The prompt explicitly states that the `tb1` gene is required for the development of ears of corn in BOTH modern corn and teosinte. If the `tb1` gene were deleted entirely from modern corn, the plant would lack `tb1` function and therefore could not produce ears. While its shape would resemble highly branched teosinte, its production would not, because teosinte DOES produce ears."
+  note: "Correctly identifies that a total deletion (null mutation) has different phenotypic consequences than the regulatory downregulation seen in teosinte."
+key_biology_confidence: 0.95
+confidence_reason: "The question relies on a clear, well-established biological distinction between the effects of regulatory mutations (altering expression levels) and null mutations (eliminating the gene product entirely)."
+caution_note: ""
+correct_answer_explanation: "The prompt states that tb1 is *required* for the development of ears of corn, and that teosinte still produces ears despite having low levels of tb1 expression. A complete deletion of the tb1 gene (a null mutation) would eliminate tb1 entirely, meaning the plant could no longer produce ears. Therefore, it would not resemble teosinte's production, making statement C false."
 distractor_analysis:
-  A: "The coding sequence of tb1 is functional in both plants; the difference is in regulatory DNA. Swapping the coding sequences would preserve function, allowing ears to form."
-  B: "A synonymous mutation does not change the amino acid sequence, so the protein functions normally and produces ears."
-  C: "This is the correct answer because deleting tb1 entirely would prevent the plant from making ears, unlike teosinte, which makes ears."
-  D: "A nonsense mutation at the beginning would destroy protein function, mimicking low tb1 levels and leading to the branched phenotype."
-  E: "A missense mutation that destroys function is by definition a loss-of-function mutation."
+  A: "True statement. The evolutionary difference is in the *regulatory* DNA. Swapping the protein-coding sequences between teosinte and corn would likely preserve function, allowing the plant to produce ears."
+  B: "True statement. A synonymous substitution does not change the amino acid sequence, so the tb1 protein remains fully functional and ears would develop."
+  C: "False statement (Correct Answer). Deleting the gene completely would prevent ear development, unlike teosinte which has low tb1 expression but still develops ears."
+  D: "True statement. A nonsense mutation creates a truncated, nonfunctional protein. Since high tb1 inhibits branching, a loss of functional tb1 would fail to inhibit branching, resulting in an highly branched plant."
+  E: "True statement. By definition, a missense mutation that results in a nonfunctional protein product is considered a loss-of-function mutation."
 hint_ladder:
-  - "Pay close attention to what the prompt says about ear production in both corn and teosinte."
-  - "The prompt states: 'The tb1 gene is also required for the development of ears... both modern corn and teosinte produce ears'."
-  - "If you delete the entire tb1 gene, what happens to ear production, and does that match teosinte?"
+  - "The prompt emphasizes that modern corn and teosinte differ in the *amount* of tb1 expression due to regulatory DNA mutations, not the protein's function."
+  - "Both corn and teosinte produce ears, which requires the presence of tb1."
+  - "What would happen to ear production if the tb1 gene were completely deleted rather than just downregulated?"
 core_concepts:
   - "Gene regulation vs. coding sequence mutations"
+  - "Null (deletion) mutations"
   - "Loss-of-function mutations"
 source_anchors:
   campbell:
     - "Chapter 18: Regulation of Gene Expression"
 misconception_tags:
-  - "misreading_stem_constraints"
-  - "regulatory_vs_coding_mutations"
-reasoning_pattern: "Eliminate statements that contradict explicit constraints provided in the scenario text."
-generalization_note: "When a question contrasts regulatory changes with coding changes, remember that regulatory mutations alter expression levels while keeping the protein functional, whereas coding deletions eliminate the function entirely."
+  - "equating low gene expression with a complete gene deletion"
+reasoning_pattern: "Differentiate between the phenotypic consequences of regulatory mutations versus null mutations by tracking the baseline requirement of a gene product for a specific anatomical structure."
+generalization_note: "When a question compares evolutionary differences in expression levels, remember that the gene is still present and functional in both organisms. A total knockout/deletion will generally cause severe structural losses that a mere downregulation does not."
 similar_questions: []
 mastery_checklist:
-  - "Can you distinguish between the effects of a mutation in a regulatory region versus a coding region?"
-  - "Did you verify each choice against the explicit rule that tb1 is required for ears?"
+  - "I can distinguish between the effects of a mutation in a promoter/enhancer versus a mutation in the coding sequence."
+  - "I understand why a nonsense mutation increases branching based on the text."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2021-Q31
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is correct. Direct fitness contradicts exclusive kin selection."
-correct_answer_explanation: "Kin selection relies on indirect fitness, where an individual helps relatives reproduce to pass on shared genes without directly reproducing themselves. If a female helper lays her own eggs in the nest, she is gaining direct reproductive fitness. This provides an alternative, direct evolutionary benefit to the behavior, which does not support the hypothesis that the behavior evolved solely due to kin selection."
+  note: "Correctly identifies the option providing a direct fitness benefit, which acts as an alternative to kin selection."
+key_biology_confidence: 0.95
+confidence_reason: "The conceptual boundary between kin selection (indirect fitness) and direct selection (direct reproductive success) is fundamental to behavioral ecology and cleanly tested here."
+caution_note: ""
+correct_answer_explanation: "Kin selection hypothesis posits that helpers sacrifice their own direct reproduction to increase the survival of relatives, thereby gaining 'indirect fitness'. Option D states that helpers gain the ability to lay their own eggs. This provides them with a *direct* fitness benefit (their own offspring). If helpers are directly reproducing, the behavior can evolve via standard natural selection for direct fitness, so this observation provides an alternative explanation rather than supporting kin selection."
 distractor_analysis:
-  A: "Monogamy ensures that siblings are full siblings (r=0.5), which maximizes the inclusive fitness benefit of helping, supporting kin selection."
-  B: "If helpers increase offspring survival, the indirect fitness benefit is greater than zero, supporting the kin selection hypothesis."
-  C: "The ability to distinguish relatives allows helpers to target their aid toward kin, which is a requirement for kin selection."
-  D: "This is the correct answer because gaining direct reproductive fitness (laying her own eggs) offers an alternative evolutionary explanation to kin selection."
-  E: "If helpers never breed themselves, their only evolutionary path to passing on genes is through indirect fitness, strongly supporting kin selection."
+  A: "Incorrect (supports kin selection). A monogamous mating system ensures that the offspring being raised are full siblings (relatedness r = 0.5), which maximizes the indirect fitness payout for the helper."
+  B: "Incorrect (supports kin selection). This observation confirms that helping actually increases the survival of the relatives (the 'B' term in Hamilton's rule, rB > C), which is necessary for kin selection to work."
+  C: "Incorrect (supports kin selection). The ability to distinguish relatives' calls implies a kin-recognition mechanism, allowing helpers to direct their aid toward relatives rather than strangers."
+  D: "Correct. Laying their own eggs means the helpers achieve direct reproductive success. This is an alternative to kin selection, not support for it."
+  E: "Incorrect (supports kin selection). If helpers never breed, their direct fitness (C) cost is enormous. The only way this extreme altruism could evolve is if the indirect benefits through kin selection are massive enough to compensate."
 hint_ladder:
-  - "Kin selection explains how altruistic behaviors evolve when organisms help relatives instead of reproducing themselves."
-  - "Inclusive fitness has two parts: direct fitness (your own offspring) and indirect fitness (your relatives' offspring)."
-  - "Which option provides a direct reproductive benefit to the helper, making kin selection unnecessary to explain the behavior?"
+  - "Kin selection explains how altruistic behavior evolves when individuals help relatives instead of reproducing themselves (gaining 'indirect fitness')."
+  - "To not support kin selection, an observation should show that the helpers are actually gaining a *direct* fitness benefit, or helping non-relatives."
+  - "Which option suggests the 'helpers' are actually reproducing and passing on their own genes directly?"
 core_concepts:
   - "Kin selection"
-  - "Inclusive fitness vs. direct fitness"
+  - "Inclusive fitness"
+  - "Direct vs. indirect fitness"
+  - "Hamilton's Rule"
 source_anchors:
   campbell:
     - "Chapter 51: Animal Behavior"
 misconception_tags:
-  - "direct_vs_indirect_fitness"
-reasoning_pattern: "Identify the observation that provides an alternative causal mechanism (direct fitness) to the hypothesized mechanism (kin selection)."
-generalization_note: "When asked what does NOT support a kin selection hypothesis, look for evidence of direct personal fitness benefits, as these offer an alternative evolutionary explanation for the behavior."
+  - "confusing direct reproductive benefits with indirect kin benefits"
+reasoning_pattern: "Distinguish between kin selection (indirect fitness) and direct selection (direct fitness) by identifying whether a behavior provides reproductive success through relatives' offspring or one's own offspring."
+generalization_note: "In animal behavior questions about altruism, aggressively separate actions into direct fitness (making your own babies) and indirect fitness (helping relatives make babies). An observation of direct reproduction undermines pure kin selection hypotheses."
 similar_questions: []
 mastery_checklist:
-  - "Can you define kin selection and differentiate it from direct fitness?"
-  - "Can you explain why monogamy increases the evolutionary payoff of helping siblings?"
+  - "I can explain how monogamy increases the relatedness between siblings, boosting kin selection."
+  - "I can define Hamilton's Rule and explain how each distractor applies to it."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2018-Q14
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is correct; microarrays measure mRNA, not protein."
-correct_answer_explanation: "An RNA microarray directly measures the levels of mRNA transcripts in a cell. If deleting gene X drastically reduces the expression levels of genes A, B, and C on a microarray, then gene X must normally act to increase their mRNA levels. Inhibiting a ubiquitin ligase (Choice C) would prevent the degradation of proteins A, B, and C, increasing their protein levels, but it would have no direct effect on their mRNA transcript levels. Therefore, this explanation is not consistent with microarray data."
+  note: "Correctly identifies that ubiquitin ligases affect protein levels post-translationally, which would not explain changes in mRNA levels measured by a microarray."
+key_biology_confidence: 0.95
+confidence_reason: "The experimental assay (RNA microarray) is tightly coupled to biological mechanism. Discerning between mechanisms altering transcript abundance versus protein abundance is a classic, conceptually rigorous testing pattern."
+caution_note: ""
+correct_answer_explanation: "An RNA microarray specifically measures the abundance of mRNA transcripts in a cell. The data shows that deleting gene X drastically reduces the mRNA levels of genes A, B, and C. Therefore, the normal function of gene X must increase the transcription or mRNA stability of A, B, and C. Option C proposes that gene X inhibits a ubiquitin ligase that degrades proteins A, B, and C at the proteasome. While this would increase the *protein* levels of A, B, and C, it operates post-translationally and would not directly affect their *mRNA* transcript levels. Thus, option C is not consistent with microarray data."
 distractor_analysis:
-  A: "A transcription factor increases transcription, leading to higher mRNA levels, which is consistent with the microarray data."
-  B: "Binding to an enhancer increases transcription, leading to higher mRNA levels, which is consistent with the microarray data."
-  C: "This is the correct answer because altering protein degradation affects protein levels, not the mRNA transcript levels measured by the microarray."
-  D: "Increasing mRNA stability by binding the 3' UTR results in higher steady-state mRNA levels, which is consistent with the microarray."
-  E: "Inhibiting a repressor indirectly activates transcription, increasing mRNA levels, which is consistent with the microarray."
+  A: "Consistent. A transcription factor binding to promoters increases mRNA synthesis. Deleting it would lower mRNA levels."
+  B: "Consistent. Enhancer-binding proteins increase mRNA synthesis. Deleting gene X would lower mRNA levels."
+  C: "Correct (Inconsistent). Ubiquitin targets proteins for destruction, not mRNA. Inhibiting this ligase controls protein abundance, so deleting gene X would decrease protein levels, but would not decrease the mRNA levels seen on the microarray."
+  D: "Consistent. Binding to the 3' UTR to regulate stability protects mRNA from degradation. Deleting gene X would cause the mRNA to degrade rapidly, lowering mRNA levels on the microarray."
+  E: "Consistent. Inhibiting a repressor means gene X indirectly activates transcription. Deleting gene X leaves the repressor fully active, which lowers mRNA synthesis."
 hint_ladder:
-  - "What specific biological molecule does an RNA microarray measure?"
-  - "The microarray shows that mRNA levels of genes A, B, and C drop when X is missing, so X normally increases their mRNA."
-  - "Which option describes an effect on protein levels rather than mRNA levels?"
+  - "Pay close attention to the experimental method used: an RNA microarray. What specific biological molecule does this tool measure?"
+  - "If deleting gene X reduces mRNA levels, then gene X normally functions to either promote transcription or prevent mRNA degradation."
+  - "Which of the answer choices describes a mechanism that alters protein abundance *after* translation, without directly changing mRNA levels?"
 core_concepts:
-  - "Microarray technology"
-  - "Gene expression regulation (transcriptional vs. post-translational)"
+  - "RNA microarrays"
+  - "Transcriptional regulation"
+  - "Post-translational modification"
+  - "Ubiquitin-proteasome system"
+  - "mRNA stability"
 source_anchors:
   campbell:
     - "Chapter 18: Regulation of Gene Expression"
 misconception_tags:
-  - "confusing_mRNA_and_protein_levels"
-reasoning_pattern: "Eliminate mechanisms that act at the wrong molecular level (protein) when the data specifically measures another level (mRNA)."
-generalization_note: "Always align the experimental method with the specific molecule it measures; methods like microarrays and RNA-seq measure transcripts, while Western blots measure protein."
+  - "conflating mRNA abundance with protein abundance"
+reasoning_pattern: "Evaluate proposed gene regulation mechanisms against experimental evidence by distinguishing between processes that affect mRNA abundance (transcription, mRNA stability) and those that affect only protein abundance (post-translational degradation)."
+generalization_note: "Always match the biological mechanism to the assay. Microarrays, RT-PCR, and Northern blots measure RNA. Western blots and proteomics measure protein. A change in a protein degradation pathway will not show up on a direct RNA assay."
 similar_questions: []
 mastery_checklist:
-  - "Can you state what a microarray measures compared to a Western blot?"
-  - "Can you explain why stabilizing mRNA increases its signal on a microarray?"
+  - "I understand that a microarray measures mRNA, not protein."
+  - "I can explain how regulating the 3' UTR affects mRNA abundance."
+  - "I can explain the function of a ubiquitin ligase and why it operates post-translationally."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

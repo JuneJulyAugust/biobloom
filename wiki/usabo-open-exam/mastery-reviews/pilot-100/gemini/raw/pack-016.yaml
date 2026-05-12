@@ -1,189 +1,187 @@
 ---
 model_name: gemini
 question_id: 2019-Q13
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key is D. Isoxazolidinones cause bleaching, destroying photosynthetic pigments. Without light reactions, NADP+ is not reduced to NADPH, leading to its accumulation."
-correct_answer_explanation: "Translucent leaves lack chlorophyll and other pigments. Without functional pigments, the light-dependent reactions of photosynthesis cannot occur. Since the light reactions normally consume NADP+ to produce NADPH, the failure of the electron transport chain causes NADP+ to accumulate to high levels in the chloroplast."
+  note: "Matches official key cleanly."
+key_biology_confidence: 0.95
+confidence_reason: "The mechanism of action for bleaching herbicides perfectly aligns with a failure of the light-dependent reactions, accurately predicting the accumulation of ADP and NADP+."
+caution_note: ""
+correct_answer_explanation: "Isoxazolidinones block the synthesis of photosynthetic pigments (like carotenoids), which leads to chloroplast bleaching (translucent leaves). Without functional pigments, the light-dependent reactions cease. Because non-cyclic electron flow stops, NADP+ is no longer reduced to NADPH, causing a buildup of NADP+. Similarly, the proton gradient dissipates, so ATP synthase cannot convert ADP to ATP, leaving a high concentration of ADP."
 distractor_analysis:
-  A: "Oxaloacetate is primarily an intermediate in the citric acid cycle (mitochondria) and C4/CAM photosynthesis, but light reaction failure first impacts ATP and NADPH, shutting down the Calvin cycle before directly depleting oxaloacetate in most C3 plants."
-  B: "Rubisco is a protein enzyme; its levels are not immediately or directly reduced by the failure of the light reactions, though its activity is inhibited by the lack of ATP and NADPH."
-  C: "NAD+ is the primary electron carrier in cellular respiration, not photosynthesis. NADP+ is the electron carrier used in chloroplasts."
-  D: "Correct. Without the light reactions to provide high-energy electrons, NADP+ is not reduced, causing its concentration to rise."
-  E: "RuBP levels would decrease, not increase, because its regeneration in the Calvin cycle requires ATP, which is depleted (indicated by high ADP)."
+  A: "Oxaloacetate is an intermediate in the citric acid cycle or C4/CAM pathways, and is not directly depleted as a primary effect of light-reaction failure."
+  B: "Rubisco is an enzyme in the Calvin cycle; while its activity may be substrate-limited without ATP and NADPH, its absolute protein concentration would not rapidly decrease."
+  C: "NAD+ is the primary electron carrier in cellular respiration, whereas NADP+ is the distinct electron carrier used in chloroplasts for photosynthesis."
+  D: "Correct. With light reactions halted, NADP+ cannot be reduced to NADPH, leading to its accumulation."
+  E: "RuBP levels would decrease, not increase. The Calvin cycle uses ATP to regenerate RuBP from G3P. With high ADP (meaning low ATP), RuBP regeneration halts."
 hint_ladder:
-  - "Translucent leaves suggest the plant has lost its pigments, such as chlorophyll."
-  - "If chlorophyll is missing, the light-dependent reactions of photosynthesis cannot function."
-  - "What molecule acts as the final electron acceptor at the end of the light-dependent reactions' electron transport chain, and what happens to it if the chain stops?"
+  - "Consider what happens to the light reactions if the plant loses its pigments (translucent leaves)."
+  - "If the light reactions stop running, which forms of the electron carriers and energy molecules will accumulate because they are no longer being charged?"
+  - "Chloroplasts use a specific electron carrier with a 'P' for photosynthesis. Does it get stuck in its oxidized or reduced form when the cycle stops?"
 core_concepts:
   - "Light-dependent reactions of photosynthesis"
-  - "NADP+ as an electron acceptor"
-  - "Coupling of light reactions and Calvin cycle"
+  - "NADP+/NADPH and ADP/ATP cycling in chloroplasts"
 source_anchors:
   campbell:
-    - "Chapter 10: Photosynthesis (Light Reactions)"
+    - "Chapter 10: Photosynthesis"
 misconception_tags:
-  - "confusing_nadp_and_nad"
-  - "calvin_cycle_intermediates_ruBP_dynamics"
-reasoning_pattern: "Predict the upstream biochemical consequence (accumulation of the substrate NADP+) when a metabolic pathway (light reactions) is blocked by the loss of an essential structural component (pigments)."
-generalization_note: "When a metabolic pathway is blocked, the direct substrates (or unreduced carriers) immediately preceding the block will accumulate, while the products will be depleted."
+  - "confusing_NAD_and_NADP"
+  - "mispredicting_pathway_accumulation"
+reasoning_pattern: "Trace the blockage of a pathway step to predict the upstream accumulation of unreacted substrates."
+generalization_note: "When a metabolic pathway or cycle is inhibited (e.g., light reactions blocked), the substrates for that specific step (like ADP and NADP+) will accumulate because they cannot be converted into products."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain the difference in function between NAD+ and NADP+?"
-  - "Can you trace why RuBP levels would fall if the light reactions stop?"
-  - "Can you explain why ADP accumulates when pigments are lost?"
+  - "I can explain why translucent leaves indicate a failure of the light-dependent reactions."
+  - "I can distinguish the roles and locations of NAD+/NADH versus NADP+/NADPH."
+  - "I can predict how ATP and NADPH levels change when photosynthetic electron transport is blocked."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2010-Q04
-student_use: mastery
 answer_check:
-  selected_answer: A+D
+  selected_answer: A, D
   agrees_with_key: true
-  note: "Key is A and D. Correctly identifies metabotropic (GPCRs, slow) and ionotropic (ligand-gated ion channels, fast) receptors."
-correct_answer_explanation: "Neurotransmitters primarily act on two classes of postsynaptic receptors: ionotropic receptors (ligand-gated ion channels), which open within milliseconds to directly allow ion flow, and metabotropic receptors (G protein-coupled receptors), which initiate second messenger cascades that alter cellular function over seconds to minutes."
+  note: "Key correctly identifies both true statements about receptor classes."
+key_biology_confidence: 0.95
+confidence_reason: "The distinction between ionotropic (ligand-gated ion channels) and metabotropic (GPCR) receptors is a foundational neuroscience concept accurately described in the key."
+caution_note: ""
+correct_answer_explanation: "Synaptic neurotransmitter receptors fall into two main functional categories. Ionotropic receptors (ligand-gated ion channels) have a built-in pore that opens in milliseconds for rapid signaling. Metabotropic receptors (G-protein coupled receptors) lack an ion pore and instead activate intracellular signal transduction pathways that alter cell function over seconds to minutes."
 distractor_analysis:
-  A: "Correct. Metabotropic receptors do not have a built-in ion pore; they use signal transduction (like G-proteins) to create slower, longer-lasting changes."
-  B: "Receptor tyrosine kinases typically bind growth factors and hormones, not classical fast neurotransmitters at the synapse."
-  C: "Ionotropic receptors are, by definition, linked directly to an ion pore. The statement contradicts the definition."
-  D: "Correct. Ionotropic receptors contain an ion channel pore and mediate rapid (millisecond) synaptic transmission."
-  E: "Steroid hormone receptors are intracellular (nuclear/cytosolic) receptors that act as transcription factors, not cell-surface synaptic neurotransmitter receptors."
+  A: "Correct. Metabotropic receptors lack an ion pore and use signal transduction cascades (like G-proteins) for slower, sustained responses."
+  B: "Receptor tyrosine kinases are typically receptors for growth factors, not the two main classes of rapid neurotransmitter receptors at the synapse."
+  C: "Ionotropic receptors do form an ion pore; this option incorrectly states that they do not."
+  D: "Correct. Ionotropic receptors contain an intrinsic ion pore that opens extremely rapidly (milliseconds) upon neurotransmitter binding."
+  E: "Steroid hormone receptors are intracellular (nuclear or cytosolic) and respond to lipid-soluble hormones, not synaptic neurotransmitters."
 hint_ladder:
-  - "Neurotransmitters need to cause both very fast electrical changes and slower modulatory changes in the postsynaptic cell."
-  - "What is the name for a receptor that is itself an ion channel?"
-  - "What is the name for a receptor that uses a G-protein cascade to influence the cell?"
+  - "Recall the two main ways a neurotransmitter can affect a postsynaptic cell: directly opening a channel or triggering a second messenger."
+  - "Match 'ionotropic' to its root meaning (ions) and 'metabotropic' to its root (metabolism/signaling)."
+  - "Evaluate each option based on whether the receptor name matches its structural description (e.g., does an ionotropic receptor have a pore?)."
 core_concepts:
   - "Ionotropic vs. metabotropic receptors"
-  - "Synaptic transmission speed"
-  - "G protein-coupled receptors (GPCRs)"
+  - "Synaptic transmission speed and mechanisms"
 source_anchors:
   campbell:
-    - "Chapter 48: Neurons, Synapses, and Signaling (Neurotransmitters and Receptors)"
+    - "Chapter 48: Neurons, Synapses, and Signaling"
 misconception_tags:
-  - "receptor_class_confusion"
-  - "steroid_receptor_localization"
-reasoning_pattern: "Classify biological structures (synaptic receptors) by matching their defining structural features (ion pore vs. signal cascade) with their functional timescales (milliseconds vs. seconds/minutes)."
-generalization_note: "Remember that 'ionotropic' literally means 'ion-affecting' (fast, direct pore), while 'metabotropic' implies metabolic or secondary messenger changes (slow, indirect cascade)."
+  - "confusing_receptor_classes"
+reasoning_pattern: "Classify biological structures into functional categories by matching names to mechanistic descriptions."
+generalization_note: "Recognize that 'ionotropic' means direct, rapid ion flow via a pore, while 'metabotropic' means indirect, slower signaling via intracellular cascades."
 similar_questions: []
 mastery_checklist:
-  - "Can you define ionotropic and give an example (e.g., nicotinic ACh receptor)?"
-  - "Can you define metabotropic and give an example (e.g., muscarinic ACh receptor)?"
-  - "Can you explain why steroid receptors are not found at the synaptic cleft membrane?"
+  - "I can define ionotropic receptors and their response time."
+  - "I can define metabotropic receptors and their response time."
+  - "I know why steroid hormone receptors and RTKs are not considered primary synaptic neurotransmitter receptors."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2008-Q36
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is E. This is a classic natural selection scenario. The term 'natural resistance' indicates pre-existing genetic variation, unlike the Lamarckian phrasing 'acquired resistance'."
-correct_answer_explanation: "The survival and subsequent population rebound of the rabbits is due to natural selection. A small fraction of the original population possessed pre-existing (natural) genetic mutations conferring resistance to the myxoma virus. These survivors reproduced, passing the heritable resistance trait to their offspring, leading to a resistant population that increased in density."
+  note: "Matches official key cleanly."
+key_biology_confidence: 0.95
+confidence_reason: "The key cleanly distinguishes between Darwinian natural selection acting on pre-existing variation and Lamarckian evolution based on acquired traits."
+caution_note: ""
+correct_answer_explanation: "Evolution by natural selection requires pre-existing genetic variation in a population. When the myxoma virus was introduced, a small subset of rabbits already possessed alleles granting natural resistance. These survivors reproduced, passing the resistance trait to their offspring and allowing the population to recover over time."
 distractor_analysis:
-  A: "This proposes a predator-prey cycle linked to rainfall, but introduces an overly complex chain of unstated assumptions not supported by the core context of a newly introduced lethal virus."
-  B: "The phrase 'acquired resistance' typically implies a physiological change during the organism's lifetime (like adaptive immunity) which, in standard biological contexts (barring epigenetic exceptions), is not passed to offspring."
-  C: "While viruses can mutate and attenuate, evolutionary pressure on the rabbit population (host resistance) is the primary and most robust explanation for host population recovery in classical examples like the Australian rabbit-myxoma case."
-  D: "Blaming drought ignores the explicitly stated introduction of the myxoma virus, which is the primary selective pressure and variable introduced in the prompt."
-  E: "Correct. Pre-existing natural resistance allowed a subset of rabbits to survive the viral selection pressure and pass the genetic trait to the next generation."
+  A: "The prompt asks for the explanation for the rabbit population change based on the virus introduction, not predator-prey dynamics with foxes, which aren't supported by the provided data context."
+  B: "The phrase 'acquired resistance' implies a Lamarckian mechanism where individual rabbits developed genetic resistance during their lifetime in response to the virus, which is biologically incorrect."
+  C: "While viral attenuation does occur, 'accumulation of deleterious mutations' suggests a random degradation of the virus rather than selection for decreased virulence to maximize transmission."
+  D: "The question specifically links the rabbit control effort to the introduced myxoma virus, not just a drought."
+  E: "Correct. It accurately describes natural selection acting on pre-existing ('natural') resistance, leading to adaptation."
 hint_ladder:
-  - "Think about the mechanism of evolution by natural selection."
-  - "Does a population adapt because individuals intentionally change their genes, or because individuals with advantageous genes survive?"
-  - "What is the difference between 'acquired' traits and 'natural' (genetic) traits when it comes to passing them to offspring?"
+  - "Does evolution occur because organisms 'acquire' traits they need, or because those who already have helpful traits survive?"
+  - "Compare the wording in option B and option E closely. Which one represents Darwinian natural selection?"
+  - "Look for the option that describes resistance as an existing natural trait rather than something developed after exposure."
 core_concepts:
-  - "Natural selection"
-  - "Heritable genetic variation"
-  - "Host-pathogen coevolution"
+  - "Natural selection acting on pre-existing variation"
+  - "Darwinian vs. Lamarckian evolution"
 source_anchors:
   campbell:
-    - "Chapter 22: Descent with Modification: A Darwinian View of Life"
+    - "Chapter 22: Descent with Modification"
 misconception_tags:
-  - "lamarckian_inheritance_of_acquired_characteristics"
-  - "virus_attenuation_vs_host_resistance"
-reasoning_pattern: "Identify the correct evolutionary mechanism (selection of pre-existing genetic variation) by distinguishing Darwinian inheritance from Lamarckian terminology ('acquired')."
-generalization_note: "In multiple-choice questions about evolution, always eliminate options that suggest individuals 'acquire' genetic resistance out of need or during their lifetime and pass it on."
+  - "lamarckian_inheritance"
+  - "acquired_characteristics"
+reasoning_pattern: "Evaluate evolutionary explanations by distinguishing between pre-existing genetic variation and acquired responses."
+generalization_note: "Whenever a population survives a new selective pressure (like a virus, antibiotic, or pesticide), the survivors possessed pre-existing natural resistance, rather than acquiring it through exposure."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain why 'acquired resistance' is a trap answer?"
-  - "Can you describe the necessary conditions for natural selection to occur?"
+  - "I can explain why 'acquired resistance' is a trap in evolutionary questions."
+  - "I can describe how a population recovers from a bottleneck using natural selection."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2006-Q17
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is C. The gene adjacent to beta-galactosidase (lacZ) in the lac operon is lacY, which codes for lactose permease (transport). The 42C phenotype is typical of a temperature-sensitive protein mutation."
-correct_answer_explanation: "The lac operon consists of lacZ (beta-galactosidase), lacY (lactose permease), and lacA (transacetylase). A gene 'adjacent to beta-galactoside' (lacZ) is lacY, which encodes the transport protein that brings lactose into the cell. The mutant bacteria can metabolize lactose at 37°C but not at 42°C, which is a classic hallmark of a temperature-sensitive mutation. The elevated temperature causes the mutant transport protein to denature or lose function, preventing lactose entry and metabolism."
+  note: "Matches official key cleanly."
+key_biology_confidence: 0.90
+confidence_reason: "The scenario correctly maps classic operon architecture (lacZ next to lacY) to a standard temperature-sensitive mutant phenotype."
+caution_note: ""
+correct_answer_explanation: "The gene adjacent to the β-galactosidase gene (lacZ) in the lac operon is lacY, which encodes lactose permease, the enzyme responsible for lactose transport into the cell. The mutant bacteria can metabolize lactose at 37ºC but not at 42ºC, indicating a temperature-sensitive mutation. This means the synthesized protein functions normally at lower temperatures but denatures or loses structural stability at higher temperatures."
 distractor_analysis:
-  A: "There is no evidence given to conclude the sequencing data is incorrect; the question asks for a biological explanation of the findings."
-  B: "A mutation in a regulatory gene (like the lacI repressor) would typically cause constitutive expression or permanent repression, not a simple temperature-dependent loss of function in a structural adjacent gene."
-  C: "Correct. A mutation in the adjacent lacY gene (lactose permease/transport) that destabilizes the protein at higher temperatures perfectly explains the data."
-  D: "Promoters are DNA sequences, not proteins. DNA does not denature functionally at 42°C (the melting temperature of DNA is much higher, typically >80°C)."
-  E: "The operator is a DNA sequence, not a protein, and therefore would not be denatured or rendered temperature-sensitive at 42°C."
+  A: "There is no evidence given to assume the sequencing data is incorrect; the question expects a biological explanation."
+  B: "A mutation in a regulatory gene (like lacI) would typically cause constitutive expression or total repression, but wouldn't manifest as temperature sensitivity restricted strictly to adjacent gene dynamics without further context."
+  C: "Correct. The adjacent gene is lacY (permease). A mutation causing failure only at 42ºC is characteristic of a temperature-sensitive missense mutation affecting protein folding/stability."
+  D: "The promoter is a DNA sequence, not a protein, so it cannot be physically 'denatured' in the way enzymes are."
+  E: "The operator is a DNA sequence binding site, not an enzyme that denatures at high temperatures."
 hint_ladder:
-  - "What genes are located next to the beta-galactosidase (lacZ) gene in the lac operon?"
-  - "If metabolism works at 37 degrees but fails at 42 degrees, what kind of biological molecule usually loses its shape/function at moderately high heat?"
-  - "Why would a DNA sequence (like a promoter or operator) be unaffected by a shift from 37 to 42 degrees, while a protein (like a transporter) might fail?"
+  - "What genes are adjacent to β-galactosidase (lacZ) in the lac operon?"
+  - "What kind of biological molecule is functional at 37 degrees but fails at 42 degrees due to denaturation?"
+  - "Since the adjacent gene encodes lactose permease, what is its specific function in lactose metabolism?"
 core_concepts:
-  - "Lac operon structure (lacZ, lacY, lacA)"
-  - "Temperature-sensitive mutations"
-  - "Protein denaturation vs. DNA stability"
+  - "lac operon structure (lacZ, lacY, lacA)"
+  - "Temperature-sensitive mutations (protein folding/stability)"
+  - "Lactose permease function"
 source_anchors:
   campbell:
-    - "Chapter 18: Regulation of Gene Expression (Operons)"
+    - "Chapter 18: Regulation of Gene Expression"
 misconception_tags:
-  - "promoter_is_a_protein"
-  - "dna_denaturation_temperature"
-reasoning_pattern: "Synthesize operon gene mapping (lacZ is adjacent to lacY) with physical biochemistry (proteins denature at 42C, DNA does not) to identify the mutated component."
-generalization_note: "When a biological function fails at a slightly elevated temperature (like 42C vs 37C), look for a mutation that destabilizes a protein (enzyme or transporter). Regulatory DNA elements do not denature at physiological temperatures."
+  - "promoter_is_protein"
+  - "operator_is_protein"
+reasoning_pattern: "Synthesize genetic mapping (adjacent to lacZ) with a physical phenotype (temperature sensitivity) to identify the mutated functional component."
+generalization_note: "A phenotype that is normal at one temperature but defective at a higher temperature almost always indicates a mutation in a protein-coding gene that makes the resulting enzyme unstable at elevated heat."
 similar_questions: []
 mastery_checklist:
-  - "Can you name the three structural genes of the lac operon and their functions?"
-  - "Can you explain why a promoter or operator mutation would not be temperature-sensitive at 42°C?"
-  - "Can you define a temperature-sensitive (ts) mutation?"
+  - "I can list the structural genes of the lac operon in order and state their basic functions."
+  - "I understand that a temperature-sensitive phenotype implies an unstable protein, not a DNA sequence like a promoter or operator."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q11
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is A. An inverted biomass pyramid occurs in aquatic ecosystems where phytoplankton (producers) turn over rapidly and support a larger standing crop of zooplankton."
-correct_answer_explanation: "The figure shows an inverted biomass pyramid, where the standing biomass of primary consumers exceeds that of producers. This is possible in aquatic ecosystems (like oceans or lakes) where the producers (phytoplankton) have a very high turnover rate. They reproduce rapidly but are consumed so quickly by primary consumers (zooplankton) that their standing biomass at any given moment remains small, even though their overall productivity is high enough to support the larger biomass of consumers."
+  note: "Matches official key cleanly."
+key_biology_confidence: 0.95
+confidence_reason: "The question relies on the standard ecological exception of inverted biomass pyramids in aquatic ecosystems, which is conceptually sound."
+caution_note: ""
+correct_answer_explanation: "Normally, biomass pyramids are upright because energy is lost at each trophic level. However, inverted biomass pyramids occur in some aquatic ecosystems where primary producers (like phytoplankton) have a very low standing biomass but reproduce extremely rapidly. They are consumed by zooplankton (primary consumers) almost as quickly as they grow, successfully supporting a larger biomass of consumers despite their own small standing crop."
 distractor_analysis:
-  A: "Correct. Rapid reproduction combined with rapid consumption (high turnover) allows a small standing crop of producers to support a larger standing crop of consumers."
-  B: "While biomass usually decreases at higher trophic levels in terrestrial ecosystems, the image explicitly shows the opposite, making this statement a false description of the figure."
-  C: "Humans are typically omnivores acting as primary, secondary, or tertiary consumers. They do not represent the producer trophic level at the bottom."
-  D: "An algal bloom represents a massive, temporary increase in producer biomass, which would create a standard, broad-based upright pyramid, not the inverted one shown."
-  E: "This pyramid is entirely possible and is standard in many aquatic ecosystems, reflecting standing crop rather than energy flow."
+  A: "Correct. It perfectly describes the high-turnover dynamics that allow a small standing crop of producers to support a larger mass of consumers."
+  B: "This statement is true for standard, upright pyramids, but contradicts the inverted pyramid shape shown/described in the question."
+  C: "Humans are typically apex or higher-level consumers, not primary producers at the bottom of the ecological pyramid."
+  D: "An algal bloom would represent a massive, temporary increase in producer biomass, creating a traditional upright pyramid, not an inverted one."
+  E: "Inverted biomass pyramids are biologically possible and are a well-documented phenomenon in aquatic ecosystems."
 hint_ladder:
-  - "Look at the shape of the pyramid. The producer level is smaller than the primary consumer level. Where in nature does this happen?"
-  - "Remember the difference between 'standing biomass' (how much is there right now) and 'productivity' (how fast it grows)."
-  - "If tiny algae reproduce every few hours but are immediately eaten by zooplankton, how does their standing biomass compare to the zooplankton?"
+  - "Look at the described shape: the producer level is smaller than the primary consumer level. Is this common on land or in the ocean?"
+  - "How can a small standing population of algae feed a larger mass of zooplankton over a long period?"
+  - "Consider the critical difference between 'standing biomass' (how much is there right now) and 'turnover rate' (how fast they reproduce)."
 core_concepts:
   - "Inverted biomass pyramids"
-  - "Standing crop vs. primary productivity"
-  - "Turnover rates in aquatic ecosystems"
+  - "Standing crop vs. turnover rate"
+  - "Aquatic trophic dynamics"
 source_anchors:
   campbell:
-    - "Chapter 55: Ecosystems and Restoration Ecology (Trophic Efficiency and Ecological Pyramids)"
+    - "Chapter 55: Ecosystems and Restoration Ecology"
 misconception_tags:
-  - "all_biomass_pyramids_must_be_upright"
-  - "confusing_biomass_pyramid_with_energy_pyramid"
-reasoning_pattern: "Interpret an ecological model (inverted pyramid) by recognizing the biological conditions (high turnover rate) that decouple standing biomass from total energy production."
-generalization_note: "Energy pyramids can never be inverted due to the laws of thermodynamics, but biomass and numbers pyramids can be inverted if the base level has a very high turnover rate (e.g., phytoplankton) or if a single large producer supports many small consumers (e.g., an oak tree and insects)."
+  - "biomass_must_be_upright"
+reasoning_pattern: "Reconcile an apparent ecological paradox (inverted biomass) by factoring in rapid reproduction rates and standing crop turnover."
+generalization_note: "Whenever an ecological pyramid of biomass is inverted, it is because the base trophic level has an extremely high turnover rate, meaning they reproduce and are eaten constantly."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain the difference between a pyramid of energy and a pyramid of biomass?"
-  - "Can you explain why a pyramid of energy can never be inverted?"
-  - "Can you give an example of an ecosystem with an inverted biomass pyramid?"
+  - "I can explain the difference between a pyramid of energy (always upright) and a pyramid of biomass (which can be inverted)."
+  - "I can describe how phytoplankton support aquatic food webs despite having a very low standing biomass."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

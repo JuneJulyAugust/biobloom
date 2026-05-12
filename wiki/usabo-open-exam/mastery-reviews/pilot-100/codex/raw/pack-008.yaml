@@ -1,197 +1,202 @@
 ---
 model_name: codex
 question_id: 2021-Q48
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Key is biologically consistent: ecosystem biomass generally increases through early succession rather than decreasing after the initial stages."
-correct_answer_explanation: "During ecological succession, communities usually accumulate organic matter and standing biomass as producers establish and food webs develop; net ecosystem production is typically positive in early and mid-succession before approaching a mature steady state. Therefore a claim that total ecosystem biomass decreases after the initial stages is least valid."
+  note: "The keyed choice matches the standard succession trend, though some other options are simplified."
+key_biology_confidence: 0.86
+confidence_reason: "In ecological succession, community composition changes, species richness often rises then levels, organic matter/soil development generally accumulates, and total biomass usually increases toward a mature community rather than decreasing after early stages."
+caution_note: "Succession patterns vary by ecosystem, disturbance type, and time scale; treat these as broad textbook trends."
+correct_answer_explanation: "During succession, ecosystems generally accumulate living biomass as producers establish, vegetation structure develops, and organic matter builds. Net productivity may decline in later mature stages, but standing biomass usually does not decrease immediately after the initial stages, so the keyed statement is the least valid broad generalization."
 distractor_analysis:
-  A: "Wrong as the least-valid choice because changing community composition is a defining feature of succession; species turnover occurs as conditions and biotic interactions change."
-  B: "Wrong as the least-valid choice because species richness commonly rises early as habitats and niches develop, then levels off or fluctuates near a mature community."
-  C: "Correct because it reverses the usual biomass trend; early succession generally builds standing biomass rather than losing it."
-  D: "Wrong as the least-valid choice because soil, detritus, mineral pools, and other abiotic ecosystem components often accumulate or become more developed during succession, though the wording is broad."
-  E: "Wrong as the least-valid choice because as food webs develop, more production is consumed or respired within trophic levels, moving the system toward a mature production-respiration balance."
+  A: "This is generally valid because succession is defined partly by directional change in community composition over time; the trap is treating succession as a fixed species list."
+  B: "This is broadly valid because richness often increases during colonization and early community development, then approaches a plateau as niches fill and competitive sorting occurs."
+  C: "This is least valid because it confuses reduced net production in mature systems with reduced standing biomass; biomass usually accumulates through succession."
+  D: "This is broadly valid if interpreted as accumulated nonliving organic matter, soil material, and detritus; the wording is loose because not all abiotic matter necessarily increases."
+  E: "This is plausible as a simplified energy-flow statement: as trophic structure develops, more produced organic matter is consumed or respired within the community, reducing net accumulation relative to gross production."
 hint_ladder:
-  - "Think about whether succession usually builds or removes biological structure."
-  - "Separate species turnover from total standing biomass; both can change, but not in the same direction."
-  - "In early succession, producers and soil development usually increase stored organic matter until the ecosystem approaches a mature steady state."
+  - "Separate standing biomass from productivity; they do not have to change in the same direction."
+  - "Ask what usually happens as plants colonize bare or disturbed habitat and build soil, litter, and structure."
+  - "The weakest statement is the one that says the ecosystem loses accumulated living mass after early succession."
 core_concepts:
-  - "ecological succession"
-  - "biomass accumulation during ecosystem development"
-  - "net primary production and ecosystem maturation"
+  - "Ecological succession changes species composition, richness, biomass, and nutrient cycling over time."
+  - "Standing biomass and net primary productivity are distinct ecological quantities."
 source_anchors:
   campbell:
     - "Ecology: community ecology and ecological succession"
 misconception_tags:
-  - "assuming mature succession means biomass declines"
-  - "confusing species turnover with loss of total biological matter"
-reasoning_pattern: "Use elimination by ecological trajectory: compare each statement to the expected directional changes in succession and select the one that reverses the normal biomass trend."
-generalization_note: "When a succession question asks for the least valid trend, check whether the option describes early colonization, increasing complexity, accumulating biomass, or stabilization; the suspicious answer often reverses one of those expected directions."
+  - "Equating lower late-successional net productivity with lower total biomass."
+  - "Assuming succession has identical trajectories in all ecosystems."
+reasoning_pattern: "Use elimination by textbook trend matching: compare each claim against the standard direction of succession variables and flag the one that reverses biomass accumulation."
+generalization_note: "For succession questions, first classify the variable as species composition, richness, biomass, soil/detritus, or productivity, then recall whether it typically changes, increases, plateaus, or declines in mature communities."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why early and mid-succession usually increase standing biomass."
-  - "I can distinguish community composition change from total biomass change."
-  - "I can connect succession to increasing detritus, soil development, and trophic complexity."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can distinguish biomass from productivity in succession."
+  - "I can explain why mature ecosystems can have high biomass but lower net biomass gain."
+  - "I can identify which succession trends are broad generalizations rather than universal laws."
+uncertainties:
+  - "Option E is compressed and somewhat imprecise, but it is still less problematic than the keyed biomass-decrease claim."
 ---
 model_name: codex
 question_id: 2023-Q02
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is consistent with the water potential equation because calcium chloride dissociates into more solute particles than sodium chloride at equal molarity."
-correct_answer_explanation: "Water potential becomes more negative as solute particle concentration increases; solute potential follows the rule psi_s = -iCRT. At the same molar concentration, calcium chloride produces more dissolved ions than sodium chloride, so it has a larger van't Hoff factor and a lower water potential."
+  note: "The key is biologically solid under the standard dilute-solution water-potential model."
+key_biology_confidence: 0.95
+confidence_reason: "Solute potential follows Ψs = -iCRT; at the same molar concentration, CaCl2 produces about three dissolved particles while NaCl produces about two, making the CaCl2 solution more negative in water potential."
+caution_note: ""
+correct_answer_explanation: "Water potential includes solute potential, and solute potential becomes more negative as the number of dissolved particles increases. Because CaCl2 dissociates into more ions per formula unit than NaCl at the same concentration, it lowers water potential more strongly, selecting the keyed answer."
 distractor_analysis:
-  A: "Correct because more dissolved particles make solute potential more negative, lowering total water potential when pressure conditions are otherwise comparable."
-  B: "Wrong because nonpermeating solutes determine tonicity; an isosmotic solution is more likely to behave hypotonic when its solute can cross the membrane, not when it cannot."
-  C: "Wrong because increasing temperature makes the solute potential term more negative for a solution, lowering water potential rather than raising it."
-  D: "Wrong because plasmolysis is driven by water potential differences across the membrane and cell wall constraints, not simply by smaller cell size or higher surface area-to-volume ratio."
-  E: "Wrong because water moves from higher to lower water potential; relative to solute concentration alone, it tends to move from lower solute concentration toward higher solute concentration."
+  A: "Correct: CaCl2 has a larger van't Hoff factor than NaCl, so the same molarity gives a more negative solute potential."
+  B: "Wrong: if the solute cannot cross the membrane, it contributes to tonicity; isosmotic nonpenetrating solutions are isotonic, not hypotonic."
+  C: "Wrong: in the solute potential equation, increasing temperature makes Ψs more negative when solute is present, not higher."
+  D: "Wrong: surface area-to-volume ratio affects rate of water movement, not the equilibrium tendency for plasmolysis; vulnerability depends mainly on water potential difference and wall/turgor context."
+  E: "Wrong: water moves from higher to lower water potential; with solute alone, that means from lower solute concentration toward higher solute concentration, not higher to lower solute concentration."
 hint_ladder:
-  - "For solutes, count particles, not just formula units."
-  - "Use the sign of solute potential: adding effective solute particles makes water potential more negative."
-  - "Compare how many ions each salt produces at the same concentration, then apply psi_s = -iCRT."
+  - "Remember that osmosis follows water potential, not just concentration words."
+  - "For solute potential, count dissolved particles, not just formula units."
+  - "Compare how many ions one unit of each salt produces and apply Ψs = -iCRT."
 core_concepts:
-  - "water potential"
-  - "solute potential and van't Hoff factor"
-  - "osmosis versus tonicity"
+  - "Water potential combines solute potential and pressure potential."
+  - "Solute potential becomes more negative as dissolved particle concentration increases."
+  - "Tonicity depends on nonpenetrating solutes, not simply total osmolarity."
 source_anchors:
   campbell:
-    - "Plant transport: water potential and osmosis"
+    - "Plant structure and function: water potential and osmosis"
 misconception_tags:
-  - "treating equal molarity as equal osmotic effect for all solutes"
-  - "thinking water moves from high solute to low solute"
-  - "confusing osmolarity with tonicity"
-reasoning_pattern: "Apply the water-potential equation by converting each dissolved compound into its effective number of solute particles, then choose the statement with the correct direction of water-potential change."
-generalization_note: "For osmosis items with salts, first identify whether the comparison is molarity or particle concentration; dissociation, permeability, pressure, and temperature can all change water potential in predictable directions."
+  - "Treating equal molarity as equal osmotic effect regardless of ion dissociation."
+  - "Confusing osmolarity with tonicity."
+  - "Thinking water moves toward lower solute concentration during osmosis."
+reasoning_pattern: "Apply the water-potential equation by translating each solute into effective particle concentration, then reject options that confuse osmolarity, tonicity, pressure, or movement direction."
+generalization_note: "When a question compares salts or sugars in osmosis, compute relative particle number with the van't Hoff factor and then remember that more particles mean lower water potential."
 similar_questions: []
 mastery_checklist:
-  - "I can use psi_s = -iCRT to predict whether water potential rises or falls."
-  - "I can compare salts by effective particle number after dissociation."
-  - "I can explain the difference between isosmotic and isotonic."
+  - "I can use Ψs = -iCRT to compare two solutions."
+  - "I can distinguish molarity, osmolarity, and tonicity."
+  - "I can predict water movement from water potential rather than from vague concentration wording."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: codex
 question_id: 2021-Q36
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Key is consistent if the table represents tetrads whose spores are uniform within each tetrad, indicating first-division segregation for both loci and independent assortment between loci."
-correct_answer_explanation: "In ordered tetrad logic, a gene tightly linked to its centromere shows first-division segregation, so all spores within a tetrad can share the same phenotype class. The roughly equal recovery of all four phenotype classes indicates independent assortment between the two genes, while the uniformity within tetrads supports tight linkage of each locus to its centromere; together this selects separate chromosomes with centromere linkage."
+  note: "The key is reasonable if the table is interpreted as tetrads with all four spores sharing the same phenotype class for each tetrad type."
+key_biology_confidence: 0.78
+confidence_reason: "The four tetrad classes occur in nearly equal counts, indicating independent assortment between the two genes, while the note that all cells within each tetrad share a phenotype implies first-division segregation for each locus and therefore tight centromere linkage."
+caution_note: "The wording is unusually compressed; the conclusion depends on interpreting each tetrad as showing no within-tetrad segregation for either marker."
+correct_answer_explanation: "In yeast tetrad analysis, loci tightly linked to their centromeres segregate at the first meiotic division, so all spores within an ordered tetrad half-pattern can show uniform marker behavior depending on the scoring setup. The near 1:1:1:1 distribution of the four combined phenotypes indicates the two loci assort independently from each other, consistent with being on separate chromosomes, while the uniformity within tetrads supports tight linkage to centromeres."
 distractor_analysis:
-  A: "Wrong because the counts are not being used as simple recombinant progeny frequencies between two loci; equal phenotype-class tetrads do not imply a 25 cM distance between the genes."
-  B: "Wrong because halving an apparent recombinant class is a misapplied mapping shortcut here; the tetrad pattern points to centromere linkage and independent assortment, not a 12.5 cM intergenic distance."
-  C: "Wrong because unlinked-from-centromere loci would show second-division segregation patterns within tetrads rather than all spores in a tetrad sharing one phenotype."
-  D: "Wrong because it assigns centromere linkage to only one gene, while the uniform tetrad phenotypes imply the same centromere-linkage behavior for both loci."
-  E: "Correct because the genes assort independently relative to each other but each behaves as tightly linked to its centromere."
+  A: "Wrong: a 25 cM distance between the two genes would require a recombinant-frequency calculation from linked-gene tetrad classes, but the near-equal four classes support independent assortment rather than linkage at 25 cM."
+  B: "Wrong: this halves the apparent 25% count without a valid tetrad-mapping basis; the data do not show two linked genes 12.5 cM apart."
+  C: "Wrong: separate chromosomes are supported, but unlinked from their centromeres is not; the within-tetrad uniformity points to tight centromere linkage."
+  D: "Wrong: it assigns centromere linkage to only one gene, but the described uniform tetrads support the same centromere-linkage inference for both markers."
+  E: "Correct: the genes assort independently relative to each other, and the tetrad phenotype structure implies tight linkage of each locus to its centromere."
 hint_ladder:
-  - "Do not treat the table as a simple F2 count; it is tetrad information."
-  - "Ask what it means when all spores in a tetrad share the same phenotype."
-  - "Equal numbers of the four tetrad phenotype classes suggest independent assortment between loci, while uniformity within tetrads points to first-division segregation for each locus."
+  - "Separate two questions: are the two genes linked to each other, and is each gene linked to its centromere?"
+  - "A near 1:1:1:1 distribution is the classic signal of independent assortment for two markers."
+  - "Use the statement about all cells in each tetrad sharing a phenotype to infer centromere behavior, then use the equal class counts to infer chromosome relationship."
 core_concepts:
-  - "yeast tetrad analysis"
-  - "centromere linkage and first-division segregation"
-  - "independent assortment of loci on separate chromosomes"
+  - "Yeast tetrad analysis can distinguish gene-gene linkage from gene-centromere linkage."
+  - "Independent assortment gives roughly equal classes for unlinked markers."
+  - "First-division segregation indicates tight linkage to the centromere."
 source_anchors:
   campbell:
     - "Genetics: linkage, recombination, and chromosome mapping"
 misconception_tags:
-  - "using progeny phenotype ratios as ordinary recombination frequencies in tetrad analysis"
-  - "ignoring centromere linkage information"
-  - "confusing linkage between genes with linkage to centromeres"
-reasoning_pattern: "Interpret the tetrad pattern by separating two questions: whether each gene segregates relative to its centromere, and whether the two genes assort independently relative to each other."
-generalization_note: "For yeast tetrad problems, first decide whether the data describe individual spores or whole tetrads; uniform tetrads often encode centromere-segregation information that simple recombination formulas miss."
+  - "Using phenotype percentages directly as centimorgans without identifying tetrad classes."
+  - "Confusing gene-gene linkage with gene-centromere linkage."
+  - "Ignoring the within-tetrad uniformity clue."
+reasoning_pattern: "Partition the tetrad data into independent-assortment evidence and centromere-segregation evidence, then combine those two inferences rather than calculating a single recombination percentage."
+generalization_note: "For tetrad questions, first decide whether the data address linkage between loci or linkage to the centromere; equal multi-locus classes suggest independent assortment, while first- versus second-division segregation informs centromere distance."
 similar_questions: []
 mastery_checklist:
-  - "I can explain first-division versus second-division segregation in tetrads."
-  - "I can distinguish gene-gene linkage from gene-centromere linkage."
-  - "I can avoid applying two-point recombination formulas when the table is tetrad-based."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can recognize a 1:1:1:1 independent-assortment pattern."
+  - "I can explain why centromere linkage is a different claim from gene-gene linkage."
+  - "I can avoid turning every percentage in a tetrad table into a map distance."
+uncertainties:
+  - "The stem's phrase that all cells of a tetrad have the same phenotype is atypical for standard tetrad presentation, so the teaching note should flag interpretation dependence."
 ---
 model_name: codex
 question_id: 2014-Q34
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is consistent under the stated asymmetry in population size: equal migrant numbers have a much larger allele-frequency effect on the small island than on the large continent."
-correct_answer_explanation: "Gene flow changes allele frequencies in proportion to migrant input relative to recipient population size. Because the continent population is much larger, the same number of migrants has negligible effect there, while continual migrants from the continent strongly pull the island toward the continent's allele frequencies; thus both populations end up approximately at the continent's starting frequencies."
+  note: "The official key follows the intended source-sink migration model with a much larger continent population."
+key_biology_confidence: 0.70
+confidence_reason: "A very large continent with B = 0.80 acts as a persistent allele-frequency source for a much smaller island, so repeated migration can drive the island close to the continental frequency while the continent changes negligibly; however, the statement that equal numbers move both directions makes the exact long-term equilibrium depend on population sizes and migration details."
+caution_note: "The exact equilibrium is model-dependent; the keyed answer assumes the continent is so much larger that its allele frequency is effectively unchanged."
+correct_answer_explanation: "Gene flow tends to homogenize allele frequencies, but the effect of a fixed number of migrants is much stronger on a small population than on a very large one. Because the continent is described as much larger, island migrants barely change the continent, while continental migrants repeatedly pull the island toward the continental allele frequency, making both populations approximately match the continent's starting values under the intended approximation."
 distractor_analysis:
-  A: "Correct because asymmetric population size makes the continent act as a large source population whose allele frequencies dominate the long-term outcome."
-  B: "Wrong because equal numbers of migrants do not mean equal weighting of allele pools; population size determines how much migrants shift allele frequencies."
-  C: "Wrong because dominance affects phenotype expression, not allele-frequency change by gene flow in the absence of selection."
-  D: "Wrong because it reverses the source-sink effect; the small island cannot substantially pull the much larger continent toward the island's initial frequencies."
-  E: "Wrong because it treats the island as settling at an intermediate equilibrium, but with continuous migration from a much larger continent, the island approaches the continent's allele frequencies."
+  A: "Correct under the intended approximation: the large continent remains near its original allele frequency and the island is swamped by repeated migrants from that source."
+  B: "Wrong: equal numbers of migrants do not imply averaging allele frequencies to 0.50; population size determines how much each migrant group changes the recipient population."
+  C: "Wrong: dominance does not by itself cause fixation; without selection, dominance has no automatic effect on allele-frequency change."
+  D: "Wrong: this reverses the source-sink direction by treating the smaller island as if it could dominate the much larger continent."
+  E: "Plausible but less aligned with the key: it correctly says the continent changes little, but with continuous migration from an effectively fixed continent the island approaches the continental frequency rather than a stable intermediate far from it."
 hint_ladder:
-  - "Equal migrant numbers are not equal evolutionary effects if population sizes differ."
-  - "Ask which population's allele frequencies are harder to move."
-  - "The large population acts like a reservoir; migrants from it repeatedly dilute the small population toward the reservoir frequency."
+  - "Do not average allele frequencies unless the populations contribute equal numbers of breeders overall."
+  - "Ask which population's allele frequency is changed more by the same number of incoming migrants."
+  - "A fixed number of migrants has a much larger effect on the small island than on the much larger continent."
 core_concepts:
-  - "gene flow"
-  - "allele-frequency change"
-  - "population-size weighting in migration"
+  - "Gene flow changes allele frequencies by migrant contribution to the breeding population."
+  - "Population size affects how strongly migration changes allele frequencies."
+  - "Dominance alone does not alter allele frequencies without selection or other forces."
 source_anchors:
   campbell:
     - "Evolution: gene flow and population genetics"
 misconception_tags:
-  - "assuming equal migration numbers imply averaging to 0.50"
-  - "confusing dominance with allele-frequency advantage"
-  - "ignoring recipient population size in gene flow"
-reasoning_pattern: "Weight migration by recipient population size rather than by the raw number of migrants, then predict which allele-frequency pool dominates over repeated gene flow."
-generalization_note: "In migration problems, look for unequal population sizes; the large population changes little, while the small population is pulled toward the large population's allele frequencies."
+  - "Averaging allele frequencies because migration numbers are equal."
+  - "Assuming dominance causes allele fixation."
+  - "Ignoring population-size asymmetry in gene flow."
+reasoning_pattern: "Model migration as allele-frequency dilution weighted by recipient population size, then identify the large population as an almost fixed source and the small population as the one that shifts."
+generalization_note: "For gene-flow equilibrium questions, compare migrant number to recipient population size; equal migration counts do not create equal evolutionary effects when populations differ greatly in size."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why equal migrant counts can have unequal allele-frequency effects."
-  - "I can separate dominance from selection or allele-frequency change."
-  - "I can predict the direction of gene flow equilibrium when one population is much larger."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can explain why equal migrant numbers do not imply equal allele-frequency changes."
+  - "I can distinguish gene flow from natural selection and dominance effects."
+  - "I can predict which population moves more when population sizes are unequal."
+uncertainties:
+  - "Without exact population sizes and migration rates, the final allele frequencies cannot be computed exactly; the answer relies on the described continent being much larger."
 ---
 model_name: codex
 question_id: 2018-Q06
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Key is plausible for a channel-forming transmembrane helix because it includes both hydrophobic residues for membrane contact and polar/charged residues for an aqueous pore face."
-correct_answer_explanation: "A channel's transmembrane alpha helix often must be amphipathic: hydrophobic residues face the lipid bilayer, while polar or charged residues can line the water-filled pore. The keyed sequence contains a mixture of hydrophobic residues and polar or acidic residues, making it more suitable for part of a channel transmembrane domain than a uniformly hydrophobic helix or a helix-breaking proline-rich segment."
+  note: "The key is defensible for an amphipathic channel helix, though the sequence is shorter than a complete membrane-spanning alpha helix."
+key_biology_confidence: 0.82
+confidence_reason: "Channel-forming transmembrane helices often have hydrophobic residues facing the lipid bilayer and polar/charged residues lining the pore; the keyed sequence mixes hydrophobic and polar residues without helix-breaking proline, unlike fully hydrophobic membrane anchors or proline-rich poor helices."
+caution_note: "A full membrane-spanning helix is usually longer; this asks for a portion of the domain, so amphipathic character matters more than length."
+correct_answer_explanation: "A channel's transmembrane alpha helix often must be amphipathic: one face can contact the hydrophobic lipid core while another face contributes polar or charged side chains to the aqueous pore. The keyed sequence contains both hydrophobic residues and several polar/charged residues and lacks proline, making it a plausible segment of a channel-lining transmembrane helix."
 distractor_analysis:
-  A: "Correct because it can plausibly form an amphipathic transmembrane helix, with hydrophobic residues stabilizing membrane insertion and polar/charged residues contributing to channel lining."
-  B: "Wrong because it is almost entirely hydrophobic, which fits a membrane-spanning anchor but not the pore-lining portion of a channel."
-  C: "Wrong because multiple prolines and glycines disrupt regular alpha-helical structure, making it unlikely as a typical transmembrane alpha helix."
-  D: "Wrong because it has strong helix-disrupting proline content and too little sustained hydrophobic character for a membrane-spanning alpha-helical segment."
-  E: "Wrong because although it has hydrophobic residues, its pattern is less clearly suited to a pore-lining amphipathic helix and includes charged residues in a way that does not best match a membrane-channel segment among the choices."
+  A: "Correct: it has a mixture of hydrophobic residues for membrane compatibility and polar/charged residues that could face the channel pore, while preserving alpha-helical potential."
+  B: "Wrong for a channel-lining portion: it is overwhelmingly hydrophobic, which fits a membrane anchor but not an aqueous pore-facing segment."
+  C: "Wrong: multiple prolines disrupt alpha helices, and the glycine/proline pattern is poorly suited for a stable transmembrane alpha helix."
+  D: "Wrong: it includes polar residues but also multiple prolines, which are helix breakers and make it unlikely as an alpha-helical transmembrane segment."
+  E: "Wrong or less likely: it has some amphipathic features, but the charged residues are clustered and the sequence is less clearly suited as a channel pore-lining transmembrane helix than the keyed choice."
 hint_ladder:
-  - "A channel is not just any membrane anchor; part of it must interact with water."
-  - "Look for a sequence that could face lipid on one side and an aqueous pore on the other."
-  - "Eliminate sequences that are either almost all hydrophobic or contain repeated helix-breaking prolines; the best choice balances membrane compatibility with pore-facing polarity."
+  - "A channel is not just any transmembrane protein; part of it must face water."
+  - "Look for a sequence that can form an alpha helix and has both lipid-facing and pore-facing side chains."
+  - "Eliminate sequences that are entirely hydrophobic anchors or contain proline helix breakers."
 core_concepts:
-  - "transmembrane alpha helices"
-  - "amphipathic helices in membrane channels"
-  - "amino acid polarity and helix disruption"
+  - "Transmembrane alpha helices in channels can be amphipathic."
+  - "Hydrophobic residues favor contact with the lipid bilayer."
+  - "Proline often disrupts alpha-helical structure."
 source_anchors:
   campbell:
-    - "Membrane structure and function: membrane proteins"
+    - "Membrane structure and function: membrane proteins and transport"
 misconception_tags:
-  - "assuming every transmembrane segment must be uniformly hydrophobic"
-  - "ignoring pore-facing polar residues in channels"
-  - "forgetting that proline can disrupt alpha helices"
-reasoning_pattern: "Classify each amino acid sequence by hydrophobicity, polarity, and helix compatibility, then choose the sequence that best fits an amphipathic pore-forming transmembrane helix."
-generalization_note: "For membrane-protein sequence questions, first decide whether the protein is an anchor, transporter, receptor, or channel; channels often require amphipathic membrane-spanning helices rather than purely hydrophobic stretches."
-similar_questions:
-  - question_id: 2023-Q02
-    relationship: same_concept
-    reason: "Both require tracking how polarity and water interactions determine biological movement across membranes, though one is sequence-based and the other is water-potential based."
+  - "Assuming all transmembrane helices must be uniformly hydrophobic."
+  - "Ignoring that channel pores need polar or charged lining residues."
+  - "Forgetting that proline can break alpha helices."
+reasoning_pattern: "Infer the structural constraints of a channel helix, then screen sequences for amphipathic residue composition and absence of helix-disrupting proline."
+generalization_note: "When a protein sequence question mentions a membrane channel, look for amphipathic helices rather than purely hydrophobic stretches; when it mentions a simple membrane anchor, a uniformly hydrophobic sequence becomes more likely."
+similar_questions: []
 mastery_checklist:
-  - "I can identify hydrophobic, polar, charged, and helix-disrupting residues from one-letter sequences."
-  - "I can explain why channel-lining transmembrane helices are often amphipathic."
-  - "I can distinguish a generic membrane anchor from a pore-forming channel segment."
-uncertainties: []
-recommended_mastery_status: ready_for_human_review
+  - "I can distinguish a channel-lining transmembrane helix from a generic hydrophobic membrane anchor."
+  - "I can classify common amino acids as hydrophobic, polar, charged, or helix-disrupting."
+  - "I can explain why proline-rich sequences are poor alpha helices."
+uncertainties:
+  - "Option E has some plausible amphipathic character, so the item relies on judging the best sequence rather than an absolute yes/no property."

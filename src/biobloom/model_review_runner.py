@@ -75,7 +75,10 @@ def build_model_command(
             output_mode="codex_last_message",
         )
     if model == "claude":
-        argv = ["claude", "--print", "--model", provider_model, "--effort", "high"]
+        argv = ["claude", "--print"]
+        if provider_model != "default":
+            argv.extend(["--model", provider_model])
+        argv.extend(["--effort", "high"])
         if disable_agent_plugins:
             argv.extend(["--bare", "--disable-slash-commands"])
         return ModelCommand(

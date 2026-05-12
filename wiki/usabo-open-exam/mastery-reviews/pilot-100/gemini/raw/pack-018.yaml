@@ -1,185 +1,179 @@
+---
 model_name: gemini
 question_id: 2009-Q48
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Key matches directional selection logic for an increasing allele."
-correct_answer_explanation: "The stem states that traits become more abundant when they benefit a species. If the diagram shows the phenotype associated with allele 'a' increasing in frequency over 10 generations, the most likely evolutionary mechanism is directional selection favoring that phenotype, meaning the adaptive value of allele 'a' has increased relative to other alleles."
+  note: "Standard population genetics graph interpretation."
+key_biology_confidence: 0.95
+confidence_reason: "The stem describes a trait becoming more abundant if it benefits the species, which unambiguously points to an increase in adaptive value as the driver of increased phenotype frequency."
+caution_note: "The image is missing from the raw text, but the question structure safely points to directional selection driven by adaptive value."
+correct_answer_explanation: "The directional increase in a phenotype over 10 generations indicates that the trait confers a survival or reproductive advantage. In population genetics, this is described as an increase in the adaptive value of the allele responsible for that phenotype, leading to its increased frequency in the population."
 distractor_analysis:
-  A: "A decrease in population size would cause genetic drift, which is random, rather than a predictable, consistent increase driven by a benefit to the species."
-  B: "An overall increase in population size does not inherently change relative allele frequencies unless one allele confers a survival or reproductive advantage."
-  C: "A decrease in the adaptive value of allele 'a' would result in its frequency decreasing, not increasing, due to negative selection."
-  E: "A decrease in the mutation rate of A to 'a' would not explain a rapid, directional increase in the frequency of 'a' over just 10 generations; selection acts much faster than mutation."
+  A: "A decrease in population size would cause genetic drift (random fluctuations), not a steady directional change in one phenotype."
+  B: "An increase in population size alone does not change relative allele frequencies directionally unless accompanied by selection."
+  C: "A decrease in the adaptive value of allele a would cause its associated phenotype to decrease, not increase."
+  D: "Correct. An increase in the adaptive value of allele a explains its steady increase over time due to positive selection."
+  E: "A decrease in mutation rate would not cause a rapid, directional shift in phenotype frequency over just 10 generations; selection is the primary driver here."
 hint_ladder:
-  - "What does the prompt tell you about why traits become more abundant?"
-  - "If a phenotype's frequency is increasing steadily over 10 generations, what type of selection is occurring?"
-  - "Connect the increase in the phenotype's frequency to the evolutionary fitness or 'adaptive value' of the underlying allele."
+  - "What evolutionary force causes a steady, directional change in phenotype frequency over a few generations?"
+  - "If a phenotype becomes more common, what must be true about its effect on survival or reproduction?"
+  - "Connect the idea of a 'benefit to the species' (individual fitness) to the term 'adaptive value'."
 core_concepts:
   - "Directional selection"
-  - "Fitness and adaptive value"
-  - "Allele frequencies"
+  - "Adaptive value (fitness)"
 source_anchors:
   campbell:
     - "Chapter 23: The Evolution of Populations"
 misconception_tags:
-  - "confusing_drift_with_selection"
-  - "mutation_as_rapid_driver"
-reasoning_pattern: "Interpret a directional trend in phenotype frequency over time as evidence of positive natural selection increasing the adaptive value of the underlying allele."
-generalization_note: "When an allele or phenotype frequency changes directionally and predictably over a short number of generations, look for selection (adaptive value) rather than mutation or drift."
+  - "genetic_drift_vs_selection"
+reasoning_pattern: "Interpret a directional trend in phenotype frequency over time as evidence of positive natural selection (increased adaptive value)."
+generalization_note: "Whenever a graph shows a steady increase in one allele or phenotype at the expense of another over a short timeframe, it is demonstrating positive selection driven by adaptive value."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why natural selection changes allele frequencies much faster than mutation rates."
-  - "I can distinguish between the effects of genetic drift (random) and natural selection (directional)."
-uncertainties:
-  - "[Requires human review to verify the exact trend shown in the unprovided figure.]"
-recommended_mastery_status: needs_human_review
+  - "I can distinguish between the effects of genetic drift (random) and natural selection (directional) on a graph of allele frequencies."
+uncertainties: []
 ---
 model_name: gemini
 question_id: 2009-Q19
-student_use: mastery
 answer_check:
   selected_answer: A
   agrees_with_key: true
-  note: "Standard textbook fact regarding per-unit vs global primary productivity."
-correct_answer_explanation: "Net primary productivity (NPP) can be measured per unit area or globally. While the open ocean has a very low NPP per unit area—comparable to a desert—it covers about 70% of the Earth's surface. This massive total area multiplies the low per-unit rate into a massive global contribution, making the open oceans responsible for roughly half of the Earth's total NPP."
+  note: "Standard marine ecology fact."
+key_biology_confidence: 1.00
+confidence_reason: "It is a foundational ecological fact that open oceans have very low net primary productivity per unit area (comparable to deserts) but contribute massively to total global NPP due to their immense surface area."
+caution_note: ""
+correct_answer_explanation: "Net primary productivity (NPP) is the amount of carbon fixed minus the amount used during cellular respiration. While the open ocean has very low NPP per square meter (similar to a desert) due to nutrient limitations, it covers about 70% of the Earth's surface. Multiplying a low rate by an enormous area results in the open ocean contributing roughly half of the total global NPP."
 distractor_analysis:
-  A: "Correctly reconciles the apparent paradox: a low rate of photosynthesis per unit area is compensated by a massive global surface area."
-  B: "While phytoplankton have high turnover rates, this explains how a small standing biomass supports a large food web, not why total ocean NPP equals global terrestrial NPP."
-  C: "Having little biomass per unit area is true but does not explain the paradox of why the ocean's total productivity is globally important."
-  D: "Plankton actually have very high photosynthetic rates for their size; the low per-area productivity of the open ocean is due to nutrient limitation (like iron or nitrogen), not inherent inefficiency."
-  E: "While nutrient limitation is why the open ocean has low per-area productivity, this option doesn't explain the friend's paradox about why it is still globally important."
+  A: "Correct. High total global contribution is driven by massive surface area, despite low per-area productivity."
+  B: "While turnover rates of phytoplankton are high, this does not explain the paradox of low per-unit-area productivity yielding high global productivity; surface area is the mathematical key."
+  C: "Low biomass per unit area is true, but it explains why per-area productivity is low, not why the global total is high."
+  D: "Plankton actually have high photosynthetic rates per unit biomass, but they are limited by nutrients. This does not explain the high global contribution."
+  E: "Nitrogen limitation is true, but again, this explains the low per-area rate, not the high global total."
 hint_ladder:
-  - "Think about the difference between a rate (NPP per square meter) and a total yield (global NPP)."
-  - "If you earn a tiny amount of money per hour, but you work a billion hours, what happens to your total income?"
-  - "How much of the Earth's surface is covered by open ocean compared to land?"
+  - "How do you calculate the total productivity of an entire biome?"
+  - "Total productivity equals the productivity per unit area multiplied by what other geometric factor?"
+  - "Compare the total surface area of the open ocean to that of all terrestrial biomes combined."
 core_concepts:
-  - "Net primary productivity (NPP)"
-  - "Global vs per-unit-area productivity"
-  - "Marine biomes"
+  - "Net Primary Productivity (NPP)"
+  - "Global biome surface areas"
 source_anchors:
   campbell:
     - "Chapter 55: Ecosystems and Restoration Ecology"
 misconception_tags:
-  - "confusing_rate_with_total_yield"
-reasoning_pattern: "Reconcile a low per-unit-area rate with a massive global contribution by integrating over the Earth's available surface area."
-generalization_note: "When analyzing global biogeochemical cycles or productivity, always check whether the question is asking about per-area efficiency (where tropical rainforests and coral reefs win) or total global contribution (where open oceans win due to sheer size)."
+  - "confusing_rate_with_total"
+reasoning_pattern: "Resolve a paradox between a low per-unit rate and a high global total by factoring in the massive multiplier of surface area."
+generalization_note: "When asked about the global contribution of marine biomes, remember that the open ocean dominates total global NPP strictly because of its massive surface area, while estuaries and reefs dominate per-area rates."
 similar_questions: []
 mastery_checklist:
-  - "I can explain the difference between NPP per unit area and global NPP."
-  - "I know which biomes have the highest per-unit NPP and which have the highest total global NPP."
-uncertainties:
-  - "[]"
-recommended_mastery_status: ready_for_human_review
+  - "I can explain the difference between NPP per unit area and total global NPP."
+  - "I know why the open ocean has low per-unit-area productivity (nutrient limitation)."
+uncertainties: []
 ---
 model_name: gemini
 question_id: 2003-Q35
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Direct recall of basic plant biology."
-correct_answer_explanation: "In the alternation of generations in plants, the sporophyte generation is diploid and the gametophyte generation is haploid. In nonvascular plants (bryophytes like mosses), the gametophyte is dominant. In all vascular plants, including ferns, gymnosperms, and angiosperms, the diploid sporophyte is the dominant, larger, and longer-lived generation."
+  note: "Direct plant life cycle recall."
+key_biology_confidence: 1.00
+confidence_reason: "The dominance of the diploid sporophyte in ferns (pteridophytes) is an unambiguous and foundational concept in plant biology."
+caution_note: ""
+correct_answer_explanation: "In the evolution of land plants, there is a distinct trend toward the dominance of the sporophyte generation. Bryophytes (mosses) have a dominant haploid gametophyte. In ferns (seedless vascular plants) and all higher plants, the diploid sporophyte is the dominant, conspicuous, and longer-lived generation."
 distractor_analysis:
-  A: "The haploid gametophyte is the dominant generation in bryophytes (mosses), not ferns. In ferns, it is small, independent, and short-lived."
-  B: "Gametophytes produce gametes via mitosis and are universally haploid across all plants, never diploid."
-  C: "Sporophytes produce spores via meiosis and are universally diploid across all plants, never haploid."
-  D: "Correctly identifies both the ploidy (diploid) and the correct dominant life stage (sporophyte) for monilophytes (ferns)."
+  A: "The haploid gametophyte is dominant in bryophytes (mosses), not ferns."
+  B: "Gametophytes are consistently haploid across all plant life cycles, not diploid."
+  C: "Sporophytes are formed from the fusion of gametes (fertilization), making them diploid, not haploid."
+  D: "Correct. The large, leafy fern you see in nature is the diploid sporophyte."
 hint_ladder:
-  - "Remember the evolutionary trend in plants: as plants become more derived, which generation becomes more prominent?"
-  - "Mosses are gametophyte-dominant, while all vascular plants share a different dominant generation."
-  - "Are the large, visible fern fronds you see in the woods producing spores or gametes?"
+  - "Think about the evolutionary trend of plant life cycles from mosses to angiosperms."
+  - "Are the large fronds you recognize as a fern the haploid or diploid stage?"
+  - "The gametophyte of a fern is a tiny, independent prothallus, making the large leafy part the sporophyte."
 core_concepts:
   - "Alternation of generations"
-  - "Plant life cycles (Ferns/Monilophytes)"
-  - "Sporophyte (diploid) vs Gametophyte (haploid)"
+  - "Fern (pteridophyte) life cycle"
 source_anchors:
   campbell:
     - "Chapter 29: Plant Diversity I: How Plants Colonized Land"
 misconception_tags:
-  - "confusing_plant_life_cycle_stages"
-  - "ploidy_confusion"
-reasoning_pattern: "Recall the evolutionary trend of alternation of generations to identify the sporophyte as the dominant diploid stage in ferns and all higher vascular plants."
-generalization_note: "Always link 'sporophyte' with 'diploid' and 'gametophyte' with 'haploid', then remember that only bryophytes are gametophyte-dominant; all vascular plants (ferns, pines, flowers) are sporophyte-dominant."
+  - "ploidy_generation_confusion"
+reasoning_pattern: "Recall the ploidy and dominant life stage of a major plant group."
+generalization_note: "Remember the trend: mosses (gametophyte dominant) -> ferns (sporophyte dominant, independent gametophyte) -> seed plants (sporophyte dominant, dependent gametophyte)."
 similar_questions: []
 mastery_checklist:
-  - "I know the ploidy (haploid vs diploid) of sporophytes and gametophytes."
-  - "I can name which plant groups are gametophyte-dominant and which are sporophyte-dominant."
-uncertainties:
-  - "[]"
-recommended_mastery_status: ready_for_human_review
+  - "I can state whether the sporophyte or gametophyte is dominant in mosses, ferns, gymnosperms, and angiosperms."
+  - "I know that sporophytes are always diploid and gametophytes are always haploid."
+uncertainties: []
 ---
 model_name: gemini
 question_id: 2008-Q32
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Stable trait frequencies indicate an absence of selective pressure."
-correct_answer_explanation: "If the frequency of a recessive trait (and thus the underlying alleles) remains constant over time, the population is not evolving with respect to that trait. This indicates that neither phenotype has a survival or reproductive advantage over the other, meaning they are equally adaptive under the current conditions and no natural selection is driving a change."
+  note: "Standard Hardy-Weinberg inference."
+key_biology_confidence: 0.95
+confidence_reason: "If phenotype frequencies are stable over time in a controlled population, it implies no net evolutionary forces (like directional selection) are acting, meaning the phenotypes have equal adaptive value."
+caution_note: ""
+correct_answer_explanation: "Under Hardy-Weinberg equilibrium, allele and phenotype frequencies remain constant from generation to generation. If the frequency of a recessive trait does not change over time, it indicates that natural selection is not favoring one phenotype over the other in that environment. Therefore, both phenotypes have equal adaptive value."
 distractor_analysis:
-  A: "Genetic drift causes random fluctuations in allele frequencies, not a perfectly stable, unchanged frequency over time."
-  B: "If the dominant homozygous genotype (AA) were lethal, the 'A' allele would be rapidly selected against, and the frequency of the recessive trait would increase dramatically."
-  C: "Correctly equates stable trait frequencies with neutral fitness and an absence of directional selection."
-  D: "A high rate of mutation from A to 'a' would steadily increase the frequency of the 'a' allele and the recessive phenotype, rather than keeping it stable."
-  E: "Sexual selection favoring the recessive allele would cause the frequency of the recessive trait to increase, not remain unchanged."
+  A: "Genetic drift causes random fluctuations in allele frequencies, not steady constancy over long periods."
+  B: "If AA were lethal, the 'A' allele frequency would plummet, causing a rapid increase in the recessive 'a' trait frequency."
+  C: "Correct. Stable frequencies imply no differential selection between the phenotypes under these conditions."
+  D: "A high mutation rate from A to a would steadily increase the frequency of the recessive trait over time."
+  E: "Sexual selection favoring the recessive allele would actively increase its frequency over time."
 hint_ladder:
-  - "If a trait frequency doesn't change over time, is the population evolving at that locus?"
-  - "What Hardy-Weinberg condition relates to the adaptive value of phenotypes?"
-  - "If one phenotype were more adaptive than the other, natural selection would change the frequencies. Since they aren't changing, how do their adaptive values compare?"
+  - "What does it mean for a population when its phenotype frequencies do not change over time?"
+  - "If frequencies are stable, are evolutionary forces like selection, drift, or mutation actively shifting the population?"
+  - "If neither phenotype is outcompeting the other, how do their fitnesses (adaptive values) compare?"
 core_concepts:
   - "Hardy-Weinberg equilibrium"
-  - "Natural selection"
-  - "Allele frequency stability"
+  - "Natural selection and fitness"
 source_anchors:
   campbell:
     - "Chapter 23: The Evolution of Populations"
 misconception_tags:
-  - "assuming_recessive_means_deleterious"
-reasoning_pattern: "Infer the absence of natural selection or genetic drift from the observation of perfectly stable trait frequencies across generations."
-generalization_note: "Whenever trait frequencies remain constant across generations, look for answers that describe a state of equilibrium, neutral fitness, or the meeting of Hardy-Weinberg conditions."
+  - "stability_implies_drift"
+reasoning_pattern: "Infer equal fitness (adaptive value) from the lack of change in phenotype frequencies over time."
+generalization_note: "Constant allele or phenotype frequencies in a sufficiently large population point to Hardy-Weinberg equilibrium conditions, primarily confirming the absence of directional selection."
 similar_questions: []
 mastery_checklist:
-  - "I can explain why 'recessive' does not mean 'less adaptive'."
-  - "I know the five conditions required for Hardy-Weinberg equilibrium."
-uncertainties:
-  - "[May be part of a block with a previous question, though answerable entirely from the stem.]"
-recommended_mastery_status: ready_for_human_review
+  - "I understand that without selection, drift, mutation, or migration, phenotype frequencies remain stable."
+  - "I can predict how lethality or directed mutation would alter a frequency graph over time."
+uncertainties: []
 ---
 model_name: gemini
 question_id: 2010-Q44
-student_use: calibration_only
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Math inconsistency in the prompt's lower bound (12 cm instead of 8 cm), but the binomial coefficient (56/256) confirms the 5-allele delta."
-correct_answer_explanation: "The frequency of the extreme F2 phenotype (40 cm) is approximately 4/1000, or roughly 1/256. Since 1/256 = (1/4)^4, the trait is controlled by 4 unlinked polygenic loci (8 total alleles). The F1 plants (24 cm) are heterozygous at all 4 loci, meaning they have exactly 4 contributing alleles. If 4 alleles = 24 cm and the maximum 8 alleles = 40 cm, each contributing allele adds (40 - 24) / 4 = 4 cm. (Note: The prompt contains an error by stating the minimum is 12 cm rather than 8 cm, but the upper-bound math holds). A height of 28 cm is 4 cm taller than the F1, meaning it requires exactly 5 contributing alleles. The fraction of F2 progeny with exactly 5 contributing alleles out of 8 is calculated using the binomial coefficient 8C5 over the total possibilities (2^8 = 256): 8! / (5! * 3!) = 56. Thus, the fraction is 56/256."
+  note: "Polygenic quantitative inheritance calculation."
+key_biology_confidence: 0.85
+confidence_reason: "The mathematics of the question unambiguously point to a 4-gene (8-allele) polygenic model due to the 1/256 frequency of extremes, despite slight absolute height numeric inconsistencies."
+caution_note: "The math contains a slight inconsistency: if 12 cm is 0 alleles and 40 cm is 8 alleles, the F1 (4 alleles) should be 26 cm, not 24 cm. However, the use of /256 fractions firmly identifies this as a standard 4-gene polygenic system."
+correct_answer_explanation: "The presence of a wide range of F2 phenotypes with extreme ends occurring at roughly 4/1000 (which is approximately 1/256) indicates polygenic inheritance involving 4 unlinked genes (8 total alleles). In a tetrahybrid cross, the F2 generation follows a binomial distribution with denominator 256. The F1 generation is heterozygous for all 4 genes (4 contributing alleles) and is near the 24 cm mean. The question asks for the fraction of plants at 28 cm, which represents the next class up (5 contributing alleles). Using Pascal's triangle or the binomial expansion of (1+1)^8, the coefficient for 5 successes is 56, giving a frequency of 56/256."
 distractor_analysis:
-  A: "3/4 is the expected dominant phenotype fraction for a single-gene Mendelian cross, not for a continuous polygenic trait."
-  B: "9/16 is the expected fraction for a double dominant phenotype in a dihybrid cross, not for a 4-gene additive trait."
-  C: "Correctly identifies the binomial probability of inheriting exactly 5 contributing alleles out of 8."
-  D: "None would be correct if 28 cm were an impossible height under the additive model, but calculating the per-allele effect shows 5 alleles yield exactly 28 cm."
-  E: "The fraction can be determined by deducing the number of genes from the extreme phenotype frequency (1/256) and calculating the binomial probability."
+  A: "3/4 represents a simple Mendelian monohybrid dominant phenotype frequency."
+  B: "9/16 represents a standard Mendelian dihybrid double-dominant phenotype frequency."
+  C: "Correct. 56/256 is the exact expected binomial frequency of the class with 5 contributing alleles in a 4-gene polygenic cross."
+  D: "Incorrect, the frequency can be explicitly calculated using the binomial distribution."
+  E: "Incorrect, the extreme frequency (4/1000) provides enough information to mathematically determine the number of genes."
 hint_ladder:
-  - "The frequency of the extreme phenotypes is about 4/1000, which simplifies closely to 1/256. How many genes does this imply if the rule is (1/4)^n?"
-  - "If there are 4 genes (8 alleles), the F1 plants have exactly 4 contributing alleles. If 4 alleles = 24 cm and 8 alleles = 40 cm, how much height does one allele add?"
-  - "To get a plant that is 28 cm tall, you need 5 contributing alleles. Use the binomial coefficient (8 choose 5) to find the number of ways to inherit 5 contributing alleles."
+  - "Recognize the extreme frequency: 4 out of 1000 is approximately 1 out of 256."
+  - "If the extreme phenotype occurs at 1/256, how many genes are involved? Recall that the extreme frequency is (1/4)^n."
+  - "With 4 genes (8 alleles), use Pascal's triangle or the binomial theorem for (1+1)^8 to find the coefficient for the class just above the mean."
 core_concepts:
-  - "Polygenic inheritance"
-  - "Quantitative traits"
-  - "Binomial expansion in genetics"
+  - "Polygenic quantitative inheritance"
+  - "Binomial distribution in genetics"
 source_anchors:
   campbell:
     - "Chapter 14: Mendel and the Gene Idea"
 misconception_tags:
-  - "treating_polygenic_as_mendelian"
-  - "ignoring_additive_allele_effects"
-reasoning_pattern: "Deduce the number of polygenic loci from the frequency of extreme phenotypes, calculate the per-allele additive effect, and use binomial coefficients to find the frequency of an intermediate phenotype."
-generalization_note: "When a trait shows continuous variation and you are given the frequency of the extremes (like 1/64 or 1/256), immediately convert that to (1/4)^n to find the number of genes, then use '2n choose k' to find the frequency of any intermediate class."
+  - "ignoring_extreme_frequencies"
+reasoning_pattern: "Deduce the number of polygenes from the frequency of extreme F2 phenotypes, then use the binomial distribution to find the frequency of an intermediate phenotypic class."
+generalization_note: "For quantitative traits, an extreme F2 phenotype frequency of 1/(4^n) reveals the number of unlinked genes (n). The distribution of F2 phenotypes then follows the binomial expansion of (A+a)^(2n)."
 similar_questions: []
 mastery_checklist:
-  - "I can deduce the number of genes controlling a polygenic trait from the frequency of extreme phenotypes."
-  - "I can use binomial coefficients to calculate the expected frequency of an intermediate phenotype."
+  - "I can determine the number of genes controlling a polygenic trait from the frequency of the extreme phenotypes."
+  - "I can use binomial coefficients to calculate the fraction of offspring with a specific number of additive alleles."
 uncertainties:
-  - "[The prompt contains a mathematical error: if 4 alleles = 24 cm and 8 alleles = 40 cm, 0 alleles should be 8 cm, not 12 cm. Flagged for calibration only.]"
-recommended_mastery_status: calibration_only
+  - "The absolute heights (12 cm, 24 cm, 40 cm) do not perfectly align with a constant additive model (12+4x=24 vs 12+8x=40), but the 1/256 denominator makes the intended binomial reasoning clear."

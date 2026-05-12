@@ -1,171 +1,183 @@
 ---
 model_name: gemini
 question_id: 2017-Q20
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Clean question, clear biology."
-correct_answer_explanation: "Testosterone is a lipid-soluble steroid hormone, meaning it diffuses directly across the hydrophobic core of the cell membrane to bind intracellular receptors (cytosolic or nuclear). In contrast, epinephrine is a hydrophilic peptide/amino acid-derived hormone that cannot cross the membrane and must bind to surface membrane receptors. Therefore, isolating the membrane fraction will successfully co-purify epinephrine receptors but will completely miss testosterone receptors."
+  note: "Solid key. Testosterone is a steroid hormone that crosses the membrane."
+key_biology_confidence: 1.00
+confidence_reason: "The answer key correctly identifies that testosterone is a lipid-soluble steroid hormone, meaning its receptor is typically intracellular (cytosolic or nuclear) rather than membrane-bound."
+caution_note: ""
+correct_answer_explanation: "Epinephrine is a water-soluble amine hormone that binds to cell-surface receptors, which is why isolating the membrane fraction works for its receptor. Testosterone, however, is a lipid-soluble steroid hormone that diffuses directly across the phospholipid bilayer to bind intracellular receptors. Therefore, the membrane fraction will not contain the testosterone receptor."
 distractor_analysis:
-  A: "This option is incorrect because the half-life of a radiolabel depends on the specific isotope used (e.g., Tritium or Carbon-14), not on the chemical identity of the hormone it is attached to."
-  C: "This option is incorrect because steroid hormone-receptor binding is typically high-affinity and stable enough to be isolated if the correct cellular fraction (cytosol/nucleus) is used."
-  D: "This option is incorrect because radiolabeling is a standard biochemical technique that involves substituting atoms with their radioactive isotopes in trace amounts, which does not inherently cause acute cell death during the timeframe of a binding assay."
-  E: "This option is incorrect because option B provides a biologically accurate reason why the protocol would fail."
+  A: "Radiolabels can be incorporated into steroid hormones with sufficient half-lives for experimental assays (e.g., Tritium or Carbon-14); this is not the reason the protocol fails."
+  B: "Correct answer. Testosterone is a lipid-soluble steroid hormone, so its receptor is located intracellularly rather than in the membrane fraction."
+  C: "Steroid hormones often have high affinity for their receptors, but binding duration is not the primary reason a membrane-isolation protocol would fail to capture the receptor."
+  D: "Radiolabeling is a standard technique used in trace amounts specifically to avoid toxicity and track molecules without killing the cell."
+  E: "Incorrect because option B provides a valid biological reason for the protocol's failure."
 hint_ladder:
-  - "Consider the chemical class of epinephrine compared to testosterone."
-  - "Epinephrine is hydrophilic, while testosterone is a hydrophobic steroid."
-  - "Where are the receptors for steroid hormones located in the cell compared to peptide hormones?"
+  - "Think about the chemical classification of epinephrine versus testosterone."
+  - "Epinephrine is a modified amino acid (amine), while testosterone is a lipid-derived steroid."
+  - "How do water-soluble versus lipid-soluble hormones interact differently with the cell membrane, and where do their receptors reside?"
 core_concepts:
-  - "Hormone signaling and receptor localization"
-  - "Properties of steroid vs. peptide hormones"
+  - "Steroid vs. Peptide/Amine Hormones"
+  - "Intracellular vs. Cell-Surface Receptors"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 45: Hormones and the Endocrine System"
 misconception_tags:
-  - "assuming all hormone receptors are membrane-bound"
-reasoning_pattern: "Evaluate the validity of an experimental protocol by contrasting the hydrophobic nature of steroid hormones with the hydrophilic nature of peptide hormones to predict their receptor localizations."
-generalization_note: "Whenever comparing the signaling of different hormones, classify them as hydrophilic (peptide/amine) or hydrophobic (steroid/lipid) to immediately predict whether their receptors are on the cell surface or intracellular."
+  - "hormone_receptors_always_on_membrane"
+reasoning_pattern: "Predict the cellular localization of a receptor based on the chemical class and membrane permeability of its hormone ligand."
+generalization_note: "Whenever an experimental protocol involves isolating a specific cellular fraction (like the membrane), identify the chemical properties of the target molecule to confirm it actually resides in that fraction."
 similar_questions: []
 mastery_checklist:
-  - "Can I explain why steroid hormones do not require cell surface receptors?"
-  - "Can I name the cellular fractions where steroid hormone receptors are found?"
+  - "I can classify major hormones (epinephrine, testosterone, insulin) as lipid-soluble or water-soluble."
+  - "I can predict whether a hormone's receptor is located on the plasma membrane or inside the cell based on its solubility."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2022-Q06
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Logical deduction of regulatory roles matches the key."
-correct_answer_explanation: "The question describes two regulatory mechanisms for AL-2 biosynthesis. First, the presence of Nutrient X completely diverts production away from AL-2 toward AL-1, meaning X strongly represses AL-2 (a strong corepressor). Second, AL-2 stops its own production only 'once it reaches a certain concentration', indicating it acts as a negative feedback inhibitor. Because it only represses at high concentrations rather than completely shutting down the pathway in all conditions, it acts as a weak corepressor."
+  note: "Solid key. X is a strong repressor because it completely halts AL-2, and AL-2 is a weaker repressor as it only stops itself at a certain threshold."
+key_biology_confidence: 0.95
+confidence_reason: "The scenario logically describes negative regulation. X's presence entirely suppresses AL-2 (making it a strong corepressor), while AL-2 only stops its own production at a high concentration, indicating feedback inhibition (a weak corepressor compared to X)."
+caution_note: ""
+correct_answer_explanation: "Nutrient X completely suppresses the production of AL-2 in favor of AL-1, acting as a strong negative regulator (corepressor) of AL-2's biosynthetic enzymes. In the absence of X, AL-2 is produced until it reaches a certain concentration, at which point it stops its own production. This indicates AL-2 is a feedback inhibitor (corepressor). Since AL-2 allows its own synthesis up to a threshold, while X shuts it down completely, X acts as a strong corepressor and AL-2 acts as a weak corepressor."
 distractor_analysis:
-  A: "This option incorrectly assigns both X and AL-2 as inducers. An inducer would increase production, but both X and high levels of AL-2 stop AL-2 production."
-  B: "This option incorrectly labels X as a weak inducer. X's presence stops AL-2 production, so it is a repressor, not an inducer."
-  C: "This option incorrectly labels X as an inducer. X stops AL-2 production, so it must be a corepressor."
-  E: "This option incorrectly reverses the strengths and roles, labeling AL-2 as an inducer (it is a self-repressor) and X as a weak corepressor (it is strong because it completely diverts biosynthesis)."
+  A: "Neither molecule acts to induce AL-2 biosynthesis; X suppresses it entirely, and AL-2 suppresses it at high concentrations."
+  B: "X completely shifts production away from AL-2, acting as a strong, not weak, repressor."
+  C: "X stops AL-2 production, meaning it is a corepressor, not an inducer."
+  D: "Correct answer. X completely stops AL-2 production (strong corepressor), while AL-2 halts its own production only at a high concentration (weak corepressor via feedback inhibition)."
+  E: "AL-2 stops its own production, so it is a corepressor (inhibitor), not an inducer."
 hint_ladder:
-  - "If the presence of Nutrient X stops AL-2 production in favor of AL-1, does X act as an inducer or a repressor of AL-2?"
-  - "If AL-2 stops its own production only when it builds up to a certain concentration, what kind of feedback loop is this?"
-  - "Compare the total shut-off of AL-2 caused by X to the concentration-dependent shut-off caused by AL-2. Which one is 'strong' and which is 'weak'?"
+  - "Does the presence of Nutrient X increase or decrease the production of AL-2?"
+  - "Since X decreases AL-2 production, it must be a repressor. What about AL-2 itself?"
+  - "AL-2 stops its own production at a certain limit, which is classic negative feedback. Since X stops it completely but AL-2 only stops it at a threshold, which one acts as the stronger repressor?"
 core_concepts:
-  - "Gene regulation and feedback inhibition"
-  - "Inducers and corepressors"
+  - "Feedback Inhibition"
+  - "Enzyme Regulation (Inducers vs. Corepressors)"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 18: Regulation of Gene Expression"
+    - "Chapter 8: An Introduction to Metabolism"
 misconception_tags:
-  - "confusing feedback inhibition with induction"
-reasoning_pattern: "Translate descriptions of complete pathway diversion and concentration-dependent feedback inhibition into the formal regulatory classifications of strong and weak corepressors."
-generalization_note: "When a metabolite completely stops an alternative pathway, it acts as a strong repressor. When a product merely limits its own overproduction, it is a weak repressor or feedback inhibitor."
+  - "feedback_inhibitor_as_inducer"
+reasoning_pattern: "Classify regulatory molecules as inducers or corepressors based on whether their presence stimulates or halts a biosynthetic pathway, and assess relative strength based on the completeness of the suppression."
+generalization_note: "In pathway word problems, an 'inducer' turns a pathway on, while a 'corepressor' or 'inhibitor' turns it off. Feedback inhibition is a form of weak/threshold corepression."
 similar_questions: []
 mastery_checklist:
-  - "Can I distinguish between an inducer and a corepressor based on their effect on biosynthesis?"
-  - "Can I identify feedback inhibition from a description of concentration-dependent pathway arrest?"
+  - "I can identify whether a molecule acts as an inducer or a repressor based on pathway outcomes."
+  - "I can recognize feedback inhibition from a description of a product halting its own synthesis at a certain concentration."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2019-Q05
-student_use: calibration_only
 answer_check:
   selected_answer: B
-  agrees_with_key: false
-  note: "Key is B, but B contains a chemical error: toluene is oxidized, not reduced. Recommend excluding or calibration only."
-correct_answer_explanation: "The official answer key selects B, identifying reaction #1 as a redox reaction where toluene is reduced. However, this is chemically incorrect. Reaction #1 is catalyzed by a dioxygenase that adds oxygen atoms to the aromatic ring. The addition of oxygen (and loss of electrons relative to oxygen) means toluene is oxidized, not reduced. Concurrently, NADH is oxidized to NAD+, and molecular oxygen (O2) is reduced to form the hydroxyl groups. Because the keyed option is factually flawed, this question is not safe for direct student practice without correction."
+  agrees_with_key: true
+  note: "Key is B, but option B is factually incorrect because toluene is oxidized, not reduced."
+key_biology_confidence: 0.10
+confidence_reason: "The official key is B, but option B states that toluene is reduced. The conversion of toluene to cis-toluene dihydrodiol is catalyzed by a dioxygenase, which adds oxygen to the aromatic ring. Gain of oxygen and loss of electrons (with O2 as the electron acceptor) constitutes oxidation, not reduction. The question appears fundamentally flawed."
+caution_note: "The official answer key is B, but option B contains a major biological error. In the first step of this pathway, toluene is oxidized (it gains oxygen from O2), not reduced. The enzyme is a dioxygenase. This question is heavily flawed and should be used to teach metabolic critical thinking, not memorization of the key."
+correct_answer_explanation: "The official answer key is B, which states that step #1 is a redox reaction where toluene is reduced. However, biologically, the addition of hydroxyl groups from O2 to an aromatic ring is an oxidation. The reaction uses NADH as an electron donor (NADH is oxidized to NAD+) and O2 is reduced to water and incorporated into the substrate. While it is a redox reaction, toluene is oxidized. The question likely expected students to incorrectly assume that because NADH is consumed, the primary substrate must be reduced."
 distractor_analysis:
-  A: "This option is incorrect because reaction #1 consumes NADH rather than generating ATP."
-  C: "This option is incorrect because the 7-carbon ring-cleavage product is degraded via other specialized pathways, not the standard 6-carbon glycolysis pathway."
-  D: "This option is incorrect because beta-oxidation is primarily used for fatty acid breakdown, not the degradation of this specific substituted heptadienoate intermediate."
-  E: "This option is incorrect because the pathway literally demonstrates the breakdown (catabolism) of toluene into less toxic intermediates, which is the exact basis of bioremediation."
+  A: "Step #1 consumes NADH, making it an energy-consuming step rather than an ATP-generating step."
+  B: "Correct option according to the key, but biologically flawed because the reaction is an oxidation of toluene, not a reduction."
+  C: "Aromatic ring degradation products (like catechols) undergo ring cleavage to form intermediates that enter the TCA cycle (like pyruvate, acetyl-CoA, or succinyl-CoA), not glycolysis."
+  D: "Beta-oxidation is specifically the pathway for degrading fatty acids, not aromatic ring cleavage products."
+  E: "Many microorganisms that degrade toxic aromatic compounds like toluene are explicitly used for bioremediation precisely because they can catabolize these pollutants."
 hint_ladder:
-  - "Look at the reactants and products of reaction #1. What is being added to the toluene ring?"
-  - "If oxygen atoms are added to a molecule, is that molecule being oxidized or reduced?"
-  - "Evaluate the official key's claim that toluene is reduced in light of the chemical definition of oxidation."
+  - "Look at the inputs and outputs of step #1. NADH is converted to NAD+, so NADH is being oxidized."
+  - "If NADH is oxidized, something else must be reduced. Here, O2 is split: part goes into the toluene molecule, and part is reduced to water."
+  - "Does the addition of oxygen atoms to toluene represent an oxidation or a reduction of the toluene molecule? Evaluate option B closely."
 core_concepts:
-  - "Redox reactions in metabolism"
-  - "Oxidation states in organic molecules"
+  - "Redox Reactions in Metabolism"
+  - "Oxidation States of Carbon"
+  - "Aromatic Compound Degradation"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 9: Cellular Respiration and Fermentation"
 misconception_tags:
-  - "confusing oxidation with reduction when H+ is present in the reaction"
-reasoning_pattern: "Determine the oxidation state change of a substrate in a metabolic pathway diagram by tracking the addition of oxygen atoms and the coupled oxidation of an electron carrier."
-generalization_note: "In biochemical pathways, the addition of oxygen atoms or the removal of hydrogen atoms indicates that the primary substrate is being oxidized."
+  - "nadh_consumption_implies_substrate_reduction"
+reasoning_pattern: "Critically evaluate a metabolic diagram by tracking the flow of electrons (via NADH and O2) to determine which molecules are oxidized and which are reduced."
+generalization_note: "In organic metabolism, the addition of oxygen atoms or the removal of hydrogen atoms represents oxidation. Do not automatically assume the main substrate is reduced just because a cofactor like NADH is oxidized; always track the overall oxygen/hydrogen changes."
 similar_questions: []
 mastery_checklist:
-  - "Can I determine if a substrate is oxidized or reduced by looking at the addition of oxygen or hydrogen?"
-  - "Can I identify the role of NADH as an electron donor (becoming oxidized to NAD+)?"
+  - "I can determine if an organic molecule is oxidized or reduced by observing changes in its C-H and C-O bonds."
+  - "I understand that dioxygenase reactions oxidize the organic substrate while reducing molecular oxygen."
 uncertainties:
-  - "The official key asserts toluene is reduced. Given that oxygen is added to toluene, it is definitively oxidized. Flagged as biologically unsafe."
-recommended_mastery_status: calibration_only
+  - "It is possible the exam writers intended a different answer or disregarded the question, but based on the provided metadata, the key is B despite the chemical error."
 ---
 model_name: gemini
 question_id: 2020-Q08
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Clear calculation of net peptide charge at physiological pH."
-correct_answer_explanation: "The question states that BRNB33 binds to proteins with very strong negative charges. By the principles of electrostatic attraction, BRNB33 must have a strong positive net charge at the cytosolic pH of approximately 7.2-7.4. To find the most positively charged peptide, we count the basic residues (Lys/K and Arg/R, which are positive at pH 7.4) and subtract the acidic residues (Asp/D and Glu/E, which are negative). Histidine (H) has a pKa of 6.0 and is mostly neutral at pH 7.4. Sequence D (GPFMILKCRYTK) contains three basic residues (two Lys, one Arg) and zero acidic residues, giving it a net charge of +3. This is the strongest positive charge among the options, making it the best candidate to bind negative proteins."
+  note: "Solid key. The most basic peptide will bind strongly negatively charged proteins in the cytosol."
+key_biology_confidence: 1.00
+confidence_reason: "The question effectively tests the biochemical principle of electrostatic interactions. To bind to proteins with 'very strong negative charges' at physiological pH (in the cytosol), the target peptide must have a strong net positive charge, which option D possesses due to its basic amino acid residues."
+caution_note: ""
+correct_answer_explanation: "The peptide BRNB33 functions in the cytosol (pH ~7.0-7.4) and binds to strongly negatively charged proteins. To facilitate this electrostatic interaction, BRNB33 must be positively charged at physiological pH. This means it should be rich in basic amino acids (Lysine/K, Arginine/R, Histidine/H) and poor in acidic amino acids (Aspartic acid/D, Glutamic acid/E). Option D (GPFMILKCRYTK) contains three strongly basic residues (two Lysines and one Arginine) and zero acidic residues, giving it a strong net positive charge (+3) at physiological pH."
 distractor_analysis:
-  A: "This option is incorrect because it contains two acidic residues (D, E) and its histidines are largely neutral at physiological pH, resulting in a net negative charge."
-  B: "This option is incorrect because it contains three acidic residues (D, E, D) and only two basic residues (R, K), resulting in a net negative charge."
-  C: "This option is incorrect because while it is rich in histidine, the pKa of histidine's side chain is ~6.0, meaning it is uncharged at the cytosolic pH of ~7.2. The peptide has a net charge near zero."
-  E: "This option is incorrect because it contains two acidic residues (E, D) that partially cancel out its three basic residues (R, K, R), leaving a net charge of only +1, which is weaker than option D."
+  A: "Contains two acidic residues (D, E) and three histidines (mostly uncharged at pH 7.4), resulting in a net negative charge that would repel the target proteins."
+  B: "Contains four acidic residues and only two basic residues, yielding a strong net negative charge."
+  C: "Contains six histidines and no acidic residues. While technically lacking negative charges, Histidine is mostly uncharged at pH 7.4, so the positive charge is very weak compared to Lys/Arg-rich peptides."
+  D: "Correct answer. Contains three strongly basic residues (two Lysines, one Arginine) and zero acidic residues, yielding a strong net positive charge (+3) at physiological pH."
+  E: "Contains two acidic residues (E, D) and three basic residues (R, K, R), resulting in a net charge of only +1, which provides weaker electrostatic binding than option D."
 hint_ladder:
-  - "If BRNB33 binds to strongly negatively charged proteins, what must its overall net charge be?"
-  - "Which amino acids carry a positive charge at physiological pH (~7.2) and which carry a negative charge?"
-  - "Calculate the net charge of each peptide option by counting Lys (K) and Arg (R) as +1, and Asp (D) and Glu (E) as -1. Note that Histidine (H) has a pKa of 6.0 and is mostly neutral at pH 7.2."
+  - "What kind of electrical charge would allow a peptide to bind tightly to 'very strong negative charges'?"
+  - "The peptide needs a strong positive charge at the physiological pH of the cytosol (around pH 7.2-7.4)."
+  - "Which amino acids are basic (positively charged at pH 7), and which are acidic? Evaluate the net charge of each option by counting the acidic (D, E) and basic (K, R) residues."
 core_concepts:
-  - "Amino acid side chain pKa and physiological pH"
-  - "Electrostatic interactions in protein binding"
+  - "Amino Acid R-Group Properties"
+  - "Isoelectric Point (pI) and Net Charge"
+  - "Electrostatic Protein-Protein Interactions"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 5: The Structure and Function of Large Biological Molecules"
 misconception_tags:
-  - "assuming histidine is fully positively charged at pH 7.4"
-reasoning_pattern: "Predict electrostatic binding affinity by calculating the net charge of given peptide sequences at physiological pH, using the side chain pKa values of basic and acidic residues."
-generalization_note: "To estimate peptide net charge at physiological pH (7.2-7.4), assign +1 for every Arginine (R) and Lysine (K), and -1 for every Aspartate (D) and Glutamate (E). Ignore Histidine (H) as it is mostly neutral."
+  - "histidine_strong_positive_at_physiological_ph"
+reasoning_pattern: "Calculate the approximate net charge of a peptide at physiological pH by summing the contributions of its acidic and basic side chains, then use that charge to predict electrostatic binding partners."
+generalization_note: "When asked to predict binding based on charge, always assess the protonation state of the side chains at the specific pH of the environment (cytosol = pH ~7.4). Lysine and Arginine are fully positively charged, whereas Histidine is mostly neutral."
 similar_questions: []
 mastery_checklist:
-  - "Can I identify the basic and acidic amino acids by their one-letter codes?"
-  - "Can I explain why histidine is not strongly positively charged in the cytosol?"
+  - "I can identify the acidic (Asp, Glu) and basic (Lys, Arg, His) amino acids from their one-letter codes."
+  - "I can estimate the net charge of a peptide at physiological pH."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2015-Q46
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Straightforward biome identification."
-correct_answer_explanation: "The prompt describes a biome with warm temperatures year-round and an extended dry season. This specific climate profile, combined with the characteristics of 'scattered trees' and 'large, plant-eating mammals' listed in row C, perfectly describes a savanna biome. Savannas are tropical grasslands with dispersed trees that have adapted to survive long dry periods."
+  note: "Solid key. The stem perfectly describes the savanna biome."
+key_biology_confidence: 1.00
+confidence_reason: "The description in the stem (warm year-round, 9-month dry season) combined with the matched table description (scattered trees, large plant-eating mammals) is the textbook definition of a savanna biome."
+caution_note: ""
+correct_answer_explanation: "The question describes a biome with warm temperatures year-round, an extended dry season, scattered trees, and large herbivorous mammals. These are the hallmark characteristics of a savanna. In the provided table, Biome C is described as having 'Scattered trees found at different densities' and 'Large, plant-eating mammals', which perfectly aligns with the savanna."
 distractor_analysis:
-  A: "This option describes a tropical rainforest, which has high precipitation year-round, distinct vertical canopy layers, and high animal diversity, rather than an extended dry season."
-  B: "This option describes a desert, which is characterized by extremely low precipitation and scattered, specialized vegetation, but lacks the large plant-eating mammal herds typical of savannas."
-  D: "This option describes a taiga or coniferous forest, which is dominated by cone-bearing trees and experiences cold winters, not warm temperatures year-round."
-  E: "This option describes a temperate broadleaf forest, which has distinct seasons including cold winters where mammals often hibernate, unlike the year-round warmth of the savanna."
+  A: "Describes a tropical rainforest, which lacks a 9-month dry season and has dense, vertically layered canopy rather than scattered trees."
+  B: "Describes a desert biome, characterized by extremely low rainfall and nocturnal animals, lacking the scattered trees and large mammalian herbivores of the savanna."
+  C: "Correct option. The table row describes scattered trees and large mammalian herbivores, matching the savanna biome described in the stem."
+  D: "Describes the taiga (coniferous forest), which has cold winters, not warm temperatures year-round."
+  E: "Describes a temperate broadleaf forest, which has distinct seasons including cold winters that prompt animal hibernation."
 hint_ladder:
-  - "Which biome is known for having a warm climate but a very long dry season, preventing the growth of a closed-canopy forest?"
-  - "Look for a biome that supports grasses and scattered trees rather than dense forests."
-  - "Which option features scattered trees and large herbivorous mammals, the classic characteristics of a tropical savanna?"
+  - "Which biome is known for its warm climate, long dry seasons, and landscapes dominated by grasses with only scattered trees?"
+  - "Think of the biome where large African herbivores (like zebras and elephants) typically live."
+  - "Match the 'scattered trees' and 'large, plant-eating mammals' from your biome knowledge to the descriptions in the table."
 core_concepts:
-  - "Biome climate profiles"
-  - "Savanna characteristics"
+  - "Terrestrial Biomes"
+  - "Climate and Vegetation Distribution"
 source_anchors:
   campbell:
-    - pending
-misconception_tags:
-  - "confusing savannas with deserts due to the dry season"
-reasoning_pattern: "Identify a terrestrial biome by matching its unique combination of temperature stability, precipitation patterns, vegetation structure, and characteristic fauna to established ecological profiles."
-generalization_note: "When identifying biomes, use the combination of temperature stability and precipitation patterns to narrow down the latitude (tropical vs. temperate), then use vegetation structure (forest vs. scattered trees vs. barren) to identify the specific ecosystem."
+    - "Chapter 52: An Introduction to Ecology and the Biosphere"
+misconception_tags: []
+reasoning_pattern: "Map a set of climatic and ecological features (temperature, precipitation, vegetation, fauna) to the standard definition of a terrestrial biome."
+generalization_note: "Biome questions typically hinge on recognizing pairs of defining traits: temperature/precipitation patterns paired with dominant vegetation structure."
 similar_questions: []
 mastery_checklist:
-  - "Can I list the defining climate and vegetation characteristics of a savanna?"
-  - "Can I differentiate a savanna from a tropical rainforest and a desert?"
+  - "I can associate the savanna biome with warm temperatures, distinct wet/dry seasons, and large herbivores."
+  - "I can distinguish between a savanna (scattered trees, grasses) and a tropical rainforest (closed canopy, vertical layering)."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review

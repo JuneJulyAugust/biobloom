@@ -1,175 +1,184 @@
 ---
 model_name: gemini
 question_id: 2003-Q05
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Standard Chargaff calculation."
-correct_answer_explanation: "By Chargaff's rules, adenine (A) pairs with thymine (T), meaning their percentages are equal. If A is 18%, T is also 18%, totaling 36% for A-T base pairs. The remaining 64% of the DNA must consist of guanine (G) and cytosine (C) base pairs."
+  note: "Standard Chargaff calculation; answer key is mathematically and biologically correct."
+key_biology_confidence: 1.00
+confidence_reason: "Chargaff's rules dictate that A=T and G=C in double-stranded DNA. The calculation A+T=36%, leaving 64% for G+C, is universally accepted."
+caution_note: ""
+correct_answer_explanation: "According to Chargaff's rules for double-stranded DNA, the percentage of adenine (A) equals the percentage of thymine (T), and the percentage of guanine (G) equals cytosine (C). If A is 18%, then T is also 18%, making A + T = 36%. The remaining bases must be G and C, so the G + C content is 100% - 36% = 64%."
 distractor_analysis:
-  A: "This is the percentage of adenine (or thymine), not the combined G + C content."
-  B: "This represents the percentage of either guanine or cytosine individually (64% / 2 = 32%), not their combined total."
-  C: "This is the combined percentage of adenine and thymine (18% + 18%), which represents the remaining proportion of the genome, not G + C."
-  D: "Correctly identifies the remaining percentage of the genome after accounting for A and T."
+  A: "18% represents the content of thymine alone (since A=T), not the combined G+C content."
+  B: "32% represents the content of either guanine alone or cytosine alone (64% divided by 2), not the total G+C content."
+  C: "36% represents the combined A+T content, not the G+C content."
+  D: "64% correctly represents the remaining percentage of bases after subtracting the 36% A+T content."
 hint_ladder:
-  - "Recall Chargaff's rules regarding base pairing in double-stranded DNA."
-  - "If adenine is 18%, what is the percentage of its complementary base, thymine?"
-  - "Subtract the total percentage of A and T from 100% to find the combined percentage of G and C."
+  - "Recall Chargaff's rules regarding complementary base pairing in double-stranded DNA."
+  - "If adenine is 18%, what must be the percentage of its complement, thymine?"
+  - "Calculate the total percentage of A + T, then subtract this from 100% to find the remaining percentage, which must be G + C."
 core_concepts:
-  - "Chargaff's rules"
-  - "DNA base composition"
+  - "Chargaff's Rules"
+  - "Complementary Base Pairing"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 16: The Molecular Basis of Inheritance"
 misconception_tags:
-  - "confusing individual base percentage with pair percentage"
-  - "confusing A+T content with G+C content"
-reasoning_pattern: "Calculate the remaining genomic percentage of G and C by doubling the given adenine percentage to account for thymine and subtracting that sum from the whole."
-generalization_note: "Whenever given the percentage of one DNA base, double it to account for its pair, and subtract from 100 to find the total percentage of the other base pair."
+  - "Confusing individual base percentage with base pair percentage"
+  - "Forgetting to multiply A by 2 to get A+T"
+reasoning_pattern: "Calculate the complement percentage of the given base using Chargaff's rules, find their sum, and subtract from 100% to determine the total percentage of the remaining base pair."
+generalization_note: "Whenever given the percentage of one nucleotide in double-stranded DNA, recognize that its complement has the same percentage, and the remaining two nucleotides equally share the rest of the 100%."
 similar_questions: []
 mastery_checklist:
-  - "Can you calculate the percentage of any single base if given the percentage of one other base?"
+  - "I can state Chargaff's rules."
+  - "I can calculate the percentage of all four nucleotides given the percentage of just one."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q17
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard geologic time scale recall."
-correct_answer_explanation: "Anatomically modern Homo sapiens first appeared during the Pleistocene epoch, which spanned from about 2.58 million to 11,700 years ago."
+  note: "Homo sapiens evolved during the Pleistocene epoch; key is accurate."
+key_biology_confidence: 1.00
+confidence_reason: "Fossil and genetic evidence securely place the origin of anatomically modern Homo sapiens at roughly 300,000 years ago, which falls squarely within the Pleistocene epoch."
+caution_note: ""
+correct_answer_explanation: "The Pleistocene epoch spanned from about 2.58 million to 11,700 years ago. Anatomically modern Homo sapiens emerged approximately 300,000 years ago in Africa, placing their first appearance during this epoch."
 distractor_analysis:
-  A: "The Miocene (23 to 5.3 million years ago) is when early apes diversified, predating the Homo genus."
-  B: "The Paleocene (66 to 56 million years ago) followed the K-Pg extinction and saw the radiation of early mammals, far predating hominins."
-  C: "Correctly identifies the epoch of early Homo sapiens emergence."
-  D: "The Pliocene (5.3 to 2.58 million years ago) is associated with early hominins like Australopithecus, but predates Homo sapiens."
-  E: "The Eocene (56 to 33.9 million years ago) saw early primates but far predates any hominins."
+  A: "The Miocene epoch (23 to 5.3 million years ago) saw the diversification of early apes, long before the genus Homo appeared."
+  B: "The Paleocene epoch (66 to 56 million years ago) immediately followed the dinosaur extinction and saw the earliest primate ancestors, not Homo sapiens."
+  C: "The Pleistocene epoch encompasses the emergence and global expansion of Homo sapiens."
+  D: "The Pliocene epoch (5.3 to 2.58 million years ago) included early hominins like Australopithecus, but predates Homo sapiens."
+  E: "The Eocene epoch (56 to 33.9 million years ago) featured early prosimian-like primates, far too early for human evolution."
 hint_ladder:
-  - "Think about the ice ages, which heavily influenced early human migration."
-  - "Which epoch immediately precedes the Holocene (our current epoch)?"
-  - "The epoch spanning from roughly 2.5 million to 11,700 years ago is known for the first appearance of modern humans."
+  - "Think about the timeline of human evolution relative to recent ice ages."
+  - "The epoch in question spans from about 2.6 million to 11,700 years ago, characterized by repeated glaciations."
+  - "Early hominins like Australopithecus lived in the Pliocene; the genus Homo and eventually Homo sapiens evolved in the subsequent epoch."
 core_concepts:
-  - "Geologic time scale"
-  - "Hominin evolution"
+  - "Geologic Time Scale"
+  - "Human Evolution"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 34: The Origin and Evolution of Vertebrates"
 misconception_tags:
-  - "geologic epoch timeline confusion"
-reasoning_pattern: "Recall the Cenozoic geologic time scale to identify the Pleistocene epoch as the period corresponding to the first appearance of anatomically modern humans."
-generalization_note: "Memorizing the Cenozoic epochs (Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene) and key evolutionary milestones for each is required for timeline questions."
+  - "Confusing hominin origins with Homo sapiens origins"
+reasoning_pattern: "Map the known emergence timeline of anatomically modern humans (~300,000 years ago) onto the sequence of Cenozoic geologic epochs to identify the Pleistocene."
+generalization_note: "Memorize the Cenozoic epochs (Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Holocene) and anchor major events in primate and human evolution to them."
 similar_questions: []
 mastery_checklist:
-  - "Can you order the epochs of the Cenozoic era from oldest to most recent?"
+  - "I know the order of epochs in the Cenozoic era."
+  - "I can place the emergence of Homo sapiens in the correct epoch."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q36
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Standard aquatic biome zonation recall."
-correct_answer_explanation: "Phytoplankton are photosynthetic organisms that require sunlight and float in the water column. The limnetic zone is the open, well-lit surface water layer of a lake where photosynthesis can occur, making it the primary habitat for phytoplankton."
+  note: "Phytoplankton require sunlight and open water, defining the limnetic zone."
+key_biology_confidence: 1.00
+confidence_reason: "Standard aquatic ecology defines the limnetic zone as the well-lit, open surface waters of a lake, which supports the highest primary productivity from phytoplankton. The other zones lack sufficient light or refer to different lake classifications."
+caution_note: ""
+correct_answer_explanation: "Phytoplankton are photosynthetic organisms that require sunlight to survive and thrive. The limnetic zone is the well-lit, open-water surface layer of a lake, away from the shore, making it the ideal habitat for phytoplankton to reach their highest densities."
 distractor_analysis:
-  A: "The aphotic zone lacks sufficient light for photosynthesis, so phytoplankton cannot survive here in large numbers."
-  B: "The benthic zone is the bottom substrate of the lake, which may be unlit and is characterized by detritivores rather than suspended phytoplankton."
-  C: "Correctly identifies the lit, open-water zone where phytoplankton thrive."
-  D: "Oligotrophic refers to a lake's overall nutrient status (nutrient-poor, oxygen-rich), not a specific spatial zone within a lake."
-  E: "The profundal zone is the deep, aphotic region of a lake below the limnetic zone where light does not penetrate enough for photosynthesis."
+  A: "The aphotic zone lacks sufficient light for photosynthesis, making it an unsuitable habitat for phytoplankton."
+  B: "The benthic zone is the bottom substrate of a lake, typically inhabited by detritivores and benthos, not free-floating photosynthetic phytoplankton."
+  C: "The limnetic zone is the open, well-lit surface water where phytoplankton dominate primary production."
+  D: "Oligotrophic refers to a nutrient-poor lake type as a whole, not a specific spatial zone within a lake."
+  E: "The profundal zone is the deep, open water below the depth of effective light penetration (part of the aphotic zone), making photosynthesis impossible."
 hint_ladder:
-  - "Phytoplankton are photosynthetic, so they need an environment with plenty of sunlight."
-  - "They are also free-floating, meaning they live in open water rather than attached to the bottom or shore."
-  - "Look for the term that describes the well-lit, open surface waters of a lake."
+  - "Phytoplankton are photosynthetic organisms. What environmental factor is most critical for them?"
+  - "They need a zone with abundant sunlight, but they are free-floating rather than rooted."
+  - "Look for the answer choice that describes the well-lit, open-water surface layer of a lake."
 core_concepts:
-  - "Lake zonation"
-  - "Phytoplankton ecology"
+  - "Aquatic Biomes and Zonation"
+  - "Primary Production in Lakes"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 52: An Introduction to Ecology and the Biosphere"
 misconception_tags:
-  - "confusing spatial zones with nutrient classifications"
-  - "misidentifying light availability across lake depths"
-reasoning_pattern: "Deduce the correct aquatic zone by matching the strict light requirements of photosynthetic phytoplankton to the well-lit, open-water characteristics of the limnetic zone."
-generalization_note: "For any aquatic zonation question, map the organism's needs (light, attachment, nutrients) to the zone's properties (photic vs aphotic, benthic vs pelagic/limnetic)."
+  - "Confusing lake classification terms with spatial zonation terms"
+  - "Failing to connect 'phyto-' (plant/photosynthetic) with the need for a photic zone"
+reasoning_pattern: "Deduce the light requirements of a photosynthetic, free-floating organism and match those requirements to the well-lit, open-water characteristics of the limnetic zone."
+generalization_note: "When asked about the distribution of organisms in an aquatic environment, first identify the organism's metabolic needs (e.g., photosynthesis requires light) and then select the corresponding physical zone."
 similar_questions: []
 mastery_checklist:
-  - "Can you distinguish between the littoral, limnetic, profundal, and benthic zones of a lake?"
+  - "I can define the limnetic, benthic, aphotic, and profundal zones of a lake."
+  - "I know that phytoplankton rely on the photic zone for survival."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2004-Q43
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Standard plant growth concepts."
-correct_answer_explanation: "Secondary growth (increase in girth via vascular and cork cambia) is not universal; it is absent in most monocots and many herbaceous eudicots, which rely entirely on primary growth."
+  note: "Statement E is a straightforward biological fact; the distractors are easily disproven absolutes."
+key_biology_confidence: 1.00
+confidence_reason: "It is a foundational botanical fact that herbaceous plants, including most monocots and many eudicots, complete their life cycles using only primary growth without ever developing secondary growth (wood/bark)."
+caution_note: ""
+correct_answer_explanation: "Primary growth (lengthening) occurs in all plants, but secondary growth (thickening via lateral meristems) does not. Herbaceous plants, which include most monocots and many eudicots, lack secondary growth entirely, making statement E the only true option."
 distractor_analysis:
-  A: "Both primary (apical) and secondary (lateral) growth are localized in meristematic tissues."
-  B: "Roots can also undergo secondary growth, especially in woody plants."
-  C: "Reproductive structures (flowers) develop from floral meristems, which are a form of primary growth."
-  D: "While monocots typically lack secondary growth, dicots (eudicots) undergo primary growth to lengthen before or alongside secondary growth."
-  E: "Correctly identifies that secondary growth is not a universal feature of all plants."
+  A: "Both primary growth (apical meristems) and secondary growth (lateral meristems like vascular cambium) are localized in meristematic tissues."
+  B: "Both roots and stems can undergo secondary growth in woody plants."
+  C: "Reproductive structures like flowers are produced by primary growth from apical/floral meristems, not secondary growth."
+  D: "While most monocots lack secondary growth, dicots (eudicots) undergo both primary and, if woody, secondary growth. No plant has 'only' secondary growth, as primary growth is required to form the initial tissues."
+  E: "Herbaceous plants lack secondary growth, making this a true statement."
 hint_ladder:
-  - "Primary growth increases length, while secondary growth increases girth/thickness."
-  - "Think about grasses and small herbaceous weeds; do they develop woody trunks?"
-  - "Evaluate each statement for absolute terms like 'only,' and look for the statement that correctly allows for exceptions in plant body plans."
+  - "Consider the difference between herbaceous plants (like grass) and woody plants (like trees)."
+  - "Primary growth makes a plant taller, while secondary growth makes it wider (wood). Do all plants make wood?"
+  - "Evaluate the 'only' statements critically; biological absolutes are often false."
 core_concepts:
-  - "Primary vs secondary growth"
-  - "Plant meristems"
-  - "Monocot vs dicot growth patterns"
+  - "Primary vs. Secondary Growth"
+  - "Plant Meristems"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 35: Plant Structure, Growth, and Development"
 misconception_tags:
-  - "false absolutes in plant development"
-  - "assuming all plants develop wood"
-reasoning_pattern: "Eliminate overly broad assertions about plant development by counterexample—such as roots exhibiting secondary growth and monocots lacking it—to identify the correct inclusive statement."
-generalization_note: "Be highly skeptical of 'only' statements in biology; test them against known examples (e.g., roots also have secondary growth, meristems handle all growth)."
+  - "Assuming all plants undergo both primary and secondary growth"
+  - "Believing secondary growth replaces rather than adds to primary growth"
+reasoning_pattern: "Evaluate absolute statements about plant growth by searching for biological counterexamples, identifying that herbaceous plants provide a clear exception to secondary growth."
+generalization_note: "Be highly skeptical of answer choices containing 'only' or 'all'. Biological systems usually have exceptions, making moderate statements like 'some' more frequently correct."
 similar_questions: []
 mastery_checklist:
-  - "Can you identify which plant groups typically exhibit secondary growth and which do not?"
+  - "I can distinguish between primary and secondary growth in plants."
+  - "I know which types of meristems are responsible for each type of growth."
+  - "I know that all plants have primary growth, but not all have secondary growth."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
 ---
 model_name: gemini
 question_id: 2005-Q01
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Classic biotech application recall."
-correct_answer_explanation: "Golden rice was genetically engineered to produce β-carotene (provitamin A) in the endosperm, aiming to combat vitamin A deficiency in regions where rice is the primary staple food."
+  note: "Golden rice is a classic biotechnology case study for beta-carotene fortification."
+key_biology_confidence: 1.00
+confidence_reason: "Golden rice is a widely taught, foundational example of agricultural biotechnology explicitly engineered to produce beta-carotene (provitamin A) in the endosperm to combat vitamin A deficiency."
+caution_note: ""
+correct_answer_explanation: "Golden rice was genetically engineered to express enzymes that biosynthesize β-carotene (a precursor to vitamin A) in the edible part of the rice grain (endosperm). This was developed specifically to address vitamin A deficiency, which causes blindness and immune system compromise in developing nations where rice is a staple food."
 distractor_analysis:
-  A: "The color is a side effect of the β-carotene, not the primary agronomic or nutritional goal."
-  B: "Golden rice was engineered for nutritional enhancement, not specifically for reduced cultivation costs."
-  C: "Herbicide resistance (like Roundup Ready crops) is a different genetic engineering application entirely."
-  D: "Correctly identifies the specific nutritional enhancement (β-carotene) engineered into the rice."
-  E: "Bioplastics can be engineered into plants, but this is not the purpose of golden rice."
+  A: "The yellow color is a byproduct of the β-carotene, not the primary engineering goal to increase consumer preference."
+  B: "Golden rice was not engineered for agricultural yield or cost reduction compared to conventional white rice."
+  C: "While other crops (like 'Roundup Ready' soybeans) are engineered for herbicide resistance, this is not the trait introduced into golden rice."
+  D: "Golden rice explicitly contains higher β-carotene levels, which the human body converts into vitamin A."
+  E: "Some transgenic plants are engineered to produce bioplastics (like PHA), but golden rice is specifically a nutritional enhancement project."
 hint_ladder:
-  - "Think about what nutrient deficiency is a major public health issue in developing nations that rely on rice."
-  - "The 'golden' color is a direct result of a specific pigment that the plant was engineered to produce."
-  - "Which choice names a precursor to Vitamin A that gives carrots and golden rice their characteristic orange/yellow color?"
+  - "Think about the nutritional deficiencies common in populations relying heavily on white rice."
+  - "Golden rice is named for its color. What important biological molecule is naturally yellow/orange?"
+  - "Identify the nutrient precursor to Vitamin A that was engineered into this crop."
 core_concepts:
-  - "Biotechnology applications"
-  - "Nutritional engineering (biofortification)"
-  - "Vitamin A deficiency"
+  - "Agricultural Biotechnology"
+  - "Nutritional Deficiencies (Vitamin A)"
+  - "Genetically Modified Organisms (GMOs)"
 source_anchors:
   campbell:
-    - pending
+    - "Chapter 38: Angiosperm Reproduction and Biotechnology"
 misconception_tags:
-  - "confusing cosmetic traits with nutritional engineering"
-  - "conflating different GMO traits (herbicide resistance vs biofortification)"
-reasoning_pattern: "Recall the specific nutritional trait engineered into golden rice to identify β-carotene production as its primary public health purpose."
-generalization_note: "Memorize the flagship examples of agricultural biotechnology and their specific purposes: golden rice (nutrition), Bt corn (pest resistance), and Roundup Ready crops (herbicide tolerance)."
+  - "Confusing different types of genetic engineering goals (e.g., herbicide resistance vs. nutritional enhancement)"
+reasoning_pattern: "Recall the canonical agricultural biotechnology case study of Golden Rice to correctly map its engineered trait to the biosynthesis of the vitamin A precursor β-carotene."
+generalization_note: "When tested on classic biotechnology case studies (e.g., Golden Rice, Bt corn, Roundup Ready crops), memorize the specific gene/trait introduced and the intended real-world benefit."
 similar_questions: []
 mastery_checklist:
-  - "Can you explain the public health rationale behind developing golden rice?"
+  - "I know the primary nutritional purpose of golden rice."
+  - "I can name the molecule (beta-carotene) that golden rice is engineered to produce."
 uncertainties: []
-recommended_mastery_status: ready_for_human_review
