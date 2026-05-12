@@ -10,6 +10,21 @@
 
 ---
 
+## Downstream Update
+
+This first-slice plan remains valid for manifest creation and validation. The downstream selection workflow has changed since this plan was written:
+
+- the 100-question manifest feeds model-produced mastery notes,
+- model notes feed `usabo_mastery_consolidation`,
+- `consolidation-report.md` and `consolidation-scores.csv` provide `key_biology_confidence`,
+- parent/student subset selection should use confidence thresholds instead of manual review of `student_use` or `recommended_mastery_status` labels.
+
+The confidence consolidation plan lives in:
+
+```text
+docs/superpowers/plans/2026-05-11-mastery-confidence-consolidation.md
+```
+
 ## File Structure
 
 - Create `src/biobloom/usabo_mastery_pilot.py`: manifest parsing, question-page record parsing, and validation rules.

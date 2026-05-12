@@ -10,6 +10,24 @@
 
 ---
 
+## Confidence-Scoring Update
+
+This plan originally produced model mastery-note drafts and validation. The downstream decision system has since been simplified:
+
+- `student_use` and `recommended_mastery_status` are supporting model signals, not the primary parent-facing selection mechanism.
+- `key_biology_confidence` is the primary selector for whether a question enters the student practice subset.
+- `confidence_reason` explains the score.
+- `caution_note` carries student-visible ambiguity or key-quality caveats.
+- Parent workflow should choose a threshold, for example `key_biology_confidence >= 0.85`, instead of manually reviewing biological correctness.
+
+Follow-up implementation lives in:
+
+```text
+docs/superpowers/plans/2026-05-11-mastery-confidence-consolidation.md
+```
+
+Do not rerun Codex or Claude for the current 100-question set unless the scoring design changes materially. Gemini can be rerun later to test explicit confidence fields after the confidence schema is stable.
+
 ## File Structure
 
 - Modify `src/biobloom/usabo_mastery_pilot.py`: add prompt preparation and mastery YAML validation functions.

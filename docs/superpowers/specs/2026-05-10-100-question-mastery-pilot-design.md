@@ -6,7 +6,7 @@ BioBloom should pivot the next milestone away from new question generation and t
 
 The pilot will select 100 official questions and turn each one into a high-quality learning record that helps Cindy understand the biology, the reasoning pattern, the distractors, and the transfer skill needed for similar future questions.
 
-This pilot is not a student-facing web app milestone. It is a content-quality and learning-workflow milestone.
+This pilot is not a student-facing web app milestone. It is a content-quality and learning-workflow milestone. The parent-facing selection mechanism should be simple: choose a confidence threshold, then use the selected subset with model-produced explanations and caution notes.
 
 ## Source Context
 
@@ -49,6 +49,9 @@ Required fields:
 
 - `mastery_status`: `not_started`, `drafted`, `model_reviewed`, `human_reviewed`, or `student_ready`.
 - `student_use`: `mastery`, `calibration_only`, or `excluded`.
+- `key_biology_confidence`: 0.00-1.00 confidence that the official key is biologically correct and safe to teach as-is.
+- `confidence_reason`: compact explanation of why the confidence score was assigned.
+- `caution_note`: student-visible caveat when the key, wording, figure, or biology is imperfect.
 - `correct_answer_explanation`: why the keyed answer is correct.
 - `distractor_analysis`: why each wrong option is wrong.
 - `hint_ladder`: progressive hints from light nudge to near-solution.
@@ -62,7 +65,14 @@ Required fields:
 
 The learning note should be explanatory and student-useful, but it should remain private if it depends on full official question text.
 
-Status semantics:
+Status and selection semantics:
+
+The original status fields are supporting evidence, not the primary selection system. The primary selector is `key_biology_confidence`.
+
+- `key_biology_confidence >= 0.85` means the item can enter the first core-practice subset.
+- `key_biology_confidence 0.65-0.84` means the item may be used with a visible caution note.
+- `key_biology_confidence 0.35-0.64` means the item should be used only as an exam-ambiguity example.
+- `key_biology_confidence < 0.35` means the item should be excluded from normal practice.
 
 - `student_use: mastery` means the question is eligible to become a student practice/mastery item if the explanations are accepted.
 - `student_use: calibration_only` means the item is useful for understanding exam style, traps, or answer-key problems, but should not be presented as a clean mastery exercise until a human resolves the issue.
@@ -72,7 +82,34 @@ Status semantics:
 - `mastery_status: human_reviewed` means a human has checked answer safety, explanation quality, and similar-question links.
 - `mastery_status: student_ready` means a human accepted the note for Cindy-facing use.
 
-Model outputs should not mark a note `student_ready`. Models may recommend `ready_for_human_review`, `needs_human_review`, `calibration_only`, or `excluded`; only the consolidation/human-review step can promote an item to `student_ready`.
+Model outputs should not mark a note `student_ready`. Models may recommend `ready_for_human_review`, `needs_human_review`, `calibration_only`, or `excluded`; the consolidation step should convert those labels into confidence evidence instead of asking the parent to adjudicate biology manually.
+
+## Confidence-Based Selection
+
+The project should not depend on expert human review before selecting a useful student subset. Instead, the system derives a confidence score from all available model evidence:
+
+- model agreement with the official key,
+- selected-answer agreement or disagreement,
+- uncertainty notes,
+- `student_use` recommendations,
+- `recommended_mastery_status` recommendations,
+- excluded/disregarded-answer signals.
+
+The confidence layer emits:
+
+```yaml
+question_id: 2024-Q01
+key_biology_confidence: 0.92
+student_subset: core_practice|practice_with_caution|exam_ambiguity|exclude_from_core
+model_key_votes:
+  codex: true|false|uncertain
+  gemini: true|false|uncertain
+  claude: true|false|uncertain
+confidence_reason: "why the score was assigned"
+caution_note: "student-visible caveat, or empty string"
+```
+
+The initial confidence scores can be derived from existing model outputs without rerunning models. Future model prompts may ask Gemini, Codex, or Claude to emit explicit `key_biology_confidence`, but reruns should wait until the scoring schema is stable.
 
 ## Similar-Question Association
 
@@ -113,15 +150,17 @@ Recommended roles:
 - Concept mapper: links the question to concept wiki entries, textbook anchors, and similar questions.
 - Skeptic: checks for ambiguity, weak explanations, misleading hints, or unsafe answer-key assumptions.
 
-The consensus step should identify:
+The consensus/confidence step should identify:
 
 - agreement on the correct answer and reasoning,
 - disagreements in distractor analysis,
 - missing concepts or weak source anchors,
 - questionable similar-question links,
-- whether the note is ready for human review.
+- a model-derived `key_biology_confidence`,
+- a student subset band based on the selected threshold,
+- a caution note for imperfect but still educational questions.
 
-Human review remains required before `student_ready`.
+Human expert review is no longer assumed for selecting the first subset. The parent can choose a threshold, for example `>= 0.85`, and rely on model-produced explanations plus caution notes.
 
 ## Crystal-Clear Completion Criteria
 
@@ -144,6 +183,7 @@ The pilot should keep these concerns separate:
 - Selection manifest: which 100 questions are in scope and why.
 - Per-question metadata: existing calibration fields from `schema.md`.
 - Mastery learning note: explanation, hints, distractors, concepts, and mastery checklist.
+- Confidence consolidation: per-question key-correctness confidence and subset recommendation.
 - Similar-question graph: reviewed relationships among questions.
 - Model review artifacts: raw model outputs, consensus, and review logs.
 
@@ -158,9 +198,9 @@ existing question pages
   -> 100-question pilot manifest
   -> model-generated mastery note drafts
   -> model-generated similar-question suggestions
-  -> consensus report
-  -> human review
-  -> student-ready mastery notes
+  -> confidence consolidation report and CSV
+  -> threshold-selected practice subset
+  -> mastery notes with explanations, distractor analysis, hints, and caution notes
   -> later practice or review UI
 ```
 
@@ -185,6 +225,9 @@ Validation should cover:
 - The pilot manifest contains exactly 100 unique question IDs.
 - All included question IDs resolve to existing per-question pages.
 - Every selected question has a `student_use` value.
+- Every confidence row has `question_id`, `key_biology_confidence`, `student_subset`, model key votes, `confidence_reason`, and `caution_note`.
+- `key_biology_confidence` values are between 0.00 and 1.00.
+- Confidence reports include threshold bands and one row per pilot question.
 - Every `student_ready` question has all required mastery-note fields.
 - Every `student_ready` question has either at least one reviewed high-confidence similar-question link or an explicit `similar_questions: []` decision.
 - Similar-question links resolve to existing question IDs.
