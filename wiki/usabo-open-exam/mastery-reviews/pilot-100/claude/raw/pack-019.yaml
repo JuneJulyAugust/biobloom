@@ -1,208 +1,183 @@
 ---
 model_name: claude
 question_id: 2010-Q35
-student_use: calibration_only
 answer_check:
-  selected_answer: B
+  selected_answer: B, C, E
   agrees_with_key: uncertain
-  note: "Stem says 'Select ALL ... not correct' but key lists only B; option E also contains clear errors (calcitonin is from thyroid C-cells, not parathyroid; calcitonin inhibits osteoclasts rather than stimulating osteoblasts). Treat as calibration_only due to keying inconsistency."
-correct_answer_explanation: "Oxytocin is stored/released by the posterior pituitary (synthesized in hypothalamus), but its targets are uterine smooth muscle (parturition) and mammary myoepithelium (milk ejection). Follicular growth on the ovary is driven by FSH from the anterior pituitary, so the pairing of oxytocin with ovarian follicular growth is wrong."
+  note: "Key lists only B. Multiple pairings are wrong (C mislocates adrenal under kidney heading and misspells cortisol; E swaps calcitonin role with parathyroid hormone). Stem says 'Select ALL' so single-letter key is inconsistent."
+key_biology_confidence: 0.30
+confidence_reason: "Stem explicitly asks for ALL incorrect associations, but key is one letter. C contains factual errors (adrenal gland is not part of kidney; 'Cortical' is not a hormone; cortisol manages stress, not 'anxiety'). E is biologically wrong: calcitonin from thyroid C-cells (not parathyroid) inhibits osteoclasts; parathyroid hormone mobilizes calcium from bone. Item is unsafe as written."
+caution_note: "Question is malformed. Stem requests multi-select but key gives only B. Options C and E also contain incorrect biology. Treat as exam-ambiguity practice, not a clean anchor."
+correct_answer_explanation: "Oxytocin from the posterior pituitary triggers uterine contraction and milk letdown, not ovarian follicular growth. Follicle growth is driven by FSH from the anterior pituitary. So B is a wrong association."
 distractor_analysis:
-  A: "Correct association: pineal gland in brain secretes melatonin, entrained to light-dark cycles via the suprachiasmatic nucleus."
-  B: "Incorrect association (keyed answer): oxytocin does not regulate follicular growth; FSH does."
-  C: "Largely correct: adrenal cortex (sits atop kidney) secretes cortisol, which mobilizes glucose, raises blood pressure, and suppresses immune function. Formatting is messy but biology is acceptable."
-  D: "Correct: pancreatic alpha cells secrete glucagon, which raises blood glucose via hepatic glycogenolysis and gluconeogenesis."
-  E: "Also incorrect: calcitonin comes from thyroid parafollicular (C) cells, not parathyroid; parathyroid secretes PTH. Calcitonin lowers blood Ca2+ mainly by inhibiting osteoclasts, not by stimulating osteoblasts. Question would be cleaner if keyed as B and E both."
+  A: "Correct association. Pineal gland secretes melatonin entraining circadian rhythm to light-dark cycle."
+  B: "Wrong association (the keyed answer). Oxytocin does not drive follicular growth; FSH does."
+  C: "Wrong association. Adrenal gland sits atop kidney but is not 'of' kidney; hormone is cortisol (not 'Cortical'); also part of incorrect-set."
+  D: "Correct association. Pancreatic alpha cells secrete glucagon, raising blood glucose via glycogenolysis/gluconeogenesis."
+  E: "Wrong association. Calcitonin comes from thyroid C-cells and inhibits osteoclasts (lowers blood Ca). Parathyroid secretes PTH which mobilizes Ca from bone."
 hint_ladder:
-  - "Check each gland-hormone-function triple against the source of the hormone, not just the function."
-  - "Posterior pituitary stores only two hormones (oxytocin, ADH); neither acts on ovarian follicles."
-  - "Oxytocin acts on uterus and mammary gland; follicular growth is an anterior-pituitary FSH job."
+  - "Match each hormone to its actual source gland and target action."
+  - "Posterior pituitary stores only two hormones; neither acts on ovarian follicle development."
+  - "Follicle growth driver starts with F and comes from the anterior pituitary."
 core_concepts:
-  - "Endocrine source-hormone-target triples"
-  - "Anterior vs posterior pituitary hormones"
-  - "Adrenal cortex vs medulla outputs"
+  - "Endocrine gland-hormone-target mapping"
+  - "Anterior vs posterior pituitary hormone repertoire"
   - "Calcium homeostasis: PTH vs calcitonin"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Confusing oxytocin's reproductive role (parturition/lactation) with gametogenesis"
-  - "Believing parathyroid secretes calcitonin"
-  - "Conflating adrenal cortex and medulla functions"
-reasoning_pattern: "Multi-row association verification: check source, hormone, and function independently for each row and flag any mismatch."
-generalization_note: "When a stem chains gland:hormone:function, mentally decompose into (source organ, hormone identity, target tissue, net effect). A single broken link makes the row wrong even if the rest sounds plausible."
-similar_questions:
-  - question_id: 2012-Q48
-    relationship: same_reasoning
-    reason: "Both are 'which statement is NOT correct' format requiring per-option fact-checking against a definitional framework (endocrine triples vs primary-vs-secondary sex characters)."
+  - "Confusing oxytocin with FSH/LH"
+  - "Thinking calcitonin comes from parathyroid"
+  - "Conflating adrenal cortex with kidney tissue"
+reasoning_pattern: "Eliminate by checking each gland→hormone→target triplet against a memorized endocrine map; flag any triplet whose target action does not match the hormone's known physiology."
+generalization_note: "When questions chain gland:hormone:effect, verify each link independently; a single broken link invalidates the association even if the gland and hormone are real."
+similar_questions: []
 mastery_checklist:
-  - "Can list anterior vs posterior pituitary hormone sets and their primary targets."
-  - "Can distinguish PTH (parathyroid) from calcitonin (thyroid C-cells) and their opposing effects on bone resorption."
-  - "Can identify cortisol as the adrenal cortex glucocorticoid with stress, glucose, BP, and immune effects."
+  - "State source gland, target, and effect of oxytocin, FSH, cortisol, calcitonin, PTH, glucagon, melatonin without hesitation."
 uncertainties:
-  - "Answer key marks only B as wrong, but E is also wrong. Question may have been intended as 'select ALL' but graded as single answer."
-recommended_mastery_status: calibration_only
+  - "Whether intended key is multi-select (B, C, E) or single answer B as recorded."
 ---
 model_name: claude
 question_id: 2012-Q02
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Isoelectric focusing on a pH gradient separates by pI, orthogonal to MW; this is the first dimension of 2D-PAGE."
-correct_answer_explanation: "On standard SDS-PAGE, proteins are separated only by molecular weight, so two ~50 kDa proteins co-migrate. Isoelectric focusing separates proteins by their isoelectric point (pI) along a pH gradient. Different sequences almost always have different pIs, so IEF (typically as the first dimension of 2D-PAGE) resolves the two proteins independent of MW."
+  note: "Key C is biologically sound."
+key_biology_confidence: 0.90
+confidence_reason: "SDS-PAGE separates by size only; two ~50 kDa proteins comigrate. Isoelectric focusing separates by pI, a different physicochemical property, resolving them. Standard 2D-PAGE rationale."
+caution_note: ""
+correct_answer_explanation: "Proteins of identical MW cannot be resolved by an MW-based method. Isoelectric focusing migrates each protein along a pH gradient until it reaches its isoelectric point (net charge = 0), separating by pI. Combining IEF with SDS-PAGE (2D gel) resolves comigrating bands."
 distractor_analysis:
-  A: "Wrong: lower acrylamide gives larger pores and worse resolution at ~50 kDa. To improve resolution among similarly sized proteins you would raise %T, not lower it; and it still separates only by MW."
-  B: "Wrong on two counts: SDS (an ionic detergent) is what denatures and coats proteins on SDS-PAGE; non-ionic detergents (e.g., Triton X-100) preserve native structure and do not denature. Even native-PAGE would not reliably resolve two same-MW proteins by mass alone."
-  C: "Correct: IEF separates by pI, an orthogonal property, so co-migrating ~50 kDa proteins resolve."
-  D: "Wrong: removing reducing agents leaves intrachain or interchain disulfides intact, which changes apparent MW only if the proteins differ in disulfide architecture; not a general method to distinguish same-MW proteins."
-  E: "Wrong: SDS-coated proteins are net negative and migrate toward the anode. Reversing polarity drives them off the gel into the upper buffer."
+  A: "Lower acrylamide reduces resolution and enlarges pore size, helping separate very large proteins; it cannot resolve two proteins of identical MW."
+  B: "Non-ionic detergents (e.g., Triton) do not denature; SDS already denatures. Adding non-ionic detergent does not change migration on SDS-PAGE."
+  C: "Correct. IEF separates by pI, orthogonal to MW."
+  D: "Removing reducing agents preserves disulfides, altering apparent MW only if intramolecular bonds compact the protein or intermolecular bonds link subunits; unlikely to split two same-MW monomers reliably."
+  E: "Switching electrodes drives proteins off the gel (proteins are SDS-coated and negative); destroys experiment rather than resolving bands."
 hint_ladder:
-  - "What single physical property does SDS-PAGE actually separate by, and what other property could you use instead?"
-  - "Two proteins of the same MW almost always differ in net charge at a given pH; how do you exploit that?"
-  - "Run an isoelectric focusing step first so each protein parks at its own pI, then SDS-PAGE second; this is 2D gel electrophoresis."
+  - "SDS-PAGE separates on one property. What other property differs between two proteins of the same size?"
+  - "Charge at a given pH depends on amino acid composition; can you separate by charge?"
+  - "Think of the first dimension of a 2D gel."
 core_concepts:
-  - "SDS-PAGE separates by MW only"
-  - "Isoelectric point and isoelectric focusing"
-  - "2D gel electrophoresis as orthogonal separation"
-  - "Ionic vs non-ionic detergents"
+  - "SDS-PAGE separates by mass"
+  - "Isoelectric focusing separates by pI"
+  - "2D gel electrophoresis"
 source_anchors:
   campbell:
     - pending
-  alberts:
-    - "Molecular Biology of the Cell, Ch. 8 (analyzing proteins): 2D-PAGE and IEF"
 misconception_tags:
-  - "Thinking lower %T improves resolution"
-  - "Believing non-ionic detergents denature proteins"
-  - "Assuming reversing electrodes still yields a usable gel"
-reasoning_pattern: "Method-selection by orthogonality: identify the property the failing assay separates by, then choose a technique that exploits a different physical property."
-generalization_note: "When two analytes co-migrate on a 1D separation, add a second dimension that exploits an orthogonal property (charge, hydrophobicity, affinity). Same trick appears in 2D-PAGE, LC-MS, and ion exchange + size exclusion combos."
+  - "Believing acrylamide percentage can resolve identical MW"
+  - "Confusing non-ionic with ionic detergents"
+reasoning_pattern: "When one separation axis fails (same MW), pick an orthogonal physicochemical property (pI) and the method that exploits it (IEF)."
+generalization_note: "Method-selection questions: identify which property differs between the species you must distinguish, then choose the technique whose separation axis matches that property."
 similar_questions: []
 mastery_checklist:
-  - "Can state that SDS-PAGE separates by MW only and that IEF separates by pI."
-  - "Can sketch a 2D gel workflow: IEF strip → SDS-PAGE."
-  - "Knows SDS is ionic and denaturing; Triton/CHAPS are non-ionic and native-friendly."
+  - "Explain why SDS-PAGE fails for same-MW proteins and how IEF or 2D-PAGE resolves them."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2010-Q48
-student_use: mastery
 answer_check:
   selected_answer: E
   agrees_with_key: true
-  note: "Nernst at 25 °C gives +58 mV for Na+ with [out]/[in] = 140/14 = 10."
-correct_answer_explanation: "Apply the Nernst equation E = (RT/zF) ln([X]_o/[X]_i). At 25 °C, RT/F ≈ 25.7 mV; for a monovalent cation, multiplying by ln(10) ≈ 2.303 gives about 59 mV per decade of concentration ratio. For Na+: [out]/[in] = 140/14 = 10, so E_Na ≈ +58 mV (positive because Na+ is more concentrated outside). That matches the stated +58 mV, so the equilibrium potential being described is the sodium equilibrium potential."
+  note: "Nernst calculation for Na+ at 25°C yields ~+58 mV."
+key_biology_confidence: 0.92
+confidence_reason: "Nernst: E = (RT/zF) ln([out]/[in]) = (0.0257 V) · ln(140/14) = 0.0257 · 2.303 ≈ +59 mV for Na+ (z=+1). K+ gives ln(4/120) ≈ −3.4 → −87 mV. Only Na+ matches +58 mV."
+caution_note: "Stem has typos (e.g., 'F = 9.65 coulombs mol⁻¹m', 'the equals +58 mVs'); intent is clear."
+correct_answer_explanation: "Apply Nernst at 25°C: (RT/F) = 25.7 mV; for monovalent cation E = 25.7·ln([out]/[in]) mV = 59·log10([out]/[in]). For Na+: 59·log(140/14) = 59·1 = +59 mV ≈ +58 mV."
 distractor_analysis:
-  A: "Calcium concentrations were not given, so its equilibrium potential cannot be computed from the data; also Ca2+ is divalent (z = 2), which would halve the prefactor."
-  B: "Chloride concentrations were not given; also chloride is an anion (z = -1), so the sign convention differs."
-  C: "Membrane potential is the actual resting Vm (~-70 mV in neurons), set by weighted contributions of all permeant ions (Goldman equation), not by a single ion's equilibrium potential."
-  D: "Potassium has higher [in] than [out] (120/4 = 30), so E_K = 58 × log(4/120) ≈ -88 mV, strongly negative, not +58 mV."
-  E: "Correct: Na+ ratio 140/14 = 10 yields E_Na ≈ +58 mV at 25 °C."
+  A: "Calcium concentrations not given; cannot equal +58 mV from data shown."
+  B: "Chloride not given; also anion (z=−1) would flip sign."
+  C: "Resting membrane potential is negative (~−70 mV), not +58 mV."
+  D: "K+ equilibrium: ln(4/120) is negative, giving ~−87 mV, not +58 mV."
+  E: "Correct: Na+ gradient produces +58–59 mV."
 hint_ladder:
-  - "Which ion in the stem has [out] > [in], so its Nernst potential should be positive?"
-  - "Compute 58 mV × log10([out]/[in]) for Na+ with [out]/[in] = 10."
-  - "log10(10) = 1, so E_Na ≈ +58 mV; for K+, log10(4/120) is negative, giving a strongly negative E_K."
+  - "Plug each ion's ratio into the Nernst equation and check the sign."
+  - "At 25°C, RT/F ≈ 25.7 mV; convert ln to log10 with factor 2.303 → ~59 mV per decade."
+  - "Which ion has outside >> inside by exactly one order of magnitude and is positive?"
 core_concepts:
-  - "Nernst equation and equilibrium potential"
-  - "RT/F ≈ 25.7 mV at 25 °C; ≈ 58 mV per decade for monovalent ions after ln→log conversion"
-  - "Sign convention: equilibrium potential is positive when the ion is more concentrated outside (for cations)"
-  - "Membrane potential vs single-ion equilibrium potential (Nernst vs Goldman)"
+  - "Nernst equation"
+  - "Ionic equilibrium potentials"
+  - "Sign convention via concentration ratio direction"
 source_anchors:
   campbell:
     - pending
-  vanders:
-    - "Vander's Human Physiology, Ch. 6: resting membrane potential and Nernst equation"
 misconception_tags:
-  - "Confusing Vm with a single ion's equilibrium potential"
-  - "Dropping the sign of the concentration ratio"
-  - "Forgetting z = 2 for Ca2+"
-reasoning_pattern: "Quantitative substitution into Nernst: pick the ion whose ratio yields the stated voltage with correct sign."
-generalization_note: "Memorize that at 25 °C the Nernst prefactor is about 58 mV per decade for monovalent ions, 29 mV per decade for divalent. The sign follows: more outside than inside → positive E for cations, negative for anions."
+  - "Forgetting that E_K is strongly negative"
+  - "Confusing membrane potential with single-ion equilibrium potential"
+reasoning_pattern: "Compute Nernst potential for each candidate ion using given concentrations; select the ion whose computed value matches the target voltage including sign."
+generalization_note: "When stem gives concentrations and asks which equilibrium potential equals value X, apply Nernst per ion and match sign+magnitude; ~59 mV per tenfold gradient at room temperature."
 similar_questions: []
 mastery_checklist:
-  - "Can plug numbers into Nernst and get a signed mV value."
-  - "Can explain why E_K is negative and E_Na is positive in a typical neuron."
-  - "Can distinguish Vm (Goldman, weighted by permeabilities) from a per-ion E_ion."
+  - "Derive E_Na ≈ +60 mV and E_K ≈ −90 mV from typical mammalian gradients."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2012-Q48
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Reproductive organs (gonads, genitalia) are primary sex characters by definition; secondary characters are the non-gonadal traits that arise at sexual maturity and aid mate attraction or competition."
-correct_answer_explanation: "Primary sex characters are the reproductive organs themselves (ovaries/testes and associated genital structures). Secondary sex characters are non-gonadal traits — plumage, song, antlers, body size, scent — that develop at sexual maturity and function in mate attraction or intrasexual competition. So calling reproductive organs 'secondary sexual characters' is incorrect."
+  note: "Reproductive organs are primary, not secondary, sexual characters."
+key_biology_confidence: 0.95
+confidence_reason: "Standard definition: primary sexual characters = gonads/reproductive organs present at birth; secondary = traits emerging at sexual maturity used in mate attraction/competition."
+caution_note: ""
+correct_answer_explanation: "Reproductive organs (gonads, genitals) are primary sexual characters by definition. Secondary sexual characters are non-reproductive traits (plumage, antlers, song) that arise at maturity and function in mate choice or intrasexual competition."
 distractor_analysis:
-  A: "Correct statement: the peacock's elaborate train is the textbook example of a secondary sexual character maintained by female mate choice."
-  B: "Incorrect statement (keyed answer): reproductive organs are primary, not secondary, sex characters."
-  C: "Correct statement: birdsong is a learned/innate display used by males in many species to attract females and defend territory."
-  D: "Correct statement: red deer roaring contests advertise male condition during the rut and influence mate access."
-  E: "Correct statement: sexual selection can favor traits (bright colors, long ornaments, risky displays) that lower individual survival, as long as they raise mating success — the basis of the handicap principle."
+  A: "Peacock tail is the textbook secondary sexual character used in female choice."
+  B: "Wrong statement (keyed). Reproductive organs are primary, not secondary."
+  C: "Bird song is a secondary sexual character used in mate attraction."
+  D: "Deer roaring functions in male-male competition/mate attraction; secondary sexual character/display."
+  E: "Correct. Sexual selection can favor survival-costly traits (e.g., conspicuous tails) when reproductive payoff outweighs cost."
 hint_ladder:
-  - "Split sex characters into 'are you a reproductive organ?' vs 'do you appear at maturity and signal/compete?'"
-  - "Which option names structures you were born with that directly make gametes?"
-  - "Reproductive organs are primary; ornaments and displays are secondary."
+  - "Distinguish primary from secondary sexual characters."
+  - "Which trait is present from birth versus which appears at maturity for display/competition?"
+  - "Gonads themselves are not display traits."
 core_concepts:
-  - "Primary vs secondary sex characters"
-  - "Sexual selection: intersexual choice and intrasexual competition"
-  - "Handicap principle / costly signaling"
+  - "Primary vs secondary sexual characters"
+  - "Sexual selection (intersexual and intrasexual)"
 source_anchors:
   campbell:
     - pending
 misconception_tags:
-  - "Conflating reproductive anatomy with sexually selected display traits"
-  - "Believing sexual selection always increases survival"
-reasoning_pattern: "Definitional sieve: classify each example against a sharp definitional cutoff (gonadal vs non-gonadal) and flag the misclassification."
-generalization_note: "For 'which is NOT a correct example of X' questions, write down the strict definition of X first, then test each option as in/out. The wrong option usually swaps a closely related but distinct category."
-similar_questions:
-  - question_id: 2010-Q35
-    relationship: same_reasoning
-    reason: "Both require per-option verification against a category definition (endocrine triples vs primary-vs-secondary sex characters); both are negation-format items."
+  - "Lumping all sex-related traits as 'secondary'"
+reasoning_pattern: "Apply the primary/secondary definitional split and identify the option that mislabels a primary trait as secondary."
+generalization_note: "Definition-based NOT questions: pin the exact definition, then scan options for the one that violates it."
+similar_questions: []
 mastery_checklist:
-  - "Can give the primary-vs-secondary sex character distinction in one sentence."
-  - "Can cite two textbook secondary characters and one that reduces survival (handicap)."
-  - "Can explain why sexual selection can run opposite to natural selection on survival."
+  - "Give two examples each of primary and secondary sexual characters and state why sexual selection can favor survival-reducing traits."
 uncertainties: []
-recommended_mastery_status: student_ready
 ---
 model_name: claude
 question_id: 2004-Q38
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "Classic limiting-factor logic: when raising X stops increasing rate, X is no longer limiting; if raising Y then resumes increase, Y has become limiting."
-correct_answer_explanation: "In experiment 1, increasing light raises O2 production up to a plateau, meaning light is limiting only up to that plateau. Beyond the plateau, more light has no effect, so something else now limits the rate. In experiment 2, the only changed input is higher CO2, and now O2 production rises past the previous plateau. Therefore CO2 was the factor capping experiment 1 once light was saturating. Conclusion: light is limiting up to its saturation point, then CO2 becomes the limiting factor."
+  note: "Classic limiting-factor logic for photosynthesis."
+key_biology_confidence: 0.95
+confidence_reason: "Plateau in O2 vs light at fixed CO2 indicates light is no longer limiting; raising CO2 lifts the plateau, showing CO2 was the new limit. Textbook Blackman limiting-factor result."
+caution_note: ""
+correct_answer_explanation: "When O2 output rises with light then plateaus, light has saturated the light reactions—light is limiting up to that point. Adding more CO2 raises the plateau, meaning the Calvin cycle (CO2 supply) was capping output once light was saturating. Hence light limits first, then CO2 limits."
 distractor_analysis:
-  A: "Wrong: if light were the only limiting factor, raising CO2 (with light unchanged) would not push O2 production past the plateau, but it does."
-  B: "Wrong: if CO2 were the only limiting factor throughout, O2 production would not have responded to light at all in experiment 1's initial range."
-  C: "Wrong: 'both throughout' contradicts the plateau in experiment 1, where more light produced no more O2 — light was clearly not limiting in that region."
-  D: "Correct: matches Blackman's law of limiting factors — the rate is set by whichever input is currently scarcest, and the identity of the limiting input switches as you saturate one input after another."
-  E: "Wrong: O2 production responded to both light (experiment 1 rising phase) and CO2 (experiment 2 beyond plateau), so each is limiting in some regime."
+  A: "Wrong: if light were the only limit, raising CO2 would not increase O2 output."
+  B: "Wrong: if CO2 were the only limit, increasing light initially would not have raised O2 production."
+  C: "Wrong: both are not simultaneously limiting throughout; each limits in a different regime."
+  D: "Correct: light limits below saturation; CO2 limits after light saturates."
+  E: "Wrong: clearly both can limit since manipulating either changes output."
 hint_ladder:
-  - "Where the rate stops rising with more X, X is no longer the limiting factor."
-  - "Compare experiments: only CO2 differs between them above the plateau, and only CO2 can explain the resumed increase."
-  - "Light limits early; once light saturates, CO2 takes over as the limiting input — limiting factors hand off as conditions change."
+  - "A factor is limiting when increasing it increases the rate."
+  - "Identify which factor's increase raised O2 in each phase of the experiment."
+  - "Before plateau, light helped; after plateau, only CO2 boost helped."
 core_concepts:
   - "Law of limiting factors (Blackman)"
-  - "Light saturation curve in photosynthesis"
-  - "CO2 as substrate for Calvin cycle (Rubisco)"
-  - "Reading kinetic plateaus to infer rate limits"
+  - "Light reactions vs Calvin cycle coupling"
 source_anchors:
   campbell:
-    - "Campbell Biology, photosynthesis chapter: factors affecting rate (light, CO2, temperature)"
+    - pending
 misconception_tags:
-  - "Assuming a single factor limits across all conditions"
-  - "Treating a plateau as evidence that the changed variable has no effect at all, rather than no further effect"
-reasoning_pattern: "Limiting-factor handoff inference: identify which variable's change explains breaking each plateau, and recognize that limits switch identity as conditions move."
-generalization_note: "For any 'rate vs input' plateau experiment, ask: (1) what changed when the rate stopped rising? (2) what additional change relieved the plateau? The first identifies the saturating input; the second identifies the next limiting input. Same pattern recurs in enzyme kinetics (Vmax) and ecology (resource colimitation)."
+  - "Believing only one factor limits a process at all times"
+reasoning_pattern: "Use the operational definition of 'limiting' (rate responds to that factor) and assign different limits to different regimes of the response curve."
+generalization_note: "When a rate plateaus under one variable and resumes when a second is raised, the first limited initially and the second limits after saturation."
 similar_questions: []
 mastery_checklist:
-  - "Can interpret a light-response curve and identify the light-saturation point."
-  - "Can explain why raising CO2 helps only after light is saturating."
-  - "Can connect this to the Calvin cycle's need for CO2 as substrate and the light reactions' need for photons."
+  - "Explain how a saturation curve identifies the limiting factor in each regime."
 uncertainties: []
-recommended_mastery_status: student_ready

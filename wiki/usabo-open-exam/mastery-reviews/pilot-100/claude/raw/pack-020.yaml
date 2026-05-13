@@ -1,197 +1,205 @@
 ---
 model_name: claude
 question_id: 2009-Q45
-student_use: calibration_only
 answer_check:
   selected_answer: D
   agrees_with_key: false
-  note: "Key says B=1/4. Rigorous Bayesian counseling gives 1/6 (D): Joan unaffected with affected brother → P(Aa)=2/3, P(AA)=1/3; Claude obligate Aa; sex factor 1/2. Key likely assumes Joan certain Aa and ignores sex term. Use only as a Bayes-update calibration probe, not a clean student item."
-correct_answer_explanation: "Claude must be Aa (fathered an affected child). Joan's parents both Aa (affected brother → aa). Joan unaffected → posterior P(AA)=1/3, P(Aa)=2/3. P(child AA) = (1/3)(1/2) + (2/3)(1/4) = 1/3. Multiply by P(son)=1/2 → 1/6."
+  note: "Key says B (1/4). Standard pedigree-probability answer is 1/6 when Joan is conditioned on being unaffected AND the 1/2 son factor is included. B only arises if you skip both: take Joan's prior as 1/4 CC + 1/2 Cc + 1/4 cc unconditioned and treat 'son' as given."
+key_biology_confidence: 0.45
+confidence_reason: "Biology of CF inheritance is fine, but the keyed numeric answer requires inconsistent assumptions: ignore that Joan is phenotypically unaffected yet keep her in the marriage pool. With standard Bayesian update (Joan unaffected → 2/3 Cc, 1/3 CC) and sex factor, answer is 1/6 (D). Without sex factor but with unaffected update: 1/3. Key 1/4 = no Joan update, no sex factor."
+caution_note: "Answer key is inconsistent. Most genetic-counseling textbooks would update Joan to 2/3 Cc | 1/3 CC because she is alive/unaffected, giving 1/6 (D). Treat as a worked example of how stated assumptions change probabilities."
+correct_answer_explanation: "Claude had a CF child with a previous wife, so Claude must be Cc (probability 1). Joan's parents are both Cc (obligate carriers since her brother was cc). If we condition on Joan being unaffected: P(CC)=1/3, P(Cc)=2/3. Child is CC (not carrier, not affected): 1/3·(1/2) + 2/3·(1/4) = 1/3. Multiply by P(son)=1/2 → 1/6. → D."
 distractor_analysis:
-  A: "1/2 — only the sex factor; ignores genotype probability entirely."
-  B: "1/4 — Aa×Aa AA fraction, ignores Joan's unaffected-sibling Bayes update and the son condition. Keyed answer but biologically incomplete."
-  C: "1/12 — uses P(Joan Aa)=2/3 only and forgets the Joan-AA branch that also yields AA offspring (1/2 from Aa×AA)."
-  D: "1/6 — correct full calculation with Bayesian Joan posterior and sex term."
-  E: "1/8 — assumes Joan certain Aa with sex term; ignores Joan-AA branch and unaffected update."
+  A: "1/2 ignores Joan's carrier probability and Claude's known Cc state entirely."
+  B: "1/4 = P(CC child) using Joan's unconditioned prior (1/4 CC, 1/2 Cc, 1/4 cc) without the 1/2 son factor. The key picks this, but it skips conditioning on Joan being unaffected."
+  C: "1/12 would need an extra 1/3 factor that does not arise here."
+  D: "1/6 = correct under standard conditioning: Joan 2/3 Cc | 1/3 CC, P(CC child)=1/3, times 1/2 for son."
+  E: "1/8 = 1/4 (unconditioned CC child) × 1/2 son. Internally consistent if you refuse to update on Joan being unaffected."
 hint_ladder:
-  - "Identify each parent's genotype distribution before computing offspring genotype."
-  - "Joan is unaffected but has an affected sibling — that changes her carrier probability away from 1/2 via Bayes."
-  - "Sum P(child AA) over both Joan-genotype branches (AA and Aa), then multiply by P(son)."
+  - "Pin down each parent's possible genotypes with probabilities before computing offspring."
+  - "Claude's genotype is certain. Joan's parents are both carriers — what does her phenotype tell you about her own genotype distribution?"
+  - "Compute P(CC child) by conditioning on each Joan genotype, then multiply by P(son)."
 core_concepts:
-  - "Autosomal recessive carrier inference from pedigree"
-  - "Bayesian update for unaffected sibling of affected individual (2/3 carrier rule)"
-  - "Law of total probability over parental genotype branches"
-  - "Independence of sex and autosomal genotype"
+  - "Obligate carrier inference from affected sibling"
+  - "Bayesian update on phenotype (unaffected sib of cc patient)"
+  - "Conditional offspring genotype probability"
 source_anchors:
   campbell:
-    - pending
+    - "Mendelian inheritance; pedigree probability"
 misconception_tags:
-  - "Forgetting the 2/3 carrier posterior for unaffected siblings of an affected individual"
-  - "Ignoring the Joan-AA branch when computing AA offspring"
-  - "Dropping the explicit sex factor when the stem specifies 'son'"
-reasoning_pattern: "Conditional probability with Bayesian genotype update, then total probability over parent genotype branches, times independent sex factor."
-generalization_note: "When a question gives an unaffected relative of an affected individual, always update the relative's carrier probability before computing offspring risk. Decompose by each possible parental genotype, weight each branch, then apply any independent factors (sex, twin, etc.) at the end."
+  - "Forgetting to condition Joan on being unaffected"
+  - "Confusing 'not a carrier and not affected' with 'not affected'"
+  - "Dropping sex probability when problem asks for 'son'"
+reasoning_pattern: "Compute compound probability by enumerating each parent's genotype distribution (Bayes-updated on phenotype), summing offspring CC probability weighted by parent genotype, then multiplying by P(male)."
+generalization_note: "Recognize when an unaffected relative of an autosomal-recessive proband requires the 2/3 Cc, 1/3 CC update. Always separate carrier from affected when problem says 'will not be a carrier for or have'."
 similar_questions: []
 mastery_checklist:
-  - "Can derive P(carrier)=2/3 for unaffected sibling of affected individual from Aa×Aa parents."
-  - "Can compute offspring genotype probabilities by summing over weighted parental-genotype branches."
-  - "Can separate independent factors (sex) from genotype probability."
+  - "Can derive Joan's 2/3 Cc | 1/3 CC posterior from sibling cc"
+  - "Can explain why 'not carrier and not affected' = CC offspring only"
+  - "Includes sex factor only when problem asks about a specific sex"
 uncertainties:
-  - "Answer-key discrepancy: keyed B=1/4 conflicts with rigorous calculation D=1/6. Treat as calibration probe only."
-recommended_mastery_status: calibration_only
+  - "Key answer B is inconsistent with standard counseling math; possible the exam intended different conditioning assumptions."
+
 ---
 model_name: claude
 question_id: 2011-Q04
-student_use: mastery
 answer_check:
   selected_answer: B
   agrees_with_key: true
-  note: "Beer–Lambert: A=εcl. Linear in c."
-correct_answer_explanation: "Beer–Lambert law: A = ε·c·l. Absorbance scales linearly with concentration. Double c → double A. Wavelength of max absorbance is a property of the chromophore, not concentration."
+  note: "Beer-Lambert law gives linear A vs c."
+key_biology_confidence: 0.95
+confidence_reason: "Beer-Lambert A = εcl is unambiguous; doubling c doubles A. Transmission and λmax distractors are clearly wrong."
+caution_note: ""
+correct_answer_explanation: "Beer-Lambert: A = ε·c·l, where ε and l are constant for the same compound and cuvette. Doubling concentration doubles absorbance. Transmission T = 10^(-A), so doubling c does not double T (it squares the fractional transmission). λmax is set by electronic structure, not concentration."
 distractor_analysis:
-  A: "Wrong: %T = 10^(-A), nonlinear in c. Doubling c does not double %T; %T drops by a power relation."
-  B: "Correct: A doubles linearly with c by Beer–Lambert."
-  C: "Wrong: λ_max is determined by electronic transitions of the molecule, independent of concentration."
-  D: "Wrong: %T decreases (not doubles) when c doubles; relationship is logarithmic."
-  E: "Wrong: Beer–Lambert provides the relationship; sufficient info."
+  A: "Wrong: %T does not scale linearly with c, and not by factor 2."
+  B: "Correct: A is linear in c per Beer-Lambert."
+  C: "Wrong: λmax depends on molecular electronic transitions, independent of concentration."
+  D: "Wrong: T is logarithmic in c; doubling c gives T' = T^2, not 2T."
+  E: "Wrong: information is sufficient via Beer-Lambert."
 hint_ladder:
-  - "Write the Beer–Lambert law before reasoning about the answer."
-  - "Which quantity in A=εcl is linear in concentration? Which is exponential?"
-  - "Transmittance T = 10^(-A); doubling A means T squared, not doubled."
+  - "Write the Beer-Lambert relationship between A, ε, c, l."
+  - "Which quantity scales linearly with concentration — absorbance or transmission?"
+  - "Substitute c → 2c into A = εcl and compare to A."
 core_concepts:
-  - "Beer–Lambert law A=εcl"
-  - "Transmittance vs absorbance relationship T=10^(-A)"
-  - "λ_max as molecular property"
+  - "Beer-Lambert law"
+  - "Absorbance vs transmittance relationship"
 source_anchors:
   campbell:
-    - pending
+    - "Spectrophotometry appendix; biochemistry methods"
 misconception_tags:
-  - "Treating %T as linear in concentration"
-  - "Believing λ_max shifts with concentration"
-reasoning_pattern: "Apply a linear physical law (Beer–Lambert) and contrast linear vs logarithmic quantities."
-generalization_note: "For any absorbance/transmittance question, switch to A=εcl first. Linear answers must be in A; %T answers need exponential reasoning."
+  - "Confusing absorbance with transmittance linearity"
+  - "Believing concentration shifts λmax"
+reasoning_pattern: "Apply the linear law A = εcl, then test each option against the logarithmic A↔T relationship and the concentration-independence of λmax."
+generalization_note: "Any 'double the concentration' spectrophotometry item reduces to: A doubles, T squares (as a fraction), λmax unchanged."
 similar_questions: []
 mastery_checklist:
-  - "Can state Beer–Lambert law and identify which quantity is linear in c."
-  - "Can convert between A and %T."
-  - "Knows λ_max depends on molecule, not amount."
+  - "States A = εcl and identifies which variables are fixed"
+  - "Explains why %T does not double when A doubles"
+  - "Knows λmax is a molecular property"
 uncertainties: []
-recommended_mastery_status: student_ready
+
 ---
 model_name: claude
 question_id: 2010-Q25
-student_use: mastery
 answer_check:
-  selected_answer: A,B,C,D,E
+  selected_answer: A+B+C+D+E
   agrees_with_key: true
-  note: "All five associations are standard biochemistry facts."
-correct_answer_explanation: "Each statement is a textbook amino-acid property: aromatic UV absorption (A), Ile near top of hydrophobicity scales (B), His imidazole pKa ≈ 6 enabling buffering at physiological pH (C), Lys long aliphatic chain plus charged ε-amino group makes it amphipathic (D), Pro's rigid ring kinks the backbone and disrupts α-helices (E)."
+  note: "All five amino-acid associations are standard textbook claims."
+key_biology_confidence: 0.78
+confidence_reason: "A, C, E are textbook-solid. B ('Ile most hydrophobic') depends on hydrophobicity scale — Ile tops Kyte-Doolittle but Leu/Val tie or exceed on some scales. D ('Lys amphipathic') is true for the side chain (long nonpolar chain + charged ε-amine) but is a less commonly emphasized descriptor."
+caution_note: "Ile being 'most hydrophobic' is scale-dependent; on Kyte-Doolittle Ile=4.5 is highest, so the statement holds, but students should know hydrophobicity rankings vary."
+correct_answer_explanation: "A: Trp/Tyr/Phe have aromatic rings that absorb ~280 nm — basis of A280 protein quantification. B: Ile is highest on the Kyte-Doolittle hydrophobicity scale. C: His side chain pKa ≈ 6.0, near physiological pH, so it shifts between protonated/deprotonated states and buffers — key in catalysis and pH sensing. D: Lys side chain has four CH2 groups (hydrophobic) ending in a charged NH3+, giving amphipathic character. E: Pro's cyclic side chain locks φ, disrupting α-helix hydrogen bonding; common in turns."
 distractor_analysis:
-  A: "Correct: Trp/Tyr/Phe aromatic rings absorb near 280 nm, basis of protein concentration measurement."
-  B: "Correct: Ile sits at or near the top of standard hydrophobicity scales (Kyte–Doolittle), with Leu close behind."
-  C: "Correct: His imidazole pKa ≈ 6.0, near physiological pH, acts as proton donor or acceptor — key in enzyme active sites."
-  D: "Correct: Lys has a long nonpolar four-carbon chain plus protonated amine — hydrophobic shaft, charged head — amphipathic."
-  E: "Correct: Pro's cyclic side chain restricts φ and lacks an amide N-H for helix H-bond, breaking α-helices and favoring turns."
+  A: "Correct association: aromatic rings → UV absorption at 280 nm."
+  B: "Correct on Kyte-Doolittle scale; Ile = 4.5, highest of the 20."
+  C: "Correct: His pKa ~6 lets it act as acid or base near pH 7 (catalytic triads, hemoglobin Bohr effect)."
+  D: "Correct: Lys side chain combines hydrophobic methylene chain with polar charged head — amphipathic."
+  E: "Correct: Pro's ring restricts backbone φ angle; α-helix breaker, found in turns."
 hint_ladder:
-  - "Treat each item as an independent True/False on a single amino-acid property."
-  - "For each, recall the side-chain feature: aromatic ring, branched alkyl, imidazole pKa, charged-plus-alkyl, cyclic backbone."
-  - "If any one statement is clearly true, mark it; do not assume select-all means trick."
+  - "For each statement, identify the structural feature behind the claim."
+  - "Check whether the named property follows directly from the side-chain chemistry."
+  - "Reject only if a claim contradicts standard biochemistry; otherwise mark accurate."
 core_concepts:
-  - "Aromatic amino acids and UV absorbance at 280 nm"
-  - "Hydrophobicity scales for nonpolar residues"
-  - "Histidine imidazole as physiological pH buffer"
+  - "Aromatic amino acids and A280"
+  - "Hydrophobicity scales"
+  - "Histidine pKa and physiological buffering"
   - "Amphipathic side chains"
-  - "Proline as α-helix breaker"
+  - "Proline as helix breaker"
 source_anchors:
   campbell:
-    - pending
+    - "Protein structure: amino acid side chains and properties"
 misconception_tags:
-  - "Assuming Lys is purely hydrophilic"
-  - "Confusing helix-favoring vs helix-breaking residues"
-  - "Thinking only Tyr/Trp absorb UV (Phe also does, weaker)"
-reasoning_pattern: "Independent fact verification on each Roman-style item; no inter-item logic."
-generalization_note: "For multi-select amino-acid property items, evaluate each statement in isolation against one specific side-chain feature. Identify the relevant chemistry per item, not the topic globally."
+  - "Assuming Leu is 'most hydrophobic' instead of Ile"
+  - "Thinking only Asp/Glu act as acid-base at physiological pH"
+  - "Forgetting Lys can be amphipathic"
+reasoning_pattern: "Validate each amino-acid claim independently against side-chain structure and standard scales; select all that hold."
+generalization_note: "Select-all amino-acid items reward checking each claim against side-chain chemistry, not eliminating by feel. Memorize: aromatic = UV, His = pKa 6, Pro = helix breaker, branched aliphatic (Ile/Leu/Val) = most hydrophobic, Lys/Arg = amphipathic."
 similar_questions: []
 mastery_checklist:
-  - "Knows which three amino acids absorb UV and approximate λ_max."
-  - "Can rank top hydrophobic residues (Ile, Leu, Val, Phe)."
-  - "Knows His pKa ≈ 6 and its physiological buffering role."
-  - "Recognizes why Pro disrupts α-helices."
+  - "Knows A280 detects Trp/Tyr (and weakly Phe)"
+  - "Knows His pKa ~6 enables acid-base catalysis"
+  - "Knows Pro disrupts α-helix"
+  - "Can explain amphipathicity of Lys"
 uncertainties:
-  - "Ile vs Leu 'most hydrophobic' ordering depends on scale; this item treats Ile as top, which matches Kyte–Doolittle."
-recommended_mastery_status: student_ready
+  - "Whether 'Ile most hydrophobic' depends on scale; safe under Kyte-Doolittle."
+
 ---
 model_name: claude
 question_id: 2004-Q21
-student_use: mastery
 answer_check:
   selected_answer: D
   agrees_with_key: true
-  note: "HW makes no claim about dominant vs recessive allele frequency."
-correct_answer_explanation: "Hardy–Weinberg states that under no selection, no mutation, no migration, random mating, and large N, allele and genotype frequencies remain constant. It says nothing about which allele (dominant or recessive) is more common. Dominance is a phenotypic property, not a frequency property."
+  note: "Hardy-Weinberg makes no assumption about relative dominance frequency."
+key_biology_confidence: 0.97
+confidence_reason: "Textbook HW assumptions: large population, random mating, no mutation/migration/selection, Mendelian segregation. Allele frequency is independent of dominance — D directly contradicts a core implication."
+caution_note: ""
+correct_answer_explanation: "Hardy-Weinberg states allele frequencies remain constant generation to generation under the listed conditions; dominance has no bearing on frequency. A recessive allele can be more common than a dominant one. D is the false assumption."
 distractor_analysis:
-  A: "Assumption-consistent: allele proportions remain stable across generations under HW conditions."
-  B: "Assumption-consistent: HW gives p+q=1 and p²+2pq+q²=1, letting you compute frequencies."
-  C: "Assumption-consistent: segregation and recombination alone do not change allele frequencies."
-  D: "EXCEPTION — HW does not assume dominant alleles are more frequent. Recessive alleles can dominate the population (e.g., type O blood). This is the answer."
-  E: "Assumption-consistent: heterozygote frequency = 2pq under HW."
+  A: "Allele proportions remain stable — restatement of HW equilibrium. True assumption/consequence."
+  B: "p and q frequencies can be calculated from p² + 2pq + q² = 1. True."
+  C: "Genotype frequencies stay stable under Mendelian segregation in a large population. True under HW."
+  D: "False: HW does not assume dominant alleles are more frequent than recessive. Counterexamples abound (e.g., cystic fibrosis allele frequency vs dominant wild-type)."
+  E: "Heterozygote frequency = 2pq, computable. True."
 hint_ladder:
-  - "Separate 'dominant' (phenotypic expression) from 'common' (population frequency)."
-  - "List the actual HW assumptions: no selection, no mutation, no migration, random mating, large N."
-  - "Which option claims something about which allele is more frequent — independent of those assumptions?"
+  - "List the assumptions of Hardy-Weinberg from memory."
+  - "Ask whether dominance has anything to do with allele frequency."
+  - "Find the statement that confuses dominance with frequency."
 core_concepts:
-  - "Hardy–Weinberg assumptions"
-  - "Distinction between dominance (phenotype) and allele frequency (population)"
+  - "Hardy-Weinberg equilibrium assumptions"
+  - "Independence of dominance and allele frequency"
 source_anchors:
   campbell:
-    - pending
+    - "Population genetics; Hardy-Weinberg"
 misconception_tags:
-  - "Confusing dominant allele with common allele"
-  - "Believing dominance drives a frequency advantage"
-reasoning_pattern: "Negation-trap recognition: identify which statement contradicts the actual model rather than restating it."
-generalization_note: "On HW 'EXCEPT' items, scan for any statement that conflates dominance with frequency, or that assumes evolution-acting forces are still present. The exception is usually a phenotype/frequency conflation or a violation of a stated condition."
+  - "Believing dominant alleles are inherently more common"
+reasoning_pattern: "EXCEPT elimination — accept the four assumptions/consequences and isolate the one that violates a core HW principle (dominance ≠ frequency)."
+generalization_note: "When asked which HW assumption is false, look for confusion between dominance and frequency, or claims that selection/mutation/migration are absent — those are real assumptions."
 similar_questions: []
 mastery_checklist:
-  - "Lists the five HW assumptions."
-  - "Explains why a recessive allele can be more frequent than a dominant one."
-  - "Knows the heterozygote frequency formula 2pq."
+  - "Lists five HW assumptions"
+  - "Explains why dominance does not predict allele frequency"
 uncertainties: []
-recommended_mastery_status: student_ready
+
 ---
 model_name: claude
 question_id: 2010-Q49
-student_use: mastery
 answer_check:
   selected_answer: C
   agrees_with_key: true
-  note: "Loss of C lets A expand into whorls 3 and 4 by mutual derepression."
-correct_answer_explanation: "ABC model: A alone → sepals; A+B → petals; B+C → stamens; C alone → carpels. A and C mutually repress. Lose C → A expands into whorls 3 and 4. Whorl 1: A → sepals. Whorl 2: A+B → petals. Whorl 3: A+B (was B+C) → petals. Whorl 4: A (was C) → sepals. Pattern: Sepals–Petals–Petals–Sepals."
+  note: "ABC model: loss of C lets A expand into whorls 3 and 4."
+key_biology_confidence: 0.95
+confidence_reason: "Standard ABC model: A and C mutually repress; loss of C → A expands to whorls 3-4. B remains in whorls 2-3. Whorls become A (sepal), A+B (petal), A+B (petal), A (sepal)."
+caution_note: ""
+correct_answer_explanation: "ABC model whorl identity: A alone = sepal, A+B = petal, B+C = stamen, C alone = carpel. Genes A and C mutually repress, so loss of C allows A to expand into whorls 3 and 4. B is unaffected. New pattern: W1 A (sepal), W2 A+B (petal), W3 A+B (petal), W4 A (sepal) → Sepals-Petals-Petals-Sepals."
 distractor_analysis:
-  A: "Wild-type pattern. Ignores the mutation entirely."
-  B: "Three-whorl pattern; incorrectly drops whorl 4 instead of converting it. C loss does not delete a whorl."
-  C: "Correct: A expands into whorls 3 and 4 due to loss of C repression. Whorl 4 becomes sepals (A alone), whorl 3 becomes petals (A+B)."
-  D: "Keeps carpels in whorl 4 — but with C gone there is no carpel identity; A takes over."
-  E: "Three-whorl pattern; same error as B."
+  A: "Wild-type pattern; ignores the mutation entirely."
+  B: "Only three whorls listed; flower has four whorls."
+  C: "Correct: A expands into whorls 3 and 4 after C is lost."
+  D: "Leaves whorl 4 as Carpels, which requires C — impossible in a C-null."
+  E: "Three-whorl output; also retains Stamen which requires C."
 hint_ladder:
-  - "Write down the ABC combinations: A=sepals, A+B=petals, B+C=stamens, C=carpels."
-  - "If A and C mutually repress, what happens when one is lost? The other expands into its whorls."
-  - "Recompute each whorl's identity under the new A expression pattern across all four whorls."
+  - "Recall the ABC combinatorial code for each whorl identity."
+  - "Use the mutual repression rule: what happens to A's expression domain when C is gone?"
+  - "Re-tabulate gene activity per whorl after C loss, then read off identities."
 core_concepts:
-  - "ABC floral identity model"
-  - "Mutual repression between A-class and C-class genes"
-  - "Combinatorial gene expression specifying organ identity"
+  - "ABC model of floral organ identity"
+  - "Mutual repression between A and C"
+  - "Combinatorial transcription factor logic"
 source_anchors:
   campbell:
-    - pending
+    - "Plant development; ABC model of flower formation"
+  raven:
+    - "Floral organ identity genes"
 misconception_tags:
-  - "Treating a loss-of-function mutation as deletion of the whorl rather than reassignment of identity"
-  - "Forgetting that A and C mutually repress, so loss of one expands the other"
-reasoning_pattern: "Perturbation prediction in a combinatorial code with cross-regulation: recompute each whorl's expressed set after removing one gene and propagating derepression."
-generalization_note: "For any ABC-model perturbation, redraw the expression table for all whorls after applying the mutation and any derepression, then read out the identity from the combination rules. Loss-of-function does not delete whorls; it changes what they express."
+  - "Forgetting A expands when C is lost"
+  - "Treating B as dependent on A or C"
+  - "Losing track of all four whorls"
+reasoning_pattern: "Apply combinatorial gene-expression logic: update each whorl's active gene set after the perturbation (A↔C mutual repression), then map the new combination back to organ identity."
+generalization_note: "Any ABC model mutation reduces to: redraw the gene-activity table under the new repression rules, then read off W1-W4 identities. Loss of A → C expands inward (carpel-stamen-stamen-carpel). Loss of B → sepal-sepal-carpel-carpel. Loss of C → sepal-petal-petal-sepal."
 similar_questions: []
 mastery_checklist:
-  - "Can recite the ABC combination → organ rules."
-  - "Can predict mutant phenotypes for loss of A, B, or C using mutual repression."
-  - "Distinguishes identity reassignment from whorl deletion."
+  - "States ABC combinatorial code"
+  - "Predicts A-loss, B-loss, C-loss phenotypes from memory"
+  - "Explains A↔C mutual repression mechanism"
 uncertainties: []
-recommended_mastery_status: student_ready
