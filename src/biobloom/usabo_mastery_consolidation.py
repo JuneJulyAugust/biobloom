@@ -107,12 +107,25 @@ def render_confidence_report(rows: list[dict[str, Any]]) -> str:
     """Render a Markdown confidence report for parent/student subset decisions."""
     ordered = sorted(rows, key=lambda row: (-row["key_biology_confidence"], row["question_id"]))
     counts = {subset: sum(1 for row in rows if row["student_subset"] == subset) for subset in _SUBSET_ORDER}
+    all_true_count = sum(
+        1 for row in rows if set(row.get("model_key_votes", {}).values()) == {"true"}
+    )
+    caution_count = sum(1 for row in rows if str(row.get("caution_note", "")).strip())
+    review_first_count = len(rows) - counts["core_practice"]
     lines = [
         "# 100-Question Mastery Consolidation Report",
         "",
         "Generated from the current Codex, Gemini, and Claude mastery-note YAML. Regenerate this report after any model rerun.",
         "",
         "If model outputs include `key_biology_confidence`, the report averages those model-provided scores. If they do not, the report falls back to key-agreement votes and uncertainty notes.",
+        "",
+        "## Executive Summary",
+        "",
+        f"- `{counts['core_practice']}` questions are ready for the main practice subset at the `>= 0.85` threshold.",
+        f"- `{review_first_count}` questions should be reviewed before normal practice because they fall below `0.85`.",
+        f"- `{all_true_count}` questions have all three models agreeing with the official key.",
+        f"- `{caution_count}` questions include at least one model caution note; use these notes as teaching caveats even when the final score is high.",
+        f"- Mean key-biology confidence across the 100-question pilot is `{_mean_score(rows):.2f}`.",
         "",
         "## Selection Rule",
         "",
@@ -147,6 +160,38 @@ def render_confidence_report(rows: list[dict[str, Any]]) -> str:
     )
     for subset in _SUBSET_ORDER:
         lines.append(f"| `{subset}` | {counts[subset]} |")
+
+    lines.extend(
+        [
+            "",
+            "## Operational Recommendation",
+            "",
+            "- Start the student-facing mastery queue with `core_practice` only.",
+            "- Use `practice_with_caution` after the student has the concept wiki link and the caution note visible.",
+            "- Use `exam_ambiguity` only for teaching wording, ambiguity, or why an answer key can be imperfect.",
+            "- Keep `exclude_from_core` out of normal practice until a human or later model rerun resolves the concern.",
+            "",
+            "## Review-First Queue",
+            "",
+            "| Question | Score | Subset | Main reason to review first |",
+            "| --- | ---: | --- | --- |",
+        ]
+    )
+    for row in sorted(rows, key=lambda item: (item["key_biology_confidence"], item["question_id"])):
+        if row["student_subset"] == "core_practice":
+            continue
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    row["question_id"],
+                    f"{row['key_biology_confidence']:.2f}",
+                    row["student_subset"],
+                    _escape_table_text(row["caution_note"] or row["confidence_reason"]),
+                ]
+            )
+            + " |"
+        )
 
     lines.extend(
         [
@@ -305,6 +350,12 @@ def _subset_for_score(score: float) -> str:
     if score >= 0.35:
         return "exam_ambiguity"
     return "exclude_from_core"
+
+
+def _mean_score(rows: list[dict[str, Any]]) -> float:
+    if not rows:
+        return 0.0
+    return sum(float(row["key_biology_confidence"]) for row in rows) / len(rows)
 
 
 def _confidence_reason(

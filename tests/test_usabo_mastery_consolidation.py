@@ -91,8 +91,11 @@ def test_render_confidence_report_lists_threshold_bands():
     report = render_confidence_report(rows)
 
     assert "# 100-Question Mastery Consolidation Report" in report
+    assert "## Executive Summary" in report
     assert "`>= 0.85`" in report
     assert "| Claude | 0 | 1 |" in report
+    assert "## Operational Recommendation" in report
+    assert "## Review-First Queue" in report
     assert "| 2024-Q01 | 1.00 | core_practice | true / true / true |" in report
 
 
