@@ -45,6 +45,82 @@ def render_page_md(page: PageData) -> str:
     return "\n".join(lines)
 
 
+_HTML_CSS = """
+body { font-family: Georgia, serif; max-width: 900px; margin: 2em auto; padding: 0 1em; color: #222; }
+aside { background: #f5f5f5; border-left: 4px solid #888; padding: 1em; margin-bottom: 1.5em; font-family: monospace; font-size: 0.85em; }
+aside h2 { font-size: 1em; margin: 0 0 0.5em; color: #555; }
+aside table { border-collapse: collapse; }
+aside td { padding: 0.15em 0.5em 0.15em 0; vertical-align: top; }
+aside td:first-child { color: #777; white-space: nowrap; }
+h1 { font-size: 1.6em; border-bottom: 2px solid #ccc; padding-bottom: 0.3em; }
+h2 { font-size: 1.2em; color: #444; margin-top: 1.5em; }
+.body-text p { line-height: 1.6; }
+.figures { margin-top: 1.5em; }
+figure { margin: 1.5em 0; }
+figure img { max-width: 100%; border: 1px solid #ddd; }
+figcaption { font-size: 0.85em; color: #555; margin-top: 0.4em; font-style: italic; }
+""".strip()
+
+
+def render_page_html(page: PageData) -> str:
+    """Render a single page as self-contained HTML with inline CSS."""
+    e = html_lib.escape
+
+    meta_rows = [
+        ("source_id", page.source_id),
+        ("pdf_path", page.pdf_path),
+        ("pdf_page_index", str(page.pdf_page_index)),
+        ("book_page", str(page.book_page)),
+        ("chapter", page.chapter),
+    ]
+    meta_html = "\n".join(
+        f"<tr><td>{e(k)}</td><td>{e(v)}</td></tr>" for k, v in meta_rows
+    )
+
+    headings_html = ""
+    if page.headings:
+        items = "\n".join(f"<h2>{e(h)}</h2>" for h in page.headings)
+        headings_html = f'<section class="headings">\n{items}\n</section>\n'
+
+    paragraphs = [p.strip() for p in page.body_text.split("\n\n") if p.strip()]
+    body_paragraphs = "\n".join(f"<p>{e(p)}</p>" for p in paragraphs)
+
+    figures_html = ""
+    if page.images:
+        figs = []
+        for img in page.images:
+            cap = e(img.caption) if img.caption else e(img.filename)
+            figs.append(
+                f"<figure>"
+                f'<img src="../images/{e(img.filename)}" alt="{e(img.filename)}">'
+                f"<figcaption>{cap}</figcaption>"
+                f"</figure>"
+            )
+        figures_html = '<section class="figures">\n' + "\n".join(figs) + "\n</section>\n"
+
+    return (
+        f"<!DOCTYPE html>\n"
+        f'<html lang="en">\n'
+        f"<head>\n"
+        f'<meta charset="utf-8">\n'
+        f"<title>Page {page.book_page} — {e(page.chapter)}</title>\n"
+        f"<style>{_HTML_CSS}</style>\n"
+        f"</head>\n"
+        f"<body>\n"
+        f"<aside>\n"
+        f"<h2>Source Metadata</h2>\n"
+        f"<table>{meta_html}</table>\n"
+        f"</aside>\n"
+        f"{headings_html}"
+        f'<section class="body-text">\n'
+        f"{body_paragraphs}\n"
+        f"</section>\n"
+        f"{figures_html}"
+        f"</body>\n"
+        f"</html>"
+    )
+
+
 def main() -> None:
     """CLI entry point for Campbell PDF wiki extraction."""
     pass

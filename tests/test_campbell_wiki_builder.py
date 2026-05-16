@@ -91,3 +91,58 @@ class TestRenderPageMd:
         from biobloom.campbell_wiki_builder import render_page_md
         md = render_page_md(_make_page(images=[]))
         assert "## Figures" not in md
+
+
+class TestRenderPageHtml:
+    def test_is_valid_html_document(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page())
+        assert "<!DOCTYPE html>" in html
+        assert "<html" in html
+        assert "</html>" in html
+
+    def test_has_source_metadata_aside(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page())
+        assert "<aside>" in html
+        assert "campbell12e-ch06-page-093" in html
+
+    def test_metadata_contains_book_page(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page(94))
+        assert "94" in html
+
+    def test_body_text_in_paragraphs(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page())
+        assert "<p>" in html
+        assert "Cell biology intro text." in html
+
+    def test_figure_img_tag(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        img = _make_image("page-093-fig-000.png", caption="A figure caption")
+        html = render_page_html(_make_page(images=[img]))
+        assert '<img src="../images/page-093-fig-000.png"' in html
+        assert "<figcaption>A figure caption</figcaption>" in html
+
+    def test_figure_uses_filename_as_figcaption_when_no_caption(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        img = _make_image("page-093-fig-000.png", caption="")
+        html = render_page_html(_make_page(images=[img]))
+        assert "<figcaption>page-093-fig-000.png</figcaption>" in html
+
+    def test_has_inline_css_style_tag(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page())
+        assert "<style>" in html
+
+    def test_escapes_special_chars_in_headings(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        page = _make_page(headings=["Heat & Mass <Transfer>"])
+        html = render_page_html(page)
+        assert "Heat &amp; Mass &lt;Transfer&gt;" in html
+
+    def test_no_figures_section_when_no_images(self):
+        from biobloom.campbell_wiki_builder import render_page_html
+        html = render_page_html(_make_page(images=[]))
+        assert 'class="figures"' not in html
