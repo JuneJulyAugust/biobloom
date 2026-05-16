@@ -67,3 +67,6 @@ __pycache__/
 
 # Worktrees
 .worktrees/
+
+# Generated wiki output
+output/
