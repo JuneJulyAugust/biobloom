@@ -25,7 +25,7 @@ def render_page_md(page: PageData) -> str:
     }
     lines: list[str] = [
         "---",
-        yaml.dump(frontmatter, default_flow_style=False, allow_unicode=True).rstrip(),
+        yaml.dump(frontmatter, default_flow_style=False, allow_unicode=True, sort_keys=False).rstrip(),
         "---",
         "",
         f"# Page {page.book_page}",
