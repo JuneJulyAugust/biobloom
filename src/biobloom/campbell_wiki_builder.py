@@ -121,6 +121,112 @@ def render_page_html(page: PageData) -> str:
     )
 
 
+def render_chapter_index_md(chapter: ChapterData) -> str:
+    """Render chapter index as a Markdown table with links to per-page .md files."""
+    lines = [
+        f"# Chapter {chapter.chapter} — {chapter.title}",
+        "",
+        f"PDF: `{chapter.pdf_path}`",
+        "",
+        "| Book Page | Headings | Images | Link |",
+        "| --------- | -------- | ------ | ---- |",
+    ]
+    for page in chapter.pages:
+        headings_str = "; ".join(page.headings[:2]) or "—"
+        link = f"[page-{page.book_page:03d}](pages/page-{page.book_page:03d}.md)"
+        lines.append(f"| {page.book_page} | {headings_str} | {len(page.images)} | {link} |")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def render_chapter_index_html(chapter: ChapterData) -> str:
+    """Render chapter index as self-contained HTML table."""
+    e = html_lib.escape
+    rows = []
+    for page in chapter.pages:
+        headings_str = e("; ".join(page.headings[:2]) or "—")
+        link = f'<a href="pages/page-{page.book_page:03d}.html">page-{page.book_page:03d}</a>'
+        rows.append(
+            f"<tr>"
+            f"<td>{page.book_page}</td>"
+            f"<td>{headings_str}</td>"
+            f"<td>{len(page.images)}</td>"
+            f"<td>{link}</td>"
+            f"</tr>"
+        )
+    rows_html = "\n".join(rows)
+    return (
+        f"<!DOCTYPE html>\n"
+        f'<html lang="en">\n'
+        f"<head>\n"
+        f'<meta charset="utf-8">\n'
+        f"<title>{e(chapter.chapter)} — {e(chapter.title)}</title>\n"
+        f"<style>{_HTML_CSS}</style>\n"
+        f"</head>\n"
+        f"<body>\n"
+        f"<h1>{e(chapter.chapter)} — {e(chapter.title)}</h1>\n"
+        f"<p>PDF: <code>{e(chapter.pdf_path)}</code></p>\n"
+        f"<table>\n"
+        f"<thead><tr><th>Book Page</th><th>Headings</th><th>Images</th><th>Link</th></tr></thead>\n"
+        f"<tbody>{rows_html}</tbody>\n"
+        f"</table>\n"
+        f"</body>\n"
+        f"</html>"
+    )
+
+
+def render_book_index_md(chapters: list[ChapterData]) -> str:
+    """Render book-level index as Markdown."""
+    lines = [
+        "# Campbell Biology 12e — Concept Wiki Index",
+        "",
+        "| Chapter | Title | Pages | Link |",
+        "| ------- | ----- | ----- | ---- |",
+    ]
+    for ch in chapters:
+        pages = ch.pages
+        page_range = f"{pages[0].book_page}–{pages[-1].book_page}" if pages else "—"
+        link = f"[{ch.chapter}]({ch.chapter}/index.md)"
+        lines.append(f"| {ch.chapter} | {ch.title} | {page_range} | {link} |")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def render_book_index_html(chapters: list[ChapterData]) -> str:
+    """Render book-level index as self-contained HTML."""
+    e = html_lib.escape
+    rows = []
+    for ch in chapters:
+        pages = ch.pages
+        page_range = f"{pages[0].book_page}–{pages[-1].book_page}" if pages else "—"
+        link = f'<a href="{e(ch.chapter)}/index.html">{e(ch.chapter)}</a>'
+        rows.append(
+            f"<tr>"
+            f"<td>{link}</td>"
+            f"<td>{e(ch.title)}</td>"
+            f"<td>{e(page_range)}</td>"
+            f"</tr>"
+        )
+    rows_html = "\n".join(rows)
+    return (
+        f"<!DOCTYPE html>\n"
+        f'<html lang="en">\n'
+        f"<head>\n"
+        f'<meta charset="utf-8">\n'
+        f"<title>Campbell Biology 12e — Concept Wiki</title>\n"
+        f"<style>{_HTML_CSS}</style>\n"
+        f"</head>\n"
+        f"<body>\n"
+        f"<h1>Campbell Biology 12e — Concept Wiki Index</h1>\n"
+        f"<table>\n"
+        f"<thead><tr><th>Chapter</th><th>Title</th><th>Pages</th></tr></thead>\n"
+        f"<tbody>{rows_html}</tbody>\n"
+        f"</table>\n"
+        f"</body>\n"
+        f"</html>"
+    )
+
+
 def main() -> None:
     """CLI entry point for Campbell PDF wiki extraction."""
     pass

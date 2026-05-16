@@ -146,3 +146,86 @@ class TestRenderPageHtml:
         from biobloom.campbell_wiki_builder import render_page_html
         html = render_page_html(_make_page(images=[]))
         assert 'class="figures"' not in html
+
+
+class TestRenderChapterIndex:
+    def test_md_has_chapter_title(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        md = render_chapter_index_md(_make_chapter())
+        assert "A Tour of the Cell" in md
+
+    def test_md_has_table_header_row(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        md = render_chapter_index_md(_make_chapter())
+        assert "| Book Page |" in md
+
+    def test_md_has_separator_row(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        md = render_chapter_index_md(_make_chapter())
+        assert "| --------- |" in md
+
+    def test_md_has_page_links(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        md = render_chapter_index_md(_make_chapter())
+        assert "page-093" in md
+        assert "page-094" in md
+
+    def test_md_links_use_md_extension(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        md = render_chapter_index_md(_make_chapter())
+        assert ".md)" in md
+
+    def test_html_has_table_element(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_html
+        html = render_chapter_index_html(_make_chapter())
+        assert "<table>" in html
+
+    def test_html_has_page_links(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_html
+        html = render_chapter_index_html(_make_chapter())
+        assert "page-093" in html
+
+    def test_html_links_use_html_extension(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_html
+        html = render_chapter_index_html(_make_chapter())
+        assert ".html" in html
+
+    def test_html_has_image_count(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_html
+        img = _make_image()
+        chapter = _make_chapter(pages=[_make_page(93, images=[img])])
+        html = render_chapter_index_html(chapter)
+        assert ">1<" in html  # image count cell
+
+
+class TestRenderBookIndex:
+    def test_md_has_book_title(self):
+        from biobloom.campbell_wiki_builder import render_book_index_md
+        md = render_book_index_md([_make_chapter()])
+        assert "Campbell Biology" in md
+
+    def test_md_has_chapter_id(self):
+        from biobloom.campbell_wiki_builder import render_book_index_md
+        md = render_book_index_md([_make_chapter()])
+        assert "ch06" in md
+
+    def test_md_chapter_link_uses_md_extension(self):
+        from biobloom.campbell_wiki_builder import render_book_index_md
+        md = render_book_index_md([_make_chapter()])
+        assert "ch06/index.md" in md
+
+    def test_md_has_page_range(self):
+        from biobloom.campbell_wiki_builder import render_book_index_md
+        md = render_book_index_md([_make_chapter()])
+        assert "93" in md
+        assert "94" in md
+
+    def test_html_chapter_link_uses_html_extension(self):
+        from biobloom.campbell_wiki_builder import render_book_index_html
+        html = render_book_index_html([_make_chapter()])
+        assert "ch06/index.html" in html
+
+    def test_html_has_chapter_title(self):
+        from biobloom.campbell_wiki_builder import render_book_index_html
+        html = render_book_index_html([_make_chapter()])
+        assert "A Tour of the Cell" in html
