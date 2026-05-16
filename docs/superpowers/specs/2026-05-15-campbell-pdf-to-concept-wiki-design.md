@@ -177,14 +177,16 @@ campbell-extract-chapter \
   --pdf-path raw/Campbell_Biology_12e_Cell_Chapter06.pdf \
   --chapter ch06 \
   --format md           # required: md | html
-  --output-dir output/campbell-12e    # default
+  --output-dir <dir>    # default: output/campbell-12e-md/ or output/campbell-12e-html/
   --image-min-bytes 5000              # default
 ```
 
-- `--format md` → writes only `.md` files
-- `--format html` → writes only `.html` files
-- Images always written to `output-dir/chapter/images/`
-- Book index updated at `output-dir/index.{md,html}` with each run
+- `--format md` → writes only `.md` files, default output dir: `output/campbell-12e-md/`
+- `--format html` → writes only `.html` files, default output dir: `output/campbell-12e-html/`
+- Default output dir is format-specific so both formats can coexist without collision
+- Images always written to `{output-dir}/{chapter}/images/` regardless of format
+- Book index updated at `{output-dir}/index.{md,html}` with each run
+- `--chapter` is a free-form label (e.g. `ch06`); not validated against PDF filename
 - Prints summary: pages processed, images saved, files written
 
 ---
