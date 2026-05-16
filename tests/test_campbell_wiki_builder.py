@@ -236,3 +236,67 @@ class TestRenderBookIndex:
         from biobloom.campbell_wiki_builder import render_book_index_html
         html = render_book_index_html([_make_chapter()])
         assert "A Tour of the Cell" in html
+
+
+class TestBuildWiki:
+    def test_creates_pages_directory(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki
+        chapter = _make_chapter()
+        build_wiki(chapter, tmp_path, "md")
+        assert (tmp_path / "ch06" / "pages").is_dir()
+
+    def test_writes_per_page_files(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki
+        chapter = _make_chapter()
+        result = build_wiki(chapter, tmp_path, "md")
+        assert (tmp_path / "ch06" / "pages" / "page-093.md").exists()
+        assert (tmp_path / "ch06" / "pages" / "page-094.md").exists()
+        assert result["pages_written"] == 2
+
+    def test_writes_chapter_index_md(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki
+        build_wiki(_make_chapter(), tmp_path, "md")
+        assert (tmp_path / "ch06" / "index.md").exists()
+
+    def test_writes_book_index_md(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki
+        build_wiki(_make_chapter(), tmp_path, "md")
+        assert (tmp_path / "index.md").exists()
+
+    def test_html_format_uses_html_extension(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki
+        build_wiki(_make_chapter(), tmp_path, "html")
+        assert (tmp_path / "ch06" / "pages" / "page-093.html").exists()
+        assert (tmp_path / "ch06" / "index.html").exists()
+        assert (tmp_path / "index.html").exists()
+
+    def test_page_file_content_matches_render(self, tmp_path):
+        from biobloom.campbell_wiki_builder import build_wiki, render_page_md
+        page = _make_page(93)
+        chapter = _make_chapter(pages=[page])
+        build_wiki(chapter, tmp_path, "md")
+        written = (tmp_path / "ch06" / "pages" / "page-093.md").read_text()
+        assert written == render_page_md(page)
+
+
+class TestMain:
+    def test_help_exits_zero(self):
+        from biobloom.campbell_wiki_builder import main
+        import pytest
+        with pytest.raises(SystemExit) as exc:
+            main(["--help"])
+        assert exc.value.code == 0
+
+    def test_format_choices_reject_invalid(self):
+        from biobloom.campbell_wiki_builder import main
+        import pytest
+        with pytest.raises(SystemExit) as exc:
+            main(["--pdf-path", "x.pdf", "--chapter", "ch06", "--format", "pdf"])
+        assert exc.value.code != 0
+
+    def test_missing_required_args_exits_nonzero(self):
+        from biobloom.campbell_wiki_builder import main
+        import pytest
+        with pytest.raises(SystemExit) as exc:
+            main([])
+        assert exc.value.code != 0

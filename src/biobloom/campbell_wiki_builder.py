@@ -232,7 +232,12 @@ def build_wiki(
     output_dir: Path,
     fmt: str,
 ) -> dict[str, int]:
-    """Write all wiki files for one chapter. Returns page count written."""
+    """Write all wiki files for one chapter and update the book-level index.
+
+    The book-level index at output_dir/index.{fmt} is overwritten each call
+    with only this chapter. For multi-chapter builds, call with all chapters
+    at once or manage the book index separately.
+    """
     chapter_dir = output_dir / chapter_data.chapter
     pages_dir = chapter_dir / "pages"
     pages_dir.mkdir(parents=True, exist_ok=True)
@@ -276,7 +281,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         help="Output root dir (default: output/campbell-12e-md or output/campbell-12e-html)",
     )
     parser.add_argument(
-        "--image-min-bytes", type=int, default=5000, dest="image_min_bytes",
+        "--image-min-pixels", type=int, default=5000, dest="image_min_pixels",
         help="Min width*height pixel count for images to keep (default: 5000)",
     )
     args = parser.parse_args(argv)
@@ -294,7 +299,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     chapter_data = extract_chapter(
         pdf_path=args.pdf_path,
         chapter=args.chapter,
-        image_min_size=args.image_min_bytes,
+        image_min_size=args.image_min_pixels,
         output_images_dir=images_dir,
     )
 
