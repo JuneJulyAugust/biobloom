@@ -41,10 +41,10 @@ _FIGURE_RE = re.compile(r'Figure\s+\d+\.\d+')
 
 
 def _extract_book_page(text: str, fallback: int) -> int:
-    """Return first integer >= 90 in first 300 chars of page text, or fallback."""
+    """Return first integer in [90, 999] in first 300 chars of page text, or fallback."""
     for match in _BOOK_PAGE_RE.finditer(text[:300]):
         n = int(match.group(1))
-        if n >= 90:
+        if 90 <= n <= 999:
             return n
     return fallback
 
@@ -76,7 +76,7 @@ def _find_figure_captions(body_text: str) -> list[str]:
 
 
 def _clean_body_text(raw: str) -> str:
-    """Strip trailing whitespace per line; collapse 3+ blank lines to 2."""
+    """Strip trailing whitespace per line; collapse 2+ blank lines to 1."""
     lines = [line.rstrip() for line in raw.splitlines()]
     result: list[str] = []
     blank_run = 0
