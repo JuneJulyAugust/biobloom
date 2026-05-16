@@ -34,6 +34,13 @@ class TestExtractBookPage:
         # "6" alone should not match; 96 should be returned
         assert _extract_book_page("6\n96\nsome text", fallback=1) == 96
 
+    def test_ignores_year_numbers_above_999(self):
+        # years like 2024 must not be mistaken for page numbers
+        assert _extract_book_page("2024 some copyright text\n105\nmore", fallback=1) == 105
+
+    def test_fallback_when_only_year_number(self):
+        assert _extract_book_page("Copyright 2024", fallback=42) == 42
+
 
 class TestExtractHeadings:
     def test_filters_by_font_size(self):

@@ -110,56 +110,58 @@ def extract_chapter(
         images_dir = Path(output_images_dir)
         images_dir.mkdir(parents=True, exist_ok=True)
 
-    doc = fitz.open(str(pdf_path))
     pages: list[PageData] = []
 
-    for idx in range(doc.page_count):
-        page = doc[idx]
-        raw_text = page.get_text()
-        text_dict = page.get_text("dict")
+    with fitz.open(str(pdf_path)) as doc:
+        for idx in range(doc.page_count):
+            page = doc[idx]
+            raw_text = page.get_text()
+            text_dict = page.get_text("dict")
 
-        book_page = _extract_book_page(raw_text, fallback=idx + 1)
-        headings = _extract_headings(text_dict)
-        body_text = _clean_body_text(raw_text)
-        captions = _find_figure_captions(body_text)
+            book_page = _extract_book_page(raw_text, fallback=idx + 1)
+            headings = _extract_headings(text_dict)
+            body_text = _clean_body_text(raw_text)
+            captions = _find_figure_captions(body_text)
 
-        images: list[ImageRef] = []
-        if images_dir is not None:
-            fig_num = 0
-            for xref_tuple in page.get_images(full=True):
-                xref = xref_tuple[0]
-                img_width = xref_tuple[2]
-                img_height = xref_tuple[3]
-                if img_width * img_height < image_min_size:
-                    continue
-                try:
-                    pix = fitz.Pixmap(doc, xref)
-                    if pix.n - pix.alpha > 3:  # CMYK → RGB conversion
-                        pix = fitz.Pixmap(fitz.csRGB, pix)
-                    filename = f"page-{book_page:03d}-fig-{fig_num:03d}.png"
-                    pix.save(str(images_dir / filename))
-                    caption = captions[fig_num] if fig_num < len(captions) else ""
-                    images.append(ImageRef(
-                        filename=filename,
-                        width=pix.width,
-                        height=pix.height,
-                        caption=caption,
-                    ))
-                    fig_num += 1
-                except Exception:
-                    continue  # skip masks and inline images that can't be rendered
+            images: list[ImageRef] = []
+            if images_dir is not None:
+                fig_num = 0
+                for xref_tuple in page.get_images(full=True):
+                    xref = xref_tuple[0]
+                    img_width = xref_tuple[2]
+                    img_height = xref_tuple[3]
+                    if img_width * img_height < image_min_size:
+                        continue
+                    try:
+                        pix = fitz.Pixmap(doc, xref)
+                        if pix.n - pix.alpha > 3:  # CMYK → RGB conversion
+                            pix = fitz.Pixmap(fitz.csRGB, pix)
+                        filename = f"page-{book_page:03d}-fig-{fig_num:03d}.png"
+                        pix.save(str(images_dir / filename))
+                        # Caption matched by appearance order — may mis-align if
+                        # a filtered/broken image precedes a captioned figure.
+                        caption = captions[fig_num] if fig_num < len(captions) else ""
+                        images.append(ImageRef(
+                            filename=filename,
+                            width=pix.width,
+                            height=pix.height,
+                            caption=caption,
+                        ))
+                        fig_num += 1
+                    except Exception:
+                        continue  # skip masks and inline images that can't be rendered
 
-        source_id = f"campbell12e-{chapter}-page-{book_page:03d}"
-        pages.append(PageData(
-            source_id=source_id,
-            pdf_path=str(pdf_path),
-            pdf_page_index=idx,
-            book_page=book_page,
-            chapter=chapter,
-            headings=headings,
-            body_text=body_text,
-            images=images,
-        ))
+            source_id = f"campbell12e-{chapter}-page-{book_page:03d}"
+            pages.append(PageData(
+                source_id=source_id,
+                pdf_path=str(pdf_path),
+                pdf_page_index=idx,
+                book_page=book_page,
+                chapter=chapter,
+                headings=headings,
+                body_text=body_text,
+                images=images,
+            ))
 
     return ChapterData(
         chapter=chapter,
