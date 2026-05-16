@@ -227,6 +227,87 @@ def render_book_index_html(chapters: list[ChapterData]) -> str:
     )
 
 
-def main() -> None:
-    """CLI entry point for Campbell PDF wiki extraction."""
-    pass
+def build_wiki(
+    chapter_data: ChapterData,
+    output_dir: Path,
+    fmt: str,
+) -> dict[str, int]:
+    """Write all wiki files for one chapter. Returns page count written."""
+    chapter_dir = output_dir / chapter_data.chapter
+    pages_dir = chapter_dir / "pages"
+    pages_dir.mkdir(parents=True, exist_ok=True)
+
+    pages_written = 0
+    for page in chapter_data.pages:
+        filename = f"page-{page.book_page:03d}.{fmt}"
+        content = render_page_md(page) if fmt == "md" else render_page_html(page)
+        (pages_dir / filename).write_text(content, encoding="utf-8")
+        pages_written += 1
+
+    index_content = (
+        render_chapter_index_md(chapter_data)
+        if fmt == "md"
+        else render_chapter_index_html(chapter_data)
+    )
+    (chapter_dir / f"index.{fmt}").write_text(index_content, encoding="utf-8")
+
+    book_content = (
+        render_book_index_md([chapter_data])
+        if fmt == "md"
+        else render_book_index_html([chapter_data])
+    )
+    (output_dir / f"index.{fmt}").write_text(book_content, encoding="utf-8")
+
+    return {"pages_written": pages_written}
+
+
+def main(argv: Optional[list[str]] = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Extract a Campbell Biology PDF chapter into per-page wiki files."
+    )
+    parser.add_argument("--pdf-path", required=True, help="Path to chapter PDF")
+    parser.add_argument("--chapter", required=True, help="Chapter label, e.g. ch06")
+    parser.add_argument(
+        "--format", dest="fmt", required=True, choices=["md", "html"],
+        help="Output format: md or html",
+    )
+    parser.add_argument(
+        "--output-dir", default=None,
+        help="Output root dir (default: output/campbell-12e-md or output/campbell-12e-html)",
+    )
+    parser.add_argument(
+        "--image-min-bytes", type=int, default=5000, dest="image_min_bytes",
+        help="Min width*height pixel count for images to keep (default: 5000)",
+    )
+    args = parser.parse_args(argv)
+
+    output_dir = (
+        Path(args.output_dir)
+        if args.output_dir
+        else Path(f"output/campbell-12e-{args.fmt}")
+    )
+    images_dir = output_dir / args.chapter / "images"
+
+    print(f"Extracting: {args.pdf_path}")
+    print(f"Chapter: {args.chapter} | Format: {args.fmt} | Output: {output_dir}")
+
+    chapter_data = extract_chapter(
+        pdf_path=args.pdf_path,
+        chapter=args.chapter,
+        image_min_size=args.image_min_bytes,
+        output_images_dir=images_dir,
+    )
+
+    result = build_wiki(chapter_data, output_dir, args.fmt)
+    image_count = sum(len(p.images) for p in chapter_data.pages)
+
+    print(f"Pages processed: {len(chapter_data.pages)}")
+    print(f"Images saved:    {image_count}")
+    print(f"Wiki files written: {result['pages_written']}")
+    print(f"Chapter index: {output_dir / args.chapter / f'index.{args.fmt}'}")
+    print(f"Book index:    {output_dir / f'index.{args.fmt}'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
