@@ -197,6 +197,13 @@ class TestRenderChapterIndex:
         html = render_chapter_index_html(chapter)
         assert ">1<" in html  # image count cell
 
+    def test_md_escapes_pipe_in_heading(self):
+        from biobloom.campbell_wiki_builder import render_chapter_index_md
+        page = _make_page(headings=["Prokaryotes | Bacteria"])
+        md = render_chapter_index_md(_make_chapter(pages=[page]))
+        # pipe in heading must not break the table column structure
+        assert "Prokaryotes \\| Bacteria" in md
+
 
 class TestRenderBookIndex:
     def test_md_has_book_title(self):

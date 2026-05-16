@@ -132,7 +132,7 @@ def render_chapter_index_md(chapter: ChapterData) -> str:
         "| --------- | -------- | ------ | ---- |",
     ]
     for page in chapter.pages:
-        headings_str = "; ".join(page.headings[:2]) or "—"
+        headings_str = ("; ".join(page.headings[:2]) or "—").replace("|", "\\|")
         link = f"[page-{page.book_page:03d}](pages/page-{page.book_page:03d}.md)"
         lines.append(f"| {page.book_page} | {headings_str} | {len(page.images)} | {link} |")
     lines.append("")
