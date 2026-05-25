@@ -10,6 +10,7 @@ requires-python = ">=3.9"
 dependencies = [
   "fire>=0.7,<1",
   "loguru>=0.7,<1",
+  "Pillow>=10,<12",
   "pymupdf>=1.26,<2",
   "PyYAML>=6,<7",
   "requests>=2.32,<3",
@@ -23,10 +24,14 @@ usabo-mastery-pilot = "biobloom.usabo_mastery_pilot:main"
 usabo-mastery-consolidation = "biobloom.usabo_mastery_consolidation:main"
 usabo-review-consensus = "biobloom.calibration_review_consensus:main"
 usabo-run-model-reviews = "biobloom.model_review_runner:main"
+campbell-ocr = "biobloom.campbell_ocr_pipeline:main"
 
 [project.optional-dependencies]
 dev = [
   "pytest>=8,<9",
+]
+ocr = [
+  "mlx-vlm>=0.1",   # Apple-Silicon only; pin exact version after pilot validation
 ]
 
 [tool.pytest.ini_options]
