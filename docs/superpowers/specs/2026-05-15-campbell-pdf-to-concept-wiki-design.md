@@ -2,7 +2,7 @@
 
 **Date:** 2026-05-15
 **Pilot:** Chapter 06 — A Tour of the Cell
-**Status:** Approved
+**Status:** Superseded by `2026-05-25-campbell-ocr-pipeline-design.md` (PyMuPDF embedded-text path replaced by DeepSeek-OCR-2)
 
 ---
 
