@@ -268,3 +268,102 @@ def reconstruct_markdown(elements, fig_info: dict, page_num: int) -> str:
             continue
         deduped.append(b)
     return "\n\n".join(deduped).strip()
+
+
+def _yaml_str(s) -> str:
+    return '"' + str(s).replace("\\", "\\\\").replace('"', "'") + '"'
+
+
+def parse_grounding_to_crops(raw_text: str, page_num: int):
+    """Parse grounding output. Returns (clean_markdown, crops, meta) where
+    crops = [(fig_idx, [x1,y1,x2,y2] per-mille)] in reading order (the recovered
+    central diagram, if any, is fig 1). The shell crops the image from these boxes.
+    """
+    elements = parse_elements(raw_text)
+    if not elements:
+        return _clean_inline(raw_text), [], {"headings": [], "chapter": None}
+
+    fig_crops, _ = merge_figures(elements)
+    fig_crops_dict = dict(fig_crops)
+
+    crops: list[tuple[int, list[int]]] = []
+    fig_info: dict[int, tuple[int, str]] = {}
+    fig_idx = 1
+    main_fig_block = None
+
+    main_box = detect_uncovered_figure(elements)
+    if main_box:
+        crops.append((fig_idx, main_box))
+        main_fig_block = _figure_block(fig_idx, build_caption(main_box, elements), page_num)
+        fig_idx += 1
+
+    for idx, el in enumerate(elements):
+        if el["type"] == "image" and idx in fig_crops_dict:
+            box = fig_crops_dict[idx]
+            crops.append((fig_idx, box))
+            fig_info[idx] = (fig_idx, build_caption(box, elements))
+            fig_idx += 1
+
+    clean_md = reconstruct_markdown(elements, fig_info, page_num)
+    if main_fig_block:
+        clean_md = f"{main_fig_block}\n\n{clean_md}"
+
+    headings = [
+        re.sub(r"^#+\s*", "", _clean_inline(el["content"])).strip()
+        for el in elements if el["type"] == "sub_title"
+    ]
+    headings = [h for h in headings if h]
+    chap = re.search(r"CHAPTER\s+(\d+)\s+([A-Z][^\n]{2,45})", raw_text)
+    chapter = f"{chap.group(1)} — {chap.group(2).strip()}" if chap else None
+    return clean_md, crops, {"headings": headings, "chapter": chapter}
+
+
+def build_frontmatter(source, pdf_page, title, chapter, chapter_slug, figures, headings) -> str:
+    lines = ["---", f"source: {source}", f"pdf_page: {pdf_page}", f"title: {_yaml_str(title)}"]
+    if chapter:
+        lines.append(f"chapter: {_yaml_str(chapter)}")
+    if chapter_slug:
+        lines.append(f"chapter_slug: {chapter_slug}")
+    lines.append(f"figure_count: {len(figures)}")
+    if figures:
+        lines.append("figures:")
+        lines += [f"  - {f}" for f in figures]
+    uniq = list(dict.fromkeys(headings))[:12]
+    if uniq:
+        lines.append("headings:")
+        lines += [f"  - {_yaml_str(h)}" for h in uniq]
+    lines.append("---")
+    return "\n".join(lines)
+
+
+_FIGURE_TITLE_RE = re.compile(r"^[\s\W]*?(Figure\s+\d+(?:\.\d+)?\b.*)", re.IGNORECASE)
+
+
+def parse_figure_title(strip_ocr_text: str, clean_md: str):
+    """Pure half of figure-title-banner recovery. Input is the free-OCR text of the
+    page's top strip; output is the title string or None. Verbatim port of the
+    text-parsing portion of pdf_ocr.py extract_figure_title (lines 448–477)."""
+    lines = [ln.strip() for ln in strip_ocr_text.splitlines()]
+    start = next((i for i, ln in enumerate(lines) if ln and _FIGURE_TITLE_RE.match(ln)), None)
+    if start is None:
+        return None
+    m = _FIGURE_TITLE_RE.match(lines[start])
+    parts = [m.group(1).strip()]
+    for ln in lines[start + 1:]:
+        if not ln:
+            break
+        if ln.startswith("---") or _FIGURE_TITLE_RE.match(ln):
+            break
+        if not re.search(r"\w", ln):
+            break
+        parts.append(ln)
+        if sum(len(p) for p in parts) > 90:
+            break
+    title = re.sub(r"[*_`]", "", " ".join(parts))
+    title = re.sub(r"\s{2,}", " ", title).strip().rstrip(".").strip()
+    if len(title) > 90:
+        return None
+    fig_id = re.match(r"Figure\s+\d+(?:\.\d+)?", title, re.IGNORECASE)
+    if fig_id and fig_id.group(0).lower() in clean_md.lower():
+        return None
+    return title

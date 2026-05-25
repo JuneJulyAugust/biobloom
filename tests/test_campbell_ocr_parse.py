@@ -103,3 +103,46 @@ def test_reconstruct_markdown_inserts_figure_block_and_dedups():
     assert md.count("Intro line.") == 1
     assert "![Figure 1](../../figures/page_0051_fig_1.png)" in md
     assert "**Figure 1** — Caption" in md
+from biobloom.campbell_ocr_parse import (
+    parse_grounding_to_crops, build_frontmatter, parse_figure_title,
+)
+
+
+def test_parse_grounding_to_crops_basic():
+    raw = (
+        "<|ref|>sub_title<|/ref|><|det|>[[100, 80, 900, 130]]<|/det|>"
+        "## The Cell\n"
+        "<|ref|>text<|/ref|><|det|>[[100, 200, 900, 600]]<|/det|>"
+        "Body text about cells.\n"
+        "<|ref|>image<|/ref|><|det|>[[100, 650, 500, 950]]<|/det|>"
+        "<|ref|>text<|/ref|><|det|>[[100, 955, 500, 985]]<|/det|>"
+        "Figure 6.1 A cell."
+    )
+    md, crops, meta = parse_grounding_to_crops(raw, page_num=142)
+    assert "## The Cell" in md
+    assert "Body text about cells." in md
+    assert len(crops) == 1                     # (fig_idx, per-mille box)
+    assert crops[0][0] == 1
+    assert "![Figure 1](../../figures/page_0142_fig_1.png)" in md
+    assert "The Cell" in meta["headings"]
+
+
+def test_build_frontmatter_shape():
+    fm = build_frontmatter(
+        source="Campbell_Biology_12e.pdf", pdf_page=142,
+        title="A Tour of the Cell", chapter="6 — A Tour of the Cell",
+        chapter_slug="ch06_a_tour_of_the_cell",
+        figures=["page_0142_fig_1.png"], headings=["The Cell"],
+    )
+    assert fm.startswith("---")
+    assert "pdf_page: 142" in fm
+    assert "chapter_slug: ch06_a_tour_of_the_cell" in fm
+    assert "figure_count: 1" in fm
+
+
+def test_parse_figure_title_only_with_figure_pattern():
+    assert parse_figure_title("Figure 6.8 Exploring Eukaryotic Cells\n", "") \
+        == "Figure 6.8 Exploring Eukaryotic Cells"
+    assert parse_figure_title("random banner text\n", "") is None
+    # skipped when body already references the figure
+    assert parse_figure_title("Figure 6.8 X\n", "see Figure 6.8 here") is None
