@@ -77,3 +77,29 @@ def test_uncovered_figure_returns_box_when_central_void_flanked():
     box = detect_uncovered_figure(els)
     assert box is not None
     assert box[0] >= 0 and box[2] <= 1000 and box[3] > box[1]
+
+
+# append to tests/test_campbell_ocr_parse.py
+from biobloom.campbell_ocr_parse import build_caption, reconstruct_markdown
+
+
+def test_build_caption_picks_nearby_formal_figure_label():
+    els = [
+        {"type": "image", "coords": [[100, 100, 400, 400]]},
+        {"type": "text", "coords": [[100, 410, 400, 450]],
+         "content": "Figure 6.6 The endomembrane system. Details follow."},
+    ]
+    cap = build_caption([100, 100, 400, 400], els)
+    assert cap.startswith("Figure 6.6")
+
+
+def test_reconstruct_markdown_inserts_figure_block_and_dedups():
+    els = [
+        {"type": "text", "coords": [[0, 0, 10, 10]], "content": "Intro line."},
+        {"type": "text", "coords": [[0, 0, 10, 10]], "content": "Intro line."},  # dup
+        {"type": "image", "coords": [[0, 0, 10, 10]], "content": ""},
+    ]
+    md = reconstruct_markdown(els, {2: (1, "Caption")}, 51)
+    assert md.count("Intro line.") == 1
+    assert "![Figure 1](../../figures/page_0051_fig_1.png)" in md
+    assert "**Figure 1** — Caption" in md

@@ -190,3 +190,81 @@ def detect_uncovered_figure(elements):
     if right_x - left_x < 150:
         return None
     return [left_x, crop_y1, right_x, crop_y2]
+
+
+# append to src/biobloom/campbell_ocr_parse.py
+def build_caption(fig_box, elements) -> str:
+    """Formal 'Figure N.N ...' caption near the figure + short overlay labels.
+    Verbatim port from pdf_ocr.py build_caption."""
+    fx1, fy1, fx2, fy2 = fig_box
+    formal = None
+    labels: list[str] = []
+    for el in elements:
+        if el["type"] == "image":
+            continue
+        b = _element_bbox(el["coords"])
+        if not b:
+            continue
+        content = re.sub(r"^#+\s*", "", _clean_inline(el["content"])).strip()
+        if not content:
+            continue
+        bcx, bcy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+
+        m = re.match(r"^[\W]*Figure\s+\d+\.\d+\b[.\s:–-]*(.*)", content, re.IGNORECASE)
+        if m and formal is None:
+            near = (fx1 - 120 <= bcx <= fx2 + 120) and (fy1 - 120 <= bcy <= fy2 + 120)
+            if near:
+                formal = re.split(r"(?<=[.])\s", content)[0][:200]
+                continue
+
+        inside = (fx1 <= bcx <= fx2) and (fy1 <= bcy <= fy2)
+        below = (fx1 - 30 <= bcx <= fx2 + 30) and (fy2 <= bcy <= fy2 + 45)
+        if not (inside or below):
+            continue
+        for line in content.split("\n"):
+            head = line.split(":")[0].strip()
+            if ":" in line and 0 < len(head) <= 40:
+                labels.append(head)
+            elif 0 < len(line.strip()) <= 50:
+                labels.append(line.strip())
+
+    parts = []
+    if formal:
+        parts.append(formal)
+    if labels:
+        uniq = list(dict.fromkeys(labels))[:12]
+        parts.append("Labels: " + ", ".join(uniq))
+    return " — ".join(parts)[:300]
+
+
+def _figure_block(fig_idx: int, caption: str, page_num: int) -> str:
+    ref = f"![Figure {fig_idx}](../../figures/page_{page_num:04d}_fig_{fig_idx}.png)"
+    if caption:
+        return f"**Figure {fig_idx}** — {caption}\n\n{ref}"
+    return f"**Figure {fig_idx}**\n\n{ref}"
+
+
+def reconstruct_markdown(elements, fig_info: dict, page_num: int) -> str:
+    """fig_info maps an image element index -> (fig_idx, caption)."""
+    parts = []
+    for idx, el in enumerate(elements):
+        if el["type"] == "image":
+            info = fig_info.get(idx)
+            if info:
+                parts.append(_figure_block(info[0], info[1], page_num))
+        else:
+            parts.append(_clean_inline(el["content"]))
+
+    raw_md = "\n\n".join(p for p in parts if p.strip())
+    raw_md = re.sub(r"\n{3,}", "\n\n", raw_md)
+
+    def norm(s):
+        return re.sub(r"^\W+", "", s.strip())
+
+    blocks = raw_md.split("\n\n")
+    deduped: list[str] = []
+    for b in blocks:
+        if deduped and norm(b) and norm(b) == norm(deduped[-1]):
+            continue
+        deduped.append(b)
+    return "\n\n".join(deduped).strip()
