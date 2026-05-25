@@ -114,3 +114,205 @@ def status_report(output_dir: Path, ranges: list[ChapterRange], chapters: list[i
         total += t
         done += d
     return {"done": done, "total": total, "complete": done >= total, "per_chapter": per_chapter}
+
+
+# append to src/biobloom/campbell_ocr_pipeline.py
+WIKI_SCHEMA = """\
+# Wiki Schema — Campbell Biology 12e (raw source layer)
+
+This directory is the **immutable raw source layer** for an LLM-built concept wiki.
+Do NOT edit anything here. The synthesized wiki lives in `wiki/campbell-12e/`.
+See `docs/campbell-concept-wiki-build-plan.md` for the ingest/query/lint process and
+the biobloom concept-page templates (core idea, mechanism, must-know facts, common
+misconceptions, diagnostic distractors, important figures, source anchors, USABO
+angles, related pages).
+
+Layout:
+- `pages/<chapter-slug>/page_NNNN.md` — one transcribed PDF page; YAML frontmatter
+  (source, pdf_page, chapter, chapter_slug, title, figure_count, figures, headings).
+- `figures/page_NNNN_fig_K.png` — cropped figures (flat, globally unique).
+- `raw_ocr/page_NNNN.txt` — raw model output (provenance; enables re-parsing).
+- `index.md` / `log.md` — catalog + chronological log.
+"""
+
+
+def _render_page_image(doc, pdf_page: int, dpi: int, dest: Path) -> tuple[Path, int, int]:
+    import fitz
+
+    page = doc.load_page(pdf_page - 1)  # fitz is 0-based
+    matrix = fitz.Matrix(dpi / 72.0, dpi / 72.0)
+    pix = page.get_pixmap(matrix=matrix)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    pix.save(str(dest))
+    return dest, pix.width, pix.height
+
+
+def _ocr_page(model, processor, image_path: Path, args) -> str:
+    from mlx_vlm import generate
+    from mlx_vlm.prompt_utils import apply_chat_template
+
+    prompt = apply_chat_template(processor, model.config, GROUNDING_PROMPT, num_images=1)
+    result = generate(
+        model, processor, prompt, [str(image_path)],
+        max_tokens=args.max_tokens, temperature=0.0,
+        repetition_penalty=1.2, repetition_context_size=20,
+        verbose=False, min_patches=args.min_patches, max_patches=args.max_patches,
+    )
+    return result.text if hasattr(result, "text") else str(result)
+
+
+def _ocr_title_strip(model, processor, image_path: Path) -> str:
+    from PIL import Image
+    from mlx_vlm import generate
+    from mlx_vlm.prompt_utils import apply_chat_template
+
+    with Image.open(image_path) as im:
+        w, h = im.size
+        strip_path = str(image_path).replace(".png", "_titlestrip.png")
+        im.crop((0, 0, w, int(h * 0.085))).save(strip_path)
+    try:
+        prompt = apply_chat_template(processor, model.config, "Free OCR.", num_images=1)
+        result = generate(
+            model, processor, prompt, [strip_path], max_tokens=128, temperature=0.0,
+            repetition_penalty=1.2, repetition_context_size=20, verbose=False, cropping=False,
+        )
+        return result.text if hasattr(result, "text") else str(result)
+    finally:
+        Path(strip_path).unlink(missing_ok=True)
+
+
+def _write_scaffold(output_dir: Path, source_name: str, ranges: list[ChapterRange],
+                    pages: list[int]) -> None:
+    import json
+
+    output_dir = Path(output_dir)
+    (output_dir / "chapter_map.json").write_text(
+        json.dumps([r.__dict__ for r in ranges], indent=2), encoding="utf-8"
+    )
+    schema = output_dir / "CLAUDE.md"
+    if not schema.exists():
+        schema.write_text(WIKI_SCHEMA, encoding="utf-8")
+    done = sum(1 for p in pages if is_page_done(output_dir, p))
+    index = [
+        f"# Index — Campbell Biology 12e (raw OCR layer)",
+        "",
+        f"Source: `{source_name}`. {done}/{len(pages)} requested pages transcribed.",
+        "",
+        "See `chapter_map.json` for chapter ranges and `pages/<slug>/` for transcriptions.",
+        "",
+    ]
+    (output_dir / "index.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+    log = output_dir / "log.md"
+    if not log.exists():
+        log.write_text("# Log — Campbell Biology 12e OCR\n\n", encoding="utf-8")
+    with log.open("a", encoding="utf-8") as f:
+        span = f"{pages[0]}–{pages[-1]}" if pages else "-"
+        f.write(f"## [{time.strftime('%Y-%m-%d %H:%M')}] run | pages {span} | {done} done\n\n")
+
+
+def _select_pages(args, ranges: list[ChapterRange]) -> list[int]:
+    if args.all:
+        return resolve_pages(ranges, sorted(c.number for c in ranges))
+    if args.chapters:
+        nums = [int(x) for x in args.chapters.split(",") if x.strip()]
+        return resolve_pages(ranges, nums)
+    if args.pages:
+        start_s, _, end_s = args.pages.partition("-")
+        start = int(start_s)
+        end = int(end_s) if end_s else start
+        return list(range(start, end + 1))
+    raise SystemExit("specify exactly one of --chapters, --pages, --all")
+
+
+def run(args) -> int:
+    output_dir = Path(args.output_dir)
+    (output_dir / "raw_ocr").mkdir(parents=True, exist_ok=True)
+    ranges = load_chapter_map(args.pdf_path)
+    pages = _select_pages(args, ranges)
+    source_name = Path(args.pdf_path).name
+
+    if args.status:
+        chapters = sorted({(_chapter_for_page(p, ranges).number) for p in pages
+                           if _chapter_for_page(p, ranges)})
+        rep = status_report(output_dir, ranges, chapters)
+        print(f"{rep['done']}/{rep['total']} pages done | complete={rep['complete']}")
+        for n, c in rep["per_chapter"].items():
+            print(f"  ch{n:02d}: {c['done']}/{c['total']}")
+        return 0
+
+    import fitz
+
+    model = processor = None
+    if not args.reparse:
+        from mlx_vlm import load
+        print(f"Loading model {args.model} ...")
+        model, processor = load(args.model, trust_remote_code=True)
+
+    with fitz.open(args.pdf_path) as doc:
+        images_dir = output_dir / "images"
+        for pdf_page in pages:
+            if args.resume and not args.force and not args.reparse and is_page_done(output_dir, pdf_page):
+                print(f"page {pdf_page}: skip (done)")
+                continue
+
+            page_png = images_dir / f"page_{pdf_page:04d}.png"
+            try:
+                _render_page_image(doc, pdf_page, args.dpi, page_png)
+
+                if not args.reparse:
+                    raw_text = _ocr_page(model, processor, page_png, args)
+                    raw_ocr_path(output_dir, pdf_page).write_text(raw_text, encoding="utf-8")
+
+                clean_preview, _, _ = parse_grounding_to_crops(
+                    raw_ocr_path(output_dir, pdf_page).read_text(encoding="utf-8"), pdf_page
+                )
+                banner = None
+                if not args.reparse:
+                    banner = parse_figure_title(
+                        _ocr_title_strip(model, processor, page_png), clean_preview
+                    )
+                write_page_from_raw(
+                    output_dir=output_dir, pdf_page=pdf_page, ranges=ranges,
+                    page_image_path=page_png, source_name=source_name, title_banner=banner,
+                )
+                print(f"page {pdf_page}: done")
+            except Exception as e:  # isolate per-page failure; allow later --force retry
+                raw_ocr_path(output_dir, pdf_page).write_text(
+                    f"{ERROR_MARKER} page {pdf_page}: {e}", encoding="utf-8"
+                )
+                print(f"page {pdf_page}: ERROR {e}", file=sys.stderr)
+            finally:
+                if not args.keep_page_images:
+                    page_png.unlink(missing_ok=True)
+                if model is not None:
+                    import mlx.core as mx
+                    mx.metal.clear_cache()
+
+    _write_scaffold(output_dir, source_name, ranges, pages)
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description="OCR Campbell Biology PDF to per-page Markdown.")
+    p.add_argument("--pdf-path", default="raw/campbell-12e/source/Campbell_Biology_12e.pdf")
+    p.add_argument("--output-dir", default="raw/campbell-12e")
+    sel = p.add_mutually_exclusive_group()
+    sel.add_argument("--chapters", help="comma-separated chapter numbers, e.g. 1,2")
+    sel.add_argument("--pages", help="PDF page range, e.g. 51-76")
+    sel.add_argument("--all", action="store_true", help="entire book")
+    p.add_argument("--model", default="mlx-community/DeepSeek-OCR-2-bf16")
+    p.add_argument("--dpi", type=int, default=300)
+    p.add_argument("--max-tokens", type=int, default=8192)
+    p.add_argument("--min-patches", type=int, default=2)
+    p.add_argument("--max-patches", type=int, default=12)
+    p.add_argument("--keep-page-images", action="store_true")
+    p.add_argument("--resume", action="store_true", default=True)
+    p.add_argument("--force", action="store_true")
+    p.add_argument("--reparse", action="store_true", help="rebuild md/figures from saved raw OCR; no model")
+    p.add_argument("--status", action="store_true", help="print progress and exit")
+    args = p.parse_args(argv)
+    return run(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
