@@ -53,3 +53,27 @@ def test_merge_keeps_separate_distant_images():
     ]
     crops, _ = merge_figures(els)
     assert len(crops) == 2
+
+
+# append to tests/test_campbell_ocr_parse.py
+from biobloom.campbell_ocr_parse import detect_uncovered_figure
+
+
+def test_no_uncovered_figure_on_plain_text_page():
+    els = [
+        {"type": "text", "coords": [[100, 100, 900, 200]]},
+        {"type": "text", "coords": [[100, 220, 900, 320]]},
+    ]
+    assert detect_uncovered_figure(els) is None
+
+
+def test_uncovered_figure_returns_box_when_central_void_flanked():
+    # Label content on the far left and far right with a large empty middle band.
+    els = [
+        {"type": "text", "coords": [[10, 200, 60, 800]]},    # left labels
+        {"type": "text", "coords": [[940, 200, 990, 800]]},  # right labels
+        {"type": "image", "coords": [[0, 850, 1000, 980]]},  # bottom panel row
+    ]
+    box = detect_uncovered_figure(els)
+    assert box is not None
+    assert box[0] >= 0 and box[2] <= 1000 and box[3] > box[1]

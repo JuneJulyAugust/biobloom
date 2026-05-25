@@ -99,3 +99,94 @@ def merge_figures(elements: list[dict]):
         y2 = max(boxes[m][3] for m in members)
         fig_crops.append((rep, [x1, y1, x2, y2]))
     return fig_crops, set()
+
+
+# append to src/biobloom/campbell_ocr_parse.py
+def _largest_empty_rect(grid):
+    """Largest all-False rectangle in a boolean grid (histogram method)."""
+    n = len(grid)
+    best = (0, None)
+    heights = [0] * n
+    for r in range(n):
+        for c in range(n):
+            heights[c] = 0 if grid[r][c] else heights[c] + 1
+        stack = []
+        for c in range(n + 1):
+            cur = heights[c] if c < n else 0
+            start = c
+            while stack and stack[-1][1] > cur:
+                s, h = stack.pop()
+                area = h * (c - s)
+                if area > best[0]:
+                    best = (area, (s, r - h + 1, c - 1, r))
+                start = s
+            stack.append((start, cur))
+    return best
+
+
+def detect_uncovered_figure(elements):
+    """Recover a large central diagram the model failed to emit as an image.
+    Returns a per-mille crop box [x1,y1,x2,y2] or None. (Verbatim port.)"""
+    boxes = [b for b in (_element_bbox(e["coords"]) for e in elements) if b]
+    if not boxes:
+        return None
+    img_boxes = [
+        b for b in (_element_bbox(e["coords"]) for e in elements if e["type"] == "image") if b
+    ]
+    prose_boxes = [
+        b for b in (
+            _element_bbox(e["coords"]) for e in elements
+            if e["type"] in ("text", "sub_title")
+        )
+        if b and (b[2] - b[0]) >= 300 and (b[3] - b[1]) >= 120
+    ]
+
+    N = 50
+    grid = [[False] * N for _ in range(N)]
+    for x1, y1, x2, y2 in boxes:
+        for gy in range(max(0, y1 * N // 1000), min(N, y2 * N // 1000 + 1)):
+            for gx in range(max(0, x1 * N // 1000), min(N, x2 * N // 1000 + 1)):
+                grid[gy][gx] = True
+
+    area, rect = _largest_empty_rect(grid)
+    if not rect:
+        return None
+    gx1, gy1, gx2, gy2 = rect
+    px1, py1 = gx1 * 1000 // N, gy1 * 1000 // N
+    px2, py2 = (gx2 + 1) * 1000 // N, (gy2 + 1) * 1000 // N
+
+    width_pct, height_pct = px2 - px1, py2 - py1
+    area_pct = area * 100 // (N * N)
+    if area_pct < 8 or height_pct < 25 or width_pct < 18:
+        return None
+    if px1 < 50 or px2 > 950:
+        return None
+
+    def overlaps_y(b):
+        return min(b[3], py2) - max(b[1], py1) > 0
+
+    has_left = any(b[2] <= px1 + 20 and overlaps_y(b) for b in boxes)
+    has_right = any(b[0] >= px2 - 20 and overlaps_y(b) for b in boxes)
+    if not (has_left and has_right):
+        return None
+
+    bottom_band_top = min((b[1] for b in img_boxes if b[1] > 720), default=985)
+    upper = [b for b in boxes if b[1] < bottom_band_top]
+    crop_y1 = max(0, min(b[1] for b in upper) - 10)
+    crop_y2 = min(bottom_band_top - 8, 990)
+    if crop_y2 - crop_y1 < 30:
+        return None
+
+    def y_overlaps_crop(b):
+        return min(b[3], crop_y2) - max(b[1], crop_y1) > 0
+
+    left_x, right_x = 0, 1000
+    right_prose = [b for b in prose_boxes if (b[0] + b[2]) / 2 > px2 and y_overlaps_crop(b)]
+    if right_prose:
+        right_x = max(px2, min(b[0] for b in right_prose) - 15)
+    left_prose = [b for b in prose_boxes if (b[0] + b[2]) / 2 < px1 and y_overlaps_crop(b)]
+    if left_prose:
+        left_x = min(px1, max(b[2] for b in left_prose) + 15)
+    if right_x - left_x < 150:
+        return None
+    return [left_x, crop_y1, right_x, crop_y2]
