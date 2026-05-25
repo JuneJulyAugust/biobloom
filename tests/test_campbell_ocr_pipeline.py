@@ -71,3 +71,28 @@ def test_write_page_from_raw_emits_md_and_figure(tmp_path):
     assert "chapter_slug: ch06_a_tour_of_the_cell" in text
     assert "## The Cell" in text
     assert (out / "figures" / "page_0142_fig_1.png").exists()
+
+
+# append to tests/test_campbell_ocr_pipeline.py
+from biobloom.campbell_ocr_pipeline import status_report
+
+
+def test_status_report_counts_done_pages(tmp_path):
+    (tmp_path / "raw_ocr").mkdir()
+    ranges = [ChapterRange(1, "Evo", "ch01_evo", 51, 53)]  # pages 51,52,53
+    raw_ocr_path(tmp_path, 51).write_text("ok", encoding="utf-8")
+    raw_ocr_path(tmp_path, 52).write_text("ok", encoding="utf-8")
+    rep = status_report(tmp_path, ranges, [1])
+    assert rep["total"] == 3
+    assert rep["done"] == 2
+    assert rep["complete"] is False
+    assert rep["per_chapter"][1] == {"done": 2, "total": 3}
+
+
+def test_status_report_complete(tmp_path):
+    (tmp_path / "raw_ocr").mkdir()
+    ranges = [ChapterRange(1, "Evo", "ch01_evo", 51, 52)]
+    raw_ocr_path(tmp_path, 51).write_text("ok", encoding="utf-8")
+    raw_ocr_path(tmp_path, 52).write_text("ok", encoding="utf-8")
+    rep = status_report(tmp_path, ranges, [1])
+    assert rep["complete"] is True

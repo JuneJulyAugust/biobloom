@@ -98,3 +98,19 @@ def write_page_from_raw(
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(f"{fm}\n\n{clean_md}".strip() + "\n", encoding="utf-8")
     return dest
+
+
+# append to src/biobloom/campbell_ocr_pipeline.py
+def status_report(output_dir: Path, ranges: list[ChapterRange], chapters: list[int]) -> dict:
+    by_num = {c.number: c for c in ranges}
+    per_chapter: dict[int, dict] = {}
+    total = done = 0
+    for n in chapters:
+        c = by_num[n]
+        pages = range(c.pdf_start, c.pdf_end + 1)
+        d = sum(1 for p in pages if is_page_done(output_dir, p))
+        t = c.pdf_end - c.pdf_start + 1
+        per_chapter[n] = {"done": d, "total": t}
+        total += t
+        done += d
+    return {"done": done, "total": total, "complete": done >= total, "per_chapter": per_chapter}
