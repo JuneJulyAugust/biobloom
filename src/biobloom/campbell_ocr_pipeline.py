@@ -24,12 +24,12 @@ ERROR_MARKER = "[ERROR]"
 GROUNDING_PROMPT = "<|grounding|>Convert the document to markdown."
 
 
-def raw_ocr_path(output_dir: Path, pdf_page: int) -> Path:
-    return Path(output_dir) / "raw_ocr" / f"page_{pdf_page:04d}.txt"
+def raw_ocr_path(output_dir: Path, page: int) -> Path:
+    return Path(output_dir) / "raw_ocr" / f"page_{page:04d}.txt"
 
 
-def is_page_done(output_dir: Path, pdf_page: int) -> bool:
-    p = raw_ocr_path(output_dir, pdf_page)
+def is_page_done(output_dir: Path, page: int) -> bool:
+    p = raw_ocr_path(output_dir, page)
     if not p.exists():
         return False
     head = p.read_text(encoding="utf-8")[: len(ERROR_MARKER)]
@@ -43,10 +43,8 @@ def _chapter_for_page(pdf_page: int, ranges: list[ChapterRange]) -> ChapterRange
     return None
 
 
-def page_md_dest(output_dir: Path, pdf_page: int, ranges: list[ChapterRange]) -> Path:
-    r = _chapter_for_page(pdf_page, ranges)
-    slug = r.slug if r else "frontmatter"
-    return Path(output_dir) / "pages" / slug / f"page_{pdf_page:04d}.md"
+def page_md_dest(output_dir: Path, book_page: int, slug: str) -> Path:
+    return Path(output_dir) / "pages" / slug / f"page_{book_page:04d}.md"
 
 
 # append to src/biobloom/campbell_ocr_pipeline.py
@@ -60,16 +58,19 @@ def _crop_and_save(page_image, img_w, img_h, box, out_path, pad=5):
 
 
 def write_page_from_raw(
-    output_dir: Path, pdf_page: int, ranges: list[ChapterRange],
+    output_dir: Path, pdf_page: int, book_page: int, ranges: list[ChapterRange],
     page_image_path: Path, source_name: str, title_banner: str | None,
 ) -> Path:
     """Build page .md + cropped figures from the saved raw OCR text. Pure of the
-    model (the figure-title banner, if any, is passed in already-OCR'd)."""
+    model (the figure-title banner, if any, is passed in already-OCR'd).
+
+    Files are keyed by book_page; chapter membership is resolved by pdf_page
+    (the chapter map ranges are in PDF pages)."""
     from PIL import Image
 
     output_dir = Path(output_dir)
-    raw_text = raw_ocr_path(output_dir, pdf_page).read_text(encoding="utf-8")
-    clean_md, crops, meta = parse_grounding_to_crops(raw_text, pdf_page)
+    raw_text = raw_ocr_path(output_dir, book_page).read_text(encoding="utf-8")
+    clean_md, crops, meta = parse_grounding_to_crops(raw_text, book_page)
 
     figures_dir = output_dir / "figures"
     figures_dir.mkdir(parents=True, exist_ok=True)
@@ -77,7 +78,7 @@ def write_page_from_raw(
     with Image.open(page_image_path) as im:
         img_w, img_h = im.size
         for fig_idx, box in crops:
-            name = f"page_{pdf_page:04d}_fig_{fig_idx}.png"
+            name = f"page_{book_page:04d}_fig_{fig_idx}.png"
             _crop_and_save(im, img_w, img_h, box, figures_dir / name)
             figure_names.append(name)
 
@@ -86,29 +87,30 @@ def write_page_from_raw(
 
     r = _chapter_for_page(pdf_page, ranges)
     chapter = f"{r.number} — {r.title}" if r else None
+    slug = r.slug if r else "frontmatter"
     cslug = r.slug if r else None
-    title = title_banner or (meta["headings"][0] if meta["headings"] else f"Page {pdf_page}")
+    title = title_banner or (meta["headings"][0] if meta["headings"] else f"Page {book_page}")
     fm = build_frontmatter(
-        source=source_name, pdf_page=pdf_page, title=title,
+        source=source_name, book_page=book_page, pdf_page=pdf_page, title=title,
         chapter=chapter, chapter_slug=cslug,
         figures=figure_names, headings=meta["headings"],
     )
 
-    dest = page_md_dest(output_dir, pdf_page, ranges)
+    dest = page_md_dest(output_dir, book_page, slug)
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(f"{fm}\n\n{clean_md}".strip() + "\n", encoding="utf-8")
     return dest
 
 
 # append to src/biobloom/campbell_ocr_pipeline.py
-def status_report(output_dir: Path, ranges: list[ChapterRange], chapters: list[int]) -> dict:
+def status_report(output_dir: Path, ranges: list[ChapterRange], chapters: list[int], offset: int) -> dict:
     by_num = {c.number: c for c in ranges}
     per_chapter: dict[int, dict] = {}
     total = done = 0
     for n in chapters:
         c = by_num[n]
         pages = range(c.pdf_start, c.pdf_end + 1)
-        d = sum(1 for p in pages if is_page_done(output_dir, p))
+        d = sum(1 for p in pages if is_page_done(output_dir, p - offset))
         t = c.pdf_end - c.pdf_start + 1
         per_chapter[n] = {"done": d, "total": t}
         total += t
@@ -127,11 +129,12 @@ the biobloom concept-page templates (core idea, mechanism, must-know facts, comm
 misconceptions, diagnostic distractors, important figures, source anchors, USABO
 angles, related pages).
 
-Layout:
-- `pages/<chapter-slug>/page_NNNN.md` — one transcribed PDF page; YAML frontmatter
-  (source, pdf_page, chapter, chapter_slug, title, figure_count, figures, headings).
-- `figures/page_NNNN_fig_K.png` — cropped figures (flat, globally unique).
-- `raw_ocr/page_NNNN.txt` — raw model output (provenance; enables re-parsing).
+Layout (NNNN is the printed BOOK page = pdf_page - offset):
+- `pages/<chapter-slug>/page_NNNN.md` — one transcribed page, named by BOOK page;
+  YAML frontmatter has book_page (primary id) and pdf_page (provenance), plus
+  source, chapter, chapter_slug, title, figure_count, figures, headings.
+- `figures/page_NNNN_fig_K.png` — cropped figures, book-page-keyed (flat, globally unique).
+- `raw_ocr/page_NNNN.txt` — raw model output, book-page-keyed (provenance; enables re-parsing).
 - `index.md` / `log.md` — catalog + chronological log.
 """
 
@@ -182,7 +185,7 @@ def _ocr_title_strip(model, processor, image_path: Path) -> str:
 
 
 def _write_scaffold(output_dir: Path, source_name: str, ranges: list[ChapterRange],
-                    pages: list[int]) -> None:
+                    pages: list[int], offset: int) -> None:
     import json
 
     output_dir = Path(output_dir)
@@ -192,7 +195,7 @@ def _write_scaffold(output_dir: Path, source_name: str, ranges: list[ChapterRang
     schema = output_dir / "CLAUDE.md"
     if not schema.exists():
         schema.write_text(WIKI_SCHEMA, encoding="utf-8")
-    done = sum(1 for p in pages if is_page_done(output_dir, p))
+    done = sum(1 for p in pages if is_page_done(output_dir, p - offset))
     index = [
         f"# Index — Campbell Biology 12e (raw OCR layer)",
         "",
@@ -226,6 +229,7 @@ def _select_pages(args, ranges: list[ChapterRange]) -> list[int]:
 
 def run(args) -> int:
     output_dir = Path(args.output_dir)
+    offset = args.book_page_offset
     (output_dir / "raw_ocr").mkdir(parents=True, exist_ok=True)
     ranges = load_chapter_map(args.pdf_path)
     pages = _select_pages(args, ranges)
@@ -234,7 +238,7 @@ def run(args) -> int:
     if args.status:
         chapters = sorted({(_chapter_for_page(p, ranges).number) for p in pages
                            if _chapter_for_page(p, ranges)})
-        rep = status_report(output_dir, ranges, chapters)
+        rep = status_report(output_dir, ranges, chapters, offset)
         print(f"{rep['done']}/{rep['total']} pages done | complete={rep['complete']}")
         for n, c in rep["per_chapter"].items():
             print(f"  ch{n:02d}: {c['done']}/{c['total']}")
@@ -251,7 +255,8 @@ def run(args) -> int:
     with fitz.open(args.pdf_path) as doc:
         images_dir = output_dir / "images"
         for pdf_page in pages:
-            if args.resume and not args.force and not args.reparse and is_page_done(output_dir, pdf_page):
+            book_page = pdf_page - offset
+            if args.resume and not args.force and not args.reparse and is_page_done(output_dir, book_page):
                 print(f"page {pdf_page}: skip (done)")
                 continue
 
@@ -261,10 +266,10 @@ def run(args) -> int:
 
                 if not args.reparse:
                     raw_text = _ocr_page(model, processor, page_png, args)
-                    raw_ocr_path(output_dir, pdf_page).write_text(raw_text, encoding="utf-8")
+                    raw_ocr_path(output_dir, book_page).write_text(raw_text, encoding="utf-8")
 
                 clean_preview, _, _ = parse_grounding_to_crops(
-                    raw_ocr_path(output_dir, pdf_page).read_text(encoding="utf-8"), pdf_page
+                    raw_ocr_path(output_dir, book_page).read_text(encoding="utf-8"), book_page
                 )
                 banner = None
                 if not args.reparse:
@@ -272,12 +277,12 @@ def run(args) -> int:
                         _ocr_title_strip(model, processor, page_png), clean_preview
                     )
                 write_page_from_raw(
-                    output_dir=output_dir, pdf_page=pdf_page, ranges=ranges,
+                    output_dir=output_dir, pdf_page=pdf_page, book_page=book_page, ranges=ranges,
                     page_image_path=page_png, source_name=source_name, title_banner=banner,
                 )
                 print(f"page {pdf_page}: done")
             except Exception as e:  # isolate per-page failure; allow later --force retry
-                raw_ocr_path(output_dir, pdf_page).write_text(
+                raw_ocr_path(output_dir, book_page).write_text(
                     f"{ERROR_MARKER} page {pdf_page}: {e}", encoding="utf-8"
                 )
                 print(f"page {pdf_page}: ERROR {e}", file=sys.stderr)
@@ -290,7 +295,7 @@ def run(args) -> int:
                     clear = getattr(mx, "clear_cache", None) or mx.metal.clear_cache
                     clear()
 
-    _write_scaffold(output_dir, source_name, ranges, pages)
+    _write_scaffold(output_dir, source_name, ranges, pages, offset)
     return 0
 
 
@@ -303,6 +308,8 @@ def main(argv: list[str] | None = None) -> int:
     sel.add_argument("--pages", help="PDF page range, e.g. 51-76")
     sel.add_argument("--all", action="store_true", help="entire book")
     p.add_argument("--model", default="mlx-community/DeepSeek-OCR-2-bf16")
+    p.add_argument("--book-page-offset", type=int, default=49,
+                   help="book_page = pdf_page - offset (Campbell 12e: 49)")
     p.add_argument("--dpi", type=int, default=300)
     p.add_argument("--max-tokens", type=int, default=8192)
     p.add_argument("--min-patches", type=int, default=2)

@@ -118,24 +118,26 @@ def test_parse_grounding_to_crops_basic():
         "<|ref|>text<|/ref|><|det|>[[100, 955, 500, 985]]<|/det|>"
         "Figure 6.1 A cell."
     )
-    md, crops, meta = parse_grounding_to_crops(raw, page_num=142)
+    md, crops, meta = parse_grounding_to_crops(raw, page_num=93)
     assert "## The Cell" in md
     assert "Body text about cells." in md
     assert len(crops) == 1                     # (fig_idx, per-mille box)
     assert crops[0][0] == 1
-    assert "![Figure 1](../../figures/page_0142_fig_1.png)" in md
+    assert "![Figure 1](../../figures/page_0093_fig_1.png)" in md
     assert "The Cell" in meta["headings"]
 
 
 def test_build_frontmatter_shape():
     fm = build_frontmatter(
-        source="Campbell_Biology_12e.pdf", pdf_page=142,
+        source="Campbell_Biology_12e.pdf", book_page=93, pdf_page=142,
         title="A Tour of the Cell", chapter="6 — A Tour of the Cell",
         chapter_slug="ch06_a_tour_of_the_cell",
-        figures=["page_0142_fig_1.png"], headings=["The Cell"],
+        figures=["page_0093_fig_1.png"], headings=["The Cell"],
     )
     assert fm.startswith("---")
+    assert "book_page: 93" in fm
     assert "pdf_page: 142" in fm
+    assert fm.index("book_page: 93") < fm.index("pdf_page: 142")
     assert "chapter_slug: ch06_a_tour_of_the_cell" in fm
     assert "figure_count: 1" in fm
 

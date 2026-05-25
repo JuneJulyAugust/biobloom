@@ -318,8 +318,8 @@ def parse_grounding_to_crops(raw_text: str, page_num: int):
     return clean_md, crops, {"headings": headings, "chapter": chapter}
 
 
-def build_frontmatter(source, pdf_page, title, chapter, chapter_slug, figures, headings) -> str:
-    lines = ["---", f"source: {source}", f"pdf_page: {pdf_page}", f"title: {_yaml_str(title)}"]
+def build_frontmatter(source, book_page, pdf_page, title, chapter, chapter_slug, figures, headings) -> str:
+    lines = ["---", f"source: {source}", f"book_page: {book_page}", f"pdf_page: {pdf_page}", f"title: {_yaml_str(title)}"]
     if chapter:
         lines.append(f"chapter: {_yaml_str(chapter)}")
     if chapter_slug:

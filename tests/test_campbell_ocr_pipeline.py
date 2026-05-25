@@ -27,9 +27,8 @@ def test_is_page_done_false_when_error_marker(tmp_path):
 
 
 def test_page_md_dest_groups_by_chapter_slug(tmp_path):
-    ranges = [ChapterRange(6, "A Tour of the Cell", "ch06_a_tour_of_the_cell", 142, 165)]
-    dest = page_md_dest(tmp_path, 150, ranges)
-    assert dest == tmp_path / "pages" / "ch06_a_tour_of_the_cell" / "page_0150.md"
+    dest = page_md_dest(tmp_path, 101, "ch06_a_tour_of_the_cell")
+    assert dest == tmp_path / "pages" / "ch06_a_tour_of_the_cell" / "page_0101.md"
 
 
 # append to tests/test_campbell_ocr_pipeline.py
@@ -53,24 +52,25 @@ def test_write_page_from_raw_emits_md_and_figure(tmp_path):
         "<|ref|>sub_title<|/ref|><|det|>[[100, 80, 900, 130]]<|/det|>## The Cell\n"
         "<|ref|>image<|/ref|><|det|>[[100, 200, 500, 600]]<|/det|>"
     )
-    raw_ocr_file = out / "raw_ocr" / "page_0142.txt"
+    raw_ocr_file = raw_ocr_path(out, 93)  # raw_ocr keyed by BOOK page
     raw_ocr_file.write_text(raw, encoding="utf-8")
     page_png = tmp_path / "page_0142.png"
     _make_page_png(page_png)
 
     ranges = [ChapterRange(6, "A Tour of the Cell", "ch06_a_tour_of_the_cell", 142, 165)]
     md_path = write_page_from_raw(
-        output_dir=out, pdf_page=142, ranges=ranges,
+        output_dir=out, pdf_page=142, book_page=93, ranges=ranges,
         page_image_path=page_png, source_name="Campbell_Biology_12e.pdf",
         title_banner=None,
     )
 
     assert md_path.exists()
     text = md_path.read_text(encoding="utf-8")
+    assert "book_page: 93" in text
     assert "pdf_page: 142" in text
     assert "chapter_slug: ch06_a_tour_of_the_cell" in text
     assert "## The Cell" in text
-    assert (out / "figures" / "page_0142_fig_1.png").exists()
+    assert (out / "figures" / "page_0093_fig_1.png").exists()
 
 
 # append to tests/test_campbell_ocr_pipeline.py
@@ -82,7 +82,7 @@ def test_status_report_counts_done_pages(tmp_path):
     ranges = [ChapterRange(1, "Evo", "ch01_evo", 51, 53)]  # pages 51,52,53
     raw_ocr_path(tmp_path, 51).write_text("ok", encoding="utf-8")
     raw_ocr_path(tmp_path, 52).write_text("ok", encoding="utf-8")
-    rep = status_report(tmp_path, ranges, [1])
+    rep = status_report(tmp_path, ranges, [1], offset=0)
     assert rep["total"] == 3
     assert rep["done"] == 2
     assert rep["complete"] is False
@@ -94,5 +94,5 @@ def test_status_report_complete(tmp_path):
     ranges = [ChapterRange(1, "Evo", "ch01_evo", 51, 52)]
     raw_ocr_path(tmp_path, 51).write_text("ok", encoding="utf-8")
     raw_ocr_path(tmp_path, 52).write_text("ok", encoding="utf-8")
-    rep = status_report(tmp_path, ranges, [1])
+    rep = status_report(tmp_path, ranges, [1], offset=0)
     assert rep["complete"] is True
