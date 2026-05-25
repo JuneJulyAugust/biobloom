@@ -23,7 +23,6 @@ usabo-mastery-pilot = "biobloom.usabo_mastery_pilot:main"
 usabo-mastery-consolidation = "biobloom.usabo_mastery_consolidation:main"
 usabo-review-consensus = "biobloom.calibration_review_consensus:main"
 usabo-run-model-reviews = "biobloom.model_review_runner:main"
-campbell-extract-chapter = "biobloom.campbell_wiki_builder:main"
 
 [project.optional-dependencies]
 dev = [
