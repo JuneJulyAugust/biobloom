@@ -179,7 +179,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Union
 
-_CHAPTER_TITLE_RE = re.compile(r"^\s*(\d+)\s+(\S.*)$")
+# Chapter start: integer with optional .subparts (ch29 is bookmarked only as
+# "29.1 ...") then the title. "Concept 6.1 ..." starts with a word, so no match.
+_CHAPTER_TITLE_RE = re.compile(r"^\s*(\d+)(?:\.\d+)*\s+(\S.*)$")
 # A top-level outline entry that begins a non-chapter back-matter section.
 _BACKMATTER_RE = re.compile(r"^\s*(Appendix|Glossary|Index|Credits|Answers)\b", re.IGNORECASE)
 
@@ -206,16 +208,23 @@ def build_chapter_map(
     pdf_end of a chapter is the page before the next chapter start; the final
     chapter ends before the first back-matter top-level entry, else at total_pages.
     """
-    starts: list[tuple[int, str, int]] = []
+    # Dedupe by chapter number, keeping the lowest-page occurrence (chapter start),
+    # so "29.1"/"29.2"/... collapse to a single ch29 start.
+    start_by_num: dict[int, tuple[str, int]] = {}
     backmatter_pages: list[int] = []
     for _level, title, page in toc:
         m = _CHAPTER_TITLE_RE.match(title)
         if m:
-            starts.append((int(m.group(1)), m.group(2).strip(), page))
+            num = int(m.group(1))
+            if num not in start_by_num or page < start_by_num[num][1]:
+                start_by_num[num] = (m.group(2).strip(), page)
         elif _BACKMATTER_RE.match(title):
             backmatter_pages.append(page)
 
-    starts.sort(key=lambda t: t[2])
+    starts = sorted(
+        ((num, title, page) for num, (title, page) in start_by_num.items()),
+        key=lambda t: t[2],
+    )
     chapters: list[ChapterRange] = []
     for i, (number, title, start) in enumerate(starts):
         if i + 1 < len(starts):
