@@ -96,3 +96,14 @@ def test_status_report_complete(tmp_path):
     raw_ocr_path(tmp_path, 52).write_text("ok", encoding="utf-8")
     rep = status_report(tmp_path, ranges, [1], offset=0)
     assert rep["complete"] is True
+
+
+def test_crop_and_save_handles_inverted_box(tmp_path):
+    # The model sometimes emits x2<x1 / y2<y1; _crop_and_save must not raise.
+    from PIL import Image
+    from biobloom.campbell_ocr_pipeline import _crop_and_save
+
+    img = Image.new("RGB", (1000, 1000), (255, 255, 255))
+    out = tmp_path / "fig.png"
+    _crop_and_save(img, 1000, 1000, [800, 600, 200, 100], out)  # right<left, bottom<top
+    assert out.exists()

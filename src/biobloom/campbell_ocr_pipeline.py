@@ -50,10 +50,16 @@ def page_md_dest(output_dir: Path, book_page: int, slug: str) -> Path:
 # append to src/biobloom/campbell_ocr_pipeline.py
 def _crop_and_save(page_image, img_w, img_h, box, out_path, pad=5):
     x1, y1, x2, y2 = box
+    # The model occasionally emits an inverted box (x2<x1 or y2<y1); normalize so
+    # PIL.crop never gets right<left. Clamp to >=1px so a crop always succeeds.
+    x1, x2 = sorted((x1, x2))
+    y1, y2 = sorted((y1, y2))
     px1 = max(0, int(x1 / 1000.0 * img_w) - pad)
     py1 = max(0, int(y1 / 1000.0 * img_h) - pad)
     px2 = min(img_w, int(x2 / 1000.0 * img_w) + pad)
     py2 = min(img_h, int(y2 / 1000.0 * img_h) + pad)
+    px2 = max(px2, px1 + 1)
+    py2 = max(py2, py1 + 1)
     page_image.crop((px1, py1, px2, py2)).save(str(out_path), "PNG")
 
 
