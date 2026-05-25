@@ -30,3 +30,44 @@ def test_page_md_dest_groups_by_chapter_slug(tmp_path):
     ranges = [ChapterRange(6, "A Tour of the Cell", "ch06_a_tour_of_the_cell", 142, 165)]
     dest = page_md_dest(tmp_path, 150, ranges)
     assert dest == tmp_path / "pages" / "ch06_a_tour_of_the_cell" / "page_0150.md"
+
+
+# append to tests/test_campbell_ocr_pipeline.py
+import pytest
+from biobloom.campbell_ocr_pipeline import write_page_from_raw
+from biobloom.campbell_chapter_map import ChapterRange
+
+PIL = pytest.importorskip("PIL.Image")
+
+
+def _make_page_png(path, w=1000, h=1000):
+    from PIL import Image
+    Image.new("RGB", (w, h), (255, 255, 255)).save(path)
+
+
+def test_write_page_from_raw_emits_md_and_figure(tmp_path):
+    out = tmp_path
+    (out / "raw_ocr").mkdir()
+    (out / "figures").mkdir()
+    raw = (
+        "<|ref|>sub_title<|/ref|><|det|>[[100, 80, 900, 130]]<|/det|>## The Cell\n"
+        "<|ref|>image<|/ref|><|det|>[[100, 200, 500, 600]]<|/det|>"
+    )
+    raw_ocr_file = out / "raw_ocr" / "page_0142.txt"
+    raw_ocr_file.write_text(raw, encoding="utf-8")
+    page_png = tmp_path / "page_0142.png"
+    _make_page_png(page_png)
+
+    ranges = [ChapterRange(6, "A Tour of the Cell", "ch06_a_tour_of_the_cell", 142, 165)]
+    md_path = write_page_from_raw(
+        output_dir=out, pdf_page=142, ranges=ranges,
+        page_image_path=page_png, source_name="Campbell_Biology_12e.pdf",
+        title_banner=None,
+    )
+
+    assert md_path.exists()
+    text = md_path.read_text(encoding="utf-8")
+    assert "pdf_page: 142" in text
+    assert "chapter_slug: ch06_a_tour_of_the_cell" in text
+    assert "## The Cell" in text
+    assert (out / "figures" / "page_0142_fig_1.png").exists()

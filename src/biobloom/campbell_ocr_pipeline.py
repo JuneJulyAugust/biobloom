@@ -47,3 +47,54 @@ def page_md_dest(output_dir: Path, pdf_page: int, ranges: list[ChapterRange]) ->
     r = _chapter_for_page(pdf_page, ranges)
     slug = r.slug if r else "frontmatter"
     return Path(output_dir) / "pages" / slug / f"page_{pdf_page:04d}.md"
+
+
+# append to src/biobloom/campbell_ocr_pipeline.py
+def _crop_and_save(page_image, img_w, img_h, box, out_path, pad=5):
+    x1, y1, x2, y2 = box
+    px1 = max(0, int(x1 / 1000.0 * img_w) - pad)
+    py1 = max(0, int(y1 / 1000.0 * img_h) - pad)
+    px2 = min(img_w, int(x2 / 1000.0 * img_w) + pad)
+    py2 = min(img_h, int(y2 / 1000.0 * img_h) + pad)
+    page_image.crop((px1, py1, px2, py2)).save(str(out_path), "PNG")
+
+
+def write_page_from_raw(
+    output_dir: Path, pdf_page: int, ranges: list[ChapterRange],
+    page_image_path: Path, source_name: str, title_banner: str | None,
+) -> Path:
+    """Build page .md + cropped figures from the saved raw OCR text. Pure of the
+    model (the figure-title banner, if any, is passed in already-OCR'd)."""
+    from PIL import Image
+
+    output_dir = Path(output_dir)
+    raw_text = raw_ocr_path(output_dir, pdf_page).read_text(encoding="utf-8")
+    clean_md, crops, meta = parse_grounding_to_crops(raw_text, pdf_page)
+
+    figures_dir = output_dir / "figures"
+    figures_dir.mkdir(parents=True, exist_ok=True)
+    figure_names: list[str] = []
+    with Image.open(page_image_path) as im:
+        img_w, img_h = im.size
+        for fig_idx, box in crops:
+            name = f"page_{pdf_page:04d}_fig_{fig_idx}.png"
+            _crop_and_save(im, img_w, img_h, box, figures_dir / name)
+            figure_names.append(name)
+
+    if title_banner:
+        clean_md = f"# {title_banner}\n\n{clean_md}"
+
+    r = _chapter_for_page(pdf_page, ranges)
+    chapter = f"{r.number} — {r.title}" if r else None
+    cslug = r.slug if r else None
+    title = title_banner or (meta["headings"][0] if meta["headings"] else f"Page {pdf_page}")
+    fm = build_frontmatter(
+        source=source_name, pdf_page=pdf_page, title=title,
+        chapter=chapter, chapter_slug=cslug,
+        figures=figure_names, headings=meta["headings"],
+    )
+
+    dest = page_md_dest(output_dir, pdf_page, ranges)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(f"{fm}\n\n{clean_md}".strip() + "\n", encoding="utf-8")
+    return dest
