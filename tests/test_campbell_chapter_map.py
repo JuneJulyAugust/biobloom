@@ -44,3 +44,34 @@ def test_last_chapter_ends_before_appendix():
 def test_slug_format():
     ch1 = build_chapter_map(_toc(), total_pages=1493)[0]
     assert ch1.slug.startswith("ch01_evolution")
+
+
+# --- B2 additions ---
+import pytest
+from pathlib import Path
+from biobloom.campbell_chapter_map import resolve_pages, load_chapter_map
+
+
+def test_resolve_pages_for_chapters():
+    chapters = build_chapter_map(_toc(), total_pages=1493)
+    pages = resolve_pages(chapters, [1, 2])
+    assert pages[0] == 51
+    assert pages[-1] == 92
+    assert pages == list(range(51, 93))
+
+
+def test_resolve_pages_unknown_chapter_raises():
+    chapters = build_chapter_map(_toc(), total_pages=1493)
+    with pytest.raises(ValueError):
+        resolve_pages(chapters, [999])
+
+
+_REAL_PDF = Path("raw/campbell-12e/source/Campbell_Biology_12e.pdf")
+
+
+@pytest.mark.skipif(not _REAL_PDF.exists(), reason="full Campbell PDF not present")
+def test_real_outline_has_56_chapters_ch1_at_51():
+    chapters = load_chapter_map(_REAL_PDF)
+    assert len(chapters) == 56
+    assert chapters[0].number == 1 and chapters[0].pdf_start == 51
+    assert any(c.number == 6 and c.pdf_start == 142 for c in chapters)
