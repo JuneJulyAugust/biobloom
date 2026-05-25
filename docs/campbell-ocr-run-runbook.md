@@ -1,11 +1,23 @@
 # Campbell OCR Run Runbook
 
 ## 1. One-time setup
+
+OCR needs a **separate Python 3.12 venv** (`.venv-ocr`). The main `.venv` is
+Python 3.9 and cannot resolve mlx-vlm (gradio>=5 needs py>=3.10). Keep the py3.9
+`.venv` for `pytest`; use `.venv-ocr` for every OCR command.
+
 ```bash
-source .venv/bin/activate
-pip install -e ".[ocr]"          # installs mlx-vlm (Apple Silicon)
-campbell-ocr --status --all      # sanity: prints 0/1443 done, complete=False
+/opt/homebrew/bin/python3.12 -m venv .venv-ocr
+.venv-ocr/bin/pip install --upgrade pip
+.venv-ocr/bin/pip install -e .                       # core deps (Pillow, pymupdf, ...)
+.venv-ocr/bin/pip install mlx-vlm==0.5.0             # Apple-Silicon OCR model runner
+# transformers 5.x cannot load the DeepSeek-OCR-2 processor; pin the proven pair.
+# (pip warns about mlx-vlm's >=5.5.0 metadata; ignore — 4.46.3 works at runtime.)
+.venv-ocr/bin/pip install "transformers==4.46.3" "tokenizers==0.20.3"
+.venv-ocr/bin/campbell-ocr --status --all            # sanity: 0/1443 done, complete=False
 ```
+
+All later commands use `.venv-ocr/bin/campbell-ocr` (shown below as `campbell-ocr`).
 
 ## 2. Pilot (chapters 1 + 2) — do this before the full run
 ```bash

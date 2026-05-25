@@ -286,7 +286,9 @@ def run(args) -> int:
                     page_png.unlink(missing_ok=True)
                 if model is not None:
                     import mlx.core as mx
-                    mx.metal.clear_cache()
+                    # mx.clear_cache replaced the deprecated mx.metal.clear_cache.
+                    clear = getattr(mx, "clear_cache", None) or mx.metal.clear_cache
+                    clear()
 
     _write_scaffold(output_dir, source_name, ranges, pages)
     return 0
