@@ -27,3 +27,29 @@ def test_parse_elements_content_text():
 
 def test_clean_inline_strips_tags():
     assert _clean_inline("<|ref|>text<|/ref|><|det|>[[1,2,3,4]]<|/det|>hi") == "hi"
+
+
+# append to tests/test_campbell_ocr_parse.py
+from biobloom.campbell_ocr_parse import merge_figures
+
+
+def test_merge_unions_touching_image_fragments():
+    els = [
+        {"type": "image", "coords": [[100, 100, 300, 300]]},
+        {"type": "image", "coords": [[295, 100, 500, 300]]},  # touches the first
+        {"type": "text", "coords": [[100, 700, 900, 780]]},
+    ]
+    crops, absorbed = merge_figures(els)
+    assert absorbed == set()
+    assert len(crops) == 1          # two fragments merged into one figure
+    _, box = crops[0]
+    assert box == [100, 100, 500, 300]
+
+
+def test_merge_keeps_separate_distant_images():
+    els = [
+        {"type": "image", "coords": [[100, 100, 300, 300]]},
+        {"type": "image", "coords": [[600, 600, 800, 800]]},
+    ]
+    crops, _ = merge_figures(els)
+    assert len(crops) == 2
