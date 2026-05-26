@@ -8,6 +8,52 @@ title: "Campbell Biology 12e — Glossary"
 Cross-chapter glue: each key term links to the concept page that defines it. Links use
 chapter-relative paths. Seeded with Chapter 6 terms.
 
+## Chapter 5 — The Structure and Function of Large Biological Molecules
+
+### Polymers (5.1)
+- **Monomer / polymer / macromolecule** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/macromolecules-and-polymers]]
+- **Dehydration (condensation) reaction** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/macromolecules-and-polymers]]
+- **Hydrolysis** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/macromolecules-and-polymers]]
+
+### Carbohydrates (5.2)
+- **Monosaccharide / disaccharide / polysaccharide** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Aldose / ketose / hexose / pentose** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Glycosidic linkage** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **α-glucose / β-glucose** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Starch / amylose / amylopectin** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Glycogen** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Cellulose / microfibril** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+- **Chitin** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/carbohydrates]]
+
+### Lipids (5.3)
+- **Fat / triacylglycerol / triglyceride** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/lipids]]
+- **Glycerol / fatty acid / ester linkage** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/lipids]]
+- **Saturated / unsaturated fatty acid / trans fat** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/lipids]]
+- **Phospholipid / bilayer / amphipathic** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/lipids]]
+- **Steroid / cholesterol** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/lipids]]
+
+### Proteins (5.4)
+- **Amino acid / α carbon / R group (side chain)** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/amino-acids-and-peptide-bonds]]
+- **Peptide bond / polypeptide / N-terminus / C-terminus** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/amino-acids-and-peptide-bonds]]
+- **Primary / secondary / tertiary / quaternary structure** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/protein-structure-levels]]
+- **α helix / β pleated sheet** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/protein-structure-levels]]
+- **Disulfide bridge / hydrophobic interaction** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/protein-structure-levels]]
+- **Denaturation / renaturation** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/protein-functions-and-denaturation]]
+- **Enzyme / catalyst** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/protein-functions-and-denaturation]]
+
+### Nucleic acids (5.5)
+- **Nucleic acid / DNA / RNA / polynucleotide** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Nucleotide / nucleoside / pentose** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Purine / pyrimidine (A, G, C, T, U)** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Deoxyribose / ribose** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Phosphodiester linkage / sugar-phosphate backbone / 5' and 3' ends** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Double helix / antiparallel / complementary base pairing** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+- **Gene expression / mRNA / tRNA** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/nucleic-acids]]
+
+### Genomics and proteomics (5.6)
+- **Genome / DNA sequencing / bioinformatics** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/genomics-and-proteomics]]
+- **Genomics / proteomics** → [[ch05-the-structure-and-function-of-large-biological-molecules/concepts/genomics-and-proteomics]]
+
 ## Chapter 6 — A Tour of the Cell
 
 ### Study methods (6.1)

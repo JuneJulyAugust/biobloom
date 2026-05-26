@@ -19,6 +19,7 @@ Build process: [Concept Wiki Build Plan](../../docs/campbell-wiki/campbell-conce
 | Chapter | Title | Status |
 | :------ | :---- | :----- |
 | 4 | [Chapter 4 — Carbon and the Molecular Diversity of Life](ch04-carbon-and-the-molecular-diversity-of-life/index.md) | 6 concept pages, 4 figure pages, misconceptions |
+| 5 | [Chapter 5 — The Structure and Function of Large Biological Molecules](ch05-the-structure-and-function-of-large-biological-molecules/index.md) | 8 concept pages, 4 figure pages, misconceptions |
 | 6 | [Chapter 6 — A Tour of the Cell](ch06-a-tour-of-the-cell/index.md) | Concept pages, 2 figure pages, misconceptions |
 
 ## Cross-Chapter Glue
