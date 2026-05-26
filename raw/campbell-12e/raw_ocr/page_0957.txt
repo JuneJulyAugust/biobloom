@@ -1,0 +1,97 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 491, 108]]<|/det|>
+fever, low blood pressure, and poor blood flow through capillaries, septic shock occurs most often in the very old and the very young. It is fatal in more than one-third of cases and kills more than 200,000 people each year in the United States.
+
+<|ref|>text<|/ref|><|det|>[[88, 109, 491, 191]]<|/det|>
+Chronic (ongoing) inflammation can also threaten human health. For example, millions of individuals worldwide are affected by Crohn’s disease and ulcerative colitis, often debilitating disorders in which an unregulated inflammatory response disrupts intestinal function.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 207, 364, 224]]<|/det|>
+## Antimicrobial Peptides and Proteins
+
+<|ref|>text<|/ref|><|det|>[[88, 228, 488, 310]]<|/det|>
+In mammals, pathogen recognition triggers the production and release of a variety of peptides and proteins that attack pathogens or impede their reproduction. A number of these, including the interferons and complement proteins, are unique to vertebrate immune systems.
+
+<|ref|>text<|/ref|><|det|>[[88, 311, 488, 462]]<|/det|>
+Interferons are proteins that provide innate defense by interfering with viral infections. Virus-infected body cells secrete interferon proteins that induce nearby uninfected cells to produce substances that inhibit viral replication. In this way, these interferons limit the cell-to-cell spread of viruses in the body, helping control viral infections such as colds and influenza. Some white blood cells secrete a different type of interferon that helps activate macrophages, enhancing their phagocytic ability. Pharmaceutical companies now use recombinant DNA technology to mass-produce interferons to help treat certain viral infections, such as hepatitis C.
+
+<|ref|>text<|/ref|><|det|>[[88, 510, 491, 643]]<|/det|>
+The infection-fighting complement system consists of roughly 30 proteins in blood plasma. These proteins circulate in an inactive state and are activated by substances on the surface of many pathogens. Activation results in a cascade of biochemical reactions that can lead to lysis (bursting) of invading cells. The complement system also functions in the inflammatory response as well as in the adaptive defenses discussed later in the chapter.
+
+<|ref|>text<|/ref|><|det|>[[88, 463, 485, 509]]<|/det|>
+mass-produce interferons to help treat certain viral infec-
+tions, such as hepatitis C.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 667, 470, 686]]<|/det|>
+## Evasion of Innate Immunity by Pathogens
+
+<|ref|>text<|/ref|><|det|>[[88, 690, 490, 790]]<|/det|>
+Adaptations have evolved in some pathogens that enable them to avoid destruction by phagocytic cells. For example, the outer capsule that surrounds certain bacteria interferes with molecular recognition and phagocytosis. One such bacterium, Streptococcus pneumoniae, is a major cause of pneumonia and meningitis in humans (see Concept 16.1).
+
+<|ref|>text<|/ref|><|det|>[[88, 791, 491, 923]]<|/det|>
+Some bacteria are recognized but resist breakdown after being engulfed by a host cell. One example is Mycobacterium tuberculosis, the bacterium shown in Figure 43.1. Rather than being destroyed, this bacterium grows and reproduces within host cells, effectively hidden from the body’s immune defenses. The result of this infection is tuberculosis (TB), a disease that attacks the lungs and other tissues. Worldwide, TB kills more than 1 million people a year.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 45, 680, 59]]<|/det|>
+## CONCEPT CHECK 43.1
+
+<|ref|>text<|/ref|><|det|>[[534, 65, 904, 92]]<|/det|>
+1. Pus is both a sign of infection and an indicator of immune defenses in action. Explain.
+
+<|ref|>text<|/ref|><|det|>[[533, 95, 920, 135]]<|/det|>
+2. MAKE CONNECTIONS How do the molecules that activate the vertebrate TLR signal transduction pathway differ from the ligands in most other signaling pathways (see Concept 11.2)?
+
+<|ref|>text<|/ref|><|det|>[[533, 137, 920, 203]]<|/det|>
+3. WHAT IF? Parasitic wasps inject their eggs into host larvae of other insects. If the host immune system doesn’t kill the wasp egg, the egg hatches and the wasp larva devours the host larva as food. Suggest an explanation for why some insect species initiate an innate immune response to a wasp egg, but others cannot.
+
+<|ref|>text<|/ref|><|det|>[[530, 234, 917, 250]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 250, 649, 266]]<|/det|>
+## CONCEPT 43.2
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 276, 899, 347]]<|/det|>
+## In adaptive immunity, receptors provide pathogen-specific recognition
+
+<|ref|>text<|/ref|><|det|>[[529, 353, 917, 468]]<|/det|>
+Vertebrates are unique in having adaptive as well as innate immunity. In adaptive immunity, molecular recognition relies on a vast arsenal of receptors, each of which recognizes a feature typically found only on a particular part of a particular molecule in a particular pathogen. As a result, recognition and response in adaptive immunity occur with remarkable specificity.
+
+<|ref|>text<|/ref|><|det|>[[529, 469, 920, 552]]<|/det|>
+The adaptive immune response, also known as the acquired immune response, is activated after the innate immune response and develops more slowly. Unlike innate immunity, the adaptive response is enhanced by previous exposure to the infecting pathogen.
+
+<|ref|>text<|/ref|><|det|>[[530, 584, 761, 652]]<|/det|>
+Figure 43.7 Overview of animal immunity. Innate immunity offers a primary defense in all animals and sets the stage for adaptive immunity in vertebrates.
+
+<|ref|>text<|/ref|><|det|>[[531, 664, 666, 690]]<|/det|>
+INNATE IMMUNITY (all animals)
+
+<|ref|>text<|/ref|><|det|>[[538, 693, 710, 745]]<|/det|>
+• Recognition of traits shared by broad ranges of pathogens, using a small set of receptors
+
+<|ref|>text<|/ref|><|det|>[[539, 755, 639, 769]]<|/det|>
+• Rapid response
+
+<|ref|>text<|/ref|><|det|>[[531, 808, 675, 835]]<|/det|>
+ADAPTIVE IMMUNITY (vertebrates only)
+
+<|ref|>text<|/ref|><|det|>[[538, 837, 687, 888]]<|/det|>
+• Recognition of traits shared by broad ranges of pathogens, using a vast array of receptors
+
+<|ref|>text<|/ref|><|det|>[[538, 897, 645, 911]]<|/det|>
+• Slower response
+
+<|ref|>image<|/ref|><|det|>[[760, 585, 920, 792]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[740, 808, 880, 848], [741, 864, 897, 904]]<|/det|>
+Humaroid response:
+Antibodies defend against infection in body fluids.
+Cell-mediated response: Cytotoxic cells defend against infection in body cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[740, 664, 839, 678]]<|/det|>
+## Barrier defenses:
+
+<|ref|>text<|/ref|><|det|>[[740, 677, 847, 716]]<|/det|>
+Skin
+Mucous membranes
+Secretions
+
+<|ref|>text<|/ref|><|det|>[[740, 727, 857, 792]]<|/det|>
+Internal defenses: Phagocytic cells (all animals)

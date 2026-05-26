@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 465, 259]]<|/det|>
+of the water unavailable to cross the membrane. As a result, the solution with a higher solute concentration has a lower free water concentration. Water diffuses across the membrane from the region of higher free water concentration (lower solute concentration) to that of lower free water concentration (higher solute concentration) until the solute concentrations on both sides of the membrane are more nearly equal. The diffusion of free water across a selectively permeable membrane, whether artificial or cellular, is called osmosis. The movement of water across cell membranes and the balance of water between the cell and its environment are crucial to organisms. Let’s now apply what we’ve learned about osmosis in this system to living cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[73, 270, 380, 288]]<|/det|>
+## Water Balance of Cells Without Cell Walls
+
+<|ref|>text<|/ref|><|det|>[[71, 292, 465, 440]]<|/det|>
+To explain the behavior of a cell in a solution, we must consider both solute concentration and membrane permeability. Both factors are taken into account in the concept of tonicity, the ability of a surrounding solution to cause a cell to gain or lose water. The tonicity of a solution depends in part on its concentration of solutes that cannot cross the membrane (nonpenetrating solutes) relative to that inside the cell. If there is a higher concentration of nonpenetrating solutes in the surrounding solution, water will tend to leave the cell, and vice versa.
+
+<|ref|>text<|/ref|><|det|>[[71, 441, 465, 504]]<|/det|>
+If a cell without a cell wall, such as an animal cell, is immersed in an environment that is isotonic to the cell (iso means “same”), there will be no net movement of water across the plasma membrane. Water diffuses across the membrane, but at the same rate
+
+<|ref|>text<|/ref|><|det|>[[72, 505, 333, 556]]<|/det|>
+in both directions. In an isotonic environment, the volume of an animal cell is stable (Figure 7.13a).
+
+<|ref|>text<|/ref|><|det|>[[71, 558, 350, 571]]<|/det|>
+Let’s transfer the cell to a solution that
+
+<|ref|>text<|/ref|><|det|>[[71, 570, 350, 805]]<|/det|>
+is hypertonic to the cell (hyper means “more,” in this case referring to nonpenetrating solutes). The cell will lose water, shrivel, and probably die. This is why an increase in the salinity (saltiness) of a lake can kill the animals there; if the lake water becomes hypertonic to the animals’ cells, they might shrivel and die. However, taking up too much water can be just as hazardous to a cell as losing water. If we place the cell in a
+
+<|ref|>text<|/ref|><|det|>[[71, 806, 339, 921], [365, 600, 488, 738]]<|/det|>
+solution that is hypertonic to the cell (hyper means “less”), water will enter the cell faster than it leaves, and the cell will swell and lyse (burst) like an overfilled water balloon.
+(a) Animal cell. An animal cell, such as this red blood cell, does not have a cell wall. Animal cells fare best in an isotonic environment unless they have special adaptations that offset the osmotic uptake or loss of water.
+
+<|ref|>text<|/ref|><|det|>[[365, 755, 490, 866]]<|/det|>
+(b) Plant cell. Plant cells are turgid (firm) and generally healthiest in a hypotonic environment, where the uptake of water is eventually balanced by the wall pushing back on the cell.
+
+<|ref|>text<|/ref|><|det|>[[501, 42, 904, 342]]<|/det|>
+are bathed in an extracellular fluid that is isotonic to the cells. In hypertonic or hypotonic environments, however, organisms that lack rigid cell walls must have other adaptations for osmoregulation, the control of solute concentrations and water balance. For example, the unicellular protist Paramecium caudatum lives in pond water, which is hypotonic to the cell. Paramecium has a plasma membrane that is much less permeable to water than the membranes of most other cells, but this only slows the uptake of water, which continually enters the cell. The reason the Paramecium cell doesn’t burst is that it has a contractile vacuole, an organelle that functions as a pump to force water out of the cell as fast as it enters by osmosis (Figure 7.14). In contrast, the bacteria and archaea that live in hyperosmotic (excessively salty) environments (see Figure 27.1) have cellular mechanisms that balance the internal and external solute concentrations to ensure that water does not move out of the cell. We’ll examine other evolutionary adaptations for osmoregulation by animals in Concept 44.1.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 353, 794, 370]]<|/det|>
+## Water Balance of Cells with Cell Walls
+
+<|ref|>text<|/ref|><|det|>[[502, 375, 905, 509]]<|/det|>
+The cells of plants, prokaryotes, fungi, and some protists are surrounded by cell walls (see Figure 6.27). When such a cell is immersed in a hypotonic solution—bathed in rainwater, for example—the cell wall helps maintain the cell’s water balance. Consider a plant cell. Like an animal cell, the plant cell swells as water enters by osmosis (Figure 7.13b). However, the relatively inelastic cell wall will expand only so much before it exerts a back pressure on the cell.
+
+<|ref|>text<|/ref|><|det|>[[355, 876, 592, 904]]<|/det|>
+Why do limp celery stalks become crisp when placed in a glass of water?
+
+<|ref|>image<|/ref|><|det|>[[504, 584, 903, 862]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[625, 874, 889, 926]]<|/det|>
+Mastering Biology Animation: Osmosis and Water Balance in Cells  
+Video: Turgid Elodea  
+Video: Plasmolysis in Elodea

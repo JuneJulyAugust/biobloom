@@ -1,0 +1,57 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 493, 125]]<|/det|>
+Membrane carbohydrates are usually short, branched chains of fewer than 15 sugar units. Some are covalently bonded to lipids, forming molecules called glycolipids. (Recall that glyco refers to carbohydrate.) However, most are covalently bonded to proteins, which are thereby glycoproteins (see Figure 7.3).
+
+<|ref|>text<|/ref|><|det|>[[88, 126, 493, 275]]<|/det|>
+The carbohydrates on the extracellular side of the plasma membrane vary from species to species, among individuals of the same species, and even from one cell type to another in a single individual. The diversity of these molecules and their location on the cell’s surface enable membrane carbohydrates to function as markers that distinguish one cell from another. For example, the four human blood types designated A, B, AB, and O reflect variation in the carbohydrate part of glycoproteins on the surface of red blood cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 297, 448, 317]]<|/det|>
+## Synthesis and Sidedness of Membranes
+
+<|ref|>text<|/ref|><|det|>[[88, 321, 489, 438]]<|/det|>
+Membranes have distinct inside and outside faces. The two lipid layers may differ in lipid composition, and each protein has directional orientation in the membrane (see Figure 7.6). Figure 7.9 shows how membrane sides arise: The asymmetrical arrangement of proteins, lipids, and their associated carbohydrates in the plasma membrane is determined as the membrane is being built.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 45, 672, 59]]<|/det|>
+## CONCEPT CHECK 7.1
+
+<|ref|>text<|/ref|><|det|>[[532, 65, 912, 118]]<|/det|>
+1. VISUAL SKILLS Carbohydrates are attached to plasma membrane proteins in the ER (see Figure 7.9). On which side of the vesicle membrane are the carbohydrates during transport to the cell surface?
+
+<|ref|>text<|/ref|><|det|>[[531, 120, 920, 161]]<|/det|>
+2. WHAT IF? How might the membrane lipid composition of a native grass found in very warm soil around hot springs differ from that of a native grass found in cooler soil? Explain.
+
+<|ref|>text<|/ref|><|det|>[[700, 164, 920, 178]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 187, 642, 203]]<|/det|>
+## CONCEPT 7.2
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 214, 853, 261]]<|/det|>
+## Membrane structure results in selective permeability
+
+<|ref|>text<|/ref|><|det|>[[530, 266, 930, 415]]<|/det|>
+The biological membrane has emergent properties beyond those of the many individual molecules that make it up. The remainder of this chapter focuses on one of those properties: A membrane exhibits selective permeability; that is, it allows some substances to cross more easily than others. The ability to regulate transport across cellular boundaries is essential to the cell’s existence. We will see once again that form fits function: The fluid mosaic model helps explain how membranes regulate the cell’s molecular traffic.
+
+<|ref|>text<|/ref|><|det|>[[531, 416, 935, 449]]<|/det|>
+A steady traffic of small molecules and ions moves across the plasma membrane in both directions. Consider the chemical
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 455, 666, 470]]<|/det|>
+Figure 7.9 Synthesis of membranes and their orientation in the membrane.
+
+<|ref|>text<|/ref|><|det|>[[88, 470, 661, 497]]<|/det|>
+The cytoplasmic (orange) face of the plasma membrane differs from the extracellular (aqua) face. The latter arises from the inside face of ER, Golgi, and vesicle membranes.
+
+<|ref|>image<|/ref|><|det|>[[7, 500, 636, 996]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[550, 538, 931, 616], [551, 627, 860, 667]]<|/det|>
+1 Secretary proteins, membrane proteins, and lipids are synthesized in the endoplasmic reticulum (ER). In the ER, carbohydrates (green) are added to the transmembrane proteins (purple dumbbells), making them glycoproteins. The carbohydrate portions may then be modified. Materials are transported in vesicles to the Golgi apparatus.
+2 Inside the Golgi apparatus, the glycoproteins undergo further carbohydrate modification, and lipids acquire carbohydrates, becoming glycolipids.
+
+<|ref|>text<|/ref|><|det|>[[550, 682, 895, 722]]<|/det|>
+Secretory proteins (purple dumbbells), making them glycoproteins. The carbohydrate portions may then be modified. Materials are transported in vesicles to the Golgi apparatus.
+
+<|ref|>text<|/ref|><|det|>[[550, 733, 930, 835]]<|/det|>
+3 The glycoproteins, glycolipids, and secretory proteins (purple spheres) are transported in vesicles to the plasma membrane.
+
+<|ref|>text<|/ref|><|det|>[[650, 858, 939, 937]]<|/det|>
+DRAW IT Draw an integral membrane protein extending from partway through the ER membrane into the ER lumen. Next, draw the protein where it would be located in a series of numbered steps ending at the plasma membrane. Would the protein contact the cytoplasm or the extracellular fluid? Explain.

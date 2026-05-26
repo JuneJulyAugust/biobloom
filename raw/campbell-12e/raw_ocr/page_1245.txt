@@ -1,0 +1,60 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 102, 320, 176]]<|/det|>
+## Can an insect outbreak threaten a forest’s ability to absorb CO \( _{2} \)  from the atmosphere?
+
+<|ref|>text<|/ref|><|det|>[[95, 175, 375, 282]]<|/det|>
+One way to combat climate change is to plant trees, since trees absorb large amounts of  \( CO_{2} \)  from the atmosphere, converting it to biomass through photosynthesis. But what happens to the carbon stored as biomass in trees when an insect population explodes in number? Such insect outbreaks have become more frequent with climate change.
+
+<|ref|>image<|/ref|><|det|>[[110, 286, 360, 435]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[111, 443, 373, 490], [417, 85, 929, 126]]<|/det|>
+A tree with dozens of "pitch tubes," indicating a damaging outbreak of mountain pine beetles (inset).
+In this exercise, you will test whether an outbreak of the mountain pine beetle (Dendroctonus ponderosae) alters the amount of  \( CO_{2} \)  that a forest ecosystem absorbs from and releases to the atmosphere.
+
+<|ref|>text<|/ref|><|det|>[[418, 134, 933, 214]]<|/det|>
+Your Approach The principle guiding your investigation is that every ecosystem both absorbs and releases CO \( _{2} \) . Net ecosystem production (NEP) indicates whether an ecosystem is a carbon sink (absorbing more CO \( _{2} \)  from the atmosphere than it releases; this occurs when NEP > 0) or a carbon source (releasing more CO \( _{2} \)  than it absorbs; NEP < 0). To find out if the mountain pine beetle affects NEP, you will determine a forest’s NEP before and after a recent outbreak of this insect.
+
+<|ref|>text<|/ref|><|det|>[[419, 221, 931, 300]]<|/det|>
+Your Data From 2000 to 2006, an outbreak of the mountain pine beetle killed millions of trees in British Columbia, Canada. The impact of such outbreaks on whether forests gain carbon (NEP > 0) or lose carbon (NEP < 0) was poorly understood. To find out, ecologists estimated net primary production (NPP) and cellular respiration by decomposers and other heterotrophs ( \( R_{h} \) ), before and after the outbreak. These data allow forest NEP to be calculated from the equation  \( NEP = NPP - R_{h} \) .
+
+<|ref|>table<|/ref|><|det|>[[425, 307, 866, 377]]<|/det|>
+<table><tr><td></td><td>NPP [g/(m2·yr)]</td><td>Rh [g/(m2·yr)]</td><td>NEP [g/(m2·yr)]</td></tr><tr><td>Before outbreak</td><td>440</td><td>408</td><td></td></tr><tr><td>After outbreak</td><td>400</td><td>424</td><td></td></tr></table>
+
+<|ref|>sub_title<|/ref|><|det|>[[435, 392, 541, 406]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[439, 409, 914, 447]]<|/det|>
+1. Complete the table by calculating the values of NEP before and after the outbreak. Before the outbreak, was the forest a carbon sink or a carbon source? After the outbreak?
+
+<|ref|>text<|/ref|><|det|>[[439, 447, 923, 499]]<|/det|>
+2. NEP is often defined as  \( NEP = GPP - R_{T} \) , where GPP is gross primary production and  \( R_{T} \)  equals cellular respiration by autotrophs ( \( R_{a} \) ) plus cellular respiration by heterotrophs ( \( R_{h} \) ). Use the relation  \( NPP = GPP - R_{a} \)  to show that the two equations for NEP introduced in this exercise are equivalent.
+
+<|ref|>text<|/ref|><|det|>[[439, 499, 923, 526]]<|/det|>
+3. Based on your results in question 1, predict whether the mountain pine beetle outbreak could have feedback effects on the global climate. Explain.
+
+<|ref|>text<|/ref|><|det|>[[444, 541, 825, 569]]<|/det|>
+Instructors: A version of this Problem-Solving Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[86, 620, 490, 752]]<|/det|>
+Climate change can also affect whether an ecosystem stores or loses carbon over time. As discussed earlier, net ecosystem production, or NEP, reflects the total biomass accumulation that occurs during a given period of time. When  \( NEP > 0 \) , the ecosystem gains more carbon than it loses; such ecosystems store carbon and are said to be a carbon sink. In contrast, when  \( NEP < 0 \) , the ecosystem loses more carbon than it gains; such ecosystems are a carbon source.
+
+<|ref|>text<|/ref|><|det|>[[86, 754, 488, 921], [530, 619, 926, 736]]<|/det|>
+Recent research shows that climate change can cause or alter ecosystems to switch from a carbon sink to a carbon source. For example, in some arctic ecosystems, climate warming has increased the metabolic activities of soil microorganisms, causing an uptick in the amount of  \( CO_{2} \)  produced in cellular respiration. In these ecosystems, the total amount of  \( CO_{2} \)  produced in cellular respiration now exceeds what is absorbed in photosynthesis. As a result, these ecosystems—which once were carbon sinks—are now carbon sources. When this happens, an ecosystem may contribute to climate change by releasing more  \( CO_{2} \)  than it absorbs. Indeed, a 2017 study found that with climate warming, large regions of tundra in Alaska now release more  \( CO_{2} \)  than they absorb—and for the years 2013 and 2014, the entire state of Alaska released more  \( CO_{2} \)  than it absorbed. In the Problem-Solving Exercise, you can examine how outbreaks of an insect population may affect the NEP of forest ecosystems.
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 744, 686, 759]]<|/det|>
+## CONCEPT CHECK 55.2
+
+<|ref|>text<|/ref|><|det|>[[534, 765, 909, 792]]<|/det|>
+1. Why is only a small portion of the solar energy that strikes Earth’s atmosphere stored by primary producers?
+
+<|ref|>text<|/ref|><|det|>[[534, 795, 897, 821]]<|/det|>
+2. How can ecologists experimentally determine the factor that limits primary production in an ecosystem?
+
+<|ref|>text<|/ref|><|det|>[[534, 824, 916, 851]]<|/det|>
+3. WHAT IF? Suppose a forest was heavily burned by a wild-fire. Predict how NEP of this forest would change over time.
+
+<|ref|>text<|/ref|><|det|>[[534, 853, 919, 905]]<|/det|>
+4. MAKE CONNECTIONS Explain how nitrogen and phosphorous, the nutrients that most often limit primary production, are necessary for the Calvin cycle to function in photosynthesis (see Concept 10.3).
+
+<|ref|>text<|/ref|><|det|>[[702, 906, 920, 919]]<|/det|>
+For suggested answers, see Appendix A.

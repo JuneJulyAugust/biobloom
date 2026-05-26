@@ -1,0 +1,69 @@
+<|ref|>sub_title<|/ref|><|det|>[[85, 48, 295, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 76, 275, 117]]<|/det|>
+## Interpreting Quantitative Data
+
+<|ref|>image<|/ref|><|det|>[[334, 42, 515, 137]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 126, 325, 153]]<|/det|>
+## How Efficient Is Energy Transfer in a Salt Marsh Ecosystem?
+
+<|ref|>text<|/ref|><|det|>[[85, 153, 330, 166]]<|/det|>
+a Salt Marsh Ecosystem?
+
+<|ref|>text<|/ref|><|det|>[[85, 165, 350, 179]]<|/det|>
+experiment, John Teal studied the flow
+
+<|ref|>text<|/ref|><|det|>[[84, 168, 481, 220]]<|/det|>
+experiment, John Teal studied the flow of energy through the producers, consumers, and decomposers in a salt marsh. In this exercise, you will use the data from this study to calculate some measures of energy transfer between trophic levels in this ecosystem.
+
+<|ref|>text<|/ref|><|det|>[[84, 227, 484, 348]]<|/det|>
+How the Study Was Done Teal measured the amount of solar radiation entering a salt marsh in Georgia over a year. He also measured the aboveground biomass of the dominant primary producers, which were grasses, as well as the biomass of the dominant consumers, including insects, spiders, and crabs, and of the detritus that flowed out of the marsh to the surrounding coastal waters. To determine the amount of energy in each unit of biomass, he dried the biomass, burned it in a calorimeter, and measured the amount of heat produced.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 356, 247, 371]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[88, 377, 490, 406]]<|/det|>
+1. What percentage of solar energy is incorporated into the marsh as gross primary production? As net primary production?
+
+<|ref|>text<|/ref|><|det|>[[85, 439, 490, 495]]<|/det|>
+Figure 55.10 An idealized pyramid of energy. This example assumes a trophic efficiency of 10% for each link in the food chain. Notice that primary producers convert only about 1% of the energy available to them to net primary production.
+
+<|ref|>image<|/ref|><|det|>[[89, 500, 450, 712]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[84, 736, 492, 819], [83, 820, 491, 936]]<|/det|>
+expressed in joules, of each trophic level. The highest level, which represents top-level predators, contains relatively few individuals. The small population size typical of top predators is one reason they tend to be vulnerable to extinction (and to the evolutionary consequences of small population size; see Concept 23.3).
+One ecological consequence of low trophic efficiencies is represented in a biomass pyramid, in which each tier represents the total dry mass of all organisms in one trophic level. Most biomass pyramids narrow sharply from primary producers at the base to top-level carnivores at the apex because energy transfers between trophic levels are so inefficient (Figure 55.11a). Certain aquatic ecosystems, however, have
+
+<|ref|>table<|/ref|><|det|>[[530, 72, 918, 216]]<|/det|>
+<table><tr><td>Data from the Study</td></tr><tr><td>Form of Energy</td></tr><tr><td>Solar radiation</td></tr><tr><td>Gross grass production</td></tr><tr><td>Net grass production</td></tr><tr><td>Gross insect production</td></tr><tr><td>Net insect production</td></tr><tr><td>Detritus leaving marsh</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[530, 220, 930, 243]]<|/det|>
+Data from J. M. Teal, Energy flow in the salt marsh ecosystem of Georgia, Ecology 43:614–624 (1962).
+
+<|ref|>text<|/ref|><|det|>[[530, 256, 920, 297]]<|/det|>
+2. How much energy is lost by primary producers as respiration in this ecosystem? How much is lost as respiration by the insect population?
+
+<|ref|>text<|/ref|><|det|>[[530, 298, 925, 339]]<|/det|>
+3. If all of the detritus leaving the marsh is plant material, what percentage of all net primary production leaves the marsh as detritus each year?
+
+<|ref|>text<|/ref|><|det|>[[530, 346, 900, 375]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[530, 439, 927, 468]]<|/det|>
+Figure 55.11 Pyramids of biomass. Numbers denote the dry mass of all organisms at each trophic level.
+
+<|ref|>table<|/ref|><|det|>[[533, 475, 925, 711]]<|/det|>
+<table><tr><td>Trophic level</td><td>Dry mass (g/m²)</td></tr><tr><td>Tertiary consumers</td><td>1.5</td></tr><tr><td>Secondary consumers</td><td>11</td></tr><tr><td>Primary consumers</td><td>37</td></tr><tr><td>Primary producers</td><td>809</td></tr><tr><td colspan="2">(a) Most biomass pyramids show a sharp decrease in biomass at successively higher trophic levels, as illustrated by data from a Florida bog.</td></tr><tr><td>Trophic level</td><td>Dry mass (g/m²)</td></tr><tr><td>Primary consumers (zooplankton)</td><td>21</td></tr><tr><td>Secondary consumers (phytoplankton)</td><td>4</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[540, 725, 922, 766]]<|/det|>
+(b) In some aquatic ecosystems, such as the English Channel, a small biomass of primary producers (phytoplankton) supports rapid rate, they can support a biomass of zooplankton bigger than their own biomass. Likewise, because phytoplankton
+
+<|ref|>text<|/ref|><|det|>[[530, 786, 912, 818]]<|/det|>
+inverted biomass pyramids, in which primary consumers outweigh the producers (Figure 55.11b).
+
+<|ref|>text<|/ref|><|det|>[[529, 819, 933, 936]]<|/det|>
+Such inverted biomass pyramids occur because the producers—phytoplankton—grow, reproduce, and are consumed so quickly by the zooplankton that their total biomass remains at comparatively low levels. However, because the phytoplankton continually replace their biomass at such a rapid rate, they can support a biomass of zooplankton bigger than their own biomass. Likewise, because phytoplankton

@@ -1,0 +1,55 @@
+<|ref|>figure_title<|/ref|><|det|>[[62, 43, 446, 58]]<|/det|>
+Figure 46.7 An example of insect reproductive anatomy.
+
+<|ref|>image<|/ref|><|det|>[[100, 61, 453, 220]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 228, 468, 292]]<|/det|>
+(a) Male fruit fly. Sperm form in the testes, pass through a sperm duct (vas deferens), and are stored in the seminal vesicles. The male ejaculates sperm along with fluid from the accessory glands. (Males of some species of insects and other arthropods have appendages called claspers that grasp the female during copulation.)
+
+<|ref|>image<|/ref|><|det|>[[110, 296, 470, 461]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 469, 478, 533]]<|/det|>
+(b) Female fruit fly. Eggs develop in the ovaries and then travel through the oviducts to the uterus. After mating, sperm are stored in the spermathecae, which are connected to the uterus by short ducts. The female uses a stored sperm to fertilize each egg as it enters the uterus before she passes the egg out through the vulva.
+
+<|ref|>text<|/ref|><|det|>[[62, 537, 424, 565]]<|/det|>
+VISUAL SKILLS Study the two drawings, and then describe the movement of fruit fly sperm from formation to fertilization.
+
+<|ref|>text<|/ref|><|det|>[[65, 575, 460, 690]]<|/det|>
+complex reproductive systems (Figure 46.7). In many insect species, the female reproductive system includes one or more spermathecae (singular, spermathec), sacs in which sperm may be kept alive and stored for extended periods, a year or more in some cases. Because the female releases male gametes from the spermathecae and thus fertilizes her eggs only in response to the appropriate stimuli, fertilization occurs under conditions likely to be well suited to survival of offspring.
+
+<|ref|>text<|/ref|><|det|>[[64, 692, 460, 707]]<|/det|>
+Vertebrate reproductive systems display limited but sig-
+
+<|ref|>text<|/ref|><|det|>[[64, 707, 461, 875]]<|/det|>
+nificant variations. In some vertebrates, the uterus is divided into two chambers; in others, including humans and birds, it is a single structure. In many nonmammalian vertebrates, the digestive, excretory, and reproductive systems have a common opening to the outside, the cloaca, a structure probably present in the ancestors of all vertebrates. Lacking a well-developed penis, males of these species instead release sperm by turning the cloaca inside out. In contrast, mammals generally lack a cloaca and have a separate opening for the digestive tract. In addition, most female mammals have separate openings for the excretory and reproductive systems.
+
+<|ref|>text<|/ref|><|det|>[[64, 906, 456, 939], [504, 43, 907, 174]]<|/det|>
+Although fertilization involves the union of a single egg and sperm, animals often mate with more than one member of the other sex. Monogamy, the sustained sexual partnership of two individuals, is rare among animals, including most mammals. Mechanisms have evolved, however, that enhance the reproductive success of a male with a particular female and diminish the chance of that female mating successfully with another partner. For example, some male insects transfer secretions that make a female less receptive to courtship, reducing the likelihood of her mating again.
+
+<|ref|>text<|/ref|><|det|>[[504, 175, 907, 324]]<|/det|>
+Can females also influence the relative reproductive success of their mates? This question intrigued two scientific collaborators working in Europe. Studying female fruit flies that copulated with one male and then another, the research-ers traced the fate of sperm transferred in the first mating. As shown in Figure 46.8, females play a major role in determining the outcome of multiple matings. The processes by which gametes and individuals compete during reproduction remain a vibrant research area.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 360, 680, 377]]<|/det|>
+## Figure 46.8 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 384, 896, 418]]<|/det|>
+## Why is sperm usage biased when female fruit flies mate twice?
+
+<|ref|>text<|/ref|><|det|>[[515, 432, 896, 619]]<|/det|>
+Experiment When a female fruit fly mates twice, 80% of the offspring result from the second mating. Scientists had hypothesized that ejaculate from the second mating displaces sperm more in some cases. Because the female releases male gametes into two wild-type males, as a control, some females were mated only once (to wild-type males). The scientists then dissected each female under a microscope and recorded whether sperm were absent from the spermathecae, the major sperm storage organs.
+
+<|ref|>sub_title<|/ref|><|det|>[[517, 621, 574, 635]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[530, 637, 900, 764]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[515, 772, 896, 853], [516, 855, 860, 879]]<|/det|>
+Conclusion Because remating reduces sperm storage when no sperm or fluids are transferred, the hypothesis that ejaculate from a second mating displaces stored sperm is incorrect. Instead, it appears females may get rid of stored sperm in response to remating, perhaps allowing for replacing stored sperm, possibly of diminished fitness, with fresh sperm.
+
+Data from R. R. Snook and D. J. Hosken, Sperm death and dumping in Drosophila, Nature 428:939–941 (2004).
+
+<|ref|>text<|/ref|><|det|>[[516, 882, 891, 922]]<|/det|>
+WHAT IF? Suppose males in the first mating had a mutant allele that resulted in smaller eyes as a dominant trait. What fraction of the females would produce some offspring with smaller eyes?

@@ -1,0 +1,69 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 481, 157]]<|/det|>
+release of ADH from the posterior pituitary. The resulting increase in water reabsorption in the collecting duct concentrates urine, reduces urine volume, and lowers blood osmolarity back toward the normal range. As the osmolality of the blood falls, a negative-feedback mechanism reduces the osmoreceptor cell activity in the hypothalamus, and ADH secretion is reduced.
+
+<|ref|>text<|/ref|><|det|>[[88, 159, 490, 256]]<|/det|>
+What happens if, instead of ingesting salt or sweating profusely, you drink a large amount of water? Blood osmolarity falls below the normal range, causing a drop in ADH secretion to a very low level. The resulting decrease in permeability of the collecting ducts reduces water reabsorption, resulting in discharge of large volumes or dilute urine.
+
+<|ref|>text<|/ref|><|det|>[[88, 257, 495, 323]]<|/det|>
+Contrary to common belief, caffeinated drinks increase urine production to no greater degree than water of comparable volume: Numerous studies of coffee and tea drinkers have found no diuretic effect for caffeine.
+
+<|ref|>text<|/ref|><|det|>[[88, 324, 491, 439]]<|/det|>
+Blood osmolarity, ADH release, and water reabsorption in the kidney are normally linked in a feedback circuit that contributes to homeostasis. Anything that disrupts this circuit can interfere with water balance. For example, alcohol inhibits ADH release, leading to excessive urinary water loss and dehydration (which may cause some of the symptoms of a hangover).
+
+<|ref|>text<|/ref|><|det|>[[88, 440, 489, 623]]<|/det|>
+Mutations that prevent ADH production or that inactivate the ADH receptor gene disrupt homeostasis by blocking the insertion of additional aquaporin channels in the collecting duct membrane. The resulting disorder can cause severe dehydration and solute imbalance due to production of copious dilute urine. These symptoms give the disorder its name: diabetes insipidus (from the Greek for “to pass through” and “having no flavor”). Could mutations in an aquaporin gene have a similar effect? Figure 44.20 describes an experimental approach that addressed this question.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 636, 417, 653]]<|/det|>
+## The Renin-Angiotensin- Aldosterone System
+
+<|ref|>text<|/ref|><|det|>[[88, 657, 485, 855]]<|/det|>
+The release of ADH is a response to an increase in blood osmolarity, as when the body is dehydrated from excessive water loss or inadequate water intake. However, an excessive loss of both salt and body fluids—caused, for example, by a major wound or severe diarrhea—will reduce blood volume without increasing osmolarity. Given that this will not affect ADH release, how does the body respond? It turns out that an endocrine circuit called the renin-angiotensin-aldosterone system (RAAS) also regulates kidney function. The RAAS responds to the drop in blood volume and pressure by increasing water and  \( Na^{+} \) reabsorption.
+
+<|ref|>text<|/ref|><|det|>[[88, 856, 486, 922]]<|/det|>
+The RAAS involves the juxtaglomerular apparatus (JGA), a specialized tissue consisting of cells of and around the afferent arteriole, which supplies blood to the glomerulus. When blood pressure or volume drops in the afferent
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 47, 720, 64]]<|/det|>
+## Figure 44.20 Inguiry
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 71, 888, 89]]<|/det|>
+## Can aquaporin mutations cause diabetes?
+
+<|ref|>text<|/ref|><|det|>[[542, 102, 928, 170]]<|/det|>
+Experiment Researchers studied a patient with diabetes insipidus who had a normal ADH receptor gene but two mutant alleles (A and B) of the aquaporin-2 gene. The resulting changes are shown below in an alignment of protein sequences that includes other species.
+
+<|ref|>table<|/ref|><|det|>[[545, 174, 923, 350]]<|/det|>
+<table><tr><td>Source of Aquaporin-2 Gene Sequence</td><td>Amino Acids 183-191* in Encoded Protein</td><td>Amino Acids 212-220* in Encoded Protein</td></tr><tr><td>Frog (Xenopus laevis)</td><td>MNPARS FAP</td><td>GIFAS L IYN</td></tr><tr><td>Lizard (Anolis carolinensis)</td><td>MNPARS FGP</td><td>AVVAS L LYN</td></tr><tr><td>Chicken (Gallus gallus)</td><td>MNPARS FAP</td><td>AAAAS I LYN</td></tr><tr><td>Human (Homo sapiens)</td><td>MNPARS LAP</td><td>AILGSLL YN</td></tr><tr><td>Conserved residues</td><td>MNPARS-P</td><td>-S-YN</td></tr><tr><td>Patient&#x27;s gene: allele A</td><td>MNPACS LAP</td><td>AILGSLL YN</td></tr><tr><td>Patient&#x27;s gene: allele B</td><td>MNPARS LAP</td><td>AILGPLL YN</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[554, 336, 900, 349]]<|/det|>
+ \( ^{*} \) The numbering is based on the human aquaporin-2 protein sequence.
+
+<|ref|>text<|/ref|><|det|>[[543, 357, 930, 425]]<|/det|>
+Each mutation changed the protein sequence at a highly con-
+served position. To test the hypothesis that the changes affect
+function, researchers used frog oocytes, cells that will express
+foreign messenger RNA and can be readily collected from
+adult female frogs.
+
+<|ref|>text<|/ref|><|det|>[[545, 435, 682, 549]]<|/det|>
+1 Messenger RNA transcribed from wild-type and mutant aquaporin genes is injected into frog oocytes, how does the body respond? It turns out that an endocrine circuit called the
+
+<|ref|>text<|/ref|><|det|>[[545, 559, 680, 660]]<|/det|>
+2 The oocytes are transferred from a 200-mOsm to a 10-mOsm solution. The rate of oocyte swelling is measured as an indicator of water permeability.
+
+<|ref|>image<|/ref|><|det|>[[690, 434, 940, 658]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[545, 682, 600, 696]]<|/det|>
+## Results
+
+<|ref|>table<|/ref|><|det|>[[546, 698, 936, 783]]<|/det|>
+<table><tr><td>Source of Injected mRNA</td><td>Rate of Swelling ( \( \mu \) m/sec)</td></tr><tr><td>Human wild type</td><td>196</td></tr><tr><td>Patient&#x27;s allele A</td><td>17</td></tr><tr><td>None ( \( H_{2}O \)  control)</td><td>20</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[544, 793, 928, 833]]<|/det|>
+Conclusion Because each mutation renders aquaporin inactive as a water channel, researchers concluded that these mutations cause the disorder common to the patients.
+
+<|ref|>text<|/ref|><|det|>[[544, 839, 931, 863]]<|/det|>
+Data from P. M. Deen et al., Requirement of human renal water channel aquaporin-2 for vasopressin-dependent concentration of urine, Science 264:92–95 (1994).
+
+<|ref|>text<|/ref|><|det|>[[543, 871, 931, 911]]<|/det|>
+WHAT IF? If you measured ADH levels in patients with ADH receptor mutations and in patients with aquaporin mutations, what would you expect to find, compared with wild-type subjects?

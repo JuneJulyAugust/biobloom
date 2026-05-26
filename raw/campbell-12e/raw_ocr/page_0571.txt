@@ -1,0 +1,112 @@
+<|ref|>sub_title<|/ref|><|det|>[[98, 121, 369, 139]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[86, 154, 471, 183]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[98, 190, 196, 205]]<|/det|>
+## CONCEPT 26.1
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 210, 322, 241]]<|/det|>
+## Phylogenies show evolutionary relationships (pp. 554–558)
+
+<|ref|>text<|/ref|><|det|>[[86, 247, 481, 274]]<|/det|>
+• Linnaeus’s binomial classification system gives organisms two-part names: a genus plus a specific epithet.
+
+<|ref|>text<|/ref|><|det|>[[86, 274, 490, 324]]<|/det|>
+- In the Linnaean system, species are grouped in increasingly broad taxa: Related genera are placed in the same family, families in orders, orders in classes, classes in phyla, phyla in kingdoms, and (more recently) kingdoms in domains.
+
+<|ref|>text<|/ref|><|det|>[[86, 324, 481, 364]]<|/det|>
+- Systematists depict evolutionary relationships as branching phylogenetic trees. Many systematics propose that classification be based entirely on evolutionary relationships.
+
+<|ref|>image<|/ref|><|det|>[[89, 370, 496, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[86, 535, 490, 561]]<|/det|>
+- Unless branch lengths are proportional to time or genetic change, a phylogenetic tree indicates only patterns of descent.
+
+<|ref|>text<|/ref|><|det|>[[86, 561, 480, 600]]<|/det|>
+- Much information can be learned about a species from its evolutionary history; hence, phylogenies are useful in a wide range of applications.
+
+<|ref|>text<|/ref|><|det|>[[86, 607, 450, 633]]<|/det|>
+? Humans and chimpanzees are sister species. Explain what this statement means.
+
+<|ref|>sub_title<|/ref|><|det|>[[98, 645, 196, 659]]<|/det|>
+## CONCEPT 26.2
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 664, 425, 695]]<|/det|>
+## Phylogenies are inferred from morphological and molecular data (pp. 558–559)
+
+<|ref|>text<|/ref|><|det|>[[86, 701, 480, 740]]<|/det|>
+• Organisms with similar morphologies or DNA sequences are likely to be more closely related than organisms with very different structures and genetic sequences.
+
+<|ref|>text<|/ref|><|det|>[[86, 740, 481, 778]]<|/det|>
+• Computer programs are used to align comparable DNA sequences and to distinguish molecular homologues from coincidental matches between taxa that diverged long ago.
+
+<|ref|>text<|/ref|><|det|>[[86, 779, 488, 818]]<|/det|>
+• Computer programs are used to align comparable DNA sequences and to distinguish molecular homologues from coincidental matches between taxa that diverged long ago.
+
+<|ref|>text<|/ref|><|det|>[[86, 824, 470, 851]]<|/det|>
+? Why is it necessary to distinguish homology from analogy to infer phylogeny?
+
+<|ref|>sub_title<|/ref|><|det|>[[98, 862, 196, 877]]<|/det|>
+## CONCEPT 26.3
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 882, 480, 913]]<|/det|>
+## Shared characters are used to construct phylogenetic trees (pp. 558–565)
+
+<|ref|>text<|/ref|><|det|>[[86, 919, 455, 946], [581, 55, 904, 83]]<|/det|>
+• A clade is a monophyletic group that includes an ancestral species and all of its descendants.
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>image<|/ref|><|det|>[[530, 118, 940, 326]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 339, 866, 365], [530, 366, 925, 405]]<|/det|>
+• Clades can be distinguished by their shared derived characters.
+- Among phylogenies, the most parsimonious tree is the one that requires the fewest evolutionary changes. The most likely tree is the one based on the most likely pattern of changes.
+
+<|ref|>text<|/ref|><|det|>[[530, 405, 916, 431]]<|/det|>
+- Well-supported phylogenetic hypotheses are consistent with a wide range of data.
+
+<|ref|>text<|/ref|><|det|>[[530, 440, 882, 467]]<|/det|>
+? Explain the logic of using shared derived characters to infer phylogeny.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 480, 639, 495]]<|/det|>
+## CONCEPT 26.4
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 500, 904, 531]]<|/det|>
+## An organism’s evolution history is documented in its genome (pp. 565–566)
+
+<|ref|>text<|/ref|><|det|>[[530, 537, 929, 589]]<|/det|>
+• Orthologous genes are homologous genes found in different species as a result of speciation. Paralogous genes are homologous genes within a species that result from gene duplication; such genes can diverge and potentially take on new functions.
+
+<|ref|>text<|/ref|><|det|>[[530, 589, 935, 629]]<|/det|>
+- Distantly related species often have many orthologous genes. The small variation in gene number in organisms of varying complexity suggests that genes are versatile and may have multiple functions.
+
+<|ref|>text<|/ref|><|det|>[[530, 637, 900, 664]]<|/det|>
+? When reconstructing phylogenies, is it more useful to compare orthologous or paralogous genes? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 677, 639, 692]]<|/det|>
+## CONCEPT 26.5
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 697, 836, 728]]<|/det|>
+## Molecular clocks help track evolutionary time (pp. 566–568)
+
+<|ref|>text<|/ref|><|det|>[[530, 734, 929, 786]]<|/det|>
+• Some regions of DNA change at a rate consistent enough to serve as a molecular clock, a method of estimating the date of past evolutionary events based on the amount of genetic change. Other DNA regions change in a less predictable way.
+
+<|ref|>text<|/ref|><|det|>[[530, 786, 933, 813]]<|/det|>
+• Molecular clock analyses suggest that the most common strain of HIV jumped from primates to humans in the early 1900s.
+
+<|ref|>text<|/ref|><|det|>[[530, 821, 901, 835]]<|/det|>
+? Describe some assumptions and limitations of molecular clocks.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 849, 639, 864]]<|/det|>
+## CONCEPT 26.6
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 869, 877, 900]]<|/det|>
+## Our understanding of the tree of life continues to change based on new data (pp. 568–570)
+
+<|ref|>text<|/ref|><|det|>[[530, 906, 924, 945]]<|/det|>
+• Past classification systems have given way to the current view of the tree of life, which consists of three great domains: Bacteria, Archaea, and Eukarya.

@@ -1,0 +1,140 @@
+<|ref|>sub_title<|/ref|><|det|>[[66, 72, 441, 143]]<|/det|>
+## A chromosome consists of a DNA molecule packed together with proteins
+
+<|ref|>text<|/ref|><|det|>[[64, 148, 457, 248], [503, 42, 904, 158]]<|/det|>
+Now let’s examine how DNA is packaged into chromosomes, the structures that carry genetic information. The main component of the genome in most bacteria is a double-stranded, circular DNA molecule that is associated with specific proteins. A bacterial chromosome differs from a eukaryotic chromosome in that a eukaryotic double-stranded DNA is packed into chromosomes, single linear DNA molecule associated with a large number of proteins. In E. coli, the chromosomal DNA consists of about 4.6 million nucleotide pairs, representing about 4,400 genes. This is 100 times more DNA than is found in a typical virus, but only about one-thousandth as much DNA as in a human somatic cell. Even so, that is a tremendous amount of DNA to be packaged in such a small container.
+
+<|ref|>text<|/ref|><|det|>[[503, 158, 890, 242]]<|/det|>
+Stretched out, the DNA of an E. coli cell would measure about a millimeter in length, 1,000 times longer than the region it occupies in the cell. Within a bacterium, however, certain proteins cause the chromosome to coil and “supercoil,” densely packing it so that it fills only part of the cell.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 280, 740, 301]]<|/det|>
+## Figure 16.23 Exploring Chromatin Packing in a Eukaryotic Chromosome
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 322, 264, 340]]<|/det|>
+## DNA, the Double Helix
+
+<|ref|>text<|/ref|><|det|>[[65, 350, 333, 417]]<|/det|>
+Shown below is a ribbon model of DNA, with each ribbon representing one of the polynucleotide strands. The TEM shows a molecule of naked (protein-free) DNA; the double helix is 2 nm across.
+
+<|ref|>image<|/ref|><|det|>[[68, 421, 338, 503]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[65, 512, 175, 538], [352, 351, 610, 453]]<|/det|>
+DNA double helix (2 nm in diameter)
+In electron micrographs, unfolded chromatin is roughly 10 nm in diameter (the 10-nm fiber). Such chromatin resembles beads on a string (see the TEM). Each “bead” is a nucleosome, the basic unit of DNA packing; the “string” between beads is called linker DNA.
+
+<|ref|>image<|/ref|><|det|>[[66, 513, 333, 598]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[353, 322, 616, 340]]<|/det|>
+## Nucleosomes in a 10-nm Fiber
+
+<|ref|>text<|/ref|><|det|>[[352, 453, 607, 553]]<|/det|>
+A nucleosome consists of DNA wound twice around a protein core of eight histones, two each of the four main histone types. The amino end of each histone (the histone tail) extends outward from the nucleosome and is involved in regulation of gene expression.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 623, 148, 639]]<|/det|>
+## Histones
+
+<|ref|>text<|/ref|><|det|>[[65, 650, 325, 741]]<|/det|>
+Proteins called histones are responsible for the main level of DNA packing in interphase chromatin. More than a fifth of a histone’s amino acids are positively charged (Lys or Arg) and therefore bind tightly to the negatively charged DNA.
+
+<|ref|>text<|/ref|><|det|>[[65, 741, 320, 806]]<|/det|>
+Four types of histones are responsible for the main level of DNA packing in interphase chromatin. More than a fifth of a histone’s amino acids are positively charged (Lys or Arg) and therefore bind tightly to the negatively charged DNA.
+
+<|ref|>text<|/ref|><|det|>[[65, 804, 304, 821]]<|/det|>
+are very similar among eukaryotes,
+
+<|ref|>text<|/ref|><|det|>[[65, 820, 295, 806]]<|/det|>
+probably reflecting their important
+
+<|ref|>text<|/ref|><|det|>[[352, 554, 612, 634]]<|/det|>
+A nucleosome consists of DNA wound twice around a protein core of eight histones, two each of the four main histone types. The amino end of each histone (the histone tail) extends outward from the nucleosome and is involved in regulation of gene expression.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 623, 147, 639]]<|/det|>
+## Histones
+
+<|ref|>text<|/ref|><|det|>[[352, 633, 612, 634]]<|/det|>
+……
+
+<|ref|>image<|/ref|><|det|>[[60, 820, 333, 916]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[177, 902, 227, 915], [352, 650, 612, 750]]<|/det|>
+Histones
+
+Nucleosome (10 nm in diameter)
+
+<|ref|>image<|/ref|><|det|>[[339, 638, 620, 900]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[365, 902, 608, 916], [639, 321, 904, 339]]<|/det|>
+Euchromatin (loosely arranged 10-nm fiber)
+Heterochromatin/Heterochromatic
+
+<|ref|>text<|/ref|><|det|>[[639, 351, 904, 428]]<|/det|>
+A recent technique called ChromEMT allows scientists to visualize chromatin in intact cells. ChromEMT and other new techniques have shown that the 10-nm fiber is the basic constituent of interphase chromatin.
+
+<|ref|>text<|/ref|><|det|>[[639, 428, 904, 395]]<|/det|>
+During interphase, different regions
+
+<|ref|>text<|/ref|><|det|>[[639, 394, 904, 428]]<|/det|>
+of a chromosome may exist as euchro-
+in intact cells. ChromEMT and other
+
+<|ref|>text<|/ref|><|det|>[[639, 428, 901, 429]]<|/det|>
+moved techniques have shown that the
+
+<|ref|>text<|/ref|><|det|>[[639, 430, 900, 428]]<|/det|>
+10-nm fiber is the basic constituent of
+
+<|ref|>text<|/ref|><|det|>[[639, 429, 900, 444]]<|/det|>
+interphase chromatin. In the
+
+<|ref|>text<|/ref|><|det|>[[639, 443, 902, 428]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 444, 904, 428]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 444, 904, 428]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 429, 902, 444]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 443, 904, 444]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 443, 904, 444]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 443, 904, 458]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 457, 904, 428]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 458, 904, 444]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 458, 904, 475]]<|/det|>
+interphase chromatin. In the inter-
+
+<|ref|>text<|/ref|><|det|>[[639, 474, 904, 516]]<|/det|>
+phase chromatin. In the inter-
+membrane space of a cell (the
+
+<|ref|>text<|/ref|><|det|>[[639, 515, 904, 631]]<|/det|>
+membrane space of a cell (the interphase chromatin). The membrane is composed of an electron-dense material that is less compact than the DNA. In interphase, the membrane is more loosely arranged and less accessible to these proteins; genes in heterochromatin are generally not expressed.
+
+<|ref|>text<|/ref|><|det|>[[639, 658, 901, 721]]<|/det|>
+Euchromatin and heterochromatin are organized into regions by other proteins not shown here; this organization is dynamic but disappears once mitosis begins.
+
+<|ref|>text<|/ref|><|det|>[[639, 631, 904, 658]]<|/det|>
+Euchromatin and heterochromatin are organized into regions by other proteins not shown here; this organization is dynamic but disappears once mitosis begins.
+
+<|ref|>image<|/ref|><|det|>[[637, 728, 917, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[639, 902, 916, 915]]<|/det|>
+Heterochromatin (densely arranged 10-nm fiber)

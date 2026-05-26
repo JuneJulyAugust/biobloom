@@ -1,0 +1,54 @@
+<|ref|>sub_title<|/ref|><|det|>[[75, 47, 250, 64]]<|/det|>
+## Figure 40.16 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 71, 432, 105]]<|/det|>
+## How does a Burmese python generate heat while incubating eggs?
+
+<|ref|>text<|/ref|><|det|>[[75, 117, 456, 250]]<|/det|>
+Experiment Herndon Dowling and colleagues at the Bronx Zoo in New York observed that when a female Burmese python incubated eggs by wrapping her body around them, she raised her body temperature and frequently contracted the muscles in her coils. To learn if the contractions were elevating her body temperature, they placed the python and her eggs in a chamber. As they varied the chamber’s temperature, they monitored the python’s muscle contractions as well as her oxygen uptake, a measure of her rate of cellular respiration.
+
+<|ref|>text<|/ref|><|det|>[[75, 255, 452, 310]]<|/det|>
+Results The python’s oxygen consumption increased when the temperature in the chamber decreased. As shown in the graph, this increase in oxygen consumption paralleled an increase in the rate of muscle contraction.
+
+<|ref|>image<|/ref|><|det|>[[85, 325, 450, 544]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[75, 566, 430, 646], [76, 652, 435, 688]]<|/det|>
+Conclusion Because oxygen consumption, which generates heat through cellular respiration, was correlated with the rate of muscle contraction, the researchers concluded that the muscle contractions, a form of shivering, were the source of the Burmese python’s elevated body temperature.
+Data from V. H. Hutchison, H. G. Dowling, and A. Vinegar, Thermoregulation in a brooding female Indian python, Python molurus bivittatus, Science 151:694–696 (1966).
+
+<|ref|>text<|/ref|><|det|>[[75, 692, 464, 757]]<|/det|>
+WHAT IF? Suppose you varied air temperature and measured oxygen consumption for a female Burmese python without a clutch of eggs. Since she would not show shivering behavior, how would you expect the snake’s oxygen consumption to vary with environmental temperature?
+
+<|ref|>text<|/ref|><|det|>[[62, 796, 453, 845]]<|/det|>
+temperature through shivering (Figure 40.16). Whether certain groups of Mesozoic dinosaurs were similarly endothermic is a matter of active debate.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 858, 397, 877]]<|/det|>
+## Acclimatization in Thermoregulation
+
+<|ref|>text<|/ref|><|det|>[[62, 882, 444, 915], [504, 42, 891, 91]]<|/det|>
+Acclimatization contributes to thermoregulation in many animal species. In birds and mammals, acclimatization to seasonal temperature changes often includes adjusting insulation—growing a thicker coat of fur in the winter and shedding it in the summer, for example.
+
+<|ref|>text<|/ref|><|det|>[[504, 92, 900, 207]]<|/det|>
+Acclimatization in ectotherms often includes adjusting temperatures at the cellular level. Cells may produce variants of enzymes that have the same function but different optimal temperatures. Also, the proportions of saturated and unsaturated lipids in membranes may change; unsaturated lipids help keep membranes fluid at lower temperatures (see Figure 7.5).
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 896, 325]]<|/det|>
+Remarkably, some ectotherms can survive subzero temperatures, producing “antifreeze” proteins that prevent ice formation in their cells. In the Arctic and Southern (Antarctic) Oceans, these proteins enable certain fishes to survive in water as cold as  \( -2^{\circ} \) C ( \( 28^{\circ} \) F), a full degree Celsius below the freezing point of body fluids in other species.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 344, 840, 364]]<|/det|>
+## Physiological Thermostats and Fever
+
+<|ref|>text<|/ref|><|det|>[[504, 368, 901, 483]]<|/det|>
+In humans and other mammals, the sensors responsible for thermoregulation are concentrated in the hypothalamus, the brain region that also controls the circadian clock. Within the hypothalamus, a group of nerve cells functions as a thermostat, responding to body temperatures outside the normal range by activating mechanisms that promote heat loss or gain (Figure 40.17).
+
+<|ref|>text<|/ref|><|det|>[[504, 484, 904, 599]]<|/det|>
+At body temperatures above the normal range, the hypo-thalamic thermostat promotes cooling of the body by dilation of vessels in the skin, sweating, or panting. When body temperatures instead drop below the normal range, the thermostat inhibits heat loss mechanisms and activates mechanisms that either save heat, such as constricting vessels in the skin, or generate heat, such as shivering.
+
+<|ref|>text<|/ref|><|det|>[[504, 600, 899, 714]]<|/det|>
+In the course of certain bacterial and viral infections, mammals and birds develop fever, an elevated body temperature. A variety of experiments have shown that fever reflects an increase in the normal range for the biological thermostat. For example, artificially raising the temperature of the hypothalamus in an infected animal reduces fever in the rest of the body.
+
+<|ref|>text<|/ref|><|det|>[[504, 716, 906, 847]]<|/det|>
+Among certain ectotherms, an increase in body temperature upon infection reflects what is called a behavioral fever. For example, the desert iguana ( \( \text{Diplodactylus} \)  dorsalis) responds to infection with certain bacteria by seeking a warmer environment and then maintaining a body temperature that is elevated by 2–4°C (4–7°F). Similar observations in fishes, amphibians, and even cockroaches indicate that fever is common to both endotherms and ectotherms.
+
+<|ref|>text<|/ref|><|det|>[[504, 848, 891, 915]]<|/det|>
+Now that we have explored thermoregulation, we’ll conclude our introduction to animal form and function by considering the different ways that animals allocate, use, and conserve energy.

@@ -1,0 +1,67 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 241, 85]]<|/det|>
+Figure 28.28 The life cycle of Dictyostelium, a cellular slime mold.
+
+<|ref|>text<|/ref|><|det|>[[88, 168, 175, 234], [280, 59, 411, 111]]<|/det|>
+7 Other cells crawl up the stalk and develop into spores.
+8 Spores are released.
+
+<|ref|>text<|/ref|><|det|>[[280, 196, 368, 222], [448, 48, 640, 111]]<|/det|>
+Spores (n)
+1 In the feeding stage,
+solitary haploid amoebas
+engulf bacteria; these solitary
+cells periodically divide by
+mitosis (asexual reproduction).
+
+<|ref|>text<|/ref|><|det|>[[701, 58, 852, 111]]<|/det|>
+2 During sexual reproduction, two haploid amoebas fuse and form a diploid zygote.
+
+<|ref|>image<|/ref|><|det|>[[88, 40, 936, 586]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[800, 158, 937, 294], [799, 344, 860, 357]]<|/det|>
+3 The zygote becomes a giant cell by consuming haploid amoebas (not shown). After developing a resistant wall, the giant cell undergoes meiosis followed by several mitotic divisions.
+MEIOSIS
+
+<|ref|>text<|/ref|><|det|>[[88, 533, 325, 586]]<|/det|>
+6 The aggregate migrates for a while and then stops. Some of the cells dry up after forming a stalk that supports a fruiting body.
+
+<|ref|>text<|/ref|><|det|>[[720, 343, 860, 384]]<|/det|>
+4 The wall ruptures,
+releasing new
+haploid amoebas.
+
+<|ref|>text<|/ref|><|det|>[[675, 438, 861, 515]]<|/det|>
+5 When food is depleted,
+hundreds of amoebas
+congregate in response to a
+chemical attractant and form
+a slug-like aggregate
+
+<|ref|>text<|/ref|><|det|>[[88, 599, 645, 627]]<|/det|>
+VISUAL SKILLS Suppose cells were removed from the slug-like aggregate shown in the photo. Use the information in the life cycle to infer whether these cells would be haploid or diploid. Explain.
+
+<|ref|>text<|/ref|><|det|>[[88, 644, 491, 825]]<|/det|>
+Dictyostelium discoideum, a cellular slime mold commonly found on forest floors, has become a model organism for studying the evolution of multicellularity. One line of research has focused on the slime mold’s fruiting body stage. During this stage, the cells that form the stalk die as they dry out, while the spore cells at the top survive and have the potential to reproduce (see Figure 28.28). Scientists have found that mutations in a single gene can turn individual Dictyostelium cells into “cheaters” that never become part of the stalk. Because these mutants gain a strong reproductive advantage over noncheaters, why don’t all Dictyostelium cells cheat?
+
+<|ref|>text<|/ref|><|det|>[[88, 826, 491, 941]]<|/det|>
+Recent discoveries suggest an answer to this question. Cheating cells lack a specific surface protein, and noncheat-ing cells can recognize this difference. Noncheaters preferentially aggregate with other noncheaters, thus depriving cheat-ers of the chance to exploit them. Such a recognition system may have been important in the evolution of other multicel-lular eukaryotes, such as animals and plants.
+
+<|ref|>sub_title<|/ref|><|det|>[[855, 525, 882, 539]]<|/det|>
+## Key
+
+<|ref|>text<|/ref|><|det|>[[805, 549, 910, 580]]<|/det|>
+Haploid (n)
+Diploid (2n)
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 645, 632, 661]]<|/det|>
+## Entamoebas
+
+<|ref|>text<|/ref|><|det|>[[529, 665, 935, 832]]<|/det|>
+Whereas most amoebozoans are free-living, those that belong to the genus Entamoeba are symbiotic parasites. They infect all classes of vertebrate animals as well as some invertebrates. Humans are host to at least six species of Entamoeba, but only one, E. histolytica, is known to be pathogenic. E. histolytica causes amoebic dysentery and is spread via contaminated drinking water, food, or eating utensils. Responsible for up to 110,000 deaths worldwide every year, the disease is the third-leading cause of death due to eukaryotic parasites, after malaria (see Figure 28.18) and schistosomiasis (see Figure 33.10).
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 851, 659, 870]]<|/det|>
+## Opisthokonts
+
+<|ref|>text<|/ref|><|det|>[[529, 875, 936, 942]]<|/det|>
+Opisthokonts are an extremely diverse group of eukaryotes that includes animals, fungi, and several groups of protists. We will discuss the evolutionary history of fungi and animals in Chapters 31–34. Of the opisthokont protists, we will discuss

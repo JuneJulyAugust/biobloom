@@ -1,0 +1,65 @@
+<|ref|>sub_title<|/ref|><|det|>[[72, 47, 245, 64]]<|/det|>
+## Figure 23.16 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 71, 400, 105]]<|/det|>
+## Do females select mates based on traits indicative of “good genes”?
+
+<|ref|>text<|/ref|><|det|>[[74, 118, 455, 239]]<|/det|>
+Experiment Female gray tree frogs (Hyla versicolor) prefer to mate with males that give long mating calls. To test whether the genetic makeup of long-calling (LC) males is superior to that of short-calling (SC) males, researchers fertilized half the eggs of each female with sperm from an LC male and the other half with sperm from a SC male. In two separate experiments (one in 1995, one in 1996), the resulting half-sibling offspring were raised in a common environment, and their survival and growth were monitored.
+
+<|ref|>image<|/ref|><|det|>[[80, 243, 444, 496]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 499, 435, 514]]<|/det|>
+Survival and growth of these half-sibling offspring compared
+
+<|ref|>figure_title<|/ref|><|det|>[[75, 525, 132, 539]]<|/det|>
+Results
+
+<|ref|>table<|/ref|><|det|>[[77, 540, 467, 614]]<|/det|>
+<table><tr><td>Offspring Performance</td><td>1995</td><td>1996</td></tr><tr><td>Larval survival</td><td>LC better</td><td>NSD</td></tr><tr><td>Larval growth</td><td>NSD</td><td>LC better</td></tr><tr><td>Time to metamorphosis</td><td>LC better (shorter)</td><td>LC better (shorter)</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[75, 617, 444, 641]]<|/det|>
+NSD = no significant difference; LC better = offspring of LC males superior to offspring of SC males.
+
+<|ref|>text<|/ref|><|det|>[[74, 645, 454, 725]]<|/det|>
+Conclusion Because offspring fathered by an LC male outperformed their half-siblings fathered by an SC male, the team concluded that the duration of a male’s mating call is indicative of the male’s overall genetic quality. This result supports the hypothesis that female mate choice can be based on a trait that indicates whether the male has “good genes.”
+
+<|ref|>text<|/ref|><|det|>[[75, 728, 458, 753]]<|/det|>
+Data from A. M. Welch et al., Call duration as an indicator of genetic quality in male gray tree frogs, Science 280:1928–1930 (1998).
+
+<|ref|>text<|/ref|><|det|>[[75, 755, 429, 783]]<|/det|>
+INQUIRY IN ACTION Read and analyze the original paper in Inquiry in Action: Interpreting Scientific Papers.
+
+<|ref|>text<|/ref|><|det|>[[75, 785, 463, 827]]<|/det|>
+WHAT IF? Why did the researchers split each female frog’s eggs into two batches for fertilization by different males? Why didn’t they mate a trait that indicates whether the male has “good genes.”
+
+<|ref|>text<|/ref|><|det|>[[62, 842, 444, 875]]<|/det|>
+for it should increase in frequency. Figure 23.16 describes one experiment testing this hypothesis in gray tree frogs.
+
+<|ref|>text<|/ref|><|det|>[[62, 876, 465, 941]]<|/det|>
+In several bird species, the traits preferred by females are related to overall male health. Here, too, female preference appears to be based on traits that reflect “good genes”—in this case, alleles indicative of a robust immune system.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 43, 686, 62]]<|/det|>
+## Balancing Selection
+
+<|ref|>text<|/ref|><|det|>[[508, 66, 907, 234]]<|/det|>
+As we’ve seen, genetic variation is often found at loci affected by selection. What prevents natural selection from reducing the variation at those loci by culling all unfavorable alleles? As mentioned earlier, in diploid organisms, many unfavorable recessive alleles persist because they are hidden from selection when in heterozygous individuals. In addition, selection itself may preserve variation at some loci, thus maintaining two or more phenotypic forms in a population. Known as balancing selection, this type of selection includes frequency-dependent selection and heterozygote advantage.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 242, 749, 259]]<|/det|>
+## Frequency-Dependent Selection
+
+<|ref|>text<|/ref|><|det|>[[508, 264, 909, 379]]<|/det|>
+In frequency-dependent selection, the fitness of a phenotype depends on how common it is in the population. Consider the scale-eating fish (Perissodus microlepis) of Lake Tanganyika, in Africa. These fish attack other fish from behind, darting in to remove a few scales from the flank of their prey. Of interest here is a peculiar feature of the scale-eating fish: Some are “left-mouthed” and some are “right-mouthed.”
+
+<|ref|>text<|/ref|><|det|>[[508, 380, 903, 563]]<|/det|>
+Because their mouth twists to the left, left-mouthed fish typically attack their prey’s right flank (Figure 23.17). (To see why, twist your lower jaw and lips to the left and right-trying to take a bite from the left side of a fish, approaching it from behind.) Similarly, right-mouthed fish attack from the left. Prey species guard against attack from whatever phenotype of scale-eating fish is most common. Thus, from
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 573, 698, 590]]<|/det|>
+## Heterozygote Advantage
+
+<|ref|>text<|/ref|><|det|>[[508, 594, 901, 776]]<|/det|>
+If individuals who are heterozygous at a particular locus have greater fitness than do both kinds of homozygotes, they exhibit heterozygote advantage. In such a case, natural selection tends to maintain two or more alleles at that locus. Note that heterozygote advantage is defined in terms of genotype, not phenotype. Thus, whether heterozygous advantages represent stabilizing or directional selection depends on the relationship between the genotype and the phenotype. For example, if the phenotype of a heterozygote is intermediate to the phenotypes of both homozygotes, then heterozygote advantage is a form of stabilizing selection.
+
+<|ref|>text<|/ref|><|det|>[[508, 777, 902, 943]]<|/det|>
+An example of heterozygote advantage occurs at the locus in humans that codes for the  \( \beta \)  polypeptide subunit of hemoglobin, the oxygen-carrying protein of red blood cells. In homozygous individuals, a recessive allele at that locus causes sickle-cell disease. The red blood cells of people with sickle-cell disease become distorted in shape, or sickled, under low-oxygen conditions (see Figure 5.19). These sickle cells can clump together and block the flow of blood in the capillaries, damaging organs such as the kidney, heart, and brain. Although some red blood cells become sickled in

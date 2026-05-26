@@ -1,0 +1,121 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 43, 390, 81]]<|/det|>
+## ATP: An Important Source of Energy for Cellular Processes
+
+<|ref|>text<|/ref|><|det|>[[61, 87, 464, 186]]<|/det|>
+The “Phosphate group” row in Figure 4.9 shows a simple example of an organic phosphate molecule. A more complicated organic phosphate, adenosine triphosphate, or ATP, is worth mentioning here because its function in the cell is so important. ATP consists of an organic molecule called adenosine attached to a string of three phosphate groups:
+
+<|ref|>image<|/ref|><|det|>[[135, 189, 386, 253]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 263, 461, 429], [62, 512, 80, 526]]<|/det|>
+Where three phosphates are present in series, as in ATP, one phosphate may be split off as a result of a reaction with water. This inorganic phosphate ion,  \( HOPO_{3}^{2-} \) , is often abbreviated  \( \textcircled{P}_{i} \)  in this book, and a phosphate group in an organic molecule is often written as  \( \textcircled{P} \) . Having lost one phosphate, ATP becomes adenosine diphosphate, or ADP. Although ATP is sometimes said to store energy, it is more accurate to think of it as storing the potential to react with water or other molecules. Overall, the process releases energy that can be used by the cell. You’ll learn more about this in Concept 8.3.
+P-P-P
+
+<|ref|>text<|/ref|><|det|>[[65, 466, 182, 481]]<|/det|>
+P-P-P Adenosine
+
+<|ref|>text<|/ref|><|det|>[[199, 455, 245, 466]]<|/det|>
+with H_{2}O
+
+<|ref|>text<|/ref|><|det|>[[199, 468, 352, 481]]<|/det|>
+P-P- Adenosine
+
+<|ref|>text<|/ref|><|det|>[[75, 488, 137, 500]]<|/det|>
+ATP
+
+<|ref|>image<|/ref|><|det|>[[65, 440, 461, 514]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[280, 488, 300, 500], [350, 468, 400, 481]]<|/det|>
+ADP
+
+<|ref|>text<|/ref|><|det|>[[360, 468, 400, 481]]<|/det|>
+ADP
+
+<|ref|>text<|/ref|><|det|>[[360, 488, 416, 512]]<|/det|>
+Inorganic phosphate
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 43, 866, 62]]<|/det|>
+## The Chemical Elements of Life: A Review
+
+<|ref|>text<|/ref|><|det|>[[501, 67, 904, 266]]<|/det|>
+Living matter, as you have learned, consists mainly of carbon, oxygen, hydrogen, and nitrogen, with smaller amounts of sulfur and phosphorus. These elements all form strong covalent bonds, an essential characteristic in the architecture of complex organic molecules. Of all these elements, carbon is the virtuoso of the covalent bond. The versatility of carbon makes possible the great diversity of organic molecules, each with particular properties that emerge from the unique arrangement of its mostly carbon skeleton and the chemical groups attached to that skeleton. This variation at the molecular level provides the foundation for the rich biological diversity found on our planet.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 293, 648, 307]]<|/det|>
+## CONCEPT CHECK 4.3
+
+<|ref|>text<|/ref|><|det|>[[506, 313, 833, 352]]<|/det|>
+1. VISUAL SKILLS What does the term amino acid signify about the structure of such a molecule? See Figure 4.9.
+
+<|ref|>text<|/ref|><|det|>[[506, 355, 867, 382]]<|/det|>
+2. What chemical change occurs to ATP when it reacts with water and releases energy?
+
+<|ref|>text<|/ref|><|det|>[[506, 385, 855, 475]]<|/det|>
+3. DRAW IT Suppose you had an organic molecule such as cysteine (see Figure 4.9, sulfhydryl group example), and you chemically removed the —NH \( _{2} \)  group and replaced it with —COOH. Draw this structure. How would this change the chemical properties of the molecule? Is the central carbon asymmetric before the change? After?
+
+<|ref|>text<|/ref|><|det|>[[676, 479, 890, 492]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 550, 348, 592]]<|/det|>
+## 4 Chapter Review
+
+<|ref|>image<|/ref|><|det|>[[439, 534, 544, 601]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[80, 625, 337, 642]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[64, 658, 441, 686]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the nitrogen Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 695, 159, 709]]<|/det|>
+## CONCEPT 4.1
+
+<|ref|>text<|/ref|><|det|>[[70, 714, 444, 730]]<|/det|>
+Organic chemistry is key to the origin of life (pp. 57–58)
+
+<|ref|>text<|/ref|><|det|>[[70, 734, 448, 759]]<|/det|>
+• Organic compounds, once thought to arise only within living organisms, were finally synthesized in the laboratory.
+
+<|ref|>text<|/ref|><|det|>[[70, 760, 465, 800]]<|/det|>
+- Living matter is made mostly of carbon, oxygen, hydrogen, and nitrogen. Biological diversity results from carbon’s ability to form a huge number of molecules with particular shapes and properties.
+
+<|ref|>text<|/ref|><|det|>[[70, 805, 463, 833]]<|/det|>
+? How did Stanley Miller’s experiments support the idea that, even at life’s origins, physical and chemical laws govern the processes of life?
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 845, 159, 859]]<|/det|>
+## CONCEPT 4.2
+
+<|ref|>text<|/ref|><|det|>[[69, 864, 450, 894]]<|/det|>
+Carbon atoms can form diverse molecules by bonding to four other atoms (pp. 58–62)
+
+<|ref|>text<|/ref|><|det|>[[70, 897, 440, 923]]<|/det|>
+• Carbon, with a valence of 4, can bond to various other atoms, including O, H, and N. Carbon can also bond to other carbon
+
+<|ref|>image<|/ref|><|det|>[[551, 560, 582, 598]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 561, 871, 587], [523, 620, 896, 656]]<|/det|>
+Go to MasteringBiology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+atoms, forming the carbon skeletons of organic compounds. These skeletons vary in length and shape and have bonding sites for atoms of other elements.
+
+<|ref|>text<|/ref|><|det|>[[505, 656, 810, 668]]<|/det|>
+• Hydrocarbons consist of carbon and hydrogen.
+
+<|ref|>text<|/ref|><|det|>[[505, 668, 894, 717]]<|/det|>
+- Isomers are compounds that have the same molecular formula but different structures and therefore differ in their properties. Three types of isomers are structural isomers, cis-trans isomers, and enantiomers.
+
+<|ref|>text<|/ref|><|det|>[[503, 725, 900, 774]]<|/det|>
+VISUAL SKILLS Refer back to Figure 4.9. What type of isomers are acetone and propanal? How many asymmetric carbons are present in acetic acid, glycine, and glycerol phosphate? Can these three molecules exist as forms that are enantiomers?
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 780, 601, 794]]<|/det|>
+## CONCEPT 4.3
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 800, 819, 829]]<|/det|>
+## A few chemical groups are key to molecular function (pp. 62–64)
+
+<|ref|>text<|/ref|><|det|>[[506, 834, 900, 872]]<|/det|>
+• Chemical groups attached to the carbon skeletons of organic molecules participate in chemical reactions (functional groups) or contribute to function by affecting molecular shape (see Figure 4.9).
+
+<|ref|>text<|/ref|><|det|>[[506, 871, 904, 923]]<|/det|>
+- ATP (adenosine triphosphate) consists of adenosine attached to three phosphate groups. ATP can react with water or other molecules, forming ADP (adenosine diphosphate) and inorganic phosphate. This reaction releases energy that can be used by the cell.

@@ -1,0 +1,53 @@
+<|ref|>figure_title<|/ref|><|det|>[[60, 43, 377, 70]]<|/det|>
+▼ Figure 48.18 Two mechanisms of terminating neurotransmission.
+
+<|ref|>image<|/ref|><|det|>[[62, 78, 460, 242]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[59, 251, 463, 266]]<|/det|>
+(a) Enzymatic breakdown of neurotransmitter in the synaptic cleft
+
+<|ref|>image<|/ref|><|det|>[[62, 274, 460, 425]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 436, 402, 451]]<|/det|>
+(b) Reuptake of neurotransmitter by presynaptic neuron
+
+<|ref|>text<|/ref|><|det|>[[59, 479, 463, 560]]<|/det|>
+hydrolysis (Figure 48.18a). Other neurotransmitters are recaptured into the presynaptic neuron (Figure 48.18b). After this reuptake occurs, neurotransmitters are repackaged in synaptic vesicles or transferred to glia for metabolism or recycling to neurons.
+
+<|ref|>text<|/ref|><|det|>[[59, 562, 464, 661]]<|/det|>
+Clearing neurotransmitter from the synaptic cleft is an essential step in the transmission of information through the nervous system. Indeed, blocking this process can have severe consequences. For example, the nerve gas sarin triggers paralysis and death because it inhibits the enzyme that breaks down the neurotransmitter controlling skeletal muscles.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 691, 361, 711]]<|/det|>
+## Modulated Signaling at Synapses
+
+<|ref|>text<|/ref|><|det|>[[59, 715, 465, 880]]<|/det|>
+So far, we have focused on synapses where a neurotransmitter binds directly to an ion channel, causing the channel to open. Because the resulting opening or closing of channels depends on one or more metabolic steps, these G protein-coupled receptors are also called metabotropic receptors.
+
+<|ref|>text<|/ref|><|det|>[[60, 881, 457, 914], [502, 43, 907, 224]]<|/det|>
+G protein-coupled receptors modulate the responsiveness and activity of postsynaptic neurons in diverse ways. Consider, for example, the metabotropic receptor for the neurotransmitter norepinephrine. Binding of norepinephrine to its G protein-coupled receptor activates a G protein, which in turn activates adenylyl cyclase, the enzyme that converts ATP to cAMP (see Figure 11.11). Cyclic AMP activates protein kinase A, which phosphorylates specific ion channel proteins in the postsynaptic membrane, causing them to open or close. Because of the amplifying effect of the signal transduction pathway, the binding of one norepinephrine molecule can trigger the opening or closing of many channels.
+
+<|ref|>text<|/ref|><|det|>[[503, 225, 910, 292]]<|/det|>
+Many neurotransmitters have both ionotropic and metabo-
+tronic receptors. Compared with the postsynaptic potentials
+produced by ligand-gated channels, the effects of G protein
+pathways typically have a slower onset but last longer.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 315, 680, 333]]<|/det|>
+## Neurotransmitters
+
+<|ref|>text<|/ref|><|det|>[[502, 338, 909, 504]]<|/det|>
+Signaling at a synapse brings about a response that depends on both the neurotransmitter released from the presynaptic membrane and the receptor produced at the postsynaptic membrane. A single neurotransmitter may bind specifically to more than a dozen different receptors. Indeed, a particular neurotransmitter can excite postsynaptic cells expressing one receptor and inhibit postsynaptic cells expressing a different receptor. As an example, let’s examine acetylcholine, a common neurotransmitter in both invertebrates and vertebrates.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 528, 612, 545]]<|/det|>
+## Acetylcholine
+
+<|ref|>text<|/ref|><|det|>[[502, 549, 902, 731]]<|/det|>
+Acetylcholine is vital for nervous system functions that include muscle stimulation, memory formation, and learning. In vertebrates, there are two major classes of acetylcholine receptor. One is a ligand-gated ion channel. We know the most about its function at the vertebrate neuromuscular junction, the site where a motor neuron forms a synapse with a skeletal muscle cell. When acetylcholine released by motor neurons binds this receptor, the ion channel opens, producing an EPSP. This excitatory activity is soon terminated by adenylyl cyclase and open potassium channels in the muscle cell membrane. Both effects reduce the rate at which the heart pumps. Thus, the effect of acetylcholine in heart muscle is inhibitory rather than excitatory.
+
+<|ref|>text<|/ref|><|det|>[[502, 732, 909, 863]]<|/det|>
+A G protein-coupled receptor for acetylcholine is found at locations that include the vertebrate CNS and heart. In heart muscle, acetylcholine released by neurons activates a signal transduction pathway. The G proteins in the pathway inhibit adenylyl cyclase and open potassium channels in the muscle cell membrane. Both effects reduce the rate at which the heart pumps. Thus, the effect of acetylcholine in heart muscle is inhibitory rather than excitatory.
+
+<|ref|>text<|/ref|><|det|>[[503, 864, 902, 914]]<|/det|>
+Several chemicals with profound effects on the nervous system mimic or alter the function of acetylcholine. Nicotine, a chemical found in tobacco and tobacco smoke,

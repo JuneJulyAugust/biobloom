@@ -1,0 +1,48 @@
+<|ref|>sub_title<|/ref|><|det|>[[176, 92, 348, 111]]<|/det|>
+## Primary Structure
+
+<|ref|>sub_title<|/ref|><|det|>[[137, 120, 378, 138]]<|/det|>
+## Linear chain of amino acids
+
+<|ref|>text<|/ref|><|det|>[[58, 148, 472, 258]]<|/det|>
+The primary structure of a protein is its sequence of amino acids. As an example, let’s consider transthyretin, a globular blood protein that transports vitamin A and one of the thyroid hormones. Transthyretin is made up of four identical polypeptide chains, each composed of 127 amino acids. Shown here is one of these chains unraveled for a closer look at its primary structure. Each of the 127 positions along the chain is occupied by one of the 20 amino acids, indicated here by its three-letter abbreviation.
+
+<|ref|>image<|/ref|><|det|>[[58, 262, 472, 802]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 808, 461, 933], [58, 949, 321, 964]]<|/det|>
+The primary structure is like the order of letters in a very long word. If left to chance, there would be  \( 20^{127} \)  different ways of making a polypeptide chain 127 amino acids long. However, the precise primary structure of a protein is determined not by the random linking of amino acids, but by inherited genetic information. The primary structure in turn dictates secondary structure ( \( \alpha \)  helices and  \( \beta \)  pleated sheets) and tertiary structure, due to the chemical nature of the backbone and the side chains (R groups) of the amino acids along the polypeptide.
+80 UNIT ONE The Chemistry of Life
+
+<|ref|>sub_title<|/ref|><|det|>[[614, 91, 812, 111]]<|/det|>
+## Secondary Structure
+
+<|ref|>text<|/ref|><|det|>[[506, 119, 908, 157]]<|/det|>
+Regions stabilized by hydrogen bonds between atoms of the polypeptide backbone
+
+<|ref|>image<|/ref|><|det|>[[508, 170, 998, 440]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[525, 174, 623, 213]]<|/det|>
+A region of α helix in transthyretin
+
+<|ref|>text<|/ref|><|det|>[[736, 253, 835, 267]]<|/det|>
+Hydrogen bond
+
+<|ref|>text<|/ref|><|det|>[[525, 273, 768, 302]]<|/det|>
+A region of β pleated sheet (made up of adjacent β strands) in transthyretin
+
+<|ref|>image<|/ref|><|det|>[[525, 306, 998, 437]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 441, 925, 604], [506, 603, 926, 710]]<|/det|>
+Most proteins have segments of their polypeptide chains repeatedly coiled or folded in patterns that contribute to the protein’s overall shape. These coils and folds, collectively referred to as secondary structure, are the result of hydrogen bonds between the repeating constituents of the polypeptide backbone (not the amino acid side chains). Within the backbone, the oxygen atoms have a partial negative charge, and the hydrogen atoms attached to the nitrogens have a partial positive charge (see Figure 2.14); therefore, hydrogen bonds can form between these atoms. Individually, these hydrogen bonds are weak, but because they are repeated many times over a relatively long region of the polypeptide chain, they can support a particular shape for that part of the protein.
+One such secondary structure is the  \( \alpha \)  helix, a delicate coil held together by hydrogen bonding between every fourth amino acid, as shown above. Although each transthyretin polypeptide has only one  \( \alpha \)  helix region (see the Primary and Tertiary Structure sections), parts of the two parallel segments.  \( \beta \)  pleated sheets make up the core of many globular proteins, as is the case for transthyretin (see Tertiary Structure), and dominate some fibrous proteins, including the silk protein of a spider’s web. The teamwork of so many hydrogen bonds makes each spider silk fiber stronger than a steel strand.
+
+<|ref|>text<|/ref|><|det|>[[505, 710, 926, 820]]<|/det|>
+The other secondary structure is the β pleated sheet. As shown above, two or more segments of the polypeptide chain lying side by side (called β strands) are connected by hydrogen bonds between parts of the two parallel segments. β pleated sheets make up the core of many globular proteins, as is the case for transthyretin (see Tertiary Structure), and dominate some fibrous proteins, including the silk protein of a spider’s web. The teamwork of so many hydrogen bonds makes each spider silk fiber stronger than a steel strand.
+
+<|ref|>text<|/ref|><|det|>[[505, 835, 646, 910]]<|/det|>
+▶ Spiders secrete silk fibers made of a structural protein containing β pleated sheets, which allow the spiderweb to stretch and recoil.
+
+<|ref|>image<|/ref|><|det|>[[669, 835, 987, 998]]<|/det|>

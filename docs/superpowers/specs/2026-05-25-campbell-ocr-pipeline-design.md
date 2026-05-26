@@ -46,7 +46,7 @@ The work splits into two stages:
 
 - **Parallel module, embedded-text path removed.** PyMuPDF/fitz is used only by
   the campbell embedded-text modules; the USABO open-exam pipeline reads
-  pre-existing `raw/markdown/` files and does not depend on them. We remove:
+  pre-existing `raw/usabo-open-exam/markdown/` files and does not depend on them. We remove:
   - `src/biobloom/campbell_pdf_parser.py`
   - `src/biobloom/campbell_wiki_builder.py`
   - `tests/test_campbell_pdf_parser.py`
@@ -66,7 +66,7 @@ The work splits into two stages:
 
 ## 4. `raw/` reorganization (path-safe)
 
-`usabo_question_wiki.py` and `usabo_markdown_validation.py` hardcode `raw/markdown/`,
+`usabo_question_wiki.py` and `usabo_markdown_validation.py` hardcode `raw/usabo-open-exam/markdown/`,
 so that subtree and `raw/official_past_exams_pdf/` stay where they are.
 
 New and moved paths:

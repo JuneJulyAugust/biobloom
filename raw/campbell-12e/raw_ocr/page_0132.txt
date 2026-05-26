@@ -1,0 +1,64 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 466, 208]]<|/det|>
+exchanges between a muscle cell and the extracellular fluid that bathes it. Sugars, amino acids, and other nutrients enter the cell, and metabolic waste products leave it. The cell takes in  \( O_{2} \)  for use in cellular respiration and expels  \( CO_{2} \) . Also, the cell regulates its concentrations of inorganic ions, such as  \( Na^{+} \) ,  \( K^{+} \) ,  \( Ca^{2+} \) , and  \( Cl^{-} \) , by shutting them one way or the other across the plasma membrane. In spite of heavy traffic through them, cell membranes are selective in their permeability: Substances do not cross the barrier indiscriminately. The cell is able to take up some small molecules and ions and exclude others.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 223, 393, 242]]<|/det|>
+## The Permeability of the Lipid Bilayer
+
+<|ref|>text<|/ref|><|det|>[[59, 247, 464, 496]]<|/det|>
+Nonpolar molecules, such as hydrocarbons, CO \( _{2} \) , and O \( _{2} \) , are hydrophobic, as are lipids. They can all therefore dissolve in the lipid bilayer of the membrane and cross it easily, without the aid of membrane proteins. However, the hydrophobic interior of the membrane impedes direct passage through the membrane of ions and polar molecules, which are hydrophilic. Polar molecules such as glucose and other sugars pass only slowly through a lipid bilayer, and even water, a very small polar molecule, does not cross rapidly relative to nonpolar molecules. A charged atom or molecule and its surrounding shell of water (see Figure 3.8) are even less likely to penetrate the hydrophobic interior of the membrane. Furthermore, the lipid bilayer is only one aspect of the gatekeeper system responsible for a cell’s selective permeability. Proteins built into the membrane play key roles in regulating transport.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 510, 232, 528]]<|/det|>
+## Transport Proteins
+
+<|ref|>text<|/ref|><|det|>[[60, 534, 464, 599]]<|/det|>
+Specific ions and a variety of polar molecules can’t move through cell membranes on their own. However, these hydrophilic substances can avoid contact with the lipid bilayer by passing through transport proteins that span the membrane.
+
+<|ref|>text<|/ref|><|det|>[[60, 600, 466, 831]]<|/det|>
+Some transport proteins, called channel proteins, function by having a hydrophilic channel that certain molecules or ions use as a tunnel through the membrane (see Figure 7.7a, left). For example, the passage of water molecules through the membrane in certain cells is greatly facilitated by channel proteins known as aquaporins (Figure 7.10). Most aquaporin proteins consist of four identical polypeptide subunits. Each polypeptide forms a channel that water molecules pass through, single-file, overall allowing entry of up to 3 billion water molecules.
+
+<|ref|>text<|/ref|><|det|>[[60, 832, 463, 931], [501, 42, 901, 125]]<|/det|>
+A transport protein is specific for the substance (or a small group of related substances) to cross the membrane. For example, a glucose carrier protein in the plasma membrane of red blood cells transports glucose across the membrane 50,000 times faster than glucose can pass through on its own. This “glucose transport” is so selective that it even rejects fructose, a structural isomer of glucose (see Figure 5.3). Thus, the selective permeability of a membrane depends on both the discriminating barrier of the lipid bilayer and the specific transport proteins built into the membrane.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 130, 850, 157]]<|/det|>
+## Mastering Biology Animation: Selective Permeability of Membranes
+
+<|ref|>text<|/ref|><|det|>[[502, 163, 902, 229]]<|/det|>
+What establishes the direction of traffic across a membrane? And what mechanisms drive molecules across membranes? We will address these questions next as we explore two modes of membrane traffic: passive transport and active transport.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 240, 650, 255]]<|/det|>
+## CONCEPT CHECK 7.2
+
+<|ref|>text<|/ref|><|det|>[[504, 261, 861, 288]]<|/det|>
+1. What property allows CO \( _{2} \)  and CO \( _{2} \)  to cross a lipid bilayer without the aid of membrane proteins?
+
+<|ref|>text<|/ref|><|det|>[[504, 291, 860, 330]]<|/det|>
+2. VISUAL SKILLS Examine Figure 7.2. Why is a transport protein needed to move many water molecules rapidly across a membrane?
+
+<|ref|>text<|/ref|><|det|>[[504, 333, 891, 398]]<|/det|>
+3. MAKE CONNECTIONS Aquaporins exclude passage of hydronium ions ( \( H_{3}O^{+} \) ), but some aquaporins allow passage of glycerol, a three-carbon alcohol (see Figure 5.9), as well as  \( H_{2}O \) . Since  \( H_{3}O^{+} \) is closer in size to water than glycerol, yet cannot pass through, what might be the basis of this selectivity?
+
+<|ref|>text<|/ref|><|det|>[[675, 402, 892, 415]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 443, 616, 458]]<|/det|>
+## CONCEPT 7.3
+
+<|ref|>title<|/ref|><|det|>[[503, 468, 870, 540]]<|/det|>
+# Passive transport is diffusion of a substance across a membrane with no energy investment
+
+<|ref|>text<|/ref|><|det|>[[502, 545, 901, 726]]<|/det|>
+Molecules have a type of energy called thermal energy, due to their constant motion (see Concept 3.2). One result of this motion is diffusion, the movement of particles of any substance so that they spread out into the available space. Each molecule moves randomly, yet diffusion of a population of molecules may be directional. Imagine a synthetic membrane separating pure water from a solution of a dye in water. Study Figure 7.11a carefully to see how diffusion would result in (red and gray) passing through an aquaporin. At this point, a dynamic equilibrium will exist, with as many dye molecules crossing per second in one direction as in the other.
+
+<|ref|>text<|/ref|><|det|>[[503, 728, 911, 759]]<|/det|>
+Here is a simple rule of diffusion: In the absence of any other forces, a substance will diffuse from where it is more concentrated
+
+<|ref|>text<|/ref|><|det|>[[504, 783, 688, 892]]<|/det|>
+▶ Figure 7.10 An aquaporin. This computer model shows water molecules (red and gray) passing through an aquaporin (blue ribbons), in a lipid bilayer (yellow, hydrophilic heads; green, hydrophobic tails).
+
+<|ref|>image<|/ref|><|det|>[[701, 784, 927, 895]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[512, 917, 820, 957], [830, 911, 880, 958]]<|/det|>
+Mastering Biology Interview with Peter Agre: Discovering aquaporins Animation: Aquaporin
+
+<|ref|>image<|/ref|><|det|>[[825, 910, 879, 958]]<|/det|>

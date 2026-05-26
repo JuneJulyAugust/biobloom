@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[61, 43, 465, 209]]<|/det|>
+evolutionary events, whereas comparing genomes of very distantly related species helps us understand ancient evolutionary history. In either case, learning about characteristics that are shared or divergent between groups enhances our picture of the evolution of organisms and biological processes. Evolutionary relationships between species can be represented by a diagram in the form of a tree (often turned sideways), where each branch point marks the divergence of two lineages (see Figure 1.20). Figure 21.17 shows the evolutionary relationships of some groups and species we’ll now examine.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 222, 344, 239]]<|/det|>
+## Comparing Distantly Related Species
+
+<|ref|>text<|/ref|><|det|>[[62, 243, 465, 374]]<|/det|>
+Determining which genomes have remained—that is, are highly conserved—in distantly related species can help clarify evolutionary relationships among species that diverged from each other long ago. Indeed, comparisons of the specific genome sequences of bacteria, archaea, and eukaryotes indicate that these three groups diverged between 2 and 4 billion years ago and strongly support the theory that they are the fundamental domains of life (see Figure 21.17).
+
+<|ref|>text<|/ref|><|det|>[[62, 376, 465, 509]]<|/det|>
+In addition to their value in evolutionary biology, comparative genomic studies confirm the relevance of research on model organisms to our understanding of biology in general and human biology in particular. Very ancient genomes can still be surprisingly similar in disparate species. One experimental study tested the ability of the human version of each of 414 important yeast genes to function equivalently in yeast cells. Remarkably, the researchers concluded that 47% of these
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 525, 463, 595]]<|/det|>
+Figure 21.17 Evolutionary relationships of the three domains of life. The tree diagram at the top shows the ancient divergence of bacteria, archaea, and eukaryotes. A portion of the eukaryote lineage is expanded in the inset to show the more recent divergence of three mammalian species discussed in this chapter.
+
+<|ref|>image<|/ref|><|det|>[[66, 602, 461, 763]]<|/det|>
+
+
+<|ref|>table<|/ref|><|det|>[[65, 768, 465, 930]]<|/det|>
+<table><tr><td></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 897, 92]]<|/det|>
+yeast genes could be replaced by the corresponding human gene. This striking result underscores the common origin of yeasts and humans—two distantly related species.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 105, 771, 122]]<|/det|>
+## Comparing Closely Related Species
+
+<|ref|>text<|/ref|><|det|>[[504, 126, 904, 391]]<|/det|>
+The genomes of two closely related species are likely to be organized similarly because of their relatively recent divergence. Their long shared history also means that only a small number of gene differences are found when their genomes are compared. These genetic differences can thus be more easily correlated with phenotypic differences between the two species. An exciting application of this type of analysis is seen as researchers compare the human genome with that of other mammals. Identifying the genes shared by all these species but not by nonmammals gives us clues about what it takes to make a mammal, while finding the genes shared by chimpanzees and humans but not by rodents tells us something about primates. And, of course, comparing the human genome with that of the chimpanzee helps us answer a tantalizing question: What genomic information defines a human or a chimpanzee?
+
+<|ref|>text<|/ref|><|det|>[[504, 392, 907, 706]]<|/det|>
+An analysis of the overall composition of the human and chimpanzee genomes, which are thought to have diverged only about 6 million years ago (see Figure 21.17), reveals some general differences. Considering single nucleotide substitutions, the two genomes differ by only 1.2%. When researchers looked at longer stretches of DNA, however, they were surprised to have undergone transposition in the human genome, leading to 7,000 human-specific elements compared with 2,300 chimpanzee-specific elements. The chimpanzee genome, in turn, contains many copies of a retroviral provirus not present in humans. All of these observations provide clues to the forces that might have swept the two genomes along different paths, but we don’t have a complete picture yet.
+
+<|ref|>text<|/ref|><|det|>[[504, 707, 904, 838]]<|/det|>
+Along with chimpanzees, bonobos are the other African ape species that are the closest living relatives to humans. The sequencing of the bonobo genome revealed that in some regions, human sequences were more closely related to either chimpanzee or bonobo sequences than chimpanzee or bonobo in humans. All of these observations provide clues to the forces that might have swept the two genomes along different paths, but we don’t have a complete picture yet.
+
+<|ref|>text<|/ref|><|det|>[[504, 839, 907, 939]]<|/det|>
+We also don’t know how the genetic differences revealed by genome sequencing might account for the distinct characteristics of each species. To discover the basis for the phenotypic differences between chimpanzees and humans, biologists are studying specific genes and types of genes that differ between the two species and comparing them with their

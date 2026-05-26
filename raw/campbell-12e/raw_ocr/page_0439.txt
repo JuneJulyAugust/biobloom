@@ -1,0 +1,72 @@
+<|ref|>text<|/ref|><|det|>[[85, 42, 491, 223]]<|/det|>
+Today, governments and regulatory agencies throughout the world are grappling with how to facilitate the use of biotechnology in agriculture, industry, and medicine while ensuring that new products and procedures are safe. In the United States, such applications of biotechnology must be evaluated for potential risks by various regulatory agencies, including the Food and Drug Administration, the Environmental Protection Agency, the National Institutes of Health, and the Department of Agriculture. Meanwhile, these same agencies and the public must consider the ethical implications of biotechnology.
+
+<|ref|>text<|/ref|><|det|>[[85, 225, 491, 474], [529, 42, 936, 208]]<|/det|>
+Advances in biotechnology have allowed us to obtain complete genome sequences for humans and many other species, providing a vast treasure trove of information about genes. We can ask how certain genes differ from species to species, as well as how genes and, ultimately, entire genomes have evolved. (These are the subjects of Chapter 21.) At the same time, the increasing speed and falling cost of sequencing the genomes of individuals are raising significant ethical questions. Who should have the right to examine someone else’s genetic information? How should that information be used? Should a person’s genome be a factor in determining eligibility for a job or insurance? Ethical considerations, as well as concerns about potential environmental and health hazards, will likely slow some applications of biotechnology. There is always a danger that too much regulation will stifle basic research and its potential benefits. On the other hand, genetic engineering—especially gene editing with the CRISPR-Cas9 system—enables us to profoundly and rapidly alter species that have been evolving for millennia. A good example is the potential use of a gene drive that would eliminate the ability of mosquito species to carry diseases or even eradicate certain mosquito species. There would probably be health benefits to this approach, at least initially, but unforeseen problems could easily arise. Given the tremendous power of DNA technology, we must proceed with humility and caution.
+
+<|ref|>text<|/ref|><|det|>[[531, 230, 850, 271]]<|/det|>
+Mastering Biology Interview with David Suzuki: Exploring ethical issues related to DNA technology
+
+<|ref|>image<|/ref|><|det|>[[850, 225, 909, 273]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 297, 686, 311]]<|/det|>
+## CONCEPT CHECK 20.4
+
+<|ref|>text<|/ref|><|det|>[[534, 318, 912, 345]]<|/det|>
+1. What is the advantage of using stem cells for gene therapy or gene editing?
+
+<|ref|>text<|/ref|><|det|>[[533, 348, 877, 375]]<|/det|>
+2. List at least three different properties that have been acquired by crop plants via genetic engineering.
+
+<|ref|>text<|/ref|><|det|>[[533, 377, 920, 455]]<|/det|>
+3. WHAT IF? As a physician, you have a patient with symptoms that suggest a hepatitis A infection, but you have not been able to detect viral proteins in the blood. Knowing that hepato-titis A is an RNA virus, what lab tests could you perform to support your diagnosis? Explain the results that would sup-port your hypothesis.
+
+<|ref|>text<|/ref|><|det|>[[707, 458, 921, 472]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 530, 420, 583]]<|/det|>
+## 20 Chapter Review
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 612, 370, 629]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[88, 641, 470, 669]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 682, 198, 696]]<|/det|>
+## CONCEPT 20.1
+
+<|ref|>text<|/ref|><|det|>[[88, 702, 437, 749]]<|/det|>
+DNA sequencing and DNA cloning are valuable tools for genetic engineering and biological inquiry (pp. 416–423)
+
+<|ref|>text<|/ref|><|det|>[[89, 754, 467, 805]]<|/det|>
+- Nucleic acid hybridization, the base pairing of one strand of a nucleic acid to the complementary sequence on a strand from another nucleic acid molecule, is widely used in DNA technology.
+
+<|ref|>text<|/ref|><|det|>[[89, 806, 444, 832]]<|/det|>
+- DNA sequencing can be carried out using the dideoxy sequencing method in automated sequencing machines.
+
+<|ref|>text<|/ref|><|det|>[[89, 832, 490, 921]]<|/det|>
+- Fast and inexpensive next-generation (high-throughput) techniques for sequencing DNA are based on sequencing by synthesis: DNA polymerase is used to synthesize a stretch of DNA using a single-stranded template, and the order in which nucleotides are added reveals the sequence. Third-generation sequencing methods, including nanopore technology, sequence long DNA molecules one at a time.
+
+<|ref|>text<|/ref|><|det|>[[580, 546, 902, 573]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>image<|/ref|><|det|>[[480, 521, 567, 595]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[533, 605, 925, 656], [534, 657, 927, 709]]<|/det|>
+- Gene cloning (or DNA cloning) produces multiple copies of a gene (or DNA segment) that can be used to manipulate and analyze DNA and to produce useful new products or organisms with beneficial traits.
+- In genetic engineering, bacterial restriction enzymes are used to cut DNA molecules within short, specific nucleotide sequences (restriction sites), yielding a set of double-stranded restriction fragments with single-stranded sticky ends:
+
+<|ref|>table<|/ref|><|det|>[[555, 719, 801, 777]]<|/det|>
+<table><tr><td>5&#x27;</td><td>3&#x27;</td></tr><tr><td colspan="2">G</td></tr><tr><td>5&#x27;</td><td>3&#x27;</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[533, 790, 935, 842]]<|/det|>
+- The sticky ends on restriction fragments from one DNA source can base-pair with complementary sticky ends on fragments from other DNA molecules. Sealing the base-paired fragments with DNA ligase produces recombinant DNA molecules.
+
+<|ref|>text<|/ref|><|det|>[[534, 842, 923, 867]]<|/det|>
+- DNA restriction fragments of different lengths can be separated by gel electrophoresis.
+
+<|ref|>text<|/ref|><|det|>[[534, 867, 929, 920]]<|/det|>
+- The polymerase chain reaction (PCR) can amplify (produce many copies of) a specific target segment of DNA, using primers that bracket the desired sequence and a heat-resistant DNA polymerase.

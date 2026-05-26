@@ -1,0 +1,131 @@
+<|ref|>figure_title<|/ref|><|det|>[[61, 42, 425, 57]]<|/det|>
+Figure 25.4 Features of abiotically produced vesicles.
+
+<|ref|>image<|/ref|><|det|>[[76, 64, 466, 244]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 255, 430, 282]]<|/det|>
+(a) Self-assembly. The presence of montmorillonite clay greatly increases the rate of vesicle self-assembly.
+
+<|ref|>image<|/ref|><|det|>[[69, 290, 293, 461]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 465, 260, 515]]<|/det|>
+(b) Reproduction. Vesicles can divide on their own, as in this vesicle “giving birth” to smaller vesicles (LM).
+
+<|ref|>image<|/ref|><|det|>[[281, 290, 465, 457]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[280, 464, 461, 515]]<|/det|>
+(c) Absorption of RNA. This vesicle has incorporated montmorillonite clay particles coated with RNA (orange).
+
+<|ref|>text<|/ref|><|det|>[[60, 522, 445, 562]]<|/det|>
+MAKE CONNECTIONS Explain how molecules with both a hydrophobic region and a hydrophilic region can self-assemble into a bilayer when in water. (See Concept 5.3.)
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 582, 253, 602]]<|/det|>
+## Self-Replicating RNA
+
+<|ref|>text<|/ref|><|det|>[[60, 606, 459, 706]]<|/det|>
+The first genetic material was most likely RNA, not DNA. RNA plays a central role in protein synthesis, but it can also function as an enzyme-like catalyst (see Concept 17.3). Such RNA catalysts are called ribozymes. Some ribozymes can make complementary copies of short pieces of RNA, provided that they are supplied with nucleotide building blocks.
+
+<|ref|>text<|/ref|><|det|>[[60, 707, 463, 922], [501, 42, 896, 91]]<|/det|>
+Natural selection on the molecular level has produced ribozymes capable of self-replication in the laboratory. How does this occur? Unlike double-stranded DNA, which takes the form of a uniform helix, single-stranded RNA molecules assume a variety of specific three-dimensional shapes mandated by their nucleotide sequences. In a given environment, RNA molecules with certain nucleotide sequences may have shapes that enable them to replicate faster and with fewer errors than other sequences. The RNA molecule with the greatest ability to replicate itself will leave the most desecndant molecules. Occasionally, a copying error will result in a molecule with a shape that is even more adept at self-replication. Similar selection events may have occurred on early Earth. Thus, life as we know it may have been preceded by an “RNA world,” in which small RNA molecules were able to replicate and to store genetic information about the vesicles that carried them.
+
+<|ref|>text<|/ref|><|det|>[[501, 92, 904, 323]]<|/det|>
+Recently, Dr. Jack Szostak and colleagues at Harvard University succeeded in building a vesicle in which copying of a template strand of RNA could occur—a key step toward constructing a vesicle with self-replicating RNA. On early Earth, a vesicle with such self-replicating, catalytic RNA would differ from its many neighbors that lacked such molecules. If that vesicle could grow, split, and pass its RNA molecules to its “daughters,” the daughters would be protocells. Although the first such protocells likely carried only limited amounts of genetic information, specifying only a few properties, their inherited characteristics could have been acted on by natural selection. The most successful of the early protocells would have increased in number because they could exploit their resources effectively and pass their abilities on to subsequent generations.
+
+<|ref|>text<|/ref|><|det|>[[501, 324, 902, 339]]<|/det|>
+Once RNA sequences that carried genetic information
+
+<|ref|>text<|/ref|><|det|>[[501, 340, 902, 323]]<|/det|>
+appeared in protocells, many additional changes would have
+
+<|ref|>text<|/ref|><|det|>[[501, 339, 904, 324]]<|/det|>
+appeared in protocells, many additional changes would have
+
+<|ref|>text<|/ref|><|det|>[[501, 339, 903, 324]]<|/det|>
+appeared in protocells, many additional changes would have
+
+<|ref|>text<|/ref|><|det|>[[501, 339, 904, 324]]<|/det|>
+been possible. For example, RNA could have provided the
+
+<|ref|>text<|/ref|><|det|>[[501, 325, 904, 324]]<|/det|>
+been possible. For example, RNA could have provided the
+
+<|ref|>text<|/ref|><|det|>[[501, 325, 904, 324]]<|/det|>
+template on which DNA nucleotides were assembled. Double-
+
+<|ref|>text<|/ref|><|det|>[[501, 325, 904, 323]]<|/det|>
+template on which DNA nucleotides were assembled. Double-
+
+<|ref|>text<|/ref|><|det|>[[501, 324, 904, 323]]<|/det|>
+stranded DNA is a more chemically stable repository for genetic
+
+<|ref|>text<|/ref|><|det|>[[501, 323, 904, 324]]<|/det|>
+information than is the more fragile RNA. DNA also can be rep-
+
+<|ref|>text<|/ref|><|det|>[[501, 324, 904, 338]]<|/det|>
+information than is the more fragile RNA. DNA also can be rep-
+
+<|ref|>text<|/ref|><|det|>[[501, 339, 904, 355]]<|/det|>
+appeared in protocells, many additional changes would have
+
+<|ref|>text<|/ref|><|det|>[[501, 355, 904, 373]]<|/det|>
+been possible. For example, RNA could have provided the
+
+<|ref|>text<|/ref|><|det|>[[501, 373, 904, 388]]<|/det|>
+template on which DNA nucleotides were assembled. Double-
+
+<|ref|>text<|/ref|><|det|>[[501, 388, 904, 404]]<|/det|>
+stranded DNA is a more chemically stable repository for genetic
+
+<|ref|>text<|/ref|><|det|>[[501, 404, 904, 419]]<|/det|>
+information than is the more fragile RNA. DNA also can be rep-
+
+<|ref|>text<|/ref|><|det|>[[501, 419, 904, 435]]<|/det|>
+licated more accurately. Accurate replication was advantageous
+
+<|ref|>text<|/ref|><|det|>[[501, 435, 904, 451]]<|/det|>
+as genomes grew larger through gene duplication and other pro-
+
+<|ref|>text<|/ref|><|det|>[[501, 451, 904, 466]]<|/det|>
+cesses and as more properties of the protocells became coded in
+
+<|ref|>text<|/ref|><|det|>[[501, 466, 904, 482]]<|/det|>
+genetic information. Once DNA appeared, the stage was set for a
+
+<|ref|>text<|/ref|><|det|>[[501, 482, 904, 522]]<|/det|>
+blossoming of new forms—a change we see documented in the fossil record.
+
+<|ref|>image<|/ref|><|det|>[[799, 545, 880, 593]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[520, 551, 650, 565]]<|/det|>
+## ☑ Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[520, 564, 789, 591]]<|/det|>
+Interview with Jack Szostak: Studying the origin of life
+
+<|ref|>sub_title<|/ref|><|det|>[[516, 616, 650, 630]]<|/det|>
+## Concept Check 25.1
+
+<|ref|>text<|/ref|><|det|>[[506, 636, 872, 650]]<|/det|>
+1. What hypothesis did Miller test in his classic experiment?
+
+<|ref|>text<|/ref|><|det|>[[506, 652, 888, 679]]<|/det|>
+2. How would the appearance of protocells have represented a key step in the origin of life?
+
+<|ref|>text<|/ref|><|det|>[[505, 681, 896, 734]]<|/det|>
+3. MAKE CONNECTIONS In changing from an “RNA world” to today’s “DNA world,” genetic information must have flowed from RNA to DNA. After reviewing Figures 17.4 and 19.9, suggest how this could have occurred. Does such a flow occur today?
+
+<|ref|>text<|/ref|><|det|>[[675, 739, 892, 752]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 777, 625, 793]]<|/det|>
+## CONCEPT 25.2
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 802, 829, 850]]<|/det|>
+## The fossil record documents the history of life
+
+<|ref|>text<|/ref|><|det|>[[504, 855, 905, 922]]<|/det|>
+Starting with the earliest traces of life, the fossil record opens a window into the world of long ago and provides glimpses of the evolution of life over billions of years. In this section, we’ll examine fossils as a form of scientific evidence: how fossils

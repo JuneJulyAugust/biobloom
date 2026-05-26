@@ -1,0 +1,30 @@
+<|ref|>text<|/ref|><|det|>[[90, 42, 488, 141]]<|/det|>
+Purines are larger, with a six-membered ring fused to a five-membered ring. The purines are adenine (A) and guanine (G). The specific pyrimidines and purines differ in the chemical groups attached to the rings. Adenine, guanine, and cytosine are found in both DNA and RNA; thymine is found only in DNA and uracil only in RNA.
+
+<|ref|>text<|/ref|><|det|>[[90, 142, 485, 224]]<|/det|>
+So far, we have built a nucleoside (base plus sugar). To complete the construction of a nucleotide, we attach one to three phosphate groups to the 5' carbon of the sugar (the carbon numbers in the sugar include 4', the prime symbol; see Figure 5.23b). With one phosphate, this is a nucleoside monophosphate, more often called a nucleotide.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 351, 285, 370]]<|/det|>
+## Nucleotide Polymers
+
+<|ref|>text<|/ref|><|det|>[[90, 375, 475, 442], [529, 42, 936, 241]]<|/det|>
+The linkage of nucleotides into a polynucleotide involves a condensation reaction. (You will learn the details in Concept 16.2.) In the polynucleotide, adjacent nucleotides are joined by a phosphodiester linkage, which consists of a phosphate group that covalently links the sugars of two nucleotides. This bonding results in a repeating pattern of sugar-phosphate units called the sugar-phosphate backbone (see Figure 5.23a). (Note that the nitrogenous bases are not part of the backbone.) The two free ends of the polymer are distinctly different from each other. One end has a phosphate attached to a 5' carbon, and the other end has a hydroxyl group on a 3' carbon; we refer to these as the 5' end and the 3' end, respectively. We can say that a polynucleotide has a built-in directionality along its sugar-phosphate backbone, from 5' to 3', somewhat like a one-way street. The bases are attached all along the sugar-phosphate backbone.
+
+<|ref|>text<|/ref|><|det|>[[529, 241, 935, 442]]<|/det|>
+The sequence of bases along a DNA (or mRNA) polymer is unique for each gene and provides very specific information to the cell. Because genes are hundreds of thousands of nucleotides long, the number of possible base sequences is effectively limitless. The information carried by the gene is encoded in its specific sequence of the four DNA bases. For example, the sequence 5'-AGGTAACTT-3' means one thing, whereas the sequence 5'-CGCTTTAAC-3' has a different meaning. (Entire genes, of course, are much longer.) The linear order of bases in a gene specifies the amino acid sequence—the primary structure—of a protein, which in turn specifies that protein’s 3-D structure, thus enabling its function in the cell.
+
+<|ref|>text<|/ref|><|det|>[[90, 453, 567, 536]]<|/det|>
+Figure 5.23 Components of nucleic acids. (a) A polynucleotide has a sugar-phosphate backbone with variable appendages, the nitrogenous bases. (b) In a polynucleotide, each nucleotide monomer includes a nitrogenous base, a sugar, and a phosphate group. Note that carbon numbers in the sugar include primes (1). (c) A nucleoside includes a nitrogenous base, pyrimidine and a five-carbon sugar. (deoxyribose or ribose).
+
+<|ref|>image<|/ref|><|det|>[[95, 553, 600, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 896, 300, 911], [91, 920, 525, 935]]<|/det|>
+(a) Polynucleotide, or nucleic acid  
+Mastering Biology HHMI Animation: The Chemical Structure of DNA
+
+<|ref|>image<|/ref|><|det|>[[600, 456, 920, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[592, 896, 760, 911]]<|/det|>
+(c) Nucleoside components

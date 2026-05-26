@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[58, 42, 545, 71]]<|/det|>
+▼ Figure 36.5 Cell compartments and routes for short-distance transport.
+Some substances may use more than one transport route.
+
+<|ref|>image<|/ref|><|det|>[[65, 76, 625, 263]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[58, 292, 466, 575], [65, 293, 465, 576]]<|/det|>
+The compartmental structure of plants provides three routes for transport within a plant tissue or organ: the apoplastic, symplastic, and transmembrane routes (Figure 36.5). In the apoplastic route, water and solutes (dissolved chemicals) move along the continuum of cell walls and extracellular spaces. In the symplastic route, water and solutes move along the continuum of cytosol. This route requires substances to cross a plasma membrane once, when they first enter the plant. After entering one cell, substances can move from cell to cell via plasmodesmata. In the transmembrane route, water and solutes move out of one cell, across the cell wall, and into the neighboring cell, which may pass them to the next cell in the same way. The transmembrane route requires repeated crossings of plasma membranes as substances exit one cell and enter the next. These three routes are not mutually exclusive, and some substances may use more than one route to varying degrees.
+The compartmental structure of plants provides three routes for transport within a plant tissue or organ: the apoplastic, symplastic, and transmembrane routes (Figure 36.5). In the apoplastic route, water and solutes (dissolved chemicals) move along the continuum of cell walls and extracellular spaces. In the symplastic route, water and solutes (dissolved chemicals) move along the continuum of cytosol. This route requires substances to cross a plasma membrane once, when they first enter the plant. After entering one cell, substances can move along the continuum of cytosol. This route requires substances to cross a plasma membrane once, when they first enter the plant. After entering one cell, substances can move along the continuum of cytosol. This route requires substances to cross a plasma membrane once, when they first enter the plant.
+
+<|ref|>text<|/ref|><|det|>[[65, 577, 450, 590]]<|/det|>
+route to varying degrees.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 597, 388, 635]]<|/det|>
+## Short-Distance Transport of Solutes Across Plasma Membranes
+
+<|ref|>text<|/ref|><|det|>[[65, 641, 466, 805]]<|/det|>
+In plants, as in any organism, the selective permeability of the plasma membrane controls the short-distance movement of substances into and out of cells (see Concept 7.2). Both active and passive transport mechanisms occur in plants, and plant cell membranes are equipped with the same general types of pumps and transport proteins (channel proteins, carrier proteins, and transporters) that function in other cells. There are, however, specific differences between the membrane transport processes of plant and animal cells. In this section, we’ll focus on some of those differences.
+
+<|ref|>text<|/ref|><|det|>[[65, 806, 451, 922], [530, 292, 901, 324]]<|/det|>
+Unlike in animal cells, hydrogen ions ( \( H^{+} \) ) rather than sodium ions ( \( Na^{+} \) ) play the primary role in basic transport processes in plant cells. For example, in plant cells the membrane potential (the voltage across the membrane) is established mainly through the pumping of  \( H^{+} \) by proton pumps (Figure 36.6a) rather than the pumping of  \( Na^{+} \) by sodium-potassium pumps. Also,  \( H^{+} \) is most often
+also facilitates movement of ions, as in the uptake of nitrate ( \( NO_{3}^{-} \) ) by root cells (Figure 36.6b). Cotransport with  \( H^{+} \) 
+
+<|ref|>text<|/ref|><|det|>[[530, 325, 901, 291]]<|/det|>
+(Figure 36.6b). Cotransport with H⁺
+
+<|ref|>text<|/ref|><|det|>[[530, 325, 901, 355]]<|/det|>
+also facilitates movement of ions, as in the uptake of nitrate ( \( NO_{3}^{-} \) ) by root cells (Figure 36.6d). As in animal
+
+<|ref|>text<|/ref|><|det|>[[509, 355, 902, 508]]<|/det|>
+The membranes of plant cells also have ion channels that allow only certain ions to pass (Figure 36.6d). As in animal cells, most channels are gated, opening or closing in response to stimuli such as chemicals, pressure, or voltage. Later in this chapter, we’ll discuss how potassium ion channels in guard cells function in opening and closing stomata. Ion channels or surfaces—across a membrane (see Figure 7.12). The physical property that predicts the direction in which water will flow is called water potential, a quantity that includes the effects of solute concentration and physical pressure. Free water moves from regions of higher water potential to lower areas in the cell or seed, causing it to expand. The expansion of plant cells and seeds can be a powerful force: The expansion of cells in tree roots can break concrete sidewalks, and the swelling of wet grain seeds within
+
+<|ref|>text<|/ref|><|det|>[[510, 506, 888, 507]]<|/det|>
+(see Concept 48.2). The physical property that predicts the direction in which water will
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 530, 820, 569]]<|/det|>
+## Short-Distance Transport of Water Across Plasma Membranes
+
+<|ref|>text<|/ref|><|det|>[[509, 575, 904, 923]]<|/det|>
+The absorption or loss of water by a cell occurs by osmosis, the diffusion of free water—water that is not bound to solutes or surfaces—across a membrane (see Figure 7.12). The physical property that predicts the direction in which water will flow is called water potential, a quantity that includes the effects of solute concentration and physical pressure. Free water moves from regions of higher water potential to lower areas in the cell or seed, causing it to expand. The expansion of plant cells and seeds can be a powerful force: The expansion of cells in tree roots can break concrete sidewalks, and the swelling of wet grain seeds within the holds of damaged ships can produce catastrophic hull failure and sink the ships. Given the strong forces generated by swelling seeds, it is interesting to consider whether water uptake by seeds is an active process. This question is

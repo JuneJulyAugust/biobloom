@@ -1,0 +1,70 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 461, 92]]<|/det|>
+undifferentiated state, pluripotency has been restored. The experiments that first transformed human differentiated cells into iPS cells are described in Figure 20.21.
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 112, 247, 129]]<|/det|>
+## Experiment Shinya
+
+<|ref|>text<|/ref|><|det|>[[75, 135, 411, 171]]<|/det|>
+Yamanaka and colleagues at Kyoto University, in Japan, used a retroviral vector to introduce four genes into fully
+
+<|ref|>text<|/ref|><|det|>[[75, 185, 260, 318]]<|/det|>
+Experiment Shinya Yamanaka and colleagues at Kyoto University, in Japan, used a retroviral vector to introduce four genes into fully differentiated human skin fibroblast cells. The cells were then cultured in a medium that would support growth of stem cells.
+
+<|ref|>image<|/ref|><|det|>[[270, 190, 457, 325]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[70, 420, 201, 471], [262, 213, 323, 227]]<|/det|>
+Four “stem cell” master regulatory genes were introduced, using a retroviral cloning vector.
+Stem cell
+
+<|ref|>image<|/ref|><|det|>[[70, 364, 150, 420]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[242, 304, 321, 318]]<|/det|>
+Progenitor cell
+
+<|ref|>image<|/ref|><|det|>[[264, 365, 339, 420]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[270, 398, 330, 436], [69, 617, 444, 699]]<|/det|>
+Skin fibroblast cell
+
+KIf4 \( ^{−} \) 
+
+Induced pluripotent stem (iPS) cell
+
+<|ref|>image<|/ref|><|det|>[[70, 490, 150, 562]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[69, 802, 465, 907], [504, 42, 868, 91]]<|/det|>
+What if? Patients with diseases such as heart disease or Alzheimer's could have their own skin cells reprogrammed to become iPS cells. Once affordable procedures have been developed for this and for converting iPS cells into heart or nervous system cells, the patients' own iPS cells might be used to treat their disease. When organs are transplanted from a donor to a recipient, the recipient's immune system may reject the transplant, a dangerous condition. Would using iPS cells be expected to carry the same risk? Why or why not? Given that these cells are actively dividing, undifferentiated cells, what risks might this procedure carry?
+
+received the 2012 Nobel Prize in Medicine for this work, shared with John Gurdon, whose work you read about in Figure 20.16.
+
+<|ref|>image<|/ref|><|det|>[[70, 480, 150, 562]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 92, 907, 240], [503, 241, 906, 674]]<|/det|>
+By many criteria, iPS cells can perform most of the functions of ES cells, but there are some differences in gene expression and other cellular functions, such as cell division. At least until these differences are fully understood, the study of ES cells will continue to make important contributions to the development of stem cell therapies. (In fact, it is likely that ES cells will always be a focus of basic research as well.) In the meantime, work is proceeding using the iPS cells that have been experimentally produced.
+There are two major potential uses for human iPS cells. First, cells from patients with diseases have been reprogrammed to become iPS cells, which act as model cells for studying the disease and potential treatments. Human iPS cell lines have already been developed from individuals with type 1 diabetes, Parkinson’s disease, Huntington’s disease, Down syndrome, and many other diseases. Second, in the field of regenerative medicine, a patient’s own cells could be reprogrammed into iPS cells and then used to replace non-functional tissues, such as cells of the retina of the eye that have been damaged by a condition called age-related macular degeneration (AMD). In fact, in 2014, Japanese researchers made iPS cells out of an AMD patient’s skin cells, caused them to differentiate into retinal cells, and implanted them into her retina. Although her vision was not markedly improved, further deterioration was halted. Unfortunately, the cost of reprogramming cells into iPS cells is so high that it can’t be used as a standard treatment. Over time, the procedure may become less expensive, and some researchers have suggested creating a bank for storage of donor iPS cells that could be matched to patients’ tissues. Development of techniques that direct iPS cells to become specific cell types for regenerative medicine is an area of intense research. If the challenges are met, iPS cells created in this way could eventually provide tailor-made “replacement” cells for patients without using any human eggs or embryos, thus circumventing most ethical objections.
+
+<|ref|>image<|/ref|><|det|>[[70, 700, 99, 718]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[102, 706, 454, 745]]<|/det|>
+## Cells from ES cells are differentiated into heart muscle cells. The cells will then be transplanted to the patient’s original body, where they will grow into functional heart muscle cells.
+
+<|ref|>text<|/ref|><|det|>[[70, 750, 448, 773]]<|/det|>
+Data from K. Takahashi et al., Induction of pluripotent stem cells from adult human fibroblasts by defined factors, Cell 131:861–872 (2007).
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 694, 655, 708]]<|/det|>
+## CONCEPT CHECK 20.3
+
+<|ref|>text<|/ref|><|det|>[[511, 715, 873, 754]]<|/det|>
+1. Based on current knowledge, how would you explain the difference in the percentage of tadpoles that developed from the two kinds of donor nuclei in Figure 20.16?
+
+<|ref|>text<|/ref|><|det|>[[511, 756, 885, 835]]<|/det|>
+2. A few companies in China and South Korea provide the service of cloning dogs, using cells from their clients' pets to provide nuclei in procedures like that in Figure 20.17. Should their clients expect the clone to look identical to their original pet? Why or why not? What ethical questions does this bring up?
+
+<|ref|>text<|/ref|><|det|>[[511, 836, 890, 902]]<|/det|>
+3. MAKE CONNECTIONS Based on what you know about muscle differentiation (see Figure 18.18) and genetic engineering, propose the first experiment you might try if you wanted to direct an embryonic stem cell or iPS cell to develop into a muscle cell.

@@ -1,0 +1,95 @@
+<|ref|>sub_title<|/ref|><|det|>[[69, 121, 339, 139]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[59, 154, 443, 183]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 195, 163, 209]]<|/det|>
+## CONCEPT 11.1
+
+<|ref|>text<|/ref|><|det|>[[59, 214, 430, 245]]<|/det|>
+External signals are converted to responses within the cell (pp. 213–217)
+
+<|ref|>text<|/ref|><|det|>[[60, 251, 464, 315]]<|/det|>
+- Signal transduction pathways are crucial for many processes. Bacterial cells can sense the local density of bacterial cells (quorum sensing). Signaling during yeast cell mating has much in common with processes in multicellular organisms, suggesting an early evolutionary origin of signaling mechanisms.
+
+<|ref|>text<|/ref|><|det|>[[60, 315, 462, 354]]<|/det|>
+- Local signaling by animal cells involves direct contact or the secretion of local regulators. For long-distance signaling, animal and plant cells use hormones; animals also pass signals electrically.
+
+<|ref|>text<|/ref|><|det|>[[60, 354, 459, 380]]<|/det|>
+- Like epinephrine, other hormones that bind to membrane receptors trigger a three-stage cell-signaling pathway:
+
+<|ref|>image<|/ref|><|det|>[[65, 386, 457, 519]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 530, 456, 557]]<|/det|>
+What determines whether a cell responds to a hormone such as epinephrine? What determines how a cell responds to such a hormone?
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 568, 164, 582]]<|/det|>
+## CONCEPT 11.2
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 588, 450, 619]]<|/det|>
+## Signal reception: A signaling molecule binds to a receptor, causing it to change shape (pp. 217–221)
+
+<|ref|>text<|/ref|><|det|>[[61, 625, 462, 664]]<|/det|>
+- The binding between signaling molecule (ligand) and receptor is highly specific. A specific shape change in a receptor is often the initial transduction of the signal.
+
+<|ref|>text<|/ref|><|det|>[[61, 664, 463, 830]]<|/det|>
+- Three of the major types of cell-surface transmembrane receptors are the following: (1) G protein-coupled receptors (GPCRs) work with cytoplasmic G proteins. Ligand binding activates the receptor, which then activates a specific G protein, which activates yet another protein, thus propagating the signal. (2) Receptor tyrosine kinases (RTKs) react to the binding of signaling molecules by forming dimers and then adding phosphate groups to tyrosine residues.
+
+<|ref|>text<|/ref|><|det|>[[61, 830, 441, 855]]<|/det|>
+- The activity of all three types of receptors is crucial; abnormal GPCRs and RTKs are associated with many human diseases.
+
+<|ref|>text<|/ref|><|det|>[[61, 856, 461, 894]]<|/det|>
+- Intracellular receptors are cytoplasmic or nuclear proteins. Signaling molecules that are hydrophobic or small enough to cross the plasma membrane bind to these receptors inside the cell.
+
+<|ref|>text<|/ref|><|det|>[[59, 900, 451, 927]]<|/det|>
+How are the structures of a GPCR and an RTK similar? How does initiation of signal transduction differ for these two types of receptors?
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 118, 613, 133]]<|/det|>
+## CONCEPT 11.3
+
+<|ref|>sub_title<|/ref|><|det|>[[501, 138, 888, 185]]<|/det|>
+## Signal transduction: Cascades of molecular interactions transmit signals from receptors to relay molecules in the cell (pp. 221–225)
+
+<|ref|>text<|/ref|><|det|>[[503, 192, 900, 307]]<|/det|>
+- At each step in a signal transduction pathway, the signal is transduced into a different form, which commonly involves a shape change in a protein. Many signal transduction pathways include phosphorylation cascades, in which a series of protein kinases each add a phosphate group to the next one in line, activating it. Enzymes called protein phosphatases remove the phosphate groups. The balance between phosphorylation and dephosphorylation regulates the activity of proteins involved in the sequential steps of a signal transduction pathway.
+
+<|ref|>text<|/ref|><|det|>[[503, 307, 901, 395]]<|/det|>
+• Second messengers, such as the small molecule cyclic AMP (cAMP) and the ion  \( Ca^{2+} \) , diffuse readily through the cytosol and thus help broadcast signals quickly. Many G proteins activate adenylyl cyclase, which makes cAMP from ATP. Cells use  \( Ca^{2+} \)  as a second messenger in GPCR and RTK pathways. The tyrosine kinase pathways can also involve two other second messengers, diacylglycerol (DAG) and inositol trisphosphate ( \( IP_{3} \) ).
+
+<|ref|>text<|/ref|><|det|>[[513, 395, 820, 409]]<|/det|>
+IP \( _{3} \)  can trigger a subsequent increase in Ca \( ^{2+} \)  level.
+
+<|ref|>text<|/ref|><|det|>[[503, 415, 903, 443]]<|/det|>
+What is the difference between a protein kinase and a second messenger? Can both operate in the same signal transduction pathway?
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 459, 613, 473]]<|/det|>
+## CONCEPT 11.4
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 479, 896, 511]]<|/det|>
+## Cellular response: Cell signaling leads to regulation of transcription or cytoplasmic activities (pp. 226–229)
+
+<|ref|>text<|/ref|><|det|>[[504, 517, 899, 555]]<|/det|>
+• Some pathways lead to a nuclear response: Specific genes are turned on or off by activated transcription factors. In others, the response involves cytoplasmic regulation.
+
+<|ref|>text<|/ref|><|det|>[[504, 555, 903, 671]]<|/det|>
+- Cellular responses are not simply on or off; they are regulated at many steps. Each protein in a signaling pathway amplifies the signal by activating multiple copies of the next component; for long pathways, the total amplification may be over a millionfold. The combination of proteins in a cell confers specificity in the signals it detects and the responses it carries out. Scaffolding proteins increase signaling efficiency. Pathway branching further helps the cell coordinate signals and responses. Signal response can be terminated quickly because ligand binding is reversible.
+
+<|ref|>text<|/ref|><|det|>[[504, 679, 895, 707]]<|/det|>
+What mechanisms in the cell terminate its response to a signal and maintain its ability to respond to new signals?
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 718, 613, 733]]<|/det|>
+## CONCEPT 11.5
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 738, 816, 770]]<|/det|>
+## Apoptosis requires integration of multiple cell-signaling pathways (pp. 229–231)
+
+<|ref|>text<|/ref|><|det|>[[504, 776, 903, 840]]<|/det|>
+- Apoptosis is a type of programmed cell death in which cell components are disposed of in an orderly fashion. Studies of the soil worm Caenorhabditis elegans clarified molecular details of the relevant signaling pathways. A death signal leads to activation of caspases and nucleases, the main enzymes involved in apoptosis.
+
+<|ref|>text<|/ref|><|det|>[[504, 840, 901, 891]]<|/det|>
+- Several apoptotic signaling pathways with related proteins exist in the cells of humans and other mammals, triggered in different ways. Signals eliciting apoptosis can originate from outside or inside the cell.
+
+<|ref|>text<|/ref|><|det|>[[503, 900, 896, 927]]<|/det|>
+What is an explanation for the similarities between genes in yeasts, nematodes, and mammals that control apoptosis?

@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[63, 43, 465, 175]]<|/det|>
+A second cause of the emergence of viral diseases is the spread of a viral disease from a small, isolated human population. HIV, the virus that causes AIDS, went unnamed and virtually unnoticed for decades before spreading around the world. In this case, technological and social factors, including affordable international travel, blood transfusions, unprotected sexual intercourse, and reuse of needles to inject intravenous drugs, allowed a previously rare human disease to become a global scourge.
+
+<|ref|>image<|/ref|><|det|>[[380, 181, 440, 233]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 190, 200, 204]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[87, 203, 366, 230]]<|/det|>
+Interview with David Satcher: The role of the CDC in recognizing AIDS and in public health
+
+<|ref|>text<|/ref|><|det|>[[63, 243, 465, 391]]<|/det|>
+A third cause of new viral diseases in humans is the spread of existing viruses from other animals. Scientists estimate that about three-quarters of new human diseases originate in this way. Animals infected with a virus that can be transmitted to humans are said to be a natural reservoir for that virus. HIV is an example, as scientists believe that it originated from a version of the virus found in chimpanzees in central Africa, after people ate chimpanzee meat for food and were infected by exposure to chimpanzee blood.
+
+<|ref|>text<|/ref|><|det|>[[63, 393, 465, 523]]<|/det|>
+In general, flu epidemics provide an instructive example of these three causes of emerging viruses. There are three types of influenza virus: types B and C, which infect only humans and have never caused an epidemic, and type A, which infects a wide range of animals, including birds, pigs, horses, and humans. The influenza type A viruses present in pigs and wild and domestic birds are a potential emerging virus that represents a long-term threat to human health.
+
+<|ref|>text<|/ref|><|det|>[[63, 525, 463, 673]]<|/det|>
+A case in point is the H5N1 strain of avian influenza virus, which is highly contagious and deadly in birds. The first transmission from birds to humans was documented in Hong Kong in 1997. Since then, about 700 people have been infected, with an alarming mortality rate of greater than 50%. The high mortality rate is partly because H5N1 is very different from strains of influenza that have circulated among humans for a long time. Individuals are therefore not able to mount a strong immune response against viruses like H5N1.
+
+<|ref|>text<|/ref|><|det|>[[63, 675, 464, 906]]<|/det|>
+Different strains of influenza A are given standardized names; for example, the name H5N1 identifies which forms of two viral surface proteins are present—hemagglutinin and neuraminidase (HA and NA, respectively; see the glycoprotein spikes in Figure 19.3c). These two proteins together help determine the host range and severity of disease caused by each virus. As of 2017, 18 types of hemagglutinin, a protein that helps the flu virus attach to host cells, and 11 types of neuraminidase, an enzyme that helps release new virus particles from infected cells, have been identified. All possible combinations of HA and NA have been found in some waterbirds. In 2018, researchers using advanced microscopy techniques reported that the HA protein is quite dynamic, stretching toward the target host cell, retracting, then refolding to a new shape and re-approaching the target cell.
+
+<|ref|>text<|/ref|><|det|>[[64, 907, 444, 939], [501, 43, 904, 307]]<|/det|>
+Although deadly, the H5N1 strain has not yet caused an epidemic because nearly all cases have been the result of transmission from birds to people, rather than person-to-person. Epidemics occur when genetic changes allow a new viral strain to be easily transmitted between humans. An event like this occurred in 2009, when a strain of influenza virus (H1N1) appeared that was very different from the virus that causes the seasonal flu. The H1N1 influenza virus spread rapidly, prompting WHO to declare a global epidemic, or pandemic. Within half a year, the disease had reached 207 countries, infecting over 600,000 people and killing almost 8,000. In addition to the 2009 H1N1 pandemic, influenza A strains have caused three other major flu epidemics among humans in the last 100 years. The most notable of these was the Spanish flu pandemic of 1918–1919, which killed 40-50 million people worldwide. In the Scientific Skills Exercise, you’ll analyze genetic changes in variants of the 2009 H1N1 influenza virus and correlate them with spread of the disease.
+
+<|ref|>text<|/ref|><|det|>[[502, 308, 904, 407]]<|/det|>
+The disease caused by H1N1 was originally called “swine flu” because parts of the viral genome were very similar to strains of influenza in pigs. However, studies revealed that the virus was not transmitted from pigs to humans. Instead, the story was more complex: H1N1 was a unique combination of swine, avian, and human influenza genes that allowed it to spread among humans.
+
+<|ref|>text<|/ref|><|det|>[[502, 408, 904, 589]]<|/det|>
+Influenza viruses can change quickly because they have a genome made up of nine segments of RNA rather than a single person to person, dramatically increasing the potential for a major human outbreak. Pigs are believed to have been the main hosts for recombination that led to the 2009 H1N1 flu virus. Influenza viruses also have a high rate of mutation, for reasons mentioned earlier. Coupled with reassortments, these mutations can lead to the emergence of a viral strain from animals that can infect human cells. Scientists are worried that the H5N1 strain will evolve in a way that enables it to spread as easily as the H1N1 strain. This would represent a major global health threat like that of the 1918 pandemic.
+
+<|ref|>text<|/ref|><|det|>[[502, 590, 906, 705]]<|/det|>
+Influenza viruses also have a high rate of mutation, for reasons mentioned earlier. Coupled with reassortments, these mutations can lead to the emergence of a viral strain from animals that can infect human cells. Scientists are worried that the H5N1 strain will evolve in a way that enables it to spread as easily as the H1N1 strain. This would represent a major global health threat like that of the 1918 pandemic.
+
+<|ref|>text<|/ref|><|det|>[[502, 706, 906, 904]]<|/det|>
+How easily could this capability evolve in the H5N1 strain? In 2011, scientists working with ferrets, small mammals used the air. Reports of this startling discovery ignited a firestorm of debate about whether to publish the results. Ultimately, the scientific community decided the benefits of preventing pan-demics outweighed the risks of the information being used for harmful purposes, and the work was published in 2012.
+
+<|ref|>text<|/ref|><|det|>[[503, 905, 906, 937]]<|/det|>
+Normal seasonal flu viruses (including influenza types A and B) are not considered emerging viruses because variations

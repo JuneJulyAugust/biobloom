@@ -1,0 +1,62 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 72, 368, 144]]<|/det|>
+## The interplay of tropic and sex hormones regulates reproduction in mammals
+
+<|ref|>text<|/ref|><|det|>[[62, 148, 463, 347]]<|/det|>
+Mammalian reproduction is governed by the coordinated actions of hormones from the hypothalamus, anterior pituitary, and gonads. Endocrine control of reproduction begins with the hypothalamus, which secretes gonadotropin-releasing hormone (GnRH). This hormone directs the anterior pituitary to secrete the gonadotropins follicle-stimulating hormone (FSH) and luteinizing hormone (LH) (see Figure 45.15). Both are tropic hormones, meaning that they regulate the activity of endocrine cells or glands. They are called gonadotropins because they act on the male and female gonads. FSH and LH support gametogenesis, in part by stimulating sex hormone production by the gonads.
+
+<|ref|>text<|/ref|><|det|>[[62, 348, 453, 448], [503, 42, 904, 124]]<|/det|>
+The gonads produce and secrete three major types of steroid sex hormones: androgens, principally testosterone; estrogens, principally estradiol; and progesterone. All three hormones are found in both males and females, but at quite different concentrations. The concentration of testosterone in the blood is roughly ten times higher in males than in females. In contrast, the blood estradiol level is about ten times higher in females than in males; the peak blood progesterone level is also much higher in females. Although the gonads are the major source of sex hormones, the adrenal glands also secrete sex hormones in small amounts.
+
+<|ref|>text<|/ref|><|det|>[[503, 126, 899, 273]]<|/det|>
+In mammals, sex hormone function in reproduction begins in the embryo. In particular, androgens produced in male embryos direct the appearance of the primary sex characteristics of males, the structures directly involved in reproduction. These include the seminal vesicles and associated ducts, as well as external reproductive structures. In the Scientific Skills Exercise, you can interpret the results of an experiment investigating the development of reproductive structures in mammals.
+
+<|ref|>text<|/ref|><|det|>[[503, 274, 903, 441]]<|/det|>
+During sexual maturation, sex hormones in human males and females induce formation of secondary sex characteristics, the physical and behavioral differences between males and females that are not directly related to the reproductive system. Secondary sex characteristics often lead to sexual dimorphism, the difference in appearance between the male and female adults of a species (Figure 46.12). When human males enter puberty, androgens cause the voice to deepen, facial and pubic hair to develop, and muscles to grow (by stimulating protein synthesis). Androgens also
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 492, 275, 510]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 518, 544, 541]]<|/det|>
+## Making Inferences and Designing an Experiment
+
+<|ref|>text<|/ref|><|det|>[[62, 548, 463, 669]]<|/det|>
+What Role Do Hormones Play in Making a Mammal Male or Female? In non-egg-laying mammals, females have two X chromosomes, whereas males have one X chromosome and one Y chromosome. In the 1940s, French physiologist Alfred Jost wondered whether development of mammalian embryos as female or male in accord with their chromosome set requires instructions in the form of hormones produced by the gonads. In this exercise, you will interpret the results of an experiment that Jost performed to answer this question.
+
+<|ref|>text<|/ref|><|det|>[[62, 677, 461, 758]]<|/det|>
+How the Experiment Was Done Working with rabbit embryos still in the mother’s uterus at a stage before sexes differences are observable, Jost surgically removed the portion of each embryo that would form the ovaries or testes. When the baby rabbits were born, he made note of their chromosomal sex and whether their genital structures were male or female.
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 768, 243, 782]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[66, 785, 456, 868]]<|/det|>
+<table><tr><td></td><td colspan="2">Appearance of Genitalia</td></tr><tr><td>Chromosome Set</td><td>No Surgery</td><td>Embryonic Gonad Removed</td></tr><tr><td>XY (male)</td><td>Male</td><td>Female</td></tr><tr><td>XX (female)</td><td>Female</td><td>Female</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[63, 872, 460, 907]]<|/det|>
+Data from A. Jost, Recherches sur la differenciation sexuelle de l'embryon de lapin (Studies on the sexual differentiation of the rabbit embryo), Archives d’Anatomie Microscopique et de Morphologie Experimentale 36:271–316 (1947).
+
+<|ref|>text<|/ref|><|det|>[[532, 546, 691, 588]]<|/det|>
+Human sex chromosomes in metaphase (duplicated)
+
+<|ref|>image<|/ref|><|det|>[[700, 500, 930, 680]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 596, 660, 610]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[505, 613, 696, 705]]<|/det|>
+1. This experiment is an example of a research approach in which scientists infer how something works normally based on what happens when the normal process is blocked. (a) What normal
+
+<|ref|>text<|/ref|><|det|>[[520, 705, 899, 745]]<|/det|>
+process was blocked in Jost’s experiment? (b) From the results, what inference can you make about the role of the gonads in controlling the development of mammalian genitalia?
+
+<|ref|>text<|/ref|><|det|>[[504, 746, 904, 800]]<|/det|>
+2. The data in Jost’s experiment could be explained if some aspect of the surgery other than gonad removal caused female genitalia to develop. If you were to repeat Jost’s experiment, how might you test the validity of such an explanation?
+
+<|ref|>text<|/ref|><|det|>[[504, 801, 904, 829]]<|/det|>
+3. What result would Jost have obtained if female development also required a signal from the gonad?
+
+<|ref|>text<|/ref|><|det|>[[504, 830, 905, 871]]<|/det|>
+4. Design another experiment to determine whether the signal that controls male development is a hormone. Make sure to identify your hypothesis, prediction, data collection plan, and controls.
+
+<|ref|>text<|/ref|><|det|>[[505, 878, 865, 907]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.

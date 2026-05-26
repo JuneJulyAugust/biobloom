@@ -1,0 +1,33 @@
+<|ref|>image<|/ref|><|det|>[[10, 111, 530, 540]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[556, 112, 937, 254], [557, 253, 936, 370]]<|/det|>
+Each nephron consists of a single long tubule as well as a ball of capillaries called the glomerulus. The blind end of the tubule forms a cup-shaped swelling, called Bowman’s capsule, which surrounds the glomerulus. Filtrate is formed when blood pressure forces fluid from the blood in the glomerulus into the lumen of Bowman’s capsule. Processing occurs as the filtrate passes through three major regions of the nephron: the proximal tubule, the loop of Henle (a hairpin turn with a descending limb and an ascending limb), and the distal tubule. A collecting duct receives processed filtrate from many nephrons and transports it to the renal pelvis.
+Each nephron consists of a single long tubule as well as an offshoot of the renal artery that branches and forms the capillaries of the glomerulus. The capillaries converge as they leave the glomerulus, forming an efferent arteriole. Branches of this vessel form the peritubular capillaries, which surround the proximal and distal tubules. Other branches extend downward and form the vasa recta, hairpin-shaped capillaries that serve the renal medulla, including the long loop of Henle of juxtamedullary nephrons.
+
+<|ref|>text<|/ref|><|det|>[[559, 383, 682, 497]]<|/det|>
+In this SEM of densely packed blood vessels from a human kidney, arterioles and peritubular capillaries appear pink; the glomeruli appear yellow.
+
+<|ref|>image<|/ref|><|det|>[[686, 379, 938, 556]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[546, 580, 860, 596]]<|/det|>
+Mastering Biology Animation: Kidney Structure
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 669, 209, 685]]<|/det|>
+## CONCEPT 44.4
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 694, 421, 764]]<|/det|>
+## The nephron is organized for stepwise processing of blood filtrate
+
+<|ref|>text<|/ref|><|det|>[[88, 770, 490, 921], [530, 665, 920, 697]]<|/det|>
+In the human kidney, filtrate forms when fluid passes from the bloodstream to the lumen of Bowman’s capsule. The glomerular capillaries and specialized cells of Bowman’s cap-sule retain blood cells and large molecules, such as plasma proteins, but are permeable to water and small solutes. Thus, the filtrate produced in the capsule contains salts, glucose, amino acids, vitamins, nitrogenous wastes, and other small molecules. Because such molecules pass freely between glomerular capillaries and Bowman’s capsule, the concentrations of these substances in the initial filtrate are the same as those in blood plasma.
+
+<|ref|>text<|/ref|><|det|>[[530, 698, 928, 831]]<|/det|>
+Under normal conditions, roughly 1,600 L of blood flows through a pair of human kidneys each day, yielding about 180 L of initial filtrate. Both the volume and the composition of the filtrate are changed dramatically as processing occurs. About 99% of the water and nearly all of the sugars, amino acids, vitamins, and other organic nutrients are reabsorbed into the blood, leaving only about 1.5 L of urine to be transported to the bladder.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 846, 916, 865]]<|/det|>
+## From Blood Filtrate to Urine: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[530, 869, 926, 921]]<|/det|>
+To explore how filtrate is processed into urine, we’ll follow the filtrate along its path in the nephron. Each circled number in the text and the figure refers to the processing

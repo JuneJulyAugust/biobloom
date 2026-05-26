@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 463, 208]]<|/det|>
+Individuals that are genetically better equipped for their environment tend to survive and reproduce at higher rates than other individuals. The ability of prokaryotes to adapt rapidly to new conditions highlights the point that although the structure of their cells is simpler than that of eukaryotic cells, prokaryotes are not “primitive” or “inferior” in an evolutionary sense. They are, in fact, highly evolved: For 3.5 billion years, prokaryotic populations have responded successfully to many types of environmental challenges.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 232, 308, 249]]<|/det|>
+## Genetic Recombination
+
+<|ref|>text<|/ref|><|det|>[[88, 255, 496, 520]]<|/det|>
+Although new mutations are a major source of variation in prokaryotic populations, additional diversity arises from genetic recombination, the combining of DNA from two sources. In eukaryotes, the sexual processes of meiosis and fertilization combine DNA from two individuals in a single zygote. But meiosis and fertilization do not occur in prokaryotes. Instead, three other mechanisms—transformation, transduction, and conjugation—can bring together prokaryotic DNA from different individuals (that is, different cells). When the individuals are members of different species, this movement of genes from one organism to another is called horizontal gene transfer. Scientists have found evidence that each of these mechanisms can transfer DNA within and between species in both domain Bacteria and domain Archaea. To date, however, most of our knowledge comes from research on bacteria.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 533, 344, 550]]<|/det|>
+## Transformation and Transduction
+
+<|ref|>text<|/ref|><|det|>[[88, 554, 496, 736]]<|/det|>
+In transformation, the genotype and possibly phenotype of a prokaryotic cell are altered by the uptake of foreign DNA from its surroundings. For example, a harmless strain of Streptococcus pneumoniae can be transformed into pneumonia-causing cells if the cells are exposed to DNA from a pathogenic strain (see Figure 16.2). This transformation occurs when a nonpathogenic cell takes up a piece of DNA carrying the allele for pathogenicity and replaces its own allele with the foreign allele, an exchange of homologous bacteria have cell-surface proteins that recognize DNA from closely related species and transport it into the cell. Once inside the cell, the foreign DNA can be incorporated into the genome by homologous DNA exchange.
+
+<|ref|>text<|/ref|><|det|>[[88, 737, 485, 868]]<|/det|>
+In many years after transformation was discovered in laboratory cultures, most biologists thought it was too rare and haphazard to play an important role in natural bacterial populations. But researchers have since learned that many bacteria have cell-surface proteins that recognize DNA from closely related species and transport it into the cell. Once inside the cell, the foreign DNA can be incorporated into the genome by homologous DNA exchange.
+
+<|ref|>text<|/ref|><|det|>[[88, 869, 477, 936], [539, 42, 896, 97]]<|/det|>
+In transduction, phages (short for “bacteriophages,” the viruses that infect bacteria) carry prokaryotic genes from one host cell to another. In most cases, transduction results from accidents that occur during the phage
+▼ Figure 27.11 Transduction. Phages may carry pieces of a bacterial chromosome from one cell (the donor) to another (the recipient). If crossing over occurs after the transfer, genes
+
+<|ref|>image<|/ref|><|det|>[[540, 100, 935, 620]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 341, 770, 394], [540, 220, 768, 320]]<|/det|>
+3 As new phage particles assemble,
+a fragment of bacterial DNA carrying the A⁺ allele happens to be packaged in a phage capsid.
+2 The phage DNA is replicated, and the cell makes many copies of phage proteins (represented as purple dots). Certain phage proteins halt the synthesis of proteins encoded by the host cell’s DNA, and the host cell’s DNA may be fragmented, as shown here.
+
+<|ref|>text<|/ref|><|det|>[[540, 447, 768, 535]]<|/det|>
+5 The genotype of the resulting recombinant cell (A⁺B⁻) differs from the genotypes of both the donor (A⁺B⁺) and the recipient (A⁻B⁻).
+
+<|ref|>text<|/ref|><|det|>[[540, 580, 760, 617]]<|/det|>
+5 The genotype of the resulting recombinant cell (A⁺B⁻) differs from the genotypes of both the donor (A⁺B⁺) and the recipient (A⁻B⁻).
+
+<|ref|>text<|/ref|><|det|>[[539, 630, 932, 657]]<|/det|>
+VISUAL SKILLS Based on this diagram, describe the circumstances in which a transduction event would result in horizontal gene transfer.
+
+<|ref|>text<|/ref|><|det|>[[538, 686, 935, 818]]<|/det|>
+replicative cycle (Figure 27.11). A virus that carries prokaryotic DNA may not be able to replicate because it lacks some or all of its own genetic material. However, the virus can attach to another prokaryotic cell (a recipient) and inject prokaryotic DNA acquired from the first cell (the donor). If some of this DNA is then incorporated into the recipient's chromosome by crossing over, a recombinant cell is formed.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 831, 737, 848]]<|/det|>
+## Conjugation and Plasmids
+
+<|ref|>text<|/ref|><|det|>[[538, 852, 935, 936]]<|/det|>
+In a process called conjugation, DNA is transferred between two prokaryotic cells (usually of the same species) that are temporarily joined. In bacteria, the DNA transfer is always one-way: One cell donates the DNA, and the other receives it. We’ll focus here on the mechanism used by E. coli.

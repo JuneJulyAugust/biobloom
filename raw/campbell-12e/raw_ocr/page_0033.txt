@@ -1,0 +1,44 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 73, 583, 118]]<|/det|>
+## Calibrating a Standard Radioactive Isotope Curve and Interpreting Data
+
+<|ref|>text<|/ref|><|det|>[[88, 126, 490, 311]]<|/det|>
+How Long Might Neanderthals Have Co-Existed with Modern Humans (Homo sapiens)? Neanderthas ( \( Homo\ neanderthal-ensis \) ) were living in Europe by 350,000 years ago and may have coexisted with early  \( Homo\ sapiens \)  in parts of Eurasia for hundreds or thousands of years before Neanderthals became extinct. Researchers sought to more accurately determine the extent of their overlap by pinning down the latest date Neanderthals still lived in the area. They used carbon-14 dating to determine the age of a Neanderthal fossil from the most recent (uppermost) archaeological layer containing Neandertal bones. In this exercise you will calibrate a standard carbon-14 decay curve and use it to determine the age of this Neanderthal fossil. The age will help you approximate the last time the two species may have coexisted at the site where this fossil was collected.
+
+<|ref|>text<|/ref|><|det|>[[88, 316, 490, 580]]<|/det|>
+How the Experiment Was Done Carbon-14 ( \( ^{14} \) C) is a radioactive isotope of carbon that decays to  \( {}^{14}N \)  at a constant rate.  \( {}^{14}C \)  is present in the atmosphere in small amounts at a constant ratio with both  \( {}^{13}C \)  and  \( {}^{12}C \) , two other isotopes of carbon. When carbon is taken up from the atmosphere by a plant during photosynthesis,  \( {}^{12}C \) ,  \( {}^{13}C \) , and  \( {}^{14}C \)  isotopes are incorporated into the plant in the same proportions in which they were present in the atmosphere. These proportions remain the same in the tissues of an animal that eats the plant. While an organism is alive, the  \( {}^{14}C \)  in its body constantly decays to  \( {}^{14}N \)  but is constantly replaced by new carbon from the environment. Once an organism dies, it stops taking in new  \( {}^{14}C \)  but the  \( {}^{14}C \)  in its tissues continues to decay, while the  \( {}^{12}C \)  in its tissues remains the same because it is not radioactive and does not decay. Thus, scientists can calculate how long the pool of original  \( {}^{14}C \)  has been decaying in a fossil by measuring the ratio of  \( {}^{14}C \)  to  \( {}^{12}C \) , and comparing it to the ratio of  \( {}^{14}C \)  to  \( {}^{12}C \) , present originally in the atmosphere. The fraction of  \( {}^{14}C \)  in a fossil compared to the original fraction of  \( {}^{14}C \)  can be converted to years because we know that the half-life of  \( {}^{14}C \)  is 5,730 years—in other words, half of the  \( {}^{14}C \)  in a fossil decays every 5,730 years.
+
+<|ref|>text<|/ref|><|det|>[[88, 585, 488, 653]]<|/det|>
+Data from the Experiment The researchers found that the Neanderthal fossil had approximately  \( 0.0078 \, (\text{or, in scientific notation}, 7.8 \times 10^{-3}) \)  as much  \( {}^{14}C \)  as the atmosphere. The following questions will guide you through translating this fraction into the age of the fossil.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 664, 247, 679]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[90, 684, 491, 805]]<|/det|>
+1. The graph shows a standard curve of radioactive isotope decay. The line shows the fraction of the radioactive isotope over time (before the present) in units of half-lives. Recall that a half-life is the amount of time it takes for half of the radioactive isotope to decay. Labeling each data point with the corresponding fractions will help orient you to this graph. Draw an arrow to the data point for half-life = 1 and write the fraction of  \( {}^{14}C \)  that will remain after one half-life. Calculate the fraction of  \( {}^{14}C \)  remaining at each half-life and write the fractions
+
+<|ref|>text<|/ref|><|det|>[[88, 835, 480, 936]]<|/det|>
+It takes work to move a given electron farther away from the nucleus, so the more distant an electron is from the nucleus, the greater its potential energy. Unlike the continuous flow of water downhill, changes in the potential energy of electrons can occur only in steps of fixed amounts. An electron having a certain amount of energy is something
+
+<|ref|>image<|/ref|><|det|>[[536, 70, 936, 333]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 350, 935, 386]]<|/det|>
+Data from R. Pinhasi et al., Revised age of late Neanderthal occupation and the end of the Middle Paleolithic in the northern Caucasus, Proceedings of the National Academy of Sciences USA 1147:8611–8616 (2011). doi 10.1073/pnas.1018938108
+
+<|ref|>text<|/ref|><|det|>[[546, 406, 935, 472]]<|/det|>
+on the graph near arrows pointing to the data points. Convert each fraction to a decimal number and round off to a maximum of three significant digits (zeros at the beginning of the number do not count as significant digits). Also write each decimal number in scientific notation.
+
+<|ref|>text<|/ref|><|det|>[[530, 473, 936, 513]]<|/det|>
+2. Recall that  \( {}^{14}C \)  has a half-life of 5,730 years. To calibrate the x-axis for  \( {}^{14}C \)  decay, write the time before present in years below each half-life.
+
+<|ref|>text<|/ref|><|det|>[[530, 515, 936, 674]]<|/det|>
+3. The researchers found that the Neanderthal fossil had approximately 0.0078 as much  \( {}^{14}C \)  as found originally in the atmosphere. (a) Using the numbers on your graph, determine how many half-lives have passed since the Neanderthal died. (b) Using your  \( {}^{14}C \)  calibration on the x-axis, what is the approximate age of the Neanderthal fossil in years (round off to the nearest thousand)? (c) Approximately when did Neandertals become extinct according to this study? (d) The researchers cite evidence that modern humans (H. sapiens) became established in the same region as the last Neandertals approximately 39,000–42,000 years ago. What does this suggest about possible overlap of Neandertals and modern humans?
+
+<|ref|>text<|/ref|><|det|>[[530, 675, 936, 769]]<|/det|>
+4. Carbon-14 dating works for fossils up to about 75,000 years old; fossils older than that contain too little  \( {}^{14}C \)  to be detected. Most dinosaurs went extinct 65.5 million years ago. (a) Can  \( {}^{14}C \)  be used to date dinosaur bones? Explain. (b) Radioactive uranium-235 has a half-life of 704 million years. If it was incorporated into dinosaurs, could it be used to date the dinosaur fossils?
+
+<|ref|>text<|/ref|><|det|>[[530, 776, 900, 805]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[529, 835, 936, 934]]<|/det|>
+like a ball on a staircase (see Figure 2.6a). The ball can have different amounts of potential energy, depending on which step it is on, but it cannot spend much time between the steps. Similarly, an electron’s potential energy is determined by its energy level. An electron can exist only at certain energy levels, not between them.

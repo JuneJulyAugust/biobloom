@@ -1,0 +1,40 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 464, 273]]<|/det|>
+synthesize DNA cannot initiate the synthesis of a poly-nucleotide; they can only add DNA nucleotides to the end of an already existing chain that is base-paired with the template strand. An initial nucleotide chain that can be used as a pre-existing chain is produced during DNA synthesis; this is actually a short stretch of RNA, not DNA. The RNA chain is called a primer and is synthesized by the enzyme primase (see Figure 16.14). Primase starts a complementary nucleotide one at a time, using the parental DNA strand as a template. The completed primer, generally five to ten nucleotides long, is thus base-paired to the template strand. The new DNA strand will start from the 3' end of the RNA primer.
+
+<|ref|>text<|/ref|><|det|>[[62, 275, 461, 405]]<|/det|>
+Enzymes called DNA polymerases catalyze the synthesis of new DNA by adding nucleotides to the 3' end of a pre-existing chain. In E. coli, there are several DNA polymerases, but two of them appear to play the major roles in DNA replication: DNA polymerase III and DNA polymerase I. The situation in eukaryotes is more complicated, with at least 11 different DNA polymerases discovered so far, although the general principles are the same.
+
+<|ref|>text<|/ref|><|det|>[[62, 407, 465, 555]]<|/det|>
+Most DNA polymerases require a primer and a DNA template strand, along which complementary DNA nucleotides are lined up, one by one. In E. coli, DNA polymerase III (abbreviated DNA pol III) adds a DNA nucleotide to the RNA primer and then continues adding DNA nucleotides, which are complementary to the parental DNA template strand, to the growing end of the new DNA strand. The rate of elongation is about 500 nucleotides per second in bacteria and 50 per second in human cells.
+
+<|ref|>text<|/ref|><|det|>[[61, 557, 466, 823]]<|/det|>
+Each nucleotide to be added to a growing DNA strand consists of a sugar attached to a base and two threephosphate groups. You have already encountered such a molecule—ATP (adenosine triphosphate; see Figure 8.9). The only difference between the ATP of energy metabolism and dATP, the adenine nucleotide used to make DNA, is the sugar component, which is deoxyribose in the building block of DNA but ribose in ATP. Like ATP, the nucleotides used for DNA synthesis are chemically reactive, partly because their triphosphate tails have an unstable cluster of negative charge. DNA polymerase catalyzes the addition of each monomer to the growing end of a DNA strand by a condensation reaction in which two phosphate
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 835, 243, 853]]<|/det|>
+## Antiparallel Elongation
+
+<|ref|>text<|/ref|><|det|>[[62, 856, 464, 939]]<|/det|>
+As we have noted previously, the two ends of a DNA strand are different, giving each strand directionality, like a one-way street (see Figure 16.5). In addition, the two strands of DNA in a double helix are antiparallel, meaning that they are oriented in opposite directions to each other, like the two sides
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 888, 85]]<|/det|>
+▼ Figure 16.15 Addition of a nucleotide to a DNA strand.
+DNA polymerase catalyzes addition of a nucleotide to the 3' end
+of a growing DNA strand, with the release of two phosphates.
+
+<|ref|>image<|/ref|><|det|>[[490, 92, 890, 354]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 359, 828, 373]]<|/det|>
+DRAW IT Circle the area where the new bond was made.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 379, 770, 395]]<|/det|>
+## ☑ Mastering Biology Figure Walkthrough
+
+<|ref|>text<|/ref|><|det|>[[504, 425, 899, 473]]<|/det|>
+of a divided street (see Figure 16.15). Therefore, the two new strands formed during DNA replication must also be antiparallel to their template strands.
+
+<|ref|>text<|/ref|><|det|>[[504, 474, 904, 755]]<|/det|>
+The antiparallel arrangement of the double helix, together elongate only in the 5' → 3' direction. With this in mind, let's examine one of the two replication forks in a bubble (Figure 16.16). Along one template strand, DNA polymerase III can synthesize a complementary strand continuously by elongating the new DNA in the mandatory 5' → 3' direction. DNA pol III remains in the replication fork on that template strand and continuously adds nucleotides to the new complementary strand as the fork progresses. The DNA strand made by this mechanism is called the leading strand. Only one primer is required for DNA pol III to synthesize the entire leading strand (see Figure 16.17).
+
+<|ref|>text<|/ref|><|det|>[[504, 756, 906, 939]]<|/det|>
+To elongate the other new strand of DNA in the mandatory 5' → 3' direction, DNA pol III must work along the other template strand in the direction away from the replication fork. The DNA strand elongating in this direction is called the lagging strand. In contrast to the leading strand, which elongates continuously, the lagging strand is synthesized discontinuously, as a series of segments. These segments of the lagging strand are called Okazaki fragments, after Reiji Okazaki, the Japanese scientist who discovered them. The fragments are about 1,000–2,000 nucleotides long in E. coli and 100–200 nucleotides long in eukaryotes.

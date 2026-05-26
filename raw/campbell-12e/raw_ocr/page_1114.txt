@@ -1,0 +1,44 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 43, 130, 59]]<|/det|>
+## Hearing
+
+<|ref|>text<|/ref|><|det|>[[62, 61, 463, 176]]<|/det|>
+Vibrating objects, such as a plucked guitar string or the vocal cords of a person who is speaking, create pressure waves in the surrounding air. In hearing, the ear transduces this mechanical stimulus (pressure waves) into nerve impulses that the brain perceives as sound. To hear music, speech, or other sounds in our environment, we rely on hair cells, sensory cells with hairlike projections that detect motion.
+
+<|ref|>text<|/ref|><|det|>[[62, 177, 464, 325]]<|/det|>
+Before vibration waves reach hair cells, they are amplified and transformed by accessory structures. The first steps involve structures in the ear that convert the vibrations of moving air to pressure waves in fluid. Moving air that reaches the outer ear causes the tympanic membrane to vibrate. The three bones of the middle ear transmit these vibrations to the oval window, a membrane on the cochlea’s surface. When one of those bones, the stapes, vibrates against the oval window, it creates pressure waves in the fluid inside the cochlea.
+
+<|ref|>text<|/ref|><|det|>[[62, 327, 460, 526], [504, 44, 875, 76]]<|/det|>
+Upon entering the vestibular canal, fluid pressure waves push down on the cochlear duct and basilar membrane. In response, the basilar membrane and attached hair cells vibrate up and down. The hairs projecting from the hair cells are deflected by the fixed tectorial membrane, which lies above (see Figure 50.10). With each vibration, the hairs bend first in one direction and then the other, causing ion channels in the hair cells to open or close. Bending in one direction depolarizes hair cells, increasing neurotransmitter release and the frequency of action potentials directed to the brain along the auditory nerve (Figure 50.11). Bending the hairs in the other direction hyperpolarizes hair cells, reducing neurotransmitter release and the frequency of auditory nerve sensations.
+
+<|ref|>text<|/ref|><|det|>[[504, 78, 896, 176]]<|/det|>
+What prevents pressure waves from reverberating within the ear and causing prolonged sensation? After propagating through the vestibular canal, pressure waves pass around the apex (tip) of the cochlea and dissipate as they strike the round window (Figure 50.12a). This damping of sound waves resets the apparatus for the next vibrations that arrive.
+
+<|ref|>text<|/ref|><|det|>[[504, 177, 903, 300]]<|/det|>
+The ear captures information about two important sound variables: volume and pitch. Volume (loudness) is determined by the amplitude, or height, of the sound wave. A large-amplitude wave causes more vigorous vibration of the basilar membrane, greater bending of the hairs on hair cells, and more action potentials in the afferent neurons that transmit information to the brain. Pitch is determined by a sound wave’s frequency, the number of vibrations per unit time.
+
+<|ref|>text<|/ref|><|det|>[[504, 301, 907, 342]]<|/det|>
+detection of sound wave frequency takes place in the cochlea and relies on the asymmetric structure of that organ.
+
+<|ref|>text<|/ref|><|det|>[[503, 343, 903, 526]]<|/det|>
+The cochlea can distinguish pitch because the basilar membrane is not uniform along its length: It is relatively narrow and stiff near the oval window and wider and more flexible at the apex at the base of the cochlea. Each region of the basilar membrane is tuned to a different vibration frequency (Figure 50.12b). Furthermore, each region is connected by axons to a different location in the cerebral cortex. Consequently, when a sound wave causes vibration of a particular region of the basilar membrane, nerve impulses are transduced to a specific site in our cortex and we perceive sound of a particular pitch.
+
+<|ref|>text<|/ref|><|det|>[[62, 556, 696, 625]]<|/det|>
+▼ Figure 50.11 Sensory reception by hair cells. In hearing or balance, each hair cell forms a synapse with an afferent neuron that conducts action potentials to the CNS. Bending of the hairs of the hair cell in one direction depolarizes the cell. Depolarization increases release of excitatory neurotransmitter, resulting in more frequent action potentials in the afferent neuron. Bending the hairs in the other direction decreases neurotransmitter release, reducing action potential frequency in the afferent neuron.
+
+<|ref|>image<|/ref|><|det|>[[66, 633, 350, 900]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 907, 211, 922]]<|/det|>
+(a) No bending of hairs
+
+<|ref|>image<|/ref|><|det|>[[352, 633, 636, 899]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[348, 907, 576, 922]]<|/det|>
+(b) Bending of hairs in one direction
+
+<|ref|>image<|/ref|><|det|>[[640, 634, 906, 899]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[633, 907, 870, 922]]<|/det|>
+(c) Bending of hairs in other direction

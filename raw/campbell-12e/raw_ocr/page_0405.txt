@@ -1,0 +1,32 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 491, 141]]<|/det|>
+that cause illness in humans and other animals can replicate only inside host cells. Many variations on the basic scheme of viral infection and replication are represented among the animal viruses. Key variables are the nature of the viral genome (double- or single-stranded DNA or RNA) and the presence or absence of an envelope.
+
+<|ref|>text<|/ref|><|det|>[[90, 142, 492, 275]]<|/det|>
+Whereas there are only a few bacteriophages that have an envelope or RNA genome, many animal viruses have both. In fact, nearly all animal viruses with DNA genomes have an envelope, as do some with RNA genomes. Rather than consider all the mechanisms of viral infection and replication, we will focus first on the roles of viral envelopes and then on the functioning of RNA as the genetic material of many animal viruses.
+
+<|ref|>sub_title<|/ref|><|det|>[[102, 287, 216, 305]]<|/det|>
+## Viral Envelopes
+
+<|ref|>text<|/ref|><|det|>[[99, 309, 494, 459], [528, 42, 928, 191]]<|/det|>
+An animal virus equipped with an envelope—that is, a membranous outer layer—uses it to enter the host cell. Protruding from the outer surface of this envelope are viral glycoproteins that bind to specific receptor molecules on the surface of a host cell. Figure 19.8 outlines the events in the replicative cycle of an enveloped virus with an RNA genome. Ribosomes bound to the endoplasmic reticulum (ER) of the host cell make the protein parts of the envelope glycoproteins; cellular enzymes in the ER and Golgi apparatus then add the sugars. The resulting viral glycoproteins, embedded in membrane derived from the host cell, are transported to the cell surface. In a process much like exocytosis (see Figure 7.20), new viral capsids are wrapped in membrane as they bud from the cell. In other words, the viral envelope is usually derived from the host cell’s plasma membrane, although all or most of the molecules of this membrane are specified by viral genes. The enveloped viruses are now free to infect other cells. This replicative cycle does not necessarily kill the host cell, in contrast to the lytic cycles of phages.
+
+<|ref|>text<|/ref|><|det|>[[528, 192, 933, 459]]<|/det|>
+Some viruses have envelopes that are not derived from plasma membrane. Herpesviruses, for example, are temporarily cloaked in membrane derived from the nuclear envelope of the host; they then shed this membrane in the cytoplasm and acquire a new envelope made from membrane of the Golgi apparatus. These viruses have a double-stranded DNA genome and replicate within the host cell nucleus, using a combination of viral and cellular enzymes to replicate and transcribe their DNA. In the case of herpesviruses, copies of the viral RNA can remain behind as mini-chromosomes in the nuclei of certain nerve cells. There they remain latent until some sort of physical or emotional stress triggers a new round of active virus production. The infection of other cells by these new viruses causes the blisters characteristic of herpes, such as cold sores or genital sores. Once someone acquires a herpesvirus infection, flare-ups may recur throughout the person’s life.
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 487, 653, 516]]<|/det|>
+▼ Figure 19.8 The replicative cycle of an enveloped RNA virus. Shown here is a virus with a single-stranded RNA genome that functions as a template for synthesis of mRNA.
+
+<|ref|>text<|/ref|><|det|>[[123, 523, 375, 585]]<|/det|>
+1 Glycoproteins on the viral envelope bind to receptors (not shown) on the host cell. For some viruses, the envelope fuses with the plasma membrane; others enter by endocytosis.
+
+<|ref|>image<|/ref|><|det|>[[100, 519, 936, 937]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[710, 550, 881, 588], [712, 608, 896, 673]]<|/det|>
+② The capsid and viral genome enter the cell. Digestion of the capsid by cellular enzymes releases some or genital sores. Once someone acquires a herpesvirus infection, flare-ups may recur throughout the person’s life.
+
+<|ref|>text<|/ref|><|det|>[[720, 704, 900, 756]]<|/det|>
+4 New copies of viral genome RNA are made using the complementary DNA strands as templates.
+
+<|ref|>text<|/ref|><|det|>[[777, 858, 940, 934]]<|/det|>
+8 Each new virus buds from the cell, its envelope studded with viral glycoproteins embedded in membrane derived from the host cell.

@@ -1,0 +1,82 @@
+<|ref|>sub_title<|/ref|><|det|>[[72, 48, 237, 64]]<|/det|>
+## Figure 10.9 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[77, 71, 453, 105]]<|/det|>
+## Which wavelengths of light are most effective in driving photosynthesis?
+
+<|ref|>text<|/ref|><|det|>[[77, 121, 441, 163]]<|/det|>
+Experiment Absorption and action spectra, along with a classic experiment by Theodor W. Engelmann, reveal which wavelengths of light are photosynthetically important.
+
+<|ref|>sub_title<|/ref|><|det|>[[78, 168, 133, 182]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[81, 188, 450, 315]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[212, 316, 356, 329]]<|/det|>
+Wavelength of light (nm)
+
+<|ref|>text<|/ref|><|det|>[[72, 330, 473, 357]]<|/det|>
+(a) Absorption spectra. The three curves show the wavelengths of light best absorbed by three types of chloroplast pigments.
+
+<|ref|>image<|/ref|><|det|>[[82, 366, 451, 501]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[212, 504, 356, 517]]<|/det|>
+Wavelength of light (nm)
+
+<|ref|>text<|/ref|><|det|>[[72, 519, 470, 582]]<|/det|>
+(b) Action spectrum. This graph plots the rate of photosynthesis versus wavelength. The resulting action spectrum resembles the absorption spectrum for chlorophyll a but does not match exactly (see part a). This is partly due to the absorption of light by accessory pigments such as chlorophyll b and carotenoids.
+
+<|ref|>image<|/ref|><|det|>[[125, 588, 456, 690]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[237, 692, 380, 704]]<|/det|>
+Wavelength of light (nm)
+
+<|ref|>text<|/ref|><|det|>[[72, 708, 471, 795]]<|/det|>
+(c) Engelmann’s experiment. In 1883, Theodor W. Engelmann shined light through a prism onto an alga, exposing different segments of the alga to different wavelengths. He used aerobic bacteria, which congregate near an oxygen source, to determine which segments of the alga were releasing the most  \( O_{2} \)  and thus photosynthesizing most. Bacteria congregated in greatest numbers around the parts of the alga illuminated with violet-blue or red light.
+
+<|ref|>text<|/ref|><|det|>[[77, 798, 450, 838]]<|/det|>
+Conclusion The action spectra, confirmed by Engelmann's experiment, show which portions of the spectrum are most effective in driving photosynthesis.
+
+<|ref|>text<|/ref|><|det|>[[77, 839, 472, 863]]<|/det|>
+Data from T. W. Engelmann, Bacterium photometricum. Ein Beitrag zur vergleichenden Physiologie des Licht-und Farbensinnes, Archiv. für Physiologie 30:95–124 (1883).
+
+<|ref|>text<|/ref|><|det|>[[78, 865, 460, 893]]<|/det|>
+Instructors: A related Experimental Inquiry Tutorial can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[77, 896, 435, 922]]<|/det|>
+INTERPRET THE DATA According to the graph, which wave-lengths of light drive the highest rates of photosynthesis?
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 42, 821, 58]]<|/det|>
+## Figure 10.10 Structure of chlorophyll a and b.
+
+<|ref|>text<|/ref|><|det|>[[512, 66, 830, 80]]<|/det|>
+Chlorophyll a and b differ in only one functional group:
+
+<|ref|>image<|/ref|><|det|>[[504, 86, 911, 360]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[720, 154, 836, 216]]<|/det|>
+Porphyrin ring: light-absorbing "head" of molecule; note magnesium atom at center
+
+<|ref|>text<|/ref|><|det|>[[560, 369, 866, 396]]<|/det|>
+Hydrocarbon tail: interacts with hydrophobic regions of proteins inside thylakoid membranes of chloroplasts
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 414, 650, 428]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[530, 427, 810, 441]]<|/det|>
+Animation: Space-Filling Model of Chlorophyll
+
+<|ref|>text<|/ref|><|det|>[[501, 458, 904, 689]]<|/det|>
+Notice by comparing Figures 10.9a and 10.9b that the action spectrum for photosynthesis is much broader than the spectrum of colors that can be used for photosynthesis. Figure 10.9a) As a result, chlorophyll a appears blue green and chlorophyll b olive green under visible light.
+
+<|ref|>text<|/ref|><|det|>[[501, 690, 903, 756]]<|/det|>
+In the last decade, researchers have identified two other forms of chlorophyll—chlorophyll d and chlorophyll f—that absorb higher wavelengths of light. In 2018, researchers grew a species of cyanobacteria called Chroococcidiopsis thermalis
+
+<|ref|>text<|/ref|><|det|>[[503, 773, 707, 910]]<|/det|>
+Colony of the cyanobacteria Chroococcidiopsis thermalis. In this micrograph of cells becoming acclimated to higher wavelengths of light, cells that haven’t yet acclimated and are still using chlorophyll a for photosynthesis appear purplish-pink, and cells that have acclimated and are using chlorophyll f appear yellow.
+
+<|ref|>image<|/ref|><|det|>[[707, 775, 900, 927]]<|/det|>

@@ -1,0 +1,45 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 459, 108]]<|/det|>
+▶ Figure 8.17 Environmental factors affecting enzyme activity. Each enzyme has an optimal (a) temperature and (b) pH that favor the most active shape of the protein molecule.
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 128, 450, 170]]<|/det|>
+Figure 8.17 Environmental factors affecting enzyme activity. Each enzyme has an optimal (a) temperature and (b) pH that favor the most active shape of the protein molecule.
+
+<|ref|>image<|/ref|><|det|>[[64, 176, 466, 430]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[140, 452, 264, 479]]<|/det|>
+Optimal temperature for typical human enzyme (37°C)
+
+<|ref|>image<|/ref|><|det|>[[75, 450, 456, 603]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[76, 606, 455, 668]]<|/det|>
+(a) The photo shows thermophilic cyanobacteria (green) thriving in the hot water of a Nevada geyser. The graph compares the optimal temperatures for an enzyme from the thermophilic bacterium Thermus osimai (75°C) and human enzymes (37°C, body temperature).
+
+<|ref|>image<|/ref|><|det|>[[76, 688, 456, 840]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[77, 843, 408, 870]]<|/det|>
+(b) This graph shows the rate of reaction for two digestive enzymes over a range of pH values.
+
+<|ref|>text<|/ref|><|det|>[[60, 884, 435, 937], [501, 42, 907, 208]]<|/det|>
+INTERPRET THE DATA Looking at the graph in (b), what is the optimal pH for pepsin activity? Explain why natural selection might have resulted in the optimal pH for pepsin, a stomach enzyme (see Figure 3.11). What is the optimal pH for trypsin?
+Just as each enzyme has an optimal temperature, it also has a pH at which it is most active. The optimal pH values for most enzymes fall in the range of pH 6–8, but there are exceptions. For example, pepsin, a digestive enzyme in the human stomach, works best at a very low pH. Such an acidic environment denatures most enzymes, but pepsin is well-adapted evolutionarily to maintain its functional 3-D structure in the acidic environment of the stomach. In contrast, trypsin, a digestive enzyme residing in the more alkaline environment of the human intestine would be denatured in the stomach (Figure 8.17b).
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 218, 585, 235]]<|/det|>
+## Cofactors
+
+<|ref|>text<|/ref|><|det|>[[502, 240, 907, 424]]<|/det|>
+Many enzymes require nonprotein helpers for catalytic activity, often for chemical processes like electron transfers that cannot easily be carried out by the amino acids in proteins. These adjuncts, called cofactors, may be bound tightly to the enzyme as permanent residents, or they may bind loosely and reversibly along with the substrate. The cofactors of some enzymes are inorganic, such as the metal atoms zinc, iron, and copper in ionic form. If the cofactor is an organic molecule, it is referred to, more specifically, as a coenzyme. Most vitamins are important in nutrition because they act as coenzymes or raw materials from which coenzymes are made.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 433, 648, 450]]<|/det|>
+## Enzyme Inhibitors
+
+<|ref|>text<|/ref|><|det|>[[502, 454, 906, 685]]<|/det|>
+Certain chemicals selectively inhibit the action of specific enzymes. Sometimes the inhibitor attaches to the enzyme by covalent bonds, in which case the inhibition is usually irreversible. Many enzymes inhibit the action of specific substrates from entering active sites. This kind of inhibition can be overcome by increasing the concentration of substrate so that as active sites become available, more substrate molecules than inhibitor molecules are around to gain entry to the sites.
+
+<|ref|>text<|/ref|><|det|>[[503, 670, 905, 785]]<|/det|>
+inhibitors, reduce the active site becomes much less effective in such a way that the active site becomes much less effective at catalyzing the conversion of substrate to product.
+
+<|ref|>text<|/ref|><|det|>[[503, 785, 907, 936]]<|/det|>
+Toxins and poisons are often irreversible enzyme inhibitors. An example is sarin, a nerve gas. In 2017, sarin was used in a chemical attack in Syria, killing about 100 people and injuring hundreds more. This small molecule binds covalently to the R group on the amino acid serine, which is found in the active site of acetylcholineesterase, an enzyme important in the nervous system. Other examples include the pesticides DDT and parathion, inhibitors of key enzymes in the nervous system. Finally, many antibiotics are inhibitors of specific

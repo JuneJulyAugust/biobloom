@@ -1,0 +1,71 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 492, 223]]<|/det|>
+bicoid mRNA is highly concentrated at the extreme anterior end of the mature egg (Figure 18.22). After the egg is fertilized, the mRNA is translated into protein. The Bicoid protein then diffuses from the anterior end toward the posterior, resulting in a gradient of protein within the early embryo, most highly concentrated at the anterior end. These results are consistent with the hypothesis that Bicoid protein specifies the fly’s anterior end. To test this, more specifically, scientists injected pure bicoid mRNA into various regions of early embryos. The protein that resulted from its translation caused anterior structures to form at the injection sites.
+
+<|ref|>text<|/ref|><|det|>[[88, 225, 493, 422]]<|/det|>
+The bicoid research was groundbreaking for several reasons. First, it led to the identification of a specific protein required for some of the earliest steps in pattern formation. It thus helped us understand how different regions of the egg can give rise to cells that go down different developmental pathways. Second, it increased our understanding of the mother’s critical role in the initial phases of embryonic development. Third, the principle that a gradient of morphogens can determine polarity and position has proved to be a key developmental concept for a number of species, just as early embryologists had hypothesized.
+
+<|ref|>text<|/ref|><|det|>[[88, 407, 491, 607]]<|/det|>
+embryologists had hypothesized.
+
+Maternal mRNAs are crucial during development of many species. In Drosophila, gradients of specific proteins encoded by maternal mRNAs not only determine the posterior and anterior ends but also establish the dorsal-ventral axis. As the fly embryo grows, it reaches a point when the embryonic program of gene expression takes over, and the maternal mRNAs must be destroyed. Later, positional information encoded by the embryo’s genes, operating on an ever finer scale, establishes a specific number of correctly oriented segments and triggers the formation of each segment’s characteristic structures. Mutant genes affecting this final step can lead to an abnormal adult pattern, as you saw in Figure 18.20.
+
+<|ref|>text<|/ref|><|det|>[[94, 624, 371, 665]]<|/det|>
+Mastering Biology Interview with Nancy Hopkins: Studying the genetic basis of development in zebrafish
+
+<|ref|>image<|/ref|><|det|>[[393, 616, 460, 667]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 686, 470, 704]]<|/det|>
+## Evolutionary Developmental Biology (“Evo-Devo”)
+
+<|ref|>text<|/ref|><|det|>[[88, 707, 486, 923]]<|/det|>
+EVOLUTION The fly with legs emerging from its head in Figure 18.20 is the result of a single mutation in one gene, a lead to such a fantastic change in body form prompted some scientists to consider whether these types of mutations could contribute to evolution by generating novel body shapes. Ultimately, this line of inquiry gave rise to the field of evolutionary developmental biology, so-called “evo-devo,” which will be further discussed in Concept 21.6.
+
+<|ref|>sub_title<|/ref|><|det|>[[545, 48, 724, 64]]<|/det|>
+## ✓ Figure 18.22 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[542, 71, 927, 105]]<|/det|>
+## Could Bicoid be a morphogen that determines the anterior end of a fruit fly?
+
+<|ref|>text<|/ref|><|det|>[[541, 118, 930, 238]]<|/det|>
+Experiment Using a genetic approach to study Drosophila development, Christine Nüsslein-Volhard and colleagues at two research institutions in Germany analyzed expression of the bicoid gene. The researchers hypothesized that bicoid normally codes for a morphogen that specifies the head (anterior) end of the embryo. To begin to test this hypothesis, they used molecular techniques to determine whether the mRNA and protein encoded by this gene were found in the anterior end of the fertilized egg and early embryo of wild-type flies.
+
+<|ref|>text<|/ref|><|det|>[[541, 241, 920, 309]]<|/det|>
+Results Bicoid mRNA (dark blue in the light micrographs and drawings) was confined to the anterior end of the unfertilized egg. Later in development, Bicoid protein (dark orange) was seen to be concentrated in cells at the anterior end of the embryo.
+
+<|ref|>image<|/ref|><|det|>[[543, 310, 955, 506]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 515, 920, 570], [542, 574, 930, 633]]<|/det|>
+Bicoid mRNA in mature fertilization, translation of bicoid mRNA
+
+Unfertilized egg
+
+Conclusion The location of bicoid mRNA and the diffuse gradient of Bicoid protein seen later are consistent with the hypothesis that Bicoid protein is a morphogen specifying formation of head-specific structures.
+
+<|ref|>text<|/ref|><|det|>[[541, 638, 930, 678]]<|/det|>
+Further Reading C. Nüsslein-Volhard et al., Determination of anteroposterior polarity in Drosophila, Science 238:1675–1681 (1987); W. Driever and C. Nüsslein-Volhard, A gradient of Bicoid protein in Drosophila embryos, Cell 54:83–93 (1988); T. Berleth et al., The role of localization of bicoid RNA in organizing the anterior pattern of the Drosophila embryo, EMBO Journal 7:1749–1756 (1988).
+
+<|ref|>text<|/ref|><|det|>[[541, 685, 928, 708]]<|/det|>
+WHAT IF? The researchers needed further evidence, so they injected bicoid mRNA into the anterior end of an egg from a
+
+<|ref|>text<|/ref|><|det|>[[541, 680, 927, 692]]<|/det|>
+WHAT IF? The researchers needed further evidence, so they
+
+<|ref|>text<|/ref|><|det|>[[541, 692, 928, 707]]<|/det|>
+injected bicoid mRNA into the anterior end of an egg from a
+
+<|ref|>text<|/ref|><|det|>[[541, 707, 928, 721]]<|/det|>
+female with a mutation disabling the bicoid gene. Given that the
+
+<|ref|>sub_title<|/ref|><|det|>[[541, 720, 789, 749]]<|/det|>
+## hypothesis was supported, what must their results have been?
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 720, 861, 749]]<|/det|>
+## Hypothesis was supported by the results of experiments in which different types of cells were treated with bicoid mRNA and a control group.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 720, 861, 749]]<|/det|>
+## Hypothesis was supported by the results of experiments in which different types of cells were treated with bicoid mRNA and a control group.
+
+<|ref|>text<|/ref|><|det|>[[534, 757, 930, 924]]<|/det|>
+In this section, we have seen how a carefully orchestrated program of sequential gene regulation controls the transformation of a fertilized egg into a multicellular organism. The program is carefully balanced between turning on the genes for differentiation in the right place and turning off other genes. Even when an organism is fully developed, gene expression is regulated in a similarly fine-tuned manner. In the final section of the chapter, we’ll consider how fine this tuning is by looking at how specific changes in expression of just a few genes can lead to the development of cancer.

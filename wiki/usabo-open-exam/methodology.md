@@ -6,7 +6,7 @@ How this wiki was built, how to extend it, and what to verify before treating an
 
 ## Inputs
 
-Primary source material in `raw/markdown/`:
+Primary source material in `raw/usabo-open-exam/markdown/`:
 
 - `{2003..2024}/`: converted Open Exam Markdown, year-specific answer keys, and extracted images.
 - `analysis/open_exam_consolidated_subtopic_analysis.md`: prioritization memo. The wiki's stage tables, subtopic ranks, and reasoning-tag rates come from here.
@@ -47,8 +47,8 @@ The first-pass content here is **directional** unless explicitly marked.
 
 ## Workflow For A New Calibration Anchor
 
-1. Open the source year file (`raw/markdown/{year}/{year}_OpenExam.md`) and locate the question.
-2. Confirm the answer key against `raw/markdown/{year}/{year}_answer_key.json` (or `answer_key.json` for 2019-2024).
+1. Open the source year file (`raw/usabo-open-exam/markdown/{year}/{year}_OpenExam.md`) and locate the question.
+2. Confirm the answer key against `raw/usabo-open-exam/markdown/{year}/{year}_answer_key.json` (or `answer_key.json` for 2019-2024).
 3. Tag subtopic, reasoning tags, format tags, situational tags, archetype, difficulty band, and the five-axis difficulty vector (R/C/D/E/I) per [schema.md](schema.md). Score the vector explicitly; the band is derived from it.
 4. Add a row to the relevant subtopic, archetype, and year pages using the `YYYY-QNN` reference.
 5. Write a short, paraphrased calibration note for aggregate pages. Full stems may remain in private per-question records only.
@@ -58,7 +58,7 @@ For the three-model review workflow, use [Three-Model Calibration Review Design]
 
 ## Workflow For An Unclassified Question
 
-98 unclassified questions live in `raw/markdown/analysis/data/open_exam_unclassified_questions.csv`.
+98 unclassified questions live in `raw/usabo-open-exam/markdown/analysis/data/open_exam_unclassified_questions.csv`.
 
 1. Read the source question.
 2. If the keyword taxonomy missed it, propose a subtopic from the existing list before adding a new one.
@@ -67,9 +67,9 @@ For the three-model review workflow, use [Three-Model Calibration Review Design]
 
 ## Regeneration And Drift
 
-Counts, stage shares, and reasoning rates in the wiki are snapshots from the analysis run dated 2026-05-08. When `raw/markdown/analysis/` is regenerated:
+Counts, stage shares, and reasoning rates in the wiki are snapshots from the analysis run dated 2026-05-08. When `raw/usabo-open-exam/markdown/analysis/` is regenerated:
 
-1. Re-read [open_exam_consolidated_subtopic_analysis.md](../../raw/markdown/analysis/open_exam_consolidated_subtopic_analysis.md).
+1. Re-read [open_exam_consolidated_subtopic_analysis.md](../../raw/usabo-open-exam/markdown/analysis/open_exam_consolidated_subtopic_analysis.md).
 2. Diff against the numbers cited on `index.md`, stage pages, and reasoning pages.
 3. Update only the cells that changed. Do not rewrite reviewed calibration entries unless the underlying classification changed.
 

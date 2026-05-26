@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[64, 42, 466, 125]]<|/det|>
+Figure 20.18 CC (“Carbon Copy”), the first cloned cat (right), and her single parent. Rainbow (left) donated the nucleus in a cloning procedure that resulted in CC. However, the two cats are not identical: Rainbow is a classic calico cat with orange patches on her fur and has a “reserved personality,” while CC has a gray and white coat and is more playful.
+
+<|ref|>image<|/ref|><|det|>[[69, 131, 465, 379]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[63, 424, 466, 558]]<|/det|>
+first cloned cat, named CC for Carbon Copy (Figure 20.18). The color and pattern of her calico coat differed from that of her single female parent because of random X chromosome inactivation, which is a normal occurrence during embryonic development (see Figure 15.8). And identical human twins, which are naturally occurring “clones,” are always slightly different. Clearly, environmental influences and random phenomena play a significant role during development.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 569, 375, 587]]<|/det|>
+## Epigenetic Differences in Cloned Animals
+
+<|ref|>text<|/ref|><|det|>[[64, 591, 465, 690]]<|/det|>
+In most nuclear transplantation studies thus far, only a small percentage of cloned embryos develop normally to birth. And like Dolly, many cloned animals exhibit defects. Cloned mice, for instance, are prone to obesity, pneumonia, liver failure, and premature death. Scientists assert that even cloned animals that appear normal are likely to have subtle defects.
+
+<|ref|>text<|/ref|><|det|>[[64, 691, 465, 923], [500, 43, 907, 192]]<|/det|>
+Researchers have uncovered some reasons for the low efficiency of cloning and the high incidence of abnormalities. In the nuclei of fully differentiated cells, a small subset of genes is turned on and expression of these genes is repressed. This regulation often is the result of epigenetic changes in chromatin, such as acetylation of histones or methylation of DNA (see Figure 18.7). During the nuclear transfer procedure, many of these changes must be reversed in the later-stage nucleus from a donor animal for genes to be expressed or repressed appropriately in earlier stages of development. Researchers have found that the DNA in cells from cloned embryos, like that of differentiated cells, often has abnormally high numbers of methyl groups. This finding suggests that the reprogramming of donor nuclei requires more accurate and complete chromatin restructuring than occurs during cloning procedures. Because DNA methylation helps regulate gene expression, misplaced or extra methyl groups in the DNA of donor nuclei may interfere with the pattern of gene expression necessary for normal embryonic development. In fact, these success of a cloning attempt may depend in large part on whether or not the chromatin in the donor nucleus can be artificially modified to resemble that of a newly fertilized egg.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 214, 700, 233]]<|/det|>
+## Stem Cells of Animals
+
+<|ref|>text<|/ref|><|det|>[[500, 238, 906, 388]]<|/det|>
+Progress in cloning mammalian embryos, including primates, has heightened speculation about the cloning of humans, which has not yet been achieved past very early embryonic stages. The main reason researchers have been trying to clone human embryos is not for reproduction, but for the production of stem cells to treat human diseases. Recall that a stem cell is a relatively un specialized cell that can both reproduce itself indefinitely and, under appropriate conditions, differentiate into specialized cells of one or more types (Figure 20.19).
+
+<|ref|>text<|/ref|><|det|>[[504, 399, 833, 427]]<|/det|>
+Mastering Biology HHMI Animation: Somatic Cell Nuclear Transfer
+
+<|ref|>image<|/ref|><|det|>[[837, 399, 894, 425]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 442, 750, 459]]<|/det|>
+## Embryonic and Adult Stem Cells
+
+<|ref|>text<|/ref|><|det|>[[501, 464, 906, 530]]<|/det|>
+Many early animal embryos contain stem cells capable of giving rise to differentiated cells of any type. Stem cells can be isolated from early embryos at a stage called the blastula stage or its human equivalent, the blastocyst stage. In culture, these
+
+<|ref|>figure_title<|/ref|><|det|>[[503, 561, 904, 589]]<|/det|>
+Figure 20.19 How stem cells maintain their own population and generate differentiated cells.
+
+<|ref|>image<|/ref|><|det|>[[504, 595, 901, 886]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 893, 828, 921], [840, 894, 895, 922]]<|/det|>
+Mastering Biology HHMI Video: Cultured Human Embryonic Stem Cells
+hhmi
+BioInteractive
+
+<|ref|>image<|/ref|><|det|>[[833, 893, 894, 922]]<|/det|>

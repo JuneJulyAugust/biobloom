@@ -1,6 +1,6 @@
 # Per-Question Records
 
-Private full-text records generated from `raw/markdown`.
+Private full-text records generated from `raw/usabo-open-exam/markdown`.
 
 - [2003](2003/index.md)
 - [2004](2004/index.md)

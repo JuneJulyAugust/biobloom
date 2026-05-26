@@ -1,0 +1,64 @@
+<|ref|>figure_title<|/ref|><|det|>[[63, 42, 437, 70]]<|/det|>
+▼ Figure 53.14 Variation in the number and size of seeds in plants.
+
+<|ref|>image<|/ref|><|det|>[[66, 77, 468, 245]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 255, 442, 306]]<|/det|>
+(a) Dandelions grow quickly and release a large number of tiny fruits, each containing a single seed. Producing numerous seeds increases the chance that at least some will grow into plants that eventually produce seeds themselves.
+
+<|ref|>image<|/ref|><|det|>[[80, 313, 300, 448]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[63, 458, 254, 559], [62, 575, 442, 624]]<|/det|>
+(b) Some plants, such as the Brazil nut tree (right), produce a moderate number of large seeds in pods (above). Each seed's large endosperm provides nutrients for the embryo, an adaptation that helps a relatively large fraction of offspring survive.
+distances to a broader range of habitats (Figure 53.14a). Animals that suffer high predation rates, such as quail, sardines, and mice, also tend to produce many offspring.
+
+<|ref|>image<|/ref|><|det|>[[290, 315, 469, 551]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 625, 465, 774], [60, 775, 466, 923]]<|/det|>
+In other organisms, extra investment on the part of the parent greatly increases the offspring’s chances of survival. Brazil nut and walnut trees produce large seeds packed with nutrients that help the seedlings become established (Figure 53.14b). Primates generally bear only one or two off-spring at a time; parental care and an extended period of learning in the first several years of life are very important to offspring fitness. Such provisioning and extra care can be especially important in habitats with high population densities.
+One way to categorize variation in life history traits is related to the logistic growth model discussed in Concept 53.3. Selection for traits that are advantageous at high densities is referred to as K-selection. In contrast, selection for traits that maximize reproductive success in uncrowded environments (low densities) is called r-selection. These names follow from the variables of the logistic equation. K-selection is said to operate in populations living at a density near the limit imposed by their resources (the carrying
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 42, 904, 55]]<|/det|>
+## capacity, K), where competition among individuals is stron-
+
+<|ref|>text<|/ref|><|det|>[[503, 57, 906, 191]]<|/det|>
+ger. Mature trees growing in an old-growth forest are an example of K-selected organisms. In contrast, r-selection is said to maximize r, the intrinsic rate of increase, and occurs in environments in which population densities are well below carrying capacity or individuals face little competition. Such conditions are often found in disturbed habitats that are being recolonized. Weeds growing in an abandoned agricultural field are an example of r-selected organisms.
+
+<|ref|>text<|/ref|><|det|>[[503, 192, 907, 291]]<|/det|>
+The concepts of K- and r-selection represent two extremes in a range of actual life histories. The framework of K- and r-selection, grounded in the idea of carrying capacity, also relates to the important question we alluded to earlier. Why does population growth rate decrease as population size approaches carrying capacity? Answering this question is the focus of the next section.
+
+<|ref|>sub_title<|/ref|><|det|>[[513, 305, 655, 319]]<|/det|>
+## CONCEPT CHECK 53.4
+
+<|ref|>text<|/ref|><|det|>[[510, 326, 853, 353]]<|/det|>
+1. Identify three key life history traits, and give examples of organisms that vary widely in each of these traits.
+
+<|ref|>text<|/ref|><|det|>[[510, 356, 888, 408]]<|/det|>
+2. In the fish called the peacock wrasse ( \( Symphodus\ tinca \) ), females disperse some of their eggs widely and lay other eggs in a nest. Only the latter receive parental care. Explain the trade-offs in reproduction that this behavior illustrates.
+
+<|ref|>text<|/ref|><|det|>[[510, 410, 881, 463]]<|/det|>
+3. WHAT IF? Mice that experience stress such as a food short-age will sometimes abandon their young. Explain how this behavior might have evolved in the context of reproductive trade-offs and life history.
+
+<|ref|>text<|/ref|><|det|>[[678, 467, 891, 480]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[513, 516, 627, 531]]<|/det|>
+## CONCEPT 53.5
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 542, 822, 590]]<|/det|>
+## Density-dependent factors regulate population growth
+
+<|ref|>text<|/ref|><|det|>[[508, 595, 900, 643]]<|/det|>
+What environmental factors keep populations from growing indefinitely? Why are some populations fairly stable in size, while others are not?
+
+<|ref|>text<|/ref|><|det|>[[508, 645, 901, 811]]<|/det|>
+Answers to such questions can be important in practical applications. Farmers may want to reduce the abundance of an unwanted population or increase the size of one that is endangered, it is helpful to understand factors that affect population abundance.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 832, 897, 852]]<|/det|>
+## Population Change and Population Density
+
+<|ref|>text<|/ref|><|det|>[[508, 856, 901, 923]]<|/det|>
+To understand why a population stops growing when it reaches a certain size, ecologists study how the rates of birth, death, immigration, and emigration change as population density rises. If immigration and migration offset

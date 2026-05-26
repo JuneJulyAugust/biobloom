@@ -1,0 +1,39 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 73, 456, 144]]<|/det|>
+## Sensory receptors transduce
+stimulus energy and transmit signals
+to the central nervous system
+
+<|ref|>text<|/ref|><|det|>[[60, 149, 456, 247]]<|/det|>
+All sensory processes begin with stimuli, and all stimuli represent forms of energy. A sensory receptor converts stimulus energy to a change in membrane potential, thereby regulating the output of action potentials to the central nervous system (CNS). Decoding of this information within the CNS results in sensation.
+
+<|ref|>text<|/ref|><|det|>[[60, 248, 457, 449]]<|/det|>
+When a stimulus is received and processed by the nervous system, a motor response may be generated. One of the simplest stimulus-response circuits is a reflex, such as the knee-jerk reflex shown in Figure 49.5. For many other behaviors, sensory input undergoes more elaborate processing. As an example, consider how the star-nosed mole in Figure 50.1 searches for food, or forages, in a tunnel. When the mole’s nose contacts an object, touch receptors in the nose are activated (Figure 50.2). These receptors transmit sensory information about the object, such as whether the object is moving, to the mole’s brain. Circuits in the brain integrate the input and initiate one of two response pathways. If prey
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 476, 425, 505]]<|/det|>
+Figure 50.2 A simple response pathway: foraging by a star-nosed mole.
+
+<|ref|>image<|/ref|><|det|>[[66, 512, 470, 916]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 42, 901, 108]]<|/det|>
+or other food is detected, the brain sends motor output commands to skeletal muscles that cause the jaws to bite down. If no food is detected, the brain sends instructions to skeletal muscles to continue movement along the tunnel.
+
+<|ref|>text<|/ref|><|det|>[[505, 109, 910, 175]]<|/det|>
+With this overview in mind, let’s examine the general organization and activity of animal sensory systems. We’ll focus on four basic functions common to sensory pathways: sensory reception, transduction, and perception.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 198, 844, 217]]<|/det|>
+## Sensory Reception and Transduction
+
+<|ref|>text<|/ref|><|det|>[[505, 222, 908, 320]]<|/det|>
+A sensory pathway begins with sensory reception, the detection of a stimulus by specialized sensory cells. Each sensory cell is either a neuron or a cell that regulates a neuron (Figure 50.3). Some sensory cells exist singly; others are collected in sensory organs, such as the star-shaped nose of the mole in Figure 50.1.
+
+<|ref|>text<|/ref|><|det|>[[505, 321, 906, 454]]<|/det|>
+The term sensory receptor describes a sensory cell or organ, as well as the subcellular structure that detects stimuli. Some sensory receptors respond to stimuli from within the body, such as blood pressure and body position. Other receptors detect stimuli from outside the body, such as heat, light, pressure, or chemicals. Some of these receptors are sensitive to the smallest possible unit of stimulus. Most light receptors, for example, can detect a single quantum (photon) of light.
+
+<|ref|>text<|/ref|><|det|>[[505, 454, 910, 504]]<|/det|>
+Although animals use a range of sensory receptors to detect widely varying stimuli, the effect in all cases is to open or close ion channels. The resulting change in the flow of ions across
+
+<|ref|>figure_title<|/ref|><|det|>[[507, 537, 908, 552]]<|/det|>
+Figure 50.3 Neuronal and non-neuronal sensory receptors.
+
+<|ref|>image<|/ref|><|det|>[[512, 559, 907, 916]]<|/det|>

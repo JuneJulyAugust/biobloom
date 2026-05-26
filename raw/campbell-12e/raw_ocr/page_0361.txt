@@ -1,0 +1,18 @@
+<|ref|>figure_title<|/ref|><|det|>[[92, 43, 476, 58]]<|/det|>
+Figure 17.28 Gene editing using the CRISPR-Cas9 system.
+
+<|ref|>image<|/ref|><|det|>[[95, 66, 485, 923]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 42, 928, 224], [529, 225, 930, 374]]<|/det|>
+defect that causes sickle-cell disease. They edited human cells from patients with sickle-cell disease and injected them into bone marrow in mice. After 19 weeks, the gene remained corrected in 20–40% of the injected cells. Researchers, physicians, and patients alike are excited about the potential of CRISPR technology to treat or even cure human diseases that have a genetic basis, such as sickle-cell, Alzheimer's, and Parkinson's diseases, as well as some types of cancer. However, there are still concerns about using CRISPR-treated cells in humans because of possible effects on genes that are not being targeted; this is an active area of research.
+Jennifer Doudna, a co-discoverer of CRISPR-Cas9, recognized not only its incredible potential but also the danger of its misapplication. After having a dream in which Adolf Hitler asked her what could be done with this gene-editing tool, Doudna realized it was imperative to spend some time reflecting on ethical considerations. In 2015, she convened a conference of biologists who agreed at the end of the meeting to urge extreme caution as the field moves forward—and the discussion continues.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 407, 884, 426]]<|/det|>
+## What Is a Gene? Revisiting the Question
+
+<|ref|>text<|/ref|><|det|>[[530, 430, 920, 662]]<|/det|>
+Our definition of a gene has evolved over the past few chapters, as it has through the history of genetics. We began with the Mendelian concept of a gene as a discrete unit of inheritance that affects a phenotypic character (Chapter 16). Finally, in this chapter, we have considered a functional definition of a gene as a DNA sequence that codes for a specific polypeptide chain or a functional RNA molecule, such as a tRNA. All these definitions are useful, depending on the context in which genes are being studied.
+
+<|ref|>text<|/ref|><|det|>[[529, 663, 930, 928]]<|/det|>
+We have noted that merely saying a gene codes for a polypeptide is an oversimplification. Most eukaryotic genes contain noncoding segments (such as introns), so large portions of these genes have no corresponding segments in polypeptides. Molecular biologists also often include promoters and certain other regulatory regions of DNA within the boundaries of a gene. These DNA sequences are not transcribed, but they can be considered part of the functional gene because they must be present for transcription to occur. Our definition of a gene must also be broad enough to include the DNA that is transcribed into rRNA, tRNA, and other RNAs that are not translated. These genes have no polypeptide products but play crucial roles in the cell. Thus, we arrive at the following definition: A gene is a region of DNA that can be expressed to produce a final functional product that is either a polypeptide or an RNA molecule.

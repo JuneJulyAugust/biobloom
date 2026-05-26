@@ -1,0 +1,130 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 162, 216, 183]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[61, 191, 343, 222]]<|/det|>
+19.1 A virus consists of a nucleic acid surrounded by a protein coat p. 399
+
+<|ref|>text<|/ref|><|det|>[[61, 227, 300, 257]]<|/det|>
+19.2 Viruses replicate only in host cells p. 401
+
+<|ref|>text<|/ref|><|det|>[[61, 263, 328, 308]]<|/det|>
+19.3 Viruses and prions are formidable pathogens in animals and plants p. 408
+
+<|ref|>sub_title<|/ref|><|det|>[[59, 333, 150, 353]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[58, 357, 343, 451]]<|/det|>
+Make flowcharts: Make a simple flowchart for each viral replicative cycle in this chapter. Below is the beginning of an example for the lysogenic cycle. Note the similarities and differences between the replicative cycles.
+
+<|ref|>sub_title<|/ref|><|det|>[[155, 471, 243, 486]]<|/det|>
+## Lysogenic cycle
+
+<|ref|>text<|/ref|><|det|>[[118, 491, 285, 519]]<|/det|>
+Virus attaches to bacterial cell and injects genome.
+
+<|ref|>image<|/ref|><|det|>[[201, 522, 217, 543]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[118, 545, 285, 570], [406, 415, 912, 471]]<|/det|>
+Viral genome is integrated into the bacterial chromosome.
+Figure 19.1 A human immune cell (blue) infected by human immunodeficiency virus (HIV) is releasing more HIV viruses (gold dots), which will go on to infect other cells. Left untreated, HIV destroys vital immune system cells, causing AIDS. This disease has killed about 35 million people worldwide.
+
+<|ref|>image<|/ref|><|det|>[[345, 0, 997, 405]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[475, 487, 820, 505]]<|/det|>
+## How does a virus make more viruses?
+
+<|ref|>text<|/ref|><|det|>[[415, 507, 881, 549]]<|/det|>
+A virus consists only of nucleic acid, proteins, and sometimes a membranous envelope. After infecting a host cell, it uses the host cell's molecules to make new viruses, as shown in this simplified diagram.
+
+<|ref|>text<|/ref|><|det|>[[384, 556, 456, 570]]<|/det|>
+Generic virus
+
+<|ref|>image<|/ref|><|det|>[[384, 555, 456, 601]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[383, 608, 468, 634], [480, 556, 600, 595]]<|/det|>
+Viral genome (DNA or RNA)
+Virus enters host cell and releases genome.
+
+<|ref|>image<|/ref|><|det|>[[480, 595, 500, 610]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[481, 608, 600, 634], [480, 633, 599, 657]]<|/det|>
+Viral genome (DNA or RNA)
+replicated by host enzymes
+
+<|ref|>image<|/ref|><|det|>[[480, 633, 500, 648]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 634, 600, 657], [541, 659, 601, 672]]<|/det|>
+Copies of viral genome
+
+<|ref|>image<|/ref|><|det|>[[480, 657, 500, 672]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 675, 601, 688], [542, 690, 600, 703]]<|/det|>
+transcribed by host enzymes
+
+<|ref|>image<|/ref|><|det|>[[480, 690, 500, 705]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 704, 600, 717], [542, 707, 601, 719]]<|/det|>
+Viral mRNA
+
+<|ref|>image<|/ref|><|det|>[[480, 704, 500, 719]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 652, 307, 673], [62, 677, 316, 692]]<|/det|>
+Go to Mastering Biology
+For Students (in eText and Study Area)
+
+<|ref|>text<|/ref|><|det|>[[64, 692, 240, 706], [63, 705, 330, 720]]<|/det|>
+• Get Ready for Chapter 19
+• HHMI Animation: HIV Replicative Cycle
+
+<|ref|>text<|/ref|><|det|>[[63, 720, 338, 735]]<|/det|>
+• HHMI Video: Interview with Katie Walter
+
+<|ref|>text<|/ref|><|det|>[[62, 740, 338, 770]]<|/det|>
+For Instructors to Assign (in Item Library)
+• Tutorial: Viral Replication
+
+<|ref|>text<|/ref|><|det|>[[63, 770, 301, 797]]<|/det|>
+• Activity: Phage Lysogenic and Lytic Cycles
+
+<|ref|>text<|/ref|><|det|>[[63, 797, 293, 826]]<|/det|>
+• Tutorial: CRISPR: The Discovery of Bacterial Adaptive Immunity
+
+<|ref|>image<|/ref|><|det|>[[480, 720, 500, 736]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 722, 601, 735], [542, 737, 600, 750]]<|/det|>
+translated by host ribosomes
+
+<|ref|>image<|/ref|><|det|>[[480, 737, 500, 752]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 745, 600, 759], [542, 775, 601, 788]]<|/det|>
+Viral proteins
+
+<|ref|>image<|/ref|><|det|>[[480, 750, 500, 765]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 775, 679, 804], [542, 812, 600, 837]]<|/det|>
+self-assembled with viral genome New viruses
+
+<|ref|>image<|/ref|><|det|>[[480, 765, 500, 780]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 812, 600, 836], [640, 886, 663, 899]]<|/det|>
+New viruses
+OR
+
+<|ref|>image<|/ref|><|det|>[[480, 785, 500, 800]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[405, 941, 629, 967], [666, 940, 904, 968]]<|/det|>
+With some viruses, the host cell bursts when the new viruses are released.
+With some viruses, the host cell remains alive after the new viruses are released.

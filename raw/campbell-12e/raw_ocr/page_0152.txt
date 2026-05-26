@@ -1,0 +1,30 @@
+<|ref|>text<|/ref|><|det|>[[60, 42, 627, 84]]<|/det|>
+Figure 8.10 How ATP drives chemical work: energy coupling using ATP hydrolysis.
+In this example, the exergonic process of ATP hydrolysis drives an endergonic process—synthesis of the amino acid glutamine.
+
+<|ref|>text<|/ref|><|det|>[[71, 98, 338, 150]]<|/det|>
+(b) Conversion reaction coupled with ATP hydrolysis. In the cell, glutamine synthesis occurs in two steps, coupled by a phosphorylated intermediate (Glu- \( (\text{P}) \) ). 1 ATP phosphorylates glutamic acid, making it less stable, with more free energy. 2 Ammonia displaces the phosphate group, forming glutamine.
+
+<|ref|>image<|/ref|><|det|>[[355, 99, 900, 152]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[71, 181, 356, 271], [70, 327, 333, 429]]<|/det|>
+(c) Free-energy change for coupled reaction. \(\Delta G\) for the glutamic acid conversion to glutamine (+3.4 kcal/mol) plus \(\Delta G\) for ATP hydrolysis (-7.3 kcal/mol) gives the free-energy change for the overall reaction (-3.9 kcal/mol). Because the overall process is exergonic (net \(\Delta G\) is negative), it occurs spontaneously.
+(c) Free-energy change for coupled reaction.  \( \Delta G \)  for the glutamic acid conversion to glutamine (+3.4 kcal/mol) plus  \( \Delta G \)  for ATP hydrolysis (-7.3 kcal/mol) gives the free-energy change for the overall reaction (-3.9 kcal/mol). Because the overall process is exergonic (net  \( \Delta G \)  is negative), it occurs spontaneously.
+
+<|ref|>image<|/ref|><|det|>[[358, 178, 900, 274]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[70, 462, 562, 490], [61, 505, 457, 538]]<|/det|>
+MAKE CONNECTIONS Referring to Figure 5.14, explain why glutamine (Gln) is drawn in reactive (less stable, with more free energy) than the original unphosphorylated molecule (Figure 8.10).
+
+<|ref|>image<|/ref|><|det|>[[358, 300, 900, 451]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 539, 460, 656], [508, 505, 910, 654]]<|/det|>
+Transport and mechanical work in the cell are also nearly always powered by the hydrolysis of ATP. In these cases, ATP hydrolysis leads to a change in a protein’s shape and often its ability to bind another molecule. Sometimes this occurs via a phosphorylated intermediate, as seen for the transport protein in Figure 8.11a. In most instances of mechanical work involving motor proteins “walking” along cytoskeletal elements (Figure 8.11b), a cycle occurs in which ATP is first bound noncovalently to the motor protein. Next, ATP is hydrolyzed, releasing ADP and  \( \Theta_{i} \) . Another ATP molecule can then bind. At each stage, the motor protein changes its shape and ability to bind the cytoskeleton, resulting in movement of the protein along the cytoskeletal track. Phosphorylation and dephosphorylation promote crucial protein shape changes during many other important cellular processes as well.
+
+<|ref|>text<|/ref|><|det|>[[60, 668, 650, 752]]<|/det|>
+Figure 8.11 How ATP drives transport and mechanical work. ATP hydrolysis causes changes in the shapes and binding affinities of proteins. This can occur either (a) directly, by phosphorylation, as shown for a membrane protein carrying out active transport of a solute (see also Figure 7.16 and the proton pump in Figure 6.32, upper left), or (b) indirectly, via noncovalent binding of ATP and its hydrolytic products, as is the case for motor proteins that move vesicles (and other organelles) along cytoskeletal “tracks” in the cell (see also Figures 6.21 and 6.32, lower right).
+
+<|ref|>image<|/ref|><|det|>[[65, 760, 901, 926]]<|/det|>

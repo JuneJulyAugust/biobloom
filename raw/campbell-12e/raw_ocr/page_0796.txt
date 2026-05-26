@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 464, 157]]<|/det|>
+As transpirational pull puts the vessel elements and tracheids under tension, their thick secondary walls prevent them from collapsing, much as wire rings maintain the shape of a vacuum-cleaner hose. The tension produced by transpirational pull lowers water potential in the root xylem to such an extent that water flows passively from the soil, across the root cortex, and into the vascular cylinder.
+
+<|ref|>text<|/ref|><|det|>[[59, 159, 465, 308]]<|/det|>
+Transpirational pull can extend down to the roots only through an unbroken chain of water molecules. Cavitation, the formation of a water vapor pocket, breaks the chain. It is more common in wide vessel elements than in tracheids and can occur during drought stress or when xylem sap freezes in winter. The air bubbles resulting from cavitation expand and block water channels of the xylem. The rapid expansion of air bubbles produces clicking noises that can be heard by placing sensitive microphones at the surface of the stem.
+
+<|ref|>text<|/ref|><|det|>[[59, 309, 463, 540]]<|/det|>
+The interruption of xylem sap transport by cavitation is not always permanent. The chain of water molecules can detour around the air bubbles through pits between adjacent tracheids or vessel elements (see Figure 35.10). Moreover, root pressure enables small plants to refill blocked vessel elements. Recent evidence suggests that cavitation may even be repaired when the xylem sap is under negative pressure, although the mechanism by which this occurs is uncertain. In addition, secondary growth adds a layer of new xylem each year. Only the youngest, outermost secondary xylem layers transport water. Although the older secondary xylem no longer transports water, it does provide support for the tree (see Figure 35.22).
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 547, 438, 567]]<|/det|>
+## Xylem Sap Ascent by Bulk Flow: A Review
+
+<|ref|>text<|/ref|><|det|>[[59, 571, 460, 735]]<|/det|>
+The cohesion-tension mechanism that transports xylem sap against gravity is an excellent example of how physical principles apply to biological processes. In the long-distance transport of water from roots to leaves by bulk flow, the movement of fluid is driven by a water potential difference at opposite ends of xylem tissue. The water potential difference is created at the leaf end of the xylem by the evaporation of water from leaf cells. Evaporation lowers the water potential gradient. Also, the flow does not occur across plasma membranes of living cells, but instead within hollow, dead cells. Furthermore, it moves the entire solution together—not just water or solutes—and at much greater speed than diffusion.
+
+<|ref|>text<|/ref|><|det|>[[59, 737, 465, 868]]<|/det|>
+Bulk flow in the xylem differs from diffusion in some key ways. First, it is driven by differences in pressure potential ( \( \Psi_{p} \) ); solute potential ( \( \Psi_{s} \) ) is not a factor. Therefore, the water potential gradient within the xylem is essentially a pressure gradient. Also, the flow does not occur across plasma membranes of living cells, but instead within hollow, dead cells. Furthermore, it moves the entire solution together—not just water or solutes—and at much greater speed than diffusion.
+
+<|ref|>text<|/ref|><|det|>[[59, 869, 461, 918], [503, 42, 902, 93]]<|/det|>
+The plant expends no energy to lift xylem sap by bulk flow. Instead, the absorption of sunlight drives most of transpiration by causing water to evaporate from the moist walls of mesophyll cells and by lowering the water potential in the air spaces within a leaf. Thus, the ascent of xylem sap, like the process of photosynthesis, is ultimately solar powered.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 111, 864, 138]]<|/det|>
+## ☑ Mastering Biology BioFlix® Animation: Water Transport in Plants
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 159, 655, 173]]<|/det|>
+## CONCEPT CHECK 36.3
+
+<|ref|>text<|/ref|><|det|>[[506, 180, 886, 233]]<|/det|>
+1. A horticulturalist notices that when Zinnia flowers are cut at dawn, a small drop of water collects at the surface of the rooted stump. However, when the flowers are cut at noon, no drop is observed. Suggest an explanation.
+
+<|ref|>text<|/ref|><|det|>[[506, 235, 891, 275]]<|/det|>
+2. WHAT IF? Suppose an Arabidopsis mutant lacking functional aquaporin proteins has a root mass three times greater than that of wild-type plants. Suggest an explanation.
+
+<|ref|>text<|/ref|><|det|>[[506, 276, 864, 304]]<|/det|>
+3. MAKE CONNECTIONS How are the Casparian strip and tight junctions similar (see Figure 6.30)?
+
+<|ref|>text<|/ref|><|det|>[[680, 308, 892, 321]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 346, 627, 362]]<|/det|>
+## CONCEPT 36.4
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 373, 785, 419]]<|/det|>
+## The rate of transpiration is regulated by stomata
+
+<|ref|>text<|/ref|><|det|>[[503, 425, 904, 572]]<|/det|>
+Leaves generally have large surface areas and high surface-to-volume ratios. The large surface area enhances light absorption for photosynthesis. The high surface-to-volume ratio aids in CO \( _{2} \)  absorption during photolysis as well as in the release of O \( _{2} \) , a by-product of photosynthesis. Upon diffusing through the stomata, CO \( _{2} \)  enters a honeycomb of air spaces formed by the spongy mesophyll cells (see Figure 35.18). Because of the irregular shapes of these cells, the leaf’s internal surface area may be 10 to 30 times greater than the external surface area.
+
+<|ref|>text<|/ref|><|det|>[[503, 574, 901, 706]]<|/det|>
+Although large surface areas and high surface-to-volume ratios increase the rate of photosynthesis, they also increase water loss by way of the stomata. Thus, a plant’s tremendous requirement for water is largely a consequence of the shoot system’s need for ample exchange of  \( CO_{2} \)  and  \( O_{2} \)  for photosynthesis. By opening and closing the stomata, guard cells help balance the plant’s requirement to conserve water with its requirement for photosynthesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 729, 871, 748]]<|/det|>
+## Stomata: Major Pathways for Water Loss
+
+<|ref|>text<|/ref|><|det|>[[503, 753, 906, 919]]<|/det|>
+About 95% of the water a plant loses escapes through stomata, although these pores account for only 1–2% of the external leaf surface. The waxy cuticle limits water loss through the remaining surface of the leaf. Each stomata is flanked by a pair of guard cells. Guard cells control the diameter of the stoma by changing shape, thereby widening or narrowing the gap between the guard cell pair. Under the same environmental conditions, the amount of water lost per leaf depends largely on stomatal density (Figure 36.13) and the average size of the stomatal pores.

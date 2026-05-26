@@ -1,0 +1,76 @@
+<|ref|>sub_title<|/ref|><|det|>[[70, 122, 339, 139]]<|/det|>
+## CONCEPT 39.1
+
+<|ref|>text<|/ref|><|det|>[[59, 154, 442, 182]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 196, 163, 210]]<|/det|>
+## CONCEPT 39.1
+
+<|ref|>text<|/ref|><|det|>[[59, 216, 433, 247]]<|/det|>
+Signal transduction pathways link signal reception to response (pp. 843–845)
+
+<|ref|>image<|/ref|><|det|>[[62, 252, 461, 415]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 421, 460, 448]]<|/det|>
+What are two common ways by which signal transduction pathways enhance the activity of specific enzymes?
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 471, 164, 485]]<|/det|>
+## CONCEPT 39.2
+
+<|ref|>text<|/ref|><|det|>[[60, 491, 427, 507]]<|/det|>
+Plants use chemicals to communicate (pp. 845–855)
+
+<|ref|>text<|/ref|><|det|>[[61, 513, 455, 553]]<|/det|>
+• Hormones control plant growth and development by affecting the division, elongation, and differentiation of cells. Some also mediate the responses of plants to environmental stimuli.
+
+<|ref|>table<|/ref|><|det|>[[65, 559, 453, 860]]<|/det|>
+<table><tr><td>Plant Hormone</td><td>Major Responses</td></tr><tr><td>Auxin (IAA)</td><td>Stimulates cell elongation; regulates branching and organ bending (phototropism and gravitropism)</td></tr><tr><td>Cytokinins</td><td>Stimulate plant cell division and differentiation; promote axillary bud growth</td></tr><tr><td>Gibberellins</td><td>Promote stem elongation; help seeds break dormancy and use stored reserves</td></tr><tr><td>Abscisic acid (ABA)</td><td>Promotes stomatal closure in response to drought; promotes seed dormancy</td></tr><tr><td>Ethylene</td><td>Mediate plant defenses against insect herbivorings; regulate a wide range of physiological processes</td></tr><tr><td>Strigolactones</td><td>Regulate apical dominance, seed germination, and mycorrhizal associations</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[59, 871, 453, 898]]<|/det|>
+Is there any truth to the old saying “One bad apple spoils the whole bunch?” Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 119, 612, 133]]<|/det|>
+## CONCEPT 39.3
+
+<|ref|>text<|/ref|><|det|>[[506, 139, 845, 169]]<|/det|>
+Responses to light are critical for plant success (pp. 855–861)
+
+<|ref|>text<|/ref|><|det|>[[507, 176, 901, 202]]<|/det|>
+• Blue-light photoreceptors control hypocotyl elongation, stomatal opening, and phototropism.
+
+<|ref|>text<|/ref|><|det|>[[507, 202, 896, 242]]<|/det|>
+• Phytochrome act like molecular “on-off” switches that regulate shade avoidance and germination of many seed types. Red light turns phytochrome “on,” and far-red light turns it “off.”
+
+<|ref|>image<|/ref|><|det|>[[585, 248, 832, 332]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[507, 342, 904, 407], [508, 406, 880, 459]]<|/det|>
+• Phytochrome conversion also provides information about the day length (photoperiod) and hence the time of year. Photoperiodism regulates the time of flowering in many species. Short-day plants require a night longer than a critical length to flower. Long-day plants need a night length shorter than a critical period to flower.
+• Many daily rhythms in plant behavior are controlled by an internal circadian clock. Free-running circadian rhythms are approximately 24 hours long but are entrained to exactly 24 hours by dawn and dusk effects on phytochrome form.
+
+<|ref|>text<|/ref|><|det|>[[508, 467, 867, 495]]<|/det|>
+? Why did plant physiologists propose the existence of a mobile molecule (florigen) that triggers flowering?
+
+<|ref|>sub_title<|/ref|><|det|>[[511, 507, 614, 521]]<|/det|>
+## CONCEPT 39.4
+
+<|ref|>text<|/ref|><|det|>[[507, 527, 896, 558]]<|/det|>
+Plants respond to a wide variety of stimuli other than light (pp. 861–865)
+
+<|ref|>text<|/ref|><|det|>[[508, 565, 892, 603]]<|/det|>
+• Gravitropism is bending in response to gravity. Roots show positive gravitropism, and stems show negative gravitropism.
+Statoliths, starch-filled plastids, enable roots to detect gravity.
+
+<|ref|>text<|/ref|><|det|>[[508, 603, 870, 629]]<|/det|>
+• Thigmotropism is a growth response to touch. Rapid leaf movements involve transmission of electrical impulses.
+
+<|ref|>text<|/ref|><|det|>[[508, 629, 902, 655]]<|/det|>
+• Plants are sensitive to environmental stresses, including drought, flooding, high salinity, and extremes of temperature.
+
+<|ref|>table<|/ref|><|det|>[[510, 661, 900, 857]]<|/det|>
+<table><tr><td>Environmental Stress</td><td>Major Response</td></tr><tr><td>Drought</td><td>ABA production, reducing water loss by closing stomata</td></tr><tr><td>Flooding</td><td>Formation of air tubes that help roots survive oxygen deprivation</td></tr><tr><td>Salt</td><td>Avoiding membrane fluidity; avoiding solutes tolerated at high concentrations</td></tr><tr><td>Heat</td><td>Synthesis of heat-shock proteins, which reduce protein denaturation at high temperatures</td></tr><tr><td>Cold</td><td>Acidifying membrane fluidity; avoiding osmotic water loss; producing antifreeze proteins</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[508, 869, 904, 896]]<|/det|>
+? Plants that have acclimated to drought stress are often more resistant to freezing stress as well. Suggest a reason why.

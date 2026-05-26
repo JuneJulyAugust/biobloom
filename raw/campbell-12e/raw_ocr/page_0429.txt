@@ -1,0 +1,52 @@
+<|ref|>text<|/ref|><|det|>[[87, 46, 470, 79]]<|/det|>
+to the age of the donor: The older the donor nucleus, the lower the percentage of normal tadpoles.
+
+<|ref|>text<|/ref|><|det|>[[87, 80, 470, 130]]<|/det|>
+From these results, Gurdon concluded that something in the nucleus does change as animal cells differentiate. In frogs and most other animals, nuclear potential tends to
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 147, 272, 165]]<|/det|>
+## Figure 20.16 Inquiry
+
+<|ref|>text<|/ref|><|det|>[[100, 171, 470, 207]]<|/det|>
+Can the nucleus from a differentiated animal cell direct development of an organism?
+
+<|ref|>text<|/ref|><|det|>[[101, 220, 459, 288]]<|/det|>
+Experiment John Gurdon and colleagues at Oxford University, in England, destroyed the nuclei of frog (Xenopus laevis) eggs by exposing them to ultraviolet light. They then transplanted nuclei from cells of frog embryos and tadpoles into the enucleated eggs.
+
+<|ref|>image<|/ref|><|det|>[[99, 295, 476, 620]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[101, 630, 481, 725], [126, 730, 479, 784]]<|/det|>
+Results When the transplanted nuclei came from an early embryo, the cells of which are relatively undifferentiated, most of the recipient eggs developed into tadpoles. But when the nuclei came from the fully differentiated intestinal cells of a tadpole, fewer than 2% of the eggs developed into normal tadpoles, and most of the embryos stopped developing at a much earlier stage.
+Conclusion The nucleus from a differentiated frog cell can direct development of a tadpole. However, its ability to do so decreases as the donor cell becomes more differentiated, presumably because of changes in the nucleus.
+
+<|ref|>text<|/ref|><|det|>[[102, 788, 470, 822]]<|/det|>
+Data from J. B. Gurdon et al., The developmental capacity of nuclei transplanted from keratinized cells of adult frogs, Journal of Embryology and Experimental Morphology 34:93–112 (1975).
+
+<|ref|>text<|/ref|><|det|>[[102, 825, 476, 866], [101, 874, 400, 901]]<|/det|>
+WHAT IF? If each cell in a four-cell embryo was also specialized that it was not totipotent, what results would you predict for the experiment on the left side of the figure?
+Mastering Biology HHMI Video: Somatic Cell Nuclear Transfer
+
+<|ref|>image<|/ref|><|det|>[[409, 874, 465, 900]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[857, 0, 998, 12], [530, 42, 910, 125]]<|/det|>
+be restricted more and more as embryonic development and cell differentiation progress. These were foundational experiments that ultimately led to stem cell technology, and Gurdon received the 2012 Nobel Prize in Medicine for this work.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 138, 799, 156]]<|/det|>
+## Reproductive Cloning of Mammals
+
+<|ref|>text<|/ref|><|det|>[[529, 159, 928, 492]]<|/det|>
+In addition to cloning frogs, researchers were able to clone mammals using early embryonic cells as a source of donor nuclei. Until about 25 years ago, though, it was not known whether a nucleus from a fully differentiated cell could be reprogrammed successfully to act as a donor nucleus. In 1997, researchers in Scotland announced the birth of Dolly, a lamb cloned from an adult sheep by nuclear transfer from a differentiated mammary gland cell (Figure 20.17). Using a technique related to that in Figure 20.16, the researchers implanted early embryos into surrogate mothers. Out of several hundred embryos, one successfully completed normal development, and Dolly was born, a genetic clone of the nucleus donor. By the age of 6, Dolly had developed premature arthritis, and complications from a lung infection led to her euthanization. This led to speculation that this sheep’s cells were in some way not quite as healthy as those of a normal sheep, possibly reflecting incomplete reprogramming of the original transplanted nucleus. Reprogramming involves epigenetic changes that lead to changes in chromatin structure (see Concept 18.2), to be discussed shortly.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 511, 631, 525]]<|/det|>
+## ▶ Figure 20.17
+
+<|ref|>text<|/ref|><|det|>[[531, 526, 692, 621]]<|/det|>
+Reproductive cloning of a mammal by nuclear transfer. Dolly, shown here as a lamb, has a very different appearance from her surrogate mother, standing beside her.
+
+<|ref|>image<|/ref|><|det|>[[714, 514, 928, 710]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 736, 930, 919]]<|/det|>
+Since that time, researchers have cloned many other mammals, including mice, cats, cows, horses, pigs, and dogs. In 2018, Chinese biologists reported the first cloning of a primate, the long-tailed macaque. In most cases, the research goal has been the production of new individuals, known as reproductive cloning. We have learned from such experiments that cloned animals of the same species are not always identical. For example, in 2016, scientists examined four 7- to 9-year-old clones genetically identical to Dolly and concluded that, unlike Dolly, they were healthy and aging normally. Another example of nonidentity in clones is the

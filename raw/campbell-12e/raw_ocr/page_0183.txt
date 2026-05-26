@@ -1,0 +1,25 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 490, 342]]<|/det|>
+Catabolism can also harvest energy stored in fats obtained either from food or from fat cells in the body. After fats are digested to glycerol and fatty acids, the glycerol is converted to glyceraldehyde 3-phosphate, an intermediate of glycolysis. Most of the energy of a fat is stored in the fatty acids. A metabolic sequence called beta oxidation breaks the fatty acids down to two-carbon fragments, which enter the citric acid cycle as acetyl CoA. NADH and  \( FADH_{2} \)  are also generated during beta oxidation; they can enter the electron transport chain, leading to further ATP production. Fats make excellent fuels, in large part due to their chemical structure and the high energy level of their electrons (present in many C–H bonds, equaly shared between C and H) compared to those of carbohydrates. A gram of fat oxidized by respiration produces more than twice as much ATP as a gram of carbohydrate. Unfortunately, this also means that a person trying to lose weight must work hard to use up fat stored in the body because so many calories are stockpiled in each gram of fat.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 357, 393, 377]]<|/det|>
+## Biosynthesis (Anabolic Pathways)
+
+<|ref|>text<|/ref|><|det|>[[90, 381, 493, 679]]<|/det|>
+Cells need substance as well as energy. Not all the organic molecules of food are destined to be oxidized as fuel to make ATP. In addition to calories, food must also provide the carbon skeletons that cells require to make their own molecules. Some organic monomers obtained from digestion can be used directly. For example, as previously mentioned, amino acids form the hydrolysis of proteins in food can be incorporated into the organism's own proteins. Often, however, the body needs specific molecules that are not present as such in food. Compounds formed as intermediates of glycolysis and the citric acid cycle can be diverted into anabolic pathways as precursors from which the cell can synthesize the molecules it requires. For example, humans can make about half of the 20 amino acids in proteins by modifying compounds siphoned away from the citric acid cycle; the rest are “essential amino acids” that must be obtained in the diet. Also, glucose can be made from pyruvate, and fatty acids can be synthesized from acetyl CoA. Of course, these anabolic, or biosynthetic, pathways do not generate ATP, but instead consume it.
+
+<|ref|>text<|/ref|><|det|>[[90, 680, 488, 813]]<|/det|>
+In addition, glycolysis and the citric acid cycle function as metabolic interchanges that enable our cells to convert some kinds of molecules to others as we need them. For example, an intermediate compound generated during glycolysis, dihydroxyacetone phosphate (see Figure 9.8, step 5), can be converted to one of the major precursors of fats. If we eat more food than we need, we store fat even if our diet is fat-free. Metabolism is remarkably versatile and adaptable.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 829, 396, 867]]<|/det|>
+## Regulation of Cellular Respiration via Feedback Mechanisms
+
+<|ref|>text<|/ref|><|det|>[[90, 872, 490, 922], [530, 42, 931, 158]]<|/det|>
+Basic principles of supply and demand regulate the metabolic economy. The cell does not waste energy making more of a particular substance than it needs. If there is a surplus of a certain amino acid, for example, the anabolic pathway that synthesizes that amino acid from an intermediate of the citric acid cycle is switched off. The most common mechanism for this control is feedback inhibition: The end product of the anabolic pathway inhibits the enzyme that catalyzes an early step of the pathway (see Figure 8.21). This prevents the needless diversion of key metabolic intermediates from uses that are more urgent.
+
+<|ref|>text<|/ref|><|det|>[[530, 159, 930, 308]]<|/det|>
+The cell also controls its catabolism. If the cell is working hard and it's ATP concentration begins to drop, cellular respiration speeds up. When there is plenty of ATP to meet demand, respiration slows down, sparing valuable organic molecules for other functions. Again, control is based mainly on regulating the activity of enzymes at strategic points in the catabolic pathway. As shown in Figure 9.19, one important switch is phosphofructokinase, the enzyme that catalyzes step 3 of glycolysis (see Figure 9.8). That is the first step that
+
+<|ref|>text<|/ref|><|det|>[[530, 320, 930, 430]]<|/det|>
+Figure 9.19 The control of cellular respiration. Allosteric enzymes at certain points in the respiratory pathway respond to inhibitors and activators that help set the pace of glycolysis and the citric acid cycle. Phosphofructokinase, which catalyzes an early step in glycolysis (see Figure 9.8, step 3 and Figure 6.32b), is one such enzyme. It is stimulated by AMP (derived from ADP) but is inhibited by ATP and by citrate. This feedback regulation adjusts the rate of respiration as the cell’s catabolic and anabolic demands change.
+
+<|ref|>image<|/ref|><|det|>[[533, 437, 944, 923]]<|/det|>

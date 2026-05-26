@@ -1,0 +1,129 @@
+<|ref|>text<|/ref|><|det|>[[70, 42, 460, 81]]<|/det|>
+- Phylogenies based in part on rRNA genes suggest that eukaryotes are most closely related to archaea, while data from some other genes suggest a closer relationship to bacteria.
+
+<|ref|>text<|/ref|><|det|>[[70, 81, 465, 108]]<|/det|>
+- Genetic analyses indicate that extensive horizontal gene transfer has occurred throughout the evolutionary history of life.
+
+<|ref|>text<|/ref|><|det|>[[70, 116, 466, 130]]<|/det|>
+Why was the five-kingdom system abandoned for a three-domain system?
+
+<|ref|>sub_title<|/ref|><|det|>[[71, 146, 333, 163]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[69, 178, 458, 206]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[69, 218, 411, 234]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[70, 240, 430, 265]]<|/det|>
+1. In a comparison of birds and mammals, the condition of having four limbs is
+
+<|ref|>text<|/ref|><|det|>[[90, 267, 277, 279]]<|/det|>
+(A) a shared ancestral character.
+
+<|ref|>text<|/ref|><|det|>[[90, 280, 268, 292]]<|/det|>
+(B) a shared derived character.
+
+<|ref|>text<|/ref|><|det|>[[90, 293, 455, 306]]<|/det|>
+(C) a character useful for distinguishing birds from mammals.
+
+<|ref|>text<|/ref|><|det|>[[90, 307, 380, 320]]<|/det|>
+(D) an example of analogy rather than homology.
+
+<|ref|>text<|/ref|><|det|>[[70, 325, 421, 338]]<|/det|>
+2. To apply parsimony to constructing a phylogenetic tree,
+
+<|ref|>text<|/ref|><|det|>[[90, 340, 451, 365]]<|/det|>
+(A) choose the tree that assumes all evolutionary changes are equally probable.
+
+<|ref|>text<|/ref|><|det|>[[90, 366, 456, 392]]<|/det|>
+(B) choose the tree in which the branch points are based on as many shared derived characters as possible.
+
+<|ref|>text<|/ref|><|det|>[[90, 393, 433, 419]]<|/det|>
+(C) choose the tree that represents the fewest evolutionary changes, in either DNA sequences or morphology.
+
+<|ref|>text<|/ref|><|det|>[[90, 420, 385, 433]]<|/det|>
+(D) choose the tree with the fewest branch points.
+
+<|ref|>sub_title<|/ref|><|det|>[[67, 447, 328, 463]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[70, 468, 440, 505]]<|/det|>
+3. VISUAL SKILLS In Figure 26.4, which similarly inclusive taxon is represented as descending from the same common ancestor as Canada?
+
+<|ref|>text<|/ref|><|det|>[[90, 506, 380, 519]]<|/det|>
+(A) Felidae (C) Carnivora
+
+<|ref|>text<|/ref|><|det|>[[90, 520, 360, 533]]<|/det|>
+(B) Mustelidae (D) Luttra
+
+<|ref|>text<|/ref|><|det|>[[70, 539, 451, 578]]<|/det|>
+4. Three living species X, Y, and Z share a common ancestor T, as do extinct species U and V. A grouping that consists of species T, X, Y, and Z (but not U or V) makes up
+
+<|ref|>text<|/ref|><|det|>[[90, 580, 250, 592]]<|/det|>
+(A) a monophyletic taxon.
+
+<|ref|>text<|/ref|><|det|>[[90, 593, 367, 606]]<|/det|>
+(B) an ingroup, with species U as the outgroup.
+
+<|ref|>text<|/ref|><|det|>[[90, 607, 241, 620]]<|/det|>
+(C) a paraphyletic group.
+
+<|ref|>text<|/ref|><|det|>[[90, 620, 240, 633]]<|/det|>
+(D) a polyphyletic group.
+
+<|ref|>text<|/ref|><|det|>[[70, 638, 451, 663]]<|/det|>
+5. VISUAL SKILLS Based on the tree below, which statement is correct?
+
+<|ref|>image<|/ref|><|det|>[[128, 667, 395, 771]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 784, 330, 797], [89, 798, 451, 824]]<|/det|>
+(A) Lizards and goats form a sister group.
+(B) Salamanders are a sister group to the group containing lizards, goats, and humans.
+
+<|ref|>text<|/ref|><|det|>[[90, 825, 432, 850]]<|/det|>
+(C) Salamanders are more closely related to lizards than to humans.
+
+<|ref|>text<|/ref|><|det|>[[90, 851, 463, 865]]<|/det|>
+(D) Goats and humans are the only sister group shown in this tree.
+
+<|ref|>text<|/ref|><|det|>[[70, 869, 458, 895]]<|/det|>
+6. If you were using cladistics to build a phylogenetic tree of cats, which of the following would be the best outgroup?
+
+<|ref|>text<|/ref|><|det|>[[90, 896, 339, 909]]<|/det|>
+(A) wolf (C) lion
+
+<|ref|>text<|/ref|><|det|>[[90, 911, 362, 924]]<|/det|>
+(B) domestic cat (D) leopard
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 136, 771, 152]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[505, 158, 884, 224]]<|/det|>
+8. EVOLUTION CONNECTION Darwin suggested looking at a species' close relatives to learn what its ancestors may have been like. Explain how his suggestion anticipates recent methods, such as phylogenetic bracketing and the use of outgroups in cladistic analysis.
+
+<|ref|>text<|/ref|><|det|>[[505, 227, 902, 319]]<|/det|>
+9. SCIENTIFIC INQUIRY • DRAW IT (a) Draw a phylogenetic tree based on the characters in the table below. Draw hatch marks on the tree to indicate the origin of characters 1–6. (b) Assume that tuna and dolphins are sister species and redraw the phylogenetic tree accordingly. Use hatch marks to indicate the origin of characters 1–6. (c) Determine how many evolutionary changes are required in each tree. Identify the most parsimonious tree.
+
+<|ref|>table<|/ref|><|det|>[[508, 328, 892, 504]]<|/det|>
+<table><tr><td>Character</td><td>Lancet (outgroup)</td><td>Tuna</td><td>Salamander</td><td>Turtle</td><td>Leopard</td><td>Dolphin</td></tr><tr><td>(1) Backbone</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>(2) Hinged jaw</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>(3) Four limbs</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1*</td></tr><tr><td>(4) Amnion</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>(5) Milk</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>(6) Dorsal fin</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[518, 508, 860, 532]]<|/det|>
+ \( ^{*} \) Although adult dolphins have only two obvious limbs (their flippers), as embryos they have two hind-limb buds, for a total of four limbs.
+
+<|ref|>text<|/ref|><|det|>[[506, 544, 885, 610]]<|/det|>
+10. WRITE ABOUT A THEME: INFORMATION In a short essay (100–150 words), explain how genetic information—along with an understanding of the process of descent with modification—enables scientists to reconstruct phylogenies that extend hundreds of millions of years back in time.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 614, 752, 628]]<|/det|>
+## 11. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[520, 633, 900, 797]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[517, 810, 902, 901]]<|/det|>
+This West Indian manatee ( \( Trichechus\ manus \) ) is an aquatic mammal. Like amphibians and reptiles, mammals are tetrapods (vertebrates with four limbs). Explain why manatees are considered tetrapod even though they lack hind limbs, and suggest traits that manatees likely share with leopards and other mammals (see Figure 26.12b). Discuss how early members of the manatee lineage might have differed from today’s manatees.
+
+<|ref|>text<|/ref|><|det|>[[505, 910, 714, 924]]<|/det|>
+For selected answers, see Appendix A.

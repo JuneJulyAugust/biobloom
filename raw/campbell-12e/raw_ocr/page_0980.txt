@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[61, 43, 461, 84]]<|/det|>
+Figure 44.4 Anhydrobiosis. When hydrated, tardigrades (SEM images) inhabit temporary ponds as well as droplets of water in soil and on moist plants.
+
+<|ref|>image<|/ref|><|det|>[[33, 92, 480, 290]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[115, 289, 240, 304]]<|/det|>
+Hydrated tardigrade
+
+<|ref|>figure_title<|/ref|><|det|>[[374, 289, 451, 315]]<|/det|>
+Dehydrated tardigrade
+
+<|ref|>text<|/ref|><|det|>[[63, 342, 463, 440]]<|/det|>
+1 mm long (Figure 44.4). In their active, hydrated state, they contain about 85% water by weight, but they can dehydrate to less than 2% water and survive in an inactive state, dry as dust, for a decade or more. Just add water, and within hours the rehydrated tardigrades are moving about and feeding.
+
+<|ref|>text<|/ref|><|det|>[[63, 441, 463, 622]]<|/det|>
+Anhydrobiosis requires adaptations that keep cell membranes intact. Researchers are just beginning to learn how tardigrades survive drying out, but studies of anhydrobiotic roundworms (phylum Nematoda; see Concept 33.4) show that desiccated individuals contain large amounts of sugars. In particular, a disaccharide called trehalose seems to protect the cells by replacing the water that is normally associated with proteins and membrane lipids. Many insects that survive freezing in the winter also use trehalose as a membrane protectant, as do some plants resistant to desiccation.
+
+<|ref|>text<|/ref|><|det|>[[63, 623, 463, 756]]<|/det|>
+Recently, scientists began applying lessons learned from the study of anhydrobiosis to the preservation of biological materials. Traditionally, samples of protein, DNA, and cells have been kept in ultracold freezers ( \( -80^{\circ} \) C), consuming large amounts of energy. Today, the manufacture of materials modeled after the protectants of anhydrobiotic species has enabled room temperature storage of such samples.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 769, 174, 786]]<|/det|>
+## Land Animals
+
+<|ref|>text<|/ref|><|det|>[[63, 790, 465, 923], [503, 42, 904, 91]]<|/det|>
+The threat of dehydration is a major regulatory problem for terrestrial plants and animals. Adaptations that reduce water loss are key to survival on land. Much as a waxy cuticle contributes to the success of land plants, the body coverings of most terrestrial animals help prevent dehydration. Examples are the waxy layers of insect exoskeletons, the shells of land snails, and the layers of dead, keratinized skin cells covering most terrestrial vertebrates, including humans. Many terrestrial animals, especially desert-dwellers, are nocturnal, which reduces evaporative water loss because of the lower temperature and higher humidity of night air.
+
+<|ref|>text<|/ref|><|det|>[[503, 93, 903, 207]]<|/det|>
+Despite anatomical and behavioral adaptations that conserve water, most terrestrial animals lose water through a variety of routes: in urine and feces, across the skin, and from the epithelial surfaces of gas exchange organs and airways. Land animals maintain water balance by drinking and eating moist foods and by producing water metabolically through cellular respiration.
+
+<|ref|>text<|/ref|><|det|>[[503, 209, 904, 374]]<|/det|>
+A number of desert animals are well enough adapted for minimizing water loss that they can survive for long periods of time without drinking. Camels, for example, tolerate a  \( 7^{\circ} \) C rise in body temperature, greatly reducing the amount of water lost in sweat production. They can also lose 25% of their body water and survive. (In contrast, a human who loses half this fraction of body water will die from heart failure.) In the Scientific Skills Exercise, you can examine water balance in another desert species, the sandy inland mouse.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 401, 778, 420]]<|/det|>
+## Energetics of Osmoregulation
+
+<|ref|>text<|/ref|><|det|>[[503, 425, 906, 539]]<|/det|>
+Maintaining an osmolarity difference between an animal’s body and its external environment carries an energy cost. Because diffusion tends to equalize concentrations in a system, osmoregulators must expend energy to maintain the osmotic gradients that cause water to move across the animal’s surface, so by using active transport to pump solutes across the membrane. Osmoregulation accounts for 5% or more of the resting metabolic rate of many fishes.
+
+<|ref|>text<|/ref|><|det|>[[503, 541, 906, 706]]<|/det|>
+The energy cost of osmoregulation depends on how different an animal’s osmolarity is from its surroundings, how easily water and solutes can move across the animal’s surface, and how much work is required to pump solutes across the membrane. Osmoregulation accounts for 5% or more of the resting metabolic rate of many fishes. For brine shrimp, small crustaceans that live in extremely salty lakes, the gradient between internal and external osmolarity is very large, and the cost of osmoregulation is correspondingly high—as much as 30% of the resting metabolic rate.
+
+<|ref|>text<|/ref|><|det|>[[503, 707, 907, 923]]<|/det|>
+The energy cost to an animal of maintaining water and salt balance is minimized by having body fluids that are adapted to the salinity of the animal’s habitat. Thus, the body fluids of most animals that live in fresh water (which has an osmolarity of 0.5–15 mOsm/L) have lower solute concentrations than the body fluids of their closest relatives that live in seawater (1,000 mOsm/L). For instance, whereas marine molluscs have body fluids with solute concentrations of approximately 1,000 mOsm/L, some freshwater molluscs maintain the osmolarity of their body fluids at just 40 mOsm/L. In each case, minimizing the osmotic difference between body fluids and the surrounding environment decreases the energy cost of osmoregulation.

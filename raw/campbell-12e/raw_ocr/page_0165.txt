@@ -1,0 +1,50 @@
+<|ref|>sub_title<|/ref|><|det|>[[89, 72, 459, 120]]<|/det|>
+## Catabolic pathways yield energy by oxidizing organic fuels
+
+<|ref|>text<|/ref|><|det|>[[88, 124, 488, 340]]<|/det|>
+Living cells require transfusions of energy from outside sources to perform their many tasks—for example, assembling polymers, pumping substances across membranes, moving, and reproducing. The outside source of energy is food, and the energy stored in the organic molecules of food ultimately comes from the sun. As shown in Figure 9.1, energy flows into an ecosystem as sunlight and exits as heat; in contrast, the chemical elements essential to life are recycled. Photosynthesis generates oxygen, as well as organic molecules used by the mitochondria of eukaryotes as fuel for cellular respiration. Respiration breaks this fuel down, using oxygen ( \( O_{2} \) ) and generating ATP. The waste products of this type of respiration, carbon dioxide ( \( CO_{2} \) ) and water ( \( H_{2}O \) ), are the raw materials for photosynthesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 355, 377, 384]]<|/det|>
+## Mastering Biology Animation: Energy Flow and Chemical Recycling
+
+<|ref|>text<|/ref|><|det|>[[88, 392, 490, 526]]<|/det|>
+Let’s consider how cells harvest the chemical energy stored in organic molecules and use it to generate ATP, the molecule that drives most cellular work. Metabolic pathways that release stored energy by breaking down complex molecules are called catabolic pathways (see Concept 8.1). Transfer of electrons from food molecules (like glucose) to other molecules plays a major role in these pathways. In this section, we consider three processes, which are central to cellular respiration.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 548, 476, 567]]<|/det|>
+## Catabolic Pathways and Production of ATP
+
+<|ref|>text<|/ref|><|det|>[[88, 572, 491, 720]]<|/det|>
+Organic compounds possess potential energy as a result of the arrangement of electrons in the bonds between their atoms. Compounds that can participate in exergonic reactions can act as fuels. Through the activity of enzymes (see Concept 8.4), a cell systematically degrades complex organic molecules that are rich in potential energy to simpler waste products that have less energy. Some of the energy taken out of chemical storage can be used to do work; the rest is dissipated as heat.
+
+<|ref|>text<|/ref|><|det|>[[88, 721, 491, 920], [531, 43, 930, 125]]<|/det|>
+One catabolic process, fermentation, is a partial degradation of sugars or other organic fuel that occurs without the use of oxygen. However, the most efficient catabolic pathway is aerobic respiration, in which oxygen is consumed as a reactant along with the organic fuel (aerobic) is from the Greek aer, air, and bios, life). The cells of most eukaryotic and many prokaryotic organisms can carry out aerobic respiration. Some prokaryotes use substances other than oxygen as reactants in a similar process that harvests chemical energy without oxygen; this process is called anaerobic respiration (the prefix an- means “without”). Technically, the term cellular respiration includes both aerobic and anaerobic processes. However, it originated as a synonym for aerobic respiration because of the relationship of that process to organismal respiration, in which an animal breathes in oxygen. Thus, cellular respiration is often used to refer to the aerobic process, a practice we follow in most of this chapter.
+
+<|ref|>text<|/ref|><|det|>[[531, 126, 927, 224]]<|/det|>
+Although very different in mechanism, aerobic respiration is in principle similar to the combustion of gasoline in an automobile engine after oxygen is mixed with the fuel (hydrocarbons). Food provides the fuel for respiration, and the exhaust is carbon dioxide and water. The overall process can be summarized as follows:
+
+<|ref|>equation<|/ref|><|det|>[[560, 231, 925, 262]]<|/det|>
+ \[ \begin{array}{c}Organic\\ +\\ Carbon\end{array}\xrightarrow{\quad}\begin{aligned}&+Water\quad+\end{aligned} \] 
+
+<|ref|>text<|/ref|><|det|>[[531, 272, 930, 371]]<|/det|>
+Carbohydrates, fats, and proteins from food can all be processed and consumed as fuel. In animal diets, a major source of carbohydrates is starch, a storage polysaccharide that can be broken down into glucose ( \( C_{6}H_{12}O_{6} \) ) subunits. Here, we will learn the steps of cellular respiration by tracking the degradation of the sugar glucose:
+
+<|ref|>equation<|/ref|><|det|>[[540, 376, 927, 393]]<|/det|>
+ \[ C_{6}H_{12}O_{6}+6\ O_{2}\rightarrow6CO_{2}+6H_{2}O+Energy(ATP+\ heat) \] 
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 403, 886, 431]]<|/det|>
+## Mastering Biology BioFlix® Animation: Introduction to Cellular Respiration
+
+<|ref|>text<|/ref|><|det|>[[531, 440, 930, 555]]<|/det|>
+This breakdown of glucose is exergonic, having a free-energy change of -686 kcal (-2,870 kJ) per mole of glucose reactions can act as fuels. Through the activity of ATP from ADP and  \( \textcircled{P}_{i} \)  (see Figure 8.12). To understand how cellular respiration accomplishes this, let's examine the fundamental chemical processes known as oxidation and reduction.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 712, 924, 731]]<|/det|>
+## Redox Reactions: Oxidation and Reduction
+
+<|ref|>text<|/ref|><|det|>[[531, 735, 929, 819]]<|/det|>
+How do the catabolic pathways that decompose glucose and other organic fuels yield energy? The answer is based on the transfer of electrons during the chemical reactions. The relocation of electrons releases energy stored in organic molecules, and this energy ultimately is used to synthesize ATP.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 831, 708, 849]]<|/det|>
+## The Principle of Redox
+
+<|ref|>text<|/ref|><|det|>[[531, 852, 934, 919]]<|/det|>
+In many chemical reactions, there is a transfer of one or more electrons ( \( e^{-} \) ) from one reactant to another. These electron transfers are called oxidation-reduction reactions, or redox reactions for short. In a redox reaction, the loss of electrons

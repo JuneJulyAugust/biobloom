@@ -1,0 +1,75 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 463, 109]]<|/det|>
+to reproduction between mosquitofish from ponds with predators and those from ponds without predators. Thus, as a by-product of selection for avoiding predators, reproductive barriers have formed in these allopatric populations.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 121, 312, 138]]<|/det|>
+## Evidence of Allopatric Speciation
+
+<|ref|>text<|/ref|><|det|>[[62, 143, 460, 224]]<|/det|>
+Many studies provide evidence that speciation can occur in allopatric populations. For example, laboratory studies show that reproductive barriers can develop when populations are isolated experimentally and subjected to different environmental conditions (Figure 24.7).
+
+<|ref|>text<|/ref|><|det|>[[62, 226, 456, 425]]<|/det|>
+Field studies indicate that allopatric speciation also can occur in nature. The species of Panama, the land bridge that connects South and North America (Figure 24.8). Fifteen of these species live on the Atlantic side of the isthmus, while the other 15 live on the Pacific side. Before the isthmus formed, gene flow could occur between the Atlantic and Pacific populations of snapping shrimp. Did the species on different sides of the isthmus originate by allopatric speciation? Morphological and genetic data group these shrimp into 15 pairs of sister species, pairs whose member species are each other's closest relative. In each of these
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 439, 413, 453]]<|/det|>
+## Figure 24.8 Allopatric speciation in snapping shrimp
+
+<|ref|>text<|/ref|><|det|>[[63, 453, 465, 494]]<|/det|>
+(Alpheus). The shrimp pictured are just 2 of the 15 pairs of sister species that arose as populations were divided by the formation of the Isthmus of Panama. The color-coded type indicates the sister species.
+
+<|ref|>image<|/ref|><|det|>[[87, 500, 290, 592]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[131, 604, 207, 618]]<|/det|>
+A. formosus
+
+<|ref|>image<|/ref|><|det|>[[87, 600, 470, 940]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 46, 680, 63]]<|/det|>
+## Figure 24.7 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 71, 888, 105]]<|/det|>
+## Can divergence of allopatric populations lead to reproductive isolation?
+
+<|ref|>text<|/ref|><|det|>[[512, 114, 901, 247]]<|/det|>
+Experiment A researcher divided a laboratory population of the fruit fly Drosophila pseudoobscura, raising some flies on a starch medium and others on a maltose medium. After one year (about 40 generations), natural selection resulted in divergent evolution: Populations raised on starch digested starch more efficiently, while those raised on maltose digested maltose more efficiently. The researcher then put flies from the same or different populations in mating cages and measured mating frequencies. All flies used in the mating preference tests were reared for one generation on a standard cornmeal medium.
+
+<|ref|>image<|/ref|><|det|>[[518, 249, 911, 419]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 363, 625, 389], [515, 394, 624, 420]]<|/det|>
+Some flies raised on starch medium
+Initial population of fruit flies (Drosophila pseudoobscura)
+
+<|ref|>text<|/ref|><|det|>[[789, 362, 911, 389]]<|/det|>
+Some flies raised on maltose medium
+
+<|ref|>text<|/ref|><|det|>[[515, 425, 900, 544]]<|/det|>
+Results Mating patterns among populations of flies raised on different media are shown below. When flies from “starch populations” were mixed with flies from “maltose populations,” the flies tended to mate with like partners (see the lefthand table). But in a control group consisting of flies from two different populations adapted to starch, the flies were about as likely
+
+<|ref|>text<|/ref|><|det|>[[514, 540, 900, 544]]<|/det|>
+to mate with flies of the other population as with flies of their
+
+<|ref|>text<|/ref|><|det|>[[514, 545, 900, 544]]<|/det|>
+own population (see the righthand table); similar results were
+
+<|ref|>text<|/ref|><|det|>[[514, 545, 900, 544]]<|/det|>
+obtained for control groups adapted to maltose.
+
+<|ref|>table<|/ref|><|det|>[[517, 550, 909, 650]]<|/det|>
+<table><tr><td rowspan="2"></td><td colspan="3">Female</td></tr><tr><td>Starch</td><td>Maltose</td><td></td></tr><tr><td rowspan="2">Male 1</td><td>22</td><td>9</td><td>18</td></tr><tr><td rowspan="2">8</td><td rowspan="2">20</td><td>12</td></tr><tr><td>Maltose population 1</td><td>15</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[515, 720, 700, 746]]<|/det|>
+Number of matings in experimental group
+
+<|ref|>text<|/ref|><|det|>[[775, 720, 900, 746]]<|/det|>
+Number of matings in control group
+
+<|ref|>text<|/ref|><|det|>[[513, 751, 900, 884]]<|/det|>
+Conclusion In the experimental group, the strong preference of “starch flies” and “maltose flies” to mate with like-adapted flies indicates that a reproductive barrier was forming between these fly populations. Although this barrier was not absolute (some mating between starch flies and maltose flies did occur), after 40 generations reproductive isolation appeared to be increasing. This barrier may have been caused by differences in courtship behavior that arose as an incidental by-product of differing selective pressures as these allopatric populations adapted to different sources of food.
+
+<|ref|>text<|/ref|><|det|>[[514, 887, 903, 910]]<|/det|>
+Data from D. M. B. Dodd, Reproductive isolation as a consequence of adaptive divergence in Drosophila pseudoobscura, Evolution 43:1308–1311 (1989).
+
+<|ref|>text<|/ref|><|det|>[[514, 914, 885, 941]]<|/det|>
+WHAT IF? Why were all flies used in the mating preference tests reared on a standard medium (rather than on starch or maltose)?

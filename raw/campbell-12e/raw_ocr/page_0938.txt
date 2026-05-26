@@ -1,0 +1,60 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 456, 74]]<|/det|>
+for return to the liver. Individuals with a high ratio of LDL to HDL are at substantially increased risk for atherosclerosis.
+
+<|ref|>text<|/ref|><|det|>[[59, 75, 456, 159], [504, 42, 903, 125]]<|/det|>
+Although the tendency to develop particular cardiovascular diseases is inherited, it is also strongly influenced by lifestyle. For example, exercise decreases the LDL/HDL ratio, reducing the risk of cardiovascular disease. In contrast, consumption of certain processed vegetable oils called trans fats and smoking increase the LDL/HDL ratio. For many individuals at high risk, treatment with drugs called statins can lower LDL levels and thereby reduce the risk of heart attacks. In the Scientific Skills Exercise, you can interpret the effect of a genetic mutation on blood LDL level.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 197, 275, 215]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 224, 430, 246]]<|/det|>
+## Making and Interpreting Histograms
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 253, 381, 267]]<|/det|>
+## Levels? Researchers interested in genetic factors affecting sus-
+
+<|ref|>text<|/ref|><|det|>[[59, 266, 464, 386], [60, 394, 465, 449]]<|/det|>
+ceptibility to cardiovascular disease examined the DNA of 15,000 individuals. They found that 3% of the individuals had a mutation that inactivates one copy of the gene for PCSK9, a liver enzyme. Because mutations that increase the activity of PCSK9 are known to increase the level of LDL cholesterol in the blood, the researchers hypothesized that inactivating mutations in this gene would lower the LDL level. In this exercise, you will interpret the results of an experiment they carried out to test this hypothesis.
+How the Experiment Was Done Researchers measured the LDL cholesterol level in blood plasma from 85 individuals with one copy of the PCSK9 gene inactivated (the study group) and from 3,278 individuals with two functional copies of the gene (the control group).
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 457, 241, 472]]<|/det|>
+## Data from the Experiment
+
+<|ref|>image<|/ref|><|det|>[[75, 478, 441, 635]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[70, 641, 404, 668]]<|/det|>
+Individuals with an inactivating mutation in one copy of PCSK9 gene (study group)
+
+<|ref|>image<|/ref|><|det|>[[73, 682, 440, 857]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[70, 864, 404, 891]]<|/det|>
+Individuals with two functional copies of PCSK9 gene (control group)
+
+<|ref|>image<|/ref|><|det|>[[600, 217, 870, 370]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 404, 670, 418]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[506, 424, 901, 582]]<|/det|>
+1. The results are presented using a variant of a bar graph called a histogram. In a histogram, the variable on the x-axis is grouped into ranges. The height of each bar in this histogram reflects the percentage of samples that fall into the range specified on the x-axis for that bar. For example, in the top histogram about 4% of individuals studied had plasma LDL cholesterol levels in the 25–50 mg/dL (milligrams per deciliter) range. Add the percentages for the relevant bars to calculate the percentage of individuals in the study and control groups that had an LDL level of 100 mg/dL or less. (For additional information about histograms, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[506, 584, 877, 611]]<|/det|>
+2. Compare the two histograms. Do you find support for the researchers' hypothesis? Explain.
+
+<|ref|>text<|/ref|><|det|>[[506, 613, 890, 666]]<|/det|>
+3. What if instead of graphing the data, the researchers had compared the range of concentrations for plasma LDL cholesterol (low to high) in the control and study groups? How would their conclusions have differed?
+
+<|ref|>text<|/ref|><|det|>[[506, 668, 892, 708]]<|/det|>
+4. What does the fact that the two histograms overlap as much as they do indicate about the extent to which PCSK9 determines plasma LDL cholesterol level?
+
+<|ref|>text<|/ref|><|det|>[[506, 709, 903, 828]]<|/det|>
+5. Comparing these two histograms allowed researchers to draw a conclusion regarding the effect of PCSK9 mutations on LDL cholesterol levels in blood. Consider two individuals assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[506, 837, 870, 864]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[505, 868, 875, 903]]<|/det|>
+Data from J. C. Cohen et al., Sequence variations in PCSK9, low LDL, and protection against coronary heart disease, New England Journal of Medicine 354:1264–1272 (2006).

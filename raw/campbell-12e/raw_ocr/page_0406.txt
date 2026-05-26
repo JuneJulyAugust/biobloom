@@ -1,0 +1,142 @@
+<|ref|>sub_title<|/ref|><|det|>[[68, 42, 235, 59]]<|/det|>
+## Viral Genetic Material
+
+<|ref|>text<|/ref|><|det|>[[65, 64, 450, 181]]<|/det|>
+Table 19.1 shows the common classification system for animal viruses, which is based on their genetic material: double- or single-stranded DNA, or double- or single-stranded RNA, with further classification of RNA viruses. Although some phages and most plant viruses are RNA viruses, the broadest variety of RNA genomes is found among the viruses that infect animals. There are three types of single-stranded RNA genomes found in
+
+<|ref|>table<|/ref|><|det|>[[69, 197, 465, 933]]<|/det|>
+<table><tr><td colspan="3">Table 19.1 Classes of Animal Viruses</td></tr><tr><td>Class/Family</td><td>Envelope?</td><td>Examples That Cause Human Diseases</td></tr><tr><td colspan="3">I. Double-Stranded DNA (dsDNA)</td></tr><tr><td>Adenovirus (see Figure 19.3b)</td><td>No</td><td>Respiratory viruses</td></tr><tr><td>Papillomavirus</td><td>No</td><td>Warts, cervical cancer</td></tr><tr><td>Polyomavirus</td><td>Yes</td><td>Herpes simplex I and II (cold sores, genital sores); varicella zoster (shingles, chicken pox); Epstein-Barr virus (mononucleosis, Burkitt&#x27;s lymphoma)</td></tr><tr><td>Poxvirus</td><td>Yes</td><td>Smallpox virus; cowpox virus</td></tr><tr><td colspan="3">II. Single-Stranded DNA (ssDNA)</td></tr><tr><td>Parvovirus</td><td>No</td><td>B19 parvovirus (mild rash)</td></tr><tr><td colspan="3">III. Double-Stranded RNA (dsRNA)</td></tr><tr><td>Reovirus</td><td>No</td><td>Rotavirus (diarrhea); Colorado tick fever virus</td></tr><tr><td colspan="3">IV. Single-Stranded RNA (ssRNA); Serves as mRNA</td></tr><tr><td>Picornavirus</td><td>No</td><td>Rhinovirus (common cold); poliovirus; hepatitis A virus; other intestinal viruses</td></tr><tr><td>Coronavirus</td><td>Yes</td><td>Severe acute respiratory syndrome (SARS); Middle East respiratory syndrome (MERS)</td></tr><tr><td>Flavivirus</td><td>Yes</td><td>Zika virus (see Figure 19.10c); yellow fever virus; dengue virus; West Nile virus; hepatitis C virus</td></tr><tr><td>Togavirus</td><td>Yes</td><td>Chikungunya virus (see Figure 19.10b); rubella virus; equine encephalitis viruses</td></tr><tr><td colspan="3">V. ssRNA; Serves as Template for mRNA Synthesis</td></tr><tr><td>Filovirus</td><td>Yes</td><td>Ebola virus (hemorrhagic fever; see Figure 19.10a)</td></tr><tr><td>Orthomyxovirus</td><td>Yes</td><td>Influenza virus (see Figure 19.3c)</td></tr><tr><td>Paramyxovirus</td><td>Yes</td><td>Measles virus; mumps virus</td></tr><tr><td>Rhabdovirus</td><td>Yes</td><td>Rabies virus</td></tr><tr><td colspan="3">VI. ssRNA; Serves as Template for DNA Synthesis</td></tr><tr><td>Retrovirus</td><td>Yes</td><td>Human immunodeficiency virus (HIV/AIDS; see Figure 19.9); human T-lymphotropic virus type 1 (HTLV-1) (leukemia)</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 912, 257]]<|/det|>
+animal viruses (classes IV–VI in Table 19.1). The genome of class IV viruses can directly serve as mRNA and thus can be translated into viral protein immediately after infection. Figure 19.8 shows a virus of class V, in which the RNA genome serves instead as a template for mRNA synthesis. The RNA genome is transcribed into complementary RNA strands, which function both as mRNA and as templates for the synthesis of additional copies of genomic RNA. All viruses that use an RNA genome as a template for mRNA transcription require RNA → RNA synthesis. These viruses use a viral enzyme capable of carrying out this process; there are no such enzymes in most cells. The enzyme used in this process is encoded by the viral genome. After the protein is synthesized, it is packaged during viral self-assembly with the genome inside the viral capsid.
+
+<|ref|>text<|/ref|><|det|>[[504, 258, 912, 257]]<|/det|>
+The RNA animal viruses with the most complicated replica-
+
+<|ref|>text<|/ref|><|det|>[[504, 256, 912, 257]]<|/det|>
+tive cycles are the retroviruses (class VI). These viruses have
+
+<|ref|>text<|/ref|><|det|>[[504, 257, 912, 258]]<|/det|>
+an enzyme called reverse transcriptase that transcribes an
+
+<|ref|>text<|/ref|><|det|>[[504, 258, 912, 257]]<|/det|>
+RNA template into a DNA copy, an RNA → DNA information
+
+<|ref|>text<|/ref|><|det|>[[504, 258, 912, 257]]<|/det|>
+flow that is the opposite of the usual direction. This unusual
+
+<|ref|>text<|/ref|><|det|>[[504, 258, 912, 257]]<|/det|>
+phenomenon is the source of the name retroviruses (retro
+
+<|ref|>text<|/ref|><|det|>[[504, 258, 912, 273]]<|/det|>
+means “backward”). Of particular medical importance is HIV
+
+<|ref|>text<|/ref|><|det|>[[504, 273, 896, 289]]<|/det|>
+(human immunodeficiency virus), the retrovirus shown in
+
+<|ref|>text<|/ref|><|det|>[[504, 290, 896, 305]]<|/det|>
+Figure 19.1 that causes AIDS (acquired immunodeficiency
+
+<|ref|>text<|/ref|><|det|>[[504, 306, 891, 321]]<|/det|>
+syndrome). HIV and other retroviruses are enveloped viruses
+
+<|ref|>text<|/ref|><|det|>[[504, 322, 911, 337]]<|/det|>
+the cell’s nucleus and integrates into the DNA of a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[504, 338, 912, 352]]<|/det|>
+(human immunodeficiency virus), the retrovirus shown in
+
+<|ref|>text<|/ref|><|det|>[[504, 353, 912, 368]]<|/det|>
+Figure 19.1 that causes AIDS (acquired immunodeficiency
+
+<|ref|>text<|/ref|><|det|>[[504, 369, 912, 384]]<|/det|>
+syndrome). HIV and other retroviruses are enveloped viruses
+
+<|ref|>text<|/ref|><|det|>[[504, 385, 912, 400]]<|/det|>
+the cell’s nucleus and integrates into the DNA of a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[504, 401, 912, 455]]<|/det|>
+The integrated viral DNA, called a provirus, never leaves the host’s genome, remaining a permanent resident of the cell. (Recall that a prophage, in contrast, leaves the host’s genome at the start of a lytic cycle.) The RNA polymerase of the host transcribes the
+
+<|ref|>text<|/ref|><|det|>[[504, 456, 884, 471]]<|/det|>
+the cell’s nucleus and integrates into the DNA of a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 456]]<|/det|>
+The integrated viral DNA, called a provirus, never leaves the
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 456]]<|/det|>
+The integrated viral DNA, called a provirus, never leaves the
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 471]]<|/det|>
+host’s genome, remaining a permanent resident of the cell. (Recall
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 471]]<|/det|>
+host’s genome, remaining a permanent resident of the cell. (Recall
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 471]]<|/det|>
+that a prophage, in contrast, leaves the host’s genome at the start
+
+<|ref|>text<|/ref|><|det|>[[504, 472, 912, 487]]<|/det|>
+that a prophage, in contrast, leaves the host’s genome at the start
+
+<|ref|>text<|/ref|><|det|>[[504, 488, 892, 503]]<|/det|>
+of a lytic cycle.) The RNA polymerase of the host transcribes the
+
+<|ref|>text<|/ref|><|det|>[[504, 503, 896, 518]]<|/det|>
+the cell’s nucleus and integrates into the DNA of a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[504, 519, 912, 534]]<|/det|>
+The integrated viral DNA, called a provirus, never leaves the
+
+<|ref|>text<|/ref|><|det|>[[504, 535, 912, 550]]<|/det|>
+host’s genome, remaining a permanent resident of the cell. (Recall
+
+<|ref|>text<|/ref|><|det|>[[504, 550, 912, 565]]<|/det|>
+that a prophage, in contrast, leaves the host’s genome at the start
+
+<|ref|>text<|/ref|><|det|>[[504, 566, 912, 580]]<|/det|>
+of a lytic cycle.) The RNA polymerase of the host transcribes the
+
+<|ref|>text<|/ref|><|det|>[[504, 581, 912, 596]]<|/det|>
+the cell’s nucleus and integrates into the DNA of a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[504, 597, 912, 612]]<|/det|>
+The integrated viral DNA, called a provirus, never leaves the
+
+<|ref|>text<|/ref|><|det|>[[504, 613, 912, 628]]<|/det|>
+host’s genome, remaining a permanent resident of the cell. (Recall
+
+<|ref|>text<|/ref|><|det|>[[504, 629, 912, 643]]<|/det|>
+that a prophage, in contrast, leaves the host’s genome at the start
+
+<|ref|>text<|/ref|><|det|>[[504, 644, 912, 658]]<|/det|>
+of a lytic cycle.) The RNA polymerase of the host transcribes the
+
+<|ref|>text<|/ref|><|det|>[[504, 659, 912, 674]]<|/det|>
+proviral DNA into RNA molecules, which can function both as
+
+<|ref|>text<|/ref|><|det|>[[504, 675, 912, 689]]<|/det|>
+mRNA for the synthesis of viral proteins and as genomes for the
+
+<|ref|>text<|/ref|><|det|>[[504, 690, 912, 705]]<|/det|>
+new viruses that will be assembled and released from the cell. In
+
+<|ref|>text<|/ref|><|det|>[[504, 706, 897, 720]]<|/det|>
+Concept 43.4, we describe how HIV causes the deterioration of
+
+<|ref|>text<|/ref|><|det|>[[504, 721, 760, 734]]<|/det|>
+the immune system that occurs in AIDS.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 716, 690, 733]]<|/det|>
+## Evolution of Viruses
+
+<|ref|>text<|/ref|><|det|>[[504, 739, 912, 936]]<|/det|>
+Evolution of Viruses
+
+EVOLUTION We began this chapter by asking whether or not viruses are alive. Viruses do not really fit our definition of living organisms. An isolated virus is biologically inert, unable to replicate its genes or regenerate its own ATP. Yet it has a genetic program written in the universal language of life. Do we think of viruses as nature’s most complex associations of molecules or as the simplest forms of life? Either way, we must bend our usual definitions. Although viruses cannot replicate or carry out metabolic activities independently, their use of the genetic code makes it hard to deny their evolutionary connection to the living world.
+
+<|ref|>text<|/ref|><|det|>[[504, 937, 906, 938]]<|/det|>
+How did viruses originate? Viruses have been found that
+
+<|ref|>text<|/ref|><|det|>[[504, 939, 907, 953]]<|/det|>
+infect every form of life—not only bacteria, animals, and plants,

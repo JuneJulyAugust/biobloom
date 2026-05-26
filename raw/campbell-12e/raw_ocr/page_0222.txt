@@ -1,0 +1,25 @@
+<|ref|>text<|/ref|><|det|>[[60, 42, 463, 160]]<|/det|>
+Keep in mind that the original signaling molecule is not physically passed along a signaling pathway; in most cases, it never even enters the cell. When we say that the signal is relayed along a pathway, we mean that certain information is passed on. At each step, the signal is transduced into a different form, commonly a shape change in the next protein. Very often, the shape change is brought about by phosphorylation.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 181, 290, 220]]<|/det|>
+## Protein Phosphorylation and Dephosphorylation
+
+<|ref|>text<|/ref|><|det|>[[60, 225, 465, 459], [501, 42, 901, 75]]<|/det|>
+Previous chapters introduced the concept of activating a protein by adding one or more phosphate groups to it (see Figure 8.11a). In Figure 11.8, you have already seen how phosphorylation is involved in the activation of receptor tyrosine kinases. In fact, phosphorylation of proteins and its reverse, dephosphorylation, are commonly used in cells to regulate protein activity. An enzyme that transfers phosphate groups from ATP to a protein is generally known as a protein kinase. Recall that a receptor tyrosine kinase (RTK) is a specific kind of protein kinase that phosphorylates tyrosines on the other RTK in a dimer. Most cytoplasmic protein kinases, however, act on proteins different from themselves. Another distinction is that most cytoplasmic protein kinases phosphorylate either of two other amino acids, serine or threonine, rather than tyrosine. Serine/threonine kinases are widely involved in signaling pathways in animals, plants, and fungi.
+
+<|ref|>text<|/ref|><|det|>[[501, 76, 904, 340]]<|/det|>
+Many signal transduction pathways use relay molecules that are protein kinases, and they often act on other protein kinases in the pathway. Figure 11.10 depicts a hypothetical pathway containing two different protein kinases that create a phosphorylation cascade. The sequence of steps shown in the figure is similar to many known pathways, including those triggered by mating factors and in animal cells by many growth factors. The signal is transmitted by a cascade of protein phosphorylations, each causing a shape change in the phosphorylated protein. The shape change results from the interaction of the newly added phosphate groups with charged or polar amino acids on the protein being phosphorylated (see Figure 5.14). The shape change in turn alters the function of the protein, most often activating it. (In some cases, though, phosphorylation instead decreases the activity of the protein.)
+
+<|ref|>text<|/ref|><|det|>[[501, 341, 907, 459]]<|/det|>
+A significant percentage of our own genes—about 2%—is thought to code for protein kinases. A single cell may have hundreds of different kinds, each specific for a different substrate protein. Together, protein kinases probably regulate the activity of a large proportion of the thousands of proteins in a cell. Among these are most of the proteins that, in turn, regulate cell division. Abnormal activity of such a
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 496, 290, 510]]<|/det|>
+## ▶ Figure 11.10 A phosphorylation
+
+<|ref|>text<|/ref|><|det|>[[60, 510, 345, 657]]<|/det|>
+cascade. In a phosphorylation cascade, a series of different proteins in a pathway are phosphorylated in turn, each protein adding a phosphate group to the next one in line. Here, phosphorylation activates each protein, and dephosphorylation returns it to its inactive form. The active and inactive forms of each protein are represented by different shapes to remind you that activation is usually associated with a change in molecular shape.
+
+<|ref|>text<|/ref|><|det|>[[60, 661, 320, 702]]<|/det|>
+WHAT IF? What would happen if a mutation in protein kinase 2 made it incapable of being phosphorylated?
+
+<|ref|>image<|/ref|><|det|>[[346, 499, 906, 896]]<|/det|>

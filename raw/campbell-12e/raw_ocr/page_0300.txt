@@ -1,0 +1,35 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 463, 342]]<|/det|>
+Hemophilia is an X-linked recessive disorder defined by the absence of one or more of the proteins required for blood clotting. When a person with hemophilia is injured, bleeding is prolonged because a firm clot is slow to form. Small cuts in the skin are usually not a problem, but bleeding in the muscles or joints can be painful and can lead to serious damage. In the 1800s, hemophilia was widespread among the royal families of Europe. Queen Victoria of England is known to have passed the allele to several of her descendants. Subsequent intermarriage with royal family members of other nations, such as Spain and Russia, further spread this X-linked trait, and its incidence is well documented in royal pedigrees. A few years ago, new genomic techniques allowed sequencing of DNA from tiny amounts isolated from the buried remains of royal family members. The genetic basis of the mutation, and how it resulted in a nonfunctional blood-clotting factor, is now understood. Today, people with hemophilia are treated as needed with intravenous injections of the protein that is missing.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 356, 377, 375]]<|/det|>
+## X Inactivation in Female Mammals
+
+<|ref|>text<|/ref|><|det|>[[59, 380, 465, 628]]<|/det|>
+Female mammals, including human females, inherit two X chromosomes—twice the number inherited by males—so you may wonder whether females make twice as many of the proteins encoded by X-linked genes as males. In fact, almost all of one X chromosome in each cell in female mammals becomes inactivated during early embryonic development. As a result, the cells of females and males have the same effective dose (one active copy) of most X-linked genes. The inactive X in each cell of a female condenses into a compact object called a Barr body (discovered by Canadian anatomist Murray Barr), which lies along the inside of the nuclear envelope. Most of the genes of the X chromosome that form the Barr body are not expressed. In the ovaries, however, Barr body chromosomes are reactivated in the cells that give rise to eggs, resulting in every female gamete (egg) having an active X after meiosis.
+
+<|ref|>text<|/ref|><|det|>[[60, 629, 465, 893]]<|/det|>
+British geneticist Mary Lyon demonstrated that the selector cell, all mitotic descendants of that cell have the same inactive X. Thus, if a female is heterozygous for a sex-linked trait, about half of her cells will express one allele, while the others will express the alternate allele. Figure 15.8 shows how this mosaicism results in the patchy coloration of a tortoise-shell cat. In humans, mosaicism can be observed in a recessive X-linked mutation that prevents the development of sweat glands. A woman who is heterozygous for this trait has patches of normal skin and patches of skin lacking sweat glands.
+
+<|ref|>text<|/ref|><|det|>[[60, 894, 448, 943]]<|/det|>
+Inactivation of an X chromosome involves modification of the DNA and proteins bound to it called histones, including attachment of methyl groups ( \( —CH_{3} \) ) to DNA nucleotides.
+
+<|ref|>figure_title<|/ref|><|det|>[[503, 42, 911, 179]]<|/det|>
+Figure 15.8 X inactivation and the tortoiseshell cat. The tortoiseshell gene is on the X chromosome, and the tortoiseshell phenotype requires the presence of two different alleles, one for orange fur and one for black fur. Normally, only females can have both alleles because only they have two X chromosomes. If a female is heterozygous for the tortoiseshell gene, she is tortoiseshell. Orange patches are formed by populations of cells in which the X chromosome with the orange allele is active; black patches have cells in which the X chromosome with the black allele is active. (“Calico” cats also have white areas, which are determined by another gene.)
+
+<|ref|>image<|/ref|><|det|>[[504, 187, 911, 515]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 531, 910, 730]]<|/det|>
+(The regulatory role of DNA methylation is discussed in Concept 18.2.) A particular region of each X chromosome contains several genes involved in the inactivation process. The two regions, one on each X chromosome, associate briefly with each other in each cell at an early stage of embryonic development. Then one of the genes, called XIST (for X-inactive specific transcript), becomes active only on the chromosome that will become the Barr body (the inactive X). Multiple copies of the RNA product of this gene apparently attach to the X chromosome on which they are made, eventually almost covering it. Interaction of this RNA with the chromosome initiates X inactivation, and the RNA products of nearby genes help to regulate the process.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 740, 655, 754]]<|/det|>
+## CONCEPT CHECK 15.2
+
+<|ref|>text<|/ref|><|det|>[[510, 761, 877, 813]]<|/det|>
+1. A white-eyed female Drosophila is mated with a red-eyed (wild-type) male, the reciprocal cross of the one shown in Figure 15.3. What phenotypes and genotypes do you predict for the offspring from this cross?
+
+<|ref|>text<|/ref|><|det|>[[510, 816, 890, 868]]<|/det|>
+2. Neither Tim nor Shonda has Duchenne muscular dystrophy, but their firstborn son does. What is the probability that a second child will have the disease? What is the probability if of this RNA with the chromosome inactivates X-linked?
+
+<|ref|>text<|/ref|><|det|>[[510, 870, 895, 923]]<|/det|>
+3. MAKE CONNECTIONS Consider what you learned about dominant and recessive alleles in Concept 14.1. If a disorder were caused by a dominant X-linked allele, how would the inheritance pattern differ from what we see for recessive X-linked disorders?

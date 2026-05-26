@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 490, 340]]<|/det|>
+How do the kinetochore microtubules function in this poleward movement of chromosomes? Apparently, two mechanisms are in play, both involving motor proteins. (To review how motor proteins move an object at a microtubule, see Figure 6.21.) Results of a cleverly designed experiment suggested that motor proteins on the kinetochores “walk” the chromosomes along the microtubules, which depolymerize at their kinetochore ends after the motor proteins have passed (Figure 12.9). (This is referred to as the “Macman” mechanism because of its resemblance to the arcade game character that moves by eating all the dots in its path.) However, other researchers, working with different cell types or cells from other species, have shown that chromosomes are “reeled in” by motor proteins at the spindle poles and that the microtubules depolymerize after they pass by these motor proteins at the poles. The general consensus now is that both mechanisms are used and that their relative contributions vary among cell types.
+
+<|ref|>text<|/ref|><|det|>[[88, 341, 492, 524]]<|/det|>
+In a dividing animal cell, the nonkinetochore microtubules are responsible for elongating the whole cell during anaphase. Nonkinetochore microtubules from opposite poles overlap each other extensively during metaphase (see Figure 12.8). During anaphase, the region of overlap is reduced as motor proteins attached to the microtubules walk them away from one another, using energy from ATP. As the microtubule push apart from each other, their spindle poles are pushed apart, elongating the cell. At the same time, the microtubules lengthen somewhat by the addition of tubulin subunits to their overlapping ends. As a result, the microtubules continue to overlap.
+
+<|ref|>text<|/ref|><|det|>[[88, 524, 494, 606]]<|/det|>
+At the end of anaphase, duplicate groups of chromosomes have arrived at opposite ends of the elongated parent cell. Nuclei re-form during telophase. Cytokinesis generally begins during anaphase or telophase, and the spindle eventually disassembles by depolymerization of microtubules.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 631, 327, 650]]<|/det|>
+## Cytokinesis: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[88, 655, 490, 869]]<|/det|>
+In animal cells, cytokinesis occurs by a process known as cleavage. The first sign of cleavage is the appearance of a cleavage furrow, a shallow groove in the cell surface near the old metaphase plate (Figure 12.10a). On the cytoplasmic side of the furrow is a contractile ring of actin microfilaments associated with molecules of the protein myosin. The actin microfilaments interact with the myosin molecules, causing the ring to contract. The contraction of the dividing cell’s ring of microfilaments is like the pulling of a drawstring. The cleavage furrow deepens until the parent cell is pinched in two, producing two completely separated cells, each with its own nucleus and its own share of cytosolic, organelles, and other subcellular structures.
+
+<|ref|>text<|/ref|><|det|>[[88, 870, 492, 953]]<|/det|>
+Cytokinesis in plant cells, which have cell walls, is markedly different. There is no cleavage furrow. Instead, during telophase, vesicles derived from the Golgi apparatus move along microtubules to the middle of the cell, where they coalesce, producing a cell plate. Cell wall materials carried in the
+
+<|ref|>sub_title<|/ref|><|det|>[[545, 48, 710, 64]]<|/det|>
+## Figure 12.9 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 72, 899, 105]]<|/det|>
+## At which end do kinetochore microtubules shorten during anaphase?
+
+<|ref|>text<|/ref|><|det|>[[543, 114, 927, 207]]<|/det|>
+Experiment Gary Borisy and colleagues at the University of Wisconsin wanted to determine whether kinetochore microtubules depolymerize at the kinetochore end or the pole end as chromosomes move toward the poles during mitosis. First they labeled the microtubules of a pig kidney cell in early anaphase with a yellow fluorescent dye. (Nonkinetochore microtubules are not shown.)
+
+<|ref|>image<|/ref|><|det|>[[548, 210, 910, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[543, 307, 927, 386]]<|/det|>
+Then they marked an region of the kinetochore microtubules between one spindle pole and the chromosomes by using a laser to eliminate the fluorescence from that region, while leaving the microtubules intact (see below). As anaphase proceeded, they monitored the changes in microtubule length on either side of the non-fluorescent mark.
+
+<|ref|>image<|/ref|><|det|>[[548, 389, 910, 481]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[544, 490, 920, 532]]<|/det|>
+Results As the chromosomes moved poleward, the microtubule segments on the kinetochore side of the mark shortened, while those on the spindle pole side stayed the same length.
+
+<|ref|>image<|/ref|><|det|>[[548, 535, 910, 625]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[543, 635, 925, 715], [544, 820, 920, 865]]<|/det|>
+Conclusion During anaphase in this cell type, chromosomes movement is correlated with kinetochore microtubules shortening at their kinetochore ends and not at their spindle pole ends. This experiment supports the hypothesis that during anaphase, a chromosome is walked along a microtubule as the microtubule depolymerizes at its kinetochore end, releasing tubulin subunits.
+Data from G. J. Gorbsky, P. J. Sammak, and G. G. Borisy, Chromosomes move poleward in anaphase along stationary microtubules that coordinately disassemble from their kinetochore ends, Journal of Cell Biology 104:9–18 (1987).
+
+<|ref|>image<|/ref|><|det|>[[549, 719, 910, 827]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[544, 868, 933, 920], [546, 924, 937, 939]]<|/det|>
+WHAT IF? If this experiment had been done on a cell type in which “reeling in” at the poles was the main cause of chromosome movement, how would the mark have moved relative to the poles? How would the microtubule portions on either side of the mark have changed?
+Mastering Biology Animation: Microtubule Depolymerization
+
+<|ref|>image<|/ref|><|det|>[[547, 923, 570, 939]]<|/det|>

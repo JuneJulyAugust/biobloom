@@ -1,0 +1,132 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 43, 341, 59]]<|/det|>
+## TIPS FOR GENETICS PROBLEMS
+
+<|ref|>text<|/ref|><|det|>[[72, 64, 460, 104]]<|/det|>
+1. Write down symbols for the alleles. (These may be given in the problem.) When represented by single letters, the dominant allele is uppercase and the recessive is lowercase.
+
+<|ref|>text<|/ref|><|det|>[[72, 108, 428, 134]]<|/det|>
+2. Write down the possible genotypes, as determined by the phenotype.
+
+<|ref|>text<|/ref|><|det|>[[92, 135, 460, 175]]<|/det|>
+a. If the phenotype is that of the dominant trait (for example, purple flowers), then the genotype is either homozygous dominant or heterozygous (PP or Pp in this example).
+
+<|ref|>text<|/ref|><|det|>[[92, 176, 450, 202]]<|/det|>
+b. If the phenotype is that of the recessive trait, the genotype must be homozygous recessive (for example, pp).
+
+<|ref|>text<|/ref|><|det|>[[92, 203, 465, 216]]<|/det|>
+c. If the problem says “true-breeding,” the genotype is homozygous.
+
+<|ref|>text<|/ref|><|det|>[[72, 221, 465, 259]]<|/det|>
+3. Determine what the problem is asking for. If asked to do a cross, write it out in the form [genotype] × [genotype], using the alleles you’ve decided on.
+
+<|ref|>text<|/ref|><|det|>[[72, 265, 450, 278]]<|/det|>
+4. To figure out the outcome of a cross, set up a Punnett square.
+
+<|ref|>text<|/ref|><|det|>[[92, 280, 463, 401]]<|/det|>
+a. Put the gametes of one parent at the top and those of the other on the left. To determine the allele(s) in each gamete for a given genotype, set up a systematic way to list all the possibilities. (Remember, each gamete has one allele of each gene.) Note that there are  \( 2^{n} \)  possible types of gametes, where n is the number of gene loci that are heterozygous. For example, an individual with genotype  \( AaBbCc \)  would produce  \( 2^{3} = 8 \)  types of gametes. Write the genotypes of the gametes in circles above the columns and to the left of the rows.
+
+<|ref|>text<|/ref|><|det|>[[92, 401, 464, 509], [505, 43, 904, 108]]<|/det|>
+b. Fill in the Punnett square as if each possible sperm were fertilizing each possible egg, making all of the possible offspring. In a cross of  \( AaBbCc \times AaBbC \) , for example, the Punnett square would have 8 columns and 8 rows, so there are 64 different offspring; you would know the genotype of each and thus the phenotype. Count genotypes and phenotypes to obtain the genotypic and phenotypic ratios. Because the Punnett square is so large, this method is not the most efficient. See tip 5.
+5. You can use the rules of probability if a Punnett square would be too big. (For example, see the question at the end of the summary for Concept 14.2 and question 7 below.) You can consider each gene separately (see the section Solving Complex Genetics Problems with the Rules of Probability in Concept 14.2).
+
+<|ref|>text<|/ref|><|det|>[[505, 114, 904, 153]]<|/det|>
+6. If the problem gives you the phenotypic ratios of offspring but not the genotypes of the parents in a given cross, the phenotypes can help you deduce the parents' unknown genotypes.
+
+<|ref|>text<|/ref|><|det|>[[505, 154, 903, 194]]<|/det|>
+a. For example, if  \( \frac{1}{2} \)  of the offspring have the recessive phenotype and  \( \frac{1}{2} \)  the dominant, you know that the cross was between a heterozygote and a homozygote.
+
+<|ref|>text<|/ref|><|det|>[[530, 194, 884, 207]]<|/det|>
+b. If the ratio is 3:1, the cross was between two heterozygotes.
+
+<|ref|>text<|/ref|><|det|>[[530, 208, 900, 288]]<|/det|>
+c. If two genes are involved and you see a 9:3:3:1 ratio in the offspring, you know that each parent is heterozygous for both genes. Caution: Don’t assume that the reported numbers will exactly equal the predicted ratios. For example, if there are 13 offspring with the dominant trait and 11 with the recessive, assume that the ratio is one dominant to one recessive.
+
+<|ref|>text<|/ref|><|det|>[[505, 292, 901, 318]]<|/det|>
+7. For pedigree problems, use the tips in Figure 14.15 and below to determine what kind of trait is involved.
+
+<|ref|>text<|/ref|><|det|>[[530, 320, 888, 345]]<|/det|>
+a. If parents without the trait have offspring with the trait, the trait must be recessive and the parents both carriers.
+
+<|ref|>text<|/ref|><|det|>[[530, 347, 887, 373]]<|/det|>
+b. If the trait is seen in every generation, it is most likely dominant (see the next possibility, though).
+
+<|ref|>text<|/ref|><|det|>[[530, 374, 888, 400]]<|/det|>
+c. If both parents have the trait, then in order for it to be recessive, all offspring must show the trait.
+
+<|ref|>text<|/ref|><|det|>[[530, 401, 902, 509]]<|/det|>
+d. To determine the likely genotype of a certain individual in a pedigree, first label the genotypes of all the family members you can. Even if some of the offspring would you expect to be each what you do know. For example, if an individual has the dominant phenotype, the genotype must be AA or Aa; you can write this as  \( A^{-} \) . Try different possibilities to see which fits the results. Use the rules of probability to calculate the probability of each possible genotype being the correct one.
+
+<|ref|>sub_title<|/ref|><|det|>[[79, 553, 338, 570]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[67, 584, 435, 611]]<|/det|>
+For multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 623, 410, 639]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[73, 645, 464, 698]]<|/det|>
+1. DRAW IT A pea plant heterozygous for inflated pods (Ii) is crossed with a plant homozygous for constricted pods (ii). Draw a Punnett square for this cross to predict genotypic and phenotypic ratios. Assume that pollen comes from the ii plant.
+
+<|ref|>text<|/ref|><|det|>[[72, 701, 456, 754]]<|/det|>
+2. A man with type A blood marries a woman with type B blood. Their child has type O blood. What are the genotypes of these three individuals? What genotypes, and in what frequencies, would you expect in future offspring from this marriage?
+
+<|ref|>text<|/ref|><|det|>[[72, 758, 463, 810]]<|/det|>
+3. A man has six fingers on each hand and six toes on each foot. His wife and their daughter have the typical number of digits. Draw a Punnett square for this cross to predict genotypic and phenotypic ratios. Assume that pollen comes from the ii plant.
+
+<|ref|>text<|/ref|><|det|>[[72, 815, 466, 855]]<|/det|>
+4. DRAW IT Two pea plants heterozygous for the characters of pod color and pod shape are crossed. (See Table 14.1.) Draw a Punnett square to determine the phenotypic ratios of the offspring.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 867, 325, 884]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[72, 889, 415, 929], [530, 548, 897, 612]]<|/det|>
+5. Flower position, stem length, and seed shape are three characters that Mendel studied. Each is controlled by an independently assorting gene and has dominant and recessive expression as indicated in Table 14.1. If a plant that is heterozygous for all three characters is allowed to self-fertilize, you can. Even if some of the offspring would you expect to be each what you do know. For example, if an individual has the dominant phenotype, the genotype must be AA or Aa; you can write this as  \( A^{-} \) . Try different possibilities to see which fits the results.
+
+<|ref|>text<|/ref|><|det|>[[531, 613, 806, 627]]<|/det|>
+Use the rules of probability to calculate the probability of each
+
+<|ref|>text<|/ref|><|det|>[[531, 627, 778, 640]]<|/det|>
+possible genotype be the same.
+
+<|ref|>text<|/ref|><|det|>[[531, 641, 768, 654]]<|/det|>
+(c) All three children have the disease.
+
+<|ref|>text<|/ref|><|det|>[[531, 654, 897, 667]]<|/det|>
+(d) At least one child is phenotypically normal.
+
+<|ref|>text<|/ref|><|det|>[[531, 671, 899, 722]]<|/det|>
+6. Hemochromatosis is an inherited disease caused by a recessive allele. If a woman and her husband, who are both carriers, have three children, what is the probability of each of these offspring?
+
+<|ref|>text<|/ref|><|det|>[[531, 724, 808, 737]]<|/det|>
+(a) homozygous for the three dominant traits
+
+<|ref|>text<|/ref|><|det|>[[531, 738, 854, 751]]<|/det|>
+(b) homozygous for the three recessive traits
+
+<|ref|>text<|/ref|><|det|>[[531, 752, 761, 764]]<|/det|>
+(c) Heterozygous for all three characters
+
+<|ref|>text<|/ref|><|det|>[[531, 765, 812, 778]]<|/det|>
+(d) At least one child is phenotypically normal.
+
+<|ref|>text<|/ref|><|det|>[[531, 781, 870, 807]]<|/det|>
+(Note: It will help to remember that the probabilities of all possible outcomes always add up to 1.)
+
+<|ref|>text<|/ref|><|det|>[[531, 812, 897, 864]]<|/det|>
+7. The genotype of F₁ individuals in a tetrahyrbid cross is AaBbCcDd. Assuming independent assortment of these four genes, what are the probabilities that F₂ offspring will have the following genotypes?
+
+<|ref|>text<|/ref|><|det|>[[531, 865, 650, 878]]<|/det|>
+(a) aabbccdd
+
+<|ref|>text<|/ref|><|det|>[[531, 879, 617, 891]]<|/det|>
+(b) AaBbCcDd
+
+<|ref|>text<|/ref|><|det|>[[531, 893, 625, 905]]<|/det|>
+(c) AABBCCDD
+
+<|ref|>text<|/ref|><|det|>[[531, 906, 620, 918]]<|/det|>
+(d) AaBBccDd
+
+<|ref|>text<|/ref|><|det|>[[531, 920, 620, 932]]<|/det|>
+(e) AaBBCCdd

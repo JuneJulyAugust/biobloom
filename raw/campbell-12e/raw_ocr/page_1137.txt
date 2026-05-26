@@ -1,0 +1,78 @@
+<|ref|>sub_title<|/ref|><|det|>[[101, 118, 360, 136]]<|/det|>
+## CONCEPT 50.1
+
+<|ref|>text<|/ref|><|det|>[[92, 154, 470, 183]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 192, 196, 207]]<|/det|>
+## CONCEPT 50.1
+
+<|ref|>text<|/ref|><|det|>[[91, 212, 491, 244]]<|/det|>
+Sensory receptors transduce stimulus energy and transmit signals to the central nervous system (pp. 1108–1112)
+
+<|ref|>text<|/ref|><|det|>[[92, 249, 493, 352]]<|/det|>
+- The detection of a stimulus precedes sensory transduction, the change in the membrane potential of a sensory receptor in response to a stimulus. The resulting receptor potential controls transmission of action potentials to the CNS, where sensory information is integrated to generate perceptions. The frequency of action potentials in an axon and the number of axons activated reflect stimulus strength. The identity of the axon carrying the signal encodes the nature or quality of the stimulus.
+
+<|ref|>text<|/ref|><|det|>[[92, 352, 491, 443]]<|/det|>
+- Mechanoreceptors respond to stimuli such as pressure, touch, stretch, motion, and sound. Chemoreceptors detect either total solute concentrations or specific molecules. Electromagnetic receptors detect different forms of electromagnetic radiation. Thermoreceptors signal surface and core temperatures of the body. Pain is detected by a group of nociceptors that respond to excess heat, pressure, or specific classes of chemicals.
+
+<|ref|>text<|/ref|><|det|>[[91, 451, 491, 478]]<|/det|>
+? To simplify sensory receptor classification, why might it make sense to eliminate nociceptors as a distinct class?
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 490, 196, 504]]<|/det|>
+## CONCEPT 50.2
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 510, 485, 541]]<|/det|>
+## In hearing and equilibrium, mechanoreceptors detect moving fluid or settling particles (pp. 1112–1116)
+
+<|ref|>text<|/ref|><|det|>[[92, 547, 488, 690]]<|/det|>
+- Most invertebrates sense their orientation with respect to gravity by means of statocysts. Specialized hair cells form the basis for hearing and balance in mammals and for detection of water movement in fishes and aquatic amphibians. In mammals, the tympanic membrane (eardrum) transmits sound waves to bones of the middle ear, which transmit the waves through the oval window to the fluid in the coiled cochlea of the inner ear. Pressure waves in the fluid vibrate the basilar membrane, depolarizing hair cells and triggering action potentials that travel via the auditory nerve to the brain. Receptors in the inner ear function in balance and equilibrium.
+
+<|ref|>text<|/ref|><|det|>[[92, 693, 468, 707]]<|/det|>
+? How are music volume and pitch encoded in signals to the brain?
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 719, 196, 733]]<|/det|>
+## CONCEPT 50.3
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 739, 459, 770]]<|/det|>
+## The diverse visual receptors of animals depend on light-absorbing pigments (pp. 1117–1123)
+
+<|ref|>text<|/ref|><|det|>[[92, 776, 491, 905]]<|/det|>
+- Invertebrates have varied light detectors, including simple light-sensitive eyespots, image-forming compound eyes, and single-lens eyes. In the vertebrate eye, a single lens is used to focus light on photoreceptors in the retina. Both rods and cones contain a pigment, retinal, chemically bonded to a protein (opsin). Absorption of light by retinal triggers a signal transduction pathway that hyperpolarizes the photoreceptors, causing them to release less neurotransmitter. Synapses transmit information from photoreceptors to cells that integrate information and convey it to the brain along axons that form the optic nerve.
+
+<|ref|>text<|/ref|><|det|>[[91, 908, 473, 935]]<|/det|>
+? How does processing of sensory information sent to the vertebrate brain in vision differ from that in hearing or olfaction?
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 116, 639, 131]]<|/det|>
+## CONCEPT 50.4
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 136, 906, 167]]<|/det|>
+## The senses of taste and smell rely on similar sets of sensory receptors (pp. 1123–1125)
+
+<|ref|>text<|/ref|><|det|>[[532, 173, 936, 277]]<|/det|>
+- Taste (gustation) and smell (olfaction) depend on stimulation of chemoreceptors by small dissolved molecules. In humans, sensory cells in taste buds express a receptor type specific for one of the five taste perceptions: sweet, sour, salty, bitter, and umami (elicited by glutamate). Olfactory receptor cells line the upper part of the nasal cavity. Hundreds of different genes code for membrane proteins that bind to specific classes of odorants, and each receptor cell appears to express only one of those genes.
+
+<|ref|>text<|/ref|><|det|>[[533, 279, 916, 293]]<|/det|>
+? Why is the flavor of food less intense when you have a head cold?
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 308, 637, 323]]<|/det|>
+## CONCEPT 50.5
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 329, 875, 360]]<|/det|>
+## The physical interaction of protein filaments is required for muscle function (pp. 1125–1132)
+
+<|ref|>text<|/ref|><|det|>[[532, 366, 928, 470]]<|/det|>
+- The muscle cells (fibers) of vertebrate skeletal muscle contain myofibrils composed of thin filaments of (mostly) actin and thick filaments of myosin. These filaments are organized into repeating units called sarcomeres. Myosin heads, energized by the hydrolysis of ATP, bind to the thin filaments, form cross-bridges, and then release upon binding ATP anew. As this cycle repeats, the thick and thin filaments slide past each other, shortening the sarcomere and contracting the muscle fiber.
+
+<|ref|>image<|/ref|><|det|>[[531, 477, 936, 712]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 723, 935, 826], [533, 827, 936, 904]]<|/det|>
+- Motor neurons release acetylcholine, triggering action potentials in muscle fibers that stimulate the release of  \( Ca^{2+} \)  from the sarcoplasmic reticulum. When the  \( Ca^{2+} \)  binds the troponin complex, tropomyosin moves, exposing the myosin-binding sites on actin and thus initiating cross-bridge formation. A motor unit consists of a motor neuron and the muscle fibers it controls. A twitch results from one action potential. Skeletal muscle fibers are slow-twitch and fast-twitch, and oxidative or glycolytic.
+- Cardiac muscle, found in the heart, consists of striated cells electrically connected by intercalated disks. Nervous system input controls the rate at which the heart contracts, but is not strictly required for cardiac muscle contraction. In smooth muscles, contractions are initiated by the muscles or by stimulation from neurons in the autonomic nervous system.
+
+<|ref|>text<|/ref|><|det|>[[532, 911, 912, 937]]<|/det|>
+? What are two major functions of ATP hydrolysis in skeletal muscle activity?
+
+<|ref|>text<|/ref|><|det|>[[531, 944, 920, 958]]<|/det|>
+CHAPTER 50 Sensory and Motor Mechanisms 1137

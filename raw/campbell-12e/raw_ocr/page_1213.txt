@@ -1,0 +1,123 @@
+<|ref|>text<|/ref|><|det|>[[99, 42, 375, 55]]<|/det|>
+4. Analyzing ecological footprints reveals that
+
+<|ref|>text<|/ref|><|det|>[[118, 57, 480, 84]]<|/det|>
+(A) Earth’s carrying capacity would increase if per capita meat consumption increased.
+
+<|ref|>text<|/ref|><|det|>[[118, 84, 490, 111]]<|/det|>
+(B) current demand by industrialized countries for resources is much smaller than the ecological footprint of those countries.
+
+<|ref|>text<|/ref|><|det|>[[118, 112, 490, 138]]<|/det|>
+(C) it is not possible for technological improvements to increase Earth’s carrying capacity for humans.
+
+<|ref|>text<|/ref|><|det|>[[118, 138, 486, 165]]<|/det|>
+(D) the ecological footprint of the United States is large because per capita resource use is high.
+
+<|ref|>text<|/ref|><|det|>[[99, 169, 470, 195]]<|/det|>
+5. Based on current growth rates, Earth’s human population in 2019 will be closest to
+
+<|ref|>text<|/ref|><|det|>[[118, 196, 210, 209]]<|/det|>
+(A) 2.5 million.
+
+<|ref|>text<|/ref|><|det|>[[318, 196, 405, 209]]<|/det|>
+(C) 7.8 billion.
+
+<|ref|>text<|/ref|><|det|>[[118, 210, 211, 223]]<|/det|>
+(B) 4.5 billion.
+
+<|ref|>text<|/ref|><|det|>[[318, 210, 415, 223]]<|/det|>
+(D) 10.5 billion.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 237, 354, 253]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[99, 258, 476, 284]]<|/det|>
+6. The observation that members of a population are uniformly distributed suggests that
+
+<|ref|>text<|/ref|><|det|>[[118, 285, 343, 298]]<|/det|>
+(A) resources are distributed unevenly.
+
+<|ref|>text<|/ref|><|det|>[[118, 299, 470, 324]]<|/det|>
+(B) the members of the population are competing for access to a resource.
+
+<|ref|>text<|/ref|><|det|>[[118, 325, 483, 351]]<|/det|>
+(C) the members of the population are neither attracted to nor repelled by one another.
+
+<|ref|>text<|/ref|><|det|>[[118, 352, 353, 365]]<|/det|>
+(D) the density of the population is low.
+
+<|ref|>text<|/ref|><|det|>[[99, 370, 366, 383]]<|/det|>
+7. According to the logistic growth equation
+
+<|ref|>equation<|/ref|><|det|>[[250, 386, 360, 414]]<|/det|>
+ \[ \frac{dN}{dt}=rN\frac{(K-N)}{K} \] 
+
+<|ref|>text<|/ref|><|det|>[[118, 416, 472, 442]]<|/det|>
+(A) the number of individuals added per unit time is greatest when N is close to zero.
+
+<|ref|>text<|/ref|><|det|>[[118, 443, 444, 469]]<|/det|>
+(B) the per capita population growth rate increases as N approaches K.
+
+<|ref|>text<|/ref|><|det|>[[118, 470, 393, 483]]<|/det|>
+(C) population growth is zero when L equals K.
+
+<|ref|>text<|/ref|><|det|>[[118, 483, 447, 497]]<|/det|>
+(D) the population grows exponentially when K is small.
+
+<|ref|>text<|/ref|><|det|>[[99, 501, 405, 514]]<|/det|>
+8. During exponential growth, a population always
+
+<|ref|>text<|/ref|><|det|>[[118, 516, 427, 529]]<|/det|>
+(A) has a constant per capita population growth rate.
+
+<|ref|>text<|/ref|><|det|>[[118, 530, 353, 543]]<|/det|>
+(B) quickly reaches its carrying capacity.
+
+<|ref|>text<|/ref|><|det|>[[118, 544, 264, 556]]<|/det|>
+(C) cycles through time.
+
+<|ref|>text<|/ref|><|det|>[[118, 557, 358, 570]]<|/det|>
+(D) loses some individuals to emigration.
+
+<|ref|>text<|/ref|><|det|>[[99, 574, 480, 600]]<|/det|>
+9. Which of the following statements about human populations in industrialized countries is correct?
+
+<|ref|>text<|/ref|><|det|>[[118, 601, 348, 614]]<|/det|>
+(A) Birth rates and death rates are high.
+
+<|ref|>text<|/ref|><|det|>[[118, 614, 376, 627]]<|/det|>
+(B) Average family size is relatively large.
+
+<|ref|>text<|/ref|><|det|>[[118, 628, 488, 641]]<|/det|>
+(C) The population has undergone the demographic transition.
+
+<|ref|>text<|/ref|><|det|>[[118, 642, 335, 655]]<|/det|>
+(D) The survivorship curve is Type II.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 670, 355, 685]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[90, 691, 488, 847], [531, 42, 933, 83]]<|/det|>
+10. INTERPRET THE DATA To estimate which age cohort in a population of females produces the most female offspring, you need information about the number of offspring produced per capita within that cohort and the number of individuals alive at the cohort. Make this estimate for Belding's ground squirrels by multiplying the number of females alive at the start of the year (column 2 in Table 53.1) by the average number of female offspring produced per female (column 5 in Table 53.1). Draw a bar graph with female age in years on the x-axis (0–1, 1–2, and so on) and total number of female offspring produced for each age cohort on the y-axis. Which cohort of female Belding's ground squirrels produces the most female young?
+11. EVOLUTION CONNECTION Contrast the selective pressures operating in high-density populations (those near the carrying capacity, K) versus low-density populations.
+
+<|ref|>text<|/ref|><|det|>[[531, 88, 935, 192]]<|/det|>
+12. SCIENTIFIC INQUIRY You are testing the hypothesis that increased population density of a particular plant species increases the rate at which a pathogenic fungus infects the plant. Because the fungus causes visible scars on the leaves, you can easily determine whether a plant is infected. Design an experiment to test your hypothesis. Describe your experimental and control groups, how you would collect data, and what results you would see if your hypothesis is correct.
+
+<|ref|>text<|/ref|><|det|>[[531, 198, 930, 302]]<|/det|>
+13. SCIENCE, TECHNOLOGY, AND SOCIETY Some people regard the rapid population growth of less industrialized countries as our most serious environmental problem. Others think that the population growth in industrialised countries, though smaller, is actually a greater environmental threat. What problems result from population growth in (a) less industrialized countries and (b) industrialised nations? Which do you think is a greater threat, and why?
+
+<|ref|>text<|/ref|><|det|>[[531, 308, 929, 373]]<|/det|>
+14. WRITE ABOUT A THEME: INTERACTIONS In a short essay (100–150 words), identify the factor or factors in Figure 53.17 that you think may ultimately be most important for density-dependent population regulation in humans, and explain your reasoning.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 380, 778, 393]]<|/det|>
+## 15. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[560, 398, 929, 603]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[557, 615, 923, 692]]<|/det|>
+Locusts (grasshoppers in the family Acrididae) undergo cyclic population outbreaks, leading to massive swarms such as this one in the Canary Islands, off the west coast of Africa. Of the mechanisms of density-dependent regulation shown in Figure 53.17, choose the two that you think most apply to locust swarms, and explain why.
+
+<|ref|>text<|/ref|><|det|>[[531, 704, 741, 718]]<|/det|>
+For selected answers, see Appendix A.

@@ -1,0 +1,53 @@
+<|ref|>text<|/ref|><|det|>[[60, 42, 438, 70]]<|/det|>
+Figure 12.18 The effect of platelet-derived growth factor (PDGF) on cell division.
+
+<|ref|>text<|/ref|><|det|>[[66, 101, 201, 153]]<|/det|>
+1 A sample of human connective tissue is cut up into small pieces.
+
+<|ref|>image<|/ref|><|det|>[[200, 76, 333, 192]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[66, 212, 217, 290], [65, 300, 231, 390]]<|/det|>
+3 Cells are transferred to culture vessels containing a basic growth medium consisting of glucose, amino acids, salts, and antibiotics (to prevent bacterial growth).
+4 Cells are transferred to culture vessels containing a basic growth medium consisting of glucose, amino acids, salts, and antibiotics (to prevent bacterial growth).
+
+<|ref|>image<|/ref|><|det|>[[250, 201, 333, 304]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[300, 336, 455, 390]]<|/det|>
+PDGF is added to half the vessels. The culture vessels are incubated at  \( 37^{\circ} \) C for 24 hours.
+
+<|ref|>image<|/ref|><|det|>[[66, 404, 201, 452]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[78, 453, 170, 467], [66, 475, 228, 515]]<|/det|>
+Without PDGF
+In the basic growth medium without PDGF (the control), the cells fail to divide.
+
+<|ref|>image<|/ref|><|det|>[[250, 404, 333, 455]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[300, 475, 470, 513], [59, 536, 214, 641]]<|/det|>
+In the basic growth medium plus PDGF, the cells proliferate. The SEM shows cultured fibroblasts.
+MAKE CONNECTIONS
+PDGF signals cells by binding to a cell-surface receptor tyrosine kinase. If you added a chemical that blocked phosphorylation, how would the results differ? (See Figure 11.8.)
+
+<|ref|>image<|/ref|><|det|>[[250, 521, 432, 636]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 661, 456, 745], [58, 777, 460, 941]]<|/det|>
+body’s tissues, checking the growth of cells at some optimal density and location during embryonic development and throughout an organism’s life. Cancer cells, which we examine next, exhibit neither density-dependent inhibition nor anchorage dependence (Figure 12.19b).
+Loss of Cell Cycle Controls in Cancer Cells
+Cancer cells do not heed the normal signals that regulate the cell cycle. In culture, they do not stop dividing when growth factors are depleted. A logical hypothesis is that cancer cells do not need growth factors in their culture medium to grow and divide. They may make a required growth factor themselves, or they may have an abnormality in the signaling pathway that conveys the growth factor’s signal to the cell cycle control system even in the absence of that factor. Another possibility is an abnormal cell cycle control system.
+
+<|ref|>image<|/ref|><|det|>[[512, 90, 911, 960]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 42, 904, 85]]<|/det|>
+Figure 12.19 Density-dependent inhibition and anchorage dependence of cell division. Individual cells are shown disproportionately large in the drawings.
+
+<|ref|>text<|/ref|><|det|>[[504, 672, 907, 756]]<|/det|>
+In these scenarios, the underlying basis of the abnormality is cells and cancer cells that reflect malfunctions of the cell cycle. If and when they stop dividing, cancer cells do so at random points in the cycle, rather than at the normal checkpoints. Moreover, cancer cells can go on dividing indefinitely in culture if they are given a continual supply of nutrients; in essence, they are “immortal.” A striking example is a cell line that has been reproducing in culture since 1951. Cells
+
+<|ref|>text<|/ref|><|det|>[[504, 757, 904, 941]]<|/det|>
+In these scenarios, the underlying basis of the abnormality is cells and cancer cells that reflect malfunctions of the cell cycle. If and when they stop dividing, cancer cells do so at random points in the cycle, rather than at the normal checkpoints. Moreover, cancer cells can go on dividing indefinitely in culture if they are given a continual supply of nutrients; in essence, they are “immortal.” A striking example is a cell line that has been reproducing in culture since 1951. Cells are called HeLa cells because their original source was a tumor removed from a woman named Henrietta Lacks. (Neither Ms. Lacks nor her family gave permission or even

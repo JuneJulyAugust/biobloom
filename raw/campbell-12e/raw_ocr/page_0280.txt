@@ -1,0 +1,40 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 464, 241]]<|/det|>
+studied—round versus wrinkled pea seed shape. The dominant allele (round) codes for an enzyme that helps convert an unbranched form of starch to a branched form in the seed. The recessive allele (wrinkled) codes for a defective form of this enzyme, leading to an accumulation of unbranched starch, which causes excess water to enter the seed by osmosis. Later, when the seed dries, it wrinkles. If a dominant allele is present, no excess water enters the seed and it does not wrinkle when it dries. One dominant allele results in enough of the enzyme to synthesize adequate amounts of branched starch, which means that dominant homozygotes and heterozygotes have the same phenotype: round seeds.
+
+<|ref|>text<|/ref|><|det|>[[62, 242, 460, 423]]<|/det|>
+A closer look at the relationship between dominance and phenotype reveals an intriguing fact: For any character, the observed dominant/recessive relationships of alleles depends on the level at which we examine phenotype. Tay-Sachs disease, an inherited disorder in humans, is an example. The brain cells of a child with Tay-Sachs disease cannot metabolize certain lipids because a crucial enzyme does not work properly. As these lipids accumulate in brain cells, the child begins to suffer seizures, blindness, and degeneration of motor and mental performance and dies within a few years.
+
+<|ref|>text<|/ref|><|det|>[[62, 408, 467, 756]]<|/det|>
+motor and mental performance and dies within a few years.
+
+Only children who inherit two copies of the Tay-Sachs allele (homozygotes) have the disease. Thus, at the organismal level, the Tay-Sachs allele qualifies as recessive. However, the activity level of the lipid-metabolizing enzyme in heterozygotes is intermediate between the activity level in individuals with Tay-Sachs disease. (The term normal is used in the genetic sense to refer to the allele coding for the enzyme that functions properly.) The intermediate phenotype observed at the biochemical level is characteristic of incomplete dominance of either allele. Fortunately, the heterozygote condition does not lead to disease symptoms, apparently because half the normal enzyme activity is sufficient to prevent lipid accumulation in the brain. Extending our analysis to yet another level, we find that heterozygous individuals produce equal numbers of normal and dysfunctional enzyme molecules. Thus, at the molecular level, the
+
+<|ref|>text<|/ref|><|det|>[[62, 763, 465, 930]]<|/det|>
+Frequency of Dominant Alleles While you might assume that the dominant allele for a particular character would be more common than the recessive allele, this is not always the case. For an example of a rare dominant allele, about one baby out of 400 in the United States is born with extra fingers or toes, a condition known as polydactyly. Some cases are caused by the presence of a dominant allele. The low frequency of these types of polydactyly indicates that the recessive allele, which results in five digits per appendage, is far more prevalent than the dominant allele in the population.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 42, 627, 60]]<|/det|>
+## Multiple Alleles
+
+<|ref|>text<|/ref|><|det|>[[505, 64, 911, 264]]<|/det|>
+Only two alleles exist for the pea characters that Mendel studied, but most genes have more than two alleles. The ABO blood groups in humans, for instance, are determined by the two alleles a person has of the blood group gene; the three possible alleles are  \( I^{A} \) ,  \( I^{B} \) , and i. A person’s blood group may be one of four types: A, B, AB, or O. These letters refer to two carbohydrate—A and B—that may be found attached to specific cell-surface molecules on red blood cells. An individual’s blood cells may have carbohydrate A (type A blood), carbohydrate B (type B), both (type AB), or neither (type O), as shown in Figure 14.11, along with the relevant genotypes. Matching compatible blood groups is critical for safe blood transfusions (see Concept 43.3).
+
+<|ref|>figure_title<|/ref|><|det|>[[507, 292, 907, 321]]<|/det|>
+Figure 14.11 Multiple alleles for the ABO blood groups. The four blood groups result from different combinations of three alleles.
+
+<|ref|>table<|/ref|><|det|>[[508, 329, 884, 444]]<|/det|>
+<table><tr><td colspan="4">(a) The three alleles for the ABO blood groups and their carbohydrates. Each allele codes for an enzyme that may add a specific carbohydrate (designated by the superscript on the allele and shown as a triangle or circle) to red blood cells.</td></tr><tr><td>Allele</td><td>\( I^{A} \)</td><td>\( I^{B} \)</td><td>i</td></tr><tr><td>Carbohydrate</td><td>A</td><td>B ○</td><td>none</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[515, 460, 870, 488]]<|/det|>
+(b) Blood group genotypes and phenotypes. There are six possible genotypes, resulting in four different phenotypes.
+
+<|ref|>table<|/ref|><|det|>[[510, 494, 904, 618]]<|/det|>
+<table><tr><td>Genotype</td><td>\( I^{A}I^{A} \)  or  \( I^{A}i \)</td><td>\( I^{B}I^{B} \)  or  \( I^{B}i \)</td><td>\( I^{A}I^{B} \)</td><td>ii</td></tr><tr><td>Red blood cell with surface carbohydrates</td><td><img src="imgs/img_in_image_box_1633_1202_1894_1410.jpg" ></td><td><img src="imgs/img_in_image_box_1961_1202_2200_1413.jpg" ></td><td><img src="imgs/img_in_image_box_2231_1202_2468_1410.jpg" ></td><td><img src="imgs/img_in_image_box_2606_1202_2840_1413.jpg" ></td></tr><tr><td>Phenotype (blood group)</td><td>A</td><td>B</td><td>AB</td><td>O</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[506, 630, 905, 659]]<|/det|>
+VISUAL SKILLS Based on the surface carbohydrate phenotype in part (b), what are the dominance relationships among the alleles?
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 692, 590, 709]]<|/det|>
+## Pleiotropy
+
+<|ref|>text<|/ref|><|det|>[[505, 713, 906, 930]]<|/det|>
+So far, we have treated Mendelian inheritance as though each gene affects only one phenotypic character. Most genes, however, have multiple phenotypic effects, a property called pleiotropy (from the Greek pleion, more). In humans, for example, pleiotropic alleles are responsible for the multiple symptoms associated with certain hereditary diseases, such as cystic fibrosis and sickle-cell disease, discussed later in this chapter. In the garden pea, the gene that determines flower color also affects the color of the coating on the outer surface of the seed, which can be gray or white. Given the intricate molecular and cellular interactions responsible for an organism’s development and physiology, it isn’t surprising that a single gene can affect a number of characters.

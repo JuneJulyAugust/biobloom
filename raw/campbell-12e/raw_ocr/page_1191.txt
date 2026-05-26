@@ -1,0 +1,65 @@
+<|ref|>sub_title<|/ref|><|det|>[[89, 71, 444, 144]]<|/det|>
+## Biotic and abiotic factors affect population density, dispersion, and demographics
+
+<|ref|>text<|/ref|><|det|>[[89, 148, 493, 214]]<|/det|>
+A population is a group of individuals of a single species living in the same general area. Members of a population rely on the same resources, are influenced by similar environmental factors, and are likely to interact and breed with one another.
+
+<|ref|>text<|/ref|><|det|>[[89, 215, 495, 347]]<|/det|>
+Populations are often described by their boundaries and size (the number of individuals within those boundaries). Ecologists usually begin investigating a population by defining boundaries appropriate to the organism under study and to the questions being asked. A population’s boundaries may be natural ones, as in the case of an island or a lake, or they may be arbitrarily defined by an investigator—for example, a specific county in Minnesota for a study of oak trees.
+
+<|ref|>text<|/ref|><|det|>[[89, 348, 485, 414]]<|/det|>
+In this chapter, we will explore how ecologists describe and analyze populations and the factors that can determine the abundance of organisms. We will then examine recent trends in the size and makeup of the human population.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 432, 304, 451]]<|/det|>
+## Density and Dispersion
+
+<|ref|>text<|/ref|><|det|>[[89, 455, 488, 554]]<|/det|>
+The density of a population is the number of individuals per unit area or volume: the number of oak trees per square kiloliter in the Minnesota county or the number of Escherichia coli bacteria per milliliter in a test tube. Dispersion is the pattern of spacing among individuals within the boundaries of the population.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 568, 330, 585]]<|/det|>
+## Density: A Dynamic Perspective
+
+<|ref|>text<|/ref|><|det|>[[89, 589, 491, 671]]<|/det|>
+In some cases, population size and density can be determined by counting all individuals within the boundaries of the population. We could count all the sea stars in a tide pool, for instance. Large mammals that live in herds, such as elephants, can sometimes be counted accurately from airplanes.
+
+<|ref|>text<|/ref|><|det|>[[88, 672, 485, 905]]<|/det|>
+In most cases, however, it is impractical or impossible to count all individuals in a population. Instead, ecologists use various sampling techniques to estimate densities and total population sizes. They might count the number of oak trees in several randomly located  \( 100 \times 100 \)  plots, calculate the average density in the plots, and then extend the estimate to the population size in the entire area. Such estimates are most accurate when there are many sample plots and when the habitat is fairly homogeneous. In other cases, instead of counting single organisms, ecologists estimate density from an indicator of population size, such as the number of nests, burrows, tracks, or fecal droppings. Ecologists also use the mark-recapture method to estimate the size of wildlife populations (Figure 53.2).
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 71, 832, 105]]<|/det|>
+## Determining Population Size Using the Mark-Recapture Method
+
+<|ref|>text<|/ref|><|det|>[[542, 117, 922, 172]]<|/det|>
+Application Ecologists cannot count all the individuals in a population if the organisms move too quickly or are hidden from view. In such cases, researchers often use the mark-recapture method to estimate population size. Andrew Gormley
+
+<|ref|>text<|/ref|><|det|>[[543, 171, 700, 316]]<|/det|>
+and his colleagues at the University of Otago applied this method to a population of endangered Hector's dolphins (Cephalorhynchus hectori) near Banks Peninsula, in New Zealand.
+
+<|ref|>image<|/ref|><|det|>[[675, 179, 955, 320]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[655, 316, 730, 342]]<|/det|>
+▲ Hector's dolphins
+
+<|ref|>text<|/ref|><|det|>[[541, 360, 920, 452]]<|/det|>
+Technique Scientists typically begin by capturing a random sample of individuals in a population. They tag, or “mark,” each individual and then release it. With some species, researchers can identify individuals without physically capturing them. For example, Gormley and colleagues identified 180 Hector’s dolphins by photographing their distinctive dorsal fins from boats.
+
+<|ref|>text<|/ref|><|det|>[[541, 452, 930, 585]]<|/det|>
+After waiting for the marked or otherwise identified individuals to mix back into the population, usually a few days or weeks, scientists capture or sample a second set of individuals. At Banks Peninsula, Gormley’s team encountered 44 dolphins in their second sample, 7 of which they had photographed before. The number of marked animals captured in the second sampling (x) divided by the total number of animals captured in the second sampling (n) should equal the number of individuals marked and released in the first sampling (s) divided by the estimated population size (N):
+
+<|ref|>equation<|/ref|><|det|>[[585, 593, 878, 619]]<|/det|>
+ \[ \frac{x}{n}=\frac{s}{N}\text{or},s\text{o l v i n g f o r p o u p l a t i o n s i z e},N=\frac{sn}{x} \] 
+
+<|ref|>text<|/ref|><|det|>[[541, 626, 926, 707]]<|/det|>
+The method assumes that marked and unmarked individuals have the same probability of being captured or sampled, that the marked organisms have mixed completely back into the population, and that no individuals are born, die, immigrate, or emigrate during the resampling interval.
+
+<|ref|>text<|/ref|><|det|>[[541, 712, 910, 779]]<|/det|>
+Data from A. M. Gormley et al., Capture-recapture estimates of Hector’s dolphin abundance at Banks Peninsula, New Zealand, Marine Mammal Science 21:204–216 (2005).
+
+<|ref|>text<|/ref|><|det|>[[541, 784, 897, 817]]<|/det|>
+Data from A. M. Gormley et al., Capture-recapture estimates of Hector’s dolphin abundance at Banks Peninsula, New Zealand, Marine Mammal Science 21:204–216 (2005).
+
+<|ref|>text<|/ref|><|det|>[[541, 828, 920, 883]]<|/det|>
+INTERPRET THE DATA Suppose that none of the 44 dolphins encountered in the second sampling had been photographed before. Would you be able to solve the equation for N? What might you conclude about population size in this case?
+
+<|ref|>text<|/ref|><|det|>[[541, 828, 920, 883]]<|/det|>
+INTERPRET THE DATA Suppose that none of the 44 dolphins encountered in the second sampling had been photographed before. Would you be able to solve the equation for N? What might you conclude about population size in this case?

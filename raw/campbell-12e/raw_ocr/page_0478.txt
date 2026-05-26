@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[63, 42, 460, 142]]<|/det|>
+length nearly doubled the success with which soapberry bugs could eat the seeds of the introduced species. Furthermore, since historical data show that the golden rain tree reached central Florida just 35 years before the scientific studies were initiated, the results demonstrate that natural selection can cause rapid evolution in a wild population.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 155, 373, 172]]<|/det|>
+## The Evolution of Drug-Resistant Bacteria
+
+<|ref|>text<|/ref|><|det|>[[64, 176, 461, 275]]<|/det|>
+An example of ongoing natural selection that dramatically affects humans is the evolution of drug-resistant pathogens (disease-causing organisms and viruses). This is a particular problem with bacteria and viruses because they can produce new generations in short periods of time, as a result, resistant strains of these pathogens can proliferate very quickly.
+
+<|ref|>text<|/ref|><|det|>[[64, 276, 465, 440]]<|/det|>
+Consider the evolution of drug resistance in the bacterium Staphylococcus aureus. About one in three people harbor this species on their skin or in their nasal passages with no negative effects. However, certain genetic varieties (strains) of this species, known as methicillin-resistant S. aureus (MRSA), are formidable pathogens. Most MRSA infections are caused by recently appearing strains such as clone USA300, which can cause “flesh-eating disease” and potentially fatal infections (Figure 22.14). How did clone USA300 and other strains of MRSA become so dangerous?
+
+<|ref|>text<|/ref|><|det|>[[64, 425, 464, 556]]<|/det|>
+clone USA300 and other strains of MRSA become so dangerous? The story begins in 1943, when penicillin became the first widely used antibiotic. Since then, penicillin and other antibiotics have saved millions of lives. However, by 1945, more than 20% of the S. aureus strains seen in hospitals were already resistant to penicillin. These bacteria had an enzyme, penicillinase, that could destroy penicillin. Researchers responded by developing antibiotics that were not destroyed by penicillinase, but resistance to each new drug occurred rapidly.
+
+<|ref|>text<|/ref|><|det|>[[64, 558, 460, 739]]<|/det|>
+For example, a promising new antibiotic, methicillin, was introduced in 1959. But by 1961, methicillin-resistant strains of S. aureus were observed. How did these resistant strains emerge? Methicillin works by deactivating an enzyme that bacteria use to synthesize their cell walls. However, some S. aureus populations included individuals that were able to synthesize their cell walls using a different enzyme that was not affected by methicillin. These individuals survived the methicillin treatments and reproduced at higher rates than did other individuals. Over time, these resistant individuals became increasingly common, leading to the spread of MRSA.
+
+<|ref|>text<|/ref|><|det|>[[64, 740, 460, 872]]<|/det|>
+Initially, MRSA could be controlled by antibiotics that synthesize their cell walls using a different enzyme that was not affected by methicillin. These individuals survived the methicillin treatments and reproduced at higher rates than did other individuals. Over time, these resistant individuals became increasingly common, leading to the spread of MRSA.
+
+<|ref|>text<|/ref|><|det|>[[64, 873, 450, 938]]<|/det|>
+Finally, it is important to note that S. aureus is not the only pathogenic bacterium that has evolved resistance to multiple antibiotics. Furthermore, in recent decades, antibiotic resistance has spread much faster than new antibiotics have been
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 901, 125]]<|/det|>
+Figure 22.14 Clone USA300: a virulent strain of methicillin-resistant Staphylococcus aureus (MRSA). Resistant to multiple antibiotics and highly contagious, this strain and its close relatives can cause lethal infections of the skin, lungs, and blood. As shown here, researchers have identified key areas of the USA300 genome that code for adaptations that cause its virulent properties.
+
+<|ref|>text<|/ref|><|det|>[[504, 133, 666, 183]]<|/det|>
+The circular chromosome of clone USA300 has been sequenced and contains 2,872,769 base pairs of DNA.
+
+<|ref|>text<|/ref|><|det|>[[696, 133, 890, 183]]<|/det|>
+Regions highlighted in colors other than blue contain genes that increase the strain’s virulence (see the key).
+
+<|ref|>image<|/ref|><|det|>[[504, 184, 889, 453]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 457, 903, 511], [502, 527, 904, 642]]<|/det|>
+WHAT IF? Some drugs being developed specifically target and kill only S. aureus; others slow the growth of MRSA but do not kill it. Based on how natural selection works and on the fact that bacterial species can exchange genes, explain why each of these strategies might be effective. discovered—a problem of great public health concern. Hope may loom on the horizon, however. For example, scientists recently reported the discovery of “teixobactin,” a new antibiotic that shows promise for treating MRSA and other pathogens. In addition, as we’ll describe in the Scientific Skills Exercise in Chapter 27, the methods used in the discovery of teixobactin may lead to the discovery of other new antibiotics as well.
+
+<|ref|>text<|/ref|><|det|>[[502, 643, 901, 909]]<|/det|>
+The S. aureus and soapberry bug examples highlight three key points about natural selection. First, natural selection is a process of editing, not a creative mechanism. A drug does not create resistant pathogens; it selects for resistant individuals that are already present in the population. Second, in species that produce new generations in short periods of time, evolution by natural selection can occur rapidly—in just a few years (S. aureus) or decades (soapberry bugs). Third, natural selection depends on time and place. It favors those characteristics in a genetically variable population that provide an advantage in the current, local environment. What is beneficial in one situation may be useless or even harmful in another. Beak lengths suitable for the size of the typical fruit eaten by members of a particular soapberry bug population are favored by natural selection. However, a beak length suitable for fruit of one size can be disadvantageous when the bug is feeding on fruit of another size.
+
+<|ref|>image<|/ref|><|det|>[[506, 919, 527, 935]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 920, 896, 936]]<|/det|>
+Mastering Biology BBC Video: A Future Without Antibiotics?

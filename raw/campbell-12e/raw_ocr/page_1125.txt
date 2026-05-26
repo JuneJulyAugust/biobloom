@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 732, 85]]<|/det|>
+Figure 50.25 Smell in humans. Odorant molecules bind to specific chemoreceptor proteins in the plasma membrane of olfactory receptor cells, triggering action potentials. Each olfactory receptor cell has just one type of chemoreceptor. As shown, cells that express different chemoreceptors detect different odorants.
+
+<|ref|>image<|/ref|><|det|>[[93, 90, 863, 411]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 431, 593, 459]]<|/det|>
+WHAT IF? If you spray an air freshener in a musty room, would you be affecting detection, transmission, or perception of the odorants responsible for the musty smell?
+
+<|ref|>text<|/ref|><|det|>[[88, 501, 496, 600]]<|/det|>
+Studies of model organisms also reveal that complex mixtures of odorants are not processed as the simple sum of each input. Rather, the brain integrates olfactory information from different receptors into single sensations. These sensations contribute to the perception of the environment in the present and to the memory of events and emotions.
+
+<|ref|>text<|/ref|><|det|>[[88, 601, 487, 701]]<|/det|>
+Although the receptors and neuronal pathways for taste and smell are independent, the two senses do interact. Indeed, much of the complex flavor humans experience when eating is due to our sense of smell. If the olfactory system is blocked, as occurs when you have a head cold, the perception of flavor is sharply reduced.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 734, 240, 748]]<|/det|>
+## CONCEPT CHECK 50.4
+
+<|ref|>text<|/ref|><|det|>[[92, 754, 444, 795]]<|/det|>
+1. Explain why some taste receptor cells and all olfactory receptor cells use G protein-coupled receptors, yet only olfactory receptor cells produce action potentials.
+
+<|ref|>text<|/ref|><|det|>[[92, 797, 463, 849]]<|/det|>
+2. Pathways involving G proteins provide an opportunity for an increase in signal strength in the course of signal transduction, a change referred to as amplification. How might this be beneficial in olfaction?
+
+<|ref|>text<|/ref|><|det|>[[92, 852, 472, 905]]<|/det|>
+3. WHAT IF? If you discovered a mutation in mice that disrupted the ability to taste sweet, bitter, and umami but not sour or salty, what might you predict about where this mutation acts in the signaling pathways used by these receptors?
+
+<|ref|>text<|/ref|><|det|>[[258, 908, 475, 921]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 506, 653, 522]]<|/det|>
+## CONCEPT 50.5
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 530, 860, 602]]<|/det|>
+## The physical interaction of protein filaments is required for muscle function
+
+<|ref|>text<|/ref|><|det|>[[531, 608, 930, 740]]<|/det|>
+In discussing sensory mechanisms, we have seen how sensory inputs to the nervous system can result in specific behaviors: the touch-guided foraging of a star-nosed mole, the upside-down swimming of a crayfish with manipulated statocysts, and the light-avoiding maneuvers of planarians. Underlying these diverse behaviors are common fundamental mechanisms: Feeding, swimming, and crawling all require muscle activity in response to nervous system motor output.
+
+<|ref|>text<|/ref|><|det|>[[531, 741, 930, 924]]<|/det|>
+Muscle cell contraction relies on the interaction between protein structures called filaments. The major component of thin filaments is the globular protein actin. In thin filaments, two strands of polymerized actin are coiled around one another; similar actin structures called microfilaments function in cell motility. The thick filaments are staggered arrays of myosin molecules. Muscle contraction is the result of filament movement powered by chemical energy; muscle extension occurs only passively. To understand how filaments bring about muscle contraction, we will begin by examining the skeletal muscle of vertebrates.

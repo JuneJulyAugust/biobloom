@@ -1,0 +1,83 @@
+<|ref|>text<|/ref|><|det|>[[87, 42, 491, 108]]<|/det|>
+When studying a species in nature, scientists often begin by asking, what environmental factors limit where it is found? How do variations in an organism’s food supply or interactions with other species, such as predators, affect the size of their populations?
+
+<|ref|>text<|/ref|><|det|>[[87, 109, 476, 158], [529, 42, 935, 159]]<|/det|>
+Questions like these are the subject of ecology, the scientific study of the interactions between organisms and the environment. (Note that here and throughout this text, the term environment refers to other organisms as well as the physical aspects of an organism’s surroundings.) The interactions studied by ecologists can be organized into a hierarchy that ranges in scale from single organisms to the planet (Figure 52.2). We’ll begin our study of ecology by considering how Earth’s climate and other factors determine the location of major life zones on land and in the oceans.
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 184, 595, 205]]<|/det|>
+## ✓ Figure 52.2 Exploring the Scope of Ecological Research
+
+<|ref|>image<|/ref|><|det|>[[10, 214, 333, 500]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[335, 229, 880, 259]]<|/det|>
+Ecologists work at different levels of the biological hierarchy, from individual organisms to the planet. Here we present a sample research question for each level of the hierarchy.
+
+<|ref|>sub_title<|/ref|><|det|>[[367, 273, 546, 291]]<|/det|>
+## Organismal Ecology
+
+<|ref|>text<|/ref|><|det|>[[366, 298, 875, 343]]<|/det|>
+Organismal ecology, which includes the subdisciplines of physiological, evolutionary, and behavioral ecology, is concerned with how an organism’s structure, physiology, and behavior meet the challenges posed by its environment.
+
+<|ref|>text<|/ref|><|det|>[[368, 349, 579, 364]]<|/det|>
+How do flamingos select a mate?
+
+<|ref|>image<|/ref|><|det|>[[9, 510, 365, 707]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[368, 377, 540, 395]]<|/det|>
+## Population Ecology
+
+<|ref|>text<|/ref|><|det|>[[367, 406, 865, 449]]<|/det|>
+A population is a group of individuals of the same species living in an area. Population ecology analyzes factors that affect population size and how and why it changes through time.
+
+<|ref|>text<|/ref|><|det|>[[368, 455, 780, 471]]<|/det|>
+What environmental factors affect the reproductive rate of flamingos?
+
+<|ref|>image<|/ref|><|det|>[[99, 483, 356, 600]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[369, 479, 551, 497]]<|/det|>
+## Community Ecology
+
+<|ref|>text<|/ref|><|det|>[[368, 509, 845, 552]]<|/det|>
+A community is a group of populations of different species in an area. Community ecology examines how interactions between species, such as predation and competition, affect community structure and organization.
+
+<|ref|>text<|/ref|><|det|>[[368, 558, 834, 574]]<|/det|>
+What factors influence the diversity of species that interact at this African lake?
+
+<|ref|>image<|/ref|><|det|>[[118, 600, 350, 705]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[369, 584, 537, 602]]<|/det|>
+## Ecosystem Ecology
+
+<|ref|>text<|/ref|><|det|>[[367, 612, 864, 656]]<|/det|>
+An ecosystem is the community of organisms in an area and the physical factors with which those organisms interact. Ecosystem ecology emphasizes energy flow and chemical cycling between organisms and the environment.
+
+<|ref|>text<|/ref|><|det|>[[368, 663, 808, 678]]<|/det|>
+What factors control photosynthetic productivity in this aquatic ecosystem?
+
+<|ref|>image<|/ref|><|det|>[[140, 709, 373, 816]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[398, 690, 570, 709]]<|/det|>
+## Landscape Ecology
+
+<|ref|>text<|/ref|><|det|>[[397, 719, 863, 763]]<|/det|>
+A landscape (or seascape) is a mosaic of connected ecosystems. Research in landscape ecology focuses on the factors controlling exchanges of energy, materials, and organisms across multiple ecosystems.
+
+<|ref|>image<|/ref|><|det|>[[216, 799, 408, 940]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[398, 771, 877, 787]]<|/det|>
+What factors control photosynthetic productivity in this aquatic ecosystem?
+
+<|ref|>sub_title<|/ref|><|det|>[[422, 800, 555, 818]]<|/det|>
+## Global Ecology
+
+<|ref|>text<|/ref|><|det|>[[420, 828, 861, 885]]<|/det|>
+The biosphere is the global ecosystem—the sum of all the planet’s ecosystems and landscapes. Global ecology examines how the regional exchange of energy and materials influences the functioning and distribution of organisms across the biosphere.
+
+<|ref|>text<|/ref|><|det|>[[420, 891, 875, 906]]<|/det|>
+How do global patterns of air circulation affect the distribution of organisms?

@@ -1,0 +1,39 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 468, 124]]<|/det|>
+of the DNA molecule was described in 1953, and the linear sequence of nucleotide bases was understood to specify the amino acid sequence of proteins, biologists sought to “decode” genes by learning their nucleotide sequences (often called “base sequences”).
+
+<|ref|>text<|/ref|><|det|>[[89, 126, 490, 406]]<|/det|>
+The first chemical techniques for DNA sequencing, or determining the sequence of nucleotides along a DNA strand, one by one, were developed in the 1970s. Researchers began to study gene sequences, gene by gene, and the more they learned, the more questions they had: How was expression of genes regulated? Genes and their protein products clearly interacted with each other, but how? What was the function of DNA that is not part of genes? To fully understand the genetic functioning of a living organism, the entire sequence of the full complement of DNA, the organism’s genome, would be most enlightening. In spite of the apparent impracticality of this idea, in the late 1980s several prominent biologists put forth an audacious proposal to launch a project that would sequence the entire human genome—all 3 billion bases of it! This endeavor began in 1990 and was effectively completed in the early 2000s.
+
+<|ref|>text<|/ref|><|det|>[[89, 408, 492, 606]]<|/det|>
+An unplanned but profound side benefit of this project—the Human Genome Project—was the rapid development of faster and less expensive methods of sequencing. This trend has continued: The cost for sequencing 1 million bases in 2001, well over $5,000, has decreased to less than \(0.02 in 2017. And a human genome, the first of which took over 10 years to sequence, could be completed at today's pace in day or less (Figure 5.25). The number of genomes that have been fully sequenced has exploded, generating reams of data and prompting development of bioinformatics, the use of computer software and other computational tools that can handle and analyze these large data sets.
+
+<|ref|>text<|/ref|><|det|>[[89, 607, 493, 772], [523, 42, 936, 176]]<|/det|>
+The reverberations of these developments have transformed the study of biology and related fields. Biologists often look at problems by analyzing large sets of genes or proteins, including their sequences, as called proteomics. (Protein sequences can be determined either by using biochemical techniques or by translating the DNA sequences that code for them.) These approaches are more detailed and have a greater impact on understanding how this type of genome analysis can help you detect consumer fraud.
+Perhaps the most significant impact of genomics and proteomics on the field of biology as a whole has been their contributions to our understanding of evolution. In addition to confirming evidence for evolution from the study of fossils and characteristics of currently existing species, genomics has helped us tease out relationships among different groups of organisms that had not been resolved by previous types of evidence, and thus infer evolutionary history.
+
+<|ref|>image<|/ref|><|det|>[[12, 791, 361, 998]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[525, 192, 864, 230]]<|/det|>
+## DNA and Proteins as Tape Measures of Evolution
+
+<|ref|>text<|/ref|><|det|>[[524, 237, 936, 401]]<|/det|>
+EVOLUTION We are accustomed to thinking of shared traits, such as hair and milk production in mammals, as evidence of shared ancestry. Because DNA carries heritable information in the form of genes, sequences of genes and their protein products document the hereditary background of an organism. The linear sequences of nucleotides in DNA molecules are passed from parents to offspring; these sequences determine the amino acid sequences of proteins. As a result, siblings have greater similarity in their DNA and proteins than do unrelated individuals of the same species.
+
+<|ref|>text<|/ref|><|det|>[[524, 403, 937, 716]]<|/det|>
+Given our evolutionary view of life, we can extend this concept of “molecular genealogy” to relationships between species: We would expect two species that appear to be closely related based on anatomical evidence (and possibly fossil evidence) to also share a greater proportion of their DNA and protein sequences than do less closely related species. In fact, that is the case. An example is the comparison of the  \( \beta \)  polypeptide chain of human hemoglobin with the corresponding hemoglobin polypeptide in other vertebrates. In this chain of 146 amino acids, humans and gorillas differ in just 1 amino acid, while humans and frogs, more distantly related, differ in 67 amino acids. In the Scientific Skills Exercise, you can apply this sort of reasoning to additional species. And this conclusion holds true as well when comparing whole genomes: The human genome is 95–98% identical to that of the chimpanzee, but only roughly 85% identical to that of the mouse, a more distant evolutionary relative. Molecular biology has added a new tape measure to the toolkit biologists use to assess evolutionary kinship.
+
+<|ref|>text<|/ref|><|det|>[[525, 718, 916, 783]]<|/det|>
+Comparing genomic sequences has practical applications as well. In the Problem-Solving Exercise, you can see how this type of genomic analysis can help you detect consumer fraud.
+
+<|ref|>sub_title<|/ref|><|det|>[[526, 803, 675, 817]]<|/det|>
+## CONCEPT CHECK 5.6
+
+<|ref|>text<|/ref|><|det|>[[527, 824, 893, 863]]<|/det|>
+1. How would sequencing the entire genome of an organism help scientists to understand how that organism functioned?
+
+<|ref|>text<|/ref|><|det|>[[527, 866, 920, 896]]<|/det|>
+2. Given the function of DNA, why would you expect two species with very similar traits to also have very similar genomes?
+
+<|ref|>text<|/ref|><|det|>[[700, 897, 920, 910]]<|/det|>
+For suggested answers, see Appendix A.

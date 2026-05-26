@@ -1,0 +1,127 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 47, 333, 64]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[60, 78, 456, 105]]<|/det|>
+1. The largest unit within which gene flow can readily occur is a (A) population. (C) genus.
+
+<|ref|>text<|/ref|><|det|>[[95, 90, 456, 105]]<|/det|>
+(B) species. (D) hybrid.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 114, 410, 130]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[71, 136, 445, 177]]<|/det|>
+1. The largest unit within which gene flow can readily occur is a (A) population.
+(B) species. (C) genus.
+(D) hybrid.
+
+<|ref|>text<|/ref|><|det|>[[89, 179, 450, 194]]<|/det|>
+2. Males of different species of the fruit fly Drosophila that live in
+
+<|ref|>text<|/ref|><|det|>[[94, 194, 460, 246]]<|/det|>
+the same parts of the Hawaiian Islands have different elaborate courtship rituals. These rituals involve fighting other males and making stylized movements that attract females. What type of reproductive isolation does this represent?
+
+<|ref|>text<|/ref|><|det|>[[95, 248, 208, 261]]<|/det|>
+(A) habitat isolation
+
+<|ref|>text<|/ref|><|det|>[[95, 262, 214, 275]]<|/det|>
+(B) temporal isolation
+
+<|ref|>text<|/ref|><|det|>[[300, 248, 435, 261]]<|/det|>
+(C) behavioral isolation
+
+<|ref|>text<|/ref|><|det|>[[300, 262, 415, 275]]<|/det|>
+(D) gametic isolation
+
+<|ref|>text<|/ref|><|det|>[[70, 279, 365, 292]]<|/det|>
+3. According to the punctuated equilibria model,
+
+<|ref|>text<|/ref|><|det|>[[95, 293, 463, 320]]<|/det|>
+(A) given enough time, most existing species will branch gradually into new species.
+
+<|ref|>text<|/ref|><|det|>[[95, 320, 465, 360]]<|/det|>
+(B) most new species accumulate their unique features relatively rapidly as they come into existence, then change little for the rest of their duration as a species.
+
+<|ref|>text<|/ref|><|det|>[[95, 361, 397, 374]]<|/det|>
+(C) most evolution occurs in sympatric populations.
+
+<|ref|>text<|/ref|><|det|>[[95, 375, 380, 388]]<|/det|>
+(D) speciation is usually due to a single mutation.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 397, 325, 413]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[71, 419, 450, 483]]<|/det|>
+4. Bird guides once listed the myrtle warbler and Audubon’s warbler as distinct species. Recently, these birds have been classified as eastern and western forms of a single species, the yellow-rumped warbler. Which of the following pieces of evidence, if true, would be cause for this reclassification?
+
+<|ref|>text<|/ref|><|det|>[[95, 484, 415, 509]]<|/det|>
+(A) The two forms interbreed often in nature, and their offspring survive and reproduce well.
+
+<|ref|>text<|/ref|><|det|>[[95, 510, 430, 536]]<|/det|>
+(B) The two forms live in similar habitats and have similar food requirements.
+
+<|ref|>text<|/ref|><|det|>[[95, 537, 377, 550]]<|/det|>
+(C) The two forms have many genes in common.
+
+<|ref|>text<|/ref|><|det|>[[95, 550, 377, 564]]<|/det|>
+(D) The two forms are very similar in appearance.
+
+<|ref|>text<|/ref|><|det|>[[70, 568, 433, 594]]<|/det|>
+5. Which of the following factors would be the most likely to contribute to allopatric speciation?
+
+<|ref|>text<|/ref|><|det|>[[95, 596, 456, 609]]<|/det|>
+(A) The separated population is large, and genetic drift occurs.
+
+<|ref|>text<|/ref|><|det|>[[95, 610, 458, 635]]<|/det|>
+(B) Selection pressures in the isolated population are similar to those in the ancestral population.
+
+<|ref|>text<|/ref|><|det|>[[95, 636, 419, 649]]<|/det|>
+(C) Gene flow between the two populations is extensive.
+
+<|ref|>text<|/ref|><|det|>[[95, 649, 454, 676]]<|/det|>
+(D) Different mutations begin to distinguish the gene pools of the separated populations.
+
+<|ref|>text<|/ref|><|det|>[[70, 681, 457, 732]]<|/det|>
+6. Plant species A has a diploid chromosome number of 12. Plant species B has a diploid number of 16. A new species, C, arises as an allopolyploid from A and B. The diploid number for species C would probably be
+
+<|ref|>text<|/ref|><|det|>[[95, 733, 333, 746]]<|/det|>
+(A) 14. (C) 28.
+
+<|ref|>text<|/ref|><|det|>[[95, 747, 333, 760]]<|/det|>
+(B) 16. (D) 56.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 769, 325, 785]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[70, 791, 450, 844]]<|/det|>
+7. EVOLUTION CONNECTION Explain the biological basis for assigning all human populations to a single species. Can you think of a scenario by which a second human species could originate in the future?
+
+<|ref|>text<|/ref|><|det|>[[70, 847, 444, 914], [530, 43, 907, 159]]<|/det|>
+8. SCIENTIFIC INQUIRY • DRAW IT In this chapter, you read that bread wheat (Triticum aestivum) is an allohexaploid, containing two sets of chromosomes from each of three different parent species. Genetic analysis suggests that each of the three species pictured following this question contributed chromosome sets to T. aestivum. (The capital letters represent sets of chromosomes, each of which can be traced to a particular species, not individual genes. The numbers in parentheses are the species' chromosomes: members.) Evidence also indicates that the first polyploidy event began with the spontaneous hybridization of the early cultivated wheat species T. monococcum and a wild Triticum grass species. Draw a diagram of one possible chain of events that could have produced the allohexaploid T. aestivum.
+
+<|ref|>text<|/ref|><|det|>[[540, 162, 649, 175]]<|/det|>
+Ancestral species:
+
+<|ref|>image<|/ref|><|det|>[[530, 179, 904, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[533, 302, 590, 315]]<|/det|>
+Product:
+
+<|ref|>image<|/ref|><|det|>[[530, 310, 901, 430]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[523, 445, 890, 588]]<|/det|>
+9. WRITE ABOUT A THEME: INFORMATION In sexually reproducing species, each individual inherits DNA from both parent organisms. In a short essay (100–150 words), apply this idea to what occurs when organisms of two species that have homologous chromosomes mate and produce ( \( F_{1} \) ) hybrid offspring. What percentage of the DNA in the  \( F_{1} \)  hybrids’ chromosomes comes from each parent species? As the hybrids mate and produce  \( F_{2} \)  and later-generation hybrid offspring, describe how recombination and natural selection may affect whether the DNA in hybrid chromosomes is derived from one parent species or the other.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 597, 750, 611]]<|/det|>
+## 10. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[534, 616, 900, 790]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 797, 897, 888]]<|/det|>
+Suppose that females of one population of strawberry poison dart frogs (Dendrobates pumilio) prefer to mate with males that are orange-red in color. In a different population, females prefer males with yellow skin. Explain how such differences could arise and how they could affect the evolution of reproductive isolation in allopatric versus sympatric populations.
+
+<|ref|>text<|/ref|><|det|>[[515, 896, 712, 910]]<|/det|>
+For selected answers, see Appendix A.

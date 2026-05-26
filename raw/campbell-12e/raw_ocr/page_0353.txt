@@ -1,0 +1,33 @@
+<|ref|>text<|/ref|><|det|>[[90, 42, 664, 71]]<|/det|>
+Figure 17.20 The elongation cycle of translation. The hydrolysis of GTP plays an important role in the elongation process; elongation factors are not shown.
+
+<|ref|>text<|/ref|><|det|>[[710, 48, 933, 75]]<|/det|>
+Mastering Biology Animation: Elongation Cycle of Translation
+
+<|ref|>text<|/ref|><|det|>[[666, 96, 925, 209]]<|/det|>
+1 Codon recognition. The anticodon of an incoming aminoacyl tRNA base-pairs with the complementary mRNA codon in the A site. Hydrolysis of GTP increases the accuracy and efficiency of this step. Although not shown, many different aminoacyl tRNAs are present, but only the one with the appropriate anticodon will bind and allow the cycle to progress.
+
+<|ref|>text<|/ref|><|det|>[[110, 432, 288, 572]]<|/det|>
+3 Translation. The ribosome translocates the tRNA in the A site to the P site. At the same time, the empty tRNA in the P site is moved to the E site, where it is released. The mRNA moves along with its bound tRNAs, bringing the next codon to be translated into the A site.
+
+<|ref|>image<|/ref|><|det|>[[99, 78, 930, 576]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[710, 409, 928, 572]]<|/det|>
+2 Peptide bond formation. An rRNA molecule of the large ribosomal subunit catalyzes the formation of a peptide bond between the carboxyl end of the growing polypeptide in the P site and the amino group of the new amino acid in the A site. As shown in the next diagram, this step removes the polypeptide from the tRNA in the P site and attaches it to the amino acid on the rRNA in the A site.
+
+<|ref|>text<|/ref|><|det|>[[90, 611, 644, 641]]<|/det|>
+Figure 17.21 The termination of translation. Like elongation, termination requires GTP hydrolysis as well as additional protein factors, which are not shown here.
+
+<|ref|>image<|/ref|><|det|>[[90, 645, 925, 875]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 860, 370, 913], [401, 861, 680, 914]]<|/det|>
+1 When a ribosome reaches a stop codon on mRNA, the A site of the ribosome accepts a "release factor"—a protein shaped like a tRNA—instead of an aminoacyl tRNA.
+2 The release factor promotes hydrolysis of the bond between the tRNA in the P site and the last amino acid of the polypeptide, thus freeing the polypeptide from the ribosome.
+
+<|ref|>text<|/ref|><|det|>[[710, 612, 933, 644]]<|/det|>
+Mastering Biology Animation: Termination of Translation
+
+<|ref|>text<|/ref|><|det|>[[692, 860, 925, 913]]<|/det|>
+3 The two ribosomal subunits and the other components of the assembly dissociate with the hydrolysis of two GTP molecules.

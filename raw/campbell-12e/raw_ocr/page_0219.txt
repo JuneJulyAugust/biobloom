@@ -1,0 +1,32 @@
+<|ref|>sub_title<|/ref|><|det|>[[92, 90, 321, 108]]<|/det|>
+## Receptor Tyrosine Kinases
+
+<|ref|>text<|/ref|><|det|>[[90, 117, 508, 235]]<|/det|>
+Receptor tyrosine kinases (RTKs) belong to a major class of plasma membrane receptors characterized by having enzymatic activity. An RTK is a protein kinase—an enzyme that catalyzes the transfer of phosphate groups from ATP to another protein. The part of the receptor protein extending into the cytoplasm functions more specifically as a tyrosine kinase, an enzyme that catalyzes the transfer of a phosphate group from ATP to the amino acid tyrosine of a substrate protein. Thus, RTKs are membrane receptors that attach phosphates to tyrosines.
+
+<|ref|>image<|/ref|><|det|>[[93, 261, 496, 488]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 500, 495, 577], [520, 117, 933, 247]]<|/det|>
+Many receptor tyrosine kinases have the structure depicted schematically here. Before the signaling molecule binds, the receptors exist as individual units referred to as monomers. Notice that each monomer has an extracellular ligand-binding site, and  \( \alpha \)  helix spanning the membrane, and an intracellular tail containing multiple tyrosines.
+Upon binding a ligand such as a growth factor, one RTK may activate ten or more different transduction pathways and cellular responses. Often, more than one signal transduction pathway can be triggered at once, helping the cell regulate and coordinate many aspects of cell growth and cell reproduction. The ability of a single ligand-binding event to trigger so many pathways is a key difference between RTKs and GPCRs; GPCRs generally activate a single transduction pathway. Abnormal RTKs that function even in the absence of signaling molecules are associated with many kinds of cancer.
+
+<|ref|>image<|/ref|><|det|>[[93, 590, 496, 816]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 831, 492, 872], [540, 501, 940, 565]]<|/det|>
+Dimerization activates the tyrosine kinase region of each monomer; each tyrosine kinase adds a phosphate from an ATP molecule to a tyrosine that is part of the tail of the other monomer.
+2 The binding of a signaling molecule (such as a growth factor) causes two receptor monomers to associate closely with each other, forming a complex known as a dimer, a process called dimerization. (In some cases, larger clusters form. The details of monomer association are a focus of current research.)
+
+<|ref|>image<|/ref|><|det|>[[542, 261, 940, 457]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 500, 939, 565]]<|/det|>
+2 The binding of a signaling molecule (such as a growth factor) causes two receptor monomers to associate closely with each other, forming a complex known as a dimer, a process called dimerization. (In some cases, larger clusters form. The details of monomer association are a focus of current research.)
+
+<|ref|>image<|/ref|><|det|>[[542, 590, 940, 816]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 831, 933, 896], [799, 907, 939, 922]]<|/det|>
+4 Now that the receptor is fully activated, it is recognized by specific relay proteins inside the cell. Each such protein binds to a specific phosphorylated tyrosine, undergoing a resulting structural change that activates the bound relay protein. Each activated protein triggers a transduction pathway, leading to a cellular response.
+Continued on next page

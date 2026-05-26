@@ -1,0 +1,41 @@
+<|ref|>sub_title<|/ref|><|det|>[[93, 43, 395, 61]]<|/det|>
+## Abnormal Chromosome Number
+
+<|ref|>text<|/ref|><|det|>[[92, 66, 490, 215]]<|/det|>
+Ideally, the meiotic spindle distributes chromosomes to daughter cells without error. But there is an occasional mis-hap, called a nondisjunction, in which the members of a pair of homologous chromosomes do not move apart properly during meiosis I or sister chromatids fail to separate during meiosis II (Figure 15.13). In nondisjunction, one gamete receives two of the same type of chromosome and another gamete receives no copy. The other chromosomes are usually distributed normally.
+
+<|ref|>text<|/ref|><|det|>[[92, 216, 490, 498]]<|/det|>
+If either of the aberrant gametes unites with a normal one at fertilization, the zygote will also have an abnormal number of a particular chromosome, a condition known as aneuploidy. Fertilization involving a gamete that has no copy of a particular chromosome will lead to a missing chromosome in the zygote (so that the cell has 2n - 1 chromosomes); the aneuploid zygote is said to be monosomic for that chromosome. If a chromosome is present in triplicate in the zygote (so that the cell has 2n + 1 chromosomes), the aneuploid cell is trisomic for that chromosome. Mitosis will subsequently transmit the anomaly to all embryonic cells.
+
+Monosomy and trisomy are estimated to occur in 10–25% of human conceptions and are the main reason for pregnancy loss. If the organism survives, it usually has a set of traits caused by the abnormal dose of the genes associated with the extra or missing chromosome. Down syndrome is an example of trisomy in humans that will be discussed later.
+
+<|ref|>text<|/ref|><|det|>[[92, 524, 495, 593]]<|/det|>
+Figure 15.13 Meiotic nondisjunction. Gametes with an abnormal chromosome number can arise by nondisjunction in either meiosis I or meiosis II. For simplicity, the figure does not show the spores formed by meiosis in plants. Ultimately, spores form gametes that have the defects shown. (See Figure 13.6.)
+
+<|ref|>image<|/ref|><|det|>[[98, 601, 490, 925]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 42, 937, 108], [530, 109, 936, 275]]<|/det|>
+Nondisjunction can also occur during mitosis. If such an error takes place early in embryonic development, then the aneuploid condition is passed along by mitosis to a large number of cells and is likely to have a substantial effect on the organism.
+Some organisms have more than two complete chromosome sets in all somatic cells. The general term for this chromosomal alteration is polyploidy; the specific terms triploidy (3n) and tetraploidy (4n) indicate three and four chromosomal sets, respectively. One way a triploid cell may arise is by the fertilization of an abnormal diploid egg produced by nondisjunction of all its chromosomes. Tetraploidy could result from the failure of a 2n zygote to divide after replicating its chromosomes. Subsequent normal mitotic divisions would then produce a 4n embryo.
+
+<|ref|>text<|/ref|><|det|>[[530, 275, 931, 441]]<|/det|>
+Polyploidy is fairly common in the plant kingdom. The spontaneous origin of polyploid individuals plays an important role in plant evolution (see Concept 24.2). Many species we eat are polyploid: Bananas are triploid, wheat hexaploid (6n), and strawberry octoploid (8n). Polyploid animal species are much less common, but there are a few fishes and amphibians known to be polyploid. In general, polyploids are more nearly normal in appearance than aneuploids. One extra (or missing) chromosome apparently disrupts genetic balance more than does an entire extra set of chromosomes.
+
+<|ref|>text<|/ref|><|det|>[[532, 451, 844, 467]]<|/det|>
+Mastering Biology Animation: Polyploid Plants
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 483, 877, 500]]<|/det|>
+## Alterations of Chromosome Structure
+
+<|ref|>text<|/ref|><|det|>[[530, 506, 931, 721]]<|/det|>
+Errors in meiosis or damaging agents such as radiation can cause breakage of a chromosome, which can lead to four types of changes in chromosome structure (Figure 15.14). A deletion occurs when a chromosomal fragment is lost. The affected chromosome is then missing certain genes. A broken fragment may become reattached as an extra segment to a sister or non-sister chromatid, producing a duplication of a portion of that chromosome. A chromosomal fragment may also reattach to the original chromosome but in the reverse orientation, producing an inversion. A fourth possible result of chromosomal breakage is for the fragment to join a nonhomologous chromosome, a rearrangement called a translocation.
+
+<|ref|>text<|/ref|><|det|>[[530, 722, 933, 820]]<|/det|>
+A diploid embryo that is homozygous for a large deletion (both homologs have the deletion) or, if a male, has a single X chromosome with a large deletion is usually missing a number of essential genes. This condition is typically lethal.
+
+<|ref|>text<|/ref|><|det|>[[530, 821, 933, 887]]<|/det|>
+A diploid embryo that is homozygous for a large deletion (both homologs have the deletion) or, if a male, has a single X chromosome with a large deletion is usually missing a number of essential genes. This condition is typically lethal.
+
+<|ref|>text<|/ref|><|det|>[[530, 888, 920, 937]]<|/det|>
+Duplications and translocations also tend to be harmful. In reciprocal translocations, in which segments are exchanged between nonhomologous chromosomes, and in

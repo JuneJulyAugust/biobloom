@@ -1,0 +1,56 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 82, 410, 125]]<|/det|>
+## Interpreting Data Values Expressed in Scientific Notation
+
+<|ref|>text<|/ref|><|det|>[[60, 134, 463, 229]]<|/det|>
+Does the Brain Have Specific Protein Receptors for Opiates? Researchers were looking for opiate receptors in the mammalian brain. Knowing that the drug naloxone blocks the analgesic effect of opiates, they hypothesized that nalox-one acts by binding tightly to brain opiate receptors without activating them. In this exercise, you will interpret the results of an experiment to test this hypothesis.
+
+<|ref|>text<|/ref|><|det|>[[60, 236, 466, 331]]<|/det|>
+How the Experiment Was Done The researchers incubated radioactive naloxone with a protein mixture prepared from rodent brains. If the mixture contained opiate receptors or other proteins that could bind naloxone, the radioactivity would stably associate with the mixture. To determine whether the binding was due to specific opiate receptors, they tested other drugs, opiate and non-opiate, for their ability to block naloxone binding.
+
+<|ref|>image<|/ref|><|det|>[[81, 350, 411, 550]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[60, 631, 463, 765], [61, 814, 468, 881]]<|/det|>
+to relieving pain, they reduce urine output, decrease respiration, and produce euphoria as well as other emotional effects. Because opiates (drugs such as morphine and heroin) bind to the same receptor proteins as endorphins, opiates mimic endorphins and produce many of the same physiological effects (see Figure 2.16). In the Scientific Skills Exercise, you can interpret data from an experiment designed to search for some vertebrate neurons release dissolved gases as neurotransmitters. In human males, for example, certain neurons release nitric oxide (NO) into the erectile tissue of the penis during sexual arousal. The resulting relaxation of smooth
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 793, 110, 809]]<|/det|>
+## Gases
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 81, 688, 96]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[505, 97, 896, 243]]<|/det|>
+<table><tr><td>Drug</td><td>Opiate</td><td>Lowest Concentration That Blocked Naloxone Binding</td></tr><tr><td>Morphine</td><td>Yes</td><td>6  \( \times \)  10 \( ^{-9} \)  M</td></tr><tr><td>Methadone</td><td>Yes</td><td>2  \( \times \)  10 \( ^{-8} \)  M</td></tr><tr><td>Levorphanol</td><td>Yes</td><td>2  \( \times \)  10 \( ^{-9} \)  M</td></tr><tr><td>Phenobarbital</td><td>No</td><td rowspan="2">No effect at 10 \( ^{-4} \)  M</td></tr><tr><td>Atropine</td><td>No</td></tr><tr><td>Serotonin</td><td>No</td><td>No effect at 10 \( ^{-4} \)  M</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[504, 248, 896, 271]]<|/det|>
+Data from C. B. Pert and S. H. Snyder, Opiate receptor: demonstration in nervous tissue, Science 179:1011–1014 (1973).
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 290, 668, 305]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[506, 307, 904, 374]]<|/det|>
+1. The data above are expressed in scientific notation: a numerical factor times a power of 10. Remember that a negative power of 10 means a number less than 1. For example,  \( 10^{-1} \)  M (molar) can also be written as 0.1 M. Write the concentrations in the table for morphine and atropine in this alternative format.
+
+<|ref|>text<|/ref|><|det|>[[505, 375, 907, 403]]<|/det|>
+2. Compare the concentrations listed in the table for methadone and phenobarbital. Which concentration is higher? By how much?
+
+<|ref|>text<|/ref|><|det|>[[505, 404, 906, 431]]<|/det|>
+3. Would phenobarbital, atropine, or serotonin have blocked naloxone binding at a concentration of  \( 10^{-5} \)  M? Explain.
+
+<|ref|>text<|/ref|><|det|>[[505, 432, 899, 472]]<|/det|>
+4. (a) Which drugs blocked naloxone binding in this experiment? (b) What do these results indicate about the brain receptors for naloxone?
+
+<|ref|>text<|/ref|><|det|>[[505, 474, 907, 516]]<|/det|>
+5. When the researchers instead used tissue from intestinal muscles rather than brains, they found no naloxone binding. What does a change, and is broken down—all within a few seconds.
+
+<|ref|>text<|/ref|><|det|>[[505, 528, 870, 557]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[501, 631, 896, 697]]<|/det|>
+muscle in the blood vessel walls of the spongy erectile tissue allows the tissue to fill with blood, producing an erection. The erectile dysfunction drug Viagra works by inhibiting an enzyme that terminates the action of NO.
+
+<|ref|>text<|/ref|><|det|>[[501, 698, 906, 829]]<|/det|>
+Unlike most neurotransmitters, NO is not stored in cytoplasmic vesicles but is instead synthesized on demand. NO diffuses into neighboring target cells, produces metabolism.
+
+<|ref|>text<|/ref|><|det|>[[501, 830, 886, 880]]<|/det|>
+Although the gas carbon monoxide (CO) is a deadly poison if inhaled, vertebrates produce small amounts of CO as a neurotransmitter. For example, CO synthesized

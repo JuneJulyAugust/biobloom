@@ -1,0 +1,39 @@
+<|ref|>figure_title<|/ref|><|det|>[[93, 43, 490, 58]]<|/det|>
+Figure 43.10 Antigen recognition by B cells and antibodies.
+
+<|ref|>image<|/ref|><|det|>[[95, 62, 490, 275]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[99, 282, 480, 346]]<|/det|>
+(a) B cell antigen receptors and antibodies. An antigen receptor of a B cell binds to an epitope, a particular part of an antigen. Following binding, the B cell gives rise to cells that secrete an antibody: a soluble form of the receptor that is specific for the same epitope as the original antigen receptor.
+
+<|ref|>image<|/ref|><|det|>[[95, 350, 490, 520]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[99, 522, 475, 574], [90, 586, 490, 640]]<|/det|>
+(b) Antigen receptor specificity. Different antibodies can recognize distinct epitopes on the same antigen. Furthermore, antibodies can recognize free antigens as well as antigens on a pathogen’s surface.
+MAKE CONNECTIONS The interactions depicted here involve a highly specific binding between antigen and receptor (see also Figure 5.17). How is this type of interaction similar to an enzyme-substrate interaction (see Figure 8.15)?
+
+<|ref|>text<|/ref|><|det|>[[90, 665, 486, 732]]<|/det|>
+B cell antigen receptors and antibodies bind to intact anti-
+gens in the blood and lymph. As illustrated in Figure 43.10b
+for antibodies, they can bind to antigens on the surface of
+pathogens or free in body fluids.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 747, 368, 767]]<|/det|>
+## Antigen Recognition by T Cells
+
+<|ref|>text<|/ref|><|det|>[[89, 770, 491, 921]]<|/det|>
+For a T cell, the antigen receptor consists of two different polypeptide chains, an  \( \alpha \)  chain and a  \( \beta \)  chain, linked by a disulfide bridge (Figure 43.11). Near the base of the T cell antigen receptor (often called simply a T cell receptor) is a transmembrane region that anchors the molecule in the cell’s plasma membrane. At the outer tip of the molecule, the variable (V) regions of the  \( \alpha \)  and  \( \beta \)  chains together form a single antigen-binding site. The remainder of the molecule is made up of the constant (C) regions.
+
+<|ref|>image<|/ref|><|det|>[[528, 43, 939, 283]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[529, 302, 925, 451], [530, 452, 923, 568]]<|/det|>
+Whereas the antigen receptors of B cells bind to epitopes of intact antigens protruding from pathogens or circulating free in body fluids, antigen receptors of T cells bind only to fragments of antigens that are displayed, or presented, on the surface of host cells. The host protein that displays the antigen fragment on the cell surface is called a major histocompatibility complex (MHC) molecule. By displaying antigen fragments, MHC molecules are essential for antigen recognition by T cells.
+The display of protein antigens occurs when a pathogen infects a cell of the animal host or when an immune cell engulfs pathogen proteins or a whole pathogen (Figure 43.12). Inside the animal cell, enzymes cleave each antigen into antigen fragments, which are small peptides. Each antigen fragment binds to an MHC molecule, which transports the bound peptide to the cell surface. The result is
+
+<|ref|>text<|/ref|><|det|>[[530, 592, 928, 661]]<|/det|>
+Figure 43.12 Antigen recognition by T cells. Inside the host cell, an antigen fragment from a pathogen binds to an MHC molecule and is brought up to the cell surface, where it is displayed. The combination of MHC molecule and antigen fragment is recognized by a T cell.
+
+<|ref|>image<|/ref|><|det|>[[535, 667, 925, 921]]<|/det|>

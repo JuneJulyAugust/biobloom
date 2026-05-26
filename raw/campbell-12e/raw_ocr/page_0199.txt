@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 470, 91]]<|/det|>
+no production of NADPH and no release of oxygen that results from this process. On the other hand, cyclic flow does generate ATP.
+
+<|ref|>text<|/ref|><|det|>[[88, 92, 490, 257]]<|/det|>
+Rather than having both PS II and PS I, several of the currently existing groups of photosynthetic bacteria are known to have a single photosystem related to either PS II or PS I. For these species, which include the purple sulfur bacteria (see Figure 10.2e) and the green sulfur bacteria, cyclic electron flow is the one and only means of generating ATP during the process of photosynthesis. Evolutionary biologists hypothesize that these bacterial groups are descendants of ancestral bacteria in which photosynthesis first evolved, in a form similar to cyclic electron flow.
+
+<|ref|>text<|/ref|><|det|>[[88, 258, 490, 489]]<|/det|>
+Cyclic electron flow can also occur in photosynthetic species that possess both photosystems; this includes some prokaryotes, such as the cyanobacteria shown in Figure 10.2d, as well as the eukaryotic photosynthetic species that have been tested thus far. Although the process is probably in part an “evolutionary leftover,” research suggests it plays at least one beneficial role for these organisms. Plants with mutations that render them unable to carry out cyclic electron flow are capable of growing well in low light, but do not grow well where light is intense. This is evidence for the idea that cyclic electron flow may be photoprotective. Later you’ll learn more about cyclic electron flow as it relates to a particular adaptation of photosynthesis ( \( C_{4} \)  plants; see Concept 10.5).
+
+<|ref|>text<|/ref|><|det|>[[88, 490, 491, 572]]<|/det|>
+Whether ATP synthesis is driven by linear or cyclic electron flow, the actual mechanism is that same. Before we move on to consider the Calvin cycle, let’s review chemiosmosis, the process that uses membranes to couple redox reactions to ATP production.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 43, 842, 82]]<|/det|>
+## A Comparison of Chemiosmosis in Chloroplasts and Mitochondria
+
+<|ref|>text<|/ref|><|det|>[[529, 87, 936, 252]]<|/det|>
+Chloroplasts and mitochondria generate ATP by the same basic mechanism: chemiosmosis (see Figure 9.14). An electron transport chain pumps protons ( \( H^{+} \) ) across a membrane as electrons are passed through a series of carriers that have progressively more affinity for electrons. Thus, electron transport chains transform redox energy to a proton-motive force, potential energy stored in the form of an  \( H^{+} \) gradient across a membrane. An ATP synthase complex in the same membrane couples the diffusion of hydrogen ions down their gradient to the phosphorylation of ADP, forming ATP.
+
+<|ref|>text<|/ref|><|det|>[[529, 253, 936, 501]]<|/det|>
+Some of the electron carriers, including the iron-containing proteins called cytochromes, are very similar in mitochondria and chloroplasts (see Figure 6.32b and c). The ATP synthase complexes of the two organelles are also quite similar. But there are noteworthy differences between photophosphorylation in chloroplasts and oxidative phosphorylation in mitochondria. Both work by way of chemiosmosis, but in chloroplasts, the high-energy electrons dropped down the transport chain come from water, while in mitochondria, they are extracted from organic molecules (which are thus oxidized). Chloroplasts do not need molecules from food to make ATP; their photosystems capture light energy and use it to drive the electrons from water to the top of the transport chain. In other words, mitochondria use chemiosmosis to transfer chemical energy from food molecules to ATP, whereas chloroplasts use it to transform light energy into chemical energy in ATP.
+
+<|ref|>text<|/ref|><|det|>[[529, 518, 930, 567]]<|/det|>
+Although the spatial organization of chemiosmosis differs slightly between chloroplasts and mitochondria, it is easy to see similarities in the two (Figure 10.16). Electron transport
+
+<|ref|>text<|/ref|><|det|>[[529, 501, 902, 517]]<|/det|>
+it to transform light energy into chemical energy in ATP.
+
+<|ref|>text<|/ref|><|det|>[[88, 584, 380, 707]]<|/det|>
+▶ Figure 10.16 Comparison of chemiosmosis in mitochondria and chloroplasts. In both kinds of organelles, electron transport chains pump protons ( \( H^{+} \) ) across a membrane from a region of low  \( H^{+} \) concentration (light gray in this diagram) to one of high  \( H^{+} \) concentration (dark gray). The protons then diffuse back across the membrane through ATP synthase, driving the synthesis of ATP.
+
+<|ref|>text<|/ref|><|det|>[[88, 714, 350, 792]]<|/det|>
+MAKE CONNECTIONS Describe how you would change the pH in order to artificially cause ATP synthesis (a) outside an isolated, mitochondrion (assume  \( H^{+} \) can freely cross the outer membrane; see Figure 9.14) and (b) in the stroma of a chloroplast. Explain.
+
+<|ref|>image<|/ref|><|det|>[[88, 586, 936, 918]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[280, 795, 390, 823], [400, 797, 470, 810]]<|/det|>
+MITOCHONDRION STRUCTURE membrane
+
+<|ref|>text<|/ref|><|det|>[[400, 856, 420, 868]]<|/det|>
+Matrix

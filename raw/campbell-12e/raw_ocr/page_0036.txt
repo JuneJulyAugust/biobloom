@@ -1,0 +1,57 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 459, 125]]<|/det|>
+The reactivity of an atom arises from the presence of unpaired electrons in one or more orbitals of the atom’s valence shell. As you will see in the next section, atoms interact in a way that completes their valence shells. When they do so, it is the unpaired electrons that are involved.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 135, 200, 149]]<|/det|>
+## CONCEPT CHECK 2.3
+
+<|ref|>text<|/ref|><|det|>[[62, 155, 425, 182]]<|/det|>
+1. A lithium atom has 3 protons and 4 neutrons. What is its mass number?
+
+<|ref|>text<|/ref|><|det|>[[61, 185, 456, 250]]<|/det|>
+2. A nitrogen atom has 7 protons, and the most common isotope of nitrogen has 7 neutrons. A radioactive isotope of nitrogen has 8 neutrons. Write the atomic number and mass number of this radioactive nitrogen as a chemical symbol with a subscript and superscript.
+
+<|ref|>text<|/ref|><|det|>[[61, 253, 448, 292]]<|/det|>
+3. How many electrons does fluorine have? How many electron shells? Name the orbitals that are occupied. How many electrons are needed to fill the valence shell?
+
+<|ref|>text<|/ref|><|det|>[[61, 294, 444, 347]]<|/det|>
+4. VISUAL SKILLS In Figure 2.7, if two or more elements are in the same row, what do they have in common? If two or more elements are in the same column, what do they have in common?
+
+<|ref|>text<|/ref|><|det|>[[230, 351, 448, 365]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[71, 392, 168, 407]]<|/det|>
+## CONCEPT 2.3
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 417, 446, 511]]<|/det|>
+## The formation and function of molecules and ionic compounds depend on chemical bonding between atoms
+
+<|ref|>text<|/ref|><|det|>[[59, 518, 465, 700]]<|/det|>
+Now that we have looked at the structure of atoms, we can move up the hierarchy of organization and see how atoms combine to form molecules and ionic compounds. Atoms with incomplete valence shells can interact with certain other atoms in such a way that each partner atom completes its valence shell: The atoms either share or transfer valence electrons. These interactions usually result in atoms staying close together, held by attractions called chemical bonds. The strongest kinds of chemical bonds are covalent bonds in molecules and ionic bonds in dry ionic compounds. (Ionic bonds in aqueous, or water-based, solutions are weak interactions, as we will see later.)
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 718, 453, 734]]<|/det|>
+## ▶ Mastering Biology Animation: Introduction to Chemical Bonds
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 752, 203, 770]]<|/det|>
+## Covalent Bonds
+
+<|ref|>text<|/ref|><|det|>[[59, 776, 465, 941]]<|/det|>
+A covalent bond is the sharing of a pair of valence electrons by two atoms. For example, let’s consider what happens when two hydrogen atoms approach each other. Recall that hydrogen has 1 valence electron in the first shell, but the shell’s capacity is 2 electrons. When the two hydrogen atoms come close enough for their 1s orbitals to overlap, they can share their electrons (Figure 2.9). Each hydrogen atom is now associated with 2 electrons in what amounts to a completed valence shell. Two or more atoms held together by covalent bonds constitute a molecule, in this case a hydrogen molecule.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 44, 795, 59]]<|/det|>
+## Figure 2.9 Formation of a covalent bond.
+
+<|ref|>image<|/ref|><|det|>[[511, 64, 901, 429]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[510, 207, 660, 283], [509, 336, 639, 400]]<|/det|>
+2 When two hydrogen atoms approach each other, the electron of each atom is also attracted to the proton in the other nucleus.
+3 The two electrons become shared in a covalent bond, forming an  \( H_{2} \)  molecule.
+
+<|ref|>text<|/ref|><|det|>[[508, 445, 901, 626]]<|/det|>
+Figure 2.10a shows several ways of representing a hydrogen molecule. Its molecular formula, H₂, simply indicates that the molecule consists of two atoms of hydrogen. Electron sharing can be depicted by an electron distribution diagram or by a Lewis dot structure, in which element symbols are surrounded by dots that represent the valence electrons (H:H). We can also use a structural formula, H—H, where the line represents a single bond, a pair of shared electrons. A space-filling model comes closest to representing the actual shape of the molecule. (You may also be familiar with ball-and-stick models, which are shown in Figure 2.15.)
+
+<|ref|>text<|/ref|><|det|>[[508, 627, 911, 708]]<|/det|>
+Oxygen has 6 electrons in its second electron shell and therefore needs 2 more electrons to complete its valence shell. Two oxygen atoms form a molecule by sharing two pairs of valence electrons (Figure 2.10b). The atoms are thus joined by what is called a double bond (O=O).
+
+<|ref|>text<|/ref|><|det|>[[507, 710, 912, 942]]<|/det|>
+Each atom that can share valence electrons has a bonding capacity corresponding to the number of covalent bonds the atom can form. When the two hydrogen atoms, they give the atom a full complement of electrons in the valence shell. The bonding capacity of oxygen, for example, is 2. This bonding capacity is called the atom’s valence and usually equals the number of electrons required to complete the atom’s outermost (valence) shell. See if you can determine the valences of hydrogen, oxygen, nitrogen, and carbon by studying the electron distribution diagrams in Figure 2.7. You can see that the valence of hydrogen is 1; oxygen, 2; nitrogen, 3; and carbon, 4. The situation is more complicated for phosphorus, in the third row of the periodic table, which can have a valence of 3 or 5 depending on the combination of single and double bonds it makes.

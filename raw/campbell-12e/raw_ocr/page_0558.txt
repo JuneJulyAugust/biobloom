@@ -1,0 +1,86 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 461, 109]]<|/det|>
+How do researchers construct phylogenetic trees like those we’ve considered here? In the next section, we’ll begin to answer that question by examining the data used to determine phylogenies.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 124, 209, 139]]<|/det|>
+## CONCEPT CHECK 26.1
+
+<|ref|>text<|/ref|><|det|>[[61, 145, 440, 186]]<|/det|>
+1. VISUAL SKILLS Based on the tree in Figure 26.4, are leopards more closely related to badgers or wolves, or are they equally related to these two species? Explain.
+
+<|ref|>text<|/ref|><|det|>[[61, 188, 437, 215]]<|/det|>
+2. VISUAL SKILLS Which of the trees shown here depicts an evolutionary history different from the other two? Explain.
+
+<|ref|>image<|/ref|><|det|>[[99, 223, 432, 331]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 344, 444, 385]]<|/det|>
+3. DRAW IT The bear family (Ursidae) is more closely related to the badger/otter family (Mustelidae) than to the dog family (Canidae). Use this information to redraw Figure 26.4.
+
+<|ref|>text<|/ref|><|det|>[[228, 388, 446, 402]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 425, 178, 441]]<|/det|>
+## CONCEPT 26.2
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 451, 403, 520]]<|/det|>
+## Phylogenies are inferred from morphological and molecular data
+
+<|ref|>text<|/ref|><|det|>[[59, 527, 454, 611]]<|/det|>
+To infer phylogeny, systematists must gather as much information as possible about the morphology, genes, and biochemistry of the relevant organisms. It is important to focus on features that result from common ancestry because only those features reflect evolutionary relationships.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 633, 450, 653]]<|/det|>
+## Morphological and Molecular Homologies
+
+<|ref|>text<|/ref|><|det|>[[59, 657, 456, 789]]<|/det|>
+Recall that phenotypic and genetic similarities due to shared ancestry are called homologies. For example, the similarity in the number and arrangement of bones in the forelimbs of mammals is due to their descent from a common ancestor with the same bone structure; this is an example of a morphological homology (see Figure 22.15). In the same way, genes or other DNA sequences are homologous if they are descended from sequences carried by a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[59, 790, 463, 923], [501, 42, 901, 126]]<|/det|>
+In general, organisms that share very similar morphologies or similar DNA sequences are likely to be more closely related than organisms with vastly different structures or sequences. In some cases, however, the morphological divergence between related species can be great and their genetic divergence small (or vice versa). Consider the Hawaiian silversword plants: some of these species are tall, twiggy trees, while others are dense, ground-hugging shrubs (see Figure 25.23). But despite these striking phenotypic differences, the silverswords' genes are very similar. Based on these small molecular divergences, scientists estimate that the silversword group began to diverge 5 million years ago. We'll discuss how scientists use molecular data to estimate such divergence times later in this chapter.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 144, 807, 164]]<|/det|>
+## Sorting Homology from Analogy
+
+<|ref|>text<|/ref|><|det|>[[501, 168, 907, 401]]<|/det|>
+A potential source of confusion in constructing a phylogeny is similarity between organisms that is due to convergent evolution—called analogy—rather than to shared ancestry (homology). Convergent evolution occurs when similar environmental pressures and natural selection produce similar (analogous) adaptations in organisms from different evolutionary lineages. For example, the two mole-like animals shown in Figure 26.7 look very similar. However, their internal anatomy, physiology, and reproductive systems are very dissimilar.
+
+<|ref|>text<|/ref|><|det|>[[502, 402, 903, 432]]<|/det|>
+Indeed, genetic and fossil evidence indicate that the common ancestor of these animals lived 160 million years ago. This
+
+<|ref|>text<|/ref|><|det|>[[502, 432, 903, 433]]<|/det|>
+common ancestor and most of its descendants were not mole-
+
+<|ref|>text<|/ref|><|det|>[[502, 433, 902, 432]]<|/det|>
+like. It appears that analogous characteristics evolved independ-
+
+<|ref|>text<|/ref|><|det|>[[502, 432, 900, 433]]<|/det|>
+ently in these two lineages as they became adapted to similar
+
+<|ref|>text<|/ref|><|det|>[[502, 433, 896, 432]]<|/det|>
+lifestyles—hence, the similar features of these animals should
+
+<|ref|>text<|/ref|><|det|>[[502, 432, 875, 433]]<|/det|>
+not be considered when reconstructing their phylogeny.
+
+<|ref|>text<|/ref|><|det|>[[502, 433, 904, 432]]<|/det|>
+of both skulls were inherited from a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[501, 434, 907, 511]]<|/det|>
+Another clue to distinguishing between homology and analogy is the complexity of the characters being compared. The more elements that are similar in two complex structures, the more likely it is that the structures evolved from a com-
+
+<|ref|>text<|/ref|><|det|>[[501, 512, 901, 614]]<|/det|>
+mon ancestor. For instance, the skulls of an adult human and an adult chimpanzee both consist of many bones fused together. The composition of the skulls match almost perfectly, bone for bone. It is highly improbable that such complex structures, matching in so many details, have separate origins. More likely, the genes involved in the development of both skulls were inherited from a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[501, 616, 905, 716]]<|/det|>
+The same argument applies to comparisons at the gene level. Genes are sequences of thousands of nucleotides, each of which represents an inherited character in the form of one of the four DNA bases: A (adenine), G (guanine), C (cytosine), or T (thymine). If genes in two organisms share many portions of their nucleotide sequences, it is likely that the genes are homologous.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 731, 598, 770]]<|/det|>
+## ▶ Figure 26.7 Convergent evolution in
+
+<|ref|>text<|/ref|><|det|>[[503, 770, 627, 880]]<|/det|>
+bushy, large front paws, small eyes, and a pad of thick skin that protects the nose all evolved independently in these species.
+
+<|ref|>image<|/ref|><|det|>[[640, 730, 904, 900]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[710, 907, 831, 920]]<|/det|>
+African golden mole

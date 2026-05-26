@@ -1,0 +1,105 @@
+<|ref|>sub_title<|/ref|><|det|>[[84, 50, 330, 70]]<|/det|>
+## Breast Cancer Subtypes
+
+<|ref|>text<|/ref|><|det|>[[84, 74, 648, 118]]<|/det|>
+Each breast cancer subtype is characterized by the overexpression (indicated by ++ or +++) or absence (−) of three signal receptors: ERα, PR, and HER2. Breast cancer treatments are becoming more effective because they can be tailored to the specific cancer subtype.
+
+<|ref|>image<|/ref|><|det|>[[88, 130, 570, 325]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[84, 330, 562, 390], [603, 150, 710, 264]]<|/det|>
+Both luminal subtypes overexpress ERα (luminal A more than luminal B) and PR, and usually lack expression of HER2. Both can be treated with drugs that target ERα and inactivate it, the most well-known drug being tamoxifen. These subtypes can also be treated with drugs that inhibit estrogen synthesis.
+• ERα-
+• PR-+
+• HER2-
+• 15–20% of breast cancers
+• More aggressive; poorer prognosis than other subtypes
+
+<|ref|>image<|/ref|><|det|>[[600, 100, 936, 250]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[602, 273, 937, 389]]<|/det|>
+The basal-like subtype is "triple negative" — it usually does not express ERα, PR, or HER2. It often has a mutation in the tumor-suppressor gene BRCA1 (see Concept 18.5). Treatments that target ERα, PR, or HER2 are not effective, but new treatments are being developed. Currently, patients are treated with cytotoxic chemotherapy, which selectively kills fast-growing cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 419, 139, 436]]<|/det|>
+## HER2
+
+<|ref|>image<|/ref|><|det|>[[90, 420, 333, 540]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[360, 417, 545, 450], [361, 456, 538, 498]]<|/det|>
+• ERα− or ERα+
+• PR−
+• HER2++
+• 10–15% of breast cancers
+• Poorer prognosis than luminal A subtype
+
+<|ref|>text<|/ref|><|det|>[[293, 497, 346, 510]]<|/det|>
+HER3
+
+<|ref|>text<|/ref|><|det|>[[285, 520, 320, 533]]<|/det|>
+HER2
+
+<|ref|>text<|/ref|><|det|>[[360, 417, 450, 431]]<|/det|>
+• ERα− or ERα+
+
+<|ref|>text<|/ref|><|det|>[[361, 430, 410, 443], [360, 442, 420, 456]]<|/det|>
+• PR−
+HER2++
+
+<|ref|>text<|/ref|><|det|>[[360, 455, 537, 469], [361, 470, 516, 497]]<|/det|>
+• 10–15% of breast cancers
+• Poorer prognosis than luminal A subtype
+
+<|ref|>text<|/ref|><|det|>[[285, 543, 320, 555]]<|/det|>
+HER2
+
+<|ref|>image<|/ref|><|det|>[[90, 542, 333, 661]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[85, 666, 230, 760], [241, 667, 369, 761]]<|/det|>
+1 A signaling molecule (such as a growth factor) binds as a ligand to a single HER3 (a monomer), allowing it to associate with another HER.
+2 Even without a ligand bound, HER2 can associate with another HER. Here, ERα and HER2 associate closely together, forming a dimer.
+
+<|ref|>image<|/ref|><|det|>[[90, 666, 333, 786]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[371, 667, 519, 709], [555, 417, 911, 516]]<|/det|>
+3 Formation of a dimer activates each monomer.
+The HER2 subtype overexpresses HER2. Because it does not express PR (and, in many cases, ERα) at normal levels, the cells are unresponsive to therapies that target PR (and, for ERα-, HER2+, and HER3+). However, patients with the HER2 subtype can be treated with Herceptin, an antibody protein that inactivates HER2 (see Concept 12.3).
+
+<|ref|>image<|/ref|><|det|>[[371, 541, 563, 661]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[360, 666, 516, 709], [555, 667, 678, 748]]<|/det|>
+3 Formation of a dimer activates each monomer.
+4 Each monomer adds phosphate from ATP to the other monomer, triggering a signal transduction pathway.
+
+<|ref|>image<|/ref|><|det|>[[570, 541, 680, 661]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[645, 614, 725, 639], [685, 666, 933, 762]]<|/det|>
+Response (cell division)
+5 The signal is transduced through the cell, which leads to a cellular response—in this case, turning on genes that trigger cell division. HER2 cells have up to 100 times as many HER2 receptors as normal cells, so they undergo uncontrolled cell division.
+
+<|ref|>image<|/ref|><|det|>[[690, 541, 921, 661]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 761, 551, 781]]<|/det|>
+## Treatment with Herceptin for the HER2 subtype
+
+<|ref|>image<|/ref|><|det|>[[90, 786, 333, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[85, 896, 315, 938], [360, 895, 556, 939]]<|/det|>
+1 Patients with the HER2 subtype are treated with the drug Herceptin, which can bind to HER2.
+2 When bound to HER2, Herceptin blocks signaling and excessive cell division in certain patients.
+
+<|ref|>image<|/ref|><|det|>[[371, 787, 562, 890]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[567, 804, 725, 819]]<|/det|>
+## MAKE CONNECTIONS
+
+<|ref|>text<|/ref|><|det|>[[566, 823, 930, 890]]<|/det|>
+When researchers compared gene expression in normal breast cells and cells from breast cancers, they found that the genes showing the most significant differences in expression encoded signal receptors, as shown here. Given what you learned in Chapters 11, 12, and this chapter, explain why this result is not surprising.

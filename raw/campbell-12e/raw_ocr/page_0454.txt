@@ -1,0 +1,36 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 72, 432, 144]]<|/det|>
+## Duplication, rearrangement,
+and mutation of DNA contribute
+to genome evolution
+
+<|ref|>text<|/ref|><|det|>[[64, 148, 468, 365]]<|/det|>
+EVOLUTION Now that we have explored the makeup of the human genome, let’s see what its composition reveals about how the genome evolved. The basis of change at the genomic level is mutation, which underlies much of genome evolution. It seems likely that the earliest forms of life had a minimal number of genes—those necessary for survival and reproduction. If this were indeed the case, one aspect of evolution must have been an increase in the size of the genome, with the extra genetic material providing the raw material for gene diversification. In this section, we’ll first look at how extra copies of all or part of a genome can arise and then consider subsequent processes that can lead to the evolution of proteins (or RNA products) with slightly different or entirely new functions.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 387, 421, 406]]<|/det|>
+## Duplication of Entire Chromosome Sets
+
+<|ref|>text<|/ref|><|det|>[[64, 411, 465, 626]]<|/det|>
+An accident in meiosis, such as failure to separate homologous chromosomes I, can result in one or more extra sets of chromosomes, a condition known as polyploidy (see Concept 15.4). Although such accidents would most often be lethal, in rare cases they could facilitate the evolution of genes. In a polyploid organism, one set of genes can provide essential functions for the organism. The genes in the one or more extra sets can diverge by accumulating mutations; these variations may persist if the organism carrying them survives and reproduces. In this way, genes with novel functions can evolve. As long as one copy of an essential gene is expressed, the divergence of another copy can lead to its encoded protein acting in a novel way, thereby changing the organism’s phenotype.
+
+<|ref|>text<|/ref|><|det|>[[64, 627, 467, 760]]<|/det|>
+The outcome of this accumulation of mutations may eventually be the branching off of a new species. While polyploidy is rare among animals, it is relatively common among plants, especially flowering plants. Some botanists estimate that as many as 80% of the plant species that are alive today show evidence of polyploidy having occurred among their ancestral species. You’ll learn more about the details of how polyploidy leads to plant speciation in Concept 24.2.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 783, 405, 802]]<|/det|>
+## Alterations of Chromosome Structure
+
+<|ref|>text<|/ref|><|det|>[[64, 806, 461, 940], [501, 42, 904, 165]]<|/det|>
+With the recent explosion in genomic sequence information, we can now compare the chromosomal organizations of many different species in detail. This information allows us to make inferences about the evolutionary processes that shape chromosomes and may drive speciation. For example, scientists have long known that sometime in the last 6 million years, when the ancestors of humans and chimpanzees diverged as species, the fusion of two ancestral chromosomes
+Figure 21.11 Human and chimpanzee chromosomes. The positions of telomere-like and centromere-like sequences on human chromosome 2 (left) match those of telomeres on chimpanzee chromosomes 12 and 13 and the centromere on chimpanzee chromosome 13 (right). This suggests that chromosomes 12 and 13 in a human ancestor fused end to end to form human chromosome 2. The centromere from ancestral chromosome 12 remained functional on human chromosome 2, while the one from ancestral chromosome 13 did not.
+
+<|ref|>image<|/ref|><|det|>[[504, 172, 905, 390]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[501, 409, 901, 507], [502, 508, 904, 675]]<|/det|>
+in the human line led to different haploid numbers for humans (n=23) and chimpanzees (n=24). The banding patterns in stained chromosomes suggested that the ancestral versions of current chimpanzee chromosomes 12 and 13 fused end to end, forming chromosome 2 in an ancestor of the human lineage (Figure 21.11).
+How do we know a common chromosome didn’t just split into two in an ancestor of chimps? A comparison of chromosomes in other great apes—gorillas,chimps,bonobos,and orangutans,our closest relatives—shows that those species have 24 chromosomes, so the simplest conclusion is that the last common ancestor of all great apes had 24 chromosomes. (You’ll learn more about this type of reasoning in Concept 26.3.) Sequencing and analysis of human chromosome 2 during the Human Genome Project revealed sequences for telomeres and an extra, unused centromere in the middle of it, among other very strong supporting evidence for the model described previously (see Figure 21.11).
+
+<|ref|>text<|/ref|><|det|>[[502, 691, 907, 823]]<|/det|>
+In another study of broader scope, researchers compared the DNA sequence of each human chromosome with the whole-genome sequence of the mouse (Figure 21.12). One part of their study showed that large blocks of genes on human chromosome 16 are found on four mouse chromosomes, indicating that the genes in each block stayed together in both the mouse and the human lineages during their divergent evolution from a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[502, 824, 907, 939]]<|/det|>
+Performing the same comparison of chromosomes of humans and six other mammalian species allowed the researchers to reconstruct the evolutionary history of chromosomal rearrangements in these eight species. They found many duplications and inversions of large portions of chromosomes, the result of errors during meiotic recombination in which the DNA was broken and rejoined incorrectly. The rate of

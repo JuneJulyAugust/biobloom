@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 468, 275]]<|/det|>
+The researchers surveyed six loci and found that the 1993 population had fewer alleles per locus than the pre-bottleneck Illinois or the current Kansas and Nebraska populations (see Figure 23.11b). Thus, as predicted, drift had reduced the genetic variation of the small 1993 population. Drift may also have increased the frequency of harmful alleles, leading to the low egg-hatching rate. To counteract these negative effects, 271 birds from neighboring states were added to the Illinois population over four years. This strategy succeeded: New alleles entered the population, and the egg-hatching rate improved to over 90%. Overall, studies on the Illinois greater prairie chicken illustrate the powerful effects of genetic drift in small populations and provide hope that at least some populations, these effects can be reversed.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 285, 338, 304]]<|/det|>
+## Effects of Genetic Drift: A Summary
+
+<|ref|>text<|/ref|><|det|>[[61, 306, 426, 323]]<|/det|>
+The examples we’ve described highlight four key points:
+
+<|ref|>text<|/ref|><|det|>[[72, 332, 460, 430]]<|/det|>
+1. Genetic drift is significant in small populations.
+Chance events can cause an allele to be disproportionately over- or underrepresented in the next generation. Although chance events occur in populations of all sizes, they tend to alter allele frequencies substantially only in small populations.
+
+<|ref|>text<|/ref|><|det|>[[72, 434, 463, 549]]<|/det|>
+2. Genetic drift can cause allele frequencies to change at random. Because of genetic drift, an allele may increase in frequency one year, then decrease the next; the change from year to year is not predictable. Thus, unlike natural selection, which in a given environment consistently favors some alleles over others, genetic drift causes allele frequencies to change at random.
+
+<|ref|>text<|/ref|><|det|>[[72, 552, 466, 652]]<|/det|>
+3. Genetic drift can lead to a loss of genetic variation within populations. By causing allele frequencies to fluctuate randomly over time, genetic drift can eliminate alleles from a population. Because evolution depends on genetic variation, such losses can influence how effectively a population can adapt to a change in the environment.
+
+<|ref|>text<|/ref|><|det|>[[72, 655, 465, 770]]<|/det|>
+4. Genetic drift can cause harmful alleles to become fixed. Alleles that are neither harmful nor beneficial can be lost or become fixed (reach a frequency of 100%) by chance through genetic drift. In very small populations, genetic drift can also cause alleles that are slightly harmful to become fixed. When this occurs, the population’s
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 782, 166, 800]]<|/det|>
+## Gene Flow
+
+<|ref|>text<|/ref|><|det|>[[60, 806, 466, 940], [501, 42, 904, 158]]<|/det|>
+Natural selection and genetic drift are not the only phenomena affecting allele frequencies. Allele frequencies can also change by gene flow, the transfer of alleles into or out of a population due to the movement of fertile individuals or their gametes. For example, suppose that near our original hypothetical wildflower population there is another population consisting primarily of white-flowered individuals ( \( C^{W} \) ). Insects carrying pollen from these plants may fly to and pollinate plants in our original population. The introduced  \( C^{W} \)  alleles would modify our original population’s allele frequencies in the next generation. Because alleles are transferred between populations, gene flow tends to reduce the genetic differences between populations. In fact, if it is extensive enough, gene flow can result in two populations combining into a single population with a common gene pool.
+
+<|ref|>text<|/ref|><|det|>[[501, 159, 904, 258]]<|/det|>
+Alleles transferred by gene flow can also affect how well populations are adapted to local environmental conditions. For instance, mainland and island populations of the Lake Erie water snake (Nerodia sipedon) differ in their color patterns (Figure 23.12): Nearly all snakes from the Ohio or Ontario manlands are strongly banded, whereas the majority of snakes
+
+<|ref|>text<|/ref|><|det|>[[501, 278, 907, 388]]<|/det|>
+Figure 23.12 Gene flow and local adaptation in the Lake Erie water snake (Nerodia sipedon). Researchers assigned letters to variations in coloration in N. sipedon populations. Color pattern A is strong banding, patterns B and C are intermediate banding, and pattern D is no banding. Banding is advantageous for camouflage in mainland environments, whereas having no bands is advantageous in island environments. However, gene flow from the mainland causes banding to persist in island populations.
+
+<|ref|>image<|/ref|><|det|>[[508, 395, 906, 638]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[550, 649, 650, 675]]<|/det|>
+Banded N. sipedon (Pattern C)
+
+<|ref|>image<|/ref|><|det|>[[512, 694, 905, 857]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[625, 858, 845, 872]]<|/det|>
+Banding patterns in snake populations
+
+<|ref|>text<|/ref|><|det|>[[502, 885, 898, 939]]<|/det|>
+WHAT IF? Suppose a severe weather event caused island populations to decrease in size but did not affect the size of mainland populations. Predict how gene flow from the mainland would affect color patterns in island populations in the year immediately after the storm. Explain.

@@ -51,13 +51,13 @@ The wiki covers **every subtopic** in the consolidated taxonomy, not just the hi
 
 - Lower-frequency subtopics still appear on the exam and still need calibration anchors when they do.
 - Modern differentiators (lab methods, immunology, plant transport, development) under-rank by raw count yet over-index in Recent style; pruning by raw count distorts modern coverage.
-- A reviewer should be able to look up any subtopic mentioned in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and find a page.
+- A reviewer should be able to look up any subtopic mentioned in `raw/usabo-open-exam/markdown/analysis/data/open_exam_subtopic_summary.csv` and find a page.
 
 Priority and modern-share remain visible inside each subtopic page so reviewers can sequence work without the wiki silently dropping coverage.
 
 ## Corpus Snapshot
 
-Source: `raw/markdown/{2003..2024}` plus `raw/markdown/analysis/`.
+Source: `raw/usabo-open-exam/markdown/{2003..2024}` plus `raw/usabo-open-exam/markdown/analysis/`.
 
 | Stage | Years | Questions | Tagged | Unclassified | Subtopic hits | Hits/Q |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |

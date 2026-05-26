@@ -1,0 +1,49 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 491, 209]]<|/det|>
+have elucidated the principle of cooperativity. Hemoglobin is made up of four subunits, each with an  \( O_{2} \) -binding site (see Figure 5.18). The binding of an  \( O_{2} \)  to one binding site increases the affinity for  \( O_{2} \)  of the remaining binding sites. Thus, where  \( O_{2} \)  is at a high level, such as in the lungs or gills, hemoglobin’s affinity for  \( O_{2} \)  increases as more binding sites are filled. In  \( O_{2} \) -deprived tissues, however, the release of each  \( O_{2} \)  molecule decreases the  \( O_{2} \)  affinity of the other binding sites, resulting in the release of  \( O_{2} \)  where it is most needed. Cooperativity works similarly in multisubunit enzymes that have been studied.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 221, 241, 238]]<|/det|>
+## Feedback Inhibition
+
+<|ref|>text<|/ref|><|det|>[[88, 242, 495, 458]]<|/det|>
+Earlier, we looked at the allosteric inhibition of an enzyme in an ATP-generating pathway by ATP itself. This is a common mode of metabolic control, called feedback inhibition, in which a metabolic pathway is halted by the inhibitory binding of its end product to an enzyme that acts early in the pathway. Figure 8.21 shows an example of feedback inhibition operating on an anabolic pathway. Some cells use this five-step pathway to synthesize the amino acid isoleucine from threonine, another amino acid. As isoleucine accumulates, it slows down its own synthesis by allosterically inhibiting the enzyme for the first step of the pathway. Feedback inhibition thereby prevents the cell from making more isoleucine than is necessary and thus wasting chemical resources.
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 467, 465, 482]]<|/det|>
+Figure 8.21 Feedback inhibition in isoleucine synthesis.
+
+<|ref|>image<|/ref|><|det|>[[87, 488, 490, 950]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 42, 894, 62]]<|/det|>
+## Localization of Enzymes Within the Cell
+
+<|ref|>text<|/ref|><|det|>[[531, 66, 936, 333]]<|/det|>
+The cell is not just a bag of chemicals with thousands of different kinds of enzymes and substrates in a random mix. The cell is compartmentalized, and cellular structures help bring order to metabolic pathways. In some cases, a team of enzymes for several steps of a metabolic pathway are assembled into a multienzyme complex. The arrangement facilitates the sequence of reactions, with the product from the first enzyme becoming the substrate for an adjacent enzyme in the complex, and so on, until the end product is released. Some enzymes and enzyme complexes have fixed locations within the cell and act as structural components of particular membranes. Others are in solution within particular membrane-enclosed eukaryotic organelles, each with its own internal chemical environment. For example, in eukaryotic cells, the enzymes for the second and third stages of cellular respiration reside in specific locations within mitochondria (Figure 8.22; see also Figure 6.32b).
+
+<|ref|>text<|/ref|><|det|>[[532, 349, 934, 405]]<|/det|>
+Figure 8.22 Organelles and structural order in metabolism.
+Organelles such as the mitochondria (TEM) contain enzymes that carry out specific functions, in this case the second and third stages of cellular respiration. (See also Figure 6.32b, lower left.)
+
+<|ref|>image<|/ref|><|det|>[[535, 413, 935, 571]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[538, 583, 744, 622], [763, 582, 936, 633]]<|/det|>
+The matrix contains enzymes in solution that are involved in the second stage of cellular respiration.
+Enzymes for the third stage
+of cellular respiration
+are embedded in the
+inner membrane.
+
+<|ref|>text<|/ref|><|det|>[[531, 646, 930, 796]]<|/det|>
+In this chapter, you have learned about the laws of thermodynamics that govern metabolism, the intersecting set of chemical pathways characteristic of life. We have explored the bioenergetics of breaking down and building up biological molecules. To continue the theme of energy flow, and specifically of bioenergetics, we will next examine cellular respiration. This is the major catabolic pathway that breaks down organic molecules and releases energy that can be used for the crucial processes of life.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 806, 676, 820]]<|/det|>
+## CONCEPT CHECK 8.5
+
+<|ref|>text<|/ref|><|det|>[[534, 826, 912, 854]]<|/det|>
+1. How do an activator and an inhibitor have different effects on an allosterically regulated enzyme?
+
+<|ref|>text<|/ref|><|det|>[[534, 856, 916, 910]]<|/det|>
+2. WHAT IF? Regulation of isoleucine synthesis is an example of feedback inhibition of an anabolic pathway. With that in mind, explain how ATP might be involved in feedback inhibition of a catabolic pathway.
+
+<|ref|>text<|/ref|><|det|>[[701, 913, 919, 926]]<|/det|>
+For suggested answers, see Appendix A.

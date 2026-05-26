@@ -1,0 +1,62 @@
+<|ref|>sub_title<|/ref|><|det|>[[67, 43, 234, 61]]<|/det|>
+## Essential Elements
+
+<|ref|>text<|/ref|><|det|>[[65, 66, 466, 165]]<|/det|>
+The inorganic substances in plants contain more than 50 chemical elements. In studying the chemical composition of plants, we must distinguish elements that are essential from those that are merely present in the plant. A chemical element is considered an essential element only if it is required for a plant to complete its life cycle and reproduce.
+
+<|ref|>text<|/ref|><|det|>[[65, 166, 465, 265]]<|/det|>
+To determine which chemical elements are essential, researchers use hydroponic culture, in which plants are grown in mineral solutions instead of soil (Figure 37.7). Such studies have helped identify 17 essential elements needed by all plants (Table 37.1). Hydroponic culture is also used on a small scale to grow some greenhouse crops.
+
+<|ref|>text<|/ref|><|det|>[[65, 266, 465, 414]]<|/det|>
+Nine of the essential elements are called macronutrients because plants require them in relatively large amounts. Six of these are the major components of organic compounds forming a plant’s structure: carbon, oxygen, hydrogen, nitrogen, phosphorus, and sulfur. The other three macronutrients are potassium, calcium, and magnesium. Of all the mineral nutrients, nitrogen contributes the most to plant growth and crop yields. Plants require nitrogen as a component of proteins, nucleic acids, chlorophyll, and other important organic molecules.
+
+<|ref|>text<|/ref|><|det|>[[66, 415, 459, 465]]<|/det|>
+The other essential elements are called micronutrients because plants need them in only tiny quantities. They are chlorine, iron, manganese, boron, zinc, copper, nickel, and
+
+<|ref|>sub_title<|/ref|><|det|>[[78, 488, 325, 504]]<|/det|>
+## Figure 37.7 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[78, 512, 237, 528]]<|/det|>
+## Hydroponic Culture
+
+<|ref|>text<|/ref|><|det|>[[78, 542, 428, 584]]<|/det|>
+Application In hydroponic culture, plants are grown in mineral solutions without soil. One use of hydroponic culture is to identify essential elements in plants.
+
+<|ref|>text<|/ref|><|det|>[[78, 589, 458, 656]]<|/det|>
+Technique Plant roots are bathed in aerated solutions of known mineral composition. Aerating the water provides the roots with oxygen for cellular respiration. (Note: The flasks would normally be opaque to prevent algal growth.) A mineral, such as iron, can be omitted to test whether it is essential.
+
+<|ref|>image<|/ref|><|det|>[[80, 667, 242, 808]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[85, 814, 207, 840]]<|/det|>
+Control: Solution containing all minerals
+
+<|ref|>image<|/ref|><|det|>[[250, 702, 360, 808]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[241, 814, 381, 840]]<|/det|>
+Experimental: Solution without iron
+
+<|ref|>text<|/ref|><|det|>[[78, 852, 456, 920]]<|/det|>
+Results If the omitted mineral is essential, mineral deficiency symptoms occur, such as stunted growth and discolored leaves. By definition, the plant would not be able to complete its life cycle. Deficiencies of different elements may have different symptoms, which can aid in diagnosing mineral deficiencies in soil.
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 903, 125]]<|/det|>
+molybdenum. Sodium is a ninth essential micronutrient for plants that use the  \( C_{4} \)  or CAM pathways of photosynthesis (see Concept 10.5) because it is needed for the regeneration of phosphoenolpyruvate, the  \( CO_{2} \)  acceptor used in these two types of carbon fixation.
+
+<|ref|>text<|/ref|><|det|>[[504, 126, 909, 290]]<|/det|>
+Micronutrients function in plants mainly as enzyme cofactors (see Concept 8.4). Iron, for example, is a metallic component of cytochromes, the proteins in the electron transport chains of chloroplasts and mitochondria. It is because micronutrients generally just aid enzymes that plants need only tiny quantities. The requirement for molybdenum, for instance, is so modest that there is only one atom of this rare element for every 60 million atoms of hydrogen in dried plant material. Yet a deficiency of molybdenum or any other micronutrient can weaken or kill a plant.
+
+<|ref|>text<|/ref|><|det|>[[504, 291, 909, 441]]<|/det|>
+Many animals, including humans, get much of their essential mineral nutrients from plants. Low dietary concentrations of essential micronutrients, such as iron (Fe), iodine (I), and zinc (Zn), contribute to the problem of micronutrient malnutrition (“hidden hunger”). Human malnourishment, as opposed to undernourishment, results when people receive enough calories from their ingestion of carbohydrates but lack other dietary factors (such as essential minerals, vitamins, or amino acids) required for good health.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 466, 806, 485]]<|/det|>
+## Symptoms of Mineral Deficiency
+
+<|ref|>text<|/ref|><|det|>[[504, 489, 910, 621]]<|/det|>
+The symptoms of a deficiency depend not only on the mineral’s function as a nutrient. For example, a deficiency of magnesium, a component of chlorophyll, causes chlorosis, yellowing of leaves. In some cases, the relationship between a deficiency and its symptoms is less direct. For instance, iron deficiency can cause chlorosis even though chlorophyll contains no iron because iron ions are required as a cofactor in an enzymatic step of chlorophyll synthesis.
+
+<|ref|>text<|/ref|><|det|>[[504, 622, 910, 853]]<|/det|>
+Mineral deficiency symptoms depend not only on the role of the nutrient but also on its mobility within the plant. If a nutrient moves about freely, symptoms appear first in older organs because young, growing tissues are a greater sink for nutrients in short supply. For example, a plant deficient in magnesium, a relatively mobile ion, first shows signs of chlorosis in its older leaves. In contrast, a deficiency of a relatively immobile mineral, such as iron, affects young parts of the plant first. The older tissues have adequate amounts of iron and other minerals because they are able to transport it in a more efficient manner. The mineral deficiency symptoms may be caused by the age of the plant.
+
+<|ref|>text<|/ref|><|det|>[[504, 854, 910, 937]]<|/det|>
+The symptoms of a mineral deficiency may vary between species but in a given plant are often distinctive enough to aid in diagnosis. Deficiencies of phosphorus, potassium, and nitrogen are most common, as in the example of maize leaves in Figure 37.8.

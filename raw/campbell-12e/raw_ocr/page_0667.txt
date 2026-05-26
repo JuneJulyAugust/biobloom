@@ -1,0 +1,77 @@
+<|ref|>figure_title<|/ref|><|det|>[[89, 42, 476, 84]]<|/det|>
+Figure 31.21 A fairy ring. According to legend, mushroom rings spring up where fairies have danced on a moonlit night. The text provides a biological explanation of how these rings form.
+
+<|ref|>image<|/ref|><|det|>[[93, 89, 483, 277]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 295, 240, 309]]<|/det|>
+## CONCEPT CHECK 31.4
+
+<|ref|>text<|/ref|><|det|>[[93, 315, 469, 342]]<|/det|>
+1. What feature of chytrids supports the hypothesis that they include members of basal fungal lineages?
+
+<|ref|>text<|/ref|><|det|>[[92, 345, 473, 372]]<|/det|>
+2. Give examples of how form fits function in mucormycetes, ascomycetes, and basidiomycetes.
+
+<|ref|>text<|/ref|><|det|>[[92, 374, 470, 426]]<|/det|>
+3. WHAT IF? Suppose that the mutation of an ascomycete changed its life cycle so that plasmodium, karyogamy, and meiosis occurred in quick succession. How might this affect the ascospores and asco carpets?
+
+<|ref|>text<|/ref|><|det|>[[259, 430, 475, 445]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 462, 208, 478]]<|/det|>
+## CONCEPT 31.5
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 487, 445, 558]]<|/det|>
+## Fungi play key roles in nutrient cycling, ecological interactions, and human welfare
+
+<|ref|>text<|/ref|><|det|>[[89, 564, 490, 630]]<|/det|>
+In our survey of fungal classification, we’ve touched on some of the ways fungi influence other organisms. We will now look more closely at these impacts, focusing on how fungi act as decomposers, mutualists, and pathogens.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 643, 300, 662]]<|/det|>
+## Fungi as Decomposers
+
+<|ref|>text<|/ref|><|det|>[[88, 667, 488, 866]]<|/det|>
+Fungi are well adapted as decomposers of organic material, including the cellulose and lignin of plant cell walls. In fact, almost any carbon-containing substrate—even jet fuel and humanized used up in organic matter. If that were to happen, some is true of bacteria. As a result, fungi and bacteria are primarily responsible for keeping ecosystems stocked with the inorganic nutrients essential for plant growth. Without these decomposers, carbon, nitrogen, and other elements would remain tied up in organic matter. If that were to happen, plants and the animals that eat them could not exist because elements taken from the soil would not be returned. Without decomposers, life as we know it would cease.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 878, 266, 898]]<|/det|>
+## Fungi as Mutualists
+
+<|ref|>text<|/ref|><|det|>[[89, 902, 477, 935], [538, 42, 926, 109]]<|/det|>
+Fungi may form mutualistic relationships with plants,
+algae, cyanobacteria, and animals. Mutualistic fungi absorb
+nutrients from a host organism, but they reciprocate with
+actions that benefit the host—as we already saw for the key
+mycorrhizal associations that fungi form with most vascular
+plants. We turn now to other examples of mutualistic fungi.
+
+<|ref|>sub_title<|/ref|><|det|>[[539, 118, 731, 135]]<|/det|>
+## Fungus-Plant Mutualisms
+
+<|ref|>text<|/ref|><|det|>[[537, 139, 935, 272]]<|/det|>
+All plant species studied to date appear to harbor symbiotic endophytes, fungi (or bacteria) that live inside leaves or other plant parts without causing harm. Most fungal endophytes identified to date are ascomycetes but some are mucoromycetes. Fungal endophytes benefit certain grasses and other nonwoody plants by making toxins that deter herbivores or by increasing host plant tolerance of heat, drought, or heavy metals. As described in Figure 31.22, researchers
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 320, 641, 336]]<|/det|>
+## Figure 31.22
+
+<|ref|>sub_title<|/ref|><|det|>[[550, 344, 925, 362]]<|/det|>
+## Do fungal endophytes benefit a woody plant?
+
+<|ref|>text<|/ref|><|det|>[[548, 375, 924, 522]]<|/det|>
+Experiment Fungal endophytes are symbiotic fungi found within the bodies of all plants examined to date. Researchers tested whether fungal endophytes benefit the cacao tree (Theobroma cacao). This tree, whose name means “food of the gods” in Greek, is the source of the beans used to make chocolate, and it is cultivated throughout the tropics. A particular mixture of fungal endophytes was added to the leaves of some cacao seedlings, but not others. (In cacao, fungal endophytes colonize leaves after the seedling germinates.) The seedlings were then inoculated with a virulent pathogen, the protist Phytophthora.
+
+<|ref|>text<|/ref|><|det|>[[548, 526, 919, 595]]<|/det|>
+Results Fewer leaves were killed by the pathogen in seedlings with fungal endophytes than in seedlings without endophytes. Among leaves that survived, pathogens damaged less of the leaf surface area in seedlings with endophytes than in seedlings without endophytes.
+
+<|ref|>text<|/ref|><|det|>[[549, 603, 858, 635]]<|/det|>
+Endophyte not present; pathogen present (E−P+) Both endophyte and pathogen present (E+P+)
+
+<|ref|>image<|/ref|><|det|>[[551, 639, 916, 778]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[548, 792, 911, 834], [549, 838, 930, 871]]<|/det|>
+Conclusion The presence of endophytes appears to benefit cacao trees by reducing the leaf mortality and damage caused by Phytophthora.
+Data from A. E. Arnold et al., Fungal endophytes limit pathogen damage in a tropical tree, Proceedings of the National Academy of Sciences USA 100:15649–15654 (2003).
+
+<|ref|>text<|/ref|><|det|>[[548, 875, 916, 915]]<|/det|>
+WHAT IF? The researchers also performed control treatments. Suggest two controls they might have used, and explain how each would be helpful in interpreting the results described here.

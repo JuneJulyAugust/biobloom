@@ -44,5 +44,5 @@ def test_generate_question_pages_writes_full_text_question_page(tmp_path):
     assert "answer_key: A" in text
     assert "answer_key_status: normal" in text
     assert "### 1. First question with figure" in text
-    assert "../../../../raw/markdown/2024/images/q1.png" in text
+    assert "../../../../raw/usabo-open-exam/markdown/2024/images/q1.png" in text
     assert "## Answer Key" not in text

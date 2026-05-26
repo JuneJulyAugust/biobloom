@@ -1,0 +1,36 @@
+<|ref|>figure_title<|/ref|><|det|>[[61, 42, 463, 84]]<|/det|>
+Figure 39.20 Reversible effects of red and far-red light on photoperiodic response. A flash of red (r) light shortens the dark period. A subsequent flash of far-red (fr) light cancels the red flash’s effect.
+
+<|ref|>image<|/ref|><|det|>[[66, 89, 475, 402]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 409, 460, 450]]<|/det|>
+VISUAL SKILLS Under long-day conditions (as in the top panel) or under short-day conditions (as in the second panel), how would a single flash of far-red light during the dark period affect flowering?
+
+<|ref|>text<|/ref|><|det|>[[60, 474, 463, 607]]<|/det|>
+Red light is the most effective color in interrupting the night length. Action spectra and photoreversibility experiments show that phytochrome is the pigment that detects the red light (Figure 39.20). For example, if a flash of red light during the night length is followed by a flash of far-red light, then the plant detects no interruption of night length. As in the case of phytochrome-mediated seed germination, red/far-red photoreversibility occurs.
+
+<|ref|>text<|/ref|><|det|>[[61, 608, 463, 790]]<|/det|>
+Plants measure night lengths very precisely; some short-day plants will not flower if night is even 1 minute shorter than the critical length. Some plant species always flower on the same day each year. It appears that plants use their biological clock, entrained by night length with the help of phytochrome, to tell the season of the year. The floriculture (flower-growing) industry applies this knowledge to produce flowers out of season. Chrysanthemums, for instance, are short-day plants that normally bloom in fall, but their blooming can be stalled until Mother’s Day in May by punctuating each night with a flash of light, thus turning one long night into two short nights.
+
+<|ref|>text<|/ref|><|det|>[[61, 791, 466, 923], [501, 42, 894, 93]]<|/det|>
+Some plants bloom after a single exposure to the photoperiod required for flowering. Other species need several successive days of the appropriate photoperiod. Still others respond to a photoperiod only if they have been previously exposed to some other environmental stimulus, such as a period of cold. Winter wheat, for example, will not flower unless it has been exposed to several weeks of temperatures below  \( 10^{\circ} \) C. The use of pretreatment with cold to induce flowering is called vernalization (from the Latin for “spring”). Several weeks after winter wheat is vernalized, a long photoperiod (short night) induces flowering.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 105, 684, 122]]<|/det|>
+## A Flowering Hormone?
+
+<|ref|>text<|/ref|><|det|>[[501, 126, 907, 258]]<|/det|>
+Although flowers form apical or axillary bud meristems, it is leaves that detect changes in photoperiod and produce signaling molecules that cue buds to develop as flowers. In many short-day and long-day plants, exposing just one leaf to the appropriate photoperiod is enough to induce flowering. Indeed, as long as one leaf is left on the plant, photoperiod is detected and floral buds are induced. If all leaves are removed, the plant is insensitive to photoperiod.
+
+<|ref|>text<|/ref|><|det|>[[501, 258, 908, 525]]<|/det|>
+Classic experiments revealed that the floral stimulus could move across a graft from an induced plant to a noninduced plant and trigger flowering in the latter. Moreover, the flower-ing stimulus appears to be the same for short-day and long-day plants, despite the different photoperiodic conditions required for leaves to send this signal (Figure 39.21). The hypothetical signaling molecule for flowering, called florigen, remained unidentified for over 70 years as scientists focused on small hormone-like molecules. However, large macromolecules, such as mRNA and proteins, can move by the symplastic route via plasmodesmata and regulate plant development. It now appears that florigen is a protein. A gene called FLOWERING LOCUS T (FT) is activated in leaf cells during conditions favoring flowering, and the FT protein travels through the sym-plasmic pathway to shoot apical meristem, initiating the transition of a bud’s meristem from a vegetative to a flowering state.
+
+<|ref|>text<|/ref|><|det|>[[501, 540, 906, 623]]<|/det|>
+Figure 39.21 Experimental evidence for a flowering hormone.
+If grown individually under short-day conditions, a short-day plant will flower and a long-day plant will not. However, both will flower if grafted together and exposed to short days. This result indicates that a flower-inducing substance (florigen) is transmitted across grafts and induces flowering in both short-day and long-day plants.
+
+<|ref|>image<|/ref|><|det|>[[508, 628, 896, 888]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[502, 894, 877, 922]]<|/det|>
+WHAT IF? If flowering were inhibited in both parts of the grafted plants, what would you conclude?

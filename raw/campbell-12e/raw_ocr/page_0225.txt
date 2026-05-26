@@ -1,0 +1,45 @@
+<|ref|>text<|/ref|><|det|>[[92, 43, 490, 154]]<|/det|>
+Figure 11.13 The maintenance of calcium ion concentrations in an animal cell. The Ca^{2+} concentration in the cytosol is usually much lower (light green) than in the extracellular fluid and ER (dark green). Protein pumps in the plasma membrane and the ER membrane, driven by ATP, move Ca^{2+} from the cytosol into the extracellular fluid and into the lumen of the ER. Mitochondrial pumps, driven by chemiosmosis (see Concept 9.4), move Ca^{2+} into mitochondria when the calcium level in the cytosol rises significantly.
+
+<|ref|>image<|/ref|><|det|>[[94, 160, 490, 457]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 507, 344, 644], [93, 650, 357, 704]]<|/det|>
+▶ Figure 11.14 Calcium and IP \( _{3} \)  in signaling pathways. Calcium ions (Ca \( ^{2+} \) ) and inositol trisphosphate (IP \( _{3} \) ) function as second messengers in many signal transduction pathways. In this figure, the process is initiated by the binding of a signaling molecule to a G protein-coupled receptor. A receptor tyrosine kinase could also initiate this pathway by activating phospholipase C.
+MAKE CONNECTIONS Explain the difference in function (in terms of ion transport) between the Ca \( ^{2+} \)  pump in Figure 11.13 and the Ca \( ^{2+} \)  channel protein shown here. (See Figure 7.17.)
+
+<|ref|>text<|/ref|><|det|>[[529, 44, 933, 227]]<|/det|>
+mechanism that releases Ca \( ^{2+} \)  from the cell’s ER. The pathways leading to calcium release involve two other second messengers, inositol trisphosphate (IP \( _{3} \) ) and diacylglycerol (DAG). These two messengers are produced by cleavage of a certain kind of phospholipid in the plasma membrane. Figure 11.14 shows the complete picture of how a signal causes IP \( _{3} \)  to stimulate the release of calcium from the ER. Because IP \( _{3} \)  acts before calcium in these pathways, calcium could be considered a “third messenger.” However, scientists use the term second messenger for all small, nonprotein components of signal transduction pathways.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 257, 688, 271]]<|/det|>
+## CONCEPT CHECK 11.3
+
+<|ref|>text<|/ref|><|det|>[[535, 278, 884, 305]]<|/det|>
+1. What is a protein kinase, and what is its role in a signal transduction pathway?
+
+<|ref|>text<|/ref|><|det|>[[535, 307, 911, 389]]<|/det|>
+2. When a signal transduction pathway involves a phosphorylation cascade, how does the cell’s response get turned off?
+3. What is the actual “signal” that is being transduced in any signal transduction pathway, such as those shown in Figures 11.6 and 11.10? In what way is this information being passed from the exterior to the interior of the cell?
+
+<|ref|>text<|/ref|><|det|>[[535, 391, 919, 444]]<|/det|>
+4. WHAT IF? If you exposed a cell to a ligand that binds to a receptor and activates phospholipase C, predict the effect the IP \( _{3} \) -gated calcium channel would have on Ca \( ^{2+} \)  concentration in the cytosol.
+
+<|ref|>text<|/ref|><|det|>[[701, 448, 916, 461]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[370, 507, 550, 547], [574, 506, 780, 546]]<|/det|>
+① A signaling molecule binds to a receptor, leading to activation of phospholipase C.
+② Phospholipase C cleaves a plasma membrane phospholipid called PIP \( _{2} \)  into DAG and IP \( _{3} \) .
+
+<|ref|>text<|/ref|><|det|>[[793, 506, 920, 547]]<|/det|>
+③ DAG functions as a second messenger in other pathways.
+
+<|ref|>image<|/ref|><|det|>[[371, 550, 920, 840]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[370, 847, 570, 900], [585, 848, 765, 899]]<|/det|>
+⑤ Calcium ions flow out of the ER (down their concentration gradient), raising the Ca \( ^{2+} \)  level in the cytosol.
+⑥ The calcium ions activate the next protein in one or more signaling pathways.
+
+<|ref|>text<|/ref|><|det|>[[774, 847, 924, 900]]<|/det|>
+The calcium ions activate the next protein in one or more signaling pathways.

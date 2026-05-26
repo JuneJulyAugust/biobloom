@@ -1,0 +1,81 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 50, 275, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 76, 322, 118]]<|/det|>
+## Interpreting a Scatter Plot with a Regression Line
+
+<|ref|>text<|/ref|><|det|>[[59, 128, 463, 235]]<|/det|>
+How Does the Carbonate Ion Concentration of Seawater Affect the Calcification Rate of a Coral Reef? Scientists predict that acidification of the ocean due to higher levels of atmospheric  \( CO_{2} \)  will lower the concentration of dissolved carbonate ions, which living corals use to build calcium carbonate reef structures. In this exercise, you will analyze data from a controlled experiment that examined the effect of carbonate ion concentration ( \( [CO_{3}^{2-}] \) ) on calcium carbonate deposition, a process called calcification.
+
+<|ref|>text<|/ref|><|det|>[[59, 241, 461, 321]]<|/det|>
+How the Experiment Was Done. For several years, scientists conducted research on ocean acidification using a large coral reef aquarium at Biosphere 2 in Arizona. They measured the rate of calcification by the reef organisms and examined how the calcification rate changed with differing amounts of dissolved carbonate ions in the seawater.
+
+<|ref|>text<|/ref|><|det|>[[59, 328, 457, 369]]<|/det|>
+Data from the Experiment The black data points in the graph form a scatter plot. The red line, known as a linear regression line, is the best-fitting straight line for these points.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 379, 217, 393]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[68, 399, 455, 519]]<|/det|>
+1. When presented with a graph of experimental data, the first step in analysis is to determine what each axis represents. (a) In words, what is shown on the x-axis? (Include the units.) (b) What is on the y-axis? (c) Which variable is the independent variable—the one that was manipulated by the researchers? (d) Which is the dependent variable—the one that responded to or depended on the treatment, which was about graphs, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[60, 519, 455, 558]]<|/det|>
+2. Based on the data shown in the graph, describe in words the relationship between carbonate ion concentration and calcification rate.
+
+<|ref|>text<|/ref|><|det|>[[60, 560, 461, 589]]<|/det|>
+3. (a) If the seawater carbonate ion concentration is  \( 270 \mu mol/kg \) , estimate the rate of calcification and how many days it would
+
+<|ref|>image<|/ref|><|det|>[[536, 52, 884, 346]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[525, 360, 853, 396], [523, 405, 903, 497]]<|/det|>
+Data from C. Langdon et al., Effect of calcium carbonate saturation state on the calcification rate of an experimental coral reef, Global Biogeochemical Cycles 14:639–654 (2000).
+take 1 square meter of reef to accumulate 30 mmol of calcium carbonate (CaCO_{3}). (b) If the seawater carbonate ion concentration is 250 \mu mol/kg, what is the approximate rate of calcification, and with the hypothesis that increased atmospheric [CO_{2}] will slow to accumulate 30 mmol of calcium carbonate? (c) If the carbonate ion concentration decreases, how does the calcification rate change, and how does that affect the time it takes coral to grow?
+
+<|ref|>text<|/ref|><|det|>[[504, 498, 902, 553]]<|/det|>
+4. (a) Which step of the process in Figure 3.12 is measured in this experiment? (b) Are the results of this experiment consistent with the hypothesis that increased atmospheric  \( [CO_{2}] \)  will slow to accumulate 30 mmol of calcium carbonate? (c) If the carbon-ate ion concentration decreases, how does the calcification rate change, and how does that affect the time it takes coral to grow?
+
+<|ref|>text<|/ref|><|det|>[[504, 560, 869, 589]]<|/det|>
+→ Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 647, 352, 689]]<|/det|>
+## 3 Chapter Review
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 720, 339, 737]]<|/det|>
+## CONCEPT 3.1
+
+<|ref|>text<|/ref|><|det|>[[68, 750, 440, 778]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 793, 161, 807]]<|/det|>
+## CONCEPT 3.2
+
+<|ref|>text<|/ref|><|det|>[[70, 814, 286, 860]]<|/det|>
+Polar covalent bonds in water molecules result in hydrogen bonding (p. 45)
+
+<|ref|>text<|/ref|><|det|>[[70, 867, 314, 933]]<|/det|>
+• Water is a polar molecule. A hydrogen bond forms when a partially negatively charged region on the oxygen of one water molecule is attracted to the partially positively charged hydrogen of
+
+<|ref|>image<|/ref|><|det|>[[315, 800, 480, 931]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[560, 652, 874, 679]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, of five water molecules. Is a hydrogen bond a covalent bond? Explain.
+
+<|ref|>text<|/ref|><|det|>[[520, 714, 890, 741]]<|/det|>
+a nearby water molecule. Hydrogen bonding between water molecules is the basis for water’s properties.
+
+<|ref|>text<|/ref|><|det|>[[504, 744, 905, 772]]<|/det|>
+DRAW IT Label a hydrogen bond and a polar covalent bond in the diagram of five water molecules. Is a hydrogen bond a covalent bond? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 784, 602, 798]]<|/det|>
+## CONCEPT 3.2
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 804, 860, 835]]<|/det|>
+## Four emergent properties of water contribute to Earth’s suitability for life (pp. 45–50)
+
+<|ref|>text<|/ref|><|det|>[[505, 842, 900, 880]]<|/det|>
+• Hydrogen bonding keeps water molecules close to each other, giving water cohesion. Hydrogen bonding is also responsible for water’s surface tension.
+
+<|ref|>text<|/ref|><|det|>[[505, 880, 902, 933]]<|/det|>
+• Water has a high specific heat: Heat is absorbed when hydrogen bonds break and is released when hydrogen bonds form. This helps keep temperatures relatively steady, within limits that permit life. Evaporative cooling is based on water’s high heat

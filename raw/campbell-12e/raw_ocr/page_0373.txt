@@ -1,0 +1,37 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 494, 110]]<|/det|>
+are seen in some cancers, where they are associated with inappropriate gene expression. Evidently, enzymes that modify chromatin structure are integral parts of the eukaryotic cell’s machinery for regulating transcription.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 131, 427, 151]]<|/det|>
+## Regulation of Transcription Initiation
+
+<|ref|>text<|/ref|><|det|>[[88, 155, 490, 339]]<|/det|>
+Chromatin-modifying enzymes provide initial control of gene expression by making a region of DNA either more or less able to bind the transcription machinery. Once the chromatin of a gene is optimally modified for expression, the initiation of transcription is the next major step at which gene expression is regulated. As in bacteria, the regulation of transcription initiation in eukaryotes involves proteins that bind to DNA and either facilitate or inhibit binding of RNA polymerase. The process is more complicated in eukaryotes, however. Before looking at how eukaryotic cells control their transcription, let’s review the structure of a eukaryotic gene.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 350, 415, 385]]<|/det|>
+## Organization of a Typical Eukaryotic Gene and Its Transcript
+
+<|ref|>text<|/ref|><|det|>[[88, 389, 486, 489], [525, 42, 933, 226]]<|/det|>
+A eukaryotic gene and the DNA elements (segments) that control it are typically organized as shown in Figure 18.9, which extends what you learned about eukaryotic genes in Chapter 17. Recall that a cluster of proteins called a transcription initiation complex assembles on the promoter sequence at the “upstream” end of the gene (see Figure 17.9). One of these proteins, RNA polymerase II, then proceeds to transcribe the gene, synthesizing a primary RNA transcript (pre-mRNA). RNA processing includes enzymatic addition of a 5' cap and a poly-A tail, as well as splicing out of introns, to yield a mature mRNA. Associated with most eukaryotic genes are multiple control elements, segments of noncoding DNA that serve as binding sites for the proteins called transcription factors, which bind to the control elements and regulate transcription. Control elements on the DNA and the transcription factors that bind to them are critical to the precise regulation of gene expression seen in different cell types.
+
+<|ref|>sub_title<|/ref|><|det|>[[526, 239, 892, 273]]<|/det|>
+## The Roles of General and Specific Transcription Factors
+
+<|ref|>text<|/ref|><|det|>[[525, 278, 934, 345]]<|/det|>
+There are two types of transcription factors: General transcription factors act at the promoter of all genes, while some genes require specific transcription factors that bind to control elements that may be close to or farther away from the promoter.
+
+<|ref|>text<|/ref|><|det|>[[525, 355, 934, 489]]<|/det|>
+General Transcription Factors at the Promoter To initiate transcription, eukaryotic RNA polymerase II requires the assistance of transcription factors. Some transcription factors (such as those illustrated in Figure 17.9) are essential for the transcription of all protein-coding genes; therefore, they are often called general transcription factors. A few general transcript factors bind to a DNA sequence that signals where the transcript is cleaved and the poly-A tail added. Transcription may continue for
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 514, 367, 528]]<|/det|>
+Figure 18.9 A eukaryotic gene and
+
+<|ref|>text<|/ref|><|det|>[[88, 528, 370, 624]]<|/det|>
+its transcript. Each eukaryotic gene has a promoter—a DNA sequence where RNA polymerase II binds and starts transcription, proceeding “downstream.” A number of control elements (gold) are involved in regulating the initiation of transcription; these are DNA sequences located near (proximal to) or far from
+
+<|ref|>figure_title<|/ref|><|det|>[[380, 514, 640, 624]]<|/det|>
+(distal to) the promoter. Distal control elements can be grouped together as enhancers, one of which is shown for this gene. At the other end of the gene, a polyadenylation (poly-A) signal sequence in the last exon of the gene is transcribed into an RNA sequence that signals where the transcript is cleaved and the poly-A tail added. Transcription may continue for
+
+<|ref|>text<|/ref|><|det|>[[658, 514, 934, 624]]<|/det|>
+hundreds of nucleotides beyond the poly-A signal before terminating. RNA processing of this sequence is shown for this gene at the top right corner.
+
+<|ref|>image<|/ref|><|det|>[[92, 633, 944, 940]]<|/det|>

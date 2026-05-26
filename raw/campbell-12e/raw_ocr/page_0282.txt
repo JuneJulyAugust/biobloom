@@ -1,0 +1,52 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 460, 192]]<|/det|>
+Figure 14.13 A simplified model for polygenic inheritance of skin color. In this model, three separately inherited genes affect skin color. (The reported number is actually 378 genes.) The heterozygous individuals (AaBbCc) represented by the two rectangles at the top of this figure each carry three dark-skin alleles (black circles, which represent A, B, or C) and three light-skintal alleles (white circles, which represent a, b, or c). The Punnett square shows all possible genetic combinations in gametes and offspring of hypothetical matings between these two. The results are summarized by phenotypic frequencies (fractions) under the Punnett square. (The phenotypic ratio is 1:6:15:20:15:6:1.)
+
+<|ref|>image<|/ref|><|det|>[[90, 197, 461, 555]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[62, 550, 280, 578], [61, 607, 460, 791]]<|/det|>
+Mastering Biology HHMI Video: The Biology of Skin Color
+
+An AaBbCc person would have skin of an intermediate shade. Because the alleles have a cumulative effect, the genotypes AaBbCc and AABbcc would make the same genetic contribution (three units) to skin darkness. There are seven skin color phenotypes that could result from a mating between AaBbCc heterozygotes, as shown in Figure 14.13. In a large number of such matings, the majority of offspring would be expected to have intermediate phenotypes (skin color in the middle range). You can graph the predicted numbers of the Punnett square in the Scientific Skills Exercise. Environmentalfactors, such as exposure to the sun, also affect the skin color phenotype.
+
+<|ref|>image<|/ref|><|det|>[[281, 550, 338, 576]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 812, 426, 852]]<|/det|>
+## Nature and Nurture: The Environmental Impact on Phenotype
+
+<|ref|>text<|/ref|><|det|>[[61, 856, 463, 939], [501, 43, 900, 108]]<|/det|>
+Another departure from simple Mendelian genetics arises when the phenotype for a character depends on environment as well as genotype. A single tree, locked into its inherited genotype, has leaves that vary in size, shape, and greenness, depending on their exposure to wind and sun. For humans, nutrition influences height, exercise alters build, sun-tanning darkens the skin, and experience improves performance on intelligence tests. Even identical twins, who are genetic equals, accumulate phenotypic differences as a result of their unique experiences.
+
+<|ref|>text<|/ref|><|det|>[[501, 109, 904, 309]]<|/det|>
+Whether human characters are more influenced by genes or the environment—in everyday terms, nature versus nurture—is a debate that we will not attempt to settle here. We can say, however, that a genotype generally is not associated with a rigidly defined phenotype, but rather with a range of phenotypic possibilities due to environmental influences (Figure 14.14). For some characters, such as the ABO blood group system, the phenotypic range is extremely narrow; that is, a given genotype mandates a very specific phenotype. Other characters, such as a person’s blood count of red and white cells, vary quite a bit, depending on such factors as the altitude, the customary level of physical activity, and the presence of infectious agents.
+
+<|ref|>text<|/ref|><|det|>[[501, 322, 904, 404]]<|/det|>
+Figure The effect of environment on phenotype. The outcome of a genotype lies within a phenotypic range that depends on the environment in which the genotype is expressed. For example, the acidity and free aluminum content of the soil affect the color of hydrangea flowers, which range from pink (basic soil) to blue-violet (acidic soil). Free aluminum is necessary for bluer colors.
+
+<|ref|>image<|/ref|><|det|>[[515, 409, 700, 533]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[516, 541, 659, 567]]<|/det|>
+(a) Hydrangeas grown in basic soil
+
+<|ref|>image<|/ref|><|det|>[[714, 410, 900, 532]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[713, 541, 886, 580]]<|/det|>
+(b) Hydrangeas of the same genetic variety grown in acidic soil with free aluminum
+
+<|ref|>text<|/ref|><|det|>[[501, 597, 904, 698]]<|/det|>
+Generally, the phenotypic range is broadest for polygenic characters. Environment contributes to the quantitative nature of these characters, as we have seen in the continuous variation of skin color. Geneticists refer to such characters as multifactorial, meaning that many factors, both genetic and environmental, collectively influence phenotype.
+
+<|ref|>text<|/ref|><|det|>[[503, 709, 871, 725]]<|/det|>
+Mastering Biology BBCC Video: Genetics vs. Environment
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 749, 907, 768]]<|/det|>
+## A Mendelian View of Heredity and Variation
+
+<|ref|>text<|/ref|><|det|>[[501, 772, 904, 905]]<|/det|>
+We have now broadened our view of Mendelian inheritance by exploring degrees of dominance as well as multiple alleles, pleiotropy, epistasis, polygenic inheritance, and the phenotypic impact of the environment. How can we integrate these refinements into a comprehensive theory of Mendelian genetics? The key is to make the transition from the reductionist emphasis on single genes and phenotypic characters to the emergent properties of the organism as a whole, one of the themes of this book.
+
+<|ref|>text<|/ref|><|det|>[[502, 906, 884, 939]]<|/det|>
+The term phenotype can refer not only to specific characters, such as flower color and blood group, but also to

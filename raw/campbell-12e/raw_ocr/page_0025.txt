@@ -1,0 +1,86 @@
+<|ref|>sub_title<|/ref|><|det|>[[99, 121, 368, 138]]<|/det|>
+## CONCEPT 1.1
+
+<|ref|>text<|/ref|><|det|>[[85, 154, 470, 182]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 200, 180, 214]]<|/det|>
+## CONCEPT 1.2
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 220, 456, 235]]<|/det|>
+## The study of life reveals unifying themes (pp. 3–11)
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 240, 488, 266]]<|/det|>
+## Levels of Biological Organization
+• The hierarchy of life unfolds as follows: the
+
+<|ref|>text<|/ref|><|det|>[[101, 267, 375, 355]]<|/det|>
+biosphere > ecosystem > community > population > organism > organ system > organ tissue > cell > organelle > molecule > atom. With each step from atoms to the biosphere, new emergent properties result from interactions among components at the lower
+
+<|ref|>image<|/ref|><|det|>[[377, 268, 488, 352]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[101, 356, 480, 420], [86, 421, 490, 497]]<|/det|>
+levels. In an approach called reductionism, complex systems are broken down to simpler components that are more manageable to study. In systems biology, scientists attempt to model the dynamic behavior of whole biological systems by studying the interactions among the system’s parts.
+• Structure and function are correlated at all levels of biological organization. The cell, an organism’s basic unit of structure and function, is the lowest level that can perform all activities required for life. Cells are either prokaryotic or eukaryotic. Eukaryotic cells have a DNA-containing nucleus and other membrane-enclosed organelles. Prokaryotic cells lack such organelles.
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 501, 455, 528]]<|/det|>
+## Information Theme: Life’s Processes Involve the Expression and Transmission of Genetic Information
+
+<|ref|>text<|/ref|><|det|>[[86, 528, 375, 569]]<|/det|>
+• Genetic information is encoded in the nucleotide sequences of DNA. It is DNA that transmits heritable information from parents to offspring. DNA sequences (called
+
+<|ref|>text<|/ref|><|det|>[[101, 569, 361, 732]]<|/det|>
+genes) program a cell’s protein production by being transcribed into mRNA and then translated into specific proteins, a process called gene expression. Gene expressions are also produced by genes that are not translated into protein but serve other important functions. Genomics is the large-scale analysis of the DNA sequences of a species (its genome) as well as the comparison of genomes between species. Bioinformatics uses computational tools to deal with huge volumes of sequence data.
+
+<|ref|>image<|/ref|><|det|>[[374, 530, 480, 625]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 736, 481, 762]]<|/det|>
+## Energy and Matter Theme: Life Requires the Transfer and Transformation of Energy and Matter
+
+<|ref|>text<|/ref|><|det|>[[86, 763, 280, 916]]<|/det|>
+• Energy flows through an ecosystem. All organisms must perform work, which requires energy. Producers convert energy from sunlight to chemical energy, some of which is used by them and by consumers to do work, and is eventually lost from the ecosystem as heat. Chemicals cycle between organisms and the environment.
+
+<|ref|>image<|/ref|><|det|>[[285, 765, 488, 911]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 115, 885, 141]]<|/det|>
+## Interactions Theme: From Molecules to Ecosystems, Interactions Are Important in Biological Systems
+
+<|ref|>text<|/ref|><|det|>[[534, 142, 760, 231]]<|/det|>
+• In feedback regulation, a process is regulated by its output or end product. In negative feedback, accumulation of the end product slows its production. In positive feedback, an end product speeds up its own
+
+<|ref|>text<|/ref|><|det|>[[534, 231, 760, 281]]<|/det|>
+• Organisms interact continuously with physical factors. Plants take up nutrients from the soil and chemicals from the air and use energy from the sun.
+
+<|ref|>image<|/ref|><|det|>[[766, 144, 933, 270]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[533, 291, 921, 330]]<|/det|>
+? Thinking about the muscles and nerves in your hand, how does the activity of text messaging reflect the four unifying themes of biology described in this section?
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 343, 631, 357]]<|/det|>
+## CONCEPT 1.2
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 363, 929, 393]]<|/det|>
+## The Core Theme: Evolution accounts for the unity and diversity of life (pp. 11–16)
+
+<|ref|>text<|/ref|><|det|>[[534, 400, 805, 464]]<|/det|>
+• Evolution, the process of change that has transformed life on Earth, accounts for the unity and diversity of life. It also explains evolutionary adaptation—the match of organisms to their environments.
+
+<|ref|>text<|/ref|><|det|>[[534, 464, 799, 477], [533, 476, 933, 541]]<|/det|>
+• Biologists classify species according to a system of broader and broader groups. Domain Bacteria and domain Archaea consist of prokaryotes. Domain Eukarya, the eukaryotes, includes various groups of protists and the kingdoms Plantae, Fungi, and Animalia. As diverse as life is, there is also evidence of remarkable unity, revealed in the similarities between different species.
+
+<|ref|>image<|/ref|><|det|>[[808, 397, 933, 460]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[534, 541, 935, 619]]<|/det|>
+- Darwin proposed natural selection as the mechanism for evolutionary adaptation of populations to their environments. Natural selection is the evolutionary process that occurs when a population is exposed to environmental factors that consistently cause individuals with certain heritable traits to have greater reproductive success than do individuals with other heritable traits.
+
+<|ref|>image<|/ref|><|det|>[[512, 625, 888, 835]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[534, 845, 930, 886], [533, 893, 932, 920]]<|/det|>
+• Each species is one twig of a branching tree of life extending back in time through more and more remote ancestral species. All of life is connected through its long evolutionary history.
+? How could natural selection have led to the evolution of adaptations such as camouflaging coat color in beach mice?

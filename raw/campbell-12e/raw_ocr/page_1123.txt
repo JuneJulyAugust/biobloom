@@ -1,0 +1,66 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 490, 192]]<|/det|>
+cones—about 150,000 cones per square millimeter. The ratio of cones to rods falls with distance from the fovea, with the peripheral regions having only rods. In daylight, you achieve your sharpest vision by looking directly at an object, such that light shines on the tightly packed cones in your fovea. At night, looking directly at a dimly lit object is ineffective, since the rods—the more sensitive light receptors—are absent from the fovea. For this reason, you see a dim star best by focusing on a point just to one side of it.
+
+<|ref|>sub_title<|/ref|><|det|>[[100, 211, 238, 225]]<|/det|>
+## CONCEPT CHECK 50.3
+
+<|ref|>text<|/ref|><|det|>[[91, 232, 468, 259]]<|/det|>
+1. Contrast the light-detecting organs of planarians and flies.
+How is each organ adaptive for the lifestyle of the animal?
+
+<|ref|>text<|/ref|><|det|>[[91, 262, 475, 301]]<|/det|>
+2. In a condition called presbyopia, the eyes’ lenses lose much of their elasticity and maintain a flat shape. How would you expect this condition to affect a person’s vision?
+
+<|ref|>text<|/ref|><|det|>[[91, 303, 471, 356]]<|/det|>
+3. WHAT IF? Our brain receives more action potentials when our eyes are exposed to light even though our photoreceptors release more neurotransmitter in the dark. Propose an explanation.
+
+<|ref|>text<|/ref|><|det|>[[91, 358, 468, 398]]<|/det|>
+4. MAKE CONNECTIONS Compare the function of retinal in the eye with that of the pigment chlorophyll in a plant photorespiration (see Concept 10.2).
+
+<|ref|>text<|/ref|><|det|>[[260, 402, 473, 416]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[100, 440, 208, 455]]<|/det|>
+## CONCEPT 50.4
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 465, 428, 536]]<|/det|>
+## The senses of taste and smell rely on similar sets of receptors
+
+<|ref|>text<|/ref|><|det|>[[89, 542, 480, 623]]<|/det|>
+Animals use their chemical senses for a wide range of purposes, including finding mates, recognizing marked territories, and helping navigate during migration. In addition, animals such as ants and bees that live in large social groups rely extensively on chemical “conversation.”
+
+<|ref|>text<|/ref|><|det|>[[89, 625, 483, 756]]<|/det|>
+In all animals, chemical senses are important for feeding behavior. The perceptions of gustation (taste) and olfaction (smell) both depend on chemoreceptors. In the case of terrestrial animals, taste is the detection of chemicals called tastants that are carried through such as sugar or salt. Insects are also capable of smelling air-borne odorants using olfactory hairs, usually located on their antennae (see Figure 50.6). The chemical DEET (N,N-diethylmeta-toluamide), marketed as an insect “repellant,” actually protects against bites by blocking the olfactory receptor in mosquitoes that detects human scent.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 43, 700, 61]]<|/det|>
+## Taste in Mammals
+
+<|ref|>text<|/ref|><|det|>[[530, 67, 933, 165]]<|/det|>
+Humans and other mammals perceive five tastes: sweet, sour, salty, bitter, and umami. Umami (which means “pleasant savory taste” in Japanese) is elicited by the amino acid glutamate. Sometimes used as a flavor enhancer in the form of monosodium glutamate, or MSG, glutamate occurs naturally in meat, aged cheese, and other foods, to which it imparts a “savory” quality.
+
+<|ref|>text<|/ref|><|det|>[[530, 166, 934, 316]]<|/det|>
+For decades, many researchers assumed that a taste cell could have more than one type of receptor. An alternative idea is that each taste cell has a single receptor type, programming the cell to recognize only one of the five tastes. To test this hypothesis, scientists used a cloned bitter taste receptor to genetically reprogram gustation in a mouse (Figure 50.23). This reprogramming experiment, together with follow-up studies, revealed that an individual taste cell does in fact express a single receptor type and detects tastants representing only one of the five tastes.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 336, 714, 353]]<|/det|>
+## Figure 50.23 Irquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 360, 886, 377]]<|/det|>
+## How do mammals detect different tastes?
+
+<|ref|>text<|/ref|><|det|>[[540, 392, 925, 470]]<|/det|>
+Experiment To investigate the basis of mammalian taste perception, researchers used a chemical called phenyl- \( \beta \) -D-glucopyranoside (PBDG). Humans find PBDG extremely bitter. Mice, however, lack a receptor for PBDG. Mice avoid drinking water containing other bitter tastants but show no aversion to water that contains PBDG.
+
+<|ref|>text<|/ref|><|det|>[[540, 471, 927, 564]]<|/det|>
+Using a molecular cloning strategy, the researchers generated mice that made the human PBDG receptor in cells that normally make either a sweet receptor or a bitter receptor. The mice were given a choice of two bottles, one filled with pure water and one filled with water containing PBDG at varying concentrations. The researchers then observed whether the mice had an attraction or an aversion to PBDG.
+
+<|ref|>sub_title<|/ref|><|det|>[[543, 570, 599, 583]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[545, 585, 920, 747]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 768, 926, 835], [541, 840, 918, 863]]<|/det|>
+Conclusion The researchers found that the presence of a bitter receptor in sweet taste cells is sufficient to cause mice to be attracted to a bitter chemical. They concluded that the mammalian brain must therefore perceive sweet or bitter taste solely on the basis of which afferent neurons are activated. Data from K. L. Mueller et al., The receptors and coding logic for bitter taste, Antennae (see Figure 50.6). The chemical DEET (N,N-diethylmeta-toluamide), marketed as an insect “repellant,” actually protects against bites by blocking the olfactory receptor in
+
+<|ref|>text<|/ref|><|det|>[[541, 864, 920, 907]]<|/det|>
+WHAT IF? Suppose that instead of the PBDG receptor, the researchers had used a receptor specific for a sweetener that humans crave but mice ignore. How would the results of the experiment have differed?

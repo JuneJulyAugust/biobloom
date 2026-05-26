@@ -1,0 +1,29 @@
+<|ref|>text<|/ref|><|det|>[[62, 43, 455, 75]]<|/det|>
+molecules are organized along with other small organic molecules and proteins into complexes called photosystems.
+
+<|ref|>text<|/ref|><|det|>[[62, 76, 432, 125]]<|/det|>
+A photosystem is composed of a reaction-center complex surrounded by several light-harvesting complexes (Figure 10.12). The reaction-center complex is an
+
+<|ref|>text<|/ref|><|det|>[[61, 133, 458, 148]]<|/det|>
+Figure 10.12 The structure and function of a photosystem.
+
+<|ref|>image<|/ref|><|det|>[[66, 152, 460, 567]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 577, 457, 641]]<|/det|>
+(a) How a photosystem harvests light. When a photon strikes a pigment molecule in a light-harvesting complex, the energy is passed from molecule to molecule until it reaches the reaction-center complex. Here, an excited electron from the special pair of chlorophyll a molecules is transferred to the primary electron acceptor.
+
+<|ref|>image<|/ref|><|det|>[[64, 643, 460, 830]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 835, 450, 923]]<|/det|>
+(b) Structure of a photosystem. This computer model, based on X-ray crystallography, shows two photosystems complexes side by side. Chlorophyll molecules (bright green ball-and-stick models within the membrane; the tails are not shown) are interspersed with protein subunits (purple ribbons; notice the many  \( \alpha \)  helices spanning the membrane). For simplicity, a photosystem will be shown as a single complex in the rest of the chapter.
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 907, 390]]<|/det|>
+organized association of proteins holding a special pair of chlorophyll a molecules and a primary electron acceptor. Each light-harvesting complex consists of various pigment molecules (which may include chlorophyll a, chlorophyll b, and multiple carotenoids) bound to proteins. The number and variety of pigment molecules enable a photosystem to harvest light over a larger surface area and a larger portion of the spectrum than could any single pigment molecule alone. Together, these light-harvesting complexes act as an antenna for the reaction-center complex. When a pigment molecule absorbs a photon, the energy is transferred from pigment molecules to a photon, which then excites them. This process allows light-harvesting complexes to use the energy from light not only to boost one of their electrons to a higher energy level, but also to transfer it to a different molecule—the primary electron acceptor, which is a molecule capable of accepting electrons and becoming reduced.
+
+<|ref|>text<|/ref|><|det|>[[504, 391, 907, 671]]<|/det|>
+The solar-powered transfer of an electron from the reaction-center chlorophyll a pair to the primary electron acceptor is the first step of the light reactions. As soon as the chlorophyll electron is readily available, and the potential primary electron acceptor captures it; this is a redox reaction. In the flask shown in Figure 10.11b, isolated chlorophyll fluorescently because there is no electron acceptor, so electrons of photoexcited chlorophyll drop right back to the ground state. In the structured environment of a chloroplast, however, an electron acceptor is readily available, and the potential energy represented by the excited electron is not dissipated as light and heat. Thus, each photosystem—a reaction-center complex surrounded by light-harvesting complexes—functions in the chloroplast as a unit. It converts light energy to chemical energy, which will ultimately be used for the synthesis of sugar.
+
+<|ref|>text<|/ref|><|det|>[[504, 656, 909, 922]]<|/det|>
+The thylakoid membrane is populated by two types of photosystems that cooperate in the light reactions of photosynthesis: photosystem II (PS II) and photosystem I (PS I). (They were named in order of their discovery, but photosystem II functions first in the light reactions.) Each has a characteristic reaction-center complex—a particular kind of primary electron acceptor next to a special pair of chlorophyll molecules associated with specific proteins. The reaction-center chlorophyll a of photosystem II is known as P680 because this pigment is best at absorbing light having a wavelength of 680 nm (in the red part of the spectrum). The chlorophyll a at the reaction-center complex of photosystem I is called P700 because it most effectively absorbs light of wavelength 700 nm (in the far-red part of the spectrum). These two pigments, P680 and P700, are nearly identical chlorophyll a molecules. However, their association with different proteins in the thylakoid membrane affects the

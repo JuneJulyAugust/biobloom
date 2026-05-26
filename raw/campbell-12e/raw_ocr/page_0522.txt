@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 463, 257]]<|/det|>
+The sunflower example, along with the apple maggot fly, Lake Victoria cichlid, and fruit fly examples discussed earlier, suggests that new species can arise rapidly once divergence. But what is the total length of time between speciation events? This interval consists of the time that elapses before populations of a newly formed species start to diverge from one another. This interval is divided into two parts: the time it takes for speciation to be complete once divergence begins. It turns out that the total time between speciation events varies considerably. In a survey of data from 84 groups of plants and animals, speciation intervals ranged from 4,000 years (in cichlids of Lake Nabugabo, Uganda) to 40 million years (in some beetles). Overall, the time between speciation events averaged 6.5 million years and was rarely less than 500,000 years.
+
+<|ref|>text<|/ref|><|det|>[[59, 258, 465, 525]]<|/det|>
+These data suggest that on average, millions of years may pass before a newly formed plant or animal species will itself give rise to another new species. As you’ll read in Concept 25.4, this finding has implications for how long it takes life on Earth to recover from mass extinction events. Moreover, the extreme variability in the time it takes new species to form indicates that organisms do not have an internal “speciation clock” that causes them to produce new species at regular intervals. Instead, speciation begins only after gene flow between populations is interrupted, perhaps by changing environmental conditions or by unpredictable events, such as a storm that transports a few individuals to a new area. Furthermore, once gene flow is interrupted, the populations must diverge genetically to such an extent that they become reproductively isolated—all before other events cause gene flow to resume, possibly reversing the speciation process (see Figure 24.16).
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 546, 384, 566]]<|/det|>
+## Studying the Genetics of Speciation
+
+<|ref|>text<|/ref|><|det|>[[59, 570, 460, 652]]<|/det|>
+Studies of ongoing speciation (as in hybrid zones) can reveal traits that cause reproductive isolation. By identifying the genes that control those traits, scientists can explore a fundamental question of evolutionary biology: How many genes influence the formation of new species?
+
+<|ref|>text<|/ref|><|det|>[[59, 653, 464, 801]]<|/det|>
+In some cases, the evolution of reproductive isolation results from the effects of a single gene. For example, in Japanese snails of the genus Euhadra, a change in a single gene results in a mechanical barrier to reproduction. This gene controls the direction in which the shells spiral. When their shells spiral in different directions, the snails' genitalia are oriented in a manner that prevents mating (Figure 24.3f and g show a similar example). Recent genetic analyses have uncovered other single genes that cause reproductive isolation in fruit flies or mice.
+
+<|ref|>text<|/ref|><|det|>[[59, 802, 461, 934], [501, 42, 901, 112]]<|/det|>
+A major barrier to reproduction between two closely related species of monkey flower, Mimulus cardinalis and M. lewisii, also appears to be influenced by a relatively small number of genes. These two species are isolated by several prezygotic and postzygotic barriers. Of these, one prezygotic barrier, pollinator choice, accounts for most of the isolation: In a hybrid zone between M. cardinalis and M. lewisii, nearly 98% of pollinator visits were restricted to one species or the other.
+▼ Figure 24.20 A locus that influences pollinator choice. Pollinator preferences provide a strong barrier to reproduction between Mimulus lewisii and M. cardinalis. After transferring the M. lewisii allele for a flower-color locus into M. cardinalis and vice versa, researchers observed a shift in some pollinators' preferences.
+
+<|ref|>image<|/ref|><|det|>[[525, 118, 680, 234]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 242, 690, 256]]<|/det|>
+(a) Typical Mimulus lewisii
+
+<|ref|>image<|/ref|><|det|>[[720, 118, 866, 234]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[714, 242, 876, 280]]<|/det|>
+(b) M. lewisii with an M.
+cardinalis flower-color
+allele
+
+<|ref|>image<|/ref|><|det|>[[530, 291, 680, 468]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[528, 473, 653, 498]]<|/det|>
+(c) Typical Mimulus cardinalis
+
+<|ref|>image<|/ref|><|det|>[[719, 291, 866, 468]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[714, 473, 881, 498]]<|/det|>
+(d) M. cardinalis with an M.
+lewisi flower-color allele
+
+<|ref|>text<|/ref|><|det|>[[501, 505, 898, 547]]<|/det|>
+WHAT IF? If M. cardinalis individuals that had the M. lewisii yup allele were planted in an area that housed both monkey flower species, how might the production of hybrid offspring be affected?
+
+<|ref|>text<|/ref|><|det|>[[500, 570, 901, 851]]<|/det|>
+The two monkey flower species are visited by different pollinators: Hummingbirds prefer the red-flowered M. cardinalis, and bumblebees prefer the pink-flowered M. lewisii. Pollinator choice is affected by at least two loci in the monkey flowers, one of which, the “yellow upper,” or yup, locus, influences flower color (Figure 24.20). By crossing the two parent species to produce F₁ hybrids and then performing repeated backcrosses of these F₁ hybrids to each bleepees than did wild-type M. cardinalis. Thus, a mutation at a single locus can influence pollinator preference and hence contribute to reproductive isolation in monkey flowers.
+
+<|ref|>text<|/ref|><|det|>[[500, 852, 904, 935]]<|/det|>
+In other organisms, the speciation process is influenced by larger numbers of genes and gene interactions. For example, hybrid sterility between two subspecies of the fruit fly Drosophila pseudoobscura results from gene interactions among at least four loci, and postzygotic isolation in the sunflower hybrid zone

@@ -13,9 +13,9 @@ question_id: 2024-Q02
 year: 2024
 number: 2
 stage: Recent
-source_markdown: raw/markdown/2024/2024_OpenExam.md
+source_markdown: raw/usabo-open-exam/markdown/2024/2024_OpenExam.md
 answer_key_status: normal
-official_answer_ref: raw/markdown/2024/answer_key.json
+official_answer_ref: raw/usabo-open-exam/markdown/2024/answer_key.json
 answer_key: C
 content_policy: private_full_text_allowed
 include_full_text: true
@@ -73,7 +73,7 @@ Per-question records are generated under `questions/YYYY/QNN.md` and are the pre
 
 ### `knowledge_pillars`
 
-From `raw/markdown/analysis/data/open_exam_year_pillar_counts.csv`.
+From `raw/usabo-open-exam/markdown/analysis/data/open_exam_year_pillar_counts.csv`.
 
 - `Animal Physiology`
 - `Ecology/Behavior`
@@ -87,7 +87,7 @@ A question may carry multiple pillars when its content genuinely crosses domains
 
 ### `subtopics`
 
-Every subtopic in the consolidated analysis (`raw/markdown/analysis/data/open_exam_subtopic_summary.csv`) has a dedicated page in `subtopics/`. Use the slug exactly. The list mirrors the CSV ordering by hits.
+Every subtopic in the consolidated analysis (`raw/usabo-open-exam/markdown/analysis/data/open_exam_subtopic_summary.csv`) has a dedicated page in `subtopics/`. Use the slug exactly. The list mirrors the CSV ordering by hits.
 
 - `cardiovascular_respiratory_renal` (122 hits)
 - `mendelian_genetics_probability` (102)
@@ -186,7 +186,7 @@ Coarse band used as a single label. The band is derived from the multi-axis vect
 
 ### `difficulty_axes`
 
-Five-axis vector adopted from `raw/markdown/analysis/open_exam_analysis_claude.md` §3. Each axis is integer 1-5; 1 = trivial for a strong student, 5 = expert/olympiad final.
+Five-axis vector adopted from `raw/usabo-open-exam/markdown/analysis/open_exam_analysis_claude.md` §3. Each axis is integer 1-5; 1 = trivial for a strong student, 5 = expert/olympiad final.
 
 | Axis | Field name | What it measures |
 | --- | --- | --- |
@@ -261,7 +261,7 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 
 ### `source_anchors`
 
-Source pointers into upstream reference texts. Replaces the earlier `campbell_links` field because the modern Open Exam regularly tests material that lies beyond Campbell's depth (see `raw/markdown/analysis/open_exam_analysis_gemini.md` §6).
+Source pointers into upstream reference texts. Replaces the earlier `campbell_links` field because the modern Open Exam regularly tests material that lies beyond Campbell's depth (see `raw/usabo-open-exam/markdown/analysis/open_exam_analysis_gemini.md` §6).
 
 ```yaml
 source_anchors:

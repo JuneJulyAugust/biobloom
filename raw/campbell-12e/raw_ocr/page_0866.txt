@@ -1,0 +1,36 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 72, 395, 119]]<|/det|>
+## Plants respond to attacks by pathogens and herbivores
+
+<|ref|>text<|/ref|><|det|>[[63, 124, 460, 341]]<|/det|>
+Through natural selection, plants have evolved many types of interactions with other species in their communities. Some interspecific interactions are mutually beneficial, such as the associations of plants with mycorrhizal fungi (see Figure 37.14) or with pollinators (see Figures 38.4 and 38.5). Many plant interactions with other organisms, however, do not benefit the plant. As primary producers, plants are at the base of most food webs and are subject to attack by a wide range of plant-eating (herbivorous) animals. A plant is also subject to infection by diverse viruses, bacteria, and fungi that can damage tissues or even kill the plant. Plants counter these threats with defense systems that deter animals and prevent infection or combat invading pathogens.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 355, 321, 374]]<|/det|>
+## Defenses Against Pathogens
+
+<|ref|>text<|/ref|><|det|>[[63, 378, 463, 561]]<|/det|>
+A plant’s first line of defense against infection is the physical barrier presented by the epidermis and periderm of the plant body (see Figure 35.19). This line of defense, however, is not impenetrable. The mechanical wounding of leaves by herbivores, for example, opens up portals for invasion by pathogens. Even when plant tissues are intact, viruses, bacteria, and the spores and hyphae of fungi can still enter the plant through natural openings in the epidermis, such as stomata. Once the physical lines of defense are breached, a plant’s next lines of defense are two types of immune responses: PAMP-triggered immunity and effector-triggered immunity.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 574, 270, 592]]<|/det|>
+## PAMP-Triggered Immunity
+
+<|ref|>text<|/ref|><|det|>[[63, 595, 465, 943], [501, 42, 909, 160]]<|/det|>
+When a pathogen succeeds in invading a host plant, the plant mounts the first of two lines of immune defense, which ultimately results in a chemical attack that isolates the pathogen and prevents its spread from the site of infection. This first line of immune defense, called PAMP-triggered immunity, depends on the plant’s ability to recognize pathogen-associated molecular patterns (PAMPs; formerly called elicitors), molecular sequences that are specific to certain pathogens. For example, bacterial flagellin, a major protein found in bacterial flagella, is a PAMP. Many soil bacteria, including some pathogenic varieties, get splashed onto the shoots of plants by rain-drops. If these bacteria penetrate the plant, a specific amino acid sequence within flagellin is perceived by a Toll-like receptor, a type of receptor also found in animals, where it plays a key role in the innate immune system (see Concept 43.1). The innate immune system is an evolutionarily old defense strategy and is the dominant immune system in plants, fungi, insects, and primitive multicellular organisms. Unlike vertebrate animals, plant cells do not have an adaptive immune system: plants neither generate antibody or T cell responses nor possess mobile cells that detect and attack pathogens.
+PAMP recognition in plants leads to a chain of signaling events that lead ultimately to the local production of broad-spectrum, antimicrobial chemicals called phytoalexins, which have fungicidal and bactericidal properties. The plant cell wall is also toughened, hindering further progress of the pathogen. Similar but even stronger defenses are initiated by the second plant immune response, effector-triggered immunity.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 178, 724, 196]]<|/det|>
+## Effector-Triggered Immunity
+
+<|ref|>text<|/ref|><|det|>[[501, 199, 905, 365]]<|/det|>
+EVOLUTION Over the course of evolution, plants and pathogens have engaged in an arms race. PAMP-triggered immunity can be overcome by the evolution of pathogens that can evade detection by the plant. These pathogens deliver effectors, pathogen-encoded proteins that cripple the plant’s innate immune system, directly into plant cells. For example, some bacteria deliver effectors inside the plant cell that block the perception of flagellin. Thus, these effectors allow the pathogen to redirect the host’s metabolism to the pathogen’s advantage.
+
+<|ref|>text<|/ref|><|det|>[[501, 365, 907, 565]]<|/det|>
+The suppression of PAMP-triggered immunity by pathogen effectors led to the evolution of effector-triggered immunity. Because there are thousands of effectors, this plant defense is typically made up of hundreds of disease resistance (R) genes. Each R gene codes for an R protein that can be activated by a specific effector. Signal transduction pathways then lead to an arsenal of defense responses, including a local defense called the hypersensitive response and a general defense called systemic adaptive resistance. Local and systemic responses to pathogens require extensive genetic reprogramming and commitment of cellular resources. Therefore, a plant activates these defenses only after detecting a pathogen.
+
+<|ref|>text<|/ref|><|det|>[[501, 572, 909, 805]]<|/det|>
+The Hypersensitive Response An important mechanism that restricts the spread of a pathogen is the hypersensitive response, the formation of a ring of local cell death around the infection site. As indicated in Figure 39.26, the hypersensitive response, which results from effector-triggered immunity, involves the production of enzymes and chemicals that impair the pathogen’s cell wall integrity, metabolism, or reproduction. Effector-triggered immunity also stimulates the formation of lignin and the cross-linking of molecules within the plant cell wall, responses that hinder the spread of the pathogen to other parts of the plant. As shown in step 2 of the
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 822, 729, 839]]<|/det|>
+## Systemic Acquired Resistance
+
+<|ref|>text<|/ref|><|det|>[[501, 843, 904, 943]]<|/det|>
+The hypersensitive response is localized and specific. However, pathogen invasions can also produce signaling molecules that “sound the alarm” of infection to the whole plant. The resulting systemic acquired resistance arises from the plant-wide expression of defense genes. It is nonspecific, providing protection against a diversity

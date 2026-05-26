@@ -1,0 +1,27 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 465, 292]]<|/det|>
+Progress has also been made toward identifying the host cell that engulfed an alpha proteobacterium, thereby setting the stage for the origin of eukaryotes. For example, researchers recently reported the discovery of a new group of archaea, the lokiarchaeotes. In phylogenomic analyses, this group was identified as the sister group of the eukaryote and its genome was found to encode many eukaryotic-specific features. Was the host cell that engulfed an alpha proteobacterium a lokiarchaeote? While this could be correct, it is also possible that the host belonged to a different lineage of archaea or was closely related to the archaea (but was not itself an archaean). In any case, current evidence indicates that the host was a relatively complex cell in which certain features of eukaryotic cells had evolved, such as a cytoskeleton that enabled it to change shape (and thereby engulf the alpha proteobacterium).
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 304, 308, 321]]<|/det|>
+## Plastid Evolution: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[59, 325, 445, 426], [504, 42, 904, 125]]<|/det|>
+As you’ve seen, current evidence indicates that mitochondria are descended from a bacterium that was engulfed by a host cell that was an archaean (or a close relative of the archaea). This event gave rise to the eukaryotes. There is also much evidence that later in eukaryotic history, a lineage of heterotrophic eukaryotes acquired an additional endosymbiont—a photosynthetic cyanobacterium—that then evolved into plastids. According to the hypothesis illustrated in Figure 28.3, this plastid-bearing lineage gave rise to two lineages of photosynthetic protists, or algae: red algae and green algae.
+
+<|ref|>text<|/ref|><|det|>[[504, 126, 902, 310]]<|/det|>
+Let’s examine some of the steps in Figure 28.3 more closely. First, recall that cyanobacteria are gram-negative and that gram-negative bacteria have two cell membranes, an inner plasma membrane and an outer membrane that is part of the cell wall (see Figure 27.3). Plastids in red algae and green algae are also surrounded by two membranes. Transport proteins in these membranes are homologous to proteins in the inner and outer membranes of cyanobacteria, providing further support for the hypothesis that plastids originated from a cyanobacterial endosymbiont.
+
+<|ref|>text<|/ref|><|det|>[[504, 309, 904, 425]]<|/det|>
+On several occasions during eukaryotic evolution, red algae and green algae underwent secondary endosymbiosis, meaning they were ingested in the food vacuoles of heterotrophic eukaryotes and became endosymbionts themselves. For example, protists known as chlorarachniophytes likely evolved when a heterotrophic eukaryote engulfed a green alga. Evidence for this process can be found within the
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 466, 560, 512]]<|/det|>
+Figure 28.3 Diversity of plastids produced by endosymbiosis. Studies of plastid-bearing eukaryotes suggest that plastids evolved from a cyanobacterium that was engulfed by an ancestral heterotrophic eukaryotic (primary endosymbiosis).
+
+<|ref|>text<|/ref|><|det|>[[60, 512, 390, 549]]<|/det|>
+That ancestor then diversified into red algae and green algae, some of which were subsequently engulfed by other eukaryotes (secondary endosymbiosis).
+
+<|ref|>image<|/ref|><|det|>[[61, 468, 911, 916]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 869, 344, 923], [60, 949, 486, 964]]<|/det|>
+VISUAL SKILLS Based on this diagram, which of the following groups are likely to be more closely related: stramenopiles and alveolates, or euglenoids and chlorarachniophytes? Explain.
+596 UNIT FIVE The Evolutionary History of Biological Diversity

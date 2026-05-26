@@ -1,0 +1,53 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 456, 323]]<|/det|>
+(The brackets indicate molar concentration.) As previously mentioned, in a neutral solution at  \( 25^{\circ} \) C,  \( [H^{+}] = 10^{-7} \)  and  \( [OH^{-}] = 10^{-7} \) . Therefore, the product of  \( [H^{+}] \)  and  \( [OH^{-}] \)  in a neutral solution at  \( 25^{\circ} \) C is  \( 10^{-14} \) . If enough acid is added to a solution to increase  \( [H^{+}] \)  to  \( 10^{-5} \)  M, then  \( [OH^{-}] \)  will decline by an equivalent factor to  \( 10^{-9} \)   \( M \)  (note that  \( 10^{-5} \times 10^{-9} = 10^{-14} \) ). This constant relationship expresses the behavior of acids and bases in an aqueous solution. An acid not only adds hydrogen ions to a solution, but also removes hydroxide ions because of the tendency for  \( H^{+} \)  to combine with  \( OH^{-} \) , forming water. A base has the opposite effect, increasing  \( OH^{-} \)  concentration but also reducing  \( H^{+} \)  concentration by the formation of water.
+
+<|ref|>text<|/ref|><|det|>[[61, 324, 452, 357]]<|/det|>
+The pH scale (Figure 3.11) is a simple numerical method for expressing the range of H⁺ concentrations. The H⁺
+
+<|ref|>text<|/ref|><|det|>[[61, 371, 451, 398]]<|/det|>
+▼ Figure 3.11 The pH scale and pH values of some aqueous solutions.
+
+<|ref|>image<|/ref|><|det|>[[66, 398, 456, 920]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 923, 395, 939], [504, 42, 907, 125]]<|/det|>
+Mastering Biology Animation: Acids, Bases, and pH concentrations of solutions can vary by a factor of 100 trillion or more. Instead of using moles per liter, the pH scale compresses the range of  \( H^{+} \) concentrations by employing logarithms. The pH of a solution is defined as the negative logarithm (base 10) of the  \( H^{+} \) concentration:
+
+<|ref|>equation<|/ref|><|det|>[[646, 130, 765, 146]]<|/det|>
+ \[ \mathbf{p H}=-\log\left[\mathrm{H}^{+}\right] \] 
+
+<|ref|>text<|/ref|><|det|>[[505, 154, 864, 194]]<|/det|>
+For a neutral aqueous solution, [H⁺] is 10⁻⁷ M, giving us
+ \( -\log 10^{-7} = -(-7) = 7 \) 
+
+<|ref|>text<|/ref|><|det|>[[504, 201, 888, 282]]<|/det|>
+Notice that pH decreases as H⁺ concentration increases (see Figure 3.11). Notice, too, that although the pH scale is based on H⁺ concentration, it also implies OH⁻ concentration. A solution of pH 10 has a hydrogen ion concentration of  \( 10^{-4} \)  M.
+
+<|ref|>text<|/ref|><|det|>[[504, 283, 907, 383]]<|/det|>
+The pH of a neutral aqueous solution at  \( 25^{\circ} \) C is 7, the midpoint of the pH scale. A pH value less than 7 denotes an acidic solution; the lower the number, the more acidic the solution. The pH for basic solutions is above 7. Most biological fluids, such as blood and saliva, are within the range of pH 6–8. There are a few exceptions, however, including the strongly acidic digestive juice of the human stomach (gastric juice), which has a pH of about 2.
+
+<|ref|>text<|/ref|><|det|>[[504, 385, 904, 516]]<|/det|>
+Remember that each pH unit represents a tenfold difference in H⁺ and OH⁻ concentrations. It is this mathematical feature that makes the pH scale so compact. A solution of pH 3 is not twice as acidic as a solution of pH 6, but 1,000 times (10 × 10 × 10) more acidic. When the pH of a solution changes slightly, the actual concentrations of H⁺ and OH⁻ in the solution change substantially.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 535, 577, 553]]<|/det|>
+## Buffers
+
+<|ref|>text<|/ref|><|det|>[[504, 558, 904, 624]]<|/det|>
+The internal pH of most living cells is close to 7. Even a slight change in pH can be harmful because the chemical processes of the cell are very sensitive to the concentrations of hydrogen and hydroxide ions. The pH of human blood is very close
+
+<|ref|>text<|/ref|><|det|>[[504, 625, 903, 722]]<|/det|>
+to 7.4, which is slightly basic. A person cannot survive for more than a few minutes if the blood pH drops to 7 or rises to 7.8, and a chemical system exists in the blood that maintains a stable pH. If 0.01 mol of a strong acid is added
+
+<|ref|>text<|/ref|><|det|>[[504, 724, 905, 790]]<|/det|>
+to a liter of pure water, the pH drops from 7.0 to 2.0. If the same amount of acid is added to a liter of blood, however, the pH decreases only from 7.4 to 7.3. Why does the addition of acid have so much less effect on pH than it does in a solution?
+
+<|ref|>text<|/ref|><|det|>[[504, 790, 906, 940]]<|/det|>
+The presence of substances called buffers allows biological fluids to maintain a relatively constant pH despite the addition of acids or bases. A buffer is a substance that minimizes changes in the concentrations of  \( H^{+} \) and  \( OH^{-} \) in a solution. It does so by accepting hydrogen ions from the solution when they are in excess and donating hydrogen ions to the solution when they have been depleted. Most buffer solutions contain a weak acid and its corresponding base, which combine reversibly with hydrogen ions.
+
+<|ref|>image<|/ref|><|det|>[[500, 627, 600, 722]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 790, 906, 940]]<|/det|>
+The presence of substances called buffers allows biological fluids to maintain a relatively constant pH despite the addition of acids or bases. A buffer is a substance that minimizes changes in the concentrations of  \( H^{+} \) and  \( OH^{-} \) in a solution. It does so by accepting hydrogen ions from the solution when they are in excess and donating hydrogen ions to the solution when they have been depleted. Most buffer solutions contain a weak acid and its corresponding base, which combine reversibly with hydrogen ions.
+
+<|ref|>image<|/ref|><|det|>[[60, 923, 80, 938]]<|/det|>

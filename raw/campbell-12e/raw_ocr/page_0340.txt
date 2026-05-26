@@ -1,0 +1,37 @@
+<|ref|>sub_title<|/ref|><|det|>[[66, 42, 228, 60]]<|/det|>
+## The Genetic Code
+
+<|ref|>text<|/ref|><|det|>[[65, 66, 465, 167]]<|/det|>
+When biologists began to suspect that the instructions for protein synthesis were encoded in DNA, they recognized a problem: There are only four nucleotide bases to specify 20 amino acids. Thus, the genetic code cannot be a language like Chinese, where each written symbol corresponds to a word. How many nucleotides, then, would turn out to correspond to an amino acid?
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 193, 296, 210]]<|/det|>
+## Codons: Triplets of Nucleotides
+
+<|ref|>text<|/ref|><|det|>[[65, 214, 466, 346]]<|/det|>
+If each kind of nucleotide base were translated into an amino acid, only four amino acids could be specified, one per nucleotide base. Would a language of two-letter code words suffice? The two-nucleotide sequence AG, for example, could specify one amino acid, and GT could specify another. Since there are four possible nucleotide bases in each position, this would give us 16 (that is,  \( 4 \times 4 \) , or  \( 4^{2} \) ) possible arrangements—still not enough to code for all 20 amino acids.
+
+<|ref|>text<|/ref|><|det|>[[65, 347, 461, 578]]<|/det|>
+Triplets of nucleotide bases are the smallest units of uniform length that can code for all the amino acids. If each arrangement of three consecutive nucleotide bases specifies an amino acid, there can be 64 (that is,  \( 4^{3} \) ) possible code words—more than enough to specify all the amino acids. Experiments have verified that the flow of information from gene to protein is based on a triplet code: The genetic instructions for a polypeptide chain are written in the DNA as a series of nonoverlapping, three-nucleotide words. The series of words in a gene is transcribed into a complementary series of nonoverlapping, three-nucleotide words in mRNA, which is then translated into a chain of amino acids (Figure 17.5).
+
+<|ref|>text<|/ref|><|det|>[[65, 563, 456, 794]]<|/det|>
+amino acids (Figure 17.5).
+
+During transcription, the gene determines the sequence of nucleotide bases along the length of the RNA molecule that is being synthesized. For each gene, only one of the two DNA strands is transcribed. This strand is called the template strand because it provides the pattern, or template, for the sequence of nucleotides in an RNA transcript. For any given gene, the same strand is used as the template every time that gene is transcribed. However, farther along on the same chromosomal DNA molecule, the opposite strand may function as the template for a different gene. Particular DNA sequences associated with a gene determine how the enzyme that transcribes genes is ori-
+
+<|ref|>text<|/ref|><|det|>[[65, 795, 453, 927]]<|/det|>
+An mRNA molecule is complementary rather than identical to its DNA template because RNA nucleotides are assembled on the template according to base-pairing rules (see Figure 17.5). The pairs are similar to those that form during DNA replication, except that U (the RNA substituent) is not present in the mRNA molecule. The codon sequence of codons along an mRNA molecule is synthesized in an antiparallel direction to
+
+<|ref|>image<|/ref|><|det|>[[500, 40, 910, 504]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[501, 507, 907, 572]]<|/det|>
+VISUAL SKILLS By convention, the nontemplate strand, also called the coding strand, is used to represent a DNA sequence. Write the sequence of the mRNA strand and the nontemplate strand—in both cases reading from 5' to 3' —and compare them. Why do you think this convention was adopted? (Hint: Why is this called the coding strand?)
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 578, 856, 593]]<|/det|>
+## ☑ Mastering Biology MP3 Tutor: DNA to RNA to Protein
+
+<|ref|>text<|/ref|><|det|>[[501, 613, 907, 862]]<|/det|>
+the template strand of DNA. (To review what is meant by “antiparallel” and the 5' and 3' ends of a nucleic acid chain, see Figure 16.7.) In the example in Figure 17.5, the nucleotide triplet ACC along the DNA template strand (written as 3'-ACC-5') provides a template for 5'-UGG-3' in the mRNA molecule. The mRNA nucleotide triplets are called codons, and they are customarily written in the 5' → 3' direction. In our example, UGG is the codon for the amino acid tryptophan (abbreviated Trp), by convention, the sequence of the DNA nucleotide triplets along the nontemplate strand. These codons are complementary to the template strand and thus identical in sequence to the mRNA (except for T's instead of U's). For this reason, the nontemplate DNA strand is often called the coding strand; by convention, the sequence of
+
+<|ref|>text<|/ref|><|det|>[[502, 863, 901, 928]]<|/det|>
+During translation, the sequence of codons along an mRNA molecule is decoded, or translated, into a sequence of amino acids making up a polypeptide chain. The codons are read by the translation machinery in the 5' → 3'

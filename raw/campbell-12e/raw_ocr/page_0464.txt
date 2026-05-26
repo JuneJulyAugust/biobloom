@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 463, 257]]<|/det|>
+Researchers have discovered that the homeobox-encoded homeodomain is the part of the protein that binds to DNA when the protein functions as a transcription factor. Elsewhere in the protein, domains that are more variable interact with other transcription factors, allowing the homeodomain-containing protein to recognize specific enhancers and regulate the associated genes. Proteins with homeo domains probably regulate development by coordinating the transcription of batteries of developmental genes, switching them on or off. In embryos of Drosophila and other animal species, different combinations of homeobox genes are active in different parts of the embryo. This selective expression of regulatory genes, varying over time and space, is central to pattern formation.
+
+<|ref|>text<|/ref|><|det|>[[63, 258, 461, 406]]<|/det|>
+Developmental biologists have found that in addition to homeotic genes, many other genes involved in development are highly conserved from species to species. These include numerous genes encoding components of signaling pathways. The extraordinary similarity among some developmental genes in different animal species raises a question: How can the same genes be involved in the development of animals whose forms are so very different from each other?
+
+<|ref|>text<|/ref|><|det|>[[62, 408, 464, 673]]<|/det|>
+In some cases, small changes in regulatory sequences of particular genes cause changes in gene expression patterns that can lead to major changes in body form. For example, the differing patterns of expression of the Hox genes along the body axis in a crustacean and an insect can explain the variation in number of leg-bearing segments among these closely related animals (Figure 21.20). In other cases, similar genes direct different developmental processes in various organisms, resulting in diverse body shapes. Several Hox genes, for instance, are expressed in the embryonic and larval stages of the sea urchin, a nonsegmented animal that has a body plan quite different from those of insects and mice. Sea urchin adults make the pinchushion-shaped shells you may have seen on the beach; two species of live sea urchins are shown in the photo. Sea urchin are among the organisms long used in classical embryological studies (see Concept 4.7.2).
+
+<|ref|>figure_title<|/ref|><|det|>[[240, 695, 428, 710]]<|/det|>
+▼ Two species of sea urchins
+
+<|ref|>image<|/ref|><|det|>[[0, 700, 485, 935]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[501, 42, 904, 57]]<|/det|>
+## ▼ Figure 21.20 Effect of differences in Hox gene expression
+
+<|ref|>text<|/ref|><|det|>[[500, 57, 905, 166]]<|/det|>
+in a crustacean and an insect. Changes in the expression patterns of Hox genes have occurred over evolutionary time since insects diverged from a crustacean ancestor. These changes account in part for the different body plans of (a) the brine shrimp Artemia, a crustacean, and (b) the grasshopper, an insect. Shown here are regions of the adult body color-coded for expression of four Hox genes that determine the formation of particular body parts during embryonic development. Each color represents a specific Hox gene.
+
+<|ref|>image<|/ref|><|det|>[[550, 171, 850, 249]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[506, 252, 896, 316]]<|/det|>
+(a) Expression of four Hox genes in the brine shrimp Artemia. Three of the Hox genes are expressed together in one region (indicated by stripes), specifying the identity of the segments that have swimmers. The fourth (teal) specifies the identity of the genital segments.
+
+<|ref|>image<|/ref|><|det|>[[550, 325, 844, 433]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[506, 436, 895, 474]]<|/det|>
+(b) Expression of the grasshopper versions of the same four Hox genes. In the grasshopper, each Hox gene is expressed in a discrete region and specifies the identity of that region.
+
+<|ref|>text<|/ref|><|det|>[[500, 510, 904, 743]]<|/det|>
+In this final chapter of the genetics unit, you have learned how studying genomic composition and comparing the genomes of different species can illuminate the process by which genomes evolve. Furthermore, comparing developmental programs, we can see that the unity of life is reflected in the similarity of molecular and cellular mechanisms used to establish body patterns, although the genes directing development may differ among organisms. The similarities between genomes reflect the common ancestry of life on Earth. But the differences are also crucial, for they have created the huge diversity of organisms that have evolved. In the remaining chapters, we expand our perspective beyond the level of molecules, cells, and genes to explore this diversity on
+
+<|ref|>sub_title<|/ref|><|det|>[[511, 766, 655, 780]]<|/det|>
+## CONCEPT CHECK 21.6
+
+<|ref|>text<|/ref|><|det|>[[510, 786, 892, 813]]<|/det|>
+1. Would you expect the genome of the macaque (a monkey) to be more like that of a mouse or that of a human? Explain.
+
+<|ref|>text<|/ref|><|det|>[[510, 816, 892, 855]]<|/det|>
+2. DNA sequences called homeoboxes help homeotic genes in animals direct development. Given that they are common to flies and mice, explain why these animals are so different.
+
+<|ref|>text<|/ref|><|det|>[[510, 858, 888, 923]]<|/det|>
+3. WHAT IF? There are three times as many human-specific insertions of Alu elements in the human genome as in the chimpanzee genome. How did these extra Alu elements arise in the human genome? Propose a role they might have played in the divergence of these two species.
+
+<|ref|>text<|/ref|><|det|>[[677, 928, 892, 941]]<|/det|>
+For suggested answers, see Appendix A.

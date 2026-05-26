@@ -1,0 +1,29 @@
+<|ref|>sub_title<|/ref|><|det|>[[94, 72, 423, 143]]<|/det|>
+## Alternative mechanisms of carbon fixation have evolved in hot, arid climates
+
+<|ref|>text<|/ref|><|det|>[[93, 148, 496, 465]]<|/det|>
+EVOLUTION Ever since plants first moved onto land about 475 million years ago, they have been adapting to the problems of terrestrial life, particularly the problem of dehydration. In Concept 36.4, we will consider anatomical adaptations that help plants conserve water, while in this chapter we are concerned with metabolic adaptations. The solutions often involve trade-offs. An important example is the balance between photosynthesis and the prevention of excessive water loss from the plant. The  \( CO_{2} \)  required for photosynthesis enters a leaf (and the resulting  \( O_{2} \)  exits) via stomata, the pores on the leaf surface (see Figure 10.3). However, stomata are also the main avenues of transpiration, the evaporative loss of water from leaves. On a hot, dry day, most plants close their stomata, a response that conserves water but also reduces  \( CO_{2} \)  levels. With stomata even partially closed,  \( CO_{2} \)  concentrations begin to decrease in the air spaces within the leaf, and the concentration of  \( O_{2} \)  released from the light reactions begins to increase. These conditions within the leaf favor an apparently wasteful process called photorespiration.
+
+<|ref|>sub_title<|/ref|><|det|>[[94, 487, 456, 505]]<|/det|>
+## Photorespiration: An Evolutionary Relic?
+
+<|ref|>text<|/ref|><|det|>[[93, 510, 493, 926], [529, 43, 933, 273]]<|/det|>
+In most plants, initial fixation of carbon occurs via rubisco, the Calvin cycle enzyme that adds  \( CO_{2} \)  to ribulose bisphosphate. Such plants are called  \( C_{3} \)  plants because the first organic product of carbon fixation is a three-carbon compound, 3-phosphoglycerate (see Figure 10.18).  \( C_{3} \)  plants include important agricultural plants such as rice, wheat, and soybeans. When their stomata close on hot, dry days,  \( C_{3} \)  plants produce less sugar because the declining level of  \( CO_{2} \)  in the leaf starves the Calvin cycle. In addition, rubisco is capable of binding  \( O_{2} \)  in place of  \( CO_{2} \) . As  \( CO_{2} \)  becomes scarce within the air spaces of the leaf and  \( O_{2} \)  builds up, rubisco adds  \( O_{2} \)  to the Calvin cycle instead of  \( CO_{2} \) . The product splits, and a two-carbon compound leaves the chloroplast. Peroxisomes and mitochondria within the plant cell rearrange and split this compound, releasing  \( CO_{2} \) . The process is called photorespiration because it that seems to be counterproductive for the plant? According to one hypothesis, photorespiration is evolutionary baggage—a metabolic relic from a much earlier time when the atmosphere had less  \( O_{2} \)  and more  \( CO_{2} \)  than it does today. In the ancient atmosphere that prevailed when rubisco first evolved, the ability of the enzyme’s active site to bind  \( O_{2} \)  that modern rubisco retains some of its chance affinity for  \( O_{2} \) , which is now so concentrated in the atmosphere that a certain amount of photorespiration is inevitable. There is also some evidence that photorespiration may provide protection against the damaging products of the light reactions, which build up when the  \( CO_{2} \) .
+
+<|ref|>text<|/ref|><|det|>[[529, 275, 935, 373]]<|/det|>
+In many types of plants—including a significant number of crop plants—photorespiration drains away as much as 50% of the carbon fixed by the Calvin cycle. Indeed, if photorespiration could be reduced in certain plant species without otherwise affecting photosynthetic productivity, crop yields and food supplies might increase.
+
+<|ref|>text<|/ref|><|det|>[[529, 374, 933, 457]]<|/det|>
+In some plant species, alternate modes of carbon fixation have evolved that minimize photorespiration and optimize the Calvin cycle—even in hot, arid climates. The two most important of these photosynthetic adaptations are  \( C_{4} \)  photolysis and crassulacean acid metabolism (CAM).
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 475, 620, 494]]<|/det|>
+## C₄ Plants
+
+<|ref|>text<|/ref|><|det|>[[529, 498, 931, 614]]<|/det|>
+The C₄ plants are so named because they preface the Calvin cycle with an alternate mode of carbon fixation that forms a four-carbon compound as its first product. The C₄ pathway is believed to have evolved independently at least 45 separate times and is used by several thousand species in at least 19 plant families. Among the C₄ plants important to agriculture are sugarcane and corn, members of the grass family.
+
+<|ref|>text<|/ref|><|det|>[[529, 615, 934, 848]]<|/det|>
+When the weather is hot and dry, a C₄ plant partially closes its stomata, conserving water but reducing the CO₂ concentration in the leaves. However, sugar is still made because C₄ plants use a multistep process that operates even under low CO₂ conditions. Photosynthesis begins in mesophyll cells but is completed in bundle-sheath cells, cells that are arranged sheath cells, where the Calvin cycle takes place. See the numbered steps in Figure 10.19, which are also described here:
+
+<|ref|>text<|/ref|><|det|>[[531, 858, 900, 924]]<|/det|>
+1 The first step is carried out by an enzyme present only in mesophyll cells called PEP carboxylase, which has a much higher affinity for  \( CO_{2} \)  than does rubisco, and no affinity for  \( O_{2} \) . This enzyme adds  \( CO_{2} \)  to

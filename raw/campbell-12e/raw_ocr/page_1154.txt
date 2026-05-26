@@ -1,0 +1,64 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 448, 75]]<|/det|>
+successful reproduction? One approach relies on the rules that govern games.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 88, 240, 106]]<|/det|>
+## Applying Game Theory
+
+<|ref|>text<|/ref|><|det|>[[59, 110, 460, 241]]<|/det|>
+Often, the fitness of a particular behavioral phenotype is influenced by other behavioral phenotypes in the population. In studying such situations, behavioral ecologists use a range of tools, including game theory. Developed by American mathematician John Nash and others to model human economic behavior, game theory evaluates alternative strategies in situations where the outcome depends on the strategies of all the individuals involved.
+
+<|ref|>text<|/ref|><|det|>[[59, 243, 458, 473]]<|/det|>
+As an example of applying game theory to mating behavior, let’s consider the common side-blotched lizard (Uta stansburiana) of California. Genetic variations give rise to males with orange, blue, or yellow throats (Figure 51.21). One would expect that natural selection would favor one of the three color types, yet all three persist. Why? The answer appears to lie in the fact that each throat color is associated with a different pattern of behavior: Orange-throat males are the most aggressive and defend large territories that contain many females. Blue-throat males are also territorial but defend smaller territories and fewer females. Yellow-throats are nonterritorial males that mimic females and use “sneaky” tactics to gain the chance to mate.
+
+<|ref|>text<|/ref|><|det|>[[59, 458, 460, 556]]<|/det|>
+are nonterritorial males that mimic females and use “sneaky” tactics to gain the chance to mate.
+
+<|ref|>text<|/ref|><|det|>[[59, 557, 460, 658]]<|/det|>
+By comparing the competition between common side-blotched lizard males to the children’s game of rock-paper-scissors, scientists devised an explanation for the cycles of variation in the lizard population. In the game, paper defeats rock, rock defeats scissors, and scissors defeats paper. Each hand symbol thus wins one matchup but loses
+
+<|ref|>text<|/ref|><|det|>[[59, 700, 463, 742]]<|/det|>
+▼ Figure 51.21 Male polymorphism in the common side-blotched lizard (Uta stansburiana). An orange-throat male, left; a blue-throat male, center; a yellow-throat male, right.
+
+<|ref|>image<|/ref|><|det|>[[112, 748, 411, 917]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 897, 76], [515, 83, 904, 148]]<|/det|>
+the other. Similarly, each type of male lizard has an advantage over one of the other two types:
+• When blue-throats are abundant, they can defend the few females in their territories from the advances of the sneaky yellow-throat males. However, blue-throats cannot defend their territories against the hyperaggressive orange-throats.
+
+<|ref|>text<|/ref|><|det|>[[516, 150, 905, 214]]<|/det|>
+• Once the orange-throats become the most abundant, the larger number of females in each territory provides the opportunity for the yellow-throats to have greater mating success.
+
+<|ref|>text<|/ref|><|det|>[[516, 216, 903, 265]]<|/det|>
+- The yellow-throats become more frequent, but then give way to the blue-throats, whose tactic of guarding small territories once again allows them the most success.
+
+<|ref|>text<|/ref|><|det|>[[504, 273, 904, 322]]<|/det|>
+Thus, following the population over time, one sees a persistence of all three color types and a periodic shift in which type is most prevalent.
+
+<|ref|>text<|/ref|><|det|>[[504, 323, 903, 439]]<|/det|>
+Game theory provides a way to think about complex evolutionary problems in which relative performance (reproductive success relative to other phenotypes), not absolute performance, is the key to understanding the evolution of alleles in natural fly populations.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 458, 655, 473]]<|/det|>
+## CONCEPT CHECK 51.3
+
+<|ref|>text<|/ref|><|det|>[[505, 479, 884, 506]]<|/det|>
+1. Why does the mode of fertilization correlate with the pres-
+ence or absence of a normal parental care?
+
+<|ref|>text<|/ref|><|det|>[[505, 508, 880, 573]]<|/det|>
+2. MAKE CONNECTIONS Balancing selection can maintain variation at a locus (see Concept 23.4). Based on the foraging experiments described in this chapter, devise a simple hypothesis to explain the presence of both for \( ^{R} \)  and for \( ^{S} \)  alleles in natural fly populations.
+
+<|ref|>text<|/ref|><|det|>[[505, 576, 882, 628]]<|/det|>
+3. WHAT IF? Suppose an infection in a common side-blotched lizard population killed many more males than females. What would be the immediate effect on male competition for reproductive success?
+
+<|ref|>text<|/ref|><|det|>[[677, 632, 889, 645]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 672, 625, 688]]<|/det|>
+## CONCEPT 51.4
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 698, 889, 793]]<|/det|>
+## Genetic analyses and the concept of inclusive fitness provide a basis for studying the evolution of behavior
+
+<|ref|>text<|/ref|><|det|>[[504, 805, 901, 921]]<|/det|>
+EVOLUTION We’ll now explore issues related to Tinbergen’s fourth question—the evolutionary history of behaviors. We will first look at the genetic control of a behavior. Next, we will examine the genetic variation underlying the evolution of particular behaviors. Finally, we will see how expanding the definition of fitness beyond individual survival can help explain “selfless” behavior.

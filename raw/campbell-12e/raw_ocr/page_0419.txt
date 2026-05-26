@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 488, 259]]<|/det|>
+research or to endow another organism with a new metabolic capability, such as pest resistance. For example, a resistance gene present in one crop species might be cloned and transferred into plants of another species. (Such organisms are called genetically modified organisms, or GMOs for short; they will be discussed later in the chapter.) Alternatively, a protein with medical uses, such as human growth hormone, can be harvested in large quantities from cultures of bacteria carrying a cloned gene for the protein. (We’ll look at the techniques for expressing cloned genes later.) Since one gene is only a very small part of the total DNA in a cell, the ability to amplify such a DNA fragment is crucial for any application involving a single gene.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 285, 410, 325]]<|/det|>
+## Using Restriction Enzymes to Make a Recombinant DNA Plasmid
+
+<|ref|>text<|/ref|><|det|>[[89, 329, 485, 461]]<|/det|>
+Gene cloning and genetic engineering generally rely on the use of enzymes that cut DNA molecules at a limited number of specific locations. These enzymes, called restriction endonucleases, or restriction enzymes, were discovered in the late 1960s by biologists doing basic research on bacteria. Restriction enzymes protect the bacterial cell by cutting up foreign DNA from other organisms or phages (see Concept 19.2).
+
+<|ref|>text<|/ref|><|det|>[[89, 462, 486, 595]]<|/det|>
+Hundreds of different restriction enzymes have been identified and isolated. Each restriction enzyme is very specific, recognizing a particular short DNA sequence, or restriction site, and cutting both DNA strands at precise points within this restriction site. The DNA of a bacterial cell is protected from the cell’s own restriction enzymes by the addition of methyl groups ( \( —CH_{3} \) ) to adenines or cytosines within the sequences recognized by the enzymes.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 607, 425, 622]]<|/det|>
+## Mastering Biology Animation: Restriction Enzymes
+
+<|ref|>text<|/ref|><|det|>[[88, 634, 492, 917], [531, 42, 932, 165]]<|/det|>
+Figure 20.5 shows how restriction enzymes are used to clone a foreign DNA fragment into a bacterial plasmid. At the top of the figure is a bacterial plasmid (like the one shown in Figure 20.4) that has a single restriction site recognized by a particular restriction enzyme. As shown in this example, most restriction sites are symmetrical. In other words, the sequence of nucleotides is the same on both strands when read in the 5' → 3' direction. The most commonly used restriction enzymes recognize sequences containing four to eight nucleotide pairs. Because any sequence that is this short usually occurs (by chance) many times in a long DNA molecule, a restriction enzyme will make many cuts in such a DNA molecule, yielding a set of restriction fragments. Since restriction enzymes always cut at the same exact DNA sequence, copies of any given DNA molecule exposed to the same restriction enzyme always yield the same set of restriction fragments.
+▼ Figure 20.5 Using a restriction enzyme and DNA ligase to make a recombinant DNA plasmid. The restriction enzyme in this example (called EcoRI) recognizes a single six-base-pair restriction site present in this plasmid. It makes staggered cuts in the sugar-phosphate backbones, producing fragments with “sticky ends.” Foreign DNA fragments with complementary sticky ends can base-pair with the plasmid ends; the ligated product is a recombinant plasmid. (If the two plasmid sticky ends base-pair, the original nonrecombinant plasmid is reformed.)
+
+<|ref|>image<|/ref|><|det|>[[580, 172, 840, 333]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 317, 720, 356], [531, 333, 710, 357]]<|/det|>
+1 A restriction enzyme cuts the sugar-phosphate backbones at each arrow.
+Restriction site
+
+<|ref|>image<|/ref|><|det|>[[531, 360, 930, 470]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 473, 730, 525], [765, 500, 916, 539]]<|/det|>
+5' G AATT C CTTAA G
+3' 5'
+G AATT C CTTAA G
+
+<|ref|>image<|/ref|><|det|>[[531, 472, 935, 625]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 630, 666, 659], [765, 608, 814, 622]]<|/det|>
+2 A DNA fragment from another source is added. Base pairing of sticky ends produces various combinations.
+
+<|ref|>image<|/ref|><|det|>[[531, 630, 912, 812]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 827, 923, 868], [531, 872, 857, 888]]<|/det|>
+DRAW IT The restriction enzyme HindIII recognizes the sequence 5'-AAGCTT-3', cutting between the two A's. Draw the double-stranded sequence before and after the enzyme cuts it.
+Mastering Biology Animation: Recombinant DNA
+
+<|ref|>image<|/ref|><|det|>[[531, 872, 552, 888]]<|/det|>

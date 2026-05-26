@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 446, 207]]<|/det|>
+the kinetochores of all the chromosomes are properly attached to the spindle does the appropriate regulatory protein complex become activated. (In this case, the regulator molecule is not a cyclin-Cdk checkpoint but instead, a different complex made up of several proteins.) Once activated, the complex sets off a chain of molecular events that activates the enzyme separate, which cleaves the cohesins, allowing the sister chromatids to separate. This mechanism ensures that daughter cells do not end up with missing or extra chromosomes.
+
+<|ref|>text<|/ref|><|det|>[[89, 209, 446, 340]]<|/det|>
+There are checkpoints in addition to those in  \( G_{1} \) ,  \( G_{2} \) , and M. For instance, a checkpoint in S phase stops cells with DNA damage from proceeding into the cell cycle. And, in 2014, researchers presented evidence for another checkpoint between anaphase and telophase that ensures anaphase is completed and the chromosomes are well separated before cytokinesis can begin, thus avoiding chromosomal damage.
+
+<|ref|>text<|/ref|><|det|>[[89, 342, 448, 622]]<|/det|>
+What about the stop and go-ahead signals themselves—what are the signaling molecules? Studies using animal cells in culture have led to the identification of many external factors, both chemical and physical, that can influence cell division. For example, cells fail to divide if an essential nutrient is lacking in the culture medium. (This is analogous to trying to run a washing machine without the water supply hooked up; an internal sensor won’t allow the machine to continue past the point where it is needed.) And even if all other conditions are favorable, most types of mammalian cells divide in culture only if the growth medium includes specific growth factors. As mentioned in Concept 11.1, a growth factor is a protein released by certain cells that stimulates other cells to divide.
+
+<|ref|>text<|/ref|><|det|>[[90, 622, 420, 637]]<|/det|>
+Different cell types respond specifically to different
+
+<|ref|>text<|/ref|><|det|>[[90, 638, 410, 653]]<|/det|>
+growth factors or combinations of growth factors.
+
+<|ref|>text<|/ref|><|det|>[[90, 655, 440, 688]]<|/det|>
+Consider, for example, platelet-derived growth factor (PDGF), which is made by blood cell fragments called
+
+<|ref|>text<|/ref|><|det|>[[90, 689, 420, 703]]<|/det|>
+platelets. When an injury occurs, platelets release
+
+<|ref|>text<|/ref|><|det|>[[90, 704, 450, 718]]<|/det|>
+PDGF in the vicinity. The experiment illustrated in
+
+<|ref|>text<|/ref|><|det|>[[89, 720, 490, 854]]<|/det|>
+Figure 12.18 demonstrates that PDGF is required for the division of cultured fibroblasts, a type of connective tissue cell. Fibroblasts have PDGF receptors on their plasma membranes. The binding of PDGF to these cells is necessary for the production of growth factors, which are receptors on the cell surface. The effect of an external physical factor on cell division is clearly seen in density-dependent inhibition, a phenomenon in which crowded cells stop dividing (Figure 12.19a).
+
+<|ref|>text<|/ref|><|det|>[[89, 856, 495, 938], [468, 42, 925, 98]]<|/det|>
+Studies done many years ago showed that cultured cells normally divide until they form a single layer of cells on the inner surface
+▼ Figure 12.17 Two important checkpoints. At certain checkpoints in the cell cycle (red gates), cells do different things depending on the signals they receive. Events of the (a)  \( G_{1} \)  and (b) M checkpoints are shown. In (b), the  \( G_{2} \)  checkpoint has already been passed by the cell.
+
+<|ref|>image<|/ref|><|det|>[[472, 106, 930, 330]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[481, 291, 680, 329], [707, 290, 920, 317]]<|/det|>
+In the absence of a go-ahead signal, a cell exits the cell cycle and enters  \( G_{0} \) , a nondividing state.
+If a cell receives a go-ahead signal, the cell continues on in the cell cycle.
+
+<|ref|>image<|/ref|><|det|>[[473, 346, 931, 620]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[470, 631, 872, 659], [538, 673, 932, 788]]<|/det|>
+WHAT IF? What might be the result if the cell ignored either checkpoint and progressed through the cell cycle?
+of a culture flask, at which point the cells stop dividing. If some cells are removed, those bordering the open space begin dividing again and continue until the vacancy is filled. Follow-up studies revealed that the binding of a cell-surface protein to its counter-pair on an animal’s body. Thus, injury results in a proliferation of fibroblasts that helps heal the wound.
+
+<|ref|>text<|/ref|><|det|>[[538, 789, 934, 904]]<|/det|>
+Most animal cells also exhibit anchorage dependence (see Figure 12.19a). To divide, they must be attached to something, such as the inside of a culture flask or the extracellular matrix of a tissue. Experiments suggest that, like cell density, anchorage is signaled to the cell cycle control system via pathways involving plasma membrane proteins and elements of the cytoskeleton linked to them.
+
+<|ref|>text<|/ref|><|det|>[[539, 905, 933, 938]]<|/det|>
+Density-dependent inhibition and anchorage dependence appear to function not only in cell culture but also in the

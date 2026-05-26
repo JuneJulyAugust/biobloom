@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 460, 225]]<|/det|>
+The three overlapping processes involved in the development of a multicellular organism are growth, morphogenesis, and cell differentiation. Growth is an irreversible process in size. Morphogenesis (from the Greek morphē, shape, and genesis) is the process that gives a tissue, organ, or organism its shape and determines the positions of cell types. Cell differentiation is the process by which cells with the same genes become different from one another. We’ll examine these three processes in turn, but first we’ll discuss how applying techniques of modern molecular biology to model organisms, particularly Arabidopsis, has revolutionized the study of plant development.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 248, 235, 266]]<|/det|>
+## Model Organisms:
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 268, 378, 287]]<|/det|>
+## Revolutionizing the Study of Plants
+
+<|ref|>text<|/ref|><|det|>[[60, 291, 466, 506]]<|/det|>
+As in other branches of biology, techniques of molecular biology and a focus on model organisms such as Arabidopsis thaliana have catalyzed a research explosion in the last few decades. Arabidopsis, a tiny weed in the mustard family, has no inherent agricultural value but is a favored model organism of plant geneticists and molecular biologists for many reasons. It is so small that thousands of plants can be cultivated in a few square meters of lab space. It also has a short generation time, taking about six weeks for a seed to grow into a mature plant that produces more seeds. This rapid maturation enables biologists to conduct genetic cross experiments in a relatively short time. One plant can produce over 5,000 seeds, another property that makes Arabidopsis useful for genetic analysis.
+
+<|ref|>text<|/ref|><|det|>[[60, 507, 463, 639]]<|/det|>
+Beyond these basic traits, the plant’s genome makes it particularly well suited for analysis by molecular genetic methods. The Arabidopsis genome, which includes about 27,000 protein-encoding genes, is among the smallest known in plants. Furthermore, the plant has only five pairs of chromosomes, making it easier for geneticists to locate specific genes. Because Arabidopsis has such a small genome, it was the first plant to have its entire genome sequenced.
+
+<|ref|>text<|/ref|><|det|>[[60, 640, 463, 838]]<|/det|>
+The natural range of Arabidopsis includes varied climates and elevations, from the high mountains of Central Asia to the European Atlantic coast, and from North Africa to the Arctic Circle. These local varieties can differ markedly in out-ward appearance (Figure 35.26). Genome sequencing efforts are being expanded to include hundreds of populations of Arabidopsis from throughout its natural range in Eurasia.
+
+<|ref|>text<|/ref|><|det|>[[60, 839, 460, 938], [501, 42, 903, 111]]<|/det|>
+Another property that makes Arabidopsis attractive to molecular biologists is that its cells can be easily transformed with transgenes, genes from a different organism that are stably introduced into the genome of another. CRISPR technology (see Figure 20.14), which is rapidly becoming the technique of choice for creating plants with specific mutations, ✓ Figure 35.26 Variations in leaf arrangement, leaf shape, and shoot growth between different populations of Arabidopsis thaliana. Information in the genomes of these populations may provide insights into strategies for expanding crop production into new environments.
+
+<|ref|>image<|/ref|><|det|>[[505, 118, 902, 301]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[502, 324, 890, 373], [501, 375, 899, 506]]<|/det|>
+has been used successfully in Arabidopsis. By disrupting or “knocking out” a specific gene, scientists can garner important information about the gene’s normal function.
+Large-scale projects are under way to determine the function of every gene in Arabidopsis. By identifying each gene’s functions and tracking every biochemical pathway, researchers aim to determine the blueprints for plant development, a major goal of systems biology. It may one day be possible to make a computer-generated “virtual plant” that enables researchers to visualize which genes are activated in different parts of the plant as the model develops.
+
+<|ref|>text<|/ref|><|det|>[[501, 507, 905, 623]]<|/det|>
+Basic research on model organisms such as Arabidopsis has accelerated the pace of discovery in the plant sciences, including the identification of the complex genetic pathways underlying plant structure. As you read more about this, you’ll be able to appreciate not only the power of studying model organisms but also the history of investigation that underpins all modern plant research.
+
+<|ref|>image<|/ref|><|det|>[[506, 640, 536, 660]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[537, 642, 760, 683], [802, 640, 879, 685]]<|/det|>
+Mastering Biology
+Interview with Joanne Chory:
+Sequencing the Arabidopsis genome
+☑ Mastery in Science
+
+<|ref|>image<|/ref|><|det|>[[820, 636, 879, 684]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 697, 874, 716]]<|/det|>
+## Growth: Cell Division and Cell Expansion
+
+<|ref|>text<|/ref|><|det|>[[501, 721, 896, 838]]<|/det|>
+Cell division enhances the potential for growth by increasing the number of cells that are able to grow and divide. The process of cell division is described more fully in Chapter 12 (see Figure 12.10), and Chapter 39 discusses the process of cell elongation (see Figure 39.7). Here we are concerned with how cell division and enlargement contribute to plant form.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 850, 603, 866]]<|/det|>
+## Cell Division
+
+<|ref|>text<|/ref|><|det|>[[501, 871, 906, 938]]<|/det|>
+The new cell walls that best plant cells during cytokinesis develop from the cell plate (see Figure 12.10). The precise plane of cell division, determined during late interphase, usually corresponds to the shortest path that halves the cytoplasm of the

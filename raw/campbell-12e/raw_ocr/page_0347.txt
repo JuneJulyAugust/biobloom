@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 241]]<|/det|>
+One important consequence of the presence of introns in genes is that a single gene can encode more than one kind of polypeptide. Many genes are known to give rise to two or more different polypeptides, depending on which segments are treated as exons during RNA processing; this is called alternative RNA splicing (see Figure 18.14). Results from the Human Genome Project (discussed in Concept 21.1) suggest that alternative RNA splicing is one reason humans can get along with about the same number of genes as a nematode (roundworm). Because of alternative splicing, the number of different protein products an organism produces can be much greater than its number of genes.
+
+<|ref|>text<|/ref|><|det|>[[88, 242, 495, 340]]<|/det|>
+Proteins often have a modular architecture consisting of discrete structural and functional regions called domains. One domain of an enzyme, for example, might include the active site, while another might allow the enzyme to bind to a cellular membrane. In quite a few cases, different exons code for the different domains of a protein (Figure 17.14).
+
+<|ref|>text<|/ref|><|det|>[[88, 341, 491, 558]]<|/det|>
+The presence of introns in a gene may facilitate the evolution of new and potentially beneficial proteins as a result of a process known as exon shuffling (see Figure 21.16). Introns increase the probability of crossing over between the exons of alleles of a gene—simply by providing more terrain for crossovers without interrupting coding sequences. This might result in new combinations of exons and proteins with altered structure and function. We can also imagine the occasional mixing and matching of exons between completely different (nonallelic) genes. Exon shuffling of either sort could lead to new proteins with novel combinations of functions. While most of the shuffling would result in nonbeneficial changes, occasionally a beneficial variant might arise.
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 576, 484, 604]]<|/det|>
+▼ Figure 17.14 Correspondence between exons and protein domains.
+
+<|ref|>image<|/ref|><|det|>[[95, 608, 485, 923]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 45, 682, 59]]<|/det|>
+## CONCEPT CHECK 17.3
+
+<|ref|>text<|/ref|><|det|>[[532, 66, 918, 93]]<|/det|>
+1. Given that there are about 20,000 human protein-coding genes, how can human cells make 75,000–100,000 different proteins?
+
+<|ref|>text<|/ref|><|det|>[[532, 95, 905, 135]]<|/det|>
+2. Compare RNA splicing to how you would watch a pre-recorded television show. What would introns correspond to in this analogy?
+
+<|ref|>text<|/ref|><|det|>[[532, 137, 919, 164]]<|/det|>
+3. WHAT IF? What would be the effect of treating cells with an agent that removed the 5' cap from mRNAs?
+
+<|ref|>text<|/ref|><|det|>[[700, 168, 918, 181]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 205, 652, 220]]<|/det|>
+## CONCEPT 17.4
+
+<|ref|>title<|/ref|><|det|>[[531, 230, 892, 300]]<|/det|>
+# Translation is the RNA-directed synthesis of a polypeptide: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[530, 307, 935, 374]]<|/det|>
+We will now examine how genetic information flows from mRNA to protein—the process of translation (Figure 17.15). We’ll focus on the basic steps of translation that occur in both bacteria and eukaryotes, while pointing out key differences.
+
+<|ref|>text<|/ref|><|det|>[[530, 386, 930, 483]]<|/det|>
+▼ Figure 17.15 Translation: the basic concept. As a molecule of mRNA is moved through a ribosome, codons are translated into amino acids, one by one. The translators, or interpreters, are tRNA molecules, each type with a specific anticodon at one end and a corresponding amino acid at the other end. A tRNA adds its amino acid cargo to a growing polypeptide chain when the anticodon hydrogen-bonds to the complementary codon on the mRNA.
+
+<|ref|>image<|/ref|><|det|>[[535, 491, 930, 886]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 893, 865, 921]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: Translation  
+Animation: Overview of Translation

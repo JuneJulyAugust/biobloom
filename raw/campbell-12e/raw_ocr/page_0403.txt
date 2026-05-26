@@ -1,0 +1,20 @@
+<|ref|>text<|/ref|><|det|>[[90, 42, 492, 141]]<|/det|>
+replication of the phage genome without destroying the host. Phages capable of using both modes of replicating within a bacterium are called temperate phages. A temperate phage called lambda, written with the Greek letter  \( \lambda \) , has been widely used in biological research. Phage  \( \lambda \)  resembles T4, but its tail has only one short tail fiber.
+
+<|ref|>text<|/ref|><|det|>[[90, 142, 495, 425], [529, 42, 935, 108]]<|/det|>
+Infection of an E. coli cell by phage  \( \lambda \)  begins when the phage binds to the surface of the cell and injects its linear DNA genome (Figure 19.6). Within the host, the  \( \lambda \)  DNA molecule forms a circle. What happens next depends on the replicative mode: lytic cycle or lysogenic cycle. During a lytic cycle, the viral genes immediately turn the host cell into a  \( \lambda \) -producing factory, and the cell soon lyses and releases its virus progeny. During a lysogenic cycle, however, the  \( \lambda \)  DNA molecule is incorporated into a specific site on the E. coli chromosome by viral proteins that break both circular DNA molecules and join them to each other. When integrated into the bacterial chromosome in this way, the viral DNA is known as a prophage. One phage gene codes for a protein that prevents transcription of most of the other prophage genes. Thus, the phage genome is mostly silent within the bacterium. Every time the E. coli cell prepares to divide, it replicates the phage DNA along with its own chromosome such that each daughter cell inherits a prophage. A single infected cell can quickly give rise to a large population of bacteria carrying the virus in prophage form. This mechanism enables viruses to propagate without killing the host cells on which they depend.
+
+<|ref|>text<|/ref|><|det|>[[529, 109, 933, 223]]<|/det|>
+The term lysogenic signifies that prophages are capable of generating active phages that lyse their host cells. This occurs when the  \( \lambda \)  genome (or that of another temperate phage) is induced to exit the bacterial chromosome and initiate a lytic cycle. An environmental signal, such as a certain chemical or high-energy radiation, usually triggers the switchover from the lysogenic to the lytic mode.
+
+<|ref|>text<|/ref|><|det|>[[529, 224, 931, 425]]<|/det|>
+In addition to the gene for the viral protein that prevents transcription, a few other prophage genes may alter the host’s phenotype, a phenomenon that can have important medical significance. For example, the three species of bacteria that cause the human diseases diphtheria, botulism, and scarlet fever would not be so harmful to humans without certain prophage genes that cause the host bacteria to make toxins. And the difference between the E. coli strain in our intestines and the O157:H7 strain that has caused several deaths by food poisoning appears to be the presence of toxin genes of prophages in the O157:H7 strain.
+
+<|ref|>text<|/ref|><|det|>[[90, 455, 660, 538]]<|/det|>
+Figure 19.6 The lytic and lysogenic cycles of phage λ, a temperate phage. After entering the bacterial cell and circularizing, the λ DNA can immediately initiate the production of a large number of progeny phages (lytic cycle) or integrate into the bacterial chromosome (lysogenic cycle). In most cases, phage λ follows the lytic pathway, which is similar to that detailed in Figure 19.5. However, once a lysogenic cycle begins, the prophage may be carried in the host cell’s chromosome for many generations. Phage λ has one main tail fiber, which is short.
+
+<|ref|>text<|/ref|><|det|>[[712, 457, 915, 498]]<|/det|>
+Mastering Biology
+Animation: Phage Lysogenic and Lytic Cycles
+
+<|ref|>image<|/ref|><|det|>[[96, 540, 920, 925]]<|/det|>

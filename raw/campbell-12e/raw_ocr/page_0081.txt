@@ -1,0 +1,51 @@
+<|ref|>sub_title<|/ref|><|det|>[[205, 92, 380, 113]]<|/det|>
+## Tertiary Structure
+
+<|ref|>sub_title<|/ref|><|det|>[[120, 118, 460, 156]]<|/det|>
+## Three-dimensional shape stabilized by interactions between side chains
+
+<|ref|>image<|/ref|><|det|>[[19, 160, 520, 320]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[430, 249, 519, 278], [560, 119, 914, 157]]<|/det|>
+Transthyretin polypeptide
+Association of two or more polypeptides (some proteins only)
+
+<|ref|>image<|/ref|><|det|>[[574, 180, 880, 325]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 352, 508, 595], [89, 594, 509, 718]]<|/det|>
+Superimposed on the patterns of secondary structure is a protein’s tertiary structure, shown here in a ribbon model of the transthyretin polypeptide. While secondary structure involves interactions between backbone constituents, tertiary structure is the overall shape of a polypeptide resulting from interactions between the side chains (R groups) of the various amino acids. One type of interaction that contributes to tertiary structure is called—somewhat misleadingly—a hydrophobic interaction. As a polypeptide folds into its functional shape, amino acids with hydrophobic (nonpolar) side chains usually chain as one help stabilize tertiary structure. These are all weak interactions in the aqueous cellular environment, but their cumulative effect helps give the protein a unique shape.
+Covalent bonds called disulfide bridges may further reinforce the shape of a protein. Disulfide bridges form where two cysteine monomers, which have sulfhydryl groups (—SH) on their side chains (see Figure 4.9), are brought close together by the folding of the protein. The sulfur of one cysteine bonds to the sulfur of the second, and the disulfide bridge (—S—S—) rivets parts of the protein together (see yellow lines in Figure 5.16 ribbon model). All of these different kinds of interactions can contribute to the tertiary structure of a protein, as shown here in a small part of a hypothetical protein:
+
+<|ref|>image<|/ref|><|det|>[[99, 725, 488, 912]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 919, 366, 947], [530, 352, 943, 421]]<|/det|>
+Mastering Biology Animation: Proteins MP3 Tutor: Protein Structure and Function
+
+Some proteins consist of two or more polypeptide chains aggregated into one functional macromolecule. Quaternary structure is the overall protein structure that results from the aggregation of these polypeptide subunits. For example, shown above is the complete globular transthyretin protein, made up of its four polypeptides.
+
+<|ref|>text<|/ref|><|det|>[[530, 420, 943, 502]]<|/det|>
+Another example is collagen, which is a fibrous protein that has three identical helical polypeptides intertwined into a larger triple helix, giving the long fibers great strength. This suits collagen fibers to their function as the girders of connective tissue in skin, bone, tendons, ligaments, and other body parts. (Collagen accounts for 40% of the protein in a human body.)
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 522, 601, 537]]<|/det|>
+## Collagen
+
+<|ref|>image<|/ref|><|det|>[[640, 508, 961, 551]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 566, 925, 595], [531, 594, 777, 716]]<|/det|>
+Hemoglobin, the oxygen-binding protein of red blood cells, is another example of a globular protein with quaternary structure. It consists of four polypeptide subunits, two of one kind ( \( \alpha \) ) and two of another kind ( \( \beta \) ). Both  \( \alpha \)  and  \( \beta \)  subunits consist primarily of  \( \alpha \) -helical secondary structure. Each subunit has a nonpolypeptide component, called heme, with an iron atom that binds oxygen.
+
+<|ref|>image<|/ref|><|det|>[[780, 601, 978, 701]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[550, 712, 625, 727], [551, 714, 870, 920]]<|/det|>
+bond
+
+Heme
+Iron
+R groups are colored as in Figure 5.14.
+
+<|ref|>image<|/ref|><|det|>[[551, 710, 870, 920]]<|/det|>

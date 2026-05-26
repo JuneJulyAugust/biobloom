@@ -1,0 +1,85 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 495, 139]]<|/det|>
+Figure 26.21 The three domains of life. This phylogenetic tree is based on sequence data for rRNA and other genes. For simplicity, only some of the major branches in each domain are shown. Lineages within Eukarya that are dominated by multicellular organisms (plants, fungi, and animals) are in red type, while the two lineages denoted by an asterisk are based on DNA from cellular organelles. All other lineagees consist solely or mainly of single-celled organisms.
+
+<|ref|>image<|/ref|><|det|>[[92, 144, 490, 632]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 641, 472, 682]]<|/det|>
+MAKE CONNECTIONS After reviewing endosymbiont theory (see Figure 6.16), explain the specific positions of the mitochondrion and chloroplast lineages on this tree.
+
+<|ref|>text<|/ref|><|det|>[[89, 707, 496, 854]]<|/det|>
+This reconstruction of the tree of life is based in part on sequence comparisons of rRNA genes, which code for the RNA components of ribosomes. However, some other genes reveal a different set of relationships. For example, researchers have found that many of the genes that influence metabolism in yeast (a unicellular eukaryote) are more similar to genes in the domain Bacteria than they are to genes in the domain Archaea—a finding that suggests that the eukaryotes may share a more recent common ancestor with bacteria than with archaea.
+
+<|ref|>text<|/ref|><|det|>[[89, 856, 496, 939], [535, 43, 930, 258]]<|/det|>
+What causes trees based on data from different genes to yield such different results? Comparisons of complete genomes from the three domains show that there have been substantial movements of genes between organisms in the different domains. These took place through horizontal gene transfer, a process in which genes are transferred from one genome to another through mechanisms such as exchange of transposable elements and plasmids, viral infection (see Concept 19.2), and fusions of organisms (as when a host and its endosymbiont become a single organism). Recent research reinforces the view that horizontal gene transfer is important. For example, one study found that on average, 80% of the genes in 181 prokaryotic genomes had moved between species at some point during the course of evolution. Because phylogenetic trees are based on the assumption that genes are passed vertically from one generation to the next, the occurrence of such horizontal transfer events helps to explain why trees built using different genes can give inconsistent results.
+
+<|ref|>text<|/ref|><|det|>[[535, 258, 928, 257]]<|/det|>
+Horizontal gene transfer can also occur between eukary-
+
+<|ref|>text<|/ref|><|det|>[[535, 256, 929, 258]]<|/det|>
+otes. For example, over 200 cases of the horizontal transfer
+
+<|ref|>text<|/ref|><|det|>[[535, 258, 929, 257]]<|/det|>
+of transposons have been reported in eukaryotes, includ-
+
+<|ref|>text<|/ref|><|det|>[[535, 258, 928, 257]]<|/det|>
+ing humans and other primates, plants, birds, and lizards.
+
+<|ref|>text<|/ref|><|det|>[[535, 258, 928, 259]]<|/det|>
+ing humans and other primates, plants, birds, and lizards.
+
+<|ref|>text<|/ref|><|det|>[[535, 259, 928, 258]]<|/det|>
+Nuclear genes have also been transferred horizontally from
+
+<|ref|>text<|/ref|><|det|>[[535, 258, 878, 274]]<|/det|>
+one eukaryote to another. The Scientific Skills Exercise
+
+<|ref|>text<|/ref|><|det|>[[535, 275, 921, 290]]<|/det|>
+describes one such example, giving you the opportunity to
+
+<|ref|>text<|/ref|><|det|>[[535, 291, 920, 310]]<|/det|>
+interpret data on the transfer of a pigment gene to an aphid
+
+<|ref|>text<|/ref|><|det|>[[535, 310, 920, 328]]<|/det|>
+from another species.
+
+<|ref|>text<|/ref|><|det|>[[535, 329, 923, 406]]<|/det|>
+Studie show that eukaryotes can even acquire genes by horizontal gene transfer from prokaryotes. For example, a recent genomic analysis showed that the alga Galdieria sulphuraria (Figure 26.22) acquired about 5% of its nuclear genes from various bacterial and archaeal species. Unlike
+
+<|ref|>text<|/ref|><|det|>[[535, 407, 925, 440]]<|/det|>
+Most eukaryotes can even acquire genes by horizontal gene transfer from prokaryotes. For example,
+
+<|ref|>text<|/ref|><|det|>[[535, 441, 928, 540]]<|/det|>
+a recent genomic analysis showed that the alga Galdieria sulphuraria (Figure 26.22) acquired about 5% of its nuclear genes from various bacterial and archaeal species. Unlike most eukaryotes, this alga can survive in environments that are highly acidic or extremely hot, as well as those with high concentrations of heavy metals. The researchers identified specific genes transferred from prokaryotes that have enabled G. sulphuraria to thrive in such extreme habitats.
+
+<|ref|>text<|/ref|><|det|>[[535, 541, 935, 572]]<|/det|>
+Overall, horizontal gene transfer has played a key role throughout the evolutionary history of life, and it continues
+
+<|ref|>text<|/ref|><|det|>[[535, 573, 935, 572]]<|/det|>
+to occur today. Some biologists have argued that horizontal
+
+<|ref|>text<|/ref|><|det|>[[535, 573, 935, 572]]<|/det|>
+gene transfer was so common that the early history of life
+
+<|ref|>text<|/ref|><|det|>[[535, 573, 935, 588]]<|/det|>
+gene transfer was so common that the early history of life
+
+<|ref|>text<|/ref|><|det|>[[535, 589, 935, 602]]<|/det|>
+should be represented not as a dichotomously branching tree
+
+<|ref|>text<|/ref|><|det|>[[535, 603, 920, 617]]<|/det|>
+like that in Figure 26.21, but rather as a tangled network of
+
+<|ref|>text<|/ref|><|det|>[[535, 700, 904, 713]]<|/det|>
+Figure 26.22 A recipient of transferred genes: the
+
+<|ref|>text<|/ref|><|det|>[[536, 714, 906, 727]]<|/det|>
+alga Galdieria sulphuraria. Genes received from prokaryotes
+
+<|ref|>text<|/ref|><|det|>[[535, 728, 820, 782]]<|/det|>
+enable G. sulphuraria (inset) to grow in extreme environments, and the endosymbiont of this gene transfer is a different set of relationships. For example, researchers have found that many of the genes in the domain
+
+<|ref|>text<|/ref|><|det|>[[535, 782, 777, 796]]<|/det|>
+this one in Yellowstone National Park.
+
+<|ref|>image<|/ref|><|det|>[[537, 800, 936, 933]]<|/det|>

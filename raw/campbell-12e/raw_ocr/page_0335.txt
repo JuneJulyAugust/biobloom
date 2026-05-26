@@ -1,0 +1,97 @@
+<|ref|>sub_title<|/ref|><|det|>[[100, 35, 879, 128]]<|/det|>
+## 17 Gene Expression: From Gene to Protein
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 163, 242, 182]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[88, 191, 368, 222]]<|/det|>
+17.1 Genes specify proteins via transcription and translation p. 336
+
+<|ref|>text<|/ref|><|det|>[[88, 227, 371, 258]]<|/det|>
+17.2 Transcription is the DNA-directed synthesis of a polypeptide: A Closer Look p. 347
+
+<|ref|>text<|/ref|><|det|>[[88, 263, 358, 293]]<|/det|>
+17.3 Eukaryotic cells modify RNA after transcription p. 345
+
+<|ref|>text<|/ref|><|det|>[[88, 298, 370, 343]]<|/det|>
+17.4 Translation is the RNA-directed synthesis of a polypeptide: A Closer Look p. 347
+
+<|ref|>text<|/ref|><|det|>[[88, 349, 343, 394]]<|/det|>
+17.5 Mutations of one or a few nucleotides can affect protein structure and function p. 357
+
+<|ref|>image<|/ref|><|det|>[[377, 152, 998, 395]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 403, 178, 422]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[87, 426, 355, 504]]<|/det|>
+Make a visual study guide: Sketch the process shown below, and add labels and details as you read the chapter. (In this exercise, assume all processes take place in a eukaryotic cell.)
+
+<|ref|>image<|/ref|><|det|>[[120, 510, 333, 680]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 698, 334, 719]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[87, 724, 343, 738]]<|/det|>
+For Students (in eText and Study Area)
+
+<|ref|>text<|/ref|><|det|>[[99, 738, 266, 752], [98, 753, 345, 767]]<|/det|>
+• BioFlix® Animation: Protein Synthesis
+• Figure 17.27 Walkthrough: Types of
+
+<|ref|>text<|/ref|><|det|>[[98, 767, 360, 809]]<|/det|>
+• Figure 17.27 Walkthrough: Types of Small-Scale Mutations that Affect mRNA Sequence
+
+<|ref|>text<|/ref|><|det|>[[88, 815, 364, 830]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[98, 830, 319, 857]]<|/det|>
+• BioFlix® Tutorial: Protein Synthesis (1 of 3): Overview
+
+<|ref|>text<|/ref|><|det|>[[98, 857, 312, 886]]<|/det|>
+• Tutorial: CRISPR: A Revolution in Genome Editing
+
+<|ref|>text<|/ref|><|det|>[[88, 891, 300, 919]]<|/det|>
+Ready-to-Go Teaching Module (in Instructor Resources)
+
+<|ref|>text<|/ref|><|det|>[[98, 920, 365, 935], [424, 401, 944, 472]]<|/det|>
+• Gene Expression: Mutations (Concept 17.5)
+Figure 17.1 A population of albino donkeys grazes on vegetation on the hillsides of Asinara, an Italian island. Several centuries ago, a recessive mutation that disables pigment synthesis arose in the DNA of one donkey and was passed down through the generations. Inbreeding has resulted in a large number of homozygous albino donkeys living on the island today.
+
+<|ref|>sub_title<|/ref|><|det|>[[486, 510, 872, 549]]<|/det|>
+## How can one change in DNA result in such a dramatic change in appearance?
+
+<|ref|>text<|/ref|><|det|>[[465, 557, 880, 584]]<|/det|>
+Proteins are the link between genotype and phenotype. Gene expression is the process by which DNA directs the synthesis of proteins:
+
+<|ref|>text<|/ref|><|det|>[[512, 591, 621, 607]]<|/det|>
+Genotype: DNA
+
+<|ref|>text<|/ref|><|det|>[[710, 591, 820, 607]]<|/det|>
+Genotype: DNA
+
+<|ref|>text<|/ref|><|det|>[[407, 641, 555, 656]]<|/det|>
+Gene for pigmentation
+
+<|ref|>image<|/ref|><|det|>[[404, 610, 930, 945]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[400, 685, 444, 699], [450, 703, 545, 729]]<|/det|>
+mRNA
+
+<|ref|>text<|/ref|><|det|>[[400, 720, 542, 759]]<|/det|>
+Protein: Enzyme required for pigment synthesis
+
+<|ref|>text<|/ref|><|det|>[[400, 765, 620, 810]]<|/det|>
+Phenotype: Enzyme required for pigment synthesis
+
+<|ref|>text<|/ref|><|det|>[[700, 766, 801, 810]]<|/det|>
+Phenotype: No pigment
+
+<|ref|>text<|/ref|><|det|>[[700, 702, 801, 719]]<|/det|>
+Phenotype:
+
+<|ref|>text<|/ref|><|det|>[[700, 720, 930, 760]]<|/det|>
+Protein: Enzyme required for pigment with mutation

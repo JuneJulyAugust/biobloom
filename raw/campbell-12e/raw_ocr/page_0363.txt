@@ -1,0 +1,172 @@
+<|ref|>text<|/ref|><|det|>[[101, 42, 480, 82]]<|/det|>
+some cases, RNA alone catalyzes its own splicing. The properties of RNA allow some RNAs (called ribozymes) to act as catalysts.
+The presence of introns allows for alternative RNA splicing.
+
+<|ref|>image<|/ref|><|det|>[[93, 96, 460, 195]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 210, 485, 236]]<|/det|>
+What function do the 5' cap and the poly-A tail serve on a eukaryotic mRNA?
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 250, 196, 264]]<|/det|>
+## CONCEPT 17.4
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 270, 409, 301]]<|/det|>
+## Translation is the RNA-directed synthesis of a polypeptide: A Closer Look (pp. 347–356)
+
+<|ref|>text<|/ref|><|det|>[[90, 308, 480, 397]]<|/det|>
+- A cell translates an mRNA message into protein using transfer RNAs (tRNAs). After being bound to a specific amino acid by an aminoacyl-tRNA synthetase, a tRNA lines up via its anticodon at the complementary codon on mRNA. A ribosome, made up of ribosomal RNAs (rRNAs) and proteins, facilitates this coupling with binding sites for mRNA and tRNA.
+
+<|ref|>text<|/ref|><|det|>[[90, 397, 488, 449]]<|/det|>
+- Ribosomes coordinate the three stages of translation: initiation, elongation, and termination. The formation of peptide bonds between amino acids is catalyzed by rRNA as tRNAs move through the A and P sites and exit through the E site.
+
+<|ref|>image<|/ref|><|det|>[[200, 464, 373, 618]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[91, 635, 470, 673], [90, 674, 488, 699]]<|/det|>
+- After translation, during protein processing, proteins may be modified by cleavage or by attachment of sugars, lipids, phosphates, or other chemical groups.
+- Free ribosomes in the cytosol initiate synthesis of all proteins, but proteins with a signal peptide are synthesized on the ER.
+
+<|ref|>text<|/ref|><|det|>[[90, 700, 488, 764]]<|/det|>
+- A gene can be transcribed by multiple RNA polymerases simultaneously. Also, a single mRNA molecule can be translated simultaneously by a number of ribosomes, forming a polyribosome. In bacteria, these processes are coupled, but in eukaryotes they are separated in space and time by the nuclear membrane.
+
+<|ref|>text<|/ref|><|det|>[[89, 772, 450, 797]]<|/det|>
+How do tRNAs function in the context of synthesis of all proteins, but proteins with a signal peptide are synthesized on the ER.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 813, 196, 827]]<|/det|>
+## CONCEPT 17.5
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 833, 445, 864]]<|/det|>
+## Mutations of one or a few nucleotides can affect protein structure and function (pp. 357–362)
+
+<|ref|>text<|/ref|><|det|>[[90, 871, 470, 897], [552, 42, 900, 93]]<|/det|>
+- Small-scale mutations include point mutations, changes in one DNA nucleotide pair, which may lead to production of nonfunctional proteins. Nucleotide-pair substitutions can cause missense or nonsense mutations. Nucleotide-pair insertions or deletions may produce frameshift
+
+<|ref|>text<|/ref|><|det|>[[532, 94, 904, 132]]<|/det|>
+- Spontaneous mutations can occur during DNA replication, recombination, or repair. Chemical and physical mutagenic cause DNA damage that can alter genes.
+
+<|ref|>text<|/ref|><|det|>[[532, 133, 911, 184]]<|/det|>
+- The CRISPR-Cas9 system is a powerful new gene-editing technique with the potential to correct genetic mutations that cause disease. Significant technical and ethical questions have been raised about how this could or should be used.
+
+<|ref|>text<|/ref|><|det|>[[531, 193, 929, 220]]<|/det|>
+What will be the results of chemically modifying one nucleotide base of a gene? What role is played by DNA repair systems in the cell?
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 243, 800, 260]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[531, 274, 925, 301]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 311, 880, 327]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[532, 333, 870, 346]]<|/det|>
+1. In eukaryotic cells, transcription cannot begin until
+
+<|ref|>text<|/ref|><|det|>[[555, 347, 888, 373]]<|/det|>
+(A) the two DNA strands have completely separated and exposed the promoter.
+
+<|ref|>text<|/ref|><|det|>[[555, 374, 917, 386]]<|/det|>
+(B) several transcription factors have bound to the promoter.
+
+<|ref|>text<|/ref|><|det|>[[555, 387, 820, 399]]<|/det|>
+(C) the 5' caps are removed from the mRNA.
+
+<|ref|>text<|/ref|><|det|>[[555, 400, 867, 413]]<|/det|>
+(D) the DNA introns are removed from the template.
+
+<|ref|>text<|/ref|><|det|>[[532, 417, 812, 430]]<|/det|>
+2. Which of the following is true of RNA processing?
+
+<|ref|>text<|/ref|><|det|>[[555, 432, 914, 445]]<|/det|>
+(A) It never codes for the same amino acid as another codon.
+
+<|ref|>text<|/ref|><|det|>[[555, 445, 826, 458]]<|/det|>
+(B) It can code for more than one amino acid.
+
+<|ref|>text<|/ref|><|det|>[[555, 459, 800, 471]]<|/det|>
+(C) Ribozymes may function in the addition of a 5' cap.
+
+<|ref|>text<|/ref|><|det|>[[555, 472, 808, 485]]<|/det|>
+(D) RNA splicing adds a poly-A tail to the mRNA.
+
+<|ref|>text<|/ref|><|det|>[[532, 489, 839, 502]]<|/det|>
+3. The anticodon of a particular tRNA molecule is
+
+<|ref|>text<|/ref|><|det|>[[555, 504, 888, 517]]<|/det|>
+(A) Exons are cut out before mRNA leaves the nucleus.
+
+<|ref|>text<|/ref|><|det|>[[555, 517, 896, 530]]<|/det|>
+(B) Nucleotides are added at both ends of the RNA.
+
+<|ref|>text<|/ref|><|det|>[[555, 531, 890, 543]]<|/det|>
+(C) Ribozymes may function in the addition of a 5' cap.
+
+<|ref|>text<|/ref|><|det|>[[555, 544, 815, 557]]<|/det|>
+(D) RNA splicing adds a poly-A tail to the mRNA.
+
+<|ref|>text<|/ref|><|det|>[[532, 561, 854, 574]]<|/det|>
+4. Which of the following is true of RNA processing?
+
+<|ref|>text<|/ref|><|det|>[[555, 576, 876, 588]]<|/det|>
+(A) Exons are cut out before mRNA leaves the nucleus.
+
+<|ref|>text<|/ref|><|det|>[[555, 589, 857, 601]]<|/det|>
+(B) Nucleotides are added at both ends of the RNA.
+
+<|ref|>text<|/ref|><|det|>[[555, 602, 888, 615]]<|/det|>
+(C) Ribozymes may function in the addition of a 5' cap.
+
+<|ref|>text<|/ref|><|det|>[[555, 616, 840, 629]]<|/det|>
+(D) RNA splicing adds a poly-A tail to the mRNA.
+
+<|ref|>text<|/ref|><|det|>[[532, 632, 877, 645]]<|/det|>
+5. Which component is directly involved in translation?
+
+<|ref|>text<|/ref|><|det|>[[555, 647, 678, 659]]<|/det|>
+(A) 5'-UUCCCAAA-3'
+
+<|ref|>text<|/ref|><|det|>[[555, 660, 644, 673]]<|/det|>
+(B) 5'-GAACCCCT-3'
+
+<|ref|>text<|/ref|><|det|>[[555, 674, 644, 686]]<|/det|>
+(C) 5'-CTTCGGGAA-3'
+
+<|ref|>text<|/ref|><|det|>[[555, 687, 644, 699]]<|/det|>
+(D) 5'-AAACCCUU-3'
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 684, 799, 700]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[532, 706, 918, 745]]<|/det|>
+6. Using Figure 17.6, identify a 5' → 3' sequence of nucleotides in the DNA template strand for an mRNA coding for the polypeptide sequence Phe-Pro-Lys.
+
+<|ref|>text<|/ref|><|det|>[[555, 746, 700, 758]]<|/det|>
+(A) a deletion of three nucleotides
+
+<|ref|>text<|/ref|><|det|>[[555, 759, 700, 771]]<|/det|>
+(B) a single nucleotide deletion in the middle of an intron
+
+<|ref|>text<|/ref|><|det|>[[555, 772, 700, 784]]<|/det|>
+(C) a single nucleotide deletion near the end of the coding sequence
+
+<|ref|>text<|/ref|><|det|>[[555, 785, 700, 798]]<|/det|>
+(D) a single nucleotide insertion downstream of, and close to,
+
+<|ref|>text<|/ref|><|det|>[[555, 799, 720, 812]]<|/det|>
+the start of the coding sequence
+
+<|ref|>text<|/ref|><|det|>[[555, 815, 926, 828]]<|/det|>
+7. Which of the following mutations would be most likely to have
+
+<|ref|>text<|/ref|><|det|>[[555, 829, 750, 842]]<|/det|>
+(A) a deletion of three nucleotides
+
+<|ref|>text<|/ref|><|det|>[[555, 844, 912, 856]]<|/det|>
+(B) a single nucleotide deletion in the middle of an intron
+
+<|ref|>text<|/ref|><|det|>[[555, 857, 933, 870]]<|/det|>
+(C) a single nucleotide deletion near the end of the coding sequence
+
+<|ref|>text<|/ref|><|det|>[[555, 870, 925, 896]]<|/det|>
+(D) a single nucleotide insertion downstream of, and close to, the start of the coding sequence

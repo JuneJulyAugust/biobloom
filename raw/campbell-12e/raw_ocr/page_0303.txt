@@ -1,0 +1,24 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 312, 354]]<|/det|>
+▶ Figure 15.10 Chromosomal basis for recombination of linked genes. In these diagrams re-creating the testcross in Figure 15.9, we track chromosomes as well as genes. The maternal chromosomes (those present in the wild-type  \( F_{1} \)  dihybrid) are color-coded red and pink to distinguish one homolog from the other before any meiotic crossing over has occurred. Because crossing over between the  \( b^{+}/b \)  and  \( vg^{+}/vg \)  loci occurs in some, but not most, egg-producing cells, more eggs with parental-type chromosomes than with recombinant ones are produced in the mating females. Fertilization of the eggs by sperm of genotype  \( b \, vg \)  gives rise to some recombinant offspring. The recombination frequency is the percentage of recombinant flies in the total pool of offspring.
+
+<|ref|>text<|/ref|><|det|>[[88, 358, 308, 488]]<|/det|>
+DRAW IT Suppose, as in the question at the bottom of Figure 15.9, the parental (P generation) flies were true-breeding for gray body with vestigial wings and black body with normal wings. Draw the chromosomes in each of the four possible kinds of eggs from an  \( F_{1} \)  female, and label each chromosome as “parental” or “recombinant.”
+
+<|ref|>text<|/ref|><|det|>[[89, 496, 298, 537]]<|/det|>
+Mastering Biology Animation: Linked Genes and Crossing Over
+
+<|ref|>text<|/ref|><|det|>[[319, 46, 404, 75]]<|/det|>
+P generation (homozygous)
+
+<|ref|>text<|/ref|><|det|>[[320, 195, 443, 211]]<|/det|>
+ \( F_{1} \)  dihybrid testcross
+
+<|ref|>image<|/ref|><|det|>[[320, 42, 930, 799]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 807, 465, 839], [87, 840, 494, 923]]<|/det|>
+(see Figure 13.9). In effect, when a single crossover occurs, end portions of two nonsister chromatids trade places.
+Figure 15.10 shows how crossing over in a dihybrid female fly resulted in recombinant eggs and ultimately recombinant offspring in Morgan’s testcross. Most eggs had a chromosome with either the  \( b^{+} \)  or  \( bg^{-} \)  parental genotype, but some eggs had a recombinant chromosome ( \( b^{+} \)  or  \( bg^{-} \) ). Fertilization
+
+<|ref|>text<|/ref|><|det|>[[530, 807, 923, 924]]<|/det|>
+of all classes of eggs by homozygous recessive sperm ( \( b \, vg \) ) produced an offspring population in which 17% exhibited a nonparental, recombinant phenotype, reflecting combinations of alleles not seen before in either P generation parent. In the Scientific Skills Exercise, you can use a statistical test to analyze the results from an  \( F_{1} \)  dihybrid testcross and see whether the two genes assort independently or are linked.

@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 475, 91]]<|/det|>
+there is little agricultural benefit to leaf area indexes higher than this value. Adding more leaves increases shading of lower leaves to the point that self-pruning occurs.
+
+<|ref|>text<|/ref|><|det|>[[88, 93, 494, 274]]<|/det|>
+Another factor affecting light capture is leaf orientation. Some plants have horizontally oriented leaves; others, such as grasses, have leaves that are vertically oriented. In low-light conditions, horizontal leaves capture sunlight much more effectively than vertical leaves. In grasslands or other sunny regions, however, horizontal orientation may expose upper leaves to overly intense light, injuring leaves and reducing photosynthesis. But if a plant’s leaves are nearly vertical, light rays are essentially parallel to the leaf surfaces, so no leaf receives too much light, and light penetrates more deeply to the lower leaves.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 287, 430, 305]]<|/det|>
+## The Photosynthesis–Water Loss Compromise
+
+<|ref|>text<|/ref|><|det|>[[88, 309, 492, 491]]<|/det|>
+The broad surface of most leaves favors light capture, while open stomatal pores allow for the diffusion of  \( CO_{2} \)  into the photosynthetic tissues. Open stomatal pores, however, also promote evaporation of water from the plant. Over 90% of the water lost by plants is by evaporation from stomatal pores. Consequently, shoot adaptations represent compromises between enhancing photosynthesis and minimizing water loss, particularly in environments where water is scarce. Later in the chapter, we’ll discuss the mechanisms by which plants enhance  \( CO_{2} \)  uptake and minimize water loss by regulating the opening of stomatal pores.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 514, 398, 552]]<|/det|>
+## Root Architecture and Acquisition of Water and Minerals
+
+<|ref|>text<|/ref|><|det|>[[88, 557, 490, 789]]<|/det|>
+Just as carbon dioxide and sunlight are resources exploited by the shoot system, soil contains resources mined by the root system. Plants rapidly adjust the architecture and physiology of their roots to exploit patches of available nutrients in the soil. The roots of many plants, for example, respond to pockets of low nitrate availability in soils by extending straight through the pockets instead of branching within them. Conversely, when encountering a pocket rich in nitrate, a root will often branch extensively there. Root cells also respond to high soil nitrate levels by synthesizing more proteins involved in nitrate transport and assimilation. Thus, not only does the plant devalue its mass to exploit a nutrient-rich patch, but this can also absorb nitrate more efficiently.
+
+<|ref|>text<|/ref|><|det|>[[88, 790, 492, 922], [533, 42, 926, 207]]<|/det|>
+The efficient absorption of limited nutrients is also enhanced by reduced competition within the root system. For example, cuttings taken from stolons of buffalo grass (Bouteloua dactyloides) develop fewer and shorter roots in the presence of cuttings from the same plant than they do in the presence of cuttings from another buffalo grass plant. Researchers are trying to uncover how the plant distinguishes self from nonself.
+Plant roots also form mutually beneficial relationships with microorganisms that enable the plant to exploit soil resources more efficiently. For example, the evolution of mutualistic associations between roots and fungi called mycorrhizae was a critical step in the successful colonization of land by plants. Mycorrhizal hyphae indirectly endow the root systems of many plants with an enormous surface area for absorbing water and minerals, particularly phosphate. The role of mycorrhizae in plant nutrition will be examined in Concept 37.3.
+
+<|ref|>text<|/ref|><|det|>[[533, 208, 916, 291]]<|/det|>
+Once acquired, resources must be transported to other parts of the plant that need them. In the next section, we examine the processes and pathways that enable resources such as water, minerals, and sugars to be transported throughout the plant.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 319, 685, 334]]<|/det|>
+## CONCEPT CHECK 36.1
+
+<|ref|>text<|/ref|><|det|>[[535, 340, 880, 367]]<|/det|>
+1. Why is long-distance transport important for vascular plants?
+
+<|ref|>text<|/ref|><|det|>[[535, 369, 900, 435]]<|/det|>
+2. Some plants can detect increased levels of light reflected from leaves or encroaching neighbors. This detection elicits stem elongation, production of erect leaves, and reduced lateral branching. How do these responses help the plant compete?
+
+<|ref|>text<|/ref|><|det|>[[535, 437, 891, 477]]<|/det|>
+3. WHAT IF? If you prune a plant’s shoot tips, what will be the short-term effect on the plant’s branching and leaf area index?
+
+<|ref|>text<|/ref|><|det|>[[702, 481, 920, 494]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 522, 655, 538]]<|/det|>
+## CONCEPT 36.2
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 548, 901, 618]]<|/det|>
+## Different mechanisms transport substances over short or long distances
+
+<|ref|>text<|/ref|><|det|>[[533, 624, 928, 724]]<|/det|>
+Given the diversity of substances that move through plants and the great range of distances and barriers over which such substances must be transported, it is not surprising that plants employ a variety of transport processes. Before examining these processes, however, we’ll look at the two major pathways of transport: the apoplast and the symplast.
+
+<|ref|>sub_title<|/ref|><|det|>[[534, 747, 787, 785]]<|/det|>
+## The Apoplast and Symplast: Transport Continuous
+
+<|ref|>text<|/ref|><|det|>[[533, 790, 935, 923]]<|/det|>
+Plant tissues have two major compartments—the apoplast and the symplast. The apoplast consists of everything external to the plasma membranes of living cells and includes cell walls, extracellular spaces, and the interior of dead cells such as vessel elements and tracheids (see Figure 35.10). The symplast consists of the entire mass of cytosol of all the living cells in a plant, as well as the plasmodesmata, the cytoplasmic channels that interconnect them.

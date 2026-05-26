@@ -1,0 +1,78 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 43, 325, 59]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[71, 65, 444, 130]]<|/det|>
+6. E. coli cells grown on  \( {}^{15} \) N medium are transferred to  \( {}^{14} \) N medium and allowed to grow for two more generations (two rounds of DNA replication). DNA extracted from these cells is centrifuged. What density distribution of DNA would you expect in this experiment?
+
+<|ref|>text<|/ref|><|det|>[[91, 130, 370, 143], [92, 144, 299, 157]]<|/det|>
+(A) one high-density and one low-density band  
+(B) one intermediate-density band
+
+<|ref|>text<|/ref|><|det|>[[91, 157, 425, 170], [92, 171, 420, 184]]<|/det|>
+(C) one high-density and one intermediate-density band  
+(D) one low-density and one intermediate-density band
+
+<|ref|>text<|/ref|><|det|>[[72, 189, 466, 265]]<|/det|>
+7. A student isolates, purifies, and combines in a test tube a variety of molecules needed for DNA replication. When she adds some DNA to the mixture, replication occurs, but each DNA molecule consists of a normal strand paired with numerous segments of DNA a few hundred nucleotides long. What has she probably left out of the mixture?
+
+<|ref|>text<|/ref|><|det|>[[92, 267, 213, 280]]<|/det|>
+(A) DNA polymerase
+
+<|ref|>text<|/ref|><|det|>[[291, 267, 428, 280]]<|/det|>
+(C) Okazaki fragments
+
+<|ref|>text<|/ref|><|det|>[[92, 281, 179, 294]]<|/det|>
+(B) DNA ligase
+
+<|ref|>text<|/ref|><|det|>[[291, 281, 365, 294]]<|/det|>
+(D) primase
+
+<|ref|>text<|/ref|><|det|>[[71, 298, 465, 338]]<|/det|>
+8. The spontaneous loss of amino groups from adenine in DNA results in hypoxanthine, an uncommon base, opposite thymine. What combination of proteins could repair such damage?
+
+<|ref|>text<|/ref|><|det|>[[92, 339, 340, 352]]<|/det|>
+(A) nuclease, DNA polymerase, DNA ligase
+
+<|ref|>text<|/ref|><|det|>[[92, 353, 333, 365]]<|/det|>
+(B) telomerase, primase, DNA polymerase
+
+<|ref|>text<|/ref|><|det|>[[92, 366, 409, 379]]<|/det|>
+(C) telomerase, helicase, single-strand binding protein
+
+<|ref|>text<|/ref|><|det|>[[92, 380, 425, 393]]<|/det|>
+(D) DNA ligase, replication fork proteins, adenyl cyclase
+
+<|ref|>text<|/ref|><|det|>[[71, 396, 456, 449]]<|/det|>
+9. MAKE CONNECTIONS Although the proteins that cause the E. coli chromosome to coil are not histones, what property would you expect them to share with histones, given their ability to bind to DNA (see Figure 5.14)?
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 461, 327, 477]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[69, 483, 460, 548]]<|/det|>
+10. EVOLUTION CONNECTION Some bacteria may be able to respond to environmental stress by increasing the rate at which mutations occur during cell division. How might this be accomplished? Might there be an evolutionary advantage to this ability? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 553, 225, 566]]<|/det|>
+## 11. SCIENTIFIC INQUIRY
+
+<|ref|>image<|/ref|><|det|>[[109, 568, 415, 726]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[91, 738, 464, 815], [92, 816, 439, 840]]<|/det|>
+DRAW IT Model building can be an important part of the scientific process. The illustration shown above is a computer-generated model of a DNA replication complex. The parental and newly synthesized DNA strands are color-coded differently, as are each of the following three proteins: DNA pol III, the sliding clamp, and single-strand binding protein.
+(a) Using what you’ve learned in this chapter to clarify this model, label each DNA strand and each protein.
+
+<|ref|>text<|/ref|><|det|>[[92, 842, 435, 869], [506, 42, 900, 120]]<|/det|>
+(b) Draw an arrow to indicate the overall direction of DNA replication.
+12. WRITE ABOUT A THEME: ORGANIZATION The continuity of life is based on heritable information in the form of DNA, and structure and function are correlated at all levels of biological organization. In a short essay (100–150 words), describe how the structure of DNA is correlated with its role as the molecular basis of inheritance.
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 126, 752, 140]]<|/det|>
+## 13. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[631, 161, 785, 368]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[528, 390, 904, 495]]<|/det|>
+This image shows DNA (gray) interacting with a computer-generated model of a TAL protein (multicolored), one of a family of proteins found only in a species of the bacterium Xanthomonas. The bacterium uses proteins like this one to find specific gene sequences in cells of the organisms it infects, such as tomatoes, rice, and citrus fruits. Given what you know about DNA structure and considering the image above, discuss how the TAL protein’s structure suggests that it functions.
+
+<|ref|>text<|/ref|><|det|>[[508, 505, 715, 519]]<|/det|>
+For selected answers, see Appendix A.

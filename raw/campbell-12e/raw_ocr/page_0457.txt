@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[88, 44, 668, 114]]<|/det|>
+Figure 21.15 Comparison of lysozyme and α-lactalbumin proteins. Computer-generated ribbon models of the similar structures of (a) lysozyme and (b) α-lactalbumin are shown, along with (c) a comparison of the amino acid sequences of the two proteins. Single-letter amino acid codes are used (see Figure 5.14). Identical amino acids are highlighted in yellow, and dashes indicate gaps in one sequence that have been introduced by the software to optimize the alignment.
+
+<|ref|>image<|/ref|><|det|>[[92, 125, 666, 310]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[95, 296, 180, 312]]<|/det|>
+(a) Lysozyme
+
+<|ref|>figure_title<|/ref|><|det|>[[370, 295, 480, 311]]<|/det|>
+(b) α-lactalbumin
+
+<|ref|>table<|/ref|><|det|>[[93, 328, 690, 394]]<|/det|>
+<table><tr><td>Lysozyme</td><td>1</td><td>KVFERCELARTLKRLGMDGYRGISLANWMCLAKWESGYNTRATN</td></tr><tr><td>\( \alpha \) -lactalbumin</td><td>1</td><td>KQFTKCELSQLLK--DIDYGGIALPELICTMFHTSGYDTQAIV</td></tr></table>
+
+<|ref|>figure_title<|/ref|><|det|>[[95, 392, 190, 407]]<|/det|>
+Lysozyme
+
+<|ref|>figure_title<|/ref|><|det|>[[95, 410, 190, 424]]<|/det|>
+ \( \alpha \) -lactalbumin
+
+<|ref|>table<|/ref|><|det|>[[196, 376, 690, 410]]<|/det|>
+<table><tr><td>51</td><td>STDYGIFQINSRYWCNDGKTPGAVNACHLSCSALLQDNIADAVA</td></tr><tr><td>51</td><td>STEYGLFQISNKLWCKSSQVPOQRSNICDISCDKFLLDDDITDDIM</td></tr></table>
+
+<|ref|>figure_title<|/ref|><|det|>[[95, 434, 190, 469]]<|/det|>
+Lysozyme
+ \( \alpha \) -lactalbumin
+
+<|ref|>table<|/ref|><|det|>[[197, 420, 690, 455]]<|/det|>
+<table><tr><td>101</td><td>RDPQGIRAWWNRCQ-NRDVRQYVQGCGVV</td></tr><tr><td>101</td><td>D-IKGIDYWLAHKALCT--EKLEQWLCEKL-</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[95, 465, 516, 481]]<|/det|>
+(c) Amino acid sequence alignments of lysozyme and  \( \alpha \) -lactalbumin
+
+<|ref|>text<|/ref|><|det|>[[88, 523, 490, 672]]<|/det|>
+augment its function by increasing its stability, enhancing its ability to bind a particular ligand, or altering some other property. Quite a few protein-coding genes have multiple copies of related exons, which presumably arose by duplication and then diverged. The gene encoding the extracellular matrix protein collagen is a good example. Collagen is a structural protein (see Figure 5.18) with a highly repetitive amino acid sequence, which reflects the repetitive pattern of exons in the collagen gene.
+
+<|ref|>text<|/ref|><|det|>[[88, 673, 491, 922], [538, 523, 937, 634]]<|/det|>
+As an alternative possibility, we can imagine the occasional mixing and matching of different exons either within a gene or between two different (nonallelic) genes owing to errors in meiotic recombination. This process, by an exon, and one of those exons is present in two copies. Because each type of exon is also found in other proteins, the current version of the gene for TPA is thought to have arisen by several instances of exon shuffling during errors in meiotic recombination and subsequent duplication (Figure 21.16).
+▼ Figure 21.16 Evolution of a new gene by exon shuffling.
+Meiotic errors could have moved exons, each encoding a particular domain, from ancestral forms of the genes for epidermal growth factor, fibronectin, and plasminogen (left) into the evolving gene for tissue plasminogen activator, TPA (right). Subsequent duplication of the "kringle" exon (K) from the plasminogen gene after its movement into the TPA gene could account for the two copies of this exon in the TPA gene existing today.
+
+<|ref|>image<|/ref|><|det|>[[540, 640, 930, 870]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[538, 880, 925, 920]]<|/det|>
+VISUAL SKILLS Looking at Figure 21.13, describe the steps by which transposable elements within introns might have facilitated the exon shuffling shown here.

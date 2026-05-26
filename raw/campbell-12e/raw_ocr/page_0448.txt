@@ -1,0 +1,63 @@
+<|ref|>image<|/ref|><|det|>[[66, 45, 200, 227]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[216, 42, 451, 152], [217, 165, 383, 207]]<|/det|>
+Figure 21.5 A human gene microarray chip.
+arranged in a grid on this silicon wafer represent almost all of the genes in the human genome. Using this chip, researchers can analyze expression patterns for all these genes at the same time (see Figure 20.13).
+Mastering Biology
+HHMI Animation: Gene Chip Manufacturing
+
+<|ref|>image<|/ref|><|det|>[[395, 176, 452, 205]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[62, 248, 461, 313], [61, 314, 463, 479]]<|/det|>
+metastases and could be targets for chemotherapy. Overall, the Pan-Cancer Atlas contributed significantly to understanding how, where, and why tumors arise, underscoring the value of an integrative systems biology approach to treating cancer.
+In addition to whole-genome sequencing, DNA microarrays on glass or silicon chips (Figure 21.5) and, increasingly, RNA-seq (see Figure 20.12) are used to analyze gene expression patterns in patients who have various cancers and other diseases. Analyzing which genes are overexpressed or underexpressed in a particular cancer allows physicians to tailor patients' treatment to their unique genetic makeup and the specifics of their cancers. This approach has been used to characterize subsets of such sequences for personalized medicine—disease prevention and treatment—has great potential.
+
+<|ref|>text<|/ref|><|det|>[[62, 479, 463, 561]]<|/det|>
+Eventually, medical records may include an individual’s DNA sequence, a sort of genetic bar code, with regions highlighted that predispose the person to specific diseases. The use of such sequences for personalized medicine—disease prevention and treatment—has great potential.
+
+<|ref|>text<|/ref|><|det|>[[61, 562, 463, 695]]<|/det|>
+Systems biology is a very efficient way to study emergent properties at the molecular level. Novel property arises at each successive level of biological complexity as a result of the arrangement of building blocks at the underlying level (see Concept 1.1). The more we can learn about the arrangement and interactions of the components of genetic systems, the deeper will be our understanding of whole organisms. The rest of this chapter surveys what we’ve learned from genomic studies.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 706, 214, 721]]<|/det|>
+## CONCEPT CHECK 21.2
+
+<|ref|>text<|/ref|><|det|>[[66, 725, 432, 753]]<|/det|>
+1. What role does the Internet play in current genomics and proteomics research?
+
+<|ref|>text<|/ref|><|det|>[[65, 755, 432, 795]]<|/det|>
+2. Explain the advantage of the systems biology approach to studying cancer versus the approach of studying a single gene at a time.
+
+<|ref|>text<|/ref|><|det|>[[65, 797, 432, 862]]<|/det|>
+3. MAKE CONNECTIONS The ENCODE pilot project found that at least 75% of the genome is transcribed into RNAs, far more than could be accounted for by protein-coding genes. Review Concepts 17.3 and 18.3 and suggest some roles that these RNAs might play.
+
+<|ref|>text<|/ref|><|det|>[[65, 864, 437, 905]]<|/det|>
+4. MAKE CONNECTIONS In Concept 20.2, you learned about genome-wide association studies. Explain how these studies use the systems biology approach.
+
+<|ref|>text<|/ref|><|det|>[[234, 908, 445, 921]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 45, 621, 62]]<|/det|>
+## CONCEPT 21.3
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 72, 852, 120]]<|/det|>
+## Genomes vary in size, number of genes, and gene density
+
+<|ref|>text<|/ref|><|det|>[[502, 124, 905, 308]]<|/det|>
+The sequences of thousands of genomes have been completed, with tens of thousands of genomes either in progress or considered permanent drafts (because they require more work than it would be worth to complete them). Among the sequences in progress are roughly 22,000 metagenomes. In the completely sequenced group, about 137,500 are genomes of bacteria, and 1,200 are archaeal genomes. There are 430 completed eukaryotes (species), along with 2,500 permanent drafts. Among these are vertebrates, invertebrates, protists, fungi, and plants. Next, we’ll discuss what we’ve learned about genome size, number of genes, and gene density, focusing on general trends.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 321, 627, 340]]<|/det|>
+## Genome Size
+
+<|ref|>text<|/ref|><|det|>[[503, 344, 886, 395]]<|/det|>
+Comparing the three domains (Bacteria, Archaea, and Eukarya), we find a general difference in genome size between prokaryotes and eukaryotes (Table 21.1). While
+
+<|ref|>figure_title<|/ref|><|det|>[[515, 414, 888, 430]]<|/det|>
+Table 21.1 Genome Sizes and Estimated Numbers of Genes \( ^{*} \) 
+
+<|ref|>table<|/ref|><|det|>[[508, 432, 888, 875]]<|/det|>
+<table><tr><td>Organism</td><td>Haploid Genome Size (Mb)</td><td>Number of Genes</td><td>Genes per Mb</td></tr><tr><td>Bacteria</td><td></td><td></td><td></td></tr><tr><td>Saccharomyces cerevisiae (yeast, a fungus)</td><td>12</td><td>6,300</td><td>525</td></tr><tr><td>Utricularia gibba (floating bladderwort)</td><td>82</td><td>28,500</td><td>348</td></tr><tr><td>Caenorhabditis elegans (nematode)</td><td>2,300</td><td>32,000</td><td>14</td></tr><tr><td>Ailuropoda melanoleuca (giant panda)</td><td>2,400</td><td>21,000</td><td>9</td></tr><tr><td>Homo sapiens (human)</td><td>3,000</td><td>21,300</td><td>7</td></tr><tr><td>Paris japonica (Japanese canopy plant)</td><td>149,000</td><td>ND</td><td>ND</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[515, 877, 899, 918]]<|/det|>
+*Some values given here are likely to be revised as genome analysis continues. Mb = million base pairs; the haploid number is used because it represents a complete set of genetic information. ND = not determined.

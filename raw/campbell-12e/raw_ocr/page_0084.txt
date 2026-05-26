@@ -1,0 +1,36 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 73, 455, 120]]<|/det|>
+## Nucleic acids store, transmit, and help express hereditary information
+
+<|ref|>text<|/ref|><|det|>[[64, 125, 463, 225]]<|/det|>
+If the primary structure of polypeptides determines a protein’s shape, what determines primary structure? The amino acid sequence of a polypeptide is programmed by a discrete unit of inheritance known as a gene. Genes consist of DNA, which belongs to the class of compounds called nucleic acids. Nucleic acids are polymers made of monomers called nucleotides.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 247, 304, 266]]<|/det|>
+## The Roles of Nucleic Acids
+
+<|ref|>text<|/ref|><|det|>[[64, 271, 460, 386]]<|/det|>
+The two types of nucleic acids, deoxyribonucleic acid (DNA) and ribonucleic acid (RNA), enable living organisms to reproduce their complex components from one generation to the next. Unique among molecules, DNA provides directions for its own replication. DNA also directs RNA synthesis and, through RNA, controls protein synthesis; this entire process is called gene expression (Figure 5.22).
+
+<|ref|>text<|/ref|><|det|>[[64, 387, 460, 652]]<|/det|>
+DNA is the genetic material that organisms inherit from their parents. Each chromosome contains one long DNA molecule, usually carrying several hundred or more genes. When a cell reproduces itself by dividing, its DNA molecules are copied and passed along from one generation of cells to the next. The information that programs all the cell’s activities is encoded in the structure of the DNA. The how-ever, is not directly involved in running the operations of the cell, any more than computer software by itself can read the bar code on a box of cereal. Just as a scanner is needed to read a bar code, proteins are required to implement genetic programs. The molecular hardware of the cell—the tools that carry out biological functions—consists mostly of proteins. For example, the oxygen carrier in red blood cells is the protein hemoglobin that you saw earlier (see Figure 5.18), not the DNA that specifies its structure.
+
+<|ref|>text<|/ref|><|det|>[[64, 653, 464, 935], [506, 43, 897, 85]]<|/det|>
+How does RNA, the other type of nucleic acid, fit into gene expression, the flow of genetic information from DNA to proteins? A given gene along a DNA molecule can direct synthesis of a type of RNA called messenger RNA (mRNA). The mRNA molecule interacts with the cell’s protein-synthesizing machinery to direct production of a polypeptide, which folds into all or part of a protein. We can summarize the flow of genetic information as DNA → RNA → protein (see Figure 5.22). The sites of protein synthesis are cellular structures called ribosomes. In a eukaryotic cell, ribosomes are in the cytoplasm—the region between the nucleus and the cell’s outer boundary, the plasma membrane—but DNA resides in the nucleolus. Messenger RNA conveys genetic instructions for building proteins from the nucleus to the cytoplasm. Prokaryotic cells lack nuclei but still use mRNA to convey a message from the DNA to ribosomes and other cellular equipment that translate the coded information into amino acid sequences. Later, you’ll read about other
+Figure 5.22 Gene expression: DNA → RNA → protein. In a eukaryotic cell, DNA in the nucleus programs protein production in the cytoplasm by dictating synthesis of messenger RNA (mRNA).
+
+<|ref|>image<|/ref|><|det|>[[508, 92, 899, 488]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[507, 500, 866, 515]]<|/det|>
+Mastering Biology BioFlix® Animation: Gene Expression
+
+<|ref|>text<|/ref|><|det|>[[505, 528, 886, 578]]<|/det|>
+functions of some recently discovered RNA molecules; the stretches of DNA that direct synthesis of these RNAs are also considered genes (see Concept 18.3).
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 596, 813, 615]]<|/det|>
+## The Components of Nucleic Acids
+
+<|ref|>text<|/ref|><|det|>[[505, 619, 901, 784]]<|/det|>
+Nucleic acids are macromolecules that exist as polymers called polynucleotides (Figure 5.23a). As indicated by the name, each polynucleotide consists of monomers called nucleotides. A nucleotide, in general, is composed of three parts: a five-carbon sugar (a pentose), a nitrogen-containing (nitrogenous) base, and one to three phosphate groups (Figure 5.23b). The beginning monomer used to build a polynucleotide has three phosphate groups, but two are lost during the polymerization process. The portion of a nucleotide without any phosphate groups is called a nucleoside.
+
+<|ref|>text<|/ref|><|det|>[[505, 785, 907, 935]]<|/det|>
+To understand the structure of a single nucleotide, let’s first consider the nitrogenous bases (Figure 5.23c). Each nitrogenous base has one or two rings that include nitrogen atoms. (They are called nitrogendous bases because the nitrogen atoms tend to take up  \( H^{+} \) from solution, thus acting as bases.) There are two families of nitrogendous bases: pyrimidines and purines. A pyrimidine has one six-membered ring of carbon and nitrogen atoms. The members of the pyrimidine family are cytosine (C), thymine (T), and uracil (U).

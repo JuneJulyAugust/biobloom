@@ -1,0 +1,22 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 463, 91]]<|/det|>
+called chemiosmosis (from the Greek osmos, push). The word osmosis was previously used in discussing water transport, but here it refers to the flow of  \( H^{+} \) across a membrane.
+
+<|ref|>text<|/ref|><|det|>[[61, 92, 463, 242]]<|/det|>
+From studying the structure of ATP synthase, scientists have learned how the flow of H⁺ through this enzyme powers ATP generation. ATP synthase is a multisubunit complex with four main parts, each made up of multiple peptides (see Figure 9.13). Protons move one by one into binding sites on the rotor, causing it to spin in a way that catalyzes ATP production from ADP and  \( \Phi_{i} \) . The flow of protons thus behaves somewhat like a rushing stream that turns a waterwheel. ATP synthase is the smallest molecular rotary motor known in nature.
+
+<|ref|>text<|/ref|><|det|>[[61, 254, 333, 404], [361, 255, 625, 405]]<|/det|>
+Figure 9.14 Chemiosmosis couples the electron transport chain to ATP synthesis.
+1 NADH and FADH \( _{2} \)  shuttle high-energy electrons extracted from food during glycolysis and the citric acid cycle into an electron transport chain built into the inner mitochondrial membrane. (See Figure 6.32b.) The gold arrows trace the transport of electrons, which are finally passed to a terminal acceptor ( \( O_{2} \) , in the case of aerobic respiration) at the “downhill” end of the chain, forming water. Most of the electron carriers of the chain are grouped into four complexes (I–IV). Two mobile carriers, ubiquinone (Q) and cytochrome c (Cyt c), move rapidly, ferrying electrons between the large complexes. As the complexes shuttle electrons, they pump protons from the mitochondrial matrix into the intermembrane space. FADH \( _{2} \)  deposits its electrons via complex II and so results in fewer protons being pumped into the intermembrane space
+
+<|ref|>text<|/ref|><|det|>[[500, 42, 907, 242]]<|/det|>
+How does the inner mitochondrial membrane (or the prokaryotic plasma membrane) generate and maintain the  \( H^{+} \) gradient that drives ATP synthesis by the ATP synthase protein complex? Establishing the  \( H^{+} \) gradient is a major function of the electron transport chain, which is shown in its mitochondrial location in Figure 9.14. The chain is an energy converter that uses the exergonic flow of electrons from NADH and FADH \( _{2} \)  to pump  \( H^{+} \) across the membrane, from the mitochondrial matrix into the intermembrane space. The  \( H^{+} \) has a tendency to move back across the membrane, diffusing down its gradient. And the ATP synthases are the only sites that provide a route through the membrane for  \( H^{+} \) . As we described previously, the passage
+
+<|ref|>text<|/ref|><|det|>[[630, 255, 906, 405]]<|/det|>
+than occurs with NADH. Chemical energy originally harvested from food is transformed into a proton-motive force, a gradient of  \( H^{+} \) across the membrane. ② During chemiosmosis, the protons flow back down their gradient via ATP synthase, which is built into the membrane nearby. The ATP synthase harnesses the proton-motive force to phosphorylate ADP, forming ATP. Together, electron transport and chemiosmosis make up oxidative phosphorylation.
+
+<|ref|>image<|/ref|><|det|>[[65, 420, 920, 884]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 893, 434, 922], [500, 895, 897, 923]]<|/det|>
+WHAT IF? If complex IV were nonfunctional, could chemiosmosis produce any ATP, and if so, how would the rate of synthesis differ?
+Mastering Biology Animation: Electron Transport BioFlix® Animation: Electron Transport

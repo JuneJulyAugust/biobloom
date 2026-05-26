@@ -1,0 +1,49 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 485, 112]]<|/det|>
+Figure 10.7 Why leaves are green: interaction of light with chloroplasts. The chlorophyll molecules of chloroplasts absorb violet-blue and red light (the colors most effective in driving photosynthesis) and reflect or transmit green light. This is why leaves appear green.
+
+<|ref|>image<|/ref|><|det|>[[93, 118, 501, 424]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 433, 350, 462]]<|/det|>
+## Mastering Biology Animation: Light Energy and Pigments
+
+<|ref|>text<|/ref|><|det|>[[88, 475, 491, 591]]<|/det|>
+(Figure 10.7). The ability of a pigment to absorb various wavelengths of light can be measured with an instrument called a spectrophotometer. This machine directs beams of light off different wavelengths through a solution of the pigment and measures the fraction of the light transmitted at each wavelength. A graph plotting a pigment’s light absorption versus wavelength is called an absorption spectrum (Figure 10.8).
+
+<|ref|>text<|/ref|><|det|>[[88, 591, 491, 924]]<|/det|>
+The absorption spectra of chloroplast pigments provide clues to the relative effectiveness of different wavelengths for driving photosynthesis since light can perform work in chloroplasts only if it is absorbed. Figure 10.9a shows the absorption spectra of three types of pigments in chlorophyll: chlorophyll a, the key light-capturing pigment that participates directly in the light reactions; the accessory pigment chlorophyll b, and a separate group of accessory pigments called carotenoids. The spectrum of chlorophyll a suggests that violet-blue and red light work best for phototrophs; since they are absorbed, while green is the least effective color. This is confirmed by an action spectrum for photosynthesis (Figure 10.9b), which profiles the relative effectiveness of different wavelengths of radiation in driving the process. An action spectrum is prepared by illuminating chloroplasts with light of different colors and then plotting wavelength against some measure of photosynthetic rate, such as  \( CO_{2} \)  consumption or  \( O_{2} \)  release. The action spectrum for photosynthesis was first demonstrated by Theodor W. Engelmann, a German botanist, in 1883.
+
+<|ref|>sub_title<|/ref|><|det|>[[541, 46, 789, 64]]<|/det|>
+## Figure 10.8 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[541, 71, 857, 89]]<|/det|>
+## Determining an Absorption Spectrum
+
+<|ref|>text<|/ref|><|det|>[[540, 102, 909, 171]]<|/det|>
+Application An absorption spectrum is a visual representation of how well a particular pigment absorbs different wavelengths of visible light. Absorption spectra of various chloroplast pigments help scientists decipher the role of each pigment in a plant.
+
+<|ref|>text<|/ref|><|det|>[[540, 175, 899, 217]]<|/det|>
+Technique A spectrophotometer measures the relative amounts of light of different wavelengths absorbed and transmitted by a pigment solution.
+
+<|ref|>text<|/ref|><|det|>[[541, 222, 884, 251]]<|/det|>
+1 White light is separated into colors (wavelengths) by a prism.
+
+<|ref|>text<|/ref|><|det|>[[541, 256, 914, 298]]<|/det|>
+2 One by one, the different colors of light are passed through the sample (chlorophyll in this example). Green light and blue light are shown here.
+
+<|ref|>text<|/ref|><|det|>[[541, 302, 900, 332]]<|/det|>
+3 The transmitted light strikes a photoelectric tube, which converts the light energy to electricity.
+
+<|ref|>text<|/ref|><|det|>[[541, 336, 924, 391]]<|/det|>
+4 The electric current is measured by a galvanometer. The meter indicates the fraction of light transmitted through the sample, from which we can determine the amount of light absorbed.
+
+<|ref|>image<|/ref|><|det|>[[545, 402, 936, 722]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[541, 738, 900, 768]]<|/det|>
+Results See Figure 10.9a for absorption spectra of three types of chloroplast pigments.
+
+<|ref|>text<|/ref|><|det|>[[538, 823, 932, 923]]<|/det|>
+Before equipment for measuring O \( _{2} \)  levels had even been invented, Engelmann performed a clever experiment in which he used O \( _{2} \) -requiring bacteria to measure rates of photosynthesis in filamentous algae (Figure 10.9c). His results are a striking match to the modern action spectrum shown in Figure 10.9b.
+
+<|ref|>image<|/ref|><|det|>[[540, 802, 936, 925]]<|/det|>

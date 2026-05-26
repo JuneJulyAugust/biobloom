@@ -1,0 +1,51 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 92, 300, 168]]<|/det|>
+## Is hybridization promoting insecticide resistance in mosquitoes that transmit malaria?
+
+<|ref|>text<|/ref|><|det|>[[72, 166, 352, 304]]<|/det|>
+Malaria is a leading cause of human illness and mortality worldwide, with 200 million people infected and 600,000 deaths each year. In the 1960s, the incidence of malaria was reduced, owing to the use of insecticides that killed mosquitoes in the genus Anopheles, which transmit the disease from person to person. But today, mosquitoes are becoming resistant to insecticides—causing a resurgence in malaria.
+
+<|ref|>image<|/ref|><|det|>[[85, 303, 337, 465]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 474, 365, 535], [394, 77, 900, 105]]<|/det|>
+Insecticide-treated bed nets have helped reduce cases of malaria in many countries, but resistance to insecticides is rising in mosquito populations.
+In this exercise, you will investigate whether alleles encoding resistance to insecticides have been transferred between closely related species of Anopheles.
+
+<|ref|>text<|/ref|><|det|>[[395, 112, 902, 178]]<|/det|>
+Your Approach The principle guiding your investigation is that DNA analyses can detect the transfer of resistance alleles between closely related mosquito species. To find out whether such transfers have occurred, you will analyze DNA results from two species of mosquitoes that transmit malaria (Anopheles gambiae and A. coluzzii) and from A. gambiae × A. coluzzii hybrids.
+
+<|ref|>text<|/ref|><|det|>[[395, 184, 899, 302]]<|/det|>
+Your Data Resistance to DDT and other insecticides in Anopheles is affected by a sodium channel gene, kdr. The r allele of this gene confers resistance, while the wild-type (+/+) genotype is not resistant. Researchers sequenced the kdr gene from mosquitoes collected in Mali during three time periods: pre-2006 (2002 and 2004), 2006, and post-2006 (2009–2012). A. gambiae and A. coluzzii were collected during all three time periods, but their hybrids occurred in 2006, the first year that insecticide-treated bed nets were used to reduce the spread of malaria. A likely explanation is that the introduction of the treated bed nets may have briefly favored hybrid individuals, which are usually at a selective disadvantage.
+
+<|ref|>table<|/ref|><|det|>[[490, 312, 816, 472]]<|/det|>
+<table><tr><td colspan="4">Observed numbers of mosquitoes by kdr genotype</td></tr><tr><td></td><td>+/+</td><td>+/r</td><td>r/r</td></tr><tr><td>A. gambiae:</td><td></td><td></td><td></td></tr><tr><td>Pre-2006</td><td>3</td><td>5</td><td>2</td></tr><tr><td>2006</td><td>8</td><td>8</td><td>7</td></tr><tr><td>Post-2006</td><td>3</td><td>3</td><td>57</td></tr><tr><td>Hybrids: 2006</td><td>10</td><td>7</td><td>0</td></tr><tr><td>A. coluzzii:</td><td></td><td></td><td></td></tr><tr><td>Pre-2006</td><td>226</td><td>0</td><td>0</td></tr><tr><td>2006</td><td>70</td><td>7</td><td>0</td></tr><tr><td>Post-2006</td><td>79</td><td>127</td><td>94</td></tr></table>
+
+<|ref|>sub_title<|/ref|><|det|>[[410, 481, 515, 496]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[410, 499, 904, 565]]<|/det|>
+1. (a) Calculate the kdr genotype frequencies in A. gambiae for each time period. To do this, divide the number of individuals that have a given genotype by the total number of individuals observed for that time period. (b) How did the kdr genotype frequencies change over time? Describe a hypothesis that accounts for these observations.
+
+<|ref|>text<|/ref|><|det|>[[410, 567, 870, 595]]<|/det|>
+2. How did the frequencies of kdr genotypes change over time in A. coluzzii? Describe a hypothesis that accounts for these observations.
+
+<|ref|>text<|/ref|><|det|>[[410, 597, 900, 623]]<|/det|>
+3. Do these results indicate that hybridization can lead to the transfer of adaptive alleles? Explain.
+
+<|ref|>text<|/ref|><|det|>[[410, 625, 888, 654]]<|/det|>
+4. Predict how the transfer of the r allele to A. coluzzii populations could affect the number of malaria cases in the years immediately following the transfer.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 692, 285, 711]]<|/det|>
+## Hybrid Zones over Time
+
+<|ref|>text<|/ref|><|det|>[[61, 716, 463, 897]]<|/det|>
+Studying a hybrid zone is like observing a naturally occurring experiment on speciation. Will the hybrids become reproductive isolated from their parents and form an offspring? This has occurred by polyploid speciation in some cases, as we saw for the formation of two new species of goatsbeard plants (see Figure 24.11). Hybridization also has led to what may turn out to be a new species of finch in the Galápagos archipelago: A 2018 study found that descendants of hybrids between the large cactus finch (Geospiza conirostris) and the medium ground finch (G. fortis) are becoming reproductively isolated from both parent species.
+
+<|ref|>text<|/ref|><|det|>[[62, 898, 435, 931], [501, 691, 904, 758]]<|/det|>
+In other cases, however, interspecific hybrids do not become reproductively isolated from their parent species. In such situations, there are three common outcomes for a hybrid zone over time: reinforcement of barriers, fusion of species, or stability (Figure 24.15). Let’s examine what studies suggest about these possibilities.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 776, 899, 793]]<|/det|>
+## Reinforcement: Strengthening Reproductive Barriers
+
+<|ref|>text<|/ref|><|det|>[[501, 797, 905, 930]]<|/det|>
+Hybrids often are less fit than members of their parent species. In such cases, natural selection should strengthen prezygotic barriers to reproduction, reducing the formation of unfit hybrids. Because this process involves reinforcing reproductive barriers, it is called reinforcement. If reinforcement is occurring, a logical prediction is that barriers to reproduction between species should be stronger for sympatric populations than for allopatric populations.

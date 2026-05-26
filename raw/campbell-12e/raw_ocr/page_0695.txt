@@ -1,0 +1,68 @@
+<|ref|>sub_title<|/ref|><|det|>[[99, 47, 388, 70]]<|/det|>
+## MAKE CONNECTIONS
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 80, 415, 106]]<|/det|>
+## Maximizing Surface Area
+
+<|ref|>text<|/ref|><|det|>[[91, 113, 533, 330], [92, 329, 692, 380]]<|/det|>
+In general, the amount of metabolic or chemical activity a cell or organism can carry out is proportional to its mass or volume. Maximizing metabolic rate, however, requires the efficient uptake of energy and raw materials, such as nutrients and oxygen, as well as the effective disposal of waste products. For large cells, plants, and animals, these exchange processes have the potential to be limiting due to simple geometry. When a cell or organism grows without changing shape, its volume increases more rapidly than its surface area (see Figure 6.7). As a result, there is proportionately less surface area over which exchange processes can occur. The challenge posed by the relationship between surface area and volume occurs in diverse contexts and organisms, but the evolutionary adaptations that meet this challenge are similar. Structures that maximize surface area through branching, flattening, folding, and projections have an essential role in biological systems.
+
+<|ref|>image<|/ref|><|det|>[[560, 23, 690, 150]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[700, 58, 936, 115], [551, 162, 765, 209]]<|/det|>
+These diagrams compare surface area (SA) for two different shapes with the same volume (V). Note which shape has the greater surface area.
+SA:  \( 6(3 \, \text{cm} \times 3 \, \text{cm}) = 54 \, \text{cm}^2 \) 
+V:  \( 3 \, cm \times 3 \, cm^3 = 27 \, cm^3 \) 
+
+<|ref|>image<|/ref|><|det|>[[691, 128, 936, 275]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[660, 279, 940, 328], [92, 330, 690, 380]]<|/det|>
+SA:  \( 2(3 \, \text{cm} \times 1 \, \text{cm}) + 2(9 \, \text{cm} \times 1 \, \text{cm}) + 2(3 \, \text{cm} \times 9 \, \text{cm}) = 78 \, \text{cm}^2 \) 
+
+V:  \( 1 \, cm \times 3 \, cm \times 9 \, cm = 27 \, cm^3 \) 
+
+concepts and organisms, but the evolutionary adaptations that meet this challenge are similar. Structures that maximize surface area through branching, flattening, folding, and projections have an essential role in biological systems.
+
+<|ref|>sub_title<|/ref|><|det|>[[101, 413, 184, 432]]<|/det|>
+## Branching
+
+<|ref|>text<|/ref|><|det|>[[99, 440, 425, 500]]<|/det|>
+Water uptake relies on passive diffusion. The highly branched filaments of a fungal mycelium increase the surface area across which water and minerals can be absorbed from the environment. (See Figure 31.2.)
+
+<|ref|>image<|/ref|><|det|>[[7, 508, 500, 650]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[576, 413, 640, 431]]<|/det|>
+## Folding
+
+<|ref|>text<|/ref|><|det|>[[575, 440, 853, 616]]<|/det|>
+This TEM shows portions of two chloroplasts in a plant leaf. Photosynthesis occurs in chloroplasts, which have a flattened and interconnected set of internal membranes called thylakoid that are the sites for photosynthesis. (See Figure 10.4.)
+
+<|ref|>image<|/ref|><|det|>[[750, 425, 998, 650]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[100, 682, 184, 700]]<|/det|>
+## Flattening
+
+<|ref|>text<|/ref|><|det|>[[99, 712, 229, 831]]<|/det|>
+By having a body that is only a few cells thick, an organism such as this flatworm can use its entire body surface for exchange. (See Figure 40.3)
+
+<|ref|>image<|/ref|><|det|>[[255, 685, 512, 844]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[576, 682, 666, 700]]<|/det|>
+## Projections
+
+<|ref|>text<|/ref|><|det|>[[575, 708, 925, 826]]<|/det|>
+In vertebrates, the small intestine is lined with finger-like projections called microvilli, resulting in a total surface area of about 300 m \( ^{2} \)  in a human, as large as a tennis court. (See Figure 41.12.)
+
+<|ref|>image<|/ref|><|det|>[[550, 800, 978, 999]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 901, 244, 916]]<|/det|>
+## MAKE CONNECTIONS
+
+<|ref|>text<|/ref|><|det|>[[98, 919, 448, 959]]<|/det|>
+Find other examples of flattening, folding, branching, and projections (see Chapters 6, 9, 35, and 42). How is maximizing surface area important to the structure’s function in each example?

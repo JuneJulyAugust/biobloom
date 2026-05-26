@@ -1,0 +1,64 @@
+<|ref|>sub_title<|/ref|><|det|>[[89, 76, 479, 119]]<|/det|>
+## Using a Scale Bar to Calculate Volume and Surface Area of a Cell
+
+<|ref|>text<|/ref|><|det|>[[88, 128, 486, 287]]<|/det|>
+How Much New Cytoplasm and Plasma Membrane Are Made by a Growing Yeast Cell? The unicellular yeast Saccharomyces cerevisiae divides by budding off a small new cell that then grows to full size (see the yeast cells at the bottom of Figure 6.8). During its growth, the new cell synthesizes new cytoplasms, which increases its volume, and new plasma membrane scale bar and the diameter of each cell. You will use a microscope to grow to full size.
+
+<|ref|>text<|/ref|><|det|>[[88, 295, 483, 350]]<|/det|>
+How the Experiment Was Done Yeast cells were grown under conditions that promoted division by budding. The cells were then viewed with a differential interference contrast light microscope and photographed.
+
+<|ref|>text<|/ref|><|det|>[[88, 357, 488, 386]]<|/det|>
+Data from the Experiment This light micrograph shows a budding yeast cell about to be released from the mature parent cell:
+
+<|ref|>image<|/ref|><|det|>[[93, 391, 472, 540]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 551, 476, 600]]<|/det|>
+Micrograph from K. Tatchell, using yeast cells grown for experiments described in L. Kozubowski et al., Role of the septin ring in the asymmetric localization of proteins at the mother-bud neck in Saccharomyces cerevisiae, Molecular Biology of the Cell 16:3455–3466 (2005).
+
+<|ref|>text<|/ref|><|det|>[[88, 653, 479, 686]]<|/det|>
+surface called microvilli, which increase surface area without an appreciable increase in volume.
+
+<|ref|>text<|/ref|><|det|>[[88, 687, 475, 770]]<|/det|>
+The evolutionary relationships between prokaryotic and eukaryotic cells will be discussed later in this chapter, and prokaryotic cells will be described in detail elsewhere (see Chapter 27). Most of the discussion of cell structure that an appreciable increase in volume.
+
+<|ref|>text<|/ref|><|det|>[[88, 819, 488, 936]]<|/det|>
+In addition to the plasma membrane at its outer surface, a eukaryotic cell has extensive, elaborately arranged internal membranes that divide the cell into compartments—the organelles mentioned earlier. The cell’s compartments provide different local environments that support specific metabolic functions, so incompatible processes can occur simultaneously in a single cell. The plasma membrane and organelle
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 795, 456, 814]]<|/det|>
+## A Panoramic View of the Eukaryotic Cell
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 94, 700, 108]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[539, 111, 939, 243]]<|/det|>
+1. Examine the micrograph of the yeast cells. The scale bar under the photo is labeled  \( 1 \mu m \) . The scale bar works in the same way as a scale on a map, where, for example, 1 inch equals 1 mile. In this case the bar represents one thousandth of a millimeter. Using the scale bar as a basic unit, determine the diameter of the mature parent cell and the new cell. Start by measuring the scale bar and the diameter of each cell. The units you use are irrelevant, but working in millimeters is convenient. Divide each diameter by the length of the scale bar and then multiply by the scale bar's length value to give you the diameter in micrometers.
+
+<|ref|>text<|/ref|><|det|>[[539, 244, 936, 284]]<|/det|>
+2. The shape of a yeast cell can be approximated by a sphere.
+(a) Calculate the volume of each cell using the formula for the volume of a sphere:
+
+<|ref|>equation<|/ref|><|det|>[[610, 288, 666, 315]]<|/det|>
+ \[ V=\frac{4}{3}\pi r^{3} \] 
+
+<|ref|>image<|/ref|><|det|>[[765, 286, 869, 370]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[539, 374, 936, 454], [538, 455, 920, 521]]<|/det|>
+Note that \(\pi\) (the Greek letter pi) is a constant with an approximate value of 3.14, \(d\) stands for diameter, and \(r\) stands for radius, which is half the diameter. (b) What volume of new cytoplasm will the new cell have to synthesize as it matures? To determine this, calculate the difference between the volume of the full-sized cell and the volume of the new cell.
+3. As the new cell grows, its plasma membrane needs to expand to contain the increased volume of the cell. (a) Calculate the surface area of each cell using the formula for the surface area of a
+
+<|ref|>text<|/ref|><|det|>[[538, 522, 935, 564]]<|/det|>
+sphere: A =  \( \frac{1}{4}\pi r^{2} \) . (b) How much area of new plasma membrane will the new cell have to synthesize as it matures?
+
+<|ref|>text<|/ref|><|det|>[[538, 555, 930, 580]]<|/det|>
+3. As the new cell grows, its plasma membrane needs to expand to contain the increased volume of the cell. (a) Calculate the surface area of each cell using the formula for the surface area of a
+
+<|ref|>text<|/ref|><|det|>[[538, 653, 925, 686]]<|/det|>
+membranes also participate directly in the cell’s metabolism because many enzymes are built right into the membranes.
+
+<|ref|>text<|/ref|><|det|>[[537, 687, 937, 835]]<|/det|>
+The basic fabric of most biological membranes is a double layer of phospholipids and other lipids. Embedded in this lipid bilayer or attached to its surfaces are diverse proteins (see Figure 6.6). However, each type of membrane has a unique composition and function.
+
+<|ref|>text<|/ref|><|det|>[[537, 836, 937, 936]]<|/det|>
+Before continuing with this chapter, examine the eukaryotic cells in Figure 6.8. The generalized diagrams of an animal cell and a plant cell introduce the various organelles and show the key differences between animal and plant cells. The micrographs at the bottom of the figure give you a glimpse of cells from different types of eukaryotic organisms.

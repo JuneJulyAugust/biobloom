@@ -1,0 +1,36 @@
+<|ref|>sub_title<|/ref|><|det|>[[89, 42, 432, 62]]<|/det|>
+## Summation of Postsynaptic Potentials
+
+<|ref|>text<|/ref|><|det|>[[88, 66, 491, 165]]<|/det|>
+The interplay between multiple excitatory and inhibitory inputs is the essence of integration in the nervous system. The cell body and dendrites of a given postsynaptic neuron may receive inputs from chemical synapses formed with hundreds or even thousands of synaptic terminals (see Figure 48.2). How do so many synapses contribute to information transfer?
+
+<|ref|>text<|/ref|><|det|>[[88, 166, 490, 281]]<|/det|>
+The input from an individual synapse is typically insuffi-cient to trigger a response in a postsynaptic neuron. To see why, consider an EPSP arising at a single synapse. As a graded potential, the EPSP becomes smaller as it spreads from the synapse. Therefore, by the time a particular EPSP reaches the axon hillock, it is usually too small to trigger an action potential (Figure 48.17a).
+
+<|ref|>text<|/ref|><|det|>[[88, 282, 491, 449], [530, 42, 928, 91]]<|/det|>
+On some occasions, individual postsynaptic potentials combine to produce a larger postsynaptic potential, a process called summation. For instance, two EPSPs may occur at a single synapse in rapid succession. If the second EPSP arises before the postsynaptic membrane potential returns to its resting value, the EPSPs add together through temporal summation. If the summed postsynaptic potentials depolarize the membrane at the axon hillock to threshold, the result is an action potential (Figure 48.17b). Summation can also involve multiple synapses on the same postsynaptic neuron. If such synapses are active at the same time, the resulting EPSPs can add together through spatial summation (Figure 48.17c).
+
+<|ref|>text<|/ref|><|det|>[[530, 92, 914, 190]]<|/det|>
+Summation applies as well to IPSPs: Two or more IPSPs occurring nearly simultaneously at synapses in the same region or in rapid succession at the same synapse have a larger hyperpolarizing effect than a single IPSP. Through summation, an IPSP can also counter the effect of an EPSP (Figure 48.17d).
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 934, 325]]<|/det|>
+The axon hillock is the neuron’s integrating center, the region where the membrane potential at any instant represents the summed effect of all EPSPs and IPSPs. Whenever the membrane potential at the axon hillock reaches this threshold, an action potential is generated and travels along the axon to its synaptic terminals. After the refractory period, the neuron may produce another action potential, provided the membrane potential at the axon hillock once again reaches threshold.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 338, 835, 378]]<|/det|>
+## Termination of Neurotransmitter Signaling
+
+<|ref|>text<|/ref|><|det|>[[530, 382, 920, 448]]<|/det|>
+After a response is triggered, the chemical synapse returns to its resting state. How does this happen? The key step is clearing the neurotransmitter molecules from the synaptic cleft. Some neurotransmitters are inactivated by enzymatic
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 488, 712, 557]]<|/det|>
+Figure 48.17 Summation of postsynaptic potentials. These graphs trace changes in the membrane potential at a postsynaptic neuron’s axon hillock. The red arrows indicate times when postsynaptic potentials occur at two excitatory synapses ( \( E_{1} \)  and  \( E_{2} \) , green in the diagrams above the graphs) and at one inhibitory synapse (I, purple). Like most EPSPs, those produced at  \( E_{1} \)  or  \( E_{2} \)  do not reach the threshold at the axon hillock without summation.
+
+<|ref|>text<|/ref|><|det|>[[743, 491, 932, 517]]<|/det|>
+Mastering Biology
+Animation: Action Potentials
+
+<|ref|>image<|/ref|><|det|>[[92, 571, 931, 880]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 894, 705, 909]]<|/det|>
+VISUAL SKILLS Using these drawings, propose an argument for all summation being in some sense temporal.

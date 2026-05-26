@@ -1,0 +1,25 @@
+<|ref|>figure_title<|/ref|><|det|>[[61, 43, 448, 72]]<|/det|>
+▼ Figure 11.12 cAMP as a second messenger in a G protein signaling pathway.
+
+<|ref|>image<|/ref|><|det|>[[66, 78, 465, 402]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[60, 414, 449, 466], [59, 491, 451, 606]]<|/det|>
+DRAW IT The bacterium that causes the disease cholera produces a toxin that locks the G protein in its activated state. Review Figure 11.8, then draw this figure as it would be if cholera toxin were present. (You do not need to draw the cholera toxin molecule.)
+Further regulation of cell metabolism is provided by other G protein systems that inhibit adenylyl cyclase. In these systems, a different signaling molecule activates a different receptor, which in turn activates an inhibitory G protein that blocks activation of adenylyl cyclase. Cell activities can be fine-tuned by the balance between these systems.
+
+<|ref|>text<|/ref|><|det|>[[59, 607, 466, 906], [500, 42, 904, 342]]<|/det|>
+Now that we know about the role of cAMP in G protein signaling pathways, we can explain in molecular detail how certain microorganisms cause disease. Consider cholera, a disease that is frequently epidemic in places where the water supply is contaminated with human feces. People acquire the cholera bacterium, Vibrio cholerae, by drinking contaminated water. The bacteria form a biofilm on the lining of the small intestine and produce a toxin. The cholera toxin is an enzyme that chemically modifies a G protein involved in regulating salt and water secretion. Because the modified G protein is unable to hydrolyze GTP to GDP, it remains stuck in its active form, continuously stimulating adenylyl cyclase to make cAMP (see the question with Figure 11.12). The resulting high concentration of cAMP causes the intestinal cells to secrete large amounts of salts into the intestines, with water following by osmosis. An infected person quickly develops profuse diarrhea and if left untreated can soon die from the loss of water and salts.
+Our understanding of signaling pathways involving cyclic AMP or related messengers has allowed us to develop treatments for certain conditions in humans such as erectile dysfunction. In one pathway, the gas nitric oxide (NO) is released by a cell and enters a neighboring muscle cell, where it causes production of a molecule similar to cAMP called cyclic GMP (cGMP). The cGMP then acts as a second messenger that causes relaxation of muscles, such as those in the walls of arteries. A compound called cGMP to GMP (cGMP) was originally prescribed for chest pains because it relaxed blood vessels and increased blood flow to the heart muscle. Under the trade name Viagra, this compound is now widely used as a treatment for erectile dysfunction in human males. Because Viagra leads to dilation of blood vessels, it also allows increased blood flow to the penis, optimizing physiological conditions for penile erections.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 353, 844, 371]]<|/det|>
+## Calcium Ions and Inositol Trisphosphate ( \( IP_{3} \) )
+
+<|ref|>text<|/ref|><|det|>[[500, 375, 907, 623]]<|/det|>
+Many of the signaling molecules that function in animals—including neurotransmitters, growth factors, and some hormone–induce responses in their target cells through concentration of calcium ions ( \( Ca^{2+} \) ). Calcium is even more widely used than cAMP as a second messenger. Increasing the response to light (see Figure 39.4). Cells use  \( Ca^{2+} \)  as a second messenger in pathways triggered by both G protein-coupled receptors and receptor tyrosine kinases.
+
+<|ref|>text<|/ref|><|det|>[[500, 624, 907, 872]]<|/det|>
+Although cells always contain some  \( Ca^{2+} \) , this ion can function as a second messenger because its concentration in the cytosol is normally much lower than the concentration outside the cell (Figure 11.13). In fact, the level of  \( Ca^{2+} \)  in the blood and extracellular fluid of an animal is often more than 10,000 times higher than that in the cytosol. Calcium ions are actively transported out of the cell and are actively imported from the cytosol into the endoplasmic reticulum (and, under some conditions, into mitochondria and chloroplasts) by various protein pumps. As a result, the calcium concentration in the ER is usually much higher than that in the cytosol. Because the cytosolic calcium level is low, a small change in absolute numbers of ions represents a relatively large percentage change in local calcium concentration.
+
+<|ref|>text<|/ref|><|det|>[[501, 873, 893, 907]]<|/det|>
+In response to a signal relayed by a signal transduction pathway, the cytosolic calcium level may rise, usually by a

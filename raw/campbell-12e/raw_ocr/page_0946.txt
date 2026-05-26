@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 450, 75]]<|/det|>
+With age, the lungs lose their resilience, and residual volume increases at the expense of vital capacity.
+
+<|ref|>text<|/ref|><|det|>[[59, 76, 451, 308]]<|/det|>
+Because the lungs in mammals do not completely empty with each breath, and because inhalation occurs through the same airways as exhalation, each inhalation mixes fresh air with oxygen-depleted residual air. As a result, the maximum  \( P_{O_{2}} \)  in alveoli is always considerably less than in the atmosphere. The maximum  \( P_{O_{2}} \)  in lungs is also less for mammals than for birds, which have a unidirectional flow of air through the lungs. This is one reason why mammals function less well than birds at high altitude. For example, humans have great difficulty obtaining enough  \( O_{2} \)  when climbing at high elevations, such as those in the Himalayas. However, bar-headed geese and several other bird species easily fly through high Himalayan passes during their migrations.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 334, 352, 353]]<|/det|>
+## Control of Breathing in Humans
+
+<|ref|>text<|/ref|><|det|>[[59, 358, 463, 440]]<|/det|>
+Although you can voluntarily hold your breath or breathe faster and deeper, most of the time your breathing is regulated by involuntary mechanisms. These control mechanisms ensure that gas exchange is coordinated with blood circulation and with metabolic demand.
+
+<|ref|>text<|/ref|><|det|>[[60, 441, 460, 506]]<|/det|>
+The neurons mainly responsible for regulating breath-ing are in the medulla oblongata, near the base of the brain (Figure 42.28). Neural circuits in the medulla form a pair of breathing control centers that establish rhythm.
+
+<|ref|>text<|/ref|><|det|>[[60, 507, 465, 539], [59, 540, 330, 707]]<|/det|>
+In regulating breathing, the medulla uses the pH of the fluid in which it is bathed as an indicator of blood CO \( _{2} \)  concentration. The pH can be used in this way because blood CO \( _{2} \)  is the main determinant of the pH of cerebrospinal fluid, the fluid surrounding the brain and spinal cord. Carbon dioxide diffuses from the blood to the cerebrospinal fluid, where it reacts with water and forms carbonic acid (H \( _{2} \) CO \( _{3} \) ). The H \( _{2} \) CO \( _{3} \)  can then dissociate into a bicarbonate ion (HCO \( _{3}^{-} \) ) and a hydrogen ion (H \( ^{+} \) ).
+
+<|ref|>text<|/ref|><|det|>[[60, 715, 314, 731]]<|/det|>
+ \( CO_{2} + H_{2}O \rightleftharpoons H_{2}CO_{3} \rightleftharpoons HCO_{3}^{-} + H^{+} \) 
+
+<|ref|>text<|/ref|><|det|>[[59, 739, 316, 922]]<|/det|>
+Consider what happens when meta-bolic activity increases, for example, during exercise. Increased metabolism raises the concentration of  \( CO_{2} \)  in the blood and cerebrospinal fluid. Through the reactions shown above, the higher  \( CO_{2} \)  concentration leads to an increase in the concentration of  \( H^{+} \) , lowering pH. Sensors in the medulla as well as in major blood vessels detect this pH change. In response,
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 888, 107]]<|/det|>
+the medulla’s control circuits increase the depth and rate of breathing (see Figure 42.28). Both remain high until the excess CO \( _{2} \)  is eliminated in exhaled air and pH returns to a normal value.
+
+<|ref|>text<|/ref|><|det|>[[504, 108, 907, 240]]<|/det|>
+The blood  \( O_{2} \)  level usually has little effect on the breathing control centers. However, when the  \( O_{2} \)  level drops very low (at high altitudes, for instance),  \( O_{2} \)  sensors in the aorta and the carotid arteries in the neck send signals to the breathing control centers, which respond by increasing the breathing rate. The regulation of breath is modulated by additional neural circuits, primarily in the pons, a part of the brain next to the medulla.
+
+<|ref|>text<|/ref|><|det|>[[504, 241, 907, 391]]<|/det|>
+Breathing control is effective only in ventilation; it must be controlled to blood flow through alveolar capillaries. During exercise, for instance, such coordination couples an increased breathing rate, which enhances  \( O_{2} \)  uptake and  \( CO_{2} \)  removal, with an increase in cardiac output. When you breathe deeply, a negative-feedback mechanism prevents the lungs from overexpanding: During inhalation, sensors that detect stretching of the lung tissue send nerve impulses to the control circuits in the medulla, inhibiting further inhalation.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 402, 656, 417]]<|/det|>
+## CONCEPT CHECK 42.6
+
+<|ref|>text<|/ref|><|det|>[[506, 423, 890, 450]]<|/det|>
+1. How does an increase in the CO₂ concentration in the blood affect the pH of cerebrospinal fluid?
+
+<|ref|>text<|/ref|><|det|>[[506, 453, 888, 480]]<|/det|>
+2. A drop in blood pH causes an increase in heart rate. What is the function of this control mechanism?
+
+<|ref|>text<|/ref|><|det|>[[506, 482, 888, 522]]<|/det|>
+3. WHAT IF? If an injury to the brain makes it harder for you to breathe, what effect does this have on your lungs and blood flow?
+
+<|ref|>text<|/ref|><|det|>[[505, 525, 890, 538]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>figure_title<|/ref|><|det|>[[336, 563, 658, 577]]<|/det|>
+✓ Figure 42.28 Homeostatic control of breathing.
+
+<|ref|>image<|/ref|><|det|>[[339, 585, 890, 873]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[335, 881, 897, 922]]<|/det|>
+VISUAL SKILLS Suppose a person began breathing very rapidly while resting. Tracing a path along this negative-feedback control circuit, describe the effect on the  \( CO_{2} \)  level in the blood and the steps by which homeostasis would be restored.

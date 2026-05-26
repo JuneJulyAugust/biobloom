@@ -1,0 +1,62 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 465, 259], [500, 42, 904, 260]]<|/det|>
+Phages have been widely used as tools by researchers in molecular genetics. In 1952, Alfred Hershey and Martha Chase performed experiments showing that DNA is the genetic material of a phage known as T2. This is one of many phages that infect Escherichia coli (E. coli), a bacterium that normally lives in the intestines of mammals and is a model organism for molecular biologists. At that time, biologists already knew that T2, like many other phages, was composed almost entirely of DNA and protein. They also knew that the T2 phage could quickly turn an E. coli cell into a T2-producing factory that released many copies of new phages when the cell ruptured. Somehow, T2 could reprogram its host cell to produce viruses. But which viral component—protein or DNA—was responsible?
+Hershey and Chase answered this question by devising an experiment showing that only one of the two components of T2 actually enters the E. coli cell during infection (Figure 16.4). In their experiment, they used a radioactive isotope of sulfur to tag protein in one batch of T2 and a radioactive isotope of phosphorus to tag DNA in a second batch. Because protein, but not DNA, contains sulfur, radioactive sulfur atoms were incorporated only into the protein of the phage. In a similar way, the atoms of radioactive phosphorus labeled only the DNA, not the protein, because nearly all the phage’s phosphorus is in its DNA. In the experiment, separate samples of nonradioactive E. coli cells were infected separately with the protein-labeled and DNA-labeled batches of T2. The researchers then tested the two samples
+
+<|ref|>sub_title<|/ref|><|det|>[[80, 280, 238, 298]]<|/det|>
+## Figure 16.4 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[79, 304, 497, 323]]<|/det|>
+## Is protein or DNA the genetic material of phage T2?
+
+<|ref|>text<|/ref|><|det|>[[73, 335, 699, 377]]<|/det|>
+Experiment Alfred Hershey and Martha Chase used radioactive sulfur and phosphorus to trace the fates of protein and DNA, respectively, of T2 phages that infected bacterial cells. They wanted to see which of these molecules entered the cell and could reprogram them to make more phages.
+
+<|ref|>text<|/ref|><|det|>[[212, 383, 384, 435]]<|/det|>
+Mixed radioactively labeled phages with bacteria. The phages infected the bacterial cells.
+
+<|ref|>text<|/ref|><|det|>[[211, 444, 384, 435]]<|/det|>
+bacteria. The phages
+
+<|ref|>text<|/ref|><|det|>[[211, 434, 384, 435]]<|/det|>
+infected the bacterial cells.
+
+<|ref|>text<|/ref|><|det|>[[211, 450, 384, 465]]<|/det|>
+bacteria. The phages
+
+<|ref|>text<|/ref|><|det|>[[211, 466, 384, 480]]<|/det|>
+infected the bacterial cells.
+
+<|ref|>text<|/ref|><|det|>[[500, 383, 666, 435]]<|/det|>
+2 Agitated the mixture in a blender to free the phage parts outside the bacteria from the cells.
+
+<|ref|>text<|/ref|><|det|>[[500, 444, 571, 465]]<|/det|>
+Empty protein shell
+
+<|ref|>text<|/ref|><|det|>[[80, 515, 214, 580]]<|/det|>
+Batch 1: Phages were grown with radioactive sulfur ( \( ^{35} \) S), which was incorporated into phage protein (pink).
+
+<|ref|>text<|/ref|><|det|>[[80, 700, 211, 766]]<|/det|>
+Batch 2: Phages were grown with radioactive phosphorus ( \( ^{32} \) P), which was incorporated into phage DNA (blue).
+
+<|ref|>text<|/ref|><|det|>[[80, 814, 444, 882]]<|/det|>
+Results When proteins were labeled (batch 1), radioactivity remained outside the cells, but when DNA was labeled (batch 2), radioactivity was found inside the cells. Containing radioactive phage DNA released new phages with some radioactive phosphorus.
+
+<|ref|>text<|/ref|><|det|>[[80, 883, 453, 926], [500, 443, 571, 465]]<|/det|>
+Conclusion Phage DNA entered bacterial cells, but phage proteins did not. Hershey and Chase concluded that DNA, not protein, functions as the genetic material of phage T2.
+bacteria from the cells.
+
+<|ref|>text<|/ref|><|det|>[[500, 813, 895, 847]]<|/det|>
+Data from A. D. Hershey and M. Chase, Independent functions of viral protein and nucleic acid in growth of bacteriophage, Journal of General Physiology 36:39–56 (1952).
+
+<|ref|>text<|/ref|><|det|>[[500, 850, 904, 877]]<|/det|>
+WHAT IF? How would the results have differed if proteins carried the genetic information?
+
+<|ref|>text<|/ref|><|det|>[[501, 882, 908, 898]]<|/det|>
+Mastering Biology Animation: The Hershey-Chase Experiment
+
+<|ref|>image<|/ref|><|det|>[[573, 383, 896, 810]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[571, 850, 905, 877], [572, 882, 909, 898]]<|/det|>
+WHAT IF? How would the results have differed if proteins carried the genetic information?
+Mastering Biology Animation: The Hershey-Chase Experiment

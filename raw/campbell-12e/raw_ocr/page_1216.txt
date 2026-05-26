@@ -1,0 +1,57 @@
+<|ref|>text<|/ref|><|det|>[[59, 44, 465, 112]]<|/det|>
+Figure 54.2 Resource partitioning among Dominican Republic lizards. Seven species of Anolis lizaros live in close proximity, and all feed on insects and other small arthropods. However, competition for food is reduced because lizard species has a different preferred perch, thus occupying a distinct niche.
+
+<|ref|>text<|/ref|><|det|>[[61, 123, 180, 161]]<|/det|>
+A. distichus perches on fence posts and other sunny surfaces.
+
+<|ref|>text<|/ref|><|det|>[[276, 122, 430, 148]]<|/det|>
+A. insolitus usually perches on shady branches.
+
+<|ref|>image<|/ref|><|det|>[[30, 163, 470, 425]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[58, 444, 463, 542], [57, 543, 465, 775]]<|/det|>
+competitor limits a species’ realized niche by removing the competitor and seeing if the first species expands into the newly available space. The classic experiment depicted in Figure 54.3 clearly showed that competition between individuals of two barnacle species kept one species from occupying part of its fundamental niche.
+Species can partition their niches not just in space, as lizards and barnacles do, but in time as well. The common spiny mouse ( \( Acomys\ cahirinus \) ) and the golden spiny mouse (A. russatus; Figure 54.4) live in rocky habitats of the Middle East and Africa, using similar microhabitats and food sources. Where they coexist,  \( A.\ cahirinus \)  is nocturnal (active at night), while  \( A.\ russatus \)  is diurnal (active during the day). Surprisingly, laboratory research showed that  \( A.\ russatus \)  is naturally nocturnal. To be active during the day, it must override its biological clock in the presence of  \( A.\ cahirinus \) . When researchers in Israel removed all  \( A.\ cahirinus \)  individuals from a site in the species’ natural habitat,  \( A.\ russatus \)  individuals at that site became nocturnal, consistent with the laboratory results. This change in behavior suggests that these individ-
+
+<|ref|>text<|/ref|><|det|>[[300, 777, 456, 841]]<|/det|>
+als were competing for resources and that participate in their active time helps them coexist.
+
+<|ref|>image<|/ref|><|det|>[[0, 797, 281, 939]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[300, 903, 434, 944]]<|/det|>
+Figure 54.4 The golden spiny mouse (Acomys russatus).
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 48, 681, 65]]<|/det|>
+## Figure 54.3 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[514, 75, 818, 108]]<|/det|>
+## Can a species' niche be influenced by competition?
+
+<|ref|>text<|/ref|><|det|>[[512, 118, 897, 212]]<|/det|>
+Experiment Ecologist Joseph Connell studied two barnacle species—Chthamalus stellatus and Balanus balanoides—that have a stratified distribution on rocks along the coast of Scotland. Chthamalus is usually found higher on the rocks than Balanus. To determine whether the distribution of Chthamalus is the result of competition with Balanus, Connell removed Balanus from the rocks at several sites.
+
+<|ref|>image<|/ref|><|det|>[[515, 220, 884, 377]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 384, 848, 412]]<|/det|>
+Results Chthamalus spread into the region formerly occupied by Balanus.
+
+<|ref|>image<|/ref|><|det|>[[515, 420, 888, 567]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 578, 852, 606], [513, 611, 858, 644]]<|/det|>
+Conclusion Competition makes the realized niche of Chthamalus much smaller than its fundamental niche. Data from J. H. Connell, The influence of interspecific competition and other factors on the distribution of the barnacle Chthamalus stellatus, Ecology 42:710–723 (1961).
+
+<|ref|>text<|/ref|><|det|>[[514, 650, 882, 677]]<|/det|>
+Instructors: A related Experimental Inquiry Tutorial can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[513, 681, 888, 722]]<|/det|>
+WHAT IF? Other observations showed that Balanus cannot survive high on the rocks because it dries out during low tides. How would Balanus’s realized niche compare with its fundamental niche?
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 742, 692, 758]]<|/det|>
+## Character Displacement
+
+<|ref|>text<|/ref|><|det|>[[502, 763, 907, 946]]<|/det|>
+Closely related species whose populations are sometimes allopatric (geographically separate; see Concept 24.2) and sometimes sympatric (geographically overlapping) provide additional evidence of how competition affects communities. In some cases, the allopatric populations of such species are morphologically similar and use similar resources. By contrast, sympatric populations, which would potentially compete for resources, show differences in body structures and in the resources they use. This tendency for characteristics to diverge more in sympatric than in allopatric populations of two species is called character displacement. An example of character

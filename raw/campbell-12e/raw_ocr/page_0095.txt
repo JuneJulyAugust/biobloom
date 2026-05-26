@@ -1,0 +1,104 @@
+<|ref|>sub_title<|/ref|><|det|>[[92, 78, 285, 97]]<|/det|>
+## Light Microscopy (LM)
+
+<|ref|>text<|/ref|><|det|>[[92, 106, 293, 184]]<|/det|>
+Brightfield. Light passes directly through the specimen. Unstained (left), the image has little contrast. Staining with dyes (right) enhances contrast. Most stains require cells to be preserved, which kills them.
+
+<|ref|>text<|/ref|><|det|>[[92, 189, 288, 267]]<|/det|>
+Phase-contrast. Variations in density within the specimen are amplified to enhance contrast in unstained cells; this is especially useful for examining living, unstained cells.
+
+<|ref|>text<|/ref|><|det|>[[92, 302, 290, 382]]<|/det|>
+Differential interference contrast (Nomarski). As in phase-contrast microscopy, optical modifications are used to exaggerate differences in density; the image appears almost 3-D.
+
+<|ref|>image<|/ref|><|det|>[[314, 108, 481, 180]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 421, 339, 526], [480, 243, 525, 279]]<|/det|>
+Fluorescence. Locations of specific molecules are revealed by labeling the molecules with fluorescent dyes or antibodies, which absorb ultraviolet radiation and emit visible light. In this fluorescently labeled uterine cell, DNA is blue, organelles called mitochondria are orange, and part of the cell's "skeleton" (called the cytoskeleton) is green.
+Human cheek cells
+
+<|ref|>image<|/ref|><|det|>[[314, 188, 481, 296]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[480, 350, 500, 400], [536, 107, 775, 210]]<|/det|>
+50 μm
+Confocal. This image shows two types of fluorescence micrographs: confocal (top) and standard (bottom). (Nerve cells are green, support cells orange, areas of overlap yellow.) In confocal microscopy, a laser is used to create a single plane of fluorescence; out-of-focus light from other planes is eliminated. By capturing
+
+<|ref|>image<|/ref|><|det|>[[312, 303, 481, 400]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[536, 209, 920, 249], [535, 255, 768, 399]]<|/det|>
+other planes is eliminated. By capturing sharp images at many different planes, a 3-D reconstruction can be created. A standard fluorescence micrograph is blurry because out-of-focus light is not excluded.
+Deconvolution. The top of this image of a white blood cell was reconstructed from many blurry fluorescence images at different planes, each processed using deconvolution software. This process digitally removes out-of-focus light and reassigns it to its source, creating a much sharper 3-D image. The bottom is a compilation of standard fluorescent micrographs through the same cell.
+
+<|ref|>image<|/ref|><|det|>[[777, 108, 910, 199]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 421, 341, 526], [535, 410, 775, 538]]<|/det|>
+Fluorescence. Locations of specific molecules are revealed by labeling the molecules with fluorescent dyes or antibodies, which absorb ultraviolet radiation and emit visible light. In this fluorescently labeled uterine cell, DNA is blue, organelles called mitochondria are orange, and part of the cell's "skeleton" (called the cytoskeleton) is green.
+Super-resolution. To make this super-resolution image of a cow aorta cell (top), individual fluorescent molecules were excited by UV light and their position recorded. (DNA is blue, mitochondria red, and part of the cytoskeleton green.) Combining information from many molecules in different places "breaks" the resolution limit, resulting in the sharp image on top. The size of each dot is well
+
+<|ref|>image<|/ref|><|det|>[[312, 422, 500, 511]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[475, 526, 515, 544], [536, 538, 901, 565]]<|/det|>
+10 μm
+
+<|ref|>image<|/ref|><|det|>[[777, 255, 910, 388]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[915, 360, 938, 389]]<|/det|>
+10 μm
+
+<|ref|>image<|/ref|><|det|>[[777, 413, 910, 500]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[915, 510, 938, 539]]<|/det|>
+10 μm
+
+<|ref|>sub_title<|/ref|><|det|>[[94, 571, 310, 590]]<|/det|>
+## Electron Microscopy (EM)
+
+<|ref|>text<|/ref|><|det|>[[92, 601, 281, 781]]<|/det|>
+Scanning electron microscopy (SEM). Micrographs taken with a scanning electron microscope show a 3-D image of the surface of a specimen. This SEM shows the surface of a cell from a trachea (windpipe) covered with cell projections called cilia. Electron micrographs are black and white but are often artificially colorized to highlight particular structures, as has been done with all three electron micrographs shown here.
+
+<|ref|>image<|/ref|><|det|>[[293, 600, 500, 763]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[373, 768, 400, 780]]<|/det|>
+SEM
+
+<|ref|>image<|/ref|><|det|>[[512, 600, 720, 763]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[464, 775, 496, 789], [92, 793, 505, 860]]<|/det|>
+2 μm
+
+Transmission electron microscopy (TEM). A transmission electron microscope profiles a thin section of a specimen. This TEM shows a section through a tracheal cell, revealing its internal structure. In preparing the specimen, some cilia were cut along their lengths, creating longitudinal sections, while other cilia were cut straight across, creating cross sections.
+
+<|ref|>text<|/ref|><|det|>[[92, 872, 353, 926]]<|/det|>
+Abbreviations used in figure legends in this text:
+LM = Light Micrograph
+SEM = Scanning Electron Micrograph
+TEM = Transmission Electron Micrograph
+
+<|ref|>image<|/ref|><|det|>[[777, 608, 910, 750]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[914, 511, 938, 539]]<|/det|>
+10 μm
+
+<|ref|>text<|/ref|><|det|>[[714, 601, 925, 700]]<|/det|>
+Specimens of tissue or aqueous solutions of proteins are frozen rapidly at temperatures less than  \( -160^{\circ} \) C, locking the molecules into a rigid state. A beam of electrons is passed through the sample to visualize the molecules by electron microscopy, and software is used to merge a series of such micrographs, creating a 3-D image like the
+
+<|ref|>image<|/ref|><|det|>[[512, 765, 720, 841]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[576, 845, 609, 857]]<|/det|>
+TEM
+
+<|ref|>image<|/ref|><|det|>[[722, 740, 930, 865]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[714, 872, 936, 935]]<|/det|>
+Computer-generated image of the bacterial enzyme β-galactosidase, which breaks down lactose. This image was compiled from more than 90,000 cryo-EM images.

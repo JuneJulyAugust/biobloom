@@ -1,0 +1,33 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 42, 166, 58]]<|/det|>
+## Microtubules
+
+<|ref|>text<|/ref|><|det|>[[62, 64, 463, 312]]<|/det|>
+All eukaryotic cells have microtubules, hollow rods constructed from globular proteins called tubulins. Each tubulin protein is a dimer, a molecule made up of two components. A tubulin dimer consists of two slightly different polypeptides,  \( \alpha \) -tubulin and  \( \beta \) -tubulin. Microtubules grow in length by adding tubulin dimers; they can also be disassembled and their tubulins used to build microtubules elsewhere in the cell. Because of the orientation of tubulin dimers, the two ends of a microtubule are slightly different. One end can accumulate or release tubulin dimers at a much higher rate than the other, thus growing and shrinking significantly during cellular activities. (This is called the “plus end,” not because it can only add tubulin proteins but because it’s the end where both “on” and “off” rates are much higher.)
+
+<|ref|>text<|/ref|><|det|>[[62, 313, 461, 429]]<|/det|>
+Microtubules shape and support the cell and also serve as tracks along which organelles equipped with motor proteins can move. In addition to the example in Figure 6.21, microtubules guide vesicles from the ER to the Golgi apparatus and from the Golgi to the plasma membrane. Microtubules are also involved in the separation of chromosomes during cell division, as shown in Figure 12.7.
+
+<|ref|>text<|/ref|><|det|>[[62, 442, 461, 609]]<|/det|>
+Centrosomes and Centrioles In animal cells, microtubules grow out from a centrosome, a region that is often located near the nucleus. These microtubule functions as cells lack centrosomes with centrioles and instead organize microtubules by other means.
+
+<|ref|>text<|/ref|><|det|>[[62, 621, 465, 870]]<|/det|>
+Cilia and Flagella Some eukaryotic cells have flagella (singular, flagellum) and cilia (singular, cilium), cellular extensions that contain microtubules. A specialized arrangement of the microtubules is responsible for the beating of these structures. (The bacterial flagellum, shown in Figure 6.5, has a completely different structure.) Many unicellular protists are propelled through water by cilia or flagella that act as locomotor appendages, and the sperm of animals, algae, and some plants have flagella. When cilia or flagella extend from cells that are attached tightly together in a sheet that is part of a tissue layer, they can move fluid over the surface of the tissue. For example, the ciliated lining of the trachea (windpipe) sweeps mucus containing trapped debris out of the lungs (see the EMs in Figure 6.3). In a woman’s reproductive tract, the cilia lining the oviducts help move an egg toward the uterus.
+
+<|ref|>text<|/ref|><|det|>[[62, 871, 456, 920], [501, 42, 896, 120]]<|/det|>
+Motile cilia usually occur in large numbers on the cell surface. Flagella are usually limited to just one or a few per cell, and they are longer than cilia. Flagella and cilia differ in
+▼ Figure 6.22 Centrosome containing a pair of centrioles.
+Most animal cells have a centrosome, a region near the nucleus where the cell’s microtubules are initiated. Within the centrosome is a pair of centrioles, each about 250 nm (0.25 µm) in diameter.
+The two centrioles are at right angles to each other, and each is
+
+<|ref|>text<|/ref|><|det|>[[501, 120, 800, 152]]<|/det|>
+made up of nine sets of three microtubules. The blue portions of the drawing represent nontubulin proteins that connect the
+
+<|ref|>image<|/ref|><|det|>[[495, 120, 917, 610]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[500, 617, 900, 658], [499, 688, 903, 753]]<|/det|>
+VISUAL SKILLS How many microtubules are in a centrosome? In the drawing, circle and label one microtubule and describe its structure. Circle and label a triplet.
+their beating patterns. A flagellum has an undulating motion like the tail of a fish. In contrast, cilia have alternating power and recovery strokes, much like the oars of a racing crew boat (Figure 6.23).
+
+<|ref|>text<|/ref|><|det|>[[499, 754, 907, 920]]<|/det|>
+A cilium may also act as a signal-receiving “antenna” for the cell. Cilia that have this function are generally nonmotile, and there is only one per cell. (In fact, in vertebrate animals, it appears that almost all cells have such a cilium, which is called a primary cilium.) Membrane proteins on this kind of cilium transmit molecular signals from the cell’s environment to its interior, triggering signaling pathways that may lead to changes in the cell’s activities. Cilium-based signaling appears to be crucial to brain function and to embryonic development.

@@ -1,0 +1,61 @@
+<|ref|>sub_title<|/ref|><|det|>[[70, 50, 235, 65]]<|/det|>
+## Figure 14.8 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[71, 72, 595, 106]]<|/det|>
+## Do the alleles for one character segregate into gametes dependently or independently of the alleles for a different character?
+
+<|ref|>text<|/ref|><|det|>[[72, 119, 608, 187]]<|/det|>
+Experiment To follow the characters of seed color and seed shape through the  \( F_{2} \)  generation, Mendel crossed a true-breeding plant with yellow round seeds with a true-breeding plant with green wrinkled seeds, producing dihybrid  \( F_{1} \)  plants. Self-pollination of the  \( F_{1} \)  dihybrids produced the  \( F_{2} \)  generation. The two hypotheses (dependent and independent “assortment” of the two genes) predict different phenotypic ratios.
+
+<|ref|>image<|/ref|><|det|>[[78, 199, 600, 635]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[73, 650, 130, 664]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[78, 680, 580, 706]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[72, 731, 603, 786], [73, 788, 600, 813]]<|/det|>
+Conclusion The results support the hypothesis of independent assortment, the only one that predicts two newly observed phenotypes: green round seeds and yellow wrinkled seeds (see the right-hand Punnett square). The alleles for each gene segregate independently of those of the other, and the two genes are said to assort independently.
+Data from G. Mendel, Experiments in plant hybridization, Proceedings of the Natural History Society of Brünn 4:3–47 (1866).
+
+<|ref|>text<|/ref|><|det|>[[72, 816, 610, 869]]<|/det|>
+WHAT IF? Suppose Mendel had transferred pollen from an F₁ plant to the carpel of a plant that was homozygous recessive for both genes. Set up the cross and draw Punnett squares that predict the offspring for both hypotheses. Would this cross have supported the hypothesis of independent assortment equally well?
+
+<|ref|>sub_title<|/ref|><|det|>[[74, 875, 208, 890]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[90, 888, 540, 928]]<|/det|>
+Animation: Mendel's Cross of Two Characters: Seed Shape and Seed Color  
+Animation: A Simplified Cross of Two Characters in Humans  
+Animation: Crosses of Two Characters in "MendAliens"
+
+<|ref|>sub_title<|/ref|><|det|>[[644, 45, 785, 59]]<|/det|>
+## CONCEPT CHECK 14.1
+
+<|ref|>text<|/ref|><|det|>[[640, 66, 890, 169]]<|/det|>
+1. DRAW IT Pea plants heterozygous for flower position and stem length (AaTt) are allowed to self-pollinate, and 400 of the resulting seeds are planted. Draw a Punnett square for this cross. How many offspring would be predicted to have terminal flowers and be dwarf? (See Table 14.1.)
+
+<|ref|>text<|/ref|><|det|>[[640, 171, 890, 262]]<|/det|>
+2. WHAT IF? List all gametes that could be made by a pea plant heterozygous for seed color, seed shape, and pod shape (YyRrli; see Table 14.1). How large a Punnett square would you need to draw to predict the offspring of a self-pollination of this “trihybrid”?
+
+<|ref|>text<|/ref|><|det|>[[640, 264, 890, 331]]<|/det|>
+3. MAKE CONNECTIONS In some pea plant crosses, the plants are self-pollinated. Is self-pollination considered asexual or sexual reproduction? Explain. (See Concept 13.1.)
+
+<|ref|>text<|/ref|><|det|>[[678, 333, 893, 347]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[644, 372, 760, 388]]<|/det|>
+## CONCEPT 14.2
+
+<|ref|>sub_title<|/ref|><|det|>[[641, 398, 850, 468]]<|/det|>
+## Probability laws
+govern Mendelian
+inheritance
+
+<|ref|>text<|/ref|><|det|>[[640, 475, 907, 773]]<|/det|>
+Mendel’s laws of segregation and independence assortment reflect the same rules of probability that apply to tossing coins, rolling dice, and drawing cards from a deck. The probability scale ranges from 0 to 1. An event that is certain to occur has a probability of 1, while an event that is certain not to occur has a probability of 0. With a coin that has heads on both sides, the probability of tossing heads is 1, and the probability of tossing tails is 0. With a normal coin, the chance of tossing heads is  \( \frac{1}{2} \) , and the chance of tossing tails is  \( \frac{1}{2} \) . The probability of drawing the ace of spades from a 52-card deck is  \( \frac{1}{2} \) . The probabilities of all possible outcomes are equal, and the probability of each outcome is  \( \frac{1}{2} \) .
+
+<|ref|>text<|/ref|><|det|>[[640, 774, 902, 940]]<|/det|>
+Watching a coin illustrates an important lesson about probability. For every toss, the probability of heads is  \( \frac{1}{2} \) . The outcome that has happened on previous trials. We refer to phenomena such as coin tosses as independent events. Each toss of a coin, whether done sequentially with one coin and sometimes repeatedly with many, is independent of every other toss. And like two

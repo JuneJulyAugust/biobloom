@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 465, 240]]<|/det|>
+but also archaea, fungi, and algae and other protists. Researchers estimate that each milliliter (one-fifth of a teaspoon) of seawater contains between one and 100 million viruses, ten times the number of microorganisms! Because viruses depend on cells for their own propagation, it seems likely that viruses are not the descendants of precellular forms of life but evolved—possibly multiple times—after the first cells appeared. Most molecular biologists favor the hypothesis that viruses originated from naked bits of cellular nucleic acids that moved from one cell to another, perhaps via injured cell surfaces. The evolution of genes coding for capsid proteins may have allowed viruses to bind cell membranes, thus facilitating the infection of uninjured cells.
+
+<|ref|>text<|/ref|><|det|>[[60, 242, 465, 408]]<|/det|>
+Candidates for the original sources of viral genomes include plasmids and transposons. Plasmids are small, circular DNA molecules found in bacteria and in the unicellular fungi called yeasts. Plasmids exist apart from the genome, can replicate independently of the genome, and are occasionally transferred between cells. Transposons are DNA segments that can move from one location to another within a cell’s genome. Thus, plasmids, transposons, and viruses all share an important feature: They are mobile genetic elements. (We’ll discuss plasmids in more detail in Concepts 20.1 and 27.2 and transposons in Concept 21.4.)
+
+<|ref|>text<|/ref|><|det|>[[60, 408, 460, 489]]<|/det|>
+Consistent with this notion of pieces of DNA shuttling from cell to cell is the observation that a viral genome can have more in common with the genome of its host than with the genomes of viruses that infect other hosts. Indeed, some viral genes are essentially identical to genes of the host.
+
+<|ref|>text<|/ref|><|det|>[[60, 490, 464, 722]]<|/det|>
+Debate about the origin of viruses was reinvigorated about 20 years ago when an extremely large virus was discovered: Mimivirus is a double-stranded DNA (dsDNA) virus with an icosahedral capsid that is 400 nm in diameter, the size of a small bacterium. Its genome contains 1.2 million bases (Mb)—about 100 times as many as the influenza virus genome—and an estimated 1,000 genes. Perhaps the most surprising aspect of mimivirus, however, was that its genome included genes previously found only in cellular genomes. Some of these genes code for proteins involved in translation, DNA repair, protein folding, and polysaccharide synthesis. Whether mimivirus evolved before the first cells and then developed an exploitative relationship with them or evolved more recently and simply scavenged genes from its hosts is not yet settled.
+
+<|ref|>text<|/ref|><|det|>[[60, 723, 463, 938], [501, 42, 907, 142]]<|/det|>
+In the past decade, several even larger viruses have been discovered that cannot be classified with any existing known virus. One such virus is 1 µm (1,000 nm) in diameter, with a dsDNA genome of around 2–2.5 Mb, larger than that of some small eukaryotes. What's more, over 90% of its 2,000 or so genes are unrelated to cellular genes, inspiring the name it was given, pandoravirus. The number of genes in pandoraviruses varies from 1,500 to 2,500 genes. A second virus, called Pithovirus sibericum, with a diameter of 1.5 µm and 500 genes, was discovered in permanently frozen soil in Siberia. This virus, once thawed, was able to infect an amoeba after being frozen for 30,000 years! How these and all other viruses fit in the tree of life is an intriguing, unresolved question.
+The ongoing evolutionary relationship between viruses and the genomes of their host cells is an association that continues to make viruses very useful experimental systems in molecular biology. Knowledge about viruses also allows many practical applications, since viruses have a tremendous impact on all organisms through their ability to cause disease.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 150, 655, 165]]<|/det|>
+## CONCEPT CHECK 19.2
+
+<|ref|>text<|/ref|><|det|>[[506, 171, 855, 198]]<|/det|>
+1. Compare the effect on the host cell of a lytic (virulent) phage and a lysogenic (temperate) phage.
+
+<|ref|>text<|/ref|><|det|>[[506, 200, 890, 240]]<|/det|>
+2. MAKE CONNECTIONS Compare the CRISPR-Cas system with the miRNA system discussed in Concept 18.3, including their mechanisms and their functions.
+
+<|ref|>text<|/ref|><|det|>[[506, 243, 892, 295]]<|/det|>
+5. VISUAL SKILLS Looking at Figure 19.9, imagine you are a researcher trying to combat HIV infection. What molecular processes could you attempt to block?
+
+<|ref|>text<|/ref|><|det|>[[506, 297, 710, 311]]<|/det|>
+4. Why is HIV called a retrovirus?
+
+<|ref|>text<|/ref|><|det|>[[506, 314, 884, 354]]<|/det|>
+5. VISUAL SKILLS Looking at Figure 19.9, imagine you are a researcher trying to combat HIV infection. What molecular processes could you attempt to block?
+
+<|ref|>text<|/ref|><|det|>[[677, 358, 891, 371]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 390, 625, 405]]<|/det|>
+## CONCEPT 19.3
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 415, 887, 463]]<|/det|>
+## Viruses and prions are formidable pathogens in animals and plants
+
+<|ref|>text<|/ref|><|det|>[[502, 468, 901, 534]]<|/det|>
+Diseases caused by viral infections afflict humans, agricultural crops, and livestock worldwide. Other smaller, less common viruses are caused by the same pathogen but in different hosts.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 550, 732, 568]]<|/det|>
+## Viral Diseases in Animals
+
+<|ref|>text<|/ref|><|det|>[[502, 573, 902, 837]]<|/det|>
+A viral infection can produce symptoms by a number of different mechanisms. Viruses may damage or kill cells by causing the release of hydrolytic enzymes from lysosomes. Some viruses cause infected cells to produce toxins that lead to disease symptoms, and some have molecular components that are toxic, such as envelope proteins. How much damage a virus causes depends partly on the ability of the infected tissue to regenerate by cell division. People usually recover completely from colds because the epithelium of the respiratory tract, which the virus infects, can efficiently repair itself. In contrast, many viruses infect animals and humans.
+
+<|ref|>text<|/ref|><|det|>[[502, 839, 907, 938]]<|/det|>
+The immune system is a critical part of the body’s natural defenses (see Chapter 43). It is also the basis for the major medical tool used to prevent viral infections—vaccines. A vaccine is a harmless derivative of a pathogen that stimulates the immune system to mount defenses against the harmful pathogen. Smallpox, a viral disease that was once a devastating scourge in

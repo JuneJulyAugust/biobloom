@@ -1,0 +1,35 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 444, 111]]<|/det|>
+Figure 40.8 A nonliving example of temperature regulation: control of room temperature. Regulating room temperature depends on a sensor/control center (a thermostat) that detects temperature change and activates mechanisms that reverse that change.
+
+<|ref|>image<|/ref|><|det|>[[65, 116, 440, 475]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 485, 437, 512]]<|/det|>
+DRAW IT Label at least one stimulus, response, and sensor/control center in the above figure.
+
+<|ref|>text<|/ref|><|det|>[[60, 524, 456, 639]]<|/det|>
+below  \( 20^{\circ} \) C, the thermostat turns on a radiator, furnace, or other heater (Figure 40.8). When the room exceeds  \( 20^{\circ} \) C, the thermostat switches off the heater. If the temperature then drifts below  \( 20^{\circ} \) C, the thermostat activates another heating cycle. If the temperature instead rises above  \( 20^{\circ} \) C, the thermostat activates a cooling mechanism, such as by turning on an air conditioner.
+
+<|ref|>text<|/ref|><|det|>[[60, 640, 458, 823]]<|/det|>
+Like a home heating system, the homeostatic control system in animals maintains a variable, such as body temperature or solute concentration, at or near a particular value, or set point. A fluctuation in the variable above or below the set point serves as the stimulus detected by a sensor. The sensor signals a control center, which triggers a response, a physiological activity that helps return the variable to the set point. In the home heating example, a drop in temperature below the set point acts as a stimulus, the thermostat serves as the sensor and control center, and the heater produces the response.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 835, 317, 852]]<|/det|>
+## Feedback Control in Homeostasis
+
+<|ref|>text<|/ref|><|det|>[[60, 856, 458, 923], [501, 42, 905, 158]]<|/det|>
+If you examine the circuit in Figure 40.8, you can see that either response (heating or cooling) reduces the stimulus (the change in temperature) that triggered that response. The circuit thus displays negative feedback, a control mechanism that “damps” its stimulus (see Figure 1.10). This type of feedback regulation plays a major role in homeostasis in animals. For example, when you exercise vigorously, you produce heat, which increases your body temperature. Your nervous system detects this increase and triggers sweating. The evaporation of sweat from your skin then cools your body, helping return body temperature to its set point and eliminating the stimulus.
+
+<|ref|>text<|/ref|><|det|>[[501, 159, 903, 408]]<|/det|>
+Homeostasis is a dynamic equilibrium, an interplay between external factors that tend to change the internal environment and internal control mechanisms that oppose such changes. Note that physiological responses to stimuli are not instantaneous, just as switching on a furnace does not immediately warm or cool. As a result, homeostasis moderates but doesn’t eliminate changes in the internal environment. Fluctuation is greater if a variable has a normal range—an upper and lower limit—rather than a set point. This is equivalent to a heating system that is programmed to produce heat when the room temperature drops to  \( 19^{\circ} \) C ( \( 66^{\circ} \) F) and to stop heating when the temperature reaches  \( 21^{\circ} \) C ( \( 70^{\circ} \) F). Regardless of whether there is a set point or a normal range, homeostasis is enhanced by adaptations that reduce fluctuations, such as insulation in the case of temperature and physiological buffering.
+
+<|ref|>text<|/ref|><|det|>[[501, 424, 902, 590]]<|/det|>
+Unlike negative feedback, positive feedback is a control mechanism that amplifies the stimulus. In animals, positive-feedback loops do not play a major role in homeostasis, but instead help drive processes to completion. During childbirth or for instance, the pressure of the baby’s head against sensors near the opening of the mother’s uterus stimulates the uterus to contract. These contractions result in greater pressure against the opening of the uterus, heightening the contractions and thereby causing even greater pressure, ultimately causing the baby to be born.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 602, 710, 619]]<|/det|>
+## Alterations in Homeostasis
+
+<|ref|>text<|/ref|><|det|>[[501, 624, 904, 756]]<|/det|>
+The set points and normal ranges for homeostasis can change under various circumstances. In fact, regulated changes in the internal environment are essential to normal body functions. Some regulated changes occur during a particular stage in life, such as the radical shift in hormone balance that occurs during puberty. Other regulated changes are cyclic, such as the variation in hormone levels responsible for a woman’s menstrual cycle (see Figure 40.9).
+
+<|ref|>text<|/ref|><|det|>[[501, 757, 902, 923]]<|/det|>
+In all animals (and plants), certain cyclic alterations in metabolism reflect a circadian rhythm, a set of physiological changes that occur roughly every 24 hours (Figure 40.9). One way to observe this rhythm is to monitor body temperature, which in humans typically undergoes a cyclic rise and fall of more than 0.6°C (1°F) in every 24-hour period. Remarkably, a biological clock maintains this rhythm even when variations in human activity, room temperature, and light levels are minimized (see Figure 40.9a). A circadian rhythm is thus intrinsic to the body, although the biological

@@ -1,0 +1,58 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 465, 91]]<|/det|>
+communication informs the female whether he is of the same species. Only if all of these forms of communication are successful will the female allow the male to attempt copulation.
+
+<|ref|>text<|/ref|><|det|>[[61, 93, 463, 290]]<|/det|>
+In general, the form of communication that evolves is closely related to an animal’s lifestyle and environment. For example, most terrestrial mammals are nocturnal, which makes visual displays relatively ineffective. Instead, these species use olfactory and auditory signals, which work as well in the dark as in the light. In contrast, most birds are diurnal (active mainly in daytime) and communicate primarily by visual and auditory signals. Humans are also diurnal and, like birds, use primarily visual and auditory communication. We can thus detect and appreciate the songs and bright colors used by birds to communicate but miss many chemical cues on which other mammals base their behavior.
+
+<|ref|>text<|/ref|><|det|>[[61, 292, 464, 373], [62, 375, 340, 488]]<|/det|>
+The information content of animal communication varies considerably. One of the most remarkable examples is the symbolic language of the European honeybee (Apis mellifera), discovered in the early 1900s by Austrian researcher Karl von Frisch. Using glass-walled observation hives, he and his students spent several decades observing honeybees. Methodical recordings of bee movements enabled von Frisch to decipher a “dance language” that returning foragers use to inform other bees about the distance and direction of travel to a source of nectar.
+
+<|ref|>text<|/ref|><|det|>[[61, 490, 340, 489], [500, 42, 901, 124]]<|/det|>
+through the honeycomb. Honeybees return to the hive in a straight run, and therefore more abdominal wagglers per run, indicates a greater distance to the food found by the forager. As follower bees exit the hive, they fly almost directly to the area indicated by the waggle dance. By using flower odor and other clues, they locate the source of nectar within this area.
+
+<|ref|>text<|/ref|><|det|>[[500, 126, 897, 257]]<|/det|>
+If the food source is close to the hive (less than 50 m away), the waggle dance takes a slightly different form that primarily advertises the availability of nectar nearby. In this form of the waggle dance, which von Frisch called “round,” the returning bee moves in tight circles while moving its abdomen from side to side. In response, the follower bees leave the hive and search in all directions for nearby flowers rich in nectar.
+
+<|ref|>text<|/ref|><|det|>[[61, 490, 341, 870]]<|/det|>
+When a successful forager returns to the hive, its movements, as well as sounds and odors, quickly become the center of attention for other bees, called followers. Moving along the vertical wall of the honeycomb, the forager performs a “waggle dance” that communicates to the follower bees both the direction and distance of the food source in relation to the hive (Figure 51.5). In performing the dance, the bee follows a half-circle swing in one direction, a straight run during which it wagglers its abdomen, and a half-circle swing in the other direction. What von Frisch and colleagues deduced was that the angle of the straight run relative to the hive’s vertical surface indicates the horizontal angle of the food in relation to the sun. Thus, if the returning bee runs at a 30° angle to the right of vertical, the follower bees leaving the hive fly 30° to the right of the horizontal direction of the sun.
+
+<|ref|>text<|/ref|><|det|>[[61, 872, 325, 921]]<|/det|>
+How does the waggle dance communicate distance to the nectar source? It turns out that a dance with a longer
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 271, 604, 287]]<|/det|>
+## Pheromones
+
+<|ref|>text<|/ref|><|det|>[[500, 293, 893, 375]]<|/det|>
+Animals that communicate through odors or tastes emit chemical substances called pheromones. Pheromones are especially common among mammals and insects and often relate to reproductive behavior. For example, pheromones are the basis for the chemical communication in fruit fly
+
+<|ref|>figure_title<|/ref|><|det|>[[350, 404, 897, 433]]<|/det|>
+Figure 51.5 Honeybee dance language. Honeybees returning to the hive communicate the location of food sources through the symbolic language of a dance.
+
+<|ref|>image<|/ref|><|det|>[[353, 440, 530, 590]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[352, 603, 525, 630]]<|/det|>
+Location A: Food source is in same direction as sun.
+
+<|ref|>image<|/ref|><|det|>[[541, 440, 717, 590]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[542, 603, 716, 630]]<|/det|>
+Location B: Food source is in direction opposite sun.
+
+<|ref|>image<|/ref|><|det|>[[730, 440, 905, 590]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[731, 603, 890, 630]]<|/det|>
+Location C: Food source is  \( 30^{\circ} \)  to right of sun.
+
+<|ref|>text<|/ref|><|det|>[[350, 640, 903, 703]]<|/det|>
+The waggle dance, performed when food is distant, resembles a figure eight. Distance is indicated by the number of abdominal wagglers performed in the straight-run part of the dance. Direction is indicated by the angle of the straight run relative to the vertical surface of the hive. The dance communicates this information to workers clustered around the dancing bee, directing them to food at a particular location.
+
+<|ref|>image<|/ref|><|det|>[[353, 717, 556, 881]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[352, 894, 901, 922]]<|/det|>
+VISUAL SKILLS What information, if any, might be conveyed by the portions of the waggle dance between the straight runs? Explain.
+
+<|ref|>image<|/ref|><|det|>[[570, 718, 904, 880]]<|/det|>

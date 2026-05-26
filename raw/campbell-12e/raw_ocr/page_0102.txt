@@ -1,0 +1,61 @@
+<|ref|>sub_title<|/ref|><|det|>[[68, 45, 202, 59]]<|/det|>
+## CONCEPT CHECK 6.2
+
+<|ref|>text<|/ref|><|det|>[[63, 66, 432, 105]]<|/det|>
+1. Briefly describe the structure and function of the nucleus, the mitochondrion, the chloroplasts, and the endoplasmic reticulum.
+
+<|ref|>text<|/ref|><|det|>[[62, 108, 444, 173]]<|/det|>
+2. DRAW IT Draw a simplified elongated cell that measures  \( 125 \times 1 \times 1 \)  arbitrary units. A nerve cell would be roughly this shape. Predict how its surface-to-volume ratio would compare with those in Figure 6.7. Then calculate the ratio and check your prediction.
+
+<|ref|>text<|/ref|><|det|>[[230, 177, 448, 191]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 218, 172, 234]]<|/det|>
+## CONCEPT 6.3
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 243, 410, 338]]<|/det|>
+## The eukaryotic cell’s genetic instructions are housed in the nucleus and carried out by the ribosomes
+
+<|ref|>text<|/ref|><|det|>[[62, 344, 455, 427]]<|/det|>
+On the first stop of our detailed tour of the eukaryotic cell, let's look at two cellular components involved in the genetic control of the cell: the nucleus, which houses most of the cell's DNA, and the ribosomes, which use information from the DNA to make proteins.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 450, 365, 469]]<|/det|>
+## The Nucleus: Information Central
+
+<|ref|>text<|/ref|><|det|>[[62, 473, 370, 623]]<|/det|>
+The nucleus contains most of the genes in the eukaryotic cell. (Some genes are located in mitochondria and chloroplasts.) It is usually the most conspicuous organelle (see the purple structure in the fluorescence micrograph), averaging about 5 µm in diameter. The nuclear envelope encloses the nucleus (Figure 6.9), separating its contents from the cytoplasm.
+
+<|ref|>text<|/ref|><|det|>[[62, 624, 360, 675], [61, 676, 465, 938]]<|/det|>
+The nuclear envelope is a double membrane. The two membranes, each a lipid bilayer with associated proteins, are separated by a space of 20–40 nm. The envelope is
+by pore structures that are about 100 nm in diameter. At the lip of each pore, the inner and outer membranes of the nuclear envelope are continuous. An intricate protein structure called a pore complex lines each pore and plays
+by a space of 20–40 nm. The envelope is separated by a pore structure that are about 100 nm in diameter. At the lip of each pore, the inner and outer membranes of the nuclear envelope are continuous.
+
+<|ref|>text<|/ref|><|det|>[[500, 42, 904, 373]]<|/det|>
+Within the nucleus, the DNA is organized into discrete units called chromosomes, structures that carry the genetic information. Each chromosome contains one long DNA molecule associated with many proteins, including small basic proteins called histones. Some of the proteins help coil the DNA molecule of each chromosome, reducing its length and allowing it to fit into the nucleus. The complex of DNA and proteins making up chromosomes is called chromatin. When a cell is not dividing, stained chromatin appears as a diffuse mass in micrographs, and the chromosomes cannot be distinguished from one another, even though discrete chromosomes are present. As a cell prepares to divide, however, the chromosomes form loops and coil, condensing and becoming thick enough to be distinguished under a microscope as separate structures (see Figure 16.23). Each eukaryotic species has a characteristic number of chromosomes. For example, a typical human cell has 46 chromosomes in its nucleus; the exceptions are human sex cells (eggs and sperm), which have only 23 chromosomes. A fruit fly cell has 8 chromosomes in most cells and 4 in the sex cells.
+
+<|ref|>text<|/ref|><|det|>[[501, 374, 898, 440]]<|/det|>
+A prominent structure within the nondividing nucleus is the nucleolus (plural, nuclei), which appears through the electron microscope as a mass of densely stained granules and fibers adjoining part of the chromatin. Here a type
+
+<|ref|>image<|/ref|><|det|>[[375, 450, 620, 667]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[570, 441, 900, 454], [580, 456, 901, 671]]<|/det|>
+of RNA called ribosomal RNA (rRNA) is synthesized from genes in the DNA. Also in the nucleolus, proteins imported from the cytoplasm are assembled with rRNA into large and small subunits of ribosomes. These sub-units then exit the nucleus through the nuclear pores to the cytoplasm, where a large and small subunit can assemble in two or more nucleoli; the number depends on the species and the stage in
+
+<|ref|>text<|/ref|><|det|>[[600, 671, 900, 686]]<|/det|>
+As we saw in Figure 5.22, the nucleus directs
+
+<|ref|>text<|/ref|><|det|>[[500, 689, 909, 806]]<|/det|>
+protein synthesis by synthesizing messenger RNA (mRNA) that carries information from the DNA. The mRNA is then transported to the cytoplasm via nuclear pores. Once an mRNA molecule reaches the cytoplasm, ribosomes translate the mRNA’s genetic message into the primary structure of a specific polypeptide. (This process of transcribing and translating genetic information is described in detail in Chapter 17.)
+
+<|ref|>image<|/ref|><|det|>[[504, 700, 527, 718]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 821, 910, 837]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: Nucleus and Ribosomes
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 848, 770, 867]]<|/det|>
+## Ribosomes: Protein Factories
+
+<|ref|>text<|/ref|><|det|>[[501, 872, 904, 939]]<|/det|>
+Ribosomes, which are complexes made of ribosomal RNAs and proteins, are the cellular components that carry out protein synthesis (Figure 6.10). (Note that ribosomes are not membrane bounded and thus are not considered organelles.)

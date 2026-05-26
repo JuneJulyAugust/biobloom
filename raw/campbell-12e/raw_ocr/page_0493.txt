@@ -1,0 +1,75 @@
+<|ref|>sub_title<|/ref|><|det|>[[90, 75, 477, 118]]<|/det|>
+## Using the Hardy-Weinberg Equation to Interpret Data and Make Predictions
+
+<|ref|>text<|/ref|><|det|>[[88, 127, 480, 222]]<|/det|>
+Is Evolution Occurring in a Soybean Population? One way to test whether evolution is occurring in a population is to compare the observed genotype frequencies at a locus with those expected for a non-evolving population based on the Hardy-Weinberg equation. In this exercise, you will test whether a soybean population is evolving at a locus with two alleles,  \( C^{G} \)  and  \( C^{Y} \) , that affect chlorophyll production and hence leaf color.
+
+<|ref|>text<|/ref|><|det|>[[88, 230, 490, 310]]<|/det|>
+How the Experiment Was Done Students planted soybean seeds and then counted the number of seedlings of each genotype at day 7 and again at day 21. Seedlings of each genotype could be distinguished visually because the  \( C^{G} \)  and  \( C^{Y} \)  alleles show incomplete dominance:  \( C^{G}C^{G} \)  seedlings have green leaves,  \( C^{C}C^{Y} \)  seedlings have green-yellow leaves, and  \( C^{Y}C^{Y} \)  seedlings have yellow leaves.
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 318, 268, 332]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[92, 335, 488, 419]]<|/det|>
+<table><tr><td rowspan="2">Time (days)</td><td colspan="3">Number of Seedlings</td></tr><tr><td>Green ( \( C^{G}C^{G} \) )</td><td>Green-yellow ( \( C^{C}C^{Y} \) )</td><td>Yellow ( \( C^{Y}C^{Y} \) )</td></tr><tr><td>7</td><td>49</td><td>111</td><td>56</td></tr><tr><td>21</td><td>47</td><td>106</td><td>20</td></tr></table>
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 441, 247, 455]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[91, 458, 490, 487]]<|/det|>
+1. Use the observed genotype frequencies from the day 7 data to calculate the frequencies of the  \( C^{G} \)  allele (p) and the  \( C^{Y} \)  allele (q).
+
+<|ref|>text<|/ref|><|det|>[[89, 536, 472, 569]]<|/det|>
+The frequency of carriers, heterozygous people who do not have PKU but may pass the PKU allele to offspring, is
+
+<|ref|>equation<|/ref|><|det|>[[150, 581, 430, 614]]<|/det|>
+ \[ \begin{aligned}2pq&=2\times0.99\times0.01=0.0198\ $ approximately 2\%of the U.S.population)\end{aligned} \] 
+
+<|ref|>text<|/ref|><|det|>[[88, 625, 492, 742]]<|/det|>
+Remember, the assumption of Hardy-Weinberg equilibrium yields an approximation; the real number of carriers may differ. Still, our calculations suggest that harmful recessive alleles at this and other loci can be concealed in a population because they are carried by healthy heterozygotes. The Scientific Skills Exercise provides another opportunity for you to apply the Hardy-Weinberg equation to allele data.
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 763, 239, 778]]<|/det|>
+## CONCEPT CHECK 23.2
+
+<|ref|>text<|/ref|><|det|>[[91, 784, 463, 825]]<|/det|>
+1. A population has 85 individuals of genotype AA, 320 of genotype Aa, and 295 of genotype aa. Calculate the genotype frequencies and the frequencies of alleles A and a.
+
+<|ref|>text<|/ref|><|det|>[[90, 827, 466, 867]]<|/det|>
+2. The frequency of allele a is 0.45 for a population in Hardy-Weinberg equilibrium. What are the expected frequencies of genotypes AA, Aa, and aa?
+
+<|ref|>text<|/ref|><|det|>[[90, 869, 468, 921]]<|/det|>
+3. WHAT IF? A locus that affects susceptibility to a degenerative brain disease has two alleles, V and v. In a population, 16 people have genotype VV, 92 have genotype Vv, and 12 have genotype vv. Is this population evolving? Explain.
+
+<|ref|>text<|/ref|><|det|>[[258, 925, 476, 938], [530, 75, 756, 155]]<|/det|>
+For suggested answers, see Appendix A.
+2. Next, use the Hardy-Weinberg equation ( \( p^{2} + 2pq + q^{2} = 1 \) ) to calculate the day 7 expected frequencies of genotypes  \( C^{G}C^{G} \) ,  \( C^{C}C^{Y} \) , and  \( C^{YC}^{Y} \)  for a population in Hardy-Weinberg equilibrium.
+
+<|ref|>text<|/ref|><|det|>[[530, 156, 755, 208]]<|/det|>
+3. (a) Calculate the observed frequencies of genotypes C^{G}C^{G}, and C^{YC}Y at day 7. (b) Compare these frequencies to the expected
+
+<|ref|>image<|/ref|><|det|>[[777, 58, 920, 185]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 208, 930, 261], [529, 263, 928, 356]]<|/det|>
+frequencies calculated in question 2. Is the seedling population in Hardy-Weinberg equilibrium at day 7, or is evolution occurring? Explain your reasoning and identify which genotypes, if any, appear to be selected for or against.
+4. (a) Calculate the observed frequencies of genotypes  \( C^{G}C^{G} \) ,  \( C^{C}C^{Y} \) , and  \( C^{YC}^{Y} \)  at day 21. (b) Compare these frequencies to the expected frequencies calculated in question 2 and to the observed frequencies at day 7. Is the seedling population in Hardy-Weinberg equilibrium at day 21, or is evolution occurring? Explain your reasoning and identify which genotypes, if any, appear to be selected for or against.
+
+<|ref|>text<|/ref|><|det|>[[529, 357, 930, 451]]<|/det|>
+5. Homozygous  \( C^{YC}Y \)  individuals cannot produce chlorophyll. The ability to photosynthesize becomes more critical as seedlings age and begin to exhaust the supply of food that was stored in the seed from which they emerged. Develop a hypothesis that explains the data for days 7 and 21. Based on this hypothesis, predict how the frequencies of the  \( C^{G} \)  and  \( C^{Y} \)  alleles will change beyond day 21.
+
+<|ref|>text<|/ref|><|det|>[[529, 458, 899, 487]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 540, 650, 556]]<|/det|>
+## CONCEPT 23.3
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 564, 887, 637]]<|/det|>
+## Natural selection, genetic drift,
+and gene flow can alter allele
+frequencies in a population
+
+<|ref|>text<|/ref|><|det|>[[529, 642, 930, 857]]<|/det|>
+Note again the five conditions required for a population to be in Hardy-Weinberg equilibrium (see Table 23.1). A deviation from any of these conditions is a potential cause of evolution. New mutations (violation of condition 1) can alter the allele frequencies, but because mutations are rare, the change to obtain mates. However, such a situation not only causes a deviation from random mating, but also violates condition 3, no natural selection.
+
+<|ref|>text<|/ref|><|det|>[[529, 874, 933, 940]]<|/det|>
+For the rest of this section we will focus on the three mechanisms that alter allele frequencies directly and cause most evolutionary change: natural selection, genetic drift, and gene flow (violations of conditions 3–5).

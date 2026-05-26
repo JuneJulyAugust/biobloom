@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 456, 124]]<|/det|>
+Cells with high rates of protein synthesis have particularly large numbers of ribosomes as well as prominent nucleoli, which makes sense, given the role of nucleoli in ribosome assembly. For example, a human pancreas cell, which makes many digestive enzymes, has a few million ribosomes.
+
+<|ref|>text<|/ref|><|det|>[[61, 126, 460, 391]]<|/det|>
+Ribosomes build proteins in two cytoplasmic regions: At any given time, free ribosomes are suspended in the cytosol, while bound ribosomes are attached to the outside of the endoplasmic reticulum or nuclear envelope (see Figure 6.10). Bound and free ribosomes are structurally identical, and proteins made on free ribosomes function within the cytosol; examples are enzymes that catalyze the synthesis of sugar breakdown. Bound ribosomes generally make proteins that are destined for insertion into membranes, for packaging within certain organelles such as lysosomes (see Figure 6.8), or for export from the cell (secretion). Cells that specialize in protein secretion—for instance, the cells of the pancreas that secrete digestive enzymes—frequently have a high proportion of bound ribosomes. (You will learn more about ribosome structure and function in Concept 17.4.)
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 401, 201, 415]]<|/det|>
+## CONCEPT CHECK 6.3
+
+<|ref|>text<|/ref|><|det|>[[64, 421, 456, 435]]<|/det|>
+1. What role do ribosomes play in carrying out genetic instructions?
+
+<|ref|>text<|/ref|><|det|>[[64, 438, 444, 465]]<|/det|>
+2. Describe the molecular composition of nucleoli and explain their function.
+
+<|ref|>text<|/ref|><|det|>[[64, 467, 420, 520]]<|/det|>
+3. WHAT IF? As a cell begins the process of dividing, its chromosomes become shorter, thicker, and individually visible in an LM (light micrograph). Explain what is happening at the molecular level.
+
+<|ref|>text<|/ref|><|det|>[[229, 524, 445, 537]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 565, 174, 581]]<|/det|>
+## CONCEPT 6.4
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 591, 404, 663]]<|/det|>
+## The endomembrane system regulates protein traffic and performs metabolic functions
+
+<|ref|>text<|/ref|><|det|>[[61, 668, 465, 934], [501, 42, 904, 93]]<|/det|>
+Many of the different membrane-bounded organelles of the eukaryotic cell are part of the endomembrane system, which includes the nuclear envelope, the endoplasmic reticulum, the Golgi apparatus, lysosomes, various kinds of vesicles and vacuoles, and the plasma membrane. This system carries out a variety of tasks in the cell, including synthesis of proteins, transport of proteins into membranes and organelles or out of the cell, metabolism and movement of lipids, and detoxification of poisons. The membranes of this system are related either through direct physical continuity or by the transfer of membrane segments as tiny vesicles (sacs made of membrane). Despite these relationships, the various membranes are not identical in structure and function. Moreover, the thickness, molecular composition, and types of chemical reactions carried out in a given membrane are not fixed, but may be modified several times during the membrane’s life. Having already looked at the nuclear envelope, we will now focus on the endoplasmic reticulum and the other endomembranes to which the endoplasmic reticulum gives rise.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 115, 765, 154]]<|/det|>
+## The Endoplasmic Reticulum: Biosynthetic Factory
+
+<|ref|>text<|/ref|><|det|>[[501, 159, 900, 357]]<|/det|>
+The endoplasmic reticulum (ER) is such an extensive network of membranes that it accounts for more than half the total membrane in many eukaryotic cells. (The word endoplasmic means “within the cytoplasm,” and reticulum is Latin for “little net.”) The ER consists of a network of membranous tubules and sacs called cisternae (from the Latin cisterna, a reservoir for a liquid). The ER membrane separates the internal compartment of the ER, called the ER lumen (cavity) or cisternal space, from the cytosol. And because the ER membrane is continuous with the nuclear envelope, the space between the two membranes of the envelope is continuous with the lumen of the ER (Figure 6.11).
+
+<|ref|>text<|/ref|><|det|>[[501, 358, 904, 490]]<|/det|>
+There are two distinct, though connected, regions of the ER that differ in structure and function: smooth ER and rough ER. Smooth ER is so named because its outer surface lacks ribosomes. Rough ER is studded with ribosomes on the outer surface of the membrane and thus appears rough through the cell. In addition, it is also attached to the cytoplasmic side of the nuclear envelope’s outer membrane, which is continuous with rough ER.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 511, 689, 528]]<|/det|>
+## Functions of Smooth ER
+
+<|ref|>text<|/ref|><|det|>[[501, 533, 896, 598]]<|/det|>
+The smooth ER functions in diverse metabolic processes, which vary with cell type. These processes include synthesis of lipids, metabolism of carbohydrates, detoxification of drugs and poisons, and storage of calcium ions.
+
+<|ref|>text<|/ref|><|det|>[[501, 599, 900, 731]]<|/det|>
+Enzymes of the smooth ER are important in the synthesis of lipids, including oils, steroids, and new membrane phospholipids. Among the steroids produced by the smooth ER in animal cells are the sex hormones of vertebrates and the various steroid hormones secreted by the adrenal glands. The cell that synthesizes and secretes these hormones—in the testes and ovaries, for example—are rich in smooth ER, a structural feature that fits the function of these cells.
+
+<|ref|>text<|/ref|><|det|>[[501, 732, 907, 931]]<|/det|>
+Other enzymes of the smooth ER help detoxify drugs and poisons, especially in liver cells. Detoxification usually involves adding hydroxyl groups to drug molecules, making them more water-soluble and easier to flush from the body. The sedative phenobarbital and other barbiturates are examples of drugs metabolized in this manner by smooth ER in liver cells. In fact, barbiturates, alcohol, and many other drugs induce the proliferation of smooth ER and its associated detoxification enzymes, thus increasing the rate of detoxification. This, in turn, increases tolerance to the drugs, meaning that higher doses are required to achieve a particular effect, such as sedation. Also, because some of the detoxification

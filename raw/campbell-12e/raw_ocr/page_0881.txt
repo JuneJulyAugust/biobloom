@@ -1,0 +1,70 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 45, 238, 59]]<|/det|>
+## CONCEPT CHECK 40.1
+
+<|ref|>text<|/ref|><|det|>[[90, 65, 399, 80]]<|/det|>
+1. What properties do all types of epithelia share?
+
+<|ref|>text<|/ref|><|det|>[[90, 82, 475, 135]]<|/det|>
+2. VISUAL SKILLS Consider the idealized animal in Figure 40.4. At which sites must oxygen cross a plasma membrane in traveling from the external environment to the cytoplasm of a body cell?
+
+<|ref|>text<|/ref|><|det|>[[90, 137, 475, 228]]<|/det|>
+3. WHAT IF? Suppose you are standing at the edge of a cliff and suddenly slip, barely managing to keep your balance and avoid falling. As your heart races, you feel a burst of energy, due in part to a surge of blood into dilated (widened) vessels in your muscles and an upward spike in the level of glucose in your blood. Why might you expect that this “fight-or-flight” response requires both the nervous and endocrine systems?
+
+<|ref|>text<|/ref|><|det|>[[258, 232, 475, 245]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 283, 209, 299]]<|/det|>
+## CONCEPT 40.2
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 308, 410, 380]]<|/det|>
+## Feedback control maintains the internal environment in many animals
+
+<|ref|>text<|/ref|><|det|>[[88, 385, 493, 486]]<|/det|>
+Many organ systems play a role in managing an animal’s internal environment, a task that can present a major challenge. Imagine if your body temperature soared every time you took a hot shower or slurped a steaming bowl of soup. Faced with environmental fluctuations, animals manage their internal environment by either regulating or conforming.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 508, 344, 528]]<|/det|>
+## Regulating and Conforming
+
+<|ref|>text<|/ref|><|det|>[[89, 531, 483, 564], [90, 565, 356, 780]]<|/det|>
+Compare the two sets of data in Figure 40.7. The river otter’s body temperature is largely independent of that of the surrounding water, whereas the largemouth bass’s body warms or cools when the water temperature changes. We can convey these two trends by labeling the otter a regulator and the bass a conformer with regard to body temperature. An animal is a regulator for an environmental variable if it uses internal mechanisms to control internal change in the face of external fluctuation. In contrast, an animal is a conformer if it
+
+<|ref|>text<|/ref|><|det|>[[89, 781, 345, 796]]<|/det|>
+allows its internal condition to change
+
+<|ref|>text<|/ref|><|det|>[[89, 797, 345, 812]]<|/det|>
+environment but regulate others. For
+
+<|ref|>text<|/ref|><|det|>[[89, 813, 343, 828]]<|/det|>
+instance, the bass conforms to the
+
+<|ref|>text<|/ref|><|det|>[[89, 830, 344, 911], [530, 42, 927, 125]]<|/det|>
+temperature of the water in which it lives, but regulates the solute concentration in its blood and interstitial fluid. In addition, conforming need not involve changes in an internal variable: Many marine invertebrates, such as spider crabs (genus \(L\)ibinia), let their internal solute concentration conform to the relatively stable salinity of their ocean environment.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 149, 657, 166]]<|/det|>
+## Homeostasis
+
+<|ref|>text<|/ref|><|det|>[[530, 172, 927, 287]]<|/det|>
+The steady body temperature of a river otter and the stable concentration of solutes in a freshwater bass are examples of homeostasis, which means the maintenance of internal balance. In achieving homeostasis, animals maintain a “steady state”—a relatively constant internal environment—even when the external environment changes significantly.
+
+<|ref|>text<|/ref|><|det|>[[530, 288, 925, 387]]<|/det|>
+Many animals exhibit homeostasis for a range of physical and chemical properties. For example, humans maintain a fairly constant body temperature of about  \( 37^{\circ} \) C (98.6°F), a blood pH within 0.1 pH unit of 7.4, and a blood glucose concentration that is predominantly in the range of 70–110 mg of glucose per 100 mL of blood.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 410, 751, 427]]<|/det|>
+## Mechanisms of Homeostasis
+
+<|ref|>text<|/ref|><|det|>[[530, 432, 925, 565]]<|/det|>
+Homeostasis requires a control system. Before exploring homeostasis in animals, let’s get a basic picture of how a control system works by considering a nonliving example: the regulation of room temperature. Let’s assume you want to keep a room at  \( 20^{\circ} \) C ( \( 68^{\circ} \) F), a comfortable temperature for normal activity. You set a control device—the thermostat—to  \( 20^{\circ} \) C. A thermometer in the thermostat monitors the room temperature. If the temperature falls
+
+<|ref|>text<|/ref|><|det|>[[375, 583, 919, 652]]<|/det|>
+Figure 40.7 The relationship between body and environmental temperatures in an aquatic temperature regulator and an aquatic temperature conformer. The river otter regulates its body temperature, keeping it stable across a wide range of environmental temperatures. The largemouth bass, meanwhile, allows its internal environment to conform to the water temperature.
+
+<|ref|>image<|/ref|><|det|>[[378, 662, 701, 901]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[375, 583, 919, 652]]<|/det|>
+Figure 40.7 The relationship between body and environmental temperatures in an aquatic temperature regulator and an aquatic temperature conformer. The river otter regulates its body temperature, keeping it stable across a wide range of environmental temperatures. The largemouth bass, meanwhile, allows its internal environment to conform to the water temperature.
+
+<|ref|>image<|/ref|><|det|>[[720, 661, 927, 773]]<|/det|>
+
+
+<|ref|>image<|/ref|><|det|>[[721, 787, 928, 899]]<|/det|>

@@ -1,0 +1,119 @@
+<|ref|>text<|/ref|><|det|>[[68, 43, 459, 70]]<|/det|>
+3. The final electron acceptor of the electron transport chain that functions in aerobic oxidative phosphorylation is
+
+<|ref|>text<|/ref|><|det|>[[88, 71, 140, 84]]<|/det|>
+(A) O_{2}.
+
+<|ref|>text<|/ref|><|det|>[[88, 85, 144, 97]]<|/det|>
+(B) water.
+
+<|ref|>text<|/ref|><|det|>[[88, 98, 150, 111]]<|/det|>
+(C) NAD⁺.
+
+<|ref|>text<|/ref|><|det|>[[88, 112, 166, 124]]<|/det|>
+(D) pyruvate.
+
+<|ref|>text<|/ref|><|det|>[[68, 129, 471, 211]]<|/det|>
+4. In mitochondria, exergonic redox reactions (A) are the source of energy driving prokaryotic ATP synthesis. (B) provide the energy that establishes the proton gradient. (C) reduce carbon atoms to carbon dioxide. (D) are coupled via phosphorylated intermediates to endergonic processes.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 232, 327, 248]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[68, 254, 407, 284]]<|/det|>
+5. What is the oxidizing agent in the following reaction?
+Pyruvate + NADH + H⁺ → Lactate + NAD⁺
+
+<|ref|>text<|/ref|><|det|>[[88, 294, 161, 307]]<|/det|>
+(A) oxygen
+
+<|ref|>text<|/ref|><|det|>[[88, 308, 161, 320]]<|/det|>
+(B) NADH
+
+<|ref|>text<|/ref|><|det|>[[88, 321, 161, 333]]<|/det|>
+(C) lactate
+
+<|ref|>text<|/ref|><|det|>[[88, 334, 166, 346]]<|/det|>
+(D) pyruvate
+
+<|ref|>text<|/ref|><|det|>[[68, 350, 437, 377]]<|/det|>
+6. When electrons flow along the electron transport chains of mitochondria, which of the following changes occurs?
+
+<|ref|>text<|/ref|><|det|>[[88, 378, 295, 391]]<|/det|>
+(A) The pH of the matrix increases.
+
+<|ref|>text<|/ref|><|det|>[[88, 391, 399, 405]]<|/det|>
+(B) ATP synthase pumps protons by active transport.
+
+<|ref|>text<|/ref|><|det|>[[88, 405, 290, 418]]<|/det|>
+(C) The electrons gain free energy.
+
+<|ref|>text<|/ref|><|det|>[[88, 419, 214, 431]]<|/det|>
+(D) NAD \( ^{+} \)  is oxidized.
+
+<|ref|>text<|/ref|><|det|>[[69, 436, 352, 449]]<|/det|>
+7. Most CO \( _{2} \)  from catabolism is released during
+
+<|ref|>text<|/ref|><|det|>[[88, 451, 170, 464]]<|/det|>
+(A) glycolysis.
+
+<|ref|>text<|/ref|><|det|>[[88, 465, 231, 477]]<|/det|>
+(B) the citric acid cycle.
+
+<|ref|>text<|/ref|><|det|>[[88, 478, 234, 490]]<|/det|>
+(C) lactate fermentation.
+
+<|ref|>text<|/ref|><|det|>[[88, 491, 214, 504]]<|/det|>
+(D) electron transport.
+
+<|ref|>text<|/ref|><|det|>[[69, 510, 470, 602]]<|/det|>
+8. MAKE CONNECTIONS Step 3 in Figure 9.8 is a major point of regulation of glycolysis. The enzyme phosphofructokinase is allosterically regulated by ATP and related molecules (see Concept 8.5). Considering the overall result of glycolysis, would you expect ATP to inhibit or stimulate activity of this enzyme? Explain. (Hint: Make sure you consider the role of ATP as an allosteric regulator, not as a substrate of the enzyme.)
+
+<|ref|>text<|/ref|><|det|>[[68, 609, 465, 674]]<|/det|>
+9. MAKE CONNECTIONS The proton pump shown in Figures 7.18 and 7.19 is a type of ATP synthase like that in Figure 9.13. Compare the processes shown in the three figures, and say whether they are involved in active or passive transport (see also Concepts 7.3 and 7.4).
+
+<|ref|>text<|/ref|><|det|>[[68, 681, 291, 811]]<|/det|>
+10. VISUAL SKILLS This computer model shows the four parts of ATP synthase, each part consisting of a number of polypeptide subunits (the solid gray part is still an area of active research). Using Figure 9.13 as a guide, label the rotor, stator, internal rod, and catalytic knob of this molecular motor.
+
+<|ref|>image<|/ref|><|det|>[[303, 683, 466, 908]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 43, 771, 60]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 66, 675, 79]]<|/det|>
+## 11. INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[528, 80, 751, 207], [529, 206, 900, 258]]<|/det|>
+Phosphofructokinase is an enzyme that acts on fructose 6-phosphate at an early step in glucose breakdown. Regulation of this enzyme controls whether the sugar will continue on in the glycolytic pathway. Considering this graph, under which condition is phosphofructokinase more active? Given what you know about glycolysis and regulation of metabolism by this
+enzyme, explain the mechanism by which phosphofructokinase activity differs depending on ATP concentration. Explain why it makes sense that regulation of this enzyme has evolved so that it works this way.
+
+<|ref|>image<|/ref|><|det|>[[766, 78, 904, 174]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[800, 177, 900, 195]]<|/det|>
+Fructose 6-phosphate concentration
+
+<|ref|>text<|/ref|><|det|>[[505, 264, 748, 419]]<|/det|>
+12. DRAW IT The graph here shows the pH difference across the inner mitochondrial membrane over time in an actively respiring cell. At the time indicated by the vertical arrow, a metabolic poison is added that specifically and completely inhibits all function of mitochondrial ATP synthase. Draw what you would expect to see for the rest of the graphed line over the next short period of time. Explain.
+
+<|ref|>image<|/ref|><|det|>[[765, 268, 901, 375]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 424, 896, 514], [506, 519, 899, 610]]<|/det|>
+13. EVOLUTION CONNECTION ATP synthases are found in the prokaryotic plasma membrane and in mitochondria (DNP) to help patients lose weight. This unsafe method was abandoned after some patients died. DNP uncouples the chemiosmotic machinery by making the lipid bilayer of the inner mitochondrial membrane leaky to  \( H^{+} \) . Explain how this could cause weight loss and death.
+14. SCIENTIFIC INQUIRY In the 1930s, some physicians prescribed low doses of a compound called dinitrophenol (DNP) to help patients lose weight. This unsafe method was abandoned after some patients died. DNP uncouples the chemiosmotic machinery by making the lipid bilayer of the inner mitochondrial membrane leaky to  \( H^{+} \) . Explain how this could cause weight loss and death.
+
+<|ref|>text<|/ref|><|det|>[[505, 615, 901, 693]]<|/det|>
+15. WRITE ABOUT A THEME: ORGANIZATION In a short essay (100–150 words), explain how oxidative phosphorylation—production of ATP using energy from the redox reactions of a spatially organized electron transport chain followed by chemiosmosis—is an example of how new properties emerge at each level of the biological hierarchy.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 698, 752, 712]]<|/det|>
+## 16. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>text<|/ref|><|det|>[[633, 716, 902, 820]]<|/det|>
+Coenzyme Q (CoQ) is sold as a nutritional supplement. One company uses this marketing slogan for CoQ: “Give your heart the fuel it craves most.” Considering the role of coenzyme Q, critique this claim. How do you think this product might function to benefit the heart? Is CoQ used as a “fuel” during cellular respiration?
+
+<|ref|>image<|/ref|><|det|>[[533, 719, 625, 875]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[506, 896, 713, 910]]<|/det|>
+For selected answers, see Appendix A.

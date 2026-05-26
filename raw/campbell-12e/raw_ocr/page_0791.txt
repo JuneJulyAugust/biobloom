@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 720, 84]]<|/det|>
+Figure 36.7 Water relations in plant cells. In these experiments, flaccid cells (cells in which the protoplast contacts the cell wall but lacks turgor pressure) are placed in two environments. The blue arrows indicate initial net water movement.
+
+<|ref|>image<|/ref|><|det|>[[96, 90, 456, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[97, 152, 210, 209], [96, 217, 234, 284]]<|/det|>
+Initial flaccid cell:
+ \( \Psi_{P} = 0 \) 
+ \( \Psi_{S} = -0.7 \) 
+ \( \Psi = -0.9 \, MPa \) 
+
+Final plasmolyzed cell at osmotic equilibrium with its surroundings:
+
+<|ref|>text<|/ref|><|det|>[[95, 306, 440, 357]]<|/det|>
+(a) Initial conditions: cellular \(\Psi >\) environmental \(\Psi\). The protoplast loses water, and the cell plasmolyses. After plasmolysis is complete, the water potentials of the cell and its surroundings are the same.
+
+<|ref|>image<|/ref|><|det|>[[544, 90, 900, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[95, 360, 339, 375], [94, 392, 490, 474]]<|/det|>
+Mastering Biology Video: Plasmolysis
+
+transport of water molecules across plant cell plasma membranes. Aquaporin channels, which can open and close, affect the rate at which water moves osmotically across the membrane. Their permeability is decreased by increases in cytosolic  \( Ca^{2+} \)  or decreases in cytosolic pH.
+
+<|ref|>text<|/ref|><|det|>[[95, 391, 490, 474]]<|/det|>
+transport of water molecules across plant cell plasma membranes. Aquaporin channels, which can open and close, affect the rate at which water moves osmotically across the membrane. Their permeability is decreased by increases in cytosolic  \( Ca^{2+} \)  or decreases in cytosol pH.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 498, 321, 536]]<|/det|>
+## Long-Distance Transport: The Role of Bulk Flow
+
+<|ref|>text<|/ref|><|det|>[[95, 541, 491, 706]]<|/det|>
+Diffusion is an effective transport mechanism over the spatial scales typically found at the cellular level. However, diffusion is much too slow to function in long-distance transport within a plant. Although diffusion from one end of a cell to the other takes just seconds, diffusion from the roots to the top of a giant redwood would take several centuries. Instead, long-distance transport occurs through bulk flow, the movement of liquid in response to a pressure gradient. The bulk flow of material always occurs from higher to lower pressure. Unlike osmosis, bulk flow is independent of solute concentration.
+
+<|ref|>text<|/ref|><|det|>[[95, 707, 488, 789]]<|/det|>
+Long-distance bulk flow occurs within specialized cells in the vascular tissue, namely, the tracheids and vessel elements of the xylem and the sieve-tube elements of the phloem. In leaves, the branching of veins ensures that no cell is more than a few cells away from the vascular tissue (Figure 36.8).
+
+<|ref|>text<|/ref|><|det|>[[94, 790, 480, 923], [540, 306, 916, 359]]<|/det|>
+The structures of the conducting cells in the vascular tissue, namely, the tracheids and vessel elements are dead cells and therefore have no cytoplasm, and the cytoplasm of sieve-tube elements (also called sieve-tube members) is almost devoid of organelles (see Figure 35.10). If you have dealt with a partially clogged drain, you know that the volume of flow depends on the pipe’s diameter. Clogs reduce the effective diameter of the drainpipe. Such (b) Initial conditions: cellular  \( \Psi < \)  environmental  \( \Psi \) . Net uptake of water by osmosis makes the cell turgid. When this tendency for water to enter is offset by the back pressure of the elastic wall, water potentials are equal for the cell and its surroundings.
+
+<|ref|>text<|/ref|><|det|>[[530, 392, 920, 507]]<|/det|>
+experiences help us understand how the structures of plant cells specialized for bulk flow fit their function. Like unclogging a drain, the absence or reduction of cytoplasm in a plant’s “plumbing” facilitates bulk flow through the xylem and phloem. Bulk flow is also enhanced by the perforation plates at the ends of vessel elements and the porous sieve plates connecting sieve-tube elements.
+
+<|ref|>text<|/ref|><|det|>[[529, 508, 930, 641]]<|/det|>
+Diffusion, active transport, and bulk flow act in concert to transport resources throughout the whole plant. For example, bulk flow due to a pressure difference is the mechanism of long-distance transport of sugars in the phloem, but active transport of sugar at the cellular level maintains this pressure difference. In the next three sections, we’ll examine in more detail the transport of water and minerals from roots to shoots, the control of evaporation, and the transport of sugars.
+
+<|ref|>text<|/ref|><|det|>[[531, 661, 935, 703]]<|/det|>
+Figure 36.8 Venation in an aspen leaf. The finer and finer branching of leaf veins in eudicot leaves ensures that no leaf cell is far removed from the vascular system.
+
+<|ref|>image<|/ref|><|det|>[[520, 711, 928, 880]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[523, 894, 899, 922]]<|/det|>
+VISUAL SKILLS In this leaf, what is the maximum number of cells any mesophyll cell is from a vein?

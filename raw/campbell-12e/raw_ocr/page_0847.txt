@@ -1,0 +1,60 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 483, 207]]<|/det|>
+typical hormone. Nevertheless, they activate signal transduction pathways that greatly alter the functioning of plants in a manner similar to a hormone. Thus, many plant biologists prefer the broader term plant growth regulator to describe organic compounds, either natural or synthetic, that modify or control one or more specific physiological processes within a plant. The terms plant hormone and plant growth regulator are used about equally, but for historical continuity this text will use the term plant hormone and adhere to the criterion that plant hormones are active at very low concentrations.
+
+<|ref|>text<|/ref|><|det|>[[88, 209, 486, 441]]<|/det|>
+Although plant hormones are produced in very low concentrations, a tiny amount of hormone can have a profound effect on plant growth and development. Virtually every aspect of plant growth and development is under hormonal control to some degree. Each hormone has multiple effects, depending on its site of action, its concentration, and the developmental stage of the plant. Conversely, multiple hormones can influence a single process. Plant hormone responses commonly depend on both the amounts of the hormones involved and their relative concentrations. It is often the interactions between different hormones, rather than hormones acting in isolation, that control growth and development. These interactions will become apparent in the following survey of hormone function.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 463, 350, 482]]<|/det|>
+## A Survey of Plant Hormones
+
+<|ref|>text<|/ref|><|det|>[[88, 487, 493, 537]]<|/det|>
+Table 39.1 previews the major types and actions of plant hormones, including auxin, cytokinin, gibberellins, abscisic acid, ethylene, brassinosteroids, jasmonates, and strigolactones.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 550, 141, 566]]<|/det|>
+## Auxin
+
+<|ref|>text<|/ref|><|det|>[[88, 571, 493, 703]]<|/det|>
+The idea that chemical messengers exist in plants emerged from a series of classic experiments on how stems respond to light. As you know, the shoot of a houseplant on a windowsill grows toward light. Any growth response that results in plant organs curving toward or away from stimuli is called a tropism (from the Greek tropos, turn). The growth of a shoot toward light or away from it is called phototropism; the former is positive phototropism, and the latter is negative phototropism.
+
+<|ref|>text<|/ref|><|det|>[[88, 704, 492, 785]]<|/det|>
+In natural ecosystems, where plants may be crowded, phototropism directs shoot growth toward the sunlight that powers photosynthesis. This response results from a differential growth of cells on opposite sides of the shoot; the cells on the darker side elongate faster than the cells on the brighter side.
+
+<|ref|>text<|/ref|><|det|>[[88, 786, 490, 937]]<|/det|>
+Charles Darwin and his son Francis conducted some of the earliest experiments on phototropism in the late 1800s (Figure 39.5). They observed that a grass seedling ensheathed in its coleoptile (see Figure 38.9b) could bend toward light only if the tip of the coleoptile was present. If the tip was removed, the coleoptile did not curve. The seedling also failed to grow toward light if the tip was covered with an opaque cap, but neither a transparent cap over the tip nor an opaque shield placed below the coleoptile tip prevented
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 46, 711, 64]]<|/det|>
+## Figure 39.5 Inquiry
+
+<|ref|>text<|/ref|><|det|>[[545, 71, 901, 105]]<|/det|>
+What part of a grass coleoptile senses light, and how is the signal transmitted?
+
+<|ref|>text<|/ref|><|det|>[[545, 120, 917, 189]]<|/det|>
+Experiment In 1880, Charles and Francis Darwin removed and covered parts of grass coleoptiles to determine what part senses light. In 1913, Peter Boysen-Jensen separated coleoptiles with different materials to determine how the signal for phototropism is transmitted.
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 193, 602, 208]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[546, 216, 911, 365]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[547, 377, 840, 404]]<|/det|>
+Darwin and Darwin: Phototropism occurs only when the tip is illuminated.
+
+<|ref|>image<|/ref|><|det|>[[550, 411, 911, 589]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[546, 586, 930, 613]]<|/det|>
+Boysen-Jensen: Phototropism occurs when the tip is separated by a permeable barrier but not an impermeable barrier.
+
+<|ref|>image<|/ref|><|det|>[[597, 620, 880, 757]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[546, 769, 930, 814], [545, 822, 928, 890]]<|/det|>
+Data from C. R. Darwin, The Power of Movement in Plants, John Murray (1880). P. Boysen-Jensen, Concerning the performance of phototropic stimuli on the Avenacoleoptile, Berichte der Deutschen Botanischen Gesellschaft (Reports of the German Botanical Society) 31:559–566 (1913).
+Conclusion The Darwin’s experiment suggested that only the tip of the coleoptile senses light. The phototropic bending, however, occurred at a distance from the site of light perception (the tip). Boysen-Jensen’s results suggested that the signal for the bending is a light-activated mobile chemical.
+
+<|ref|>text<|/ref|><|det|>[[546, 893, 932, 920]]<|/det|>
+WHAT IF? How could you experimentally determine which colors of light cause the most phototropic bending?
+
+<|ref|>text<|/ref|><|det|>[[505, 949, 885, 964]]<|/det|>
+CHAPTER 39 Plant Responses to Internal and External Signals

@@ -1,0 +1,32 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 480, 157]]<|/det|>
+resistance to antibiotics has evolved in many bacteria, often rapidly. Compounding this problem, the discovery of new antibiotics has not kept pace with the rate at which resistance has evolved in bacteria. We now face a major public health concern: For every antibiotic now in use, at least one species of bacteria has developed resistance to it.
+
+<|ref|>text<|/ref|><|det|>[[89, 159, 485, 357]]<|/det|>
+The rise of antibiotic resistance is driven by several factors. The rapid reproduction of bacteria enables cells carrying resistance genes to quickly produce large numbers of resistant offspring. Thus, when humans use antibiotics in medical or agricultural settings, natural selection can cause the fraction of a bacterial population carrying genes for antibiotic resistance to increase rapidly. Resistance genes also spread within and among bacterial species by horizontal gene transfer. As a result, bacterial strains that are resistant to multiple antibiotics are becoming more common, making the treatment of certain bacterial infections very difficult.
+
+<|ref|>text<|/ref|><|det|>[[89, 358, 491, 508]]<|/det|>
+Consider tuberculosis, the leading cause of death by infectious disease worldwide. The recent rise of drug-resistant strains of the tuberculosis bacterium (Mycobacterium tuberculosis) threatens decades of progress in combating tuberculosis. “Superbug” tuberculosis strains came to public notice in 2006, when an outbreak in a rural area of South Africa killed 52 of the 53 patients infected with what is now called extensively drug-resistant tuberculosis (XDR-TB).
+
+<|ref|>text<|/ref|><|det|>[[90, 509, 480, 572]]<|/det|>
+As of 2017, more than 100 countries had confirmed cases of XDR-TB. There are few treatments for XDR-TB, and those we have are difficult to administer and more toxic than are treatments for standard strains of the tuberculosis bacterium.
+
+<|ref|>text<|/ref|><|det|>[[89, 574, 488, 905]]<|/det|>
+M. tuberculosis is not the only bacterium in which resistance to multiple antibiotics has evolved. Highly resistant strains have also been found in species that cause potentially lethal infections of the skin, lungs, digestive tract, and other human organs. Even so, recent discoveries give cause for hope. In 2018, for example, researchers used a metagenomic approach to sequence genes from soil bacteria that could not be grown in the laboratory. They found that some of these genes encoded a new class of antibiotics, which have been named malacidins. Malacidins have been effective against multidrug-resistant gram-positive pathogens, including clone USA300 (Figure 27.23), a highly virulent strain of methicillin-resistant Staphylococcus aureus (MRSA; see Figure 22.14). Also in 2018, other researchers developed virus-like particles capable of targeting (and killing) particular species of multidrug-resistant bacteria. In recent years, novel approaches for growing soil bacteria in the laboratory also have led to the discovery of new antibiotics, as you can explore in the Scientific Skills Exercise.
+
+<|ref|>figure_title<|/ref|><|det|>[[528, 42, 910, 125]]<|/det|>
+▼ Figure 27.23 Effectiveness of malacidin against MRSA clone USA300. Treatment with malacidin rapidly cleared a skin infection in rats caused by clone USA300, a highly virulent strain of methicillin-resistant Staphylococcus aureus (MRSA). Malacidin was as effective as daptomycin, an antibiotic used to treat life-threatening infections.
+
+<|ref|>image<|/ref|><|det|>[[540, 131, 920, 307]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 354, 907, 372]]<|/det|>
+## Prokaryotes in Research and Technology
+
+<|ref|>text<|/ref|><|det|>[[528, 375, 931, 572]]<|/det|>
+On a positive note, we reap many benefits from the metabolic capabilities of both bacteria and archaea. For example, people have long used bacteria to convert milk to cheese and yogurt. Bacteria are also used in the production of beer and wine, pepperoni, fermented cabbage (sauerkraut), and soy sauce. In recent decades, our greater understanding of prokaryotes has led to an explosion of new applications in biotechnology. Examples include the use of E. coli in gene cloning (see Figure 20.4) and the use of DNA polymerase from Pyrococcus furiosus in the PCR technique (see Figure 20.8). Through genetic engineering, we can modify bacteria to produce vitamins, antibiotics, hormones, and other products (see Concept 20.1).
+
+<|ref|>text<|/ref|><|det|>[[528, 573, 933, 870]]<|/det|>
+Recently, the prokaryotic CRISPR-Cas system, which helps bacteria and archaea defend against attack by viruses (see Figure 19.7), has been developed into a powerful new tool for altering genes in virtually any organism. The genomes of many prokaryotes contain short DNA repeats, called CRISPRs, that interact with proteins known as the Cas (CRISPR-associated) proteins. Cas proteins, acting together with “guide RNA” made from the CRISPR region, can cut any DNA sequence to which they are directed. Scientists have been able to exploit this system by introducing a Cas protein (Cas9) that interacts with proteins known as the Cas (CRISPR-associated) proteins. Cas proteins, acting together with “guide RNA” made from the CRISPR region, can cut any DNA sequence to which they are directed. Scientists have been able to exploit this system by introducing a Cas protein (Cas9) that interacts with proteins known as the Cas (CRISPR-associated) proteins. Cas proteins, acting together with “guide RNA” made from the CRISPR region, can cut any DNA sequence to which they are directed. Scientists have been able to exploit this system by introducing a Cas protein (Cas9) that interacts with proteins known as the Cas (CRISPR-associated)
+
+<|ref|>text<|/ref|><|det|>[[529, 871, 916, 905]]<|/det|>
+Another valuable application of bacteria is to reduce our use of petroleum. Consider the plastics industry. Globally,

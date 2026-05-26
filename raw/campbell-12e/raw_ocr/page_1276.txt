@@ -1,0 +1,33 @@
+<|ref|>image<|/ref|><|det|>[[65, 78, 465, 512]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 519, 466, 546]]<|/det|>
+Calculate how much the PCB concentration increased at each step in the food web.
+
+<|ref|>text<|/ref|><|det|>[[60, 559, 463, 708]]<|/det|>
+industrial chemicals called PCBs (polychlorinated biphenyls) and many pesticides, such as DDT. Current research implicates many of these compounds in endocrine system disruption in numerous animal species, including humans. Biological magnification of PCBs has been found in the food web of the Great Lakes, where the concentration of PCBs in herring gull eggs, at the top of the food web, is nearly 5,000 times that in phytoplankton, at the base (Figure 56.24).
+
+<|ref|>text<|/ref|><|det|>[[60, 709, 461, 941]]<|/det|>
+An infamous case of biological magnification that harmed top-level carnivores involved DDT, a chemical used to con-trol insects such as mosquitos and agricultural pests. In the decade after World War II, the use of DDT grew rapidly. By the 1950s, scientists were learning that DDT persists in the environment and is transported by water to areas far from where it is applied. One of the first signs that DDT was a seri-ous environmental problem was a decline in the populations of pelicans, ospreys, and eagles, birds that feed at the top of food webs. The accumulation of DDT (and DDE, a product of its breakdown) in the tissues of these birds interfered with the deposition of calcium in their eggshells. When the birds tried to incubate their eggs, the weight of the parents broke the shells of affected eggs, resulting in catastrophic declines.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 45, 680, 60]]<|/det|>
+## ▶ Figure 56.25 Rachel
+
+<|ref|>text<|/ref|><|det|>[[502, 60, 692, 179]]<|/det|>
+Carson. Biologist and author Rachel Carson helped promote a new environmental ethic through her writing and her testimony before the U.S. Congress. Her efforts led to a ban on DDT use in the United States and stronger controls on the use of other chemicals.
+
+<|ref|>image<|/ref|><|det|>[[710, 46, 896, 216]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[501, 238, 890, 320], [500, 321, 896, 471]]<|/det|>
+in the birds’ reproduction rates. Rachel Carson’s book Silent Spring helped bring the problem to public attention in the 1960s (Figure 56.25), and DDT was banned in the United States in 1971. A dramatic recovery in populations of the affected bird species followed.
+In much of the tropics, DDT is still used to control the mosquitoes that spread malaria and other diseases. Societies there face a trade-off between saving human lives and protecting other species. Moreover, resistance to DDT has evolved in many insect species, further complicating its use (for a specific example, see Chapter Review question 7 in Chapter 22). Overall, the best approach seems to be to apply DDT sparingly and to couple its use with mosquito netting and other low-technology solutions.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 489, 637, 505]]<|/det|>
+## Pharmaceuticals
+
+<|ref|>text<|/ref|><|det|>[[500, 509, 906, 741]]<|/det|>
+Pharmaceuticals make up another group of toxins in the environment, one that is a growing concern among ecologists. The use of over-the-counter and prescription drugs has risen in recent years, particularly in industrialized nations. People who consume such products excrete residual chemicals in their waste and may also dispose of unused drugs improperly, such as in their toilets or sinks. Drugs that are not broken down in sewage treatment plants may then enter rivers and lakes with the material discharged from these plants. Growth-promoting drugs given to farm animals can also enter rivers and lakes with agricultural runoff. As a consequence, many pharmaceuticals are spreading in low concentrations across the world’s freshwater ecosystems (Figure 56.26).
+
+<|ref|>text<|/ref|><|det|>[[500, 742, 907, 941]]<|/det|>
+Among the pharmaceuticals that are used to destroy these steroids, including forms of estrogen used for birth control. Some fish species are so sensitive to certain estrogens that concentrations of a few parts per trillion in their water can alter sexual differentiation and shift the female-to-male sex ratio toward females. Researchers in Ontario, Canada, conducted a seven-year experiment in which they applied the synthetic estrogen used in contraceptives to a lake in very low concentrations (5–6 ng/L). They found that chronic exposure of the fathead minnow (Pimephales promelas) to the estrogen led to feminization of males and a near extinction of the population of this species from the lake.

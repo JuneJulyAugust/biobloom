@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 488, 142]]<|/det|>
+Note that a shared derived character can refer to the loss of a feature, such as the loss of limbs in snakes or whales. Also, keep in mind that it is a relative matter whether a character is considered ancestral or derived. A backbone can also qualify as a shared derived character, but only at a deeper branch point that distinguishes all vertebrates from other animals.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 155, 448, 172]]<|/det|>
+## Inferring Phylogenies Using Derived Characters
+
+<|ref|>text<|/ref|><|det|>[[88, 176, 488, 258]]<|/det|>
+Shared derived characters are unique to particular clades. Because all features of organisms arose at some point in the history of life, it should be possible to determine the clade in which each shared derived character first appeared and to use that information to infer evolutionary relationships.
+
+<|ref|>text<|/ref|><|det|>[[88, 259, 488, 490]]<|/det|>
+To give an example of this approach, consider the set of characters shown in Figure 26.12a for each of five vertebrates—a leopard, turtle, frog, bass, and lamprey (a jawless aquatic vertebrate). As a basis of comparison, we need to select an outgroup. An outgroup is a species or group of species from an evolutionary lineage that is closely related to but not part of the group of species that we are studying (the ingroup). A suitable outgroup can be determined based on evidence from morphology, paleontology, embryonic development, and gene sequences. An appropriate outgroup for our example is the lancelet, a small animal that lives in mudflats and (like vertebrates) is a member of the more inclusive group called the chordates. Unlike the vertebrates, however, the lancelet does not have a backbone.
+
+<|ref|>text<|/ref|><|det|>[[89, 491, 488, 541], [525, 42, 936, 91]]<|/det|>
+In our analysis, a character for both the outgroup and the ingroup is assumed to be ancestral. We’ll also assume that each derived character in Figure 26.12a arose only once in the ingroup. Thus, for a character that only occurs in a subset of the ingroup, we’ll assume that the character arose in the lineage leading to those members of the ingroup.
+
+<|ref|>text<|/ref|><|det|>[[525, 92, 931, 341]]<|/det|>
+By comparing members of the ingroup with each other and with the outgroup, we can determine which characters were derived at the various branch points of vertebrate evolution. In our example, all of the vertebrates in the ingroup have backbones: This character was present in the ancestral vertebrate, but not in the outgroup. Now note that hinged jaws are absent in the outgroup and in lampreys, but present in all other members of the ingroup. This indicates that hinged jaws arose in a lineage leading to all members of the ingroup except lampreys. Hence, we can conclude that lampreys are the sister taxon to the other vertebrates in the ingroup. Proceeding in this way, we can translate the data in our table of characters into a phylogenetic tree that places all the ingroup taxa into a hierarchy based on their derived characters (Figure 26.12b).
+
+<|ref|>sub_title<|/ref|><|det|>[[526, 363, 872, 403]]<|/det|>
+## Phylogenetic Trees with Proportional Branch Lengths
+
+<|ref|>text<|/ref|><|det|>[[525, 408, 926, 541]]<|/det|>
+In the phylogenetic trees we have presented so far, the lengths of the tree’s branches do not indicate the degree of evolutionary change in each lineage. Furthermore, the chronology represented by the branching pattern of the tree is relative (earlier versus later) rather than absolute (how many millions of years ago). But in some tree diagrams, branch lengths are proportional to the amount of evolutionary change or to the times at which particular events occurred.
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 567, 680, 610]]<|/det|>
+Figure 26.12 Using derived characters to infer phylogeny. The derived characters used here include the amnion, a membrane that encloses the embryo inside a fluid-filled sac (see Figure 34.26). Note that a different set of characters could lead us to infer a different phylogenetic tree.
+
+<|ref|>table<|/ref|><|det|>[[92, 614, 910, 884]]<|/det|>
+<table><tr><td rowspan="2">CHARACTER</td><td>Lancelet (outgroup)</td><td>Lamprey</td><td>Bass</td><td>Frog</td><td>Turtle</td><td>Leopard</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td rowspan="3">Hinged jaws</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Hinged jaws</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Amnion</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td rowspan="2">Hair</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[101, 867, 477, 896]]<|/det|>
+(a) Character table. A 0 indicates that a character is absent; a 1 indicates that a character is present.
+
+<|ref|>text<|/ref|><|det|>[[89, 907, 540, 935]]<|/det|>
+DRAW IT In (b), circle the most inclusive clade for which a hinged jaw is a shared ancestral character.
+
+<|ref|>image<|/ref|><|det|>[[528, 616, 920, 860]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[527, 867, 921, 895]]<|/det|>
+(b) Phylogenetic tree. The character table in (a) leads us to infer the phylogenetic relationships shown in this tree.
+
+<|ref|>text<|/ref|><|det|>[[666, 911, 932, 927]]<|/det|>
+Mastering Biology Figure Walkthrough

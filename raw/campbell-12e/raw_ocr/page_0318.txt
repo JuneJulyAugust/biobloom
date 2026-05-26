@@ -1,0 +1,63 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 48, 275, 66]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 76, 360, 97]]<|/det|>
+## Working with Data in a Table
+
+<|ref|>text<|/ref|><|det|>[[59, 105, 465, 291]]<|/det|>
+Given the Percentage Composition of One Nucleotide in a Genome, Can We Predict the Percentages of the Other Three Nucleotides? Even before the structure of DNA was elucidated, Erwin Chargaff and his co-workers noticed a pattern in the base composition of nucleotides from different species: The percentage of adenine (A) bases roughly equaled that of thymine (T) bases, and the percentage of cytosine (C) bases roughly equaled that of guanine (G) bases. Further, the percentage of each pair (A–T or C–G) varied from species to species. We now know that the 1:1 A/T and C/G ratios are due to complementary base pairing between A and T and between C and G in the DNA double helix, and differences between species are due to the unique sequences of bases along a DNA strand. In this exercise, you will apply Chargaff’s rules to predict the composition of bases in a genome.
+
+<|ref|>text<|/ref|><|det|>[[59, 300, 464, 381]]<|/det|>
+How the Experiments Were Done In Chargaff’s experiments, DNA was extracted from the given species, hydrolyzed to break apart the nucleotides, and then analyzed chemically. These studies provided approximate values for each type of nucleotide. (Today, whole-genome sequencing allows base composition analysis to be done more precisely directly from the sequence data.)
+
+<|ref|>text<|/ref|><|det|>[[59, 390, 464, 497]]<|/det|>
+Data from the Experiments Tables are useful for organizing sets of data representing a common set of values (here, percentages of A, G, C, and T) for a number of different samples (in this case, from different species). You can apply the patterns that you see in the known data to predict unknown values. In the table, complete base distribution data are given for sea urchin DNA and salmon DNA; you will use Chargaff’s rules to fill in the rest of the table with predicted values.
+
+<|ref|>text<|/ref|><|det|>[[59, 536, 460, 671]]<|/det|>
+While visiting the laboratory of Maurice Wilkins, Watson saw an X-ray diffraction image of DNA produced by Wilkins’s accomplished colleague Rosalind Franklin (Figure 16.6). Images produced by X-ray crystallography are not actually pictures of molecules. The spots in the image were produced by X-rays that were diffracted (deflected) as they passed through aligned fibers of purified DNA. Watson was familiar with the type of X-ray diffraction pattern of helical molecules, and seeing the
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 682, 435, 710]]<|/det|>
+Figure 16.6 Rosalind Franklin and her X-ray diffraction photo of DNA.
+
+<|ref|>image<|/ref|><|det|>[[75, 716, 225, 900]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 909, 194, 924]]<|/det|>
+(a) Rosalind Franklin
+
+<|ref|>image<|/ref|><|det|>[[255, 717, 460, 900]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[243, 909, 428, 936]]<|/det|>
+(b) Franklin’s X-ray diffraction photograph of DNA
+
+<|ref|>table<|/ref|><|det|>[[505, 39, 911, 201]]<|/det|>
+<table><tr><td rowspan="2">Source of DNA</td><td colspan="3">Base Percentage</td></tr><tr><td>Adenine</td><td>Guanine</td><td>Cytosine</td></tr><tr><td>Sea urchin</td><td>32.8</td><td>17.7</td><td>17.3</td></tr><tr><td>Salmon</td><td>29.7</td><td>20.8</td><td>20.4</td></tr><tr><td>Wheat</td><td>28.1</td><td>21.8</td><td>22.7</td></tr><tr><td>E. coli</td><td>24.7</td><td>26.0</td><td></td></tr><tr><td>Human</td><td>30.4</td><td></td><td></td></tr><tr><td>Ox</td><td>29.0</td><td></td><td></td></tr><tr><td colspan="2">Average %</td><td></td><td></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[504, 205, 815, 248]]<|/det|>
+Data from several papers by Chargaff: for example, E. Chargaff et al., Composition of the desoxypentose nucleic acids of four genera of sea-urchin, Journal of Biological Chemistry 195:155–160 (1952).
+
+<|ref|>image<|/ref|><|det|>[[825, 207, 930, 283]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 259, 666, 273]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[504, 275, 797, 302]]<|/det|>
+1. Explain how the sea urchin and salmon data demonstrate both of Chargaff’s rules.
+
+<|ref|>text<|/ref|><|det|>[[504, 303, 909, 357]]<|/det|>
+2. Using Chargaff’s rules, fill in the table with your predictions of the missing percentages of bases, starting with the wheat genome and proceeding through E. coli, human, and ox. Show how you arrived at your answers.
+
+<|ref|>text<|/ref|><|det|>[[504, 358, 909, 465]]<|/det|>
+3. If Chargaff’s rule — that the amount of A equals the amount of T and the amount of C equals the amount of G—is valid, then hypothetically we could extrapolate this to the combined DNA of all species on Earth (like one huge Earth genome). To see whether the data in the table support this hypothesis, calculate the average percentage for each base in your completed table by averaging the values in each column. Does Chargaff’s equivalence rule still hold true?
+
+<|ref|>image<|/ref|><|det|>[[831, 207, 930, 281]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 469, 872, 497], [503, 536, 907, 685]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+photo that Wilkins showed him confirmed that DNA was helical in shape. The photo also added to earlier data obtained by Franklin and others suggesting the width of the helix and the spacing of the nitrogenous bases along it. The pattern in this photo implied that the helix was made up of two strands, contrary to a three-stranded model proposed by Linus Pauling a short time earlier. The presence of two strands accounts for the outside of the DNA molecule, contrary to their working model. Franklin’s arrangement was appealing because it put the negatively charged phosphate groups facing the aqueous surroundings, while the relatively hydrophobic nitrogenous bases were hidden in the interior. Watson constructed such a model, in which the two sugar-phosphate backbones are
+
+<|ref|>text<|/ref|><|det|>[[503, 686, 909, 936]]<|/det|>
+Watson and Crick began building models of a double helix that would conform to the X-ray measurements and what was then known about the chemistry of DNA, including Chargaff’s rule of base equivalences. Having also read an unpublished annual report summarizing Franklin’s work, they knew she had concluded that the sugar-phosphate backbones were on the outside of the DNA molecule, contrary to their working model. Franklin’s arrangement was appealing because it put the negatively charged phosphate groups facing the aqueous surroundings, while the relatively hydrophobic nitrogenous bases were hidden in the interior. Watson constructed such a model, in which the two sugar-phosphate backbones are antiparallel—that is, their subunits run in opposite directions (see Figure 16.7). You can imagine the overall arrangement as a rope ladder with rigid rungs. The side ropes represent

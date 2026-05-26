@@ -1,0 +1,139 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 45, 170, 60]]<|/det|>
+## CONCEPT 18.3
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 66, 432, 97]]<|/det|>
+## Noncoding RNAs play multiple roles in controlling gene expression (pp. 379–381)
+
+<|ref|>image<|/ref|><|det|>[[65, 106, 465, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[63, 312, 410, 339]]<|/det|>
+? Why are miRNAs called noncoding RNAs? Explain how they participate in gene regulation.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 360, 171, 375]]<|/det|>
+## CONCEPT 18.4
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 380, 411, 426]]<|/det|>
+## A program of differential gene expression leads to the different cell types in a multicellular organism (pp. 381–388)
+
+<|ref|>text<|/ref|><|det|>[[66, 433, 450, 522]]<|/det|>
+- Embryonic cells become committed to a certain fate (determination), and undergo differentiation, becoming specialized in structure and function for their determined fate. Cells differ in structure and function not because they contain different genomes but because they express different genes.
+
+<|ref|>text<|/ref|><|det|>[[75, 497, 450, 522]]<|/det|>
+Morphogenesis encompasses the processes that give shape to the organism and its various structures.
+
+<|ref|>text<|/ref|><|det|>[[75, 522, 460, 586]]<|/det|>
+- Localized cytoplasmic determinants in the unfertilized egg are distributed differentially to daughter cells, where they regulate the expression of those cells' developmental fates. In the process called induction, signaling molecules from embryonic cells cause transcriptional changes in nearby target cells.
+
+<|ref|>text<|/ref|><|det|>[[66, 586, 456, 624]]<|/det|>
+- Differentiation is marked by the appearance of tissue-specific proteins, which enable differentiated cells to carry out their specialized roles.
+
+<|ref|>text<|/ref|><|det|>[[66, 624, 456, 728]]<|/det|>
+- In animals, pattern formation, the development of a spatial organization of tissues and organs, begins in the early embryo. Positional information, the molecular cues that control pattern formation, tells a cell its location relative to the body’s axes and to other cells. In Drosophila, gradients of morphogens encoded by maternal effect genes determine the body axes. For example, the gradient of Bicoid protein determines the anterior-posterior axis.
+
+<|ref|>text<|/ref|><|det|>[[64, 736, 458, 763]]<|/det|>
+Describe the two main processes that cause embryonic cells to head down different pathways to their final fates.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 792, 171, 807]]<|/det|>
+## CONCEPT 18.5
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 812, 435, 844]]<|/det|>
+## Cancer results from genetic changes that affect cell cycle control (pp. 388–395)
+
+<|ref|>text<|/ref|><|det|>[[66, 850, 455, 940], [504, 43, 904, 146]]<|/det|>
+• The products of proto-oncogenes and tumor-suppressor genes control cell division. A DNA change that makes a proto-oncogene overly active converts it to an oncogene, which may promote extra cell division and cancer. A tumor-suppressor gene encodes a protein that inhibits abnormal cell division. A mutation that reduces the activity of its protein may lead to excessive cell division and cancer.
+• Many proto-oncogenes and tumor-suppressor genes encode components of growth-stimulating and growth-inhibiting signaling pathways, respectively, and mutations in them can interfere with normal cell-signaling pathways. A hyperactive version of a protein in a stimulatory pathway, such as Ras (a G protein), functions as an oncogene protein. A defective version of a protein in an inhibitory pathway, such as p53 (a transcription activator), fails to act as a tumor suppressor.
+
+<|ref|>image<|/ref|><|det|>[[508, 153, 901, 258]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 266, 894, 330], [506, 331, 884, 368]]<|/det|>
+• In the multistep model of cancer development, normal cells are converted to cancer cells by the accumulation of mutations affecting proto-oncogenes and tumor-suppressor genes. Technical advances in DNA and mRNA sequencing are enabling cancer treatments that are more individually based.
+• Genomics-based studies have resulted in researchers proposing four subtypes of breast cancer, based on expression of genes by tumor cells.
+
+<|ref|>text<|/ref|><|det|>[[505, 368, 904, 420]]<|/det|>
+- Individuals who inherit a mutant allele of a proto-oncogene or tumor-suppressor gene have a predisposition to develop a particular cancer. Certain viruses promote cancer by integration of viral DNA into a cell’s genome.
+
+<|ref|>text<|/ref|><|det|>[[505, 429, 896, 457]]<|/det|>
+Compare the usual functions of proteins encoded by proto-oncogenes with those of proteins encoded by tumor-suppressor genes.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 476, 777, 493]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[505, 506, 897, 535]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 546, 853, 562]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[508, 568, 900, 595]]<|/det|>
+1. If a particular operon encodes enzymes for making an essential amino acid and is regulated like the trp operon, then
+
+<|ref|>text<|/ref|><|det|>[[526, 595, 792, 608]]<|/det|>
+(A) the amino acid inactivates the repressor.
+
+<|ref|>text<|/ref|><|det|>[[526, 608, 877, 621]]<|/det|>
+(B) the repressor is active in the absence of the amino acid.
+
+<|ref|>text<|/ref|><|det|>[[526, 622, 768, 635]]<|/det|>
+(C) the amino acid acts as a corepressor.
+
+<|ref|>text<|/ref|><|det|>[[526, 635, 864, 648]]<|/det|>
+(D) the amino acid turns on transcription of the operon.
+
+<|ref|>text<|/ref|><|det|>[[508, 653, 860, 667]]<|/det|>
+2. Muscle cells differ from nerve cells mainly because they
+
+<|ref|>text<|/ref|><|det|>[[526, 668, 879, 681]]<|/det|>
+(A) the expression differs. (C) use different genetic
+
+<|ref|>text<|/ref|><|det|>[[526, 682, 789, 695]]<|/det|>
+(B) contain different genes. codes.
+
+<|ref|>text<|/ref|><|det|>[[730, 696, 896, 709]]<|/det|>
+(D) have unique ribosomes.
+
+<|ref|>text<|/ref|><|det|>[[508, 713, 807, 726]]<|/det|>
+3. The functioning of enhancers is an example of
+
+<|ref|>text<|/ref|><|det|>[[526, 727, 904, 741]]<|/det|>
+(A) a eukaryotic equivalent of prokaryotic promoter functioning.
+
+<|ref|>text<|/ref|><|det|>[[526, 741, 808, 754]]<|/det|>
+(B) transcriptional control of gene expression.
+
+<|ref|>text<|/ref|><|det|>[[526, 755, 852, 767]]<|/det|>
+(C) the production of tissue-specific proteins.
+
+<|ref|>text<|/ref|><|det|>[[526, 768, 886, 781]]<|/det|>
+(D) the selective loss of certain genes from the genome.
+
+<|ref|>text<|/ref|><|det|>[[508, 785, 722, 798]]<|/det|>
+4. Cell differentiation always involves
+
+<|ref|>text<|/ref|><|det|>[[526, 800, 750, 813]]<|/det|>
+(A) transcription of the myoD gene.
+
+<|ref|>text<|/ref|><|det|>[[526, 814, 700, 827]]<|/det|>
+(B) the movement of cells.
+
+<|ref|>text<|/ref|><|det|>[[526, 828, 800, 841]]<|/det|>
+(C) the production of tissue-specific proteins.
+
+<|ref|>text<|/ref|><|det|>[[526, 841, 858, 855]]<|/det|>
+(D) the selective loss of certain genes from the genome.
+
+<|ref|>text<|/ref|><|det|>[[508, 859, 889, 885]]<|/det|>
+5. Which of the following is an example of post-transcriptional control of gene expression?
+
+<|ref|>text<|/ref|><|det|>[[526, 886, 877, 900]]<|/det|>
+(A) the addition of methyl groups to cytosine bases of DNA
+
+<|ref|>text<|/ref|><|det|>[[526, 900, 847, 913]]<|/det|>
+(B) the binding of transcription factors to a promoter
+
+<|ref|>text<|/ref|><|det|>[[526, 914, 880, 927]]<|/det|>
+(C) the removal of introns and alternative splicing of exons
+
+<|ref|>text<|/ref|><|det|>[[526, 927, 801, 941]]<|/det|>
+(D) gene amplification contributing to cancer

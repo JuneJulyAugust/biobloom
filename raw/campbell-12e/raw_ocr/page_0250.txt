@@ -1,0 +1,81 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 78, 299, 98]]<|/det|>
+## Interpreting Histograms
+
+<|ref|>text<|/ref|><|det|>[[60, 105, 465, 199]]<|/det|>
+At What Phase Is the Cell Cycle Arrested by an Inhibitor? Many medical treatments are aimed at stopping cancer cell proliferation by blocking the cell cycle of cancerous tumor cells. One potential treatment is a cell cycle inhibitor derived from human umbilical cord stem cells. In this exercise, you will compare two histograms to determine when the cell cycle the inhibitor blocks the division of cancer cells.
+
+<|ref|>text<|/ref|><|det|>[[60, 204, 465, 350]]<|/det|>
+How the Experiment Was Done In the treated sample, human glioblastoma (brain cancer) cells were grown in tissue culture in the presence of the inhibitor, while a control sample of glioblastoma cells was grown in its absence. After 72 hours or growth, the two cell samples were harvested. To get a “snapshot” of the phase of the cell cycle each cell was in at that time, the samples were treated with a fluorescent chemical that binds to DNA and then run through a flow cytometer, an instrument that records the fluorescence level of each cell. Computer software then graphed the number of cells in each sample with a particular fluorescence level, as shown below.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 356, 243, 370]]<|/det|>
+## Data from the Experiment
+
+<|ref|>image<|/ref|><|det|>[[68, 371, 461, 562]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[60, 576, 463, 659], [61, 691, 465, 756]]<|/det|>
+The data are plotted in a type of graph called a histogram (above), which groups the values for a numeric variable on the x-axis into intervals. A histogram allows you to see how all the experimental subjects (cells, in this case) are distributed along a continuous variable (amount of fluorescence). In these histograms, the bars are so narrow that the data appear molecular techniques, such as the ability to rapidly sequence the DNA of cells in a particular tumor, medical treatments for cancer are beginning to become more “personalized” to a particular patient’s tumor.
+
+<|ref|>text<|/ref|><|det|>[[61, 767, 405, 795]]<|/det|>
+Mastering Biology BBC Video: Are Fruit Flies the Key in the Fight Against Cancer?
+
+<|ref|>text<|/ref|><|det|>[[60, 802, 467, 936]]<|/det|>
+For example, the cells of roughly 20% of breast cancer tumors show abnormally high amounts of a cell-surface receptor tyrosine kinase called HER2, and many show an increase in the number of estrogen receptor (ER) molecules, intracellular receptors that can trigger cell division. Based on lab findings, a physician can prescribe chemotherapy with a molecule that blocks the function of the specific protein (Herceptin for HER2 and tamoxifen for ERs). Treatment using these agents, when
+
+<|ref|>sub_title<|/ref|><|det|>[[550, 83, 720, 97]]<|/det|>
+## ▶ Human brain cancer cell
+
+<|ref|>text<|/ref|><|det|>[[501, 105, 722, 211], [500, 210, 905, 238]]<|/det|>
+to follow a curve for which you can detect peaks and dips. Each narrower bar represents the number of cells observed to have a level of fluorescence in the range of that interval. This in turn indicates the relative amount of DNA in those cells. Overall, comparing the two histograms allows you to see how the DNA content of this cell population is altered by the treatment.
+
+<|ref|>image<|/ref|><|det|>[[728, 66, 900, 195]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 245, 666, 259]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[503, 262, 905, 356]]<|/det|>
+1. Study the data in the histograms. (a) Which axis indirectly shows the relative amount of DNA per cell? Explain your answer. (b) In the control sample, compare the first peak in the histogram (in region A) to the second peak (in region C). Which peak shows the population of cells with the higher amount of DNA per cell? Explain. (For additional information about histograms, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[503, 357, 905, 424]]<|/det|>
+2. (a) In the control sample histogram, identify the phase of the cell cycle  \( \left(G_{1}, S, \text{or } G_{2}\right) \)  of the population of cells in each region delineated by vertical lines. Label the histogram with these phases and explain your answer. (b) Does the S phase population of cells show a distinct peak in the histogram? Why or why not?
+
+<|ref|>text<|/ref|><|det|>[[503, 425, 905, 570]]<|/det|>
+3. The histogram representing the treated sample shows the effect of growing the cancer cells alongside human umbilical cord stem cells that produce the potential inhibitor. (a) Label the experimental subjects (cells, in this case) are distributed evenly along a continuous variable (amount of fluorescence). In these histograms, the bars are so narrow that the data appear
+
+<|ref|>image<|/ref|><|det|>[[503, 577, 525, 594]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[528, 578, 870, 607], [501, 616, 875, 654]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+Data from K. K. Velpula et al., Regulation of glioblastoma progression by cord blood stem cells is mediated by downregulation of cyclin D1, PLOs ONE 6(3):e18017 (2011).
+
+<|ref|>text<|/ref|><|det|>[[501, 691, 900, 723]]<|/det|>
+appropriate, has led to increased survival rates and fewer cancer recurrences (see Make Connections Figure 18.27).
+
+<|ref|>image<|/ref|><|det|>[[820, 735, 880, 784]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[525, 742, 667, 755]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[545, 754, 760, 767]]<|/det|>
+Interview with Bruce Alberts:
+
+<|ref|>text<|/ref|><|det|>[[545, 768, 760, 781]]<|/det|>
+Cancer control and careers in science
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 797, 653, 811]]<|/det|>
+## CONCEPT CHECK 12.3
+
+<|ref|>text<|/ref|><|det|>[[506, 818, 866, 845]]<|/det|>
+1. In Figure 12.14, why do the nuclei resulting from experiment 2 contain different amounts of DNA?
+
+<|ref|>text<|/ref|><|det|>[[506, 847, 885, 875]]<|/det|>
+2. How does MPF allow a cell to pass the G₂ phase checkpoint and enter mitosis? (See Figure 12.16.)
+
+<|ref|>text<|/ref|><|det|>[[506, 876, 893, 916]]<|/det|>
+3. MAKE CONNECTIONS Explain how receptor tyrosine kinases and intracellular receptors might function in triggering cell division. (Review Figures 11.8 and 11.9 and Concept 11.2.)
+
+<|ref|>text<|/ref|><|det|>[[673, 921, 892, 935]]<|/det|>
+For suggested answers, see Appendix A.

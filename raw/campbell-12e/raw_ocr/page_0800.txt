@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 466, 290]]<|/det|>
+In contrast to the unidirectional transport of xylem sap from roots to leaves, phloem sap moves from sites of sugar production to sites of sugar use or storage (see Figure 36.2). A sugar source is a plant organ that is a net producer of sugar, by photosynthesis or by breakdown of starch. In contrast, a sugar sink is an organ that is a net consumer or depository of sugar. Growing roots, buds, stems, and fruits are sugar sinks. Although expanding leaves are sugar sinks, mature leaves, if well illuminated, are sugar sources. A storage organ, such as a tuber or a bulb, may be a source or a sink, depending on the season. When stockpiling carbohydrates in the summer, it is a sugar sink. After breaking dormancy in the spring, it is a sugar source if its starch is broken down to sugar, which is carried to the growing shoot tips.
+
+<|ref|>text<|/ref|><|det|>[[59, 292, 467, 440]]<|/det|>
+Sinks usually receive sugar from the nearest sugar sources. The upper leaves on a branch, for example, may export sugar to the growing shoot tip, whereas the lower leaves may export sugar to the roots. A growing fruit may monopolize the sugar sources that surround it. For each sieve tube, the direction of transport depends on the locations of the sugar source and sugar sink that are connected by that tube. Therefore, neighboring sieve tubes may carry sap in opposite directions if they originate and end in different locations.
+
+<|ref|>text<|/ref|><|det|>[[59, 441, 466, 590], [504, 42, 904, 91]]<|/det|>
+Sugar must be transported, or loaded, into sieve-tube elements before being exported to sugar sinks. In some species, it moves from mesophyll cells to sieve-tube elements via the symplastic, passing through plasmodesmata. In other species, it moves by symplasmic and apoplastic pathways. In maize leaves, for example, sucrose diffuses through the symplastic from photosynthetic mesophyll cells into small veins. Much of it then moves into the apoplast and is accumulated by nearby sieve-tube elements, either directly or, as shown in Figure 36.16a, through companion cells. In some plants, the walls of the companion cells feature many ingrowths, enhancing solute transfer between apoplast and symplast.
+
+<|ref|>text<|/ref|><|det|>[[504, 92, 906, 190]]<|/det|>
+In many plants, sugar movement into the phloem requires active transport because sucrose is more concentrated in sieve-tube elements and companion cells than in mesophyll. Proton pumping and  \( H^{+} \) /sucrose cotransport enable sucrose to move from mesophyll cells to sieve-tube elements or companion cells (Figure 36.16b).
+
+<|ref|>text<|/ref|><|det|>[[504, 192, 900, 304]]<|/det|>
+Sucrose is unloaded at the sink end of a sieve tube. The process varies by species and organ. However, the concentration of free sugar in the sink is always lower than in the sieve tube because decarboxylation occurs during growth and metabolism of the cells of the sink or converted to insoluble polymers such as starch. As a result of this sugar concentration gradient, sugar molecules diffuse from the phloem into the sink tissues, and water follows by osmosis.
+
+<|ref|>text<|/ref|><|det|>[[504, 306, 897, 341]]<|/det|>
+follows by osmosis.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 361, 802, 420]]<|/det|>
+## Bulk Flow by Positive Pressure: The Mechanism of Translocation in Angiosperms
+
+<|ref|>text<|/ref|><|det|>[[504, 425, 907, 540]]<|/det|>
+Phloem sap flows from source to sink at rates that are as great as 1 m/hr, which is much faster than diffusion or cytoplasmic streaming. Researchers concluded that it moves through the sieve tubes of angiosperms by bulk flow driven by positive pressure, known as pressure flow (Figure 36.17). The building
+
+<|ref|>text<|/ref|><|det|>[[504, 540, 896, 590]]<|/det|>
+of pressure at the source and reduction of that pressure at the sink cause sap to flow from source to sink.
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 616, 377, 632]]<|/det|>
+Figure 36.16 Loading of sucrose into phloem.
+
+<|ref|>image<|/ref|><|det|>[[64, 639, 911, 835]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[196, 842, 528, 917], [584, 841, 910, 918]]<|/det|>
+(a) Sucrose manufactured in mesophyll cells can travel via the symplast (blue arrows) to sieve-tube elements. In some species, sucrose exits the symplast near sieve tubes and travels through the apoplast (red arrow). It is then actively accumulated from the apoplast by sieve-tube elements and their companion cells.
+(b) A chemiosmotic mechanism is responsible for the active transport of sucrose into companion cells and sieve-tube elements. Proton pumps generate an  \( H^{+} \) gradient, which drives sucrose accumulation with the help of a cotransport protein that couples sucrose transport to the diffusion of  \( H^{+} \) back into the cell.
+
+<|ref|>image<|/ref|><|det|>[[585, 639, 912, 830]]<|/det|>

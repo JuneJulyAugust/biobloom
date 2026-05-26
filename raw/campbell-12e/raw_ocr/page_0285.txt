@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 490, 274]]<|/det|>
+monohybrid cross ( \( Ww \times Ww \) ), and therefore the probability that a child will inherit a dominant allele and have a widow's peak is  \( \frac{3}{4} \)  ( \( ^{1}/_{4} WW + ^{1}/_{2} Ww \) ). What is the probability that the child will be unable to taste PTC? We can also treat this as a monohybrid cross ( \( Tt \times Tt \) ), but this time we want to know the chance that the offspring will be homozygous recessive ( \( tt \) ). That probability is  \( \frac{1}{4} \) . Finally, what is the chance that the child will have a widow's peak and be unable to taste PTC? Assuming that the genes for these two characters are on different chromosomes, the two pairs of alleles will assort independently in this dihybrid cross ( \( WwTt \times WwTt \) ). Therefore, we can use the multiplication rule:  \( \frac{3}{4} \)  (chance of widow's peak) ×  \( \frac{1}{4} \)  (chance of inability to taste PTC) =  \( \frac{3}{16} \)  (chance of widow's peak and inability to taste PTC).
+
+<|ref|>text<|/ref|><|det|>[[89, 275, 490, 375]]<|/det|>
+Pedigrees are a more serious matter when the alleles in question cause disabling or deadly diseases instead of innocuous human variations such as hairline or inability to taste a harmless chemical. However, for disorders inherited as simple Mendelian traits, the same techniques of pedigree analysis apply.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 393, 377, 412]]<|/det|>
+## Recessively Inherited Disorders
+
+<|ref|>text<|/ref|><|det|>[[89, 417, 490, 500]]<|/det|>
+Thousands of genetic disorders are known to be inherited as simple recessive traits. These disorders range in severity from relatively mild, such as albinism (lack of pigmentation, which results in susceptibility to skin cancers and vision problems), to life-threatening, such as cystic fibrosis.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 513, 341, 529]]<|/det|>
+## The Behavior of Recessive Alleles
+
+<|ref|>text<|/ref|><|det|>[[89, 534, 488, 765]]<|/det|>
+How can we account for the behavior of alleles that cause recessively inherited disorders? Recall that genes code for proteins of specific function. An allele that causes a genetic disorder (let's call it allele \( ^{a} \) ) codes for either a malfunctioning protein or no protein at all. In the case of disorders classified as recessive, heterozygotes ( \( Aa \) ) typically have the normal phenotype because one copy of the normal allele (\(A\)) produces a sufficient amount of the specific protein. Thus, a recessively inherited disorder shows up only in the homozygous individuals ( \( aa \) ) who inherit a recessive allele from each parent. Although phenotypically normal with regard to the disorder, heterozygotes may transmit the recessive allele to their offspring and thus are called carriers. Figure 14.16
+
+<|ref|>text<|/ref|><|det|>[[89, 766, 491, 933]]<|/det|>
+Most people who have recessive disorders are born to parents who are carriers of the disorder but have a normal phenotype, as is the case shown in the Punnett square in Figure 14.16. A mating between two carriers corresponds to a Mendelian  \( F_{1} \)  monohybrid cross, so the predicted genotypic ratio for the offspring is  \( 1 AA:2 Aa:1 aa \) . Thus, each child has a  \( \frac{1}{4} \)  chance of inheriting a double dose of the recessive allele; in the case of albinism, such a child will have albinism. From the genotypic ratio, we also can see that out of three offspring with the normal phenotype (one AA plus two Aa),
+
+<|ref|>figure_title<|/ref|><|det|>[[528, 43, 926, 111]]<|/det|>
+▼ Figure 14.16 Albinism: a recessive trait. One of the two sisters shown here does not have albinism; the other does. Most recessive homozygotes are born to parents who are carriers of the disorder but themselves have a normal phenotype, the case shown in the Punnett square.
+
+<|ref|>image<|/ref|><|det|>[[530, 115, 927, 340]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[529, 350, 928, 378]]<|/det|>
+What is the probability that the sister without albinism is a carrier of the albinism allele?
+
+<|ref|>text<|/ref|><|det|>[[526, 401, 928, 550]]<|/det|>
+two are predicted to be heterozygous carriers, \( ^{2}/_{3} \)  chance. Recessive homozygotes could also result from  \( Aa \times aa \)  and  \( aa \times aa \)  matings, but if the disorder is lethal before reproductive age or results in sterility (neither of which is true for albinism), no aa individuals will reproduce. Even if recessive homozygotes are able to reproduce, this will occur relatively rarely because such individuals are much less common in the population than heterozygous carriers (for reasons we’ll examine in Concept 23.2).
+
+<|ref|>text<|/ref|><|det|>[[526, 550, 929, 732]]<|/det|>
+In general, genetic disorders are not evenly distributed among all groups of people. For example, the incidence of Tay-Sachs disease, which we described earlier in this chapter, is disproportionately high among Ashkenazic Jews, Jewish people whose ancestors lived in central Europe. In that population, Tay-Sachs disease occurs in one out of 3,600 births, an incidence about 100 times greater than that among non-Jews or Mediterranean (Sephardic) Jews. This uneven distribution results from the different genetic histories of the world’s peoples during less technological times, when populations were more geographically (and hence genetically) isolated.
+
+<|ref|>text<|/ref|><|det|>[[526, 733, 933, 932]]<|/det|>
+When a disease-causing recessive allele is rare, it is relatively unlikely that two carriers of the same harmful allele will meet and mate. The probability of passing on recessive traits increases greatly, however, if the man and woman are close relatives (for example, siblings or first cousins). This is because people with recent common ancestors are more likely to carry the same recessive alleles than are unrelated people. Thus, these consanguineous (“same blood”) matings, indicated in pedigrees by double lines, are more likely to produce offspring homozygotes with recessive traits—including harmful ones. Such effects can be observed in many types of domesticated and zoo animals that have become inbred.

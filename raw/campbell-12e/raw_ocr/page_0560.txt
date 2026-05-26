@@ -1,0 +1,39 @@
+<|ref|>figure_title<|/ref|><|det|>[[60, 42, 514, 58]]<|/det|>
+Figure 26.10 Monophyletic, paraphyletic, and polyphyletic groups.
+
+<|ref|>image<|/ref|><|det|>[[62, 65, 909, 338]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[70, 278, 339, 331], [359, 279, 610, 330]]<|/det|>
+Group I, consisting of three species (A, B, C) and their common ancestor ①, is a monophyletic group (clade), meaning that it consists of an ancestral species and all of its descendants.
+Group II is paraphyletic, meaning that it consists of an ancestral species ② and some of its descendants (species D, E, F) but not all of them (does not include species G).
+
+<|ref|>text<|/ref|><|det|>[[61, 359, 454, 408]]<|/det|>
+Figure 26.4, for example, the cat group (Felidae) represents a clade within a larger clade (Carnivora) that also includes the dog group (Canidae).
+
+<|ref|>text<|/ref|><|det|>[[60, 409, 465, 557]]<|/det|>
+A taxon is equivalent to a clade only if it is monophyletic (from the Greek, meaning “single tribe”), signifying that it consists of an ancestral species and all of its descendants (Figure 26.10a). Contrast this with a paraphyletic (“beside the tribe”) group, which consists of an ancestral species and some, but not all, of its descendants (Figure 26.10b), or a polyphyletic (“many tribes”) group, which includes distantly related species but does not include their most recent common ancestor (Figure 26.10c).
+
+<|ref|>text<|/ref|><|det|>[[60, 558, 466, 775]]<|/det|>
+Note that in a paraphyletic group, the most recent common ancestor of all members of the group is part of the group, whereas in a polyphyletic group the most recent common ancestor is not part of the group. For example, a group consisting of even-toed ungulates (hippopotamuses, deer, and their relatives) and their common ancestor is paraphyletic because it does not include cetaceans (whales, dolphins, and porpoises), which descended from that ancestor (Figure 26.11). In contrast, a group consisting of seals and cetaceans (based on their similar body forms) is polyphyletic because it does not include the common ancestor of seals and cetaceans. Biologists avoid defining such polyphyletic groups; if new evidence indicates that an existing group is polyphyletic, its members are reclassified.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 782, 432, 799]]<|/det|>
+## Shared Ancestral and Shared Derived Characters
+
+<|ref|>text<|/ref|><|det|>[[60, 802, 467, 937], [500, 359, 907, 426]]<|/det|>
+As a result of descent with modification, organisms have characters they share with their ancestors, and they also have characters that differ from those of their ancestors. For example, all mammals have backbones, but a backbone does not distinguish mammals from other vertebrates because all vertebrates have backbones. The backbone predates the branching of mammals from other vertebrates. Thus for mammals, the backbone is a shared ancestral character, a character that originated in an ancestor of the taxon. In contrast, hair is a character shared by all mammals but not found in their ancestors. Thus, in mammals, hair is considered a shared derived character, an evolutionary novelty unique to a clade.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 451, 875, 467]]<|/det|>
+## Figure 26.11 Paraphyletic versus polyphyletic groups.
+
+<|ref|>text<|/ref|><|det|>[[559, 475, 821, 515]]<|/det|>
+This group is paraphyletic because it does not include all the descendants of the bears.
+
+<|ref|>image<|/ref|><|det|>[[503, 516, 904, 840]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[501, 845, 730, 885]]<|/det|>
+This group is polyphyletic because it does not include the most recent common ancestor of its members.
+
+<|ref|>text<|/ref|><|det|>[[501, 895, 908, 936]]<|/det|>
+DRAW IT Circle the branch point that represents the most recent common ancestor of cetaceans and seals. Explain why that ancestor would not be part of a cetacean–seal group defined by similar body form.

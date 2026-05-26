@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[60, 42, 463, 85]]<|/det|>
+Figure 49.25 Microscopic signs of Alzheimer’s disease. A hallmark of Alzheimer’s disease is the presence in brain tissue of neurofibrillary tangles surrounding plaques made of  \( \beta \) -amyloid (LM).
+
+<|ref|>image<|/ref|><|det|>[[64, 92, 464, 258]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 271, 397, 298]]<|/det|>
+## Mastering Biology BBC Video: Searching for a Cure for Alzheimer’s
+
+<|ref|>text<|/ref|><|det|>[[61, 313, 464, 378]]<|/det|>
+features: amyloid plaques and neurofibrillary tangles, as shown in Figure 49.25. There is also often massive shrinkage of brain tissue, reflecting the death of neurons in many areas of the brain, including the hippocampus and cerebral cortex.
+
+<|ref|>text<|/ref|><|det|>[[61, 379, 465, 478]]<|/det|>
+The plaques are aggregates of  \( \beta \) -amyloid, an insoluble peptide that is cleaved from the extracellular portion of a membrane protein found in neurons. Membrane enzymes, called secretases, catalyze the cleavage, causing  \( \beta \) -amyloid to accumulate in plaques outside the neurons. It is these plaques that appear to trigger the death of surrounding neurons.
+
+<|ref|>text<|/ref|><|det|>[[61, 479, 463, 676]]<|/det|>
+The neurofibrillary tangles observed in Alzheimer’s disease are primarily made up of the tau protein. (This protein is unrelated to the tau mutation that affects circadian rhythm in hamsters.) The tau protein normally helps assemble and maintain microtubules that transport nutrients along axons. In Alzheimer’s disease, tau undergoes changes that cause it to bind to itself, resulting in neurofibrillary tangles. There is evidence that changes in tau are associated with the appearance of early-onset Alzheimer’s disease, a much less common disorder that affects relatively young individuals. At present, there are no treatments available that block the progression of Alzheimer’s disease.
+
+<|ref|>text<|/ref|><|det|>[[61, 677, 465, 827]]<|/det|>
+Tau protein accumulation is also characteristic of a degenerative brain disease found in athletes, military veterans, and others with a history of concussion or other repetitive brain trauma. (A concussion is a brain injury caused by a blow or jolt to the head or a hit to the body that shakes the brain.) Known as chronic traumatic encephalopathy (CTE), this disease was first described in the early 2000s and has now been detected in postmortem diagnosis of more than 100 men who had played professional football in the National Football League, among others.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 850, 240, 868]]<|/det|>
+## Parkinson's Disease
+
+<|ref|>text<|/ref|><|det|>[[61, 874, 447, 923], [501, 42, 903, 157]]<|/det|>
+Symptoms of Parkinson’s disease, a motor disorder, include muscle tremors, poor balance, a flexed posture, and a shuffling gait. Facial muscles become rigid, limiting the ability of patients to vary their expressions. Cognitive defects may also develop. Like Alzheimer’s disease, Parkinson’s disease is a progressive brain illness and is more common with advancing age. The incidence of Parkinson’s disease is about 1% at age 65 and about 5% at age 85. In the United States population, approximately 1 million people have Parkinson’s disease.
+
+<|ref|>text<|/ref|><|det|>[[501, 159, 904, 374]]<|/det|>
+Parkinson’s disease involves the death of neurons in the midbrain that normally release dopamine at synapses in the basal nuclei. As with Alzheimer’s disease, protein aggregates accumulate. Most cases of Parkinson’s disease lack an identifiable cause; however, a rare form of the disease that appears in relatively young adults has a clear genetic basis. Molecular studies of mutations linked to this early-onset Parkinson’s disease reveal disruption of genes required for certain mitochondrial functions. Researchers are investigating whether mitochondrial defects also contribute to the more common, later-onset form of the disease.
+
+<|ref|>text<|/ref|><|det|>[[501, 341, 899, 457]]<|/det|>
+At present, Parkinson’s disease can be treated, but not cured. Approaches used to manage the symptoms include brain surgery, deep-brain stimulation, and a dopamine-related drug, L-dopa. Unlike dopamine, L-dopa crosses the blood-brain barrier. Within the brain, the enzyme dopa decarboxylase converts the drug to dopamine, reducing the severity of Parkinson’s disease symptoms:
+
+<|ref|>image<|/ref|><|det|>[[505, 472, 911, 542]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 570, 828, 589]]<|/det|>
+## Future Directions in Brain Research
+
+<|ref|>text<|/ref|><|det|>[[501, 594, 896, 759]]<|/det|>
+In 2014, the United States government launched a bold 12-year project, the BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initiative. The aim is to develop innovative technologies and drive scientific advances, similar to the major projects that accomplished landing a person on the moon and mapping the human genome. Specific BRAIN goals are to map brain circuits, measure activity within those circuits, and discover how this activity is translated into thought and behavior.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 784, 656, 799]]<|/det|>
+## CONCEPT CHECK 49.5
+
+<|ref|>text<|/ref|><|det|>[[506, 805, 853, 820]]<|/det|>
+1. Compare Alzheimer’s disease and Parkinson’s disease.
+
+<|ref|>text<|/ref|><|det|>[[506, 822, 866, 849]]<|/det|>
+2. How is dopamine activity related to schizophrenia, drug addiction, and Parkinson’s disease?
+
+<|ref|>text<|/ref|><|det|>[[506, 852, 896, 904]]<|/det|>
+3. WHAT IF? If you could detect early-stage Alzheimer’s disease, would you expect to see brain changes that were similar to, although less extensive than, those seen in patients who have died of this disease? Explain.
+
+<|ref|>text<|/ref|><|det|>[[675, 909, 893, 922]]<|/det|>
+For suggested answers, see Appendix A.

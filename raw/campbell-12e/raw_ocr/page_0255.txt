@@ -1,0 +1,62 @@
+<|ref|>sub_title<|/ref|><|det|>[[92, 72, 472, 120]]<|/det|>
+## Offspring acquire genes from parents by inheriting chromosomes
+
+<|ref|>text<|/ref|><|det|>[[90, 125, 500, 257]]<|/det|>
+Friends may tell you that you have your mother’s nose or your father’s eyes—although they don’t mean that literally, of course. The transmission of traits from one generation to the next is called inheritance, or heredity (from the Latin heres, heir). At the same time, sons and daughters are not identical copies of either parent or of their siblings. Along with inherited similarity, there is also variation. The study of both heredity and inheritance has been called genetics.
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 267, 283, 286]]<|/det|>
+## Inheritance of Genes
+
+<|ref|>text<|/ref|><|det|>[[90, 291, 495, 390]]<|/det|>
+Parents endow their offspring with coded information in the form of hereditary units called genes. The genes we inherit from our mothers and fathers are our genetic link to our parents, and they account for family resemblances such as shared eye color or freckles. Our genes program specific traits that emerge as we develop from fertilized eggs into adults.
+
+<|ref|>text<|/ref|><|det|>[[90, 391, 501, 588]]<|/det|>
+The genetic program is written in the language of DNA, the polymer of four different nucleotides you learned about in Concepts 1.1 and 5.5. Inherited information is passed on in the form of each gene’s specific sequence of DNA nucleotides, much as printed information is communicated in the form of meaningful sequences of letters. In both cases, the language is symbolic. Just as your brain translates the word angle into a mental image of the fruit, cells translate genes into freckles and other features. Most genes program cells to synthesize specific enzymes and other proteins, whose cumulative action produces an organism’s inherited traits. The programming of these traits in the form of DNA is one of
+
+<|ref|>text<|/ref|><|det|>[[92, 590, 300, 603]]<|/det|>
+the unifying themes of biology.
+
+<|ref|>text<|/ref|><|det|>[[90, 590, 341, 754]]<|/det|>
+The transmission of hereditary traits has its molecular basis in the replication of DNA, which produces copies of genes that can be passed from parents to offspring. In animals and plants, reproductive cells called gametes are the vehicles that transmit genes from one generation to the next. During fertilization, male and female gametes (sperm and eggs) unite, passing on genes of both parents to their offspring.
+
+<|ref|>image<|/ref|><|det|>[[356, 591, 499, 730]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[370, 736, 483, 749]]<|/det|>
+▲ Sperm and egg
+
+<|ref|>text<|/ref|><|det|>[[90, 755, 501, 939]]<|/det|>
+Except for small amounts of DNA in mitochondria and chloroplasts, the DNA of a eukaryotic cell is packaged into chromosomes within the nucleus. Every species has a characteristic number of chromosomes. For example, humans have 46 chromosomes in their somatic cells—all the body except the gametes and their precursors. Each chromosome consists of a single long DNA molecule, elaborately coiled in association with various proteins. One chromosome includes several hundred to a few thousand genes, each gene being a precise sequence of nucleotides along the DNA molecule. A gene’s specific location
+
+<|ref|>text<|/ref|><|det|>[[91, 921, 470, 938]]<|/det|>
+along the length of a chromosome is called the gene’s locus
+
+<|ref|>text<|/ref|><|det|>[[520, 42, 944, 92]]<|/det|>
+(plural, loci; from the Latin, meaning “place”). Our genetic endowment (our genome) consists of the genes and other DNA that make up the chromosomes we inherited from our parents.
+
+<|ref|>sub_title<|/ref|><|det|>[[520, 102, 945, 121]]<|/det|>
+## Comparison of Asexual and Sexual Reproduction
+
+<|ref|>text<|/ref|><|det|>[[520, 126, 950, 390]]<|/det|>
+Only organisms that reproduce asexually have offspring that are exact genetic copies of themselves. In asexual reproduction, a single individual (like a yeast cell or an amoeba; see Figure 12.2a) is the sole parent and passes copies of all its genes to its offspring without the fusion of gametes. For example, single-celled eukaryotic organisms can reproduce asexually by mitotic cell division, in which DNA is copied and allocated equally to two daughter cells. The genomes of the offspring are virtually exact copies of their parent's genome. Some multicellular organisms are also capable of reproducing asexually (Figure 13.2). Because the cells of the offspring arise via mitosis in the parent, the offspring is usually genetically identical to a clone, an individual or group of individuals that are genetically identical to the parent. Genetic differences occasionally arise in asexually reproducing organisms as a result of changes in the DNA called mutations, which we will discuss in Concept 17.5.
+
+<|ref|>text<|/ref|><|det|>[[520, 392, 950, 524]]<|/det|>
+In sexual reproduction, two parents give rise to offspring that have unique combinations of genes inherited from the two parents. In contrast to a clone, offspring of sexual reproduction vary genetically from their siblings and both parents: They are variations on a common theme of family resemblance, not exact replicas. Genetic variation like that shown in Figure 13.1 is an important consequence of sexual reproduction.
+
+<|ref|>text<|/ref|><|det|>[[521, 536, 928, 619]]<|/det|>
+Figure 13.2 Asexual reproduction in two multicellular organisms. (a) This relatively simple animal, a hydra, reproduces by budding. The bud, a localized mass of mitotically dividing cells, develops into a small hydra, which detaches from the parent (LM). (b) All the trees in this circle of redwoods arose asexually from a single parent tree, whose stump is in the center of the circle.
+
+<|ref|>image<|/ref|><|det|>[[531, 625, 680, 876]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 885, 592, 900]]<|/det|>
+(a) Hydra
+
+<|ref|>image<|/ref|><|det|>[[732, 624, 916, 876]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[733, 885, 825, 900]]<|/det|>
+(b) Redwoods
+
+<|ref|>text<|/ref|><|det|>[[532, 908, 805, 935]]<|/det|>
+Mastering Biology Video: Hydra Budding Animation: Asexual Reproduction

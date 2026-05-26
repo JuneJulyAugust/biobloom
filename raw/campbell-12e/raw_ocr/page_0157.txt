@@ -1,0 +1,57 @@
+<|ref|>sub_title<|/ref|><|det|>[[87, 76, 475, 120]]<|/det|>
+## Making a Line Graph and Calculating a Slope
+
+<|ref|>text<|/ref|><|det|>[[87, 129, 488, 265]]<|/det|>
+Does the Rate of Glucose 6-Phosphatase Activity Change over Time in Isolated Liver Cells? Glucose 6-phosphatase, which is found in mammalian liver cells, is a key enzyme in control of blood glucose level. The enzyme catalyzes the breakdown of glucose 6-phosphate into glucose and inorganic phosphate ( \( \dot{D}_{i} \) ). These products are transported out of liver cells into the blood, increasing the blood glucose level. In this exercise, you will graph data from a time-course experiment that measured  \( \dot{D}_{i} \)  concentration in the buffer outside isolated liver cells, thus indirectly measuring glucose 6-phosphatase activity inside the cells.
+
+<|ref|>text<|/ref|><|det|>[[87, 272, 488, 366]]<|/det|>
+How the Experiment Was Done Isolated rat liver cells were placed in a dish with buffer at physiological conditions (pH 7.4, 37°C). Glucose 6-phosphate (the substrate) was added so it could be taken up by cells and broken down by glucose 6-phosphatase. A sample of buffer was removed every 5 minutes and the concentration of  \( \dot{D}_{i} \)  that had been transported out of the cells was determined.
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 375, 268, 389]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[91, 391, 485, 573]]<|/det|>
+<table><tr><td>Time (min)</td><td>Concentration of  \( \dot{D}_{i} \)  ( \( \mu \) mol/mL)</td></tr><tr><td>0</td><td>0</td></tr><tr><td>5</td><td>10</td></tr><tr><td>10</td><td>90</td></tr><tr><td>15</td><td>180</td></tr><tr><td>20</td><td>270</td></tr><tr><td>25</td><td>330</td></tr><tr><td>30</td><td>355</td></tr><tr><td>35</td><td>355</td></tr><tr><td>40</td><td>355</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[89, 578, 472, 611]]<|/det|>
+Data from S. R. Commerford et al., Diets enriched in sucrose or fat increase gluconeogenesis and G-6-Pase but not basal glucose production in rats, American Journal of Physiology-Endocrinology and Metabolism 283:E545–E555 (2002).
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 623, 247, 637]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[91, 639, 484, 667]]<|/det|>
+1. To see patterns in the data from a time-course experiment like this, it is helpful to graph the data. First, determine which
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 707, 491, 726]]<|/det|>
+## Effects of Local Conditions on Enzyme Activity
+
+<|ref|>text<|/ref|><|det|>[[88, 731, 489, 830]]<|/det|>
+The activity of an enzyme—how efficiently the enzyme functions—is affected by general environmental factors, such as temperature and pH. It can also be affected by chemicals that specifically influence that enzyme. In fact, researchers have learned much about enzyme function by employing such chemicals.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 851, 325, 868]]<|/det|>
+## Effects of Temperature and pH
+
+<|ref|>text<|/ref|><|det|>[[88, 872, 490, 939], [545, 107, 929, 213]]<|/det|>
+The 3-D structures of proteins are sensitive to their environment (see Figure 5.20). As a consequence, each enzyme works better under some conditions than others, because these optimal conditions favor the most active shape for the enzyme. set of data goes on each axis. (a) What did the researchers intentionally vary in the experiment? This is the independent variable, which goes on the x-axis. (b) What are the units (abbreviated) for the independent variable? Explain in words what the abbreviation stands for. (c) What was measured by the researchers? This is the dependent variable, which goes on the y-axis. (d) What does the units abbreviation stand for? Label each axis, including the units.
+
+<|ref|>text<|/ref|><|det|>[[531, 214, 929, 307]]<|/det|>
+2. Next, mark off the axes with just enough evenly spaced tick marks to accommodate the full set of data. Determine the span of data values for each axis. (a) What is the largest value to go on the x-axis? What is a reasonable spacing for the tick marks, and what should be the highest one? (b) What is the largest value to go on the y-axis? What is a reasonable spacing for the tick marks, and what should be the highest one?
+
+<|ref|>text<|/ref|><|det|>[[531, 308, 930, 362]]<|/det|>
+3. Plot the data points on your graph. Match each x-value with its partner y-value and place a point on the graph at that coordinate. Draw a line that connects the points. (For additional information about graphs, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[531, 363, 935, 471]]<|/det|>
+4. Examine your graph and look for patterns in the data. (a) Does the concentration of  \( \dot{D}_{i} \)  increase evenly throughout the course of the experiment? To answer this question, describe the pattern you see in the graph. (b) What part of the graph shows the highest rate of enzyme activity? Consider that the rate of enzyme activity is related to the slope of the line,  \( \Delta y/\Delta x \)  (the “rise” over the “run”), in  \( \mu \) mol/(mL·min), with the steepest slope indicating the highest rate of enzyme activity. Calculate the rate of
+
+<|ref|>text<|/ref|><|det|>[[546, 471, 760, 522], [545, 523, 770, 630]]<|/det|>
+enzyme activity (slope) where the graph is steepest. (c) Can you think of a biological explanation for the pattern you see?
+5. If your blood glucose level is low from skipping lunch, what reaction (discussed in this exercise) will occur in your liver cells? Write out the re-action and put the name of the enzyme over the reaction arrow. How will this reaction affect your blood glucose level?
+
+<|ref|>image<|/ref|><|det|>[[787, 496, 920, 612]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 639, 900, 667]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[529, 706, 934, 939]]<|/det|>
+Temperature and pH are environmental factors important in the activity of an enzyme. Up to a point, the rate of disruptions the hydrogen bonds, ionic bonds, and other weak interactions that stabilize the active shape of the enzyme, and the protein molecule eventually denatures. Each enzyme has an optimal temperature at which its reaction rate is greatest. Without denaturing the enzyme, this temperature allows the greatest number of molecular collisions and the fastest conversion of the reactants to product molecules. Most human

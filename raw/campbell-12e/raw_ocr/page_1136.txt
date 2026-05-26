@@ -1,0 +1,68 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 50, 275, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 76, 430, 98]]<|/det|>
+## Interpreting a Graph with Log Scales
+
+<|ref|>text<|/ref|><|det|>[[59, 105, 465, 212]]<|/det|>
+What Are the Energy Costs of Locomotion? In the 1960s, animal physiologist Knut Schmidt-Nielsen, at Duke University, wondered whether general principles govern the energy costs of different forms of locomotion among diverse animal species. To answer this question, he drew on his own experiments as well as those of other researchers. In this exercise you will analyze the combined results of these studies and evaluate the rationale for plotting the experimental data on a graph with logarithmic scales.
+
+<|ref|>text<|/ref|><|det|>[[60, 215, 466, 321]]<|/det|>
+How the Experiments Were Done Researchers measured the rate of oxygen consumption or carbon dioxide production in animals that ran on treadmills, swam in water flumes, or flew in wind tunnels. For example, a tube connected to a plastic face mask collected gases exhaled by a parakeet during flight (see photo). From these measurements, Schmidt-Nielsen calculated the amount of energy each animal used to transport a given amount of body mass over a given distance [calories/(kilogram·meter)].
+
+<|ref|>text<|/ref|><|det|>[[60, 325, 466, 393]]<|/det|>
+Data from the Experiments Schmidt-Nielsen plotted the cost of running, flying, and swimming versus body mass on a single graph with logarithmic (log) scales for the axes. He then drew a best-fit straight line through the data points for each form of locomotion. (On the graph here, the individual data points are not shown.)
+
+<|ref|>image<|/ref|><|det|>[[68, 410, 450, 592]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 612, 456, 636]]<|/det|>
+Data from K. Schmidt-Nielsen, Locomotion: Energy cost of swimming, flying, and running, Science 177:222–228 (1972). Reprinted with permission from AAAS.
+
+<|ref|>text<|/ref|><|det|>[[60, 676, 463, 775]]<|/det|>
+To fly, an animal’s wings must develop enough lift to overcome gravity’s downward force. The key to meeting this challenge is wing shape. All wings act as airfoils—structures whose shape alters air currents in a way that helps animals or airplanes stay aloft. As for the body to which the wings attach, a fusiform shape helps reduce drag in air as it does in water.
+
+<|ref|>text<|/ref|><|det|>[[60, 776, 464, 891]]<|/det|>
+Flying animals are relatively light, with body masses ranging from less than a gram for some insects to about 20 kg for the largest flying birds. The low body mass of many flying animals is due to specialized structural adaptations. Birds, for example, have no urinary bladder or teeth and have relatively large bones with air-filled regions that help lessen the bird’s weight (see Figure 34.30).
+
+<|ref|>text<|/ref|><|det|>[[60, 892, 465, 924]]<|/det|>
+Flying, running, and swimming each impose different energetic demands on animals. In the Scientific Skills Exercise,
+
+<|ref|>image<|/ref|><|det|>[[523, 55, 888, 199]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 238, 666, 252]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[511, 258, 901, 377]]<|/det|>
+1. The body masses of the animals used in these experiments ranged from about 0.001 g to 1,000,000 g, and their rates of energy use ranged from about 0.1 cal/(kg·m) to 100 cal/(kg·m). If you were to plot these data on a graph with linear instead of log scales for the axes, how would you draw the axes so that all of the data would be visible? What is the advantage of using log scales for plotting data with a wide range of values? (For additional information about graphs, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[511, 379, 894, 432]]<|/det|>
+2. Based on the graph, how much greater is the energy cost of flying for an animal that weighs  \( 10^{-3} \)  g than for an animal that weighs 1 g? For any given form of locomotion, which travels own experience? What could explain the energy cost of running compared to that of flying or swimming?
+
+<|ref|>text<|/ref|><|det|>[[511, 434, 902, 488]]<|/det|>
+3. The slopes of the flying and swimming lines are very similar. Based on your answer to question 2, if the energy cost of a 2-g swimming animal is 1.2 cal/(kg·m), what is the estimated energy cost of a 2-kg swimming animal?
+
+<|ref|>text<|/ref|><|det|>[[511, 489, 901, 555]]<|/det|>
+4. Considering animals with a body mass of about 100 g, rank the three forms of locomotion from highest energy cost to lowest energy cost. Were these results you expected, based on your own experience? What could explain the energy cost of running compared to that of flying or swimming?
+
+<|ref|>text<|/ref|><|det|>[[511, 557, 907, 611]]<|/det|>
+5. Schmidt-Nielson calculated the swimming cost in a mallard duck and found that it was nearly 20 times as high as the swimming cost in a salmon of the same body mass. What could explain the greater swimming efficiency of salmon?
+
+<|ref|>text<|/ref|><|det|>[[511, 619, 870, 646]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[500, 676, 889, 708]]<|/det|>
+you can interpret a graph that compares the relative energy costs of these three forms of locomotion.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 721, 655, 735]]<|/det|>
+## CONCEPT CHECK 50.6
+
+<|ref|>text<|/ref|><|det|>[[508, 742, 875, 782]]<|/det|>
+1. Contrast swimming and flying in terms of the main problems they pose and the adaptations that allow animals to overcome those problems.
+
+<|ref|>text<|/ref|><|det|>[[508, 784, 890, 849]]<|/det|>
+2. MAKE CONNECTIONS. Peristalsis contributes to the locomotion of many annelids and to the movement of food in the digestive tract (see Concept 41.3). Using the muscles of your hand and a toothpaste tube as a model of peristalsis, how would your demonstration differ for the two processes?
+
+<|ref|>text<|/ref|><|det|>[[508, 852, 888, 904]]<|/det|>
+3. WHAT IF? When using your arms to lower yourself into a chair, you bend your arms without using your biceps. Explain how this is possible. (Hint: Think about gravity as an antagonistic force.)

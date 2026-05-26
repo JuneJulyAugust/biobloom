@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 464, 224]]<|/det|>
+and hence occurs between genes found in different species (see Figure 26.18a). For example, the genes that code for cytochrome c (a protein that functions in electron transport chains) in humans and dogs are orthologous. In paralogous genes (from the Greek para, in parallel), the homology results from gene duplication; hence, multiple copies of these genes have diverged from one another within a species (see Figure 26.18b). In Concept 23.1, you encountered the example of olfactory receptor genes, which have undergone many gene duplications in vertebrates; humans have 380 functional copies of these paralogous genes, while mice have 1,200.
+
+<|ref|>text<|/ref|><|det|>[[59, 225, 464, 474]]<|/det|>
+Note that orthologous genes can only diverge after speciation has taken place, that is, after the genomes are formed in separate gene pools. Thus, differences among orthologous genes reflect the history of speciation events, making them well-suited for inferring phylogeny. For example, although the cytochrome c genes in humans and dogs serve the same function, the gene’s sequence in humans has diverged from that in dogs in the time since these species last shared a common ancestor. Paralogous genes, on the other hand, can diverge within a species because they are present in more than one copy in the genome. The paralogous genes that make up the olfactory receptor gene family in humans have diverged from each other during our long evolutionary history. They now specify proteins that confer sensitivity to a wide variety of molecules, ranging from food odors to sex pheromones.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 501, 234, 519]]<|/det|>
+## Genome Evolution
+
+<|ref|>text<|/ref|><|det|>[[59, 525, 463, 739]]<|/det|>
+Now that we can compare the entire genomes of different organisms, including our own, two patterns have emerged. First, lineages that diverged long ago often share many orthologous genes. For example, though the human and mouse lineages diverged about 65 million years ago, 99% of the genes of humans and mice are orthologous. And 50% of human genes are orthologous with those of yeast, despite 1 billion years of divergent evolution. Such commonalities explain why disparate organisms nevertheless share many biochemical and developmental pathways. As a result of these shared pathways, the functioning of genes linked to diseases in humans can often be investigated by studying yeast and other organisms distantly related to humans.
+
+<|ref|>text<|/ref|><|det|>[[59, 740, 461, 924]]<|/det|>
+Second, the number of genes a species has doesn’t seem to increase through duplication at the same rate as perceived phenotypic complexity. Humans have only about four times as many genes as yeast, a single-celled eukaryote, even though—unlike yeast—we have a large, complex brain and a body with more than 200 different types of tissues. Evidence is emerging that many human genes are more versatile than those of yeast: A single human gene can encode multiple proteins that perform different tasks in various body tissues. Unraveling the mechanisms that cause this genomic versatility and phenotypic variation is an exciting challenge.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 45, 655, 59]]<|/det|>
+## CONCEPT CHECK 26.4
+
+<|ref|>text<|/ref|><|det|>[[506, 66, 870, 93]]<|/det|>
+1. Explain how comparing proteins of two species can yield data about the species' evolutionary relationship.
+
+<|ref|>text<|/ref|><|det|>[[506, 95, 877, 135]]<|/det|>
+2. Distinguish orthologous from paralogous genes. Which of these two types of genes should be used to infer phylogeny? Explain your answer.
+
+<|ref|>text<|/ref|><|det|>[[506, 137, 878, 177]]<|/det|>
+3. MAKE CONNECTIONS Review Figure 18.12, then suggest how a particular gene could have different functions in different tissues within an organism.
+
+<|ref|>text<|/ref|><|det|>[[677, 181, 892, 194]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 214, 625, 230]]<|/det|>
+## CONCEPT 26.5
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 244, 820, 291]]<|/det|>
+## Molecular clocks help track evolutionary time
+
+<|ref|>text<|/ref|><|det|>[[504, 296, 899, 395]]<|/det|>
+One goal of evolutionary biology is to understand the relationships among all organisms. It is also helpful to know when lineages diverged from one another, including those for which there is no fossil record. But how can we determine the timing of phylogenies that extend beyond the fossil record?
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 419, 666, 437]]<|/det|>
+## Molecular Clocks
+
+<|ref|>text<|/ref|><|det|>[[504, 442, 902, 657]]<|/det|>
+We stated earlier that researchers have estimated that the common ancestor of Hawaiian silversword plants lived about 5 million years ago. How did they make this estimate? They believed on the concept of a molecular clock, an approach for measuring the absolute time of evolutionary change based on the observation that some genes and other regions of genomes appear to evolve at constant rates. An assumption underlying the molecular clock is that the number of nucleotide substitutions in orthologous genes is proportional to the time that has elapsed since the genes branched from their common ancestor. In the case of paralogous genes, the number of substitutions is proportional to the time since the ancestral gene was duplicated.
+
+<|ref|>text<|/ref|><|det|>[[504, 658, 904, 806]]<|/det|>
+We can calibrate the molecular clock of a gene that has a reliable average rate of evolution by graphing the number of genetic differences—for example, nucleotide, codon, or amino acid differences—against the dates of evolutionary branch points that are known from the fossil record (Figure 26.19). The average rates of genetic change inferred from such graphs can then be used to estimate the dates of evolution for different species—for example, nucleotide, codon, or amino acid differences.
+
+<|ref|>text<|/ref|><|det|>[[504, 807, 907, 924]]<|/det|>
+Of course, no gene marks time with complete precision. In fact, some portions of the genome appear to have evolved in irregular bursts that are not at all clocklike. And even those genes that seem to act as reliable molecular clocks are accurate only in the statistical sense of showing a fairly smooth average rate of change. Over time, there may still be deviations from that average rate. Furthermore, the same gene may evolve at

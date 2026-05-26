@@ -1,0 +1,75 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 48, 277, 66]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 78, 350, 120]]<|/det|>
+## Calculating and Interpreting Temperature Coefficients
+
+<|ref|>text<|/ref|><|det|>[[60, 129, 463, 210]]<|/det|>
+Does the Initial Uptake of Water by Seeds Depend on Temperature? One way to answer this question is to soak seeds in water at different temperatures and measure the rate of water uptake at each temperature. The data can be used to calculate the temperature coefficient,  \( Q_{10} \) , the factor by which a physiological reaction (or process) rate increases when the temperature is raised by  \( 10^{\circ} \) C:
+
+<|ref|>equation<|/ref|><|det|>[[204, 215, 321, 248]]<|/det|>
+ \[ Q_{10}=\left(\frac{k_{2}}{k_{1}}\right)^{\frac{10}{t_{2}-t_{1}}} \] 
+
+<|ref|>text<|/ref|><|det|>[[60, 257, 463, 298]]<|/det|>
+where \(t_{2}\) is the higher temperature (\({}^{\circ}\mathrm{C}\)), \(t_{1}\) is the lower temperature, \(k_{2}\) is the reaction (or process) rate at \(t_{2}\), and \(k_{1}\) is the reaction (or process) rate at \(t_{1}\). (\(\mathrm{If} t_{2}-t_{1}=10\), as here, the math is simplified.)
+
+<|ref|>text<|/ref|><|det|>[[60, 298, 460, 429]]<|/det|>
+ \( Q_{10} \)  values may be used to make inferences about the physiological process under investigation. Chemical (metabolic) processes involving large-scale protein shape changes are highly dependent on temperature and have higher  \( Q_{10} \)  values, closer to 2 or 3. In contrast, many, but not all, physical parameters are relatively independent of temperature and have  \( Q_{10} \)  values closer to 1. For example, the  \( Q_{10} \)  of the change in the viscosity of water is 1.2–1.3. In this exercise, you will calculate  \( Q_{10} \)  using data from radish seeds (Raphanus sativum) to assess whether the initial uptake of water by seeds is more likely to be a physical or a chemical process.
+
+<|ref|>text<|/ref|><|det|>[[60, 434, 458, 501]]<|/det|>
+How the Experiment Was Done Samples of radish seeds were weighed and placed in water at four different temperatures. After 30 minutes, the seeds were removed, blotted dry, and reweighed. The researchers then calculated the percent increase in mass due to water uptake for each sample.
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 506, 242, 520]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[63, 523, 450, 612]]<|/det|>
+<table><tr><td>Temperature</td><td>% Increase in Mass Due to Water Uptake After 30 Min.utes</td></tr><tr><td>5°C</td><td>18.5</td></tr><tr><td>15°C</td><td>26.0</td></tr><tr><td>25°C</td><td>31.0</td></tr><tr><td>35°C</td><td>36.2</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[61, 616, 459, 639]]<|/det|>
+Data from J. D. Murphy and D. L. Noland, Temperature effects on seed imbibition and leakage mediated by viscosity and membranes, Plant Physiology 69:428–431 (1982).
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 648, 217, 662]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[64, 664, 444, 704]]<|/det|>
+1. Based on the data, does the initial uptake of water by radish seeds vary with temperature? What is the relationship between temperature and water uptake?
+
+<|ref|>text<|/ref|><|det|>[[63, 706, 460, 824]]<|/det|>
+2. (a) Using the data for  \( 35^{\circ} \) C and  \( 25^{\circ} \) C, calculate  \( Q_{10} \)  for water uptake by radish seeds. Repeat the calculation using the data for  \( 25^{\circ} \) C and  \( 15^{\circ} \) C and the data for  \( 15^{\circ} \) C and  \( 5^{\circ} \) C. (b) What is the average  \( Q_{10} \) ? (c) Do your results imply that the uptake of water by radish seeds is mainly a physical process or a chemical (metabolic) process? (d) Given that the  \( Q_{10} \)  for the change in the viscosity of water is 1.2–1.3, could the slight temperature dependence of water uptake by seeds be a reflection of the slight temperature dependence of the viscosity of water?
+
+<|ref|>text<|/ref|><|det|>[[63, 826, 444, 866]]<|/det|>
+3. Besides temperature, what other independent variables could you alter to test whether radish seed swelling is essentially a physical process or a chemical process?
+
+<|ref|>text<|/ref|><|det|>[[63, 867, 465, 882]]<|/det|>
+4. Would you expect plant growth to have a \(Q_{10}\) closer to 1 or 3? Why?
+
+<|ref|>text<|/ref|><|det|>[[65, 890, 424, 918], [501, 42, 907, 92]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+As you learn to apply the water potential equation, keep in mind the key point: Water moves from regions of higher water potential to regions of lower water potential.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 105, 866, 121]]<|/det|>
+## Water Movement Across Plant Cell Membranes
+
+<|ref|>text<|/ref|><|det|>[[500, 126, 908, 391]]<|/det|>
+Now let’s consider how water potential affects absorption and loss of water by a living plant cell. First, imagine a cell that is flaccid (limp) as a result of losing water. The cell has a  \( \Psi_{P} \)  of 0 MPa. Suppose this flaccid cell is bathed in a solution of higher solute concentration (more negative solute potential) than the cell itself (Figure 36.7a). Since the external solution has a lower water potential, water diffuses out of the cell. The cell’s protoplast undergoes plasmolysis—that is, it shrinks and pulls away from the cell wall. If we place the same flaccid cell in pure water ( \( \Psi = 0 MPa \) ) (Figure 36.7b), the cell, because it contains solutes, has a lower water potential than the water, and water enters the cell by osmosis. The contents of the cell begin to swell and press the plasma membrane against the cell wall. The partially elastic wall, exerting turgor pressure, confines the pressurized protoplast. When movement of water to
+
+<|ref|>text<|/ref|><|det|>[[502, 392, 680, 572]]<|/det|>
+enter because of the solutes in the cell, then  \( \Psi_{P} \)  and  \( \Psi'_{s} \)  are equal, and  \( \Psi = 0 \) . This matches the water potential of the extracellular environment—in this example,  \( \theta M_{P}a \) . A dynamic equilibrium has been reached, and there is no further net movement of water.
+
+<|ref|>text<|/ref|><|det|>[[501, 575, 707, 756]]<|/det|>
+In contrast to a flaccid cell, a walled cell with a greater solute concentration than its surroundings is turgid, or very firm. When turgid cells in a nonwoody tissue push against each other, the tissue is stiffened. The effects of turgor loss are seen during wilting, when leaves and stems droop as a result of cells losing water.
+
+<|ref|>image<|/ref|><|det|>[[686, 404, 884, 550]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[729, 529, 758, 544], [820, 530, 860, 543]]<|/det|>
+Turgid
+
+<|ref|>image<|/ref|><|det|>[[707, 580, 900, 750]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 769, 832, 786]]<|/det|>
+## Aquaporins: Facilitating Diffusion of Water
+
+<|ref|>text<|/ref|><|det|>[[500, 790, 906, 925]]<|/det|>
+A difference in water potential determines the direction of water movement across membranes, but how do water molecules actually cross the membranes? Water molecules are small enough to diffuse across the phospholipid bilayer, even though the bilayer’s interior is hydrophobic. However, their movement across biological membranes is too rapid to be explained by unaided diffusion. Transport proteins called aquaporins (see Figure 7.10 and Concept 7.2) facilitate the

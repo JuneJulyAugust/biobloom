@@ -1,0 +1,104 @@
+<|ref|>text<|/ref|><|det|>[[68, 42, 465, 274], [497, 43, 900, 108]]<|/det|>
+4. Chance, natural selection, and the environment interact. Chance events can affect the subsequent evolutionary history of populations. For instance, when a storm blows insects or birds hundreds of kilometers over an ocean to an island, the wind does not necessarily transport those individuals that are best suited to the new environment. Thus, not all alleles present in the founding population’s gene pool are better suited to the new environment than the alleles that are “left behind.” In addition, the environment at a particular location may change unpredictably from year to year, again limiting the extent to which adaptive evolution results in organisms being well suited for current environmental conditions.
+With these four constraints, evolution does not result in perfect organisms. Natural selection operates on a “better than” basis. We can, in fact, see evidence for evolution in the many imperfections of the organisms it produces.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 115, 653, 129]]<|/det|>
+## CONCEPT CHECK 23.4
+
+<|ref|>text<|/ref|><|det|>[[508, 136, 845, 150]]<|/det|>
+1. What is the relative fitness of a sterile mule? Explain.
+
+<|ref|>text<|/ref|><|det|>[[508, 151, 870, 178]]<|/det|>
+2. Explain why natural selection is the only mechanism that consistently leads to adaptive evolution in a population.
+
+<|ref|>text<|/ref|><|det|>[[508, 179, 891, 257]]<|/det|>
+3. VISUAL SKILLS Consider a population in which heterozygous at a certain locus have an extreme phenotype (such as being larger than homozygous) that confers a selective advantage. Compare this description to the three types of selection shown in Figure 23.13. Does this situation represent directional, disruptive, or stabilizing selection? Explain.
+
+<|ref|>text<|/ref|><|det|>[[675, 260, 891, 273]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 315, 388, 363]]<|/det|>
+## 23 Chapter Review
+
+<|ref|>image<|/ref|><|det|>[[448, 303, 540, 375]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 392, 340, 410]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[62, 425, 439, 454]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 466, 163, 480]]<|/det|>
+## CONCEPT 23.1
+
+<|ref|>text<|/ref|><|det|>[[63, 486, 465, 501]]<|/det|>
+Genetic variation makes evolution possible (pp. 487–489)
+
+<|ref|>text<|/ref|><|det|>[[64, 508, 465, 533]]<|/det|>
+• Genetic variation refers to genetic differences among individuals within a population.
+
+<|ref|>text<|/ref|><|det|>[[64, 534, 463, 624]]<|/det|>
+- The nucleotide differences that provide the basis of genetic variation originate when mutation and gene duplication produce new alleles and new genes. New genetic variants are produced rapidly in organisms with short generation times. In sexually reproducing organisms, most of the genetic differences among individuals result from crossing over, the independent assortment of chromosomes, and fertilization.
+
+<|ref|>text<|/ref|><|det|>[[63, 632, 430, 660]]<|/det|>
+Typically, most of the nucleotide variability that occurs within a genetic locus does not affect the phenotype. Explain why.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 678, 163, 692]]<|/det|>
+## CONCEPT 23.2
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 698, 429, 729]]<|/det|>
+## The Hardy-Weinberg equation can be used to test whether a population is evolving (pp. 489–493)
+
+<|ref|>text<|/ref|><|det|>[[64, 735, 457, 773]]<|/det|>
+• A population, a localized group of organisms belonging to one species, is united by its gene pool, the aggregate of all the alleles in the population.
+
+<|ref|>text<|/ref|><|det|>[[64, 774, 465, 877]]<|/det|>
+- For a population in Hardy-Weinberg equilibrium, the allele and genotype frequencies will remain constant if the population is large, mating is random, mutation is negligible, there is no gene flow, and there is no natural selection. For such a population, if p and q represent the frequencies of the only two possible alleles at a particular locus, then  \( p^{2} \)  is the frequency of one kind of homozygote,  \( q^{2} \)  is the frequency of the other kind of homozygote, and  \( 2pq \)  is the frequency of the heterozygous genotype.
+
+<|ref|>text<|/ref|><|det|>[[63, 884, 466, 925], [550, 327, 875, 354]]<|/det|>
+Is it circular reasoning to calculate p and q from observed genotype frequencies and then use those values of p and q to test if the population is in Hardy-Weinberg equilibrium? Explain your answer.
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>text<|/ref|><|det|>[[548, 328, 875, 354]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Modules.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 389, 610, 403]]<|/det|>
+## CONCEPT 23.3
+
+<|ref|>text<|/ref|><|det|>[[501, 410, 881, 441]]<|/det|>
+Natural selection, genetic drift, and gene flow can alter allele frequencies in a population (pp. 493–497)
+
+<|ref|>text<|/ref|><|det|>[[504, 447, 881, 485]]<|/det|>
+- In natural selection, individuals that have certain inherited traits tend to survive and reproduce at higher rates than other individuals because of those traits.
+
+<|ref|>text<|/ref|><|det|>[[504, 486, 895, 512]]<|/det|>
+• In genetic drift, chance fluctuations in allele frequencies over generations tend to reduce genetic variation.
+
+<|ref|>text<|/ref|><|det|>[[504, 512, 898, 538]]<|/det|>
+• Gene flow, the transfer of alleles between populations, tends to reduce genetic differences between populations over time.
+
+<|ref|>text<|/ref|><|det|>[[504, 546, 868, 573]]<|/det|>
+Would two small, geographically isolated populations in very different environments be likely to evolve in similar ways? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 584, 611, 598]]<|/det|>
+## CONCEPT 23.4
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 604, 880, 636]]<|/det|>
+## Natural selection is the only mechanism that consistently causes adaptive evolution (pp. 497–504)
+
+<|ref|>text<|/ref|><|det|>[[505, 642, 896, 681]]<|/det|>
+• One organism has greater relative fitness than another organism if it leaves more fertile descendants. The modes of natural selection differ in their effect on phenotype:
+
+<|ref|>text<|/ref|><|det|>[[510, 687, 700, 699]]<|/det|>
+Original population Evolved population
+
+<|ref|>image<|/ref|><|det|>[[512, 700, 911, 814]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 821, 900, 873], [505, 874, 904, 899]]<|/det|>
+- Unlike genetic drift and gene flow, natural selection consistently increases the frequencies of alleles that enhance survival and reproduction, thus improving the degree to which organisms are well-suited for life in their environment.
+- Sexual selection can result in secondary sex characteristics that can give individuals advantages in mating.
+
+<|ref|>text<|/ref|><|det|>[[505, 899, 898, 925]]<|/det|>
+• Balancing selection occurs when natural selection maintains two or more forms in a population.

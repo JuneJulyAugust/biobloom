@@ -1,0 +1,60 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 456, 112]]<|/det|>
+Figure 17.7 Evidence for evolution: expression of genes from different species. Because diverse forms of life share a common genetic code due to their shared ancestry, one species can be programmed to produce proteins characteristic of a second species by introducing DNA from the second species into the first.
+
+<|ref|>image<|/ref|><|det|>[[69, 119, 256, 316]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[64, 323, 255, 386], [270, 324, 460, 410]]<|/det|>
+(a) Tobacco plant expressing a firefly gene. The yellow glow is produced by a chemical reaction catalyzed by the protein product of the firefly gene.
+(b) Mosquito larva expressing a jellyfish gene. The gene codes for green fluorescent protein (GFP) and is inserted into organisms as a reporter gene so researchers can tell if a gene of interest is being expressed.
+
+<|ref|>image<|/ref|><|det|>[[275, 119, 461, 316]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 413, 370, 428]]<|/det|>
+## Mastering Biology Video: GFP Transgenic Mice
+
+<|ref|>text<|/ref|><|det|>[[62, 443, 461, 574]]<|/det|>
+genetic code has been examined. In laboratory experiments, genes can be transcribed and translated after being transplanted from one species to another, sometimes with quite striking results, as shown in Figure 17.7. Bacteria can be programmed by the insertion of human genes to synthesize certain human proteins for medical use, such as insulin. Such applications have produced many exciting developments in the area of biotechnology (see Concept 20.4).
+
+<|ref|>text<|/ref|><|det|>[[62, 575, 463, 674]]<|/det|>
+The evolutionary significance of the code’s near universality is clear. A language shared by all living things must have been operating very early in the history of life—early enough to be present in the common ancestor of all present-day organisms. A shared genetic vocabulary is a reminder of the kinship of all life.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 683, 214, 697]]<|/det|>
+## CONCEPT CHECK 17.1
+
+<|ref|>text<|/ref|><|det|>[[66, 703, 450, 781]]<|/det|>
+1. MAKE CONNECTIONS In a research article about alkaptonuria published in 1902, Garrod suggested that humans inherit two “characters” (alleles) for a particular enzyme and organisms. A shared genetic vocabulary is a reminder of the kinship of all life.
+
+<|ref|>text<|/ref|><|det|>[[65, 784, 444, 810]]<|/det|>
+2. Describe the polypeptide product you would expect from a poly-G mRNA that is 30 nucleotides long.
+
+<|ref|>text<|/ref|><|det|>[[65, 813, 450, 904]]<|/det|>
+3. DRAW IT The template strand of a gene contains the sequence 3'-TTCAGTCGT-5'. Suppose that the nontemplate sequence was transcribed instead of the template sequence. Draw the nontemplate sequence in 3' to 5' order. Then draw the mRNA sequence and translate it using Figure 17.6. Predict how well the protein synthesized from the nontemplate strand would function, if at all.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 45, 625, 62]]<|/det|>
+## CONCEPT 17.2
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 72, 890, 118]]<|/det|>
+## Transcription is the DNA-directed synthesis of RNA: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[507, 124, 886, 190]]<|/det|>
+Now that we have considered the linguistic logic and evolutionary significance of the genetic code, we are ready to reexamine transcription, the first stage of gene expression, in greater detail.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 210, 867, 228]]<|/det|>
+## Molecular Components of Transcription
+
+<|ref|>text<|/ref|><|det|>[[507, 233, 900, 432]]<|/det|>
+Messenger RNA, the carrier of information from DNA to the cell’s protein-synthesizing machinery, is transcribed from the template strand of a gene. An enzyme called an RNA polymerase prescribes the two strands of DNA apart and joins together RNA nucleotides complementary to the DNA template strand, thus elongating the RNA polynucleotide (Figure 17.8). Like the DNA polymerases that function in DNA replication, RNA polymerases can assemble a polynucleotide only in its 5’ → 3’ direction, adding onto its 3’ end. Unlike DNA polymerases, however, RNA polymerases are able to start a chain from scratch; they don’t need to add the first nucleotide onto a pre-existing primer.
+
+<|ref|>text<|/ref|><|det|>[[507, 433, 901, 647]]<|/det|>
+Specific sequences of nucleotides along the DNA mark where transcription of a gene begins and ends. The DNA sequence where RNA polymerase attaches and initiates transcription is known as the promoter; in bacteria, the sequence RNA molecules that are not translated into protein. In the discussion that follows, we start with the features of mRNA synthesis common to both bacteria and eukaryotes and then describe some key differences.
+
+<|ref|>text<|/ref|><|det|>[[507, 648, 902, 814]]<|/det|>
+Bacteria have a single type of RNA polymerase that synthesizes not only mRNA but also other types of RNA that function in gene expression, such as ribosomal RNA. In contrast, eukaryotes have at least three types of RNA polymerase in their nuclei; the one used for pre-mRNA synthesis is called RNA polymerase II. The other RNA polymerases transcribe DNA molecules that are not translated into protein. In the discussion that follows, we start with the features of mRNA synthesis common to both bacteria and eukaryotes and then describe some key differences.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 833, 784, 852]]<|/det|>
+## Synthesis of an RNA Transcript
+
+<|ref|>text<|/ref|><|det|>[[507, 856, 902, 923]]<|/det|>
+The three stages of transcription, as shown in Figure 17.8 and described next, are initiation, elongation, and termination of the RNA chain. Study Figure 17.8 to familiarize yourself with the stages and the terms used to describe them.

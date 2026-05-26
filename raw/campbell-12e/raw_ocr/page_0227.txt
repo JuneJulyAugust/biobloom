@@ -1,0 +1,37 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 42, 450, 70]]<|/det|>
+## Figure 11.16 Cytoplasmic response to a signal: the stimulation of glycogen breakdown by epinephrine
+
+<|ref|>text<|/ref|><|det|>[[87, 70, 491, 220]]<|/det|>
+(adrenaline). In this signaling system, the hormone epinephrine acts through a G protein-coupled receptor to activate a succession of relay molecules, including cAMP and two protein kinases (see also Figure 11.12). The final protein activated is the enzyme glycogen phosphorylase, which uses inorganic phosphate to release glucose monomers from glycogen in the form of glucose 1-phosphate molecules. This pathway amplifies the hormonal signal: One receptor protein can activate approximately 100 molecules of G protein, and each enzyme in the pathway, once activated, can act on many molecules of its substrate, the next molecule in the cascade. The number of activated molecules given for each step is approximate.
+
+<|ref|>image<|/ref|><|det|>[[90, 225, 485, 871]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 879, 490, 920]]<|/det|>
+VISUAL SKILLS In the figure, how many glucose 1-phosphate molecules are released in response to one signaling molecule? Calculate the factor by which the response is amplified in going from each step to the next.
+
+<|ref|>text<|/ref|><|det|>[[89, 923, 440, 950], [531, 42, 928, 75]]<|/det|>
+Mastering Biology Animation: Cytoplasmic Response:
+Glycogen Breakdown
+
+proteins. Finally, a crucial point in regulating the response is the termination of the signal.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 88, 691, 106]]<|/det|>
+## Signal Amplification
+
+<|ref|>text<|/ref|><|det|>[[530, 109, 930, 360]]<|/det|>
+Elaborate enzyme cascades amplify the cell’s response to a signal. At each catalytic step in the cascade, the number of activated products can be much greater than in the preceding step. For example, in the epinephrine-triggered pathway in Figure 11.16, each adenylyl cyclase molecule catalyzes the formation of 100 or so cAMP molecules, each molecule of protein kinase A phosphorylates about 10 molecules of the next kinase in the pathway, and so on. The amplification effect stems from the fact that these proteins persist in their active form long enough to process multiple molecules of substrate before they become inactive again. As a result of the signal’s amplification, a small number of epinephrine molecules binding to receptors on the surface of a liver cell or muscle cell can lead to the release of hundreds of millions of glucose molecules from glycogen.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 371, 910, 406]]<|/det|>
+## The Specificity of Cell Signaling and Coordination of the Response
+
+<|ref|>text<|/ref|><|det|>[[530, 409, 933, 591]]<|/det|>
+Consider two different cells in your body—a liver cell and a heart muscle cell, for example. Both are in contact with your bloodstream and are therefore constantly exposed to many different hormone molecules, as well as to local regulators secreted by nearby cells. Yet the liver cell responds to some signals but ignores others, and the same is true for the heart cell. And some kinds of signals trigger responses in both cells—but different responses. For instance, epinephrine stimulates the liver cell to break down glycogen, but the main response of the heart cell to epinephrine is contraction, leading to a more rapid heartbeat. How do we account for this difference?
+
+<|ref|>text<|/ref|><|det|>[[530, 592, 933, 757]]<|/det|>
+The explanation for the specificity exhibited in cellular responses to signals is the same as the basic explanation for liver cell to break down glycogen, but the main response of the heart cell to epinephrine is contraction, leading to a more rapid heartbeat. How do we account for this difference?
+
+<|ref|>text<|/ref|><|det|>[[530, 758, 930, 924]]<|/det|>
+Thus, two cells that respond differently to the same signal differ in one or more proteins that respond to the signal. Also, within some cells, there are more complex pathways that branch or converge, as shown in Figure 11.17. Notice, though, that these different pathways still have some molecules in common. For example, cells A, B, and C all use the same receptor protein for the red signaling molecule; differences in other proteins account for their differing responses. In cell D, a different receptor protein is used for the same signaling molecule, leading to yet another response. In cell B,
+
+<|ref|>image<|/ref|><|det|>[[108, 952, 135, 966]]<|/det|>

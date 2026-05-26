@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 491, 190]]<|/det|>
+experimental setting are illuminated, the pH in the thylakoid space drops to about 5 (the H⁺ concentration increases), and the pH in the stroma increases to about 8 (the H⁺ concentration decreases). This gradient of three pH units corresponds to a thousandfold difference in H⁺ concentration. If the light-reaction “machinery” within the thylakoid membrane is based on several research studies. Each of the molecules and molecular complexes in Figure 10.17 present in numerous copies in each thylakoid. Notice that NADPH, like ATP, is produced on the side of the membrane facing the stroma, where the Calvin cycle reactions take place.
+
+<|ref|>text<|/ref|><|det|>[[89, 192, 493, 306]]<|/det|>
+The currently accepted model for the organization of the light-reaction “machinery” within the thylakoid membrane is based on several research studies. Each of the molecules and molecular complexes in Figure 10.17 present in numerous copies in each thylakoid. Notice that NADPH, like ATP, is produced on the side of the membrane facing the stroma, where the Calvin cycle reactions take place.
+
+<|ref|>text<|/ref|><|det|>[[89, 308, 492, 473]]<|/det|>
+Let’s step back and see the big picture by summarizing the light reactions. Electron flow pushes electrons from water, where they are at a state of low potential energy, ultimately to NADPH, where they are stored at a state of high potential energy. The light-driven electron flow also generates ATP. Thus, the equipment of the thylakoid membrane converts light energy to chemical energy stored in ATP and NADPH.  \( O_{2} \)  is produced as a by-product. Let’s now see how the enzymes of the Calvin cycle use the products of the light reactions to synthesize sugar from  \( CO_{2} \) .
+
+<|ref|>text<|/ref|><|det|>[[91, 476, 475, 492]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: The Light Reactions
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 522, 242, 536]]<|/det|>
+## CONCEPT CHECK 10.3
+
+<|ref|>text<|/ref|><|det|>[[92, 543, 386, 570]]<|/det|>
+1. What color of light is /east effective in driving photosynthesis? Explain.
+
+<|ref|>text<|/ref|><|det|>[[91, 572, 448, 599]]<|/det|>
+2. In the light reactions, what is the initial electron donor? Where do the electrons finally end up?
+
+<|ref|>text<|/ref|><|det|>[[91, 601, 470, 667]]<|/det|>
+3. WHAT IF? In an experiment, isolated chloroplasts placed in an illuminated solution with the appropriate chemicals can carry out ATP synthesis. Predict what would happen to the rate of synthesis if a compound is added to the solution that makes membranes freely permeable to hydrogen ions.
+
+<|ref|>text<|/ref|><|det|>[[258, 671, 475, 684]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 722, 208, 737]]<|/det|>
+## CONCEPT 10.4
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 747, 445, 818]]<|/det|>
+## The Calvin cycle uses the chemical energy of ATP and NADPH to reduce CO₂ to sugar
+
+<|ref|>text<|/ref|><|det|>[[89, 824, 486, 907], [530, 42, 931, 141]]<|/det|>
+The Calvin cycle takes place in the stroma; it is similar to the citric acid cycle in that a starting material is regenerated after some molecules enter and others exit the cycle. However, the citric acid cycle is catabolic, oxidizing acetyl CoA and using the energy to synthesize ATP (see Figure 9.11), while the Calvin cycle is anabolic, building carbohydrates from smaller molecules and consuming energy. Carbon enters the Calvin cycle in the form of  \( CO_{2} \)  and leaves in the form of sugar. The cycle spends ATP as an energy source and consumes NADPH as reducing power for adding high-energy electrons to make the sugar.
+
+<|ref|>text<|/ref|><|det|>[[530, 142, 935, 342]]<|/det|>
+As we mentioned in Concept 10.2, the carbohydrate produced directly from the Calvin cycle is not glucose. It is actually a three-carbon sugar called glyceraldehyde 3-phosphate (G3P). For the net synthesis of one molecule of G3P, the cycle must take place three times, fixing three molecules of  \( CO_{2} \) —one per turn of the cycle. (Recall that the term carbon fixation refers to the initial incorporation of  \( CO_{2} \)  into organic material.) As we trace the steps of the Calvin cycle, keep in mind that we are following three molecules of  \( CO_{2} \)  through the reactions. Figure 10.18 divides the Calvin cycle into three phases: carbon fixation, reduction, and regeneration of the  \( CO_{2} \)  acceptor.
+
+<|ref|>text<|/ref|><|det|>[[540, 355, 933, 555]]<|/det|>
+Phase 1: Carbon fixation. The Calvin cycle incorporates each CO₂ molecule, one at a time, by attaching it to a five-carbon sugar named ribulose bisphosphate (which is abbreviated RuBP). The enzyme that catalyzes this first step is RuBP carboxylase-oxygenase, or rubisco (see Figure 6.32c). (This is the most abundant protein in chlooroplasts and is also thought to be the most abundant protein on Earth.) The product of the reaction is a six-carbon intermediate that is short-lived because it is so energetically unstable that it immediately splits in half, forming two molecules of 3-phosphoglycerate (for each CO₂ fixed).
+
+<|ref|>text<|/ref|><|det|>[[540, 542, 934, 907]]<|/det|>
+Phase 2: Reduction. Each molecule of 3-phosphoglycerate receives an additional phosphate group from ATP, becoming 1,3-bisphosphoglycerate. Next, a pair of electrons donated from NADPH reduces 1,3-bisphosphoglycerate, which also loses a phosphate group in the process, becoming glyceraldehyde 3-phosphate (G3P). Specifically, the electrons from NADPH reduce a carboxyl group on 1,3-bisphosphoglycerate to the aldehyde group of G3P, which stores more potential energy. G3P is a sugar—the same three-carbon sugar formed in glycolysis by the splitting of glucose (see Figure 9.8). Notice in Figure 10.18 that for every three molecules of CO₂ that enter the cycle, there are six molecules of G3P formed. But only one molecule of this three-carbon sugar can be counted as a net gain of carbohydrate because the rest are required to complete the cycle. The cycle began with 15 carbons' worth of carbohydrate in the form of three molecules of the five-carbon sugar RuBP. Now there are 18 carbons' worth of carbohydrate in the form of six molecules of G3P. One molecule exits the cycle to be used by the plant cell, but the other exit is the cycle to be recycled to regenerate the three molecules of RuBP.

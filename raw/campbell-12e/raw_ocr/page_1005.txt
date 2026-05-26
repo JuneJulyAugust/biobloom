@@ -1,0 +1,32 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 485, 152]]<|/det|>
+Figure 45.9 A simple endocrine pathway. Endocrine cells respond to a change in some internal or external variable—the stimulus—by secreting hormone molecules that bind to a specific receptor protein expressed by target cells, triggering a particular response. In the case of secretin signaling, the simple endocrine pathway is self-limiting because the response to secretin (bicarbonate release) reduces the stimulus (low pH) through negative feedback.
+
+<|ref|>image<|/ref|><|det|>[[95, 162, 485, 550]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 569, 488, 701], [98, 702, 490, 852]]<|/det|>
+The activity of endocrine cells in the duodenum, the first part of the small intestine, provides a useful example of a simple endocrine pathway. During digestion, the partially processed food that enters the duodenum contains highly acidic digestive juices secreted by the stomach. Before further digestion can occur, this acidic mixture must be neutralized.
+Figure 45.9 outlines the simple endocrine pathway that ensures neutralization takes place.
+The low pH of partially digested food entering the small intestine is detected by S cells, which are endocrine cells in the lining of the duodenum. In response, the S cells secrete the hormone secretin, which diffuses into the blood. Traveling throughout the circulatory system, secretin reaches the pancreas. Target exocrine cells in the pancreas have receptors for secretin and respond by releasing bicarbonate into ducts that lead to the duodenum. In the last step of the pathway, the bicarbonate released into the duodenum raises the pH, neutralizing the stomach acid.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 866, 400, 886]]<|/det|>
+## Simple Neuroendocrine Pathways
+
+<|ref|>text<|/ref|><|det|>[[89, 890, 486, 923]]<|/det|>
+In a simple neuroendocrine pathway, the stimulus is received by a sensory neuron rather than endocrine tissue. The sensory
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 42, 926, 139]]<|/det|>
+Figure 45.10 A simple neuroendocrine pathway. Sensory neurons respond to a stimulus by sending nerve impulses to a neurosecretory cell, triggering secretion of a neurohormone. Upon reaching its target cells, the neurohormone binds to its receptor, triggering a specific response. In oxytocin signaling, the response increases the stimulus, forming a positive-feedback loop that amplifies signaling.
+
+<|ref|>image<|/ref|><|det|>[[533, 148, 925, 572]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 594, 926, 660], [529, 661, 929, 795]]<|/det|>
+neuron in turn stimulates a neurosecretory cell. In response, the neurosecretory cell secretes a neurohormone. Like other hormones, the neurohormone diffuses into the bloodstream and travels in the circulation to target cells.
+As an example of a simple neuroendocrine pathway, consider the regulation of milk release during nursing in mammals (Figure 45.10). When an infant suckles, it stimulates sensory neurons in the nipples, generating nerve impulses that reach the hypothalamus. This input triggers the secretion of the neurohormone oxytocin from the posterior pituitary gland. Oxytocin then causes contraction of mammary glands, forcing milk from reservoirs in the gland.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 816, 724, 836]]<|/det|>
+## Feedback Regulation
+
+<|ref|>text<|/ref|><|det|>[[529, 840, 935, 924]]<|/det|>
+A feedback loop linking a response back to an initial stimulus is a feature of many control pathways. Often, this loop involves negative feedback, in which the response reduces the initial stimulus. For instance, bicarbonate released in response to secretin increases pH in the intestine, eliminating

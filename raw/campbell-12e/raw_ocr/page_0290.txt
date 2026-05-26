@@ -1,0 +1,76 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 461, 157]]<|/det|>
+each state regulates which tests are used. If screening identifies a baby with a disease or disorder for which treatment can be started early on, that individual has improved chances for better life quality. Some diseases, like PKU, are treated by dietary changes and others by replacement of missing enzymes. Unfortunately, there are quite a few diseases for which no treatment is yet known.
+
+<|ref|>text<|/ref|><|det|>[[62, 159, 465, 375]]<|/det|>
+Fetal and newborn screening for serious inherited diseases, tests for identifying carriers, and genetic counseling all rely on the Mendelian model of inheritance. We owe the “gene idea”—the concept of heritable factors transmitted according to simple rules of chance—to the elegant quantitative experiments of Gregor Mendel. The importance of his discoveries was overlooked by most biologists until the early 1900s, decades after he reported his findings. In the next chapter, you will learn how Mendel’s laws have their physical basis in the behavior of chromosomes during sexual life cycles and how the synthesis of Mendelian genetics and a chromosome theory of inheritance catalyzed progress in genetics.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 45, 655, 59]]<|/det|>
+## CONCEPT CHECK 14.4
+
+<|ref|>text<|/ref|><|det|>[[506, 66, 882, 144]]<|/det|>
+1. Lucia and Jared each have a sibling with cystic fibrosis, but neither Lucia nor Jared nor any of their parents have the disease. Calculate the probability that if this couple has a child, the child will have cystic fibrosis. What would be the probability if a test revealed that Jared is a carrier but Lucia is not? Explain your answers.
+
+<|ref|>text<|/ref|><|det|>[[505, 146, 884, 199]]<|/det|>
+2. MAKE CONNECTIONS Explain how the change of a single amino acid in hemoglobin leads to the aggregation of hemoglobin into long fibers. (Review Figures 5.14, 5.18, and 5.19.)
+
+<|ref|>text<|/ref|><|det|>[[505, 201, 888, 279]]<|/det|>
+3. Juanita was born with six toes on each foot, a dominant trait called polydactyly. Two of her five siblings and her mother, but not her father, also have extra digits. What is Juanita’s genotype for the number of digits character? Explain your answer. Use D and d to symbolize the alleles for this character.
+
+<|ref|>text<|/ref|><|det|>[[505, 281, 890, 359]]<|/det|>
+4. MAKE CONNECTIONS In Table 14.1, note the phenotypic ratio of the dominant to recessive trait in the  \( F_{2} \)  generation for the monohybrid cross involving flower color. Then determine the phenotypic ratio for the offspring of the second-generation couple in Figure 14.15b. What accounts for the difference in the two ratios?
+
+<|ref|>text<|/ref|><|det|>[[678, 364, 890, 377]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 424, 388, 469]]<|/det|>
+## 14. Chapter Review
+
+<|ref|>image<|/ref|><|det|>[[460, 402, 536, 473]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 490, 370, 509]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[65, 526, 442, 554]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 560, 168, 575]]<|/det|>
+## CONCEPT 14.1
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 580, 441, 610]]<|/det|>
+## Mendel used the scientific approach to identify two laws of inheritance (pp. 270–276)
+
+<|ref|>text<|/ref|><|det|>[[68, 617, 448, 669]]<|/det|>
+- Gregor Mendel formulated a theory of inheritance based on experiments with garden peas, proposing that parents pass on to their offspring discrete genes that retain their identity through generations. This theory includes two “laws.”
+
+<|ref|>text<|/ref|><|det|>[[68, 669, 460, 797]]<|/det|>
+- The law of segregation states that genes have alternative alleles for a given gene segregates into gametes independently of the pair of alleles for any other gene. In a cross between dihybrids (individuals heterozygous for two genes), the allele of a given gene and are therefore true-breeding.
+
+<|ref|>text<|/ref|><|det|>[[68, 797, 446, 862]]<|/det|>
+- The law of independent assortment states that the pair of alleles for a given gene segregates into gametes independently of the pair of alleles for any other gene. In a cross between dihybrids (individuals heterozygous for two genes), the offspring have four phenotypes in a 9:3:3:1 ratio.
+
+<|ref|>text<|/ref|><|det|>[[65, 870, 446, 923]]<|/det|>
+When Mendel did crosses of true-breeding purple- and white-flowered pea plants, the white-flowered trait disappeared from the  \( F_{1} \)  generation but reappeared in the  \( F_{2} \)  generation. Use genetic terms to explain why that happened.
+
+<|ref|>text<|/ref|><|det|>[[550, 427, 875, 455]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 490, 616, 505]]<|/det|>
+## CONCEPT 14.2
+
+<|ref|>text<|/ref|><|det|>[[506, 508, 852, 540]]<|/det|>
+Probability laws govern Mendelian inheritance (pp. 276–278)
+
+<|ref|>text<|/ref|><|det|>[[530, 574, 610, 608]]<|/det|>
+Rr
+Segregation of alleles into sperm
+
+<|ref|>image<|/ref|><|det|>[[620, 561, 870, 657]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 667, 892, 758], [506, 757, 893, 848]]<|/det|>
+- The multiplication rule states that the probability of two or more events occurring together (a statement using and) is equal to the product of the individual probabilities of the independent single events. The addition rule states that the probability of an event that can occur in two or more independent, mutually exclusive ways (using or) is the sum of the individual probabilities.
+- The multiplication rule states that the probability of two or more events occurring together (a statement using and) is equal to the product of the individual probabilities of the independent single events. The addition rule states that the probability of an event that can occur in two or more independent, mutually exclusive ways (using or) is the sum of the individual probabilities.
+
+<|ref|>text<|/ref|><|det|>[[504, 856, 897, 923]]<|/det|>
+DRAW IT Redraw the Punnett square on the right side of Figure 14.8 as two smaller monohybrid Punnett squares, one for each gene. Below each square, list the fractions of each phenotype produced. Use the rule of multiplication to compute the overall fraction of each of the possible dihybrid phenotypes. What is the phenotypic ratio?

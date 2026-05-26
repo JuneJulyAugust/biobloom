@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 432, 74]]<|/det|>
+these and other fundamental similarities and differences between adaptive and innate immunity.
+
+<|ref|>text<|/ref|><|det|>[[59, 76, 450, 160]]<|/det|>
+Adaptive immunity relies on T cells and B cells, which are types of white blood cells called lymphocytes (Figure 43.8). Like all blood cells, lymphocytes originate from stem cells in the bone marrow. Some migrate from
+
+<|ref|>text<|/ref|><|det|>[[60, 142, 451, 174]]<|/det|>
+The bone marrow to the thymus, an organ in the thoracic cavity above the heart (see
+
+<|ref|>text<|/ref|><|det|>[[60, 175, 257, 325]]<|/det|>
+Figure 43.6). These lymphocytes mature into T cells.
+Lymphocytes that remain and mature in the bone marrow develop as B cells. (Lymphocytes of a third type remain in the blood and become the natural killer cells active in innate immunity.)
+
+<|ref|>image<|/ref|><|det|>[[270, 177, 468, 323]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 350, 386, 389]]<|/det|>
+## Antigens as the Trigger for Adaptive Immunity
+
+<|ref|>text<|/ref|><|det|>[[59, 393, 467, 492]]<|/det|>
+Any substance that elicits a B or T cell response is an antigen. In adaptive immunity, recognition occurs when a B cell or T cell binds to an antigen, such as a bacterial or viral protein, via a protein called an antigen receptor. Each antigen receptor binds to just one part of one molecule from a particular pathogen, such as a species of bacteria or strain of virus.
+
+<|ref|>text<|/ref|><|det|>[[59, 493, 458, 641]]<|/det|>
+The cells of the immune system produce millions of different antigen receptors. A given lymphocyte, however, produces just one variety; all of the antigen receptors made by a single B or T cell are identical. Infection by a virus, bacterium, or other pathogen triggers activation of B and T cells with antigen receptors specific for parts of that pathogen. Although drawings of B and T cells typically include just a few antigen receptors, a single B or T cell actually has about 100,000 antigen receptors on its surface.
+
+<|ref|>text<|/ref|><|det|>[[59, 642, 460, 723]]<|/det|>
+Antigens are usually foreign and are typically large molecules, either proteins or polysaccharides. Many antigens protrude from the surface of foreign cells or viruses. Other antigens, such as toxins secreted by bacteria, are released into the extracellular fluid.
+
+<|ref|>text<|/ref|><|det|>[[59, 725, 458, 874]]<|/det|>
+The small, accessible portion of an antigen that binds to an antigen receptor is called an epitope. An example is a group of amino acids in a particular protein. A single antigen usually has several epitopes, each binding a receptor with a different specificity. Because all antigen receptors produced by a single B cell or T cell are identical, they bind to the same epitope. Each B or T cell thus displays specificity for a particular epitope, enabling it to respond to any pathogen that produces molecules containing that epitope.
+
+<|ref|>text<|/ref|><|det|>[[59, 875, 455, 923]]<|/det|>
+The antigen receptors of B cells and T cells have similar components, but they encounter antigens in different ways. We’ll consider the two processes in turn.
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 43, 875, 58]]<|/det|>
+▼ Figure 43.9 The structure of a B cell antigen receptor.
+
+<|ref|>image<|/ref|><|det|>[[510, 63, 904, 333]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 366, 784, 405]]<|/det|>
+## Antigen Recognition by B Cells and Antibodies
+
+<|ref|>text<|/ref|><|det|>[[504, 410, 900, 475]]<|/det|>
+Each B cell antigen receptor is a Y-shaped protein consisting of four polypeptide chains: two identical heavy chains and two identical light chains (Figure 43.9). Disulfide bridges link the chains together.
+
+<|ref|>text<|/ref|><|det|>[[504, 476, 906, 658]]<|/det|>
+Each light chain or heavy chain has a constant (C) region, where amino acids sequence varies extensively from one B cell to another. Together, parts of a heavy-chain V region and a light-chain V region form an asymmetric binding site for an antigen. Therefore, each B cell antigen receptor has two identical antigen-binding sites.
+
+<|ref|>text<|/ref|><|det|>[[504, 659, 903, 807]]<|/det|>
+Binding of a B cell antigen receptor to an antigen is an early step in B cell activation, leading eventually to formation of cells that secrete a soluble form of the receptor (Figure 43.10a). This secreted protein is called an antibody, also known as an immunoglobulin (Ig).
+
+<|ref|>text<|/ref|><|det|>[[504, 808, 906, 925]]<|/det|>
+The antigen-binding site of a membrane-bound receptor or antibody has a unique shape that provides a lock-and-key fit for a particular epitope. This stable interaction involves many noncovalent bonds between an epitope and the surface of the binding site. Differences in the amino acid sequences of variable regions provide the variation in binding surfaces that enables binding to be highly specific.

@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 488, 260]]<|/det|>
+The neutron and proton are almost identical in mass, each about  \( 1.7 \times 10^{-24} \)  gram (g). Grams and other conventional units are not very useful for describing the mass of objects that are so minuscule. Thus, for atoms and subatomic particles (and for molecules, too), we use a unit of measurement called the dalton, in honor of John Dalton, the British scientist who helped develop atomic theory around 1800. (The dalton is the same as the atomic mass unit, or amu, a unit you may have encountered elsewhere.) Neutrons and protons have masses close to 1 dalton. Because the mass of an electron is only about  \( \frac{1}{2,000} \)  that of a neutron or proton, we can ignore electrons when computing the total mass of an atom.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 283, 400, 302]]<|/det|>
+## Atomic Number and Atomic Mass
+
+<|ref|>text<|/ref|><|det|>[[89, 306, 490, 504]]<|/det|>
+Atoms of the various elements differ in their number of subatomic particles. All atoms of a particular element have the same number of protons in their nuclei. This number of protons, which is unique to that element, is called the atomic number and is written as a subscript to the left of the symbol for the element. The abbreviation  \( _{2} \) He, for example, tells us that an atom of the element helium has 2 protons in its nucleus. Unless otherwise indicated, an atom is neutral in electrical charge, which means that its protons must be balanced by an equal number of electrons. Therefore, the atomic number tells us the number of protons and also the number of electrons in an electrically neutral atom.
+
+<|ref|>text<|/ref|><|det|>[[89, 505, 485, 671]]<|/det|>
+We can deduce the number of neutrons from a second quantity, the mass number, which is the total number of protons and neutrons in the nucleus of an atom. The mass number is written as a superscript to the left of an element’s symbol. For example, we can use this shorthand to write an atom of helium as  \( \frac{4}{2}He \) . Because the atomic number indicates how many protons there are, we can determine the number of neutrons by subtracting the atomic number from the mass number. In our example, the helium atom  \( \frac{4}{2}He \)  has 2 neutrons. For sodium (Na):
+
+<|ref|>text<|/ref|><|det|>[[90, 692, 488, 750]]<|/det|>
+Mass number = number of protons + neutrons  
+= 23 for sodium
+
+ \( ^{11}_{4}Na \) 
+
+Atomic number = mass number - atomic number  
+= 23 - 11 = 12 for sodium
+
+<|ref|>text<|/ref|><|det|>[[94, 785, 450, 813]]<|/det|>
+Number of neutrons = mass number - atomic number  
+= 23 - 11 = 12 for sodium
+
+<|ref|>text<|/ref|><|det|>[[90, 837, 488, 869]]<|/det|>
+The simplest atom is hydrogen  \( \frac{1}{2} \) H, which has no neutrons; it consists of a single proton with a single electron.
+
+<|ref|>text<|/ref|><|det|>[[90, 870, 488, 920], [530, 42, 921, 125]]<|/det|>
+Because the contribution of electrons to mass is negligible, almost all of an atom’s mass is concentrated in its nucleus. Neutrons and protons each have a mass very close to 1 dalton, so the mass number is close to, but slightly different from, the total mass of an atom, called its atomic mass. For example, the mass number of sodium ( \( ^{23}_{11}Na \) ) is 23, but its atomic mass is 22.9898 daltons; the difference is explained below.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 137, 868, 164]]<|/det|>
+## Mastering Biology Animation: Atomic Number and Atomic Mass
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 183, 615, 201]]<|/det|>
+## Isotopes
+
+<|ref|>text<|/ref|><|det|>[[529, 205, 933, 519]]<|/det|>
+All atoms of a given element have the same number of protons, but some atoms have more neutrons than other atoms of the same element and therefore have greater mass. These different atomic forms of the same element are called isotopes of the element. In nature, an element may occur as a mixture of its isotopes. As an example, the element carbon, which has the atomic number 6, has three naturally occurring isotopes. The most common isotope is carbon-12, \( ^{12}_{6}C \) , which accounts for about 99% of the carbon in nature. The isotope \( ^{12}_{6}C \)  has 6 neutrons. Most of the remaining 1% of carbon consists of atoms of the isotope \( ^{13}_{6}C \) , with 7 neutrons. A third, even rarer isotope, \( ^{14}_{6}C \) , has 8 neutrons. Notice that all three isotopes of carbon have 6 protons; otherwise, they would not be carbon. Although the isotope decay leads to a change in the process called decay. The isotope \( ^{14}_{6}C \) , however, is unstable or radioactive.
+
+<|ref|>text<|/ref|><|det|>[[530, 520, 929, 704]]<|/det|>
+Both  \( {}^{12} \) C and  \( {}^{13} \) C are stable isotopes, meaning that their nuclei do not have a tendency to lose subatomic particles, a process called decay. The isotope  \( {}^{14} \) C, however, is unstable or radioactive. A radioactive isotope is one in which the nucleus decays spontaneously, giving off particles and energy. When the radioactive decay leads to a change in the number of protons, it transforms the atom to an atom of a different element. For example, when a carbon-14 ( \( {}^{14} \) C) atom decays, a neutron decays into a proton, transforming the atom into a nitrogen ( \( {}^{14} \) N) atom. Radioactive isotopes have many useful applications in biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 716, 685, 732]]<|/det|>
+## Radioactive Tracers
+
+<|ref|>text<|/ref|><|det|>[[529, 737, 933, 920]]<|/det|>
+Radioactive isotopes are often used as diagnostic tools in medicine. Cells can use radioactive atoms just as they would use nonradioactive isotopes of the same element. The radio-active isotopes are incorporated into biologically active molecules, which are then used as tracers to track atoms during metabolism, the chemical processes of an organism. For example, certain kidney disorders are diagnosed by injecting small doses of radioactively labeled substances into the blood and then analyzing the tracer molecules excreted in the urine. Radioactive tracers are also used in combination with sophisticated imaging instruments, such as PET scanners that

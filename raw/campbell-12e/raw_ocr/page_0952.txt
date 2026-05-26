@@ -1,0 +1,120 @@
+<|ref|>sub_title<|/ref|><|det|>[[57, 162, 214, 182]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[60, 191, 346, 237]]<|/det|>
+43.1 In innate immunity, recognition and response rely on traits common to groups of pathogens p. 953
+
+<|ref|>text<|/ref|><|det|>[[60, 241, 321, 287]]<|/det|>
+43.2 In adaptive immunity, receptors provide pathogen-specific recognition p. 957
+
+<|ref|>text<|/ref|><|det|>[[60, 292, 346, 337]]<|/det|>
+43.3 Adaptive immunity defends against infection of body fluids and body cells p. 963
+
+<|ref|>text<|/ref|><|det|>[[60, 342, 320, 387]]<|/det|>
+43.4 Disruptions in immune system function can elicit or exacerbate disease p. 970
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 409, 150, 429]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[59, 432, 340, 495]]<|/det|>
+Make a table: As you study innate and adaptive immunity, compare and contrast these two forms of immune defense by continuing to fill in this table.
+
+<|ref|>image<|/ref|><|det|>[[354, 152, 996, 390]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[397, 401, 880, 445]]<|/det|>
+Figure 43.1 Dedicated immune cells in most animals specifically interact with and attack pathogens, disease-causing agents such as bacteria or viruses. Here, an immune cell called a macrophage (brown) is engulfing bacteria (green).
+
+<|ref|>sub_title<|/ref|><|det|>[[460, 468, 861, 487]]<|/det|>
+## How do immune cells recognize pathogens?
+
+<|ref|>text<|/ref|><|det|>[[396, 496, 907, 524]]<|/det|>
+Innate recognition Each of a small set of receptors recognizes a molecule absent from animals, but common to a type of pathogen, as shown by these examples.
+
+<|ref|>table<|/ref|><|det|>[[63, 503, 344, 694]]<|/det|>
+<table><tr><td>Defense mechanism</td><td>Key role in innate defense?</td><td>Key role in adaptive defense?</td><td colspan="2">Effect on pathogen</td></tr><tr><td>Barrier</td><td>Yes</td><td>No</td><td colspan="2">Entry into host tissues prevented</td></tr><tr><td>Phagocytosis</td><td></td><td></td><td colspan="2"></td></tr><tr><td>Secreted molecules</td><td></td><td></td><td colspan="2"></td></tr><tr><td>Destruction of infected host cells</td><td></td><td></td><td colspan="2"></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[399, 533, 464, 548]]<|/det|>
+Pathogen
+
+<|ref|>text<|/ref|><|det|>[[300, 533, 343, 560]]<|/det|>
+Example of pathogen
+
+<|ref|>text<|/ref|><|det|>[[300, 561, 343, 595]]<|/det|>
+Entry into host tissues prevented
+
+<|ref|>text<|/ref|><|det|>[[300, 600, 343, 616]]<|/det|>
+Epithelial cell
+
+<|ref|>text<|/ref|><|det|>[[399, 648, 472, 686]]<|/det|>
+Example of recognized molecule
+
+<|ref|>text<|/ref|><|det|>[[500, 640, 585, 668]]<|/det|>
+dsRNA (nucleic acid in genome)
+
+<|ref|>text<|/ref|><|det|>[[500, 656, 598, 684]]<|/det|>
+dsRNA (nucleic acid in genome)
+
+<|ref|>text<|/ref|><|det|>[[650, 533, 702, 548]]<|/det|>
+Virus
+
+<|ref|>image<|/ref|><|det|>[[499, 549, 612, 650]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[640, 656, 756, 684], [800, 533, 870, 548]]<|/det|>
+Flagellin (protein in flagella)
+Fungus
+
+<|ref|>image<|/ref|><|det|>[[650, 549, 763, 651]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[800, 656, 933, 684]]<|/det|>
+Mannan (oligosaccharide in cell wall)
+
+<|ref|>sub_title<|/ref|><|det|>[[55, 728, 306, 750]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[58, 754, 315, 769]]<|/det|>
+For Students (in eText and Study Area)
+
+<|ref|>text<|/ref|><|det|>[[65, 769, 234, 783]]<|/det|>
+• Get Ready for Chapter 43
+
+<|ref|>text<|/ref|><|det|>[[65, 784, 301, 811]]<|/det|>
+• BioFlix® Animation: Activation of a Helper T cell
+
+<|ref|>text<|/ref|><|det|>[[65, 811, 326, 826]]<|/det|>
+• BioFlix® Animation: Adaptive Defenses
+
+<|ref|>text<|/ref|><|det|>[[58, 831, 336, 846]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[65, 846, 310, 860]]<|/det|>
+• Activity: The Inflammatory Response
+
+<|ref|>text<|/ref|><|det|>[[65, 861, 258, 875]]<|/det|>
+• Tutorial: Acquired Immunity
+
+<|ref|>text<|/ref|><|det|>[[380, 706, 920, 759]]<|/det|>
+Adaptive recognition Each of a vast number of receptors is specific for a particular part of a protein in one pathogen, such as a surface protein of the influenza (flu) virus. In this example, a different adaptive immune receptor would recognize each of the flu strains based on the proteins' amino acid sequences, which differ at the positions colored orange.
+
+<|ref|>text<|/ref|><|det|>[[415, 768, 540, 782]]<|/det|>
+Influenza virus strain 1
+
+<|ref|>text<|/ref|><|det|>[[600, 768, 728, 782]]<|/det|>
+Influenza virus strain 2
+
+<|ref|>text<|/ref|><|det|>[[780, 768, 916, 782]]<|/det|>
+Influenza virus strain 3
+
+<|ref|>image<|/ref|><|det|>[[420, 789, 560, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[400, 868, 555, 889], [600, 867, 746, 888]]<|/det|>
+Ser Tyr Pro Lys Leu Ser Asn
+
+<|ref|>image<|/ref|><|det|>[[768, 788, 910, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[451, 914, 872, 941]]<|/det|>
+Recognition by either type of immunity triggers a response that can eliminate or inactivate the pathogen, protecting the infected animal.

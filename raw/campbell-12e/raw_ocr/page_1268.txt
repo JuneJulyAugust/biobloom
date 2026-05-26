@@ -1,0 +1,46 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 43, 315, 59]]<|/det|>
+## Minimum Viable Population Size
+
+<|ref|>text<|/ref|><|det|>[[62, 64, 468, 179]]<|/det|>
+How small does a population have to be before it starts down an extinction vortex? The answer depends on the type of organism and other factors. Large predators that feed high on the food chain usually require extensive individual ranges, resulting in low population densities. Such species may be rare yet of little concern to conservation biologists. All populations, however, require some minimum size to remain viable.
+
+<|ref|>text<|/ref|><|det|>[[62, 181, 468, 330]]<|/det|>
+The minimal population size at which a species is able to sustain its numbers is known as the minimum viable population (MVP). MVP is usually estimated for a given species using computer models that integrate many factors. The calculation may include, for instance, an estimate of how many individuals in a small population are likely to be killed by a natural catastrophe such as a storm. Once the extinction vortex, two or three consecutive years of bad weather could finish off a population that is already below its MVP.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 341, 251, 358]]<|/det|>
+## Effective Population Size
+
+<|ref|>text<|/ref|><|det|>[[63, 362, 465, 477]]<|/det|>
+Genetic variation can be of considerable importance in small populations. The total size of a population may be misleading because only certain members of the population breed successfully and pass their alleles on to offspring. Therefore, a meaningful estimate of MVP requires the researcher to determine the effective population size, which is based on the breeding potential of the population.
+
+<|ref|>text<|/ref|><|det|>[[63, 478, 459, 511]]<|/det|>
+The following formula illustrates one way to estimate the effective population size, abbreviated  \( N_{e} \) :
+
+<|ref|>equation<|/ref|><|det|>[[214, 519, 316, 551]]<|/det|>
+ \[ N_{\mathrm{e}}=\frac{4N_{\mathrm{f}}N_{\mathrm{m}}}{N_{\mathrm{f}}+N_{\mathrm{m}}} \] 
+
+<|ref|>text<|/ref|><|det|>[[63, 558, 463, 806]]<|/det|>
+where  \( N_{f} \)  and  \( N_{m} \)  are, respectively, the number of females and the number of males that successfully breed. If we apply this formula to an idealized population whose total size is 1,000 individuals,  \( N_{e} \)  will also be 1,000 if every individual breeds and the sex ratio is 500 females to 500 males. In this case,  \( N_{e} = (4 \times 500 \times 500)/(500 + 500) = 1,000 \) . Any deviation from these conditions (not all individuals breed or there is not a 1:1 sex ratio) reduces  \( N_{e} \) . For instance, if the total population size is 1,000 but only 400 females and 400 males breed, then  \( N_{e} = (4 \times 400 \times 400)/(400 + 400) = 800 \) , or 80% of the total population size. Numerous factors can influence  \( N_{e} \) . As a result, alternative formulas for estimating  \( N_{e} \)  have been developed to account for factors such as age at maturation, genetic relatedness among population members, the effects of gene flow, and population fluctuations.
+
+<|ref|>text<|/ref|><|det|>[[63, 807, 465, 923], [506, 43, 904, 91]]<|/det|>
+In actual study populations, \(N_{e}\) is always some fraction of the total population. Thus, simply determining the total number of individuals in a small population does not necessarily provide a good measure of whether the population is large enough to avoid extinction. Whenever possible, conservation programs attempt to sustain total population sizes that include at least the minimum viable number of reproductively active individuals. The conservation goal of sustaining effective population size (\(N_{e}\)) above MVP stems from the concern that populations retain enough genetic diversity to adapt as their environment changes.
+
+<|ref|>text<|/ref|><|det|>[[505, 92, 899, 208]]<|/det|>
+The MVP of a population is often used in population viability analysis. The objective of this analysis is to predict a population’s chances for survival, usually expressed as a specific probability of survival, such as a 95% chance, over a particular time interval, perhaps 100 years. Such modeling approaches allow conservation biologists to explore the potential consequences of alternative management plans.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 221, 875, 238]]<|/det|>
+## Case Study: Analysis of Grizzly Bear Populations
+
+<|ref|>text<|/ref|><|det|>[[505, 242, 902, 424]]<|/det|>
+One of the first populations in which genetic variation can be studied was that of a long-term study of grizzly bears in Yellowstone National Park and its surrounding areas (Figure 56.13). A threatened species in the United States, the grizzly bear (Ursus arctos horribilis) is currently found in only 4 of the 48 contiguous states. Its populations in those states have been drastically reduced and fragmented. In 1800, an estimated 100,000 grizzlies ranged over about 500 million hectares of habitat, while today only 1,000 individuals in six relatively isolated populations range over less than 5 million hectares.
+
+<|ref|>text<|/ref|><|det|>[[505, 425, 906, 573]]<|/det|>
+Shaffer attempted to determine viable sizes for the Yellowstone grizzly bear population. Using life history data obtained for individual Yellowstone bears over a 12-year period, he simulated the effects of environmental factors on survival and reproduction. His models predicted that, given a suitable habitat, a Yellowstone grizzly bear population of 70–90 individuals would have about a 95% chance of surviving for 100 years. A slightly larger population of only 100 bears would have a 95% chance of surviving for twice as long, about 200 years.
+
+<|ref|>text<|/ref|><|det|>[[505, 574, 906, 624]]<|/det|>
+How does the actual size of the Yellowstone grizzly population compare with Shaffer’s predicted MVP? A current estimate puts the total grizzly bear population in the greater Yellowstone
+
+<|ref|>text<|/ref|><|det|>[[506, 642, 890, 697]]<|/det|>
+Figure 56.13 Monitoring a grizzly bear population. A scientist measures a tranquilized bear that has been fitted with a radio collar so that the bear’s movements can be compared with those of other grizzlies in Yellowstone National Park.
+
+<|ref|>image<|/ref|><|det|>[[510, 702, 904, 916]]<|/det|>

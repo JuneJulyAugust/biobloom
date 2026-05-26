@@ -1,0 +1,176 @@
+<|ref|>text<|/ref|><|det|>[[87, 42, 481, 95]]<|/det|>
+- There are constraints to evolution: Natural selection can act only on available variation; structures result from modified ancestral anatomy; adaptations are often compromises; and chance, natural selection, and the environment interact.
+
+<|ref|>text<|/ref|><|det|>[[87, 103, 488, 130]]<|/det|>
+How might secondary sex characteristics in males differ from those in females in a species in which females compete for mates?
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 147, 360, 164]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[89, 176, 480, 204]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[98, 216, 435, 232]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[100, 238, 480, 265]]<|/det|>
+1. Natural selection changes allele frequencies because some ___ survive and reproduce better than others.
+
+<|ref|>text<|/ref|><|det|>[[115, 265, 189, 277]]<|/det|>
+(A) alleles
+
+<|ref|>text<|/ref|><|det|>[[115, 278, 163, 291]]<|/det|>
+(B) loci
+
+<|ref|>text<|/ref|><|det|>[[317, 265, 384, 278]]<|/det|>
+(C) species
+
+<|ref|>text<|/ref|><|det|>[[317, 277, 410, 291]]<|/det|>
+(D) individuals
+
+<|ref|>text<|/ref|><|det|>[[99, 295, 480, 321]]<|/det|>
+2. No two people are genetically identical, except for identical twins. The main source of genetic variation among humans is
+
+<|ref|>text<|/ref|><|det|>[[115, 322, 480, 336]]<|/det|>
+(A) new mutations that occurred in the preceding generation.
+
+<|ref|>text<|/ref|><|det|>[[115, 336, 214, 348]]<|/det|>
+(B) genetic drift.
+
+<|ref|>text<|/ref|><|det|>[[115, 349, 420, 362]]<|/det|>
+(C) the reshuffling of alleles in sexual reproduction.
+
+<|ref|>text<|/ref|><|det|>[[115, 363, 270, 376]]<|/det|>
+(D) environmental effects.
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 390, 354, 406]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[100, 411, 471, 437]]<|/det|>
+3. If the nucleotide variability of a locus equals 0%, what is the gene variability and number of alleles at that locus?
+
+<|ref|>text<|/ref|><|det|>[[115, 438, 390, 450]]<|/det|>
+(A) gene variability = 0%; number of alleles = 0
+
+<|ref|>text<|/ref|><|det|>[[115, 451, 390, 464]]<|/det|>
+(B) gene variability = 0%; number of alleles = 1
+
+<|ref|>text<|/ref|><|det|>[[115, 465, 390, 477]]<|/det|>
+(C) gene variability = 0%; number of alleles = 2
+
+<|ref|>text<|/ref|><|det|>[[115, 478, 390, 491]]<|/det|>
+(D) gene variability > 0%; number of alleles = 2
+
+<|ref|>text<|/ref|><|det|>[[100, 496, 475, 574]]<|/det|>
+4. One population of a species has 25 individuals, all with genotype AA; a second population of this species has 40 individuals, all with genotype aa. Assume that these populations live far apart but in similar environmental conditions. Based on this information, the observed genetic variation most likely resulted from
+
+<|ref|>text<|/ref|><|det|>[[115, 575, 216, 588]]<|/det|>
+(A) genetic drift.
+
+<|ref|>text<|/ref|><|det|>[[115, 589, 201, 602]]<|/det|>
+(B) gene flow.
+
+<|ref|>text<|/ref|><|det|>[[325, 575, 470, 588]]<|/det|>
+(C) nonrandom mating.
+
+<|ref|>text<|/ref|><|det|>[[325, 589, 470, 602]]<|/det|>
+(D) directional selection.
+
+<|ref|>text<|/ref|><|det|>[[100, 606, 490, 673]]<|/det|>
+5. A fruit fly population has a gene with two alleles, A1 and A2. Tests show that 70% of the gametes produced in the population contain the A1 allele. If the population is in Hardy-Weinberg equilibrium, what proportion of the flies carry both A1 and A2?
+(A) 0.7
+(B) 0.49
+(C) 0.42
+(D) 0.21
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 686, 354, 701]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[100, 707, 459, 747]]<|/det|>
+6. EVOLUTION CONNECTION Using at least two examples, explain how the process of evolution is revealed by the imperfections of living organisms.
+
+<|ref|>text<|/ref|><|det|>[[100, 751, 492, 945], [552, 42, 927, 109]]<|/det|>
+7. SCIENTIFIC INQUIRY • INTERPRET THE DATA For populations of the marine mussel *Mytilus edulis* around Long Island, New York, researchers measured the frequency of a particular allele (*lap94*) for an enzyme involved in regulating the mussel's saltwater balance. They presented their data as a series of pie charts linked to sampling sites within Long Island Sound, where the salinity is highly variable, and along the coast of the open ocean, where salinity is constant. (a) Create a data table for the 11 sampling sites by estimating the frequency of *lap94* from the pie charts. (b) Graph the frequencies for sites 1–8 to show how the frequency of this allele changes with increasing salinity in Long Island Sound (from southwest to northeast). Evaluate how the data from sites 9–11 compare with the data from the sites within the Sound. (c) Considering the various mechanisms that can alter allele frequency, construct a hypothesis that explains the patterns in the data and that accounts for the following observations: (1) The *lap94* allele helps mussels maintain osmotic balance in water with a high salt concentration but is costly to use in less salty water; and (2) mussels produce larvae that can disperse long distances before they settle on rocks and grow into adults.
+
+<|ref|>table<|/ref|><|det|>[[555, 120, 924, 234]]<|/det|>
+<table><tr><td>Sampling sites (1-8 represent pairs of sites)</td><td><img src="imgs/img_in_image_box_1661_1016_1950_1203.jpg" ></td></tr><tr><td>Allele frequencies</td><td><img src="imgs/img_in_image_box_1661_1016_1950_1203.jpg" ></td></tr><tr><td>\( lap^{94} \)  alleles</td><td><img src="imgs/img_in_image_box_1661_1016_1950_1203.jpg" ></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[554, 238, 902, 257]]<|/det|>
+Data from R. K. Koehn and T. J. Hilbish, The adaptive importance of genetic variation, American Scientist 75:134–141 (1987).
+
+<|ref|>image<|/ref|><|det|>[[516, 268, 930, 448]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[551, 447, 925, 550]]<|/det|>
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+Atlantic Ocean
+Ocean
+
+<|ref|>text<|/ref|><|det|>[[551, 554, 932, 564]]<|/det|>
+8. WRITE ABOUT A THEME: ORGANIZATION Heterozygotes
+
+<|ref|>text<|/ref|><|det|>[[550, 560, 933, 565]]<|/det|>
+at the sickle-cell locus produce both normal and abnormal
+
+<|ref|>text<|/ref|><|det|>[[550, 565, 933, 564]]<|/det|>
+(sickle-cell) hemoglobin (see Concept 14.4). When hemoglobin
+
+<|ref|>text<|/ref|><|det|>[[550, 565, 933, 564]]<|/det|>
+molecular and cellular events lead to emergent properties at the
+
+<|ref|>text<|/ref|><|det|>[[550, 565, 933, 579]]<|/det|>
+molecular and cellular events lead to emergent properties at the
+
+<|ref|>text<|/ref|><|det|>[[550, 579, 933, 593]]<|/det|>
+individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 569, 787, 582]]<|/det|>
+## individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 569, 785, 582]]<|/det|>
+## Individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 570, 785, 582]]<|/det|>
+## Individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 570, 785, 582]]<|/det|>
+## Individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 570, 785, 582]]<|/det|>
+## Individual and population levels of biological organization.
+
+<|ref|>sub_title<|/ref|><|det|>[[551, 587, 785, 599]]<|/det|>
+## 9. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[555, 598, 780, 808]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[787, 586, 933, 816], [531, 822, 743, 835]]<|/det|>
+The lake shown in this photograph, called a kettle lake, formed 14,000 years ago when a glacier that covered the surrounding area melted. Initially devoid of animal life, over time the lake was colonized by invertebrates and other animals. Hypothesize how mutation, natural
+
+<|ref|>text<|/ref|><|det|>[[787, 822, 904, 816]]<|/det|>
+colonized the lake.
+
+<|ref|>text<|/ref|><|det|>[[532, 838, 744, 836]]<|/det|>
+For selected answers, see Appendix A.
+
+<|ref|>image<|/ref|><|det|>[[533, 845, 933, 945]]<|/det|>

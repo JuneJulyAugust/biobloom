@@ -1,0 +1,11 @@
+<|ref|>figure_title<|/ref|><|det|>[[90, 43, 437, 58]]<|/det|>
+Figure 13.10 A comparison of mitosis and meiosis.
+
+<|ref|>image<|/ref|><|det|>[[95, 64, 933, 590]]<|/det|>
+
+
+<|ref|>table<|/ref|><|det|>[[96, 602, 919, 902]]<|/det|>
+<table><tr><td colspan="3">SUMMARY</td></tr><tr><td>Property</td><td>Mitosis (occurs in both diploid and haploid cells)</td><td>Meiosis (can only occur in diploid cells)</td></tr><tr><td>DNA replication</td><td>Occurs during interphase, before mitosis begins</td><td>Occurs during interphase before meiosis I but not before meiosis II</td></tr><tr><td>Number of divisions</td><td>One, including prophase, prometaphase, metaphase, anaphase, and telophase</td><td>Two, each haploid (n); genetically different from the parent cell and from each other</td></tr><tr><td>Synopsis of homologous chromosomes</td><td>Does not occur</td><td>Occurs during prophase I along with crossing over between nonsister chromatids; resulting chiasmata hold pairs together due to sister chromatid cohesion</td></tr><tr><td>Number of daughter cells and genetic composition</td><td>Two, each genetically identical to the parent cell, with the same number of chromosomes</td><td>Four, each haploid (n); genetically different from the parent cell and from each other</td></tr><tr><td>Role in animals, fungi, and plants</td><td>Enables multicellular animal, fungus, or plant (gametophyte or sporophyte) to arise from a single cell; produces cells for growth, repair, and, in some species, asexual reproduction; produces gametes in the plant gametophyte</td><td>Produces gametes (in animals) or spores (in fungi and in plant sporophytes); reduces number of chromosome sets by half and introduces genetic variability among the gametes or spores</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[90, 907, 653, 936]]<|/det|>
+DRAW IT Could any other combinations of chromosomes be generated during meiosis II from the specific cells shown in telophase I? Explain. (Hint: Draw the cells as they would appear in metaphase II.)

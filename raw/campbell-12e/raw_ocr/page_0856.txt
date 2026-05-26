@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 464, 175]]<|/det|>
+different types of pigments to detect blue light. Cryptochromes, molecular relatives of DNA repair enzymes, are involved in the blue-light-induced inhibition of stem elongation that occurs, for example, when a seedling first emerges from the soil. Phototropin is a protein kinase involved in mediating blue-light-mediated stomatal opening, chloroplast movements in response to light, and phototropic curvatures (Figure 39.15), such as those studied by the Darwins.
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 208, 463, 264]]<|/det|>
+Figure 39.15 Action spectrum for blue-light-stimulated phototropism in maize coleoptiles. Phototropic bending toward light is controlled by phototropin, a photoreceptor sensitive to blue and violet light, particularly blue light.
+
+<|ref|>image<|/ref|><|det|>[[87, 272, 465, 509]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[66, 521, 456, 549]]<|/det|>
+(a) This action spectrum illustrates that only light wavelengths below 500 nm (blue and violet light) induce curvature.
+
+<|ref|>image<|/ref|><|det|>[[70, 562, 420, 831]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[67, 838, 438, 889]]<|/det|>
+(b) When coleoptiles are exposed to light of various wavelengths as shown here, violet light induces slight curvature toward the light and blue light induces the most curvature. The other colors do not induce any curvature.
+
+<|ref|>text<|/ref|><|det|>[[61, 895, 329, 910]]<|/det|>
+Mastering Biology Video: Phototropism
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 43, 780, 62]]<|/det|>
+## Phytochrome Photoreceptors
+
+<|ref|>text<|/ref|><|det|>[[504, 67, 901, 165]]<|/det|>
+When exploring signal transduction in plants earlier in the chapter, we looked at the role of the plant pigments called phyochromes in the de-etiolation process. Phytochromes, pigments that absorb mostly red and far-red light, regulate many plant responses to light, including seed germination and shade avoidance.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 179, 789, 196]]<|/det|>
+## Phyochromes and Seed Germination
+
+<|ref|>text<|/ref|><|det|>[[504, 200, 901, 332]]<|/det|>
+Studies of seed germination led to the discovery of phyto-chromes. Because of limited nutrient reserves, many types of seeds, especially small ones, germinate only when the light environment and other conditions are near optimal. Such seeds often remain dormant for years until light conditions change. For example, the death of a shading tree or the plowing of a field may create a favorable light environment for germination.
+
+<|ref|>text<|/ref|><|det|>[[504, 333, 904, 598]]<|/det|>
+In the 1930s, scientists determined the action spectrum for light-induced germination of lettuce seeds. They exposed water-swollen seeds to a few minutes of single-colored light of various wavelengths and then stored the seeds in the dark. After two days, the researchers counted the number of seeds that had germinated under each light regime. They found that red light of wavelength 660 nm inversely, to far-red light followed by red light? The last flash of light determines the seeds' response: The effects of red and far-red light are reversible.
+
+<|ref|>text<|/ref|><|det|>[[504, 599, 904, 914]]<|/det|>
+The photoreceptors responsible for the opposing effects of red and far-red light are phyochromes. So far, researchers have identified five phytochromes in Arabidopsis, each with a slightly different polypeptide component. In most phyochromes, the light-absorbing portion is photoreversible, converting back and forth between two forms, depending on the color of light to which it is exposed. In its red-absorbing form ( \( P_{rf} \) ), a phytochrome absorbs red (r) light maximally and is converted to its far-red-absorbing form ( \( P_{fr} \) ); in its  \( P_{rf} \)  form, it absorbs far-red (r) light and is converted to its P \( _{fr} \)  form. This  \( P_{r} \leftrightarrow P_{rf} \)  interconversion is a switching mechanism that controls various light-induced events in the life of the plant.  \( P_{fr} \)  is the form of phytochrome that triggers many of a plant’s developmental responses to light. For example,  \( P_{r} \)  in lettuce seeds exposed to red light is converted to  \( P_{fr} \) , stimulating the cellular responses that lead to germination. When red-illuminated seeds are then exposed to far-red light, the  \( P_{fr} \)  is converted back to  \( P_{r} \) , inhibiting the germination response.

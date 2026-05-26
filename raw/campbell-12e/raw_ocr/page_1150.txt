@@ -1,0 +1,63 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 76, 315, 118]]<|/det|>
+## Testing a Hypothesis with a Quantitative Model
+
+<|ref|>text<|/ref|><|det|>[[61, 127, 466, 312]]<|/det|>
+Do Crows Display Optimal Foraging Behavior? On islands off British Columbia, Canada, Northwestern crows (Corvus caerules) search rocky tide pools for sea snails called whelks. After spotting a whelk, the crow picks it up in its beak, flies upward, and drops the whelk onto the rocks. If the drop is successful, the shell breaks and the crow can dine on the whelk’s soft parts. If not, the crow flies up and drops the whelk again and again until the shell breaks. What determines how high the crow flies? If energetic considerations dominated selection for the crow’s foraging behavior, the average drop height might reflect a trade-off between the cost of flying higher and the benefit of more frequent success. In this exercise you’ll test how well this optimal foraging model predicts the average drop height observed in nature.
+
+<|ref|>text<|/ref|><|det|>[[61, 318, 461, 464]]<|/det|>
+How the Experiments Were Done There were two parts to the experiment. First, the researcher measured the height of drops made by crows in the wild by referring to a marked pole erected nearby. Second, the researcher built a device that dropped a whelk onto the rocks from a fixed platform. For each whelk, he kept track of the number of drops carried out before the whelk broke open. Averaging over many trials with the device and combining the data for each platform height, he calculated a predicted total “flight” height: the height of the platform times the average number of drops required to break open the whelk.
+
+<|ref|>text<|/ref|><|det|>[[61, 470, 456, 510]]<|/det|>
+Data from the Experiment The graph summarizes the results of the experiment, comparing the behavior of crows in the wild with the measurements using the whelk-dropping device.
+
+<|ref|>text<|/ref|><|det|>[[61, 512, 437, 536]]<|/det|>
+Data from R. Zach, Shell-dropping: Decision-making and optimal foraging in northwestern crows, Behavior 68:106–117 (1979).
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 549, 217, 563]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[66, 569, 435, 609]]<|/det|>
+1. How does the average number of drops required to break open a whelk depend on platform height for a drop of 5 meters or less? For drops of more than 5 meters?
+
+<|ref|>text<|/ref|><|det|>[[65, 611, 464, 652]]<|/det|>
+2. Total flight height can be considered to be a measure of the total energy required to break open a whelk. Why is this value lower for a platform set at 5 meters than for one at 2 or 15 meters?
+
+<|ref|>text<|/ref|><|det|>[[61, 690, 450, 722]]<|/det|>
+the opposite sex (Figure 51.14). We’ll discuss the evolutionary basis of these differences shortly.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 736, 327, 753]]<|/det|>
+## Mating Systems and Parental Care
+
+<|ref|>text<|/ref|><|det|>[[61, 757, 462, 923]]<|/det|>
+The needs of the young are an important factor con-
+straining the evolution of mating systems. Most newly
+hatched birds, for instance, cannot care for themselves.
+Rather, they require a large, continuous food supply, a
+need that is difficult for a single parent to meet. In such
+cases, a male that stays with and helps a single mate may
+ultimately have more viable offspring than it would by
+going off to seek additional mates. This may explain why
+many bird species are monogamous. In contrast, for birds
+with young that can feed and care for themselves almost
+
+<|ref|>image<|/ref|><|det|>[[508, 75, 910, 375]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[506, 410, 904, 451], [507, 452, 902, 505]]<|/det|>
+3. Compare the drop height preferred by crows with the graph of total flight height for the platform drops. Are the data consistent with the hypothesis of optimal foraging? Explain.
+4. In testing the optimal foraging model, it was assumed that changing the height of the drop only changed the total energy required. Do you think this is a realistic limitation, or might other factors than total energy be affected by height?
+
+<|ref|>text<|/ref|><|det|>[[507, 506, 899, 547]]<|/det|>
+5. Researchers observed that the crows only gather and drop the largest whelks. What are some reasons crows might favor larger whels?
+
+<|ref|>text<|/ref|><|det|>[[506, 548, 904, 615]]<|/det|>
+6. It turned out that the probability of a whelk breaking was the same for a whelk dropped for the first time as for an unbroken whelk dropped several times previously. If the probability of breaking instead increased, what change might you predict in the crow’s behavior?
+
+<|ref|>text<|/ref|><|det|>[[506, 623, 870, 652]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[504, 690, 906, 856]]<|/det|>
+immediately after hatching, the males derive less benefit from staying with their partner. Males of these species, such as pheasants and cuaill, can maximize their reproductive success by seeking other mates, and polygyny is relatively common in such birds. In the case of mammals, the lactating female is often the only food source for the young, and males usually play no role in raising the young. In mammalian species where males protect the females and young, such as lions, a male or small group of males typically cares for a harem of many females.
+
+<|ref|>text<|/ref|><|det|>[[504, 857, 901, 923]]<|/det|>
+Another factor influencing mating behavior and parental care is certainty of paternity. Young born to or eggs laid by a female definitely contain that female’s genes. However, even if there is a strong pair-bond, a male other than the female’s

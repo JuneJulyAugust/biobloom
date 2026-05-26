@@ -1,0 +1,40 @@
+<|ref|>text<|/ref|><|det|>[[58, 42, 297, 98]]<|/det|>
+▶ Figure 44.21 Regulation of blood volume and blood pressure by the renin-angiotensin-aldosterone system (RAAS).
+
+<|ref|>text<|/ref|><|det|>[[58, 110, 286, 138]]<|/det|>
+VISUAL SKILLS Label each arrow that represents the secretion of a hormone.
+
+<|ref|>image<|/ref|><|det|>[[320, 42, 896, 377]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[57, 428, 451, 510], [58, 511, 466, 626]]<|/det|>
+arteriole (for instance, as a result of dehydration), the JGA releases the enzyme renin. Renin initiates a sequence of steps that cleave a plasma protein called angiotensinogen, ultimately yielding a peptide called angiotensin II (Figure 44.21).
+Functioning as a hormone, angiotensin II triggers vasoconstriction, increasing blood pressure and decreasing blood flow to capillaries in the kidney (and elsewhere). Angiotensin II also stimulates the adrenal glands to release a hormone called aldosterone. Aldosterone causes the nephrons' distal tubules and collecting duct to reabsorb more  \( Na^{+} \)  and water, increasing blood volume and pressure.
+
+<|ref|>text<|/ref|><|det|>[[58, 627, 460, 725]]<|/det|>
+Because angiotensin II results in increased blood pressure, drugs that block angiotensin II production are widely used to treat hypertension (chronic high blood pressure). Many of these drugs are specific inhibitors of angiotensin converting enzyme (ACE), which catalyzes one of the steps in the production of angiotensin II.
+
+<|ref|>text<|/ref|><|det|>[[58, 726, 453, 809]]<|/det|>
+The RAAS operates as a feedback circuit. A drop in blood pressure and blood volume triggers renin release. The resulting production of angiotensin II and release of aldosterone cause a rise in blood pressure and volume, reducing the release of renin from the JGA.
+
+<|ref|>sub_title<|/ref|><|det|>[[59, 818, 445, 835]]<|/det|>
+## Coordinated Regulation of Salt and Water Balance
+
+<|ref|>text<|/ref|><|det|>[[58, 839, 463, 922], [508, 428, 904, 593]]<|/det|>
+Both ADH and RAAS increase water reabsorption in the kidney. However, whereas ADH alone would lower blood  \( Na^{+} \) concentration via water reabsorption in the kidney, the RAAS helps maintain body fluid osmolarity within the normal range by stimulating  \( Na^{+} \) reabsorption.
+Another hormone, atrial natriuretic peptide (ANP), opposes the RAAS. The walls of the atria of the heart release ANP in response to an increase in blood volume and pressure. Kidney’s ability to control blood osmolarity, salt concentration, volume, and pressure.
+
+<|ref|>text<|/ref|><|det|>[[508, 594, 903, 728]]<|/det|>
+Thirst plays an essential role in the control of water and salt balance. Recently, researchers have identified neurons in the hypothalamus dedicated to regulating thirst. Stimulating one set of neurons in mice causes intense drinking behavior, even if the animal is fully hydrated. Stimulating a second set causes an immediate halt in water consumption, even in dehydrated animals. Follow-up studies are focused on identifying the cellular and molecular pathways linking these neurons to the behavioral responses.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 771, 657, 786]]<|/det|>
+## CONCEPT CHECK 44.5
+
+<|ref|>text<|/ref|><|det|>[[512, 793, 884, 820]]<|/det|>
+1. How does alcohol affect regulation of water balance in the body?
+
+<|ref|>text<|/ref|><|det|>[[512, 822, 883, 849]]<|/det|>
+2. Why could it be dangerous to drink a very large amount of water in a short period of time?
+
+<|ref|>text<|/ref|><|det|>[[512, 852, 884, 904]]<|/det|>
+3. WHAT IF? Conn’s syndrome is a condition caused by tumors of the adrenal cortex that secrete high amounts of aldosterone in an unregulated manner. What would you expect to be the major symptom of this disorder?

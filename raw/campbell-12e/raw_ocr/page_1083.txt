@@ -1,0 +1,85 @@
+<|ref|>text<|/ref|><|det|>[[86, 42, 461, 74]]<|/det|>
+in the brain regulates the release of hormones from the hypothalamus.
+
+<|ref|>text<|/ref|><|det|>[[86, 75, 468, 125]]<|/det|>
+In the next chapter, we’ll consider how the cellular and biochemical mechanisms we have discussed contribute to nervous system function on the system level.
+
+<|ref|>text<|/ref|><|det|>[[87, 137, 474, 165]]<|/det|>
+Mastering Biology The Visual Brain: Neural Conduction and Synaptic Transmission
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 222, 418, 265]]<|/det|>
+## 48 Chapter Review
+
+<|ref|>image<|/ref|><|det|>[[480, 209, 560, 280]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[100, 298, 367, 316]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[90, 331, 471, 360]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 371, 196, 386]]<|/det|>
+## CONCEPT 48.1
+
+<|ref|>text<|/ref|><|det|>[[89, 391, 465, 423]]<|/det|>
+Neuron structure and organization reflect function in information transfer (pp. 1068–1069)
+
+<|ref|>text<|/ref|><|det|>[[99, 428, 479, 482]]<|/det|>
+- Most neurons have branched dendrites that receive signals from other neurons and an axon that transmits signals to other cells at synapses. Neurons rely on glia for functions that include nourishment, insulation, and regulation.
+
+<|ref|>image<|/ref|><|det|>[[108, 488, 450, 607]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[99, 617, 483, 658], [90, 666, 456, 692]]<|/det|>
+- A central nervous system (CNS) and a peripheral nervous system (PNS) together process information in three stages: sensory input, integration, and motor output to effector cells.
+How would severing an axon affect the flow of information in a neuron?
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 707, 197, 722]]<|/det|>
+## CONCEPT 48.2
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 727, 448, 759]]<|/det|>
+## Ion pumps and ion channels establish the resting potential of a neuron (pp. 1069–1072)
+
+<|ref|>text<|/ref|><|det|>[[90, 764, 481, 868]]<|/det|>
+- Ion concentration gradients generate a voltage difference, or membrane potential, across the plasma membrane of cells. The concentration of  \( Na^{+} \) is higher outside than inside; the reverse is true for  \( K^{+} \) . In resting neurons, the plasma membrane has many open potassium channels but few open sodium channels. Diffusion of ions, principally  \( K^{+} \) , through channels generates a resting potential, with the inside more negative than the outside.
+
+<|ref|>text<|/ref|><|det|>[[89, 871, 440, 925]]<|/det|>
+Suppose you placed an isolated neuron in a solution similar to extracellular fluid and later transferred the neuron to a solution lacking any  \( Na^{+} \) . What change would you expect in the resting potential?
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 45, 682, 59]]<|/det|>
+## CONCEPT CHECK 48.4
+
+<|ref|>text<|/ref|><|det|>[[531, 66, 907, 94]]<|/det|>
+1. How is it possible for a particular neurotransmitter to produce opposite effects in different tissues?
+
+<|ref|>text<|/ref|><|det|>[[531, 96, 904, 136]]<|/det|>
+2. Some pesticides inhibit acetylcholineesterase, the enzyme that breaks down acetylcholine. Explain how these toxins would affect EPSPs produced by acetylcholine.
+
+<|ref|>text<|/ref|><|det|>[[531, 138, 920, 178]]<|/det|>
+3. MAKE CONNECTIONS Name one or more membrane activities that occur both in fertilization of an egg and in neurotransmission across a synapse (see Figure 47.3).
+
+<|ref|>text<|/ref|><|det|>[[702, 182, 920, 195]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[581, 233, 905, 261]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 295, 645, 310]]<|/det|>
+## CONCEPT 48.3
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 315, 922, 346]]<|/det|>
+## Action potentials are the signals conducted by axons (pp. 1072–1077)
+
+<|ref|>text<|/ref|><|det|>[[531, 352, 930, 415]]<|/det|>
+- Neurons have gated ion channels that open or close in response to stimuli, leading to changes in the membrane potential. An increase in the magnitude of the membrane potential is a hyperpolarization; a decrease is a depolarization. Changes in membrane potential that vary continuously with the strength of a stimulus are known as graded potentials.
+
+<|ref|>text<|/ref|><|det|>[[531, 415, 935, 558]]<|/det|>
+- An action potential is a brief, all-or-none depolarization of a neuron’s plasma membrane. When a graded depolarization brings the membrane potential to threshold, many voltage-gated ion channels open, triggering an inflow of  \( Na^{+} \) that rapidly brings the membrane potential to a positive value. A negative membrane potential is restored by the inactivation of sodium channels and by the opening of many voltage-gated potassium channels, which increases  \( K^{+} \) outflow. A refractory period follows, corresponding to the interval when the sodium channels are inactivated.
+
+<|ref|>image<|/ref|><|det|>[[548, 566, 942, 784]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 797, 936, 877], [530, 883, 925, 924]]<|/det|>
+- A nerve impulse travels from the axon hillock to the synaptic terminals by propagating a series of action potentials along the axon. The speed of conduction increases with the diameter of the axon and, in many vertebrate axons, with myelination. Action potentials in myelinated axons appear to jump from one node of Ranvier to the next, a process called saltatory conduction.
+INTERPRET THE DATA Assuming a refractory period equal in length to the action potential (see graph above), what is the maximum frequency per unit time at which a neuron could fire action potentials?

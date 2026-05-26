@@ -1,0 +1,74 @@
+<|ref|>text<|/ref|><|det|>[[58, 42, 463, 99]]<|/det|>
+Figure 6.19 A peroxisome. Peroxisomes are roughly spherical and often have a granular or crystalline core that is thought to be a dense collection of enzyme molecules. Chloroplasts and mitochondria cooperate with peroxisomes in certain metabolic functions (TEM).
+
+<|ref|>image<|/ref|><|det|>[[89, 105, 430, 255]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 285, 280, 304]]<|/det|>
+## Peroxisomes: Oxidation
+
+<|ref|>text<|/ref|><|det|>[[59, 309, 460, 607]]<|/det|>
+The peroxisome is a specialized metabolic compartment bounded by a single membrane (Figure 6.19). Peroxisomes contain enzymes that remove hydrogen atoms from various substrates and transfer them to oxygen ( \( O_{2} \) ), producing hydrogen peroxide ( \( H_{2}O_{2} \) ) as a by-product (from which the organelle derives its name). These reactions have many different functions. Some peroxisomes use oxygen to break fatty acids down into smaller molecules that are transported to mitochondria and used as fuel for cellular respiration. Peroxisomes in the liver detoxify alcohol and other harmful compounds by transferring hydrogen from the poisonous components to oxygen. The  \( H_{2}O_{2} \)  formed by peroxisomes is itself toxic, but the organelle also contains an enzyme that converts  \( H_{2}O_{2} \)  to water. This is an excellent example of how the cell’s compartmental structure is crucial to its functions: The enzymes that produce  \( H_{2}O_{2} \)  and those that dispose of this toxic compound are sequestered away from other cellular components that could be damaged.
+
+<|ref|>text<|/ref|><|det|>[[59, 608, 454, 706]]<|/det|>
+Specialized peroxisomes called glyoxysomes are found in the fat-storing tissues of plant seeds. These organelles contain enzymes that initiate the conversion of fatty acids to sugar, which the emerging seedling uses as a source of energy and carbon until it can produce its own sugar by photosynthesis.
+
+<|ref|>text<|/ref|><|det|>[[59, 707, 456, 790]]<|/det|>
+Peroxisomes grow larger by incorporating proteins made in the cytosol and ER, as well as lipids made in the ER and within the peroxisome itself. But how peroxisomes increase in number and how they arose in evolution—as well as what organelles they are related to—are still open questions.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 800, 201, 815]]<|/det|>
+## CONCEPT CHECK 6.5
+
+<|ref|>text<|/ref|><|det|>[[62, 821, 416, 860]]<|/det|>
+1. Describe two characteristics shared by chloroplasts and mitochondria. Consider both function and membrane structure.
+
+<|ref|>text<|/ref|><|det|>[[61, 863, 342, 877]]<|/det|>
+2. Do plant cells have mitochondria? Explain.
+
+<|ref|>text<|/ref|><|det|>[[61, 880, 420, 920]]<|/det|>
+3. WHAT IF? A classmate proposes that mitochondria and chloroplasts should be classified in the endomembrane system. Argue against the proposal.
+
+<|ref|>text<|/ref|><|det|>[[231, 924, 446, 937]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 46, 614, 62]]<|/det|>
+## CONCEPT 6.6
+
+<|ref|>title<|/ref|><|det|>[[506, 72, 877, 143]]<|/det|>
+# The cytoskeleton is a network of fibers that organizes structures and activities in the cell
+
+<|ref|>text<|/ref|><|det|>[[505, 149, 909, 299]]<|/det|>
+In the early days of electron microscopy, biologists thought that the organelles of a eukaryotic cell floated freely in the cytosol. But improvements in both light microscopy and electron microscopy have revealed the cytoskeleton, a network of fibers extending throughout the cytoplasm (Figure 6.20). Bacterial cells also have fibers that form a type of cytoskeleton, constructed of proteins similar to eukaryotic ones, but here we will concentrate on eukaryotes. The eukaryotic cytoskeleton plays a major role in organizing the structures and activities of the cell.
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 313, 909, 333]]<|/det|>
+## Roles of the Cytoskeleton: Support and Motility
+
+<|ref|>text<|/ref|><|det|>[[505, 337, 901, 552]]<|/det|>
+The most obvious function of the cytoskeleton is to give mechanical support to the cell and maintain its shape. This is especially important for animal cells, which lack walls. The remarkable strength and resilience of the cytoskeleton as a whole are based on its architecture. Like a dome tent, the cytoskeleton is stabilized by a balance between opposing forces exerted by its elements. And just as the skeleton of an animal helps fix the positions of other body parts, the cytoskeleton provides anchorage for many organelles and even cytosolic enzyme molecules. The cytoskeleton is more
+
+<|ref|>text<|/ref|><|det|>[[506, 551, 899, 568]]<|/det|>
+dynamic than an animal skeleton, however. It can be quickly
+
+<|ref|>text<|/ref|><|det|>[[506, 568, 900, 584]]<|/det|>
+dismantled in one part of the cell and reassembled in a new
+
+<|ref|>text<|/ref|><|det|>[[506, 585, 800, 600]]<|/det|>
+location, changing the shape of the cell.
+
+<|ref|>text<|/ref|><|det|>[[506, 602, 884, 617]]<|/det|>
+Some types of cell motility (movement) also involve the
+
+<|ref|>text<|/ref|><|det|>[[506, 618, 884, 632]]<|/det|>
+cytoskeleton. The term cell motility includes both changes in
+
+<|ref|>text<|/ref|><|det|>[[506, 618, 884, 713]]<|/det|>
+cytoskeleton. The term cell motility includes both changes in the cytoskeleton.
+
+<|ref|>text<|/ref|><|det|>[[506, 618, 900, 714]]<|/det|>
+The cytoskeleton is a network of proteins that move within the cell. The cytoskeletal elements have been tagged with different fluorescent molecules: green for microtubules and reddish-orange for microfilaments. A third component of the cytoskeleton, intermediate filaments, is not evident here. (The blue color tags
+
+<|ref|>image<|/ref|><|det|>[[528, 720, 884, 915]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[508, 921, 847, 936]]<|/det|>
+Mastering Biology BioFlix Animation: Cytoskeleton

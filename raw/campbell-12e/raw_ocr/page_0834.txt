@@ -1,0 +1,51 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 75, 361, 117]]<|/det|>
+## Using Positive and Negative Correlations to Interpret Data
+
+<|ref|>text<|/ref|><|det|>[[64, 127, 463, 222]]<|/det|>
+Do Monkey Flower Species Differ in Allocating Their Energy to Sexual Versus Asexual Reproduction? Over the course of its life span, a plant captures only a finite amount of resources and energy, which must be allocated to best meet the plant's individual requirements for maintenance, growth, defense, and reproduction. Researchers examined how five species of monkey flower (genus Mimulus) use their resources for sexual and asexual reproduction.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 230, 210, 244]]<|/det|>
+## How the Experiment
+
+<|ref|>text<|/ref|><|det|>[[64, 245, 220, 387]]<|/det|>
+was Done. After growing specimens of each species in separate pots in the open, the researchers determined averages for nectar volume, nectar concentration, seeds produced per flower, and the number of times the plants were visited by broad-tailed
+
+<|ref|>image<|/ref|><|det|>[[240, 243, 450, 361]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[64, 387, 459, 454], [65, 461, 241, 476]]<|/det|>
+hummingbirds (Selasphorus platycercus, shown here). Using greenhouse-grown specimens, they determined the average number of rooted branches per gram fresh shoot weight for each of the species. The phrase rooted branches refers to asexual reproduction through horizontal shoots that develop roots.
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[66, 478, 900, 610]]<|/det|>
+<table><tr><td>Species</td><td>Nectar Volume ( \( \mu \) L)</td><td>Nectar Concentration (% weight of sucrose/ total weight)</td><td colspan="2">Seeds per Flower</td><td>Visits per Flower</td><td>Rooted Branches per Gram Shoot Weight</td></tr><tr><td>M. rupestris</td><td>4.93</td><td>16.6</td><td colspan="2">2.2</td><td>0.22</td><td>0.673</td></tr><tr><td>M. eastwoodiae</td><td>4.94</td><td>19.8</td><td colspan="2">25</td><td>0.74</td><td>0.488</td></tr><tr><td>M. nelsonii</td><td>20.25</td><td>17.1</td><td colspan="2">102.5</td><td>1.08</td><td>0.139</td></tr><tr><td>M. verbenaceus</td><td>38.96</td><td>16.9</td><td colspan="2">155.1</td><td>1.26</td><td>0.091</td></tr><tr><td>M. cardinalis</td><td>50.00</td><td>19.9</td><td colspan="2">283.7</td><td>1.75</td><td>0.069</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[65, 614, 793, 627]]<|/det|>
+Data from S. Sutherland and R. K. Vickery, Jr., Trade-offs between sexual and asexual reproduction in the genus Mimulus, Oecologia 76:330–335 (1998).
+
+<|ref|>text<|/ref|><|det|>[[64, 700, 456, 767]]<|/det|>
+become more favorable. In the Scientific Skills Exercise, you can use data to determine which species of monkey flower are mainly asexual reproducers and which are mainly sexual reproducers.
+
+<|ref|>text<|/ref|><|det|>[[63, 769, 461, 923]]<|/det|>
+Although sexual reproduction involving two genetically different plants produces the most genetically diverse offspring, some plants, such as garden peas, usually self-fertilize. This process, called “selfing,” is a desirable attribute in some crop plants because it heightens the probability that every ovule will develop into a seed. In many angiosperm species, however, mechanisms have evolved that make it difficult or impossible for a flower to fertilize itself, as we’ll see next.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 76, 664, 91]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[510, 94, 903, 252]]<|/det|>
+1. A correlation is a way to describe the relationship between two variables. In a positive correlation, as the values of one of the variables increase, the values of the second variable also increase. In a negative correlation, as the values of one of the variables increase, the values of the second variable decrease. Or there may be no correlation between two variables. If researchers know how to vary the values of one variable based on what they know about the other variables, then a positive correlation is observed. This means that as one variable increases (e.g., the volume of nectar production in this genus), the other variable also tends to increase. This is called a positive correlation.
+
+<|ref|>text<|/ref|><|det|>[[510, 253, 900, 293]]<|/det|>
+2. (a) Which Mimulus species would you categorize as mainly asexual reproducers? Why? (b) Which species would you categorize as mainly sexual reproducers? Why?
+
+<|ref|>text<|/ref|><|det|>[[510, 295, 901, 348]]<|/det|>
+3. (a) Which species would probably fare better in response to a pathogen that infects all Mimulus species? (b) Which species would fare better if a pathogen caused hummingbird populations to dwindle?
+
+<|ref|>text<|/ref|><|det|>[[510, 356, 872, 385]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 700, 896, 720]]<|/det|>
+## Mechanisms That Prevent Self-Fertilization
+
+<|ref|>text<|/ref|><|det|>[[506, 724, 907, 924]]<|/det|>
+The various mechanisms that prevent self-fertilization contribute to genetic variety by ensuring that the sperm and egg come from different parents. Some species of plants cannot self-fertilize because different individuals have either staminate flowers (lacking carpels) or carpellate flowers (lacking stamens) (Figure 38.14a). Other plants have flowers with functional stamens and carpels that mature at different times or are structurally arranged in such a way that it is unlikely that an animal pollinator could transfer pollen from an anther to a stigma of the same flower (Figure 38.14b). However, the most common anti-selfing mechanism in flowering plants is self-incompatibility, the ability of a plant to reject its

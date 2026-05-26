@@ -1,0 +1,42 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 495, 139]]<|/det|>
+Figure 16.21 Shortening of the ends of linear DNA molecules. Here we follow the left end of one DNA molecule through two rounds of replication. After the first round, the new lagging strand is shorter than its template. After a second round, both the leading and lagging strands have become shorter than the original parental DNA. Although not shown here, the other ends of these chromosomal DNA molecules (not shown) also become shorter.
+
+<|ref|>image<|/ref|><|det|>[[94, 151, 497, 646]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 689, 479, 805], [87, 806, 490, 923]]<|/det|>
+As shown in Figure 16.21, telomeres become shorter during every round of replication. Thus, as expected, telomeric DNA tends to be shorter in dividing somatic cells of older individuals and in cultured cells that have divided many times. It has been proposed that shortening telomeres is somehow connected to the aging process of certain tissues and even to aging of the organism as a whole.
+But what about germ cells, whose genome must persist virtually unchanged from an organism to its offspring over many generations? If the chromosomes of germ cells became shorter in every cell cycle, essential genes would eventually be missing from the gametes they produce. However, this does not occur: An enzyme called telomerase catalyzes the length-enin of telomeres in eukaryotic germ cells, thus restoring
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 43, 935, 85]]<|/det|>
+Figure 16.22 Telomeres. Eukaryotes have repetitive, noncoding sequences called telomeres at the ends of their DNA. Telomeres are stained orange in these mouse chromosomes (LM).
+
+<|ref|>image<|/ref|><|det|>[[532, 90, 929, 252]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 280, 928, 413], [531, 424, 904, 439]]<|/det|>
+their original length and compensating for the shortening that occurs during DNA replication. This enzyme contains its own RNA molecule that it uses as a template to artificially “extend” the leading strand, allowing the lagging strand to maintain a given length. Telomerase is not active in most human somatic cells, but its activity varies from tissue to tissue. The activity of telomerase in germ cells results in telomeres of maximum length in the zygote.
+Mastering Biology BBC Video: Can Humans Live Forever?
+
+<|ref|>text<|/ref|><|det|>[[530, 447, 933, 731]]<|/det|>
+Normal shortening of telomeres may protect organisms from cancer by limiting the number of divisions that somatic cells can undergo. Cells from large tumors often have unusually short telomeres, as we would expect for cells that have undergone many cell divisions. Further shortening would presumably lead to self-destruction of the tumor cells.
+
+Telomerase activity is abnormally high in cancerous somatic cells, suggesting that its ability to stabilize telomere length may allow these cancer cells to persist. Many cancer cells do seem capable of unlimited cell division, as do immortal strains of cultured cells (see Concept 12.3). For several years, researchers have studied inhibition of telomerase as a possible cancer therapy. While studies that inhibited telomerease in mice with tumors have led to the death of cancer cells, eventually the cells have restored the length of their telomeres by an alternative pathway. This is an area of ongoing research that may eventually yield useful cancer treatments.
+
+<|ref|>sub_title<|/ref|><|det|>[[538, 741, 686, 756]]<|/det|>
+## CONCEPT CHECK 16.2
+
+<|ref|>text<|/ref|><|det|>[[535, 762, 891, 789]]<|/det|>
+1. What role does complementary base pairing play in the replication of DNA?
+
+<|ref|>text<|/ref|><|det|>[[535, 792, 864, 819]]<|/det|>
+2. Identify two major functions of DNA pol III in DNA replication.
+
+<|ref|>text<|/ref|><|det|>[[535, 821, 929, 848]]<|/det|>
+3. MAKE CONNECTIONS What is the relationship between DNA replication and the S phase of the cell cycle? See Figure 12.6.
+
+<|ref|>text<|/ref|><|det|>[[535, 850, 925, 904]]<|/det|>
+4. VISUAL SKILLS If the DNA pol I in a given cell were non-functional, how would that affect the synthesis of a leading strand? In the overview box in Figure 16.18, point out where DNA pol I would normally function on the top leading strand.
+
+<|ref|>text<|/ref|><|det|>[[701, 907, 919, 920]]<|/det|>
+For suggested answers, see Appendix A.

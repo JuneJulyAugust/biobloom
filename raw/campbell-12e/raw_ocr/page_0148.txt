@@ -1,0 +1,79 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 448, 75]]<|/det|>
+difference between the free energy of the final state and the free energy of the initial state:
+
+<|ref|>equation<|/ref|><|det|>[[170, 82, 352, 98]]<|/det|>
+ \[ \Delta G=G_{final state}-G_{initial state} \] 
+
+<|ref|>text<|/ref|><|det|>[[60, 105, 455, 187]]<|/det|>
+For a reaction to have a negative  \( \Delta G \) , the system must lose free energy during the change from initial state to final state. Because it has less free energy, the system in its final state is less likely to change and is therefore more stable than it was previously.
+
+<|ref|>text<|/ref|><|det|>[[60, 188, 459, 419]]<|/det|>
+We can think of free energy as a measure of a system’s instability—its tendency to change to a more stable state. Unstable systems (higher G) tend to change in such a way that they become more stable (lower G). For example, a diver on top of a platform is less stable (more likely to fall) than when floating in the water; a drop of concentrated dye is less stable (more likely to disperse) than when the dye is spread randomly through the liquid; and a glucose molecule is less stable (more likely to break down) than the simpler molecules into which it can be split (Figure 8.5). Unless something prevents it, each of these systems will move toward greater stability: The diver falls, the solution becomes uniformly colored, and the glucose molecule is broken down into smaller molecules.
+
+<|ref|>text<|/ref|><|det|>[[60, 420, 466, 520], [500, 42, 907, 225]]<|/det|>
+Another term that describes a state of maximum stability is equilibrium, which you learned about in Concept 2.4 in connection with chemical reactions. At equilibrium, the forward and reverse reactions occur at the same rate, and there is no further net change in the relative concentration of products and reactants. For a system at equilibrium, G is at its lowest possible value in that system. Free energy increases when a reaction is somehow pushed away from equilibrium, perhaps by removing some of the products (and thus changing their concentration relative to that of the reactants). We can think of the equilibrium state as a free-energy valley. Any change from the equilibrium position will have a positive  \( \Delta G \)  and will not be spontaneous. For this reason, systems never spontaneously move away from equilibrium. Because a system at A process is spontaneous and can perform work only when it is moving toward equilibrium.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 247, 771, 267]]<|/det|>
+## Free Energy and Metabolism
+
+<|ref|>text<|/ref|><|det|>[[502, 271, 897, 304]]<|/det|>
+We can now apply the free-energy concept more specifically to the chemistry of life’s processes.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 318, 781, 350]]<|/det|>
+## Exergonic and Endergonic Reactions in Metabolism
+
+<|ref|>text<|/ref|><|det|>[[501, 356, 896, 522]]<|/det|>
+Based on their free-energy changes, chemical reactions can be classified as either exergonic (“energy outward”) or endergonic (“energy inward”). An exergonic reaction proceeds with a net release of free energy (Figure 8.6a). Because the chemical mixture loses free energy (G decreases),  \( \Delta G \)  is negative for an exergonic reaction. Using  \( \Delta G \)  as a standard for spontaneously, exergonic reactions are those that occur spontaneously. (Remember, the word spontaneous implies that it is energetically favorable, not that it will occur rapidly.) The magnitude of  \( \Delta G \)  for an exergonic reaction
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 554, 644, 604]]<|/det|>
+## Figure 8.5 The relationship of free energy to stability, work capacity, and spontaneous change. Unstable systems (top) are rich in free energy, G. They tend to change spontaneously to a more stable state (bottom). This “downhill” change can be harnessed to perform work.
+
+<|ref|>text<|/ref|><|det|>[[84, 621, 256, 648]]<|/det|>
+• More free energy (higher G)
+• Less stable
+
+<|ref|>text<|/ref|><|det|>[[85, 648, 220, 660]]<|/det|>
+• Greater work capacity
+
+<|ref|>text<|/ref|><|det|>[[70, 670, 266, 696]]<|/det|>
+• Less free energy (lower G)
+• More stable
+
+<|ref|>text<|/ref|><|det|>[[70, 707, 271, 728]]<|/det|>
+• The system becomes more stable.
+
+<|ref|>text<|/ref|><|det|>[[70, 729, 250, 744]]<|/det|>
+• The released free energy can
+
+<|ref|>text<|/ref|><|det|>[[85, 745, 234, 758]]<|/det|>
+be harnessed to do work.
+
+<|ref|>text<|/ref|><|det|>[[84, 765, 241, 779]]<|/det|>
+• Less free energy (lower G)
+
+<|ref|>text<|/ref|><|det|>[[85, 778, 163, 790]]<|/det|>
+• More stable
+
+<|ref|>text<|/ref|><|det|>[[84, 791, 201, 804]]<|/det|>
+• Less work capacity
+
+<|ref|>image<|/ref|><|det|>[[290, 616, 420, 812]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[250, 817, 444, 856]]<|/det|>
+(a) Gravitational motion. Objects move spontaneously from a higher altitude to a lower one.
+
+<|ref|>image<|/ref|><|det|>[[480, 617, 639, 812]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[470, 817, 660, 856]]<|/det|>
+(b) Diffusion. Molecules in a drop of dye diffuse until they are randomly dispersed.
+
+<|ref|>image<|/ref|><|det|>[[708, 633, 857, 812]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[691, 817, 889, 856]]<|/det|>
+(c) Chemical reaction. In a cell, a glucose molecule is broken down into simpler molecules.
+
+<|ref|>text<|/ref|><|det|>[[60, 862, 653, 903]]<|/det|>
+MAKE CONNECTIONS Compare the redistribution of molecules shown in (b) to the transport of hydrogen ions  \( \left(H^{+}\right) \)  across a membrane by a proton pump, creating a concentration gradient (see Figure 7.18). Which process(es) result(s) in higher free energy? Which system(s) can do work?

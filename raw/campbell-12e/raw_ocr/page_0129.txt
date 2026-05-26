@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 242]]<|/det|>
+Membranes must be fluid to work properly; the fluidity of a membrane affects both its permeability and the ability of membrane proteins to move to where their function is needed. Usually, membranes are about as fluid as olive oil. When a membrane solidifies, its permeability changes, and enzymatic proteins in the membrane may become inactive if their activity requires movement within the membrane. However, membranes that are too fluid cannot support protein function either. Therefore, extreme environments (for example, those with extreme temperatures) pose a challenge for life, resulting in evolutionary adaptations that include differences in membrane lipid composition.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 264, 437, 303]]<|/det|>
+## Evolution of Differences in Membrane Lipid Composition
+
+<|ref|>text<|/ref|><|det|>[[89, 308, 491, 489]]<|/det|>
+EVOLUTION Variations in the cell membrane lipid compositions of many species appear to be evolutionary adaptations that maintain the appropriate membrane fluidity under specific environmental conditions. For instance, fishes that live in extreme cold have membranes with a high proportion of unsaturated hydrocarbon tails, enabling their membranes to remain fluid in spite of the low temperature (see Figure 7.5a). At the other extreme, some bacteria and archaea thrive at temperatures greater than  \( 90^{\circ} \) C (194°F) in thermal hot springs and geysers. Their membranes include unusual lipids that may prevent excessive fluidity at such high temperatures.
+
+<|ref|>text<|/ref|><|det|>[[89, 490, 489, 690]]<|/det|>
+The ability to change the lipid composition of cell membranes in response to changing temperatures has evolved in organisms that live where temperature varies. In many plants, that tolerance extreme cold, such as winter wheat, the percentage of unsaturated phospholipids increases in autumn, an adjustment that keeps the membranes from solidifying during winter. Some bacteria and archaea also exhibit different proportions of unsaturated phospholipids in their cell membranes, depending on the temperature at which they are growing. Overall, natural selection has apparently favored organisms whose mix of membrane lipids ensures an appropriate level of membrane fluidity for their environment.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 712, 457, 731]]<|/det|>
+## Membrane Proteins and Their Functions
+
+<|ref|>text<|/ref|><|det|>[[89, 736, 483, 768]]<|/det|>
+Now we come to the mosaic aspect of the fluid mosaic model. Somewhat like a tile mosaic (shown here), a membrane is a
+
+<|ref|>text<|/ref|><|det|>[[171, 769, 476, 935]]<|/det|>
+collage of different proteins, often clustered together in groups, embedded in the fluid matrix of the lipid bilayer (see Figure 7.3). More than 50 kinds of proteins have been found in the plasma membrane of red blood cells, for example. Phospholipids form the main fabric of the membrane, but proteins determine most of the membrane’s
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 43, 720, 58]]<|/det|>
+## ▶ Figure 7.6 The structure
+
+<|ref|>text<|/ref|><|det|>[[511, 58, 733, 272]]<|/det|>
+of a transmembrane protein. Bacteriorhodopsin (a bacterial transport protein) has a distinct orientation in the membrane, with its N-terminus outside the cell and its C-terminus inside. This ribbon model highlights the secondary structure of the hydrophobic parts, including seven transmembrane helices, which lie mostly within the hydrophobic interior of the membrane. The nonhelical hydrophilic segments are in contact with the aqueous solutions on the
+
+<|ref|>image<|/ref|><|det|>[[736, 50, 933, 265]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[511, 308, 940, 356], [529, 357, 936, 372]]<|/det|>
+functions. Different types of cells contain different sets of membrane proteins, and the various membranes within a cell each have a unique collection of proteins.
+Notice in Figure 7.3 that there are two major populations of membrane proteins: integral proteins and peripheral proteins.
+
+<|ref|>text<|/ref|><|det|>[[529, 371, 936, 638]]<|/det|>
+Integral proteins penetrate the hydrophobic interior of the membrane. The majority are transmembrane proteins, which span the membrane; other integral proteins extend only partway into the hydrophobic interior. The hydrophilic regions of an integral protein consist of one or more stretches of nonpolar amino acids (see Figure 5.14), typically 20–30 amino acids in length, usually coiled into α-helices (Figure 7.6). The hydrophobic parts of the molecule are exposed to the aqueous solutions on either side of the membrane. Some proteins also have one or more hydrophilic channels that allow passage through the membrane of hydrophobic substances (even of water itself). Peripheral proteins are not embedded in the lipid bilayer at all; they are loosely bound to the surface of the membrane, often to exposed parts of integral proteins (see Figure 7.3).
+
+<|ref|>text<|/ref|><|det|>[[529, 624, 939, 771]]<|/det|>
+integral proteins are not embedded in the lipid bilayer at all; they are loosely bound to the surface of the membrane, often exposed parts of integral proteins (see Figure 7.3). On the cytoplasmic side of the plasma membrane, some membrane proteins are held in place by attachment to the cytoskeleton. And on the extracellular side, certain membrane proteins may attach to materials outside the cell. For example, in animal cells, membrane proteins may be attached to fibers of the extracellular matrix (see Figure 6.28; integrins are one type of integral, transmembrane protein).
+
+<|ref|>text<|/ref|><|det|>[[530, 771, 930, 854]]<|/det|>
+These attachments combine to give animal cells a stronger framework than the plasma membrane alone could provide. Figure 7.7 illustrates six major functions performed by proteins of the plasma membrane. A single cell may have different membrane proteins that carry out various functions, and one protein may itself carry out multiple functions. Thus, the membrane is a functional mosaic as well as a structural one.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 865, 890, 894]]<|/det|>
+## Mastering Biology Animation: Functions of the Plasma Membrane
+
+<|ref|>text<|/ref|><|det|>[[530, 901, 910, 934]]<|/det|>
+Proteins on a cell’s surface are important in the medi-cal field. For example, a protein called CD4 on the surface

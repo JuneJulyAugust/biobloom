@@ -1,0 +1,132 @@
+<|ref|>sub_title<|/ref|><|det|>[[101, 48, 345, 65]]<|/det|>
+## Figure 20.7 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[106, 71, 406, 89]]<|/det|>
+## The Polymerase Chain Reaction (PCR)
+
+<|ref|>text<|/ref|><|det|>[[106, 102, 520, 144]]<|/det|>
+Technique PCR requires double-stranded DNA containing the target sequence, a heat-resistant DNA polymerase, all four nucleotides, and two 15- to 20-nucleotide single DNA strands that serve as primers. One primer is complementary to one end of the target sequence on one strand; the
+
+<|ref|>text<|/ref|><|det|>[[106, 146, 543, 200]]<|/det|>
+other end of the sequence on the other strand. Genomic DNA
+
+<|ref|>image<|/ref|><|det|>[[106, 201, 550, 875]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[101, 889, 528, 918]]<|/det|>
+Results After three cycles, two molecules match the target sequence exactly. After 30 more cycles, over 1 billion ( \( 10^{9} \) ) molecules match.
+
+<|ref|>text<|/ref|><|det|>[[102, 920, 477, 936], [584, 42, 935, 291]]<|/det|>
+Mastering Biology Animation: Copying DNA Through PCR would be denatured along with the DNA during the first heating step and would have to be replaced after each cycle. The key to automating PCR was the discovery of an unusual heat-stable DNA polymerase enzyme called Taq polymerase, named after this bacterial species, Thermus aquaticus, lives in hot springs, and the stability of its DNA polymerase enhances its ability to function at temperatures up to 95°C. Today, researchers also use a DNA polymerase from the archaean species Pyrococcus furiosus. This enzyme, called Pfu polymerase, is more accurate and stable but more expensive than Taq polymerase.
+
+<|ref|>text<|/ref|><|det|>[[585, 291, 930, 290]]<|/det|>
+purposes.
+
+<|ref|>text<|/ref|><|det|>[[585, 291, 929, 292]]<|/det|>
+PCR is speedy and very specific. Only a minus-
+
+<|ref|>text<|/ref|><|det|>[[585, 290, 928, 291]]<|/det|>
+cule amount of DNA need be present in the starting
+
+<|ref|>text<|/ref|><|det|>[[585, 291, 925, 292]]<|/det|>
+material, and this DNA can be partially degraded,
+
+<|ref|>text<|/ref|><|det|>[[585, 293, 925, 306]]<|/det|>
+as long as there are a few copies of the complete
+
+<|ref|>text<|/ref|><|det|>[[585, 307, 925, 308]]<|/det|>
+target sequence. The key to the high specificity is
+
+<|ref|>text<|/ref|><|det|>[[585, 308, 925, 323]]<|/det|>
+the pair of primers used for each PCR amplifica-
+
+<|ref|>text<|/ref|><|det|>[[585, 323, 925, 339]]<|/det|>
+tion. The primer sequences are chosen so that they
+
+<|ref|>text<|/ref|><|det|>[[585, 339, 920, 355]]<|/det|>
+hybridize only to sequences at opposite ends of the
+
+<|ref|>text<|/ref|><|det|>[[585, 355, 910, 370]]<|/det|>
+cycles, about a billion copies of the target sequence
+
+<|ref|>text<|/ref|><|det|>[[585, 371, 911, 382]]<|/det|>
+are present!
+
+<|ref|>text<|/ref|><|det|>[[585, 384, 930, 410]]<|/det|>
+Despite its speed and specificity, PCR amplifi-
+cation cannot substitute for gene cloning in cells
+
+<|ref|>text<|/ref|><|det|>[[585, 411, 920, 441]]<|/det|>
+to make large amounts of a gene. This is because the polymerase that are used have no proofread-
+
+<|ref|>text<|/ref|><|det|>[[585, 442, 930, 458]]<|/det|>
+ing function, and occasional errors during PCR
+
+<|ref|>text<|/ref|><|det|>[[585, 459, 925, 474]]<|/det|>
+replication limit the number of good copies and
+
+<|ref|>text<|/ref|><|det|>[[585, 475, 925, 490]]<|/det|>
+the length of DNA fragments that can be copied.
+
+<|ref|>text<|/ref|><|det|>[[585, 490, 925, 506]]<|/det|>
+sequenced so that those with error-free inserts can
+
+<|ref|>text<|/ref|><|det|>[[585, 506, 666, 555]]<|/det|>
+be selected.
+
+<|ref|>text<|/ref|><|det|>[[585, 556, 925, 572]]<|/det|>
+Devised in 1985, PCR has had a major impact on
+
+<|ref|>text<|/ref|><|det|>[[585, 572, 925, 590]]<|/det|>
+biological research and genetic engineering. PCR
+
+<|ref|>text<|/ref|><|det|>[[585, 589, 925, 610]]<|/det|>
+the length of DNA fragments that can be copied.
+
+<|ref|>text<|/ref|><|det|>[[585, 610, 925, 630]]<|/det|>
+Instead, PCR is used to provide the specific DNA
+
+<|ref|>text<|/ref|><|det|>[[585, 630, 925, 655]]<|/det|>
+fragment for cloning. PCR primers are synthesized
+
+<|ref|>text<|/ref|><|det|>[[585, 656, 930, 678]]<|/det|>
+to include a restriction site at each end of the DNA
+
+<|ref|>text<|/ref|><|det|>[[585, 679, 930, 690]]<|/det|>
+fragment that matches the site in the cloning vec-
+
+<|ref|>text<|/ref|><|det|>[[585, 691, 930, 707]]<|/det|>
+tor, and the fragment and vector are cut and ligated
+
+<|ref|>text<|/ref|><|det|>[[585, 707, 930, 722]]<|/det|>
+together (Figure 20.8). The resulting plasmids are
+
+<|ref|>text<|/ref|><|det|>[[585, 723, 930, 738]]<|/det|>
+sequenced so that those with error-free inserts can
+
+<|ref|>text<|/ref|><|det|>[[585, 739, 666, 754]]<|/det|>
+be selected.
+
+<|ref|>text<|/ref|><|det|>[[585, 755, 930, 804]]<|/det|>
+Devised in 1985, PCR has had a major impact on biological research and genetic engineering. PCR
+
+<|ref|>text<|/ref|><|det|>[[585, 805, 930, 820]]<|/det|>
+has been used to amplify DNA from a wide variety of
+
+<|ref|>text<|/ref|><|det|>[[585, 821, 930, 836]]<|/det|>
+sources: a 40,000-year-old frozen woolly mammoth;
+
+<|ref|>text<|/ref|><|det|>[[585, 837, 930, 852]]<|/det|>
+fingerprints or tiny amounts of blood, tissue, or
+
+<|ref|>text<|/ref|><|det|>[[585, 853, 931, 868]]<|/det|>
+semen found at crime scenes; single embryonic cells
+
+<|ref|>text<|/ref|><|det|>[[585, 869, 930, 884]]<|/det|>
+for rapid prenatal diagnosis of genetic disorders (see
+
+<|ref|>text<|/ref|><|det|>[[585, 885, 931, 900]]<|/det|>
+Figure 14.19); and cells infected with viruses that are
+
+<|ref|>text<|/ref|><|det|>[[606, 949, 911, 963]]<|/det|>
+CHAPTER 20 DNA Tools and Biotechnology

@@ -1,0 +1,80 @@
+<|ref|>sub_title<|/ref|><|det|>[[97, 45, 198, 60]]<|/det|>
+## CONCEPT 45.2
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 66, 422, 113]]<|/det|>
+## Feedback regulation and coordination with the nervous system are common pathways (pp. 1004–1011)
+
+<|ref|>text<|/ref|><|det|>[[89, 118, 480, 157]]<|/det|>
+- Hormone pathways may include negative feedback, which dampens the stimulus and thus limits the response, or positive feedback, which amplifies the stimulus and drives the response to completion.
+
+<|ref|>text<|/ref|><|det|>[[89, 157, 485, 208]]<|/det|>
+- In a simple endocrine pathway, endocrine cells respond directly to a stimulus. By contrast, in a simple neuroendocrine pathway, a sensory neuron receives the stimulus.
+
+<|ref|>image<|/ref|><|det|>[[88, 211, 490, 375]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[89, 380, 488, 457], [90, 456, 483, 533]]<|/det|>
+- In insects, molting and development are controlled by three hormones: PTTH; ecdysteroid, whose release is triggered by PTHT; and juvenile hormone. Coordination of signals from the nervous and endocrine systems and modulation of one hormone activity by another bring about the sequence of developmental stages that lead to an adult form.
+- In vertebrates, neurosecretory cells in the hypothalamus produce two hormones that are secreted by the posterior pituitary and that act directly on nonendocrine tissues:
+
+<|ref|>text<|/ref|><|det|>[[90, 533, 470, 572]]<|/det|>
+- Other hypothalamic cells produce hormones that are transported to the anterior pituitary, where they stimulate or inhibit the release of particular hormones.
+
+<|ref|>text<|/ref|><|det|>[[90, 572, 488, 650]]<|/det|>
+- Often, anterior pituitary hormones act in a cascade. For example, the secretion of thyroid-stimulating hormone (TSH) is regulated by thyrotropin-releasing hormone (TRH). TSH in turn induces the thyroid gland to secrete thyroid hormone, a combination of the iodine-containing hormones  \( T_{3} \)  and  \( T_{4} \) . Thyroid hormone stimulates metabolism and influences development and maturation.
+
+<|ref|>image<|/ref|><|det|>[[203, 653, 383, 933]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 43, 930, 134], [531, 142, 878, 169]]<|/det|>
+- Most anterior pituitary hormones are tropic hormones, acting on endocrine tissues or glands to regulate hormone secretion. Tropic hormones of the anterior pituitary include TSH, follicle-stimulating hormone (FSH), luteinizing hormone (LH), and adrenocorticotropic hormone (ACTH). Growth of the anterior nucleus controls the production of growth factors by other tissues.
+? Which major endocrine organs described in Figure 45.8 are regulated independently of the hypothalamus and pituitary?
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 189, 641, 204]]<|/det|>
+## CONCEPT 45.3
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 209, 856, 255]]<|/det|>
+## Endocrine glands respond to diverse stimuli in regulating homeostasis, development, and behavior (pp. 1011–1016)
+
+<|ref|>text<|/ref|><|det|>[[531, 261, 931, 365]]<|/det|>
+- Parathyroid hormone (PTH), secreted by the parathyroi glands, causes bone to release  \( Ca^{2+} \)  into the blood and stimulates reabsorption of  \( Ca^{2+} \)  in the kidneys. PTH also stimulates the release of  \( Ca^{2+} \)  from food. Calcitonin, secreted by the thyroid, has the opposite effects in bones and kidneys as PTH. Calcitonin is important for calcium homeostasis in adults of some vertebrates, but not humans.
+
+<|ref|>text<|/ref|><|det|>[[531, 365, 920, 454]]<|/det|>
+- In response to stress, neurosecretory cells in the adrenal medulla release epinephrine and norepinephrine, which mediate various fight-or-flight responses. The adrenal cortex releases glucocorticoids, such as cortisol, which influence glucose metabolism and the immune system. It also releases mineralocorticoid hormones, primarily aldosterone, which help regulate salt and water balance.
+
+<|ref|>text<|/ref|><|det|>[[531, 454, 928, 530], [532, 529, 930, 582]]<|/det|>
+- Sex hormones regulate growth, development, reproduction, and sexual behavior. Although the adrenal cortex produces small amounts of these hormones, the gonads (testes and ovaries) serve as the major source. All three types—androgens, estrogens, and progesterone—are produced in males and females, but in different proportions.
+- The pineal gland, located within the brain, secretes melatonin, which functions in biological rhythms related to reproduction and sleep. Release of melatonin is controlled by the SCN, the region of the brain that functions as a biological clock.
+
+<|ref|>text<|/ref|><|det|>[[532, 582, 928, 614]]<|/det|>
+- Hormones have acquired distinct roles in different species over the course of evolution. Prolactin stimulates milk production in mammals but has diverse effects in other vertebrates.
+
+<|ref|>text<|/ref|><|det|>[[532, 614, 930, 647]]<|/det|>
+- Melanocyte-stimulating hormone (MSH) influences fat metabolism in mammals and skin pigmentation in other vertebrates.
+
+<|ref|>text<|/ref|><|det|>[[531, 655, 900, 708]]<|/det|>
+ADH and epinephrine act as hormones when released into the bloodstream and as neurotransmitters when released in synapses between neurons. What is similar about the endocrine glands that produce these two molecules?
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 731, 805, 748]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[532, 761, 924, 789]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 801, 880, 817]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[536, 822, 732, 835]]<|/det|>
+1. Which statement is accurate?
+
+<|ref|>text<|/ref|><|det|>[[552, 836, 905, 863]]<|/det|>
+(A) Hormones that differ in effect reach their target cells by different routes through the body.
+
+<|ref|>text<|/ref|><|det|>[[553, 863, 898, 890]]<|/det|>
+(B) Pairs of hormones that have the same effect are said to have antagonistic functions.
+
+<|ref|>text<|/ref|><|det|>[[554, 890, 902, 904]]<|/det|>
+(C) Hormones are often regulated through feedback loops.
+
+<|ref|>text<|/ref|><|det|>[[554, 904, 902, 930]]<|/det|>
+(D) Hormones of the same chemical class usually have the same function.

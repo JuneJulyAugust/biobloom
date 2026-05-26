@@ -1,0 +1,44 @@
+<|ref|>image<|/ref|><|det|>[[95, 66, 360, 363]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 374, 355, 425]]<|/det|>
+(a) Graded hyperpolarizations produced by two stimuli that increase membrane permeability to  \( K^{+} \) . The larger stimulus produces a larger hyperpolarization.
+
+<|ref|>image<|/ref|><|det|>[[380, 66, 645, 363]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[375, 374, 627, 425]]<|/det|>
+(b) Graded depolarizations produced by two stimuli that increase membrane permeability to Na⁺. The larger stimulus produces a larger depolarization.
+
+<|ref|>image<|/ref|><|det|>[[660, 66, 925, 363]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[653, 374, 866, 413]]<|/det|>
+(c) Action potential triggered by a depolarization that reaches the threshold.
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 433, 610, 448]]<|/det|>
+DRAW IT Redraw the graph in (c), extending the y-axis. Then label the positions of  \( E_{K} \)  and  \( E_{Na^{+}} \) .
+
+<|ref|>text<|/ref|><|det|>[[88, 458, 491, 559]]<|/det|>
+magnitude of the membrane potential is a depolarization. In neurons, depolarization often involves gated sodium channels. If a stimulus causes gated sodium channel openings to open, the membrane’s permeability to  \( Na^{+} \) increases. This shift along its concentration gradient, causing a depolarization as the membrane potential shifts toward  \( E_{\mathrm{Na}} \)  (+62 mV at 37°C).
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 584, 450, 603]]<|/det|>
+## Graded Potentials and Action Potentials
+
+<|ref|>text<|/ref|><|det|>[[88, 608, 491, 756]]<|/det|>
+Sometimes, the response to hyperpolarization or depolarization is simply a shift in the membrane potential. This shift, called a graded potential, has a magnitude that varies with the strength of the stimulus: A larger stimulus causes a greater change in the membrane potential (see Figure 48.11a and 48.11b). Graded potentials induce a small electrical current that dissipates as it flows along the membrane. Graded potentials thus decay with time and with distance from their source.
+
+<|ref|>text<|/ref|><|det|>[[88, 757, 492, 872]]<|/det|>
+If a depolarization shifts the membrane potential sufficiently, the result is a massive change in membrane voltage called an action potential. Unlike graded potentials, action potentials have a constant magnitude and can regenerate in adjacent regions of the membrane. Action potentials can therefore spread along axons, making them well suited for transmitting a signal over long distances.
+
+<|ref|>text<|/ref|><|det|>[[88, 873, 492, 923], [531, 458, 927, 623]]<|/det|>
+Action potentials arise because some of the ion channels in neurons are voltage-gated (see Figure 48.10). If a depolarization increases the membrane potential to a level called threshold, the voltage-gated sodium channels open. The resulting flow of  \( Na^{+} \) into the neuron results in further depolarization. Because the sodium channels are voltage gated, the increased concentration of sodium causes more sodium ions to enter the cell. The result is a process of positive feedback that triggers a very rapid opening of many voltage-gated sodium channels and the marked temporary change in membrane potential that defines an action potential (Figure 48.11c).
+
+<|ref|>text<|/ref|><|det|>[[531, 624, 935, 741]]<|/det|>
+The positive-feedback loop of channel opening and depolarization triggers an action potential whenever the membrane potential reaches threshold, about -55 mV for many mammals. Once initiated, the action potential has a magnitude that is independent of the strength of the triggering regions of the membrane. Action potentials either occur fully or do not occur at all, they represent an all-or-none response to stimuli.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 763, 825, 802]]<|/det|>
+## Generation of Action Potentials: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[531, 806, 936, 924]]<|/det|>
+The characteristic shape of the action potential graph in Figure 48.11c reflects changes in membrane potential resulting from ion movement through voltage-gated sodium and potassium channels. Depolarization opens both types of channels, but they respond independently and sequentially. Sodium channels open first, initiating the action potential. As the action potential proceeds, sodium channels remain open

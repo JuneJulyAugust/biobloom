@@ -1,0 +1,30 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 42, 361, 101]]<|/det|>
+## A Case Study in Scientific Inquiry: Investigating Coat Coloration in Mouse Populations
+
+<|ref|>text<|/ref|><|det|>[[63, 107, 461, 438]]<|/det|>
+Our case study begins with a set of observations and inductive generalizations. Color patterns of animals vary widely in nature, sometimes even among members of the same species. What accounts for such variation? As you may recall, the two mice depicted at the beginning of this chapter are members of the same species (Peromyscus polionotus), but they have different coat (fur) color patterns and reside in different environments. The beach mouse lives along the Florida seashore, a habitat of brilliant white sand dunes with sparse clumps of beach grass. The inland mouse lives on darker, more fertile soil farther inland (Figure 1.24). Even a brief glance at the photographs in Figure 1.24 reveals a striking match of mouse coloration to its habitat. The natural predators of these mice, including hawks, owls, foxes, and coyotes, are all visual hunters (they use their sense of sight to look for prey). It was logical, therefore, for Francis Bertody Sumner, a naturalist studying populations of these mice in the 1920s, to form the hypothesis that their coloration patterns had evolved as adaptations that camouflage the mice in their native environments, protecting them from predation.
+
+<|ref|>text<|/ref|><|det|>[[63, 439, 463, 586]]<|/det|>
+As obvious as the camouflage hypothesis may seem, it still required testing. In 2010, biologist Hoepi Hooekstra of Harvard University and a group of her students headed to Florida to test the prediction that mice with coloration that did not match their habitat would be preyed on more heavily than the native, well-matched mice. Figure 1.25 summarizes this field experiment, introducing a format we will use throughout the book to walk through other examples of biological inquiry.
+
+<|ref|>text<|/ref|><|det|>[[64, 587, 457, 621], [501, 42, 907, 290]]<|/det|>
+The researchers built hundreds of models of mice and spray-painted them to resemble either beach or inland mice, so that the models differed only in their color patterns. The researchers placed equal numbers of these model mice randomly in both habitats and left them overnight. The mouse models resembling the native mice in the habitat were the control group (for instance, light-colored mouse models in the beach habitat), while the mouse models with the non-native coloration were the experimental group (for example, darker models in the beach habitat). The following morning, the team counted and recorded signs of predation events, which ranged from bites and gouge marks on some models to the outright disappearance of others. Judging by the shape of the predators' bites and the tracks surrounding the experimental sites, the predators appeared to be split fairly evenly between mammals (such as foxes and coyotes) and birds (such as owls, herons, and hawks).
+
+<|ref|>text<|/ref|><|det|>[[501, 291, 907, 425]]<|/det|>
+For each environment, the researchers then calculated the percentage of predation events that targeted camouflaged models. The results were clear-cut: Camouflaged models showed much lower predation rates than those lacking camouflage in both the beach habitat (where light mice were less vulnerable) and the inland habitat (where dark mice were less vulnerable). The data thus fit the key prediction of the camouflage hypothesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 447, 852, 466]]<|/det|>
+## Variables and Controls in Experiments
+
+<|ref|>text<|/ref|><|det|>[[501, 471, 907, 620]]<|/det|>
+In carrying out an experiment, a researcher often manipulated one factor in a system and observes the effects of this change. The mouse camouflage experiment described in Figure 1.25 is an example of a controlled experiment, one that is designed to compare an experimental group (the non-camouflaged mice models, in this case) with a control group (the camouflaged models). Both the factor that is manipulated and the factor that is subsequently measured are variables—a feature or quantity that varies in an experiment.
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 652, 501, 680]]<|/det|>
+Figure 1.24 Different coloration in beach and inland populations of Peromyscus polionotus.
+
+<|ref|>image<|/ref|><|det|>[[65, 686, 910, 878]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[66, 883, 445, 922], [491, 882, 890, 921]]<|/det|>
+Beach mice live on sparsely vegetated sand dunes along the coast. The light tan, dappled fur on their backs causes them to blend into their surroundings, providing camouflage.
+Members of the same species living about 30 km inland have dark fur on their backs, camouflaging them against the dark ground of their habitat.

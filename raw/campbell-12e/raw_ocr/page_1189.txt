@@ -1,0 +1,118 @@
+<|ref|>text<|/ref|><|det|>[[97, 42, 328, 55]]<|/det|>
+4. The oceans affect the biosphere by
+
+<|ref|>text<|/ref|><|det|>[[115, 57, 435, 82]]<|/det|>
+(A) absorbing a substantial amount of the biosphere’s oxygen.
+
+<|ref|>text<|/ref|><|det|>[[115, 84, 455, 110]]<|/det|>
+(B) regulating the pH of freshwater bodies and terrestrial groundwater.
+
+<|ref|>text<|/ref|><|det|>[[115, 111, 443, 137]]<|/det|>
+(C) depleting water resources and increasing the risk of wildfires.
+
+<|ref|>text<|/ref|><|det|>[[115, 138, 417, 152]]<|/det|>
+(D) removing carbon dioxide from the atmosphere.
+
+<|ref|>text<|/ref|><|det|>[[97, 156, 361, 169]]<|/det|>
+5. Which statement about dispersal is true?
+
+<|ref|>text<|/ref|><|det|>[[115, 171, 456, 197]]<|/det|>
+(A) Dispersal is not a component of the life cycles of most plants and animals.
+
+<|ref|>text<|/ref|><|det|>[[115, 198, 444, 211]]<|/det|>
+(B) Dispersal occurs only on an evolutionary time scale.
+
+<|ref|>text<|/ref|><|det|>[[115, 211, 468, 237]]<|/det|>
+(C) Colonization of devastated areas after floods or volcanic eruptions depends on dispersal.
+
+<|ref|>text<|/ref|><|det|>[[115, 238, 450, 265]]<|/det|>
+(D) The ability to disperse does not affect the geographic distribution of a species.
+
+<|ref|>text<|/ref|><|det|>[[97, 269, 444, 307]]<|/det|>
+6. When climbing a mountain, we can observe transitions in biological communities that are analogous to the changes
+
+<|ref|>text<|/ref|><|det|>[[115, 309, 324, 322]]<|/det|>
+(A) in biomes at different latitudes.
+
+<|ref|>text<|/ref|><|det|>[[115, 323, 330, 336]]<|/det|>
+(B) in different depths in the ocean.
+
+<|ref|>text<|/ref|><|det|>[[115, 336, 388, 349]]<|/det|>
+(C) in a community through different seasons.
+
+<|ref|>text<|/ref|><|det|>[[115, 349, 384, 362]]<|/det|>
+(D) in an ecosystem as it evolves over time.
+
+<|ref|>text<|/ref|><|det|>[[97, 367, 480, 419]]<|/det|>
+7. Suppose that the number of bird species is determined mainly by the number of vertical strata found in the environment. If so, in which of the following biomes would you find the greatest number of bird species?
+
+<|ref|>text<|/ref|><|det|>[[115, 421, 252, 434]]<|/det|>
+(A) tropical rain forest
+
+<|ref|>text<|/ref|><|det|>[[115, 435, 191, 447]]<|/det|>
+(B) savanna
+
+<|ref|>text<|/ref|><|det|>[[115, 448, 179, 460]]<|/det|>
+(C) desert
+
+<|ref|>text<|/ref|><|det|>[[115, 461, 295, 475]]<|/det|>
+(D) temperate broadleaf forest
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 490, 355, 505]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[97, 512, 464, 537]]<|/det|>
+8. WHAT IF? If the direction of Earth’s rotation reversed, the most predictable effect would be
+
+<|ref|>text<|/ref|><|det|>[[115, 538, 365, 551]]<|/det|>
+(A) a big change in the length of the year.
+
+<|ref|>text<|/ref|><|det|>[[115, 551, 439, 565]]<|/det|>
+(B) winds blowing from west to east along the equator.
+
+<|ref|>text<|/ref|><|det|>[[115, 565, 395, 578]]<|/det|>
+(C) a loss of seasonal variation at high latitudes.
+
+<|ref|>text<|/ref|><|det|>[[115, 579, 342, 592]]<|/det|>
+(D) the elimination of ocean currents.
+
+<|ref|>text<|/ref|><|det|>[[97, 596, 475, 725]]<|/det|>
+9. INTERPRET THE DATA After examining Figure 52.20, you decide to study feeding relationships among sea otters, sea urchins, and kelp. You know that sea otters prey on sea urchins and that urchins eat kelp. At four coastal sites, you measure kelp abundance. Then you spend one day at each site and mark whether otters are present or absent every 5 minutes during the day. Graph kelp abundance (on the y-axis) versus otter density (on the x-axis), using the data below. Then formulate a hypothesis to explain any pattern you observe.
+
+<|ref|>table<|/ref|><|det|>[[90, 735, 483, 837]]<|/det|>
+<table><tr><td>Site</td><td>Otter Density (# sightings per day)</td><td>Kelp Abundance (% cover)</td></tr><tr><td>1</td><td>98</td><td>75</td></tr><tr><td>2</td><td>18</td><td>15</td></tr><tr><td>3</td><td>85</td><td>60</td></tr><tr><td>4</td><td>36</td><td>25</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[88, 847, 484, 900], [531, 42, 930, 123]]<|/det|>
+10. EVOLUTION CONNECTION Discuss how the distribution of a species can be affected both by its evolutionary history and by ecological factors. Could ongoing evolutionary change also affect its distribution? Explain.
+11. SCIENTIFIC INQUIRY Jens Clausen and colleagues, at the Carnegie Institution of Washington, studied how the size of yarrow plants (Achillea lanulosa) growing on the slopes of the Sierra Nevada varied with elevation. They found that plants from low elevations were generally taller than plants from high elevations, as shown in the diagram.
+
+<|ref|>image<|/ref|><|det|>[[555, 130, 916, 371]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[556, 383, 911, 416]]<|/det|>
+Data from J. Clausen et al., Experimental studies on the nature of species. III. Environmental responses of climatic races of Achillea, Carnegie Institution of Washington Publication No. 581 (1948).
+
+<|ref|>text<|/ref|><|det|>[[556, 423, 923, 513]]<|/det|>
+Clausen and colleagues proposed two hypotheses to explain this variation within a species: (1) There are genetic differences between populations of plants found at different elevations. (2) The species has developmental flexibility and can assume tall or short growth forms, depending on local abiotic factors. If you had seeds from yarrow plants found at low and high elevations, how would they differ?
+
+<|ref|>text<|/ref|><|det|>[[532, 517, 925, 596]]<|/det|>
+12. WRITE ABOUT A THEME: INTERACTIONS Global warming is occurring rapidly in arctic marine and terrestrial ecosystems. The reflective white snow and ice cover are melting quickly and extensively, uncovering darker-colored ocean water, plants, and rocks. In a short essay (100–150 words), explain how this process might exemplify positive feedback.
+
+<|ref|>text<|/ref|><|det|>[[532, 601, 760, 614]]<|/det|>
+13. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[558, 619, 722, 781]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[732, 617, 914, 734]]<|/det|>
+If you were to hike up Mount Kilimanjaro in Tanzania, you would pass through several habitats, including savanna at the base, forest on the slopes, and alpine tundra near the top. Explain how such diverse habitats can be found at one location near the equator.
+
+<|ref|>text<|/ref|><|det|>[[532, 792, 742, 805]]<|/det|>
+For selected answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[538, 821, 928, 890]]<|/det|>
+Explore Scientific Papers with Science in the Classroom
+How have Earth’s forests changed over time?
+Go to “Seeing the Forest for the Trees”
+at www.scienceintheclassroom.org.
+Instructors: Questions can be assigned in Mastering Biology.

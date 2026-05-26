@@ -1,0 +1,69 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 43, 207, 59]]<|/det|>
+## Undernourishment
+
+<|ref|>text<|/ref|><|det|>[[61, 64, 468, 196]]<|/det|>
+As mentioned earlier, malnutrition can also be caused by a diet that fails to provide enough chemical energy. In this situation, the body first uses up stored carbohydrates and fat. It then begins breaking down its own proteins for fuel: Muscles shrink, and the brain may become protein-deficient. If energy intake remains less than energy expenditures, the animal will eventually die. Even if a seriously undernourished animal survives, some of the damage may be irreversible.
+
+<|ref|>text<|/ref|><|det|>[[61, 197, 465, 279]]<|/det|>
+Inadequate nourishment in humans is most common when drought, war, or other crisis severely disrupts the food supply. In sub-Saharan Africa, where the AIDS epidemic has crippled both rural and urban communities, approximately 200 million children and adults cannot obtain enough food.
+
+<|ref|>text<|/ref|><|det|>[[61, 280, 457, 363]]<|/det|>
+Sometimes undernourishment occurs within well-fed human populations as a result of eating disorders. For example, anorexia nervosa involves weight loss to a level that is unhealthy for the individual’s age and height and may be related to a distorted body image.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 386, 319, 404]]<|/det|>
+## Assessing Nutritional Needs
+
+<|ref|>text<|/ref|><|det|>[[61, 409, 460, 574]]<|/det|>
+Determining the ideal diet for the human population is an important but difficult problem for scientists. As objects of study, people present many challenges. Unlike laboratory animals, humans are genetically diverse. They also live in settings far more varied than the stable and uniform environment that scientists use in laboratory experiments. Ethical concerns present an additional barrier. For example, it is not acceptable to investigate the nutritional needs of children in a way that might harm a child’s growth or development.
+
+<|ref|>text<|/ref|><|det|>[[61, 575, 460, 940]]<|/det|>
+Many insights into human nutrition have come from epidemiology, the study of human health and disease at the population level. In the 1970s, for instance, researchers discovered that children born to women of low socioeconomic status were more likely to have neural tube defects, which occur when tissue fails to enclose the developing brain and spinal cord (see Concept 47.2). The English scientist Richard Smithers thought that malnutrition among these women might be responsible. As described in Figure 41.4, he found that vitamin supplementation greatly reduced the risk of neural tube defects. In other studies, he obtained evidence that folic acid (vitamin B \( _{9} \) ) was the specific vitamin responsible, a finding confirmed by other researchers. Based on this evidence, the United States in 1998 began to require that folic acid be added to enriched grain products used to make bread, cereals, and other foods. Follow-up studies have documented the effectiveness of this program in reducing the frequency of neural tube defects. Thus, at a time when microsurgery and sophisticated diagnostic imaging dominate the headlines, a simple dietary change such as folic acid supplementation may be among the greatest contributors to human health.
+
+<|ref|>sub_title<|/ref|><|det|>[[518, 46, 682, 63]]<|/det|>
+## ✓ Figure 41.4 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[516, 70, 848, 104]]<|/det|>
+## Can diet influence the frequency of neural tube defects?
+
+<|ref|>text<|/ref|><|det|>[[515, 117, 897, 265]]<|/det|>
+Experiment Richard Smithers, of the University of Leeds, in England, examined the effect of vitamin supplementation on the risk of neural tube defects. Women who had had one or more babies with such a condition were put into two study groups. The experimental group consisted of those who were planning a pregnancy and began taking a multivitamin at least four weeks before attempting conception. The control group, who were not given vitamins, included women who declined them and women who were already pregnant. The numbers of neural tube defects resulting from the pregnancies were recorded for each group.
+
+<|ref|>figure_title<|/ref|><|det|>[[518, 270, 575, 283]]<|/det|>
+Results
+
+<|ref|>table<|/ref|><|det|>[[519, 285, 891, 390]]<|/det|>
+<table><tr><td>Group</td><td>Number of Infants/Fetuses Studied</td><td>Infants/Fetuses with a Neural Tube Defect</td></tr><tr><td>Vitamin supplements (experimental group)</td><td>141</td><td>1</td></tr><tr><td>No vitamin supplements (control group)</td><td>204</td><td>12</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[516, 397, 896, 421]]<|/det|>
+Data from R. W. Smithers et al., Possible prevention of neural-tube defects by periconceptional vitamin supplementation, Lancet 315:339–340 (1980).
+
+<|ref|>text<|/ref|><|det|>[[515, 427, 895, 481]]<|/det|>
+Conclusion This controlled study provided evidence that vitamin supplementation protects against neural tube defects, at least after the first pregnancy. Follow-up trials demonstrated that folic acid alone provided an equivalent protective effect.
+
+<|ref|>text<|/ref|><|det|>[[515, 486, 904, 553]]<|/det|>
+INTERPRET THE DATA After folic acid supplementation became standard in the United States, the frequency of neural tube defects dropped to an average of just one in 5,000 live births. Propose two explanations of why the observed frequency was much higher in the experimental group of the Smithers study.
+
+<|ref|>text<|/ref|><|det|>[[515, 556, 875, 584]]<|/det|>
+INQUIRY IN ACTION Read and analyze the original paper in Inquiry in Action: Interpreting Scientific Papers.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 613, 650, 627]]<|/det|>
+## CONCEPT CHECK 41.1
+
+<|ref|>text<|/ref|><|det|>[[508, 633, 876, 661]]<|/det|>
+1. An animal requires 20 amino acids to make proteins. Why aren’t all 20 essential to animal diets?
+
+<|ref|>text<|/ref|><|det|>[[508, 663, 886, 703]]<|/det|>
+2. MAKE CONNECTIONS Considering how enzymes function (see Concept 8.4), explain why vitamins are required in very small amounts.
+
+<|ref|>text<|/ref|><|det|>[[508, 705, 889, 745]]<|/det|>
+3. WHAT IF? If a zoo animal eating ample food shows signs of malnutrition, how might the headlines in this article describe the feeding mechanisms of most animal species.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 778, 625, 794]]<|/det|>
+## CONCEPT 41.2
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 805, 907, 852]]<|/det|>
+## Food processing involves ingestion,
+digestion, absorption, and elimination
+
+<|ref|>text<|/ref|><|det|>[[506, 857, 907, 940]]<|/det|>
+Whatever their diet, animals need to process food. We can divide food processing into ingestion, digestion, absorption, and elimination. The first stage—ingestion—is the act of eating or feeding. As shown in Figure 41.5, four quite different categories describe the feeding mechanisms of most animal species.

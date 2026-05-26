@@ -1,0 +1,25 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 466, 226], [500, 41, 907, 191]]<|/det|>
+chain proteins in the inner membrane of the mitochondrion pump protons from the mitochondrial matrix out to the intermembrane space, which then serves as a reservoir of hydrogen ions. Similarly, electron transport chain proteins in the thylakoid membrane of the chloroplast pump protons from the stroma into the thylakoid space, which functions as the  \( H^{+} \) reservoir. If you imagine the cristae of mitochondria pinching off from the inner membrane, this may help you see how the thylakoid space and the intermembrane space are comparable spaces in the two organelles, while the mitochondrial matrix is analogous to the stroma of the chloroplast.
+In the mitochondrion, protons diffuse down their concentration gradient from the intermembrane space through ATP synthase to the matrix, driving ATP synthesis. In the chloroplast, ATP is synthesized as the hydrogen ions diffuse from the thylakoid space back to the stroma through ATP synthase complexes (Figure 10.17), whose catalytic knobs are on the stroma side of the membrane. Thus, ATP forms in the stroma, where it is used to help drive sugar synthesis during the Calvin cycle.
+
+<|ref|>text<|/ref|><|det|>[[501, 192, 897, 224]]<|/det|>
+The proton ( \( H^{+} \) ) gradient, or pH gradient, across the thylakoid membrane is substantial. When chloroplasts in an
+
+<|ref|>text<|/ref|><|det|>[[61, 265, 292, 308]]<|/det|>
+Figure 10.17 The light reactions: organization of the thylakoid membrane.
+
+<|ref|>text<|/ref|><|det|>[[62, 321, 275, 350]]<|/det|>
+1 Energy from light excites an electron ( \( e^{-} \) ) from chlorophyll, which is transferred to the primary electron acceptor in photosystem II.
+
+<|ref|>image<|/ref|><|det|>[[61, 266, 910, 876]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[72, 747, 330, 845], [345, 745, 480, 860]]<|/det|>
+2 In the thylakoid space, water is split into:
+•2 e⁻, which replace chlorophyll's electron twice,
+•2 H⁺, which contribute to the high [H⁺] in the thylakoid space, and
+•an O atom, which joins another O, forming O₂ gas.
+3 Gold arrows track the flow of electrons. As electrons travel down the electron transport chain, 4 H⁺ are pumped into the thylakoid space, increasing [H⁺], decreasing the pH.
+
+<|ref|>text<|/ref|><|det|>[[61, 890, 688, 906]]<|/det|>
+VISUAL SKILLS Which three steps in the figure contribute to the  \( [H^{+}] \)  gradient across the thylakoid membrane?

@@ -1,0 +1,62 @@
+<|ref|>text<|/ref|><|det|>[[62, 43, 466, 390]]<|/det|>
+Like most systems, a living cell is not in equilibrium. Materials flow in and out, keeping metabolic pathways from ever reaching equilibrium, and the cell continues to do work throughout its life. This principle is illustrated by the open (and more realistic) hydroelectric system in Figure 8.8a. However, unlike this simple single-step system, a catabolic pathway in a cell releases free energy in a series of reactions. An example is cellular respiration, illustrated by analogy in Figure 8.8b. Some of the reversible reactions of respiration are constantly “pulled” in one direction—that is, they are kept out of equilibrium. The key to maintaining this lack of equilibrium is that the product of a reaction does not accumulate but instead becomes a reactant in the next step, finally, waste products are expelled from the cell. The overall sequence of reactions is kept going by the huge free-energy difference between glucose and  \( O_{2} \)  at the top of the energy “hill” and  \( CO_{2} \)  and  \( H_{2}O \)  at the “downhill” end. As long as our cells have a steady supply of glucose or other fuels and oxygen, and are able to expel waste products to the surroundings, their metabolic pathways never reach equilibrium and can continue to do the work of life.
+
+<|ref|>text<|/ref|><|det|>[[63, 391, 460, 457]]<|/det|>
+Organisms are open systems. Sunlight provides a daily source of free energy for an ecosystem’s plants and other photosynthetic organisms. Animals and other nonphotosynthetic organisms in an ecosystem must have a source of free
+
+<|ref|>figure_title<|/ref|><|det|>[[65, 491, 402, 506]]<|/det|>
+▼ Figure 8.9 Equilibrium and work in open systems.
+
+<|ref|>image<|/ref|><|det|>[[66, 512, 465, 840]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[65, 842, 430, 904]]<|/det|>
+(b) A multistep open hydroelectric system. Cellular respiration is analogous to this system: Glucose is broken down in a series of exergonic reactions that power the work of the cell. The product of each reaction is used as the reactant for the next, so no reaction reaches equilibrium.
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 896, 75]]<|/det|>
+energy—the organic products of photosynthesis. Now we are ready to see how a cell actually performs the work of life.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 86, 648, 100]]<|/det|>
+## CONCEPT CHECK 8.2
+
+<|ref|>text<|/ref|><|det|>[[507, 106, 888, 172]]<|/det|>
+1. Cellular respiration uses glucose and  \( O_{2} \) , which have high levels of free energy, and releases  \( CO_{2} \)  and  \( H_{2}O \) , which have low levels of free energy. Is cellular respiration spontaneous or not? Is it exergonic or endergonic? What happens to the energy released from glucose?
+
+<|ref|>text<|/ref|><|det|>[[506, 174, 866, 201]]<|/det|>
+2. VISUAL SKILLS How would the processes of catabolism and anabolism relate to Figure 8.5c?
+
+<|ref|>text<|/ref|><|det|>[[506, 203, 888, 269]]<|/det|>
+3. WHAT IF? Some partygoers wear glow-in-the-dark necklaces that start glowing once they are “activated” by snapping the necklace. This allows two chemicals to react and emit light in the form of chemical resonance. Is the reaction exogenous or endergonic? Explain.
+
+<|ref|>text<|/ref|><|det|>[[677, 273, 889, 286]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 315, 615, 331]]<|/det|>
+## CONCEPT 8.3
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 341, 833, 412]]<|/det|>
+## ATP powers cellular work by coupling exergonic reactions to endergonic reactions
+
+<|ref|>text<|/ref|><|det|>[[505, 417, 745, 432]]<|/det|>
+A cell does three main kinds of work:
+
+<|ref|>text<|/ref|><|det|>[[514, 441, 879, 523]]<|/det|>
+- Chemical work, the pumping of endergonic reactions that would not occur spontaneously, such as the synthesis of polymers from monomers (chemical work will be discussed further here, examples are shown in Chapters 9 and 10)
+
+<|ref|>text<|/ref|><|det|>[[514, 525, 888, 573]]<|/det|>
+- Transport work, the pumping of substances across membranes against the direction of spontaneous movement (see Concept 7.4)
+
+<|ref|>text<|/ref|><|det|>[[514, 575, 907, 624]]<|/det|>
+- Mechanical work, such as the beating of cilia (see Concept 6.6), the contraction of muscle cells, and the movement of chromosomes during cellular reproduction
+
+<|ref|>text<|/ref|><|det|>[[504, 632, 906, 731]]<|/det|>
+A key feature in the way cells manage their energy resources to do this work is energy coupling, the use of an exergonic process to drive an endergonic one. ATP is responsible for mediating most energy coupling in cells, and in most cases it acts as the immediate source of energy that powers cellular work.
+
+<|ref|>text<|/ref|><|det|>[[505, 740, 816, 757]]<|/det|>
+☑ Mastering Biology Animation: Energy Coupling
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 781, 830, 800]]<|/det|>
+## The Structure and Hydrolysis of ATP
+
+<|ref|>text<|/ref|><|det|>[[503, 805, 898, 904]]<|/det|>
+ATP (adenosine triphosphate; see Concept 4.3) contains the sugar ribose, with the nitrogenous base adenine and a chain of three phosphate groups (the triphosphate group) bonded to it (Figure 8.9a). In addition to its role in energy coupling, ATP is also one of the nucleoside triphosphates used to make RNA (see Figure 5.23).

@@ -1,0 +1,68 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 72, 409, 168]]<|/det|>
+## Hormones and other signaling molecules bind to target receptors, triggering specific response pathways
+
+<|ref|>text<|/ref|><|det|>[[64, 173, 464, 288]]<|/det|>
+A hormone (from the Greek hormán, to excite) is a secreted molecule that circulates throughout the body and stimulates specific cells. Although a given hormone reaches all cells of the body, it only elicits a response—such as a change in metabolism—in specific target cells, those that have a receptor that binds the hormone specifically. Cells lacking a receptor for that hormone are unaffected.
+
+<|ref|>text<|/ref|><|det|>[[64, 289, 466, 438]]<|/det|>
+Chemical signaling by hormones is the function of the endocrine system, one of the two basic systems for communication and regulation in the animal body. The other major network of specialized cells—neurons—that transmit signals along dedicated pathways. These signals in turn regulate neurons, muscle cells, and endocrine cells. Because signaling by neurons can regulate the release of hormones, the nervous and endocrine systems often overlap in function.
+
+<|ref|>text<|/ref|><|det|>[[64, 439, 465, 488]]<|/det|>
+As a background to our further exploration of the endocrin system, we’ll begin with an overview of the diverse ways that animal cells use chemical signals to communicate.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 514, 338, 532]]<|/det|>
+## Intercellular Information Flow
+
+<|ref|>text<|/ref|><|det|>[[64, 536, 466, 604]]<|/det|>
+Communication between animal cells via secreted signals is often classified by two criteria: the type of secreting cell and the route taken by the signal in reaching its target. Figure 45.2 illustrates five forms of signaling distinguished in this manner.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 617, 216, 634]]<|/det|>
+## Endocrine Signaling
+
+<|ref|>text<|/ref|><|det|>[[64, 638, 466, 805]]<|/det|>
+In endocrine signaling (see Figure 45.2a), hormones secreted into extracellular fluid by endocrine cells reach target cells via the bloodstream (or hemolymph). One function of endocrine signaling is to maintain homeostasis. Hormones regulate properties that include blood pressure and volume, energy metabolism and allocation, and solute concentrations in body fluids. Endocrine signaling also mediates responses to environmental stimuli, regulates growth and development, and triggers physical and behavioral changes underlying sexual maturity and reproduction (see Figure 45.1).
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 817, 326, 834]]<|/det|>
+## Paracrine and Autocrine Signaling
+
+<|ref|>text<|/ref|><|det|>[[64, 838, 447, 938]]<|/det|>
+Many types of cells produce and secrete local regulators, molecules that act over short distances, reach their target cells solely by diffusion, and act on their target cells within seconds or even milliseconds. Local regulators play roles in many physiological processes, including blood pressure regulation, nervous system function, and reproduction.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 43, 866, 57]]<|/det|>
+## Figure 45.2 Intercellular communication by secreted
+
+<|ref|>text<|/ref|><|det|>[[504, 57, 896, 111]]<|/det|>
+In each type of signaling, secreted molecules (●) bind to a specific receptor protein (▼) expressed by target cells. Some receptors are located inside cells, but for simplicity, here all are drawn on the cell surface.
+
+<|ref|>image<|/ref|><|det|>[[508, 120, 916, 225]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[512, 232, 914, 260]]<|/det|>
+(a) In endocrine signaling, secreted molecules diffuse into the bloodstream and trigger responses in target cells anywhere in the body.
+
+<|ref|>image<|/ref|><|det|>[[508, 275, 916, 380]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[512, 381, 900, 409]]<|/det|>
+(b) In paracrine signaling, secreted molecules diffuse locally and trigger a response in neighboring cells.
+
+<|ref|>image<|/ref|><|det|>[[508, 424, 916, 510]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[513, 514, 919, 541]]<|/det|>
+(c) In autocrine signaling, secreted molecules diffuse locally and trigger a response in the cells that secrete them.
+
+<|ref|>image<|/ref|><|det|>[[508, 555, 917, 670]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[513, 678, 900, 705]]<|/det|>
+(d) In synaptic signaling, neurotransmitters diffuse across synapses and trigger responses in target tissues (neurons, muscles, or glands).
+
+<|ref|>image<|/ref|><|det|>[[508, 719, 917, 825]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[513, 832, 896, 871]]<|/det|>
+(e) In neuroendocrine signaling, neurohormones diffuse into the bloodstream and trigger responses in target cells anywhere in the body.
+
+<|ref|>text<|/ref|><|det|>[[504, 889, 903, 940]]<|/det|>
+Depending on the target cell, signaling by local regulators is in general either paracrine or autocrine. In paracrine signaling (from the Greek para, to one side of), target cells

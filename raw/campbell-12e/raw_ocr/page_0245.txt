@@ -1,0 +1,52 @@
+<|ref|>sub_title<|/ref|><|det|>[[108, 72, 485, 105]]<|/det|>
+## Do molecular signals in the cytoplasm regulate the cell cycle?
+
+<|ref|>text<|/ref|><|det|>[[108, 117, 483, 185]]<|/det|>
+Experiment Researchers at the University of Colorado wondered whether a cell’s progression through the cell cycle is controlled by cytoplasmic molecules. They induced cultured mammalian cells at different phases of the cell cycle to fuse. Two experiments are shown.
+
+<|ref|>sub_title<|/ref|><|det|>[[109, 187, 163, 201]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[108, 205, 480, 413]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[170, 404, 304, 479], [320, 405, 496, 492]]<|/det|>
+When a cell in S phase was fused with a cell in G₁, the G₁ nucleus immediately entered S phase—DNA was synthesized.
+When a cell in M phase was fused with a cell in G₁, the G₁ nucleus immediately began mitosis—a spindle formed and then chromosomes condensed, even though the chromosomes had not been duplicated.
+
+<|ref|>text<|/ref|><|det|>[[106, 498, 480, 553]]<|/det|>
+Conclusion The results of fusing a G₁ cell with a cell in the S or M phase of the cell cycle suggest that molecules present in the cytoplasm during the S or M phase control the progression to those phases.
+
+<|ref|>text<|/ref|><|det|>[[107, 557, 485, 580]]<|/det|>
+Data from R. T. Johnson and P. N. Rao, Mammalian cell fusion: Induction of premature chromosome condensation in interphase nuclei, Nature 226:717–722 (1970).
+
+<|ref|>text<|/ref|><|det|>[[106, 584, 485, 624]]<|/det|>
+WHAT IF? If the progression of phases did not depend on cytoplasmic molecules and each phase began when the previous one was complete, how would the results have differed?
+
+<|ref|>text<|/ref|><|det|>[[95, 657, 492, 906]]<|/det|>
+sequential events of the cell cycle are directed by a distinct cell cycle control system, a cyclically operating set of molecules in the cell that both triggers and coordinates key events in the cell cycle (Figure 12.15). The cell cycle control system has been compared to the control device of a washing machine. Like the washer’s timing device, the cell cycle is controlled by both internal and external signals. A checkpoint in the cell cycle is a control point where the checkpoints are found in the G₁, G₂, and M phases (red gates in Figure 12.15), which will be discussed shortly.
+
+<|ref|>text<|/ref|><|det|>[[95, 906, 485, 939], [530, 43, 933, 139]]<|/det|>
+To understand how cell cycle checkpoints work, we’ll first identify some of the molecules that make up the cell cycle
+Figure 12.15 Mechanical analogy for the cell cycle control system. In this diagram, the flat “stepping stones” around the perimeter represent sequential events. Like the control device of a washing machine, the cell cycle control system proceeds on its own, driven by a built-in clock. However, the system is subject to internal and external regulation at various checkpoints; three important checkpoints are shown (red).
+
+<|ref|>image<|/ref|><|det|>[[530, 147, 903, 381]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 393, 892, 409]]<|/det|>
+## Mastering Biology Animation: Control of the Cell Cycle
+
+<|ref|>text<|/ref|><|det|>[[529, 425, 916, 491]]<|/det|>
+control system (the molecular basis for the cell cycle clock) and describe how a cell progresses through the cycle. We’ll two types: protein kinases and cyclins. As you learned in Concept 11.3, proteins kinases are enzymes that activate or inactivate other proteins by phosphorylating them.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 503, 784, 538]]<|/det|>
+## The Cell Cycle Clock: Cyclins and Cyclin-Dependent Kinases
+
+<|ref|>text<|/ref|><|det|>[[529, 542, 925, 641]]<|/det|>
+Rhythmic fluctuations in the abundance and activity of cell cycle control molecules pace the sequential events of the cell cycle. These regulatory molecules are mainly proteins of two types: protein kinases and cyclins. As you learned in Concept 11.3, proteins kinases are enzymes that activate or inactivate other proteins by phosphorylating them.
+
+<|ref|>text<|/ref|><|det|>[[529, 642, 928, 857]]<|/det|>
+Many of the kinases that drive the cell cycle are actually present at a constant concentration in the growing cell, but much of the time they are in an inactive form. To be active, such a kinase must be attached to a cyclin, a protein that gets its name from its cyclically fluctuating concentration in the cell. Because of this requirement, these kinases are called checkpoints or S and G₂ phases and then fall as abruptly during M phase. The initial MPF stand for “maturation-promoting factor,” but we can think of MPF as “M-phase-promoting factor” because it triggers the cell’s passage into the M phase, past the G₂ checkpoint. When cyclins that accumulate during G₂ associate with Cdk molecules, the resulting MPF complex
+
+<|ref|>text<|/ref|><|det|>[[529, 857, 930, 939]]<|/det|>
+The initial MPF stand for “maturation-promoting factor,” but we can think of MPF as “M-phase-promoting factor” because it triggers the cell’s passage into the M phase, past the G₂ checkpoint. When cyclins that accumulate during G₂ associate with Cdk molecules, the resulting MPF complex

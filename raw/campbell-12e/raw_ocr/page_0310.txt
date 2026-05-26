@@ -1,0 +1,41 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 72, 370, 142]]<|/det|>
+## Some inheritance patterns are exceptions to standard Mendelian inheritance
+
+<|ref|>text<|/ref|><|det|>[[60, 148, 450, 282]]<|/det|>
+In the previous section, you learned about deviations from the usual patterns of chromosomal inheritance due to abnormal events in meiosis and mitosis. We conclude this chapter by describing two normally occurring exceptions to Mendelian genetics, one involving genes located in the nucleus and the other involving genes located outside the nucleus. In both cases, the sex of the parent contributing an allele is a factor in the pattern of inheritance.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 301, 249, 322]]<|/det|>
+## Genomic Imprinting
+
+<|ref|>text<|/ref|><|det|>[[60, 324, 465, 606]]<|/det|>
+Throughout our discussions of Mendelian genetics and the chromosomal basis of inheritance, we have assumed that a given allele will have the same effect whether it was inherited from the mother or the father. This is a assumption most of the time. For example, when Mendel crossed purple-flowered pea plants with white-flowered pea plants, he observed the same results regardless of whether the purple-flowered parent supplied the eggs or the sperm. In recent years, however, geneticists have identified a number of traits in placental mammals (and some flowering plants) that depend on which parent passed along the alleles for those traits. Such variation in phenotype depending on whether an allele is inherited from the male or female parent is called genomic imprinting. (Note that unlike sex-linked genes, most imprinted genes are on autosomes.) Using newer DNA sequence-based methods, about 100 imprinted genes have been identified in humans and 120–180 in mice.
+
+<|ref|>text<|/ref|><|det|>[[61, 607, 466, 839]]<|/det|>
+Genomic imprinting occurs during gamete formation and results in the silencing of a particular allele of certain genes. Because these genes are imprinted differently in sperm and eggs, the offspring expresses only one allele of an imprinted gene, the case that has been inherited from a specific parent—either the female parent or the male parent, depending on the particular gene. The imprints are then transmitted to all body cells during early development. In each generation, the old imprints are “erased” in gamete-producing cells, and the chromosomes of the developing gametes are newly imprinted according to the sex of the individual forming the gametes. In a given species, the imprinted genes are always imprinted in the same way.
+
+<|ref|>text<|/ref|><|det|>[[61, 839, 463, 939]]<|/det|>
+For instance, a gene imprinted for maternal allele expression is “erased” in gamete-producing cells, and the old imprinting of this gene is always imprinted. In another example, for a few genes, methylation has been shown to activate expression of the allele. This case is that of the first imprinted gene: Methylation of certain cytosines in the maternal chromosome leads to expression of the paternal allele, by an indirect mechanism involving chromatin structure and protein-DNA interactions.
+
+<|ref|>text<|/ref|><|det|>[[61, 839, 463, 939]]<|/det|>
+Consider, for example, the mouse gene for insulin-like growth factor 2 (Igf2), one of the first imprinted genes to be identified. Although this growth factor is required for normal prenatal growth, only the paternal allele is expressed (Figure 15.17a). Evidence that the Igf2 gene is imprinted came initially from crosses between normal-sized (wild-type) mice and dwarf
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 42, 902, 58]]<|/det|>
+Figure 15.17 Genomic imprinting of the mouse Igf2 gene.
+
+<|ref|>image<|/ref|><|det|>[[512, 64, 900, 456]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[515, 440, 884, 455]]<|/det|>
+Normal Igf2 allele is expressed.
+
+<|ref|>figure_title<|/ref|><|det|>[[515, 440, 884, 528]]<|/det|>
+Normal Igf2 allele is expressed.
+
+<|ref|>text<|/ref|><|det|>[[512, 553, 901, 620]]<|/det|>
+(mutant) mice homozygous for a recessive mutation in the Igf2 gene. The phenotypes of heterozygous offspring (with one normal allele and one mutant) differed depending on whether the mutant allele came from the mother or the father (Figure 15.17b).
+
+<|ref|>text<|/ref|><|det|>[[511, 620, 907, 835]]<|/det|>
+What exactly is a genomic imprint? It turns out that imprinting can involve either silencing an allele in one type of gamete (egg or sperm) or activating it in the other. In many cases, the imprint seems to consist of methyl ( \( —CH_{3} \) ) groups on the paternal chromosome leads to expression of the paternal Igf2 allele, by an indirect mechanism involving chromatin structure and protein-DNA interactions.
+
+<|ref|>text<|/ref|><|det|>[[511, 835, 902, 936]]<|/det|>
+Genomic imprinting may affect only a small fraction of the genes in mammalian genomes, but most of the known imprinted genes are critical for embryonic development. Recent research has revealed that imprinted genes are involved in regulation of body temperature, sleep, and other metabolic functions. Some evolutionary biologists have proposed that
