@@ -23,7 +23,7 @@ Known data-quality gaps, pending decisions, and unresolved items. Update entries
 | Per-question record location | Generated Markdown pages under `questions/YYYY/QNN.md`; aggregate pages link to these pages. | decided |
 | Paraphrase policy for private docs | Private per-question pages may include full official text. Aggregate pages and public/shareable outputs must stay paraphrased or original. | decided |
 | Validation threshold | Define when an entry promotes from `reviewed` to `validated`. Two-reviewer rule recommended; needs sign-off. | undecided |
-| Concept Wiki integration | When to populate `source_anchors` fields. Blocked on the [Concept Wiki](../../docs/concept-wiki-design.md). | blocked |
+| Concept Wiki integration | When to populate `source_anchors` fields. Blocked on the [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md). | blocked |
 
 ## Subtopic Coverage
 
@@ -33,7 +33,7 @@ Adding a subtopic page does not change priority. Build sequence still walks the 
 
 ## Archetype Coverage
 
-Every archetype from [§7 of the design doc](../../docs/usabo-calibration-wiki-design.md#7-archetype-library) has a page in `archetypes/`. The full slug list lives in [schema.md](schema.md). New archetypes introduced by reviewer work must be added to the schema and given a page before being used on a per-question record.
+Every archetype from [§7 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#7-archetype-library) has a page in `archetypes/`. The full slug list lives in [schema.md](schema.md). New archetypes introduced by reviewer work must be added to the schema and given a page before being used on a per-question record.
 
 ## Caveats To Repeat
 

@@ -52,7 +52,7 @@ The first-pass content here is **directional** unless explicitly marked.
 5. Write a short, paraphrased calibration note for aggregate pages. Full stems may remain in private per-question records only.
 6. Set `manual_status: reviewed`. Promote to `validated` only after a second reviewer agrees.
 
-For the three-model review workflow, use [Three-Model Calibration Review Design](../../docs/three-model-calibration-review-design.md).
+For the three-model review workflow, use [Three-Model Calibration Review Design](../../docs/calibration/three-model-calibration-review-design.md).
 
 ## Workflow For An Unclassified Question
 
@@ -74,6 +74,6 @@ Counts, stage shares, and reasoning rates in the wiki are snapshots from the ana
 ## Out Of Scope For This Pass
 
 - Full per-question curation across all 1082 questions.
-- Campbell concept linking. Wait for the [Concept Wiki](../../docs/concept-wiki-design.md) to land.
+- Campbell concept linking. Wait for the [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) to land.
 - Public redistribution decisions. Private full-text per-question records are allowed in this repo, but public/shareable artifacts must remain paraphrased or original. Tracked in [audit-queue.md](audit-queue.md).
 - Difficulty modeling beyond the four bands defined in [schema.md](schema.md).

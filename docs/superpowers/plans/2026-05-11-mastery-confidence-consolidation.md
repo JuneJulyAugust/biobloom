@@ -15,7 +15,7 @@
 - Create `src/biobloom/usabo_mastery_consolidation.py`: load model outputs, compute confidence rows, render Markdown and CSV reports, and expose a CLI.
 - Create `tests/test_usabo_mastery_consolidation.py`: TDD coverage for clean agreement, disputed keys, explicit model confidence, Markdown rendering, and CSV rendering.
 - Modify `pyproject.toml`: add `usabo-mastery-consolidation` console script.
-- Modify `docs/three-model-mastery-note-prompt-template.md`: add future explicit confidence fields for model reruns.
+- Modify `docs/mastery/three-model-mastery-note-prompt-template.md`: add future explicit confidence fields for model reruns.
 - Regenerate `wiki/usabo-open-exam/mastery-reviews/pilot-100/prompts/*.md`: keep saved prompt packs aligned with the prompt template.
 - Create `wiki/usabo-open-exam/mastery-reviews/pilot-100/consolidation-report.md`: threshold-based confidence report.
 - Create `wiki/usabo-open-exam/mastery-reviews/pilot-100/consolidation-scores.csv`: filterable score table.
@@ -117,7 +117,7 @@ Expected:
 
 **Files:**
 - Modify: `pyproject.toml`
-- Modify: `docs/three-model-mastery-note-prompt-template.md`
+- Modify: `docs/mastery/three-model-mastery-note-prompt-template.md`
 - Modify: `wiki/usabo-open-exam/mastery-reviews/pilot-100/prompts/*.md`
 
 - [x] **Step 1: Register console script**

@@ -31,10 +31,10 @@ The exam calibration wiki defines target style, difficulty, format pressure, and
 
 Detailed design docs:
 
-- [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md)
-- [Concept Wiki Design](concept-wiki-design.md)
-- [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md)
-- [Three-Model Calibration Review Design](three-model-calibration-review-design.md)
+- [USABO Calibration Wiki Design](calibration/usabo-calibration-wiki-design.md)
+- [Concept Wiki Design](campbell-wiki/concept-wiki-design.md)
+- [Calibration + Concept Wiki Design](calibration/calibration-concept-wiki-design.md)
+- [Three-Model Calibration Review Design](calibration/three-model-calibration-review-design.md)
 
 ---
 
@@ -191,10 +191,10 @@ A question is accepted only when the review record explains why it is biological
 ## 9. Near-Term Plan
 
 1. Clean stale extraction scaffold: completed. The failed automatic extraction modules and tests were removed from `src/biobloom` and `tests`.
-2. Build the USABO calibration wiki skeleton under `wiki/usabo-open-exam/`, following [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md). Cover every subtopic in the consolidated taxonomy, not just a top-N slice.
+2. Build the USABO calibration wiki skeleton under `wiki/usabo-open-exam/`, following [USABO Calibration Wiki Design](calibration/usabo-calibration-wiki-design.md). Cover every subtopic in the consolidated taxonomy, not just a top-N slice.
 3. Hand-label a stratified gold calibration sample instead of attempting all 1082 questions in one pass.
-4. Build a Campbell concept/source wiki for one high-yield pilot area, following [Concept Wiki Design](concept-wiki-design.md).
-5. Create the first concept-pattern map and 5-10 archetype-backed blueprints, following [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
+4. Build a Campbell concept/source wiki for one high-yield pilot area, following [Concept Wiki Design](campbell-wiki/concept-wiki-design.md).
+5. Create the first concept-pattern map and 5-10 archetype-backed blueprints, following [Calibration + Concept Wiki Design](calibration/calibration-concept-wiki-design.md).
 6. Generate a small original question batch and run multi-agent review.
 
 The first meaningful content milestone is not a large bank. It is a small, defensible reviewed set that proves the pipeline works.

@@ -12,7 +12,7 @@
 Convert the full Campbell Biology 12e PDF (1493 pages) into per-page Markdown plus
 cropped semantic figures using the local **DeepSeek-OCR-2** model (MLX / Apple
 Silicon), organized by chapter, resumable across a multi-hour run. This raw layer
-feeds the source-grounded **concept wiki** described in `docs/concept-wiki-design.md`.
+feeds the source-grounded **concept wiki** described in `docs/campbell-wiki/concept-wiki-design.md`.
 
 This replaces the PyMuPDF embedded-text extraction path. Embedded text loses
 multi-column reading order, figure semantics, and figure cropping. DeepSeek-OCR-2
@@ -267,7 +267,7 @@ No model load in unit tests. All tests are fast and deterministic.
 ## 10. Stage 2 — consolidated concept-wiki build plan (documentation)
 
 Stage 2 is LLM-agent-driven, following `Mac-M5-Deepseek-OCR-2/docs/building-the-wiki.md`
-and biobloom's `docs/concept-wiki-design.md`. No script is built.
+and biobloom's `docs/campbell-wiki/concept-wiki-design.md`. No script is built.
 
 - **Raw layer (immutable):** `raw/campbell-12e/` — Stage 1 output. The agent reads,
   never edits.
@@ -285,7 +285,7 @@ and biobloom's `docs/concept-wiki-design.md`. No script is built.
   navigation overviews that link into the shared pages. Source citations use
   `(ch6, page 142)` form.
 - **Consolidation deliverable:** a single build-plan doc
-  (`docs/campbell-concept-wiki-build-plan.md`) that ties the raw→wiki flow to the
+  (`docs/campbell-wiki/campbell-concept-wiki-build-plan.md`) that ties the raw→wiki flow to the
   three existing wiki design docs (`concept-wiki-design.md`,
   `usabo-calibration-wiki-design.md`, `calibration-concept-wiki-design.md`) and
   records the ingest / query / lint prompts adapted for biobloom. (Written as part

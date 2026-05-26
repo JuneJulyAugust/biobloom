@@ -15,7 +15,7 @@ The repository already contains:
 - 1082 per-question wiki records under `wiki/usabo-open-exam/questions/`.
 - The existing 25-question `wiki/usabo-open-exam/calibration-sets/gold-stratified-sample.md`.
 - A schema for question metadata under `wiki/usabo-open-exam/schema.md`.
-- A three-model calibration review workflow under `docs/three-model-calibration-review-design.md`.
+- A three-model calibration review workflow under `docs/calibration/three-model-calibration-review-design.md`.
 
 The 100-question pilot should extend the current calibration wiki structure instead of creating a parallel system.
 

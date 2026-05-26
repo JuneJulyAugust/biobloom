@@ -8,7 +8,7 @@
 
 ## 1. Purpose
 
-Convert Campbell Biology 12e PDF chapters into per-page concept wiki files. Each page becomes a structured source anchor with extracted text, detected headings, and saved figures. Output drives the concept/source wiki defined in `docs/concept-wiki-design.md`.
+Convert Campbell Biology 12e PDF chapters into per-page concept wiki files. Each page becomes a structured source anchor with extracted text, detected headings, and saved figures. Output drives the concept/source wiki defined in `docs/campbell-wiki/concept-wiki-design.md`.
 
 No LLM involvement at this stage. Pure extraction and formatting.
 

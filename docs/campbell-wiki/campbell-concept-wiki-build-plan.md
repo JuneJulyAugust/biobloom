@@ -5,9 +5,9 @@ OCR raw layer into a source-grounded concept wiki. It ties the new OCR raw layer
 (Stage 1) to BioBloom's existing wiki designs:
 
 - [Concept Wiki Design](concept-wiki-design.md) — the concept-page template.
-- [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md) — exam-style layer.
-- [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md) — integration layer.
-- [Campbell OCR Pipeline Design](superpowers/specs/2026-05-25-campbell-ocr-pipeline-design.md) — Stage 1 spec (§10 defines this doc).
+- [USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md) — exam-style layer.
+- [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md) — integration layer.
+- [Campbell OCR Pipeline Design](../superpowers/specs/2026-05-25-campbell-ocr-pipeline-design.md) — Stage 1 spec (§10 defines this doc).
 
 It adapts the ingest/query/lint process and multi-chapter knowledge-organization
 rules from the Mac-M5 DeepSeek-OCR pipeline's `building-the-wiki.md`.
@@ -294,7 +294,7 @@ stay as-is — they are the immutable record.
 ## 6. Calibration integration
 
 Once concept pages exist, map them to USABO calibration archetypes and reasoning
-patterns using [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
+patterns using [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md).
 That layer builds concept-pattern maps and reviewed blueprints:
 
 ```text
@@ -307,7 +307,7 @@ Record likely connections per concept in `wiki/campbell-12e/usabo-links.md`, the
 promote them into concept-pattern maps and blueprints under the integration layer.
 The unit of work is a reviewed blueprint, not a generated question. The archetype
 and reasoning-tag vocabulary lives in
-[USABO Calibration Wiki Design](usabo-calibration-wiki-design.md) §6–§7.
+[USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md) §6–§7.
 
 ---
 
@@ -328,7 +328,7 @@ updated for the OCR raw layer.
 5. Add reusable misconception notes to `misconceptions.md`, linked from concept
    pages.
 6. Add `usabo-links.md` recording likely calibration connections per concept.
-7. Use [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md) to
+7. Use [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md) to
    map pilot concepts to calibration archetypes and draft a first blueprint.
 
 Do not summarize an entire chapter before testing whether the concept pages can

@@ -130,7 +130,7 @@ WIKI_SCHEMA = """\
 
 This directory is the **immutable raw source layer** for an LLM-built concept wiki.
 Do NOT edit anything here. The synthesized wiki lives in `wiki/campbell-12e/`.
-See `docs/campbell-concept-wiki-build-plan.md` for the ingest/query/lint process and
+See `docs/campbell-wiki/campbell-concept-wiki-build-plan.md` for the ingest/query/lint process and
 the biobloom concept-page templates (core idea, mechanism, must-know facts, common
 misconceptions, diagnostic distractors, important figures, source anchors, USABO
 angles, related pages).

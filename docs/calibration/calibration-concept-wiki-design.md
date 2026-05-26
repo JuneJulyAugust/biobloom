@@ -15,7 +15,7 @@ This integration layer should produce concept-pattern maps and question blueprin
 Companion docs:
 
 - [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md)
-- [Concept Wiki Design](concept-wiki-design.md)
+- [Concept Wiki Design](../campbell-wiki/concept-wiki-design.md)
 
 ---
 

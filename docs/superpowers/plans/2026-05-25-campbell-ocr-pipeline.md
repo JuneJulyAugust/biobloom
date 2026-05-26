@@ -1411,7 +1411,7 @@ WIKI_SCHEMA = """\
 
 This directory is the **immutable raw source layer** for an LLM-built concept wiki.
 Do NOT edit anything here. The synthesized wiki lives in `wiki/campbell-12e/`.
-See `docs/campbell-concept-wiki-build-plan.md` for the ingest/query/lint process and
+See `docs/campbell-wiki/campbell-concept-wiki-build-plan.md` for the ingest/query/lint process and
 the biobloom concept-page templates (core idea, mechanism, must-know facts, common
 misconceptions, diagnostic distractors, important figures, source anchors, USABO
 angles, related pages).
@@ -1639,7 +1639,7 @@ lockout while the detached process continues uninterrupted.
 ### Task E1: Runbook doc — detached launch, kickstart prompt, supervisor loop
 
 **Files:**
-- Create: `docs/campbell-ocr-run-runbook.md`
+- Create: `docs/campbell-wiki/campbell-ocr-run-runbook.md`
 
 - [ ] **Step 1: Write the runbook**
 
@@ -1703,7 +1703,7 @@ echo $! > raw/campbell-12e/run.pid
 - [ ] **Step 2: Commit**
 
 ```bash
-git add docs/campbell-ocr-run-runbook.md
+git add docs/campbell-wiki/campbell-ocr-run-runbook.md
 git commit -m "docs: campbell OCR run runbook with autonomous cross-limit supervisor"
 ```
 
@@ -1773,12 +1773,12 @@ Otherwise add `raw/campbell-12e/` (or its `images/`, `figures/`, `raw_ocr/`) to
 ### Task G1: Write the consolidated build-plan doc
 
 **Files:**
-- Create: `docs/campbell-concept-wiki-build-plan.md`
+- Create: `docs/campbell-wiki/campbell-concept-wiki-build-plan.md`
 
 - [ ] **Step 1: Write the doc**
 
-Consolidate `docs/concept-wiki-design.md`, `docs/usabo-calibration-wiki-design.md`,
-and `docs/calibration-concept-wiki-design.md` into one build plan that:
+Consolidate `docs/campbell-wiki/concept-wiki-design.md`, `docs/calibration/usabo-calibration-wiki-design.md`,
+and `docs/calibration/calibration-concept-wiki-design.md` into one build plan that:
 - Defines the raw→wiki flow: raw layer `raw/campbell-12e/` (immutable, from Stage 1)
   → synthesized wiki `wiki/campbell-12e/` (agent-built; only wiki files under `wiki/`).
 - Specifies `wiki/campbell-12e/` layout: flat shared `concepts/` and `entities/`
@@ -1795,7 +1795,7 @@ and `docs/calibration-concept-wiki-design.md` into one build plan that:
 - [ ] **Step 2: Commit**
 
 ```bash
-git add docs/campbell-concept-wiki-build-plan.md
+git add docs/campbell-wiki/campbell-concept-wiki-build-plan.md
 git commit -m "docs: consolidated Campbell concept-wiki Stage-2 build plan"
 ```
 

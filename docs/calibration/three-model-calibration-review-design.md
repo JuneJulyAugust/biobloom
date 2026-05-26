@@ -13,7 +13,7 @@ wiki/usabo-open-exam/calibration-sets/gold-stratified-sample.md
 Prompt template:
 
 ```text
-docs/three-model-calibration-prompt-template.md
+docs/calibration/three-model-calibration-prompt-template.md
 ```
 
 ## Batch Layout
@@ -62,7 +62,7 @@ BATCH=wiki/usabo-open-exam/model-reviews/batch-001
 usabo-review-consensus prepare_from_set \
   --calibration-set wiki/usabo-open-exam/calibration-sets/gold-stratified-sample.md \
   --batch-root "$BATCH" \
-  --prompt-template docs/three-model-calibration-prompt-template.md \
+  --prompt-template docs/calibration/three-model-calibration-prompt-template.md \
   --schema wiki/usabo-open-exam/schema.md \
   --questions-per-prompt 5
 
@@ -176,7 +176,7 @@ After Batch 1, generate sharded batches from all question pages:
 usabo-review-consensus prepare_from_questions \
   --questions-root wiki/usabo-open-exam/questions \
   --model-reviews-root wiki/usabo-open-exam/model-reviews \
-  --prompt-template docs/three-model-calibration-prompt-template.md \
+  --prompt-template docs/calibration/three-model-calibration-prompt-template.md \
   --schema wiki/usabo-open-exam/schema.md \
   --shard-size 50 \
   --questions-per-prompt 5 \

@@ -59,7 +59,7 @@ def prepare_mastery_prompts_from_manifest(
     manifest_path: Union[str, Path],
     batch_root: Union[str, Path],
     *,
-    prompt_template_path: Union[str, Path] = "docs/three-model-mastery-note-prompt-template.md",
+    prompt_template_path: Union[str, Path] = "docs/mastery/three-model-mastery-note-prompt-template.md",
     schema_path: Union[str, Path] = "wiki/usabo-open-exam/schema.md",
     questions_per_prompt: int = 5,
 ) -> dict[str, int]:
@@ -223,7 +223,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     prompt_parser = subparsers.add_parser("prepare-prompts")
     prompt_parser.add_argument("manifest_path")
     prompt_parser.add_argument("batch_root")
-    prompt_parser.add_argument("--prompt-template", default="docs/three-model-mastery-note-prompt-template.md")
+    prompt_parser.add_argument("--prompt-template", default="docs/mastery/three-model-mastery-note-prompt-template.md")
     prompt_parser.add_argument("--schema", default="wiki/usabo-open-exam/schema.md")
     prompt_parser.add_argument("--questions-per-prompt", type=int, default=5)
 

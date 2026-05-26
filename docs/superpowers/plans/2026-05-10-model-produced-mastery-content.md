@@ -32,14 +32,14 @@ Rerun all three models with the label-free confidence prompt when the user is re
 
 - Modify `src/biobloom/usabo_mastery_pilot.py`: add prompt preparation and mastery YAML validation functions.
 - Modify `tests/test_usabo_mastery_pilot.py`: add TDD coverage for prompt generation and output validation.
-- Create `docs/three-model-mastery-note-prompt-template.md`: model prompt for learning-note generation.
+- Create `docs/mastery/three-model-mastery-note-prompt-template.md`: model prompt for learning-note generation.
 
 ## Task 1: Prompt Preparation
 
 **Files:**
 - Modify: `tests/test_usabo_mastery_pilot.py`
 - Modify: `src/biobloom/usabo_mastery_pilot.py`
-- Create: `docs/three-model-mastery-note-prompt-template.md`
+- Create: `docs/mastery/three-model-mastery-note-prompt-template.md`
 
 - [ ] **Step 1: Add failing tests for prompt generation**
 
@@ -57,7 +57,7 @@ Expected: FAIL because `prepare_mastery_prompts_from_manifest` does not exist.
 
 - [ ] **Step 3: Add prompt template and implementation**
 
-Implement `prepare_mastery_prompts_from_manifest()`, `render_mastery_prompt_pack()`, and helper functions in `src/biobloom/usabo_mastery_pilot.py`. Create `docs/three-model-mastery-note-prompt-template.md` with explicit YAML output requirements for solver, teacher, concept mapping, distractor analysis, hint ladder, and similar-question links.
+Implement `prepare_mastery_prompts_from_manifest()`, `render_mastery_prompt_pack()`, and helper functions in `src/biobloom/usabo_mastery_pilot.py`. Create `docs/mastery/three-model-mastery-note-prompt-template.md` with explicit YAML output requirements for solver, teacher, concept mapping, distractor analysis, hint ladder, and similar-question links.
 
 - [ ] **Step 4: Run focused tests**
 
@@ -172,6 +172,6 @@ Expected: no whitespace errors; status shows only intended files.
 Run:
 
 ```bash
-git add docs/three-model-mastery-note-prompt-template.md docs/superpowers/plans/2026-05-10-model-produced-mastery-content.md src/biobloom/usabo_mastery_pilot.py tests/test_usabo_mastery_pilot.py wiki/usabo-open-exam/mastery-reviews/pilot-100
+git add docs/mastery/three-model-mastery-note-prompt-template.md docs/superpowers/plans/2026-05-10-model-produced-mastery-content.md src/biobloom/usabo_mastery_pilot.py tests/test_usabo_mastery_pilot.py wiki/usabo-open-exam/mastery-reviews/pilot-100
 git commit -m "feat: prepare mastery note model prompts"
 ```

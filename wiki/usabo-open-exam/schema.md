@@ -216,7 +216,7 @@ Integer count of words in the official stem (excluding answer choices). Stem len
 
 ### `archetypes`
 
-Every archetype from [§7 of the design doc](../../docs/usabo-calibration-wiki-design.md#7-archetype-library) has a dedicated page in `archetypes/`. Use the slug exactly.
+Every archetype from [§7 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#7-archetype-library) has a dedicated page in `archetypes/`. Use the slug exactly.
 
 - `hardy_weinberg_carrier_frequency`
 - `pedigree_inheritance_mode`
@@ -275,7 +275,7 @@ source_anchors:
     - pending
 ```
 
-Use `pending` while the [Concept Wiki](../../docs/concept-wiki-design.md) is not yet populated. Each non-pending entry should resolve to a Concept Wiki slug or a chapter/figure citation.
+Use `pending` while the [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) is not yet populated. Each non-pending entry should resolve to a Concept Wiki slug or a chapter/figure citation.
 
 The legacy field name `campbell_links` is still valid in older records but should be migrated to `source_anchors.campbell` during review.
 

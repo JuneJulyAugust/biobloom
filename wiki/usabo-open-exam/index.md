@@ -6,7 +6,7 @@ Durable knowledge layer that converts the 2003-2024 Open Exam Markdown corpus an
 
 The wiki is a **prioritization and calibration tool**, not a final answer key or full topic encyclopedia. This repository is private, so generated per-question records may include full official question text for local review. Public or shareable outputs must still use only paraphrased calibration notes and original generated questions.
 
-Design source: [docs/usabo-calibration-wiki-design.md](../../docs/usabo-calibration-wiki-design.md). Companion designs: [Concept Wiki](../../docs/concept-wiki-design.md) and [Calibration + Concept Integration](../../docs/calibration-concept-wiki-design.md). Project context: [proposal.md](../../docs/proposal.md).
+Design source: [docs/usabo-calibration-wiki-design.md](../../docs/calibration/usabo-calibration-wiki-design.md). Companion designs: [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) and [Calibration + Concept Integration](../../docs/calibration/calibration-concept-wiki-design.md). Project context: [proposal.md](../../docs/proposal.md).
 
 ## How To Read
 
@@ -68,7 +68,7 @@ Caveats are repeated on every page that depends on them. The taxonomy is keyword
 
 ## Initial Build Status
 
-Per [§13 of the design doc](../../docs/usabo-calibration-wiki-design.md#13-build-sequence), this is the **structure-first** milestone:
+Per [§13 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#13-build-sequence), this is the **structure-first** milestone:
 
 - [x] Top-level pages (`index`, `methodology`, `schema`, `audit-queue`).
 - [x] Stage pages (Early, Middle, Late, Recent).

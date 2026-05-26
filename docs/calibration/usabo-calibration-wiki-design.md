@@ -13,7 +13,7 @@ The wiki should help future work answer:
 - Which Campbell concepts are needed to solve it?
 - How can BioBloom generate an original variant without copying the official item?
 
-This document describes the wiki structure and calibration workflow. The broader project proposal remains in [proposal.md](proposal.md). The companion source-wiki and integration designs are [Concept Wiki Design](concept-wiki-design.md) and [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
+This document describes the wiki structure and calibration workflow. The broader project proposal remains in [proposal.md](../proposal.md). The companion source-wiki and integration designs are [Concept Wiki Design](../campbell-wiki/concept-wiki-design.md) and [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
 
 ---
 
@@ -116,7 +116,7 @@ Practice generation should not overfit one stage. Late and Recent should anchor 
 
 ## 5. Subtopic Coverage
 
-The wiki must give every subtopic in the consolidated taxonomy its own page. The full list lives in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and is mirrored in [schema.md](../wiki/usabo-open-exam/schema.md). Pruning by raw frequency is rejected because:
+The wiki must give every subtopic in the consolidated taxonomy its own page. The full list lives in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and is mirrored in [schema.md](../../wiki/usabo-open-exam/schema.md). Pruning by raw frequency is rejected because:
 
 - low-frequency subtopics still appear on the exam and still need calibration anchors when they do;
 - modern differentiators (lab methods, immunology, plant transport, development) under-rank by hits but over-index in Recent style;

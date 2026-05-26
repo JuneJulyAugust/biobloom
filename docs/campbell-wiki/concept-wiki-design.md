@@ -12,7 +12,7 @@ The concept wiki should not be a textbook clone. It should be a structured learn
 - which USABO calibration patterns can test it
 - what kind of original question blueprints it can safely support
 
-The companion exam-style layer is [USABO Calibration Wiki Design](usabo-calibration-wiki-design.md). The integration layer is [Calibration + Concept Wiki Design](calibration-concept-wiki-design.md).
+The companion exam-style layer is [USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md). The integration layer is [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md).
 
 ---
 
