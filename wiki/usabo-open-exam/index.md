@@ -1,12 +1,14 @@
 # USABO Open Exam Calibration Wiki
 
+> **Note:** The calibration / original-question-generation framework this page was written for is **retired** (see [proposal.md](../../docs/proposal.md) §3). The USABO question corpus (`questions/`, `years/`, `subtopics/`) is kept; this hub doc is pending a rewrite for the new 5-pillar study system (question→chapter mapping + per-question analysis).
+
 ## Purpose
 
 Durable knowledge layer that converts the 2003-2024 Open Exam Markdown corpus and the first-round consolidated analysis into a reviewable map of exam style, topic distribution, reasoning patterns, difficulty signals, and reusable archetypes.
 
 The wiki is a **prioritization and calibration tool**, not a final answer key or full topic encyclopedia. This repository is private, so generated per-question records may include full official question text for local review. Public or shareable outputs must still use only paraphrased calibration notes and original generated questions.
 
-Design source: [docs/usabo-calibration-wiki-design.md](../../docs/calibration/usabo-calibration-wiki-design.md). Companion designs: [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) and [Calibration + Concept Integration](../../docs/calibration/calibration-concept-wiki-design.md). Project context: [proposal.md](../../docs/proposal.md).
+Design source: [docs/usabo-calibration-wiki-design.md](../../docs/proposal.md). Companion designs: [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) and [Calibration + Concept Integration](../../docs/proposal.md). Project context: [proposal.md](../../docs/proposal.md).
 
 ## How To Read
 
@@ -68,7 +70,7 @@ Caveats are repeated on every page that depends on them. The taxonomy is keyword
 
 ## Initial Build Status
 
-Per [§13 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#13-build-sequence), this is the **structure-first** milestone:
+Per [§13 of the design doc](../../docs/proposal.md), this is the **structure-first** milestone:
 
 - [x] Top-level pages (`index`, `methodology`, `schema`, `audit-queue`).
 - [x] Stage pages (Early, Middle, Late, Recent).

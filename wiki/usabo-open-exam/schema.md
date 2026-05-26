@@ -1,5 +1,7 @@
 # Schema
 
+> **Note:** The calibration / original-question-generation framework this page was written for is **retired** (see [proposal.md](../../docs/proposal.md) §3). The USABO question corpus (`questions/`, `years/`, `subtopics/`) is kept; this hub doc is pending a rewrite for the new 5-pillar study system (question→chapter mapping + per-question analysis).
+
 Field vocabularies and record formats used throughout the wiki. Update this page before introducing a new tag, status, or band on any other page.
 
 ## Per-Question Record
@@ -158,7 +160,7 @@ Optional tags for surface features that change practice generation without chang
 
 ### `distractor_roles`
 
-One role per non-key option per generated item. Drawn from the distractor taxonomy in [reasoning-patterns/distractor-taxonomy.md](reasoning-patterns/distractor-taxonomy.md).
+One role per non-key option per generated item. Drawn from the distractor taxonomy in `reasoning-patterns/distractor-taxonomy.md` (removed).
 
 - `vocab_swap`
 - `direction_reversal`
@@ -216,7 +218,7 @@ Integer count of words in the official stem (excluding answer choices). Stem len
 
 ### `archetypes`
 
-Every archetype from [§7 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#7-archetype-library) has a dedicated page in `archetypes/`. Use the slug exactly.
+Every archetype from [§7 of the design doc](../../docs/proposal.md) has a dedicated page in `archetypes/`. Use the slug exactly.
 
 - `hardy_weinberg_carrier_frequency`
 - `pedigree_inheritance_mode`

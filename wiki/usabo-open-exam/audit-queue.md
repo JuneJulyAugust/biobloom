@@ -1,5 +1,7 @@
 # Audit Queue
 
+> **Note:** The calibration / original-question-generation framework this page was written for is **retired** (see [proposal.md](../../docs/proposal.md) §3). The USABO question corpus (`questions/`, `years/`, `subtopics/`) is kept; this hub doc is pending a rewrite for the new 5-pillar study system (question→chapter mapping + per-question analysis).
+
 Known data-quality gaps, pending decisions, and unresolved items. Update entries when status changes; do not delete history without leaving a short outcome note.
 
 ## Source Data Issues
@@ -33,7 +35,7 @@ Adding a subtopic page does not change priority. Build sequence still walks the 
 
 ## Archetype Coverage
 
-Every archetype from [§7 of the design doc](../../docs/calibration/usabo-calibration-wiki-design.md#7-archetype-library) has a page in `archetypes/`. The full slug list lives in [schema.md](schema.md). New archetypes introduced by reviewer work must be added to the schema and given a page before being used on a per-question record.
+Every archetype from [§7 of the design doc](../../docs/proposal.md) has a page in `archetypes/`. The full slug list lives in [schema.md](schema.md). New archetypes introduced by reviewer work must be added to the schema and given a page before being used on a per-question record.
 
 ## Caveats To Repeat
 

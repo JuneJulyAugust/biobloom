@@ -1,252 +1,167 @@
-# Concept Wiki Design
+# Concept Wiki Design (Pillar 1)
 
 ## 1. Purpose
 
-The concept wiki is BioBloom's source-grounded biology layer. It converts Campbell PDF material into original, reviewable concept notes that can support explanations, misconception diagnosis, and USABO-style question generation.
+The concept wiki is BioBloom's textbook layer: original, source-grounded study
+pages synthesized from the Campbell Biology 12e OCR output. It is the ground truth
+that every later pillar cites — question→chapter mapping, per-question analysis,
+and authored questions all link back to these pages.
 
-The concept wiki should not be a textbook clone. It should be a structured learning and authoring layer that records:
+It is **not** a textbook clone. Each page records what a student must understand,
+which source page/figure supports it, how it is commonly misunderstood, and how
+USABO tends to test it.
 
-- what the student must understand
-- which source pages and figures support the concept
-- how the concept is commonly misunderstood
-- which USABO calibration patterns can test it
-- what kind of original question blueprints it can safely support
-
-The companion exam-style layer is [USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md). The integration layer is [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md).
+Companion docs: the build *process* is
+[Concept Wiki Build Plan](campbell-concept-wiki-build-plan.md); the project umbrella
+is [proposal.md](../proposal.md).
 
 ---
 
-## 2. Source Inputs
+## 2. One Unified Page Type (no separate entity tree)
 
-Initial source material:
+Every study unit is a single **concept page**, regardless of whether it describes a
+structure, a process, or an abstract idea. A `type` field distinguishes them:
 
-- `raw/Campbell_Biology_12e_Cell.pdf`
-- `raw/Campbell_Biology_12e_Cell_Chapter06.pdf`
-- `raw/Campbell_Biology_12e_Table_of_Contents.txt`
+- `structure` — a physical thing (mitochondrion, xylem, sarcomere).
+- `process` — a mechanism or pathway (the sodium-potassium pump, glycolysis).
+- `concept` — an idea or principle (surface-area-to-volume, water potential).
 
-The source pipeline should preserve page-level traceability:
+**Why not a separate `entities/` tree (as in general LLM-wiki setups):** that model
+keeps one flat, cross-chapter page per entity so a single `mitochondrion.md`
+accumulates everything the whole book says. It suits a reference knowledge base.
+BioBloom is **chapter-centric study + practice**, so the useful unit is "a thing
+Cindy must understand in *this* chapter." A parallel entity tree would double
+maintenance and force arbitrary classification calls ("is membrane transport an
+entity or a concept?"). One page type with a `type` tag and a strong **Structure &
+Function** section captures all the structure/function value USABO tests, without
+the second tree. Cross-chapter connections are handled by `[[wikilinks]]` and a
+glossary index rather than by physically merging pages.
+
+---
+
+## 3. Location & Organization (chapter-first)
+
+Synthesized pages live under `wiki/` (only wiki files go under `wiki/`):
 
 ```text
-Campbell PDF files
-  -> rendered page images
-  -> source-preserving raw Markdown
-  -> concept/source wiki
-  -> concept cards
-  -> figure notes
-  -> misconception notes
+wiki/campbell-12e/
+  index.md                       # book-level index
+  glossary.md                    # term -> concept-page index (cross-chapter glue)
+  ch06-a-tour-of-the-cell/
+    index.md                     # chapter overview + concept list
+    concepts/
+      mitochondrion.md           # type: structure
+      endomembrane-system.md     # type: structure
+      surface-area-to-volume.md  # type: concept
+    figures/
+      figure-6-8-eukaryotic-cells.md
+    misconceptions.md            # chapter-scoped reusable misconception notes
 ```
 
-Private local processing can use source PDFs and page images. Durable wiki notes should use original summaries and source anchors rather than copied textbook passages.
+Chapters organize *reading and practice*; concept pages are the knowledge units.
+Chapter slugs match the OCR chapter slugs (`ch06...`) for easy cross-reference.
+
+The immutable source layer stays at `raw/campbell-12e/` (per-page Markdown keyed by
+**book page**, cropped figures, raw OCR). The wiki reads it, never edits it.
 
 ---
 
-## 3. Wiki Location
-
-The concept wiki should live under:
-
-```text
-docs/wiki/campbell-12e/
-```
-
-Recommended structure:
-
-```text
-docs/wiki/campbell-12e/
-  index.md
-  methodology.md
-  source-map.md
-  glossary.md
-  chapters/
-    ch06-cell-structure-function/
-      index.md
-      source-pages.md
-      concepts/
-        microscopy-and-cell-scale.md
-        membrane-bound-organelles.md
-        surface-area-volume.md
-      figures/
-        figure-6-7-surface-area-volume.md
-        figure-6-8-eukaryotic-cells.md
-      misconceptions.md
-      usabo-links.md
-```
-
-Keep the first version Markdown-first. Add structured JSON/YAML only when generation or validation needs it.
-
----
-
-## 4. Page-Level Source Layer
-
-The raw source layer should preserve enough context for later review:
-
-- source PDF path
-- PDF page number
-- textbook page number when known
-- rendered page image path
-- raw extracted text path
-- detected headings
-- detected figure captions
-- notes about diagrams, tables, or layout that need manual review
-
-Example:
-
-```yaml
-source_id: campbell12e-ch06-page-102
-source_pdf: raw/Campbell_Biology_12e_Cell_Chapter06.pdf
-pdf_page: 10
-book_page: 102
-rendered_image: raw/campbell_12e/ch06/pages/page_102.png
-raw_markdown: raw/campbell_12e/ch06/extracted/page_102.raw.md
-manual_status: needs_review
-```
-
-This layer is not the study wiki. It is the evidence layer for concept pages.
-
----
-
-## 5. Concept Pages
-
-Each concept page should be short enough to review and specific enough to generate questions from.
-
-Recommended sections:
-
-- core idea
-- why it matters
-- prerequisite concepts
-- mechanism or process model
-- must-know facts
-- common misconceptions
-- diagnostic distractors
-- important figures
-- source anchors
-- USABO-style angles
-- related concept pages
-
-Example outline:
+## 4. Concept Page Template
 
 ```markdown
-# Surface Area To Volume Constraints
+---
+type: structure            # structure | process | concept
+title: Mitochondrion
+chapter: ch06
+source_anchors: [book_page 110, book_page 111]
+figures: [page_0110_fig_2.png]
+usabo_relevance: high      # high | medium | low (how often USABO tests it)
+related: [[endomembrane-system]], [[cellular-respiration]]
+---
 
 ## Core Idea
+One or two sentences a student must walk away with.
 
-As a cell grows, volume increases faster than surface area, making exchange across the plasma membrane limiting unless shape, folding, or specialization compensates.
+## Why It Matters
+Where this sits in the bigger picture; what it unlocks.
 
-## Mechanism Model
+## Prerequisites
+Concepts to understand first ([[wikilinks]]).
 
-- Surface area scales with length squared.
-- Volume scales with length cubed.
-- Exchange capacity depends on membrane area and transport rate.
-- Metabolic demand often tracks volume.
+## Structure & Function
+For `structure` pages, the key part of the value: parts, what each does, how form
+fits function. (Light or omitted for pure `concept` pages.)
+
+## Mechanism / Process
+For `process` pages: the step-by-step model, inputs/outputs, regulation.
+
+## Must-Know Facts
+The handful of facts worth memorizing.
 
 ## Common Misconceptions
-
-- Larger cells always exchange materials faster.
-- Surface area and volume increase at the same rate.
-- Microvilli increase cell volume rather than exchange surface.
+What students get wrong, and the correction.
 
 ## Diagnostic Distractors
+Wrong-answer patterns that reveal each misconception (feeds question analysis).
 
-- reverses surface-area and volume scaling
-- treats diffusion distance and membrane area as the same variable
-- ignores shape changes
+## Key Figures
+Figures that carry question value, with what to notice (cite `figures/...`).
 
 ## Source Anchors
+Campbell book-page citations: `(ch6, book_page 110)`.
 
-- `campbell12e-ch06-page-102`
+## USABO Angles
+How USABO tends to test this (task forms, common traps).
+
+## Related
+[[wikilinks]] to neighboring concept pages.
 ```
 
----
-
-## 6. Figure Pages
-
-Figures should become first-class wiki objects when they can support question generation.
-
-Useful figure types:
-
-- cell structure diagrams
-- microscopy images
-- pathway diagrams
-- process models
-- experimental setups
-- tables or scientific-skills data
-- graphs suitable for data interpretation
-
-Figure pages should include:
-
-- source anchor
-- figure purpose
-- labels or visual elements to know
-- what the figure helps distinguish
-- likely misconceptions
-- possible USABO task forms
-- whether the figure can inspire original schematic variants
-
-Avoid copying the figure into public-facing docs unless rights and repo policy permit it. Use local paths as private source anchors.
+Pages should be short enough to review in one sitting and specific enough to anchor
+a question explanation.
 
 ---
 
-## 7. Misconception And Distractor Notes
+## 5. Figures
 
-Misconceptions should be reusable across concepts because they drive wrong-answer explanations.
-
-Examples:
-
-- energy requirement swap: passive transport described as ATP-dependent
-- direction reversal: flow goes from low to high concentration without a pump
-- structure/function swap: organelle function assigned to the wrong compartment
-- scale error: molecule, organelle, cell, tissue, and organism levels confused
-- cause/consequence swap: phenotype described as the cause of the mechanism
-
-Each misconception should eventually map to:
-
-- diagnostic distractors
-- repair explanations
-- concept review cards
-- targeted follow-up questions
+A figure becomes its own page only when it can support question analysis (labeled
+diagrams, pathways, experimental setups, data/graphs). Figure pages record: source
+anchor, what the figure shows, labels to know, what it helps distinguish, likely
+misconceptions, and USABO task forms. Use the cropped images under
+`raw/campbell-12e/figures/` as private source anchors; do not duplicate them into
+`wiki/`.
 
 ---
 
-## 8. Pilot Area
+## 6. Misconceptions & Distractors
 
-Choose one high-yield pilot area before scaling.
-
-Good candidates:
-
-- cardiovascular/respiratory/renal physiology
-- Mendelian genetics and probability
-- lab methods and molecular tools
-- plant transport
-- cell structure and membranes from Campbell Chapter 6/7
-
-Given the current local source files, Chapter 6 cell structure/function is a practical first pilot because source PDFs are already present. It is not the highest overall USABO subtopic, but it can validate the source-preserving concept workflow before larger physiology or genetics chapters are added.
+Misconceptions are reusable across concepts and drive wrong-answer explanations in
+pillar 3. Record them per chapter (`misconceptions.md`) and link each to the
+concept pages it affects. Common families: energy-requirement swap, direction
+reversal, structure/function swap, scale error (molecule/organelle/cell/tissue),
+cause/consequence swap.
 
 ---
 
-## 9. Build Sequence
+## 7. Build Sequence (pilot chapter first)
 
-1. Create `docs/wiki/campbell-12e/index.md`, `methodology.md`, and `source-map.md`.
-2. Pick one pilot chapter or concept cluster.
-3. Create page-level source anchors for the pilot.
-4. Create 5-10 concept pages.
-5. Create figure pages only for figures with question-generation value.
-6. Add misconception notes linked to concept pages.
-7. Add `usabo-links.md` to record likely calibration connections.
-8. Use the integration design to map concepts to calibration archetypes.
+1. Pick one pilot chapter (Chapter 6, A Tour of the Cell, is a good first: it is
+   figure-rich and high-yield).
+2. Create `wiki/campbell-12e/ch06.../index.md` from the chapter's raw pages.
+3. Write 5–10 concept pages covering the chapter's core units.
+4. Add figure pages only for figures with question value.
+5. Add the chapter's misconception notes.
+6. Update `glossary.md` and the book `index.md`.
+7. Validate: can each concept page anchor a real USABO question's explanation? If
+   not, the page is too vague — tighten it.
 
-Do not summarize an entire textbook chapter before testing whether the concept pages can support blueprints and reviewed MCQs.
+Do not summarize the whole book before proving one chapter supports pillars 2–4.
 
 ---
 
-## 10. Success Criteria
+## 8. Success Criteria
 
-The concept wiki is useful when a reviewer can open a concept page and quickly answer:
-
-- What must the student understand?
-- Which source pages support this?
-- Which figure or model matters?
-- What misconceptions are likely?
-- What distractors would diagnose those misconceptions?
-- Which USABO calibration patterns can test this concept?
-- What original blueprint could be generated from it?
-
-The concept wiki is ready for integration when its source anchors, concepts, figures, and misconception notes are specific enough to support source-grounded question review.
+A chapter's concept wiki is ready when a reviewer can open a concept page and
+quickly answer: What must the student understand? Which Campbell page/figure
+supports it? What is commonly misunderstood? What distractors diagnose that? How
+does USABO test it? — with every claim traceable to a `book_page` anchor.

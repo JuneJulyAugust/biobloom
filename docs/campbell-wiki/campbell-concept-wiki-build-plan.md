@@ -4,9 +4,8 @@ This is the consolidated, working build plan for turning the Campbell Biology 12
 OCR raw layer into a source-grounded concept wiki. It ties the new OCR raw layer
 (Stage 1) to BioBloom's existing wiki designs:
 
-- [Concept Wiki Design](concept-wiki-design.md) — the concept-page template.
-- [USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md) — exam-style layer.
-- [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md) — integration layer.
+- [Concept Wiki Design](concept-wiki-design.md) — the unified concept-page model.
+- [proposal.md](../proposal.md) — the 5-pillar study system this wiki feeds.
 - [Campbell OCR Pipeline Design](../superpowers/specs/2026-05-25-campbell-ocr-pipeline-design.md) — Stage 1 spec (§10 defines this doc).
 
 It adapts the ingest/query/lint process and multi-chapter knowledge-organization
@@ -291,23 +290,19 @@ stay as-is — they are the immutable record.
 
 ---
 
-## 6. Calibration integration
+## 6. Connection to the USABO questions (pillars 2–3)
 
-Once concept pages exist, map them to USABO calibration archetypes and reasoning
-patterns using [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md).
-That layer builds concept-pattern maps and reviewed blueprints:
+Once a chapter's concept pages exist, they become the anchor for the real USABO
+questions, per [proposal.md](../proposal.md):
 
-```text
-Campbell concept + USABO subtopic + reasoning pattern + archetype
-  + distractor family + difficulty knobs
-  -> reviewed question blueprint
-```
+- **Pillar 2 — question→chapter map:** tag each real USABO question with the
+  chapter(s) it tests, so questions can be served per chapter.
+- **Pillar 3 — per-question analysis:** write a wiki-grounded explanation for each
+  question, citing the concept pages and `book_page` anchors.
 
-Record likely connections per concept in `wiki/campbell-12e/usabo-links.md`, then
-promote them into concept-pattern maps and blueprints under the integration layer.
-The unit of work is a reviewed blueprint, not a generated question. The archetype
-and reasoning-tag vocabulary lives in
-[USABO Calibration Wiki Design](../calibration/usabo-calibration-wiki-design.md) §6–§7.
+We do **not** generate original questions or build calibration archetypes/blueprints
+(that earlier approach is retired — see proposal.md §3). Pillars 2 and 3 get their
+own design docs; this build plan only covers producing the concept pages they cite.
 
 ---
 
@@ -327,9 +322,8 @@ updated for the OCR raw layer.
    question-generation value (§4).
 5. Add reusable misconception notes to `misconceptions.md`, linked from concept
    pages.
-6. Add `usabo-links.md` recording likely calibration connections per concept.
-7. Use [Calibration + Concept Wiki Design](../calibration/calibration-concept-wiki-design.md) to
-   map pilot concepts to calibration archetypes and draft a first blueprint.
+6. Validate the chapter: confirm each concept page can anchor a real USABO
+   question's explanation (the pillar-3 test). Tighten any page too vague to cite.
 
 Do not summarize an entire chapter before testing whether the concept pages can
 support blueprints and reviewed MCQs. "Page exists" is not "calibration anchored";

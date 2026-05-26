@@ -1,5 +1,7 @@
 # Methodology
 
+> **Note:** The calibration / original-question-generation framework this page was written for is **retired** (see [proposal.md](../../docs/proposal.md) §3). The USABO question corpus (`questions/`, `years/`, `subtopics/`) is kept; this hub doc is pending a rewrite for the new 5-pillar study system (question→chapter mapping + per-question analysis).
+
 How this wiki was built, how to extend it, and what to verify before treating any entry as authoritative.
 
 ## Inputs
@@ -52,7 +54,7 @@ The first-pass content here is **directional** unless explicitly marked.
 5. Write a short, paraphrased calibration note for aggregate pages. Full stems may remain in private per-question records only.
 6. Set `manual_status: reviewed`. Promote to `validated` only after a second reviewer agrees.
 
-For the three-model review workflow, use [Three-Model Calibration Review Design](../../docs/calibration/three-model-calibration-review-design.md).
+For the three-model review workflow, use [Three-Model Calibration Review Design](../../docs/proposal.md).
 
 ## Workflow For An Unclassified Question
 

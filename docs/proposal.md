@@ -2,232 +2,140 @@
 
 ## 1. Purpose
 
-BioBloom is a private USABO Open Exam preparation system for Cindy. It should help her move from Campbell Biology understanding to olympiad-style reasoning through calibrated practice, high-quality explanations, wrong-answer diagnosis, and targeted repair.
+BioBloom is a private Campbell-Biology → USABO study system for Cindy. The goal is
+concrete: she reads a Campbell chapter, learns its core concepts, then practices
+the real USABO Open Exam questions that test that chapter, plus a small set of
+authored questions that build the chapter's core understanding.
 
-The project should not start by generating large volumes of questions. It should first build a reliable calibration and source-grounding pipeline so generated questions are biologically correct, unambiguous, and close to real USABO Open Exam style.
+This replaces the project's earlier direction (generating *original* calibrated
+MCQs through a concept-pattern map and multi-agent review). We no longer generate
+exam questions. Instead we **ground the real USABO questions in the textbook** and
+organize practice around chapters. The result is simpler to build and directly
+useful for studying.
 
 ---
 
-## 2. Overall Pipeline
-
-The working pipeline is:
+## 2. The Five Pillars
 
 ```text
-USABO markdown files
-  -> exam calibration wiki
-
-Campbell PDF files
-  -> concept/source wiki
-
-calibration wiki + concept wiki
-  -> concept-pattern map
-  -> question blueprints
-  -> generated original MCQs
-  -> multi-agent review
-  -> reviewed/gold question bank
+1. Textbook wiki            Campbell 12e -> chapter-organized concept pages
+        |
+2. Question -> chapter map  tag every real USABO question to the chapter(s) it tests
+        |
+3. Per-question analysis    wiki-grounded explanation + interpretation for each USABO question
+        |
+4. Authored questions       ~30 core-concept questions per chapter, bridging to real USABO items
+        |
+5. Web app                  read a chapter -> practice authored Qs -> practice mapped USABO Qs
 ```
 
-The exam calibration wiki defines target style, difficulty, format pressure, and recurring templates. The Campbell concept/source wiki defines the biology and source anchors. The concept-pattern map connects the two before any question generation happens.
+Each pillar is its own design + plan cycle. Build order is 1 → 2 → 3/4 → 5;
+pillar 1 is the foundation everything else cites.
 
-Detailed design docs:
-
-- [USABO Calibration Wiki Design](calibration/usabo-calibration-wiki-design.md)
-- [Concept Wiki Design](campbell-wiki/concept-wiki-design.md)
-- [Calibration + Concept Wiki Design](calibration/calibration-concept-wiki-design.md)
-- [Three-Model Calibration Review Design](calibration/three-model-calibration-review-design.md)
-
----
-
-## 3. Current Source Material
-
-The converted USABO Open Exam Markdown files live in `raw/markdown/{2003..2024}`. Manual and heuristic analysis lives in `raw/markdown/analysis`.
-
-Important corpus facts from the first analysis pass:
-
-- Years covered: 2003-2024.
-- Parsed Open Exam questions: 1082.
-- 2003 has 35 questions and 4 options.
-- Most later years have 50 questions, but 2019 currently has 47 parsed questions and needs verification.
-- Answer-key metadata includes irregular cases such as disregarded questions, `OR` answers, multi-answer keys, and a known 2013 answer-key gap.
-- The current taxonomy is useful for prioritization, but not yet ground truth.
-- `raw/markdown/analysis/data/open_exam_unclassified_questions.csv` contains 98 items that need manual classification.
-
-The calibration layer should preserve uncertainty instead of pretending the corpus is already clean.
+- **Pillar 1 — Textbook wiki.** Chapter-organized concept pages synthesized from
+  the OCR raw layer. One unified page type (structure / process / concept), not a
+  separate entity tree. Design: [Concept Wiki Design](campbell-wiki/concept-wiki-design.md);
+  build process: [Concept Wiki Build Plan](campbell-wiki/campbell-concept-wiki-build-plan.md).
+- **Pillar 2 — Question→chapter map.** Each USABO question (already transcribed to
+  Markdown) gets tagged with the Campbell chapter(s) it draws on, so questions can
+  be served per chapter. Design: TBD (own spec).
+- **Pillar 3 — Per-question analysis.** For each real question: a comprehensive,
+  textbook-grounded explanation — what it tests, why each option is right/wrong,
+  the underlying concept, and links into the textbook wiki. Design: TBD.
+- **Pillar 4 — Authored questions.** ~30 questions per chapter targeting the core
+  knowledge USABO tests most often, written to prepare Cindy for the real items.
+  Design: TBD.
+- **Pillar 5 — Web app.** A private app: pick a chapter, read its concepts,
+  practice authored then real questions with analyses and progress tracking.
+  Design: TBD.
 
 ---
 
-## 4. Guiding Principles
+## 3. What Changed (and Why)
 
-### Manual-first calibration
+The original proposal aimed to *generate* original USABO-style MCQs via a
+calibration wiki, a concept-pattern map, question blueprints, and a six-role
+multi-agent review pipeline feeding a "gold bank." That machinery was heavy and
+upstream of any studying.
 
-The failed automatic PDF/question extraction path has been removed. The next phase should treat the converted Markdown and analysis reports as source material for manual, LLM-assisted curation.
+After reflection, the more feasible and directly useful system is to **use the
+real exam** as the practice material and the **textbook as the ground truth**.
+Real USABO questions are already the best calibration; we explain them rather than
+imitate them. The retired pieces (calibration archetype library, reasoning-pattern
+taxonomy as a generator, multi-agent generation/review, mastery-note generation)
+are removed. The USABO **question corpus** they were built around is kept — it is
+central to pillars 2–4.
 
-### Private full-text review, public-safe outputs
+---
 
-Official USABO materials and Campbell content are proprietary. BioBloom can use full official question text inside this private repository for local calibration review, but aggregate pages and any public/shareable outputs should emphasize metadata, paraphrased templates, source pointers, and original generated content.
+## 4. Source Material
 
-### Separate content from task form
+- **Textbook (Campbell Biology 12e).** OCR raw layer at `raw/campbell-12e/`:
+  per-page Markdown keyed by printed **book page**, cropped figures, and the raw
+  model output. 1286 chapter pages across 56 chapters are transcribed. Source PDFs
+  live in `raw/campbell-12e/source/`.
+- **USABO Open Exams.** Per-year question Markdown at
+  `raw/usabo-open-exam/markdown/{2003..2024}` (with `analysis/`), source PDFs at
+  `raw/usabo-open-exam/source/`. ~1082 parsed questions. Per-question wiki pages
+  are generated under `wiki/usabo-open-exam/questions/`.
 
-Modern USABO difficulty comes from both biology and presentation. Every calibrated item should track:
+Corpus caveats to respect: 2003 has 35 questions / 4 options; 2019 parsed count
+needs verification; answer keys include disregarded questions, `OR` answers,
+multi-answer keys, and a known 2013 gap. Preserve this uncertainty rather than
+assuming the corpus is clean.
+
+---
+
+## 5. Privacy
+
+BioBloom is private and self-hosted for one student. Official USABO materials and
+Campbell content stay inside this repository and the private app; nothing is
+published. Because distribution is private, full official question and textbook
+text may be used directly in the wiki, analyses, and app — there is no need for
+public-safe paraphrasing.
+
+---
+
+## 6. Wiki Layout
 
 ```text
-knowledge target + task form
+wiki/
+  campbell-12e/                 # pillar 1: textbook concept wiki (chapter-organized)
+    ch06/concepts/...
+    ...
+  usabo-open-exam/              # USABO question corpus + (later) per-question analysis
+    questions/{year}/...        # generated per-question pages (kept)
+    years/  subtopics/          # indexes + taxonomy (kept)
 ```
 
-Examples:
-
-- `Mendelian genetics + conditional probability`
-- `plant transport + data figure`
-- `molecular methods + experimental control`
-- `cardiovascular physiology + pressure-flow reasoning`
-
-### Build templates, not clones
-
-Generated MCQs should imitate mechanism patterns, distractor styles, and difficulty bands without copying official wording, scenarios, or answer structures too closely.
+The synthesized textbook wiki lives under `wiki/campbell-12e/`; raw OCR source
+stays under `raw/campbell-12e/` (immutable). Only wiki files live under `wiki/`.
 
 ---
 
-## 5. Calibration Findings To Preserve
+## 7. Near-Term Plan
 
-The first-round Open Exam analysis surfaced 32 subtopics across all four stages. The calibration wiki covers every one of them; pruning to a top-N list is rejected because lower-frequency subtopics still appear on the exam and modern differentiators (lab methods, immunology, plant transport, development) under-rank by raw hits while over-indexing in Recent style.
+1. Build the textbook concept wiki for one pilot chapter (pillar 1), following the
+   Concept Wiki Design and Build Plan. Validate that a chapter's concept pages are
+   specific enough to anchor question analysis.
+2. Design pillar 2 (question→chapter mapping) and tag the pilot chapter's questions.
+3. Design pillar 3 (per-question analysis) and analyze that chapter's USABO questions.
+4. Author ~30 questions for the pilot chapter (pillar 4).
+5. Once one chapter is end-to-end useful, design the web app (pillar 5) and scale
+   to more chapters.
 
-The 12 highest-frequency subtopics are kept here as **build-order guidance** for the calibration wiki, not as a coverage filter:
-
-| Rank | Subtopic                                         | Calibration value                                          |
-| ---: | ------------------------------------------------ | ---------------------------------------------------------- |
-|    1 | Cardiovascular, respiratory, and renal systems   | pressure-flow, gas exchange, renal transport, homeostasis  |
-|    2 | Mendelian genetics and probability               | crosses, carrier risk, conditional probability             |
-|    3 | Microbiology, viruses, bacteria, and pathogens   | pathogen scenarios, plasmids, genetic exchange, resistance |
-|    4 | Population/community ecology and biodiversity    | population models, community inference, diversity metrics  |
-|    5 | Evolution, selection, adaptation, and speciation | selection logic, isolation, adaptation scenarios           |
-|    6 | Plant tissues, xylem/phloem, and water transport | source-sink logic, water potential, tissue function        |
-|    7 | Plant reproduction, development, and life cycles | ABC flower model, alternation of generations, mutants      |
-|    8 | Neurophysiology, muscle, and sensory systems     | action potentials, synapses, muscle mechanism              |
-|    9 | Lab methods, biotechnology, and molecular tools  | PCR, gels, blots, sequencing, CRISPR, method choice        |
-|   10 | Development, reproduction, and embryology        | fate maps, morphogens, developmental perturbation          |
-|   11 | Endocrine feedback and homeostasis               | axis feedback, perturbation prediction                     |
-|   12 | Immunology, inflammation, and host defense       | immune cells, antibodies, pathogen response                |
-
-The full subtopic list (including biomolecules/tests, protein structure/enzymes, photosynthesis, transcription/translation, phylogeny, ecosystems, pedigrees, membrane transport, organelles, DNA replication, cell cycle/cancer, behavior/ethology, digestion/metabolism, plant hormones, Hardy-Weinberg, membrane structure, cell signaling, linkage/recombination, polygenic traits) lives in `raw/markdown/analysis/data/open_exam_subtopic_summary.csv` and is mirrored in the wiki's `schema.md`.
-
-Important task-form findings:
-
-- Negation traps appear in about 27% of parsed questions.
-- Quantitative/calculation cues appear in about 15%.
-- Data/figure/table reasoning appears in about 15% and rises in recent exams.
-- Experimental/control reasoning appears in about 9%.
-- Roman/multi-statement prompts rise in the Recent stage.
-- Select-all/multi-answer format is concentrated in 2010-2017 and absent in the parsed 2019-2024 files.
-
-These findings should guide both the calibration wiki and the later blueprint generator.
+The first milestone is one chapter, fully usable for study — not the whole book.
 
 ---
 
-## 6. Campbell Concept/Source Wiki
+## 8. Success Criteria
 
-The Campbell pipeline should run after the exam calibration wiki has enough structure to identify which concepts and patterns matter.
+The system works when Cindy can:
 
-Recommended flow:
+- open a chapter and read clear, source-grounded concept pages,
+- practice the real USABO questions for that chapter with thorough explanations,
+- practice authored questions that build the chapter's core concepts,
+- and track what she has and hasn't mastered.
 
-```text
-Campbell PDF files
-  -> page images + source-preserving raw Markdown
-  -> concept/source wiki
-  -> concept cards
-  -> figure notes
-  -> misconception notes
-```
-
-The concept/source wiki should contain original summarized learning material with source anchors, not redistributed textbook text. Important figures should become first-class learning objects when they support question generation.
-
----
-
-## 7. Concept-Pattern Map
-
-The concept-pattern map is the integration layer between the source wiki and calibration wiki.
-
-It should answer:
-
-- Which Campbell concepts support each high-yield USABO subtopic?
-- Which reasoning patterns are natural for each concept?
-- Which distractor families are biologically plausible?
-- Which difficulty knobs create USABO-style depth without unfair ambiguity?
-
-This map should drive question blueprints rather than letting a model invent questions directly from a chapter title.
-
----
-
-## 8. Blueprint And Review Pipeline
-
-A blueprint is a constrained recipe for creating one original question. It should specify source anchors, calibration archetype, difficulty band, allowed task forms, reasoning chain, distractor strategy, near-duplicate risks, explanation requirements, and hint requirements.
-
-Pipeline:
-
-```text
-concept-pattern map
-  -> question blueprint
-  -> generated original MCQ
-  -> independent solver review
-  -> skeptic ambiguity review
-  -> source-grounding review
-  -> USABO-style calibration review
-  -> teacher explanation review
-  -> reviewed/gold question bank
-```
-
-Agent roles should be distinct:
-
-- Generator: creates original MCQs from blueprints.
-- Solver: answers without seeing the key.
-- Skeptic: looks for ambiguity, multiple correct answers, or hidden assumptions.
-- Fact checker: verifies source grounding against the concept wiki.
-- Calibrator: compares task form and difficulty to the exam calibration wiki.
-- Teacher: improves hints, explanations, and wrong-answer feedback.
-
-A question is accepted only when the review record explains why it is biologically correct, unambiguous, source-grounded, and appropriately calibrated.
-
----
-
-## 9. Near-Term Plan
-
-1. Clean stale extraction scaffold: completed. The failed automatic extraction modules and tests were removed from `src/biobloom` and `tests`.
-2. Build the USABO calibration wiki skeleton under `wiki/usabo-open-exam/`, following [USABO Calibration Wiki Design](calibration/usabo-calibration-wiki-design.md). Cover every subtopic in the consolidated taxonomy, not just a top-N slice.
-3. Hand-label a stratified gold calibration sample instead of attempting all 1082 questions in one pass.
-4. Build a Campbell concept/source wiki for one high-yield pilot area, following [Concept Wiki Design](campbell-wiki/concept-wiki-design.md).
-5. Create the first concept-pattern map and 5-10 archetype-backed blueprints, following [Calibration + Concept Wiki Design](calibration/calibration-concept-wiki-design.md).
-6. Generate a small original question batch and run multi-agent review.
-
-The first meaningful content milestone is not a large bank. It is a small, defensible reviewed set that proves the pipeline works.
-
----
-
-## 10. Success Criteria
-
-The project is on track when BioBloom can produce original MCQs that are:
-
-- biologically correct
-- unambiguous
-- source-grounded
-- calibrated to USABO style
-- equipped with hints and explanations
-- tagged by concept, reasoning pattern, difficulty, and misconception
-- reviewed before entering the gold bank
-
-The student-facing system can come later. The current priority is building the content-quality machinery that will make the practice system worth using.
-
----
-
-## 11. Summary
-
-BioBloom should be built from calibration outward:
-
-```text
-first understand USABO style
-then build source-grounded Campbell concepts
-then map concepts to patterns
-then generate blueprints
-then generate original MCQs
-then review hard before accepting anything
-```
-
-The immediate next artifact is the USABO Open Exam calibration wiki, seeded from `raw/markdown/analysis` and refined by manual review.
+Quality bar for every study artifact: biologically correct, grounded in a Campbell
+source anchor (`book_page`), and clearly explained.
