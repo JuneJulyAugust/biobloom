@@ -1,4 +1,5 @@
 ---
+id: surface-area-to-volume
 type: concept
 title: Surface-Area-to-Volume Constraints
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 98, book_page 99]
 figures: [page_0098_fig_2.png]
 usabo_relevance: high
 related: [[prokaryotic-vs-eukaryotic-cells]], [[endomembrane-system]], [[cytoskeleton]]
+learning_objectives:
+  - Explain why surface area scales as length squared while volume scales as length cubed, and calculate the SA:V ratio for a given cube or sphere.
+  - Predict how subdividing a fixed volume into smaller cells or applying a linear scale factor changes the total surface area and the SA:V ratio.
+  - Identify three biological strategies (microvilli, elongated shape, internal membranes) that increase effective exchange surface without proportionally increasing volume.
+  - Apply the scaling rule to explain why large organisms add cells rather than enlarge existing ones.
 ---
 
 ## Core Idea

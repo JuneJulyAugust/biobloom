@@ -1,4 +1,5 @@
 ---
+id: figure-6-8-exploring-eukaryotic-cells
 type: figure
 title: "Figure 6.8 — Exploring Eukaryotic Cells"
 chapter: ch06
@@ -6,6 +7,11 @@ figure_number: "6.8"
 source_anchors: [book_page 100, book_page 101]
 raw_figures: [page_0100_fig_1.png, page_0100_fig_3.png, page_0101_fig_1.png]
 related: [[../concepts/prokaryotic-vs-eukaryotic-cells]], [[../concepts/endomembrane-system]], [[../concepts/mitochondria-and-chloroplasts]], [[../concepts/cytoskeleton]]
+learning_objectives:
+  - Identify the organelles present in the animal cell diagram and in the plant cell diagram, and sort them into plant-only, animal-typical, and shared categories.
+  - Explain why a plant cell has both mitochondria and chloroplasts, using the figure's plant-cell panel as evidence.
+  - Given a cell's functional role (e.g., heavy secretion, photosynthesis, rapid movement), predict which organelles labeled in this figure would be especially abundant.
+  - Distinguish the nucleus, nucleolus, and ribosomes by membrane status using the labels in the animal-cell cutaway.
 ---
 
 ## Source Anchor

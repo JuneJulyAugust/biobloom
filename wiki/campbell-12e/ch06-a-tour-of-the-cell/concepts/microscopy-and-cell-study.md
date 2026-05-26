@@ -1,4 +1,5 @@
 ---
+id: microscopy-and-cell-study
 type: concept
 title: Microscopy and the Study of Cells
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 94, book_page 95, book_page 96, book_page 97]
 figures: [page_0094_fig_1.png, page_0095_fig_6.png, page_0095_fig_7.png, page_0096_fig_1.png]
 usabo_relevance: medium
 related: [[prokaryotic-vs-eukaryotic-cells]], [[nucleus-and-ribosomes]]
+learning_objectives:
+  - Distinguish magnification from resolution, and explain why increasing magnification beyond the light microscope's ~0.2 micrometer resolution limit reveals no additional detail.
+  - Identify the correct microscopy technique for a given task (e.g., SEM for surface topography, TEM for internal thin-section structure, phase-contrast for living unstained cells).
+  - Explain how differential centrifugation separates cell components, and predict which pellet fraction (low-speed vs high-speed) contains a specified organelle.
+  - Explain why electron micrographs may contain artifacts, and why cytology and biochemistry must be combined to assign function to structure.
 ---
 
 ## Core Idea

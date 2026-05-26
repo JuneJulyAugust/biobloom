@@ -1,4 +1,5 @@
 ---
+id: endomembrane-system
 type: structure
 title: Endomembrane System
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 104, book_page 105, book_page 106, book_page 107, boo
 figures: [page_0105_fig_1.png, page_0106_fig_1.png, page_0107_fig_1.png, page_0108_fig_1.png, page_0109_fig_1.png]
 usabo_relevance: high
 related: [[nucleus-and-ribosomes]], [[mitochondria-and-chloroplasts]], [[extracellular-structures-and-junctions]]
+learning_objectives:
+  - Trace a secreted protein from rough ER through the Golgi (cis to trans) to exocytosis, naming each modification step.
+  - Distinguish smooth ER from rough ER by structure and function, including lipid synthesis, detoxification, calcium storage, and secretory-protein production.
+  - Predict the cellular effect of disrupting Golgi glycosylation, blocking transport vesicles, or raising lysosomal pH above its acid optimum.
+  - Identify which endomembrane compartment performs a stated function, and explain why mitochondria and chloroplasts are excluded from the system.
 ---
 
 ## Core Idea

@@ -1,4 +1,5 @@
 ---
+id: figure-6-7-surface-area-to-volume
 type: figure
 title: "Figure 6.7 — Geometric Relationships between Surface Area and Volume"
 chapter: ch06
@@ -6,6 +7,11 @@ figure_number: "6.7"
 source_anchors: [book_page 98]
 raw_figures: [page_0098_fig_2.png]
 related: [[../concepts/surface-area-to-volume]], [[../concepts/prokaryotic-vs-eukaryotic-cells]]
+learning_objectives:
+  - Read the three-column table in the figure and explain why SA:V falls from 6 to 1.2 when the cube side increases fivefold.
+  - Calculate SA:V for a cube or elongated cell given its dimensions, and rank two cells by exchange capacity.
+  - Apply the scale-factor rule (area x k², volume x k³) to predict the new SA:V when a cell's linear dimension changes by factor k.
+  - Connect the figure's geometry to a biological example (microvilli, nerve-cell shape, or organism cell-number increase).
 ---
 
 ## Source Anchor

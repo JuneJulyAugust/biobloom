@@ -1,4 +1,5 @@
 ---
+id: prokaryotic-vs-eukaryotic-cells
 type: concept
 title: Prokaryotic vs Eukaryotic Cells
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 97, book_page 98, book_page 99]
 figures: [page_0097_fig_1.png, page_0100_fig_1.png, page_0101_fig_1.png]
 usabo_relevance: high
 related: [[surface-area-to-volume]], [[nucleus-and-ribosomes]], [[mitochondria-and-chloroplasts]], [[extracellular-structures-and-junctions]]
+learning_objectives:
+  - Identify the four features shared by all cells and explain why ribosomes and a plasma membrane are universal.
+  - Distinguish the prokaryotic nucleoid from the eukaryotic nucleus, and explain why compartmentalization allows a eukaryotic cell to run incompatible reactions simultaneously.
+  - Sort a list of organelles or features into animal-only, plant-only, and shared categories, using the generalized eukaryotic cell inventory.
+  - Connect the size difference between prokaryotic and eukaryotic cells to the surface-area-to-volume constraint.
 ---
 
 ## Core Idea

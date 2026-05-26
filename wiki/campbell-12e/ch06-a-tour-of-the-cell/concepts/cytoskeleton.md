@@ -1,4 +1,5 @@
 ---
+id: cytoskeleton
 type: structure
 title: Cytoskeleton
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 112, book_page 113, book_page 114, book_page 115, boo
 figures: [page_0113_fig_3.png, page_0114_fig_1.png, page_0115_fig_1.png, page_0116_fig_1.png]
 usabo_relevance: high
 related: [[mitochondria-and-chloroplasts]], [[extracellular-structures-and-junctions]], [[endomembrane-system]]
+learning_objectives:
+  - Distinguish the three cytoskeletal fiber types by diameter, subunit, force type (compression vs tension), and representative function.
+  - Explain how dynein motor proteins convert ATP-driven sliding into the bending of a cilium, and predict the cellular consequence of a dynein defect.
+  - Identify whether a given cilium or flagellum is motile or a primary cilium based on its microtubule arrangement ("9 + 2" vs "9 + 0").
+  - Predict the effect of disrupting microtubules on organelle transport, chromosome segregation, or vesicle delivery to the plasma membrane.
 ---
 
 ## Core Idea

@@ -1,4 +1,5 @@
 ---
+id: nucleus-and-ribosomes
 type: structure
 title: Nucleus and Ribosomes
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 102, book_page 103, book_page 104]
 figures: [page_0102_fig_1.png, page_0103_fig_1.png, page_0103_fig_2.png]
 usabo_relevance: high
 related: [[endomembrane-system]], [[prokaryotic-vs-eukaryotic-cells]], [[microscopy-and-cell-study]]
+learning_objectives:
+  - Trace the information path from nuclear DNA to a secreted protein, identifying where mRNA exits, where ribosomal subunits are assembled, and which ribosome type (free vs bound) produces each protein class.
+  - Distinguish free ribosomes from bound ribosomes by location and product destination, and explain why the two are structurally identical.
+  - Explain the role of the nuclear pore complex, and predict the consequence of blocking nuclear pores on protein synthesis.
+  - Identify the nucleolus by its function (rRNA synthesis and ribosomal subunit assembly) and confirm it is not membrane-bounded.
 ---
 
 ## Core Idea

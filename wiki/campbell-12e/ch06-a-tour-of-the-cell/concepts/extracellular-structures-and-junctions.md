@@ -1,4 +1,5 @@
 ---
+id: extracellular-structures-and-junctions
 type: structure
 title: Extracellular Structures and Cell Junctions
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 118, book_page 119, book_page 120]
 figures: [page_0118_fig_1.png, page_0119_fig_1.png, page_0120_fig_1.png]
 usabo_relevance: medium
 related: [[cytoskeleton]], [[prokaryotic-vs-eukaryotic-cells]], [[endomembrane-system]]
+learning_objectives:
+  - Distinguish the three animal cell junctions (tight, desmosome, gap) by structure, cytoskeletal anchor, and function (seal / anchor / communicate).
+  - Compare plasmodesmata and gap junctions: identify their functional similarity and the structural difference (membrane-lined vs protein pore).
+  - Explain how the ECM-fibronectin-integrin-microfilament axis transmits extracellular signals to alter gene activity inside the cell.
+  - Identify the composition and layered architecture of the plant cell wall, including the role of pectin in the middle lamella.
 ---
 
 ## Core Idea

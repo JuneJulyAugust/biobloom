@@ -1,4 +1,5 @@
 ---
+id: mitochondria-and-chloroplasts
 type: structure
 title: Mitochondria and Chloroplasts
 chapter: ch06
@@ -6,6 +7,11 @@ source_anchors: [book_page 109, book_page 110, book_page 111, book_page 112]
 figures: [page_0110_fig_1.png, page_0111_fig_1.png, page_0111_fig_2.png, page_0112_fig_1.png]
 usabo_relevance: high
 related: [[endomembrane-system]], [[prokaryotic-vs-eukaryotic-cells]], [[cytoskeleton]]
+learning_objectives:
+  - State and defend the endosymbiont theory using the four lines of structural evidence (double membrane, circular DNA, own ribosomes, autonomous reproduction).
+  - Compare the compartment architecture of the mitochondrion (intermembrane space, matrix, cristae) with the chloroplast (intermembrane space, stroma, thylakoid space, grana), relating each compartment to its function.
+  - Explain why mitochondria and chloroplasts are excluded from the endomembrane system.
+  - Predict how cristae surface area relates to a cell's respiratory capacity, and identify the peroxisome's role in containing hydrogen peroxide.
 ---
 
 ## Core Idea
