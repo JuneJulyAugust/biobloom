@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 947 |
-| Remaining | 135 |
+| Tagged (`primary_chapter` set) | 997 |
+| Remaining | 85 |
 
 ---
 
@@ -56,9 +56,10 @@ against the catalog → commit.
 | 2008 | done | 50 Q |
 | 2007 | done | 50 Q |
 | 2006 | done | 50 Q |
-| 2003–2005 | not started | classifying descending (2005 next) |
+| 2005 | done | 50 Q |
+| 2003–2004 | not started | classifying descending (2004 next) |
 
-**Next action:** classify 2005, then 2004 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2004, then 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -198,6 +199,17 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Physiology mechanism questions use the organ-system chapter as primary, with
   molecular or neural anchors secondary only when they explain the mechanism (Q26,
   Q28, Q30, Q34).
+
+### 2005 boundary calls
+- Engineered-crop examples use the tested endpoint as primary when the question asks
+  why the crop matters: golden rice → nutrition primary, plant biotechnology secondary
+  (Q1).
+- Mixed genetics probability items use the model that determines the calculation as
+  primary: Hardy-Weinberg → ch23, X-linked inheritance → ch15, independent assortment
+  → ch14 (Q2, Q26, Q36).
+- Organism examples stay secondary when the actual answer is a cross-cutting rule:
+  eosinophils → immunity primary with platyhelminth secondary, anadromous migration
+  → behavior/foraging primary (Q21, Q44).
 
 ---
 
