@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 497 |
-| Remaining | 585 |
+| Tagged (`primary_chapter` set) | 547 |
+| Remaining | 535 |
 
 ---
 
@@ -47,9 +47,10 @@ against the catalog → commit.
 | 2017 | done | 50 Q |
 | 2016 | done | 50 Q |
 | 2015 | done | 50 Q |
-| 2003–2014 | not started | classifying descending (2014 next) |
+| 2014 | done | 50 Q |
+| 2003–2013 | not started | classifying descending (2013 next) |
 
-**Next action:** classify 2014, then 2013 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2013, then 2012 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -103,6 +104,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Taxonomy true/false blocks use the organism chapter as primary when the named
   clades carry the discriminating fact, with ch26 secondary for tree interpretation
   (Q47-Q50).
+
+### 2014 boundary calls
+- RNA-processing and red-blood-cell/no-nucleus items use ch17 primary when the
+  discriminating rule is splicing machinery, with blood/cell-structure chapters only
+  secondary (Q3, Q5).
+- Plant water/nutrition/hormone items split by mechanism: water potential/stomata
+  → ch36, mineral deficiency → ch37, auxin → ch39 (Q15-Q17).
+- Broad organism ecology and evolution are kept distinct: allele-frequency migration
+  and selection modes → ch23; coevolution/Red Queen → ch22; ecosystem pyramids →
+  ch55 (Q34, Q38, Q45-Q46).
 
 ---
 
