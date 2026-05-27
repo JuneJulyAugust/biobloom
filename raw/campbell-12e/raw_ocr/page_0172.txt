@@ -1,0 +1,74 @@
+<|ref|>text<|/ref|><|det|>[[63, 43, 464, 225]]<|/det|>
+(—COO \( ^{-} \) ), already somewhat oxidized and thus carrying little chemical energy, is now fully oxidized again for as a molecule of CO \( _{2} \) . This is the first step in which CO \( _{2} \)  is released during respiration. ☑ Next, the remaining two-carbon fragment is oxidized and the electrons transferred to NAD \( ^{+} \) , storing energy in the form of NADH. ☑ Finally, coenzyme A (CoA), a sulfur-containing compound derived from a B vitamin, is attached via its sulfur atom to the two-carbon intermediate, forming acetyl CoA. Acetyl CoA has a high potential energy, which is used to transfer the acetyl group to a molecule in the citric acid cycle, a reaction that is therefore highly exergonic.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 248, 253, 266]]<|/det|>
+## The Citric Acid Cycle
+
+<|ref|>text<|/ref|><|det|>[[63, 271, 442, 322]]<|/det|>
+The citric acid cycle functions as a metabolic furnace that further oxidizes organic fuel derived from pyruvate. Figure 9.10 summarizes the inputs and outputs as
+
+<|ref|>text<|/ref|><|det|>[[64, 332, 465, 401]]<|/det|>
+▼ Figure 9.10 An overview of pyruvate oxidation and the citric acid cycle. The inputs and outputs per pyruvate molecule are shown with a focus on the carbon atoms involved. To calculate one per-glucose basis, multiply by 2 because each glucose molecule is split during glycolysis into two pyruvate molecules.
+
+<|ref|>image<|/ref|><|det|>[[68, 409, 470, 896]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[65, 905, 396, 920]]<|/det|>
+Mastering Biology Animation: The Citric Acid Cycle
+
+<|ref|>text<|/ref|><|det|>[[503, 42, 902, 240]]<|/det|>
+pyruvate is broken down to three CO \( _{2} \)  molecules, including the molecule of CO \( _{2} \)  released during the conversion of pyruvate to acetyl CoA. The cycle generates 1 ATP per turn by substrate-level phosphorylation, but most of the chemical energy is transferred to NAD \( ^{+} \)  and FAD during the redox reactions. The reduced coenzymes, NADH and FADH \( _{2} \) , shuttle their cargo of high-energy electrons into the electron transport chain. The citric acid cycle is also called the tricarboxylic acid cycle or the Krebs cycle, the latter honoring Hans Krebs. Krebs was the German-British scientist largely responsible for working out the pathway in the 1930s.
+
+<|ref|>text<|/ref|><|det|>[[503, 241, 907, 239]]<|/det|>
+In low t's look at the citric acid cycle in more detail.
+
+<|ref|>text<|/ref|><|det|>[[503, 240, 906, 239]]<|/det|>
+The cycle has eight steps, each catalyzed by a specific
+
+<|ref|>text<|/ref|><|det|>[[503, 240, 901, 241]]<|/det|>
+enzyme. You can see in Figure 9.11 that for each turn of
+
+<|ref|>text<|/ref|><|det|>[[503, 241, 901, 240]]<|/det|>
+enzyme. You can see in Figure 9.11 that for each turn of
+
+<|ref|>text<|/ref|><|det|>[[503, 240, 902, 241]]<|/det|>
+the citric acid cycle, two carbons (red) enter in the relatively
+
+<|ref|>text<|/ref|><|det|>[[503, 241, 901, 256]]<|/det|>
+reduced form of an acetyl group (step ①), and two differ-
+
+<|ref|>text<|/ref|><|det|>[[503, 257, 901, 273]]<|/det|>
+ent carbons (blue) leave in the completely oxidized form of
+
+<|ref|>text<|/ref|><|det|>[[503, 273, 900, 290]]<|/det|>
+ \( CO_{2} \)  molecules (steps ③ and ④). The acetyl group of acetyl
+
+<|ref|>text<|/ref|><|det|>[[503, 290, 907, 306]]<|/det|>
+CoA joins the cycle by combining with the compound
+
+<|ref|>text<|/ref|><|det|>[[503, 306, 907, 320]]<|/det|>
+oxaloacetate, forming citrate (step ①). Citrate is the ion-
+
+<|ref|>text<|/ref|><|det|>[[503, 320, 902, 336]]<|/det|>
+ized form of citric acid, for which the cycle is named. The
+
+<|ref|>text<|/ref|><|det|>[[503, 336, 902, 352]]<|/det|>
+next seven steps decompose the citrate back to oxaloac-
+
+<|ref|>text<|/ref|><|det|>[[503, 352, 900, 368]]<|/det|>
+(steps ③, ④, and ⑧). In step ⑥, electrons are transferred
+
+<|ref|>text<|/ref|><|det|>[[503, 369, 888, 384]]<|/det|>
+not to NAD⁺, but to FAD, which accepts 2 electrons and
+
+<|ref|>text<|/ref|><|det|>[[503, 385, 899, 456]]<|/det|>
+2 protons to become FADH \( _{2} \) . In many animal tissue cells, the reaction in step ⑤ produces a guanosine triphosphate (GTP) molecule by substrate-level phosphorylation. GTP is a molecule similar to ATP in its structure and cellular function.
+
+<|ref|>text<|/ref|><|det|>[[503, 457, 901, 802]]<|/det|>
+This GTP may be used to make an ATP molecule (as shown) or directly power work in the cell. In the cells of plants, bacteria, and some animal tissues, step ⑤ forms an ATP molecule directly by substrate-level phosphorylation. The output from step ⑨ represents the only ATP generated during the citric acid cycle. Recall that each glucose gives rise to two molecules of acetyl CoA that enter the cycle. Because the numbers noted earlier are obtained from a single acetyl group entering the pathway, the total yield per glucose from the citric acid cycle turns out to be doubled, or 6 NADH, 2 FADH \( _{2} \) , and the equivalent of 2 ATP.
+
+<|ref|>text<|/ref|><|det|>[[503, 789, 907, 904]]<|/det|>
+2 NAD⁺
+
+<|ref|>text<|/ref|><|det|>[[503, 804, 907, 904]]<|/det|>
+Most of the ATP produced by respiration is generated later, from oxidative phosphorylation, when the NADH and FADH \( _{2} \)  produced by the citric acid cycle and earlier steps relay the electrons extracted from food to the electron transport chain. In the process, they supply the necessary energy for the phosphorylation of ADP to ATP. We will explore this process in the next section.

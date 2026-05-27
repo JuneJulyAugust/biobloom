@@ -1,0 +1,81 @@
+<|ref|>sub_title<|/ref|><|det|>[[66, 75, 630, 97]]<|/det|>
+## Calculating and Interpreting Means and Standard Errors
+
+<|ref|>text<|/ref|><|det|>[[64, 105, 465, 264]]<|/det|>
+Can Antibiotics Obtained from Soil Bacteria Help Fight Drug-Resistant Bacteria? Soil bacteria synthesize antibiotics, which they use against species that attack or compete with them. To date, these species have been inaccessible as sources for new medicines because 99% of soil bacteria cannot be grown using standard laboratory techniques. To address this problem, researchers developed a method in which soil bacteria grow in a simulated version of their natural environment; this led to the discovery of a new antibiotic, teixobactin. In this exercise, you’ll calculate means and standard errors from an experiment that tested teixobactin’s effectiveness against MRSA (methicillin-resistant Staphylococcus aureus; see Figure 22.14).
+
+<|ref|>text<|/ref|><|det|>[[64, 270, 465, 362]]<|/det|>
+How the Experiment Was Done Researchers drilled tiny holes into a small plastic chip and filled the holes with a dilute aqueous solution containing soil bacteria and agar. The dilution had been calibrated so that only one bacterium was likely to grow in each hole. After the agar solidified, the chip was placed in a container containing the original soil; nutrients and other essential materials from the soil diffused into the agar, allowing the bacteria to grow.
+
+<|ref|>text<|/ref|><|det|>[[64, 362, 465, 480]]<|/det|>
+After isolating teixobactin from a soil bacterium, researchers performed the following experiment: Mice infected with MRSA were given low (1 mg/kg) or high (5 mg/kg) doses of teixobactin or vancomycin, an existing antibiotic; in the control, mice infected with MRSA were not given an antibiotic. After 26 hours, researchers sampled infected mice and estimated the number of S. aureus colonies in each sample. Results were reported on a log scale; note that a decrease of 1.0 on this scale reflects a tenfold decrease in MRSA abundance.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 487, 244, 501]]<|/det|>
+## Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[66, 502, 461, 624]]<|/det|>
+<table><tr><td>Treatment</td><td>Dose (mg/kg)</td><td>Log of Number of Colonies</td><td>Mean (x̄)</td></tr><tr><td>Control</td><td>—</td><td>9.0, 9.5, 9.0, 8.9</td><td rowspan="2">x̄ ± 2SE for each treatment, determine whether these ranges overlap, and interpret your results.</td></tr><tr><td>Vancomycin</td><td>1.0</td><td>8.5, 8.4, 8.2</td></tr><tr><td rowspan="3">Teixobactin</td><td>5.0</td><td>5.3, 5.9, 4.7</td><td rowspan="2">x̄ ± 2SE for each treatment, determine whether these ranges overlap, and interpret your results.</td></tr><tr><td>1.0</td><td>8.5, 6.0, 8.4, 6.0</td></tr><tr><td>5.0</td><td>3.8, 4.9, 5.2, 4.9</td><td>x̄ ± 2SE for each treatment, determine whether these ranges overlap, and interpret your results.</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[65, 657, 470, 754]]<|/det|>
+Figure 27.24 CRISPR: opening new avenues of research for treating HIV infection. (a) In laboratory experiments, untreated (control) human cells were susceptible to infection by HIV, the virus that causes AIDS. (b) In contrast, cells treated with a CRISPR-Cas9 system that targets HIV were resistant to viral infection. The CRISPR-Cas9 system was also able to remove HIV proviruses (see Figure 19.8) that had become incorporated into the DNA of human cells.
+
+<|ref|>image<|/ref|><|det|>[[68, 757, 308, 890]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[67, 899, 260, 925]]<|/det|>
+(a) Control cells. The green color indicates infection by HIV.
+
+<|ref|>image<|/ref|><|det|>[[312, 757, 463, 890]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[280, 899, 470, 937]]<|/det|>
+(b) Experimental cells. These cells were treated with a CRISPR-Cas9 system that targets HIV.
+
+<|ref|>image<|/ref|><|det|>[[712, 63, 896, 157]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 144, 686, 172], [508, 194, 881, 217]]<|/det|>
+▶ Plastic chip used to grow soil bacteria
+Data from L. Ling et al. A new antibiotic kills pathogens without detectable resistance, Nature 517:455–459 (2015).
+
+<|ref|>sub_title<|/ref|><|det|>[[511, 225, 670, 238]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[509, 243, 871, 271]]<|/det|>
+1. The mean (x) of a variable is the sum of the data values divided by the number of observations (n):
+
+<|ref|>equation<|/ref|><|det|>[[681, 274, 744, 302]]<|/det|>
+ \[ \bar{x}=\frac{\sum x_{i}}{n} \] 
+
+<|ref|>text<|/ref|><|det|>[[508, 305, 895, 358]]<|/det|>
+In this formula, \(x_{i}\) is the value of the ith observation of the variable (observation number “\(i\)” out of a total of \(n\) such observations); the \(\sum\) symbol indicates that the \(n\) values of \(x\) are to be added together. Calculate the mean for each treatment.
+
+<|ref|>text<|/ref|><|det|>[[508, 360, 902, 386]]<|/det|>
+2. Use your results from question 1 to evaluate the effectiveness of vancomycin and teixobactin.
+
+<|ref|>text<|/ref|><|det|>[[508, 388, 900, 414]]<|/det|>
+3. The variation found in a set of data can be estimated by the standard deviation, s:
+
+<|ref|>equation<|/ref|><|det|>[[655, 416, 771, 448]]<|/det|>
+ \[ s=\sqrt{\frac{\sum(x_{i}-\bar{x})^{2}}{n-1}} \] 
+
+<|ref|>text<|/ref|><|det|>[[528, 449, 836, 463]]<|/det|>
+Calculate the standard deviation for each treatment.
+
+<|ref|>text<|/ref|><|det|>[[508, 465, 904, 492]]<|/det|>
+4. The standard error (SE), which indicates how greatly the mean habitat and degrees of life are affected, is calculated as:
+
+<|ref|>equation<|/ref|><|det|>[[680, 495, 741, 524]]<|/det|>
+ \[ SE=\frac{S}{\sqrt{n}} \] 
+
+<|ref|>text<|/ref|><|det|>[[527, 529, 902, 594]]<|/det|>
+As a rough rule of thumb, if an experiment were to be repeated, the new mean typically would lie within two standard errors of the original mean (that is, within the range  \( \bar{x} \pm 2SE \) ). Calculate  \( x \pm 2SE \)  for each treatment, determine whether these ranges overlap, and interpret your results.
+
+<|ref|>text<|/ref|><|det|>[[508, 600, 875, 628]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[501, 657, 910, 905]]<|/det|>
+each year more than 750 billion pounds of plastic are produced from petroleum and used to make toys, storage containers, soft drink bottles, anid many other items. Many of these products end up as plastic waste that contaminates natural habitats and degrades slowly, creating environmental problems (see Concept 56.4). One promising avenue for addressing these problems is to use bacteria that produce natural plastics (Figure 27.25). For example, some bacteria synthesize a type of polymer known as PHA (polyhydroxyalkanoate), which they use to store chemical energy. The PHA can be extracted, formed into pellets, and used to make durable, yet biodegradable, plastics. Researchers are also seeking to reduce the use of petroleum and other fossil fuels by engineering bacteria that can produce ethanol from various forms of biomass, including agricultural waste, switchgrass, and corn.
+
+<|ref|>text<|/ref|><|det|>[[502, 906, 900, 939]]<|/det|>
+Another way to harness prokaryotes is bioremediation, the use of organisms to remove pollutants from soil, air, or

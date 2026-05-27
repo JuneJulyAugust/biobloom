@@ -1,0 +1,68 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 451, 76]]<|/det|>
+We’ll look now at some other examples: changes in plasmodesmata, chemical signaling, and electrical signaling.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 99, 399, 137]]<|/det|>
+## Changes in Plasmodesmatal Number and Pore Size
+
+<|ref|>text<|/ref|><|det|>[[59, 142, 457, 323]]<|/det|>
+Based mostly on the static images provided by electron microscopy, biologists formerly considered plasmodesmata to be unchanging, pore-like structures. More recent studies, however, have revealed that plasmodesmata are highly dynamic. They can open or close rapidly in response to changes in turgor pressure, cytosolic  \( Ca^{2+} \)  level, or cytosolic pH. Although some plasmodesmata form during cytokinesis, they can also form much later. Moreover, loss of function is common during differentiation. For example, as a leaf mature from a sink to a source, its plasmodesmata either close or are eliminated, causing phloem unloading to cease.
+
+<|ref|>text<|/ref|><|det|>[[60, 325, 463, 520]]<|/det|>
+Early studies by plant physiologists and pathologists came to differing conclusions regarding pore sizes of plasmodesmata. Physiologists injected fluorescent probes of different molecular sizes into cells and recorded whether the molecules passed into adjacent cells. Based on these observations, they concluded that the pore sizes were approximately 2.5 nm—too small for macromolecules such as proteins to pass. In contrast, pathologists provided electron micrographs showing evidence of the passage of virus particles with diameters of 10 nm or greater (Figure 36.19).
+
+<|ref|>text<|/ref|><|det|>[[60, 490, 463, 605]]<|/det|>
+too small for macromolecules such as proteins to pass. In contrast, pathologists provided electron micrographs showing evidence of the passage of virus particles with diameters of 10 nm or greater (Figure 36.19).
+
+<|ref|>text<|/ref|><|det|>[[60, 606, 464, 656]]<|/det|>
+Subsequently, it was learned that plant viruses produce viral movement proteins that cause the plasmodesmata to dilate, enabling the viral RNA to pass between cells. More recent evidence shows that plant cells themselves regulate plasmodesmata as part of a communication network. The viruses can subvert this network by mimicking the cell’s regulators of plasmodesmata.
+
+<|ref|>text<|/ref|><|det|>[[60, 607, 465, 656]]<|/det|>
+Subsequently, it was learned that plant viruses produce viral movement proteins that cause the plasmodesmata to dilate, enabling the viral RNA to pass between cells. More recent evidence shows that plant cells themselves regulate plasmodesmata as part of a communication network. The viruses can subvert this network by mimicking the cell’s regulators of plasmodesmata.
+
+<|ref|>text<|/ref|><|det|>[[60, 657, 465, 702]]<|/det|>
+A high degree of cytosolic interconnectedness exists only within certain groups of cells and tissues, which are known as symplastic domains. Informational molecules, such as proteins
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 689, 437, 718]]<|/det|>
+Figure 36.19 Virus particles moving cell to cell through plasmodesma connecting turnip leaf cells. (TEM)
+
+<|ref|>image<|/ref|><|det|>[[66, 724, 450, 850]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[68, 871, 352, 912], [504, 42, 903, 93]]<|/det|>
+Mastering Biology
+Interview with Patricia Zambryski:
+Exploring the dynamics of plasmodesmata
+and RNAs, coordinate development between cells within each symplastic domain. If symplastic communication is disrupted, development can be grossly affected.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 115, 861, 135]]<|/det|>
+## Phloem: An Information Superhighway
+
+<|ref|>text<|/ref|><|det|>[[504, 139, 901, 287]]<|/det|>
+In addition to transporting sugars, the phloem is a “superhighway” for the transport of macromolecules and viruses. This transport is systemic (throughout the body), affecting many or all of the plant’s systems or organs. Macromolecules translocated through the phloem include proteins and various types of RNA that enter the sieve tubes through plasmodesmata. Although they are often likened to the gap junctions between animal cells, plasmodesmata are unique in their ability to traffic proteins and RNA.
+
+<|ref|>text<|/ref|><|det|>[[504, 288, 902, 404]]<|/det|>
+Systemic communication through the phloem helps integrate the functions of the whole plant. One classic example is the delivery of a flower-inducing chemical signal from leaves to vegetative meristems. Another is a defensive response to localized infection, in which chemical signals traveling through the phloem activate defense genes in noninfected tissues.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 427, 808, 446]]<|/det|>
+## Electrical Signaling in the Phloem
+
+<|ref|>text<|/ref|><|det|>[[504, 451, 904, 649]]<|/det|>
+Rapid, long-distance electrical signaling through the phloem is another dynamic feature of the symplast. Electrical signalings have been studied extensively in plants that have rapid leaf movements, such as the sensitive plant (Mimosa pudica) and Venus flytrap (Dionaea muscipula). However, its role in other species is less clear. Some studies have revealed that a stimulus in one part of a plant can trigger an electrical signal in the phloem that affects another part, where it may elicit a change in gene transcription, respiration, photosynthesis, phloem unloading, or hormonal levels. Thus, the phloem can serve a nerve-like function, allowing for swift electrical communication between widely separated organs.
+
+<|ref|>text<|/ref|><|det|>[[504, 650, 904, 750]]<|/det|>
+The coordinated transport of materials and information is central to plant survival. Plants can acquire only so many resources in the course of their lifetimes. Ultimately, the successful acquisition of these resources and their optimal distribution are the most critical determinants of whether the plant will compete successfully.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 785, 655, 799]]<|/det|>
+## CONCEPT CHECK 36.6
+
+<|ref|>text<|/ref|><|det|>[[507, 806, 837, 820]]<|/det|>
+1. How do plasmodesmata differ from gap junctions?
+
+<|ref|>text<|/ref|><|det|>[[506, 822, 879, 863]]<|/det|>
+2. Nerve-like signals in animals are thousands of times faster than their plant counterparts. Suggest a behavioral reason for the difference.
+
+<|ref|>text<|/ref|><|det|>[[506, 865, 876, 905]]<|/det|>
+3. WHAT IF? Suppose plants were genetically modified to be unresponsive to viral movement proteins. Would this be a good way to prevent the spread of infection? Explain.
+
+<|ref|>text<|/ref|><|det|>[[677, 908, 892, 922]]<|/det|>
+For suggested answers, see Appendix A.

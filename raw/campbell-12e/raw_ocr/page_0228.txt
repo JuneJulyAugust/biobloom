@@ -1,0 +1,34 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 454, 159]]<|/det|>
+a pathway triggered by one signal diverges to produce two responses; such branched pathways often involve receptor tyrosine kinases (which can activate multiple relay proteins) or second messengers (which can regulate numerous proteins). In cell C, two pathways triggered by separate signals converge to modulate a single response. Branching of pathways and “cross-talk” (interaction) between pathways are
+
+<|ref|>text<|/ref|><|det|>[[62, 176, 456, 272]]<|/det|>
+Figure 11.17 The specificity of cell signaling. The particular proteins a cell possesses determine what signaling molecules it responds to and the nature of the response. The four cells in these diagrams respond to the same signaling molecule (red) in different ways because each has a different set of proteins (purple and teal). Note, however, that the same kinds of molecules can participate in more than one pathway.
+
+<|ref|>image<|/ref|><|det|>[[65, 277, 461, 870]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 881, 451, 922]]<|/det|>
+VISUAL SKILLS Study the signaling pathway shown in Figure 11.14, and explain how the situation pictured for cell B in Figure 11.17 could apply to that pathway.
+
+<|ref|>text<|/ref|><|det|>[[503, 42, 899, 142]]<|/det|>
+important in regulating and coordinating a cell’s responses to information coming in from different sources in the body. (You’ll learn more about this coordination in Concept 11.5.) Moreover, the use of some of the same proteins in more than one pathway allows the cell to economize on the number of different proteins it must make.
+
+<|ref|>text<|/ref|><|det|>[[505, 154, 899, 209]]<|/det|>
+Instructors: The Scientific Skills Exercise “Using Experiments to Test a Model” can be assigned in Mastering Biology. It explores the cellular response of a yeast cell to the signal initiated by a mating factor from a cell of the opposite mating type.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 222, 814, 257]]<|/det|>
+## Signaling Efficiency: Scaffolding Proteins and Signaling Complexes
+
+<|ref|>text<|/ref|><|det|>[[503, 260, 905, 409]]<|/det|>
+The illustrations of signaling pathways in Figure 11.17 (as well as diagrams of other pathways in this chapter) are greatly simplified. The diagrams show only a few relay molecules and, for clarity’s sake, display these molecules spread out in the cytosol. If this were true in the cell, signaling pathways would operate very inefficiently because most relay molecules are proteins, and proteins are too large to diffuse quickly through the viscous cytosol. How does a given protein kinase, for instance, find its protein substrate?
+
+<|ref|>text<|/ref|><|det|>[[503, 410, 907, 592]]<|/det|>
+In many cases, the efficiency of signal transduction is apparently increased by the presence of scaffolding proteins, large relay proteins to which several other relay proteins are simultaneously attached (Figure 11.18). Researchers have found scaffolding proteins in brain cells that permanently hold together network of signaling pathways at synapses. This hardware increases the speed and accuracy of signal transfer between cells because the rate of protein-protein interaction is not limited by diffusion. Furthermore, in some cases the scaffolding proteins themselves may directly activate relay proteins.
+
+<|ref|>text<|/ref|><|det|>[[503, 592, 892, 643]]<|/det|>
+The importance of the relay proteins that serve as points of branching or intersection in signaling pathways is highlighted by the problems arising when these proteins are
+
+<|ref|>text<|/ref|><|det|>[[503, 658, 909, 714]]<|/det|>
+Figure 11.18 A scaffolding protein. The scaffolding protein shown here (orange) simultaneously binds to a specific activated membrane receptor and three different protein kinases. This physical arrangement facilitates signal transduction by these molecules.
+
+<|ref|>image<|/ref|><|det|>[[506, 720, 909, 917]]<|/det|>

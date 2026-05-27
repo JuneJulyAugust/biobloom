@@ -1,0 +1,73 @@
+<|ref|>text<|/ref|><|det|>[[86, 42, 360, 85], [373, 43, 642, 84]]<|/det|>
+Figure 16.10 A model for DNA replication: the basic concept. In this simplified illustration, a short segment of DNA has been untwisted. Simple shapes symbolize the four kinds of bases. Dark blue represents DNA strands present in the parental molecule;
+
+<|ref|>image<|/ref|><|det|>[[90, 92, 920, 302]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 326, 383, 366]]<|/det|>
+## The Basic Principle: Base Pairing to a Template Strand
+
+<|ref|>text<|/ref|><|det|>[[95, 370, 491, 519]]<|/det|>
+In a second paper, Watson and Crick stated their hypothesis for how DNA replicates: "Now our model for deoxyribonucleic acid is, in effect, a pair of templates, each of which is complementary to the other. We imagine that prior to duplication the hydrogen bonds are broken, and the two chains unwind and separate. Each chain then acts as a template for the formation on to itself of a new companion chain, so that eventually we shall have two pairs of chains, where we only had one before. Moreover, the sequence
+
+<|ref|>text<|/ref|><|det|>[[95, 519, 492, 701]]<|/det|>
+of the pairs of bases will have been duplicated exactly.” \( ^{2} \) 
+
+Figure 16.10 illustrates the basic idea. If you cover a DNA strand in Figure 16.10a, its linear sequence of nucleotides is revealed by applying the base-pairing rules to the uncovered strand. The two strands are complementary; each stores the information necessary to reconstruct the other. When a cell copies a DNA molecule, each strand serves as a template for ordering nucleotides into a new, complementary strand. The two strands are complementary to the parental double helix.
+
+<|ref|>text<|/ref|><|det|>[[95, 702, 492, 901], [520, 326, 925, 396]]<|/det|>
+This model of DNA replication remained untested for several years following publication of the DNA structure. The necessary experiments were simple in concept but difficult to perform.
+
+Watson and Crick’s model predicts that when a double helix replicates, each of the two daughter molecules will have one old strand, from the parental molecule, and one newly made strand. This semiconservative model can be distinguished from a conservative model of replication, in which the two parental strands somehow come back together after the process (that is, the parental molecule is conserved). In yet a third model, called the dispersive model, all four strands of DNA following replication have a mixture of old and new DNA (Figure 16.11).
+
+▼ Figure 16.11 DNA replication: three alternative models.
+
+Each short segment of double helix symbolizes the DNA within a cell. Beginning with a parent cell, we follow the DNA for two more generations of cells—two rounds of DNA replication. Parental DNA is dark blue; newly made DNA is light blue.
+
+<|ref|>text<|/ref|><|det|>[[521, 450, 688, 562]]<|/det|>
+(a) Conservative model.
+The two parental strands reassociate after acting as templates for new strands, thus restoring the parental double helix.
+
+<|ref|>text<|/ref|><|det|>[[521, 597, 716, 709]]<|/det|>
+(b) Semiconservative model.
+The two strands of the parental molecule separate, and each functions as a template for synthesis of a new, complementary strand.
+
+<|ref|>text<|/ref|><|det|>[[521, 741, 670, 829]]<|/det|>
+(c) Dispersive model.
+Each strand of both daughter molecules contains a mixture of old and newly synthesized DNA.
+
+<|ref|>text<|/ref|><|det|>[[663, 42, 926, 57]]<|/det|>
+light blue represents newly synthesized DNA.
+
+<|ref|>text<|/ref|><|det|>[[664, 60, 875, 87]]<|/det|>
+Mastering Biology Animation: DNA Replication: An Overview
+
+<|ref|>text<|/ref|><|det|>[[663, 246, 923, 299]]<|/det|>
+(c) Nucleotides complementary to the parental (dark blue) strand are connected to form the sugar-phosphate backbones of the new “daughter” (light blue) strands.
+
+<|ref|>text<|/ref|><|det|>[[700, 42, 927, 57]]<|/det|>
+light blue represents newly synthesized DNA.
+
+<|ref|>text<|/ref|><|det|>[[700, 247, 924, 299]]<|/det|>
+(c) Nucleotides complementary to the parental (dark blue) strand are connected to form the sugar-phosphate backbones of the new “daughter” (light blue) strands.
+
+<|ref|>image<|/ref|><|det|>[[700, 410, 925, 440]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[520, 919, 700, 942], [739, 410, 799, 438]]<|/det|>
+2J. D. Watson and F. H. C. Crick, Genetical implications of the structure of deoxyribonucleic acid, Nature 171:964–967 (1953).
+
+<|ref|>image<|/ref|><|det|>[[700, 460, 925, 580]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[739, 410, 799, 438], [820, 411, 925, 439]]<|/det|>
+First replication
+Second replication
+
+<|ref|>image<|/ref|><|det|>[[700, 598, 925, 720]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[739, 740, 799, 768], [820, 741, 925, 769]]<|/det|>
+The two strands of the parental molecules con-
+
+<|ref|>image<|/ref|><|det|>[[700, 770, 925, 879]]<|/det|>

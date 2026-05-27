@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 490, 157]]<|/det|>
+Many eukaryotic genes are present as unique sequences, with only one copy per haploid set of chromosomes. But in the human genome and the genomes of many other animals and plants, these unique genes make up less than half of the total gene-related DNA. The rest occur in multigene families, collections of two or more identical or very similar genes.
+
+<|ref|>text<|/ref|><|det|>[[90, 159, 491, 406]]<|/det|>
+In multigene families that consist of identical DNA sequences, those sequences are usually clustered tandemly and, with the notable exception of the genes for histone proteins, have RNAs as their final products. An example is the family of identical DNA sequences that each include the genes for the three largest rRNA molecules (Figure 21.10a). These rRNA molecules are transcribed from a single transcription unit that is repeated tandemly hundreds to thousands of times in one or several clusters in the genome of a multicellular eukaryote. The many copies of this rRNA transcription unit help cells to quickly make the millions of ribosomes needed for active protein synthesis. The primary transcript is cleaved to yield three rRNA molecules, which combine with proteins and one other kind of rRNA (5S rRNA) to form ribosomal subunits.
+
+<|ref|>text<|/ref|><|det|>[[90, 407, 488, 671]]<|/det|>
+The classic examples of multigene families of nonidentical genes are two related families of genes that encode globins, a group of proteins that include the  \( \alpha \)  and  \( \beta \)  polypeptide subunits of hemoglobin. One family, located on chromosome 16 in humans, encodes various forms of  \( \alpha \) -globin; the other, on chromosome 11, encodes forms of  \( \beta \) -globin (Figure 21.10b). The different forms of each globin subunit are expressed at different times in development, allowing hemoglobin to function effectively in the changing environment of the developing animal. In humans, for example, the embryonic and fetal forms of hemoglobin have a higher affinity for oxygen than the adult forms, ensuring the efficient transfer of oxygen from mother to fetus. Also found in the globin gene family clusters are several pseudogenes.
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 484, 722]]<|/det|>
+In Concept 21.5, we’ll consider the evolution of these two globin gene families as we explore how arrangements of genes provide insight into the evolution of genomes. We’ll also examine some processes that have shaped the genomes of different species over evolutionary time.
+
+<|ref|>sub_title<|/ref|><|det|>[[94, 742, 240, 757]]<|/det|>
+## CONCEPT CHECK 21.4
+
+<|ref|>text<|/ref|><|det|>[[92, 763, 445, 791]]<|/det|>
+1. Discuss the characteristics of mammalian genomes that make them larger than prokaryotic genomes.
+
+<|ref|>text<|/ref|><|det|>[[92, 793, 470, 833]]<|/det|>
+2. VISUAL SKILLS Which of the three mechanisms described in Figures 21.8 and 21.9 result(s) in a copy remaining at the original site as well as a copy appearing in a new location?
+
+<|ref|>text<|/ref|><|det|>[[92, 836, 472, 876]]<|/det|>
+3. Contrast the organizations of the rRNA gene family and the globin gene families. For each, explain how the existence of a family of genes benefits the organism.
+
+<|ref|>text<|/ref|><|det|>[[92, 877, 476, 905]]<|/det|>
+4. MAKE CONNECTIONS Assign each DNA segment at the top of Figure 18.9 to a sector in the pie chart in Figure 21.6.
+
+<|ref|>text<|/ref|><|det|>[[260, 909, 475, 922]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>figure_title<|/ref|><|det|>[[536, 42, 731, 57]]<|/det|>
+Figure 21.10 Gene families.
+
+<|ref|>image<|/ref|><|det|>[[540, 64, 929, 336]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[549, 342, 925, 490]]<|/det|>
+(a) Part of the ribosomal RNA gene family. The TEM at the top shows three of the hundreds of copies of rRNA transcription units in the rRNA gene family of a salamander genome. Each "feather" corresponds to a single unit being transcribed by about 100 molecules of RNA polymerase (dark dots along the DNA), moving left to right (red arrow). The growing RNA transcripts extend from the DNA, accounting for the feather-like appearance. In the diagram of a transcription unit below the TEM, the genes for three types of rRNA (darker blue) are adjacent to regions that are transcribed but later removed (medium blue). A single transcript is processed to yield one of each of the three rRNAs (red), key components of the ribosome.
+
+<|ref|>image<|/ref|><|det|>[[540, 504, 925, 748]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[549, 757, 931, 893]]<|/det|>
+(b) The human α-globin and β-globin gene families. Adult hemoglobin is composed of two α-globin and two β-globin polypeptides subunits, as shown in the molecular model. The genes (darker blue) encoding α- and β-globins are found in two families, organized as shown here. The noncoding DNA (light blue) separating the functional genes within each family includes pseudogenes (↓; gold), versions of the functional genes that no longer encode functional polypeptides. Genes and pseudogenes are named with Greek letters, as you have seen previously for the α- and β-globins. Some genes are expressed only in the embryo or fetus.
+
+<|ref|>text<|/ref|><|det|>[[538, 895, 936, 922]]<|/det|>
+VISUAL SKILLS In the TEM at the top of part (a), how could you determine the direction of transcription if it weren’t indicated by the red arrow?

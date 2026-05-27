@@ -1,0 +1,40 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 483, 74]]<|/det|>
+regions of the cisternae may remain in place, while the outer ends are more dynamic.
+
+<|ref|>text<|/ref|><|det|>[[88, 76, 486, 225]]<|/det|>
+Before a Golgi stack dispatches its products by budding vesicles from the trans face, it sorts these products and targets them for various parts of the cell. Molecular identification tags, such as phosphate groups added to the Golgi products, aid in sorting by acting like zip codes on mailing labels. Finally, transport vesicles budded from the Golgi may have external molecules on their membranes that recognize “docking sites” on the surface of specific organelles or on the plasma membrane, thus targeting these vesicles appropriately.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 250, 424, 270]]<|/det|>
+## Lysosomes: Digestive Compartments
+
+<|ref|>text<|/ref|><|det|>[[88, 274, 490, 391], [529, 42, 937, 174]]<|/det|>
+A lysosome is a membranous sac of hydrolytic enzymes that many eukaryotic cells use to digest (hydrolyze) macromolecules. Lysosomal enzymes work best in the acidic environment found in lysosomes. If a lysosome breaks open or leaks its contents, the released enzymes are not very active because the cytosol has a near-neutral pH. However, excessive leakage from a large number of lysosomes can destroy a cell by self-digestion.
+Hydrolytic enzymes and lysosomal membrane are made by rough ER and then transferred to the Golgi apparatus for further processing. At least some lysosomes probably arise by budding from the trans face of the Golgi apparatus (see Figure 6.12). How are the proteins of the inner surface of the lysosomal membrane and the digestive enzymes themselves spared from destruction? Apparently, the three-dimensional shapes of these proteins protect vulnerable bonds from enzymatic attack.
+
+<|ref|>text<|/ref|><|det|>[[529, 175, 933, 391]]<|/det|>
+Lysosomes carry out intracellular digestion in a variety of circumstances. Amoebas and many other unicellular protists eat by engulfing smaller organisms or food particles, a process called phagocytosis (from the Greek phagein, to eat, and kyutos, vessel, referring here to the cell). The food vacuole formed in this way then fuses with a lysosome, whose enzymes digest the food (Figure 6.13a, top). Digestion products, including simple sugars, amino acids, and other monomers, pass into the cytosol and become nutrients for the cell. Some human cells also carry out phagocytosis. Among them are macrophages, a type of white blood cell that helps defend the body by engulfing and destroying bacteria and other invaders (see Figure 6.13a, bottom, and Figure 6.31).
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 401, 262, 416]]<|/det|>
+Figure 6.13 Lysosomes.
+
+<|ref|>image<|/ref|><|det|>[[95, 422, 510, 650]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[529, 428, 628, 443]]<|/det|>
+(b) Autophagy
+
+<|ref|>image<|/ref|><|det|>[[530, 446, 920, 646]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[101, 657, 450, 685], [530, 648, 906, 675]]<|/det|>
+A lysosome fuses with a food vacuole during the process of phagocytosis by a unicellular protist.
+This vesicle containing two damaged organelles is in the cytoplasm of a rat liver cell (TEM).
+
+<|ref|>image<|/ref|><|det|>[[101, 690, 512, 880]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 885, 488, 925], [529, 884, 891, 912]]<|/det|>
+In this colorized TEM of a macrophage (a type of white blood cell), lysosomes are purple. They contain enzymes that digest foreign particles such as bacteria and pollen.
+The vesicle with damaged organelles fuses with a lysosome. The organelles are then digested and their components recycled.
+
+<|ref|>image<|/ref|><|det|>[[530, 678, 936, 876]]<|/det|>

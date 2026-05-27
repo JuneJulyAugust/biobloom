@@ -1,0 +1,79 @@
+<|ref|>text<|/ref|><|det|>[[87, 42, 480, 126]]<|/det|>
+Epinephrine’s Multiple Effects: A Closer Look How can epinephrine coordinate a response to stress that involves widely varying effects in individual tissues? We can answer that question by examining different responses pathways (Figure 45.20) in a range of target cells:
+
+<|ref|>text<|/ref|><|det|>[[101, 134, 486, 232]]<|/det|>
+- In liver cells, epinephrine binds to a  \( \beta \) -type receptor in the plasma membrane. This receptor activates the enzyme protein kinase A, which in turn regulates enzymes of glycogen metabolism, causing release of glucose into the blood (see Figure 45.20a). Note that this is the signal transduction pathway illustrated in Figure 45.6.
+
+<|ref|>text<|/ref|><|det|>[[101, 234, 486, 331]]<|/det|>
+- In the smooth muscle cells that line blood vessels supplying skeletal muscle, the same kinase activated by the same epinephrine receptor inactivates a muscle-specific enzyme. The result is smooth muscle relaxation, leading to vasodilation and hence increased blood flow to skeletal muscles (see Figure 45.20b).
+
+<|ref|>text<|/ref|><|det|>[[101, 333, 484, 415], [560, 42, 935, 91]]<|/det|>
+- In the smooth muscle cells lining blood vessels of the intestines, epinephrine binds to an  \( \alpha \) -type receptor (see Figure 45.20c). This receptor triggers a signaling pathway that involves enzymes other than protein kinase A and that causes smooth muscle contraction rather than relaxation. The resulting vasoconstriction reduces blood flow to the intestines, facilitating the redirection of blood to active skeletal muscle.
+
+<|ref|>text<|/ref|><|det|>[[529, 100, 937, 200]]<|/det|>
+Thus, epinephrine elicits multiple responses if its target cells differ in the receptor protein they express or in the molecules activated by the receptor upon hormone binding. As illustrated in these examples, such variation in response plays a key role in enabling epinephrine to trigger a range of activities that together bring about a coordinated rapid response to stressful stimuli.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 228, 768, 245]]<|/det|>
+## The Role of the Adrenal Cortex
+
+<|ref|>text<|/ref|><|det|>[[529, 250, 920, 332]]<|/det|>
+Like the adrenal medulla, the adrenal cortex mediates an endocrine response to stress (see Figure 45.19b). The two portions of the adrenal gland differ, however, in both the types of stress that trigger a response and the targets of the hormones that are released.
+
+<|ref|>text<|/ref|><|det|>[[529, 333, 922, 415]]<|/det|>
+The adrenal cortex becomes active under stressful conditions that include low blood sugar, decreased blood volume and pressure, and shock. Such stimuli cause the hypothalamus to secrete a releasing hormone that stimulates the anterior pituitary to release adrenocorticotropic hormone
+
+<|ref|>text<|/ref|><|det|>[[87, 430, 646, 500]]<|/det|>
+Figure 45.20 One hormone, different effects. Epinephrine, the primary “fight-or-flight” hormone, produces different responses in different target cells. Target cells with the same receptor exhibit different responses if they have different signal transduction pathways or effector proteins; compare (a) with (b). Target cells with different receptors for the hormone often exhibit different responses; compare (b) with (c).
+
+<|ref|>text<|/ref|><|det|>[[86, 430, 648, 500]]<|/det|>
+Figure 45.20 One hormone, different effects. Epinephrine, the primary “fight-or-flight” hormone, produces different responses in different target cells. Target cells with the same receptor exhibit different responses if they have different signal transduction pathways or effector proteins; compare (a) with (b). Target cells with different receptors for the hormone often exhibit different responses; compare (b) with (c).
+
+<|ref|>image<|/ref|><|det|>[[99, 510, 640, 925]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[198, 897, 380, 924], [450, 898, 565, 912]]<|/det|>
+Same receptors but different intracellular proteins (not shown)
+Different receptors
+
+<|ref|>text<|/ref|><|det|>[[661, 416, 927, 531]]<|/det|>
+(ACTH), a tropic hormone. When ACTH reaches the adrenal cortex via the blood-stream, it stimulates the endocrine cells to synthesize and secrete a family of steroids called corticosteroids. The two main
+
+<|ref|>text<|/ref|><|det|>[[661, 532, 930, 531]]<|/det|>
+types of corticosteroids in humans are
+
+<|ref|>text<|/ref|><|det|>[[661, 533, 920, 546]]<|/det|>
+glucocorticoids and mineralocorticoids.
+
+<|ref|>text<|/ref|><|det|>[[660, 548, 930, 530]]<|/det|>
+(ACTH), a tropic hormone. When ACTH
+
+<|ref|>text<|/ref|><|det|>[[660, 548, 930, 530]]<|/det|>
+glucocorticoids and mineralocorticoids.
+
+<|ref|>text<|/ref|><|det|>[[660, 547, 930, 530]]<|/det|>
+(ACTH), a tropic hormone. When ACTH
+
+<|ref|>text<|/ref|><|det|>[[660, 547, 930, 580]]<|/det|>
+reaches the adrenal cortex via the blood-
+stream, it stimulates the endocrine cells
+
+<|ref|>text<|/ref|><|det|>[[660, 581, 930, 616]]<|/det|>
+to synthesize and secrete a family of steroids called corticosteroids. The two main
+
+<|ref|>text<|/ref|><|det|>[[660, 617, 930, 650]]<|/det|>
+types of corticosteroids in humans are glucocorticoids and mineralocorticoids.
+
+<|ref|>text<|/ref|><|det|>[[660, 651, 930, 764]]<|/det|>
+These are transported to the liver and kidneys, converted to glucose, and released into the blood. The synthesis of glucose upon the breakdown of muscle proteins provides circulating fuel when the body requires more glucose than the liver can
+
+<|ref|>text<|/ref|><|det|>[[660, 765, 920, 764]]<|/det|>
+require more glucose than the liver can
+
+<|ref|>text<|/ref|><|det|>[[660, 766, 880, 779]]<|/det|>
+mobilize from its glycogen stores.
+
+<|ref|>text<|/ref|><|det|>[[660, 780, 930, 763]]<|/det|>
+These are transported to the liver and kid-
+
+<|ref|>text<|/ref|><|det|>[[660, 780, 930, 919]]<|/det|>
+Glucocorticoids are introduced into the body at a level above that normaly present, they suppress certain components of the body’s immune system. For this reason, glucocorticoids are sometimes used to treat inflammatory diseases such as arthritis. However, their long-term use can have serious side effects on metabolism. Nonsteroidal anti-inflammatory drugs (NSAIDs), such as

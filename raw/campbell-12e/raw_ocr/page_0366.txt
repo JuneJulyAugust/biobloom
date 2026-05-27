@@ -1,0 +1,30 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 72, 368, 144]]<|/det|>
+## Bacteria often respond to environmental change by regulating transcription
+
+<|ref|>text<|/ref|><|det|>[[64, 148, 454, 214]]<|/det|>
+Bacterial cells that can conserve resources and energy have a selective advantage over cells that are unable to do so. Thus, natural selection has favored bacteria that express only the genes whose products are needed by the cell.
+
+<|ref|>text<|/ref|><|det|>[[64, 215, 464, 380]]<|/det|>
+Consider, for instance, an individual Escherichia coli (E. coli) cell living in a human colon, dependent for its nutrients on the whimsical eating habits of its host. If the environment is lacking in the amino acid tryptophan, which the bacterium needs to survive, the cell responds by activating a metabolic pathway that makes tryptophan from another compound. If the human host later eats a tryptophan-rich meal, the bacterial cell stops producing tryptophan, thus avoiding wasting resources to produce a substance that is readily available from the surrounding solution.
+
+<|ref|>text<|/ref|><|det|>[[64, 381, 466, 628]]<|/det|>
+A metabolic pathway can be controlled on two levels, as shown for the synthesis of tryptophan in Figure 18.2. First, cells can adjust the activity of enzymes already present. This is a fairly rapid physiological response, which relies on the sensitivity of many enzymes to chemical cues that increase or decrease their catalytic activity (see Concept 8.5). The activity of the first enzyme in the pathway is inhibited by the pathway’s end product—tryptophan, in this case (Figure 18.2a). Thus, if tryptophan accumulates in a cell, it shuts down the synthesis of more tryptophan by inhibiting enzyme activity. Such feedback inhibition, typical of anabolic (biosynthetic) pathways, allows a cell to adapt to short-term fluctuations in the supply of a substance it needs (see Figure 8.21).
+
+<|ref|>text<|/ref|><|det|>[[64, 612, 465, 761]]<|/det|>
+by the pathway’s end product—tryptophan, in this case (Figure 18.2a). Thus, if tryptophan accumulates in a cell, it shuts down the synthesis of more tryptophan by inhibiting enzyme activity. Such feedback inhibition, typical of anabolic (biosynthetic) pathways, allows a cell to adapt to short-term fluctuations in the supply of a substance it needs (see Figure 8.21).
+
+<|ref|>text<|/ref|><|det|>[[64, 762, 465, 928], [501, 42, 907, 125]]<|/det|>
+Second, cells can adjust the production level of certain enzymes via a genetic mechanism; that is, they can regulate the expression of the genes encoding the enzymes. If, in our example, the environment provides all the tryptophan the cell needs, the cell stops making the enzymes that catalyze the synthesis of tryptophan (Figure 18.2b). In this case, the model, was discovered in 1961 by François Jacob and Jacques Monod at the Pasteur Institute in Paris. Let’s see what an operon is and how it works.
+Figure 18.2 Regulation of a metabolic pathway. In the pathway for tryptophan synthesis, an abundance of tryptophan can both (a) inhibit the activity of the first enzyme in the pathway (feedback inhibition), a rapid response, and (b) repress expression of the genes encoding all subunits of the enzymes in the pathway, a longer-term response. The symbol  \( \bullet \)  stands for inhibition.
+
+<|ref|>image<|/ref|><|det|>[[508, 133, 901, 461]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 490, 763, 508]]<|/det|>
+## Operons: The Basic Concept
+
+<|ref|>text<|/ref|><|det|>[[501, 514, 907, 745]]<|/det|>
+E. coli synthesizes the amino acid tryptophan from a precursor molecule in the three-step pathway shown in Figure 18.2. Each reaction in the pathway is catalyzed by a specific enzyme, and the five genes that code for the subunits of these enzymes are clustered together on the bacterial chromosome. A single promoter serves all five genes, which together constitute a transcription unit. (Recall that a promoter is a site where RNA polymerase can bind to DNA and begin transcription; see Figure 17.8.) Thus, transcription gives rise to one long mRNA molecule that codes for the five polypeptides making up the enzymes in the tryptophan pathway (Figure 18.3a). The cell can translate this one mRNA into five separate polypeptides because the mRNA is punctuated with start and stop codons that signal where the coding sequence for each polypeptide begins and ends.
+
+<|ref|>text<|/ref|><|det|>[[501, 746, 905, 929]]<|/det|>
+A key advantage of grouping genes of related function into one transcription unit is that a single “on-off switch” can control the whole cluster of functionally related genes; in other words, these genes are coordinately controlled. When an E. coli cell must make tryptophan for itself because its surrounding environment lacks this amino acid, all the enzymes for the metabolic pathway are synthesized at the same time. The on-off switch is a segment of DNA called an operator. Both its location and name suit its function: Positioned within the promoter or, in some cases, between the promoter and the enzyme-coding genes, the operator controls the access of

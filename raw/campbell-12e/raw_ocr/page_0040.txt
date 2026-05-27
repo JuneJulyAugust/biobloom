@@ -1,0 +1,59 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 458, 157]]<|/det|>
+For atoms with valence electrons in both s and p orbitals (review Figure 2.8), the single s and three p orbitals form four new hybrid orbitals shaped like identical teardrops extending from the region of the atomic nucleus, as shown in Figure 2.15a. If we connect the larger ends of the teardrops with lines, we have the outline of a geometric shape called a tetrahedron, a pyramid with a triangular base.
+
+<|ref|>text<|/ref|><|det|>[[59, 159, 451, 256]]<|/det|>
+For water molecules ( \( H_{2}O \) ), two of the hybrid orbitals in the oxygen’s valence shell are shared with hydrogens. The other two hybrid orbitals are occupied by one (unbonded) pairs of electrons (see Figure 2.15b). The result is a molecule shaped roughly like a V, with its two covalent bonds at an angle of  \( 104.5^{\circ} \) .
+
+<|ref|>text<|/ref|><|det|>[[59, 258, 453, 440]]<|/det|>
+The methane molecule ( \( CH_{4} \) ) has the shape of a completed tetrahedron because all four hybrid orbitals of the carbon atom are shared with hydrogen atoms (see Figure 2.15b). The carbon nucleus is at the center, with its four covalent bonds radiating to hydrogen nuclei at the corners of the tetrahedron. Larger molecules containing multiple carbon atoms, including many of the molecules that make up living matter, have more complex overall shapes. However, the tetrahedral shape of a carbon atom bonded to four other atoms is often a repeating motif within such molecules.
+
+<|ref|>text<|/ref|><|det|>[[59, 441, 461, 789]]<|/det|>
+Molecular shape is crucial: It determines how biological molecules recognize and respond to one another with specificity. Biological molecules often bind temporarily to each other by forming weak interactions, but only if their shapes are complementary. Consider the effects of opiates, drugs such as morphine and heroin derived from opium. Opiates relieve pain and alter mood by weakly binding to specific receptor molecules on the surfaces of brain cells. Why would brain cells carry receptors for opiates, compounds that are not endogenous, made by the body? In 1975, this question was answered by the discovery of endorphins (or “endogenous morphines”). Endorphins are signaling molecules made by the pituitary gland that bind to the receptors, relieving pain and producing euphoria during times of stress, such as intense exercise. Opiates have shapes similar to endorphins and can bind to endorphin receptors in the brain. That is why opiates and endorphins have similar effects (Figure 2.16). The role of molecular shape in brain chemistry illustrates how biological organizations lead to a match between structure and function, one of biology’s unifying themes.
+
+<|ref|>sub_title<|/ref|><|det|>[[67, 800, 200, 814]]<|/det|>
+## CONCEPT CHECK 2.3
+
+<|ref|>text<|/ref|><|det|>[[62, 820, 425, 848]]<|/det|>
+1. Why does the structure H—C≡C—H fail to make sense chemically?
+
+<|ref|>text<|/ref|><|det|>[[62, 850, 436, 877]]<|/det|>
+2. What holds the atoms together in a crystal of magnesium chloride (MgCl_{2})?
+
+<|ref|>text<|/ref|><|det|>[[62, 879, 432, 919]]<|/det|>
+3. WHAT IF? If you were a pharmaceutical researcher, why would you want to learn the three-dimensional shapes of naturally occurring signaling molecules?
+
+<|ref|>text<|/ref|><|det|>[[232, 922, 446, 936], [506, 43, 911, 71]]<|/det|>
+For suggested answers, see Appendix A.
+▼ Figure 2.16 A molecular mimic. Morphine affects pain perception and emotional state by mimicking the brain’s natural endorphins.
+
+<|ref|>image<|/ref|><|det|>[[508, 76, 901, 310]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[507, 317, 910, 369]]<|/det|>
+(a) Structures of endorphin and morphine. The boxed portion of the endorphin molecule (left) binds to receptor molecules on target cells in the brain. The boxed portion of the morphine molecule (right) is a close match.
+
+<|ref|>image<|/ref|><|det|>[[510, 386, 906, 533]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[508, 543, 902, 570]]<|/det|>
+(b) Binding to endorphin receptors. Both endorphin and morphine can bind to endorphin receptors on the surface of a brain cell.
+
+<|ref|>image<|/ref|><|det|>[[512, 583, 550, 613]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[551, 586, 789, 626], [808, 585, 869, 625]]<|/det|>
+Mastering Biology Interview with Candace Pert: Discovering opiate receptors in the brain
+
+<|ref|>image<|/ref|><|det|>[[505, 583, 885, 632]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 657, 615, 672]]<|/det|>
+## CONCEPT 2.4
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 683, 807, 728]]<|/det|>
+## Chemical reactions make and break chemical bonds
+
+<|ref|>text<|/ref|><|det|>[[505, 735, 892, 801]]<|/det|>
+The making and breaking of chemical bonds, leading to changes in the composition of matter, are called chemical reactions. An example is the reaction between hydrogen and oxygen molecules that forms water:
+
+<|ref|>image<|/ref|><|det|>[[506, 807, 911, 937]]<|/det|>

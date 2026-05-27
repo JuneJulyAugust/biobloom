@@ -1,0 +1,41 @@
+<|ref|>image<|/ref|><|det|>[[88, 45, 933, 496]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[89, 258, 280, 448], [90, 457, 303, 511]]<|/det|>
+▲ Figure 24.13 A narrow hybrid zone for Bombina toads in Europe. The graph shows species-specific allele frequencies across the width of the zone near Krakow, Poland, averaged over six genetic loci. A value of 1.0 indicates that all individuals were yellow-bellied toads, 0 indicates that all individuals were fire-bellied toads, and intermediate frequencies indicate that some individuals were of mixed ancestry.
+Does the graph indicate that gene flow is spreading fire-bellied toad alleles into the range of the yellow-bellied toad? Explain.
+
+<|ref|>text<|/ref|><|det|>[[330, 450, 461, 490]]<|/det|>
+Yellow-bellied toad,
+Bombina variegata:
+lives at higher altitudes
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 530, 466, 549]]<|/det|>
+## Hybrid Zones and Environmental Change
+
+<|ref|>text<|/ref|><|det|>[[89, 553, 476, 619]]<|/det|>
+A change in environmental conditions can alter where the habitats of interbreeding species meet. When this happens, an existing hybrid zone can move to a new location, or a novel hybrid zone may form.
+
+<|ref|>text<|/ref|><|det|>[[89, 620, 494, 835]]<|/det|>
+For example, black-capped chickadees ( \( P. carolinensis \) ) interbreed in a narrow hybrid zone that runs from New Jersey to Kansas. The northern flying squirrel,  \( G.\ sabrinus \) . Previously, the ranges of these two species had not overlapped. Genetic analyses showed that these flying squirrel began to hybridize where their ranges came into contact, thereby forming a novel hybrid zone induced by climate change.
+
+<|ref|>text<|/ref|><|det|>[[89, 836, 496, 936], [529, 530, 937, 630]]<|/det|>
+Finally, note that a hybrid zone can be a source of novel genetic variation that improves the ability of one or both parent species to cope with changing environmental conditions. This can occur when an allele found only in one parent species is transferred first to hybrid individuals and then to the other parent species when hybrids breed with the second parent species. Recent genetic analyses have shown that hybridization has been a source for such novel genetic variation in some insect, mammal, bird, and plant species. In the Problem-Solving Exercise, you can examine one such example: a case in which hybridization may have led to the transfer of insecticide-resistance alleles between species of mosquitoes that transmit malaria.
+
+<|ref|>text<|/ref|><|det|>[[529, 666, 924, 762]]<|/det|>
+genetic analyses have shown that hybridization has been a source for such novel genetic variation in some insect, mammal, bird, and plant species. In the Problem-Solving Exercise, you can examine one such example: a case in which hybridization may have led to the transfer of insecticide-resistance alleles between species of mosquitoes that transmit malaria.
+
+<|ref|>image<|/ref|><|det|>[[533, 770, 720, 896]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 902, 707, 929]]<|/det|>
+(a) Black-capped chickadee (Poecile atricapillus)
+
+<|ref|>image<|/ref|><|det|>[[732, 768, 928, 896]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[740, 902, 931, 928]]<|/det|>
+(b) Carolina chickadee (Poecile carolinensis)
+
+<|ref|>text<|/ref|><|det|>[[655, 949, 884, 964]]<|/det|>
+CHAPTER 24 The Origin of Species

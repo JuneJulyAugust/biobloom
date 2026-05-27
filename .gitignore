@@ -19,6 +19,9 @@
 # Cursor
 .cursor/
 
+# Claude
+.claude/
+
 # Local agent notes
 CLAUDE.md
 CODEX.md
@@ -56,6 +59,7 @@ yarn-error.log*
 
 # Python
 .venv/
+.venv*/
 __pycache__/
 *.pyc
 *.pyo
@@ -67,3 +71,6 @@ __pycache__/
 
 # Worktrees
 .worktrees/
+
+# Generated wiki output
+output/

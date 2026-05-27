@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 465, 98]]<|/det|>
+Figure S3.4 Survivorship curve for female Belding’s ground squirrels. The logarithmic scale on the y-axis allows the number of survivors to be visible across the entire range (2–1,000 individuals) on the graph.
+
+<|ref|>image<|/ref|><|det|>[[70, 105, 460, 325]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 337, 459, 365]]<|/det|>
+Based on this graph, what percentage of the female ground squirrels survive to be 3 years old?
+
+<|ref|>text<|/ref|><|det|>[[59, 393, 448, 425]]<|/det|>
+yields Figure S3.4. The approximately straight line of the plot indicates a relatively constant rate of death.
+
+<|ref|>text<|/ref|><|det|>[[59, 427, 460, 576]]<|/det|>
+Figure S3.4 represents just one of many patterns of survivorship exhibited by natural populations. Though diverse, survivorship curves can be classified into three general types (Figure S3.5). A Type I curve is flat at the start, reflecting low death rates during early and middle life, and then drops steeply as death rates increase among older age-groups. Many large mammals, including humans and elephants, that produce few offspring but provide them with good care exhibit this kind of curve.
+
+<|ref|>text<|/ref|><|det|>[[59, 600, 465, 656]]<|/det|>
+Figure S3.5 Idealized survivorship curves: Types I, II, and III. The y-axis is logarithmic and the x-axis is on a relative scale so that species with widely varying life spans can be presented together on the same graph.
+
+<|ref|>image<|/ref|><|det|>[[70, 664, 460, 883]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 894, 458, 921]]<|/det|>
+Mastering Biology Animation: Investigating the Survivorship Curve of Oysters
+
+<|ref|>text<|/ref|><|det|>[[502, 42, 908, 307]]<|/det|>
+In contrast, a Type III curve drops sharply at the start, reflecting very high death rates for the young, but flattens out as death rates decline for those few individuals that survive the early period of die-off. This type of curve is usually associated with organisms that produce very large numbers of offspring but provide little or no care, such as long-lived plants, many fishes, and most marine invertebrates. An oyster, for example, may release millions of eggs, but most larvae hatched from fertilized eggs die from predation or other causes. Those few offspring that survive long enough to attach to a suitable substrate and begin growing a hard shell tend to survive for a relatively long time. Type II curves are intermediate, with a constant death rate over the organism’s life span. This kind of survivorship occurs in Belding’s ground squirrels and some other rodents, many invertebrates, lizards, and annual plants.
+
+<|ref|>text<|/ref|><|det|>[[502, 308, 910, 474]]<|/det|>
+Many species fall somewhat between these basic types of survivorship or show more complex patterns. In birds, mortality is often high among the youngest individuals (as in a Type III curve) but fairly constant among adults (as in a Type II curve). Some invertebrates, such as crabs, may show a “stair-stepped” curve, with brief periods of increased mortality during molts, followed by periods of lower mortality when their protective exoskeleton is hard. In addition to such variation among species, survivorship curves also can differ among the populations of a single species.
+
+<|ref|>text<|/ref|><|det|>[[502, 474, 900, 556]]<|/det|>
+In populations experiencing low levels of immigration and emigration, survivorship is one of the two key factors that determine changes in population size. The other key factor that affects how population size changes over time is reproductive rate.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 569, 655, 586]]<|/det|>
+## Reproductive Rates
+
+<|ref|>text<|/ref|><|det|>[[502, 591, 896, 722]]<|/det|>
+As mentioned above, demographers often ignore the males and concentrate on the females in a population because only females produce offspring. Therefore, demographers view populations in terms of females giving rise to new females. The simplest way to describe the reproductive pattern of a population is to identify how reproductive output varies with the number of breeding females and their ages.
+
+<|ref|>text<|/ref|><|det|>[[502, 723, 905, 923]]<|/det|>
+How do ecologists estimate the number of breeding females in a population? Possible approaches include direct count and the mark-recapture method (see Figure S3.2). Increasingly, ecologists also use molecular tools. For example, scientists working in the state of Georgia collected skin samples from 198 female loggerhead turtles between 2005 and 2009. From these samples, they amplified nuclear short tandem repeats at 14 loci using the polymerase chain reaction (PCR) and produced a genetic profile for each female (Figure S3.6). They then extracted DNA from an eggshell from each turtle nest on the beaches they studied and, using their database of genetic profiles, matched the nest to a

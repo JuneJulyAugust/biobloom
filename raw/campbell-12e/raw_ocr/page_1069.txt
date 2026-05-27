@@ -1,0 +1,55 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 486, 124]]<|/det|>
+information along its length in the same way as a neuron that controls the movement of a body part. The particular connections made by the active neuron are what distinguish the type of information being transmitted. Interpreting nerve impulses therefore involves sorting neuronal paths and connections.
+
+<|ref|>text<|/ref|><|det|>[[89, 126, 476, 159]]<|/det|>
+Figure 48.4 Structural diversity of neurons. In these drawings of neurons, cell bodies and dendrites are black and axons are red.
+
+<|ref|>text<|/ref|><|det|>[[89, 192, 490, 220]]<|/det|>
+Figure 48.4 Structural diversity of neurons. In these drawings of neurons, cell bodies and dendrites are black and axons are red.
+
+<|ref|>image<|/ref|><|det|>[[95, 226, 485, 600]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 627, 493, 683]]<|/det|>
+Figure 48.5 Glia in the mammalian brain. This fluorescently labeled laser confocal micrograph shows a region of the rat brain packed with glia and interneurons. The glia are labeled red, the DNA in nuclei is labeled blue, and the dendrites of neurons are labeled green.
+
+<|ref|>image<|/ref|><|det|>[[92, 688, 491, 936]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[401, 922, 493, 935], [529, 42, 939, 141]]<|/det|>
+Cell bodies of neurons
+
+information processing. Neurons that have highly branched dendrites, such as some interneurons, can receive input through tens of thousands of synapses. Similarly, neurons that transmit information to many target cells do so through highly branched axons. When grouped together, the axons of neurons form the bundles we call nerves.
+
+<|ref|>text<|/ref|><|det|>[[529, 142, 935, 202]]<|/det|>
+In many animals, the neurons that carry out sorting, processing, and integration are organized in a central nervous system (CNS), which may include a brain or simpler clusters called ganglia. The neurons that carry information into
+
+<|ref|>text<|/ref|><|det|>[[530, 203, 931, 275]]<|/det|>
+and out of the CNS constitute the peripheral nervous system (PNS). Neurons of both the CNS and PNS require supporting cells called glia, or glia (from a Greek word meaning “glue”) (Figure 48.5).
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 300, 686, 314]]<|/det|>
+## CONCEPT CHECK 48.1
+
+<|ref|>text<|/ref|><|det|>[[532, 320, 909, 347]]<|/det|>
+1. Compare and contrast the structure and function of axons and dendrites.
+
+<|ref|>text<|/ref|><|det|>[[532, 350, 910, 390]]<|/det|>
+2. Describe the basic pathway of information flow through neurons that cause you to turn your head when someone calls your name.
+
+<|ref|>text<|/ref|><|det|>[[532, 392, 884, 432]]<|/det|>
+3. WHAT IF? How might increased branching of an axon help coordinate responses to signals communicated by the nervous system?
+
+<|ref|>text<|/ref|><|det|>[[705, 436, 922, 449]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 505, 654, 521]]<|/det|>
+## CONCEPT 48.2
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 530, 875, 601]]<|/det|>
+## Ion pumps and ion channels establish the resting potential of a neuron
+
+<|ref|>text<|/ref|><|det|>[[529, 607, 930, 805]]<|/det|>
+We turn now to the essential role of ions in neuronal signaling. In neurons, as in other cells, ions are unequally distributed between the interior of cells and the surrounding fluid (see Concept 7.4). As a result, the inside of a cell is negatively charged relative to the outside. This charge differential changes. Rapid shifts in membrane potential are what enable us to see the intricate structure of a spiderweb, hear a song, or ride a bicycle. These changes, which are known as action potentials, will be discussed in Concept 48.3. To understand how they convey information, we need to explore the ways in which membrane potentials are formed, maintained, and altered.
+
+<|ref|>text<|/ref|><|det|>[[529, 806, 935, 939]]<|/det|>
+When a neuron receives a stimulus, the membrane potential changes. Rapid shifts in membrane potential are what enable us to see the intricate structure of a spiderweb, hear a song, or ride a bicycle. These changes, which are known as action potentials, will be discussed in Concept 48.3. To understand how they convey information, we need to explore the ways in which membrane potentials are formed, maintained, and altered.

@@ -1,0 +1,42 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 486, 75]]<|/det|>
+storm indiscriminately transports some individuals (and their alleles), but not others, from the source population.
+
+<|ref|>text<|/ref|><|det|>[[88, 76, 492, 275]]<|/det|>
+The founder effect probably accounts for the relatively high frequency of certain inherited disorders among isolated human populations. For example, in 1814, 15 British colonists founded a settlement on Tristan da Cunha, a group of small islands in the Atlantic Ocean midway between Africa and South America. Apparently, one of the colonists carried a blindness that affects homozygous individuals. Of the founding colonists’ 240 descendants on the island in the late 1960s, four had retinitis pigmentosa. The frequency of the allele that causes this disease is ten times higher on Tristan da Cunha than in the populations from which the founders came.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 285, 255, 302]]<|/det|>
+## The Bottleneck Effect
+
+<|ref|>text<|/ref|><|det|>[[88, 306, 490, 539]]<|/det|>
+A sudden change in the environment, such as a fire or flood, may drastically reduce the size of a population. A severe drop in population size can cause the bottleneck effect, so named because the population has passed through a “bottleneck” that greatly reduces its size (Figure 23.10). By chance alone, certain alleles may be overrepresented among the survivors, others may be underrepresented, and some may be absent altogether. Ongoing genetic drift is likely to have substantial effects on the gene pool until the population becomes large enough that chance events have less impact. But even if a population that has passed through a bottleneck ultimately recovers in size, it may have low levels of genetic variation for a long period of time—a legacy of the genetic drift that occurred when the population was small.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 548, 473, 582]]<|/det|>
+## Case Study: Impact of Genetic Drift on the Greater Prairie Chicken
+
+<|ref|>text<|/ref|><|det|>[[88, 587, 491, 654]]<|/det|>
+Human actions sometimes create severe bottlenecks. Millions of greater prairie chickens (Tympanuchus cupido) once lived on the prairies of Illinois. As these prairies were converted to farmland during the 1800s and 1900s, the number of greater
+
+<|ref|>text<|/ref|><|det|>[[88, 666, 493, 723]]<|/det|>
+Figure 23.10 The bottleneck effect. Shaking a few marbles through the neck of a bottle is analogous to a drastic reduction in the size of a population. By chance, blue marbles are overrepresented in the surviving population and gold marbles are absent.
+
+<|ref|>image<|/ref|><|det|>[[92, 732, 490, 934]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 42, 925, 125], [530, 126, 935, 343]]<|/det|>
+prairie chickens plummeted (Figure 23.11a). By 1993 fewer than 50 birds remained. These few surviving birds had low levels of genetic variation, and less than 50% of their eggs hatched, compared with much higher hatching rates of the larger populations in Kansas and Nebraska (Figure 23.11b).
+These data suggest that genetic drift during the bottleneck may have led to a loss of genetic variation and an increase in the frequency of harmful alleles. To investigate this hypothesis, researchers extracted DNA from 15 museum specimens of Illinois greater prairie chickens. Of the 15 birds, 10 had been collected in the 1930s, when there were 25,000 greater prairie chickens in Illinois, and 5 had been collected in the 1960s, when there were 1,000 greater prairie chickens in Illinois. By studying the DNA of these specimens, the researchers were able to obtain a minimum, baseline estimate of how much genetic variation was present in the Illinois population before the population shrank to extremely low numbers. This baseline estimate is a key piece of information that is not usually available in cases of population bottlenecks.
+
+<|ref|>text<|/ref|><|det|>[[530, 379, 912, 394]]<|/det|>
+Figure 23.11 Genetic drift and loss of genetic variation.
+
+<|ref|>image<|/ref|><|det|>[[536, 404, 930, 635]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[533, 645, 905, 672]]<|/det|>
+(a) The Illinois population of greater prairie chickens dropped from millions of birds in the 1800s to fewer than 50 birds in 1993.
+
+<|ref|>table<|/ref|><|det|>[[535, 686, 933, 896]]<|/det|>
+<table><tr><td>Location</td><td>Population size</td><td>Number of alleles per locus</td><td>Percentage of eggs hatched</td></tr><tr><td>Illinois</td><td></td><td></td><td></td></tr><tr><td>1930-1960s</td><td>1,000-25,000</td><td>5.2</td><td>93</td></tr><tr><td>1993</td><td>&lt;50</td><td>3.7</td><td>&lt;50</td></tr><tr><td>Kansas, 1998 (no bottleneck)</td><td>750,000</td><td>5.8</td><td>99</td></tr><tr><td>Nebraska, 1998 (no bottleneck)</td><td>75,000-200,000</td><td>5.8</td><td>96</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[534, 904, 925, 931]]<|/det|>
+(b) In the small Illinois population, genetic drift led to decreases in the number of alleles per locus and the percentage of eggs hatched.

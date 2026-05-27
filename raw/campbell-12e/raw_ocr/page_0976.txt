@@ -1,0 +1,101 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 43, 328, 59]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[70, 65, 345, 78]]<|/det|>
+4. Which of the following statements is true?
+
+<|ref|>text<|/ref|><|det|>[[89, 79, 360, 92]]<|/det|>
+(A) An antibody has one antigen-binding site.
+
+<|ref|>text<|/ref|><|det|>[[89, 93, 393, 106]]<|/det|>
+(B) A lymphocyte has receptors for a single antigen.
+
+<|ref|>text<|/ref|><|det|>[[89, 106, 315, 119]]<|/det|>
+(C) Every antigen has a single epitope.
+
+<|ref|>text<|/ref|><|det|>[[89, 119, 452, 133]]<|/det|>
+(D) A liver or muscle cell makes two classes of MHC molecule.
+
+<|ref|>text<|/ref|><|det|>[[70, 137, 455, 150]]<|/det|>
+5. Which of the following should be the same in identical twins?
+
+<|ref|>text<|/ref|><|det|>[[89, 152, 293, 165]]<|/det|>
+(A) the set of antibodies produced
+
+<|ref|>text<|/ref|><|det|>[[89, 166, 325, 178]]<|/det|>
+(B) the set of MHC molecules produced
+
+<|ref|>text<|/ref|><|det|>[[89, 179, 365, 192]]<|/det|>
+(C) the set of T cell antigen receptors produced
+
+<|ref|>text<|/ref|><|det|>[[89, 192, 402, 206]]<|/det|>
+(D) the set of immune cells eliminated as self-reactive
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 218, 327, 234]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[70, 241, 308, 254]]<|/det|>
+6. Vaccination increases the number of
+
+<|ref|>text<|/ref|><|det|>[[89, 255, 373, 268]]<|/det|>
+(A) different receptors that recognize a pathogen.
+
+<|ref|>text<|/ref|><|det|>[[89, 268, 457, 281]]<|/det|>
+(B) lymphocytes with receptors that can bind to the pathogen.
+
+<|ref|>text<|/ref|><|det|>[[89, 282, 395, 295]]<|/det|>
+(C) epitopes that the immune system can recognize.
+
+<|ref|>text<|/ref|><|det|>[[89, 295, 375, 308]]<|/det|>
+(D) MHC molecules that can present an antigen.
+
+<|ref|>text<|/ref|><|det|>[[71, 312, 430, 338]]<|/det|>
+7. Which of the following is least likely to help a virus avoid triggering an adaptive immune response?
+
+<|ref|>text<|/ref|><|det|>[[89, 340, 440, 353]]<|/det|>
+(A) having frequent mutations in genes for surface proteins
+
+<|ref|>text<|/ref|><|det|>[[89, 353, 425, 366]]<|/det|>
+(B) infecting cells that produce very few MHC molecules
+
+<|ref|>text<|/ref|><|det|>[[89, 366, 441, 379]]<|/det|>
+(C) producing proteins very similar to those of other viruses
+
+<|ref|>text<|/ref|><|det|>[[89, 380, 280, 392]]<|/det|>
+(D) infecting and killing helper T cells
+
+<|ref|>text<|/ref|><|det|>[[71, 398, 456, 464]]<|/det|>
+8. DRAW IT Consider a pencil-shaped protein with two epitopes, Y (the “eraser” end) and Z (the “point” end). They are recognized by antibodies A1 and A2, respectively. Draw and label a picture showing the antibodies linking proteins into a complex that could trigger endocytosis by a macrophage.
+
+<|ref|>text<|/ref|><|det|>[[70, 469, 450, 508]]<|/det|>
+9. MAKE CONNECTIONS Contrast clonal selection with Lamarck’s idea for the inheritance of acquired characteristics (see Concept ZZ.1).
+
+<|ref|>text<|/ref|><|det|>[[61, 513, 455, 553]]<|/det|>
+10. EVOLUTION CONNECTION Describe one invertebrate mechanism of defense against pathogens and discuss how it is an evolutionary adaptation retained in vertebrates.
+
+<|ref|>text<|/ref|><|det|>[[61, 558, 464, 638], [508, 42, 907, 121]]<|/det|>
+11. SCIENTIFIC INQUIRY A major cause of septic shock is the presence in blood of lipopolysaccharide (LPS) from bacteria. Suppose you have available purified LPS and several strains of mice, each with a mutation that inactivates a particular TLR gene. Explain how you might use these mice to test the feasibility of treating septic shock with a drug that blocks TLR signaling.
+12. WRITE ABOUT A THEME: INFORMATION Among all nucleated body cells, only B and T cells lose DNA during their development and maturation. In a short essay (100–150 words), discuss the relationship between this loss and DNA as heritable biological information, focusing on similarities between cellular and organismal generations.
+
+<|ref|>sub_title<|/ref|><|det|>[[509, 126, 752, 140]]<|/det|>
+## 13. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[525, 145, 904, 366]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 379, 890, 432]]<|/det|>
+This child is receiving an oral vaccine against polio, a disease caused by a virus that infects neurons. Given that the body cannot replace most neurons, why must a polio vaccine stimulate both a cell-mediated and a humoral response?
+
+<|ref|>text<|/ref|><|det|>[[508, 443, 714, 457]]<|/det|>
+For selected answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[512, 480, 902, 550]]<|/det|>
+Explore Scientific Papers with Science in the Classroom
+How do Immunizations affect deaths from infectious disease?
+Go to “One Vaccine to Rule Them All”
+at www.scienceintheclassroom.org.
+Instructors: Questions can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[512, 536, 890, 550]]<|/det|>
+Go to “One Vaccine to Rule Them All”
+at www.scienceintheclassroom.org.

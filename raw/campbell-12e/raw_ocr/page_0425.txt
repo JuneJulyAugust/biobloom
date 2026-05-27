@@ -1,0 +1,62 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 491, 142]]<|/det|>
+called quantitative RT-PCR (qRT-PCR), can detect the light and measure the PCR product, thus avoiding the need for electrophoresis while providing quantitative data, a distinct advantage. RT-PCR or qRT-PCR can also be carried out with mRNAs collected from different tissues at one time to discover which tissue is producing a specific mRNA.
+
+<|ref|>text<|/ref|><|det|>[[90, 146, 483, 213]]<|/det|>
+Instructors: The Scientific Skills Exercise “Analyzing Quantitative and Spatial Gene Expression Data” can be assigned in Mastering Biology. Students can work with data from an experiment that investigated mRNA expression using both in situ hybridization and quantitative RT-PCR.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 226, 380, 260]]<|/det|>
+## Studying the Expression of Interacting Groups of Genes
+
+<|ref|>text<|/ref|><|det|>[[90, 264, 477, 298]]<|/det|>
+A major goal of biologists is to learn how genes act together to produce and maintain a functioning organism. Now that
+
+<|ref|>sub_title<|/ref|><|det|>[[101, 325, 355, 342]]<|/det|>
+## Figure 20.11 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[102, 348, 490, 366]]<|/det|>
+## RT-PCR Analysis of the Expression of Single Genes
+
+<|ref|>text<|/ref|><|det|>[[103, 379, 481, 447]]<|/det|>
+Application RT-PCR uses the enzyme reverse transcriptase (RT) in combination with PCR and gel electrophoresis. RT-PCR can be used to compare gene expression between samples—for instance, in different embryonic stages, in different tissues, or in the same type of cell under different conditions.
+
+<|ref|>text<|/ref|><|det|>[[103, 452, 478, 507]]<|/det|>
+Technique In this example, samples containing mRNAs from six embryonic stages of Drosophila were analyzed for a specific mRNA as shown below. (In steps 1 and 2, the mRNA from only one stage is shown.)
+
+<|ref|>text<|/ref|><|det|>[[105, 515, 320, 565]]<|/det|>
+1 cDNA synthesis is carried out by incubating the mRNAs from each stage with reverse transcriptase and other necessary components.
+
+<|ref|>text<|/ref|><|det|>[[105, 607, 280, 684]]<|/det|>
+2 PCR amplification is then performed using primers specific to the Drosophila gene of interest to see whether its mRNA was present in each sample.
+
+<|ref|>image<|/ref|><|det|>[[310, 515, 488, 824]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[105, 746, 270, 823], [103, 848, 476, 904]]<|/det|>
+3 Gel electrophoresis will reveal amplified DNA products only in samples that contained mRNA transcribed from the specific Drosophila gene.
+Results The mRNA for this gene is expressed from stage 2 through stage 6. The size of the amplified fragment (shown by its position on the gel) depends on the distance between the primers that were used (not on the size of the mRNA).
+
+<|ref|>text<|/ref|><|det|>[[530, 42, 935, 158]]<|/det|>
+the genomes of a number of species have been sequenced, it is possible to study the expression of large groups of genes—an approach called the systems approach. Researchers use what is known about the whole genome to investigate which genes are transcribed in different tissues or at different stages of development. One aim is to identify networks of gene expression across an entire genome.
+
+<|ref|>text<|/ref|><|det|>[[530, 159, 931, 392]]<|/det|>
+To accomplish such genome-wide expression studies, today’s rapid, inexpensive DNA-sequencing methods allow researchers to discover which genes are expressed by simply sequencing the cDNA samples from different tissues or different embryonic stages. This straightforward method is called RNA sequencing, or RNA-seq (pronounced “RNA-seek”), even though it is the cDNA that is actually sequenced. In RNA-seq, the mRNA (or other RNA) samples are isolated, cut into shorter, similar-sized fragments, and converted into cDNAs (Figure 20.12). These short cDNA stretches are sequenced, and a computer program reassembles them, either mapping them onto the genome of the species in question (when available) or simply putting the fragments in order from scratch based on overlapping sequences of multiple RNAs.
+
+<|ref|>text<|/ref|><|det|>[[531, 443, 926, 498]]<|/det|>
+Figure 20.12 Use of RNA sequencing (RNA-seq) to analyze expression of many genes. RNA-seq yields a wide range of information about expression of genes, including their level of expression.
+
+<|ref|>text<|/ref|><|det|>[[532, 508, 621, 560]]<|/det|>
+1 mRNAs are isolated from the tissue being studied.
+
+<|ref|>text<|/ref|><|det|>[[532, 571, 625, 624]]<|/det|>
+2 mRNAs are cut into similar-sized, small fragments.
+
+<|ref|>text<|/ref|><|det|>[[532, 651, 645, 703]]<|/det|>
+3 mRNAs are reverse-transcribed into cDNAs of the same size.
+
+<|ref|>text<|/ref|><|det|>[[532, 738, 610, 766]]<|/det|>
+5 mRNAs are mapped by computer onto the genome sequence. The
+
+<|ref|>text<|/ref|><|det|>[[531, 797, 675, 921]]<|/det|>
+The short sequences are mapped by computer onto the genome sequence. The resulting data, including the number of times a sequence is present, indicate which genes are expressed in a given tissue and at what level.
+
+<|ref|>image<|/ref|><|det|>[[675, 508, 936, 919]]<|/det|>

@@ -1,0 +1,42 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 72, 399, 143]]<|/det|>
+## Hormonal circuits link kidney function, water balance, and blood pressure
+
+<|ref|>text<|/ref|><|det|>[[63, 148, 463, 314]]<|/det|>
+In mammals, both the volume and osmolarity of urine are adjusted according to an animal’s water and salt balance and its rate of urea production. In situations of high salt intake and low water availability, a mammal can excrete urea and salt in small volumes of hyperosmotic urine with minimal water loss. If salt is scarce and fluid intake is high, the kidney can instead eliminate the excess water with little salt loss by producing large volumes of hypoosmotic urine. At such times, the urine can be as dilute as 70 mOsm/L, less than one-fourth the osmolarity of human blood.
+
+<|ref|>text<|/ref|><|det|>[[63, 315, 456, 381]]<|/det|>
+How are urine volume and osmolarity regulated so effectively? As we’ll explore in this final portion of the chapter, two major control circuits that respond to different stimuli together restore and maintain normal water and salt balance.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 404, 408, 423]]<|/det|>
+## Homeostatic Regulation of the Kidney
+
+<|ref|>text<|/ref|><|det|>[[63, 427, 461, 480]]<|/det|>
+A combination of nervous and hormonal controls manages the osmoregulatory function of the mammalian kidney. Through their effects on the amount and osmolarity of urine,
+
+<|ref|>text<|/ref|><|det|>[[63, 480, 348, 511]]<|/det|>
+these controls contribute to homeostasis for both blood pressure and blood volume.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 520, 235, 537]]<|/det|>
+## Antidiuretic Hormone
+
+<|ref|>text<|/ref|><|det|>[[63, 542, 344, 789]]<|/det|>
+One key hormone in of the kidney is antidiuretic hormone (ADH), also called vasopressin. ADH molecules released from the posterior pituitary bind to and activate membrane receptors on the surface of collecting duct cells. The activated receptors initiate a signal transduction cascade that directs insertion of aquaporin proteins into the membrane lining the collecting duct (Figure 44.18). More aquaporin channels result in more water recapture, reducing urine volume. (A high level of urine production is
+
+<|ref|>text<|/ref|><|det|>[[63, 789, 333, 805]]<|/det|>
+antidiuretic hormone.)
+
+<|ref|>text<|/ref|><|det|>[[63, 790, 333, 923]]<|/det|>
+antidiuretic hormone.)
+To understand the regulatory circuitry based on ADH, let’s consider first what occurs when blood osmolarity rises, such as after eating salty food or losing water through sweating (Figure 44.19). When osmolarity rises above the normal range (275–295 mOsm/L), osmoreceptor cells in the hypothalamus trigger increased
+
+<|ref|>image<|/ref|><|det|>[[500, 36, 914, 457]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[360, 487, 907, 570]]<|/det|>
+Figure 44.19 Regulation of fluid retention in the kidney. Osmoreceptors in the hypothalamus monitor blood osmolarity via its effect on the net diffusion of water into or out of the receptor cells. When blood osmolarity increases, signals from the osmoreceptors trigger a release of ADH from the posterior pituitary and generate thirst. Water reabsorption in the collecting duct and water intake restore normal blood osmolarity, inhibiting further ADH secretion.
+
+<|ref|>image<|/ref|><|det|>[[365, 576, 911, 900]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[361, 907, 756, 922]]<|/det|>
+Mastering Biology Animation: Control of Water Reabsorption

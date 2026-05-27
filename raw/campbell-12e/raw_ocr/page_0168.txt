@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 465, 274]]<|/det|>
+is derived from organic molecules rather than H \( _{2} \) . Second, instead of occurring in one explosive reaction, respiration uses an electron transport chain to break the fall of electrons to oxygen into several energy-releasing steps (Figure 9.4b). An electron transport chain consists of a number of molecules, mostly proteins, built into the inner membrane of the mitochondria of eukaryotic cells (and the plasma membrane of respiring prokaryotes). Electrons removed from glucose are shuttled by NADH to the “top,” higher-energy end of the chain. At the “bottom,” lower-energy end, O \( _{2} \)  captures these electrons along with hydrogen nuclei (H \( ^{+} \) ), forming water. (Anaerobically respiring prokaryotes have an electron acceptor at the end of the chain that is different from O \( _{2} \) .)
+
+<|ref|>text<|/ref|><|det|>[[59, 275, 465, 508]]<|/det|>
+Electron transfer from NADH to oxygen is an exergonic reaction with a free-energy change of -53 kcal/mol (-222 kJ/mol). Instead of this energy being released and wasted in a single explosive step, electrons cascade down the chain from one carrier molecule to the next in a series of redox reactions, losing a small amount of energy with each step until they finally reach oxygen, the terminal electron acceptor, which has a very great affinity for electrons. Each “downhill” carrier has a greater affinity for electrons than, and is thus capable of accepting electrons from (oxidizing), its “uphill” neighbor, with O \( _{2} \)  at the bottom of the chain. Therefore, the electrons transferred from glucose to NAD \( ^{+} \) , reducing it to NADH, fall down an energy gradient in the electron transport chain to a far more stable location in an electronegative oxygen atom from O \( _{2} \) . Put another way, O \( _{2} \) 
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 526, 444, 541]]<|/det|>
+## Figure 9.4 An introduction to electron transport chains.
+
+<|ref|>text<|/ref|><|det|>[[82, 550, 264, 626], [308, 549, 602, 637]]<|/det|>
+(a) Uncontrolled reaction.
+The one-step exergonic reaction of hydrogen with oxygen to form water releases a large amount of energy in the form of heat and light: an explosion.
+(b) Cellular respiration. In cellular respiration, the same reaction occurs in stages: An electron transport chain breaks the “fall” of electrons in this action into a series of smaller steps and stores some of the released energy in a form that can be used to make ATP. (The rest of the energy is released as heat.)
+
+<|ref|>image<|/ref|><|det|>[[62, 644, 600, 917]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 887, 75], [503, 76, 907, 208]]<|/det|>
+pulls electrons down the chain in an energy-yielding tumble analogous to gravity pulling objects downhill.
+In summary, during cellular respiration, most electrons travel the following “downhill” route: glucose → NADH → electron transport chain → oxygen. Later in this chapter, you will learn more about how the cell uses the energy released from this exergonic electron fall to regenerate its supply of ATP. For now, having covered the basic redox mechanisms of cellular respiration, let’s look at the entire process by which energy is harvested from organic fuels.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 224, 907, 243]]<|/det|>
+## The Stages of Cellular Respiration: A Preview
+
+<|ref|>text<|/ref|><|det|>[[503, 247, 905, 314]]<|/det|>
+The harvesting of energy from glucose by cellular respiration is a cumulative function of three metabolic stages. We list them here along with a color-coding scheme we will use throughout the chapter to help you keep track of the big picture:
+
+<|ref|>text<|/ref|><|det|>[[506, 325, 884, 341]]<|/det|>
+1. GLYCOLYSIS (color-coded blue throughout the chapter)
+
+<|ref|>text<|/ref|><|det|>[[506, 343, 828, 375]]<|/det|>
+2. PYRUVATE OXIDATION (light orange) and the CITRIC ACID CYCLE (dark orange)
+
+<|ref|>text<|/ref|><|det|>[[506, 378, 890, 409]]<|/det|>
+3. OXIDATIVE PHOSPHORYLATION: Electron transport and chemiosmosis (purple)
+
+<|ref|>text<|/ref|><|det|>[[503, 424, 901, 505]]<|/det|>
+Biochemists usually reserve the term cellular respiration for stages 2 and 3 together. In this text, however, we include glycolysis as a part of cellular respiration because most respiring cells deriving energy from glucose use glycolysis to produce the starting material for the cytosol, thus breaking down and releasing energy from ATP.
+
+<|ref|>text<|/ref|><|det|>[[630, 506, 907, 803]]<|/det|>
+As diagrammed in Figure 9.5, glycolysis and then pyruvate oxidation are the citric acid cycle because most respiring cells deriving energy from glucose use glycolysis to produce molecules of a compound called pyruvate. In eukaryotes, pyruvate enters the mitochondria and is oxidized to a compound called acetyl CoA, which enters the citric acid cycle. There, the breakdown of glucose to carbon dioxide is completed. In prokaryotes, these processes take place in the cytosol; thus, the carbon dioxide produced by respiration represents a free energy source for ATP. In eukaryotes, these processes take place in the cytosol; thus, the carbon dioxide produced by respiration represents a free energy source for ATP.
+
+<|ref|>text<|/ref|><|det|>[[631, 789, 906, 922]]<|/det|>
+In eukaryotes, these processes take place in the cytosol; thus, the carbon dioxide produced by respiration represents a free energy source for ATP. In prokaryotes, these processes take place in the cytosol; thus, the carbon dioxide produced by respiration represents a free energy source for ATP.

@@ -1,0 +1,55 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 493, 308]]<|/det|>
+From a fertilized egg, mitosis and cytokinesis produced the 37 trillion somatic cells that now make up your body, and the same processes continue to generate new cells to replace dead and damaged ones. In contrast, you produce gametes—eggs or sperm—by a variation of cell division called meiosis, which yields daughter cells with only one set of chromosomes, half as many chromosomes as the parent cell. Meiosis in humans occurs only in special cells in the ovaries or testes (the gonads). Generating gametes, meiosis reduces the chromosome number from 46 (two sets) to 23 (one set). Fertilization fuses two gametes together and returns the chromosome number to 46 (two sets). Mitosis then conserves that number in every somatic cell nucleus of the new human individual. In Chapter 13, we will examine the role of meiosis in reproduction and inheritance in more detail. In the remainder of this chapter, we focus on mitosis and the rest of the cell cycle in eukaryotes.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 325, 238, 340]]<|/det|>
+## CONCEPT CHECK 12.1
+
+<|ref|>text<|/ref|><|det|>[[94, 346, 421, 374]]<|/det|>
+1. How many chromosomes are drawn in each part of Figure 12.5? (Ignore the micrograph in step 2.)
+
+<|ref|>text<|/ref|><|det|>[[93, 376, 476, 441]]<|/det|>
+2. WHAT IF? A chicken has 78 chromosomes in its somatic cells. How many chromosomes did the chicken inherit from each parent? How many chromosomes are in each of the chicken's gametes? How many chromosomes will be in each somatic cell of the chicken's offspring?
+
+<|ref|>text<|/ref|><|det|>[[259, 445, 475, 459]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 495, 208, 511]]<|/det|>
+## CONCEPT CHECK 12.2
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 521, 468, 568]]<|/det|>
+## The mitotic phase alternates with interphase in the cell cycle
+
+<|ref|>text<|/ref|><|det|>[[88, 574, 490, 707]]<|/det|>
+In 1882, a German anatomist named Walther Flemming developed dyes that allowed him to observe, for the first time, the behavior of chromosomes during mitosis and cytokinesis. (In fact, Flemming coined the terms mitosis and chromatin.) During the period between one cell division and the next, it appeared to Flemming that the cell was simply growing larger. But we now know that many critical events occur during this stage in the life of a cell.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 729, 306, 748]]<|/det|>
+## Phases of the Cell Cycle
+
+<|ref|>text<|/ref|><|det|>[[88, 752, 483, 936]]<|/det|>
+Mitosis is just one part of the cell cycle, the life of a cell from the time it is first formed during division of a parent cell until its own division into two daughter cells (Figure 12.6). Biologists use the words daughter or sister in relation to cells, but this is not meant to imply gender. (M) phase, which includes both mitosis and cytokinesis, is usually the shortest part of the cell cycle. The mitotic phase alternates with a much longer stage called interphase, which often accounts for about 90% of the cycle. Interphase can be divided into three phases: the G₁ phase (“first gap”), the S phase (“synthesis”), and the G₂ phase (“second gap”).
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 42, 909, 72]]<|/det|>
+▼ Figure 12.6 The cell cycle. In a dividing cell, the mitotic (M) phase alternates with interphase, a growth period.
+
+<|ref|>image<|/ref|><|det|>[[525, 80, 970, 312]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[580, 325, 690, 339], [579, 338, 930, 378]]<|/det|>
+MITOTIC (M) PHASE:
+Mitosis: Distribution of chromosomes into two daughter nuclei
+Cytokinesis: Division of cytoplasm, producing two daughter cells. Each daughter cell can start a new cell cycle.
+
+<|ref|>image<|/ref|><|det|>[[525, 80, 970, 312]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 392, 828, 408]]<|/det|>
+## ☑ Mastering Biology Animation: The Cell Cycle
+
+<|ref|>text<|/ref|><|det|>[[529, 421, 931, 620]]<|/det|>
+The G phases were mimnated as “gaps” when they were first observed because the cells appeared inactive, but we now know that intensive activity and growth occur throughout interphase. During all three phases of interphase, actually, a cell grows by producing proteins and cytoplasmic organelles such as mitochondria and endoplasmic reticulum. Duplication of the chromosomes, crucial for eventual division of the cell, occurs entirely during the S phase. (We’ll explore synthesis, or replication, of DNA in Concept 16.2.) Thus, a cell grows ( \( G_{1} \) ), continues to grow as it copies its chromosomes (S), and divides (M). The daughter cells may then repeat the cycle.
+
+<|ref|>text<|/ref|><|det|>[[529, 621, 936, 819]]<|/det|>
+A particular human cell might undergo one division in 24 hours. Of this time, the M phase would occupy less than 1 hour, while the S phase might occupy 10–12 hours, or about half the cycle. The rest of the time would be apportioned between the  \( G_{1} \)  and  \( G_{2} \)  phases. The  \( G_{2} \)  phase usually takes 4–6 hours; in our example,  \( G_{1} \)  would occupy about 5–6 hours.  \( G_{1} \)  is the most variable in length in different types of cells.
+
+<|ref|>text<|/ref|><|det|>[[529, 819, 935, 936]]<|/det|>
+Mitosis is conventionally broken down into five stages: prophase, prometaphase, metaphase, anaphase, and telophase. Overlapping with the latter stages of mitosis, cytokinesis completes the mitotic phase. Figure 12.7 describes these stages in an animal cell. Study this figure thoroughly before proceeding to the next two sections, which examine mitosis and cytokinesis more closely.

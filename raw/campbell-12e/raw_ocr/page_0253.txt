@@ -1,0 +1,70 @@
+<|ref|>title<|/ref|><|det|>[[85, 39, 445, 76]]<|/det|>
+# Unit 3 GENETICS
+
+<|ref|>image<|/ref|><|det|>[[116, 134, 262, 288]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[265, 153, 582, 276], [595, 152, 902, 262]]<|/det|>
+Dr. Francisco Mojica is a Professor of Microbiology at the Universidad de Alicante in Spain, where he studies CRISPR sequences. His parents fostered him a love of nature, and he realized in high school that he was most interested in biology. In college, when he first looked through a microscope and saw small single-celled “living beings” moving around, he was captivated, and he has spent his career focusing on prokaryotes. While in graduate school in the 1990s, he found the prokaryotic DNA repeats that he later named CRISPR repeats, and he spent the next decade establishing their role as a prokaryotic immune system. Dr. Mojica’s lab currently studies the mysteries that still surround CRISPR, trying to understand every single aspect of its mechanism of action and regulation.
+
+<|ref|>sub_title<|/ref|><|det|>[[111, 311, 256, 328]]<|/det|>
+## AN INTERVIEW WITH
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 336, 307, 362]]<|/det|>
+## Francisco Mojica
+
+<|ref|>text<|/ref|><|det|>[[86, 370, 317, 403]]<|/det|>
+When did you first decide to be a biologist?
+
+<|ref|>text<|/ref|><|det|>[[85, 405, 361, 609]]<|/det|>
+In high school, my parents asked me, "What are you thinking you'll do with your life—become a doctor or a lawyer?" I said, "Not at all. I really like biology." In spite of his concern about my future career, my father told me I must study what I loved, so that I could be happy in my life. I really appreciated his words! So I went to university and studied biology. When you like biology, initially you get attracted because of the things you see—animals and plants. But when you see microscopic living beings for the first time, and they're moving around, that's really amazing! So, I decided to focus on microbiology.
+
+<|ref|>image<|/ref|><|det|>[[0, 620, 360, 885]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[85, 894, 260, 962], [371, 306, 618, 338]]<|/det|>
+▲ Dr. Mojica cultured and analyzed prokaryotes from this salt lake in Spain, leading to his discovery of CRISPR.
+What did you study as a graduate student?
+
+<|ref|>text<|/ref|><|det|>[[371, 341, 639, 488]]<|/det|>
+I studied prokaryotes that live in salt ponds. These weird organisms can tolerate very high salt concentrations. I was interested in doing molecular biology, which had not been done in that university before—I knew that would be a challenge, and I love challenges. There weren’t many genome sequences available at that time, in the early 1990s, but we had cloned a few sequences, and we had indirect evidence they might be related to adaptation to salinity. One
+
+<|ref|>text<|/ref|><|det|>[[371, 488, 639, 584], [370, 583, 641, 691]]<|/det|>
+of the DNA sequences had these regularly spaced repeats that were partially palindromic (reading the same for-
+ward and backward), so
+they could form secondary structures. We thought maybe these repeats were affected by salinity and would in turn affect gene expression, but we were absolutely wrong! At the end of my Ph.D. thesis, all I could say was, “We have found regularly interspaced repeats that are expressed by the cell, and they could be very important.”
+
+<|ref|>sub_title<|/ref|><|det|>[[371, 715, 625, 747]]<|/det|>
+## What made you continue to study these repeats?
+
+<|ref|>text<|/ref|><|det|>[[371, 750, 634, 803]]<|/det|>
+When you find something in your thesis, you believe that it belongs to you—you have to try to answer that question. No one could figure out the role that these
+
+<|ref|>text<|/ref|><|det|>[[400, 803, 636, 926]]<|/det|>
+repeats played. However, others had found similar repeats in bacteria like E. coli and another very distantly-related bacterial species. That was an important finding that pushed me to keep working on the repeats, because it meant the repeats must be doing something
+
+<|ref|>text<|/ref|><|det|>[[650, 306, 932, 363]]<|/det|>
+important for them to stay in the genomes of various prokaryotes over such long evolutionary time. Evolution is so fundamental to biology, to understanding everything.
+
+<|ref|>sub_title<|/ref|><|det|>[[651, 372, 901, 405]]<|/det|>
+## How did you figure out what the repeats were doing?
+
+<|ref|>text<|/ref|><|det|>[[651, 407, 936, 488]]<|/det|>
+I started wondering about the sequences between the repeats, the so-called "spacers." Where did they come from? I compared the spacer sequences to genome database sequences. By 2000 or 2001, many more genome sequences were avail-
+
+<|ref|>text<|/ref|><|det|>[[718, 488, 936, 567]]<|/det|>
+able. Finally, in 2003, I found a spacer in E. coli whose sequence was identical to the sequence of a virus that infects E. coli. Even more interesting, the strain of
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 500, 737, 563]]<|/det|>
+## “Studying biology is basically just saying ‘Wow!’ all the time.”
+
+<|ref|>text<|/ref|><|det|>[[650, 567, 936, 771]]<|/det|>
+able. Finally, in 2003, I found a spacer in E. coli whose sequence was identical to the sequence of a virus that infects E. coli. Even more interesting, the strain of E. coli with that spacer could not be infected by that virus. I checked more than 1000 genomes of E. coli, and when a spacer sequence matched a sequence in the database, the match was always to the end of my Ph.D. thesis, all I could say was, “We have found regularly interspaced repeats that are expressed by the cell, and they could be very important.”
+
+<|ref|>sub_title<|/ref|><|det|>[[651, 782, 896, 815]]<|/det|>
+## What is your advice to a student considering a career in biology?
+
+<|ref|>text<|/ref|><|det|>[[650, 817, 921, 927]]<|/det|>
+Studying biology is basically just saying “Wow!” all the time. In science, the truth changes very fast. The most important thing is to be open. Be ready to hear something that destroys what you believe—because biology is a fast-moving field, a field that evolves a lot. Knowledge will change.
+
+<|ref|>image<|/ref|><|det|>[[316, 817, 432, 947]]<|/det|>

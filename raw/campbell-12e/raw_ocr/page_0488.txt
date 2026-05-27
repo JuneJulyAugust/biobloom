@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[58, 42, 290, 125], [305, 43, 640, 124]]<|/det|>
+Figure 23.4 Extensive genetic variation at the molecular level.
+This diagram summarizes data from a study comparing the DNA sequence of the alcohol dehydrogenase (Adh) gene in several fruit flies
+(A red arrow indicates an insertion site.
+The substitution at this site results in the translation of a different amino acid.
+
+<|ref|>image<|/ref|><|det|>[[57, 131, 936, 243]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[58, 257, 461, 372], [57, 373, 465, 655]]<|/det|>
+whole-gene level (gene variability) can be quantified as the average percentage of loci that are heterozygous. (Recall that a heterozygous individual has two different alleles for a given locus, whereas a homozygous individual has two identical alleles for that locus.) As an example, on average the fruit fly Drosophila melanogaster is heterozygous for about 1,920 of its 13,700 loci (14%) and homozygous for all the rest.
+Considerable genetic variation can also be measured at the molecular level of DNA (nucleotide variability). But little of this variation results in phenotypic variation. Why? Many nucleotide sites with variable base pairs (where substitutions have occurred), as well as several sites where insertions or deletions have occurred. Although 18 variable sites occur within the four exons of the Adh gene, only one of these variations (at site 1,490) results in an amino acid change. Note, however, that this single variable site is enough to cause genetic variation at the level of the gene, and hence two different forms of the Adh enzyme are produced.
+
+<|ref|>text<|/ref|><|det|>[[58, 655, 460, 705]]<|/det|>
+It is important to bear in mind that some phenotypic variation does not result from genetic differences among individuals (Figure 23.5 shows a striking example in a cater-
+
+<|ref|>text<|/ref|><|det|>[[58, 706, 341, 921]]<|/det|>
+pillar of the southwestern United States). Phenotype is the product of an inherited genotype and many environmental variations does not result from genetic differences among individuals (Figure 23.5 shows a striking example in a cater-
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 258, 764, 276]]<|/det|>
+## Sources of Genetic Variation
+
+<|ref|>text<|/ref|><|det|>[[503, 281, 904, 365]]<|/det|>
+Genetic variation originates when mutation, gene duplication, or other processes produce new alleles and new genes. Genetic variants can be produced rapidly in organisms with short generation times. Sexual reproduction can also result in genetic variation as existing genes are arranged in new ways.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 382, 700, 399]]<|/det|>
+## Formation of New Alleles
+
+<|ref|>text<|/ref|><|det|>[[503, 403, 906, 585]]<|/det|>
+New alleles can arise by mutation, a change in the nucleotide sequence of an organism’s DNA. Mutations can be caused by factors such as errors in DNA replication, exposure to UV light and other high-energy forms of radiation, and exposure to certain chemicals (see Concept 17.5). A change of as little as one base in a gene—a “point mutation”—can have a significant impact on phenotype, as in sickle-cell disease (see Figure 23.18). Furthermore, organisms reflect many generations of past selection, and hence their phenotypes tend to be well suited for life in their environments. As a result, most new mutations that alter a phenotype are at least slightly harmful.
+
+<|ref|>text<|/ref|><|det|>[[503, 586, 907, 703]]<|/det|>
+In some cases, natural selection quickly removes such harmful alleles. In diploid organisms, however, harmful alleles that are recessive can be hidden from selection. Indeed, a harmful recessive allele can persist for generations by propagation in heterozygous individuals (where its harmful effects can be masked by the more favorable dominant allele). Such “heterozygote protection” maintains a huge pool of alleles
+
+<|ref|>text<|/ref|><|det|>[[354, 717, 896, 773]]<|/det|>
+Figure 23.5 Nonheritable variation. These caterpillars of the moth Nemoria arizonaria owe their different appearances to chemicals in their diets, not to differences in their genotypes. (a) Caterpillars raised on a diet of oak flowers resemble the flower, whereas (b) their siblings raised on oak leaves resemble oak twigs.
+
+<|ref|>image<|/ref|><|det|>[[358, 778, 631, 959]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[644, 784, 666, 800]]<|/det|>
+(a)
+
+<|ref|>image<|/ref|><|det|>[[645, 780, 904, 960]]<|/det|>

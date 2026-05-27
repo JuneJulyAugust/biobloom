@@ -1,0 +1,98 @@
+<|ref|>sub_title<|/ref|><|det|>[[85, 48, 301, 66]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 76, 460, 99]]<|/det|>
+## Analyzing Polypeptide Sequence Data
+
+<|ref|>text<|/ref|><|det|>[[85, 107, 488, 173]]<|/det|>
+Are Rhesus Monkeys or Gibbons More Closely Related to Humans? In this exercise, you will look at amino acid sequence data for the  \( \beta \)  polypeptide chain of hemoglobin, often called  \( \beta \) -globin. You will then interpret the data to hypothesize whether the monkey or the gibbon is more closely related to humans.
+
+<|ref|>text<|/ref|><|det|>[[85, 176, 485, 244]]<|/det|>
+How Such Experiments Are Done Researchers can isolate the polypeptide of interest from an organism and then determine the amino acid sequence. More frequently, the DNA of the relevant gene is sequenced, and the amino acid sequence of the polypeptide is deduced from the DNA sequence of its gene.
+
+<|ref|>text<|/ref|><|det|>[[85, 247, 486, 275], [84, 280, 488, 307]]<|/det|>
+Data from the Experiments In the data below, the letters give the sequence of the 146 amino acids in β-globin from humans,
+Species | Alignment of Amino Acid Sequences of β-globin
+Human | 1 VHLTPEEKSA VTALWGKVNV DEVGGEALGR LLVYVPWTQR FFESFGDLST
+Monkey | 1 VHLTPEEKNA VTTLWGKVNV DEVGGEALGR LLVYVPWTQR FFESFGDLSS
+Gibbon | 1 VHLTPEEKSA VTALWGKVNV DEVGGEALGR LLVYVPWTQR FFESFGDLST
+
+<|ref|>table<|/ref|><|det|>[[88, 310, 616, 481]]<|/det|>
+<table><tr><td>Species</td><td colspan="7">Alignment of Amino Acid Sequences of  \( \beta \) -globin</td></tr><tr><td>Human</td><td>1</td><td>VHLTPEEKSA</td><td>VTALWGKVNV</td><td>DEVGGEALGR</td><td>LLVYVPWTQR</td><td>FFESFGDLST</td><td></td></tr><tr><td>Monkey</td><td>1</td><td>VHLTPEEKNA</td><td>VTTLWGKVNV</td><td>DEVGGEALGR</td><td>LLVYVPWTQR</td><td>FFESFGDLSS</td><td></td></tr><tr><td>Gibbon</td><td>1</td><td>VHLTPEEKSA</td><td>VTALWGKVNV</td><td>DEVGGEALGR</td><td>LLVYVPWTQR</td><td>FFESFGDLST</td><td></td></tr><tr><td>Human</td><td>51</td><td>PDAVMGNPKV</td><td>KAHGKVLGA</td><td>FSDGLALHDN</td><td>LKGTFATLSE</td><td>LHCDKLHVDP</td><td></td></tr><tr><td>Monkey</td><td>51</td><td>PDAVMGNPKV</td><td>KAHGKVLGA</td><td>FSDGLNHLDN</td><td>LKGTFAQLSE</td><td>LHCDKLHVDP</td><td></td></tr><tr><td>Gibbon</td><td>51</td><td>PDAVMGNPKV</td><td>KAHGKVLGA</td><td>FSDGLALHDN</td><td>LKGTFAQLSE</td><td>LHCDKLHVDP</td><td></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[85, 488, 603, 513]]<|/det|>
+Data from Human: http://www.ncbi.nlm.nih.gov/protein/AAA21113.1; rhesus monkey: http://www.ncbi.nlm.nih.gov/protein/122634; gibbon: http://www.ncbi.nlm.nih.gov/protein/122616
+
+<|ref|>text<|/ref|><|det|>[[520, 108, 925, 201]]<|/det|>
+rhesus monkeys, and gibbons. Because a complete sequence would not fit on one line here, the sequences are divided into three segments: amino acids 1–50, 51–100, and 101–146. The sequences for the three different species are aligned so that you can compare them easily. For example, you can see that for all three species, the first amino acid is V (valine) and the 146th amino acid is H (histidine).
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 212, 692, 227]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[530, 232, 900, 272]]<|/det|>
+1. Scan the monkey and gibbon sequences, letter by letter, circling any amino acids that do not match the human sequence. (a) How many amino acids differ between
+
+<|ref|>text<|/ref|><|det|>[[530, 272, 884, 299]]<|/det|>
+the monkey and the human sequences?
+(b) Between the gibbon and human?
+
+<|ref|>text<|/ref|><|det|>[[530, 300, 920, 342]]<|/det|>
+2. For each nonhuman species, what percent of its amino acids are identical to the human sequence of  \( \beta \) -globin?
+
+<|ref|>text<|/ref|><|det|>[[530, 342, 928, 395]]<|/det|>
+3. Based on these data alone, state a hypothesis for which of these two species is more closely related to humans. What is your reasoning?
+
+<|ref|>text<|/ref|><|det|>[[530, 396, 896, 425]]<|/det|>
+4. What other evidence could you use to support your hypothesis?
+
+<|ref|>text<|/ref|><|det|>[[630, 433, 927, 461]]<|/det|>
+Instructors: A version of this Scientific Skills exercise can be assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 543, 384, 564]]<|/det|>
+## PROBLEM-SOLVING EXERCISE
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 592, 348, 615]]<|/det|>
+## Are you a victim of fish fraud?
+
+<|ref|>image<|/ref|><|det|>[[100, 621, 333, 784]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 793, 368, 879], [402, 577, 852, 605]]<|/det|>
+When buying salmon, perhaps you prefer the more expensive wild-caught Pacific salmon (Oncorhynchus species) over farmed Atlantic salmon (Salmo salar). But studies reveal that about 40% of the time, you aren’t getting the fish you paid for!
+In this exercise, you will investigate whether a piece of salmon has been fraudulently labeled.
+
+<|ref|>text<|/ref|><|det|>[[402, 613, 905, 654]]<|/det|>
+Your Approach The principle guiding your investigation is that DNA sequences from within a species or from closely related species are more similar to each other than are sequences from more distantly related species.
+
+<|ref|>text<|/ref|><|det|>[[405, 662, 920, 716]]<|/det|>
+Your Data You’ve been sold a piece of salmon labeled as coho salmon (Oncorhynchus kisutch). To see whether your fish was labeled correctly, you will compare a short DNA sequence from your sample with known sequences from the same gene for three salmon species. The sequences are as follows:
+
+<|ref|>text<|/ref|><|det|>[[435, 732, 912, 747]]<|/det|>
+Sample labeled as O. kisutch (coho salmon) 5' - CGGCCACCGCCCTAAGTCTCT-3'
+
+<|ref|>text<|/ref|><|det|>[[435, 748, 911, 763]]<|/det|>
+O. kisutch (coho salmon) 5' - AGGCACCGCCCTAAGTCTAC-3'
+
+<|ref|>text<|/ref|><|det|>[[424, 760, 911, 775]]<|/det|>
+Known sequences O. keta (chum salmon) 5' - AGGCACCGCCCTGAGCTAC-3'
+
+<|ref|>text<|/ref|><|det|>[[424, 775, 911, 792]]<|/det|>
+Known sequences O. keta (Atlantic salmon) 5' - CGGCCACCGCCCTAAGTCTCT-3'
+
+<|ref|>text<|/ref|><|det|>[[436, 798, 696, 813]]<|/det|>
+Data from the International Barcode of Life.
+
+<|ref|>sub_title<|/ref|><|det|>[[420, 825, 530, 840]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[420, 843, 897, 870]]<|/det|>
+1. Circle any bases in the known sequences that do not match the sequence from your fish sample.
+
+<|ref|>text<|/ref|><|det|>[[420, 871, 904, 898]]<|/det|>
+2. How many bases differ between (a) O. kisutch and your fish sample? (b) O. keta and the sample? (c) S. salar and the sample?
+
+<|ref|>text<|/ref|><|det|>[[420, 899, 890, 926]]<|/det|>
+3. For each known sequence, what percentage of its bases are identical to your sample?
+
+<|ref|>text<|/ref|><|det|>[[420, 927, 892, 955]]<|/det|>
+4. Based on these data alone, state a hypothesis for the species identity of your sample. What is your reasoning?

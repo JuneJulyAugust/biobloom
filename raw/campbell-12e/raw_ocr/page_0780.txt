@@ -1,0 +1,43 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 460, 409], [502, 42, 901, 91]]<|/det|>
+By studying mutants with abnormal flowers, researchers have identified and cloned three classes of genes that determine floral organ identity. Figure 35.33a shows a simplified version of the ABC hypothesis of flower formation, which proposes that three classes of genes direct the formation of the four types of floral organs. According to the ABC hypothesis, each class of genes is switched on in two specific whorls of the floral meristem. Normally, A genes are switched on in the two outer whorls (sepals and petals); B genes are switched on in the two middle whorls (petals and stamens); and C genes are switched on in the two inner whorls (stamens and carpels). Sepals arise from those parts of floral meristems in which only A genes are active; petals arise where A and B genes are active; stamens where B and C genes are active; and carpels where only C genes are active. The ABC hypothesis can account for the phenotypes of mutants lacking A, B, or C gene activity, with one addition: Where A gene activity is present, it inhibits C, and vice versa. If either the A gene or C gene is suppressed, the other gene is expressed. Figure 35.33b shows the floral patterns of mutants lacking each of the three classes of genes and depicts how the hypothesis accounts for the floral phenotypes. By constructing such hypotheses and designing experiments to test them, researchers are tracing the genetic basis of plant development.
+
+<|ref|>text<|/ref|><|det|>[[502, 92, 905, 175]]<|/det|>
+In dissecting the plant to examine its parts, as we have done in this chapter, we must remember that the whole plant functions as an integrated organism. Plant structures largely reflect evolutionary adaptations to the challenges of a photoautotrophic existence on land.
+
+<|ref|>image<|/ref|><|det|>[[512, 192, 555, 213]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[556, 195, 810, 236]]<|/det|>
+Mastering Biology
+Interview with Virginia Walbot:
+Researching plant genetics and development
+
+<|ref|>image<|/ref|><|det|>[[812, 188, 880, 238]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 269, 655, 283]]<|/det|>
+## CONCEPT CHECK 35.5
+
+<|ref|>text<|/ref|><|det|>[[506, 289, 884, 317]]<|/det|>
+1. How can two cells in a plant have vastly different structures even though they have the same genome?
+
+<|ref|>text<|/ref|><|det|>[[506, 319, 878, 346]]<|/det|>
+2. What are three differences between animal development and plant development?
+
+<|ref|>text<|/ref|><|det|>[[506, 348, 880, 389]]<|/det|>
+3. WHAT IF? In some species, sepals look like petals, and both are collectively called “tepals.” Suggest an extension to the ABC hypothesis that could account for tepals.
+
+<|ref|>text<|/ref|><|det|>[[675, 392, 891, 406]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 438, 638, 453]]<|/det|>
+Figure 35.33 The ABC hypothesis for the functioning of genes in flower development.
+
+<|ref|>image<|/ref|><|det|>[[65, 457, 907, 818]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[64, 824, 748, 888], [61, 892, 697, 932]]<|/det|>
+(b) Side view of wild-type flower and flowers with organ identity mutations. The phenotype of mutants lacking a functional A, B, or C gene can be explained by the model in part (a) and the observation that if the A gene or C gene is suppressed, then the other gene is expressed in that whorl. For example, if the A gene is suppressed in a mutant, then the C gene is expressed where the A gene would normally be expressed. Therefore, carpels (C gene expressed) develop in the outermost whorl, and stamens (B and C genes expressed) develop in the next whorl.
+DRAW IT (a) For each mutant, draw a “bull’s-eye” diagram like the one in part (a), labeling the type of organ and gene(s) expressed in each whorl. (b) Draw and label a “bull’s-eye” diagram for a mutant flower in which the A and B genes were suppressed.
+
+<|ref|>image<|/ref|><|det|>[[711, 680, 905, 817]]<|/det|>

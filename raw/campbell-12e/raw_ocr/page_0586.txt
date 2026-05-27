@@ -1,0 +1,54 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 441, 74]]<|/det|>
+are also useful to humans as decomposers in sewage treatment facilities.
+
+<|ref|>text<|/ref|><|det|>[[62, 76, 464, 240]]<|/det|>
+Many extreme halophiles and most known methanogens are archaea in the clade Euryarchaeota (from the Greek eurys, broad, a reference to their wide habitat range). The euryarchaeotes also include some extreme thermophiles, though most thermophilic species belong to a second clade, Crenarchaeota (cren means “spring,” such as a hydrothermal spring). Metagenomic studies have identified many species of euryarchaeotes and crenarchaeotes that are not extremophiles. These archaea exist in habitats ranging from farm soils to lake sediments to the surface of the open ocean.
+
+<|ref|>text<|/ref|><|det|>[[62, 242, 465, 473]]<|/det|>
+New findings continue to inform our understanding of archaeal phylogeny. For example, recent metagenomic studies have uncovered the genomes of many species that are not members of Euryarchaeota or Crenarchaeota. Moreover, phylogenomic analyses show that three of these newly discovered groups—the Thaumarchaeota, Aigarchaeota, and Korarchaeota—are more closely related to the Crenarchaeota than they are to the Euryarchaeota. These findings have led to the identification of a “supergroup” that contains the Thaumarchaeota, Aigarchaeota, Crenarchaeota, and Korarchaeota (see Figure 27.16). This supergroup is referred to as “TACK” based on the names of the groups it includes.
+
+<|ref|>text<|/ref|><|det|>[[62, 473, 460, 607]]<|/det|>
+The importance of the TACK supergroup was highlighted by the recent discovery of the lokiarchaeotes, a group that is closely related to TACK archaea and that may represent the prospecting continues, the tree in Figure 27.16 will likely undergo further changes.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 625, 210, 639]]<|/det|>
+## CONCEPT CHECK 27.4
+
+<|ref|>text<|/ref|><|det|>[[65, 645, 448, 685]]<|/det|>
+1. Explain how molecular systematics and metagenomics have contributed to our understanding of the phylogeny and evolution of prokaryotes.
+
+<|ref|>text<|/ref|><|det|>[[64, 687, 448, 740]]<|/det|>
+2. DRAW IT Redraw Figure 27.16 assuming that eukaryotes are more closely related to TACK archaea than to euryarchaeotes. Under this assumption, would the three domains shown in Figure 27.16 be valid? Explain.
+
+<|ref|>text<|/ref|><|det|>[[230, 744, 446, 757]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[69, 795, 180, 811]]<|/det|>
+## CONCEPT 27.5
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 821, 400, 868]]<|/det|>
+## Prokaryotes play crucial roles in the biosphere
+
+<|ref|>text<|/ref|><|det|>[[63, 874, 451, 923], [504, 42, 903, 76]]<|/det|>
+If people were to disappear from the planet tomorrow,
+life on Earth would change for many species, but few would
+be driven to extinction. In contrast, prokaryotes are so
+important to the biosphere that if they were to disappear, the
+prospects of survival for many other species would be dim.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 91, 686, 110]]<|/det|>
+## Chemical Recycling
+
+<|ref|>text<|/ref|><|det|>[[504, 114, 904, 330]]<|/det|>
+The atoms that make up the organic molecules in all living things were at one time part of inorganic substances in the soil, air, and water. Soon or later, those atoms will return to the nonliving environment. Ecosystems depend on the continual recycling of chemical elements between the living and nonliving components of the environment, and prokaryotes play a major role in this process. For example, some chemoheterotrophic prokaryotes function as decomposers, breaking down dead organisms as well as waste products and thereby unlocking supplies of carbon, nitrogen, and other elements. Without the actions of prokaryotes and other decomposers such as fungi, life has no way to grow in the soil. (See Concept 55.4 for a detailed discussion of chemical cycles.)
+
+<|ref|>text<|/ref|><|det|>[[504, 331, 907, 562]]<|/det|>
+Prokaryotes also convert some molecules to forms that can be taken up by other organisms. Cyanobacteria and other autotrophic prokaryotes use  \( CO_{2} \)  to make organic compounds such as sugars, which are then passed up through food chains. Cyanobacteria also produce atmospheric  \( O_{2} \) , and a variety of prokaryotes fix atmospheric nitrogen ( \( N_{2} \) ) into forms that are absorbed more potassium  \( K^{+} \) than did seedlings grown in soil without any bacteria. Other results (not shown) demonstrated that strain 3 increased the amount of  \( K^{+} \) released from mineral crystals to the soil.
+
+<|ref|>text<|/ref|><|det|>[[505, 577, 904, 656]]<|/det|>
+Figure 27.19 Impact of bacteria on soil nutrient availability. Pine seedlings grown in sterile soils to which one of three strains of the bacterium Burkholderia glathei had been added absorbed more potassium ( \( K^{+} \) ) than did seedlings grown in soil without any bacteria. Other results (not shown) demonstrated that strain 3 increased the amount of  \( K^{+} \) released from mineral crystals to the soil.
+
+<|ref|>image<|/ref|><|det|>[[510, 661, 985, 872]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 882, 903, 922]]<|/det|>
+WHAT IF? Estimate the average uptake of  \( K^{+} \) for seedlings in soils with bacteria. What would you expect this average to be if bacteria had no effect on nutrient availability?

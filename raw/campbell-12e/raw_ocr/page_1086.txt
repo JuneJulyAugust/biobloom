@@ -1,0 +1,65 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 73, 344, 145]]<|/det|>
+## Nervous systems consist of circuits of neurons and supporting cells
+
+<|ref|>text<|/ref|><|det|>[[61, 149, 464, 298]]<|/det|>
+The ability to sense and react originated billions of years ago in prokaryotes, enhancing survival and reproductive success in changing environments. Later in evolution, modification of simple recognition and response processes provided a basis for communication between cells in an animal body. By the time of the Cambrian explosion, more than 500 million years ago (see Concept 32.2), specialized nervous systems had appeared that enable animals to sense their surroundings and respond rapidly.
+
+<|ref|>text<|/ref|><|det|>[[61, 299, 466, 481], [503, 42, 872, 74]]<|/det|>
+Hydras, jellies, and other cnidarians are the simplest animals with nervous systems. In most cnidarians, interconnected neurons form a diffuse nerve net (Figure 49.2a), which controls the contraction and expansion of the gastrovascular cavity. In more complex animals, the axons of multiple neurons are often bundled together, forming nerves. These fibrous structures channel information flow along specific routes through the nervous system. For example, sea stars have a set of radial nerves connecting to a central nerve ring (Figure 49.2b). Within each arm of a sea star, the radial nerve is linked to a nerve net from which it receives input and to which its signals that control muscle contraction.
+
+<|ref|>text<|/ref|><|det|>[[502, 75, 904, 191]]<|/det|>
+Animals with elongated, bilaterally symmetrical bodies have even more specialized nervous systems. In particular, they exhibit cephalization, an evolutionary trend toward a clustering of sensory neurons and interneurons at the anterior (front) end of the body. Nerves that extend toward the posterior (rear) end enable these anterior neurons to communicate with cells elsewhere in the body.
+
+<|ref|>text<|/ref|><|det|>[[502, 192, 905, 474]]<|/det|>
+In many animals, neurons that carry out integration form a central nervous system (CNS), and neurons that carry information into and out of the CNS form a peripheral nervous system (PNS). In nonsegmented worms, such as the planarian in Figure 49.2c, a small brain and longitudinal nerve cords constitute the simplest clearly defined CNS. In certain nonsegmented worms, the entire nervous system is constructed from only a small number of cells, as in the case of the nematode Caenorhabditis elegans. In this species, an adult worm (hermaphrodite) has exactly 302 neurons, no more and no fewer. More complex invertebrates, such as segmented worms (Figure 49.2d) and arthropods (Figure 49.2e), have many more neurons. Their behavior is regulated by more complicated brains and by ventral nerve cords containing ganglia, segmentally arranged clusters of neurons that act as relay points in transmitting information.
+
+<|ref|>text<|/ref|><|det|>[[61, 505, 714, 548]]<|/det|>
+▼ Figure 49.2 Nervous system organization. (a) A hydra contains individual neurons (purple) organized in a diffuse nerve net. (b–h) Animals with more sophisticated nervous systems contain groups of neurons organized into nerves and often ganglia and a brain.
+
+<|ref|>image<|/ref|><|det|>[[80, 556, 250, 694]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[81, 697, 210, 712]]<|/det|>
+(a) Hydra (cnidarian)
+
+<|ref|>image<|/ref|><|det|>[[272, 570, 450, 692]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[276, 697, 435, 712]]<|/det|>
+(b) Sea star (echinoderm)
+
+<|ref|>image<|/ref|><|det|>[[505, 551, 625, 691]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[510, 697, 659, 712]]<|/det|>
+(c) Planarian (flatworm)
+
+<|ref|>image<|/ref|><|det|>[[720, 550, 850, 692]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[725, 697, 840, 712]]<|/det|>
+(d) Leech (annelid)
+
+<|ref|>image<|/ref|><|det|>[[61, 728, 220, 881]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 884, 192, 899]]<|/det|>
+(e) Insect (arthropod)
+
+<|ref|>image<|/ref|><|det|>[[265, 737, 495, 880]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[268, 884, 390, 899]]<|/det|>
+(f) Chiton (mollusc)
+
+<|ref|>image<|/ref|><|det|>[[512, 728, 650, 878]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[511, 884, 630, 899]]<|/det|>
+(g) Squid (mollusc)
+
+<|ref|>image<|/ref|><|det|>[[696, 720, 910, 881]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[697, 884, 878, 899]]<|/det|>
+(h) Salamander (vertebrate)

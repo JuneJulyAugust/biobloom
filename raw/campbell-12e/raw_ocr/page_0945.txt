@@ -1,0 +1,63 @@
+<|ref|>figure_title<|/ref|><|det|>[[89, 42, 466, 71]]<|/det|>
+Figure 42.26 The avian respiratory system. This diagram traces a breath of air through the respiratory system of a bird.
+
+<|ref|>image<|/ref|><|det|>[[87, 79, 496, 386]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[102, 395, 437, 421], [103, 424, 373, 438]]<|/det|>
+Two cycles of inhalation and exhalation are required to pass one breath through the system:
+1 First inhalation: Air fills the posterior air sacs.
+
+<|ref|>text<|/ref|><|det|>[[103, 439, 424, 465]]<|/det|>
+2 First exhalation: Posterior air sacs contract, pushing air into lungs.
+
+<|ref|>text<|/ref|><|det|>[[103, 466, 415, 492]]<|/det|>
+3 Second inhalation: Air passes through lungs and fills anterior air sacs.
+
+<|ref|>text<|/ref|><|det|>[[103, 494, 435, 520]]<|/det|>
+4 Second exhalation: As anterior air sacs contract, air that entered body at first inhalation is pushed out of body.
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 560, 323, 578]]<|/det|>
+## How a Mammal Breathes
+
+<|ref|>text<|/ref|><|det|>[[95, 583, 486, 782]]<|/det|>
+To understand how a mammal breathes, think about filling a syringe. By pulling back on the plunger, you lower the pressure in the syringe, drawing gas or fluid through the needle into the syringe chamber. Similarly, mammals employ negative pressure breathing—pulling, rather than pushing, air into their lungs (Figure 42.27). Using muscle contraction to actively expand the thoracic cavity, mammals lower air pressure in their lungs below that of the air outside their body. Because gas flows from a region of higher pressure to a region of lower pressure, the lowered air pressure in the lungs causes air to rush through the nostrils and mouth and down the breathing tubes to the alveoli.
+
+<|ref|>text<|/ref|><|det|>[[95, 783, 486, 933]]<|/det|>
+Expanding the thoracic cavity during inhalation involves the animal’s rib muscles and the diaphragm, a sheet of skeletal muscle that forms the bottom wall of the cavity. Contracting the rib muscles pulls the ribs upward and the sternum outward, expanding the rib cage, the front wall of the thoracic cavity. At the same time, the diaphragm contracts, expanding the thoracic cavity downward. It is this descending movement of the diaphragm that is analogous to a plunger being drawn out of a syringe.
+
+<|ref|>figure_title<|/ref|><|det|>[[540, 42, 936, 84]]<|/det|>
+Figure 42.27 Negative pressure breathing. A mammal breathes by changing the air pressure within its lungs relative to the pressure of the outside atmosphere.
+
+<|ref|>image<|/ref|><|det|>[[542, 92, 720, 290]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[546, 296, 707, 323]]<|/det|>
+1 INHALATION: Diaphragm contracts (moves down).
+
+<|ref|>image<|/ref|><|det|>[[740, 94, 939, 290]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[770, 296, 933, 323]]<|/det|>
+2 EXHALATION: Diaphragm relaxes (moves up).
+
+<|ref|>text<|/ref|><|det|>[[539, 338, 923, 379]]<|/det|>
+WHAT IF? The walls of alveoli contain elastic fibers that allow the alveoli to expand and contract with each breath. If the alveoli lost their elasticity, how would that affect gas exchange in the lungs?
+
+<|ref|>image<|/ref|><|det|>[[541, 384, 560, 401]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[562, 385, 861, 413]]<|/det|>
+## Mastering Biology BioFlix \( ^{®} \)  Animation: Mechanics of Breathing
+
+<|ref|>text<|/ref|><|det|>[[539, 434, 928, 516]]<|/det|>
+Whereas inhalation is always active and requires work, exhalation is usually passive. During exhalation, the muscles controlling the thoracic cavity relax, and the volume of the cavity is reduced. The increased air pressure in the alveoli causes air to rush through the nostrils and mouth and down the breathing tubes to the alveoli.
+
+<|ref|>text<|/ref|><|det|>[[539, 517, 933, 682]]<|/det|>
+Within the thoracic cavity, a double membrane surrounds the lungs. The inner layer of this membrane adheres to the outside of the lungs, and the outer layer adheres to the wall of the thoracic cavity. A thin space filled with fluid separates the two layers. Surface tension in the fluid causes the two layers to stick together like two plates of glass separated by a film of water: The layers can slide smoothly past each other, but they cannot be pulled apart easily. Consequently, the volume of the thoracic cavity and the volume of the lungs change in unison.
+
+<|ref|>text<|/ref|><|det|>[[539, 683, 937, 831]]<|/det|>
+The rib muscles and diaphragm are sufficient to change the animal’s rib muscles and the diaphragm, a sheet of skeletal muscle that forms the bottom wall of the cavity. By contracting the rib muscles pulls the ribs upward and the sternum outward, expanding the rib cage, the front wall of the thoracic cavity. At the same time, the diaphragm contracts, expanding the thoracic cavity downward. It is this descending movement of the diaphragm that is analogous to a plunger being drawn out of a syringe.
+
+<|ref|>text<|/ref|><|det|>[[539, 832, 937, 932]]<|/det|>
+The volume of an inhaled and exhaled with each breath, called tidal volume, averages about 500 mL in resting humans. The tidal volume during maximal inhalation and exhalation is the vital capacity, about 3.4 L and 4.8 L for college-age women and men, respectively. The air that remains after a forced exhalation is called the residual volume.

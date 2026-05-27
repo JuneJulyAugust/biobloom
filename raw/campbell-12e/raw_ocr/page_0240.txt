@@ -1,0 +1,37 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 42, 370, 61]]<|/det|>
+## The Mitotic Spindle: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[64, 66, 463, 215]]<|/det|>
+Many of the events of mitosis depend on the mitotic spindle, which begins to form in the cytoplasm during prophase. This structure consists of fibers made of microtubules and associated proteins. While the mitotic spindle assembles, the other microtubules of the cytoskeleton partially disassemble, providing the material used to construct the spindle. The spindle microtubules elongate (polymerize) by incorporating more subunits of the protein tubulin (see Table 6.1) and shorten (depolymerize) by losing subunits.
+
+<|ref|>text<|/ref|><|det|>[[64, 216, 464, 333]]<|/det|>
+In animal cells, the assembly of spindle microtubules starts at the centrosome, a subcellular region containing material that functions throughout the cell cycle to organize the cell’s microtubules. (It is also a type of microtubule-organizing center.) A pair of centrioles is located at the center of the centrosome, but they are not essential for cell division: If the centrioles
+
+<|ref|>text<|/ref|><|det|>[[65, 333, 460, 364]]<|/det|>
+are destroyed with a laser microbeam, a spindle nevertheless forms during mitosis. In fact, centrioles are not even present in plant cells, which do form mitotic spindles.
+
+<|ref|>text<|/ref|><|det|>[[64, 365, 464, 514]]<|/det|>
+During interphase in animal cells, the single centrosome duplicates, forming two centrosomes, which remain near the nucleus. The two centrosomes move apart during prophase and prometaphase of mitosis as spindle microtubules grow out from them. By the end of prometaphase, the two centrosomes, one at each pole of the spindle, are at opposite ends of the cell. An aster, a radial array of short microtubules, extends from each centrosome. The spindle includes the centrosomes,
+
+<|ref|>text<|/ref|><|det|>[[65, 515, 465, 930]]<|/det|>
+the spindle microtubules, and the asters.
+
+Each of the two sister chromatids of a duplicated chromosome has a kinetochore, a structure made up of proteins that have assembled on specific sections of DNA at each centromere. The chromosome’s two kinetochores face in opposite directions. During prometaphase, some of the spindle microtubules attach to the kinetochores; these are called kinetochore microtubules. (The number of microtubules attached to a kinetochore varies among species, from one microtubule in yeast cells to 40 or so in some mammalian cells.) When one of a chromosome’s kinetochores is “captured” by microtubules, the chromosome begins to move toward the pole from which those microtubules extend. However, this movement comes to a halt as soon as microtubules from the opposite pole of the kinetochore on the other chromatid. What happens
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 907, 125]]<|/det|>
+Figure 12.8 The mitotic spindle at metaphase. The kinetochores of each chromosome’s two sister chromatids face in opposite directions. Here, each kinetochore is attached to a cluster of kinetochore microtubules (see TEM) extending from the nearest centrosome. Nonkinetochore microtubules overlap at the metaphase plate. The fluorescent micrograph is a rat kangaroo cell at metaphase.
+
+<|ref|>image<|/ref|><|det|>[[505, 140, 903, 686]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 695, 901, 736]]<|/det|>
+DRAW IT On the lower micrograph, draw a line indicating the position of the metaphase plate. Draw arrows showing the directions of chromosome movement when anaphase begins.
+
+<|ref|>text<|/ref|><|det|>[[505, 743, 894, 770]]<|/det|>
+☑ Mastering Biology Video: Spindle Formation During Mitosis Animation: Mitosis
+
+<|ref|>text<|/ref|><|det|>[[504, 797, 900, 828]]<|/det|>
+the asters have also grown and are in contact with the plasma membrane. The spindle is now complete.
+
+<|ref|>text<|/ref|><|det|>[[503, 830, 905, 929]]<|/det|>
+The structure of the spindle correlates well with its function during anaphase. Anaphase begins suddenly when the cohesins holding together the sister chromatids of each chromosome are cleaved by an enzyme called separate. Once separated, the chromatids become individual chromosomes that move toward opposite ends of the cell.

@@ -1,0 +1,39 @@
+<|ref|>text<|/ref|><|det|>[[62, 43, 461, 292]]<|/det|>
+Soil mismanagement continues to be a major problem to this day. More than 30% of the world’s farmland has reduced productivity caused by poor soil conditions, such as chemical contamination, mineral deficiencies, acidity, salinity, and poor drainage. As the world’s population grows, the demand for food increases. Because soil quality affects crop yield, soil resources must be managed prudently. Today, the most productive lands are already being used for agriculture, so there are no more frontiers for farmers to clear. Thus, it is critical that farmers embrace sustainable agriculture, a commitment to farming practices that are conservation minded, environmentally safe, and profitable. Sustainable agriculture includes the prudent use of irrigation and soil amendments, the protection of topsoil from salinization and erosion, and the restoration of degraded lands.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 304, 144, 322]]<|/det|>
+## Irrigation
+
+<|ref|>text<|/ref|><|det|>[[63, 326, 463, 557]]<|/det|>
+Because water shortage often limits plant growth, perhaps no technology has increased crop yield as much as irrigation. However, irrigation drains freshwater resources. Globally, about 75% of all freshwater use is devoted to agriculture. Many rivers in arid regions have been reduced to trickles by diverting water for irrigation. The primary source of irriga-tion water, however, is not surface waters, such as rivers and lakes, but underground water reserves called aquifers. In some regions, the rate of water removal is exceeding the natural refilling of the aquifers, making this practice unsustainable. A further consequence of aquifer depletion is land subsidence, a gradual settling or sudden sinking of the ground surface directly above the aquifer (Figure 37.5). Land subsidence can destroy property and negatively impact agriculture.
+
+<|ref|>text<|/ref|><|det|>[[63, 558, 460, 608]]<|/det|>
+Irrigation, particularly from groundwater, can also lead to soil salinization—the addition of salts to the soil that make it too salty for cultivating plants. Salts dissolved in irrigation
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 630, 465, 658]]<|/det|>
+▼ Figure 37.5 Sudden land subsidence. Overuse of groundwater for irrigation triggered formation of this sinkhole in Florida.
+
+<|ref|>image<|/ref|><|det|>[[0, 664, 463, 916]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 42, 900, 108], [504, 109, 906, 275]]<|/det|>
+water accumulate in the soil as the water evaporates, making the water potential of the soil solution more negative. The water potential gradient from soil to roots is reduced, diminishing water uptake (see Figure 36.12).
+Many forms of irrigation, such as the flooding of fields, are wasteful because much of the water evaporates. To use water efficiently, farmers must understand the water-holding capacity of their soil, the water needs of their crops, and the appropriate irrigation technology. One popular technology is drip irrigation, the slow release of water to soil and plants from perforated plastic tubing placed directly at the root zone. Because drip irrigation requires less water and reduces salinization, it is used mainly in arid agricultural regions.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 271, 603, 288]]<|/det|>
+## Fertilization
+
+<|ref|>text<|/ref|><|det|>[[504, 292, 903, 473]]<|/det|>
+In natural ecosystems, mineral nutrients are usually recycled by the excretion of animal wastes and the decomposition of humus. Agriculture, however, can interfere with this recycling. The lettuce you eat, for example, contains minerals extracted from a farmer’s field. As you excrete wastes, these minerals are deposited far from their original source. Over many harvests, the farmer’s field eventually becomes enriched in nitrogen (N), phosphorus (P), and potassium (K)—the nutrients most commonly deficient in depleted soils. You may have seen fertilizers labeled with a three-number code, called the N–P–K ratio. A fertilizer marked “15-10-5,” for instance, is 15% N (as ammonium or nitrate), 10% P (as phosphate), and 5% K (as the mineral potash).
+
+<|ref|>text<|/ref|><|det|>[[504, 457, 904, 607]]<|/det|>
+Over many harvests, the farmer’s field eventually becomes depleted of nutrients. Nutrient depletion is a major cause of soil salinization—the addition of salts to the soil that make it too salty for cultivating plants. Salts dissolved in irrigation can deplete oxygen levels and reduce fish populations.
+
+<|ref|>text<|/ref|><|det|>[[504, 607, 904, 807]]<|/det|>
+Manure, fishmeal, and compost are called “organic” fertilizers because they contain organic material. Before plants can use organic material, however, it must be decomposed into the inorganic nutrients that roots can absorb. Whether from organic fertilizer or a chemical factory, the minerals a plant extracts are in the same form. However, organic fertilizers release them gradually, whereas minerals in commercial fertilizers are immediately available but may not be retained by the soil for long. Minerals not absorbed by roots are often leached from the soil by rainwater or irrigation. Mineral run-off into lakes may lead to explosions in algal populations that can deplete oxygen levels and reduce fish populations.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 818, 642, 836]]<|/det|>
+## Adjusting Soil pH
+
+<|ref|>text<|/ref|><|det|>[[504, 840, 902, 923]]<|/det|>
+Soil pH is an important factor that influences mineral availability by its effect on cation exchange and the chemical form of minerals. Depending on the soil pH, a particular mineral may be bound too tightly to clay particles or may be in a chemical form that the plant cannot absorb. Most plants

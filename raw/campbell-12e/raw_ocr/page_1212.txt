@@ -1,0 +1,121 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 45, 164, 61]]<|/det|>
+## CONCEPT 53.3
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 71, 430, 118]]<|/det|>
+## The logistic model describes how a population grows more slowly as it nears its carrying capacity (pp. 1197–1200)
+
+<|ref|>text<|/ref|><|det|>[[64, 124, 456, 175]]<|/det|>
+• Exponential growth cannot be sustained in any population. A more realistic population model limits growth by incorporating carrying capacity (K), the maximum population size the environment can support.
+
+<|ref|>text<|/ref|><|det|>[[64, 175, 460, 203]]<|/det|>
+• According to the logistic growth equation  \( dN/dt = rN(K - N)/K \) , growth levels off as population size approaches the carrying capacity.
+
+<|ref|>image<|/ref|><|det|>[[154, 211, 380, 368]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[65, 382, 458, 410], [64, 419, 448, 459]]<|/det|>
+• The logistic model fits few real populations perfectly, but it is useful for estimating possible growth.
+? As an ecologist who manages a wildlife preserve, you want to increase the preserve’s carrying capacity for a particular endangered species. How might you go about accomplishing this?
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 486, 163, 500]]<|/det|>
+## CONCEPT 53.4
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 510, 429, 541]]<|/det|>
+## Life history traits are products of natural selection (pp. 1200–1202)
+
+<|ref|>text<|/ref|><|det|>[[65, 548, 460, 575]]<|/det|>
+• Life history traits are evolutionary outcomes reflected in the development, physiology, and behavior of organisms.
+
+<|ref|>text<|/ref|><|det|>[[65, 575, 450, 600]]<|/det|>
+• Big-bang, or semelparous, organisms reproduce once and die. Iteroparous organisms produce offspring repeatedly.
+
+<|ref|>text<|/ref|><|det|>[[65, 600, 460, 652]]<|/det|>
+• Life history traits such as brood size, age at maturity, and parental caregiving represent trade-offs between conflicting demands for time, energy, and nutrients. Two hypothetical life history patterns are K-selection and r-selection.
+
+<|ref|>text<|/ref|><|det|>[[65, 660, 341, 675]]<|/det|>
+Explain why ecological trade-offs are common.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 702, 163, 717]]<|/det|>
+## CONCEPT 53.5
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 728, 410, 758]]<|/det|>
+## Density-dependent factors regulate population growth (pp. 1202–1207)
+
+<|ref|>text<|/ref|><|det|>[[65, 764, 448, 816]]<|/det|>
+• In density-dependent population regulation, death rates rise and birth rates fall with increasing density. A birth or death rate that does not vary with density is said to be density independent.
+
+<|ref|>text<|/ref|><|det|>[[65, 816, 456, 892]]<|/det|>
+• Density-dependent changes in birth and death rates curb population increase through negative feedback and can eventually stabilize a population near its carrying capacity. Density-dependent limiting factors include intraspecific competition for limited food or space, increased predation, disease, and intrinsic physiological factors.
+
+<|ref|>text<|/ref|><|det|>[[65, 892, 454, 920], [516, 43, 903, 96]]<|/det|>
+Because changing environmental conditions periodically disrupt them, all populations exhibit some size fluctuations. Many populations undergo regular boom-and-bust cycles that are influenced by complex interactions between biotic and abiotic factors. A metapopulation is a group of populations linked by immigration and emigration.
+
+<|ref|>text<|/ref|><|det|>[[504, 103, 896, 131]]<|/det|>
+? Give an example of one biotic and one abiotic factor that contribute to yearly fluctuations in the size of the human population.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 162, 610, 177]]<|/det|>
+## CONCEPT 53.6
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 187, 894, 234]]<|/det|>
+## The human population is no longer growing exponentially but is still increasing extremely rapidly (pp. 1207–1211)
+
+<|ref|>text<|/ref|><|det|>[[505, 240, 880, 329]]<|/det|>
+• Since about 1650, the global human population has grown exponentially, but within the last 50 years, the rate of growth has fallen by half. Differences in age structure show that while some nations’ populations are growing rapidly, those of others are stable or declining in size. Infant mortality rates and life expectancy at birth vary widely in different countries.
+
+<|ref|>text<|/ref|><|det|>[[505, 329, 885, 420]]<|/det|>
+• Ecological footprint is the aggregate land and water area needed to produce all the resources a person or group of people consume and to absorb all of their waste. It is one measure of how close we are to the carrying capacity of Earth, which is uncertain. With a world population of more than 7.6 billion people, we are already using many resources in an unsustainable manner.
+
+<|ref|>text<|/ref|><|det|>[[505, 428, 888, 456]]<|/det|>
+How do humans differ from other species in the ability to “choose” a carrying capacity for their environment?
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 490, 772, 507]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[505, 523, 897, 551]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 563, 852, 579]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[508, 585, 880, 599]]<|/det|>
+1. Population ecologists follow the fate of same-age cohorts to
+
+<|ref|>text<|/ref|><|det|>[[536, 599, 802, 612], [537, 613, 892, 639]]<|/det|>
+(A) determine a population’s carrying capacity.
+(B) determine the birth rate and death rate of each group in a population.
+
+<|ref|>text<|/ref|><|det|>[[537, 639, 904, 665]]<|/det|>
+(C) determine if a population is regulated by density-dependent processes.
+
+<|ref|>text<|/ref|><|det|>[[537, 666, 888, 680]]<|/det|>
+(D) determine the factors that affect the size of a population.
+
+<|ref|>text<|/ref|><|det|>[[508, 684, 728, 698]]<|/det|>
+2. A population’s carrying capacity
+
+<|ref|>text<|/ref|><|det|>[[536, 699, 847, 712]]<|/det|>
+(A) may change as environmental conditions change.
+
+<|ref|>text<|/ref|><|det|>[[537, 713, 825, 738]]<|/det|>
+(B) can be accurately calculated using the logistic growth model.
+
+<|ref|>text<|/ref|><|det|>[[537, 739, 820, 765]]<|/det|>
+(C) determine if a population is regulated by density-dependent processes.
+
+<|ref|>text<|/ref|><|det|>[[537, 765, 688, 779]]<|/det|>
+(D) determine the factors that affect the size of a population.
+
+<|ref|>text<|/ref|><|det|>[[508, 784, 895, 810]]<|/det|>
+3. Scientific study of the population cycles of the snowshoe hare and its predator, the lynx, has revealed that
+
+<|ref|>text<|/ref|><|det|>[[537, 811, 898, 838]]<|/det|>
+(A) predation is the dominant factor affecting prey population cycling.
+
+<|ref|>text<|/ref|><|det|>[[537, 838, 900, 864]]<|/det|>
+(B) hares and lynx are so mutually dependent that each species cannot survive without the other.
+
+<|ref|>text<|/ref|><|det|>[[537, 865, 897, 890]]<|/det|>
+(C) both hare and lynx population sizes are affected mainly by abiotic factors.
+
+<|ref|>text<|/ref|><|det|>[[537, 892, 900, 918]]<|/det|>
+(D) the hare population is r-selected and the lynx population is K-selected.

@@ -1,0 +1,51 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 490, 112]]<|/det|>
+▼ Figure 51.13 Evolution of foraging behavior by laboratory populations of Drosophila melanogaster. After 74 generations of living at low population density, Drosophila larvae (populations R1–R3) followed foraging paths significantly shorter than those of Drosophila larvae that had lived at high density (populations K1–K3).
+
+<|ref|>image<|/ref|><|det|>[[99, 119, 480, 328]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 352, 471, 380]]<|/det|>
+INTERPRET THE DATA What alternative hypothesis is made far less likely by having three R and K lines, rather than one of each?
+
+<|ref|>text<|/ref|><|det|>[[88, 409, 481, 692]]<|/det|>
+Both the for \( ^{R} \)  and for \( ^{s} \)  alleles are present in natural populations. What circumstances might favor one or the other allele? An answer became apparent in experiments that maintained flies at either low or high population densities for many generations. Larvae in populations kept at a low density forged over shorter distance than those in populations kept at high density (Figure 51.13). Furthermore, the for \( ^{s} \)  allele increased in frequency in the low-density populations, whereas the for \( ^{R} \)  allele increased in frequency in the high-density group. These changes make sense. At a low population density, short-distance foraging yields sufficient food, while long-distance foraging would result in unnecessary energy expenditure. Under crowded conditions, long-distance foraging could enable larvae to move beyond areas depleted of food. Thus, an interpretable evolutionary change in behavior occurred in the course of the experiment.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 704, 283, 722]]<|/det|>
+## Optimal Foraging Model
+
+<|ref|>text<|/ref|><|det|>[[88, 725, 491, 909]]<|/det|>
+To study the ultimate causation of foraging strategies, biolo-
+gists sometimes apply a type of cost-benefit analysis used in
+economics. This idea proposes that foraging behavior is a
+compromise between the benefits of nutrition and the costs
+of obtaining food. These costs might include the energy
+expenditure of foraging as well as the risk of being eaten while
+foraging. According to this optimal foraging model,
+natural selection should favor a foraging behavior that mini-
+mizes the costs of foraging and maximizes the benefits. The
+Scientific Skills Exercise provides an example of how this
+model can be applied to animals in the wild.
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 43, 743, 60]]<|/det|>
+## Balancing Risk and Reward
+
+<|ref|>text<|/ref|><|det|>[[531, 64, 928, 295]]<|/det|>
+One of the most significant potential costs to a forager is risk of predation. Maximizing energy gain and minimizing energy costs are of little benefit if the behavior makes the forager a likely meal for a predator. It seems logical, therefore, that predation risk would influence foraging behavior. Such appears to be the case for the mule deer (Odocoileus hemionus), which lives in the mountains of western North America. Researchers found that the food available for mule deer was fairly uniform across the potential foraging areas, although somewhat lower in open, nonforested areas. In contrast, the risk of predation differed greatly; mountain lions (Puma concolor), the major predator, killed large numbers of mule deer at forest edges and only a small number in open areas and forest interiors.
+
+<|ref|>text<|/ref|><|det|>[[531, 296, 928, 429]]<|/det|>
+How does mule deer foraging behavior reflect the differences in predation risk in particular areas? Mule deer feed predominantly in open areas. Thus, it appears that mule deer foraging behavior reflects the large variation in predation risk and not the smaller variation in food availability. This result underscores the point that behavior typically reflects a compromise between competing selective pressures.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 460, 844, 479]]<|/det|>
+## Mating Behavior and Mate Choice
+
+<|ref|>text<|/ref|><|det|>[[531, 483, 923, 567]]<|/det|>
+Just as foraging is crucial for individual survival, mating behavior and mate choice play a major role in determining reproductive success. These behaviors include seeking or attracting mates, choosing among potential mates, competing for mates, and caring for offspring.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 585, 840, 603]]<|/det|>
+## Mating Systems and Sexual Dimorphism
+
+<|ref|>text<|/ref|><|det|>[[531, 606, 933, 805]]<|/det|>
+For humans and other animal species, there is considerable variation in patterns of sexual contact. In the context of reproduction, biologists describe differences in mating systems, the length and number of relationships between males and females. In some animal species, mating is promiscuous, with no strong pair-bonds. In others, mates form a relationship of some duration that is monogamous (one male mating with one female) or polygamous (an individual of one sex mating with several of the other). Polygamous relationships involve either polygyny, a single male and many females, or polyandry, a single female and multiple males.
+
+<|ref|>text<|/ref|><|det|>[[531, 806, 929, 906]]<|/det|>
+The extent to which males and females differ in appearance, a characteristic known as sexual dimorphism, typically varies with the type of mating system. Among monogamous species, males and females often look very similar. In contrast, among polygamous species, the sex that attracts multiple mating partners is typically showier and larger than

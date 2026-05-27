@@ -1,0 +1,167 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 48, 363, 66]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[87, 79, 480, 107]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 118, 435, 134]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[99, 141, 490, 167]]<|/det|>
+1. Choose the pair of terms that correctly completes this sentence: Catabolism is to anabolism as ___ is to ___.
+
+<|ref|>text<|/ref|><|det|>[[112, 168, 280, 180]]<|/det|>
+(A) exergonic; spontaneous
+
+<|ref|>text<|/ref|><|det|>[[112, 181, 270, 194]]<|/det|>
+(B) exergonic; endergonic
+
+<|ref|>text<|/ref|><|det|>[[112, 194, 270, 207]]<|/det|>
+(C) free energy; entropy
+
+<|ref|>text<|/ref|><|det|>[[112, 208, 270, 221]]<|/det|>
+(D) work; energy
+
+<|ref|>text<|/ref|><|det|>[[99, 225, 460, 239]]<|/det|>
+2. Most cells cannot harness heat to perform work because
+
+<|ref|>text<|/ref|><|det|>[[112, 240, 320, 253]]<|/det|>
+(A) heat does not involve a transfer of energy;
+
+<|ref|>text<|/ref|><|det|>[[112, 254, 425, 279]]<|/det|>
+(B) cells do not have much thermal energy; they are relatively cool.
+
+<|ref|>text<|/ref|><|det|>[[112, 280, 428, 293]]<|/det|>
+(C) temperature is usually uniform throughout a cell.
+
+<|ref|>text<|/ref|><|det|>[[112, 294, 342, 307]]<|/det|>
+(D) heat can never be used to do work.
+
+<|ref|>text<|/ref|><|det|>[[99, 312, 483, 338]]<|/det|>
+3. Which of the following metabolic processes can occur without a net influx of energy from some other process?
+
+<|ref|>text<|/ref|><|det|>[[112, 339, 317, 352]]<|/det|>
+(A) ADP + P_{i} → ATP + H_{2}O
+
+<|ref|>text<|/ref|><|det|>[[112, 353, 346, 366]]<|/det|>
+(B) C_{6}H_{12}O_{6} + 6 O_{2} → 6 CO_{2} + 6 H_{2}O
+
+<|ref|>text<|/ref|><|det|>[[112, 366, 348, 379]]<|/det|>
+(C) \(6 CO_{2} + 6 H_{2}O \rightarrow C_{6}H_{12}O_{6} + 6 O_{2}\)
+
+<|ref|>text<|/ref|><|det|>[[112, 380, 339, 393]]<|/det|>
+(D) Amino acids → Protein
+
+<|ref|>text<|/ref|><|det|>[[99, 398, 475, 424]]<|/det|>
+4. If an enzyme in solution is saturated with substrate, the most effective way to obtain a faster yield of products is to
+
+<|ref|>text<|/ref|><|det|>[[112, 426, 284, 438]]<|/det|>
+(A) add more of the enzyme.
+
+<|ref|>text<|/ref|><|det|>[[112, 439, 290, 452]]<|/det|>
+(B) heat the solution to  \( 90^{\circ} \) C.
+
+<|ref|>text<|/ref|><|det|>[[112, 453, 255, 465]]<|/det|>
+(C) add more substrate.
+
+<|ref|>text<|/ref|><|det|>[[112, 466, 327, 479]]<|/det|>
+(D) add a noncompetitive inhibitor.
+
+<|ref|>text<|/ref|><|det|>[[99, 483, 475, 497]]<|/det|>
+5. Some bacteria are metabolically active in hot springs because
+
+<|ref|>text<|/ref|><|det|>[[112, 498, 461, 511]]<|/det|>
+(A) they are able to maintain a lower internal temperature.
+
+<|ref|>text<|/ref|><|det|>[[112, 512, 411, 525]]<|/det|>
+(B) high temperatures make catalysis unnecessary.
+
+<|ref|>text<|/ref|><|det|>[[112, 526, 415, 538]]<|/det|>
+(C) their enzymes have high optimal temperatures.
+
+<|ref|>text<|/ref|><|det|>[[112, 539, 470, 552]]<|/det|>
+(D) their enzymes are completely insensitive to temperature.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 565, 353, 581]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[99, 587, 459, 613]]<|/det|>
+6. If an enzyme is added to a solution where its substrate and product are in equilibrium, what will occur?
+
+<|ref|>text<|/ref|><|det|>[[112, 615, 348, 628]]<|/det|>
+(A) Additional substrate will be formed.
+
+<|ref|>text<|/ref|><|det|>[[112, 629, 463, 642]]<|/det|>
+(B) The reaction will change from endergonic to exergonic.
+
+<|ref|>text<|/ref|><|det|>[[112, 642, 383, 655]]<|/det|>
+(C) The free energy of the system will change.
+
+<|ref|>text<|/ref|><|det|>[[112, 655, 409, 669]]<|/det|>
+(D) Nothing; the reaction will stay at equilibrium.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 680, 355, 696]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[99, 702, 455, 754]]<|/det|>
+7. DRAW IT Using a series of arrows, draw the branched metabolic reaction pathway described by the following statements, and then answer the question at the end. Use red arrows and minus signs to indicate inhibition.
+
+<|ref|>text<|/ref|><|det|>[[112, 756, 270, 770]]<|/det|>
+L can form either M or N.
+
+<|ref|>text<|/ref|><|det|>[[112, 774, 205, 787]]<|/det|>
+M can form O.
+
+<|ref|>text<|/ref|><|det|>[[112, 790, 268, 804]]<|/det|>
+O can form either P or R.
+
+<|ref|>text<|/ref|><|det|>[[112, 807, 204, 820]]<|/det|>
+P can form Q.
+
+<|ref|>text<|/ref|><|det|>[[112, 823, 198, 836]]<|/det|>
+R can form S.
+
+<|ref|>text<|/ref|><|det|>[[112, 840, 346, 853]]<|/det|>
+O inhibits the reaction of L to form M.
+
+<|ref|>text<|/ref|><|det|>[[112, 857, 344, 870]]<|/det|>
+Q inhibits the reaction of O to form P.
+
+<|ref|>text<|/ref|><|det|>[[112, 873, 342, 887]]<|/det|>
+S inhibits the reaction of O to form R.
+
+<|ref|>text<|/ref|><|det|>[[555, 43, 920, 68]]<|/det|>
+Which reaction would prevail if both Q and S were present in the cell in high concentrations?
+
+<|ref|>text<|/ref|><|det|>[[556, 69, 627, 82]]<|/det|>
+(A) L → M
+
+<|ref|>text<|/ref|><|det|>[[556, 83, 624, 96]]<|/det|>
+(B) M → O
+
+<|ref|>text<|/ref|><|det|>[[556, 97, 620, 109]]<|/det|>
+(C) L → N
+
+<|ref|>text<|/ref|><|det|>[[556, 110, 621, 123]]<|/det|>
+(D) O → P
+
+<|ref|>text<|/ref|><|det|>[[532, 127, 932, 205]]<|/det|>
+8. EVOLUTION CONNECTION Some people argue that biochemical pathways are too complex to have evolved because all intermediate steps in a given pathway must be present to produce the final product. Critique this argument. How could you use the diversity of metabolic pathways that produce the same or similar products to support your case?
+
+<|ref|>text<|/ref|><|det|>[[532, 210, 933, 377]]<|/det|>
+9. SCIENTIFIC INQUIRY • DRAW IT A researcher has developed an assay to measure the activity of an important enzyme present in pancreatic cells growing in culture. She adds the enzyme's substrate to a dish of cells and then measures the appearance of reaction products. The results are graphed as the amount of product on the y-axis versus time on the x-axis. The researcher notes four sections of the graph. For a short period of time, no products appear (section A). Then (section B) the reaction rate is quite high (the slope of the line is steep). Next, the reaction gradually slows down (section C). Finally, the graph line becomes flat (section D). Draw and label the graph, and propose a model to explain the molecular events occurring at each stage of this reaction profile.
+
+<|ref|>text<|/ref|><|det|>[[532, 383, 933, 461]]<|/det|>
+10. WRITE ABOUT A THEME: ENERGY AND MATTER Life requires energy. In a short essay (100–150 words), describe the basic principles of bioenergetics in an animal cell. How are the flow and transformation of energy different in a photosynthesis cycle? Include the role of ATP and enzymes in your discussion.
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 466, 780, 480]]<|/det|>
+## 11. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[559, 485, 930, 705]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 715, 934, 793]]<|/det|>
+Explain what is happening in this photo in terms of kinetic energy and potential energy. Include the energy conversions that occur when the penguins eat fish and climb back up on the glacier. Describe the role of ATP and enzymes in underlying molecular processes, including what happens to the free energy of some of the molecules involved.
+
+<|ref|>text<|/ref|><|det|>[[532, 804, 740, 818]]<|/det|>
+For selected answers, see Appendix A.

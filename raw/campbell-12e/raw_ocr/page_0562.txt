@@ -1,0 +1,37 @@
+<|ref|>image<|/ref|><|det|>[[61, 40, 612, 332]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[62, 330, 444, 377], [63, 383, 421, 411]]<|/det|>
+plays a role in development; Drosophila was used as an outgroup. Branch lengths are proportional to the amount of genetic change in each lineage; varying branch lengths indicate that the gene has evolved at different rates in different lineages. INTERPRET THE DATA In which vertebrate lineage has the studied gene evolved most rapidly? Explain.
+
+<|ref|>text<|/ref|><|det|>[[62, 435, 466, 616]]<|/det|>
+In Figure 26.13, for example, each branch length of the phylogenetic tree reflects the number of changes that have taken place in a particular DNA sequence in that lineage. Note that the total length of the horizontal lines from the base of the tree to the mouse is less than that of the line leading to the fruit fly, Drosophila. This indicates that fewer genetic changes have occurred in the mouse lineage than in the Drosophila lineage. In addition, because the mouse and fly lineages have evolved for an equal amount of time after they diverged from a common ancestor, the rate of change was lower in mouse lineage than in the Drosophila lineage.
+
+<|ref|>text<|/ref|><|det|>[[61, 617, 466, 815]]<|/det|>
+In general, although the branches of a phylogenetic tree may have different lengths, among organisms alive today, all the different lineages that descend from a common ancestor or have survived for the same number of years. To take an extreme example, humans and bacteria had a common ancestor that lived over 3 billion years ago. Fossils and genetic evidence indicate that this ancestor was a single-celled prokaryote. Even though bacteria have apparently changed little in their morphology since that common ancestor, there have nonetheless been 3 billion years of evolution in the bacterial lineage, just as there have been 3 billion years of evolution in the lineage that ultimately gave rise to humans.
+
+<|ref|>text<|/ref|><|det|>[[61, 816, 465, 933]]<|/det|>
+These equal spans of chronological time can be represented in a phylogenetic tree whose branch lengths are proportional to time (Figure 26.14). Such a tree draws on fossil data to place branch points in the context of geologic time. Additionally, it is possible to combine these two types of trees by labeling branch points with information about rates of genetic change or dates of divergence.
+
+<|ref|>sub_title<|/ref|><|det|>[[637, 43, 872, 81]]<|/det|>
+## Maximum Parsimony and Maximum Likelihood
+
+<|ref|>text<|/ref|><|det|>[[625, 86, 896, 168]]<|/det|>
+As the database of DNA sequences that enables us to study more species grows, the difficulty of building the phylogenetic tree that best describes their evolutionary history also grows. What if you
+
+<|ref|>text<|/ref|><|det|>[[560, 170, 896, 301]]<|/det|>
+are analyzing data for 50 species? There are  \( 3 \times 10^{76} \)  different ways to arrange 50 species into a tree! And which tree in this huge forest reflects the true phylogeny? Systematists can never be sure of finding the most accurate tree in such a large data set, but they can narrow the pos-
+
+<|ref|>text<|/ref|><|det|>[[544, 301, 891, 302]]<|/det|>
+sibilities by applying the principles of maximum
+
+<|ref|>text<|/ref|><|det|>[[540, 303, 789, 301]]<|/det|>
+parsimony and maximum likelihood.
+
+<|ref|>text<|/ref|><|det|>[[528, 303, 897, 469]]<|/det|>
+According to the principle of maximum parsimony, we should first investigate the simplest explanation that is consistent with the facts. (The parsimony principle is also called “Occam’s razor” after William of Occam, a 14th-century English philosopher who advocated solving problems by “shaving away” unnecessary complications.) In the case of trees based on fossil evidence. Thus, the branch lengths are proportional to time. Each lineage has the same total length from the base of the tree to the branch tip, indicating that all the lineages have diverged from the common ancestor for equal amounts of time.
+
+<|ref|>text<|/ref|><|det|>[[508, 468, 901, 565]]<|/det|>
+▼ Figure 26.14 Branch lengths can indicate time. This tree is based on the same DNA data as that in Figure 26.13, but here the branch points are dated based on fossil evidence. Thus, the branch lengths are proportional to time. Each lineage has the same total length from the base of the tree to the branch tip, indicating that all the lineages have diverged from the common ancestor for equal amounts of time.
+
+<|ref|>image<|/ref|><|det|>[[511, 571, 916, 920]]<|/det|>

@@ -1,0 +1,41 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 43, 163, 59]]<|/det|>
+## Abscisic Acid
+
+<|ref|>text<|/ref|><|det|>[[61, 64, 463, 280]]<|/det|>
+In the 1960s, one research group studying the chemical changes that precede bud dormancy and leaf abscission in deciduous trees and another team investigating chemical changes preceding abscission of cotton fruits isolated the same compound, abscisic acid (ABA). Ironically, ABA is no longer thought to play a primary role in leaf abscission, but it is very important in other functions. Unlike the growth-stimulating hormones discussed so far—auxin, cytokinins, gibberellins, and brassinosteroids—ABA slows growth. ABA often antagonizes the actions of growth hormones, and the ratio of ABA to one or more growth hormones determines the final physiological outcome. We will consider here two of ABA’s many effects: seed dormancy and drought tolerance.
+
+<|ref|>text<|/ref|><|det|>[[61, 287, 460, 518]]<|/det|>
+Seed Dormancy Seed dormancy increases the likelihood that seeds will germinate only when there are sufficient amounts of light, temperature, and moisture for the seedlings to survive (see Concept 38.1). What prevents seeds dispersed in autumn from germinating immediately, only to die in the winter? What mechanisms ensure that such seeds do not germinate until spring? For that matter, what prevents seeds from germinating in the dark, moist interior of the fruit? The answer to these questions is ABA. The levels of ABA may increase 100-fold during seed maturation. The high levels of ABA in maturing seeds inhibit germination and induce the production of proteins that help the seeds withstand the extreme dehydration that accompanies maturation.
+
+<|ref|>text<|/ref|><|det|>[[61, 520, 465, 769]]<|/det|>
+Many types of dormant seeds germinate when ABA is removed or inactivated. The seeds of some desert plants break dormancy only when heavy rains wash ABA out of them. Other seeds require light or prolonged exposure to cold to inactivate ABA. Often, the ratio of ABA to gibberellins determines whether seeds remain dormant or germinate, and adding ABA to seeds that are primed to germinate makes them dormant again. Inactivated ABA or low levels of ABA can lead to precocious (early) germination (Figure 39.11). For example, a maize mutant with grains that germinate while still on the cob lacks a functional transcription factor required for ABA to induce expression of certain genes. Precocious germination of red mangrove seeds, due to low ABA levels, is actually an adaptation that helps the young seedlings to plant themselves like darts in the soft mud below the parent tree.
+
+<|ref|>text<|/ref|><|det|>[[61, 776, 465, 926]]<|/det|>
+Drought Tolerance ABA plays a major role in drought signaling. When a plant begins to wilt, ABA accumulates in the leaves and causes stomata to close rapidly, reducing transpiration and preventing further water loss. By affecting second messengers such as calcium, ABA causes potassium channels in the plasma membrane of guard cells to open, leading to a massive loss of potassium ions from the cells. The accompanying osmotic loss of water reduces guard cell turgor and leads to closing of the stomatal pores (see Figure 36.14).
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 43, 847, 71]]<|/det|>
+## Figure 39.11 Precocious germination of wild-type mangrove and mutant maize seeds.
+
+<|ref|>image<|/ref|><|det|>[[508, 81, 662, 502]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[675, 79, 904, 180]]<|/det|>
+Red mangrove (Rhizophora mangle) seeds produce only low levels of ABA, and the seeds germinate while still on the tree. In this case, early germination is a useful adaptation. When released, the radicle of the dart-like seedling deeply penetrates the soft mudflats in which the mangroves grow.
+
+<|ref|>image<|/ref|><|det|>[[686, 236, 890, 448]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[685, 455, 880, 504]]<|/det|>
+▲ Precocious germination in this maize mutant is caused by lack of a functional transcription factor required for ABA action.
+
+<|ref|>text<|/ref|><|det|>[[503, 544, 894, 625]]<|/det|>
+In some cases, water shortage stresses the root system before the shoot system, and ABA transported from roots to leaves may function as an “early warning system.” Many mutants that are especially prone to wilting are deficient in ABA production.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 639, 577, 655]]<|/det|>
+## Ethylene
+
+<|ref|>text<|/ref|><|det|>[[503, 660, 899, 775]]<|/det|>
+During the 1800s, when coal gas was used as fuel for streetlights, leakage from gas pipes caused nearby trees to drop leaves prematurely. In 1901, the gas ethylene was demonstrated to be the active factor in coal gas. But the idea that it is a plant hormone was not widely accepted until the advent of externally applied auxin. Indeed, many effects previously ascribed to auxin, such as inhibition of root elongation, may be due to auxin-induced ethylene production. We focus here on four of ethylene’s many effects: response to mechanical stress, senescence, leaf abscission, and fruit ripening.
+
+<|ref|>text<|/ref|><|det|>[[503, 777, 903, 926]]<|/det|>
+Plants produce ethylene in response to stresses such as drought, flooding, mechanical pressure, injury, and infection. Ethylene is also produced during fruit ripening and programmed cell death in coal gas. But the idea that it is a plant hormone was not widely accepted until the advent of externally applied auxin. Indeed, many effects previously ascribed to auxin, such as inhibition of root elongation, may be due to auxin-induced ethylene production. We focus here on four of ethylene’s many effects: response to mechanical stress, senescence, leaf abscission, and fruit ripening.

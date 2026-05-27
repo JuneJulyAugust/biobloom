@@ -1,0 +1,21 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 694, 99]]<|/det|>
+Figure 42.24 The mammalian respiratory system. From the nasal cavity and pharynx, inhaled air passes through the larynx, trachea, and bronchi to the bronchioles, which end in microscopic alveoli lined by a thin, moist epithelium. Branches of the pulmonary arteries convey oxygen-poor blood to the alveoli; branches of the pulmonary veins transport oxygen-rich blood from the alveoli back to the heart.
+
+<|ref|>image<|/ref|><|det|>[[90, 108, 930, 512]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 532, 488, 547]]<|/det|>
+Mastering Biology Animation: The Human Respiratory System
+
+<|ref|>text<|/ref|><|det|>[[89, 572, 485, 737]]<|/det|>
+bronchi branch repeatedly into finer and finer tubes called bronchioles. The entire system of air ducts has the appearance of an inverted tree, the trunk being the trachea. The epithelium lining the major branches of this respiratory tree is covered by cilia and a thin film of mucus. The mucus traps dust, pollen, and other particulate contaminants, and the beating cilia move the mucus upward to the pharynx, where it can be swallowed into the esophagus. This process, sometimes referred to as the “mucus escalator,” plays a crucial role in cleansing the respiratory system.
+
+<|ref|>text<|/ref|><|det|>[[89, 738, 491, 920], [538, 572, 935, 737]]<|/det|>
+Gas exchange in mammals occurs in alveoli (singular, alveolar; see Figure 42.24), air sacs clustered at the tips of the tiniest bronchioles. Human lungs contain millions of alveoli, which together have a surface area of about  \( 100 \, m^2 \) , 50 times that of the skin. Oxygen in the air entering the alveoli dissolves in the moist film lining their inner surfaces and rapidly diffuses across the epithelium into a web of capillaries that surrounds each alveolus. Net diffusion of carbon dioxide occurs in the opposite direction, from the capillaries across the epithelium of the alveolus and into the air space.
+Lacking cilia or significant air currents to remove particles from their surface, alveoli are highly susceptible to contamination. White blood cells patrol the alveoli, engulfing foreign particles. However, if too much particulate matter reaches the alveoli, the defenses can be overwhelmed, leading to inflammation and irreversible damage. For example, particulates from smoking or vaping enter the alveoli and can cause a permanent reduction in lung capacity. For coal miners, inhalation of large amounts of coal dust can lead to silicosis, a disabling, irreversible, and sometimes fatal lung disease.
+
+<|ref|>text<|/ref|><|det|>[[538, 738, 932, 869]]<|/det|>
+The film of liquid that lines alveoli is subject to surface tension, an attractive force that has the effect of minimizing a liquid’s surface area (see Concept 3.2). Given their tiny diameter (about 0.25 mm), alveoli would be expected to collapse under high surface tension. It turns out, however, that these air sacs produce a mixture of phospholipids and proteins called surface-actant, for surface-active agent, which coats the alveoli and reduces surface tension.
+
+<|ref|>text<|/ref|><|det|>[[538, 870, 925, 920]]<|/det|>
+In the 1950s, Mary Ellen Avery did the first experiment linking surfactant deficiency to respiratory distress syndrome (RDS), a life-threatening disease of newborns that at the

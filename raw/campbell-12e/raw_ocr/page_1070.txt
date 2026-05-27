@@ -1,0 +1,46 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 43, 373, 62]]<|/det|>
+## Formation of the Resting Potential
+
+<|ref|>text<|/ref|><|det|>[[61, 66, 461, 250]]<|/det|>
+Potassium ions ( \( K^{+} \) ) and sodium ions ( \( Na^{+} \) ) play an essential role in the formation of the resting potential. These ions each have a concentration gradient across the plasma membrane of a neuron (Table 48.1). In most neurons, the concentration of  \( K^{+} \) is higher inside the cell, while the concentration of  \( Na^{+} \) is higher outside. The  \( Na^{+} \) and  \( K^{+} \) concentration gradients are maintained by the sodium-potassium pump. This pump uses the energy of ATP hydrolysis to actively transport  \( Na^{+} \) out of the cell and  \( K^{+} \) into the cell. (There are also concentration gradients for chloride ions ( \( Cl^{-} \) ) and other anions, as shown in Table 48.1, but we can ignore these for now.)
+
+<|ref|>figure_title<|/ref|><|det|>[[72, 261, 384, 290]]<|/det|>
+Table 48.1 Ion Concentrations Inside and Outside of Mammalian Neurons
+
+<|ref|>table<|/ref|><|det|>[[65, 292, 457, 432]]<|/det|>
+<table><tr><td>Ion</td><td>Intracellular Concentration (mM)</td><td>Extracellular Concentration (mM)</td></tr><tr><td>Potassium ( \( K^{+} \) )</td><td>140</td><td>5</td></tr><tr><td>Sodium (Na⁺)</td><td>15</td><td>150</td></tr><tr><td>Chloride (Cl⁻)</td><td>10</td><td>120</td></tr><tr><td>Large anions (A⁻), such as proteins, inside cell</td><td>100</td><td>Not applicable</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[62, 445, 465, 628]]<|/det|>
+The sodium-potassium pump transports three Na⁺ out of the cell for every two K⁺ that it transports in (Figure 48.6). Although this pumping generates a net export of positive charge, the pump acts slowly. The resulting change in the membrane potential is therefore quite small—only a few millivolts. Why, then, is there a membrane potential of -60 to -80 mV in a resting neuron? The answer lies in ion movement through ion channels, pores formed by clusters of specialized proteins that span the membrane. Ion channels allow ions to diffuse back and forth across the membrane. As ions diffuse through channels, they carry with them units of electrical
+
+<|ref|>image<|/ref|><|det|>[[65, 641, 265, 937]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[281, 637, 453, 720], [502, 43, 890, 108]]<|/det|>
+Figure 48.6 Summary of active transport by the sodium-potassium pump. You can find a step-by-step description of the pump’s activity in Figure 7.15.
+charge. Furthermore, ions can move quite rapidly through ion channels. When this occurs, the resulting current—a net movement of positive or negative charge—generates a membrane potential, or voltage across the membrane.
+
+<|ref|>text<|/ref|><|det|>[[502, 109, 900, 240]]<|/det|>
+Concentration gradients of ions across a plasma membrane represent a chemical form of potential energy that can be harnessed for cellular processes (see Figure 44.17). In neurons, the ion channels that convert this chemical potential energy to electrical potential energy can do so because they have selective permeability, allowing only certain ions to pass. For example, a potassium channel allows  \( K^{+} \) to diffuse freely across the membrane, but not other ions, such as  \( Na^{+} \) or  \( Cl^{-} \) .
+
+<|ref|>text<|/ref|><|det|>[[503, 241, 891, 291]]<|/det|>
+Diffusion of K⁺ through potassium channels that are always open (sometimes called leak channels) is critical for establishing the resting potential (Figure 48.7). The K⁺
+
+<|ref|>text<|/ref|><|det|>[[502, 312, 907, 421]]<|/det|>
+Figure 48.7 The basis of the membrane potential. The sodium-potassium pump generates and maintains the concentration gradients of  \( Na^{+} \) and  \( K^{+} \) shown in Table 48.1. The  \( [Na^{+}] \)  gradient results in very little net diffusion of  \( Na^{+} \) in a resting neuron because very few sodium channels are open. In contrast, the many open potassium channels allow a significant net outflow of  \( K^{+} \) . Because the membrane is only weakly permeable to chloride and other anions, this outflow of  \( K^{+} \) results in a net negative charge inside the cell.
+
+<|ref|>image<|/ref|><|det|>[[504, 432, 907, 776]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 790, 533, 804], [504, 816, 545, 830]]<|/det|>
+Key
+Na⁺
+
+<|ref|>image<|/ref|><|det|>[[504, 810, 910, 857]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 870, 899, 911], [504, 918, 875, 934]]<|/det|>
+The potassium and sodium channels have the same rough overall structure, as shown. How must these proteins differ to allow passage of only a particular ion?
+Mastering Biology BioFlix® Animation: Resting Potential
+
+<|ref|>image<|/ref|><|det|>[[504, 917, 524, 934]]<|/det|>

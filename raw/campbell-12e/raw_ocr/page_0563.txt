@@ -1,0 +1,137 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 440, 75]]<|/det|>
+characters. For phylogenies based on DNA, the most parsimonious tree requires the fewest base changes.
+
+<|ref|>text<|/ref|><|det|>[[88, 76, 473, 192], [530, 42, 905, 75]]<|/det|>
+A maximum likelihood approach identifies the tree most likely to have produced a given set of DNA data based on certain probability rules about how DNA sequences change over time. For example, the underlying probability rules could be based on the assumption that all nucleotide substitutions are equally likely. If evidence suggests that this assumption is not correct, more complex rules could be devised to account for different rates of change among different nucleotides or at different positions in a gene.
+
+<|ref|>text<|/ref|><|det|>[[529, 76, 936, 192]]<|/det|>
+Scientists have developed many computer programs to search for trees that are parsimonious and likely. When a large amount of accurate data is available, the methods used in these programs usually yield similar trees. As an example of one method, Figure 26.15 walks you through the process of identifying the most parsimonious molecular tree for a three-species problem. Computer programs use the
+
+<|ref|>sub_title<|/ref|><|det|>[[103, 219, 359, 236]]<|/det|>
+## Figure 26.15 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[105, 242, 582, 260]]<|/det|>
+## Application In considering possible phylogenies for a group of species, systematists compare molecular data
+
+<|ref|>text<|/ref|><|det|>[[105, 269, 778, 311], [106, 315, 451, 356]]<|/det|>
+Application In considering possible phylogenies for a group of species, systematists compare molecular data for the species. An efficient way to begin is by identifying the most parsimonious hypothesis—the one that requires the fewest evolutionary events (molecular changes) to have occurred.
+Technique Follow the numbered steps as we apply the principle of parsimony to a hypothetical phylogenetic problem involving three closely related beetle species.
+
+<|ref|>text<|/ref|><|det|>[[106, 394, 493, 463]]<|/det|>
+1 First, draw the three possible trees for the species. (Although only three trees are possible when ordering three species, the number of possible trees increases rapidly with the number of species: There are 15 trees for four species and 34,459,425 trees for 10 species.)
+
+<|ref|>image<|/ref|><|det|>[[545, 314, 655, 388]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[106, 496, 480, 565], [107, 638, 492, 720]]<|/det|>
+2 Tabulate the molecular data for the species. In this simplified example, the data represent a DNA sequence consisting of just four nucleotide bases. Data from several outgroup species (not shown) were used to infer the ancestral DNA sequence.
+3 Now focus on site 1 in the DNA sequence. In the tree on the left, a single base-change event, represented by the purple hatch mark on the branch leading to species I and II (and labeled 1/C, indicating a change at site 1 to nucleotide C), is sufficient to account for the site 1 data. In the other two trees, two base-change events are necessary.
+
+<|ref|>image<|/ref|><|det|>[[545, 315, 655, 388]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[106, 741, 482, 785], [530, 42, 905, 74]]<|/det|>
+4 Continuing the comparison of base sizes at sites 2, 3, and 4 reveals that each of the three trees requires a total of five additional base-change events (purple hatch marks).
+be devised to account for different rates of change among
+different nucleotides or at different positions in a gene.
+
+<|ref|>text<|/ref|><|det|>[[106, 842, 480, 924]]<|/det|>
+Results To identify the most parsimonious tree, we total all of the base-change events noted in steps 3 and 4. We conclude that the first tree is the most parsimonious of the three possible phylogenies. (In a real example, many more sites would be analyzed. Hence, the trees would often differ by more than one base-change event.)
+
+<|ref|>text<|/ref|><|det|>[[106, 841, 480, 924]]<|/det|>
+Results To identify the most parsimonious tree, we total all of the base-change events noted in steps 3 and 4. We conclude that the first tree is the most parsimonious of the three possible phylogenies. (In a real example, many more sites would be analyzed. Hence, the trees would often differ by more than one base-change event.)
+
+<|ref|>image<|/ref|><|det|>[[545, 393, 655, 476]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[550, 375, 620, 388]]<|/det|>
+Species I
+
+<|ref|>image<|/ref|><|det|>[[675, 314, 784, 388]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[700, 375, 759, 389]]<|/det|>
+Species II
+
+<|ref|>image<|/ref|><|det|>[[803, 314, 901, 388]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[828, 375, 888, 389]]<|/det|>
+Species III
+
+<|ref|>image<|/ref|><|det|>[[531, 415, 940, 477]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[638, 400, 818, 414]]<|/det|>
+Three phylogenetic hypotheses:
+
+<|ref|>image<|/ref|><|det|>[[531, 415, 940, 477]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[550, 500, 611, 513], [650, 499, 760, 512]]<|/det|>
+Species I
+I
+
+<|ref|>text<|/ref|><|det|>[[550, 554, 611, 567]]<|/det|>
+Species II
+
+<|ref|>text<|/ref|><|det|>[[550, 579, 611, 593]]<|/det|>
+Species III
+
+<|ref|>text<|/ref|><|det|>[[550, 605, 661, 619]]<|/det|>
+Ancestral sequence
+
+<|ref|>image<|/ref|><|det|>[[531, 500, 940, 621]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[570, 650, 630, 662], [680, 651, 740, 663]]<|/det|>
+3/A 4/C
+
+<|ref|>image<|/ref|><|det|>[[531, 650, 940, 727]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[570, 675, 630, 687], [680, 676, 740, 688]]<|/det|>
+2/T
+3/A
+
+<|ref|>text<|/ref|><|det|>[[570, 690, 630, 702]]<|/det|>
+I II
+
+<|ref|>text<|/ref|><|det|>[[680, 690, 740, 702]]<|/det|>
+I II
+
+<|ref|>text<|/ref|><|det|>[[570, 705, 630, 717]]<|/det|>
+4/C
+
+<|ref|>text<|/ref|><|det|>[[680, 705, 740, 717]]<|/det|>
+4/C
+
+<|ref|>text<|/ref|><|det|>[[570, 720, 630, 732]]<|/det|>
+III
+
+<|ref|>image<|/ref|><|det|>[[531, 744, 940, 828]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[570, 813, 620, 825], [680, 814, 740, 826]]<|/det|>
+3/A 4/C
+
+<|ref|>text<|/ref|><|det|>[[570, 828, 630, 840]]<|/det|>
+I II
+
+<|ref|>text<|/ref|><|det|>[[680, 828, 740, 840]]<|/det|>
+I II
+
+<|ref|>text<|/ref|><|det|>[[570, 843, 630, 855]]<|/det|>
+III
+
+<|ref|>image<|/ref|><|det|>[[531, 845, 940, 926]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[570, 910, 620, 923]]<|/det|>
+6 events
+
+<|ref|>text<|/ref|><|det|>[[680, 910, 740, 923]]<|/det|>
+7 events
+
+<|ref|>text<|/ref|><|det|>[[828, 910, 888, 923]]<|/det|>
+7 events

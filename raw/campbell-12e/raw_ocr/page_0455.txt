@@ -1,0 +1,42 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 494, 125]]<|/det|>
+Figure 21.12 Human and mouse chromosomes. Here, we can see that DNA sequences very similar to large blocks of human chromosome 16 (colored areas in this diagram) are found on mouse chromosomes 7, 8, 16, and 17. This finding suggests that the DNA sequence in each block has stayed together in the mouse and human lineages since the time they diverged from a common ancestor.
+
+<|ref|>image<|/ref|><|det|>[[95, 130, 418, 270]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[99, 268, 308, 309], [88, 326, 490, 540]]<|/det|>
+Mastering Biology
+Interview with Eric Lander:
+Exploring the human genome
+these events seems to have begun accelerating about 100 million years ago, around 35 million years before large dinosaurs became extinct and the number of mammalian species began rapidly increasing. The apparent coincidence is interesting because chromosomal rearrangements are thought to contribute to the generation of new species. Although two individuals with different arrangements could still mate and produce offspring, the offspring would have two nonequivalent sets of chromosomes, making meiosis inefficient or even impossible. Thus, chromosomal rearrangements would lead to two populations that could not successfully mate with each other, a step on the way to their becoming two separate species. (You’ll learn more about this in Concept 24.2.)
+
+<|ref|>image<|/ref|><|det|>[[378, 260, 450, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 541, 490, 658], [106, 666, 480, 688]]<|/det|>
+The same study also unearthed a pattern with medical relevance. Analysis of the chromosomal breakage points associated with the rearrangements showed that specific sites were used over and over again. A number of these recombination “hot spots” correspond to locations of chromosomal rearrangements within the human genome that are associated with congenital diseases (see Concept 15.4).
+Duplication and Divergence of Gene-Sized Regions of DNA
+
+<|ref|>text<|/ref|><|det|>[[88, 723, 481, 872]]<|/det|>
+errors during meiosis can also lead to the duplication of chromosomal regions that are smaller than the ones we’ve just discussed, including segments the length of individual genes. Unequal crossing over during prophase I of meiosis, for instance, can result in one chromosome with a deletion and another with a duplication of a particular gene or genes. Transposable elements can provide homologous sites where nonsister chromatids can cross over, even when other chromatid regions are not correctly aligned (Figure 21.13).
+
+<|ref|>text<|/ref|><|det|>[[88, 873, 490, 940]]<|/det|>
+Also, slippage can occur during DNA replication, such that the template shifts with respect to the new complementary strand, and a part of the template strand is either skipped by the replication machinery or used twice as a template. As a
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 42, 925, 152]]<|/det|>
+Figure 21.13 Gene duplication due to unequal crossing over. One mechanism by which a gene (or other DNA segment) can be duplicated is recombination during meiosis between copies of a transposable element (yellow) flanking the gene (blue). Such recombination between misaligned nonsister chromatids of homologous chromosomes produces one chromatid with two copies of the gene and one chromatid with no copy. (Genes and transposable elements are shown only in the region of interest.)
+
+<|ref|>image<|/ref|><|det|>[[536, 159, 948, 501]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 508, 933, 562]]<|/det|>
+MAKE CONNECTIONS Examine how crossing over occurs in Figure 13.9. In the middle panel above, draw a line through the portions that result in the upper chromatid in the bottom panel. Use a different color to do the same for the other chromatid.
+
+<|ref|>text<|/ref|><|det|>[[531, 574, 935, 707]]<|/det|>
+result, a segment of DNA is deleted or duplicated. It is easy to imagine how such errors could occur in regions of repeats. (See the question in Figure 21.13.) The variable number of repeated units of simple sequence DNA at a given site, used for STR analysis, is probably due to errors like these. Evidence that unequal crossing over and template slippage during DNA replication lead to duplication of genes is found in the existence of multigene families, such as the globin family.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 719, 856, 753]]<|/det|>
+## Evolution of Genes with Related Functions: The Human Globin Genes
+
+<|ref|>text<|/ref|><|det|>[[530, 757, 936, 941]]<|/det|>
+In Figure 21.10b, you saw the organization of the α-globin and β-glibin gene families as they exist in the human genome today. Now, let’s consider how events such as duplications can lead to the evolution of genes with related functions like the globin genes. A comparison of gene sequences within a multigene family can suggest the order in which the genes arose. Re-creating the evolutionary history of the globin genes using this approach indicates that they all evolved from one common ancestral globin gene that underwent duplication and divergence into the α-globin and β-glibin ancestral genes about 450–500 million years ago.

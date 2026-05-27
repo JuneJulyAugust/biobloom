@@ -1,0 +1,43 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 460, 290]]<|/det|>
+the phototropic response. It was the tip of the coleoptile, the Darwins concluded, that was responsible for sensing light. However, they noted that the differential growth response that led to curvature of the coleoptile occurred some distance below the tip. The Darwins postulated that some signal was transmitted downward from the tip to the elongating region of the coleoptile. A few decades later, the Danish scientist Peter Boysen-Jensen demonstrated that the signal was a mobile chemical substance. He separated the tip from the remainder of the coleoptile by a cube of gelatin, which prevented cellular contact but allowed chemicals to pass through. These seedlings responded normally, bending toward light. However, if the tip was experimentally separated from the lower coleoptile by an impermeable barrier, such as the mineral mica, no phototropic response occurred.
+
+<|ref|>text<|/ref|><|det|>[[59, 291, 466, 555]]<|/det|>
+Subsequent research showed that a chemical was released from coleoptile tips and could be collected by means of diffusion into agar blocks. Little cubes of agar containing this chemical could induce “phototropic-like” curvatures even in complete darkness if the agar cubes were placed off-center atop the cut surface of decapitated coleoptiles. Coleoptiles curve toward light because of a higher concentration of this growth-promoting chemical on the darker side of the coleoptile. Since this chemical stimulated growth as it passed down the coleoptile, it was dubbed “auxin” (from the Greek auxein, to increase). Auxin was later purified, and its chemical structure determined to be indoleacetic acid (IAA). The term auxin is used for any chemical, synthetic or not, that promotes coleoptile elongation. The major natural auxin in plants is IAA, which has many additional effects. Unless noted otherwise, the terms auxin and IAA will be used interchangeably.
+
+<|ref|>text<|/ref|><|det|>[[59, 556, 465, 772]]<|/det|>
+Auxin is produced predominantly in shoot tips and is transported from cell to cell down the stem at a rate of about 1 cm/hr. It moves only from tip to base, not in the reverse direction. This unidirectional transport of auxin is called polar transport. Polar transport is unrelated to gravity; experiments have shown that auxin travels upward when a stem or coleoptile segment is placed upside down. Rather, the polarity of auxin movement is attributable to the polar distribution of auxin transport protein in the cells. Concentrated at the basal end of a cell, the auxin transporters move the hormone out of the cell. The auxin can then enter the apical end of the neighboring cell (Figure 39.6). Auxin has a variety of effects, including stimulating cell elongation and regulating plant architecture.
+
+<|ref|>text<|/ref|><|det|>[[59, 779, 459, 930]]<|/det|>
+The Role of Auxin in Cell Elongation
+
+chief functions is to stimulate elongation of cells within young developing shoots. As auxin from the shoot tip (see Figure 35.16) moves down to the region where cells are elongating, the hormone stimulates cell growth by binding to a receptor in the nucleus. Auxin stimulates growth only over a certain concentration range, from about  \( 10^{-8} \)  to  \( 10^{-4} \)  M. At higher concentrations, auxin may inhibit cell elongation by inducing production of ethylene, a hormone that generally
+
+<|ref|>sub_title<|/ref|><|det|>[[516, 46, 682, 63]]<|/det|>
+## Figure 39.6 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 71, 835, 105]]<|/det|>
+## What causes polar movement of auxin from shoot tip to base?
+
+<|ref|>text<|/ref|><|det|>[[514, 120, 896, 214]]<|/det|>
+Experiment To investigate how auxin is transported unidirectionally, Leo Gälweiler and colleagues designed an experiment to identify the location of the auxin transport protein. They used a greenish yellow fluorescent molecule to label antibodies that bind to the auxin transport protein. Then they applied the antibodies to longitudinally sectioned Arabidopsis stems.
+
+<|ref|>text<|/ref|><|det|>[[514, 219, 892, 287]]<|/det|>
+Results The light micrograph on the left shows that auxin transport proteins are not found in all stem tissues, but only in the xylem parenchyma. In the light micrograph on the right, a higher magnification reveals that these proteins are primarily localized at the basal ends of the cells.
+
+<|ref|>image<|/ref|><|det|>[[517, 296, 894, 519]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[515, 525, 896, 548]]<|/det|>
+Data from L. Gälweiler et al., Regulation of polar auxin transport by AtPIN1 in Arabidopsis vascular tissue, Science 282:2226–2230 (1998).
+
+<|ref|>text<|/ref|><|det|>[[515, 554, 888, 595]]<|/det|>
+Conclusion The results support the hypothesis that concentration of the auxin transport protein at the basal ends of cells mediates the polar transport of auxin.
+
+<|ref|>text<|/ref|><|det|>[[515, 599, 890, 639]]<|/det|>
+WHAT IF? If auxin transport proteins were equally distributed at both ends of the cells, would polar auxin transport still be possible? Explain.
+
+<|ref|>text<|/ref|><|det|>[[504, 680, 897, 712]]<|/det|>
+hinders growth. We will return to this hormonal interaction when we look at ethylene.
+
+<|ref|>text<|/ref|><|det|>[[503, 714, 905, 930]]<|/det|>
+According to a model called the acid growth hypothesis, proton pumps play a major role in the growth response of cells to auxin. In a shoot’s region of elongation, auxin stimulates the plasma membrane’s proton ( \( H^{+} \) ) pumps. This pumping of  \( H^{+} \) increases the voltage across the membrane (membrane potential) and lowers the pH in the cell wall within minutes. Acidification of the wall activates proteins called expansins that break the cross-links (hydrogen bonds) between cellulose microfibrils and other cell wall constituents, loosening the wall’s fabric (Figure 39.7). Increasing the membrane potential enhances ion uptake into the cell, which causes osmotic uptake of water and increased turgor. Increased turgor and increased cell wall plasticity enable the cell to elongate.

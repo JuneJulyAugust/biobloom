@@ -1,0 +1,29 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 492, 108]]<|/det|>
+of H⁺ through ATP synthase uses the exergonic flow of H⁺ to drive the phosphorylation of ADP. Thus, the energy stored in an H⁺ gradient across a membrane couples the redox reactions of the electron transport chain to ATP synthesis.
+
+<|ref|>text<|/ref|><|det|>[[89, 110, 491, 358]]<|/det|>
+At this point, you may be wondering how the electron transport chain pumps hydrogen ions into the intermembrane space. Researchers have found that certain members of the electron transport chain accept and release protons ( \( H^{+} \) ) along with electrons. (The aqueous solutions inside and surrounding the cell are a ready source of  \( H^{+} \) .) At certain steps along the chain, electron transfers cause  \( H^{+} \) to be taken up and released into the surrounding solution. In eukaryotic cells, the electron carriers are spatially arranged in their mitochondrial membrane in such a way that  \( H^{+} \) is accepted from the mitochondria matrix and deposited in the intermembrane space (see Figure 9.14). The  \( H^{+} \) gradient that results is referred to as a proton-motive force, emphasizing the capacity of the gradient to perform work. The force drives  \( H^{+} \) back across the membrane through the  \( H^{+} \) channels provided by ATP synthases.
+
+<|ref|>text<|/ref|><|det|>[[89, 359, 488, 491], [528, 42, 933, 208]]<|/det|>
+In general terms, chemiosmosis is an energy-coupling mechanism that uses energy stored in the form of an  \( H^{+} \) gradient across a membrane to drive cellular work. In mitochondria, the energy for gradient formation comes from exergonic redox reactions along the electron transport chain, and ATP synthesis is the work performed. But chemiosmosis also occurs elsewhere and in other variations. Chloroplasts use chemiosmosis to generate ATP during photosynthesis; in these organelles, light (rather than chemical energy) drives both electron flow down an electron transport chain and the resulting  \( H^{+} \) gradient formation. Prokaryotes, as already mentioned, generate  \( H^{+} \) gradients across their plasma membranes. They then tap the proton-motive force not only to make ATP inside the cell but also to rotate their flagella and to pump nutrients and waste products across the membrane. Because of its central importance to energy conversions in prokaryotes and eukaryotes, chemiosmosis has helped unify the study of bioenergetics. Peter Mitchell was awarded the Nobel Prize in 1978 for originally proposing the chemiosmotic model.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 231, 838, 270]]<|/det|>
+## An Accounting of ATP Production by Cellular Respiration
+
+<|ref|>text<|/ref|><|det|>[[529, 274, 933, 340]]<|/det|>
+In the last few sections, we have looked rather closely at the key processes of cellular respiration. Now let’s take a step back and remind ourselves of its overall function: harvesting the energy of glucose for ATP synthesis.
+
+<|ref|>text<|/ref|><|det|>[[529, 341, 935, 491]]<|/det|>
+During respiration, most energy flows in this sequence: glucose → NADH → electron transport chain → proton-motive force → ATP. We can do some bookkeeping to calculate the ATP profit when cellular respiration oxidizes a molecule of glucose to six molecules of carbon dioxide. The three main departments of this metabolic enterprise are glycolysis, pyruvate oxidation and the citric acid cycle, and the electron transport chain, which drives oxidative phosphorylation. Figure 9.15 gives a detailed accounting of the ATP yield for
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 503, 640, 518]]<|/det|>
+▼ Figure 9.15 ATP yield per molecule of glucose at each stage of cellular respiration.
+
+<|ref|>image<|/ref|><|det|>[[95, 522, 928, 888]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 896, 495, 938]]<|/det|>
+VISUAL SKILLS After reading the discussion in the text, explain exactly how the total of 26 or 28 ATP from oxidative phosphorylation was calculated (see the yellow bar).
+
+<|ref|>text<|/ref|><|det|>[[530, 896, 833, 924]]<|/det|>
+Mastering Biology Animation: ATP Yield from Cellular Respiration

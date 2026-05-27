@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 483, 75]]<|/det|>
+Drugs known as antihistamines block receptors for histamine, diminishing allergy symptoms (and inflammation).
+
+<|ref|>text<|/ref|><|det|>[[89, 76, 494, 291]]<|/det|>
+An acute allergic response sometimes leads to a life-threatening reaction called anaphylactic shock. Inflammatory chemicals released from immune cells trigger constriction of bronchioles and sudden dilation of peripheral blood vessels, which causes a precipitous drop in blood pressure. Death may occur within minutes due to the inability to breathe and lack of blood flow. Substances that can cause anaphylactic shock in allergic individuals include bee venom, penicillin, peanuts, and shellfish. People with severe hypersensitivities often carry an autoinjector containing the hormone epinephrine. An injection of epinephrine rapidly counteracts this allergic response, constricting peripheral blood vessels, reducing swelling in the throat, and relaxing muscles in the lungs to help breathing (see Figure 45.20b).
+
+<|ref|>sub_title<|/ref|><|det|>[[100, 304, 262, 321]]<|/det|>
+## Autoimmune Diseases
+
+<|ref|>text<|/ref|><|det|>[[98, 326, 495, 490]]<|/det|>
+In some people, the immune system is active against particular molecules of the body, causing an autoimmune disease. Such a loss of self-tolerance has many forms. In systemic lupus erythematosus, commonly called lupus, the immune system generates antibodies against histones and DNA released by the normal breakdown of body cells. These self-reactive antibodies cause skin rashes, fever, arthritis, and kidney dysfunction. Other targets of autoimmunity include the insulin-producing beta cells of the pancreas (in type 1 diabetes) and the myelin sheaths that encase many neurons (in multiple sclerosis).
+
+<|ref|>text<|/ref|><|det|>[[98, 492, 495, 641]]<|/det|>
+Heredity, gender, and environment all influence susceptibility to autoimmune disorders. For example, members of certain families show an increased susceptibility to particular autoimmune disorders. In addition, many autoimmune diseases affect females more often than males. Women are nine times as likely as men to have lupus and two to three times as likely to develop rheumatoid arthritis, a damaging and painful inflammation of the cartilage and bone in joints (Figure 43.27). The causes of this sex bias, as well as
+
+<|ref|>figure_title<|/ref|><|det|>[[98, 663, 435, 691]]<|/det|>
+▼ Figure 43.27 X-ray of hands that are deformed by rheumatoid arthritis.
+
+<|ref|>image<|/ref|><|det|>[[102, 699, 480, 932]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 42, 931, 75]]<|/det|>
+the rise in autoimmune disease frequency in industrialized countries, are areas of active research and debate.
+
+<|ref|>text<|/ref|><|det|>[[530, 76, 935, 143]]<|/det|>
+An additional focus of current research on autoimmune disorders is the activity of regulatory T cells, nicknamed Tregs. These specialized T cells help modulate immune system activity and prevent response to self-antigens.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 155, 840, 172]]<|/det|>
+## Exertion, Stress, and the Immune System
+
+<|ref|>text<|/ref|><|det|>[[530, 176, 933, 376]]<|/det|>
+Many forms of exertion and stress influence immune system function. For example, moderate exercise improves immune system function and significantly reduces susceptibility to the common cold and other infections of the upper respiratory tract. In contrast, excessive exercise can lead to more frequent infections and more severe symptoms. Psychological stress likewise disrupts immune system regulation, altering the interplay of the hormonal, nervous, and immune systems (see Figure 45.20). Research has also shown that rest is important for immunity: Adults who averaged fewer than 7 hours of sleep got sick three times as often when exposed to a cold virus as those who averaged at least 8 hours.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 388, 749, 405]]<|/det|>
+## Immunodeficiency Diseases
+
+<|ref|>text<|/ref|><|det|>[[530, 410, 930, 491]]<|/det|>
+A disorder in which an immune system response to antigens is defective or absent is called an immunodeficiency. Whatever its cause and nature, an immunodeficiency can lead to frequent and recurrent infections and increased susceptibility to certain cancers.
+
+<|ref|>text<|/ref|><|det|>[[530, 493, 933, 657]]<|/det|>
+An inborn immunodeficiency (SCID), functional lymphocytes or adaptive defects of B cells, are rare or absent. Lacking an adaptive immune response, SCID patients are susceptible to infections that can cause death in infancy, such as pneumonia and meningitis. Treatments include bone marrow and stem cell transplantation.
+
+<|ref|>text<|/ref|><|det|>[[530, 658, 936, 824]]<|/det|>
+Later in life, exposure to chemicals or biological agents can cause an acquired immunodeficiency. Drugs used to fight autoimmune diseases or prevent transplant rejection suppress the immune system, leading to an immunodeficient state. Certain cancers also suppress the immune system, especially Hodgkin’s disease, which damages the lymphatic system. Acquired immunodeficiencies range from temporary states that may arise from physiological stress to the devastating disease AIDS (acquired immune deficiency syndrome), which we’ll explore in the next section.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 845, 933, 885]]<|/det|>
+## Evolutionary Adaptations of Pathogens That Underlie Immune System Avoidance
+
+<|ref|>text<|/ref|><|det|>[[530, 890, 926, 939]]<|/det|>
+EVOLUTION Just as immune systems that ward off pathogens have evolved in animals, mechanisms that thwart immune responses have evolved in pathogens. Using human pathogens

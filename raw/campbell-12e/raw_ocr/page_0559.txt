@@ -1,0 +1,72 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 43, 398, 62]]<|/det|>
+## Evaluating Molecular Homologies
+
+<|ref|>text<|/ref|><|det|>[[87, 66, 494, 198]]<|/det|>
+Comparing DNA molecules often poses technical challenges for researchers. The first step after sequencing the DNA is to align comparable sequences from the species being studied. If the species are very closely related, the sequences probably differ at only one or a few sites. In contrast, comparable nucleic acid sequences in distantly related species usually have different bases at many sites and may have different lengths. This is because insertions and deletions accumulate over long periods of time.
+
+<|ref|>text<|/ref|><|det|>[[87, 200, 494, 333]]<|/det|>
+Suppose, for example, that certain noncoding DNA sequences near a particular gene are very similar in two species, except that the first base of the sequence has been deleted in one of the species. The effect is that the remaining sequence shifts back one notch. A comparison of the two sequences that does not take this deletion into account would overlook what in fact is a very good match. Computer programs can be used to identify such matches by testing possible alignments for comparable DNA segments of differing lengths (Figure 26.8).
+
+<|ref|>text<|/ref|><|det|>[[87, 333, 492, 348]]<|/det|>
+Such molecular comparisons reveal that many base substi-
+
+<|ref|>text<|/ref|><|det|>[[87, 350, 492, 449]]<|/det|>
+tutions and other differences have accumulated in the comparable genes of an Australian “mole” and a golden mole. The many differences indicate that their lineages have diverged greatly since their common ancestor; thus, we say that the living species are not closely related. In contrast, the high degree of gene sequence similarity among the silversword
+
+<|ref|>text<|/ref|><|det|>[[87, 462, 486, 560]]<|/det|>
+Figure 26.8 Aligning segments of DNA. Systematists search for similar sequences along DNA segments (only one DNA strand is shown for each species). In this example, 11 of the original 12 bases have not changed since the species diverged. Hence, those portions of the sequences still align once the length is adjusted.
+
+<|ref|>text<|/ref|><|det|>[[89, 569, 265, 633]]<|/det|>
+1 These homologous DNA sequences are identical as species 1 and species 2 begin to diverge from their common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[89, 668, 264, 720]]<|/det|>
+3 Of the regions of the species 2 sequence that match the species 1 sequence, those shaded orange no longer align because of these mutations.
+
+<|ref|>text<|/ref|><|det|>[[89, 772, 264, 849]]<|/det|>
+4 The matching regions in the region of the region that has been matched with a sequence from another species.
+
+<|ref|>image<|/ref|><|det|>[[273, 571, 490, 914]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[89, 864, 250, 916], [531, 42, 928, 85]]<|/det|>
+2 Deletion and insertion mutations shift what had been matching sequences in the two species.
+Figure 26.9 A coincidental match. These two DNA sequences from distantly related species coincidentally share 23% of their bases (those highlighted in yellow).
+
+<|ref|>image<|/ref|><|det|>[[579, 107, 875, 148]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 177, 936, 205]]<|/det|>
+WHAT IF? Why might you expect organisms that are not closely related to nevertheless share roughly 25% of their bases?
+
+<|ref|>text<|/ref|><|det|>[[530, 222, 928, 254]]<|/det|>
+plants indicates that they are all very closely related, in spite of their considerable morphological differences.
+
+<|ref|>text<|/ref|><|det|>[[530, 255, 931, 422]]<|/det|>
+Just as with morphological characters, it is necessary to distinguish homology from analogy in evaluating molecular similarities for evolutionary studies. Two sequences that resemble each other at many points along their length most likely are homologous (see Figure 26.8). But in organisms that do not appear to be closely related, the bases that their otherwise very different sequences happen to share may simply be coincidental matches (Figure 26.9). Scientists have developed statistical tools that can help distinguish “distant” homologies from (b) a cat’s paw and a human’s hand; (c) an owl’s wing and a hornet’s wing.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 438, 684, 453]]<|/det|>
+## CONCEPT CHECK 26.2
+
+<|ref|>text<|/ref|><|det|>[[536, 459, 916, 525]]<|/det|>
+1. Decide whether each of the following pairs of structures appears but very divergent gene sequences, while species B and C have very different appearances but similar gene sequences. Which pair of species is more likely to be closely related: A and B or C? Explain.
+
+<|ref|>text<|/ref|><|det|>[[536, 527, 916, 592]]<|/det|>
+2. WHAT IF? Suppose that two species, A and B, have similar appearances but very divergent gene sequences, while species B and C have very different appearances but similar gene sequences. Which pair of species is more likely to be closely related: A and B or C? Explain.
+
+<|ref|>text<|/ref|><|det|>[[701, 596, 916, 610]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 630, 653, 646]]<|/det|>
+## CONCEPT 26.3
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 650, 886, 697]]<|/det|>
+## Shared characters are used to construct phylogenetic trees
+
+<|ref|>text<|/ref|><|det|>[[530, 702, 921, 785]]<|/det|>
+As we’ve discussed, a key step in reconstructing phylogenies is to distinguish homologous features from analogous ones (since only homology reflects evolutionary history). Next, we’ll describe cladistics, a widely used set of methods for inferring phylogeny.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 800, 621, 817]]<|/det|>
+## Cladistics
+
+<|ref|>text<|/ref|><|det|>[[530, 824, 933, 923]]<|/det|>
+In the approach to systematics called cladistics, common ancestry is the primary criterion used to classify organisms. Using this methodology, biologists attempt to place species into groups called clades, each of which includes an ancestral species and all of its descendants. Clades, like the categories of the Linnaean system, are nested within larger clades. In

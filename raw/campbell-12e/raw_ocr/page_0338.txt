@@ -1,0 +1,40 @@
+<|ref|>sub_title<|/ref|><|det|>[[75, 50, 238, 65]]<|/det|>
+## Figure 17.3 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 71, 736, 89]]<|/det|>
+## Do individual genes specify the enzymes that function in a biochemical pathway?
+
+<|ref|>text<|/ref|><|det|>[[74, 101, 700, 184]]<|/det|>
+Experiment Working with the mold Neurospora crassa, Adrian Srb and Norman Horowitz, then at Stanford University, used Beadle and Tatum's experimental approach (see Figure 17.2) to isolate mutants that required arginine in their growth medium. The researchers showed that these mutants fell into three classes, each defective in a different gene. From studies by others on mammalian liver cells, they suspected that the metabolic pathway of arginine biosynthesis involved a precursor nutrient and the intermediate molecules ornithine, as shown in the diagram on the right.
+
+<|ref|>text<|/ref|><|det|>[[74, 195, 700, 262]]<|/det|>
+Their most famous experiment, shown here, tested both the one gene–one enzyme hypothesis and their postulated arginine-synthesizing pathway. In this experiment, they grew their three classes of mutants under the four different conditions shown in the results table below. They included minimal cell, they suspected that the metabolic pathway of arginine biosynthesis involved a precursor nutrient and the intermediate molecules ornithine, as shown in the diagram on the right.
+
+<|ref|>image<|/ref|><|det|>[[748, 101, 881, 262]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[74, 290, 155, 342], [212, 291, 301, 343]]<|/det|>
+Growth:
+Wild-type cells can grow and divide.
+No growth: Mutant cells cannot grow and divide.
+
+<|ref|>text<|/ref|><|det|>[[110, 356, 260, 370]]<|/det|>
+Control: Minimal medium
+
+<|ref|>text<|/ref|><|det|>[[73, 385, 305, 532]]<|/det|>
+Results As shown in the table on the right, the wild-type strain was capable of growth under all experimental conditions, requiring only the minimal medium. The three classes of mutants each had a specific set of growth requirements. For example, class II mutants could not grow when ornithine was added.
+
+<|ref|>text<|/ref|><|det|>[[73, 572, 303, 862]]<|/det|>
+Conclusion From the growth requirements of the mutants, Srb and Horowitz deduced that each class of mutant was unable to carry out one step in the pathway for synthesizing arginine, presumably because it lacked the necessary enzyme, as shown in the table on the right. Because each of their mutants was mutated in a single gene, they concluded that each mutated gene must normally dictate the production of one enzyme. Their results supported the one gene–one enzyme hypothesis, proposed by Beadle and Tatum, and also confirmed that the arginine pathway described in the mammalian liver also operates in Neurospora. (Notice in the results table that a mutant can grow only if supplied with a compound made after the defective step because this bypasses the defect.)
+
+<|ref|>text<|/ref|><|det|>[[73, 866, 340, 910]]<|/det|>
+Data from A. M. Srb and N. H. Horowitz, The ornithine cycle in Neurospora and its genetic control, Journal of Biological Chemistry 154:129–139 (1944).
+
+<|ref|>table<|/ref|><|det|>[[334, 272, 901, 620]]<|/det|>
+<table><tr><td colspan="2">Results Table</td><td colspan="5">Classes of Neurospora crassa</td></tr><tr><td></td><td>Wild type</td><td colspan="2">Class I mutants</td><td>Class II mutants</td><td colspan="2">Class III mutants</td></tr><tr><td>Minimal medium (MM) (control)</td><td><img src="imgs/img_in_image_box_1657_1016_1750_1114.jpg" ></td><td><img src="imgs/img_in_image_box_1921_1016_2020_1114.jpg" ></td><td><img src="imgs/img_in_image_box_2201_1016_2300_1114.jpg" ></td><td><img src="imgs/img_in_image_box_2479_1016_2580_1114.jpg" ></td><td><img src="imgs/img_in_image_box_2751_1016_2850_1114.jpg" ></td><td><img src="imgs/img_in_image_box_3021_1016_3129_1114.jpg" ></td></tr><tr><td>MM + ornithine</td><td><img src="imgs/img_in_image_box_1657_1114_1750_1213.jpg" ></td><td><img src="imgs/img_in_image_box_1921_1114_2020_1213.jpg" ></td><td><img src="imgs/img_in_image_box_2201_1114_2300_1213.jpg" ></td><td><img src="imgs/img_in_image_box_2479_1114_2580_1213.jpg" ></td><td><img src="imgs/img_in_image_box_2751_1114_2850_1213.jpg" ></td><td><img src="imgs/img_in_image_box_3021_1114_3129_1213.jpg" ></td></tr><tr><td>MM + citrulline (control)</td><td><img src="imgs/img_in_image_box_1657_1221_1750_1322.jpg" ></td><td><img src="imgs/img_in_image_box_1921_1220_2020_1322.jpg" ></td><td><img src="imgs/img_in_image_box_2201_1220_2300_1322.jpg" ></td><td><img src="imgs/img_in_image_box_2479_1220_2581_1322.jpg" ></td><td><img src="imgs/img_in_image_box_2750_1221_2852_1323.jpg" ></td><td><img src="imgs/img_in_image_box_3021_1220_3129_1323.jpg" ></td></tr><tr><td>Summary of results</td><td colspan="2">Can grow with or without any supplements</td><td colspan="2">Can grow on ornithine, citrulline, or arginine</td><td colspan="2">Can grow only on citrulline or arginine</td></tr></table>
+
+<|ref|>image<|/ref|><|det|>[[338, 639, 900, 856]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[334, 867, 894, 922]]<|/det|>
+WHAT IF? Suppose the experiment had shown that class I mutants could grow only in MM supplemented by ornithine or arginine and that class II mutants could grow in MM supplemented by citrulline, ornithine, or arginine. What conclusions would the researchers have drawn from those results regarding the biochemical pathway and the defect in class I and class II mutants?

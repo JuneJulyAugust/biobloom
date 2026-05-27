@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 465, 91]]<|/det|>
+two examples, the calculations for finding the probabilities of two of the possible  \( F_{2} \)  genotypes (YYRR and YyRR) are shown below:
+
+<|ref|>equation<|/ref|><|det|>[[66, 105, 465, 121]]<|/det|>
+ \[ \begin{aligned}Probability of YYRR=\frac{1}{4}(probability ofYY)\times\frac{1}{4}(RR)=\frac{1}{16}\end{aligned} \] 
+
+<|ref|>equation<|/ref|><|det|>[[66, 135, 464, 151]]<|/det|>
+ \[ \begin{aligned}Probability of YYRR=\frac{1}{8}(YY)\times\frac{1}{4}(RR)=\frac{1}{8}\end{aligned} \] 
+
+<|ref|>text<|/ref|><|det|>[[59, 163, 460, 229]]<|/det|>
+The YYRR genotype corresponds to the upper left box in the larger Punnett square in Figure 14.8 (one box =  \( \frac{1}{16} \) ). Looking closely at the larger Punnett square in Figure 14.8, you will see that 2 of the 16 boxes ( \( \frac{1}{8} \) ) correspond to the YyRR genotype.
+
+<|ref|>text<|/ref|><|det|>[[59, 230, 464, 411]]<|/det|>
+Now let’s see how we can combine the multiplication and addition rules to solve even more complex problems in Mendelian genetics. Imagine a cross of two pea varieties in which we track the inheritance of three characters. Let’s cross a trihybrid with purple flowers and yellow round seeds (heterozygous for all three genes) with a plant with purple flowers and green wrinkled seeds (heterozygous for flower color but homozygous recessive for the other two characters). Using Mendelian symbols, our cross is  \( PpYyRr \times Ppyyrr \) . What fraction of offspring from this cross are predicted to exhibit the recessive phenotypes for at least two of the three characters?
+
+<|ref|>text<|/ref|><|det|>[[59, 412, 466, 662]]<|/det|>
+To answer this question, we can start by listing all genotypes we could get that fulfill this condition:  \( ppyyrr \) ,  \( ppYyRr \) , and  \( ppyyrr \) . (Because the condition is at least two recessive traits, it includes the last genotype, which shows all three recessive traits.) Next, we calculate the probability for each of these genotypes resulting from our  \( pPYYRr \times Ppyyrr \)  cross by multiplying together the individual probabilities for the allele pairs, just as we did in our dihybrid example. Note that in a cross involving heterozygous and homozygous allele pairs (for example,  \( Yy \times yy \) ), the probability of heterozygous (Yy) offspring is  \( \frac{1}{2} \)  and the probability of homozygous (in this case, yy) offspring is  \( \frac{1}{2} \) . Finally, we use the addition rule to add the probabilities for all the different genotypes that fulfill the condition of at least two recessive traits resulting from our  \( PpYyRr \times Ppyrrr \)  cross, as shown below:
+
+<|ref|>equation<|/ref|><|det|>[[66, 674, 465, 775]]<|/det|>
+ \[ \begin{aligned}&ppyyRr\quad\frac{1}{4}(probability of pp)\times\frac{1}{2}(yy)\times\frac{1}{2}(Rr)=\frac{1}{16}\\&ppYyrr\quad\frac{1}{4}(pp)\times\frac{1}{2}(YY)\times\frac{1}{2}(rr)=\frac{1}{16}\\&Ppyyrr\quad\frac{1}{2}(PP)\times\frac{1}{2}(yy)\times\frac{1}{2}(rr)=\frac{2}{16}\\&PPyyrr\quad\frac{1}{4}(PP)\times\frac{1}{2}(yy)\times\frac{1}{2}(rr)=\frac{1}{16}\\&ppyrr\quad\frac{1}{4}(PP)\times\frac{1}{2}(yy)\times\frac{1}{2}(rr)=\frac{1}{16}\\& Chance of at least two recessive traits\quad=\quad\frac{6}{16}=\frac{3}{8}\\ \end{aligned} \] 
+
+<|ref|>text<|/ref|><|det|>[[59, 789, 437, 838]]<|/det|>
+In time, you’ll be able to solve genetics problems faster by using the rules of probability than by filling in Punnett squares.
+
+<|ref|>text<|/ref|><|det|>[[59, 839, 460, 922], [501, 42, 904, 108]]<|/det|>
+We cannot predict with certainty the exact numbers of progeny of different genotypes resulting from a genetic cross. But the rules of probability give us the likelihood of various outcomes. Usually, the larger the sample size, the closer the results will conform to our predictions. Mendel understood this statistical feature of inheritance and had a keen sense of the rules of chance. It was for this reason that he set up his experiments so as to generate, and then count, large numbers of offspring from his crosses.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 120, 655, 135]]<|/det|>
+## CONCEPT CHECK 14.2
+
+<|ref|>text<|/ref|><|det|>[[504, 141, 890, 194]]<|/det|>
+1. For any gene with a dominant allele A and recessive allele a, what proportions of the offspring from an AA × Aa cross are expected to be homozygous dominant, homozygous recessive, and heterozygous?
+
+<|ref|>text<|/ref|><|det|>[[504, 196, 891, 262]]<|/det|>
+2. Two organisms, with genotypes BbDD and BBdd, are mated. Assuming independent assortment of the B/b and D/d genes, write the genotypes of all possible offspring from this cross and use the rules of probability to calculate the chance of each genotype occurring.
+
+<|ref|>text<|/ref|><|det|>[[504, 264, 891, 329]]<|/det|>
+3. WHAT IF? Three characters (flower color, seed color, and pod shape) are considered in a cross between two pea plants:  \( PpYyIi \times ppYyIr \) . Using the rules of probability, determine the fraction of offspring predicted to be homozygous recessive for at least two of the three characters.
+
+<|ref|>text<|/ref|><|det|>[[677, 333, 891, 347]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 375, 625, 390]]<|/det|>
+## CONCEPT 14.3
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 399, 881, 470]]<|/det|>
+## Inheritance patterns are often more complex than predicted by simple Mendelian genetics
+
+<|ref|>text<|/ref|><|det|>[[501, 475, 907, 808]]<|/det|>
+In the 1900s, geneticists extended Mendelian principles not only to diverse organisms, but also to patterns of inheritance more complex than those described by Mendel. For the work that led to his two laws of inheritance, Mendel chose pea plant characters that turn out to have a relatively simple genetic basis: Each character is determined by one gene, for which there are only two alleles, one completely dominant and the other completely recessive. (There is one exception: Mendel’s pod shape character is actually determined by two genes.) Not all heritable characters are determined so simply, and the relationship between genotype and phenotype is rarely so straightforward. Mendel himself applied even to more complex patterns of inheritance. In this section, we will extend Mendelian genetics to hereditary patterns that were not reported by Mendel.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 829, 787, 868]]<|/det|>
+## Extending Mendelian Genetics for a Single Gene
+
+<|ref|>text<|/ref|><|det|>[[502, 873, 907, 923]]<|/det|>
+The inheritance of characters determined by a single gene deviates from simple Mendelian patterns when alleles are not completely dominant or recessive, when a particular gene has

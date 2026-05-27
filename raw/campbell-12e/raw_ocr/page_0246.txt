@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[60, 42, 455, 109]]<|/det|>
+✓ Figure 12.16 Molecular control of the cell cycle at the G₂ checkpoint. The steps of the cell cycle are timed by rhythmic fluctuations in the activity of cyclin-dependent kinases (Cdks). Here we focus on a cyclin-Cdk complex in animal cells called MPF, which acts at the G₂ checkpoint as a go-ahead signal, triggering the events of mitosis.
+
+<|ref|>image<|/ref|><|det|>[[72, 118, 460, 226]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[71, 135, 456, 204]]<|/det|>
+Figure 12.16 Molecular control of the cell cycle at the G₂ checkpoint. The steps of the cell cycle are timed by rhythmic fluctuations in the activity of cyclin-dependent kinases (Cdks). Here we focus on a cyclin-Cdk complex in animal cells called MPF, which acts at the G₂ checkpoint as a go-ahead signal, triggering the events of mitosis.
+
+<|ref|>image<|/ref|><|det|>[[72, 211, 461, 363]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[71, 367, 448, 394]]<|/det|>
+(a) Fluctuation of MPF activity and cyclin concentration during the cell cycle
+
+<|ref|>image<|/ref|><|det|>[[72, 399, 465, 828]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[70, 830, 420, 845]]<|/det|>
+(b) Molecular mechanisms that help regulate the cell cycle
+
+<|ref|>text<|/ref|><|det|>[[70, 849, 460, 877]]<|/det|>
+VISUAL SKILLS Explain how the events in the diagram in (b) are related to the “Time” axis of the graph in (a), beginning at the left.
+
+<|ref|>image<|/ref|><|det|>[[72, 890, 95, 907]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[77, 891, 360, 931], [497, 42, 896, 125]]<|/det|>
+Mastering Biology
+
+Interview with Paul Nurse: Discovering how protein kinases control the cell cycle
+lamina (see Figure 6.9), which promotes fragmentation of the nuclear envelope during prometaphase of mitosis. There is also evidence that MPF contributes to molecular events required for chromosome condensation and spindle formation during prophase.
+
+<|ref|>text<|/ref|><|det|>[[497, 125, 896, 223]]<|/det|>
+During anaphase, MPF helps switch itself off by initiating a process that leads to the destruction of its own cyclin. The noncyclin part of MPF, the Cdk, persists in the cell, inactive until it becomes part of MPF again by associating with new cyclin molecules synthesized during the S and  \( G_{2} \)  phases of the next round of the cycle.
+
+<|ref|>text<|/ref|><|det|>[[497, 225, 897, 375]]<|/det|>
+The fluctuating activities of different cyclin-Cdk complexes are of major importance in controlling all the stages of the cell cycle; they also give the go-ahead signals at some checkpoints. As mentioned above, MPF controls the cell’s passage through the  \( G_{2} \)  checkpoint. Cell behavior at the  \( G_{1} \)  checkpoint is also regulated by the activity of cyclin-Cdk protein complexes. Animal cells appear to have at least three Cdk proteins and several different cyclins that operate at this checkpoint. Next, let’s consider checkpoints in more detail.
+
+<|ref|>sub_title<|/ref|><|det|>[[498, 387, 892, 421]]<|/det|>
+## Stop and Go Signs: Internal and External Signals at the Checkpoints
+
+<|ref|>text<|/ref|><|det|>[[497, 425, 902, 607]]<|/det|>
+Animal cells generally have built-in stop signals that halt the cell cycle at checkpoints until overridden by go-ahead signals. Many signals registered at checkpoints come from cellular surveillance mechanisms inside the cell. These signals report whether crucial cellular processes that should have occurred by that point have in fact been completed correctly and thus whether or not the cell cycle should proceed. Checkpoints also register signals from outside the cell. The signals are transmitted within the cell by signal transduction pathways (see Figure 11.6). Three important checkpoints are those in the G₁, G₂, and M phases (see Figure 12.15).
+
+<|ref|>text<|/ref|><|det|>[[497, 608, 904, 773]]<|/det|>
+For many cells, the G₁ checkpoint seems to be the most important. If a cell receives a go-ahead signal at the G₁ checkpoint, it will usually complete the G₁, S, G₂, and M phases and divide. If it does not receive a go-ahead signal at that point, it may exit the cycle, switching into a nondividing state called the G₀ phase (Figure 12.17a). Most cells of the human body are actually in the G₀ phase. As mentioned earlier, mature nerve cells and muscle cells never divide. Other cells, such as liver
+
+<|ref|>text<|/ref|><|det|>[[497, 774, 904, 940]]<|/det|>
+cells, can be “called back” from the G₀ phase to the cell cycle by external cues, such as growth factors released during injury. Biologists are currently working out the pathways that link signals originating inside and outside the cell with the responses by cyclin-dependent kinases and other proteins. An example of an internal signal occurs at the third important checkpoint, the M checkpoint (Figure 12.17b). Anaphase, the separation of sister chromatids, does not begin until all the chromosomes are properly attached to the spindle at the metaphase plate. Researchers have learned that as long as some kinetochores are unattached to spindle microtubules, the sister chromatids remain together, delaying anaphase. Only when

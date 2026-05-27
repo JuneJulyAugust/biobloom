@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 93]]<|/det|>
+and cGMP must be produced for a complete de-etiolation response. The injection of cGMP into aurea tomato leaf cells, for example, induces only a partial de-etiolation response.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 122, 181, 140]]<|/det|>
+## Response
+
+<|ref|>text<|/ref|><|det|>[[88, 145, 493, 295]]<|/det|>
+Ultimately, second messengers regulate one or more cellular activities. In most cases, these responses involve the increased activity of particular enzymes. There are two main mechanisms by which a signaling pathway can enhance an enzymatic step in a biochemical pathway: transcriptional regulation and post-translational modification. Transcriptional regulation increases or decreases the synthesis of mRNA encoding a specific enzyme. Post-translational modification activates preexisting enzymes.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 310, 330, 344]]<|/det|>
+## Post-translational Modification of Preexisting Proteins
+
+<|ref|>text<|/ref|><|det|>[[88, 348, 495, 546]]<|/det|>
+In most signal transduction pathways, preexisting proteins are modified by the phosphorylation of specific amino acids, which alters the protein’s hyphobicity and activity. Many second messengers, including cGMP and  \( Ca^{2+} \) , activate protein kinases directly. Often, one protein kinase will phosphorylate another protein kinase, which then phosphorylates another, and so on (see Figure 11.10). Such kinase cascades may link initial stimuli to responses at the level of gene expression, usually via the phosphorylation of transcription factors. As we’ll see soon, many signal transduction pathways ultimately regulate the synthesis of new proteins by turning specific genes on or off.
+
+<|ref|>text<|/ref|><|det|>[[88, 547, 493, 680]]<|/det|>
+Signal transduction pathways must also have a means for turning off when the initial signal is no longer present, such as when a sprouting potato is put back into the cupboard. Protein phosphatases, which are enzymes that dephosphorylate specific proteins, are important in these “switch-off” processes. At any particular moment, a cell’s functioning depends on the balance of activity of many types of protein kinases and protein phosphatases.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 695, 293, 712]]<|/det|>
+## Transcriptional Regulation
+
+<|ref|>text<|/ref|><|det|>[[88, 716, 485, 864]]<|/det|>
+As discussed in Concept 18.2, the proteins we call specific transcription factors bind to specific regions of DNA and control the transcription of specific genes (see Figure 18.10). In the case of phytochrome-induced de-etiolation, several such transcription factors are activated by phosphorylation in response to the appropriate light conditions. The activation of some of these transcription factors depends on their phosphorylation by protein kinases activated by cGMP or  \( Ca^{2+} \) .
+
+<|ref|>text<|/ref|><|det|>[[88, 865, 487, 915], [530, 42, 937, 208]]<|/det|>
+The mechanism by which a signal promotes developmental changes may depend on transcription factors that are activators (which increase transcription of specific genes) or repressors (which decrease transcription) or both. For example, some Arabidopsis mutants, except for their pale color, have a light-grown appearance when grown in the dark; they have expanded leaves and short, sturdy stems but are not green because the final step in chlorophyll production requires light directly. These mutants have defects in a repressor that normally inhibits the expression of other genes that are activated by light. When the repressor is eliminated by mutation, the pathway that is normally blocked proceeds. Thus, these mutants appear to have been grown in the light, except for their pale color.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 220, 800, 238]]<|/det|>
+## De-etiolation ("Greening") Proteins
+
+<|ref|>text<|/ref|><|det|>[[530, 242, 936, 409]]<|/det|>
+What types of proteins are either activated by phytochrome or newly transcribed during the de-etiolation process? Many are enzymes that function in photosynthesis directly; others are enzymes involved in supplying the chemical precursors necessary for chlorophyll production; still others affect the levels of plant hormones that regulate growth. For example, the level of auxin and brassinosteroids, hormones that enhance stem elongation, decrease following the activation of phytochrome. That decrease explains the slowing of stem elongation that accompanies de-etiolation.
+
+<|ref|>text<|/ref|><|det|>[[530, 409, 935, 558]]<|/det|>
+We have examined the signal transduction involved in the de-etiolation response of a potato plant in some detail to get a sense of the complexity of biochemical changes that underlie this one process. Every plant hormone and environmental stimulus will trigger one or more signal transduction pathways of comparable complexity. As in the studies on DNA and control the transcription of specific genes (see Figure 18.10). In the case of phytochrome-induced de-etiolation, several such transcription factors are activated by phosphorylation in response to the appropriate light conditions. The activation of some of these transcription factors depends on their phosphorylation by protein kinases activated by cGMP or  \( Ca^{2+} \) .
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 569, 686, 584]]<|/det|>
+## CONCEPT CHECK 39.1
+
+<|ref|>text<|/ref|><|det|>[[534, 589, 920, 629]]<|/det|>
+1. What are the physical differences between dark- and light-grown plants? Explain how etiolation helps a seedling compete successfully.
+
+<|ref|>text<|/ref|><|det|>[[534, 631, 924, 658]]<|/det|>
+2. Cycloheximide is a drug that inhibits protein synthesis. Predict what effect cycloheximide would have on de-etiolation.
+
+<|ref|>text<|/ref|><|det|>[[534, 661, 923, 730]]<|/det|>
+3. WHAT IF? The sexual dysfunction drug Viagra inhibits an enzyme that breaks down cyclic GMP. If tomato leaf cells have a similar enzyme, would applying Viagra to these cell causes a normal de-etiolation of aurea mutant tomato leaves? For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 755, 655, 771]]<|/det|>
+## CONCEPT 39.2
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 781, 768, 827]]<|/det|>
+## Plants use chemicals to communicate
+
+<|ref|>text<|/ref|><|det|>[[530, 833, 920, 916]]<|/det|>
+As we have seen, plants sense their local environmental conditions using signal transduction pathways no less complicated than those used by animals. The activation of signal transduction pathways often changes the activity of enzymes and therefore the production of chemicals.

@@ -1,0 +1,48 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 466, 142]]<|/det|>
+on the side chains of the amino acids that form the active site. This shape change makes the active site fit even more snugly around the substrate. The tightening of the binding after initial contact—called induced fit—is like a clasping handshake. Induced fit brings chemical groups of the active site into positions that enhance their ability to catalyze the chemical reaction.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 165, 388, 184]]<|/det|>
+## Catalysis in the Enzyme's Active Site
+
+<|ref|>text<|/ref|><|det|>[[60, 189, 462, 436]]<|/det|>
+In most enzymatic reactions, the substrate is held in the active site by so-called weak interactions, such as hydrogen bonds and ionic bonds. The R groups of a few of the amino acids that make up the active site catalyze the conversion of substrate to product, and the product departs from the active site. The enzyme is then free to take another substrate molecule into its active site. The entire cycle happens so fast that a single enzyme molecule typically acts on about 1,000 substrate molecules per second, and some enzymes are even faster. Enzymes, like other catalysts, emerge from the reaction in their original form. Therefore, very small amounts of enzyme can have a huge metabolic impact by functioning over and over again in catalytic cycles. Figure 8.16 shows a catalytic cycle involving two substrates and two products.
+
+<|ref|>text<|/ref|><|det|>[[61, 438, 466, 535]]<|/det|>
+Most metabolic reactions are reversible, and an enzyme can catalyze either the forward or the reverse reaction, depending on which direction has a negative  \( \Delta G \) . This in turn depends mainly on the relative concentrations of reactants and products. The net effect is always in the direction of equilibrium.
+
+<|ref|>text<|/ref|><|det|>[[61, 537, 465, 571]]<|/det|>
+Enzymes use a variety of mechanisms that lower activation energy and speed up a reaction (see Figure 8.16, step ③):
+
+<|ref|>text<|/ref|><|det|>[[71, 578, 463, 642]]<|/det|>
+- In reactions involving two or more reactants, the active site provides a template on which the substrates can come together in the proper orientation for a reaction to occur between them.
+
+<|ref|>text<|/ref|><|det|>[[71, 644, 464, 776]]<|/det|>
+- As the active site of an enzyme clutches the bound substrates, the enzyme may stretch the substrate molecules toward their transition state form, stressing and bending critical chemical bonds to be broken during the reaction. Because  \( E_{A} \)  is proportional to the difficulty of breaking the bonds, distorting the substrate helps it approach the transition state and thus reduces the amount of free energy that must be absorbed to achieve that state.
+
+<|ref|>text<|/ref|><|det|>[[71, 777, 464, 892]]<|/det|>
+- The active site may also provide a microenvironment that is more conducive to a certain reaction than the solution itself would be without the enzyme. For example, if the active site has amino acids with acidic R groups, it may provide a pocket of low pH in an otherwise neutral cell. Here, an acidic amino acid may facilitate  \( H^{+} \) transfer to the substrate as a key step in catalyzing the reaction.
+
+<|ref|>text<|/ref|><|det|>[[71, 893, 462, 925], [504, 43, 923, 98]]<|/det|>
+• Amino acids in the active site may directly participate in the chemical reaction. Sometimes this process involves ▼ Figure 8.16 The active site and catalytic cycle of an enzyme. An enzyme can convert one or more reactant molecules to one or more product molecules. The enzyme shown here converts two substrate molecules to two product molecules.
+
+<|ref|>text<|/ref|><|det|>[[512, 105, 677, 169]]<|/det|>
+1 Substrates enter the active site; enzyme changes shape such that its active site enfolds the substrate (induced fit).
+
+<|ref|>text<|/ref|><|det|>[[750, 105, 894, 168]]<|/det|>
+2 Substrates are held in the active site by weak interactions, such as hydrogen bonds and ionic bonds.
+
+<|ref|>image<|/ref|><|det|>[[512, 101, 925, 445]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 449, 888, 488], [505, 492, 890, 507]]<|/det|>
+VISUAL SKILLS The enzyme-substrate complex passes through a transition state (see Figure 8.13). Label the part of the cycle where the rate is measured.
+4 Substrates are converted to
+
+<|ref|>text<|/ref|><|det|>[[505, 508, 888, 523]]<|/det|>
+☑ Mastering Biology Animation: Enzymes: Steps in a Reaction
+
+<|ref|>text<|/ref|><|det|>[[530, 536, 896, 618]]<|/det|>
+brief covalent bonding between the substrate and the side chain of an amino acid of the enzyme. Subsequent steps restore the side chains to their original states so that the active site is the same after the reaction as it was before.
+
+<|ref|>text<|/ref|><|det|>[[503, 627, 901, 927]]<|/det|>
+The rate at which a particular amount of enzyme converts substrate to product is partly a function of the initial concentration of the substrate: The more substrate molecules that are available, the more frequently they access the active sites of the enzyme molecules. However, there is a limit to how fast the reaction can be pushed by adding more substrate to a fixed concentration of enzyme. At some point, the concentration of substrate will be high enough that all enzymatic molecules will have their active sites engaged. As soon as the product exits an active site, another substrate molecule that is more conducive to a certain reaction, the enzyme is said to be saturated, and the rate of the reaction is determined by the speed at which the active site converts substrate to product. When an enzyme population is saturated, the only way to increase the rate of product formation is to add more enzyme. Cells often increase the rate of a reaction by producing more enzyme molecules. You can graph the overall progress of an enzymatic reaction in the Scientific Skills Exercise.

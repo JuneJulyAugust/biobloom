@@ -1,0 +1,76 @@
+<|ref|>figure_title<|/ref|><|det|>[[93, 42, 378, 58]]<|/det|>
+Figure 8.18 Inhibition of enzyme activity.
+
+<|ref|>image<|/ref|><|det|>[[94, 66, 483, 220]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[100, 224, 262, 240]]<|/det|>
+(b) Competitive inhibition
+
+<|ref|>image<|/ref|><|det|>[[94, 223, 484, 370]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[100, 377, 283, 393]]<|/det|>
+(c) Noncompetitive inhibition
+
+<|ref|>image<|/ref|><|det|>[[94, 375, 485, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 403, 297, 491]]<|/det|>
+A noncompetitive inhibitor binds to the enzyme away from the active site, altering the shape of the enzyme so that even though the substrate can still bind, the active site functions much less effectively, if at all.
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 529, 475, 558]]<|/det|>
+## Mastering Biology Animation: Enzymes: Competitive Inhibition • Animation: Enzymes: Noncompetitive Inhibition
+
+<|ref|>text<|/ref|><|det|>[[89, 572, 481, 605]]<|/det|>
+enzymes in bacteria. For instance, penicillin blocks the active site of an enzyme that many bacteria use to make cell walls.
+
+<|ref|>text<|/ref|><|det|>[[88, 606, 495, 706]]<|/det|>
+Citing enzyme inhibitors that are metabolic poisons may give the impression that enzyme inhibition is generally abnormal and harmful. In fact, molecules naturally present in the cell often regulate enzyme activity by acting as inhibitors. Such regulation—selective inhibition—is essential to the control of cellular metabolism, as you’ll see in Concept 8.5.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 728, 328, 748]]<|/det|>
+## The Evolution of Enzymes
+
+<|ref|>text<|/ref|><|det|>[[88, 752, 490, 935], [538, 42, 939, 152]]<|/det|>
+EVOLUTION Thus far, biochemists have identified more than 4,000 different enzymes in various species, most likely a very small fraction of all enzymes. How did this grand profusion of enzymes arise? Recall that most enzymes are proteins, and proteins are encoded by genes. A permanent change in a gene, known as a mutation, can result in a protein with one or more changed amino acids. In the case of an enzyme, if the changed amino acids are in the active site or some other crucial region, the altered enzyme might have a novel activity or might bind to a different substrate. Under environmental conditions where the new function benefits the organism, natural selection would
+Figure 8.19 Mimicking evolution of an enzyme with a new function. Researchers tested whether the function of an enzyme called  \( \beta \) -galactosidase, which breaks down the sugar lactose, could change over time in populations of the bacterium Escherichia coli. After seven rounds of mutation and selection in the lab,  \( \beta \) -galactosidase evolved into an enzyme specialized for breaking down a sugar other than lactose. This ribbon model shows one subunit of the altered enzyme; six amino acids (blue dots) were different.
+
+<|ref|>text<|/ref|><|det|>[[540, 160, 732, 186]]<|/det|>
+Two changed amino acids were found near the active site.
+
+<|ref|>image<|/ref|><|det|>[[540, 190, 901, 370]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 371, 728, 397], [777, 370, 928, 396]]<|/det|>
+Two changed amino acids were found in the active site.
+Two changed amino acids were found on the surface.
+
+<|ref|>text<|/ref|><|det|>[[538, 420, 935, 520]]<|/det|>
+tend to favor the mutated form of the gene, causing it to persist in the population. This simplified model is generally accepted as the main way in which the multitude of different enzymes arose over the past few billion years of life’s history. Data supporting this model have been collected by researchers using a lab procedure that mimics evolution in natural populations (Figure 8.19).
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 528, 675, 543]]<|/det|>
+## CONCEPT CHECK 8.4
+
+<|ref|>text<|/ref|><|det|>[[540, 549, 909, 577]]<|/det|>
+1. Many spontaneous reactions occur very slowly. Why don’t all spontaneous reactions occur instantly?
+
+<|ref|>text<|/ref|><|det|>[[539, 579, 930, 606]]<|/det|>
+2. Say you are using a Bunsen burner in the lab. Why doesn’t the flame creep back into the gas line and set the gas supply on fire?
+
+<|ref|>text<|/ref|><|det|>[[539, 608, 920, 648]]<|/det|>
+3. WHAT IF? Malonate is an inhibitor of the enzyme succinate dehydrogenase. How would you determine whether malonate is a competitive or noncompetitive inhibitor?
+
+<|ref|>text<|/ref|><|det|>[[539, 650, 912, 715]]<|/det|>
+4. DRAW IT A mature lysosome has an internal pH of around 4.5. Using Figure 8.17b as a guide, draw a graph showing what you would predict for the rate of reaction for a lysosomal enzyme. Label its optimal pH, assuming its optimal pH matches its environment.
+
+<|ref|>text<|/ref|><|det|>[[707, 719, 920, 733]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 757, 641, 773]]<|/det|>
+## CONCEPT 8.5
+
+<|ref|>sub_title<|/ref|><|det|>[[539, 782, 875, 831]]<|/det|>
+## Regulation of enzyme activity helps control metabolism
+
+<|ref|>text<|/ref|><|det|>[[538, 835, 926, 935]]<|/det|>
+Chemical chaos would result if all of a cell’s metabolic pathways were operating simultaneously. Intrinsic to life’s processes is a cell’s ability to tightly regulate its metabolic pathways by controlling when and where its various enzymes are active. It does this either by switching on and off the genes that encode specific enzymes (which will be discussed in

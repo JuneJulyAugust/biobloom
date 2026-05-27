@@ -1,0 +1,104 @@
+<|ref|>image<|/ref|><|det|>[[106, 88, 333, 283]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[155, 298, 277, 316]]<|/det|>
+G₂ of Interphase
+
+<|ref|>image<|/ref|><|det|>[[396, 88, 614, 283]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[470, 299, 540, 316]]<|/det|>
+Prophase
+
+<|ref|>image<|/ref|><|det|>[[684, 89, 901, 284]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[80, 338, 201, 364], [250, 325, 337, 363]]<|/det|>
+Centrosomes (with centriole pairs)
+Chromosomes (duplicated, uncondensed)
+
+<|ref|>image<|/ref|><|det|>[[80, 325, 339, 602]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[78, 576, 140, 590], [175, 577, 225, 602]]<|/det|>
+Nucleolus
+Nuclear
+
+<|ref|>text<|/ref|><|det|>[[255, 576, 331, 602]]<|/det|>
+Plasma membrane
+
+<|ref|>image<|/ref|><|det|>[[355, 328, 640, 602]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[400, 576, 545, 603]]<|/det|>
+Two sister chromatids of one chromosome
+
+<|ref|>text<|/ref|><|det|>[[737, 299, 845, 315]]<|/det|>
+Prometaphase
+
+<|ref|>text<|/ref|><|det|>[[661, 337, 725, 376], [801, 336, 900, 364]]<|/det|>
+Fragments of nuclear envelope Nonkinetochore microtubules
+
+<|ref|>image<|/ref|><|det|>[[653, 328, 950, 602]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[120, 609, 268, 627]]<|/det|>
+## G₂ of Interphase
+
+<|ref|>text<|/ref|><|det|>[[66, 636, 321, 651]]<|/det|>
+• A nuclear envelope encloses the nucleus.
+
+<|ref|>text<|/ref|><|det|>[[66, 654, 334, 681]]<|/det|>
+• The nucleus contains one or more nucleoli (singular, nucleolus).
+
+<|ref|>text<|/ref|><|det|>[[66, 684, 330, 759]]<|/det|>
+• Two centrosomes have formed by duplication of a single centrosome. Centrosomes are regions in animal cells that organize the microtubules of the spindle. Each centrosome contains two centrioles.
+
+<|ref|>text<|/ref|><|det|>[[66, 763, 338, 802]]<|/det|>
+• Chromosomes, duplicated during S phase, cannot be seen individually because they have not yet condensed.
+
+<|ref|>text<|/ref|><|det|>[[74, 838, 321, 917]]<|/det|>
+The fluorescence micrographs show dividing lung cells from a newt; this species has 22 chromosomes. Chromosomes appear blue, microtubules green, and intermediate filaments red. For simplicity, the drawings show only 6 chromosomes.
+
+<|ref|>sub_title<|/ref|><|det|>[[449, 609, 533, 627]]<|/det|>
+## Prophase
+
+<|ref|>text<|/ref|><|det|>[[356, 636, 639, 676]]<|/det|>
+• The chromatin fibers become more tightly coiled, condensing into discrete chromosomes observable with a light microscope.
+
+<|ref|>text<|/ref|><|det|>[[357, 678, 504, 693]]<|/det|>
+• The nucleoli disappear.
+
+<|ref|>text<|/ref|><|det|>[[356, 696, 640, 759]]<|/det|>
+• Each duplicated chromosome appears as two identical sister chromatids joined at their centromeres and, often, all along their arms by cohesins, resulting in sister chromatid cohesion.
+
+<|ref|>text<|/ref|><|det|>[[356, 763, 641, 838]]<|/det|>
+• The mitotic spindle (named for its shape) begins to form. It is composed of the centrosomes and the microtubules that extend from them. The radial arrays of shorter microtubules that extend from the centrosomes are called asters (“stars”).
+
+<|ref|>text<|/ref|><|det|>[[356, 841, 641, 880]]<|/det|>
+• The centrosomes move away from each other, propelled partly by the lengthening microtubules between them.
+
+<|ref|>sub_title<|/ref|><|det|>[[730, 609, 856, 627]]<|/det|>
+## Prometaphase
+
+<|ref|>text<|/ref|><|det|>[[657, 636, 872, 651]]<|/det|>
+• The nuclear envelope fragments.
+
+<|ref|>text<|/ref|><|det|>[[657, 654, 940, 681]]<|/det|>
+• The microtubules extending from each centro-
+some can now invade the nuclear area.
+
+<|ref|>text<|/ref|><|det|>[[657, 684, 935, 710]]<|/det|>
+• The chromosomes have become even more condensed.
+
+<|ref|>text<|/ref|><|det|>[[657, 714, 944, 753]]<|/det|>
+• A kinetochore, a specialized protein structure, has now formed at the centromere of each chromatid (thus, two per chromosome).
+
+<|ref|>text<|/ref|><|det|>[[657, 756, 943, 796]]<|/det|>
+• The microtubules attach to the kinetochores, becoming “kinetochore microtubules,” which jerk the chromosomes back and forth.
+
+<|ref|>text<|/ref|><|det|>[[657, 799, 939, 839]]<|/det|>
+• Nonkinetochore microtubules interact with those from the opposite pole of the spindle, lengthening the cell.
+
+<|ref|>text<|/ref|><|det|>[[648, 868, 928, 921]]<|/det|>
+How many molecules of DNA are in the prometaphase drawing? How many molecules per chromosome? How many double helices are there per chromosome? Per chromatid?

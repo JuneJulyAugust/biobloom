@@ -1,0 +1,42 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 72, 476, 143]]<|/det|>
+## Linked genes tend to be inherited together because they are located near each other on the same chromosome
+
+<|ref|>text<|/ref|><|det|>[[88, 148, 490, 282]]<|/det|>
+The number of genes in a cell is far greater than the number of chromosomes; in fact, each chromosome (except the Y) has hundreds or thousands of genes. Genes located near each other on the same chromosome tend to be inherited together in genetic crosses; such genes are said to be genetically linked and are called linked genes. When geneticists follow linked genes in breeding experiments, the results deviate from those expected from Mendel’s law of independent assortment.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 42, 830, 62]]<|/det|>
+## How Linkage Affects Inheritance
+
+<|ref|>text<|/ref|><|det|>[[529, 66, 933, 283]]<|/det|>
+To see how linkage between genes affects the inheritance of two different characters, let’s examine another of Morgan’s Drosophila experiments. In this case, the characters are body color and wing size, each with two different phenotypes. Wild-type flies have gray bodies and normal-sized wings. In addition to these flies, Morgan had managed to obtain, through breeding, doubly mutant flies with black bodies and wings much smaller than normal, called vestigial wings. The mutant alleles are recessive to the wild-type alleles, and neither gene is on a sex chromosome. In his investigation of these two genes, Morgan carried out the crosses shown in Figure 15.9. The first was a P generation cross to generate F₁ dihybrid flies, and the second was essentially a testcross.
+
+<|ref|>sub_title<|/ref|><|det|>[[106, 292, 264, 309]]<|/det|>
+## Figure 15.9 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[105, 316, 682, 334]]<|/det|>
+## How does linkage between two genes affect inheritance of characters?
+
+<|ref|>text<|/ref|><|det|>[[104, 344, 914, 373]]<|/det|>
+Experiment Morgan wanted to know whether the genes for body color and wing size are genetically linked and, if so, how this affects their inheritance. The alleles for body color are  \( b^{+} \) (gray) and b (black), and those for wing size are  \( vg^{+} \) (normal) and  \( vg \)  (vestigial).
+
+<|ref|>text<|/ref|><|det|>[[131, 373, 375, 437]]<|/det|>
+Morgan mated true-breeding P (parental) generation flies—wild-type flies with black, vestigial-winged flies—to produce half of zygous  \( F_{1} \)  dihybrids ( \( b^{+}b^{-}v g^{+}vg \) ), all of
+
+<|ref|>text<|/ref|><|det|>[[131, 475, 369, 528]]<|/det|>
+He then mated wild-type F₁ dihybrid females with homozygous recessive males. This testcross will reveal the genotype of the eggs made by the dihybrid female.
+
+<|ref|>text<|/ref|><|det|>[[131, 562, 368, 614]]<|/det|>
+The male’s sperm contributes only recessive alleles, so the phenotype of the offspring reflects the genotype of the female’s eggs.
+
+<|ref|>text<|/ref|><|det|>[[131, 621, 359, 673]]<|/det|>
+Note: Although only females (with pointed abdomens) are shown, half the offspring in each class would be males (with rounded abdomens).
+
+<|ref|>image<|/ref|><|det|>[[400, 380, 930, 840]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 847, 516, 929], [530, 846, 886, 871]]<|/det|>
+Conclusion Since most offspring had a parental (P generation) phenotype, Morgan concluded that the genes for body color and wing size are genetically linked on the same chromosome. However, the production of a relatively small number of offspring with nonparental phenotypes indicated that some mechanism occasionally breaks the linkage between specific alleles of genes on the same chromosome.
+Data from T. H. Morgan and C. J. Lynch, The linkage of two factors in Drosophila that are not sex-linked, Biological Bulletin 23:174–182 (1912).
+
+<|ref|>text<|/ref|><|det|>[[530, 874, 920, 927]]<|/det|>
+WHAT IF? If the parental (P generation) flies had been true-breeding for gray body with vestigial wings and black body with normal wings, which phenotypic classes) would be largest among the testcross offspring?

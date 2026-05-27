@@ -1,0 +1,73 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 496, 175]]<|/det|>
+its concentration gradient, but only if the sucrose molecule travels in the company of an  \( H^{+} \) . The  \( H^{+} \) uses the transport protein as an avenue to diffuse down its own electrochemical gradient, which is maintained by the proton pump. Plants use  \( H^{+} \) /sucrose cotransport to load sucrose produced by photo-synthesis into cells in the veins of leaves. The vascular tissue of the plant can then distribute the sugar to roots and other nonphotosynthetic organs that do not make their own sugars.
+
+<|ref|>text<|/ref|><|det|>[[88, 176, 495, 441]]<|/det|>
+A similar cotransporter in animals transports  \( Na^{+} \) into intestinal cells together with glucose, which is moving down its concentration gradient into the cell. (The  \( Na^{+} \) is then pumped out of the cell into the blood on the other side by  \( Na^{+}/K^{+} \) pumps; see Figure 7.16.) Our understanding of  \( Na^{+}/K^{+} \) glucose cotransporters has helped us find more effective treatments for diarrhea, a serious problem in developing countries. Normally, sodium in waste is reabsorbed in the colon, maintaining constant levels in the body, but diarrhea expels waste so rapidly that reabsorption is not possible, and sodium levels fall precipitously. To treat this life-threatening condition, patients are given a solution to drink containing high concentrations of salt (NaCl) and glucose. The solutes are taken up by  \( Na^{+}/glucose \)  cotransporters on the surface of intestinal cells and passed through the cells into the blood. This simple treatment has lowered infant mortality worldwide.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 454, 453, 470]]<|/det|>
+## Mastering Biology BioFlix \( ^{®} \)  Animation: Active Transport
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 480, 232, 495]]<|/det|>
+## CONCEPT CHECK 7.4
+
+<|ref|>text<|/ref|><|det|>[[91, 501, 461, 541]]<|/det|>
+1. Na⁺/K⁺ pumps help nerve cells establish a voltage across their plasma membranes. Do these pumps use ATP or produce ATP? Explain.
+
+<|ref|>text<|/ref|><|det|>[[90, 543, 460, 584]]<|/det|>
+2. VISUAL SKILLS Compare the Na⁺/K⁺ pump in Figure 7.16 with the cotransporter in Figure 7.19. Explain why the Na⁺/K⁺ pump would not be considered a cotransporter.
+
+<|ref|>text<|/ref|><|det|>[[90, 586, 470, 639]]<|/det|>
+3. MAKE CONNECTIONS Review the characteristics of the lysosome in Concept 6.4. Given the internal environment of a lysosome, what transport protein might you expect to see in its membrane?
+
+<|ref|>text<|/ref|><|det|>[[260, 643, 475, 656]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 679, 196, 694]]<|/det|>
+## CONCEPT 7.5
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 705, 463, 775]]<|/det|>
+## Bulk transport across the plasma membrane occurs by exocytosis and endocytosis
+
+<|ref|>text<|/ref|><|det|>[[89, 781, 495, 847]]<|/det|>
+Large molecules, such as proteins and polysaccharides, generally don’t cross the membrane by diffusion or transport proteins. Instead, they usually enter and leave the cell in bulk, packaged in vesicles.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 860, 494, 876]]<|/det|>
+## Mastering Biology BioFlix \( ^{®} \)  Animation: Exocytosis and Endocytosis
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 886, 186, 904]]<|/det|>
+## Exocytosis
+
+<|ref|>text<|/ref|><|det|>[[89, 909, 490, 941], [533, 43, 705, 57]]<|/det|>
+The cell secretes certain molecules by the fusion of vesicles with the plasma membrane; this process is called exocytosis
+▼ Figure 7.20 Exocytosis.
+
+<|ref|>text<|/ref|><|det|>[[533, 65, 933, 80]]<|/det|>
+① A vesicle containing secretory proteins buds off from the Golgi.
+
+<|ref|>image<|/ref|><|det|>[[532, 86, 757, 270]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[770, 88, 925, 128], [771, 146, 921, 197]]<|/det|>
+② The vesicle travels along a microtubule to the plasma membrane.
+③ The outside of the vesicle binds to the inside of the plasma membrane.
+
+<|ref|>text<|/ref|><|det|>[[771, 213, 936, 264]]<|/det|>
+4 The two membranes fuse, releasing (secreting) the proteins outside the cell.
+
+<|ref|>text<|/ref|><|det|>[[532, 277, 932, 292]]<|/det|>
+5 The vesicle membrane becomes part of the plasma membrane.
+
+<|ref|>text<|/ref|><|det|>[[529, 320, 924, 452]]<|/det|>
+(Figure 7.20). A transport vesicle that has budded from the Golgi apparatus moves along a microtubule of the cytoskeleton to the plasma membrane. When the vesicle membrane and plasma membrane come into contact, specific proteins in both membranes rearrange the lipid molecules of the two bilayers so that the two membranes fuse. The contents of the vesicle spill out of the cell, and the vesicle membrane becomes part of the plasma membrane.
+
+<|ref|>text<|/ref|><|det|>[[529, 453, 934, 569]]<|/det|>
+Many secretory cells use exocytosis to export products. For example, cells in the pancreas that make insulin secrete it into the extracellular fluid by exocytosis. In another example, nerve cells use endocytosis to release neurotransmitters that signal other neurons or muscle cells (see Figure 7.1). When plant cells are making cell walls, exocytosis delivers some of the necessary proteins and carbohydrates from Golgi vesicles to the outside of the cell.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 587, 647, 605]]<|/det|>
+## Endocytosis
+
+<|ref|>text<|/ref|><|det|>[[529, 610, 933, 775]]<|/det|>
+In endocytosis, the cell takes in molecules and particulate matter by forming new vesicles from the plasma membrane. Although the proteins involved in the processes are different, the events of endocytosis look like the reverse of exocytosis. First, a small area of the plasma membrane sinks inward to form a pocket. Then, as the pocket deepens, it pinches in, forming a vesicle containing material that had been outside the cell. Study Figure 7.21 carefully to understand the three types of endocytosis: phagocytosis (“cellular eating”), pinocytosis (“cellular drinking”), and receptor-mediated endocytosis.
+
+<|ref|>text<|/ref|><|det|>[[529, 777, 934, 941]]<|/det|>
+Human cells use receptor-mediated endocytosis to take in cholesterol for membrane synthesis and the synthesis of other steroids. Cholesterol travels in the blood in particles called low-density lipoproteins (LDLs), each a complex of lipids and a protein. LDLs bind to LDL receptors on plasma membranes and then enter the cells by endocytosis. In the inherited disease familial hypercholesterolemia, characterized by a very high level of cholesterol in the blood, LDLs cannot enter cells because the LDL receptor proteins are defective or missing. Cholesterol thus accumulates in the blood, contributing to

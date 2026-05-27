@@ -1,0 +1,36 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 72, 444, 120]]<|/det|>
+## Glycolysis harvests chemical energy by oxidizing glucose to pyruvate
+
+<|ref|>text<|/ref|><|det|>[[59, 124, 450, 223]]<|/det|>
+The word glycolysis means “sugar splitting,” and that is exactly what happens during this pathway. Glucose, a six-carbon sugar, is split into two three-carbon sugars. These smaller sugars are then oxidized and their remaining atoms rearranged to form two molecules of pyruvate. (Pyruvate is the ionized form of pyruvic acid.)
+
+<|ref|>text<|/ref|><|det|>[[59, 224, 460, 389]]<|/det|>
+As summarized in Figure 9.7, glycolysis can be divided into two phases: the energy investment phase and the energy payoff phase. During the energy investment phase, the cell actually spends ATP. This investment is repaid with interest during the energy payoff phase, when ATP is produced by substrate-level phosphorylation and NAD⁺ is reduced to NADH by electrons released from the oxidation of glucose. The net energy yield from glycolysis, per glucose molecule, is 2 ATP plus 2 NADH. The ten steps of the glycolytic pathway are shown in Figure 9.8.
+
+<|ref|>text<|/ref|><|det|>[[59, 390, 464, 506]]<|/det|>
+All of the carbon originally present in glucose is accounted for in the two molecules of pyruvate; no carbon is released as  \( CO_{2} \)  during glycolysis. Glycolysis occurs whether or not  \( O_{2} \)  is present. However, if  \( O_{2} \)  is present, the chemical energy stored in pyruvate and NADH can be extracted by pyruvate oxidation, the citric acid cycle, and oxidative phosphorylation.
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 42, 833, 58]]<|/det|>
+Figure 9.7 The inputs and outputs of glycolysis.
+
+<|ref|>image<|/ref|><|det|>[[505, 66, 916, 504]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[337, 563, 884, 593], [338, 600, 583, 615]]<|/det|>
+Figure 9.8 The steps of glycolysis. Glycolysis, a source of ATP and NADH, takes place in the cytosol. Two of the enzymes (in steps ① and ③) are shown in Figure 6.32b.
+GLYCOLYSIS: Energy Investment Phase
+
+<|ref|>text<|/ref|><|det|>[[338, 624, 731, 652]]<|/det|>
+WHAT IF? What would happen if you removed the dihydroxyacetone phosphate generated in step 4 as fast as it was produced?
+
+<|ref|>image<|/ref|><|det|>[[60, 540, 333, 655]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[338, 654, 730, 652], [339, 655, 650, 653]]<|/det|>
+phosphoglycolate
+
+<|ref|>image<|/ref|><|det|>[[60, 688, 925, 919]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[733, 854, 911, 917]]<|/det|>
+Conversion between DHAP and G3P: This reaction never reaches equilibrium; G3P is used in the next step as fast as it forms.

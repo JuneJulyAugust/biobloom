@@ -1,0 +1,84 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 44, 205, 60]]<|/det|>
+## Coelom Formation
+
+<|ref|>text<|/ref|><|det|>[[63, 65, 261, 297]]<|/det|>
+During gastrulation, an embryo’s developing digestive tube initially forms as a blind pouch, the archenteron, which becomes the gut (Figure 32.10b). As the arch-enteron forms in protostome development, initially solid masses of mesoderm split and form the coelom. In contrast, in deuterostome development,
+
+<|ref|>text<|/ref|><|det|>[[63, 300, 260, 297]]<|/det|>
+its cavity becomes the coelom.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 313, 234, 330]]<|/det|>
+## Fate of the Blastopore
+
+<|ref|>text<|/ref|><|det|>[[63, 334, 264, 515], [282, 45, 750, 58]]<|/det|>
+Protostome and deuterostome development often differ in the fate of the blastopore, the indentation that during gastrulation leads to the formation of the archenteron (Figure 32.10c). After the
+The diagram shows a cross-section of an early embryo, with various structures labeled. The arrow indicates the direction in which fluid flows through the body of an embryo.
+
+<|ref|>text<|/ref|><|det|>[[63, 516, 260, 530]]<|/det|>
+the gastrula. In many species,
+
+<|ref|>text<|/ref|><|det|>[[282, 60, 485, 98]]<|/det|>
+shown here are useful general distinctions, though there are many variations and exceptions to them.
+
+<|ref|>text<|/ref|><|det|>[[63, 333, 264, 515]]<|/det|>
+Protostome and deuterostome development often differ in the fate of the blastopore, the indentation that during gastrulation leads to the formation of the archenteron (Figure 32.10c). After the
+
+<|ref|>text<|/ref|><|det|>[[64, 533, 468, 650]]<|/det|>
+the blastopore and this second opening become the two openings of the digestive tube: the mouth and the anus. In protostome development, the mouth generally develops from the first opening, the blastopore, and it is for this characteristic that the term protostome derives (from the Greek protsos, first, and stoma, mouth). In deuterostome development (from the Greek deuteros, second), the mouth is derived from the secondary opening, and the blastopore usually forms the anus.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 659, 212, 674]]<|/det|>
+## CONCEPT CHECK 32.3
+
+<|ref|>text<|/ref|><|det|>[[66, 680, 437, 707]]<|/det|>
+1. Compare three aspects of the early development of a snail (a mollusc) and a human (a chordate).
+
+<|ref|>text<|/ref|><|det|>[[65, 709, 416, 736]]<|/det|>
+2. Describe how animals that lack a body cavity exchange materials without an internal transport system.
+
+<|ref|>text<|/ref|><|det|>[[65, 738, 432, 779]]<|/det|>
+3. WHAT IF? Evaluate this claim: the details of their specific anatomy, worms, humans, and most other triploblasts have a shape analogous to that of a doughnut.
+
+<|ref|>text<|/ref|><|det|>[[231, 782, 448, 796]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[69, 806, 181, 822]]<|/det|>
+## CONCEPT 32.4
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 832, 445, 904]]<|/det|>
+## Views of animal phylogeny continue to be shaped by new molecular and morphological data
+
+<|ref|>text<|/ref|><|det|>[[64, 909, 456, 942], [501, 516, 910, 599]]<|/det|>
+As animals with diverse body plans radiated during the early Cambrian, some lineages arose, thrived for a period of time,
+and then became extinct, leaving no descendants. However, by 500 million years ago, most animal phyla with members alive today were established. Next, we’ll examine relationships among these taxa along with some remaining questions that are currently being addressed using genomic data.
+
+<|ref|>image<|/ref|><|det|>[[283, 45, 900, 508]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[501, 64, 666, 102], [700, 65, 890, 101]]<|/det|>
+Protostome development (examples: molluscs, annelids)
+Deuterostome development (examples: echinoderms, chordates)
+
+<|ref|>text<|/ref|><|det|>[[295, 114, 485, 202]]<|/det|>
+(a) Cleavage. In general, protostome development begins in the gastrula stage and continues through the blastopore. Deuterostome development is characterized by radial, indeterminate cleavage.
+
+<|ref|>text<|/ref|><|det|>[[303, 219, 480, 343]]<|/det|>
+(b) Coelom formation. Coelom formation begins in the gastrula stage. In protostome development, the coelom forms from splits in the mesoderm. In deuterostome development, the coelom forms from mesodermal outpocketings of the archenteron.
+
+<|ref|>text<|/ref|><|det|>[[293, 357, 468, 446]]<|/det|>
+(c) Fate of the blastopore. In protostome development, the mouth forms from the blastopore. In deuterostome development, the mouth forms a secondary opening.
+
+<|ref|>text<|/ref|><|det|>[[64, 948, 485, 964]]<|/det|>
+682 UNIT FIVE The Evolutionary History of Biological Diversity
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 625, 780, 644]]<|/det|>
+## The Diversification of Animals
+
+<|ref|>text<|/ref|><|det|>[[501, 649, 893, 781]]<|/det|>
+Zoologists currently recognize about three dozen phyla of extant animals, 15 of which are shown in Figure 32.11. Researchers infer evolutionary relationships among these phyla by analyzing whole genomes, as well as morphological traits, ribosomal RNA (rRNA) genes, Hox genes, protein-coding nuclear genes, and mitochondrial genes. Notice how the following points are reflected in Figure 32.11.
+
+<|ref|>text<|/ref|><|det|>[[515, 789, 900, 856]]<|/det|>
+1. All animals share a common ancestor. Current evidence indicates that animals are monophyletic, forming a clade called Metazoa. All extant and extinct animal lineages have descended from a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[515, 860, 910, 943]]<|/det|>
+2. Sponges are the sister group to all other animals.
+Sponges (phylum Porifera) are basal animals, having diverged from all other animals early in the history of the group. Recent morphological and phylogenetic analyses indicate that sponges are monophyletic, as shown here.

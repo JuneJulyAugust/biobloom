@@ -1,0 +1,105 @@
+<|ref|>sub_title<|/ref|><|det|>[[69, 122, 333, 138]]<|/det|>
+## CONCEPT 8.1
+
+<|ref|>text<|/ref|><|det|>[[58, 154, 441, 182]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 196, 155, 209]]<|/det|>
+## CONCEPT 8.4
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 215, 396, 246]]<|/det|>
+## An organism’s metabolism transforms matter and energy (pp. 144–147)
+
+<|ref|>text<|/ref|><|det|>[[61, 252, 466, 329]]<|/det|>
+• Metabolism is the collection of chemical reactions that occur in an organism. Enzymes catalyze reactions in intersecting metabolic pathways, which may be catabolic (breaking down molecules, releasing energy) or anabolic (building molecules, consuming energy). Bioenergetics is the study of the flow of energy through living organisms.
+
+<|ref|>text<|/ref|><|det|>[[61, 329, 465, 418]]<|/det|>
+• Energy is the capacity to cause change; some forms of energy do work by moving matter. Kinetic energy is associated with motion and includes thermal energy associated with random motion of atoms or molecules. Heat is thermal energy in transfer from one object to another. Potential energy is related to the location or structure of matter and includes chemical energy possessed by a molecule due to its structure.
+
+<|ref|>text<|/ref|><|det|>[[61, 418, 466, 484]]<|/det|>
+• The first law of thermodynamics, conservation of energy, states that energy cannot be created or destroyed, only transferred or transformed. The second law of thermodynamics states that spontaneous processes, those requiring no outside input of energy, increase the entropy (molecular disorder) of the universe.
+
+<|ref|>text<|/ref|><|det|>[[61, 492, 448, 519]]<|/det|>
+Explain how the highly ordered structure of a cell does not conflict with the second law of thermodynamics.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 532, 155, 546]]<|/det|>
+## CONCEPT 8.2
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 551, 455, 583]]<|/det|>
+## The free-energy change of a reaction tells us whether or not the reaction occurs spontaneously (pp. 147–150)
+
+<|ref|>text<|/ref|><|det|>[[61, 589, 465, 691]]<|/det|>
+• A living system’s free energy is energy that can do work under cellular conditions. The change in free energy ( \( \Delta G \) ) during a biological process is related directly to enthalpy change ( \( \Delta H \) ) and to the change in entropy ( \( \Delta S \) ):  \( \Delta G = \Delta H - T\Delta S \) . Organisms live at the expense of free energy. A spontaneous process occurs with no energy input; during such a process, free energy decreases and the stability of a system increases. At maximum stability, the system is at equilibrium and can do no work.
+
+<|ref|>text<|/ref|><|det|>[[61, 691, 458, 757]]<|/det|>
+• In an exergonic (spontaneous) chemical reaction, the products have less free energy than the reactants  \( (- \Delta G) \) . Endergonic (nonspontaneous) reactions require an input of energy  \( (+ \Delta G) \) . The addition of starting materials and the removal of end products prevent metabolism from reaching equilibrium.
+
+<|ref|>text<|/ref|><|det|>[[60, 765, 435, 804]]<|/det|>
+Explain the meaning of each component in the equation for the have less free energy than the reactants  \( (- \Delta G) \) . Endergonic (nonspontaneous) reactions require an input of energy  \( (+ \Delta G) \) . The addition of starting materials and the removal of end products prevent metabolism from reaching equilibrium.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 818, 155, 832]]<|/det|>
+## CONCEPT 8.3
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 837, 418, 868]]<|/det|>
+## ATP powers cellular work by coupling exergonic reactions to endergonic reactions (pp. 150–153)
+
+<|ref|>text<|/ref|><|det|>[[62, 874, 453, 901]]<|/det|>
+• ATP is the cell’s energy shuttle. Hydrolysis of its terminal phosphate yields ADP and  \( \left(D_{i}\right) \)  and releases free energy.
+
+<|ref|>text<|/ref|><|det|>[[62, 901, 465, 940], [525, 115, 896, 154]]<|/det|>
+• Through energy coupling, the exergonic process of ATP hydrolysis drives endergonic reactions by transfer of a phosphate group to specific reactants, forming a phosphorylated intermediate that is more reactive. ATP hydrolysis (sometimes with protein phosphorylation) also causes changes in the shape and binding affinities of transport and motor proteins.
+
+<|ref|>text<|/ref|><|det|>[[506, 153, 888, 168], [507, 176, 892, 191]]<|/det|>
+• Catabolic pathways drive regeneration of ATP from ADP + P \( _{i} \) .
+? Describe the ATP cycle: How is ATP used and regenerated in a cell?
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 204, 603, 218]]<|/det|>
+## CONCEPT 8.4
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 223, 886, 255]]<|/det|>
+## Enzymes speed up metabolic reactions by lowering energy barriers (pp. 153–159)
+
+<|ref|>text<|/ref|><|det|>[[506, 261, 907, 287]]<|/det|>
+• In a chemical reaction, the energy necessary to break the bonds of the reactants is the activation energy,  \( E_{A} \) .
+
+<|ref|>text<|/ref|><|det|>[[507, 287, 707, 300]]<|/det|>
+• Enzymes lower the  \( E_{A} \)  barrier:
+
+<|ref|>image<|/ref|><|det|>[[508, 310, 880, 476]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[635, 485, 789, 497]]<|/det|>
+Progress of the reaction
+
+<|ref|>text<|/ref|><|det|>[[506, 516, 901, 554]]<|/det|>
+• Each enzyme has a unique active site that binds one or more substrate(s), the reactants on which it acts. It then changes shape, binding the substrate(s) more tightly (induced fit).
+
+<|ref|>text<|/ref|><|det|>[[507, 554, 900, 592]]<|/det|>
+- The active site can lower an  \( E_{A} \)  barrier by orienting substrates correctly, straining their bonds, providing a favorable microenvironment, or even covalently bonding with the substrate.
+
+<|ref|>text<|/ref|><|det|>[[507, 593, 814, 606]]<|/det|>
+• Each enzyme has an optimal temperature and pH.
+
+<|ref|>text<|/ref|><|det|>[[507, 606, 897, 643]]<|/det|>
+• Inhibitors reduce enzyme function. A competitive inhibitor binds to the active site, whereas a noncompetitive inhibitor binds to a different site on the enzyme.
+
+<|ref|>text<|/ref|><|det|>[[507, 643, 896, 670]]<|/det|>
+• Natural selection, acting on organisms with variant enzymes, is responsible for the diversity of enzymes found in organisms.
+
+<|ref|>text<|/ref|><|det|>[[506, 679, 897, 706]]<|/det|>
+How do both activation energy barriers and enzymes help maintain the structural and metabolic order of life?
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 719, 603, 733]]<|/det|>
+## CONCEPT 8.5
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 739, 830, 770]]<|/det|>
+## Regulation of enzyme activity helps control metabolism (pp. 159–161)
+
+<|ref|>text<|/ref|><|det|>[[507, 776, 904, 867]]<|/det|>
+• Many enzymes are subject to allosteric regulation: Regulatory molecules, either activators or inhibitors, bind to specific regulatory sites, affecting the shape and function of the enzyme. In cooperativity, binding of one substrate molecule can stimulate binding or activity at other active sites. In feedback inhibition, the end product of a metabolic pathway allosterically inhibits the enzyme for a previous step in the pathway.
+
+<|ref|>text<|/ref|><|det|>[[507, 867, 904, 906]]<|/det|>
+• Some enzymes are grouped into complexes, some are incorporated into membranes, and some are contained inside organelles, increasing the efficiency of metabolic processes.
+
+<|ref|>text<|/ref|><|det|>[[506, 914, 890, 941]]<|/det|>
+? What roles do allosteric regulation and feedback inhibition play in the metabolism of a cell?

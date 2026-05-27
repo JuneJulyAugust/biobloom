@@ -1,0 +1,44 @@
+<|ref|>figure_title<|/ref|><|det|>[[67, 42, 434, 58]]<|/det|>
+Figure 17.18 The anatomy of a functioning ribosome.
+
+<|ref|>image<|/ref|><|det|>[[70, 64, 431, 320]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[77, 331, 460, 383]]<|/det|>
+(a) Computer model of functioning ribosome. This is a model of a bacterial ribosome, showing its overall shape. The eukaryotic ribosome is roughly similar. A ribosomal subunit is a complex of ribosomal RNA molecules and proteins.
+
+<|ref|>image<|/ref|><|det|>[[77, 392, 456, 562]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[76, 571, 457, 625]]<|/det|>
+(b) Schematic model showing binding sites. A ribosome has an mRNA binding site and three tRNA binding sites, known as the A, P, and E sites. This schematic ribosome will appear in later diagrams.
+
+<|ref|>image<|/ref|><|det|>[[77, 637, 456, 826]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[76, 833, 463, 910]]<|/det|>
+(c) Schematic model with mRNA and tRNA. A tRNA fits into the A site when its anticodon base-pairs with an mRNA codon. The P site holds the tRNA attached to the growing polypeptide. The A site holds the tRNA carrying the next amino acid to be added to the polypeptide chain. Discharged tRNAs leave from the E site. The polypeptide grows at its carboxyl end.
+
+<|ref|>text<|/ref|><|det|>[[506, 43, 904, 175]]<|/det|>
+cytoplasm. Completed ribosomal subunits are then exported via nuclear pores to the cytoplasm. In both bacteria and eukaryotes, a large and a small subunit join to form a functional ribosome only when attached to an mRNA molecule. About one-third of the mass of a ribosome is made up of proteins; the rest consists of three rRNA molecules (in bacteria) or four (in eukaryotes). Because most cells contain thousands of ribosomes, rRNA is the most abundant type of cellular RNA.
+
+<|ref|>text<|/ref|><|det|>[[505, 175, 907, 400]]<|/det|>
+The structure of a ribosome reflects its function of bringing an mRNA molecule together with tRNAs carrying amino acids. The mRNA itself has a binding site for the ribosome. (In the Scientific Skills Exercise, you can work with DNA sequences representing this binding site in a group of Escherichia coli genes.) The ribosome, in turn, has a binding site for mRNA, as well as three binding sites for tRNA (see Figure 17.18). The P site (peptidyl-tRNA binding site) holds the tRNA carrying the growing polypeptide chain, while the A site (aminoacyl-tRNA binding site) holds the tRNA carrying the next amino acid to be added to the chain. Discharged tRNAs leave the ribosome from the E site (exit site). The ribosome holds the tRNA and mRNA in close proximity and positions the new amino acid so that it can be added to the carboxyl end of the growing polypeptide. It then catalyzes the formation of the peptide bond.
+
+<|ref|>text<|/ref|><|det|>[[505, 400, 908, 473]]<|/det|>
+As the polypeptide becomes longer, it passes through an exit tunnel in the ribosome’s large subunit. When the polypeptide is complete, it is released from the exit tunnel.
+
+<|ref|>text<|/ref|><|det|>[[505, 473, 909, 624]]<|/det|>
+The widely accepted model is that tRNAs are the main constituent of the A and P sites and of the interface between the two subunits; it also acts as the catalyst of peptide bond formation. Thus, a ribosome could actually be considered one colossal ribozyme!
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 645, 713, 666]]<|/det|>
+## Building a Polypeptide
+
+<|ref|>text<|/ref|><|det|>[[505, 669, 910, 754]]<|/det|>
+We can divide translation, the synthesis of a polypeptide, into three stages: initiation, elongation, and termination. All three require protein “factors” that aid in the translation process. Some steps of initiation and elongation also require energy, provided by the hydrolysis of guanosine triphosphate (GTP).
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 765, 888, 782]]<|/det|>
+## Ribosome Association and Initiation of Translation
+
+<|ref|>text<|/ref|><|det|>[[505, 786, 910, 936]]<|/det|>
+The initiation stage of translation brings together an mRNA, a tRNA bearing the first amino acid of the polypeptide, and the two subunits of a ribosome. First, a small ribosomal subunit binds to both the mRNA and a specific initiator tRNA, which carries the amino acid methionine. In bacteria, the small subunit can bind the two in either order; it binds the mRNA at a specific RNA sequence, just upstream of the AUG start codon. In eukaryotic cells, the small subunit, with the initiator tRNA already bound, binds to the 5' cap of the mRNA and then moves, or scans,

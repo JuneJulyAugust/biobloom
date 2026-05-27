@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 483, 141]]<|/det|>
+under only far-red light with a wavelength of 750 nm. They concluded that chlorophyll f was functioning in place of chlorophyll a, enabling this cyanobacterium to flourish in very shaded conditions. Higher-wavelength light has less energy, so this observation extends the lower limit of energy (the “red limit”) needed for photosynthesis to occur.
+
+<|ref|>text<|/ref|><|det|>[[89, 142, 492, 441]]<|/det|>
+Other accessory pigments include carotenoids, hydrocarbons that are various shades of yellow and orange because they absorb violet and blue-green light (see Figure 10.9a). Carotenoids may broaden the spectrum of colors that can drive photosynthesis. However, a more important function of at least some carotenoids seems to be photoprotection: These compounds absorb and dissipate excessive light energy that would otherwise damage chlorophyll or interact with oxygen, forming reactive oxidative molecules that are dangerous to the cell. Interestingly, carotenoids similar to the photoprotective ones in chloroplasts have a protoprotective role in the human eye. (Carrots, known for aiding night vision, are rich in carotenoids.) These and related molecules are, of course, found naturally in many vegetables and fruits. They are also often advertised in health food products as “phytochemicals” (from the Greek phyton, plant), some of which have antioxidant properties. Plants can synthesize all the antioxidants they require, but humans and other animals must obtain some of them from their diets.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 467, 395, 487]]<|/det|>
+## Excitation of Chlorophyll by Light
+
+<|ref|>text<|/ref|><|det|>[[89, 490, 488, 625], [528, 42, 935, 174]]<|/det|>
+What exactly happens when chlorophyll and other pigments absorb light? The colors corresponding to the absorbed wavelengths disappear from the spectrum of the transmitted and reflected light, but energy cannot disappear. When a molecule absorbs a photon of light, one of the molecule’s electrons is elevated to an orbital where it has more potential energy (see Figure 2.6b). When the electron is in its normal orbital, the pigment molecule is said to be in its ground state. Absorption of a photon boosts an electron to an orbital and the pigment molecule is then said to be in an excited state. The only photons absorbed are those whose energy is exactly equal to the energy difference between the ground state and an excited state, and this energy difference varies from one kind of molecule to another. Thus, a particular compound absorbs only photons corresponding to specific wavelengths, which is why each pigment has a unique absorption spectrum.
+
+<|ref|>text<|/ref|><|det|>[[528, 175, 936, 490]]<|/det|>
+Once absorption of a photon raises an electron to an excited state, the electron cannot stay there long (Figure 10.11a). The excited state, like all high-energy states, is unstable. Generally, when isolated pigment molecules absorb light, their excited electron drops down to the ground-state orbital in a billionth of a second, releasing their excess energy as heat. This conversion of light energy to heat is what makes the top of an automobile so hot on a sunny day. (White cars are coolest because their paint reflects all wavelengths of visible light.) In isolation, some pigments, including chlorophyll, emit light as well as heat after absorbing photons. As excited electrons fall back to the ground state, photons are given off, an afterglow called fluorescence. An illuminated solution of chlorophyll isolated from chloroplasts will fluoresce in the red part of the spectrum and also give off heat (Figure 10.11b). This is best seen by illuminating with ultraviolet light, which chlorophyll can also absorb (see Figures 10.6 and 10.9a). Viewed under visible light, the fluorescence would be difficult to see against the green of the solution.
+
+<|ref|>text<|/ref|><|det|>[[89, 640, 400, 822]]<|/det|>
+▶ Figure 10.11 Excitation of isolated chlorophyll by light. (a) Absorption of a photon causes a transition of the chlorophyll molecule from its ground state to its excited state. The photon boosts an electron to an orbital where it has more potential energy. If the illuminated molecule exists in isolation, its excited electron immediately drops back down to the ground-state orbital, and its excess energy is given off as heat and fluorescence (light). (b) A chlorophyll solution excited with ultraviolet light fluoresces with a red-orange glow.
+
+<|ref|>text<|/ref|><|det|>[[89, 836, 345, 915]]<|/det|>
+WHAT IF? If a leaf containing the same concentration of chlorophyll as in the solution was exposed to the same ultraviolet light, no fluorescence would be seen. Propose an explanation for the difference in fluorescence emission between the solution and the leaf.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 513, 935, 552]]<|/det|>
+## A Photosystem: A Reaction-Center Complex Associated with Light-Harvesting Complexes
+
+<|ref|>text<|/ref|><|det|>[[528, 556, 929, 623]]<|/det|>
+Chlorophyll molecules excited by the absorption of light energy produce very different results in an intact chloroplast than they do in isolation (see Figure 10.11). In their native environment of the thylakoid membrane, chlorophyll
+
+<|ref|>image<|/ref|><|det|>[[380, 656, 728, 890]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[381, 906, 667, 921]]<|/det|>
+(a) Excitation of isolated chlorophyll molecule
+
+<|ref|>image<|/ref|><|det|>[[740, 647, 931, 899]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[745, 906, 850, 920]]<|/det|>
+(b) Fluorescence

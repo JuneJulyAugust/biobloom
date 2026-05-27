@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 480, 85]]<|/det|>
+Figure 7.14 The contractile vacuole of Paramecium. The vacuole collects fluid from canals in the cytoplasm. When full, the vacuole and canals contract, expelling fluid from the cell (LM).
+
+<|ref|>image<|/ref|><|det|>[[94, 93, 495, 219]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 230, 397, 245]]<|/det|>
+## Mastering Biology Video: Paramecium Vacuole
+
+<|ref|>text<|/ref|><|det|>[[89, 262, 495, 377]]<|/det|>
+opposes further water uptake. At this point, the cell is turgid (very firm), which is the healthy state for most plant cells. Plants that are not woody, such as moss plants, depend for mechanical support on cells kept turgid by a surrounding hypotonic solution. If a plant’s cells and surroundings are isotonic, there is no net tendency for water to enter and the cells become flaccid (limp); the plant wilts.
+
+<|ref|>text<|/ref|><|det|>[[89, 378, 496, 511]]<|/det|>
+However, a cell wall is of no advantage if the cell is immersed in a hypertonic environment. In this case, a plant cell, like an animal cell, will lose water to its surroundings and shrink. As the plant cell shrivels, its plasma membrane pulls away from the cell wall at multiple places. This phenomenon, called plasmolysis, causes the plant to wilt and can lead to plant death. The walled cells of bacteria and fungi also plasmolyze in hypertonic environments.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 533, 443, 572]]<|/det|>
+## Facilitated Diffusion: Passive Transport Aided by Proteins
+
+<|ref|>text<|/ref|><|det|>[[89, 577, 497, 709]]<|/det|>
+Let’s look more closely at how water and certain hydrophilic solutes cross a membrane. As mentioned earlier, many polar molecules and ions blocked by the lipid bilayer of the membrane diffuse passively with the help of transport proteins that span the membrane. This phenomenon is called facilitated diffusion. Cell biologists are still trying to learn exactly how various transport proteins facilitate diffusion. Most transport proteins are very specific: They transport some substances but not others.
+
+<|ref|>text<|/ref|><|det|>[[89, 710, 495, 926]]<|/det|>
+As mentioned earlier, the two types of transport proteins are channel proteins and carrier proteins. Channel proteins simply provide corridors that allow specific molecules or ions to cross the membrane (Figure 7.15a). The hydrophilic passageways provided by these proteins can allow water molecules or small ions to diffuse very quickly from one side of the membrane to the other. Aquaporins, the water channel proteins, facilitate the massive levels of diffusion of water (osmosis) that occur in plant cells and in animal cells such as red blood cells (see Figure 7.13). Certain kidney cells also have a high number of aquaporins, allowing them to reclaim water from urine before it is excreted. If the kidneys didn’t perform this function, you would excrete about 180 L of urine per day—and have to drink an equal volume of water!
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 42, 928, 98]]<|/det|>
+Figure 7.15 Two types of transport proteins that carry out facilitated diffusion. In both cases, the protein can transport the solute in either direction, but the net movement is down the concentration gradient of the solute.
+
+<|ref|>image<|/ref|><|det|>[[532, 103, 870, 219]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 232, 650, 348], [658, 365, 864, 379]]<|/det|>
+(b) A carrier protein alternates between two shapes, moving a solute across the membrane during the shape change.
+Mastering Biology Animation: Facilitated Diffusion
+
+<|ref|>image<|/ref|><|det|>[[531, 232, 870, 352]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 403, 930, 485], [531, 486, 730, 718]]<|/det|>
+Channel proteins that transport ions are called ion channels. Many ion channels function as gated channels, which open or close in response to a stimulus (see Figure 11.8). For some gated channels, the stimulus is electrical. In a nerve cell, for example, a potassium ion channel protein (see com-
+puter model) opens in response
+to an electrical stimulus, allowing a stream of potassium ions to leave the cell. This restores the cell’s ability to fire again.
+Potassium ion channel proteins are important because they open or close in response to the cell’s ability to fire again. Other gated channels have a chemical stimulus: They open or close when a specific substance (not the one to be transported) binds to the channel. Ion channels are important in the functioning of the nervous system, as you’ll learn in Chapter 48.
+
+<|ref|>image<|/ref|><|det|>[[732, 490, 997, 710]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 744, 820, 785], [751, 492, 936, 547]]<|/det|>
+Mastering Biology
+Interview with Elba Serrano: Investigating how ion channels enable you to hear
+Potassium ion channel protein (See also the side view of a calcium channel protein in Figure 6.32a.)
+
+<|ref|>image<|/ref|><|det|>[[555, 744, 575, 758]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 809, 936, 925]]<|/det|>
+Carrier proteins, such as the glucose transporter mentioned earlier, seem to undergo a subtle change in shape that somehow translocates the solute-binding site across the membrane (Figure 7.15b). Such a change in shape may be triggered by the binding and release of the transported molecule. Like ion channels, carrier proteins involved in facilitated diffusion result in the net movement of a substance down

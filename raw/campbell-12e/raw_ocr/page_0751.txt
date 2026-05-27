@@ -1,0 +1,74 @@
+<|ref|>sub_title<|/ref|><|det|>[[87, 81, 348, 125]]<|/det|>
+## Determining the Equation of a Regression Line
+
+<|ref|>text<|/ref|><|det|>[[87, 133, 310, 238], [86, 237, 488, 305]]<|/det|>
+How Has Brain Volume Changed Over Time in the Hominin Lineage?
+Lineage? The hominin taxon includes Homo sapiens and about 20 extinct species that are thought to represent early relatives of humans. Researchers have found that the brain volume of the earliest hominins ranged between 300 and 4500 cm \( ^{3} \) , similar to the brain volume of chimpanzees. The brain volumes of modern humans range between 1,200 and 1,800 cm \( ^{3} \) . In this exercise, you’ll examine how mean brain volume changed over time and across various hominin species.
+
+<|ref|>image<|/ref|><|det|>[[325, 123, 480, 222]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[86, 316, 485, 371], [531, 80, 912, 108]]<|/det|>
+How the Study Was Done In this table, \(x_{i}\) is the mean age of each hominin species, and \(y_{i}\) is the mean brain volume (cm³). Ages with negative values represent millions of years before the present (which has an age of 0.0).
+values of y become larger as values of x become larger. When m = 0, y has a constant value (b).
+
+<|ref|>table<|/ref|><|det|>[[90, 378, 488, 617]]<|/det|>
+<table><tr><td>Hominin Species</td><td>Mean age (millions of years;  \( x_{i} \) )</td><td>\( x_{i} - \bar{x} \)</td><td>Mean Brain Volume (cm \( ^{3} \) ;  \( y_{i} \) )</td><td>\( \bar{y}_{i} - \bar{y} \)</td><td>\( (x_{i} - \bar{x}) \times (y_{i} - \bar{y}) \)</td></tr><tr><td>Ardipithecus ramidus</td><td>-4.4</td><td></td><td>325</td><td></td><td></td></tr><tr><td>Australopithecus afarensis</td><td>-3.4</td><td></td><td>375</td><td></td><td></td></tr><tr><td>Homo habilis</td><td>-1.9</td><td></td><td>550</td><td></td><td></td></tr><tr><td>Homo ergaster</td><td>-1.6</td><td></td><td>850</td><td></td><td></td></tr><tr><td>Homo erectus</td><td>-1.2</td><td></td><td>1,000</td><td></td><td></td></tr><tr><td>Homo heidelbergensis</td><td>-0.5</td><td></td><td>1,200</td><td></td><td></td></tr><tr><td>Homo neanderthalensis</td><td>-0.1</td><td></td><td>1,400</td><td></td><td></td></tr><tr><td>Homo sapiens</td><td>0.0</td><td></td><td>1,350</td><td></td><td></td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[88, 621, 341, 634]]<|/det|>
+Data from Dean Falk, Florida State University, 2013.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 646, 245, 660]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[86, 662, 486, 702]]<|/det|>
+How did the brain volume of hominin species change over time? In particular, is there a linear (straight-line) relationship between brain volume and time?
+
+<|ref|>text<|/ref|><|det|>[[86, 702, 483, 755]]<|/det|>
+To find out, we’ll perform a linear regression, a technique for determining the equation for the straight line that provides a “best fit” to a set of data. Recall that the equation for a straight line between two variables, x and y, is
+
+<|ref|>equation<|/ref|><|det|>[[300, 756, 333, 769]]<|/det|>
+ \[ y=mx+b \] 
+
+<|ref|>text<|/ref|><|det|>[[85, 771, 486, 839]]<|/det|>
+In this equation, m represents the slope of the line, while b represents the y-intercept (the point at which the straight line crosses the y-axis). When m < 0, the line has a negative slope, indicating that the values of y become smaller as values of x become larger. When m > 0, the line has a positive slope, meaning that the
+
+<|ref|>text<|/ref|><|det|>[[85, 875, 475, 941], [531, 108, 907, 134]]<|/det|>
+the neck. Compared to the australopithecus, H. habilis had a shorter jaw and a larger brain volume, about 550–750 cm \( ^{3} \) . Sharp stone tools have also been found with some fossils of H. habilis (the name means “handy man”).
+The correlation coefficient, r, can be used to calculate the values of m and b in a linear regression:
+
+<|ref|>equation<|/ref|><|det|>[[644, 139, 821, 166]]<|/det|>
+ \[ m=r\frac{S_{y}}{S_{x}}\mathrm{\quad and\quad }b=\bar{y}-\overline{m}\bar{x}. \] 
+
+<|ref|>text<|/ref|><|det|>[[530, 170, 930, 237]]<|/det|>
+In these equations, \(s_{x}\) and \(s_{y}\) are the standard deviations of variables x and y, respectively, while \(\bar{x}\) and \(\bar{y}\) are the means of those two variables. (See the Scientific Skills Exercise for Chapter 32 for more information about the correlation coefficient, mean, and standard deviation.)
+
+<|ref|>text<|/ref|><|det|>[[531, 243, 928, 297]]<|/det|>
+1. Calculate the mean ( \( \bar{x} \)  and  \( \bar{y} \) ) from the n = 8 data points in the table. Next, fill in the ( \( x_{i} - \bar{x} \) ) and ( \( y_{i} - \bar{y} \) ) columns in the data table, and use those results to calculate the standard deviations  \( s_{x} \)  and  \( s_{y} \) .
+
+<|ref|>text<|/ref|><|det|>[[531, 298, 916, 325]]<|/det|>
+2. As described in the Scientific Skills Exercise for Chapter 32, the formula for a correlation coefficient is
+
+<|ref|>equation<|/ref|><|det|>[[666, 326, 806, 359]]<|/det|>
+ \[ r=\frac{\sum(x_{i}-\bar{x})(y_{i}-\bar{y})}{(n-1)(s_{x}s_{y})} \] 
+
+<|ref|>text<|/ref|><|det|>[[540, 363, 933, 429]]<|/det|>
+Fill in the column in the data table for the product \((x_{i}-\bar{x})\times(y_{i}-\bar{y})\). Use these values and the standard deviations versus the mean age of the species. Be careful to select and label your axes correctly. (c) Plot the data from the table on the same graph that shows the regression line. Does the regression line appear to provide a reasonable fit to the data?
+
+<|ref|>text<|/ref|><|det|>[[531, 430, 935, 471]]<|/det|>
+3. Based on the value of r that you calculated in question 2, describe the regression line for any particular value of x. For example, suppose that a linear regression indicated that
+
+<|ref|>text<|/ref|><|det|>[[539, 471, 935, 565]]<|/det|>
+m = 2 and b = 4. In this case, when x = 5, we expect that y = 2x + 4 = (2 × 5) + 4 = 14. Based on the values of m and b that you determined in question 4, use this approach to determine the expected mean brain volume for a hominin that lived 4 million years ago (that is, x = -4).
+
+<|ref|>text<|/ref|><|det|>[[531, 567, 922, 673]]<|/det|>
+5. The equation for a regression line can be used to calculate the value of y expected for any particular value of x. For example, suppose that a linear regression indicated that m = 2 and b = 4. In this case, when x = 5, we expect that y = 2x + 4 = (2 × 5) + 4 = 14. Based on the values of m and b that you determined in question 4, use this approach to determine the expected mean brain volume for a hominin that lived 4 million years ago (that is, x = -4).
+
+<|ref|>text<|/ref|><|det|>[[531, 678, 920, 797]]<|/det|>
+6. The slope of a line can be defined as  \( m = \frac{y_{2} - y_{1}}{x_{2} - x_{1}} \) , where  \( (x_{1}, y_{1}) \)  and  \( (x_{2}, y_{2}) \)  are the coordinates of two points on the line. As such, the slope represents the ratio of the rise of a line (how much the line rises vertically) to the run of the line between two variables, x and y is.
+
+<|ref|>text<|/ref|><|det|>[[531, 811, 899, 839]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[530, 875, 922, 942]]<|/det|>
+Fossils from 1.9 to 1.5 million years ago mark a new stage in hominin evolution. A number of paleoanthropologists recognize these fossils as those of a distinct species, Homo ergaster. Homo ergaster had a substantially larger brain than

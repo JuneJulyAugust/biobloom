@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 488, 126]]<|/det|>
+of dinosaurs built nests and sat on their eggs. Finally, by supporting predictions based on the phylogenetic hypothesis shown in Figure 26.16, fossil discoveries of nests and parental care in dinosaurs provide independent data that suggest that the hypothesis is correct.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 138, 242, 153]]<|/det|>
+## CONCEPT CHECK 26.3
+
+<|ref|>text<|/ref|><|det|>[[92, 158, 477, 199]]<|/det|>
+1. To distinguish a particular clade of mammals within the larger clade that corresponds to class Mammalia, would hair be a useful character? Why or why not?
+
+<|ref|>text<|/ref|><|det|>[[91, 201, 460, 228]]<|/det|>
+2. The most parsimonious tree of evolutionary relationships can be inaccurate. How can this occur?
+
+<|ref|>text<|/ref|><|det|>[[91, 230, 470, 296]]<|/det|>
+3. WHAT IF? Draw a phylogenetic tree that includes the relationships from Figure 25.7 and Figure 26.16. Traditionally, all the taxa shown besides birds and mammals were classified as reptiles. Would a cladistic approach support that classification? Explain.
+
+<|ref|>text<|/ref|><|det|>[[262, 300, 475, 314]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 339, 211, 355]]<|/det|>
+## CONCEPT 26.4
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 364, 475, 410]]<|/det|>
+## An organism’s evolutionary history is documented in its genome
+
+<|ref|>text<|/ref|><|det|>[[88, 416, 497, 600], [529, 42, 939, 342]]<|/det|>
+As you have seen in this chapter, comparisons of nucleic acids or other molecules can be used to deduce relatedness. In some cases, such comparisons can reveal phylogenetic relationships that cannot be determined by nonmolecular methods such as comparative anatomy. For example, the analysis of molecular data helps us uncover evolutionary relationships between groups that have little common ground for morphological comparison, such as animals and fungi. And molecular methods allow us to reconstruct phylogenies among groups of present-day organisms for which the fossil record is poor or lacking entirely.
+Different genes can evolve at different rates, even in the same evolutionary lineage. As a result, molecular trees can represent short or long periods of time, depending on which genes are used. For example, the DNA that codes for ribosomal RNA (rRNA) changes relatively slowly. Therefore, comparisons of DNA sequences in these genes are useful for investigating relationships between taxa that diverged hundreds of millions of years ago. Studies of rRNA sequences indicate, for instance, that fungi are more closely related to animals than to plants. In contrast, mitochondrial DNA (mtDNA) evolves relatively rapidly and can be used to explore recent evolutionary events. One research team has traced the relationships among Native American groups through their mtDNA sequences. The molecular findings corroborate other evidence that the Pima of Arizona, the Maya of Mexico, and the Yanomami of Venezuela are closely related, probably descending from the first of three waves of immigrants that crossed the Bering Land Bridge from Asia to the Americas about 15,000 years ago.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 359, 872, 378]]<|/det|>
+## Gene Duplications and Gene Families
+
+<|ref|>text<|/ref|><|det|>[[529, 382, 937, 531]]<|/det|>
+What do molecular data reveal about the evolutionary history of genome change? Consider gene duplication, which can play an important role in evolution because it increases the types of homologous genes (Figure 26.18): orthologous genes and paralogous genes. In orthologous genes from the Greek orthos, exact), the homology is the result of a speciation event
+
+<|ref|>text<|/ref|><|det|>[[530, 532, 936, 598]]<|/det|>
+Accounting for such duplications leads us to distinguish two types of homologous genes (Figure 26.18): orthologous genes and paralogous genes. In orthologous genes from the Greek orthos, exact), the homology is the result of a speciation event
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 613, 580, 642]]<|/det|>
+▼ Figure 26.18 Two types of homologous genes. Colored bands mark regions of the genes where differences in base sequences have accumulated.
+
+<|ref|>image<|/ref|><|det|>[[99, 652, 521, 914]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[525, 654, 851, 670]]<|/det|>
+(b) Formation of paralogous genes: within a species
+
+<|ref|>image<|/ref|><|det|>[[530, 674, 933, 914]]<|/det|>

@@ -1,0 +1,43 @@
+<|ref|>sub_title<|/ref|><|det|>[[91, 43, 353, 61]]<|/det|>
+## Exploration and Observation
+
+<|ref|>text<|/ref|><|det|>[[90, 66, 488, 248]]<|/det|>
+Biology, like other sciences, begins with careful observations. In gathering information, biologists often use tools such as microscopes, precision thermometers, or high-speed cameras that extend their senses or facilitate careful measurement. Observations can reveal valuable information about the natural world. For example, a series of detailed observations have shaped our understanding of cell structure, and another set of observations is currently expanding our databases of genome sequences from diverse species and databases of genes whose expression is altered in various diseases.
+
+<|ref|>text<|/ref|><|det|>[[90, 250, 490, 398]]<|/det|>
+In exploring nature, biologists also rely heavily on the scientific literature, the published contributions of fellow scientists. By reading about and understanding past studies, scientists can build on the foundation of existing knowledge, focusing their investigations on observations that are original and on hypotheses that are consistent with previous findings. Identifying publications relevant to a new line of research is now easier than at any point in the past, thanks to indexed and searchable electronic databases.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 419, 365, 438]]<|/det|>
+## Gathering and Analyzing Data
+
+<|ref|>text<|/ref|><|det|>[[90, 442, 480, 740]]<|/det|>
+Recorded observations are called data. Put another way, data are items of information on which scientific inquiry is based. The term data implies numbers to many people. But some data are qualitative, often in the form of recorded descriptions rather than numerical measurements. For example, Jane Goodall spent decades recording her observations of chimpanzee behavior during field research in a Tanzanian jungle (Figure 1.21). In her studies, Goodall also enriched the field of animal behavior with volumes of quantitative data, such as the frequency and duration of specific behaviors for different members of a group of chimpanzees in a variety of situations. Quantitative data are generally expressed as numerical measurements and often organized into tables and graphs. Scientists analyze their data using a type of mathematical statistics to test whether their results are significant or merely due to random fluctuations. All results presented in this text have been shown to be statistically significant.
+
+<|ref|>text<|/ref|><|det|>[[90, 741, 490, 923]]<|/det|>
+Collecting and analyzing observations can lead to important conclusions based on a type of logical called inductive reasoning. Through induction, we derive generalizations from a large number of specific observations. “The sun always rises in the east” is one example. Another biological example is the generalization “All organisms are made of cells,” which was based on two centuries of microscopic observations made by biologists examining cells in diverse biological specimens. Careful observations and data analyses, along with generalizations reached by induction, are fundamental to our understanding of nature.
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 43, 929, 84]]<|/det|>
+Figure 1.21 Jane Goodall collecting qualitative data on chimpanzee behavior. Goodall recorded her observations in field notebooks, often with sketches of the animals' behavior.
+
+<|ref|>image<|/ref|><|det|>[[533, 91, 931, 310]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[536, 330, 740, 372]]<|/det|>
+Mastering Biology
+Interview with Jane Goodall:
+Living with chimpanzees
+
+<|ref|>image<|/ref|><|det|>[[830, 325, 890, 375]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 402, 829, 421]]<|/det|>
+## Forming and Testing Hypotheses
+
+<|ref|>text<|/ref|><|det|>[[530, 426, 896, 557]]<|/det|>
+Our innate curiosity often stimulates us to pose questions about the natural basis for the phenomena we observe in the world. What caused the different chimpanzee behaviors observed in the wild? What explains the variation in coat color among the mice of a single species, shown in Figure 1.1? Answering such questions usually involves forming and testing logical explanations—that is, hypotheses.
+
+<|ref|>text<|/ref|><|det|>[[530, 559, 930, 706]]<|/det|>
+In science, a hypothesis is an explanation, based on observations and assumptions, that leads to a testable prediction. Said another way, a hypothesis is an explanation on trial. The hypothesis is usually a rational accounting for a set of observations, based on the available data and guided by inductive reasoning. A scientific hypothesis must lead to predictions that can be tested by making additional observations or by performing experiments. An experiment is a scientific test, carried out under controlled conditions.
+
+<|ref|>text<|/ref|><|det|>[[530, 707, 931, 923]]<|/det|>
+We all make observations and develop questions and hypotheses in solving everyday problems. Let’s say, for example, that your desk lamp is plugged in and turned on but the bulb isn’t lit. That’s an observation. The question is obvious: Why doesn’t the lamp work? Two reasonable hypotheses based on your experience are that (1) the bulb is burnt out or (2) the bulb is not screwed in properly. Each of these alternative hypotheses leads to predictions you can test with experiments. For example, the burnt-out bulb hypothesis predicts that replacing the bulb will fix the problem. Figure 1.22 diagrams this informal inquiry. Figuring things out in this way by trial and error is a hypothesis-based approach.

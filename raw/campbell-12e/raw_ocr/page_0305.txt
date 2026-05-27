@@ -1,0 +1,42 @@
+<|ref|>sub_title<|/ref|><|det|>[[89, 43, 388, 76]]<|/det|>
+## New Combinations of Alleles: Variation for Natural Selection
+
+<|ref|>text<|/ref|><|det|>[[89, 81, 495, 362]]<|/det|>
+EVOLUTION The physical behavior of chromosomes during meiosis contributes to the generation of variation in offspring (see Concept 13.4). Each pair of homologous chromosomes lines up independently of other pairs during metaphase I, and crossing over prior to that, during prophase I, can mix and match parts of maternal and paternal homologs. Mendel's elegant experiments show that the behavior of the abstract entities known as genes—or, more concretely, alleles of genes—also leads to variation in offspring (see Concept 14.1). Now, putting these different ideas together, you can see that the recombinant chromosomes resulting from crossing over may bring alleles together in new combinations, and the subsequent events of meiosis distribute to gametes the recombinant chromosomes in a multitude of combinations, such as the new variants seen in Figures 15.9 and 15.10. Random fertilization then increases even further the number of variant allele combinations that can be created.
+
+<|ref|>text<|/ref|><|det|>[[89, 363, 492, 530]]<|/det|>
+This abundance of genetic variation provides the raw material on which natural selection works. If the traits conferred by particular combinations of alleles are better suited for a given environment, organisms possessing those genotypes will be expected to thrive and leave more offspring, ensuring the continuation of their genetic complement. In the next generation, of course, the alleles will be shuffled anew. Ultimately, the interplay between environment and phenotype (and thus genotype) will determine which genetic combinations persist over time.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 551, 491, 591]]<|/det|>
+## Mapping the Distance Between Genes Using Recombination Data: Scientific Inquiry
+
+<|ref|>text<|/ref|><|det|>[[89, 595, 488, 677]]<|/det|>
+The discovery of linked genes and recombination due to crossing over motivated one of Morgan’s students, Alfred H. Sturtevant, to work out a method for constructing a genetic map, an ordered list of the genetic loci along a particular chromosome.
+
+<|ref|>text<|/ref|><|det|>[[89, 679, 496, 927], [535, 43, 937, 290]]<|/det|>
+Sturtevant hypothesized that the percentage of recombinant offspring, the recombination frequency, calculated from experiments like the one in Figures 15.9 and 15.10, depends on the distance between genes on a chromosome. He assumed that crossing over is a random event, with the chance of crossing over approximately equal at all points along a chromosome. Based on these assumptions, Sturtevant predicted that the farther apart two genes are, the higher the probability that a crossover will occur between them and therefore the higher the recombination frequency. His reasoning was simple: The greater the distance between two genes, the more points there are between them where crossing over can occur. Using recombination data from various fruit fly crosses, Sturtevant proceeded to assign relative positions to genes on the same chromosomes—that is, to map genes.
+A genetic map based on recombination frequencies is called a linkage map. Figure 15.11 shows Sturtevant's linkage map of three genes: the body color (b) and wing size (vg) genes depicted in Figure 15.10 and a third gene, called cinabara (cn). Cinnabar is one of many Drosophila genes affecting eye color. Cinnabar eyes, a mutant phenotype, are a brighter red than the wild-type color. The recombination frequency between cn and b is 99%; that between cn and vg, 9.5%; and that between b and vg, 17%. In other words, crossovers between cn and b and between cn and vg are about half as frequent as crossovers between b and vg. Only a map that locates cn about midway between b and vg is consistent with these data, as you can prove to yourself by drawing alternative maps. Sturtevant expressed the distances between genes in map units, defining one map unit as equivalent to a 1% recombination frequency.
+
+<|ref|>text<|/ref|><|det|>[[536, 292, 933, 325]]<|/det|>
+In practice, the interpretation of recombination data is more complicated than this example suggests. Some genes
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 354, 799, 370]]<|/det|>
+## √ Figure 15.11 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 378, 778, 396]]<|/det|>
+## Constructing a Linkage Map
+
+<|ref|>text<|/ref|><|det|>[[546, 410, 922, 438]]<|/det|>
+Application A linkage map shows the relative locations of genes along a chromosome.
+
+<|ref|>text<|/ref|><|det|>[[545, 444, 926, 577]]<|/det|>
+Technique A linkage map is based on the assumption that the probability of a crossover between two genetic loci is proportional to the distance separating the loci. The recombination frequencies used to construct a linkage map for particular chromosome are obtained from experimental crosses, such as the cross depicted in Figures 15.9 and 15.10. The distances between genes are expressed as map units, with one map unit equivalent to a 1% recombination frequency. Genes are arranged on the chromosome in the order that best fits the data.
+
+<|ref|>text<|/ref|><|det|>[[545, 582, 926, 649]]<|/det|>
+Results In this example, the observed recombination frequencies between three Drosophila gene pairs (b and cn, 9%; cn and vg, 9.5%; and b and vg, 17%) best fit a linear order in which cn is positioned about halfway between the other two genes:
+
+<|ref|>image<|/ref|><|det|>[[550, 655, 920, 771]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[545, 779, 931, 912]]<|/det|>
+The b-vg recombination frequency (17%) is slightly less than the sum of the b-cn and cn-vg frequencies  \( (9 + 9.5 = 18.5\%) \)  because of the few times that one crossover occurs between b and cn and another crossover occurs between cn and vg. The second crossover would “cancel out” the first, reducing the observed b-vg recombination frequency while contributing to the frequency between each of the closer pairs of genes. The value of 18.5% (185 map units) is closer to the actual distance between the genes. In practice, a geneticist would add the smaller distances in constructing a map.

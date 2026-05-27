@@ -1,0 +1,31 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 72, 380, 169]]<|/det|>
+## DNA sequencing and DNA cloning are valuable tools for genetic engineering and biological inquiry
+
+<|ref|>text<|/ref|><|det|>[[63, 173, 465, 422]]<|/det|>
+The discovery of the structure of the DNA molecule, and specifically the recognition that its two strands are complementary to each other, opened the door for the development of DNA sequencing and other techniques for manipulating DNA—known as DNA technology—used in biological research today. Key to these techniques is nucleic acid hybridization, the base pairing of one strand of a nucleic acid to a complementary sequence from another nucleic acid strand, either DNA or RNA. Nucleic acid hybridization forms the foundation of virtually every technique used in genetic engineering, the direct manipulation of genes for practical purposes. Genetic engineering has launched a revolution in fields as varied as criminal law, medicine, and basic biological research. In this section, we’ll explore several important techniques and their uses.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 445, 220, 464]]<|/det|>
+## DNA Sequencing
+
+<|ref|>text<|/ref|><|det|>[[63, 468, 461, 601]]<|/det|>
+Researchers can exploit the principle of complementary base pairing to determine the complete nucleotide sequence of a DNA molecule, a process called DNA sequencing. The first automated procedure, called dideoxy sequencing, was developed in the 1970s by biochemist Frederick Sanger, who received the Nobel Prize in 1980 for this accomplishment. Dideoxy sequencing is still used for routine small-scale sequencing jobs.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 613, 375, 641]]<|/det|>
+## Mastering Biology HHMI Video: Sanger Method of DNA Sequencing
+
+<|ref|>image<|/ref|><|det|>[[384, 612, 441, 639]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[63, 652, 461, 901], [505, 44, 890, 58]]<|/det|>
+During the first decade of this century, “next-generation sequencing” techniques were developed that are rapid and inexpensive (Figure 20.2). DNA fragments are amplified (copied) to yield an enormous number of identical fragments (Figure 20.3). A single template strand of each fragment is immobilized, and the complementary strand is synthesized one nucleotide at a time. A chemical technique enables electronic monitors to identify in real time which of the four nucleotides is added; this method is thus called sequencing by synthesis. Thousands or hundreds of thousands of fragments, each about 300 nucleotides long, are sequenced in parallel in machines like those shown in Figure 20.2, accounting for the high rate of nucleotides sequenced per hour. This is an example of “high-throughput” DNA technology and is currently the method of choice for studies where massive numbers of
+Figure 20.2 Next-generation DNA sequencing machines.
+
+<|ref|>image<|/ref|><|det|>[[508, 66, 903, 240]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 270, 895, 302], [503, 304, 904, 668]]<|/det|>
+DNA samples—even a set of numerous fragments representing an entire genome—are being sequenced.
+More and more often, next-generation sequencing is complemented (or in some cases replaced) by “third-generation expensive than the previous one. In some new methods, the DNA is neither cut into fragments nor amplified. Instead, a single, very long DNA molecule is sequenced on its own. Several groups have developed techniques that move a pore.) Each type of base interrupts the electrical current for a slightly different length of time. In 2015, the first nanopore sequencer went on the market; this device is the size of a small candy bar and connects to a computer via a USB port. Associated software allows immediate identification and analysis of the sequence. This is only one of many approaches to further increase the rate and cut the cost of sequencing, while also allowing the methodology to move out of the laboratory and into the field.
+
+<|ref|>text<|/ref|><|det|>[[503, 669, 907, 902]]<|/det|>
+Improved DNA-sequencing techniques have transformed the way in which we can explore fundamental biological questions about evolution and how life works (see Make Connections Figure 5.26). Little more than 15 years after the human genome was announced, researchers had completed the sequencing of thousands of genomes, with tens of thousands in progress. Complete genome sequences have been determined for cells from several cancers, for ancient humans, and for the many bacteria that live in the human intestine. In Chapter 21, you’ll learn more about how this rapid acceleration of sequencing technology has revolutionized our study of the evolution of species and the genome itself. Now, let’s consider how individual genes are studied.

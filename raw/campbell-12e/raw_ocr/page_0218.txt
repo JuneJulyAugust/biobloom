@@ -1,0 +1,48 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 92, 315, 109]]<|/det|>
+## G Protein-Coupled Receptors
+
+<|ref|>image<|/ref|><|det|>[[66, 118, 280, 290]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[288, 119, 580, 221], [287, 222, 576, 376]]<|/det|>
+A G protein-coupled receptor (GPCR) is a cell-surface transmembrane receptor that works with the help of a G protein, a protein that binds the energy-rich molecule GTP. Many different signaling molecules—including yeast mating factors, neurotransmitters, and epinephrine (adrenaline) and many other hormones—use GPCRs.
+G protein-coupled receptors vary in the binding sites for their ligands and also for different types of G proteins inside the cell. Nevertheless, GPCR proteins are all remarkably similar in structure. In fact, they make up a large family of eukaryotic receptor proteins with a secondary structure in which the single polypeptide, represented here in a ribbon model, has seven transmembrane  \( \alpha \)  helices (outlined with cylinders and depicted in a row for clarity). Specific loops between the helices (here, the loops on the right) form binding
+
+<|ref|>text<|/ref|><|det|>[[65, 299, 238, 314]]<|/det|>
+G protein-coupled receptor
+
+<|ref|>text<|/ref|><|det|>[[595, 118, 880, 145]]<|/det|>
+sites for signaling molecules (outside the cell) and G proteins (on the cytoplasmic side).
+
+<|ref|>text<|/ref|><|det|>[[595, 145, 920, 259]]<|/det|>
+GPCR-based signaling systems are extremely widespread and diverse in their functions, including roles in embryonic development and sensory reception. In humans, for example, vision, smell, and taste depend on GPCRs (see Concept 50.4). Similarities in the structures of G proteins and GPCRs in diverse organisms suggest that G proteins and their associated receptors evolved very early among eukaryotes.
+
+<|ref|>text<|/ref|><|det|>[[595, 259, 915, 376]]<|/det|>
+Malfunctions of the associated G proteins themselves are involved in many human diseases, including bacterial infections. The bacteria that cause cholera, pertussis (whooping cough), and botulism, among others, make their victims ill by producing toxins that interfere with G protein function. Up to 60% of all medicines used today exert their effects by influencing G protein pathways.
+
+<|ref|>image<|/ref|><|det|>[[66, 391, 470, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[65, 543, 480, 632], [66, 542, 198, 556]]<|/det|>
+1 Attached but able to move along the cytoplasmic side of the membrane, a G protein functions as a molecular switch that is either on or off, depending on whether GDP or GTP is attached—hence the term G protein. (GTP, or guanosine triphosphate, is similar to ATP.) When GDP is bound to the G protein, as shown above, the G protein is inactive. The receptor and G protein work together with another protein, usually an enzyme.
+
+<|ref|>image<|/ref|><|det|>[[66, 641, 470, 808]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[65, 824, 475, 913], [512, 542, 919, 595]]<|/det|>
+The activated G protein dissociates from the receptor, diffuses along the membrane, and then binds to an enzyme, altering the enzyme's shape and activity. Once activated, the enzyme can trigger the next step leading to a cellular response. Binding of signaling molecules is reversible: Like other ligands, they bind and dissociate many times. The ligand concentration outside the cell determines how often a ligand is bound and initiates signaling.
+2 When the appropriate signaling molecule binds to the extracellular side of the receptor, the receptor is activated and changes shape. Its cytoplasmic side then binds an inactive G protein, causing a GTP to displace the GDP. This activates the G protein.
+
+<|ref|>image<|/ref|><|det|>[[512, 393, 918, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[511, 542, 919, 595]]<|/det|>
+2 When the appropriate signaling molecule binds to the extracellular side of the receptor, the receptor is activated and changes shape. Its cytoplasmic side then binds an inactive G protein, causing a GTP to displace the GDP.
+
+<|ref|>image<|/ref|><|det|>[[512, 640, 918, 808]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[511, 824, 917, 913]]<|/det|>
+The changes in the enzyme and G protein are only temporary: The G protein also acts as a GTPase, hydrolyzing its bound GTP to GDP and  \( \left(\overline{P}\right)_{i} \) ; as a result, it can no longer activate the enzyme. The G protein leaves the enzyme, which returns to its inactive state. The G protein is now available for reuse. Its GTPase function allows the pathway shut down rapidly when the signaling molecule is no longer present.
+
+<|ref|>image<|/ref|><|det|>[[512, 624, 918, 808]]<|/det|>

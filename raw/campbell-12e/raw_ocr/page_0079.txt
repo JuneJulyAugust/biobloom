@@ -1,0 +1,101 @@
+<|ref|>sub_title<|/ref|><|det|>[[87, 51, 455, 71]]<|/det|>
+## Figure 5.16 VISUALIZING PROTEINS
+
+<|ref|>text<|/ref|><|det|>[[88, 85, 667, 101]]<|/det|>
+Proteins can be represented in different ways, depending on the goal of the illustration.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 120, 248, 137]]<|/det|>
+## Structural Models
+
+<|ref|>text<|/ref|><|det|>[[90, 140, 324, 293]]<|/det|>
+Using data from structural studies of proteins, computers can generate various types of models. Each model emphasizes a different aspect of the protein’s structure, but no model can show what a protein actually looks like. These three models depict lysozyme, a protein in tears and saliva that helps prevent infection by binding to target molecules on bacteria.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 299, 323, 327]]<|/det|>
+## 1. In which model is it easiest to follow the polypeptide backbone?
+
+<|ref|>text<|/ref|><|det|>[[91, 338, 333, 393]]<|/det|>
+Instructors: The tutorial “Molecular Model: Lysozyme,” in which students rotate 3-D models of lysozyme, can be assigned in Mastering Biology.
+
+<|ref|>image<|/ref|><|det|>[[360, 112, 750, 281]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[361, 292, 543, 380], [560, 293, 720, 368]]<|/det|>
+Space-filling model: Emphasizes the overall globular shape. Shows all the atoms of the protein (except hydrogen), which are color-coded: gray = carbon, red = oxygen, blue = nitrogen, and yellow = sulfur.
+Ribbon model: Shows only the polypeptide backbone, emphasizing how it folds and coils to form a 3-D shape, in this case stabilized by disulfide bridges (yellow lines).
+
+<|ref|>image<|/ref|><|det|>[[761, 112, 970, 282]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[751, 291, 930, 380]]<|/det|>
+Wireframe model (blue): Shows the polypeptide backbone with side chains extending from it. A ribbon model (purple) is superimposed on the wireframe model. The bacterial target molecule (yellow) is bound.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 416, 266, 434]]<|/det|>
+## Simplified Diagrams
+
+<|ref|>text<|/ref|><|det|>[[90, 436, 268, 534]]<|/det|>
+It isn’t always necessary to use a detailed computer model; simplified diagrams are useful when the focus of the figure is on the function of the protein, not the structure.
+
+<|ref|>image<|/ref|><|det|>[[90, 539, 112, 555]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[91, 538, 265, 605], [290, 437, 301, 448]]<|/det|>
+Instructors: Additional questions related to this Visualizing Figure can be assigned in Mastering Biology.
+
+<|ref|>image<|/ref|><|det|>[[291, 417, 360, 490]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[290, 496, 404, 593], [420, 495, 533, 545]]<|/det|>
+A simple model of a virus is drawn around the contours of a ribbon model of the protein rhodopsin, showing the shape of the molecule as well as some internal details.
+
+<|ref|>image<|/ref|><|det|>[[291, 416, 360, 490]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[420, 494, 533, 545], [550, 495, 760, 544]]<|/det|>
+A simple model of a virus is drawn around the contours of a ribbon model. A diagram focuses on shape can be used.
+
+<|ref|>image<|/ref|><|det|>[[440, 418, 570, 490]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[420, 564, 750, 603], [790, 416, 870, 454]]<|/det|>
+2. Draw a simple version of lysozyme that shows its overall shape, based on the molecular models in the top section of the figure.
+Pancreas cell
+secreting insulin
+
+<|ref|>image<|/ref|><|det|>[[590, 430, 777, 490]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[790, 494, 911, 543]]<|/det|>
+Sometimes a protein is represented simply as a dot, as shown here for insulin.
+
+<|ref|>image<|/ref|><|det|>[[820, 425, 911, 486]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[781, 563, 935, 602]]<|/det|>
+3. Why is it unnecessary to show the actual shape of insulin here?
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 673, 448, 688]]<|/det|>
+## ▶ Figure 5.17 Complementarity of shape between two
+
+<|ref|>text<|/ref|><|det|>[[88, 688, 491, 770]]<|/det|>
+protein surfaces. A technique called X-ray crystallography was used to generate a computer model of an antibody protein (blue and orange, left) bound to a flu virus protein (yellow and green, right). This is a wireframe model modified by adding an “electron density map” in the region where the two proteins meet. Computer software was then used to back the images away from each other slightly.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 781, 328, 798]]<|/det|>
+## Four Levels of Protein Structure
+
+<|ref|>text<|/ref|><|det|>[[88, 802, 488, 902]]<|/det|>
+In spite of their great diversity, proteins share three superimposed levels of structure, known as primary, secondary, and tertiary structure. A fourth level, quaternary structure, arises when a protein consists of two or more polypeptide chains. Figure 5.18 describes these four levels of protein structure. Be sure to study this figure thoroughly before going on to the next section.
+
+<|ref|>text<|/ref|><|det|>[[90, 913, 401, 928]]<|/det|>
+Mastering Biology Animation: Protein Structure
+
+<|ref|>figure_title<|/ref|><|det|>[[570, 660, 668, 675]]<|/det|>
+Antibody protein
+
+<|ref|>text<|/ref|><|det|>[[760, 660, 880, 675]]<|/det|>
+Protein from flu virus
+
+<|ref|>image<|/ref|><|det|>[[535, 678, 930, 895]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[533, 901, 911, 928]]<|/det|>
+VISUAL SKILLS What do these computer models allow you to see about the two proteins?

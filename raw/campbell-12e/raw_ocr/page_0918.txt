@@ -1,0 +1,64 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 77, 438, 118]]<|/det|>
+## Interpreting Data from an Experiment with Genetic Mutants
+
+<|ref|>text<|/ref|><|det|>[[60, 127, 460, 285]]<|/det|>
+What Are the Roles of the ob and db Genes in Appetite Regulation? A mutation that disrupts a physiological process is often used to study the normal function of the mutated gene. Ideally, researchers use a standard set of conditions and compare animals that differ genetically only in whether a particular gene is mutant (nonfunctional) or wild-type (normal). In this way, a difference in phenotype, the physiological property being measured, can be attributed to a difference in genotype, the presence or absence of the mutation. To study the role of specific genes in regulating appetite, researchers used laboratory animals with known mutations in those genes.
+
+<|ref|>text<|/ref|><|det|>[[61, 285, 463, 326]]<|/det|>
+Mice in which recessive mutations inactivate both copies of either the ob gene or the db gene eat voraciously and grow much more massive than wild-type mice.
+
+<|ref|>text<|/ref|><|det|>[[66, 342, 219, 437]]<|/det|>
+The mouse on the right is wild-type, whereas the obese mouse on the left has an inactivating mutation in both copies of the ob gene.
+
+<|ref|>image<|/ref|><|det|>[[240, 340, 450, 457]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 468, 444, 535], [60, 545, 461, 614]]<|/det|>
+One hypothesis for the normal role of the ob and db genes is that they participate in a hormone pathway that suppresses appetite when caloric intake is sufficient. Before setting out to isolate the potential hormone, researchers explored this hypothesis genetically.
+How the Experiment Was Done The researchers measured the mass of young mice of various genotypes (the “subjects”) and surgically linked the circulatory system of each one to that of another mouse. This procedure ensured that any factor circulating in the bloodstream of either mouse would be transferred to
+
+<|ref|>text<|/ref|><|det|>[[60, 678, 465, 793]]<|/det|>
+stomach wall, triggers feelings of hunger before meals. In contrast, both insulin and PYY, a hormone secreted by the small intestine after meals, suppress appetite. Leptin, a hormone produced by adipose (fat) tissue, also suppresses appetite and appears to play a major role in regulating body fat levels. In the Scientific Skills Exercise, you’ll interpret data from an experiment studying genes that affect leptin production and function in mice.
+
+<|ref|>text<|/ref|><|det|>[[61, 794, 465, 909], [504, 93, 904, 121]]<|/det|>
+Obtaining food, digesting it, and absorbing nutrients are part of the larger story of how animals fuel their activities. Provisioning the body also involves circulating nutrients, and using nutrients for metabolism requires exchanging respiratory gases with the environment. These processes and the adaptations that facilitate such distribution and exchange are the focus of Chapter 42.
+the other in the pair. After eight weeks, they again measured the mass of each subject mouse.
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 127, 686, 142]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[506, 147, 901, 268]]<|/det|>
+<table><tr><td colspan="3">Genotype Pairing (red type indicates mutant genes)</td><td>Average Change in Body Mass of Subject (g)</td></tr><tr><td></td><td>Subject</td><td colspan="2">Paired with</td></tr><tr><td>(a)</td><td>\( ob^{+}/ob^{+}, db^{+}/db^{+}\)</td><td colspan="2">\( ob^{+}/ob^{+}, db^{+}/db^{+}\)</td></tr><tr><td>(b)</td><td>\( ob/ob, db^{+}/db^{+}\)</td><td colspan="2">\( ob/ob, db^{+}/db^{+}\)</td></tr><tr><td>(c)</td><td>\( ob/ob, db^{+}/db^{+}\)</td><td colspan="2">\( ob^{+}/ob^{+}, db^{+}/db^{+}\)</td></tr><tr><td>(d)</td><td>\( ob/ob, db^{+}/db^{+}\)</td><td colspan="2">\( ob^{+}/ob^{+}, db/db \)</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[511, 270, 890, 295]]<|/det|>
+ \( ^{*} \) Due to pronounced weight loss and weakening, subjects in this pairing were remeasured after less than eight weeks.
+
+<|ref|>text<|/ref|><|det|>[[504, 301, 890, 325]]<|/det|>
+Data from D. L. Coleman, Effects of parabiosis of obese mice with diabetes and normal mice, Diabetologia 9:294–298 (1973).
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 334, 667, 349]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[505, 354, 900, 420]]<|/det|>
+1. First, practice reading the genotype information given in the data table. For example, pairing (a) joined two mice that each had the wild-type version of both genes. Describe the two mice in pairing (b), pairing (c), and pairing (d). Explain how each pairing contributed to the experimental design.
+
+<|ref|>text<|/ref|><|det|>[[505, 420, 902, 472]]<|/det|>
+2. Compare the results observed for pairing (a) and pairing (b) in terms of phenotype. If the results had been identical for these two pairings, what would that outcome have implied about using the kinds of mice in this study?
+
+<|ref|>text<|/ref|><|det|>[[505, 472, 906, 524]]<|/det|>
+3. Compare the results observed for pairing (c) to those observed for pairing (b). Based on these results, does the  \( ob^{+} \) gene assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 678, 652, 693]]<|/det|>
+## CONCEPT CHECK 41.5
+
+<|ref|>text<|/ref|><|det|>[[506, 700, 866, 740]]<|/det|>
+1. Explain how people can become obese even if their intake of dietary fat is relatively low compared with carbohydrate intake.
+
+<|ref|>text<|/ref|><|det|>[[505, 745, 892, 823]]<|/det|>
+2. WHAT IF? An insulinoma is a cancerous mass of pancreatic beta cells that secrete insulin but do not respond to feedback mechanisms. How you would expect an insulinoma to affect blood glucose levels and liver activity?
+
+<|ref|>text<|/ref|><|det|>[[531, 826, 889, 878]]<|/det|>
+3. WHAT IF? An insulinoma is a cancerous mass of pancreatic beta cells that secrete insulin but do not respond to feedback mechanisms. How you would expect an insulinoma to affect blood glucose levels and liver activity?
+
+<|ref|>text<|/ref|><|det|>[[675, 882, 891, 896]]<|/det|>
+For suggested answers, see Appendix A.

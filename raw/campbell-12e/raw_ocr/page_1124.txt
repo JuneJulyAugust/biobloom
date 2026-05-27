@@ -1,0 +1,50 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 456, 174]]<|/det|>
+The receptor cells for taste in mammals are modified epithelial cells organized into taste buds, which are scattered in several areas of the tongue and mouth (Figure 50.24). Most taste buds on the tongue are associated with nipple-shaped projections called papillae. Any region of the tongue with taste buds can detect any of the five types of taste. (The frequently reproduced “taste maps” of the tongue are thus not accurate.)
+
+<|ref|>text<|/ref|><|det|>[[61, 175, 466, 291]]<|/det|>
+Researchers have identified the receptor proteins for all five tastes. The sensations of sweet, umami, and bitter tastes each require one or more genes encoding a G protein-coupled receptor, or GPCR (see Figures 11.7 and 11.8). Humans have one type of sweet receptor and one type of umami receptor, each assembled from a different pair of GPCR proteins. In contrast, humans have more than 30 different receptors for
+
+<|ref|>figure_title<|/ref|><|det|>[[59, 309, 313, 324]]<|/det|>
+Figure 50.24 Human taste receptors.
+
+<|ref|>image<|/ref|><|det|>[[62, 333, 470, 511]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 516, 407, 555]]<|/det|>
+(a) The tongue. Small raised structures called papillae cover the tongue surface. The enlarged cross section shows the side walls of a papillae lined with taste buds.
+
+<|ref|>image<|/ref|><|det|>[[65, 570, 470, 831]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 839, 91, 853]]<|/det|>
+Key
+
+<|ref|>image<|/ref|><|det|>[[65, 856, 310, 888]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 894, 425, 921]]<|/det|>
+(b) A taste bud. Taste buds in all regions of the tongue contain sensory receptor cells specific for each of the five taste types.
+
+<|ref|>text<|/ref|><|det|>[[503, 42, 905, 91]]<|/det|>
+bitter taste, and each receptor is able to recognize multiple bitter tastants. GPCR proteins are also critical for the sense of smell, as will be discussed shortly.
+
+<|ref|>text<|/ref|><|det|>[[503, 92, 904, 240]]<|/det|>
+The receptor for sour tastants belongs to the TRP family and is similar to the capsaicin receptor and other thermoreceptor proteins. In taste buds, the TRP proteins of the sour receptor assemble into an ion channel in the plasma membrane of the taste cell. Binding of an acid or other sour-tasting substance to the receptor triggers a change in the ion channel. Depolarization occurs, activating an afferent neuron that relays information to the CNS, triggering the perception of a sour taste.
+
+<|ref|>text<|/ref|><|det|>[[503, 241, 904, 291]]<|/det|>
+The taste receptor for salt turns out to be a sodium channel. Not surprisingly, it specifically detects sodium salts, such as the NaCl that we use in cooking and flavoring.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 318, 664, 336]]<|/det|>
+## Smell in Humans
+
+<|ref|>text<|/ref|><|det|>[[503, 342, 900, 572]]<|/det|>
+In olfaction, unlike gustation, the sensory cells are neurons. Olfactory receptor cells line the upper portion of the nasal cavity and send impulses along their axons to the olfactory bulb of the brain (Figure 50.25). The receptive ends of the cells contain cilia that extend into the layer of mucus coating the nasal cavity. When an odorant diffuses into this region, it binds to a specific GPCR protein called an olfactory receptor (OR) on the plasma membrane of the olfactory cell. These events trigger signal transduction leading to the production of cyclic AMP. In olfactory cells, cyclic AMP opens channels in the plasma membrane that are permeable to both  \( Na^{+} \) and  \( Ca^{2+} \) . The flow of these ions into the receptor cell leads to depolarization of the membrane, generating action potentials.
+
+<|ref|>text<|/ref|><|det|>[[503, 574, 903, 723]]<|/det|>
+Mammals can distinguish thousands of different odors, each caused by a structurally distinct odorant. How is this remarkable sensory discrimination possible? American researchers Linda Buck and Richard Axel found the answer—a very large gene family. Working with mice, Buck and Axel discovered 1,200 different OR genes—and were honored with a Nobel Prize in 2004. Humans have just 380 OR genes, far fewer than mice, but still nearly 2% of all the genes in our genome. Identification of particular odors relies on two basic properties of the olfactory system. First, each olfactory receptor cell expresses one OR
+
+<|ref|>text<|/ref|><|det|>[[503, 723, 903, 805]]<|/det|>
+gene. Second, those cells that express the same OR gene transmit action potentials to the same small region of the olfactory bulb.
+
+<|ref|>text<|/ref|><|det|>[[503, 806, 907, 923]]<|/det|>
+After odorants are detected, information from olfactory receptors is collected and integrated. Genetic studies on mice, worms, and flies have shown that signals from the nervous system regulate this process, dialing the response to particular odorants up or down. As a result, animals can detect the location of food sources even if the concentration of a key odorant is particularly low or high.

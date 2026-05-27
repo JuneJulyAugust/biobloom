@@ -1,0 +1,72 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 460, 160]]<|/det|>
+The simple structure of viruses make them a useful biological system: To a large extent, molecular biology was born in the laboratories of biologists studying viruses that infect bacteria. Experiments using these viruses provided evidence that genes are made of nucleic acids, and they were critical in working out the molecular mechanisms of the fundamental processes of DNA replication, transcription, and translation.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 175, 180, 192]]<|/det|>
+## Viral Genomes
+
+<|ref|>text<|/ref|><|det|>[[63, 196, 465, 396]]<|/det|>
+We usually think of genes as being made of double-stranded DNA, but many viruses defy this convention. Their genomes may consist of double-stranded DNA, single-stranded DNA, or single-stranded RNA, depending on the type of virus. A virus is called a DNA virus or an RNA virus based on the kind of nucleic acid that makes up its genome. In either case, the genome is usually organized as a single linear or circular molecule of nucleic acid, although the genomes of some viruses consist of multiple molecules of nucleic acid. The smallest viruses known have only three genes in their genome, while the largest have several hundred to 2,000. For comparison, bacterial genomes contain about 200 to a few thousand genes.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 42, 679, 60]]<|/det|>
+## Capsids and Envelopes
+
+<|ref|>text<|/ref|><|det|>[[503, 64, 904, 279]]<|/det|>
+The protein shell enclosing the viral genome is called a capsid. Depending on the type of virus, the capsid may be rod-shaped, polyhedral, or more complex in shape. Capsids are built from a large number of protein subunits called capsomeres, but the number of different kinds of proteins in a capsid is usually small. Tobacco mosaic virus has a rigid, rod-shaped capsid made from over 1,000 molecules of a single type of protein arranged in a helix; rod-shaped viruses are commonly called helical viruses for this reason (Figure 19.3a). Adenoviruses, which infect the respiratory tracts of animals, have 252 identical protein molecules arranged in a polyhedral capsid with 20 triangular facets—an icosahedron; thus, these and other similarly shaped viruses are referred to as icosahedral viruses (Figure 19.3b).
+
+<|ref|>text<|/ref|><|det|>[[503, 280, 903, 396]]<|/det|>
+Some viruses have accessory structures that help them infect their hosts. For instance, a membranous envelope surrounds the capsids of influenza viruses and many other viruses found in animals (Figure 19.3c). These viral envelopes, which are derived from the membranes of the host cell, contain host cell phospholipids and membrane proteins. They also contain proteins and glycoproteins of viral origin. (Glycoproteins are proteins with
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 409, 315, 451]]<|/det|>
+Figure 19.3 Viral structure. Viruses are made up of nucleic acid (DNA or RNA) enclosed in a protein coat (the capsid) and
+
+<|ref|>text<|/ref|><|det|>[[346, 409, 620, 451], [617, 410, 896, 450]]<|/det|>
+sometimes further wrapped in a membranous envelope. The individual protein subunits making up the capsid are called capsomeres.
+Although diverse in size and shape, viruses have many common structural features. (All micrographs are colorized TEMs.)
+
+<|ref|>image<|/ref|><|det|>[[68, 464, 272, 650]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[130, 657, 214, 671]]<|/det|>
+18 × 250 nm
+
+<|ref|>image<|/ref|><|det|>[[279, 464, 520, 650]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[325, 657, 448, 671]]<|/det|>
+70–90 nm (diameter)
+
+<|ref|>image<|/ref|><|det|>[[500, 465, 700, 650]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[540, 657, 663, 671]]<|/det|>
+80–200 nm (diameter)
+
+<|ref|>image<|/ref|><|det|>[[714, 465, 905, 650]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[740, 657, 845, 671]]<|/det|>
+80 × 225 nm
+
+<|ref|>image<|/ref|><|det|>[[72, 672, 275, 844]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[73, 853, 264, 917]]<|/det|>
+(a) Tobacco mosaic virus has a helical capsid, made up of capsomeres, surrounding a single helical RNA molecule, with the overall shape of a rigid rod.
+
+<|ref|>image<|/ref|><|det|>[[285, 673, 485, 844]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[284, 853, 450, 916]]<|/det|>
+(b) Adenoviruses have an icosahedral capsid with a protein spike at each vertex (corner). The capsid contains double-stranded DNA.
+
+<|ref|>image<|/ref|><|det|>[[500, 673, 700, 844]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[499, 853, 697, 928]]<|/det|>
+(c) Influenza viruses have an outer envelope, with glycoprotein spikes, around a capsid that contains eight double-helical RNA-protein complexes, each associated with a viral polymerase.
+
+<|ref|>image<|/ref|><|det|>[[714, 673, 907, 844]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[712, 852, 898, 928]]<|/det|>
+(d) Bacteriophage T4, like other “T-even” phages, has a complex capsid consisting of an icosahedral head and a tail apparatus. T4's double-stranded DNA is enclosed in the head.

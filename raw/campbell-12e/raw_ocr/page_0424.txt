@@ -1,0 +1,300 @@
+<|ref|>text<|/ref|><|det|>[[64, 42, 465, 206]]<|/det|>
+Figure 20.9 Determining where single genes are expressed by in situ hybridization analysis. This Drosophila embryo was incubated in a solution containing DNA probes for five different mRNAs, each probe labeled with a different fluorescently colored tag. The embryo was then viewed using fluorescence microscopy. Each color marks where a specific gene is expressed as mRNA. The arrows from the groups of yellow and blue cells above the micrograph show a magnified view of nucleic acid hybridization of the appropriately colored probe to the mRNA. The thorax (trunk) and abdomen are made up of repeating segments. Yellow cells (expressing the wg gene) interact with blue cells (expressing the en gene); their interaction helps establish the pattern in a body segment.
+
+<|ref|>text<|/ref|><|det|>[[65, 215, 255, 278]]<|/det|>
+The yellow DNA probe hybridizes with mRNAs in cells that (wg) gene, which encodes a secreted signaling protein.
+
+<|ref|>image<|/ref|><|det|>[[66, 281, 264, 418]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[285, 215, 466, 278], [286, 281, 310, 295]]<|/det|>
+The blue DNA probe hybridizes with mRNAs in cells that (en) gene, which encodes a transcription factor.
+3'
+
+<|ref|>image<|/ref|><|det|>[[66, 281, 465, 418]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[286, 282, 310, 295], [285, 281, 465, 278]]<|/det|>
+3'
+5'
+
+<|ref|>text<|/ref|><|det|>[[286, 282, 310, 295]]<|/det|>
+3'
+
+<|ref|>image<|/ref|><|det|>[[66, 432, 465, 595]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[65, 638, 466, 671], [64, 672, 467, 770]]<|/det|>
+Different probes can be labeled with different fluorescent dyes, sometimes with strikingly beautiful results (Figure 20.9).
+Other mRNA detection techniques may be preferable for comparing the amounts of a specific mRNA in several samples at the same time—for example, in different cell types or in embryos of different stages. One method that is widely used is called the reverse transcriptase polymerase chain reaction, or RT-PCR.
+
+<|ref|>text<|/ref|><|det|>[[64, 771, 454, 921]]<|/det|>
+RT-PCR begins by turning sample sets of mRNAs into double-stranded DNAs with the corresponding sequences. First, the enzyme reverse transcriptase (from a retrovirus; see Figure 19.9) is used to synthesize a complementary DNA copy (a reverse transcript) of each mRNA in the sample (Figure 20.10). The mRNA is then degraded by addition of a specific enzyme, and a second DNA strand, complementary to the first, is synthesized by DNA polymerase. The resulting double-stranded DNA is called complementary DNA.
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 41, 890, 111]]<|/det|>
+Figure 20.10 Making complementary DNA (cDNA) from eukaryotic genes. Complementary DNA is made in a test tube using mRNA as a template for the first strand. Only one mRNA is shown after step 1, but the final collection of cDNAs would reflect all the mRNAs present in the cell.
+
+<|ref|>image<|/ref|><|det|>[[501, 123, 901, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 220, 645, 280], [505, 288, 528, 300]]<|/det|>
+2 Reverse transcriptase makes the first mRNA in a template and a short poly-dT as a DNA primer.
+
+<|ref|>text<|/ref|><|det|>[[505, 304, 528, 316]]<|/det|>
+3'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 304, 528, 316]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 320, 528, 332]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 320, 528, 332]]<|/det|>
+## 5'
+
+<|ref|>text<|/ref|><|det|>[[505, 336, 528, 348]]<|/det|>
+3'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 336, 528, 348]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 352, 528, 364]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 352, 528, 364]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 368, 528, 380]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 368, 528, 380]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 384, 528, 396]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 384, 528, 396]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 400, 528, 412]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 400, 528, 412]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 415, 528, 427]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 415, 528, 427]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 431, 528, 443]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 431, 528, 443]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 447, 528, 459]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 447, 528, 459]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 463, 528, 475]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 463, 528, 475]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 479, 528, 491]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 479, 528, 491]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 495, 528, 507]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 495, 528, 507]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 510, 528, 522]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 510, 528, 522]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 526, 528, 538]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 526, 528, 538]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 541, 528, 553]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 541, 528, 553]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 557, 528, 569]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 557, 528, 569]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 572, 528, 584]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 572, 528, 584]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 588, 528, 600]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 588, 528, 600]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 604, 528, 616]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 604, 528, 616]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 620, 528, 632]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 620, 528, 632]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 636, 528, 648]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 636, 528, 648]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 652, 528, 664]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 652, 528, 664]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 667, 528, 679]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 667, 528, 679]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 683, 528, 695]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 683, 528, 695]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 699, 528, 711]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 699, 528, 711]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 714, 528, 726]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 714, 528, 726]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 730, 528, 742]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 730, 528, 742]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 745, 528, 757]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 745, 528, 757]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 760, 528, 772]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 760, 528, 772]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 776, 528, 788]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 776, 528, 788]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 792, 528, 804]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 792, 528, 804]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 807, 528, 819]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 807, 528, 819]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 823, 528, 835]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 823, 528, 835]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 839, 528, 851]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 839, 528, 851]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 855, 528, 866]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 855, 528, 866]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 870, 528, 882]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 870, 528, 882]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 886, 528, 898]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 886, 528, 898]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 901, 528, 913]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 901, 528, 913]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 917, 528, 929]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 917, 528, 929]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 933, 528, 945]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 933, 528, 945]]<|/det|>
+## 3'
+
+<|ref|>text<|/ref|><|det|>[[505, 949, 528, 961]]<|/det|>
+5'
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 949, 528, 961]]<|/det|>
+## 3'
+
+<|ref|>image<|/ref|><|det|>[[504, 0, 901, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 964, 528, 976], [504, 978, 890, 997]]<|/det|>
+5'
+4'

@@ -1,0 +1,151 @@
+<|ref|>text<|/ref|><|det|>[[96, 42, 468, 70]]<|/det|>
+3. Plants are more readily manipulated by genetic engineering than are animals because
+
+<|ref|>text<|/ref|><|det|>[[118, 71, 348, 84]]<|/det|>
+(A) plant genes do not contain introns.
+
+<|ref|>text<|/ref|><|det|>[[118, 84, 460, 110]]<|/det|>
+(B) more vectors are available for transferring recombinant DNA into plant cells.
+
+<|ref|>text<|/ref|><|det|>[[118, 111, 481, 124]]<|/det|>
+(C) a somatic plant cell can often give rise to a complete plant.
+
+<|ref|>text<|/ref|><|det|>[[118, 124, 312, 138]]<|/det|>
+(D) plant cells have larger nuclei.
+
+<|ref|>text<|/ref|><|det|>[[96, 142, 490, 201]]<|/det|>
+4. A paleontologist has recovered a bit of tissue from the 400-year-old preserved skin of an extinct dodo (a bird). To compare a specific region of the DNA from a sample with DNA from living birds, which of the following would be most useful for increasing the amount of dodo DNA available for testing?
+
+<|ref|>text<|/ref|><|det|>[[118, 201, 222, 214]]<|/det|>
+(A) SNP analysis
+
+<|ref|>text<|/ref|><|det|>[[118, 215, 345, 228]]<|/det|>
+(B) polymerase chain reaction (PCR)
+
+<|ref|>text<|/ref|><|det|>[[118, 229, 247, 242]]<|/det|>
+(C) electroporation
+
+<|ref|>text<|/ref|><|det|>[[118, 248, 252, 261]]<|/det|>
+(D) gel electrophoresis
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 274, 355, 291]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[96, 296, 488, 322]]<|/det|>
+5. Which of the following is true of cDNA produced using human brain tissue as the starting material?
+
+<|ref|>text<|/ref|><|det|>[[118, 323, 491, 348]]<|/det|>
+(A) The procedure to make it requires amplification by the polymerase chain reaction.
+
+<|ref|>text<|/ref|><|det|>[[118, 349, 477, 362]]<|/det|>
+(B) It is produced from pre-mRNA using reverse transcriptase.
+
+<|ref|>text<|/ref|><|det|>[[118, 363, 463, 389]]<|/det|>
+(C) It can be labeled and used as a probe to detect genes expressed in the brain.
+
+<|ref|>text<|/ref|><|det|>[[118, 390, 375, 403]]<|/det|>
+(D) It includes the introns of the pre-mRNA.
+
+<|ref|>text<|/ref|><|det|>[[96, 408, 450, 447]]<|/det|>
+6. Expression of a cloned eukaryotic gene in a bacterial cell involves many challenges. The use of mRNA and reverse transcriptase is part of a strategy to solve the problem of
+
+<|ref|>text<|/ref|><|det|>[[118, 448, 325, 461]]<|/det|>
+(A) post-transcriptional processing.
+
+<|ref|>text<|/ref|><|det|>[[118, 462, 315, 475]]<|/det|>
+(B) post-translational processing.
+
+<|ref|>text<|/ref|><|det|>[[118, 476, 299, 488]]<|/det|>
+(C) nucleic acid hybridization.
+
+<|ref|>text<|/ref|><|det|>[[118, 489, 312, 502]]<|/det|>
+(D) restriction fragment ligation.
+
+<|ref|>text<|/ref|><|det|>[[96, 506, 476, 545]]<|/det|>
+7. Which of the following sequences in double-stranded DNA is most likely to be recognized as a cutting site for a restriction enzyme?
+
+<|ref|>text<|/ref|><|det|>[[118, 546, 181, 559]]<|/det|>
+(A) AAGG
+
+<|ref|>text<|/ref|><|det|>[[118, 560, 172, 572]]<|/det|>
+TTCC
+
+<|ref|>text<|/ref|><|det|>[[118, 573, 180, 586]]<|/det|>
+(B) GGCC
+
+<|ref|>text<|/ref|><|det|>[[118, 587, 180, 599]]<|/det|>
+CCGG
+
+<|ref|>text<|/ref|><|det|>[[118, 600, 180, 613]]<|/det|>
+(C) ACCA
+
+<|ref|>text<|/ref|><|det|>[[118, 614, 175, 627]]<|/det|>
+TGGT
+
+<|ref|>text<|/ref|><|det|>[[118, 628, 178, 641]]<|/det|>
+(D) AAAA
+
+<|ref|>text<|/ref|><|det|>[[138, 642, 175, 653]]<|/det|>
+TTTT
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 666, 355, 682]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[96, 688, 492, 754]]<|/det|>
+8. MAKE CONNECTIONS Imagine you want to study one of the human crystallins, proteins present in the lens of the eye (see Figure 1.8). To obtain a sufficient amount of the protein of interest, you decide to clone the gene that codes for it. Assume you know the sequence of this gene. Explain how you would go about this.
+
+<|ref|>text<|/ref|><|det|>[[96, 757, 480, 810]]<|/det|>
+9. MAKE CONNECTIONS Looking at Figure 20.15, what does it mean for a SNP to be “linked” to a disease-associated allele? How does this allow the SNP to be used as a genetic marker? (See Concept 15.3.)
+
+<|ref|>text<|/ref|><|det|>[[90, 815, 481, 907], [555, 42, 920, 70]]<|/det|>
+10. DRAW IT You are cloning an aardvark gene, using a bacterial plasmid as a vector. The green diagram shows the plasmid, which contains the restriction site for the enzyme used in Figure 20.5. Above the plasmid is a segment of linear aardvark DNA that was synthesized using PCR. Diagram your cloning procedure, and show what would happen to these two molecules during each step. Use one color for the aardvark DNA and its bases and another color for those of the plasmid. Label each step and all 5' and 3' ends.
+
+<|ref|>table<|/ref|><|det|>[[558, 74, 859, 105]]<|/det|>
+<table><tr><td>5&#x27;</td><td>GAATTCAAAGCGCTTATGATTG</td></tr><tr><td>3&#x27;</td><td>CTTAAGAATTCGCGAATGACTTAAAG</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[555, 106, 860, 120]]<|/det|>
+3' CTTAAGATTCGCGAATGACTTAAAG 5'
+
+<|ref|>text<|/ref|><|det|>[[675, 107, 758, 120]]<|/det|>
+Aardvark DNA
+
+<|ref|>text<|/ref|><|det|>[[675, 107, 758, 120]]<|/det|>
+5'
+
+<|ref|>image<|/ref|><|det|>[[633, 138, 780, 262]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[677, 265, 730, 278]]<|/det|>
+Plasmid
+
+<|ref|>text<|/ref|><|det|>[[532, 286, 933, 352]]<|/det|>
+11. EVOLUTION CONNECTION Ethical considerations aside, if DNA-based technologies became widely used, discuss how they might change the way evolution proceeds, as compared with the natural evolutionary mechanisms that have operated for the past 4 billion years.
+
+<|ref|>text<|/ref|><|det|>[[532, 357, 933, 461]]<|/det|>
+12. SCIENTIFIC INQUIRY You hope to study a gene that codes for a neurotransmitter protein produced in human brain cells. You know the amino acid sequence of the protein. Explain how you might (a) identify what genes are expressed in a specific type of brain cell, (b) identify (and isolate) the neurotransmitter gene, (c) produce multiple copies of the gene for study, and (d) produce large quantities of the neurotransmitter for evaluation as a potential medication.
+
+<|ref|>text<|/ref|><|det|>[[532, 466, 923, 506]]<|/det|>
+13. WRITE ABOUT A THEME: INFORMATION In a short essay (100–150 words), discuss how the genetic basis of life plays a central role in biotechnology.
+
+<|ref|>text<|/ref|><|det|>[[533, 511, 780, 525]]<|/det|>
+14. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[559, 530, 777, 693]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[784, 528, 931, 706], [555, 707, 933, 785]]<|/det|>
+The water in the Yellowstone National Park hot springs shown here is around  \( 160^{\circ} \) F ( \( 70^{\circ} \) C). Biologists assumed that no species of organisms could live in water above about  \( 130^{\circ} \) F ( \( 55^{\circ} \) C), so they were surprised to find several species of bacteria there, now called thermophiles (“heat-lovers”). You’ve
+learned in this chapter how an enzyme from one species, Thermus aquaticus, made feasible one of the most important DNA-based techniques used in labs today. Identify the enzyme,
+
+<|ref|>text<|/ref|><|det|>[[555, 784, 920, 785]]<|/det|>
+(→heat-lovers”). You’ve
+
+<|ref|>text<|/ref|><|det|>[[555, 797, 742, 810]]<|/det|>
+For selected answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[538, 825, 929, 897]]<|/det|>
+Explore Scientific Papers with Science in the Classroom MAAAS
+How can CRISPR-Cas9 be used to create a gene drive?
+Go to “Can We Handle the Power of CRISPR?”
+at www.scienceintheclassroom.org.
+Instructors: Questions can be assigned in Mastering Biology.

@@ -1,0 +1,45 @@
+<|ref|>figure_title<|/ref|><|det|>[[89, 42, 439, 70]]<|/det|>
+▼ Figure 38.14 Some floral adaptations that prevent self-fertilization.
+
+<|ref|>image<|/ref|><|det|>[[93, 77, 490, 223]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 231, 483, 271]]<|/det|>
+(a) Some species, such as Sagittaria latifolia (common arrowhead), have plants that produce only staminate flowers (left) or carpellate flowers (right).
+
+<|ref|>image<|/ref|><|det|>[[93, 279, 490, 415]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 421, 491, 498]]<|/det|>
+(b) Some species, such as Oxalis alpina (alpine wood sorrel), produce two types of flowers on different individuals: “thrums,” which have short styles and long stamens, and “pins,” which have long styles and short stamens. An insect foraging for nectar would collect pollen on different parts of its body; thrum pollen would be deposited on pin stigmas, and vice versa.
+
+<|ref|>text<|/ref|><|det|>[[88, 524, 490, 706]]<|/det|>
+own pollen and the pollen of closely related individuals. If a pollen grain lands on a stigma of a flower of the same plant or a closely related plant, a biochemical block prevents the pollen from completing its development and fertilizing an egg. This plant response is analogous to the immune response of animals because both are based on the ability to distinguish the cells of “self” from those of “nonself.” The key difference is that the animal immune system rejects nonself, as when the immune system mounts a defense against a pathogen or rejects a transplanted organ (see Concept 43.3). In contrast, self-incompatibility in plants is a rejection of self.
+
+<|ref|>text<|/ref|><|det|>[[88, 707, 488, 839]]<|/det|>
+Researchers are unraveling the molecular mechanisms of self-incompatibility. Recognition of “self” pollen is based on genes called S-genes. In the gene pool of a population, there can be dozens of alleles of an S-gene. If a pollen grain has an allele that matches an allele of the stigma on which it lands, the pollen tube either fails to germinate or fails to grow through the style to the ovary. There are two types of self-incompatibility: gametophytic and sporophytic.
+
+<|ref|>text<|/ref|><|det|>[[88, 840, 485, 922], [531, 43, 928, 108]]<|/det|>
+In gametophytic self-incompatibility, the S-allele in the pollen genome governs the blocking of fertilization. For example, an  \( S_{1} \)  pollen grain from an  \( S_{1}S_{2} \)  parental sporophyte cannot fertilize eggs of an  \( S_{1}S_{2} \)  flower but can fertilize an  \( S_{2}S_{3} \)  flower. An  \( S_{2} \)  pollen grain cannot fertilize either flower. In some plants, this self-recognition involves the enzymatic destruction of RNA within a pollen tube. RNA-hydrolyzing enzymes are produced by the style and enter the pollen tube. If the pollen tube is a “self” type, they destroy its RNA.
+
+<|ref|>text<|/ref|><|det|>[[531, 109, 933, 309]]<|/det|>
+In sporophytic self-incompatibility, fertilization is blocked by incompatibilities between S-allele gene products present in the sporophytic parental tissue adhering to the pollen wall and S-allele gene products secreted by the stigma of the receptive flower. For example, both the  \( S_{1} \)  and  \( S_{2} \)  pollen grains derived from an  \( S_{1}S_{2} \)  parental sporophyte contain  \( S_{1} \) -allele and  \( S_{2} \) -allele gene products in the sporophytic tissue adhering to their pollen walls. The  \( S_{2} \) -allele gene product in the pollen walls of these two pollen types would prevent either type from germinating on the stigma of a flower whose genotype includes either the  \( S_{1} \)  or the  \( S_{2} \)  allele. For example, an  \( S_{1} \)  pollen grain, derived from an  \( S_{1}S_{2} \)  parent, cannot germinate on the stigma of an  \( S_{2}S_{3} \)  flower.
+
+<|ref|>text<|/ref|><|det|>[[531, 309, 934, 474]]<|/det|>
+Research on self-incompatibility may have agricultural applications. Breeders often hybridize different genetic strains of a crop to combine the best traits of the two strains and to counter the loss of vigor that can result from excessive inbreeding. To prevent self-fertilization within the two strains, breeders must either laboriously remove the anthers from the parent plants that provide the seeds or use male-sterile strains of the crop plant, if they exist. If self-compatibility can be genetically engineered back into domesticated plant varieties, these limitations to the commercial hybridization of crop seeds could be overcome.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 497, 881, 535]]<|/det|>
+## Totipotency, Vegetative Reproduction,
+and Tissue Culture
+
+<|ref|>text<|/ref|><|det|>[[531, 540, 935, 623]]<|/det|>
+In a multicellular organism, any cell that can divide and asexually generate a clone of the original organism is said to be totipotent. Totipotency is found in many plants, particularly but not exclusively in their meristematic tissues. Plant totipotency underlies most of the techniques used by humans to clone plants.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 636, 818, 654]]<|/det|>
+## Vegetative Propagation and Grafting
+
+<|ref|>text<|/ref|><|det|>[[531, 657, 935, 805]]<|/det|>
+Vegetative reproduction occurs naturally in many plants, but it can often be facilitated or induced by humans, in which case it is called vegetative propagation. Most houseplants, landscape shrubs and bushes, and orchard trees are asexually reproduced from plant fragments called cuttings. In most cases, shoot cuttings are used. At the wounded end of the shoot, a mass of dividing, undifferentiated totipotent cells called a callus forms, and roots develop from the callus. If the shoot fragment includes a node, then roots form without a callus stage.
+
+<|ref|>text<|/ref|><|det|>[[531, 806, 931, 922]]<|/det|>
+In grafting, a severed shoot from one plant is permanently joined to the truncated stem of another. This process, usually limited to closely related individuals, can combine the best qualities of different species or varieties into one plant. The plant that provides the roots is called the stock; the twig grafted onto the stock is known as the scion. For example, scions from varieties of vines that produce superior wine

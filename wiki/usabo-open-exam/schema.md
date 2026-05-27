@@ -1,5 +1,7 @@
 # Schema
 
+> **Note:** The calibration / original-question-generation framework this page was written for is **retired** (see [proposal.md](../../docs/proposal.md) §3). The USABO question corpus (`questions/`, `years/`, `subtopics/`) is kept; this hub doc is pending a rewrite for the new 5-pillar study system (question→chapter mapping + per-question analysis).
+
 Field vocabularies and record formats used throughout the wiki. Update this page before introducing a new tag, status, or band on any other page.
 
 ## Per-Question Record
@@ -11,9 +13,9 @@ question_id: 2024-Q02
 year: 2024
 number: 2
 stage: Recent
-source_markdown: raw/markdown/2024/2024_OpenExam.md
+source_markdown: raw/usabo-open-exam/markdown/2024/2024_OpenExam.md
 answer_key_status: normal
-official_answer_ref: raw/markdown/2024/answer_key.json
+official_answer_ref: raw/usabo-open-exam/markdown/2024/answer_key.json
 answer_key: C
 content_policy: private_full_text_allowed
 include_full_text: true
@@ -71,7 +73,7 @@ Per-question records are generated under `questions/YYYY/QNN.md` and are the pre
 
 ### `knowledge_pillars`
 
-From `raw/markdown/analysis/data/open_exam_year_pillar_counts.csv`.
+From `raw/usabo-open-exam/markdown/analysis/data/open_exam_year_pillar_counts.csv`.
 
 - `Animal Physiology`
 - `Ecology/Behavior`
@@ -85,7 +87,7 @@ A question may carry multiple pillars when its content genuinely crosses domains
 
 ### `subtopics`
 
-Every subtopic in the consolidated analysis (`raw/markdown/analysis/data/open_exam_subtopic_summary.csv`) has a dedicated page in `subtopics/`. Use the slug exactly. The list mirrors the CSV ordering by hits.
+Every subtopic in the consolidated analysis (`raw/usabo-open-exam/markdown/analysis/data/open_exam_subtopic_summary.csv`) has a dedicated page in `subtopics/`. Use the slug exactly. The list mirrors the CSV ordering by hits.
 
 - `cardiovascular_respiratory_renal` (122 hits)
 - `mendelian_genetics_probability` (102)
@@ -158,7 +160,7 @@ Optional tags for surface features that change practice generation without chang
 
 ### `distractor_roles`
 
-One role per non-key option per generated item. Drawn from the distractor taxonomy in [reasoning-patterns/distractor-taxonomy.md](reasoning-patterns/distractor-taxonomy.md).
+One role per non-key option per generated item. Drawn from the distractor taxonomy in `reasoning-patterns/distractor-taxonomy.md` (removed).
 
 - `vocab_swap`
 - `direction_reversal`
@@ -184,7 +186,7 @@ Coarse band used as a single label. The band is derived from the multi-axis vect
 
 ### `difficulty_axes`
 
-Five-axis vector adopted from `raw/markdown/analysis/open_exam_analysis_claude.md` §3. Each axis is integer 1-5; 1 = trivial for a strong student, 5 = expert/olympiad final.
+Five-axis vector adopted from `raw/usabo-open-exam/markdown/analysis/open_exam_analysis_claude.md` §3. Each axis is integer 1-5; 1 = trivial for a strong student, 5 = expert/olympiad final.
 
 | Axis | Field name | What it measures |
 | --- | --- | --- |
@@ -216,7 +218,7 @@ Integer count of words in the official stem (excluding answer choices). Stem len
 
 ### `archetypes`
 
-Every archetype from [§7 of the design doc](../../docs/usabo-calibration-wiki-design.md#7-archetype-library) has a dedicated page in `archetypes/`. Use the slug exactly.
+Every archetype from [§7 of the design doc](../../docs/proposal.md) has a dedicated page in `archetypes/`. Use the slug exactly.
 
 - `hardy_weinberg_carrier_frequency`
 - `pedigree_inheritance_mode`
@@ -259,7 +261,7 @@ A new archetype slug must be added to this list and to [audit-queue.md](audit-qu
 
 ### `source_anchors`
 
-Source pointers into upstream reference texts. Replaces the earlier `campbell_links` field because the modern Open Exam regularly tests material that lies beyond Campbell's depth (see `raw/markdown/analysis/open_exam_analysis_gemini.md` §6).
+Source pointers into upstream reference texts. Replaces the earlier `campbell_links` field because the modern Open Exam regularly tests material that lies beyond Campbell's depth (see `raw/usabo-open-exam/markdown/analysis/open_exam_analysis_gemini.md` §6).
 
 ```yaml
 source_anchors:
@@ -275,9 +277,27 @@ source_anchors:
     - pending
 ```
 
-Use `pending` while the [Concept Wiki](../../docs/concept-wiki-design.md) is not yet populated. Each non-pending entry should resolve to a Concept Wiki slug or a chapter/figure citation.
+Use `pending` while the [Concept Wiki](../../docs/campbell-wiki/concept-wiki-design.md) is not yet populated. Each non-pending entry should resolve to a Concept Wiki slug or a chapter/figure citation.
 
 The legacy field name `campbell_links` is still valid in older records but should be migrated to `source_anchors.campbell` during review.
+
+### `primary_chapter` / `secondary_chapters` (pillar 2)
+
+Question→chapter map ([pillar 2 design](../../docs/superpowers/specs/2026-05-26-pillar2-question-chapter-map-design.md)).
+
+- `primary_chapter`: exactly one Campbell chapter slug (`ch01`..`ch56`, matching the
+  `wiki/campbell-12e/chNN-...` prefix) — the chapter the question *mainly* tests.
+  The sentinel `pending` (or an absent field) means "not yet tagged"; this is how
+  coverage is measured.
+- `secondary_chapters`: list of chapter slugs the question also draws on; `[]` when
+  none; most-relevant first.
+
+`source_anchors.campbell` entries (pillar 2) use the form `chXX/<concept-slug>`,
+where `<concept-slug>` is a concept page `id:` under
+`wiki/campbell-12e/chXX-.../concepts/`. List the concepts a question draws on
+(pointers only — full analysis is pillar 3). If a touched chapter has no concept
+page for the idea, list the chapter under `secondary_chapters` and omit a slug;
+never invent a slug. The legacy `campbell_links` field migrates here when touched.
 
 ## Aggregate Tables
 

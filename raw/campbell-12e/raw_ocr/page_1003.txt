@@ -1,0 +1,47 @@
+<|ref|>figure_title<|/ref|><|det|>[[89, 42, 485, 70]]<|/det|>
+Figure 45.6 Signal transduction triggered by a cell-surface hormone receptor.
+
+<|ref|>image<|/ref|><|det|>[[92, 77, 490, 370]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 377, 468, 417]]<|/det|>
+VISUAL SKILLS A series of arrows represents the steps linking epinephrine to protein kinase A. How does the event represented by the arrow between ATP and cAMP differ from the other four?
+
+<|ref|>text<|/ref|><|det|>[[90, 422, 450, 451]]<|/det|>
+Mastering Biology Animation: Water-Soluble Hormone Pathway
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 485, 440, 501]]<|/det|>
+## Response Pathway for Lipid-Soluble Hormones
+
+<|ref|>text<|/ref|><|det|>[[89, 505, 490, 588]]<|/det|>
+Intracellular receptors for lipid-soluble hormones perform the entire task of transducing a signal within a target cell. The hormone activates the receptor, which then directly triggers the cell’s response. In most cases, the response to a lipid-soluble hormone is a change in gene expression.
+
+<|ref|>text<|/ref|><|det|>[[89, 589, 489, 753]]<|/det|>
+Most steroid hormone receptors are located in the cytosol prior to binding to a hormone. Binding of a steroid hormone to its cytosolic receptor forms a complex that moves into the nucleus (see Figure 11.9). There, the receptor portion of the complex interacts with a specific DNA-binding protein or response element in the DNA, altering transcription of particular genes. (In some cell types, steroid hormones trigger additional responses by interacting with other kinds of receptor proteins located at the cell surface).
+
+<|ref|>text<|/ref|><|det|>[[89, 754, 485, 921]]<|/det|>
+Among the best-characterized steroid hormone receptors are those that bind to estrogens, steroid hormones necessary for female reproductive function in vertebrates. For example, in female birds and frogs, estradiol, a form of estrogen, binds to a cytoplasmic receptor in liver cells. Binding of estradiol to this receptor activates transcription of the vellogenin gene (Figure 45.7). Following translation of the messenger RNA, vellogenin protein is secreted and transported in the blood to the reproductive system, where it is used to produce egg yolk.
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 42, 890, 71]]<|/det|>
+Figure 45.7 Direct regulation of gene expression by a steroid hormone receptor.
+
+<|ref|>image<|/ref|><|det|>[[525, 80, 930, 440]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 450, 905, 466]]<|/det|>
+Mastering Biology Animation: Steroid Hormone Pathway
+
+<|ref|>text<|/ref|><|det|>[[529, 485, 931, 602]]<|/det|>
+Thyroxine, vitamin D, and other lipid-soluble hormones that are not steroids typically have receptors in the nucleus. These receptors bind to hormone molecules that diffuse from the bloodstream across both the plasma membrane and nuclear envelope. Once bound to a hormone, the receptor binds to specific sites in the cell’s DNA and stimulates the transcription of specific genes.
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 617, 840, 635]]<|/det|>
+## Multiple Responses to a Single Hormone
+
+<|ref|>text<|/ref|><|det|>[[529, 639, 935, 788]]<|/det|>
+Although hormones bind to specific receptors, a particular hormone can vary in its effects. A hormone can elicit distinct responses in particular target cells if those cells differ in receptor type or in the molecules that produce the response. In this way a single hormone can trigger a range of activities that together bring about a coordinated response to a stimulus. For example, the multiple effects of epinephrine form the basis for the “fight-or-flight” response, a rapid response to stress that you’ll read about in Concept 45.3.
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 813, 808, 833]]<|/det|>
+## Endocrine Tissues and Organs
+
+<|ref|>text<|/ref|><|det|>[[529, 837, 931, 921]]<|/det|>
+Some endocrine cells are found in organs that are part of other organ systems. For example, the stomach contains isolated endocrine cells that help regulate digestive processes by secreting the hormone gastrin. More often, endocrine cells are grouped in ductless organs called endocrine glands,

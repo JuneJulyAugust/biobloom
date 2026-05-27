@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[86, 41, 360, 125], [375, 42, 640, 124]]<|/det|>
+1 Activator proteins bind to distal control elements grouped as an enhancer in the DNA. This enhancer has three binding sites, each called a distal control element.
+to the enhancer DNA sequences and then to a group of mediator proteins. These in turn bind to general transcription factors and then RNA polymerase II, thus assembling the transcription initiation complex. These proteins that act at different times or in
+
+<|ref|>text<|/ref|><|det|>[[87, 154, 260, 242]]<|/det|>
+1 Activator proteins bind to distal control elements grouped as an enhancer in the DNA. This enhancer has three binding sites, each called a distal control element.
+
+<|ref|>text<|/ref|><|det|>[[375, 41, 640, 124]]<|/det|>
+to the enhancer DNA sequences and then to a group of mediator proteins. These in turn bind to general transcription factors and then RNA polymerase II, thus assembling the transcription initiation complex. These proteins that act at different times or in
+
+<|ref|>text<|/ref|><|det|>[[656, 42, 927, 125]]<|/det|>
+positioning of the complex on the promoter and the initiation of RNA synthesis. Only one enhancer (with three gold control elements) is shown here, but a gene may have several enhancers that act at different times or in different cell types.
+
+<|ref|>image<|/ref|><|det|>[[93, 130, 910, 590]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 605, 222, 620], [290, 425, 434, 528]]<|/det|>
+Mastering Biology
+3 The activators bind to certain mediator proteins and general transcription factors, helping them form an initiation complex on the promoter.
+
+<|ref|>text<|/ref|><|det|>[[88, 618, 612, 634]]<|/det|>
+Animation: Regulation of Transcription by Transcription Activators and Enhancers
+
+<|ref|>text<|/ref|><|det|>[[85, 656, 488, 855]]<|/det|>
+transcription activators are present, which may occur at a precise time during development or in a particular cell type. In the Scientific Skills Exercise, you can work with data from an experiment that identified the control elements in an enhancer of a particular human gene. Figure 18.12 illustrates how the use of different combinations of just a few control elements can allow differential regulation of transcription in two representative cell types—liver cells and lens cells. This can occur because each cell type contains a different group of transcription activators. How cell types come to differ during this process, even though they all arise from one cell (the fertilized egg), will be explored in Concept 18.4.
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 865, 430, 883]]<|/det|>
+## Coordinately Controlled Genes in Eukaryotes
+
+<|ref|>text<|/ref|><|det|>[[86, 887, 482, 937], [529, 655, 933, 754]]<|/det|>
+How does the eukaryotic cell deal with a group of genes of related function that need to be turned on or off at the same time? Earlier in this chapter, you learned that in bacteria,
+such coordinately controlled genes are often clustered into an operon, which is regulated by a single promoter and transcribed into a single mRNA molecule. Thus, the genes are expressed together, and the encoded proteins are produced at the same time. With a few exceptions, operons that work in this way have not been found in eukaryotic cells.
+
+<|ref|>text<|/ref|><|det|>[[529, 755, 933, 887]]<|/det|>
+Eukaryotic genes that are co-expressed, such as genes coding for the enzymes of a metabolic pathway, are typically scrubbed into a single mRNA molecule. Thus, the genes are expressed together, and the encoded proteins are produced at the same time. With a few exceptions, operons that work in this way have not been found in eukaryotic cells.
+
+<|ref|>text<|/ref|><|det|>[[529, 888, 936, 937]]<|/det|>
+Coordinate control of dispersed genes in a eukaryotic cell often occurs in response to chemical signals from outside the cell. A steroid hormone, for example, enters a cell and binds to a specific

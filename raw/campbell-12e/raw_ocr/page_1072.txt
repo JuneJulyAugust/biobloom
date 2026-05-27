@@ -1,0 +1,83 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 456, 107]]<|/det|>
+concentrations on either side of the membrane also remain steady. Why? The resting potential arises from the net movement of far fewer ions than would be required to alter the concentration gradients.
+
+<|ref|>text<|/ref|><|det|>[[60, 109, 457, 158]]<|/det|>
+If  \( Na^{+} \) is allowed to cross the membrane more readily, the ion channel from a region of lower ion concentration to a region of higher ion concentration?
+
+<|ref|>text<|/ref|><|det|>[[61, 168, 405, 183]]<|/det|>
+☑ Mastering Biology Animation: Membrane Potentials
+
+<|ref|>sub_title<|/ref|><|det|>[[67, 200, 209, 214]]<|/det|>
+## CONCEPT CHECK 48.2
+
+<|ref|>text<|/ref|><|det|>[[62, 220, 432, 260]]<|/det|>
+1. Under what circumstances could ions flow through an ion channel from a region of lower ion concentration to a region of higher ion concentration?
+
+<|ref|>text<|/ref|><|det|>[[61, 262, 444, 302]]<|/det|>
+2. WHAT IF? Suppose a cell’s membrane potential shifts from -70 mV to -50 mV. What changes in the cell’s permeability to  \( K^{+} \) or  \( Na^{+} \) could cause such a shift?
+
+<|ref|>text<|/ref|><|det|>[[61, 305, 448, 357]]<|/det|>
+3. MAKE CONNECTIONS Review Figure 7.11, which illustrates the diffusion of dye molecules across a membrane. Could diffusion eliminate the concentration gradient of a dye that has a net charge? Explain.
+
+<|ref|>text<|/ref|><|det|>[[231, 361, 448, 375]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 396, 178, 411]]<|/det|>
+## CONCEPT 48.3
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 421, 425, 467]]<|/det|>
+## Action potentials are the signals conducted by axons
+
+<|ref|>text<|/ref|><|det|>[[61, 473, 463, 522]]<|/det|>
+When a neuron responds to a stimulus, the membrane potential changes. Using intracellular recording, researchers can monitor these changes as a function of time (Figure 48.9). As
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 535, 317, 552]]<|/det|>
+## ✓ Figure 48.9 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 560, 259, 578]]<|/det|>
+## Intracellular Recording
+
+<|ref|>text<|/ref|><|det|>[[75, 591, 455, 631]]<|/det|>
+Application Electrophysiologists use intracellular recording to measure the membrane potential of neurons and other cells.
+
+<|ref|>text<|/ref|><|det|>[[75, 638, 450, 758]]<|/det|>
+Technique A microelectrode is made from a glass capillary tube filled with an electrically conductive salt solution. One end of the tube tapers to an extremely fine tip (diameter < 1  \( \mu \) m). While looking through a microscope, the experimenter uses a micropositioner to insert the tip of the microelectrode into a cell. A voltage recorder (usually an oscilloscope or a computer-based system) measures the voltage between the microelectrode tip inside the cell and a
+
+<|ref|>image<|/ref|><|det|>[[79, 770, 450, 900]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 43, 901, 97]]<|/det|>
+Figure 48.10 Voltage-gated ion channel. A change in the membrane potential in one direction (solid arrow) opens the voltage-gated channel. The opposite change (dotted arrow) closes the channel.
+
+<|ref|>image<|/ref|><|det|>[[508, 105, 911, 268]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 276, 636, 302]]<|/det|>
+Gate closed: No ions flow across membrane.
+
+<|ref|>text<|/ref|><|det|>[[740, 276, 883, 302]]<|/det|>
+Gate open: Ions flow through channel.
+
+<|ref|>text<|/ref|><|det|>[[504, 313, 900, 353]]<|/det|>
+VISUAL SKILLS Gated ion channels allow ion flow in either direction. Using visual information in this figure, explain why there is net ion movement when the channel opens.
+
+<|ref|>text<|/ref|><|det|>[[504, 383, 909, 414]]<|/det|>
+you will see, such recordings have been central to the study of information transfer by neurons.
+
+<|ref|>text<|/ref|><|det|>[[504, 416, 906, 514]]<|/det|>
+How does a stimulus alter the membrane potential? Certain ion channels in a neuron, called gated ion channels, open or close in response to stimuli. When a gated ion channel opens or closes, it alters the membrane’s permeability to particular ions (Figure 48.10). The result is a rapid flow of ions
+
+<|ref|>text<|/ref|><|det|>[[504, 516, 870, 531]]<|/det|>
+across the membrane, altering the potential.
+
+<|ref|>text<|/ref|><|det|>[[504, 531, 904, 631]]<|/det|>
+Particular types of gated channels respond to different stimuli. For example, Figure 48.10 illustrates a voltage-gated ion channel, a channel that opens or closes in response to a shift in the voltage across the plasma membrane of the neuron. Later in this chapter, we will discuss gated channels that are located in neurons and are regulated by chemical signals.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 651, 853, 670]]<|/det|>
+## Hyperpolarization and Depolarization
+
+<|ref|>text<|/ref|><|det|>[[504, 675, 907, 856]]<|/det|>
+Let’s consider now what happens in a neuron when a stimulus causes closed voltage-gated ion channels to open. If gated potassium channels in a resting neuron open, the membrane’s permeability to  \( K^{+} \) increases. As a result, net diffusion of  \( K^{+} \) out of the neuron increases, shifting the membrane potential toward  \( E_{K} (-90 \, \text{mV at } 37^{\circ}\text{C}) \) . This increase in the magnitude of the membrane potential, called a hyperpolarization, makes the inside of the membrane more negative (Figure 48.11a). In a resting neuron, hyperpolarization results from any stimulus that increases the outflow of positive ions or the inflow of negative ions.
+
+<|ref|>text<|/ref|><|det|>[[504, 857, 895, 923]]<|/det|>
+Although opening potassium channels in a resting neuron causes hyperpolarization, opening some other types of ion channels has an opposite effect, making the inside of the membrane less negative (Figure 48.11b). A reduction in the

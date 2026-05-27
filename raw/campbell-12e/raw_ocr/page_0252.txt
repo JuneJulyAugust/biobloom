@@ -1,0 +1,143 @@
+<|ref|>text<|/ref|><|det|>[[70, 42, 468, 81]]<|/det|>
+2. Vinblastine is a standard chemotherapeutic drug used to treat cancer. Because it interferes with the assembly of microtubules, its effectiveness must be related to
+
+<|ref|>text<|/ref|><|det|>[[90, 83, 352, 96]]<|/det|>
+(A) disruption of mitotic spindle formation.
+
+<|ref|>text<|/ref|><|det|>[[90, 97, 312, 110]]<|/det|>
+(C) myosin denaturation and inhibition of cleavage furrow
+
+<|ref|>text<|/ref|><|det|>[[90, 110, 200, 122]]<|/det|>
+formation.
+
+<|ref|>text<|/ref|><|det|>[[89, 111, 440, 150], [70, 155, 441, 180]]<|/det|>
+formation.
+(D) inhibition of DNA synthesis.
+
+3. One difference between cancer cells and normal cells is that cancer cells
+
+<|ref|>text<|/ref|><|det|>[[90, 182, 293, 195]]<|/det|>
+(A) are unable to synthesize DNA.
+
+<|ref|>text<|/ref|><|det|>[[90, 196, 365, 209]]<|/det|>
+(B) are arrested at the S phase of the cell cycle.
+
+<|ref|>text<|/ref|><|det|>[[90, 209, 465, 222]]<|/det|>
+(C) continue to divide even when they are tightly packed together.
+
+<|ref|>text<|/ref|><|det|>[[90, 223, 450, 249]]<|/det|>
+(D) cannot function properly because they are affected by density-dependent inhibition.
+
+<|ref|>text<|/ref|><|det|>[[70, 253, 430, 266]]<|/det|>
+4. The decline of MPF activity at the end of mitosis is due to
+
+<|ref|>text<|/ref|><|det|>[[90, 268, 360, 281]]<|/det|>
+(A) the destruction of the protein kinase Cdk.
+
+<|ref|>text<|/ref|><|det|>[[90, 282, 275, 294]]<|/det|>
+(B) decreased synthesis of Cdk.
+
+<|ref|>text<|/ref|><|det|>[[90, 295, 265, 308]]<|/det|>
+(C) the degradation of cyclin.
+
+<|ref|>text<|/ref|><|det|>[[90, 309, 275, 322]]<|/det|>
+(D) the accumulation of cyclin.
+
+<|ref|>text<|/ref|><|det|>[[70, 327, 410, 353]]<|/det|>
+5. In the cells of some organisms, mitosis occurs without cytokinesis. This will result in
+
+<|ref|>text<|/ref|><|det|>[[90, 355, 312, 367]]<|/det|>
+(A) cells with more than one nucleus.
+
+<|ref|>text<|/ref|><|det|>[[90, 368, 286, 381]]<|/det|>
+(B) cells that are unusually small.
+
+<|ref|>text<|/ref|><|det|>[[90, 382, 230, 394]]<|/det|>
+(C) cells lacking nuclei.
+
+<|ref|>text<|/ref|><|det|>[[90, 395, 287, 408]]<|/det|>
+(D) cell cycles lacking an S phase.
+
+<|ref|>text<|/ref|><|det|>[[70, 413, 368, 426]]<|/det|>
+6. Which of the following occurs during S phase?
+
+<|ref|>text<|/ref|><|det|>[[90, 428, 319, 440]]<|/det|>
+(A) condensation of the chromosomes
+
+<|ref|>text<|/ref|><|det|>[[90, 441, 250, 454]]<|/det|>
+(B) replication of the DNA
+
+<|ref|>text<|/ref|><|det|>[[90, 455, 291, 468]]<|/det|>
+(C) separation of sister chromatids
+
+<|ref|>text<|/ref|><|det|>[[90, 469, 222, 482]]<|/det|>
+(D) spindle formation
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 494, 328, 510]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[70, 516, 464, 542]]<|/det|>
+7. Cell A has half as much DNA as cells B, C, and D in a mitotically active tissue. Cell A is most likely in
+
+<|ref|>text<|/ref|><|det|>[[90, 543, 150, 556]]<|/det|>
+(A) G_{1}.
+
+<|ref|>text<|/ref|><|det|>[[291, 543, 377, 556]]<|/det|>
+(C) prophase.
+
+<|ref|>text<|/ref|><|det|>[[90, 557, 135, 569]]<|/det|>
+(B) G_{2}.
+
+<|ref|>text<|/ref|><|det|>[[291, 556, 384, 569]]<|/det|>
+(D) metaphase.
+
+<|ref|>text<|/ref|><|det|>[[70, 574, 460, 612]]<|/det|>
+8. The drug cytochalasin B blocks the function of actin. Which of the following aspects of the animal cell cycle would be most disrupted by cytochalasin B?
+
+<|ref|>text<|/ref|><|det|>[[90, 614, 210, 627]]<|/det|>
+(A) spindle formation
+
+<|ref|>text<|/ref|><|det|>[[90, 628, 324, 640]]<|/det|>
+(B) spindle attachment to kinetochores
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 303, 654]]<|/det|>
+(C) cell elongation during anaphase
+
+<|ref|>text<|/ref|><|det|>[[90, 655, 363, 667]]<|/det|>
+(D) cleavage furrow formation and cytokinesis
+
+<|ref|>text<|/ref|><|det|>[[70, 672, 463, 724]]<|/det|>
+9. VISUAL SKILLS The light micrograph shows dividing cells near the tip of an onion root. Identify a cell in each of the following stages: prophase, prometaphase, metaphase, anaphase, and telophase. Describe the major events occurring at each stage.
+
+<|ref|>image<|/ref|><|det|>[[91, 730, 438, 914]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[506, 41, 870, 109]]<|/det|>
+10. DRAW IT Draw one eukaryotic chromosome as it would appear during interphase, during each of the stages of mitosis, and during cytokinesis. Also draw and label the nuclear envelope and any microtubules attached to the chromosome(s).
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 122, 770, 137]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[506, 144, 904, 247]]<|/det|>
+11. EVOLUTION CONNECTION The result of mitosis is that the daughter cells end up with the same number of chromosomes that the parent cell had. Another potential way to maintain the number of chromosomes would be to carry out cell division first and then duplicate the chromosomes in each daughter cell. Assess whether this would be an equally good way of organizing the cell cycle. Explain why evolution has not led to this alternative.
+
+<|ref|>text<|/ref|><|det|>[[506, 251, 896, 360]]<|/det|>
+12. SCIENTIFIC INQUIRY Although both ends of a microtubule can gain or lose subunits, one end (called the plus end) polymerizes and depolymerizes at a higher rate than the other end (the minus end). For spindle microtubules, the plus ends are in the center of the spindle, and the minus ends are at the poles. Motor proteins that move along microtubules specialize in walking either toward the plus end or toward the minus end; the two types are called plus end-directed and minus end-directed motor proteins, respectively. Given what you know about chromosome movement and spindle changes during anaphase, predict which type of motor
+
+<|ref|>text<|/ref|><|det|>[[526, 360, 881, 418]]<|/det|>
+proteins would be present on (a) kinetochore microtubules and (b) nonkinetochore microtubules.
+
+<|ref|>text<|/ref|><|det|>[[506, 424, 895, 502]]<|/det|>
+13. WRITE ABOUT A THEME: INFORMATION The continuity of life is based on heritable information in the form of DNA. In a short essay (100–150 words), explain how the process of mitosis faithfully parcles out exact copies of this heritable information in the production of genetically identical daughter cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 508, 751, 521]]<|/det|>
+## 14. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[531, 527, 901, 755]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[528, 762, 896, 828]]<|/det|>
+Shown here are two HeLa cancer cells that are just completing cytokinesis. Explain how the cell division of cancer cells like these is misregulated. Identify genetic and other changes that might have caused these cells to escape normal cell cycle regulation.
+
+<|ref|>text<|/ref|><|det|>[[508, 839, 713, 852]]<|/det|>
+For selected answers, see Appendix A.

@@ -1,0 +1,22 @@
+<|ref|>sub_title<|/ref|><|det|>[[59, 42, 371, 81]]<|/det|>
+## Making Multiple Copies of a Gene or Other DNA Segment
+
+<|ref|>text<|/ref|><|det|>[[58, 87, 461, 320]]<|/det|>
+A molecular biologist studying a particular gene or group of genes faces a challenge. Naturally occurring DNA molecules are very long, and a single molecule usually carries hundreds or even thousands of genes. Moreover, in many eukaryotic genomes, protein-coding genes occupy only a small proportion of the chromosomal DNA, the rest being noncoding nucleotide sequences. A single human gene, for example, might constitute only 1/100,000 of a chromosomal DNA molecule. As a further complication, it’s not easy to distinguish a gene from the surrounding DNA because they differ only in nucleotide sequence. To study a specific gene, scientists have developed methods to isolate a segment of DNA carrying that gene and make multiple identical copies of it—a process called DNA cloning.
+
+<|ref|>text<|/ref|><|det|>[[59, 321, 460, 487]]<|/det|>
+Most methods for cloning pieces of DNA in the laboratory share certain general features. One common approach uses bacteria, most often Escherichia coli. Recall from Figure 16.13 that the E. coli chromosome is a large, circular molecule of DNA. In addition, E. coli and many other bacteria also have plasmids, small, circular DNA molecules that are replicated separately. A plasmid has only a small number of genes; these genes may be useful when the bacterium is in a particular environment but may not be required for survival or reproduction under most conditions.
+
+<|ref|>text<|/ref|><|det|>[[59, 488, 465, 739]]<|/det|>
+To clone pieces of DNA using bacteria, isolated plasmids from bacterial cells and altered them by genetic engineering. Researchers insert DNA they want to study (“foreign” DNA) into the plasmid (Figure 20.4). The resulting plasmid is now a recombinant DNA molecule, a molecule containing DNA from two different sources, very often different species. The plasmid is then returned to a bacterial cell, producing a recombinant bacterium. This single cell reproduces through repeated cell divisions to form a clone of cells, a population of genetically identical cells. Because the dividing bacteria replicate the recombinant plasmid and pass it on to their descendants, the foreign DNA and any genes it carries are cloned at the same time. The production of multiple copies of a single gene is a type of DNA cloning called gene cloning.
+
+<|ref|>text<|/ref|><|det|>[[59, 739, 465, 923], [501, 42, 901, 125]]<|/det|>
+In Figure 20.4, the plasmid acts as a cloning vector, a DNA molecule that can carry foreign DNA into a host cell and be replicated there. Bacterial plasmids are widely used as cloning vectors for several reasons: They can be readily obtained from commercial suppliers, manipulated to form recombinant plasmids by insertion of foreign DNA in a test tube (referred to as in vitro, from the Latin meaning “in glass”), and then easily introduced into bacterial cells. The foreign DNA in Figure 20.4 is a gene from a eukaryotic cell; we will describe in more detail how the foreign DNA segment was obtained later in this section.
+▼ Figure 20.4 Gene cloning and some uses of cloned genes. In this simplified diagram of gene cloning, we start with a plasmid (originally isolated from a bacterial cell) and a gene of interest from another organism. Only one plasmid and one copy of the gene of interest are shown at the top of the figure, but the starting materials would include many of each.
+
+<|ref|>image<|/ref|><|det|>[[495, 131, 911, 840]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[500, 856, 895, 923], [501, 857, 896, 924]]<|/det|>
+Gene cloning is useful for two basic purposes: to make many copies of, or amplify \( ^{1} \) , a particular gene and to produce a protein product from it (see Figure 20.4). Researchers can isolate copies of a cloned gene from bacteria for use in basic
+Gene cloning is useful for two basic purposes: to make many copies of, or amplify \( ^{1} \) , a particular gene and to produce a protein product from it (see Figure 20.4). Researchers can isolate copies of a cloned gene from bacteria for use in basic

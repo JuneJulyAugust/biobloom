@@ -1,0 +1,34 @@
+<|ref|>image<|/ref|><|det|>[[87, 45, 950, 308]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 43, 260, 299], [89, 304, 237, 333]]<|/det|>
+Figure 14.4 Alleles,
+alternative versions of a
+gene. This diagram shows
+a pair of homologous
+chromosomes in an F₁ hybrid
+pea plant, with the actual
+DNA sequence from the
+flower-color allele of each
+chromosome. The paternally
+inherited chromosome (blue) has an allele for purple flowers, which codes for a protein that indirectly controls synthesis of purple pigment. The maternally inherited chromosome (red) has an allele for white flowers, which results in no functional protein being made.
+
+<|ref|>text<|/ref|><|det|>[[90, 362, 352, 410]]<|/det|>
+present, as in the F₁ hybrids, then 50% of the gametes receive the dominant allele and 50% receive the recessive allele.
+
+<|ref|>text<|/ref|><|det|>[[88, 411, 355, 909]]<|/det|>
+Does Mendel’s segregation model account for the 3:1 ratio he observed in the F₂ generation of his numerous crosses? For the flower-color character, the model predicts that the two different alleles present in an F₁ individual will segregate into gametes such that half the gametes will have the purple-flower allele and half will have the white-flower allele. During self-pollination, gametes of each class unite randomly. An egg with a purple-flower allele has an equal chance of being fertilized by a sperm with a purple-flower allele or by a sperm with a white-flower allele. Since the same is true for an egg with a white-flower allele, there are four equally likely combinations of sperm and egg. Figure 14.5 illustrates these combinations using a Punnett square, a handy diagram-
+
+<|ref|>text<|/ref|><|det|>[[88, 909, 333, 941], [368, 321, 930, 418]]<|/det|>
+In the F₂ offspring, what color will the flowers be? One-fourth of the
+
+Figure 14.5 Mendel’s law of segregation. This diagram shows the genetic makeup of the generations in Figure 14.3. It illustrates Mendel’s model for inheritance of the alleles of a single gene. Each plant has two alleles for the gene controlling flower color, one allele inherited from each of the plant’s parents. To construct a Punnett square that predicts the F₂ generation offspring, we list all the possible gametes from one parent (here, the F₁ female) along the left side of the square and all the possible gametes from the other parent (here, the F₁ male) along the top. The boxes represent the offspring resulting from all the possible unions of male and female gametes.
+
+<|ref|>image<|/ref|><|det|>[[375, 430, 930, 888]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[380, 901, 871, 942], [880, 199, 940, 273]]<|/det|>
+Mastering Biology Animation: Mendel’s Cross of One Character: Flower Color  
+Animation: Simplified Crosses of One Character in Humans  
+Animation: Cross of One Character in “MendAliens”
+One purple-flower allele results in sufficient pigment for purple flowers.

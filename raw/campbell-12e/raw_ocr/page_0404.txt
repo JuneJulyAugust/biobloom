@@ -1,0 +1,45 @@
+<|ref|>sub_title<|/ref|><|det|>[[60, 43, 325, 59]]<|/det|>
+## Bacterial Defenses Against Phages
+
+<|ref|>text<|/ref|><|det|>[[58, 64, 466, 330]]<|/det|>
+After reading about the lytic cycle, you may have wondered why phages haven’t exterminated all bacteria. Lysogeny is one major reason why bacteria have been spared from extinction caused by phages. Bacteria also have their own defenses against phages. First, natural selection favors bacterial mutants with surface proteins that are no longer recognized as receptors by a particular type of phage. Second, when phage DNA does enter a bacterium, the DNA often is identified as foreign and cut up by cellular enzymes called restriction enzymes, which are so named because they restrict a phage’s ability to replicate within the bacterium. (Restriction enzymes are used in molecular biology and DNA cloning techniques; see Concept 20.1.) The bacterium’s own DNA is methylated in a way that prevents attack by its own restriction enzymes. A third defense is a system present in both bacteria and archaea called the CRISPR-Cas system, which you learned about in Concept 17.5.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 338, 432, 378]]<|/det|>
+## Mastering Biology HHMI Videos: Jennifer Doudna: CRISPR-Cas9 was First Discovered in Bacteria • Jennifer Doudna: Science is a Serendipitous Endeavor
+
+<|ref|>image<|/ref|><|det|>[[410, 339, 465, 375]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 391, 466, 622]]<|/det|>
+The CRISPR-Cas system was discovered during a study of repetitive DNA sequences present in the genomes of many prokaryotes. These sequences, which puzzled scientists, were named clustered regularly interspaced short palindromic repeats (CRISPRs) because each sequence reads the same forward and backward (a palindrome), with different stretches of “spacer DNA” in between the repeats. At first, scientists assumed the spacer DNA sequences were random and meaningless, but analysis by several research groups showed that each spacer sequence corresponded to DNA from a particular phage that had infected the cell. Further studies revealed that particular nucleases proteins interact with the CRISPR region. These nucleases, called Cas (CRISPR-associated) proteins, can identify and cut phage DNA, thereby defending the bacterium against phage infection.
+
+<|ref|>text<|/ref|><|det|>[[59, 623, 466, 788]]<|/det|>
+When a phage infects a bacterial cell that has the CRISPR-Cas system, the DNA of the invading phage is stored, integrated into the genome between two repeat sequences (Figure 19.7). If the cell survives the infection, any further attempt by the same type of phage to infect this cell (or its offspring) triggers transcription of the CRISPR region into RNA molecules. These RNAs are cut into pieces and then bound by Cas proteins, such as the Cas9 protein (see Figure 17.28). The Cas protein uses a portion into the genome between two repeat sequences (Figure 19.7).
+
+<|ref|>text<|/ref|><|det|>[[59, 789, 463, 872]]<|/det|>
+Just as natural selection favors bacteria that have receptors altered by mutation or that have enzymes that cut Cas9 protein (see Figure 17.28). The Cas proteins are cut into pieces and then bound by Cas proteins, such as the Cas9 protein (see Figure 17.28). The Cas proteins are cut into pieces and then bound by Cas proteins, such as the Cas9 protein (see Figure 17.28).
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 884, 391, 904]]<|/det|>
+## Replicative Cycles of Animal Viruses
+
+<|ref|>text<|/ref|><|det|>[[59, 908, 450, 940]]<|/det|>
+Everyone has suffered from viral infections, whether cold sores, influenza, or the common cold. Like all viruses, those
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 42, 876, 70]]<|/det|>
+## ✓ Figure 19.7 The CRISPR-Cas system: a type of bacterial immune system.
+
+<|ref|>image<|/ref|><|det|>[[508, 78, 904, 789]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[506, 799, 700, 839], [507, 860, 680, 939]]<|/det|>
+5 After being cut, the entire phage DNA molecule is degraded and can no longer be replicated.
+Mastering Biology
+Interview with Francisco Mojica: Discovering CRISPR in bacteria (see the inter-view before Chapter 13)
+
+<|ref|>image<|/ref|><|det|>[[505, 800, 536, 822]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 860, 680, 939], [739, 799, 752, 810]]<|/det|>
+Mastering Biology Interview with Francisco Mojica: Discovering CRISPR in bacteria (see the inter-view before Chapter 13)
+
+<|ref|>image<|/ref|><|det|>[[685, 800, 904, 937]]<|/det|>

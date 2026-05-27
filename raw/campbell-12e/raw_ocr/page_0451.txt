@@ -1,0 +1,46 @@
+<|ref|>sub_title<|/ref|><|det|>[[90, 42, 412, 81]]<|/det|>
+## Transposable Elements and Related Sequences
+
+<|ref|>text<|/ref|><|det|>[[89, 86, 492, 301]]<|/det|>
+Both prokaryotes and eukaryotes have stretches of DNA that can move from one location to another within the genome. These stretches are known as transposable elements, or simply transposable elements. During the process called transposition, a transposable element moves from one site in a cell’s DNA to a different target site by a type of recombination process. Transposable elements are sometimes called “jumping genes,” but actually they never entirely detach from the cell’s DNA. Instead, the original and new DNA sites are brought very close together by enzymes and other proteins that bend the DNA. Surprisingly, about 75% of human repetitive DNA (44% of the entire human genome) is made up of transposable elements and sequences related to them.
+
+<|ref|>text<|/ref|><|det|>[[89, 302, 488, 567]]<|/det|>
+The first evidence for wandering DNA segments came from American geneticist Barbara McClintock’s breeding experiments with calico corn (maize) in the 1940s and 1950s (Figure 21.7). Tracking corn plants through many generations, McClintock analyzed changes in the color of corn kernels. The patterns she saw led her to propose that there were genetic elements capable of moving from other locations in the genome into the genes for kernel color, disrupting the genes and changing the kernel color. McClintock’s hypothesis provoked great interest among her maize colleagues, but most other scientists thought the phenomenon she had observed might occur only in maize. Her careful work and insightful ideas were finally validated many years later when transposable elements were found in bacteria. In 1983, at the age of 81, McClintock received the Nobel Prize for her pioneering research.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 580, 460, 598]]<|/det|>
+## Movement of Transposons and Retrotransposons
+
+<|ref|>text<|/ref|><|det|>[[90, 601, 483, 651]]<|/det|>
+Eukaryotic transposable elements are of two types. The first type, transposons, move within a genome by means of a DNA intermediate. Transposons can move by a “cut-and-paste”
+
+<|ref|>image<|/ref|><|det|>[[79, 682, 268, 926]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[278, 835, 485, 931], [531, 42, 930, 98]]<|/det|>
+Figure 21.7 The effect of transposable elements on corn kernel color. Barbara McClintock first proposed the idea of mobile genetic elements after observing variegations in the color of the kernels on a corn cob (top right).
+▼ Figure 21.8 Transposon movement. Movement of transposons by either the copy-and-paste mechanism (shown here) or the cut-and-paste mechanism involves a double-stranded DNA intermediate that is inserted into the genome.
+
+<|ref|>image<|/ref|><|det|>[[536, 106, 933, 222]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 227, 880, 255]]<|/det|>
+VISUAL SKILLS How would this figure differ if it showed the cut-and-paste mechanism?
+
+<|ref|>text<|/ref|><|det|>[[532, 272, 880, 327]]<|/det|>
+Mastering Biology
+Interview with Virginia Walbot: Plant genetics and development
+
+<|ref|>image<|/ref|><|det|>[[901, 277, 890, 325]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 353, 930, 419], [529, 420, 929, 619]]<|/det|>
+mechanism, which removes the element from the original site, or by a “copy-and-paste” mechanism, which leaves a copy behind (Figure 21.8). Both mechanisms require an enzyme called transposase, which is generally encoded by the transposon.
+Most transposable elements in eukaryotic genomes are of the second type, retrotransposons, which move by means of an RNA intermediate that is a transcript of the retrotransposon DNA. Thus, retrotransposons always leave a copy at the original site during transposition (Figure 21.9). To insert another cellular enzyme catalyzes insertion of the reverse-transcribed DNA at a new site.
+
+<|ref|>image<|/ref|><|det|>[[800, 278, 890, 329]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 644, 919, 701]]<|/det|>
+▼ Figure 21.9 Retrotransposon movement. Movement begins with synthesis of a single-stranded RNA intermediate. The remaining steps are essentially identical to part of the retrovirus replicative cycle (see Figure 19.8).
+
+<|ref|>image<|/ref|><|det|>[[533, 708, 928, 927]]<|/det|>

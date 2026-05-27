@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 461, 109]]<|/det|>
+would feel each beat of your heart and be constantly aware of every bit of clothing on your body. Furthermore, adaptation is essential for you to see, hear, and smell changes in external stimuli that vary widely in intensity.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 132, 313, 151]]<|/det|>
+## Types of Sensory Receptors
+
+<|ref|>text<|/ref|><|det|>[[60, 156, 459, 222]]<|/det|>
+Sensory receptors fall into five categories based on the nature of the stimuli they transduce: mechanoreceptors, chemoreceptors, electromagnetic receptors, and pain receptors.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 235, 208, 251]]<|/det|>
+## Mechanoreceptors
+
+<|ref|>text<|/ref|><|det|>[[60, 256, 460, 454]]<|/det|>
+Our senses of hearing and balance, as well as our responses to pressure, touch, stretch, and motion, rely on sensory receptors called mechanoreceptors, which sense physical deformation caused by forms of mechanical energy. Mechanoreceptors typically consist of ion channels that are linked to structures that extend outside the cell, such as “hairs” (cilia), and also anchored to internal cell structures, such as the cytoskeleton. Bending or stretching of the external structure generates tension that alters ion channel permeability. This change in turn alters the membrane potential, resulting in a receptor potential—a depolarization or hyperpolarization.
+
+<|ref|>text<|/ref|><|det|>[[60, 455, 460, 587]]<|/det|>
+The vertebrate stretch receptor, a mechanoreceptor that detects muscle movement, triggers the familiar knee-jerk reflex (see Figure 49.5). Stretch receptors in vertebrates are dendrites of sensory neurons that spiral around the middle of certain small skeletal muscle fibers. When the muscle fibers are stretched, the sensory neurons depolarize, triggering nerve impulses that reach the spinal cord, activate motor neurons, and generate a reflex response.
+
+<|ref|>text<|/ref|><|det|>[[60, 588, 461, 769]]<|/det|>
+Mechanoreceptors that are the dendrites of sensory neurons are also responsible for the mammalian sense of touch. Touch receptors are often embedded in layers of tissue. The structure of the connective tissue and the location of the receptors dramatically affect the type of mechanical energy (light touch, vibration, or strong pressure) that best stimulates them (Figure 50.5). Receptors that detect a light touch or vibration are close to the surface of the skin; they transduce very slight inputs of mechanical energy into receptor potentials. Receptors that respond to stronger pressure and vibrations are in deep skin layers.
+
+<|ref|>text<|/ref|><|det|>[[60, 770, 460, 919]]<|/det|>
+Some animals use mechanoreceptors to literally get a feel for their environment. For example, cats and many rodents have extremely sensitive mechanoreceptors at the base of their whiskers. Like the appendages on the face of the star-nosed mole, whiskers act as touch organs. Deflection of different whiskers triggers action potentials that reach different cells in the brain. As a result, an animal’s whiskers enable the brain to assemble a “touch map” detailing the location of nearby objects such as food or obstacles.
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 907, 98]]<|/det|>
+Figure 50.5 Sensory receptors in human skin. Most receptors in the dermis are encapsulated by connective tissue. Receptors in the epidermis are naked dendrites, as are hair movement receptors that wind around the base of hairs in the dermis.
+
+<|ref|>image<|/ref|><|det|>[[504, 102, 910, 518]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 534, 633, 550]]<|/det|>
+## Chemoreceptors
+
+<|ref|>text<|/ref|><|det|>[[504, 555, 896, 686]]<|/det|>
+Chemoreceptors that monitor the internal environment fall into two broad categories. Some transmit information about overall solute concentration. For example, osmoreceptors in the mammalian brain detect changes in the total solute concentration of the blood and stimulate thirst when osmolarity increases (see Figure 44.19). Other chemoreceptors respond to specific molecules in body fluids, including glucose, oxygen, carbon dioxide, and amino acids.
+
+<|ref|>text<|/ref|><|det|>[[504, 687, 906, 837]]<|/det|>
+Animals also use chemoreceptors to detect stimuli in their diet and in the environment they occupy. The antennae of the male silkworm moth contain two of the most sensitive and specific chemoreceptors known (Figure 50.6); these receptors can detect components of the sex pheromone released by a female moth several kilometers away. For pheromones and other molecules detected by chemoreceptors, the stimulus molecule binds to the specific receptor on the membrane of the sensory cell and initiates changes in ion permeability.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 849, 709, 866]]<|/det|>
+## Electromagnetic Receptors
+
+<|ref|>text<|/ref|><|det|>[[504, 870, 888, 921]]<|/det|>
+An electromagnetic receptor detects a form of electro-magnetic energy, such as light, electricity, and magnetism. For instance, the platypus has electroreceptors on its bill

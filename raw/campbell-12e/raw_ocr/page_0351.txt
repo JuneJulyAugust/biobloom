@@ -1,0 +1,56 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 77, 380, 98]]<|/det|>
+## Interpreting a Sequence Logo
+
+<|ref|>text<|/ref|><|det|>[[87, 102, 492, 261]]<|/det|>
+How Can a Sequence Logo Be Used to Identify Ribosome Binding Sites on Bacterial mRNAs? When initiating translation, ribosomes bind to an mRNA at a ribosome binding site upstream of the AUG start codon. Because mRNAs from different genes all bind to a ribosome, the genes encoding these mRNAs are likely to have a similar base sequence where the ribosomes bind. Therefore, candidate ribosome binding sites on mRNA can be identified by comparing DNA sequences (and thus the mRNA sequences) of multiple genes in a species, searching the region upstream of the start codon for shared (conserved) stretches of bases. In this exercise, you will analyze DNA sequences from multiple such genes, represented by a visual graphic called a sequence logo.
+
+<|ref|>text<|/ref|><|det|>[[87, 266, 481, 360]]<|/det|>
+How the Experiment Was Done The DNA sequences of 149 genes from the E. coli genome were aligned using computer software. The aim was to identify similar base sequences—at the appropriate location in each gene—as potential ribosome binding sites. Rather than presenting the data as a series of 149 sequences aligned in a column (a sequence alignment), the researchers used a sequence logo.
+
+<|ref|>text<|/ref|><|det|>[[87, 365, 491, 446]]<|/det|>
+Data from the Experiment To show how sequence logos are made, the potential ribosome binding regions from ten E. coli genes are shown below in a sequence alignment, followed by the sequence logo derived from the aligned sequences. Note that the DNA shown is the nontemplate (coding) strand, which is how DNA sequences are typically presented. (All data from Thomas D. Schneider.)
+
+<|ref|>text<|/ref|><|det|>[[95, 453, 495, 648]]<|/det|>
+thrA G G T A C A C G A G G T A A C A C C A T G C G A G T G
+lacA C A A T T C A G G G T G G T G A A T G T G A A A C C A
+recA G G C A T G A C A G G A G T A A A A A T G G C T A T C
+galR A C C C A C T A A G G T A T T T C A T G G C G A C C
+metJ A A G A G G A T T A A G T A T C T C A T G G C T G A A
+lexA A T A C A C C C A G G G G G C G G A A T G A A A A G C G
+trpR T A A C A A A T G G C G A C A T A T T A T G G C C C A A
+5'
+
+<|ref|>text<|/ref|><|det|>[[89, 652, 237, 666]]<|/det|>
+▲ Sequence alignment
+
+<|ref|>text<|/ref|><|det|>[[89, 683, 200, 697]]<|/det|>
+▼ Sequence logo
+
+<|ref|>image<|/ref|><|det|>[[92, 672, 473, 923]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 929, 483, 953], [531, 93, 730, 145]]<|/det|>
+Further Reading T. D. Schneider and R. M. Stephens, Sequence logos: A new way to display consensus sequences, Nucleic Acids Research 18:6097–6100 (1990).
+1. In the sequence logo, the primary sequence of the DNA by nucleotide position. Letters
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 77, 700, 91]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[550, 145, 938, 251]]<|/det|>
+relative frequency at that position among the aligned sequences, stack. The height of each letter represents the relative frequency of that base at that position. (a) In the sequence alignment, count the number of each base at position -9 and order them from most to least frequent. Compare this to the size and placement of each base at -9 in the logo. (b) Do the same for positions 0 and 1.
+
+<|ref|>image<|/ref|><|det|>[[760, 65, 920, 135]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 252, 936, 464], [531, 465, 935, 545]]<|/det|>
+2. The height of a stack of letters in a logo indicates the predictive power of that stack (determined statistically). If the stack is tall, we can be more confident in predicting what base will be in that position if a new sequence is added to the logo. For example, at position 2 in the sequence alignment, all ten sequences have a G; the probability of finding a G there in a new sequence is very high, as is the stack in the sequence logo. For short stacks, the bases all have about the same frequency, so it's hard to predict a base at those positions. (a) Looking at the sequence logo, which two positions have the most predictable bases? What bases do you predict would be at those positions in a newly sequenced gene? (b) Which 12 positions have the least predictable bases? How do you know? How does this reflect the relative frequencies of the bases shown at these positions in the sequence alignment? Use the two leftmost positions of the 12 as examples in your answer.
+3. In the actual experiment, the researchers used 149 sequences to build their sequence logo, which is shown below. There is a stack at each position, even if short, because the sequence logo includes more data. (a) Which three positions in this sequence logo have the most predictable bases? Name the most frequent base at each. (b) Which four positions have the least predictable bases?
+
+<|ref|>text<|/ref|><|det|>[[530, 794, 935, 874]]<|/det|>
+4. A consensus sequence identifies the base occurring most often at each position in the set of sequences. (a) Write out the consensus sequence of this (the nontemplate) strand. In any position where the base can't be determined, put a dash. (b) Which provides more information—the consensus sequence or the sequence logo? What is lost in the less informative method?
+
+<|ref|>text<|/ref|><|det|>[[531, 875, 934, 916]]<|/det|>
+5. (a) Based on the logo, what five adjacent base positions in the  \( 5' \)  UTR region are most likely to be involved in ribosome binding? Explain. (b) What is represented by the bases in positions 0–2?
+
+<|ref|>text<|/ref|><|det|>[[531, 925, 896, 953]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.

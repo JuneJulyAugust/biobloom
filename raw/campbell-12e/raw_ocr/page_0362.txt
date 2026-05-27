@@ -1,0 +1,93 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 457, 159]]<|/det|>
+When considering phenotypes, however, it is often useful to start by focusing on genes that code for polypeptides. In this chapter, you have learned in molecular terms how a typical gene is expressed—by transcription into RNA and then translation into a polypeptide that forms a protein of specific structure and function. Proteins, in turn, bring about an organism’s observable phenotype.
+
+<|ref|>text<|/ref|><|det|>[[62, 161, 456, 294]]<|/det|>
+A given type of cell expresses only a subset of its genes. This is an essential feature in multicellular organisms: You’d be in trouble if the lens cells in your eyes started expressing the genes for hair proteins, which are normally expressed only in hair follicle cells! Gene expression is precisely regulated, which we’ll explore in the next chapter, beginning with the simpler case of bacteria and continuing with eukaryotes.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 45, 655, 59]]<|/det|>
+## CONCEPT CHECK 17.5
+
+<|ref|>text<|/ref|><|det|>[[506, 66, 868, 93]]<|/det|>
+1. What happens when one nucleotide pair is lost from the middle of the coding sequence of a gene?
+
+<|ref|>text<|/ref|><|det|>[[506, 95, 866, 148]]<|/det|>
+2. MAKE CONNECTIONS Individuals heterozygous for the sickle-cell allele are generally healthy but show phenotypic effects of the allele under some circumstances (see Figure 14.17). Explain in terms of gene expression.
+
+<|ref|>text<|/ref|><|det|>[[506, 150, 884, 185]]<|/det|>
+3. DRAW IT The template strand of a gene includes this sequence:  \( 3' \) -TACTTGCCGATATC-5'. The sequence is mutated to
+
+<|ref|>text<|/ref|><|det|>[[506, 185, 880, 232]]<|/det|>
+ \( 3' \) -TACTTGCCATATC-5'. For both wild-type and mutant sequences, draw the double-stranded DNA, the resulting mRNA, and the amino acid sequence each encodes. What is the effect of the mutation on the amino acid sequence?
+
+<|ref|>text<|/ref|><|det|>[[506, 234, 880, 274]]<|/det|>
+4. WHAT IF? How could you use the CRISPR-Cas9 system to correct the mutation described in question 3? Based on the answer to question 3, would this be worth doing?
+
+<|ref|>text<|/ref|><|det|>[[675, 278, 891, 291]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 375, 388, 420]]<|/det|>
+## 17 Chapter Review
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 452, 338, 470]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[64, 481, 441, 509]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to ggo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 521, 163, 535]]<|/det|>
+## CONCEPT 17.1
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 541, 352, 572]]<|/det|>
+## Genes specify proteins via transcription and translation (pp. 336–342)
+
+<|ref|>text<|/ref|><|det|>[[66, 578, 463, 617]]<|/det|>
+• Beadle and Tatum’s studies of mutant strains of Neurospora led to the one gene–one polypeptide hypothesis. During gene expression, the information encoded in genes is used to make specific polypeptides.
+
+<|ref|>text<|/ref|><|det|>[[66, 617, 461, 681]]<|/det|>
+- the information encoded in genes is used to make specific polypeptides (enzymes and other proteins) or RNA molecules.
+- Transcription is the synthesis of RNA complementary to a template strand of DNA. Translation is the synthesis of a polypeptide whose amino acid sequence is specified by the nucleotide sequence in messenger RNA (mRNA).
+
+<|ref|>text<|/ref|><|det|>[[66, 681, 450, 746]]<|/det|>
+• Genetic information is encoded as a sequence of nonoverlapping nucleotide triplets, or codons. A codon in mRNA either is translated into an amino acid (61 of the 64 codons) or serves as a stop signal (3 codons). Codons must be read in the correct reading frame.
+
+<|ref|>text<|/ref|><|det|>[[64, 754, 458, 781]]<|/det|>
+Describe the process of gene expression, by which a gene affects the phenotype of an organism.
+
+<|ref|>sub_title<|/ref|><|det|>[[70, 800, 164, 814]]<|/det|>
+## CONCEPT 17.2
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 819, 441, 850]]<|/det|>
+## Transcription is the DNA-directed synthesis of RNA: A Closer Look (pp. 342–344)
+
+<|ref|>text<|/ref|><|det|>[[66, 857, 446, 897], [530, 388, 875, 414]]<|/det|>
+• RNA synthesis is catalyzed by RNA polymerase, which links together RNA nucleotides complementary to a DNA template strand. Transcription follows the same base-pairing rules as
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>image<|/ref|><|det|>[[476, 363, 540, 432]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 446, 884, 472], [532, 480, 880, 506]]<|/det|>
+DNA replication, except that in RNA, uracil (U) substitutes for thymine (T).
+The three stages of transcription are initiation, elongation, and termination. A promoter sequence, often including a TATA box in eukaryotes, establishes where RNA synthesis is initiated.
+
+<|ref|>image<|/ref|><|det|>[[508, 472, 875, 580]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 588, 892, 679], [532, 688, 888, 702]]<|/det|>
+- The three stages of transcription are initiation, elongation, and termination. A promoter sequence, often including a TATA box in eukaryotes, establishes where RNA synthesis is initiated. Transcription factors help eukaryotic RNA polymerase recognize promoter sequences, forming a transcription initiation complex. Termination differs in bacteria and eukaryotes.
+Compare the initiation of transcription in bacteria and eukaryotes.
+
+<|ref|>image<|/ref|><|det|>[[508, 688, 530, 703]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 722, 613, 736]]<|/det|>
+## CONCEPT 17.3
+
+<|ref|>sub_title<|/ref|><|det|>[[511, 741, 854, 773]]<|/det|>
+## Eukaryotic cells modify RNA after transcription (pp. 345–347)
+
+<|ref|>text<|/ref|><|det|>[[512, 779, 902, 843]]<|/det|>
+- Eukaryotic mRNAs undergo RNA processing, which includes RNA splicing, the addition of a modified nucleotide 5' cap to the 5' end, and the addition of a poly-A tail to the 3' end. The processed mRNA includes an untranslated region (5' UTR or 3' UTR) at each end of the coding segment.
+
+<|ref|>text<|/ref|><|det|>[[512, 843, 904, 896]]<|/det|>
+- Most eukaryotic genes are split into segments: They have introns interspersed among the exons (the regions included in the mRNA). In RNA splicing, introns are removed and exons joined. RNA splicing is typically carried out by spliceosomes, but in

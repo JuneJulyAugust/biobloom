@@ -1,0 +1,29 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 464, 111]]<|/det|>
+▼ Figure 50.32 Motor units in a vertebrate skeletal muscle.
+Each muscle fiber (cell) forms synapses with only one motor neuron, but each motor neuron typically synapses with many muscle fibers. A motor neuron and all the muscle fibers it controls constitute a motor unit.
+
+<|ref|>image<|/ref|><|det|>[[58, 118, 480, 530]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 575, 448, 723], [60, 724, 460, 939]]<|/det|>
+In vertebrates, each branched motor neuron may form synapses with many muscle fibers, although each fiber is controlled by only one motor neuron. A motor unit consists of a single motor neuron and all the muscle fibers it controls (Figure 50.32). When a motor neuron produces an action potential, all the muscle fibers in its motor unit contract as a group. The strength of the resulting contraction depends on how many muscle fibers the motor neuron controls.
+In the whole muscle, there may be hundreds of motor units. As more and more of the corresponding motor neurons are activated, a process called recruitment, the force (tension) developed by a muscle progressively increases. Depending on the number of motor neurons your brain recruits and the size of their motor units, you can lift a fork or something much heavier, like your biology textbook. Some muscles, especially those that hold up the body and maintain posture, are almost always partially contracted. In such muscles, the nervous system may alternate activation among the motor units, reducing the length of time any one set of fibers is contracted.
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 896, 85]]<|/det|>
+▼ Figure 50.33 Summation of twitches. This graph illustrates how the number of action potentials during a short period of time influences the tension developed in a muscle fiber.
+
+<|ref|>image<|/ref|><|det|>[[508, 92, 901, 310]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 321, 905, 350], [504, 384, 904, 600]]<|/det|>
+How could the nervous system cause a skeletal muscle to produce the most forceful contraction it is capable of?
+The nervous system regulates muscle contraction not only by controlling which motor units are activated but also by varying the rate of muscle fiber stimulation. A single action potential produces a twitch lasting about 100 milliseconds or less. If a second action potential arrives before the muscle fiber has completely relaxed, the two twitches add together, resulting in greater tension (Figure 50.33). Further summation occurs as the rate of stimulation increases. When the rate is so high that the muscle fiber cannot relax at all between stimuli, the twitches fuse into one smooth, sustained contraction called tetanus. (Note that tetanus is also the name of a disease of uncontrolled muscle contraction caused by a bacterial toxin.)
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 612, 738, 630]]<|/det|>
+## Types of Skeletal Muscle Fibers
+
+<|ref|>text<|/ref|><|det|>[[504, 633, 897, 750]]<|/det|>
+Our discussion to this point has focused on the general properties of vertebrate skeletal muscles. There are, however, several distinct types of skeletal muscle fibers, each of which is adapted to a particular set of functions. We typically classify blood supply, and a large amount of an oxygen-storing (Table 50.1).
+
+<|ref|>text<|/ref|><|det|>[[504, 756, 906, 924]]<|/det|>
+Oxidative and Glycolytic Fibers Fibrils that rely mostly on aerobic respiration are called oxidative fibers. Such fibers are specialized in ways that enable them to make use of a steady energy supply: They have many mitochondria, a rich blood supply, and an large amount of an oxygen-storing protein called myoglobin. A brownish red pigment, myoglobin binds oxygen more tightly than does hemoglobin, enabling oxidative fibers to extract oxygen from the blood efficiently. In contrast, glycolytic fibers have a larger diameter and less myoglobin. Also, glycolytic fibers use glycolysis

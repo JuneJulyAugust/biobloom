@@ -1,0 +1,69 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 125]]<|/det|>
+blood decreases. This decrease shifts the chemical equilibrium in favor of the conversion of  \( HCO_{3}^{-} \) to  \( CO_{2} \) , enabling further net diffusion of  \( CO_{2} \)  into alveoli. Overall, the  \( P_{CO_{2}} \)  gradient is sufficient to drive a 10–15% reduction in  \( P_{CO_{2}} \)  during passage of blood through the lungs (see Figure 42.29).
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 154, 494, 173]]<|/det|>
+## Respiratory Adaptations of Diving Mammals
+
+<|ref|>text<|/ref|><|det|>[[88, 177, 485, 209], [89, 211, 389, 425]]<|/det|>
+EVOLUTION Animals vary greatly in their ability to spend time in environments in which there is no access to their normal respiratory medium—for example, when an air-breathing mammal swims underwater. Whereas most humans cannot swim deeper than 20 m or hold their breath longer than 2–3 minutes, the Weddell seal of Antarctica routinely plunges to 200–500 m and remains there for a period ranging from 20 minutes to more than an hour (Figure 42.32). Another diving mammal, the Cuvier's beaked whale, can reach depths of 2,900 m—nearly 2 miles—and stay submerged for more than 2 hours! What enables these amazing feats?
+
+<|ref|>text<|/ref|><|det|>[[89, 427, 384, 491]]<|/det|>
+One evolutionary adaptation of diving mammals to prolonged stays underwater is a capacity to store large amounts of  \( O_{2} \)  in their bodies. The volume of blood per kilogram of body
+
+<|ref|>text<|/ref|><|det|>[[88, 492, 486, 590]]<|/det|>
+mass as can a human.
+
+Diving mammals not only have a relatively large  \( O_{2} \)  stockpile but also have adaptations that conserve  \( O_{2} \) . They
+
+<|ref|>figure_title<|/ref|><|det|>[[404, 213, 666, 242]]<|/det|>
+Figure 42.32 A Weddell seal, adapted to deep, long dives.
+
+<|ref|>image<|/ref|><|det|>[[405, 247, 676, 470]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 42, 929, 191], [691, 192, 930, 458]]<|/det|>
+swim with little muscular effort and glide passively for prolonged periods. During a dive, their heart rate and  \( O_{2} \)  consumption rate decrease, and most blood is routed to vital tissues: the brain, spinal cord, eyes, adrenal glands, and, in pregnant seals, the placenta. Blood supply to the muscles is restricted or, during extended dives, shut off altogether. During these dives, a Weddell seal’s muscles deplete the  \( O_{2} \)  stored in myoglobin and then derive their ATP from fermentation instead of respiration (see Concept 9.5).
+How might such adaptations have arisen over the course of evolution? All mammals, including humans, have a diving reflex triggered by a plunge or fall into water: When the face contacts cold water, the heart rate immediately decreases and blood flow to body extremities is reduced. Genetic changes that strengthened this reflex would have provided a selective advantage to seal ancestors foraging underwater. Also, genetic variations that increased traits such as blood volume or myoglobin concentration would have improved diving ability and therefore been favored during selection over many generations.
+
+<|ref|>sub_title<|/ref|><|det|>[[541, 487, 686, 501]]<|/det|>
+## CONCEPT CHECK 42.7
+
+<|ref|>text<|/ref|><|det|>[[540, 508, 870, 535]]<|/det|>
+1. What determines whether  \( O_{2} \)  and  \( CO_{2} \)  undergo net diffusion into or out of capillaries? Explain.
+
+<|ref|>text<|/ref|><|det|>[[540, 538, 881, 564]]<|/det|>
+2. How does the Bohr shift help deliver O₂ to very active tissues?
+
+<|ref|>text<|/ref|><|det|>[[540, 567, 890, 607]]<|/det|>
+3. WHAT IF? A doctor might give bicarbonate ( \( HCO_{3}^{-} \) ) to a patient who is breathing very rapidly. What is the doctor assuming about the patient’s blood chemistry?
+
+<|ref|>text<|/ref|><|det|>[[701, 610, 919, 623]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 665, 415, 712]]<|/det|>
+## 42 Chapter Review
+
+<|ref|>image<|/ref|><|det|>[[478, 652, 575, 722]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 742, 370, 760]]<|/det|>
+## CONCEPT 42.1
+
+<|ref|>text<|/ref|><|det|>[[88, 770, 470, 798]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 810, 197, 825]]<|/det|>
+## CONCEPT 42.1
+
+<|ref|>text<|/ref|><|det|>[[89, 830, 477, 861]]<|/det|>
+Circulatory systems link exchange surfaces with cells throughout the body (pp. 922–926)
+
+<|ref|>text<|/ref|><|det|>[[91, 867, 482, 921], [580, 677, 904, 704]]<|/det|>
+• In animals with simple body plans, a gastrovascular cavity mediates exchange between the environment and cells that can be reached by diffusion. Because diffusion is slow over long distances, most complex animals have a circulatory system
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>text<|/ref|><|det|>[[545, 737, 937, 815]]<|/det|>
+that moves fluid between cells and the organs that carry out exchange with the environment. Arthropods and most molluscs have an open circulatory system, in which hemolymph bathes organs directly. Vertebrates have a closed circulatory system, in which blood circulates in a closed network of pumps and vessels.
+
+<|ref|>text<|/ref|><|det|>[[540, 814, 933, 919]]<|/det|>
+- The closed circulatory system of vertebrates consists of blood, blood vessels, and a two- to four-chambered heart. Blood pumped by a heart ventricle passes to arteries and then to the capillaries, sites of chemical exchange between blood and interstitial fluid. Veins return blood from capillaries to an atrium, which passes blood to a ventricle. Fishes, rays, and sharks have a single pump in their circulation. Air-breathing vertebrates have two pumps combined in a single heart. Variations in ventricle

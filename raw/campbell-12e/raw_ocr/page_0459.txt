@@ -1,0 +1,55 @@
+<|ref|>sub_title<|/ref|><|det|>[[90, 43, 451, 81]]<|/det|>
+## How Transposable Elements Contribute to Genome Evolution
+
+<|ref|>text<|/ref|><|det|>[[90, 87, 487, 202]]<|/det|>
+The persistence of transposable elements as a large fraction of some eukaryotic genomes is consistent with the idea that they play an important role in shaping a genome over evolutionary time. These elements can contribute to the evolution of the genome in several ways. They can promote recombination, disrupt cellular genes or control elements, and carry entire genes or individual exons to new locations.
+
+<|ref|>text<|/ref|><|det|>[[90, 203, 487, 384]]<|/det|>
+Transposable elements of similar sequence scattered throughout the genome facilitate recombination between different (nonhomologous) chromosomes by providing homologous regions for crossing over (see Figure 21.13). Most such recombination events are probably detrimental, causing chromosomal translocations and other changes in the genome that may be lethal to the organism. But over the course of evolutionary time, an occasional recombination event of this sort may be advantageous to the organism. (For the change to be heritable, of course, it must happen in a cell that will give rise to a gamete.)
+
+<|ref|>text<|/ref|><|det|>[[90, 385, 491, 666]]<|/det|>
+The movement of a transposable element can have a variety of consequences. For instance, a transposition may lead to increased or decreased production of one or more proteins. Transposition caused both types of effects on the genes coding for pigment-synthesizing enzymes in McClintock's corn kernels. Again, while such changes are usually harmful, in the long run some may provide a survival advantage. A possible example was mentioned earlier: At least some of the Alu transposable elements in the human genome are known to produce RNAs that regulate expression of human genes.
+
+<|ref|>text<|/ref|><|det|>[[90, 651, 490, 865]]<|/det|>
+RNAs that regulate expression of human genes.
+
+During transposition, a transposable element may carry along a gene or even a group of genes to a new position in the genome. This occurrence probably accounts for the location of the  \( \alpha \) -globin and  \( \beta \) -globin gene families on different human chromosomes, as well as the dispersion of the genes of certain other gene families. By a similar tag along the genome, we can insert one or more genes into the genome.
+
+<|ref|>text<|/ref|><|det|>[[90, 866, 490, 932], [530, 43, 933, 192]]<|/det|>
+Most often, the processes discussed in this section produce harmful effects, which may be lethal or have no effect at all. In a few cases, however, small heritable changes that are beneficial may occur. Over many generations, the resulting genetic diversity provides valuable raw material for natural selection. Diversification of genes and their products is an important factor in the evolution of new species. Thus, the accumulation of changes in the genome of each species provides a record of its evolutionary history. To read this record, we must be able to identify genomic changes. Comparing the genomes of different species allows us to do that, increasing our understanding of how genomes evolve. You will learn more about these topics next.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 211, 684, 226]]<|/det|>
+## CONCEPT CHECK 21.5
+
+<|ref|>text<|/ref|><|det|>[[533, 233, 910, 259]]<|/det|>
+1. Describe three examples of errors in cellular processes that lead to DNA duplications.
+
+<|ref|>text<|/ref|><|det|>[[533, 262, 914, 289]]<|/det|>
+2. Explain how multiple exons might have arisen in the ancestral EGF and fibronectin genes shown in Figure 21.16 (left).
+
+<|ref|>text<|/ref|><|det|>[[533, 292, 875, 318]]<|/det|>
+3. What are three ways that transposable elements are thought to contribute to genome evolution?
+
+<|ref|>text<|/ref|><|det|>[[533, 321, 916, 412]]<|/det|>
+4. WHAT IF? In 2005, Icelandic scientists reported finding a large chromosomal inversion present in 20% of northern Europeans, and they noted that Icelandic women with this inversion had significantly more children than women without it. What would you expect to happen to the frequency of this inversion in the Icelandic population in future generations?
+
+<|ref|>text<|/ref|><|det|>[[700, 415, 917, 428]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 451, 653, 467]]<|/det|>
+## CONCEPT 21.6
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 478, 890, 547]]<|/det|>
+## Comparing genome sequences provides clues to evolution and development
+
+<|ref|>text<|/ref|><|det|>[[530, 553, 933, 685]]<|/det|>
+EVOLUTION In the last 30 years, we have seen rapid advances in genome sequencing and data collection, new techniques for assessing gene activity across the whole genome and for editing a gene sequence in a specific way in living cells, and refined approaches for understanding how genes and their products work together in complex systems. In the field of biology, we are truly poised on the brink of a new world.
+
+<|ref|>text<|/ref|><|det|>[[530, 687, 933, 803]]<|/det|>
+Comparing genome sequences from different species reveals a lot about the evolutionary history of life, from very ancient to more recent. Similarly, comparative studies of the genetic programs that direct embryonic development in different species are uncovering the mechanisms that generated the great diversity of life-forms present today. We’ll now look at what has been learned from these two approaches.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 826, 730, 845]]<|/det|>
+## Comparing Genomes
+
+<|ref|>text<|/ref|><|det|>[[530, 849, 929, 933]]<|/det|>
+The more similar in sequence the genes and genomes of two species are, the less time has passed for mutations and other changes to accumulate, and therefore the more closely related those species are in their evolutionary history. Comparing genomes of closely related species sheds light on more recent

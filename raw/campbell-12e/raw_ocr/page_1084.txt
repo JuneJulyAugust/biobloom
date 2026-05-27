@@ -1,0 +1,158 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 45, 170, 60]]<|/det|>
+## CONCEPT 48.4
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 66, 435, 96]]<|/det|>
+## Neurons communicate with other cells at synapses (pp. 1077–1083)
+
+<|ref|>text<|/ref|><|det|>[[63, 103, 461, 155]]<|/det|>
+- In an electrical synapse, electrical current flows directly from one cell to another. In a chemical synapse, depolarization causes synaptic vesicles to fuse with the terminal membrane and release neurotransmitter into the synaptic cleft.
+
+<|ref|>text<|/ref|><|det|>[[63, 155, 464, 335]]<|/det|>
+- At many synapses, the neurotransmitter binds to ligand-gated ion channels in the postsynaptic membrane, producing an excitatory or inhibitory postsynaptic potential (EPSP) or IPSP. The neurotransmitter then diffuses out of the cleft, is taken up by surrounding cells, or is degraded by enzymes. A single neuron has many synapses on its dendrites and cell body. Temporal and spatial summation of EPSPs and IPSps at the axon hillock determine whether a neuron generates an action potential.
+- Different receptors for the same neurotransmitter produce different effects. Some neurotransmitters activate signal transduction pathways, which can produce long-lasting changes in postsynaptic cells. Major neurotransmitters include acetylcholine; the amino acids GABA, glutamate, and glycine; biogenic amines; neuropeptides; and gases such as NO.
+
+<|ref|>text<|/ref|><|det|>[[61, 343, 452, 382]]<|/det|>
+Why are many drugs that are used to treat nervous system diseases or to affect brain function targeted to specific receptors rather than particular neurotransmitters?
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 398, 333, 415]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[63, 429, 455, 457]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 466, 410, 482]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[72, 488, 465, 502]]<|/det|>
+1. What happens when a resting neuron’s membrane depolarizes?
+
+<|ref|>text<|/ref|><|det|>[[90, 502, 375, 515]]<|/det|>
+(A) There is a net diffusion of Na \( ^{+} \)  out of the cell.
+
+<|ref|>text<|/ref|><|det|>[[90, 515, 466, 528]]<|/det|>
+(B) The equilibrium potential for K⁺ (Eₖ) becomes more positive.
+
+<|ref|>text<|/ref|><|det|>[[90, 529, 444, 542]]<|/det|>
+(C) The neuron’s membrane voltage becomes more positive.
+
+<|ref|>text<|/ref|><|det|>[[90, 542, 450, 555]]<|/det|>
+(D) The cell’s inside becomes more negative than the outside.
+
+<|ref|>text<|/ref|><|det|>[[72, 561, 388, 574]]<|/det|>
+2. A common feature of action potentials is that they
+
+<|ref|>text<|/ref|><|det|>[[90, 575, 457, 588]]<|/det|>
+(A) cause the membrane to hyperpolarize and then depolarize.
+
+<|ref|>text<|/ref|><|det|>[[90, 589, 380, 602]]<|/det|>
+(B) can undergo temporal and spatial summation.
+
+<|ref|>text<|/ref|><|det|>[[90, 602, 437, 615]]<|/det|>
+(C) are triggered by a depolarization that reaches threshold.
+
+<|ref|>text<|/ref|><|det|>[[90, 616, 345, 629]]<|/det|>
+(D) move at the same speed along all axons.
+
+<|ref|>text<|/ref|><|det|>[[72, 633, 364, 646]]<|/det|>
+3. Where are neurotransmitters receptors located?
+
+<|ref|>text<|/ref|><|det|>[[90, 648, 247, 661]]<|/det|>
+(A) the nuclear membrane
+
+<|ref|>text<|/ref|><|det|>[[90, 662, 234, 674]]<|/det|>
+(B) the nodes of Ranvier
+
+<|ref|>text<|/ref|><|det|>[[90, 675, 280, 687]]<|/det|>
+(C) the postsynaptic membrane
+
+<|ref|>text<|/ref|><|det|>[[90, 688, 280, 701]]<|/det|>
+(D) synaptic vesicle membranes
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 712, 327, 729]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[72, 734, 458, 747]]<|/det|>
+4. Why are action potentials usually conducted in one direction?
+
+<|ref|>text<|/ref|><|det|>[[90, 748, 410, 761]]<|/det|>
+(A) the nuclear membrane
+
+<|ref|>text<|/ref|><|det|>[[90, 762, 450, 787]]<|/det|>
+(B) the nodes of Ranvier  
+(C) the postsynaptic membrane
+
+<|ref|>text<|/ref|><|det|>[[90, 788, 462, 813]]<|/det|>
+(C) the axon hillock has a higher membrane potential than the terminals of the axon.
+
+<|ref|>text<|/ref|><|det|>[[90, 814, 445, 841]]<|/det|>
+(D) Voltage-gated channels for both Na⁺ and K⁺ open in only one direction.
+
+<|ref|>text<|/ref|><|det|>[[72, 846, 457, 872]]<|/det|>
+5. Which of the following is the most direct result of depolarizing the presynaptic membrane of an axon terminal?
+
+<|ref|>text<|/ref|><|det|>[[90, 874, 437, 887]]<|/det|>
+(A) Voltage-gated calcium channels in the membrane open.
+
+<|ref|>text<|/ref|><|det|>[[90, 888, 363, 900]]<|/det|>
+(B) Synaptic vesicles fuse with the membrane.
+
+<|ref|>text<|/ref|><|det|>[[90, 901, 461, 927]]<|/det|>
+(C) Ligand-gated channels open, allowing neurotransmitters to enter the synaptic cleft.
+
+<|ref|>text<|/ref|><|det|>[[90, 927, 421, 941]]<|/det|>
+(D) An EPSP or IPSP is generated in the postsynaptic cell.
+
+<|ref|>text<|/ref|><|det|>[[516, 42, 897, 81]]<|/det|>
+6. Suppose a particular neurotransmitter causes an IPSP in postsynaptic cell X and an EPSP in postsynaptic cell Y. A likely explanation is that
+
+<|ref|>text<|/ref|><|det|>[[535, 83, 897, 109]]<|/det|>
+(A) the threshold value in the postsynaptic membrane for cell X is different from that for cell Y.
+
+<|ref|>text<|/ref|><|det|>[[535, 110, 882, 123]]<|/det|>
+(B) the axon of cell X is myelinated, but that of cell Y is not.
+
+<|ref|>text<|/ref|><|det|>[[535, 124, 904, 149]]<|/det|>
+(C) only cell Y produces an enzyme that terminates the activity of the neurotransmitter.
+
+<|ref|>text<|/ref|><|det|>[[535, 150, 890, 177]]<|/det|>
+(D) cells X and Y express different receptor molecules for this particular neurotransmitter.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 190, 770, 206]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[516, 212, 900, 264]]<|/det|>
+7. WHAT IF? Ouabain, a plant substance used in some cultures to poison hunting arrows, disables the sodium-potassium pump. What change in the resting potential would you expect to see if you treated a neuron with ouabain? Explain.
+
+<|ref|>text<|/ref|><|det|>[[516, 268, 904, 295]]<|/det|>
+8. WHAT IF? If a drug mimicked the activity of GABA in the CNS, what general effect on behavior might you expect? Explain.
+
+<|ref|>text<|/ref|><|det|>[[516, 300, 900, 378]]<|/det|>
+9. DRAW IT Suppose a researcher inserts electrodes at two positions along the middle of an axon dissected out of a squid. By applying a depolarizing stimulus, the researcher brings the plasma membrane at both positions to threshold. Using the drawing below as a model, create one or more drawings that illustrate where each action potential would terminate.
+
+<|ref|>image<|/ref|><|det|>[[550, 382, 888, 461]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[516, 469, 900, 545], [517, 550, 901, 576]]<|/det|>
+10. EVOLUTION CONNECTION An action potential is an all-or-none event. This on/off signaling is an evolutionary adaptation of animals that must sense and act in a complex environment. Imagine a nervous system in which the action potentials are graded, with the amplitude depending on the size of the stimulus. Describe what evolutionary advantage on/off signaling might have over this continuously variable kind of signaling.
+
+<|ref|>text<|/ref|><|det|>[[516, 581, 880, 606]]<|/det|>
+11. SCIENTIFIC INQUIRY From what you know about action potentials and synapses, propose two hypotheses for how
+
+<|ref|>text<|/ref|><|det|>[[535, 606, 760, 619]]<|/det|>
+various anesthetics might block pain.
+
+<|ref|>text<|/ref|><|det|>[[516, 610, 761, 633]]<|/det|>
+Various anesthetics might block pain.
+
+<|ref|>text<|/ref|><|det|>[[516, 610, 904, 662]]<|/det|>
+11. SCIENTIFIC INQUIRY From what you know about action potentials and synapses, propose two hypotheses for how various anesthetics might block pain.
+
+<|ref|>text<|/ref|><|det|>[[516, 668, 751, 682]]<|/det|>
+13. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[540, 689, 777, 860]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[535, 871, 897, 936], [508, 942, 710, 956]]<|/det|>
+This diamond-back rattlesnake (Crotalus atrox) alerts enemies to its presence with a rattle—a set of modified scales at the tip of its tail. Describe the roles of gated ion channels in initiating and moving a signal along the nerve from the snake’s head to its tail and then to the muscle that shakes the rattle.
+For selected answers, see Appendix A.

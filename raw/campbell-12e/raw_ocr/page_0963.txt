@@ -1,0 +1,49 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 475, 111]]<|/det|>
+▼ Figure 43.17 The specificity of immunological memory.
+Long-lived memory cells that are generated in the primary response to antigen A give rise to a heightened secondary response to the same antigen but don’t affect the primary response to another
+
+<|ref|>image<|/ref|><|det|>[[90, 115, 490, 409]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 427, 488, 494], [89, 522, 495, 637]]<|/det|>
+INTERPRET THE DATA Assume that on average one out of every  \( 10^{5} \)  B cells in the body is specific for antigen A on day 16 and that the number of B cells producing a specific antibody is proportional to the concentration of that antibody. What would you predict is the frequency of B cells specific for antigen A on day 36?
+decades. (Most effector cells have much shorter life spans, which is why the immune response diminishes after an infection is overcome.) If an antigen is encountered again, memory cells specific for that antigen enable the rapid formation of clones of thousands of effector cells that are also specific for that antigen, thus generating a greatly enhanced immune defense.
+
+<|ref|>text<|/ref|><|det|>[[89, 638, 483, 720]]<|/det|>
+Although the processes for antigen recognition, clonal selection, and immunological memory are similar for B cells and T cells, these two classes of lymphocytes fight infection in different ways and in different settings, as we’ll explore in Concept 43.3.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 747, 240, 762]]<|/det|>
+## CONCEPT CHECK 43.2
+
+<|ref|>text<|/ref|><|det|>[[91, 768, 476, 821]]<|/det|>
+1. DRAW IT Sketch a B cell antigen receptor. Label the V and C regions of the light and heavy chains. Where are the antigen-binding sites, disulfide bridges, and transmembrane region located relative to these regions?
+
+<|ref|>text<|/ref|><|det|>[[90, 823, 473, 851]]<|/det|>
+2. Explain how memory cells strengthen the immune response when a pathogen is encountered for a second time.
+
+<|ref|>text<|/ref|><|det|>[[90, 853, 468, 893]]<|/det|>
+3. WHAT IF? If both copies of a light-chain gene and a heavy-chain gene recombined in each (diploid) B cell, how would this affect B cell development and function?
+
+<|ref|>text<|/ref|><|det|>[[260, 896, 476, 910]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[536, 46, 649, 63]]<|/det|>
+CONCEPT 43.3
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 71, 886, 143]]<|/det|>
+## Adaptive immunity defends against infection of body fluids and body cells
+
+<|ref|>text<|/ref|><|det|>[[531, 148, 928, 349]]<|/det|>
+Having considered how clones of lymphocytes arise, we now explore how these cells help fight infections and minimize damage by pathogens. The defenses provided by B and T lymphocytes can be divided into humoral and cell-mediated immune responses. The humoral immune response protects the blood and lymph (once called body humors, or fluids). In this response, antibodies help neutralize or eliminate toxins and pathogens in body fluids. In the cell-mediated immune response, specialized T cells destroy infected host cells. Both humoral and cellular immunity can include a primary and a secondary immune response, with memory cells enabling the secondary response.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 370, 848, 409]]<|/det|>
+## Helper T Cells: Activating Adaptive Immunity
+
+<|ref|>text<|/ref|><|det|>[[531, 413, 931, 545]]<|/det|>
+A type of T cell called a helper T cell activates humoral and cell-mediated immune responses. Before this can happen, however, two conditions must be met. First, a foreign molecule must be present that can bind specifically to the antigen receptor of the helper T cell. Second, this antigen must be displayed on the surface of an antigen-presenting cell.
+
+<|ref|>text<|/ref|><|det|>[[531, 546, 931, 678]]<|/det|>
+A type of T cell called a helper T cell activates humoral and cell-mediated immune responses. Before this can happen, however, two conditions must be met. First, a foreign molecule must be present that can bind specifically to the antigen receptor of the helper T cell. Second, this antigen must be displayed on the surface of an antigen-presenting cell.
+
+<|ref|>text<|/ref|><|det|>[[531, 679, 926, 911]]<|/det|>
+(Figure 43.18). At the same time, an accessory protein called CD4 on the helper T cell surface binds to the class II MHC molecule, helping keep the cells joined. As the two cells interact, signals are exchanged in the form of cytokines. For example, the cytokines secreted from a dendritic cell act in combination with the antigen to stimulate the helper T cell, causing it to produce its own set of cytokines. Also, extensive contact between the cell surfaces enables further information exchange.

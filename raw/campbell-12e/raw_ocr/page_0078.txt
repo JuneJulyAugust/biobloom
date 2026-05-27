@@ -1,0 +1,32 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 42, 395, 62]]<|/det|>
+## Polypeptides (Amino Acid Polymers)
+
+<|ref|>text<|/ref|><|det|>[[63, 66, 463, 215]]<|/det|>
+Now that we have examined amino acids, let's see how they are linked to form polymers (Figure 5.15). When two amino acids are positioned so that the carboxyl group of one is adjacent to the amino group of the other, they can become joined by a dehydration reaction, with the removal of water molecule. The resulting covalent bond is called a peptide bond. Repeated over and over, this process yields a polypeptide, a polymer of many amino acids linked by peptide bonds. You'll learn more about how cells synthesize polypeptides in Concept 17.4.
+
+<|ref|>text<|/ref|><|det|>[[63, 216, 460, 350]]<|/det|>
+The repeating sequence of atoms highlighted in purple in Figure 5.15 is called the polypeptide backbone. Extending from this backbone are the different side chains (R groups) of the amino acids. Polypeptides range in length from a few amino acids to 1,000 or more. Each specific polypeptide has a unique linear sequence of amino acids. Note that one end of the polypeptide chain has a free amino group (the N-terminus of the polypeptide), while the opposite end has a free carboxyl
+
+<|ref|>text<|/ref|><|det|>[[63, 375, 459, 458]]<|/det|>
+Figure 5.15 Making a polypeptide chain. Peptide bonds are formed by dehydration reactions, which link the carboxyl group of one amino acid to the amino group of the next. The peptide bonds are formed one at a time, starting with the amino acid at the amino end (N-terminus). The polypeptide has a repetitive backbone (purple) to which the amino acid side chains (yellow and green) are attached.
+
+<|ref|>image<|/ref|><|det|>[[70, 464, 465, 893]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 899, 461, 939]]<|/det|>
+DRAW IT Label the three amino acids in the upper part of the figure using three-letter and one-letter codes. Circle and label the carboxyl and amino groups that will form the new peptide bond.
+
+<|ref|>text<|/ref|><|det|>[[502, 42, 904, 159]]<|/det|>
+group (the C-terminus). The chemical nature of the molecule as a whole is determined by the kind and sequence of the side chains, which determine how a polypeptide folds and thus its final shape and chemical characteristics. The immense variety of polypeptides in nature illustrates an important concept introduced earlier—that cells can make many different polymers by linking a limited set of monomers into diverse sequences.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 170, 788, 188]]<|/det|>
+## Protein Structure and Function
+
+<|ref|>text<|/ref|><|det|>[[502, 194, 907, 457]]<|/det|>
+The specific activities of proteins result from their intricate three-dimensional architecture, the simplest level of which is the sequence of their amino acids. What can the amino acid sequence do for a polypeptide? The three-dimensional structure (commonly referred to simply as the “structure”) of the protein and its function? The term polypeptide is not synonymous with the term protein. Even for a protein consisting of a single polypeptide, the relationship is somewhat analogous to that between a long strand of yarn and a sweater of particular size and shape that can be knitted from the yarn. A functional protein is not just a polypeptide chain, but one or more polypeptides precisely twisted, folded, and coiled into a molecule of unique shape, which can be shown in several different types of models (Figure 5.16). And it is the amino acid sequence of each polypeptide that determines what three-dimensional structure the protein will have under normal cellular conditions.
+
+<|ref|>text<|/ref|><|det|>[[503, 459, 904, 591]]<|/det|>
+When a cell synthesizes a polypeptide, the chain may fold spontaneously, assuming the functional structure for that protein. This folding is driven and reinforced by the formation of various bonds between parts of the chain, which in turn depends on the sequence of amino acids. Many proteins are roughly spherical (globular proteins), while others are shaped like long fibers (fibrous proteins). Even within these broad categories, countless variations exist.
+
+<|ref|>text<|/ref|><|det|>[[503, 592, 907, 941]]<|/det|>
+A protein’s specific structure determines how it works. In almost every case, the function of a protein depends on its ability to recognize and bind to some other molecule. In an especially striking example of the marriage of form and function, Figure 5.17 shows the exact match of shape between an antibody (a protein in the body) and the particular foreign substance on a flu virus that the antibody binds to and marks for destruction. Also, you may recall another example of molecules with matching shapes from Concept 2.3: endorphin molecules (produced by the body) and morphine molecules (a manufactured drug), both of which fit into receptor proteins on the surface of brain cells in humans, producing euphoria and relieving pain. Morphine, heroin, and other opiate drugs are able to mimic endorphins because they all have a shape similar to that of endorphins and can thus fit into and bind to endorphin receptors in the brain. This fit is very specific, something like a handshake (see Figure 2.16). The endorphin receptor, like other receptor molecules, is a protein. The function of a protein—for instance, the ability of a receptor protein to bind to a particular pain-relieving signaling molecule—is an emergent property resulting from exquisite molecular order.

@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 495, 124]]<|/det|>
+parts of the X and Y are homologous. Most of the genes carried on the X chromosome do not have counterparts on the tiny Y, and the Y chromosome has genes lacking on the X. Due to their role in sex determination, the X and Y chromosomes are called sex chromosomes. The other chromosomes are called autosomes.
+
+<|ref|>text<|/ref|><|det|>[[89, 126, 495, 423]]<|/det|>
+The occurrence of pairs of homologous chromosomes in each human somatic cell is a consequence of our sexual origins. We inherit one chromosome of a pair from each parent. Thus, the 46 chromosomes in our somatic cells are actually two sets of 23 chromosomes—a maternal set (from our mother) and a paternal set (from our father). The number of chromosomes in a single cell is represented by n. Any cell with two chromosome sets is called an diploid cell and has a diploid number of chromosomes, abbreviated 2n. For humans, the diploid number is 46 ( \( 2n = 46 \) ), the number of chromosomes in our somatic cells. In a cell in which DNA synthesis has occurred, all the chromosomes are duplicated, and therefore each consists of two identical sister chromatids, associated closely at the centromere and along the arms. (Even though the chromosomes are duplicated, we still say the cell is diploid, or 2n. This is because it has only two sets of information regardless of the number of chromatids, which are merely copies of the information in one set.) Figure 13.4 helps clarify the various terms that we use to describe duplicated chromosomes in a diploid cell.
+
+<|ref|>text<|/ref|><|det|>[[89, 424, 496, 490]]<|/det|>
+Unlike somatic cells, gametes contain a single set of chromosomes. Such cells are called haploid cells, and each has a haploid number of chromosomes (n). For humans, the haploid number is 23 (n = 23). The set of 23 consists of the 22 autosomes plus a
+
+<|ref|>text<|/ref|><|det|>[[89, 520, 490, 656]]<|/det|>
+Figure 13.4 Describing chromosomes. A cell from an organism with a diploid number of 6 (2n = 6) is depicted here following chromosome duplication and condensation. Each of the six duplicated chromosomes consists of two sister chromatids associated closely along their lengths. Each homologous pair is composed of one chromosome from the maternal set (red) and one from the paternal set (blue). Each set is made up of three chromosomes in this example (long, medium, and short). Together, one maternal and one paternal chromatid in a pair of homologous chromosomes are called nonsister chromatids.
+
+<|ref|>text<|/ref|><|det|>[[92, 666, 424, 702]]<|/det|>
+Key ☐ Maternal set of chromosomes (n = 3) ☑ 2n = 6
+☐ Paternal set of chromosomes (n = 3)
+
+<|ref|>image<|/ref|><|det|>[[90, 664, 496, 851]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[89, 864, 490, 917], [531, 42, 928, 75]]<|/det|>
+VISUAL SKILLS How many sets of chromosomes are present in this diagram? How many pairs of homologous chromosomes are present? If the phases of mitosis in Figure 12.7 were redrawn using the color scheme shown in this figure, describe how the six chromosomes would be colored.
+Mastering Biology BioFlix \( ^{®} \)  Animation: Chromosomes single sex chromosome. An unfertilized egg contains an X chromosome; a sperm contains either an X or a Y chromosome.
+
+<|ref|>text<|/ref|><|det|>[[530, 76, 929, 242]]<|/det|>
+Each sexually reproducing species has a characteristic diploid and haploid number. For example, the fruit fly Drosophila melanogaster has a diploid number (2n) of 8 and a haploid number (n) of 4, while for dogs, 2n is 78 and n is 39. The chromosome number generally does not correlate with the size or complexity of a species' genome; it simply reflects how many linear pieces of DNA make up the genome, which is a function of the evolutionary history of that species (see Concept 21.5). Now let's consider chromosome behavior during sexual life cycles. We'll use the human life cycle as an example.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 254, 870, 293]]<|/det|>
+## Behavior of Chromosome Sets in the Human Life Cycle
+
+<|ref|>text<|/ref|><|det|>[[530, 297, 919, 348]]<|/det|>
+The human life cycle begins when a haploid sperm from the father fuses with a haploid egg from the mother (Figure 13.5). This union of gametes, culminating in fusion of their nuclei, is
+
+<|ref|>text<|/ref|><|det|>[[530, 366, 927, 449]]<|/det|>
+Figure 13.5 The human life cycle. In each generation, the number of chromosome sets per cell is halved during meiosis but doubles at fertilization. For humans, the number of chromosomes in a haploid cell is 23, consisting of one set (n = 23); the number of chromosomes in the diploid zygote and all somatic cells arising from it is 46, consisting of two sets (2n = 46).
+
+<|ref|>image<|/ref|><|det|>[[532, 456, 940, 853]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 863, 926, 906], [532, 916, 876, 932]]<|/det|>
+This figure introduces a color code that will be used for other life cycles later in this book. The aqua arrows identify haploid stages of a life cycle, and the tan arrows identify diploid stages.
+Mastering Biology Animation: The Human Life Cycle
+
+<|ref|>text<|/ref|><|det|>[[555, 948, 885, 963]]<|/det|>
+CHAPTER 13 Meiosis and Sexual Life Cycles

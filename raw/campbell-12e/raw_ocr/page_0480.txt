@@ -1,0 +1,635 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 464, 175]]<|/det|>
+have acquired new functions, while others, such as those coding for the ribosomal subunits used in protein synthesis (see Figure 17.18), have retained their original functions. It is also common for organisms to have genes that have lost their function, even though the homologous genes in related species may be fully functional. Like vestigial structures, it appears that such inactive “pseudogenes” may be present simply because a common ancestor had them.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 187, 310, 205]]<|/det|>
+## Homologies and “Tree Thinking”
+
+<|ref|>text<|/ref|><|det|>[[60, 209, 465, 275]]<|/det|>
+Some homologous characteristics, such as the genetic code, are shared by all species because they date to the deep ancestral past. In contrast, homologous characteristics that evolved more recently are shared only within smaller groups of organisms.
+
+<|ref|>text<|/ref|><|det|>[[60, 276, 466, 490]]<|/det|>
+Consider the tetrapods (from the Greek tetra, four, and pod, foot), the vertebrate group that consists of amphibians, mammals, and reptiles. Like all vertebrates, tetrapods have a backbone. But unlike other vertebrates, tetrapods also have limbs with digits (see Figure 22.15). As suggested by this example, homologous characteristics form a nested pattern: All life shares the deepest layer (in this case, all vertebrates have a backbone), and each successive smaller group adds its own homologies to those it shares with larger groups (in this case, all tetrapods have a backbone and limbs with digits). This nested pattern is exactly what we would expect to result from descent with modification from a common ancestor.
+
+<|ref|>text<|/ref|><|det|>[[60, 475, 465, 556]]<|/det|>
+homologies to those it shares with larger groups of organisms. We will explore evolutionary trees in more detail in Chapter 26, but for now, let's consider how we can interpret and use such trees.
+
+<|ref|>text<|/ref|><|det|>[[60, 558, 454, 590], [61, 592, 333, 608]]<|/det|>
+Figure 22.17 is an evolutionary tree of tetrapods and their closest living relatives, the lungfishes. In this diagram, each branch point represents the most
+
+<|ref|>text<|/ref|><|det|>[[60, 608, 320, 657], [59, 720, 325, 882]]<|/det|>
+recent common ancestor of the two lineages diverging from that point. For example, lungfishes and all tetrapods
+▶ Figure 22.17 Tree thinking: information provided in an evolutionary tree. This evolutionery tree for tetrapods and their closest living relatives, the lungfishes, is based on anatomical and DNA sequence data. The purple hatch marks indicate the origin of three important homologies, each of which evolved only once. Birds are nested within and evolved from reptiles; hence, the group of organisms called “reptiles” technically includes birds.
+
+<|ref|>text<|/ref|><|det|>[[60, 887, 380, 915]]<|/det|>
+VISUAL SKILLS Based on this evolutionary tree, are crocodiles more closely related to lizards or birds? Explain.
+
+<|ref|>text<|/ref|><|det|>[[60, 920, 326, 935], [504, 42, 904, 209]]<|/det|>
+Mastering Biology Figure Walkthrough
+
+descended from ancestor ①, whereas mammals, lizards and snakes, crocodiles, and birds all descended from ancestor ③. As expected, the three homologies shown on the tree—limbs with digits, the amnion (a protective embryonic membrane), and feathers—form a nested pattern. Limbs with digits were present in common ancestor ② and hence are found in all of the descendants of that ancestor (the tetrapods). The amnion was present only in ancestor ③ and hence is shared only by some tetrapods (mammals and reptiles). Feathers were present only in ancestor ⑥ and hence are found only in birds.
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 906, 208]]<|/det|>
+To explore “tree thinking” further, note that in Figure 22.17
+
+<|ref|>text<|/ref|><|det|>[[504, 210, 906, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 901, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 900, 208]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than to birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned closer to amphibians than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As
+
+<|ref|>text<|/ref|><|det|>[[504, 208, 900, 209]]<|/det|>
+mammals are positioned lower than birds. As well as higher
+sources, mummation of the same level as well as lower as different. As in an
+sources, malls are not yet available for the same level of interest.
+as well as other as lower such, malls, maws, malls, mummies, malls, malls, mummals, malls, maws, malls, mummies, mummy, mummies, mummums, mummies, mummies, mummies, mummies, mummy, mummies, mummums, mummies, mummies, mummies, mummies, mummy, mummies, mummums, mummies, mummies, mummies, mummies, mummy, mummies, mummums, mummies, mummies, mummies, mummies, mummy, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies, mummies

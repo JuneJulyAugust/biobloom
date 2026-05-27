@@ -1,0 +1,68 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 72, 405, 94]]<|/det|>
+## DNA is the genetic material
+
+<|ref|>text<|/ref|><|det|>[[93, 100, 490, 167]]<|/det|>
+Today, even schoolchildren have heard of DNA, and scientists routinely manipulate DNA in the laboratory. Early in the 20th century, however, identifying these molecules into a more challenging environment has become an important part of the scientific inquiry.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 189, 418, 229]]<|/det|>
+## The Search for the Genetic Material: Scientific Inquiry
+
+<|ref|>text<|/ref|><|det|>[[93, 232, 494, 483]]<|/det|>
+Once T. H. Morgan’s group showed that genes exist as parts of chromosomes (described in Concept 15.1), the two chemical components of chromosomes—DNA and protein—emerged as the leading candidates for the genetic material. Until the 1940s, the case for proteins seemed stronger: Biochemists had identified proteins as a class of macromolecules with great heterogeneity and specificity of function, essential requirements for the hereditary material. Moreover, little was known about nucleic acids, whose physical and chemical properties seemed far too uniform to account for the multitude of specific inherited traits exhibited by every organism. This view gradually changed as the role of DNA in heredity was worked out in studies of bacteria and the viruses that infect them, systems far simpler than fruit flies or humans. Let’s trace the search for the genetic material as a case study in scientific inquiry.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 498, 422, 515]]<|/det|>
+## Evidence That DNA Can Transform Bacteria
+
+<|ref|>text<|/ref|><|det|>[[93, 519, 490, 833]]<|/det|>
+In 1928, a British medical officer named Frederick Griffith was trying to develop a vaccine against pneumonia. He was studying Streptococcus pneumoniae, a bacterium that causes pneumonia in mammals. Griffith had two strains (varieties) of the bacterium, one pathogenic (disease-causing) and one nonpathogenic (harmless). He was surprised to find that when he killed the pathogenic bacteria with heat and then mixed the cell remains with living bacteria of the nonpathogenic strain, some of the living cells became pathogenic (Figure 16.2). Furthermore, this newly acquired trait of pathogenicity was inherited by all the descendants of the transformed bacteria. Apparently, some chemical component of the dead pathogenic cells caused this heritable change, although the identity of the substance was not known.
+
+<|ref|>text<|/ref|><|det|>[[94, 834, 490, 934]]<|/det|>
+Scientists remained skeptical, however, since many still viewed proteins as better candidates for the genetic material. Also, many biologists were not convinced that bacterial genes would be similar in composition and function to those of more complex organisms. But the major reason for the continued doubt was that so little was known about DNA.
+
+<|ref|>sub_title<|/ref|><|det|>[[544, 46, 710, 63]]<|/det|>
+## Figure 16.2 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 71, 892, 105]]<|/det|>
+## Can a genetic trait be transferred between different bacterial strains?
+
+<|ref|>text<|/ref|><|det|>[[545, 116, 917, 209]]<|/det|>
+Experiment Frederick Griffith studied two strains of the bacterium Streptococcus pneumoniae. The S (smooth) strain can cause pneumonia in mice; it is pathogenic because the cells have an outer capsule that protects them from an animal’s immune system. Cells of the R (rough) strain lack a capsule and are nonpathogenic. To test for the trait of pathogenicity, Griffith injected mice with the two strains:
+
+<|ref|>text<|/ref|><|det|>[[539, 214, 615, 252]]<|/det|>
+Living S cells (pathogenic control)
+
+<|ref|>text<|/ref|><|det|>[[630, 214, 720, 252]]<|/det|>
+Living R cells (nonpathogenic control)
+
+<|ref|>text<|/ref|><|det|>[[732, 214, 820, 252]]<|/det|>
+Heat-killed S cells (nonpathogenic control)
+
+<|ref|>text<|/ref|><|det|>[[825, 214, 930, 252]]<|/det|>
+Mixture of heat-killed S cells and living R cells
+
+<|ref|>image<|/ref|><|det|>[[540, 253, 940, 331]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[545, 330, 602, 343]]<|/det|>
+Results
+
+<|ref|>image<|/ref|><|det|>[[540, 344, 940, 461]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[545, 467, 930, 508], [546, 512, 888, 536]]<|/det|>
+Conclusion The living R bacteria had been transformed into pathogenic S bacteria by an unknown, heritable substance from the dead S cell that enabled D R cells to make capsules. Data from F. Griffith, The significance of pneumococcal types, Journal of Hygiene 27:113–159 (1928).
+
+<|ref|>text<|/ref|><|det|>[[546, 540, 912, 567]]<|/det|>
+WHAT IF? How did this experiment rule out the possibility that the R cells simply used the dead S cells' capsules to become pathogenic?
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 592, 866, 609]]<|/det|>
+## Evidence That Viral DNA Can Program Cells
+
+<|ref|>text<|/ref|><|det|>[[530, 614, 930, 713], [531, 715, 716, 779]]<|/det|>
+Additional evidence that DNA was the genetic material came from studies of viruses that infect bacteria (Figure 16.3). These viruses are called bacteriophages (meaning “bacteria-eaters”), or phages for short. Viruses are much simpler than cells. A virus is little more than DNA (or sometimes protein). To produce more, which is often simply protein. To produce more, which is often simpler.
+
+<|ref|>text<|/ref|><|det|>[[530, 825, 717, 933]]<|/det|>
+▶ Figure 16.3 A virus infecting a bacterial cell.
+A phage called T2 attaches to a host cell and injects its genetic material through the plasma membrane, while the head and tail parts remain on the outer bacterial surface (colorized TEM).
+
+<|ref|>image<|/ref|><|det|>[[725, 722, 930, 928]]<|/det|>

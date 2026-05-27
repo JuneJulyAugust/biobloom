@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 456, 258]]<|/det|>
+Every eukaryotic species has a characteristic number of chromosomes in each cell’s nucleus. For example, the nuclei of human somatic cells (all body cells except the reproductive cells) each contain 46 chromosomes, made up of two sets of 23, one set inherited from each parent. Reproductive cells, or gametes—such as sperm and eggs—have half as many chromosomes as somatic cells; in our example, human gametes have one set of 23 chromosomes. The number of chromosomes in somatic cells varies widely among species: 18 in cabbage plants, 48 in chimpanzees, 56 in elephants, 90 in hedgehogs, and 148 in one species of alga. We’ll now consider how these chromosomes behave during cell division.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 280, 345, 320]]<|/det|>
+## Distribution of Chromosomes During Eukaryotic Cell Division
+
+<|ref|>text<|/ref|><|det|>[[61, 324, 454, 391], [62, 392, 312, 472]]<|/det|>
+When a cell is not dividing, and even as it replicates its DNA in preparation for cell division, each chromosome is in the form of a long, thin chromatin fiber. After DNA replication, however, the chromosomes condense as a part of cell division: Each chromatin fiber becomes densely coiled and folded, making the chromosomes much shorter and so thick that we can see them with a light microscope.
+
+<|ref|>text<|/ref|><|det|>[[61, 473, 339, 840]]<|/det|>
+Each duplicated chromosome consists of two sister chromatids, which are joined copies of the original chromosome (Figure 12.4). The two chromatids, each containing an identical DNA molecule, are often attached all along their lengths by protein complexes called cohesins; this attachment is known as sister chromatid cohesion. Each sister chromatid has a centromere, a region made up of repetitive sequences in the chromosomal DNA where the chromatid is attached most closely to its sister chromatid. This attachment is mediated by proteins that recognize and bind to the centromeric DNA; other bound proteins condense the DNA, giving the dupli-
+
+<|ref|>text<|/ref|><|det|>[[61, 840, 320, 870]]<|/det|>
+there, and two arms.)
+
+<|ref|>text<|/ref|><|det|>[[61, 872, 330, 938]]<|/det|>
+Later in the cell division process, the two sister chromatids of each duplicated chromosome separate and move into two new nuclei, one forming at each end of
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 43, 858, 70]]<|/det|>
+Figure 12.4 A highly condensed, duplicated human chromosome. (SEM)
+
+<|ref|>image<|/ref|><|det|>[[508, 76, 904, 204]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 210, 826, 224]]<|/det|>
+DRAW IT Circle one sister chromatid of this chromosome.
+
+<|ref|>text<|/ref|><|det|>[[501, 241, 907, 392]]<|/det|>
+the cell. Once the sister chromatids separate, they are no longer called sister chromatids but are considered individual chromosomes; this is the step that essentially doubles the number of chromosomes during cell division. Thus, each new nucleus receives a collection of chromosomes identical to that of the parent cell (Figure 12.5). Mitosis, the division of the genetic material in the nucleus, is usually followed immediately by cytokinesis, the division of the cytoplasm. One cell has become two, each the genetic equivalent of the parent cell.
+
+<|ref|>figure_title<|/ref|><|det|>[[345, 406, 844, 421]]<|/det|>
+Figure 12.5 Chromosome duplication and distribution during cell division.
+
+<|ref|>image<|/ref|><|det|>[[345, 428, 900, 877]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[344, 885, 730, 914], [343, 919, 765, 935]]<|/det|>
+How many chromatid arms does the chromosome in  \( \textcircled{2} \)  have? Identify the point in the figure where one chromosome becomes two.
+Mastering Biology BioFlix \( ^{®} \)  Animation: Chromosome Duplication
+
+<|ref|>image<|/ref|><|det|>[[344, 918, 365, 935]]<|/det|>

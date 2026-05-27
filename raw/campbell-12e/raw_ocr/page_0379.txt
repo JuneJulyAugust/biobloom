@@ -1,0 +1,65 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 481, 141]]<|/det|>
+fertilization, translation is triggered by the sudden activation of translation initiation factors. The response is a burst of synthesis of the proteins encoded by the stored mRNAs. Some plants and algae store mRNAs during periods of darkness; light then triggers the reactivation of the translational apparatus.
+
+<|ref|>text<|/ref|><|det|>[[89, 142, 488, 324]]<|/det|>
+The life span of mRNA molecules in the cytoplasm is important in determining the pattern of protein synthesis in a cell. Bacterial mRNA molecules typically are degraded by enzymes within a few minutes. This short life span of mRNAs is one reason bacteria can change their patterns of protein synthesis so quickly in response to environmental changes. In contrast, some mRNAs in multicellular eukaryotes typically survive for hours, days, or even weeks. For instance, the mRNAs for the hemoglobin polypeptides ( \( \alpha \) -globin and  \( \beta \) -globin) in developing red blood cells are unusually stable, and these long-lived mRNAs are translated repeatedly in red blood cells.
+
+<|ref|>text<|/ref|><|det|>[[89, 325, 490, 423]]<|/det|>
+Nucleotide sequences that affect how long an mRNA remains intact are often found in the untranslated region at the 3' end of the molecule (see Figure 18.9). In one experiment, researchers transferred such a sequence from the short-lived mRNA for a growth factor to the 3' end of a normally stable globin mRNA. The globin mRNA was quickly degraded.
+
+<|ref|>text<|/ref|><|det|>[[89, 424, 490, 489]]<|/det|>
+Other mechanisms that degrade or block expression of mRNA molecules have come to light. They involve a group of recently discovered RNA molecules that regulate gene expression at several levels, as you’ll see shortly.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 503, 365, 520]]<|/det|>
+## Protein Processing and Degradation
+
+<|ref|>text<|/ref|><|det|>[[89, 524, 491, 756]]<|/det|>
+The final opportunities for controlling gene expression occur after translation. Often, eukaryotic polypeptides must be processed to yield functional protein molecules. For instance, cleavage of the initial insulin polypeptide (pro-insulin) forms the active hormone. In addition, many proteins undergo chemical modifications that make them functional. Regulatory proteins are commonly activated or inactivated by the reversible addition of phosphate groups (see Figure 11.10), and proteins destined for the surface of animal cells acquire sugars (see Figure 6.12). Cell-surface proteins and many others must also be transported to target destinations in the cell in order to function (see Figure 17.22). Regulation might occur at any of the steps involved in modifying or transporting a protein.
+
+<|ref|>text<|/ref|><|det|>[[89, 757, 488, 905]]<|/det|>
+Finally, the length of time each protein functions in the cell is strictly regulated by selective degradation. Many proteins, such as the cyclins involved in regulating the cell cycle, must be relatively short-lived if the cell is to function appropriately (see Figure 12.16). To mark a protein for destruction, the cell commonly attaches molecules of a small protein called ubiquitin to the protein. Giant protein complexes called proteasomes then recognize the ubiquitin tagged proteins and degrade them.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 914, 230, 928]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[106, 927, 434, 941]]<|/det|>
+Animation: Post-Transcriptional Control Mechanisms
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 45, 682, 59]]<|/det|>
+## CONCEPT CHECK 18.2
+
+<|ref|>text<|/ref|><|det|>[[533, 66, 907, 93]]<|/det|>
+1. In general, what are the effects of histone acetylation and DNA methylation on gene expression?
+
+<|ref|>text<|/ref|><|det|>[[533, 95, 913, 135]]<|/det|>
+2. MAKE CONNECTIONS Speculate about whether the same enzyme could methylate both a histone and a DNA base. (See Concept 8.4.)
+
+<|ref|>text<|/ref|><|det|>[[533, 137, 914, 164]]<|/det|>
+3. Compare the roles of general and specific transcription factors in regulating gene expression.
+
+<|ref|>text<|/ref|><|det|>[[533, 166, 916, 207]]<|/det|>
+4. Once mRNA encoding a particular protein reaches the cytoplasm, what are four mechanisms that can regulate the amount of the protein that is active in the cell?
+
+<|ref|>text<|/ref|><|det|>[[533, 209, 919, 261]]<|/det|>
+5. WHAT IF? Suppose you compared the nucleotide sequences of the distal control elements in the enhancers of three genes that are expressed only in muscle cells. What would you expect to find? Why?
+
+<|ref|>text<|/ref|><|det|>[[700, 265, 920, 279]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 296, 652, 312]]<|/det|>
+## CONCEPT 18.3
+
+<|ref|>title<|/ref|><|det|>[[525, 321, 886, 393]]<|/det|>
+# Noncoding RNAs play multiple roles in controlling gene expression
+
+<|ref|>text<|/ref|><|det|>[[524, 399, 920, 729]]<|/det|>
+Genome sequencing has revealed that protein-coding DNA accounts for only 1.5% of the human genome and a similarly small percentage of the genomes of many other multicellular eukaryotes. A very small fraction of the non-protein-coding DNA consists of genes for RNAs such as ribosomal RNA and transfer RNA. Until recently, scientists assumed that most of the remaining DNA was not transcribed, thinking that since it didn’t specify proteins or the few known types of RNA, such DNA didn’t contain meaningful genetic information—in fact, it was called “junk DNA.” However, some genomic studies have cast doubt on this description. For example, a massive study showed that roughly 75% of the human genome is transcribed at some point in any given cell. Introns account for only a fraction of this transcribed RNA, most of which is untranslated. The verdict is still out on how much of the transcribed RNA is functional, but at least some of the genome is transcribed into non-protein-coding RNAs (also called noncoding RNAs, or ncRNAs), including a variety of small RNAs. Researchers are uncovering more evidence of the biological roles of these ncRNAs every day.
+
+<|ref|>text<|/ref|><|det|>[[524, 714, 936, 830]]<|/det|>
+regulating gene expression and have gone largely unnoticed until recently. The longstanding view that mRNAs are the most important RNAs because they code for proteins needs revision. This represents a major shift in thinking by biologists, one that you are witnessing as students entering this field of study.
+
+<|ref|>sub_title<|/ref|><|det|>[[525, 847, 926, 888]]<|/det|>
+## Effects on mRNAs by MicroRNAs and Small Interfering RNAs
+
+<|ref|>text<|/ref|><|det|>[[524, 892, 924, 941]]<|/det|>
+Regulation by both small and large ncRNAs occurs at several points in the pathway of gene expression, including mRNA translation and chromatin modification. We’ll examine

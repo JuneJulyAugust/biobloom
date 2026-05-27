@@ -1,0 +1,394 @@
+[
+  {
+    "number": 1,
+    "title": "Evolution, the Themes of Biology, and Scientific Inquiry",
+    "slug": "ch01_evolution_the_themes_of_biology_and_scientific_inquiry",
+    "pdf_start": 51,
+    "pdf_end": 76
+  },
+  {
+    "number": 2,
+    "title": "The Chemical Context of Life",
+    "slug": "ch02_the_chemical_context_of_life",
+    "pdf_start": 77,
+    "pdf_end": 92
+  },
+  {
+    "number": 3,
+    "title": "Water and Life",
+    "slug": "ch03_water_and_life",
+    "pdf_start": 93,
+    "pdf_end": 104
+  },
+  {
+    "number": 4,
+    "title": "Carbon and the Molecular Diversity of Life",
+    "slug": "ch04_carbon_and_the_molecular_diversity_of_life",
+    "pdf_start": 105,
+    "pdf_end": 114
+  },
+  {
+    "number": 5,
+    "title": "The Structure and Function of Large Biological Molecules",
+    "slug": "ch05_the_structure_and_function_of_large_biological_molecules",
+    "pdf_start": 115,
+    "pdf_end": 141
+  },
+  {
+    "number": 6,
+    "title": "A Tour of the Cell",
+    "slug": "ch06_a_tour_of_the_cell",
+    "pdf_start": 142,
+    "pdf_end": 174
+  },
+  {
+    "number": 7,
+    "title": "Membrane Structure and Function",
+    "slug": "ch07_membrane_structure_and_function",
+    "pdf_start": 175,
+    "pdf_end": 191
+  },
+  {
+    "number": 8,
+    "title": "An Introduction to Metabolism",
+    "slug": "ch08_an_introduction_to_metabolism",
+    "pdf_start": 192,
+    "pdf_end": 212
+  },
+  {
+    "number": 9,
+    "title": "Cellular Respiration and Fermentation",
+    "slug": "ch09_cellular_respiration_and_fermentation",
+    "pdf_start": 213,
+    "pdf_end": 235
+  },
+  {
+    "number": 10,
+    "title": "Photosynthesis",
+    "slug": "ch10_photosynthesis",
+    "pdf_start": 236,
+    "pdf_end": 260
+  },
+  {
+    "number": 11,
+    "title": "Cell Communication",
+    "slug": "ch11_cell_communication",
+    "pdf_start": 261,
+    "pdf_end": 282
+  },
+  {
+    "number": 12,
+    "title": "The Cell Cycle",
+    "slug": "ch12_the_cell_cycle",
+    "pdf_start": 283,
+    "pdf_end": 302
+  },
+  {
+    "number": 13,
+    "title": "Meiosis and Sexual Life Cycles",
+    "slug": "ch13_meiosis_and_sexual_life_cycles",
+    "pdf_start": 303,
+    "pdf_end": 317
+  },
+  {
+    "number": 14,
+    "title": "Mendel and the Gene Idea",
+    "slug": "ch14_mendel_and_the_gene_idea",
+    "pdf_start": 318,
+    "pdf_end": 342
+  },
+  {
+    "number": 15,
+    "title": "The Chromosomal Basis of Inheritance",
+    "slug": "ch15_the_chromosomal_basis_of_inheritance",
+    "pdf_start": 343,
+    "pdf_end": 362
+  },
+  {
+    "number": 16,
+    "title": "The Molecular Basis of Inheritance",
+    "slug": "ch16_the_molecular_basis_of_inheritance",
+    "pdf_start": 363,
+    "pdf_end": 383
+  },
+  {
+    "number": 17,
+    "title": "Gene Expression: From Geneto Protein",
+    "slug": "ch17_gene_expression_from_geneto_protein",
+    "pdf_start": 384,
+    "pdf_end": 413
+  },
+  {
+    "number": 18,
+    "title": "Regulation of Gene Expression",
+    "slug": "ch18_regulation_of_gene_expression",
+    "pdf_start": 414,
+    "pdf_end": 446
+  },
+  {
+    "number": 19,
+    "title": "Viruses",
+    "slug": "ch19_viruses",
+    "pdf_start": 447,
+    "pdf_end": 463
+  },
+  {
+    "number": 20,
+    "title": "DNA Tools and Biotechnology",
+    "slug": "ch20_dna_tools_and_biotechnology",
+    "pdf_start": 464,
+    "pdf_end": 490
+  },
+  {
+    "number": 21,
+    "title": "Genomes and Their Evolution",
+    "slug": "ch21_genomes_and_their_evolution",
+    "pdf_start": 491,
+    "pdf_end": 516
+  },
+  {
+    "number": 22,
+    "title": "Descent with Modification: A Darwinian View of Life",
+    "slug": "ch22_descent_with_modification_a_darwinian_view_of_life",
+    "pdf_start": 517,
+    "pdf_end": 534
+  },
+  {
+    "number": 23,
+    "title": "The Evolution of Populations",
+    "slug": "ch23_the_evolution_of_populations",
+    "pdf_start": 535,
+    "pdf_end": 554
+  },
+  {
+    "number": 24,
+    "title": "The Origin of Species",
+    "slug": "ch24_the_origin_of_species",
+    "pdf_start": 555,
+    "pdf_end": 573
+  },
+  {
+    "number": 25,
+    "title": "The History of Life on Earth",
+    "slug": "ch25_the_history_of_life_on_earth",
+    "pdf_start": 574,
+    "pdf_end": 601
+  },
+  {
+    "number": 26,
+    "title": "Phylogeny and the Tree of Life",
+    "slug": "ch26_phylogeny_and_the_tree_of_life",
+    "pdf_start": 602,
+    "pdf_end": 621
+  },
+  {
+    "number": 27,
+    "title": "Bacteria and Archaea",
+    "slug": "ch27_bacteria_and_archaea",
+    "pdf_start": 622,
+    "pdf_end": 641
+  },
+  {
+    "number": 28,
+    "title": "Protists",
+    "slug": "ch28_protists",
+    "pdf_start": 642,
+    "pdf_end": 666
+  },
+  {
+    "number": 29,
+    "title": "Plant Diversity I: How Plants Colonized Land",
+    "slug": "ch29_plant_diversity_i_how_plants_colonized_land",
+    "pdf_start": 667,
+    "pdf_end": 684
+  },
+  {
+    "number": 30,
+    "title": "Plant Diversity II: The Evolution of Seed Plants",
+    "slug": "ch30_plant_diversity_ii_the_evolution_of_seed_plants",
+    "pdf_start": 685,
+    "pdf_end": 702
+  },
+  {
+    "number": 31,
+    "title": "Fungi",
+    "slug": "ch31_fungi",
+    "pdf_start": 703,
+    "pdf_end": 721
+  },
+  {
+    "number": 32,
+    "title": "An Overview of Animal Diversity",
+    "slug": "ch32_an_overview_of_animal_diversity",
+    "pdf_start": 722,
+    "pdf_end": 734
+  },
+  {
+    "number": 33,
+    "title": "An Introduction to Invertebrates",
+    "slug": "ch33_an_introduction_to_invertebrates",
+    "pdf_start": 735,
+    "pdf_end": 766
+  },
+  {
+    "number": 34,
+    "title": "The Origin and Evolution of Vertebrates",
+    "slug": "ch34_the_origin_and_evolution_of_vertebrates",
+    "pdf_start": 767,
+    "pdf_end": 806
+  },
+  {
+    "number": 35,
+    "title": "Vascular Plant Structure, Growth, and Development",
+    "slug": "ch35_vascular_plant_structure_growth_and_development",
+    "pdf_start": 807,
+    "pdf_end": 832
+  },
+  {
+    "number": 36,
+    "title": "Resource Acquisition and Transport in Vascular Plants",
+    "slug": "ch36_resource_acquisition_and_transport_in_vascular_plants",
+    "pdf_start": 833,
+    "pdf_end": 853
+  },
+  {
+    "number": 37,
+    "title": "Soil and Plant Nutrition",
+    "slug": "ch37_soil_and_plant_nutrition",
+    "pdf_start": 854,
+    "pdf_end": 870
+  },
+  {
+    "number": 38,
+    "title": "Angiosperm Reproduction and Biotechnology",
+    "slug": "ch38_angiosperm_reproduction_and_biotechnology",
+    "pdf_start": 871,
+    "pdf_end": 890
+  },
+  {
+    "number": 39,
+    "title": "Plant Responses to Internal and External Signals",
+    "slug": "ch39_plant_responses_to_internal_and_external_signals",
+    "pdf_start": 891,
+    "pdf_end": 921
+  },
+  {
+    "number": 40,
+    "title": "Basic Principles of Animal Form and Function",
+    "slug": "ch40_basic_principles_of_animal_form_and_function",
+    "pdf_start": 922,
+    "pdf_end": 946
+  },
+  {
+    "number": 41,
+    "title": "Animal Nutrition",
+    "slug": "ch41_animal_nutrition",
+    "pdf_start": 947,
+    "pdf_end": 969
+  },
+  {
+    "number": 42,
+    "title": "Circulation and Gas Exchange",
+    "slug": "ch42_circulation_and_gas_exchange",
+    "pdf_start": 970,
+    "pdf_end": 1000
+  },
+  {
+    "number": 43,
+    "title": "The Immune System",
+    "slug": "ch43_the_immune_system",
+    "pdf_start": 1001,
+    "pdf_end": 1025
+  },
+  {
+    "number": 44,
+    "title": "Osmoregulation and Excretion",
+    "slug": "ch44_osmoregulation_and_excretion",
+    "pdf_start": 1026,
+    "pdf_end": 1047
+  },
+  {
+    "number": 45,
+    "title": "Hormones and the Endocrine System",
+    "slug": "ch45_hormones_and_the_endocrine_system",
+    "pdf_start": 1048,
+    "pdf_end": 1067
+  },
+  {
+    "number": 46,
+    "title": "Animal Reproduction",
+    "slug": "ch46_animal_reproduction",
+    "pdf_start": 1068,
+    "pdf_end": 1091
+  },
+  {
+    "number": 47,
+    "title": "Animal Development",
+    "slug": "ch47_animal_development",
+    "pdf_start": 1092,
+    "pdf_end": 1115
+  },
+  {
+    "number": 48,
+    "title": "Neurons, Synapses,and Signaling",
+    "slug": "ch48_neurons_synapses_and_signaling",
+    "pdf_start": 1116,
+    "pdf_end": 1133
+  },
+  {
+    "number": 49,
+    "title": "Nervous Systems",
+    "slug": "ch49_nervous_systems",
+    "pdf_start": 1134,
+    "pdf_end": 1155
+  },
+  {
+    "number": 50,
+    "title": "Sensory and Motor Mechanisms",
+    "slug": "ch50_sensory_and_motor_mechanisms",
+    "pdf_start": 1156,
+    "pdf_end": 1187
+  },
+  {
+    "number": 51,
+    "title": "Animal Behavior",
+    "slug": "ch51_animal_behavior",
+    "pdf_start": 1188,
+    "pdf_end": 1212
+  },
+  {
+    "number": 52,
+    "title": "An Introduction to Ecology and the Biosphere",
+    "slug": "ch52_an_introduction_to_ecology_and_the_biosphere",
+    "pdf_start": 1213,
+    "pdf_end": 1238
+  },
+  {
+    "number": 53,
+    "title": "Population Ecology",
+    "slug": "ch53_population_ecology",
+    "pdf_start": 1239,
+    "pdf_end": 1262
+  },
+  {
+    "number": 54,
+    "title": "Community Ecology",
+    "slug": "ch54_community_ecology",
+    "pdf_start": 1263,
+    "pdf_end": 1286
+  },
+  {
+    "number": 55,
+    "title": "Ecosystems and Restoration Ecology",
+    "slug": "ch55_ecosystems_and_restoration_ecology",
+    "pdf_start": 1287,
+    "pdf_end": 1308
+  },
+  {
+    "number": 56,
+    "title": "Conservation Biology and Global Change",
+    "slug": "ch56_conservation_biology_and_global_change",
+    "pdf_start": 1309,
+    "pdf_end": 1336
+  }
+]

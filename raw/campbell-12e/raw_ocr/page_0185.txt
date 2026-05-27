@@ -1,0 +1,127 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 46, 188, 60]]<|/det|>
+## CONCEPT 9.3
+
+<|ref|>text<|/ref|><|det|>[[89, 66, 468, 112]]<|/det|>
+After pyruvate is oxidized, the citric acid cycle completes the energy-yielding oxidation of organic molecules (pp. 171–174)
+
+<|ref|>text<|/ref|><|det|>[[91, 118, 470, 158]]<|/det|>
+- In eukaryotic cells, pyruvate enters the mitochondrion and is oxidized to acetyl CoA, which is further oxidized in the citric acid cycle.
+
+<|ref|>image<|/ref|><|det|>[[91, 165, 490, 272]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 293, 488, 321]]<|/det|>
+What molecular products indicate the complete oxidation of glucose during cellular respiration?
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 341, 188, 356]]<|/det|>
+## CONCEPT 9.4
+
+<|ref|>text<|/ref|><|det|>[[89, 361, 393, 408]]<|/det|>
+During oxidative phosphorylation,
+chemiosmosis couples electron transport
+to ATP synthesis (pp. 174–179)
+
+<|ref|>text<|/ref|><|det|>[[91, 413, 477, 466]]<|/det|>
+- NADH and FADH \( _{2} \)  transfer electrons to the electron transport chain. Electrons move down the chain, losing energy in several energy-releasing steps. Finally, electrons are passed to O \( _{2} \) , reducing it to H \( _{2} \) O.
+
+<|ref|>image<|/ref|><|det|>[[105, 473, 460, 664]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[106, 650, 242, 662]]<|/det|>
+(carrying electrons from food)
+
+<|ref|>text<|/ref|><|det|>[[91, 680, 300, 833]]<|/det|>
+- Along the electron transport chain, electron transfer causes protein complexes to move H⁺ from the mitochondrial matrix (in eukaryotes) to the intermembrane space, storing energy as a proton-motive force (H⁺ gradient). As H⁺ diffuses back into the matrix through ATP synthase, its passage drives the phosphorylation of ADP to form ATP, called chemiosmosis.
+
+<|ref|>text<|/ref|><|det|>[[106, 833, 293, 846], [107, 847, 290, 859]]<|/det|>
+• About 34% of the energy stored in a glucose molecule is trans-
+
+<|ref|>text<|/ref|><|det|>[[106, 858, 293, 871], [105, 872, 393, 886]]<|/det|>
+ferred to ATP during cellular res-
+piration, producing a maximum of about 32 ATP.
+
+<|ref|>image<|/ref|><|det|>[[317, 680, 490, 860]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 893, 480, 921], [540, 46, 631, 60]]<|/det|>
+Briefly explain the mechanism by which ATP synthase produces ATP. List three locations in which ATP synthases are found.
+CONCEPT 9.5
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 66, 933, 98]]<|/det|>
+## Fermentation and anaerobic respiration enable cells to produce ATP without the use of oxygen (pp. 179–182)
+
+<|ref|>text<|/ref|><|det|>[[532, 103, 933, 205]]<|/det|>
+- Glycolysis nets 2 ATP by substrate-level phosphorylation, whether O₂ is present or not. Under anaerobic conditions, anaerobic respiration or fermentation can take place. In anaerobic respiration, an electron transport chain is present with a final electron acceptor other than oxygen. In fermentation, the electrons from NADH are passed to pyruvate or a derivative of pyruvate, regenerating the  \( NAD^{+} \) required to oxidize more glucose. Two common types of fermentation are
+
+<|ref|>text<|/ref|><|det|>[[531, 205, 933, 282]]<|/det|>
+alcohol fermentation and lactic acid fermentation.
+• Fermentation, anaerobic respiration, and aerobic respiration all use glycolysis to oxidize glucose, but they differ in their final electron acceptor and whether an electron transport chain is used (respiration) or not (fermentation). Respiration yields more ATP; aerobic respiration, with  \( O_{2} \)  as the final electron acceptor, yields about 16 times as much ATP as does fermentation.
+
+<|ref|>text<|/ref|><|det|>[[532, 283, 922, 322]]<|/det|>
+- Glycolysis occurs in nearly all organisms and is thought to have evolved in ancient prokaryotes before there was  \( O_{2} \)  in the atmosphere.
+
+<|ref|>text<|/ref|><|det|>[[532, 330, 880, 356]]<|/det|>
+? Which process yields more ATP, fermentation or anaerobic respiration? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 384, 629, 398]]<|/det|>
+## CONCEPT 9.6
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 404, 911, 435]]<|/det|>
+## Glycolysis and the citric acid cycle connect to many other metabolic pathways (pp. 182–184)
+
+<|ref|>text<|/ref|><|det|>[[532, 441, 933, 544]]<|/det|>
+- Catabolic pathways funnel electrons from many kinds of organic molecules into cellular respiration. Many carbohydrates can enter glycolysis, most often after conversion to glucose. Amino acids of proteins must be deaminated before being oxidized. The fatty acids of fats undergo beta oxidation to two-carbon fragments synthase during oxidative phosphorylation is the
+
+<|ref|>text<|/ref|><|det|>[[532, 544, 935, 571]]<|/det|>
+- Cellular respiration is controlled by allosteric enzymes at key points in glycolysis and the citric acid cycle.
+
+<|ref|>text<|/ref|><|det|>[[532, 578, 930, 589]]<|/det|>
+Describe how the catabolic pathways of glycolysis and the citric acid
+
+<|ref|>text<|/ref|><|det|>[[532, 590, 880, 572]]<|/det|>
+cycle intersect with anabolic pathways in the metabolism of a cell.
+
+<|ref|>text<|/ref|><|det|>[[532, 579, 810, 572]]<|/det|>
+• Cellular respiration is controlled by allosteric enzymes at key
+
+<|ref|>text<|/ref|><|det|>[[532, 611, 920, 606]]<|/det|>
+(C) reduction of pyruvate to lactate
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 644, 805, 661]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[532, 680, 926, 708]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology or Text or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 720, 881, 736]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[533, 742, 923, 768]]<|/det|>
+1. The immediate energy source that drives ATP synthesis during oxidative phosphorylation is the
+
+<|ref|>text<|/ref|><|det|>[[553, 768, 886, 782]]<|/det|>
+(A) oxidation of glucose and other organic compounds.
+
+<|ref|>text<|/ref|><|det|>[[553, 782, 890, 795]]<|/det|>
+(B) flow of electrons down the electron transport chain.
+
+<|ref|>text<|/ref|><|det|>[[553, 795, 918, 821]]<|/det|>
+(C) H⁺ concentration gradient across the membrane holding ATP synthase.
+
+<|ref|>text<|/ref|><|det|>[[553, 822, 755, 835]]<|/det|>
+(D) transfer of phosphate to ADP.
+
+<|ref|>text<|/ref|><|det|>[[533, 840, 916, 866]]<|/det|>
+2. Which metabolic pathway is common to both fermentation and cellular respiration of a glucose molecule?
+
+<|ref|>text<|/ref|><|det|>[[553, 867, 696, 880]]<|/det|>
+(A) the citric acid cycle
+
+<|ref|>text<|/ref|><|det|>[[553, 881, 752, 894]]<|/det|>
+(B) the electron transport chain
+
+<|ref|>text<|/ref|><|det|>[[554, 895, 640, 907]]<|/det|>
+(C) glycolysis
+
+<|ref|>text<|/ref|><|det|>[[553, 908, 770, 922]]<|/det|>
+(D) reduction of pyruvate to lactate

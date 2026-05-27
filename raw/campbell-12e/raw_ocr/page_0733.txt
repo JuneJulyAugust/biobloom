@@ -1,0 +1,83 @@
+<|ref|>image<|/ref|><|det|>[[70, 33, 352, 161]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[365, 42, 486, 152], [99, 192, 488, 273]]<|/det|>
+Figure 34.24 A mobile nursery.
+A female marsupial frog (Flectonotus fitzgeraldi) incubates her eggs in pouches of skin on her back.
+eggs and display various types of parental care. Depending on the species, either males or females may house eggs on their back (Figure 34.24), in their mouth, or even in their stomach. Certain tropical tree frogs stir their eggs into moist foamy nests that resist drying.
+
+<|ref|>text<|/ref|><|det|>[[99, 274, 459, 308], [524, 42, 933, 108]]<|/det|>
+Many amphibians exhibit complex and diverse social behaviors, especially during breeding seasons. Frogs are usually quiet, but the males of many species vocalize to defend their breeding territory or to attract females. In some species, migrations to specific breeding sites may involve vocal communication, celestial navigation, or chemical signaling.
+
+<|ref|>text<|/ref|><|det|>[[524, 109, 934, 309]]<|/det|>
+Over the past 30 years, zoologists have documented a rapid and alarming decline in amphibian populations in locations throughout the world. There appear to be several causes, including the spread of a disease-causing chytrid fungus (see Figure 31.25), habitat loss, climate change, and pollution. In some cases, declines have become extinctions. Recent studies indicate that at least nine amphibian species have become extinct within the last four decades; more than 100 other species have not been observed in that time and are considered possibly extinct. In the Problem-Solving Exercise, you can explore one possible strategy to prevent amphibian deaths from fungal infections.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 355, 396, 375]]<|/det|>
+## PROBLEM-SOLVING EXERCISE
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 404, 314, 463]]<|/det|>
+## Can declining amphibian populations be saved by a vaccine?
+
+<|ref|>text<|/ref|><|det|>[[99, 466, 380, 604]]<|/det|>
+Amphibian populations are declining rapidly worldwide. The fungus Batrachochytrium dendrobatidis (Bd) has contributed to the decline: This pathogen causes severe skin infections in many amphibian species, leading to massive die-offs. Efforts to save amphibians from Bd have had limited success, and there is little evidence that frogs and other amphibians have acquired resistance to Bd on their own.
+
+<|ref|>image<|/ref|><|det|>[[108, 606, 360, 777]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[115, 787, 350, 821], [416, 389, 925, 418]]<|/det|>
+Yellow-legged frogs (Rana muscosa) in California killed by Bd infection.
+In this exercise, you will investigate whether amphibians can acquire resistance to the fungal pathogen Bd.
+
+<|ref|>text<|/ref|><|det|>[[417, 425, 921, 479]]<|/det|>
+Your Approach The principle guiding your investigation is that prior exposure to a pathogen can enable amphibians to acquire immunological resistance to that pathogen. To see whether this occurs after exposure to Bd, you will analyze data on acquired resistance in Cuban tree frogs (Osteopilus septentrionalis).
+
+<|ref|>text<|/ref|><|det|>[[425, 487, 931, 567]]<|/det|>
+Your Data To create variation in number of prior exposures to Bd, Cuban tree frogs were exposed to Bd and cleared of their infection (using heat treatments) from zero to three times; frogs with no prior exposures are referred to as “naive.” Researchers then exposed frogs to Bd and measured mean abundance of Bd on the frog’s skin, frog survival, and abundance of lymphocytes (a type of white blood cell involved in the vertebrate immune response).
+
+<|ref|>image<|/ref|><|det|>[[430, 592, 568, 720]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[432, 721, 512, 744], [571, 720, 610, 732]]<|/det|>
+Number of frogs skin (organisms) of frog
+
+<|ref|>image<|/ref|><|det|>[[618, 592, 750, 720]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[571, 732, 610, 744], [760, 600, 820, 654]]<|/det|>
+Number of prior Bd exposures
+
+<|ref|>text<|/ref|><|det|>[[840, 600, 930, 654]]<|/det|>
+Thousands of lymphocytes per g of frog
+
+<|ref|>image<|/ref|><|det|>[[760, 599, 933, 727]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[800, 657, 830, 670], [850, 658, 930, 725]]<|/det|>
+0
+134
+240
+
+<|ref|>text<|/ref|><|det|>[[800, 677, 830, 690], [850, 678, 880, 691]]<|/det|>
+1
+234
+
+<|ref|>text<|/ref|><|det|>[[800, 696, 830, 709], [850, 697, 880, 710]]<|/det|>
+2
+240
+
+<|ref|>text<|/ref|><|det|>[[800, 715, 830, 727], [850, 716, 880, 728]]<|/det|>
+3
+244
+
+<|ref|>text<|/ref|><|det|>[[800, 733, 830, 745]]<|/det|>
+3
+
+<|ref|>sub_title<|/ref|><|det|>[[456, 774, 559, 788]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[456, 787, 781, 802], [455, 803, 922, 830]]<|/det|>
+1. Describe and interpret the results shown in the figure.
+2. (a) Graph the data in the table. (b) Based on these data, develop a hypothesis that explains the results discussed in question 1.
+
+<|ref|>text<|/ref|><|det|>[[455, 832, 925, 898]]<|/det|>
+3. Breeding populations of amphibian species threatened by Bd have been established in captivity. In addition, evidence suggests that Cuban tree frogs can acquire resistance after exposure to dead Bd. Based on this information and your answers to questions 1 and 2, suggest a strategy for repopulating regions decimated by Bd.

@@ -1,0 +1,59 @@
+<|ref|>sub_title<|/ref|><|det|>[[87, 50, 399, 71]]<|/det|>
+## PROBLEM-SOLVING EXERCISE
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 100, 317, 159]]<|/det|>
+## Are insulin mutations the cause of three infants' neonatal diabetes?
+
+<|ref|>image<|/ref|><|det|>[[100, 163, 380, 328]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[110, 336, 381, 508], [87, 570, 428, 625]]<|/det|>
+Insulin is a hormone that acts as a key regulator of blood glucose level, and insulin deficiency can lead to diabetes. In some cases of neonatal (newborn) diabetes a gene coding for the insulin protein has a nucleotide-pair substitution mutation that alters the protein structure enough to cause it to malfunction. Doctors can use DNA sequence information to diagnose diabetes and other diseases. For example, the insulin gene sequence of a patient with neonatal diabetes can be analyzed to determine if it has a mutation and, if so, its effect.
+Instructors: A version of this Problem-Solving Exercise can be assigned in Mastering Biology. Or a more extensive investigation called “Solve It: Which Insulin Mutations May Result in Disease?” can be assigned.
+
+<|ref|>image<|/ref|><|det|>[[88, 567, 111, 585]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[420, 85, 884, 114], [421, 122, 933, 253]]<|/det|>
+In this exercise, you will determine the effect of mutations within insulin gene sequences in infant diabetes patients.
+Your Approach Suppose you are a medical geneticist presented with three infant patients, all of whom have a nucleotide-pair substitution in their insulin gene. It is your job to analyze each mutation to figure out its effect on the amino acid sequence of the insulin protein. To identify the mutation in each patient, you will compare his or her individual insulin complementary DNA (cDNA) sequence to that of the wild-type cDNA. (cDNA is a double-stranded DNA molecule that is based on the mRNA sequence and thus contains only the portion of a gene that is translated—introns are not included. cDNA sequences are commonly used to compare the coding regions of genes.) Identifying the codons that have been changed will tell you which, if any, amino acids are altered in the patient’s insulin protein.
+
+<|ref|>text<|/ref|><|det|>[[427, 259, 930, 312]]<|/det|>
+Your Data You will analyze the cDNA codons for amino acids 35–54 (of the 110 amino acids) of each patient's insulin protein, so the start codon (AUG) is not present. The sequences of the wild-type cDNA and the patients' cDNA are shown below, arranged in codons.
+
+<|ref|>text<|/ref|><|det|>[[434, 315, 930, 329]]<|/det|>
+Wild-type cDNA 5'-CTG GTG GAA GCT CTC TAC CTA GTG TGC GGG GAA CGA GGC TTC TTC TAC ACA CCC AAG ACC -3'
+
+<|ref|>text<|/ref|><|det|>[[435, 330, 930, 344]]<|/det|>
+Patient 1 cDNA 5'-CTG GTG GAA GCT CTC TAC CTA GTG TGC GGG GAA CGA GGC TGC TTC TAC ACA CCC AAG ACC -3'
+
+<|ref|>text<|/ref|><|det|>[[435, 346, 930, 360]]<|/det|>
+Patient 2 cDNA 5'-CTG GTG GAA GCT CTC TAC CTA GTG TGC GGG GAA CGA GGC TCC TTC TAC ACA CCC AAG ACC -3'
+
+<|ref|>text<|/ref|><|det|>[[435, 362, 930, 376]]<|/det|>
+Patient 3 cDNA 5'-CTG GTG GAA GCT CTC TAC CTA GTG TGC GGG GAA CGA GGC TTC TTG TAC ACA CCC AAG ACC -3'
+
+<|ref|>text<|/ref|><|det|>[[435, 383, 872, 410]]<|/det|>
+Data from N. Nishi and K. Nanjo, Insulin gene mutations and diabetes, Journal of Diabetes Investigation 2:92–100 (2011).
+
+<|ref|>sub_title<|/ref|><|det|>[[437, 417, 540, 431]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[440, 430, 927, 457], [441, 456, 930, 559]]<|/det|>
+1. Compare each patient’s cDNA sequence to the wild-type cDNA sequence. Circle the codons where a nucleotide-pair substitution mutation has occurred.
+2. Use a codon table (see Figure 17.6) to identify the amino acid encoded by the codon with the mutation in each patient’s insulin sequence, and compare it to the amino acid encoded by the codon in the corresponding wild-type sequence.
+
+<|ref|>text<|/ref|><|det|>[[441, 559, 933, 625]]<|/det|>
+3. Compare the structure of the amino acid you identified in each patient’s insulin sequence to that of the corresponding amino acid in the wild-type sequence (see Figure 5.14). Given that each patient has neonatal diabetes, discuss how the change of amino acid in each might have affected the insulin protein and thus resulted in the disease. (Consider the chemical nature of the side chains.)
+
+<|ref|>text<|/ref|><|det|>[[86, 671, 481, 720]]<|/det|>
+resulting polypeptide will be shorter than the polypeptide encoded by the normal gene. Most nonsense mutations lead to nonfunctional proteins.
+
+<|ref|>text<|/ref|><|det|>[[85, 722, 482, 821]]<|/det|>
+In the Problem-Solving Exercise, you’ll work with a few common single nucleotide-pair substitution mutations in the gene encoding insulin, some or all of which may lead to diabetes. You will classify these mutations into one of the types we just described and characterize the change in the amino acid sequence.
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 832, 272, 850]]<|/det|>
+## Insertions and Deletions
+
+<|ref|>text<|/ref|><|det|>[[85, 853, 485, 920], [530, 672, 927, 921]]<|/det|>
+Insertions and deletions are additions or losses of nucleotide pairs in a gene (Figure 17.27b). These mutations have a disastrous effect on the resulting protein more often than substitutions do. Insertion or deletion of nucleotides may alter the reading frame of the genetic message, the triplet group in which the mRNA that is read during translation. Such a mutation, called a frameshift mutation, occurs whenever the number of nucleotides inserted or deleted is not a multiple of three. All nucleotide insertions and deletions also occur outside of coding regions; these are not called frameshift mutations, but can have effects on the phenotype—for instance, they can affect how a gene is expressed.

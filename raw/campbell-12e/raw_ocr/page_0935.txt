@@ -1,0 +1,35 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 485, 142]]<|/det|>
+Plasma also contains many other substances in transit, including nutrients, metabolic wastes, respiratory gases, and hormones. Plasma has a much higher protein concentration than interstitial fluid, although the two fluids are otherwise similar. (Capillary walls, remember, are not very permeable to proteins.)
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 152, 225, 169]]<|/det|>
+## Cellular Elements
+
+<|ref|>text<|/ref|><|det|>[[90, 173, 495, 240]]<|/det|>
+Blood contains two classes of cells: red blood cells, which transport  \( O_{2} \) , and white blood cells, which function in defense (see Figure 42.16). Also suspended in blood plasma are platelets, cell fragments that are involved in the clotting process.
+
+<|ref|>text<|/ref|><|det|>[[90, 246, 496, 477]]<|/det|>
+Erythrocytes Red blood cells, or erythrocytes, are by far the most numerous blood cells. Their main function is  \( O_{2} \)  transport, and their structure is closely related to this function. Human erythrocytes are small disks (7–8  \( \mu \) m in diameter) that are biconcave—thinner in the center than at the edges. This shape increases surface area, enhancing the rate of diffusion of  \( O_{2} \)  across the plasma membrane. Mature mammalian erythrocytes lack nuclei. This unusual characteristic leaves more space in these tiny cells for hemoglobin, the iron-containing protein that transports  \( O_{2} \)  (see Figure 5.18). Erythrocytes also lack mitochondria and generate their ATP exclusively by anaerobic metabolism. Oxygen transport would be less efficient if erythrocytes were aerobic and consumed some of the  \( O_{2} \)  they carry.
+
+<|ref|>text<|/ref|><|det|>[[90, 479, 490, 610]]<|/det|>
+Despite its small size, an erythrocyte contains about 250 million molecules of hemoglobin (Hb). Because each molecule of hemoglobin binds up to four molecules of  \( O_{2} \) , one erythrocyte can transport about 1 billion  \( O_{2} \)  molecules. As erythrocytes pass through the capillary beds of lungs, gills, or other respiratory organs,  \( O_{2} \)  diffuses into the erythrocytes and binds to hemoglobin. In the systemic capillaries,  \( O_{2} \)  dissociates from hemoglobin and diffuses into body cells.
+
+<|ref|>text<|/ref|><|det|>[[90, 611, 491, 726]]<|/det|>
+In sickle-cell disease, an abnormal form of hemoglobin (Hb \( ^{S} \) ) polymerizes into aggregates. Because the concentration of hemoglobin in erythrocytes is so high, these aggregates are large enough to distort the erythrocyte into an elongated, curved shape that resembles a sickle. This abnormality results from an alteration in the amino acid sequence of hemoglobin at a single position (see Figure 5.19).
+
+<|ref|>text<|/ref|><|det|>[[90, 727, 495, 943], [528, 43, 931, 226]]<|/det|>
+Sickle-cell disease significantly impairs the function of the circulatory system. Sickled cells often lodge in arterioles and capillaries, preventing delivery of  \( O_{2} \)  and nutrients and removal of  \( CO_{2} \)  and wastes. Blood vessel blockage and resulting organ swelling can result in severe pain. In addition, sickled cells frequently rupture, reducing the number of red blood cells available for transporting  \( O_{2} \) . The average life span of a sickled erythrocyte is only 20 days—one-sixth that of a normal erythrocyte. The rate of erythrocyte loss outstrips their production rate. Short-term therapy includes replacement of erythrocytes by blood transfusion; long-term treatments are generally aimed at inhibiting aggregation of  \( Hb^{S} \) .
+Leukocytes The blood contains five major types of white blood cells, or leukocytes. Their function is to fight infections. Some are phagocytic, engulfing and digesting microorganisms and debris from the body’s own dead cells. Other leukocytes, called lymphocytes, mount immune responses against foreign substances (as we’ll discuss in Concepts 43.2 and 43.3). Normally, 1  \( \mu \) L of human blood contains about 5,000–10,000 leukocytes; their numbers increase temporarily whenever the body is fighting an infection. Unlike erythrocytes, leukocytes are also found outside the circulatory system, patrolling interstitial fluid and the lymphatic system.
+
+<|ref|>text<|/ref|><|det|>[[528, 233, 934, 300]]<|/det|>
+Platelets Platelets are pinched-off cytoplasmic fragments of specialized bone marrow cells. They are about 2–3  \( \mu \) m in diameter and have no nuclei. Platelets serve both structural and molecular functions in blood clotting.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 313, 931, 330]]<|/det|>
+## Stem Cells and the Replacement of Cellular Elements
+
+<|ref|>text<|/ref|><|det|>[[528, 334, 936, 517]]<|/det|>
+Erythrocytes, leukocytes, and platelets all develop from stem cells that are dedicated to replenishing the body’s blood cell populations. As described in Concept 20.3, a stem cell can reproduce indefinitely, dividing mitotically to produce one daughter cell that remains a stem cell and another that adopts a specialized function. The stem cells that produce the cell-line are the lymphoid progenitor cells—gives rise to immune cells in solid bones, particularly B and T cells. The second set—myeloid progenitor cells—gives rise to other immune cells, red blood cell (erythrocytes), and cell fragments called platelets.
+
+<|ref|>text<|/ref|><|det|>[[528, 535, 933, 617]]<|/det|>
+Figure 42.17 Differentiation of blood cells. Cell divisions of stem cells in bone marrow give rise to two specialized sets of cells. One set—the lymphoid progenitor cells—gives rise to immune cells called lymphocytes, primarily B and T cells. The second set—myeloid progenitor cells—gives rise to other immune cells, red blood cell (erythrocytes), and cell fragments called platelets.
+
+<|ref|>image<|/ref|><|det|>[[530, 625, 928, 933]]<|/det|>

@@ -1,0 +1,93 @@
+<|ref|>title<|/ref|><|det|>[[84, 38, 533, 127]]<|/det|>
+# 8 An Introduction to Metabolism
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 163, 245, 182]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[86, 191, 370, 222]]<|/det|>
+8.1 An organism’s metabolism transforms matter and energy p. 144
+
+<|ref|>text<|/ref|><|det|>[[86, 227, 363, 273]]<|/det|>
+8.2 The free-energy change of a reaction tells us whether or not the reaction occurs spontaneously p. 147
+
+<|ref|>text<|/ref|><|det|>[[86, 277, 367, 322]]<|/det|>
+8.3 ATP powers cellular work by coupling exergonic reactions to endergonic reactions p. 150
+
+<|ref|>text<|/ref|><|det|>[[86, 328, 372, 359]]<|/det|>
+8.4 Enzymes speed up metabolic reactions by lowering energy barriers p. 153
+
+<|ref|>text<|/ref|><|det|>[[86, 364, 355, 395]]<|/det|>
+8.5 Regulation of enzyme activity helps control metabolism p. 159
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 421, 178, 440]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[85, 444, 348, 507]]<|/det|>
+Make a table: Fill in the following table for each process you read about in this chapter, such as water spilling over a dam or a chemical reaction.
+
+<|ref|>table<|/ref|><|det|>[[88, 512, 370, 700]]<|/det|>
+<table><tr><td>Process</td><td>Starting Materials; Relative Energy Level</td><td>Ending Materials; Relative Energy Level</td><td>Will this process occur spontaneously (without an input of energy)?</td></tr><tr><td>Water spilling over a dam</td><td>Water at the top of a dam; higher energy level</td><td>Water at the bottom of a dam; lower energy level</td><td rowspan="2">Yes</td></tr><tr><td>Hydrolysis of ATP (Figure 8.9)</td><td></td><td></td></tr></table>
+
+<|ref|>image<|/ref|><|det|>[[384, 150, 998, 392]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[422, 402, 940, 472]]<|/det|>
+Figure 8.1 The green glowing spots on the outside of this Brazilian termite mound are larvae of the click beetle, Pyrophorus nyctophanus. These larvae convert the energy stored in organic molecules to light, a process called bioluminescence, which attracts termites that the larvae eat. Bioluminescence and other metabolic activities in a cell are energy transformations that are subject to physical laws.
+
+<|ref|>sub_title<|/ref|><|det|>[[485, 493, 900, 531]]<|/det|>
+## How do the laws of thermodynamics relate to biological processes?
+
+<|ref|>text<|/ref|><|det|>[[396, 536, 530, 639]]<|/det|>
+The first law of thermodynamics: Energy can be transferred and transformed, but it cannot be created or destroyed. For example:
+
+<|ref|>text<|/ref|><|det|>[[540, 622, 620, 650]]<|/det|>
+Light energy from the sun
+
+<|ref|>text<|/ref|><|det|>[[488, 661, 564, 690]]<|/det|>
+Transformed by plants to
+
+<|ref|>text<|/ref|><|det|>[[496, 702, 655, 729]]<|/det|>
+Chemical energy in organic molecules in plants
+
+<|ref|>text<|/ref|><|det|>[[480, 740, 565, 768]]<|/det|>
+Transformed by termites to
+
+<|ref|>text<|/ref|><|det|>[[500, 769, 655, 810]]<|/det|>
+Chemical energy in organic molecules in plants
+
+<|ref|>text<|/ref|><|det|>[[444, 822, 571, 849]]<|/det|>
+Transformed by termites to
+
+<|ref|>text<|/ref|><|det|>[[460, 850, 570, 878]]<|/det|>
+Click beetle larvae to
+
+<|ref|>text<|/ref|><|det|>[[512, 864, 644, 891]]<|/det|>
+Light energy produced by bioluminescence
+
+<|ref|>image<|/ref|><|det|>[[512, 896, 644, 999]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[678, 536, 952, 613], [680, 707, 789, 763]]<|/det|>
+The second law of thermodynamics: Every energy transfer or transformation increases the entropy (disorder) of the universe. For example, during every energy transformation, some energy is converted to thermal energy and released as heat:
+Plant using light
+to make organic molecules
+
+<|ref|>image<|/ref|><|det|>[[690, 617, 790, 720]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[688, 723, 788, 762], [825, 783, 931, 822]]<|/det|>
+Plant using light to make organic molecules in plants
+
+<|ref|>image<|/ref|><|det|>[[800, 620, 940, 780]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[850, 700, 899, 714]]<|/det|>
+Heat
+
+<|ref|>image<|/ref|><|det|>[[688, 800, 830, 905]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[704, 911, 809, 952]]<|/det|>
+Click beetle larva digesting termite and emitting light
+
+<|ref|>image<|/ref|><|det|>[[820, 826, 960, 904]]<|/det|>

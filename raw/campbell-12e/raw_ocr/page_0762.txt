@@ -1,0 +1,103 @@
+<|ref|>sub_title<|/ref|><|det|>[[59, 42, 390, 57]]<|/det|>
+## Figure 35.7 Evolutionary adaptations of leaves.
+
+<|ref|>text<|/ref|><|det|>[[63, 62, 400, 105]]<|/det|>
+▶ Tendrils. The tendrils by which this pea plant clings to a support are modified leaves. After it has “lassoed” a support, a tendril forms a coil that brings the plant closer
+
+<|ref|>text<|/ref|><|det|>[[78, 104, 217, 167]]<|/det|>
+to the support. Tendrils are typically modified leaves, but some tendrils are modified stems, as in grapevines.
+
+<|ref|>image<|/ref|><|det|>[[221, 110, 456, 245]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[264, 253, 460, 306], [310, 331, 471, 396]]<|/det|>
+Spines. The spines of cacti, such as this prickly pear, are actually leaves; photosynthesis is carried out by the fleshy green stems.
+Storage leaves. Bulbs, such as this cut onion, have a short underground stem and modified leaves that store food.
+
+<|ref|>image<|/ref|><|det|>[[70, 180, 306, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[310, 422, 370, 436], [309, 453, 460, 531]]<|/det|>
+Storage leaves of seeds are often products of genetic which fall off the leaf and take root in the soil.
+
+<|ref|>image<|/ref|><|det|>[[70, 380, 300, 527]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[58, 549, 461, 632], [57, 633, 463, 732]]<|/det|>
+The shapes of leaves are often products of genetic programs that are tweaked by environmental influences. Interpret the data in the Scientific Skills Exercise to explore the roles of genetics and the environment in determining leaf morphology in red maple trees.
+Almost all leaves are specialized for photosynthetic. However, in some species evolution has resulted in additional functions, such as support, protection, storage, or asexual reproduction (Figure 35.7). Some are sporophyls, leaves highly specialized for sexual reproduction, such as carpels and stamens in flowers (see Figure 30.12).
+
+<|ref|>sub_title<|/ref|><|det|>[[58, 750, 402, 769]]<|/det|>
+## Dermal, Vascular, and Ground Tissues
+
+<|ref|>text<|/ref|><|det|>[[57, 774, 463, 889]]<|/det|>
+All three basic vascular plant organs—roots, stems, and leaves—are composed of three fundamental tissue types: dermal, vascular, and ground tissues. Each of these general types forms a tissue system that is continuous throughout the plant, connecting all the organs. However, specific characteristics of the tissues and the spatial relationships of tissues to one another vary in different organs (Figure 35.8).
+
+<|ref|>text<|/ref|><|det|>[[57, 890, 461, 939]]<|/det|>
+Dermal tissue serves as the outer protective covering of the plant. Like our skin, it forms the first line of defense against physical damage and pathogens. In nonwoody plants, it is usually
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 49, 722, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 78, 870, 100]]<|/det|>
+## Using Bar Graphs to Interpret Data
+
+<|ref|>text<|/ref|><|det|>[[508, 106, 811, 264]]<|/det|>
+Nature Versus Nurture: Why Are Leaves from Northern Red Maples “Toothier” Than Leaves from Southern Red Maples? Not all leaves of the red maple (Acer rubrum) are the same. The “teeth” along the margins of leaves growing in northern locations differ in size and number from those of their southern counterparts. (The leaf seen here has an intermediate appearance.) Are these differences due to genetic differences between northern and southern Acer rubrum
+
+<|ref|>image<|/ref|><|det|>[[778, 108, 936, 256]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[509, 264, 808, 277], [508, 278, 888, 292]]<|/det|>
+populations, or do they arise from environmental differences between northern and southern locations, such as
+
+<|ref|>text<|/ref|><|det|>[[509, 290, 808, 292]]<|/det|>
+average temperature, that affect gene expression?
+
+<|ref|>text<|/ref|><|det|>[[507, 300, 904, 292]]<|/det|>
+How the Experiment Was Done Seeds of Acer rubrum were
+
+<|ref|>text<|/ref|><|det|>[[507, 293, 910, 292]]<|/det|>
+collected from four latitudinally distinct sites: Ontario (Canada),
+
+<|ref|>text<|/ref|><|det|>[[508, 292, 910, 307]]<|/det|>
+Pennsylvania, South Carolina, and Florida. The seeds from the
+
+<|ref|>text<|/ref|><|det|>[[508, 307, 910, 321]]<|/det|>
+four sites were then grown in a northern location (Rhode Island)
+
+<|ref|>text<|/ref|><|det|>[[508, 321, 910, 335]]<|/det|>
+and a southern location (Florida). After a few years of growth,
+
+<|ref|>text<|/ref|><|det|>[[508, 335, 910, 349]]<|/det|>
+leaves were harvested from the four sets of plants growing in the
+
+<|ref|>text<|/ref|><|det|>[[508, 348, 910, 362]]<|/det|>
+two locations. The average area of single teeth and the average
+
+<|ref|>text<|/ref|><|det|>[[508, 362, 910, 375]]<|/det|>
+number of teeth per leaf area were determined.
+
+<|ref|>sub_title<|/ref|><|det|>[[509, 415, 688, 429]]<|/det|>
+## Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[510, 431, 901, 625]]<|/det|>
+<table><tr><td>Seed Collection Site</td><td colspan="2">Average Area of a Single Tooth (cm²)</td><td colspan="2">Number of Teeth per cm² of Leaf Area</td></tr><tr><td></td><td>Grown in Rhode Island</td><td>Grown in Florida</td><td>Grown in Rhode Island</td><td>Grown in Florida</td></tr><tr><td>Ontario (43.32°N)</td><td>0.017</td><td>0.017</td><td>3.9</td><td>3.2</td></tr><tr><td>Pennsylvania (42.12°N)</td><td>0.020</td><td>0.014</td><td>3.0</td><td>3.5</td></tr><tr><td>South Carolina (33.45°N)</td><td>0.024</td><td>0.028</td><td>2.3</td><td>1.9</td></tr><tr><td>Florida (30.65°N)</td><td>0.027</td><td>0.047</td><td>2.1</td><td>0.9</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[508, 630, 895, 653]]<|/det|>
+Data from D. L. Royer et al., Phenotypic plasticity of leaf shape along a temperature gradient in Acer rubrum, PLoS ONE 4(10):e7653 (2009).
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 662, 666, 676]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[510, 678, 905, 731]]<|/det|>
+1. Make a bar graph for tooth size and a bar graph for number of teeth. (For information on bar graphs, see the Scientific Skills Review in Appendix D.) From north to south, what is the general trend in tooth size and number of teeth in leaves of Acer rubrum?
+
+<|ref|>text<|/ref|><|det|>[[510, 733, 904, 799]]<|/det|>
+2. Based on the data, would you conclude that leaf tooth traits in the red maple are largely determined by genetic heritage (genotype), by the capacity for responding to environmental change within a single genotype (phenotypic plasticity), or by both? Make specific reference to the data in answering the question.
+
+<|ref|>text<|/ref|><|det|>[[510, 800, 901, 894]]<|/det|>
+3. The “toothiness” of leaf fossils of known age has been used by paleoclimatologists to estimate past temperatures in a region. If a 10,000-year-old fossilized red maple leaf from South Carolina had an average of 4.2 teeth per square centimeter Review in Appendix D.) From north to south, what is the general trend in tooth size and number of teeth in leaves of Acer rubrum?
+
+<|ref|>text<|/ref|><|det|>[[510, 901, 871, 929]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.

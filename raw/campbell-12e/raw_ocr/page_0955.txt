@@ -1,0 +1,55 @@
+<|ref|>text<|/ref|><|det|>[[95, 42, 490, 139]]<|/det|>
+▼ Figure 43.4 TLR signaling. Each mammalian Toll-like receptor (TLR) recognizes a molecular pattern shared by a group of pathogens. Lipopolysaccharide, flagellin, CpG DNA (DNA containing unmethylated CG sequences), and double-stranded (ds) RNA are found in bacteria, fungi, or viruses but not in animal cells. One bound to such a pathogen molecule, TLR proteins trigger internal innate immune defenses, including production of cytokines and antimicrobial peptides.
+
+<|ref|>image<|/ref|><|det|>[[99, 147, 486, 504]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[94, 515, 470, 542]]<|/det|>
+VISUAL SKILLS Observe the locations of the TLR proteins and then suggest a possible benefit of their distribution.
+
+<|ref|>text<|/ref|><|det|>[[95, 548, 490, 562]]<|/det|>
+▼ Figure 43.5 Major events in a local inflammatory response.
+
+<|ref|>image<|/ref|><|det|>[[97, 569, 384, 826]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[96, 833, 380, 897], [523, 43, 935, 158]]<|/det|>
+1 At the injury site, mast cells release histamines, and macrophages secrete cytokines. Some of these signaling molecules cause nearby capillaries to dilate, while others attract neutrophils.
+characteristic of a set of pathogens (Figure 43.4). For example, TLR3, on the inner surface of vesicles formed by endocytosis, binds to double-stranded RNA, a form of nucleic acid produced by certain viruses. Similarly, TLR4, located on immune cell plasma membranes, recognizes lipopolysaccharide, a type of molecule found on the surface of many bacteria, and TLR5 recognizes flagellin, the main protein of bacterial flagella.
+
+<|ref|>text<|/ref|><|det|>[[523, 159, 928, 360]]<|/det|>
+The two main types of phagocytic cells in the mammalian body are neutrophils and macrophages. Neutrophils, which circulate in the blood, are attracted by signals from infected tissues and then engulf and destroy the infecting pathogens. Macrophages (“big eaters”), like the one shown in Figure 43.1, are larger phagocytic cells. Some migrate throughout the body, whereas others reside permanently in organs and tissues where they are likely to encounter pathogens. For example, some macrophages are located in the spleen, where pathogens in the blood are often trapped. Macrophages and neutrophils are both key components of the inflammatory response, as discussed shortly.
+
+<|ref|>text<|/ref|><|det|>[[524, 360, 925, 390]]<|/det|>
+in organs and tissues where they are likely to encounter pathogens. For example, some macrophages are located in the spleen, where pathogens in the blood are often trapped.
+
+<|ref|>text<|/ref|><|det|>[[540, 398, 925, 447]]<|/det|>
+• Dendritic cells mainly populate tissues, such as skin, that contact the environment. They stimulate adaptive immunity against pathogens that they engulf.
+
+<|ref|>text<|/ref|><|det|>[[541, 448, 931, 513]]<|/det|>
+- Eosinophils, often found beneath an epithelium, are important in defending against multicellular invaders, such as parasitic worms. Upon encountering such parasites, eosinophils discharge destructive enzymes.
+
+<|ref|>text<|/ref|><|det|>[[541, 515, 907, 546]]<|/det|>
+• Natural killer cells circulate through the body and detect the abnormal surface proteins found on some
+
+<|ref|>text<|/ref|><|det|>[[541, 548, 900, 578]]<|/det|>
+• Natural killer cells circulate through the body and detect the abnormal surface proteins found on some
+
+<|ref|>image<|/ref|><|det|>[[400, 569, 696, 826]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 583, 935, 646], [707, 549, 934, 645]]<|/det|>
+virus-infected and cancerous cells. Natural killer cells do not engulf stricken cells. Instead, they release chemicals that lead to cell death, inhibiting spread of the virus or cancer.
+virus-infected and cancerous cells. Natural killer cells do not engulf stricken cells. Instead, they release chemicals that lead to cell death, inhibiting spread of the virus or cancer.
+
+<|ref|>text<|/ref|><|det|>[[707, 647, 930, 746]]<|/det|>
+• Mast cells are found in connective tissue and make key contributions to the inflammatory response, described next, as well as to allergies, discussed later.
+
+<|ref|>text<|/ref|><|det|>[[420, 833, 690, 897]]<|/det|>
+2 Capillaries widen and become more permeable, allowing fluid containing antimicrobial peptides, as well as neutrophils, to enter the tissue. These immune cells digest pathogens and cell debris, allowing the tissue to heal.
+
+<|ref|>sub_title<|/ref|><|det|>[[707, 763, 863, 797]]<|/det|>
+## Local Inflammatory Response
+
+<|ref|>text<|/ref|><|det|>[[706, 802, 932, 935]]<|/det|>
+When a splinter lodges under your skin, the surrounding area becomes swollen and warm. As Figure 43.5 depicts, both changes reflect a local inflammatory response, a set of events triggered by signaling molecules released upon injury or infection.

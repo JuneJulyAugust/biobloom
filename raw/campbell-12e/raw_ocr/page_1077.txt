@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 645, 112]]<|/det|>
+Figure 48.15 Propagation of action potentials in myelinated axons. In a myelinated axon, the depolarizing current during an action potential at one node of Ranvier spreads along the interior of the axon to the next node (blue arrows), where voltage-gated sodium channels enable reinitiation. Thus, the action potential appears to jump from node to node as it travels along the axon (red arrows).
+
+<|ref|>image<|/ref|><|det|>[[238, 119, 796, 299]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 306, 617, 334]]<|/det|>
+Mastering Biology Animation: Propagation of an Action Potential in Unmyelinated and Myelinated Axons
+
+<|ref|>text<|/ref|><|det|>[[89, 356, 488, 388]]<|/det|>
+depolarizes the membrane and regenerates the action potential (Figure 48.15).
+
+<|ref|>text<|/ref|><|det|>[[89, 390, 484, 504]]<|/det|>
+Action potentials propagate more rapidly in myelinated axons because the time-consuming process of opening and closing of ion channels occurs at only a limited number of positions along the axon. This mechanism for propagating action potentials is called saltatory conduction (from the Latin saltare, to leap) because the action potential appears to jump from node to node along the axon.
+
+<|ref|>text<|/ref|><|det|>[[89, 505, 485, 604]]<|/det|>
+The major selective advantage of myelination is its space efficiency. A myelinated axon  \( 20 \mu m \)  in diameter has a conduction speed faster than that of a squid giant axon with a diameter 40 times greater. Consequently, more than 2,000 of those myelinated axons can be packed into the space occupied by just one giant axon.
+
+<|ref|>text<|/ref|><|det|>[[89, 605, 485, 688]]<|/det|>
+For any axon, myelinated or not, the conduction of an action potential to the end of the axon sets the stage for the next step in neuronal signaling—the transfer of information to another cell. This information handoff occurs at synapses, our next topic.
+
+<|ref|>sub_title<|/ref|><|det|>[[93, 726, 234, 740]]<|/det|>
+## CONCEPT CHECK 48.3
+
+<|ref|>text<|/ref|><|det|>[[91, 746, 446, 761]]<|/det|>
+1. How do action potentials and graded potentials differ?
+
+<|ref|>text<|/ref|><|det|>[[91, 763, 457, 804]]<|/det|>
+2. In multiple sclerosis (from the Greek skleros, hard), a person’s myelin sheaths harden and deteriorate. How would this affect nervous system function?
+
+<|ref|>text<|/ref|><|det|>[[91, 806, 451, 846]]<|/det|>
+3. How do both negative and positive feedback contribute to the changes in membrane potential during an action potential?
+
+<|ref|>text<|/ref|><|det|>[[91, 847, 465, 900]]<|/det|>
+4. WHAT IF? Suppose a mutation caused sodium channels to remain inactivated longer after an action potential. How would this affect the frequency at which action potentials could be generated? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 360, 653, 376]]<|/det|>
+## CONCEPT 48.4
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 386, 855, 433]]<|/det|>
+## Neurons communicate with other cells at synapses
+
+<|ref|>text<|/ref|><|det|>[[531, 438, 930, 470]]<|/det|>
+Transmission of information from neurons to other cells occurs at synapses. Synapses are either electrical or chemical.
+
+<|ref|>text<|/ref|><|det|>[[530, 472, 935, 586]]<|/det|>
+Electrical synapses contain gap junctions (see Figure 6.30) that allow electrical current to flow directly from one neuron to another. Such synapses often play a role in synchronizing the activity of neurons that direct rapid, unvarying behaviors. For example, electrical synapses associated with the giant axons of squids and lobsters facilitate swift escapes from danger. Electrical synapses are also found in the vertebrate heart and brain.
+
+<|ref|>text<|/ref|><|det|>[[530, 587, 935, 739]]<|/det|>
+The majority of synapses are chemical synapses, which rely on the release of a chemical neurotransmitter by the presynaptic neuron to transfer information to the target cell. While at rest, the presynaptic neuron synthesizes the neurotransmitter at each synaptic terminal, packaging it in multiple membrane-enclosed compartments called synaptic vesicles. When an action potential arrives at a chemical synapse, it depolarizes the plasma membrane at the synaptic terminal, opening voltage-gated channels that allow  \( Ca^{2+} \)  to diffuse in.
+
+<|ref|>text<|/ref|><|det|>[[530, 740, 935, 785]]<|/det|>
+The Ca \( ^{2+} \)  concentration in the terminal rises, causing synaptic vesicles to fuse with the terminal membrane and release the neurotransmitter.
+
+<|ref|>text<|/ref|><|det|>[[530, 786, 935, 919]]<|/det|>
+Neurotransmitter released from the synaptic terminus diffuses across the synaptic cleft, the gap that separates the presynaptic neuron from the postsynaptic cell. Diffusion time is very short because the gap is less than 50 nm across. Upon reaching the postsynaptic membrane, the neurotransmitter binds to and activates a specific receptor in the membrane. This series of events at the synapse is summarized in Figure 48.16.

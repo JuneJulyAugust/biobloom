@@ -1,0 +1,42 @@
+<|ref|>figure_title<|/ref|><|det|>[[61, 43, 600, 72]]<|/det|>
+Figure 43.18 The central role of helper T cells in humoral and cell-mediated immune responses. Here, a helper T cell responds to a dendritic cell displaying an antigen.
+
+<|ref|>image<|/ref|><|det|>[[66, 80, 911, 410]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 350, 325, 439], [348, 349, 612, 426]]<|/det|>
+1 An antigen-presenting cell engulfs a pathogen, degrades it, and displays antigen fragments complexed with class II MHC molecules on the cell surface. A specific helper T cell binds to this complex via its antigen receptor and an accessory protein called CD4.
+2 Binding of the helper T cell promotes secretion of cytokines by the antigen-presenting dendritic cell. These cytokines, along with cytokines from the helper T cell itself, activate the helper T cell and stimulate its proliferation.
+
+<|ref|>text<|/ref|><|det|>[[642, 350, 907, 427]]<|/det|>
+3 Cell proliferation produces a clone of activated helper T cells. All cells in the clone have receptors for the same antigen. These cells secrete other cytokines, which help activate B cells and cytotoxic T cells with the same antigen specificity.
+
+<|ref|>text<|/ref|><|det|>[[61, 443, 610, 472]]<|/det|>
+Mastering Biology BioFlix® Animation: Activation of a Helper T Cell by a Dendritic Cell (Example: Infection by a Rhinovirus)
+
+<|ref|>text<|/ref|><|det|>[[60, 503, 459, 636]]<|/det|>
+Antigen-presenting cells interact with helper T cells in several different contexts. Antigen presentation by a dendritic cell or macrophage activates a helper T cell, which then proliferates, forming a clone of activated cells. In contrast, B cells present antigens to already activated helper T cells, which in turn activate the B cells. Activated helper T cells also help stimulate cytotoxic T cells, as we’ll discuss shortly.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 663, 380, 702]]<|/det|>
+## B Cells and Antibodies: A Response to Extracellular Pathogens
+
+<|ref|>text<|/ref|><|det|>[[61, 706, 460, 756]]<|/det|>
+Secretion of antibodies by clonally selected B cells is the hallmark of the humoral immune response. It begins with activation of the B cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 769, 216, 786]]<|/det|>
+## Activation of B Cells
+
+<|ref|>text<|/ref|><|det|>[[61, 790, 459, 872]]<|/det|>
+As illustrated in Figure 43.19, activation of B cells involves both helper T cells and proteins on the surface of pathogens. Stimulated by both an antigen and cytokines, the B cell proliferates and differentiates into memory B cells and antibody-secreting plasma cells.
+
+<|ref|>text<|/ref|><|det|>[[61, 873, 456, 923], [501, 503, 902, 635]]<|/det|>
+The pathway for antigen processing and display in B cells differs from that in other antigen-presenting cells. A macrophage or dendritic cell can present fragments from a wide variety of protein antigens, whereas a B cell presents only the antigen to which it specifically binds. When an antigen first binds to receptors on the surface of a B cell, the cell takes in a few foreign molecules by receptor-mediated endocytosis (see Figure 7.19). The class II MHC protein of the B cell then presents an antigen fragment to a helper T cell. This direct cell-to-cell contact is usually critical to B cell activation (see step 2 in Figure 43.19).
+
+<|ref|>text<|/ref|><|det|>[[501, 636, 904, 852]]<|/det|>
+B cell activation leads to a robust humoral immune response: A single activated B cell gives rise to thousands of identical plasma cells. These plasma cells stop expressing a membrane-bound antigen receptor and begin producing and secreting antibodies (see step 3 in Figure 43.19). Each plasma cell secretes approximately 2,000 antibodies every second during its four- to five-day life span, nearly a trillion antibody molecules in total. Furthermore, most antigens recognized by B cells contain multiple epitopes. An exposure to a single antigen therefore normally activates a variety of B cells, which give rise to different plasma cells producing antibodies directed against different epitopes on the common antigen.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 868, 652, 886]]<|/det|>
+## Antibody Function
+
+<|ref|>text<|/ref|><|det|>[[502, 890, 883, 923]]<|/det|>
+Antibodies do not directly kill pathogens, but by binding to antigens, they interfere with pathogen activity or mark

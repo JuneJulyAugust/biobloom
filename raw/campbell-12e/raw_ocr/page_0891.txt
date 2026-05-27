@@ -1,0 +1,53 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 460, 74]]<|/det|>
+ectotherm at rest at a particular temperature is called its standard metabolic rate (SMR).
+
+<|ref|>text<|/ref|><|det|>[[88, 76, 490, 258]]<|/det|>
+Comparisons of minimum metabolic rates reveal the different energy costs of endothermy and ectothermy. The BMR for humans averages 1,600–1,800 kcal per day for adult males and 1,300–1,500 kcal per day for adult females. These BMRs are about equivalent to the rate of energy use by a 75-watt lightbulb. In contrast, the SMR of an American alligator is only about 60 kcal per day at 20°C (68°F). As this represents less than  \( \frac{1}{2} \)  20% of the energy used by a comparably sized adult human, it is clear that ectothermy has a markedly lower energetic requirement than endotherm.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 281, 357, 300]]<|/det|>
+## Influences on Metabolic Rate
+
+<|ref|>text<|/ref|><|det|>[[88, 305, 485, 371]]<|/det|>
+Metabolic rate is affected by many factors other than an animal being an endotherm or an ectotherm. Some key factors are age, sex, size, activity, temperature, and nutrition. Here we’ll examine the effects of size and activity.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 384, 277, 400]]<|/det|>
+## Size and Metabolic Rate
+
+<|ref|>text<|/ref|><|det|>[[88, 406, 493, 570]]<|/det|>
+Larger animals have more body mass and therefore require more chemical energy. Remarkably, the relationship between overall metabolic rate and body mass is constant across a wide range of sizes and forms, as illustrated for various mammals in Figure 40.20a. In fact, for even more varied organisms ranging in size from bacteria to blue whales, metabolic rate remains roughly proportional to body mass to the three-quarter power ( \( m^{3/4} \) ). Scientists are still researching the basis of this relationship, which applies to ectotherms as well as endotherms.
+
+<|ref|>text<|/ref|><|det|>[[88, 571, 496, 753]]<|/det|>
+The relationship of metabolic rate to size profoundly affects energy consumption by body cells and tissues. As shown in Figure 40.20b, the energy it takes to maintain each gram of body mass is inversely related to body size. Each gram of a mouse, for instance, requires about 20 times as many calories as a gram of an elephant, even though the whole elephant uses far more calories than the whole mouse. The smaller animal’s higher metabolic rate per gram demands a higher rate of oxygen delivery. To meet this demand, the smaller animal must have a higher breathing rate, blood volume (relative to its size), and heart rate.
+
+<|ref|>text<|/ref|><|det|>[[88, 754, 488, 853]]<|/det|>
+Thinking about body size in bioenergetic terms reveals how trade-offs shape the evolution of body plans. As body size decreases, each gram of tissue increases in energy cost. As body size increases, energy costs per gram of tissue decrease, but an ever-larger fraction of body tissue is required for exchange, support, and locomotion.
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 868, 304, 885]]<|/det|>
+## Activity and Metabolic Rate
+
+<|ref|>text<|/ref|><|det|>[[88, 890, 485, 923]]<|/det|>
+For both ectotherms and endotherms, activity greatly affects metabolic rate. Even a person reading quietly at a desk or an
+
+<|ref|>figure_title<|/ref|><|det|>[[533, 42, 941, 57]]<|/det|>
+Figure 40.20 The relationship of metabolic rate to body size.
+
+<|ref|>image<|/ref|><|det|>[[540, 66, 936, 321]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 333, 930, 360]]<|/det|>
+(a) Relationship of basal metabolic rate (BMR) to body size for various mammals. From shrew to elephant, size increases 1 millionfold.
+
+<|ref|>image<|/ref|><|det|>[[540, 369, 936, 618]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 632, 917, 659]]<|/det|>
+(b) Relationship of BMR per kilogram of body mass to body size for the same mammals as in (a).
+
+<|ref|>text<|/ref|><|det|>[[531, 669, 916, 724]]<|/det|>
+INTERPRET THE DATA Based on the graph in (a), one observer suggests that a group of 100 ground squirrels has the same basal metabolic rate as 1 dog. A second observer looking at the graph disagrees. Who is correct and why?
+
+<|ref|>text<|/ref|><|det|>[[530, 757, 935, 855]]<|/det|>
+Insect twitching its wings consumes energy beyond the BMR or SMR. Maximum metabolic rates (the highest rates of ATP use) occur during peak activity, such as lifting a heavy object, sprinting, or swimming at high speed. In general, the maximum metabolic rate an animal can sustain is inversely related to the duration of activity.
+
+<|ref|>text<|/ref|><|det|>[[530, 857, 933, 923]]<|/det|>
+For most terrestrial animals, the average daily rate of energy consumption is two to four times BMR (for endotherms) or SMR (for ectotherms). Humans in most developed countries have an unusually low average daily metabolic rate

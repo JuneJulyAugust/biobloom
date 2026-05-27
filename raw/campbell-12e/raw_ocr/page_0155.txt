@@ -1,0 +1,51 @@
+<|ref|>figure_title<|/ref|><|det|>[[88, 43, 485, 84]]<|/det|>
+▼ Figure 8.14 The effect of an enzyme on activation energy.
+Without affecting the free-energy change ( \( \Delta G \) ) for a reaction, an enzyme speeds the reaction by reducing its activation energy ( \( E_{A} \) ).
+
+<|ref|>image<|/ref|><|det|>[[99, 89, 480, 308]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 319, 421, 335]]<|/det|>
+## Mastering Biology Animation: How Enzymes Work
+
+<|ref|>text<|/ref|><|det|>[[88, 350, 486, 450]]<|/det|>
+hasten reactions that would eventually occur anyway, but this enables the cell to have a dynamic metabolism, routing chemicals smoothly through metabolic pathways. Also, enzymes are very specific for the reactions they catalyze, so they determine which chemical processes will be going on in the cell at any given time.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 473, 386, 492]]<|/det|>
+## Substrate Specificity of Enzymes
+
+<|ref|>text<|/ref|><|det|>[[88, 496, 490, 580]]<|/det|>
+The reactant an enzyme acts on is referred to as the enzyme’s substrate. The enzyme binds to its substrate (or substrates, when there are two or more reactants), forming an enzyme-substrate complex. While enzyme and substrate are joined, the catalytic action of the enzyme converts the substrate to
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 613, 508, 628]]<|/det|>
+▼ Figure 8.15 Induced fit between an enzyme and its substrate.
+
+<|ref|>image<|/ref|><|det|>[[99, 633, 667, 854]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[92, 859, 291, 923]]<|/det|>
+(a) In this space-filling model of the enzyme hexokinase (blue), the active site forms a groove on the surface. The enzyme's substrate is glucose (red).
+
+<|ref|>text<|/ref|><|det|>[[530, 43, 930, 75]]<|/det|>
+the product (or products) of the reaction. The overall process can be summarized as follows:
+
+<|ref|>equation<|/ref|><|det|>[[560, 82, 880, 131]]<|/det|>
+ \[ \begin{array}{l}\text{Enzyme}+\\\quad\text{Substrate(s)}\quad\Longrightarrow\quad\begin{array}{l}\text{Enzyme-}\\ \text{substrate complex}\end{array}\quad\Longrightarrow\quad\begin{array}{l}\text{Enzyme+}\\ \text{Product(s)}\end{array}\\\end{array} \] 
+
+<|ref|>text<|/ref|><|det|>[[530, 142, 920, 242]]<|/det|>
+Most enzyme names end in -ase. (See if you can find three examples of enzymes in the lower left of Figure 6.32.) For example, the enzyme sucrase catalyzes the hydrolysis of the disaccharide sucrose into its two monosaccharides, glucose and fructose (see the diagram at the beginning of Concept 8.4):
+
+<|ref|>equation<|/ref|><|det|>[[560, 250, 900, 299]]<|/det|>
+ \[ \begin{array}{l}\text{Substrate}+\quad\text{Sucrase-}\\ \text{Sucrose}+\quad\Longrightarrow\quad\begin{array}{l}\text{Enzyme-}\\ \text{substrate complex}\end{array}\quad\Longrightarrow\quad\begin{array}{l}\text{Glucose+}\\ \text{Fructose}\end{array}\\\end{array} \] 
+
+<|ref|>text<|/ref|><|det|>[[529, 309, 930, 457]]<|/det|>
+The reaction catalyzed by each enzyme is very specific; an enzyme can recognize its specific substrate even among closely related compounds. For instance, sucrase will act only on sucrose and will not bind to other disaccharides, such as maltose. What accounts for this molecular recognition? Recall that most enzymes are proteins, and that protein catalysis occurs (Figure 8.15a; see also Figure 5.16). Usually, the active site is formed by only a few of the enzyme’s amino acids, with the rest of the protein molecule providing a framework that determines the shape of the active site. The specificity of an enzyme is attributed to a complementary fit between the shape of its active site and the shape of the substrate.
+
+<|ref|>text<|/ref|><|det|>[[529, 458, 935, 607]]<|/det|>
+Only a restricted region of the enzyme molecule actually binds to the substrate. This region, called the active site, is typically a pocket or groove on the surface of the enzyme. Usually, this cavity occurs (Figure 8.15a; see also Figure 5.16). Usually, the active site is formed by only a few of the enzyme’s amino acids, with the rest of the protein molecule providing a framework that determines the shape of the active site. The specificity of an enzyme is attributed to a complementary fit between the shape of its active site and the shape of the substrate.
+
+<|ref|>text<|/ref|><|det|>[[529, 608, 935, 872]]<|/det|>
+An enzyme is not a stiff structure locked into a given shape. In fact, recent work by biochemists has shown that enzymes (and other proteins) seem to “dance” between subtly different shapes in a dynamic equilibrium, with slight differences in free energy for each “pose.” The shape that best fits the substrate isn’t necessarily the one with the lowest energy, but during the very short time the enzyme takes on this shape, its active site can bind to the substrate. The active site itself is also not a rigid receptacle for the substrate. As shown in Figure 8.15b, when the substrate enters the active site, the enzyme changes shape slightly due to interactions between the substrate’s chemical groups and chemical groups.
+
+<|ref|>text<|/ref|><|det|>[[364, 859, 678, 923]]<|/det|>
+(b) When the substrate enters the active site, it forms weak bonds with the enzyme, inducing a change in the shape of the protein. This change allows additional weak bonds to form, causing the active site to enfold the substrate and hold it in place.

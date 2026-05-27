@@ -1,0 +1,61 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 492, 191]]<|/det|>
+15 pairs, one of the sister species lives on the Atlantic side of the isthmus, while the other lives on the Pacific side. This fact strongly suggests that the two species arose as a consequence of geographic separation. Furthermore, genetic analyses indicate that the Alpheus species originated from 9 to 3 million years ago, with the sister species that live in the deepest water diverging first. These divergence times are consistent with geologic evidence that the isthmus formed gradually, starting 10 million years ago, and closing completely about 3 million years ago.
+
+<|ref|>text<|/ref|><|det|>[[88, 192, 492, 392], [529, 42, 933, 159]]<|/det|>
+The importance of allopatric speciation is also suggested by the fact that regions that are isolated or highly subdivided by barriers typically have more species than do otherwise similar regions that lack such features. For example, many unique plants and animals are found on the geographically isolated Hawaiian Islands (we’ll return to the origin of Hawaiian species in Concept 25.4). Field studies also show that reproductive isolation between two populations generally increases as the geographic distance between them increases, a finding consistent with allopatric speciation. In the Scientific Skills Exercise, you can analyze data from one such study that examined reproductive isolation in geographically separated salamander populations.
+Note that while geographic isolation prevents interbreeding between members of allopatric populations, physical separation is not a biological barrier to reproduction. Biological reproductive barriers such as those described in Figure 24.3 are intrinsic to the organisms themselves. Hence, it is biological barriers that can prevent interbreeding when members of different populations come into contact with one another.
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 181, 890, 201]]<|/det|>
+## Sympatric ("Same Country") Speciation
+
+<|ref|>text<|/ref|><|det|>[[529, 205, 933, 389]]<|/det|>
+In sympatric speciation (from the Greek syn, together), speciation occurs in populations that live in the same geographic area (see Figure 24.5b). How can reproductive barriers form between sympatric populations while their members remain in contact with each other? Although such contact (and the ongoing gene flow that results) makes sympatric speciation less common than allopatric speciation, sympatric speciation can occur if gene flow is reduced by such factors as polyploidy, sexual selection, and habitat differentiation. (Note that sexual selection and habitat differentiation also can promote allopatric speciation.)
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 412, 303, 430]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 439, 476, 504]]<|/det|>
+## Identifying Independent and Dependent Variables, Making a Scatter Plot, and Interpreting Data
+
+<|ref|>text<|/ref|><|det|>[[88, 512, 492, 633]]<|/det|>
+Does Distance Between Salamander Populations Increase Their Reproductive Isolation? Allopatric speciation begins when populations become geographically isolated, reducing mating between individuals in different populations and thus reducing gene flow. It is logical that as distance between populations increases, so will their degree of reproductive isolation. To test this hypothesis, researchers studied populations of the dusky salamander (Desmognathus ochrophaeus) living on different mountain ranges in the southern Appalachians.
+
+<|ref|>text<|/ref|><|det|>[[88, 640, 491, 734]]<|/det|>
+How the Experiment Was Done The researchers tested the reproductive isolation of pairs of salamander populations by leaving one male and one female together and later checking the females for the presence of sperm. Four mating combinations were tested for each pair of populations (A and B)—two within the same population (female A with male A and female B with male B) and two between populations (female A with male B and female B).
+
+<|ref|>text<|/ref|><|det|>[[88, 742, 485, 836], [529, 439, 765, 507]]<|/det|>
+Data from the Experiment Was Done The researchers tested the reproductive isolation of pairs of salamander populations by leaving one male and one female together and later checking the females for each mating combination was measured, with 100% success = 1 and no success = 0. The reproductive isolation value for two populations is the sum of the proportion of successful matings of each type within populations (AA + BB) minus the sum of the proportion
+of successful matings of each type between populations (AB + BA). The table provides distance and reproductive isolation data for 27 pairs of dusky salamander populations.
+
+<|ref|>table<|/ref|><|det|>[[103, 842, 930, 916]]<|/det|>
+<table><tr><td>Geographic Distance (km)</td><td colspan="2">15</td><td colspan="2">32</td><td>40</td><td>47</td><td>42</td><td rowspan="3" colspan="2">62</td><td rowspan="4" colspan="5">63</td><td rowspan="6" colspan="2">81</td><td rowspan="4" colspan="5">106</td><td rowspan="6" colspan="2">107</td><td rowspan="4" colspan="5">115</td><td rowspan="6" colspan="2">137</td><td rowspan="4" colspan="5">147</td></tr><tr><td>Reproductive Isolation Value</td><td colspan="2">0.32</td><td colspan="3">0.54</td><td>0.50</td><td>0.50</td><td rowspan="2" colspan="3">0.82</td></tr><tr><td>Distance (continued)</td><td colspan="2">137</td><td colspan="3">150</td><td>165</td><td>189</td></tr><tr><td>Isolation (continued)</td><td colspan="2">0.50</td><td colspan="3">0.57</td><td>0.91</td><td>0.93</td><td>1.5</td><td colspan="3">1.22</td></tr></table>
+
+<|ref|>image<|/ref|><|det|>[[768, 401, 960, 528]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 513, 691, 527]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[531, 530, 750, 544]]<|/det|>
+1. State the researchers' hypothesis,
+
+<|ref|>text<|/ref|><|det|>[[531, 543, 690, 556]]<|/det|>
+and identify the independent and
+
+<|ref|>text<|/ref|><|det|>[[530, 555, 920, 583]]<|/det|>
+dependent variables in this study. Explain why the researchers used four mating combinations for each pair of populations.
+
+<|ref|>text<|/ref|><|det|>[[530, 584, 933, 651]]<|/det|>
+2. Calculate the value of the reproductive isolation index (a) if all of the matings within a population were successful, but none of the matings between populations were successful; (b) if salamanders are equally successful in mating with members of their own population and members of another population.
+
+<|ref|>text<|/ref|><|det|>[[530, 653, 931, 719]]<|/det|>
+3. Make a scatter plot to help you visualize any patterns that might indicate a relationship between the variables. Plot the independent variable on the x-axis and the dependent variable on the y-axis. (For additional information about graphs, see the Scientific Skills Review in Appendix D.)
+
+<|ref|>text<|/ref|><|det|>[[530, 721, 922, 762]]<|/det|>
+4. Interpret your graph by (a) explaining in words any pattern indicating a possible relationship between the variables and (b) hypothesizing the possible cause of such a relationship.
+
+<|ref|>text<|/ref|><|det|>[[530, 770, 900, 798]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[529, 802, 928, 835]]<|/det|>
+Data from S. G. Tilley, A. Verrell, and S. J. Arnold, Correspondence between sexual isolation and allozyme differentiation: a test in the salamander Desmognathus ochrophaeus, Proceedings of the National Academy of Sciences USA 87:2715–2719 (1990).

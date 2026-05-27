@@ -1,0 +1,121 @@
+<|ref|>title<|/ref|><|det|>[[228, 62, 857, 105]]<|/det|>
+# Genomes and Their Evolution
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 163, 214, 183]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[61, 191, 348, 237]]<|/det|>
+21.1 The Human Genome Project fostered development of faster, less expensive sequencing techniques p. 443
+
+<|ref|>text<|/ref|><|det|>[[61, 241, 315, 285]]<|/det|>
+21.2 Scientists use bioinformatics to analyze genomes and their functions p. 444
+
+<|ref|>text<|/ref|><|det|>[[61, 289, 327, 319]]<|/det|>
+21.3 Genomes vary in size, number of genes, and gene density p. 448
+
+<|ref|>text<|/ref|><|det|>[[61, 322, 324, 366]]<|/det|>
+21.4 Multicellular eukaryotes have a lot of noncoding DNA and many multigene families p. 450
+
+<|ref|>text<|/ref|><|det|>[[61, 370, 323, 414]]<|/det|>
+21.5 Duplication, rearrangement, and mutation of DNA contribute to genome evolution p. 454
+
+<|ref|>text<|/ref|><|det|>[[61, 418, 317, 463]]<|/det|>
+21.6 Comparing genome sequences provides clues to evolution and development p. 459
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 472, 150, 490]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[60, 494, 346, 563]]<|/det|>
+Write genomic analysis questions: As you go through the chapter, make a table of genomic analyses that are discussed and write down some questions they can address. You can include questions not covered in the text.
+
+<|ref|>text<|/ref|><|det|>[[70, 576, 170, 604]]<|/det|>
+Genomic projects and websites
+
+<|ref|>text<|/ref|><|det|>[[181, 577, 280, 604]]<|/det|>
+Questions that can be addressed
+
+<|ref|>text<|/ref|><|det|>[[70, 610, 165, 635], [181, 609, 328, 700]]<|/det|>
+Human Genome Project
+How much DNA is in the human genome?
+How much of the human genome codes for proteins? What functions are carried out by other regions of the genome?
+
+<|ref|>text<|/ref|><|det|>[[70, 706, 131, 733]]<|/det|>
+ENCODE project
+
+<|ref|>image<|/ref|><|det|>[[355, 150, 997, 417]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[395, 434, 920, 490]]<|/det|>
+Figure 21.1 The elephant shark (Callorhinchus milii) looks vaguely prehistoric and has been called a “living fossil.” In fact, it has the slowest evolving genome of any vertebrate sequenced so far. Comparing rates of genome change in different species provides insights into the evolutionary past.
+
+<|ref|>sub_title<|/ref|><|det|>[[445, 523, 865, 562]]<|/det|>
+## What are some questions that can be explored by sequencing and comparing genomes?
+
+<|ref|>text<|/ref|><|det|>[[395, 569, 546, 596]]<|/det|>
+What are the functions of the human genome?
+
+<|ref|>text<|/ref|><|det|>[[395, 653, 490, 679]]<|/det|>
+Noncoding DNA (98.5%)
+
+<|ref|>text<|/ref|><|det|>[[380, 602, 550, 656]]<|/det|>
+Genes for proteins and RNA (1.5%)
+
+<|ref|>text<|/ref|><|det|>[[690, 568, 839, 595]]<|/det|>
+How do genomes differ in number of genes?
+
+<|ref|>image<|/ref|><|det|>[[380, 602, 585, 696]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[620, 689, 707, 714], [715, 690, 800, 713]]<|/det|>
+Escherichia coli
+4,400 genes
+Homo sapiens
+
+<|ref|>image<|/ref|><|det|>[[610, 599, 710, 688]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[714, 700, 800, 713], [815, 689, 907, 714]]<|/det|>
+21,300 genes
+Zea mays (corn)
+32,000 genes
+
+<|ref|>image<|/ref|><|det|>[[610, 718, 710, 808]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[414, 739, 625, 777], [689, 740, 907, 754]]<|/det|>
+What do gene sequences tell us about evolutionary relationships between species?
+How do genomes evolve over time?
+
+<|ref|>image<|/ref|><|det|>[[61, 765, 88, 789]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 767, 304, 787]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[61, 791, 315, 817]]<|/det|>
+For Students (in eText and Study Area)
+• Get Ready for Chapter 21
+
+<|ref|>text<|/ref|><|det|>[[61, 818, 321, 830]]<|/det|>
+• HHMI Animation: Shotgun Sequencing
+
+<|ref|>text<|/ref|><|det|>[[61, 830, 333, 857]]<|/det|>
+• Animation: The Human Genome Project: The Genes on Human Chromosome 17
+
+<|ref|>text<|/ref|><|det|>[[61, 862, 336, 875]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[62, 875, 285, 914]]<|/det|>
+• Tutorial: Scientific Skills Exercise:
+Reading an Amino Acid Sequence
+Identity Table
+
+<|ref|>text<|/ref|><|det|>[[62, 914, 330, 940]]<|/det|>
+• Tutorial: Using BLAST: What Can a Protein Sequence Reveal About Cancer?
+
+<|ref|>image<|/ref|><|det|>[[365, 784, 660, 920]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[710, 888, 820, 925], [819, 759, 907, 797]]<|/det|>
+Tiger tail sea horse: faster-evolving genome
+Elephant shark: slower-evolving genome

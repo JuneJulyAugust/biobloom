@@ -1,0 +1,26 @@
+<|ref|>image<|/ref|><|det|>[[93, 66, 930, 360]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[97, 326, 451, 354], [93, 402, 488, 452]]<|/det|>
+Gram-positive bacteria stain a darker color and have a thick cell wall made of peptidoglycan.
+gram-positive bacteria. Such drugs destroy many species of pathogenic bacteria without adversely affecting human cells, which do not have peptidoglycan.
+
+<|ref|>text<|/ref|><|det|>[[92, 452, 491, 584]]<|/det|>
+The cell wall of many prokaryotes is surrounded by a sticky layer of polysaccharide or protein. This layer is called a capsule if it is dense and well-defined (Figure 27.4) or a slime layer if it is not as well organized. Both kinds of sticky outer layers enable prokaryotes to adhere to their substrate or to other individuals in a colony. Capsules and slime layers also protect against dehydration, and some capsules shield pathogenic prokaryotes from attacks by their host’s immune system.
+
+<|ref|>text<|/ref|><|det|>[[93, 584, 491, 617], [529, 402, 925, 583]]<|/det|>
+In another way of withstanding harsh conditions, certain bacteria develop resistant cells called endospores when they lack water or essential nutrients (Figure 27.5). The original cell produces a copy of its chromosome and surrounds that copy with a multilayered structure, forming the endospore. Water is removed from the endospore, and its metabolism halts. The original cell then lyses, releasing the endospore. Most endospores are so durable that they can survive in boiling water; killing them requires heating lab equipment to 121°C under high pressure. In less hostile environments, endospores can remain dormant but viable for centuries, able to rehydrate and resume metabolism when their environment improves.
+
+<|ref|>text<|/ref|><|det|>[[530, 584, 928, 617]]<|/det|>
+Finally, some prokaryotes stick to their substrate or to one another by means of hairlike appendages called fimbriae
+
+<|ref|>figure_title<|/ref|><|det|>[[92, 657, 488, 700]]<|/det|>
+▼ Figure 27.4 Capsule. The polysaccharide capsule around this Streptococcus bacterium enables the prokaryote to attach to cells in the respiratory tract—in this colorized TEM, a tonsil cell.
+
+<|ref|>image<|/ref|><|det|>[[94, 707, 490, 918]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 660, 937, 702]]<|/det|>
+▼ Figure 27.5 An endospore. Bacillus anthracis, the bacterium that causes the disease anthrax, produces endospores (TEM). An endospore’s protective, multilayered coat helps it survive in the soil for years.
+
+<|ref|>image<|/ref|><|det|>[[532, 709, 933, 916]]<|/det|>

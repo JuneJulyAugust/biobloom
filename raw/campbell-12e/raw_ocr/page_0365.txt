@@ -1,0 +1,104 @@
+<|ref|>title<|/ref|><|det|>[[92, 37, 234, 127]]<|/det|>
+# 18
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 163, 245, 183]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[87, 191, 340, 237]]<|/det|>
+18.1 Bacteria often respond to environmental change by regulating transcription p. 366
+
+<|ref|>text<|/ref|><|det|>[[87, 240, 346, 271]]<|/det|>
+18.2 Eukaryotic gene expression is regulated at many stages p. 370
+
+<|ref|>text<|/ref|><|det|>[[87, 275, 373, 306]]<|/det|>
+18.3 Noncoding RNAs play multiple roles in controlling gene expression p. 379
+
+<|ref|>text<|/ref|><|det|>[[87, 310, 373, 355]]<|/det|>
+18.4 A program of differential gene expression leads to the different cell types in a multicellular organism p. 381
+
+<|ref|>text<|/ref|><|det|>[[87, 359, 373, 390]]<|/det|>
+18.5 Cancer results from genetic changes that affect cell cycle control p. 388
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 399, 177, 418]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[85, 421, 368, 530]]<|/det|>
+Make a visual study guide: Draw a region of DNA representing a gene. For each level of gene regulation that you read about, draw a sketch of your gene being regulated at that level. A drawing of chromatin modification regulation is shown as an example.
+
+<|ref|>image<|/ref|><|det|>[[380, 150, 998, 358]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[425, 371, 940, 429]]<|/det|>
+Figure 18.1 Anableps anableps, or “cutro ojos” (“four eyes”), glides through lakes and ponds in South America, the upper half of each eye protruding from the water. The eye’s upper half is well-suited for aerial vision and the lower half for aquatic vision. All eye cells, however, contain the same genes.
+
+<|ref|>sub_title<|/ref|><|det|>[[470, 457, 884, 496]]<|/det|>
+## How can two cells with the same set of genes function differently?
+
+<|ref|>text<|/ref|><|det|>[[425, 499, 925, 529]]<|/det|>
+To be expressed, each gene requires a particular set of transcription factors. Different cells have different sets of specific transcription factors.
+
+<|ref|>image<|/ref|><|det|>[[90, 536, 370, 709]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[130, 640, 241, 666], [131, 684, 356, 708]]<|/det|>
+Chromatin modification and loosening
+
+<|ref|>text<|/ref|><|det|>[[130, 684, 356, 708]]<|/det|>
+Gene in region of tightly condensed chromatin (heterochromatin); gene not expressed
+
+<|ref|>image<|/ref|><|det|>[[90, 733, 113, 755]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[114, 736, 330, 756]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[87, 761, 340, 776], [88, 775, 264, 790]]<|/det|>
+For Students (in eText and Study Area)
+• Get Ready for Chapter 18
+
+<|ref|>text<|/ref|><|det|>[[88, 790, 348, 804], [89, 805, 288, 819]]<|/det|>
+• Animation: Control of Gene Expression
+• Animation: Causes of Cancer
+
+<|ref|>text<|/ref|><|det|>[[87, 824, 365, 839]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[88, 839, 370, 866]]<|/det|>
+• Tutorial: Regulation of Gene Expression in Eukaryotes
+
+<|ref|>text<|/ref|><|det|>[[88, 866, 353, 895]]<|/det|>
+• Scientific Skills Exercise: Analyzing DNA Deletion Experiments
+
+<|ref|>text<|/ref|><|det|>[[87, 900, 300, 928]]<|/det|>
+Ready-to-Go Teaching Module (in Instructor Resources)
+
+<|ref|>text<|/ref|><|det|>[[88, 928, 351, 944]]<|/det|>
+• The trp and lac Operons (Concept 18.1)
+
+<|ref|>text<|/ref|><|det|>[[450, 591, 562, 630]]<|/det|>
+Eye cell specialized for aerial vision
+
+<|ref|>image<|/ref|><|det|>[[400, 540, 950, 940]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[450, 802, 555, 842], [449, 858, 589, 937]]<|/det|>
+Eye cell specialized for aquatic vision
+Differential gene expression is the expression of different genes by cells with the same genome. The uniquely expressed genes allow cells to carry out their specific function.
+
+<|ref|>text<|/ref|><|det|>[[777, 579, 940, 619]]<|/det|>
+Expressed Gene 1 product (optimizes eyesight in air)
+
+<|ref|>text<|/ref|><|det|>[[778, 625, 930, 664]]<|/det|>
+No transcription factors for Gene 2 in this cell, so Gene 2 is not expressed.
+
+<|ref|>text<|/ref|><|det|>[[778, 677, 940, 717]]<|/det|>
+Expressed Gene 3 product (required in all eye cells)
+
+<|ref|>text<|/ref|><|det|>[[780, 756, 933, 797]]<|/det|>
+No transcription factors for Gene 1 in this cell, so Gene 1 is not expressed.
+
+<|ref|>text<|/ref|><|det|>[[778, 810, 939, 850]]<|/det|>
+Expressed Gene 2 product (optimizes eyesight in water)
+
+<|ref|>text<|/ref|><|det|>[[778, 873, 940, 913]]<|/det|>
+Expressed Gene 3 product (required in all eye cells)

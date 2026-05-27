@@ -1,0 +1,66 @@
+<|ref|>sub_title<|/ref|><|det|>[[64, 49, 277, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 78, 405, 99]]<|/det|>
+## Designing a Controlled Experiment
+
+<|ref|>text<|/ref|><|det|>[[61, 108, 470, 254]]<|/det|>
+How Is Nighttime ACTH Secretion Related to Expected Sleep Duration? Humans secrete increasing amounts of adrenocorticotropic hormone (ACTH) during the late stages of normal sleep, with the peak secretion occurring at the time of spontaneous waking. Because ACTH is released in response to stressful stimuli, scientists hypothesized that ACTH secretion prior to waking might be an anticipatory response to the stress associated with transitioning from sleep to a more active state. If so, an individual’s expectation of waking at a particular time might influence the timing of ACTH secretion. How can such a hypothesis be tested? In this exercise, you will examine how researchers designed a controlled experiment to study the role of expectation.
+
+<|ref|>text<|/ref|><|det|>[[61, 262, 470, 409]]<|/det|>
+How the Experiment Was Done Research studied 15 healthy volunteers in their mid-20s over three nights. Each night, each subject was told when he or she would be awakened: 6:00 or 9:00 AM. The subjects went to sleep at midnight. Subjects in the "short" or "long" protocol group were awakened at the expected time (6:00 or 9:00 AM, respectively). Subjects in the "surprise" protocol group were told they would be awakened at 9:00 AM, but were actually awakened 3 hours early, at 6:00 AM. At set times, blood samples were drawn to determine plasma levels of ACTH. To determine the change ( \( \Delta \) ) in ACTH concentration post-waking, the researchers compared samples drawn at waking and 30 minutes later.
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 417, 245, 430]]<|/det|>
+Data from the Experiment
+
+<|ref|>table<|/ref|><|det|>[[65, 432, 460, 537]]<|/det|>
+<table><tr><td rowspan="2">Sleep Protocol</td><td rowspan="2">Expected Wake Time</td><td rowspan="2">Actual Wake Time</td><td colspan="3">Mean Plasma ACTH Level (pg/mL)</td></tr><tr><td>1:00 AM</td><td>6:00 AM</td><td>\( \Delta \)  in the 30 Minutes Post-waking</td></tr><tr><td>Short</td><td>6:00 AM</td><td>6:00 AM</td><td>9.7 3</td><td>10.6</td><td rowspan="2">12.2</td></tr><tr><td>Long</td><td>9:00 AM</td><td>9:00 AM</td><td>8.1 2</td><td>26.5</td></tr><tr><td>Surprise</td><td>9:00 AM</td><td>6:00 AM</td><td>8.0 2</td><td>25.5</td><td>22.1</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[64, 541, 448, 554]]<|/det|>
+Data from J. Born et al., Timing the end of nocturnal sleep, Nature 397:29–30 (1999).
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 560, 217, 574]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[64, 579, 468, 606]]<|/det|>
+1. Describe the role of the “surprise” protocol in the experimental design.
+
+<|ref|>text<|/ref|><|det|>[[64, 608, 468, 674]]<|/det|>
+2. Each subject was given a different protocol on each of the three nights, and the order of the protocols was varied among the subjects that so that one-third had each protocol each night. What factors were the researchers attempting to control for with this approach?
+
+<|ref|>text<|/ref|><|det|>[[64, 676, 468, 742]]<|/det|>
+3. For subjects in the short protocol, what was the mean ACTH level at waking? Using the data in the last two columns, calculate the mean level 30 minutes later. Was the rate of change faster or slower in that 30-minute period than during the interval from 1:00 to 6:00 AM?
+
+<|ref|>text<|/ref|><|det|>[[64, 744, 468, 784]]<|/det|>
+4. How does the change in ACTH level between 1:00 and 6:00 AM for the surprise protocol compare to that for the short and long protocols? Does this result support the hypothesis being tested? Explain.
+
+<|ref|>text<|/ref|><|det|>[[64, 786, 462, 852]]<|/det|>
+5. Using the data in the last two columns, calculate the mean ACTH concentration 30 minutes post-waking for the surprise protocol and compare to your answer for question 3. What do your results suggest about a person’s physiological response immediately after waking?
+
+<|ref|>text<|/ref|><|det|>[[64, 854, 440, 882]]<|/det|>
+6. What are some variables that weren’t controlled for in this experiment that could be explored in a follow-up study?
+
+<|ref|>text<|/ref|><|det|>[[64, 889, 425, 917], [501, 42, 888, 74]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+aspirin and ibuprofen, are therefore generally preferred for treating chronic inflammatory conditions.
+
+<|ref|>text<|/ref|><|det|>[[500, 76, 902, 208]]<|/det|>
+Mineralocorticoids act principally in maintaining salt and water balance. For example, the mineralocorticoid blood (see Figure 44.21). Like glucocorticoids, mineralocorticoids not only mediate stress responses, but also participate in homeostasis regulation of metabolism. In the Scientific Skills Exercise, you can explore an experiment investigating changes in ACTH secretion as humans awaken from sleep.
+
+<|ref|>sub_title<|/ref|><|det|>[[502, 229, 643, 247]]<|/det|>
+## Sex Hormones
+
+<|ref|>text<|/ref|><|det|>[[500, 252, 906, 384]]<|/det|>
+Sex hormones affect growth, development, reproductive cycles, and sexual behavior. Although the adrenal glands secrete small quantities of these hormones, the gonads (testes of males and ovaries of females) are their principal sources. The gonads produce and secrete three major types of steroid sex hormones: androgens, estrogens, and progesterone. All three types are found in both males and females but in different proportions.
+
+<|ref|>text<|/ref|><|det|>[[500, 385, 904, 517]]<|/det|>
+The testes primarily synthesize androgens, the main one being testosterone. In humans, testosterone first functions in male (XY) embryos, promoting development of male reproductive structures (Figure 45.21). In female (XX) embryos, the absence of testosterone allows the development of female reproductive structures. You can learn more about this role of hormones in the development of an embryo as
+
+<|ref|>text<|/ref|><|det|>[[500, 519, 904, 715]]<|/det|>
+system and for the development of female secondary sex characteristics. High concentrations of androgens lead to lengthening and thickening of the vocal cords that lower the voice, male patterns of hair growth, and increases in muscle and bone mass. The muscle-building, or anabolic, action of testosterone and related steroids has enticed some athletes to take them as supplements, despite prohibitions against their use in nearly all sports. Use of anabolic steroids, while effective in increasing muscle mass, can cause severe acne outbreaks and liver damage, as well as significant decreases in sperm count and testicular size.
+
+<|ref|>text<|/ref|><|det|>[[500, 717, 909, 815]]<|/det|>
+Estrogens, of which the most important is estradiol, are responsible for the maintenance of the female reproductive system and for the development of female secondary sex characteristics. In contrast, progesterone is involved in preparing and maintaining tissues of the mammalian uterus required to support the growth and development of an embryo.
+
+<|ref|>text<|/ref|><|det|>[[500, 817, 907, 933]]<|/det|>
+Gonadal androgens, estrogens, and progesterone are components of hormone cascade pathways. Synthesis of these hormones is primarily controlled by two gonadotropins from the anterior pituitary, follicle-stimulating hormone and luteinizing hormone (see Figure 45.15). Gonadotropin secretion is in turn controlled by GnRH (gonadotropin-releasing hormone) from the hypothalamus.

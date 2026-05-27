@@ -1,0 +1,95 @@
+<|ref|>image<|/ref|><|det|>[[129, 90, 344, 283]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[193, 300, 275, 317]]<|/det|>
+Metaphase
+
+<|ref|>image<|/ref|><|det|>[[420, 90, 631, 283]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[485, 300, 559, 317]]<|/det|>
+Anaphase
+
+<|ref|>image<|/ref|><|det|>[[701, 90, 916, 283]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[715, 299, 904, 316]]<|/det|>
+Telophase and Cytokinesis
+
+<|ref|>image<|/ref|><|det|>[[70, 336, 370, 592]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[180, 610, 266, 628]]<|/det|>
+Metaphase
+
+<|ref|>image<|/ref|><|det|>[[374, 338, 662, 570]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[352, 541, 450, 568]]<|/det|>
+Daughter chromosomes
+
+<|ref|>text<|/ref|><|det|>[[268, 577, 363, 604]]<|/det|>
+Centrosome at one spindle pole
+
+<|ref|>image<|/ref|><|det|>[[675, 337, 936, 592]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[800, 600, 861, 627]]<|/det|>
+Nuclear envelope forming
+
+<|ref|>sub_title<|/ref|><|det|>[[170, 610, 265, 628]]<|/det|>
+## Metaphase
+
+<|ref|>text<|/ref|><|det|>[[87, 637, 356, 663]]<|/det|>
+- The centrosomes are now at opposite poles of the cell.
+
+<|ref|>text<|/ref|><|det|>[[87, 667, 363, 718]]<|/det|>
+- The chromosomes have all arrived at the metaphase plate, a plane that is equidistant between the spindle’s two poles. The chromosomes’ centromeres lie at the metaphase plate.
+
+<|ref|>text<|/ref|><|det|>[[87, 721, 364, 761]]<|/det|>
+- For each chromosome, the kinetochores of the sister chromatids are attached to kinetochore microtubules coming from opposite poles.
+
+<|ref|>sub_title<|/ref|><|det|>[[472, 610, 561, 627]]<|/det|>
+## Anaphase
+
+<|ref|>text<|/ref|><|det|>[[388, 637, 659, 664]]<|/det|>
+• Anaphase is the shortest stage of mitosis, often lasting only a few minutes.
+
+<|ref|>text<|/ref|><|det|>[[388, 667, 666, 718]]<|/det|>
+• Anaphase begins when the cohesin proteins are cleaved. This allows the two sister chromatids of each pair to part suddenly. Each chromatid thus becomes an independent chromosome.
+
+<|ref|>text<|/ref|><|det|>[[388, 721, 661, 808]]<|/det|>
+• The two new daughter chromosomes begin moving toward opposite ends of the cell as their kinetochore microtubules shorten. Because these microtubules are attached at the centromere region, the centromeres are pulled ahead of the arms, moving at a rate of about  \( 1 \mu m/min \) .
+
+<|ref|>text<|/ref|><|det|>[[388, 811, 628, 838]]<|/det|>
+• The cell elongates as the nonkinetochore microtubules lengthen.
+
+<|ref|>text<|/ref|><|det|>[[388, 842, 625, 881]]<|/det|>
+• By the end of anaphase, the two ends of the cell have identical—and complete—collections of chromosomes.
+
+<|ref|>sub_title<|/ref|><|det|>[[768, 610, 859, 627]]<|/det|>
+## Telophase
+
+<|ref|>text<|/ref|><|det|>[[680, 637, 939, 699]]<|/det|>
+• Two daughter nuclei form in the cell. Nuclear envelopes arise from the fragments of the parent cell’s nuclear envelope and other portions of the endomembrane system.
+
+<|ref|>text<|/ref|><|det|>[[681, 703, 799, 718]]<|/det|>
+• Nucleoli reappear.
+
+<|ref|>text<|/ref|><|det|>[[681, 721, 935, 736]]<|/det|>
+• The chromosomes become less condensed.
+
+<|ref|>text<|/ref|><|det|>[[681, 739, 924, 766]]<|/det|>
+• Any remaining spindle microtubules are depolymerized.
+
+<|ref|>text<|/ref|><|det|>[[681, 769, 922, 808]]<|/det|>
+• Mitosis, the division of one nucleus into two genetically identical nuclei, is now complete.
+
+<|ref|>sub_title<|/ref|><|det|>[[760, 811, 864, 829]]<|/det|>
+## Cytokinesis
+
+<|ref|>text<|/ref|><|det|>[[680, 838, 939, 890]]<|/det|>
+• The division of the cytoplasm is usually well under way by late telophase, so the two daughter cells appear shortly after the end of mitosis.
+
+<|ref|>text<|/ref|><|det|>[[681, 893, 919, 932]]<|/det|>
+• In animal cells, cytokinesis involves the formation of a cleavage furrow, which pinches the cell in two.

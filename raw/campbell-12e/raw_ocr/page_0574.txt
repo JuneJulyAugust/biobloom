@@ -1,0 +1,59 @@
+<|ref|>text<|/ref|><|det|>[[61, 43, 466, 209]]<|/det|>
+Prokaryotes, the single-celled organisms that make up domains Bacteria and Archaea, can thrive in a wide range of extreme environments. Prokaryotic species are also very well adapted to more “normal” habitats—the lands and waters in which most other species are found. Their ability to adapt to a broad range of habitats helps explain why prokaryotes are the most abundant organisms on Earth. Indeed, the number of prokarytes in a handful of fertile soil is greater than the number of people who have ever lived. In this chapter, we’ll examine the adaptations, diversity, and enormous ecological impact of these remarkable organisms.
+
+<|ref|>sub_title<|/ref|><|det|>[[69, 229, 179, 245]]<|/det|>
+## CONCEPT 27.1
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 255, 455, 302]]<|/det|>
+## Structural and functional adaptations contribute to prokaryotic success
+
+<|ref|>text<|/ref|><|det|>[[62, 307, 465, 389]]<|/det|>
+The first organisms to inhabit Earth were prokaryotes that lived 3.5 billion years ago (see Concept 25.3). Throughout their long evolutionary history, prokaryotic populations have been (and continue to be) subjected to natural selection in all kinds of environments, resulting in their enormous diversity today.
+
+<|ref|>text<|/ref|><|det|>[[62, 390, 459, 523]]<|/det|>
+We’ll begin by describing prokaryotes. Most prokaryotes are unicellular, although the cells of some species remain attached to each other after cell division. Prokaryotic cells typically have diameters of 0.5–5 µm, much smaller than the 10- to 100-µm diameter of many eukaryotic cells. (One notable exception, Thiomargarita nambiesis, can be as large as 750 µm in diameter—bigger than a poppy seed.) Prokaryotic cells have a variety of shapes (Figure 27.2).
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 539, 432, 554]]<|/det|>
+## Figure 27.2 The most common shapes of prokaryotes.
+
+<|ref|>text<|/ref|><|det|>[[62, 555, 463, 648]]<|/det|>
+(a) Cocci (singular, coccus) are spherical prokaryotes. They can occur singly, in chains of two or more cells, and in clusters resembling bunches of grapes. (b) Bacilli (singular, bacillus) are rod-shaped prokaryotes. They are usually solitary, but in some forms the rods are arranged in chains. (c) Spiral prokaryotes include spirochetes (shown here), which are corkscrew-shaped; other spiral prokaryotes resemble commas or loose coils (colorized SEMs).
+
+<|ref|>image<|/ref|><|det|>[[66, 653, 179, 902]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 908, 142, 922]]<|/det|>
+(a) Spherical
+
+<|ref|>image<|/ref|><|det|>[[191, 653, 303, 902]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[201, 908, 297, 922]]<|/det|>
+(b) Rod-shaped
+
+<|ref|>image<|/ref|><|det|>[[318, 653, 465, 902]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[338, 908, 396, 922]]<|/det|>
+(c) Spiral
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 905, 92]]<|/det|>
+Finally, although they are unicellular and small, prokaryotes are well organized, achieving all of an organism’s life functions within a single cell.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 119, 714, 137]]<|/det|>
+## Cell-Surface Structures
+
+<|ref|>text<|/ref|><|det|>[[504, 142, 906, 275]]<|/det|>
+A key feature of nearly all prokaryotic cells is the cell wall, which maintains cell shape, protects the cell, and prevents it from bursting in a hypotonic environment (see Figure 7.13). In a hypertonic environment, most prokaryotes lose water and shrink away from their wall. Such water losses can inhibit cell reproduction. Thus, salt can be used to preserve foods because it causes food-spoiling prokaryotes to lose water, preventing them from reproducing rapidly.
+
+<|ref|>text<|/ref|><|det|>[[504, 275, 906, 440]]<|/det|>
+The cell walls of prokaryotes differ in structure from those of eukaryotes. In eukaryotes that have cell walls, such as plants and fungi, the walls are usually made of cellulose or chitin (see Concept 5.2). In contrast, most bacterial cell walls contain peptidoglycan, a polymer composed of modified sugars cross-linked by short polypeptides. This molecular fabric encloses the entire bacterium and anchors other molecules that extend from its surface. Archaeal cell walls contain a variety of polysaccharides and proteins but lack peptidoglycan.
+
+<|ref|>text<|/ref|><|det|>[[504, 425, 906, 640]]<|/det|>
+contain peptidoglycan, a polymer composed of modified sugars cross-linked by short polypeptides. This molecular fabric encloses the entire bacterium and anchors other molecules that extend from its surface. Archaeal cell walls contain a variety of polysaccharides and proteins but lack peptidoglycan.
+
+<|ref|>text<|/ref|><|det|>[[504, 641, 907, 872]]<|/det|>
+Using a technique called the Gram stain, developed by the 19th-century Danish physician Hans Christian Gram, scientists can categorize many bacterial species according to differences in cell wall composition. To do this, samples are grown into a gel that is then cut to create small pieces of the cell wall. The Gram stain determines whether bacteria are positively or negatively stained by gram-negative bacteria, which have less peptidoglycan and are more resistant to Gram-positive bacteria. The gram-negative bacteria also tend to be more resistant than gram-positive species.
+
+<|ref|>text<|/ref|><|det|>[[505, 872, 899, 922]]<|/det|>
+The effectiveness of certain antibiotics, such as penicillin, derives from their inhibition of peptidoglycan cross-linking. The resulting cell wall may not be functional, particularly in

@@ -1,0 +1,34 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 453, 111]]<|/det|>
+▼ Figure 20.8 Use of a restriction enzyme and PCR in gene cloning. In a closer look at the process shown at the top of Figure 20.4, PCR is used to produce the DNA fragment or gene of interest that will be ligated into a cloning vector, in this case a bacterial plasmid.
+
+<|ref|>image<|/ref|><|det|>[[60, 118, 457, 610]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 642, 465, 676], [504, 43, 902, 174]]<|/det|>
+difficult to detect, such as HIV. (To test for HIV, viral genes are amplified.) We’ll return to applications of PCR later.
+(see Concept 17.2), scientists usually employ an expression vector, a cloning vector that contains a highly active bacterial promoter just upstream of a restriction site where the eukaryotic gene can be inserted in the correct reading frame. The bacterial host cell will recognize the promoter and proceed to express the foreign gene now linked to that promoter. Such expression vectors allow the synthesis of many eukaryotic proteins in bacterial cells.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 699, 393, 718]]<|/det|>
+## Expressing Cloned Eukaryotic Genes
+
+<|ref|>text<|/ref|><|det|>[[59, 722, 463, 806]]<|/det|>
+Once a gene has been cloned in host cells, its protein product can be expressed in large amounts for research or for practical applications, which we’ll explore in Concept 20.4. Cloned genes can be expressed in either bacterial or eukaryotic cells; each option has advantages and disadvantages.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 818, 283, 835]]<|/det|>
+## Bacterial Expression Systems
+
+<|ref|>text<|/ref|><|det|>[[59, 839, 464, 906], [504, 175, 903, 326]]<|/det|>
+Getting a cloned eukaryotic gene to function in bacterial host cells can be difficult because certain aspects of gene expression are different in eukaryotes and bacteria. To overcome differences in promoters and other DNA control sequences
+Another problem with expressing cloned eukaryotic genes in bacteria is the presence of noncoding regions (introns) in most eukaryotic genes (see Concept 17.3). Introns can make a eukaryotic gene very long and unwieldy, and they prevent correct expression of the genome by bacterial cells, which do not have RNA-splicing machinery. This problem can be surmounted by using a form of the gene that includes only the exons. (This is called complementary DNA, or cDNA; see Figure 20.10.)
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 338, 875, 355]]<|/det|>
+## Eukaryotic DNA Cloning and Expression Systems
+
+<|ref|>text<|/ref|><|det|>[[505, 359, 904, 441]]<|/det|>
+Molecular biologists can avoid eukaryotic-bacterial incompatibility by using eukaryotic cells such as yeasts as hosts for cloning and expressing eukaryotic genes. Yeasts, single-celled fungi, are as easy to grow as bacteria, and they have plasmids, a rarity among eukaryotes.
+
+<|ref|>text<|/ref|><|det|>[[505, 442, 904, 656]]<|/det|>
+In addition to enabling RNA splicing, eukaryotic host cells are advantageous because many eukaryotic proteins will not function unless they are modified after translation—for example, by the addition of carbohydrate groups (glycosylation) or lipid groups in the ER and Golgi. Bacterial cells lack membrane-bound organelles and cannot carry out these modifications, and if the gene product requiring such processing is from a mammalian gene, even yeast cells may not be able to modify the protein correctly. Several cultured cell types have proved successful as host cells for this purpose, including some mammalian cell lines and an insect cell line that can be infected by a virus carrying recombinant DNA.
+
+<|ref|>text<|/ref|><|det|>[[504, 657, 905, 907]]<|/det|>
+Scientists have developed other methods for introducing recombinant DNA into eukaryotic cells. In electroporation, a brief electrical pulse applied to a solution containing cells creates temporary holes in their plasma membranes, through which DNA can enter. (This technique is now commonly used for bacteria as well.) Alternatively, scientists can inject DNA directly into single eukaryotic cells using microscopically thin needles. Another way to get DNA into plant cells is by using the soil bacterium Agrobacterium tumefaciens, as we’ll see later. Whatever the method, if the introduced DNA is incorporated into a cell’s genome by genetic recombination, then it can be stably expressed by the cell. Expressing different versions of genes in cells allows researchers to study protein function, a topic we’ll return to in Concept 20.2.

@@ -1,0 +1,50 @@
+<|ref|>sub_title<|/ref|><|det|>[[88, 43, 405, 71]]<|/det|>
+## Figure 11.9 Steroid hormone interacting with an intracellular receptor.
+
+<|ref|>image<|/ref|><|det|>[[90, 85, 490, 512]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 528, 470, 556]]<|/det|>
+MAKE CONNECTIONS Why is a cell-surface receptor protein not required for this steroid hormone to enter the cell? (See Concept 7.2.)
+
+<|ref|>text<|/ref|><|det|>[[88, 561, 463, 576]]<|/det|>
+Mastering Biology Animation: Steroid Hormone Pathway
+
+<|ref|>text<|/ref|><|det|>[[87, 620, 495, 785]]<|/det|>
+function by being transcribed and processed into messenger RNA (mRNA), which leaves the nucleus and is translated into a specific protein by ribosomes in the cytoplasm (see Figure 5.22). Special proteins called transcription factors control which genes are turned on—that is, which genes are transcribed into mRNA—in a particular cell at a particular time. When the aldosterone receptor is activated, it acts as a transcription factor that turns on specific genes. (You’ll learn more about transcription factors in Chapters 17 and 18.)
+
+<|ref|>text<|/ref|><|det|>[[87, 786, 492, 919]]<|/det|>
+By acting as a transcription factor, the aldosterone receptor itself carries out two parts of the signaling pathway, as receptor and transducer. Most other intracellular receptors function in the same way, although many of them, such as the thyroid hormone receptor, are already in the nucleus before the signaling molecule reaches them. Interestingly, many of these intracellular receptor proteins are structurally similar, suggesting an evolutionary kinship.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 45, 684, 59]]<|/det|>
+## CONCEPT CHECK 11.2
+
+<|ref|>text<|/ref|><|det|>[[532, 66, 916, 105]]<|/det|>
+1. Nerve growth factor (NGF) is a water-soluble signaling molecule. Would you expect the receptor for NGF to be intracellular or in the plasma membrane?
+
+<|ref|>text<|/ref|><|det|>[[532, 108, 901, 147]]<|/det|>
+2. WHAT IF? What would the effect be if a cell made defective receptor tyrosine kinase proteins that were unable to dimerize?
+
+<|ref|>text<|/ref|><|det|>[[532, 150, 876, 190]]<|/det|>
+3. MAKE CONNECTIONS How is ligand binding similar to the process of aldosterone regulation of enzymes? (See Figure 8.20.)
+
+<|ref|>text<|/ref|><|det|>[[702, 194, 916, 207]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[534, 253, 652, 268]]<|/det|>
+## CONCEPT 11.3
+
+<|ref|>title<|/ref|><|det|>[[531, 278, 888, 374]]<|/det|>
+# Signal transduction: Cascades of molecular interactions transmit signals from receptors to relay molecules in the cell
+
+<|ref|>text<|/ref|><|det|>[[529, 380, 923, 646]]<|/det|>
+When receptors for signaling molecules are plasma membrane proteins, like most of those we have discussed, the transduction stage of cell signaling is usually a multistep pathway involving many molecules. Steps often include activated molecules by the end (see Figure 11.16). A second benefit of using multistep pathways is that they provide more opportunities for coordination and control than do simpler systems. This allows regulation of the response, as we’ll see later in the chapter.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 668, 805, 687]]<|/det|>
+## Signal Transduction Pathways
+
+<|ref|>text<|/ref|><|det|>[[529, 692, 926, 890]]<|/det|>
+The binding of a specific signaling molecule to a receptor in the plasma membrane triggers the first step in the signal transduction pathway—the chain of molecular interactions that leads to a particular response within the cell. Like all ligand-molecules, the signaling molecule activates another molecule, which activates yet another molecule, and so on, until the protein that produces the final cellular response is activated. The molecules that relay a signal from receptor to response, which we call relay molecules in this book, are often proteins. Protein-protein interactions are a major theme of cell signaling—indeed, a unifying theme of all cellular activities.
+
+<|ref|>text<|/ref|><|det|>[[531, 899, 925, 915]]<|/det|>
+Mastering Biology Animation: Signal Transduction Pathways

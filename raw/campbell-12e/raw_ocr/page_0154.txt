@@ -1,0 +1,42 @@
+<|ref|>text<|/ref|><|det|>[[64, 43, 460, 306]]<|/det|>
+The initial investment of energy for starting a reaction—the energy required to contort the reactant molecules so the bonds can break—is known as the free energy of activation, or activation energy, abbreviated  \( E_{A} \)  in this book. We can think of activation energy as the amount of energy needed to push the reactants to the top of an energy barrier, or “uphill,” so that the “downhill” part of the reaction can begin. Activation energy is often supplied by heat in the form of thermal energy that the reactant molecules absorb from the surroundings. The absorption of thermal energy accelerates the reactant molecules, so they collide more often and more forcefully. It also agitates the atoms within the molecules, making the breakage of bonds more likely. When the molecules have absorbed enough energy for the bonds to break, the reactants are in an unstable condition known as the transition state.
+
+<|ref|>text<|/ref|><|det|>[[64, 308, 441, 355]]<|/det|>
+Figure 8.13 graphs the energy changes for a hypothetical exergonic reaction that swaps portions of two reactant molecules:
+
+<|ref|>equation<|/ref|><|det|>[[194, 358, 333, 373]]<|/det|>
+ \[ \mathrm{AB}+\mathrm{CD}\rightarrow\mathrm{AC}+\mathrm{B} \] 
+
+<|ref|>equation<|/ref|><|det|>[[194, 374, 336, 389]]<|/det|>
+ \[ \mathrm{Reactants\quad Products} \] 
+
+<|ref|>text<|/ref|><|det|>[[64, 391, 440, 425]]<|/det|>
+The activation of the reactants is represented by the uphill portion of the graph, in which the free-energy content of
+
+<|ref|>text<|/ref|><|det|>[[64, 452, 450, 534]]<|/det|>
+Figure 8.13 Energy profile of an exergonic reaction.
+The “molecules” are hypothetical, with A, B, C, and D representing portions of the molecules. Thermodynamically, this is an exergonic reaction, with a negative  \( \Delta G \) , and the transition occurs to reach the unstable transition state, where bonds can break.
+
+<|ref|>text<|/ref|><|det|>[[64, 540, 456, 591]]<|/det|>
+The reactants AB and CD must absorb enough energy from the surroundings to reach the unstable transition state, where bonds can break.
+
+<|ref|>image<|/ref|><|det|>[[70, 595, 465, 872]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[64, 882, 460, 921]]<|/det|>
+DRAW IT Graph the progress of an endergonic reaction in which EF and GH form products EG and FH, assuming that the reactants must pass through a transition state.
+
+<|ref|>text<|/ref|><|det|>[[504, 43, 901, 207]]<|/det|>
+the reactant molecules is increasing. At the summit, when energy equivalent to  \( E_{A} \)  has been absorbed, the reactants are in the transition state: They are activated, and their bonds can be broken. As the atoms then settle into their new, more stable bonding arrangements, energy is released to the surroundings. This corresponds to the downhill part of the curve, which shows the loss of free energy by the molecules. The overall decrease in free energy means that  \( E_{A} \)  is repaid with dividends, as the formation of new bonds releases more energy than was invested in the breaking of old bonds.
+
+<|ref|>text<|/ref|><|det|>[[504, 209, 907, 490]]<|/det|>
+The reaction shown in Figure 8.13 is exergonic and occurs spontaneously ( \( \Delta G < 0 \) ). However, the activation energy provides a barrier that determines the rate of the reaction. The reactants must absorb enough energy to reach the top of the activation energy barrier before the reaction can occur. For some reactions,  \( E_{A} \)  is modest enough that even at room temperature there is sufficient thermal energy for many of the reactant molecules to reach the transition state in a short time. In most cases, however,  \( E_{A} \)  is so high and the transition state is reached so rarely that the reaction will hardly proceed at all. In these cases, the reaction will occur at a noticeable rate only if energy is provided, usually by heat. For example, the reaction of gasoline and oxygen is exergonic and will occur spontaneously, but energy is required for the molecules to reach the transition state and react. Only when the spark plugs fire in an automobile engine can there be the explosive release of energy that pushes the pistons. Without a spark, a mixture of gasoline hydrocarbons and xylenes can react.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 534, 821, 553]]<|/det|>
+## How Enzymes Speed Up Reactions
+
+<|ref|>text<|/ref|><|det|>[[504, 558, 907, 823]]<|/det|>
+Proteins, DNA, and other complex cellular molecules are rich in free energy and have the potential to decompose spontaneously; that is, the laws of thermodynamics favor their breakdown. These molecules only persist because at temperatures typical for cells, few molecules can make it over the hump of activation energy. The barriers for selected reactions must occasionally be surmounted, however, for cells to carry out the processes needed for life. Heat can increase the rate of a reaction by allowing reactants to attain the transition state more often, but this would not work well in biological systems. First, high temperature denatures proteins and kills cells. Second, heat would speed up all reactions, not just those that are needed. Instead of heating the reactants to absorb a certain amount of energy, they can be heated at a rate that is too low for the transition state to form. This means that an enzyme cannot change the  \( \Delta G \)  for a reaction; it cannot make an endergonic reaction exergonic. Enzymes can only
+
+<|ref|>text<|/ref|><|det|>[[504, 823, 897, 923]]<|/det|>
+An enzyme catalyzes a reaction by lowering the  \( E_{A} \)  barrier (Figure 8.14), enabling the reactant molecules to absorb enough energy to reach the transition state even at moderate temperatures, as we’ll see shortly. It is crucial to note that an enzyme cannot change the  \( \Delta G \)  for a reaction; it cannot make an endergonic reaction exergonic. Enzymes can only

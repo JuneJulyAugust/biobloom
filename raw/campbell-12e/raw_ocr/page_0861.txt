@@ -1,0 +1,93 @@
+<|ref|>sub_title<|/ref|><|det|>[[96, 45, 238, 59]]<|/det|>
+## CONCEPT CHECK 39.3
+
+<|ref|>text<|/ref|><|det|>[[91, 66, 473, 105]]<|/det|>
+1. If an enzyme in field-grown soybean leaves is most active at noon and least active at midnight, its activity under circadian regulation?
+
+<|ref|>text<|/ref|><|det|>[[91, 108, 474, 148]]<|/det|>
+2. WHAT IF? If a plant flowers in a controlled chamber with a daily cycle of 10 hours of light and 14 hours of darkness, is it a short-day plant? Explain.
+
+<|ref|>text<|/ref|><|det|>[[91, 150, 468, 215]]<|/det|>
+3. MAKE CONNECTIONS Plants detect the quality of their light environment by using blue-light photoreceptors and red-light-absorbing phytochromes. After reviewing Figure 10.9, suggest a reason why plants are so sensitive to these colors of light.
+
+<|ref|>text<|/ref|><|det|>[[260, 219, 475, 233]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[96, 255, 209, 271]]<|/det|>
+## CONCEPT 39.4
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 281, 456, 328]]<|/det|>
+## Plants respond to a wide variety of stimuli other than light
+
+<|ref|>text<|/ref|><|det|>[[94, 333, 488, 466]]<|/det|>
+Although plants are immobile, some mechanisms have evolved by natural selection that enable them to adjust to a wide range of environmental circumstances by developmental or physiological means. Light is so important in the life of a plant that we devoted the entire previous section to the topic of a plant’s reception of and response to this particular environmental factor. In this section, we will examine responses to some of the other environmental stimuli that a plant commonly encounters.
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 485, 162, 503]]<|/det|>
+## Gravity
+
+<|ref|>text<|/ref|><|det|>[[94, 508, 489, 623]]<|/det|>
+Because plants are photoautotrophs, it is not surprising that mechanisms for growing toward light have evolved. But what environmental cue does the shoot of a young seedling use to grow upward when it is completely underground and there is no light for it to detect? Similarly, what environmental factor prompts the young root to grow downward? The answer to both questions is gravity.
+
+<|ref|>text<|/ref|><|det|>[[94, 624, 489, 739]]<|/det|>
+Place a plant on its side, and it adjusts its growth so that the shoot bends upward and the root curves downward. In their responses to gravity, or gravitropism, roots display positive gravitropism (Figure 39.22a) and shoots exhibit negative gravitropism. Gravitropism occurs as soon as a seed germinates, ensuring that the root grows into the soil and the shoot grows toward sunlight, regardless of how the seed is oriented when it lands.
+
+<|ref|>text<|/ref|><|det|>[[94, 740, 489, 907]]<|/det|>
+Plants may detect gravity by the settling of statoliths, dense cytoplasmic components that settle under the influence of gravity to the lower portions of the cell. The statoliths of vascular plants are specialized plastids containing dense starch grains (Figure 39.22b). In roots, statoliths are located in certain cells of the root cap. According to one hypothesis, the aggregation of statoliths at the low points of these cells triggers a redistribution of calcium, which causes lateral transport of auxin within the root. The calcium and auxin accumulate on the lower side of the root’s zone of elongation. At high concentration, auxin
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 43, 920, 70]]<|/det|>
+Figure 39.22 Positive gravitropism in roots: the statolith hypothesis.
+
+<|ref|>image<|/ref|><|det|>[[534, 77, 720, 170]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[744, 180, 800, 196]]<|/det|>
+Statoliths
+
+<|ref|>image<|/ref|><|det|>[[733, 77, 905, 170]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 304, 700, 379]]<|/det|>
+(a) Over the course of hours,
+a horizontally oriented
+primary root of maize
+bends gravitropically until
+its growing tip becomes
+vertically oriented (LMs).
+
+<|ref|>image<|/ref|><|det|>[[533, 205, 720, 298]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 411, 675, 437]]<|/det|>
+Mastering Biology Video: Gravitropism
+
+<|ref|>image<|/ref|><|det|>[[733, 204, 905, 298]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[737, 304, 914, 317]]<|/det|>
+(b) Within minutes after the
+
+<|ref|>text<|/ref|><|det|>[[755, 312, 920, 440]]<|/det|>
+root is placed horizontally,
+plastids called statoliths
+begin settling to the low-
+est sides of root cap cells.
+This settling may be the
+gravity-sensing mechanism
+that leads to redistribution
+of auxin and differing rates
+of elongation by cells on
+
+<|ref|>text<|/ref|><|det|>[[755, 437, 928, 439]]<|/det|>
+opposite sides of the root (LMs).
+
+<|ref|>text<|/ref|><|det|>[[530, 465, 902, 515]]<|/det|>
+inhibits cell elongation, an effect that slows growth on the root’s lower side. The more rapid elongation of cells on the upper side causes the root to grow straight downward.
+
+<|ref|>text<|/ref|><|det|>[[529, 516, 928, 715]]<|/det|>
+Falling statoliths, however, may not be necessary for gravitropism. For example, there are mutants of Arabidopsis and tobacco that lack statoliths but are still capable of gravitropism, though the response is slower than in wild-type plants. It could be that the entire cell helps the root sense gravity by mechanically pulling on proteins that tether the protoplast to the cell wall, stretching the proteins on the “up” side and compressing them. This stunted shape enables the plant to hold its ground against strong gusts of wind. The term thigmomorphogenesis (from the Greek thigma, touch) refers to the changes in form that result from mechanical perturbation. Plants are very sensitive to mechanical stress: Even the act of measuring the length of a leaf with a ruler alters its subsequent growth. Rubbing the stems of a young
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 733, 708, 751]]<|/det|>
+## Mechanical Stimuli
+
+<|ref|>text<|/ref|><|det|>[[529, 756, 919, 907]]<|/det|>
+Trees in windy environments usually have shorter, stockier trunks than a tree of the same species growing in more sheltered locations. This stunted shape enables the plant to hold its ground against strong gusts of wind. The term thigmomorphogenesis (from the Greek thigma, touch) refers to the changes in form that result from mechanical perturbation. Plants are very sensitive to mechanical stress: Even the act of measuring the length of a leaf with a ruler alters its subsequent growth. Rubbing the stems of a young

@@ -10,6 +10,7 @@ requires-python = ">=3.9"
 dependencies = [
   "fire>=0.7,<1",
   "loguru>=0.7,<1",
+  "Pillow>=10,<12",
   "pymupdf>=1.26,<2",
   "PyYAML>=6,<7",
   "requests>=2.32,<3",
@@ -19,14 +20,18 @@ dependencies = [
 [project.scripts]
 usabo-validate-markdown = "biobloom.usabo_markdown_validation:main"
 usabo-generate-question-wiki = "biobloom.usabo_question_wiki:main"
-usabo-mastery-pilot = "biobloom.usabo_mastery_pilot:main"
-usabo-mastery-consolidation = "biobloom.usabo_mastery_consolidation:main"
-usabo-review-consensus = "biobloom.calibration_review_consensus:main"
-usabo-run-model-reviews = "biobloom.model_review_runner:main"
+campbell-ocr = "biobloom.campbell_ocr_pipeline:main"
 
 [project.optional-dependencies]
 dev = [
   "pytest>=8,<9",
+]
+ocr = [
+  # Apple-Silicon only, requires Python >= 3.12. Validated combo: mlx-vlm 0.5.0 with
+  # transformers 4.46.3 (transformers 5.x cannot load the DeepSeek-OCR-2 processor).
+  # mlx-vlm's metadata declares transformers>=5.5.0, so install transformers==4.46.3
+  # explicitly AFTER this extra. Full recipe: docs/campbell-ocr-run-runbook.md.
+  "mlx-vlm==0.5.0",
 ]
 
 [tool.pytest.ini_options]

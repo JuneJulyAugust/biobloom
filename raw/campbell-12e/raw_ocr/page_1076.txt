@@ -1,0 +1,37 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 456, 141]]<|/det|>
+sodium channels remain inactivated, making the membrane temporarily refractory (not responsive) to further input. Consequently, the inward current that depolarizes the axon membrane ahead of the action potential cannot produce another action potential behind it. This is why action potentials do not travel back toward the cell body.
+
+<|ref|>text<|/ref|><|det|>[[60, 142, 456, 223]]<|/det|>
+The frequency of action potentials conveys information: The rate at which action potentials are produced in a particular neuron is proportional to input signal strength. In hearing, for example, louder sounds result in more frequent action potentials in neurons connecting the ear to the brain. Similarly, increased frequency of action potentials in a neuron that stimulates skeletal muscle tissue will increase the tension in the contracting muscle. Differences in the number of action potentials in a given time are in fact the only variable in how information is encoded and transmitted along an axon.
+
+<|ref|>text<|/ref|><|det|>[[60, 225, 463, 406]]<|/det|>
+The frequency of action potentials conveys information: The rate at which action potentials are produced in a particular neuron is proportional to input signal strength. In hearing, for example, louder sounds result in more frequent action potentials in neurons connecting the ear to the brain. Similarly, increased frequency of action potentials in a neuron that stimulates skeletal muscle tissue will increase the tension in the contracting muscle. Differences in the number of action potentials in a given time are in fact the only variable in how information is encoded and transmitted along an axon.
+
+<|ref|>text<|/ref|><|det|>[[60, 408, 460, 590]]<|/det|>
+Gated ion channels and action potentials have a central role in nervous system activity. As a consequence, mutations in genes that encode ion channel proteins can cause disorders affecting the nerves or brain—or the muscles or heart, depending largely on where in the body the gene for the ion channel protein is expressed. For example, mutations affecting voltage-gated sodium channels in skeletal muscle cells can cause myotonia, a periodic spasming of those muscles. Mutations affecting sodium channels in the brain can cause epilepsy, in which groups of nerve cells fire simultaneously and excessively, producing seizures.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 602, 395, 618]]<|/det|>
+## Evolutionary Adaptations of Axon Structure
+
+<|ref|>text<|/ref|><|det|>[[61, 623, 460, 656], [501, 43, 896, 157]]<|/det|>
+EVOLUTION The rate at which the axons within nerves conduct action potentials governs how rapidly an animal can react to danger or opportunity. As a consequence, natural selection often results in anatomical adaptations that increase conduction speed. One such adaptation is a wider axon. In the same way that a wide hose offers less resistance to the flow of water than does a narrow hose, a wide axon provides less resistance to the current associated with an action potential than does a narrow axon.
+
+<|ref|>text<|/ref|><|det|>[[501, 159, 905, 257]]<|/det|>
+In invertebrates, conduction speed varies from several centimeters per second in very narrow axons to approximately 30 m/sec in the giant axons of some arthropods and molluscs. These giant axons (up to 1 mm in diameter) function in rapid behavioral responses, such as the muscle contraction that propels a hunting squid toward its prey.
+
+<|ref|>text<|/ref|><|det|>[[501, 258, 904, 406]]<|/det|>
+Vertebrate axons have narrow diameters but can still conduct action potentials at high speed. How is this possible? The evolutionary adaptation that enables fast conduction in vertebrate axons is electrical insulation, analogous to the plastic insulation that encases many electrical wires. Insulation causes the depolarizing current associated with an action potential to travel farther along the axon interior, bringing more distant regions to the threshold sooner.
+
+<|ref|>text<|/ref|><|det|>[[501, 408, 904, 523]]<|/det|>
+The electrical insulation that surrounds vertebrate axons is called a myelin sheath (Figure 48.14). Myelin sheaths are restricted to gaps in the CNS and Schwann cells in the PNS. During development, these specialized glia wrap axons in many layers of membrane. The membranes forming the sheath are mostly lipid, which is a poor conductor of electrical current.
+
+<|ref|>text<|/ref|><|det|>[[501, 524, 907, 656]]<|/det|>
+In myelinated axons, voltage-gated sodium channels are restricted to gaps in the CNS and Schwann cells in the PNS. During development, these specialized glia wrap axons in many layers of membrane. The membranes forming the sheath are mostly lipid, which is a poor conductor of electrical current.
+
+<|ref|>text<|/ref|><|det|>[[501, 658, 907, 686]]<|/det|>
+within the axon all the way to the next node. There, the current
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 673, 690, 715]]<|/det|>
+▼ Figure 48.14 Schwann cells and the myelin sheath. In the PNS, glia called Schwann cells wrap themselves around axons, forming layers of myelin. Gaps between adjacent Schwann cells are called nodes of Ranvier. The TEM shows a cross section through a myelinated axon.
+
+<|ref|>image<|/ref|><|det|>[[65, 720, 906, 900]]<|/det|>

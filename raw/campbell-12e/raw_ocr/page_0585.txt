@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[87, 42, 491, 143]]<|/det|>
+Every major mode of nutrition and metabolism is represented among the 80 or so phyla of bacteria, and even a small group of bacteria may contain species exhibiting many different nutritional modes. As we’ll see, the diverse nutritional and metabolic capabilities of bacteria—and archaea—are behind the great impact these organisms have on Earth and its life.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 166, 168, 183]]<|/det|>
+## Archaea
+
+<|ref|>image<|/ref|><|det|>[[92, 191, 184, 232]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[190, 189, 490, 237], [88, 238, 495, 270]]<|/det|>
+Archaea share certain traits with bacteria and other traits with eukaryotes (Table 27.2). However, archaea also have many unique characteristics, as we would expect in a taxon that has followed a separate evolutionary path for so long.
+
+<|ref|>text<|/ref|><|det|>[[88, 271, 496, 353]]<|/det|>
+The first prokaryotes assigned to domain Archaea live in environments so extreme that few other organisms can survive there. Such organisms are called extremophiles, meaning “lovers” of extreme conditions (from the Greek philos, lover), and include extreme halophiles and extreme thermophiles.
+
+<|ref|>text<|/ref|><|det|>[[88, 354, 495, 421]]<|/det|>
+Extreme halophiles (from the Greek halo, salt) live in highly saline environments, such as the Great Salt Lake in Utah, the Dead Sea in Israel, and the Spanish lake shown in Figure 27.1. Some species merely tolerate salinity, while others require
+
+<|ref|>figure_title<|/ref|><|det|>[[100, 457, 444, 473]]<|/det|>
+Table 27.2 A Comparison of the Three Domains of Life
+
+<|ref|>table<|/ref|><|det|>[[92, 475, 492, 935]]<|/det|>
+<table><tr><td></td><td colspan="3">DOMAIN</td></tr><tr><td>CHARACTERISTIC</td><td>Bacteria</td><td>Archaea</td><td>Eukarya</td></tr><tr><td>Nuclear envelope</td><td>Absent</td><td>Absent</td><td>Present</td></tr><tr><td>Membrane-enclosed organelles</td><td>Absent</td><td>Absent</td><td>Present</td></tr><tr><td>Peptidoglycan in cell wall</td><td>Present</td><td>Absent</td><td>Absent</td></tr><tr><td>Membrane lipids</td><td>Unbranched hydrocarbons</td><td>Some branched hydrocarbons</td><td>Unbranched hydrocarbons</td></tr><tr><td>RNA polymerase</td><td>One kind</td><td>Several kinds</td><td>Several kinds</td></tr><tr><td>Initiator amino acid for protein synthesis</td><td>Formyl-methionine</td><td>Methionine</td><td>Methionine</td></tr><tr><td>Introns in genes</td><td>Very rare</td><td>Present in some genes</td><td>Present in many genes</td></tr><tr><td>Circular chromosome</td><td>Absent</td><td>Present</td><td>Absent</td></tr><tr><td rowspan="2">Growth at temperatures  \( &gt; \)  100°C</td><td>Present</td><td rowspan="2">Present</td><td rowspan="2">Absent</td></tr><tr><td>No</td></tr></table>
+
+<|ref|>image<|/ref|><|det|>[[525, 0, 998, 254]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[524, 264, 920, 305]]<|/det|>
+▲ Figure 27.18 Extreme thermophiles. Orange and yellow colonies of thermophilic prokaryotes grow in the hot water of Yellowstone National Park’s Grand Prismatic Spring.
+
+<|ref|>text<|/ref|><|det|>[[524, 308, 925, 335]]<|/det|>
+MAKE CONNECTIONS How might the enzymes of thermophiles differ from those of other organisms? (Review enzymes in Concept 8.4.)
+
+<|ref|>text<|/ref|><|det|>[[523, 361, 927, 442]]<|/det|>
+an environment that is several times saltier than seawater (which has a salinity of 3.5%). For example, the proteins and cell wall of Halobacterium have unusual features that improve function in extremely salty environments but render these organisms incapable of survival if the salinity drops below 9%.
+
+<|ref|>text<|/ref|><|det|>[[523, 444, 930, 725]]<|/det|>
+Extreme thermophiles (from the Greek thermos, hot) thrive in very hot environments. For example, the archaean Pyrococcus furiosus lives in geothermally heated marine sediments that reach temperatures—a feature that has enabled P. furiosus to be used in biotechnology as a source of DNA polymerase for the PCR technique (see Figure 20.8). Other examples of extreme thermophiles include archaea in the genus Sulfolobus, which live in sulfur-rich volcanic springs (Figure 27.18). One extreme thermophile that lives near deep-sea hot springs called hydrothermal vents is informally known as “strain 121” since it can reproduce even at  \( 12^{\circ} \) C.
+
+<|ref|>text<|/ref|><|det|>[[523, 726, 931, 941]]<|/det|>
+Many other archaea live in more moderate environments. Consider methanogens, archaea that release methane as a by-product of how they obtain energy. Many methanogens use  \( CO_{2} \)  to oxidize  \( H_{2} \) , a process that produces both energy and methane waste. Among the strictest of anaerobes, methanogens are poisoned by  \( O_{2} \) . Although some methane-gens live in extreme environments, such as under kilome-ters of ice in Greenland, others live in swamps and marshes where other microorganisms have consumed all the  \( O_{2} \) . The “marsh gas” found in such environments is the methane released by these archaea. Other species inhabit the anaero-bic guts of cattle, termites, and other herbivores, playing an essential role in the nutrition of these animals. Methanogens

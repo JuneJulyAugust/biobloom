@@ -1,0 +1,45 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 492, 208]]<|/det|>
+replicates in one human host after another, the human flu virus undergoes frequent mutations. As a result, a new flu vaccine must be developed, produced, and distributed each year. In addition, the human flu virus occasionally forms new strains by exchanging genes with influenza viruses that infect domesticated animals, such as pigs or chickens. When this exchange of genes occurs, the new strain may not be recognized by any of the memory cells in the human population. The resulting outbreak can be deadly: The 1918–1919 influenza outbreak killed more than 20 million people.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 222, 156, 239]]<|/det|>
+## Latency
+
+<|ref|>text<|/ref|><|det|>[[89, 242, 491, 424]]<|/det|>
+Some viruses avoid an immune response by infecting cells and then entering a largely inactive state called latency. In latency, the production of most viral proteins and free viruses ceases; as a result, latent viruses do not trigger an adaptive immune response. Nevertheless, the viral genome persists in the nuclei of infected cells, either as a separate DNA molecule or as a copy integrated into the host genome. Latency typically persists until conditions arise that are favorable for viral transmission or unfavorable for host survival, such as when the host is infected by another pathogen. Such circumstances trigger the synthesis and release of free viruses that can infect new hosts.
+
+<|ref|>text<|/ref|><|det|>[[89, 425, 485, 625]]<|/det|>
+Herpes simplex viruses provide a good example of latency. A number of these herpesviruses infect only humans and cause symptoms ranging from mild to life-threatening (Table 43.1). The type 1 herpesvirus causes most oral herpes infections (often inaccurately called “cold” sores), whereas the sexually transmitted type 2 herpesvirus is responsible for most cases of genital herpes. People infected with either the type 1 or type 2 herpesvirus often have no symptoms. Instead, these viruses remain latent in certain neurons until a stimulus such as fever, emotional stress, or a hormonal change associated with the menstrual cycle reactivates the virus. Activation of the type 1 herpesvirus can result in
+
+<|ref|>figure_title<|/ref|><|det|>[[99, 654, 444, 684]]<|/det|>
+Table 43.1 Latency as a Shared Characteristic of Human Herpesviruses
+
+<|ref|>table<|/ref|><|det|>[[94, 686, 488, 930]]<|/det|>
+<table><tr><td>Human Herpesvirus</td><td>Main Sites of Latency</td><td>Associated Diseases or Disorders</td></tr><tr><td>Herpes simplex virus-1 (HSV-1)</td><td>Clusters of neurons in spinal nerves</td><td>Cold sores</td></tr><tr><td>Varicella-zoster virus (VZV)</td><td>Clusters of neurons in spinal nerves</td><td>Genital ulcers</td></tr><tr><td>Epstein-Barr virus (EBV)</td><td>Memory B cells</td><td>Some lymphoma, mononucleosis</td></tr><tr><td>Cytomegalovirus (CMV)</td><td>Monocytes and lymphocytes</td><td>Abnormal fetal development</td></tr><tr><td>Human herpesvirus 8 (HHV-8)</td><td>B cells</td><td>Kaposi&#x27;s sarcoma</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[528, 42, 916, 92]]<|/det|>
+the appearance of blisters around the mouth. Infections of the type 2 herpesvirus pose a serious threat to the babies of infected mothers and can increase transmission of HIV.
+
+<|ref|>sub_title<|/ref|><|det|>[[528, 105, 802, 122]]<|/det|>
+## Attack on the Immune System: HIV
+
+<|ref|>text<|/ref|><|det|>[[528, 126, 926, 291]]<|/det|>
+The human immunodeficiency virus (HIV), the pathogen that causes AIDS, both escapes and attacks the adaptive immune response. HIV infects helper T cells with high efficiency by binding specifically to the CD4 accessory protein. HIV also infects some cell types that have low levels of CD4, such as macrophages and brain cells. Inside cells, the HIV RNA genome is reverse-transcribed, and the product DNA is integrated into the host cell’s genome (see Figure 19.8). In this form, the viral genome can direct the production of new viruses.
+
+<|ref|>text<|/ref|><|det|>[[528, 292, 927, 407]]<|/det|>
+Although the body responds to HIV with an immune response sufficient to eliminate most viral infections, some HIV invariably escapes. One reason HIV persists is that it has a very high mutation rate. Altered proteins on the surface of some mutated viruses reduce interaction with antibodies and cytotoxic T cells. Such viruses replicate and mutate further. HIV thus evolves within the body.
+
+<|ref|>text<|/ref|><|det|>[[528, 409, 933, 575]]<|/det|>
+Over time, an untreated HIV infection not only avoids the adaptive immune response but also abolishes it (Figure 43.28). Viral replication and cell death triggered by the virus lead to loss of helper T cells, impairing both humoral and cell-mediated immune responses. The eventual result is acquired immunodeficiency syndrome (AIDS), an impairment in immune response that leaves the body susceptible to infections and cancers that a healthy immune system would usually defeat. For example, Pneumocystis jirovecii, a common fungus that does not cause disease in
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 600, 920, 615]]<|/det|>
+Figure 43.28 The progress of an untreated HIV infection.
+
+<|ref|>image<|/ref|><|det|>[[533, 618, 933, 865]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[535, 888, 777, 929]]<|/det|>
+Mastering Biology
+Interview with Flossie Wong-Staal:
+Characterizing HIV
+
+<|ref|>image<|/ref|><|det|>[[848, 882, 905, 931]]<|/det|>

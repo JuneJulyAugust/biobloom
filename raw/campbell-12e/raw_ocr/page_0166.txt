@@ -1,0 +1,56 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 461, 124]]<|/det|>
+from one substance is called oxidation, and the addition of electrons to another substance is known as reduction. (Note that adding electrons is called reduction; adding negatively charged electrons to an atom reduces the amount of positive charge of that atom.)
+
+<|ref|>text<|/ref|><|det|>[[59, 126, 460, 174]]<|/det|>
+To take a simple, nonbiological example, consider the reaction between the elements sodium (Na) and chlorine (Cl) that forms table salt:
+
+<|ref|>image<|/ref|><|det|>[[123, 181, 399, 255]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[60, 267, 365, 283]]<|/det|>
+We could generalize a redox reaction this way:
+
+<|ref|>image<|/ref|><|det|>[[131, 291, 383, 345]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[59, 359, 466, 457], [58, 458, 465, 657]]<|/det|>
+In the generalized reaction, substance  \( Xe^{-} \) , the electron donor, is called the reducing agent; it reduces Y, which accepts the donated electron. Substance Y, the electron acceptor, is the oxidizing agent; it oxidizes  \( Xe^{-} \) by removing its electron. Because an electron transfer requires both an electron donor and an acceptor, oxidation and reduction always go hand in hand.
+Not all redox reactions involve the complete transfer of electrons from one substance to another; some change the degree of electron sharing in covalent bonds. Methane combustion, shown in Figure 9.2, is an example. The covalent electrons in methane are shared nearly equally between the bonded atoms because carbon and hydrogen have about the same affinity for valence electrons; they are about equally electronegative (see Concept 2.3). But when methane reacts with  \( O_{2} \) , forming  \( CO_{2} \) , electrons end up shared less equally between the carbon atom and its new covalent partners, the oxygen atoms, which are very electronegative. In effect, the carbon atom has partially “lost” its shared electrons; thus, methane has been oxidized.
+
+<|ref|>text<|/ref|><|det|>[[59, 658, 463, 790]]<|/det|>
+Now let’s examine the fate of the reactant O₂. The two atoms of O₂ share their electrons equally. But after the reaction with methane, when each O atom is bonded to two H atoms in H₂O, the electrons of those covalent bonds spend more time near the oxygen (see Figure 9.2). In effect, each O atom has partially “gained” the electron of methane, so the oxygen molecule (O₂) has been reduced. Because the O atom is so electronegative, O₂ is one of the most powerful of all oxidizing agents.
+
+<|ref|>text<|/ref|><|det|>[[59, 791, 463, 923]]<|/det|>
+Energy must be added to pull an electron away from an atom, just as energy is required to push a ball uphill. The more electronegative the atom (the stronger its pull on electrons), the more energy is required to take an electron away from it. An electron loses potential energy when its shifts from a less electronegative atom toward a more electronegative one, just as a ball loses potential energy when it rolls downhill. A redox reaction that moves electrons closer to an O atom, such as the
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 913, 99]]<|/det|>
+Figure 9.2 Methane combustion as an energy-yielding redox reaction. The reaction releases energy to the surroundings because the electrons lose potential energy when they end up being shared unequally, spending more time near electronegative atoms such as oxygen.
+
+<|ref|>image<|/ref|><|det|>[[508, 108, 899, 307]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 314, 888, 342]]<|/det|>
+VISUAL SKILLS Is the carbon atom oxidized or reduced during this reaction? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 347, 817, 363]]<|/det|>
+## ☑ Mastering Biology Animation: Redox Reactions
+
+<|ref|>text<|/ref|><|det|>[[504, 379, 894, 412]]<|/det|>
+burning (oxidation) of methane, therefore releases chemical energy that can be put to work.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 420, 781, 455]]<|/det|>
+## Oxidation of Organic Fuel Molecules During Cellular Respiration
+
+<|ref|>text<|/ref|><|det|>[[504, 458, 909, 591]]<|/det|>
+The oxidation of methane by  \( O_{2} \)  is the main combustion reaction that occurs at the burner of a gas stove. The combination of gasoline in an automobile engine is also a redox reaction; the energy released pushes the pistons. But the energy-yielding redox process of greatest interest to biologists is respiration: the oxidation of glucose and other molecules in food. Examine again the summary equation for cellular respiration, but this time think of it as a redox process:
+
+<|ref|>equation<|/ref|><|det|>[[505, 596, 905, 645]]<|/det|>
+ \[ \begin{array}{c}\underset{C_{6}H_{12}O_{6}}{\overset{  becomes oxidized }{\longrightarrow}}\underset{O_{2}}{\overset{  becomes reduced }{\longrightarrow}}\end{array} \] 
+
+<|ref|>text<|/ref|><|det|>[[504, 657, 900, 707]]<|/det|>
+As in the combustion of methane or gasoline, the fuel (glu-
+cose) is oxidized and  \( O_{2} \)  is transferred to oxygen. In respiration,
+tial energy along the way, and energy is released.
+
+<|ref|>text<|/ref|><|det|>[[504, 708, 907, 923]]<|/det|>
+In general, organic molecules that have an abundance of hydrogen are excellent fuels because their bonds are a source of energy. In this case, the more energy is released to oxygen (with its electron) as it is transferred to oxygen. In respiration, the oxidation of glucose transfers electrons to a lower energy state, liberating energy that becomes available for ATP synthesis. So, in general, we see fuels with multiple C—H bonds oxidized into products with multiple C—O bonds.

@@ -1,0 +1,36 @@
+<|ref|>figure_title<|/ref|><|det|>[[60, 42, 614, 71]]<|/det|>
+▼ Figure 21.14 A proposed model for the sequence of events in the evolution of the human α-globin and β-globin gene families from a single ancestral globin gene.
+
+<|ref|>image<|/ref|><|det|>[[66, 76, 608, 348]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[60, 357, 606, 372]]<|/det|>
+The gold elements are pseudogenes. Explain how they could have arisen after gene duplication.
+
+<|ref|>text<|/ref|><|det|>[[58, 391, 466, 506]]<|/det|>
+(Figure 21.14). Each of these genes was later duplicated several times, and the copies then diverged from each other in sequence, yielding the current family members. In fact, the common ancestral globin gene also gave rise to the oxygen-binding muscle protein myoglobin and to the plant protein leghemoglobin. The latter two proteins function as monomers, and their genes are included in a “globin superfamily.”
+
+<|ref|>text<|/ref|><|det|>[[58, 507, 468, 722]]<|/det|>
+After the duplication events, the differences between the genes in the globin families undoubtedly arose from mutations that accumulated in the gene copies over many generations. The current model is that the necessary function provided by an  \( \alpha \) -globin protein, for example, was fulfilled by one gene, while other copies of the  \( \alpha \) -globin gene accumulated random mutations. Many mutations may have had an adverse effect on the organism, and others may have had no effect. However, a few mutations must have altered the function of the protein product in a way that benefitted the organism at a particular life stage without substantially changing the protein’s oxygen-carrying function. Presumably, natural selection acted on these altered genes, maintaining them in the population.
+
+<|ref|>text<|/ref|><|det|>[[58, 722, 466, 838]]<|/det|>
+In the Scientific Skills Exercise, you can compare amino acid sequences of the globin family proteins and see how such comparisons were used to generate the model for globin gene evolution shown in Figure 21.14. The existence of several pseudogenes among the functional globin genes provides additional evidence for this model: Random mutations in these “genes” over evolutionary time have destroyed their function.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 851, 368, 868]]<|/det|>
+## Evolution of Genes with Novel Functions
+
+<|ref|>text<|/ref|><|det|>[[58, 872, 450, 922], [640, 43, 904, 141]]<|/det|>
+In the evolution of the globin gene families, gene duplication and subsequent divergence produced family members whose protein products performed similar functions (oxygen transport). Alternatively, one copy of a duplicated gene can undergo alterations that lead to a completely new function for the protein product. The genes for lysozyme and  \( \alpha \) -lactalbumin are a good example.
+
+<|ref|>text<|/ref|><|det|>[[640, 143, 904, 390], [505, 391, 905, 589]]<|/det|>
+Lysozyme is an enzyme that helps protect animals against bacterial infection by hydrolyzing bacterial cell walls (see Visualizing Figure 5.16);  \( \alpha \) -lactalbumin is a nonenzymatic protein that plays a role in milk production in mammals. The two proteins are quite similar in their amino acid sequences and three-dimensional structures (Figure 21.15). Both genes are found in mammals, but only the lysozyme gene is present in birds. These findings suggest that at some time after the lineages leading to mammals and birds had separated, the
+lysozyme gene was duplicated in the mammalian lineage but not in the avian lineage. Subsequently, one copy of the duplicated lysozyme gene evolved into a gene encoding  \( \alpha \) -lactalbumin, a protein with a completely new function known, but it will be exciting to discover whether they are as different as the functions of lysozyme and  \( \alpha \) -lactalbumin.
+
+<|ref|>text<|/ref|><|det|>[[506, 590, 907, 673]]<|/det|>
+Besides the duplication and divergence of whole genes, rearrangement of existing DNA sequences within genes has also contributed to genome evolution. The presence of introns may have promoted the evolution of new proteins by facilitating the duplication or shuffling of exons, as we’ll see next.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 696, 840, 734]]<|/det|>
+## Rearrangements of Parts of Genes: Exon Duplication and Exon Shuffling
+
+<|ref|>text<|/ref|><|det|>[[506, 739, 906, 923]]<|/det|>
+Recall from Concept 17.3 that an exon often codes for a protein domain, a distinct structural and functional region of a protein molecule, such as the WD40 domain in Figure 21.3. We’ve already seen that unequal crossing over during meiosis can lead to duplication of a gene on one chromosome and its loss from the homologous chromosome (see Figure 21.13). By a similar process, a particular exon within a gene could be duplicated on one chromosome and deleted from the other. The gene with the duplicated exon would code for a protein containing a second copy of the encoded domain. This change in the protein’s structure might

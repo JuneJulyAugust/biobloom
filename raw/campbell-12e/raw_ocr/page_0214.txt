@@ -1,0 +1,76 @@
+<|ref|>sub_title<|/ref|><|det|>[[59, 51, 375, 71]]<|/det|>
+## PROBLEM-SOLVING EXERCISE
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 97, 339, 123]]<|/det|>
+## Can a skin wound turn deadly?
+
+<|ref|>image<|/ref|><|det|>[[80, 122, 325, 240]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[78, 246, 365, 409], [390, 85, 903, 127]]<|/det|>
+Staphylococcus aureus (S. aureus) is a common bacterial species found on the surface of healthy skin that can turn into a serious pathogen if introduced into tissue through cut or abrasion. Once S. aureus cells enter the body and reach a certain density, they secrete a toxin that kills body cells and contributes significantly to inflammation and damage. Because about one in 100 people carry a strain of S. aureus that is resistant to common antibiotics, a minor infection can turn permanently harmful or even deadly.
+Cells sense their own population density by quorum sensing, and at a certain density they start to secrete toxin. In this exercise, you will analyze whether blocking quorum sensing can stop S. aureus from producing toxin.
+
+<|ref|>text<|/ref|><|det|>[[391, 134, 898, 199]]<|/det|>
+Your Approach In S. aureus, quorum sensing involves two separate signal transduction pathways. Two candidate synthetic peptides (short proteins), called peptides 1 and 2, have been proposed to interfere with S. aureus quorum-sensing pathways. Your job is to test each potential inhibitor of quorum sensing to see if it blocks either or both of the pathways that lead to toxin production.
+
+<|ref|>text<|/ref|><|det|>[[392, 199, 892, 253]]<|/det|>
+For your experiment, you grow four cultures of S. aureus to a standardized high density and measure the concentration of toxin in the culture. The control culture contains no peptide. The other cultures have one or both candidate inhibitory peptides mixed into the growth medium before starting the cultures.
+
+<|ref|>sub_title<|/ref|><|det|>[[395, 260, 475, 274]]<|/det|>
+## Your Data
+
+<|ref|>image<|/ref|><|det|>[[422, 279, 808, 468]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[62, 481, 375, 548], [410, 486, 880, 513]]<|/det|>
+Instructors: A version of this Problem-Solving Exercise can be assigned in Mastering Biology. Or a more extensive investigation called “Solve It: Is It Possible to Treat Bacterial Infections Without Traditional Antibiotics?” can be assigned.
+Data from N. Balaban et al., Treatment of Staphylococcus aureus biofilm infection by the quorum-sensing inhibitor RIP, Antimicrobial Agents and Chemotherapy 51(6):2226–2229 (2007).
+
+<|ref|>sub_title<|/ref|><|det|>[[411, 520, 515, 535]]<|/det|>
+## Your Analysis
+
+<|ref|>text<|/ref|><|det|>[[411, 537, 816, 551]]<|/det|>
+1. Rank the cultures according to toxin production, from most to least.
+
+<|ref|>text<|/ref|><|det|>[[411, 553, 872, 580]]<|/det|>
+2. Which, if any, of the cultures with peptide(s) resulted in a toxin concentration similar to the control culture? What is your evidence for this?
+
+<|ref|>text<|/ref|><|det|>[[411, 581, 875, 608]]<|/det|>
+3. Was there an additive effect on toxin production when peptides 1 and 2 were both present in the growth medium? What is your evidence for this?
+
+<|ref|>text<|/ref|><|det|>[[411, 609, 891, 649]]<|/det|>
+4. Based on these data, would you hypothesize that peptides 1 and 2 act on the same quorum-sensing pathway leading to toxin production or on two different pathways? What is your reasoning?
+
+<|ref|>text<|/ref|><|det|>[[411, 650, 866, 677]]<|/det|>
+5. Do these data suggest a possible treatment for antibiotic-resistant S. aureus infections? What else would you want to know to investigate this further?
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 699, 195, 713]]<|/det|>
+## Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[78, 712, 370, 725]]<|/det|>
+HHMI Video: Interview with Bonnie Bassler
+
+<|ref|>text<|/ref|><|det|>[[78, 725, 395, 739]]<|/det|>
+BBC Video: Brushing Your Teeth Can Save Your Life
+
+<|ref|>image<|/ref|><|det|>[[410, 708, 468, 738]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[516, 701, 835, 741]]<|/det|>
+## Mastering Biology Interview with Bonnie Bassler: Exploring how bacteria communicate with each other
+
+<|ref|>image<|/ref|><|det|>[[845, 697, 902, 747]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[60, 757, 458, 855], [510, 756, 904, 923]]<|/det|>
+factor that binds only to receptors on the other type of cell. When exposed to each other’s mating factors, a pair of cells of opposite type change shape, grow toward each other, and fuse (mate). The new a/ \( \alpha \)  cell contains all the genes of both unicellular and mul-
+original cells, providing advantages to the cell’s descendants,
+which arise by subsequent cell divisions.
+The unique match between mating factor and receptor is key to ensuring mating only between cells of the same species of yeast. How does the binding of a mating factor by the yeast cell-surface receptor initiate a signal that brings about
+
+<|ref|>image<|/ref|><|det|>[[884, 699, 901, 747]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[511, 757, 904, 923]]<|/det|>
+the cellular response of mating? This occurs in a series of three major steps—signal reception, signal transduction, and cellular response—called a signal transduction pathway. Many such pathways exist in the cells of both unicellular and multicellular organisms. In fact, the molecular details of signal transduction in yeasts and mammals are strikingly similar, even though it’s been over a billion years since they shared a common ancestor. This similarity suggests that early versions of cell-signaling mechanisms evolved well before the first multicellular organisms appeared on Earth.

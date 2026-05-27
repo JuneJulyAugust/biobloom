@@ -1,0 +1,37 @@
+<|ref|>text<|/ref|><|det|>[[88, 65, 470, 106]]<|/det|>
+1. VISUAL SKILLS During the redox reaction in glycolysis (see step 6 in Figure 9.8), which one of the molecules acts as the oxidizing agent? The reducing agent?
+
+<|ref|>text<|/ref|><|det|>[[260, 109, 475, 123]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 143, 200, 159]]<|/det|>
+## CONCEPT 9.3
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 168, 432, 264]]<|/det|>
+## After pyruvate is oxidized,
+the citric acid cycle completes
+the energy-yielding oxidation
+of organic molecules
+
+<|ref|>text<|/ref|><|det|>[[90, 269, 496, 403]]<|/det|>
+Glycolysis releases less than a quarter of the chemical energy in glucose that can be harvested by cells; most of the energy remains stockpiled in the two molecules of pyruvate. When  \( O_{2} \)  is present, the pyruvate in eukaryotic cells enters a mitochondrion, where the oxidation of glucose is completed. In aerobically respiring prokaryotic cells, this process occurs in the cytosol. (Later in the chapter, we’ll examine other fates for pyruvate—for example, when  \( O_{2} \)  is unavailable or in a prokaryote that is unable to use  \( O_{2} \) .)
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 425, 417, 444]]<|/det|>
+## Oxidation of Pyruvate to Acetyl CoA
+
+<|ref|>text<|/ref|><|det|>[[90, 448, 496, 533], [531, 42, 933, 192]]<|/det|>
+Upon entering the mitochondrion via active transport, pyruvate is first converted to a compound called acetyl coenzyme A, or acetyl CoA (Figure 9.9). This step, linking glycolysis and the citric acid cycle, is carried out by a multienzyme complex that catalyzes three reactions: ① Pyruvate’s carboxyl group ▼ Figure 9.9 Oxidation of pyruvate to acetyl CoA, the step before the citric acid cycle. Pyruvate enters the mitochondrion through a transport protein and is processed by a complex of several enzymes known as pyruvate dehydrogenase (shown in the computer-generated image based on cryo-EMs). This complex catalyzes the three numbered steps, which are described in the text. The  \( CO_{2} \)  molecule will diffuse out of the cell. The NADH will be used in oxidative phosphorylation. The acetyl group of acetyl CoA will enter the citric acid cycle. (Coenzyme A is abbreviated S-CoA when it is attached to a molecule, emphasizing its sulfur atom, S.)
+
+<|ref|>image<|/ref|><|det|>[[532, 201, 945, 480]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[533, 511, 861, 528]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: Acetyl CoA
+
+<|ref|>text<|/ref|><|det|>[[95, 563, 446, 589]]<|/det|>
+The energy payoff phase occurs after glucose is split into two three-carbon sugars. Thus, the coefficient 2 precedes all molecules in this phase.
+
+<|ref|>figure_title<|/ref|><|det|>[[405, 600, 620, 615]]<|/det|>
+GLYCOLYSIS: Energy Payoff Phase
+
+<|ref|>image<|/ref|><|det|>[[0, 632, 940, 930]]<|/det|>

@@ -1,0 +1,29 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 486, 158]]<|/det|>
+and enzymes destroy more  \( P_{fr} \)  than  \( P_{r} \) . In some plant species,  \( P_{fr} \)  present at sundown slowly converts to  \( P_{r} \) . In darkness, there is no means for the  \( P_{r} \)  to be reconverted to  \( P_{fr} \) , but upon illumination, the  \( P_{fr} \)  level suddenly increases again as  \( P_{r} \)  is rapidly converted. This increase in  \( P_{fr} \)  each day at dawn resets the biological clock: Bean leaves reach their most extreme night position 16 hours after dawn.
+
+<|ref|>text<|/ref|><|det|>[[89, 159, 491, 257]]<|/det|>
+In nature, interactions between phytochrome and the biological clock enable plants to measure the passage of night and day. The relative lengths of night and day, however, change over the course of the year (except at the equator). Plants use this change to adjust activities in timing with the seasons.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 283, 479, 303]]<|/det|>
+## Photoperiodism and Responses to Seasons
+
+<|ref|>text<|/ref|><|det|>[[89, 307, 491, 473]]<|/det|>
+Imagine the consequences if a plant produced flowers when pollinators were not present or if a deciduous tree produced leaves in the middle of winter. Seasonal events are of critical importance in the life cycles of most plants. Seed germination, flowering, and the onset and breaking of bud dormancy are all stages that usually occur at specific times of the year. The environmental cue that plants use to detect the time of year is the change in day length (photoperiod). A physiological response to specific night or day lengths, such as flowering, is called photoperiodism.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 487, 405, 504]]<|/det|>
+## Photoperiodism and Control of Flowering
+
+<|ref|>text<|/ref|><|det|>[[89, 508, 485, 690]]<|/det|>
+An early clue to how plants detect seasons came from a mutant variety of tobacco, Maryland Mammoth, that grew tall but failed to flower during summer. It finally bloomed in a greenhouse in December. After trying to induce earlier flowering by varying temperature, moisture, and mineral nutrition, researchers learned that the shortening days of winter stimulated this variety to flower. Experiments revealed that flowering occurred only if the photoperiod was 14 hours or shorter. This variety did not flower during summer because at Maryland’s latitude the photoperiods were too long.
+
+<|ref|>text<|/ref|><|det|>[[89, 691, 488, 923], [530, 43, 933, 374]]<|/det|>
+The researchers called Maryland Mammoth a short-day plant because it apparently required a light period shorter than a critical length to flower. Chrysanthemums, poinsettias, and some soybean varieties are 14 hours or longer. Radishes, lettuce, irises, and many cereal varieties are also long-day plants. Day-neutral plants, such as tomatoes, rice, and dandelions, are unaffected by photoperiod and flower when they reach a certain stage of maturity, regardless of photoperiod.
+Critical Night Length In the 1940s, researchers learned that flowering in short- and long-day plants is actually controlled by night length, not day length (photoperiod). Many of these scientists worked with cocklebur (Xanthium strumarium), a short-day plant that flowers only when days are 16 hours or shorter (and nights are at least 8 hours long). These researchers found that if the photoperiod is broken by a brief exposure to darkness, flowering proceeds. However, if the night length is interrupted by even a few minutes of dim light, cocklebur will not flower, and this turned out to be true for other short-day plants as well (Figure 39.19a). Cocklebur is unresponsive to day length, but it requires at least 8 hours of continuous darkness to flower. Short-day plants are really long-night plants, but the older term is embedded firmly in the lexicon of plant physiology. Similarly, long-day plants are actually short-night plants. A long-day plant grown under long-night conditions that would not normally induce flowering will flower if the night length is interrupted by a few minutes of light (Figure 39.19b).
+
+<|ref|>text<|/ref|><|det|>[[530, 375, 933, 508]]<|/det|>
+Notice that long-day plants are not distinguished from short-day plants by an absolute night length. Instead, they are distinguished by whether the critical night length sets a maximum number of hours of darkness required for flowering (long-day plants) or a minimum number of hours of darkiness required for flowering (short-day plants). In both cases, the actual number of hours in the critical night length is specific to each species of plant.
+
+<|ref|>figure_title<|/ref|><|det|>[[532, 540, 870, 555]]<|/det|>
+Figure 39.19 Photoperiodic control of flowering.
+
+<|ref|>image<|/ref|><|det|>[[533, 559, 934, 920]]<|/det|>

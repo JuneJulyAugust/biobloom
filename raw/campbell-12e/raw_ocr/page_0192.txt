@@ -1,0 +1,52 @@
+<|ref|>text<|/ref|><|det|>[[61, 42, 464, 225]]<|/det|>
+As Figure 10.5 indicates, the thylakoids of the chloroplast are the sites of the light reactions, while the Calvin cycle occurs in the stroma. On the outside of the thylakoids, during the light reactions, molecules of  \( NADP^{+} \) and ADP pick up electrons and phosphate, respectively, and  \( NADPH \)  and ATP are then released to the stroma, where they play crucial roles in the Calvin cycle. The two stages of photosynthesis are treated in this figure as metabolic modules that take in ingredients and crank out products. In the next two sections, we’ll look more closely at how the two stages work, beginning with the light reactions.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 254, 214, 268]]<|/det|>
+## CONCEPT CHECK 10.2
+
+<|ref|>text<|/ref|><|det|>[[66, 274, 445, 314]]<|/det|>
+1. MAKE CONNECTIONS How do the CO \( _{2} \)  molecules used in photosynthesis reach and enter the chloroplasts inside leaf cells? (See Concept 7.2.)
+
+<|ref|>text<|/ref|><|det|>[[65, 317, 443, 344]]<|/det|>
+2. Explain how the use of an oxygen isotope helped elucidate the chemistry of photosynthesis.
+
+<|ref|>text<|/ref|><|det|>[[65, 346, 438, 411]]<|/det|>
+3. WHAT IF? The Calvin cycle requires ATP and NADPH, products of the light reactions. If a classmate asserted that the light reactions don’t depend on the Calvin cycle and, with continual light, could just keep on producing ATP and NADPH, how would you respond?
+
+<|ref|>text<|/ref|><|det|>[[234, 415, 448, 429]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[72, 476, 181, 491]]<|/det|>
+## CONCEPT 10.3
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 501, 430, 571]]<|/det|>
+## The light reactions convert solar energy to the chemical energy of ATP and NADPH
+
+<|ref|>text<|/ref|><|det|>[[64, 578, 465, 661]]<|/det|>
+Chloroplasts are chemical factories powered by the sun. Their thylakoids transform light energy into the chemical energy of ATP and NADPH. To better understand the conversion of light to chemical energy, we need to know about some important properties of light.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 683, 273, 703]]<|/det|>
+## The Nature of Sunlight
+
+<|ref|>text<|/ref|><|det|>[[64, 707, 465, 806]]<|/det|>
+Light is a form of energy known as electromagnetic energy, also called electromagnetic radiation. Electromagnetic energy travels in rhythmic waves analogous to those created by drum-ping a pebble into a pond. Electromagnetic waves, however, are disturbances of electric and magnetic fields rather than disturbances of a material medium such as water.
+
+<|ref|>text<|/ref|><|det|>[[64, 807, 463, 923], [503, 42, 896, 126]]<|/det|>
+The distance between the crests of electromagnetic waves is called the wavelength. Wavelengths range from less than a nanometer (for gamma rays) to more than a kilometer (for radio waves). This entire range of radiation is known as the electromagnetic spectrum (Figure 10.6). The segment most important to life is the narrow band from about 380 nm to 740 nm in wavelength. This radiation is known as
+▼ Figure 10.6 The electromagnetic spectrum. White light is a mixture of all wavelengths of visible light. A prism can sort white light into its component colors by bending light of different wavelengths at different angles. (Droplets of water in the atmosphere can act as prisms, causing a rainbow to form.) Visible light drives photosynthesis.
+
+<|ref|>image<|/ref|><|det|>[[506, 135, 899, 368]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 408, 897, 441], [502, 442, 896, 607]]<|/det|>
+visible light because it can be detected as various colors by the human eye.
+The model of light as waves explains many of light’s properties, but in certain respects light behaves as though it consists of discrete particles, called photons. Photons are not tangible objects, but they act like objects in the path of light as it travels. The distance between two photons is called their wavelength, which can be measured in meters or centimeters.
+
+<|ref|>text<|/ref|><|det|>[[502, 608, 904, 708]]<|/det|>
+Although the sun radiates the full spectrum of electromagnetic energy, the atmosphere acts like a selective window, allowing visible light to pass through while screening out a substantial fraction of other radiation. The part of the spectrum we can see—visible light—is also the radiation that drives photosynthesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 730, 739, 770]]<|/det|>
+## Photosynthetic Pigments: The Light Receptors
+
+<|ref|>text<|/ref|><|det|>[[502, 774, 910, 924]]<|/det|>
+When light meets matter, it may be reflected, transmitted, or absorbed. Substances that absorb visible light are known as pigments. Different pigments absorb light of different wavelengths, and the wavelengths that are absorbed disappear. If a pigment is illuminated with white light, the color we see is the color most reflected or transmitted by the pigment. (If a pigment absorbs all wavelengths, it appears black.) We see green when we look at a leaf because chlorophyll absorbs violet-blue and red light while transmitting and reflecting green light.

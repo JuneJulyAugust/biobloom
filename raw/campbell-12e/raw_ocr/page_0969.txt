@@ -1,0 +1,39 @@
+<|ref|>sub_title<|/ref|><|det|>[[92, 43, 270, 61]]<|/det|>
+## Antibodies as Tools
+
+<|ref|>text<|/ref|><|det|>[[90, 66, 361, 232]]<|/det|>
+Antibodies that an animal produces after exposure to an antigen are the products of many different clones of plasma cells, each specific for a different epitope. However, antibodies can also be prepared from a single clone of B cells grown in culture. The monoclonal antibodies produced by such a culture are identical and specific for the same epitope on an antigen.
+
+<|ref|>text<|/ref|><|det|>[[90, 233, 361, 464]]<|/det|>
+Monoclonal antibodies have provided the basis for many recent advances in medical diagnosis and treatment. For example, home pregnancy test kits use monoclonal antibodies to detect human chorionic gonadotropin (hCG). Because hCG is produced as soon as an embryo implants in the uterus (see Concept 46.5), the presence of this hormone in a woman’s urine is a reliable indicator for a very early stage of pregnancy. Monoclonal antibodies are also being used as therapies for a growing number of human diseases, including many cancers.
+
+<|ref|>text<|/ref|><|det|>[[90, 465, 361, 648]]<|/det|>
+One recently developed antibody tool uses a single drop of blood to identify every virus that a person has encountered through infection or vaccination (Figure 43.25). To detect the antibodies formed against these viruses, researchers generated a set of nearly 100,000 bacteriophages, each of which displays a different peptide from one of the roughly 200 species of viruses that infect humans.
+
+<|ref|>figure_title<|/ref|><|det|>[[381, 43, 944, 84]]<|/det|>
+▼ Figure 43.25 A comprehensive test for past viral encounters. By combining the power of DNA sequencing with the specificity of antigen recognition by antibodies, researchers can identify every virus that a person’s immune system has encountered during the person’s lifetime.
+
+<|ref|>image<|/ref|><|det|>[[381, 90, 941, 653]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[760, 140, 936, 288], [761, 319, 941, 492]]<|/det|>
+Viruses that infect humans have unique peptides on their surface (insets). By introducing short DNA sequences from all known human viruses into copies of a bacteriophage genome, researchers generated a collection of 100,000 bacteriophages, each displaying many copies of one viral peptide.
+The bacteriophages are combined with serum from a drop of a person’s blood. The serum contains antibodies, some of which were produced in response to exposure to viruses. Any antibody that is specific for a viral peptide binds to a bacteriophage displaying that peptide. Bacteriophages displaying peptides from viruses never encountered are not recognized.
+
+<|ref|>text<|/ref|><|det|>[[761, 574, 936, 650]]<|/det|>
+3 DNA sequencing of bacteriophages to which antibodies are bound identifies the complete set of viruses to which a person has been exposed.
+
+<|ref|>sub_title<|/ref|><|det|>[[92, 664, 260, 683]]<|/det|>
+## Immune Rejection
+
+<|ref|>text<|/ref|><|det|>[[90, 688, 495, 920], [380, 663, 922, 690]]<|/det|>
+Like pathogens, cells from another person can be recognized as foreign and attacked by immune defenses. For example, skin transplanted from one person to a genetically nonidentical person will look healthy for a week or so but will then be destroyed (rejected) by the recipient's immune response. It turns out that MHC molecules are a primary cause of rejection. Why? Each of us expresses MHC proteins from more than a dozen different MHC genes. Furthermore, there are more than 100 different versions, or alleles, of human MHC genes. As a consequence, the sets of MHC proteins on cell surfaces are likely to differ between any two people, except identical twins. Such differences can stimulate an immune response in the recipient of a transplant or graft, causing rejection. To minimize rejection of a transplant
+
+<|ref|>text<|/ref|><|det|>[[530, 707, 933, 790]]<|/det|>
+or graft, surgeons use donor tissue bearing MHC molecules that match those of the recipient as closely as possible. In addition, the recipient takes medicines that suppress immune responses (but as a result leave the recipient more susceptible to infections).
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 815, 640, 832]]<|/det|>
+## Blood Groups
+
+<|ref|>text<|/ref|><|det|>[[530, 836, 930, 919]]<|/det|>
+In the case of blood transfusions, the recipient’s immune system can recognize glycoproteins on the surface of blood cells as foreign, triggering an immediate and devastating reaction. To avoid this danger, the so-called ABO blood groups of the donor and recipient must be taken into account. Red blood

@@ -1,0 +1,152 @@
+<|ref|>sub_title<|/ref|><|det|>[[98, 73, 435, 119]]<|/det|>
+## External signals are converted to responses within the cell
+
+<|ref|>text<|/ref|><|det|>[[95, 125, 492, 207]]<|/det|>
+Scientists think that signaling mechanisms first evolved hundreds of millions of years ago in ancient prokaryotes and single-celled eukaryotes and then were adapted for new uses in their multicellular descendants. So let’s begin by considering signaling in some examples of single-celled organisms: bacteria and yeasts.
+
+<|ref|>sub_title<|/ref|><|det|>[[96, 217, 330, 236]]<|/det|>
+## Evolution of Cell Signaling
+
+<|ref|>text<|/ref|><|det|>[[95, 241, 492, 373]]<|/det|>
+Biological Research During the 1970s suggested that bacterial cells—somewhat surprisingly, since they are single-celled organisms—were capable of signaling to each other. Since then, we have come to understand that cell signaling is critical among prokaryotes. Bacterial cells secrete molecules that can be detected by other bacterial cells (Figure 11.2). Sensing the concentration of such signaling molecules allows bacteria to monitor their own local cell density, a phenomenon called quorum sensing.
+
+<|ref|>text<|/ref|><|det|>[[95, 374, 491, 457]]<|/det|>
+Quorum sensing allows bacterial populations to coordinate the behavior of all cells in a population in activities that require a given density of cells acting at the same time. One example is formation of a biofilm, an aggregation of bacterial cells attached to a surface by molecules secreted by the cells, but only after the
+
+<|ref|>text<|/ref|><|det|>[[95, 481, 486, 550]]<|/det|>
+Figure 11.2 Communication among bacteria. Soil-dwelling bacteria called myxobacteria (“slime bacteria”) use chemical signals to share information about nutrient availability. When food is scarce, starving cells secrete a signaling molecule that stimulates neighboring cells to aggregate. The cells form a structure called
+
+<|ref|>image<|/ref|><|det|>[[102, 558, 280, 668]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[288, 550, 485, 644], [287, 645, 465, 643]]<|/det|>
+a fruiting body that produces spores, thick-walled cells that can survive until the environment improves. The myxobacteria shown here are the species Myxococcus xanthus (steps 1–3, SEMs; lower photo, LM).
+
+<|ref|>image<|/ref|><|det|>[[101, 675, 280, 736]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[102, 676, 241, 700], [101, 714, 146, 728]]<|/det|>
+Individual rod-shaped cells
+0.5 mm
+
+<|ref|>image<|/ref|><|det|>[[101, 738, 280, 799]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 850, 202, 890], [275, 765, 431, 780]]<|/det|>
+3 Spore-forming structure (fruiting body)
+2 Aggregation in progress
+
+<|ref|>image<|/ref|><|det|>[[101, 802, 280, 861]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[180, 907, 270, 921], [286, 800, 425, 816]]<|/det|>
+Fruiting bodies
+2.5 mm
+
+<|ref|>image<|/ref|><|det|>[[280, 655, 430, 759]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[285, 876, 297, 921], [303, 875, 315, 920]]<|/det|>
+2.5 mm
+
+<|ref|>image<|/ref|><|det|>[[280, 816, 429, 925]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[529, 43, 926, 191], [530, 192, 920, 190]]<|/det|>
+cells have reached a certain density. The biofilm protects the cells in it, and they often derive nutrition from the surface they are on. Biofilms are believed to be involved in up to 80% of all human bacterial infections. You have probably encountered biofilms many times, perhaps without realizing it. The slimy coating on a fallen log or on leaves lying on a forest path, and even the film on your teeth each morning, are examples of bacterial biofilms. In fact, tooth-brushing and flossing disrupt biofilms that would otherwise cause cavities and gum disease.
+Another example of bacterial behavior coordinated by
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 190]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 190, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 192]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 920, 191]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 202]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 202, 920, 207]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bac-
+
+<|ref|>text<|/ref|><|det|>[[530, 207, 920, 222]]<|/det|>
+teria, which has serious medical implications. Sometimes
+
+<|ref|>text<|/ref|><|det|>[[530, 223, 920, 355]]<|/det|>
+quorum sensing is the secretion of toxins by infectious bacteria, which has serious medical implications. Sometimes quorum sensing is the secretion of toxins by infectious bacteria, which has serious medical implications.
+
+<|ref|>text<|/ref|><|det|>[[530, 357, 922, 457]]<|/det|>
+Now let’s look at an example of cell signaling in yeasts (single-celled fungi). Cells of the yeast Saccharomyces cerevisiae—which are used to make bread, wine, and beer—identify their sexual mates by chemical signaling when they reproduce sexually. There are two sexes, or mating types, called a and  \( \alpha \)  (Figure 11.3). Each type secretes a specific
+
+<|ref|>text<|/ref|><|det|>[[530, 481, 920, 550]]<|/det|>
+Figure 11.3 Communication between mating yeast cells.
+Saccharomyces cerevisiae cell use chemical signaling to identify the opposite mating type and initiate the mating process. The two mating types and their corresponding chemical signaling molecules, or mating factors, are called a and  \( \alpha \) .
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 576, 636, 590]]<|/det|>
+## Exchange of
+
+<|ref|>text<|/ref|><|det|>[[549, 591, 650, 682]]<|/det|>
+spores, which are the survival units of the two mating types and their corresponding chemical signaling molecules, or
+
+<|ref|>text<|/ref|><|det|>[[531, 737, 675, 804]]<|/det|>
+Exchange of mating factors.
+Each mating cell type secretes a mating factor that binds to receptors on the other mating type.
+
+<|ref|>image<|/ref|><|det|>[[680, 564, 936, 681]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 855, 690, 909], [710, 682, 767, 708]]<|/det|>
+2 Mating. Binding of the factors to receptor includes changes in the cells that lead to their fusion.
+α factor
+
+<|ref|>text<|/ref|><|det|>[[800, 680, 828, 691]]<|/det|>
+α
+
+<|ref|>image<|/ref|><|det|>[[682, 679, 930, 850]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[852, 682, 920, 708]]<|/det|>
+α
+
+<|ref|>image<|/ref|><|det|>[[681, 850, 879, 936]]<|/det|>

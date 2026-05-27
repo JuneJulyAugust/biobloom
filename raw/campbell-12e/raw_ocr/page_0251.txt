@@ -1,0 +1,95 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 121, 364, 138]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[86, 151, 470, 178]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 190, 196, 204]]<|/det|>
+## CONCEPT 12.1
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 209, 443, 240]]<|/det|>
+## Most cell division results in genetically identical daughter cells (pp. 235–237)
+
+<|ref|>text<|/ref|><|det|>[[87, 247, 483, 285]]<|/det|>
+- Unicellular organisms reproduce by cell division; multicellular organisms depend on cell division for their development from a fertilized egg and for growth and repair.
+
+<|ref|>text<|/ref|><|det|>[[87, 286, 490, 375]]<|/det|>
+- The genetic material (DNA) of a cell—is part-
+tioned among chromosomes. Each eukaryotic chromosome
+consists of one DNA molecule associated with many proteins.
+Together, the complex of DNA and associated proteins is called
+chromatin. The chromatin of a chromosome exists in different
+states of condensation at different times. In animals, gametes
+have one set of chromosomes and somatic cells have two sets.
+
+<|ref|>text<|/ref|><|det|>[[87, 375, 491, 490]]<|/det|>
+- Cells replicate their genetic material before they divide, each daughter cell receiving a copy of the DNA. Prior to cell division, chromosomes are duplicated. Each one then consists of two identical sister chromatids joined along their lengths by sister chromatid cohesion and held most tightly together at a constricted region at the centromeres. When this cohesion is broken, the chromatids separate during cell division, becoming the chromosomes of the daughter cells. Eukaryotic cell division consists of mitosis (division of the nucleus) and cytokinesis (division of the cytoplasm).
+
+<|ref|>text<|/ref|><|det|>[[86, 499, 468, 525]]<|/det|>
+Differentiate between these terms: chromosome, chromatin, and chromatid.
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 540, 196, 554]]<|/det|>
+## CONCEPT 12.2
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 559, 490, 591]]<|/det|>
+## The mitotic phase alternates with interphase in the cell cycle (pp. 237–244)
+
+<|ref|>text<|/ref|><|det|>[[87, 597, 464, 622]]<|/det|>
+- Cell division is part of the cell cycle, an ordered sequence of events in the life of a cell.
+
+<|ref|>text<|/ref|><|det|>[[87, 623, 488, 675], [535, 116, 935, 231]]<|/det|>
+- Between divisions, a cell is in interphase: the G₁, S, and G₂ phases. The cell grows throughout an interphase, with DNA being replicated during the synthesis (S) phase. Mitosis and cytokinesis make up the mitotic (M) phase of the cell cycle.
+- The mitotic spindle, made up of microtubules, controls chromosome movement mitosis. In animal cells, it arises from the centrosomes and includes spindle microtubules and asters. Some spindle microtubules attach to the kinetochores of chromosomes and move the chromosomes to the metaphase plate. After sister chromatids separate, motor proteins move them along kinetochore microtubules toward opposite ends of the cell. The cell elongates when motor proteins push nonkinetochore microtubules from opposite poles away from each other.
+
+<|ref|>image<|/ref|><|det|>[[87, 680, 510, 914]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[536, 231, 933, 307], [535, 308, 935, 372]]<|/det|>
+- Mitosis is usually followed by cytokinesis. Animal cells carry out cytokinesis by cleavage, and plant cells form a cell plate.
+- During binary fission in bacteria, the chromosome replicates and the daughter chromosomes actively move apart. Some of the proteins involved in bacterial binary fission are related to eukaryotic actin and tubulin.
+- Since prokaryotes preceded eukaryotes by more than a billion years, it is likely that mitosis evolved from prokaryotic cell division. Certain unicellular eukaryotes exhibit mechanisms of cell division that may be similar to those of ancestors of existing eukaryotes. Such mechanisms might represent intermediate steps in the evolution of mitosis.
+
+<|ref|>text<|/ref|><|det|>[[535, 380, 933, 407]]<|/det|>
+? In which of the three phases of interphase and the stages of mitosis do chromosomes exist as single DNA molecules?
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 425, 641, 440]]<|/det|>
+## CONCEPT 12.3
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 445, 920, 476]]<|/det|>
+## The eukaryotic cell cycle is regulated by a molecular control system (pp. 244–250)
+
+<|ref|>text<|/ref|><|det|>[[536, 483, 920, 508]]<|/det|>
+• Signaling molecules present in the cytoplasm regulate progress through the cell cycle.
+
+<|ref|>text<|/ref|><|det|>[[536, 509, 935, 610]]<|/det|>
+- In the cell cycle control system, cyclic changes in regulatory proteins—including cyclins and cyclin-dependent kinases (Cdks)—work as a cell cycle clock. The cell cycle stops at specific checkpoints until a go-ahead signal is received; important checkpoints occur in  \( G_{1} \) ,  \( G_{2} \) , and M phases. Internal and external signals control the cell cycle checkpoints via signal transduction pathways. Most cells exhibit density-dependent inhibition of cell division as well as anchorage dependence.
+
+<|ref|>text<|/ref|><|det|>[[536, 610, 928, 662]]<|/det|>
+- Cancer cells elude normal cell cycle regulation and divide unchecked, forming tumors. Malignant tumors invade nearby tissues and can undergo metastasis, exporting cancer cells to other sites, where they may form secondary tumors.
+
+<|ref|>text<|/ref|><|det|>[[535, 671, 914, 698]]<|/det|>
+? Explain the significance of the G₁, G₂, and M checkpoints and the go-ahead signals involved in the cell cycle control system.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 722, 808, 739]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[536, 760, 927, 787]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[535, 799, 883, 815]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[537, 821, 933, 859]]<|/det|>
+1. Through a microscope, you can see a cell plate beginning to develop across the middle of a cell and nuclei forming on either side of the cell plate. This cell is most likely
+
+<|ref|>text<|/ref|><|det|>[[558, 860, 840, 873]]<|/det|>
+(A) an animal cell in the process of cytokinesis.
+
+<|ref|>text<|/ref|><|det|>[[559, 874, 822, 887]]<|/det|>
+(B) a plant cell in the process of cytokinesis.
+
+<|ref|>text<|/ref|><|det|>[[560, 888, 724, 900]]<|/det|>
+(C) a bacterial cell dividing.
+
+<|ref|>text<|/ref|><|det|>[[560, 901, 735, 914]]<|/det|>
+(D) a plant cell in metaphase.

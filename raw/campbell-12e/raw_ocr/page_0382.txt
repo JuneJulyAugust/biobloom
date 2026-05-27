@@ -1,0 +1,38 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 461, 124]]<|/det|>
+randomly distributed but are organized into tissues and organs in a particular three-dimensional arrangement. The physical processes that give an organism its shape constitute morphogenesis, the development of the form of an organ and its structures.
+
+<|ref|>text<|/ref|><|det|>[[62, 126, 463, 274]]<|/det|>
+All three processes are rooted in cellular behavior. Even morphogenesis, the shaping of the organism, can be traced back to changes in the shape, motility, and other characteristics of the cells that make up various regions of the embryo. As you have seen, the activities of a cell depend on the genes it expresses and the proteins it produces. Almost all cells in an organism have the same genome; therefore, differential gene expression results from the genes being regulated differently in each cell type.
+
+<|ref|>text<|/ref|><|det|>[[62, 275, 463, 423]]<|/det|>
+In Figure 18.12, you saw a simplified view of how differential gene expression occurs in two cell types, a liver cell and a lens cell. Each of these fully differentiated cells has a particular mix of specific transcription factors that turn on the collection of genes whose products are required in the cell. The fact that both cells arose through a series of mitoses from a common fertilized egg inevitably leads to a question: How do different sets of activators come to be present in the two cells?
+
+<|ref|>text<|/ref|><|det|>[[62, 424, 461, 607]]<|/det|>
+It turns out that materials placed into the egg by maternal cells set up a sequential program of gene regulation that is carried out as embryonic cells divide, and this program coordinates cell differentiation during embryonic development. To understand how this works, we will consider two basic developmental processes. First, we’ll explore how cells that arise from early embryonic mitoses develop the differences that start each cell along its own differentiation pathway. Second, we’ll see how cellular differentiation leads to one particular cell type, using muscle development as an example.
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 630, 438, 670]]<|/det|>
+## Cytoplasmic Determinants and Inductive Signals
+
+<|ref|>text<|/ref|><|det|>[[62, 674, 461, 806]]<|/det|>
+What generates the first differences among cells in an early embryo? And what controls the differentiation of all the various cell types as development proceeds? You can probably deduce the answer: The specific genes expressed in any particular cell of a developing organism determine its path. Two sources of information, used to varying extents in different species, “tell” a cell which genes to express at any given time during embryonic development.
+
+<|ref|>text<|/ref|><|det|>[[62, 807, 466, 923], [500, 42, 900, 208]]<|/det|>
+One important source of information early in development is the egg’s cytoplasm, which contains both RNA and proteins encoded by the mother’s DNA. The cytoplasm of an unfertilized egg is not homogeneous. Messenger RNAs, proteins, other substances, and organelles are distributed unevenly in the unfertilized egg, and this unevenness has a profound impact on the development of the future embryo in many species. Maternal substances in the egg that influence the course of early development are called cytoplasmic determinants (Figure 18.17a). After fertilization, early mitotic divisions distribute the zygote’s cytoplasm into separate cells. The nuclei of these cells may thus be exposed to different cytoplasmic determinants, depending on which portions of the zygotic cytoplasm a cell received. The combination of cytoplasmic determinants in a cell helps determine its developmental fate by regulating expression of the cell’s genes during the course of cell differentiation.
+
+<|ref|>text<|/ref|><|det|>[[502, 219, 865, 248]]<|/det|>
+▼ Figure 18.17 Sources of developmental information for the early embryo.
+
+<|ref|>image<|/ref|><|det|>[[504, 258, 897, 495]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 509, 891, 581]]<|/det|>
+The unfertilized egg has molecules in its cytoplasm, encoded by the mother's genes, that influence development. Many of these cytoplasmic determinants, like the two shown here, are unevenly distributed in the egg. After fertilization and mitotic division, the cell nuclei of the embryo are exposed to different combinations of cytoplasmic determinants and, as a result, express different genes.
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 598, 694, 614]]<|/det|>
+(b) Induction by nearby cells
+
+<|ref|>image<|/ref|><|det|>[[508, 616, 896, 881]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[510, 890, 875, 918]]<|/det|>
+Cells in the lowest tier of cells are releasing molecules that signal (induce) nearby cells to change their gene expression.

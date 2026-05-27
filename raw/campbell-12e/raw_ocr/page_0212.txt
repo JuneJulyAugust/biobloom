@@ -1,0 +1,78 @@
+<|ref|>sub_title<|/ref|><|det|>[[68, 162, 216, 183]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[64, 191, 325, 222]]<|/det|>
+11.1 External signals are converted to responses within the cell p.213
+
+<|ref|>text<|/ref|><|det|>[[64, 227, 328, 273]]<|/det|>
+11.2 Signal reception: A signaling molecule binds to a receptor, causing it to change shape p. 217
+
+<|ref|>text<|/ref|><|det|>[[64, 277, 325, 337]]<|/det|>
+11.3 Signal transduction: Cascades of molecular interactions transmit signals from receptors to relay molecules in the cell p. 221
+
+<|ref|>text<|/ref|><|det|>[[64, 342, 337, 388]]<|/det|>
+11.4 Cellular response: Cell signaling leads to regulation of transcription or cytoplasmic activities p. 226
+
+<|ref|>text<|/ref|><|det|>[[64, 393, 312, 439]]<|/det|>
+11.5 Apoptosis requires integration of multiple cell-signaling pathways p. 229
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 463, 155, 482]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[63, 486, 345, 579]]<|/det|>
+Make a table: As you read about examples of cell signaling in this chapter, make a table and classify the events of each example into three stages: signal reception, signal transduction, and cellular response.
+
+<|ref|>table<|/ref|><|det|>[[68, 596, 339, 744]]<|/det|>
+<table><tr><td>Example of Cell Signaling</td><td>Signal Reception</td><td>Signal Transduction</td></tr><tr><td rowspan="2">Epinephrine</td><td>Epinephrine binds cell-surface receptor.</td><td>Relay molecules each activate the next molecule.</td></tr><tr><td></td><td>An enzyme is activated that breaks down glycogen into glucose for energy to fight or flee.</td></tr></table>
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 770, 307, 792]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[62, 796, 315, 811]]<|/det|>
+For Students (in eText and Study Area)
+
+<|ref|>text<|/ref|><|det|>[[65, 811, 243, 825]]<|/det|>
+• Get Ready for Chapter 11
+
+<|ref|>text<|/ref|><|det|>[[65, 826, 320, 840]]<|/det|>
+• Animation: Overview of Cell Signaling
+
+<|ref|>text<|/ref|><|det|>[[65, 839, 336, 854]]<|/det|>
+• Animation: Signal Transduction Pathways
+
+<|ref|>text<|/ref|><|det|>[[64, 859, 337, 874]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[65, 874, 310, 901]]<|/det|>
+• Problem-Solving Exercise: Can a Skin Wound Turn Deadly?
+
+<|ref|>text<|/ref|><|det|>[[65, 901, 315, 930]]<|/det|>
+• Tutorial: Cell-Signaling: Transduction and Response
+
+<|ref|>image<|/ref|><|det|>[[355, 130, 997, 421]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[395, 430, 920, 501]]<|/det|>
+Figure 11.1 This impala is fleeing for its life, racing to escape the predatory cheetah nipping at its heels. The impala is breathing rapidly, its heart pounding and its legs pumping furiously. These physiological functions are all part of the impala’s “fight-or-flight” response, driven by hormones released from its adrenal glands at times of stress—in this case, upon sensing the cheetah.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 532, 800, 574]]<|/det|>
+## How does cell signaling fuel the desperate flight of an impala?
+
+<|ref|>text<|/ref|><|det|>[[384, 585, 489, 613]]<|/det|>
+The impala senses a cheetah.
+
+<|ref|>text<|/ref|><|det|>[[384, 648, 498, 700]]<|/det|>
+Its brain signals the adrenal glands to release epinephrine into the blood.
+
+<|ref|>text<|/ref|><|det|>[[377, 743, 511, 796]]<|/det|>
+Signal reception
+An epinephrine molecule binds to a receptor on a muscle cell.
+
+<|ref|>image<|/ref|><|det|>[[516, 580, 900, 720]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[571, 742, 716, 797], [760, 743, 921, 798]]<|/det|>
+Signal transduction relay molecules transmit the signal, ultimately activating an enzyme.
+Cellular response The enzyme breaks down glycogen, releasing glucose that fuels the leg muscles.
+
+<|ref|>image<|/ref|><|det|>[[370, 808, 920, 949]]<|/det|>

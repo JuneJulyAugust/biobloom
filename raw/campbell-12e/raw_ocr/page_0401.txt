@@ -1,0 +1,57 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 492, 75]]<|/det|>
+carbohydrates covalently attached.) Some viruses carry a few viral enzymes, such as viral polymerase, within their capsids.
+
+<|ref|>text<|/ref|><|det|>[[89, 76, 495, 309]]<|/det|>
+Many of the most complex capsids are found among the viruses that infect bacteria, called bacteriophages, or simply phages. The first phages studied included seven that infect Escherichia coli (E. coli). These seven phages were named type 1 (T1), type 2 (T2), and so forth, in the order of their discovery. (The T2 phage was used in the experiment that established DNA as the genetic material; see Figure 16.4.) The three “T-even” phages (T2, T4, and T6) turned out to be very similar in structure. Their capsids have elongated icosahedral heads enclosing their DNA. Attached to the head is a protein tail piece with fibers by which the phages attach to a bacterial cell (Figure 19.3d). In the next section, we’ll examine how these few viral parts function together with cellular components to produce large numbers of viral progeny.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 326, 240, 342]]<|/det|>
+## CONCEPT CHECK 19.1
+
+<|ref|>text<|/ref|><|det|>[[93, 347, 474, 387]]<|/det|>
+1. VISUAL SKILLS Describe one similarity and two differences between the structures of tobacco mosaic virus (TMV) and influenza virus (see Figure 19.3).
+
+<|ref|>text<|/ref|><|det|>[[92, 389, 470, 456]]<|/det|>
+2. MAKE CONNECTIONS Bacteriophages were used to provide evidence that DNA carries genetic information (see Figure 16.4). Briefly describe the experiment carried out by Hershey and Chase, including in your description why the researchers chose to use phages.
+
+<|ref|>text<|/ref|><|det|>[[257, 458, 474, 472]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 504, 209, 520]]<|/det|>
+## CONCEPT 19.2
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 530, 472, 552]]<|/det|>
+## Viruses replicate only in host cells
+
+<|ref|>text<|/ref|><|det|>[[89, 558, 495, 640]]<|/det|>
+Viruses lack metabolic enzymes and equipment for making proteins, such as ribosomes. They are obligate intracellular parasites; in other words, they can replicate only within a host cell. It is fair to say that viruses in isolation are merely packaged sets of genes in transit from one host cell to another.
+
+<|ref|>text<|/ref|><|det|>[[89, 641, 495, 941]]<|/det|>
+Each particular virus can infect cells of only a limited number of host species, called the host range of the virus. This host specificity results from the evolution of recognition systems by the virus. Viruses usually identify host cells by a "handshake" fit between viral surface proteins and specific receptor molecules on the outside of cells. Such receptor molecules are most often proteins that carry out necessary functions for the host cell and have been adopted by viruses as portals of entry. Some viruses have broad host ranges. For systems by the virus. Viruses usually identify host cells by a "handshake" fit between viral surface proteins and specific receptor molecules on the outside of cells. Such receptor molecules are most often proteins that carry out necessary functions for the host cell and have been adopted by viruses as portals of entry. Some viruses have broad host ranges.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 42, 925, 62]]<|/det|>
+## General Features of Viral Replicative Cycles
+
+<|ref|>text<|/ref|><|det|>[[530, 66, 935, 267]]<|/det|>
+A viral infection begins when a virus binds to a host cell and the viral genome makes its way inside (Figure 19.4). The mechanism of gene entry depends on the type of virus and the type of host cell. For example, T-even phages use their elaborate tail apparatus to inject DNA into a bacterium (see Figure 19.3d). Other viruses are taken up by endocytosis or, in the case of enveloped viruses, by fusion of the viral envelope with the host’s plasma membrane. Once the viral genome is inside, the proteins it encodes can commandeer the host, reprogramming the cell to copy the viral genome and manufacture viral proteins. The host provides the nucleotides for making viral nucleic acids, as well as enzymes, ribosomes,
+
+<|ref|>text<|/ref|><|det|>[[531, 293, 932, 350]]<|/det|>
+Figure 19.4 A simplified viral replicative cycle. A virus is an intracellular parasite that uses the equipment and small molecules of its host cell to replicate. In this simplest of viral cycles, the parasite is a DNA virus with a capsid consisting of a single type of protein.
+
+<|ref|>text<|/ref|><|det|>[[531, 356, 684, 408]]<|/det|>
+The virus enters the cell and is uncoated, releasing viral DNA and capsid proteins.
+
+<|ref|>text<|/ref|><|det|>[[530, 435, 644, 475]]<|/det|>
+2 Host enzymes replicate the viral genome.
+
+<|ref|>text<|/ref|><|det|>[[800, 399, 933, 475]]<|/det|>
+3 Meanwhile, host enzymes transcribe the viral genome into viral mRNA, which host ribosomes use to make more capsid proteins.
+
+<|ref|>image<|/ref|><|det|>[[530, 355, 933, 876]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 889, 904, 917], [532, 923, 935, 939]]<|/det|>
+MAKE CONNECTIONS Label each of the straight gray arrows to identify the process that is occurring. Review Figure 17.25.
+Mastering Biology Animation: Simplified Viral Replicative Cycle
+
+<|ref|>text<|/ref|><|det|>[[749, 949, 924, 964]]<|/det|>
+CHAPTER 19 Viruses 401

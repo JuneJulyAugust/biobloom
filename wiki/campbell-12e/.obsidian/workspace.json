@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "65a0f373d1ed73c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "93187a960a6806bf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90c661830b9da205",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f65f73828803fb74",
+    "type": "split",
+    "children": [
+      {
+        "id": "75af68ecae8f5dc3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "124a8e868547d687",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5d93b0270402d262",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b7adfb17d524c050",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 508.5
+  },
+  "right": {
+    "id": "78c94f53998685b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb7ce5a56719a857",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2d5deb1b0132399",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e83145e62605db0c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a83d535649edbca8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2ba783915fa75800",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f79fe73c542f3aa7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of concept_essential_nutrients"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "124a8e868547d687",
+  "lastOpenFiles": [
+    "ch49-nervous-systems/concepts/vertebrate-brain-regions.md",
+    "ch49-nervous-systems/concepts/neuronal-plasticity-ltp.md",
+    "ch49-nervous-systems/concepts/nervous-system-organization.md",
+    "ch49-nervous-systems/concepts/nervous-system-disorders.md",
+    "ch49-nervous-systems/concepts/language-lateralization.md",
+    "ch49-nervous-systems/concepts/glial-cells.md",
+    "ch49-nervous-systems/concepts/cerebral-cortex-lobes.md",
+    "ch46-animal-reproduction/concepts/hormonal-control.md",
+    "ch44-osmoregulation-and-excretion/concepts/vertebrate-kidney-anatomy.md",
+    "ch44-osmoregulation-and-excretion/concepts/osmoregulation-basics.md",
+    "ch44-osmoregulation-and-excretion/concepts/nitrogenous-wastes.md",
+    "ch44-osmoregulation-and-excretion/concepts/nephron-function.md",
+    "ch44-osmoregulation-and-excretion/concepts/invertebrate-excretion.md",
+    "ch44-osmoregulation-and-excretion/concepts/hormonal-control-osmoregulation.md",
+    "ch41-animal-nutrition/concepts/small-intestine-absorption.md",
+    "ch41-animal-nutrition/concepts/regulation-digestion-appetite.md",
+    "ch41-animal-nutrition/concepts/mammalian-digestion.md",
+    "ch41-animal-nutrition/concepts/food-processing-stages.md",
+    "ch41-animal-nutrition/concepts/evolutionary-adaptations-digestion.md",
+    "ch41-animal-nutrition/concepts/essential-nutrients.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/bioenergetics.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/thermoregulation.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/homeostasis.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/animal-tissues.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/animal-form-function.md",
+    "ch39-plant-responses-to-internal-and-external-signals/concepts/signal-transduction-in-plants.md",
+    "ch56-conservation-biology-and-global-change/figures",
+    "ch56-conservation-biology-and-global-change/concepts",
+    "ch56-conservation-biology-and-global-change",
+    "ch55-ecosystems-and-restoration-ecology/figures",
+    "ch55-ecosystems-and-restoration-ecology/concepts",
+    "ch55-ecosystems-and-restoration-ecology",
+    "ch50-sensory-and-motor-mechanisms/figures",
+    "ch50-sensory-and-motor-mechanisms/concepts",
+    "ch50-sensory-and-motor-mechanisms",
+    "ch47-animal-development/figures"
+  ]
+}

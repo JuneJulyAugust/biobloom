@@ -1,0 +1,54 @@
+<|ref|>sub_title<|/ref|><|det|>[[95, 46, 196, 61]]<|/det|>
+## CONCEPT 14.3
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 66, 475, 98]]<|/det|>
+## Inheritance patterns are often more complex than predicted by simple Mendelian genetics (pp. 278–283)
+
+<|ref|>text<|/ref|><|det|>[[90, 103, 401, 118]]<|/det|>
+• Extensions of Mendelian genetics for a single gene:
+
+<|ref|>table<|/ref|><|det|>[[92, 124, 488, 410]]<|/det|>
+<table><tr><td>Relationship among alleles of a single gene</td><td>Description</td><td colspan="2">Example</td></tr><tr><td>Complete dominance of one allele</td><td>Heterozygous phenotype same as that of homozygous dominant</td><td colspan="2">PP</td></tr><tr><td>Incomplete dominance of either allele</td><td>Heterozygous phenotype intermediate between the two homozygous phenotypes</td><td colspan="2">C^R C^R C^W C^W C^W</td></tr><tr><td>Codominance</td><td>Both phenotypes expressed in heterozygotes</td><td colspan="2">I^A I^B</td></tr><tr><td>Multiple alleles</td><td>In the population, some genes have more than two alleles</td><td colspan="2">ABO blood group alleles I^A, I^B, i</td></tr><tr><td>Pleiotropy</td><td>One gene affects multiple phenotypic characters</td><td colspan="2">Sickle-cell disease</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[90, 427, 432, 441]]<|/det|>
+• Extensions of Mendelian genetics for two or more genes:
+
+<|ref|>table<|/ref|><|det|>[[92, 460, 487, 742]]<|/det|>
+<table><tr><td>Relationship among two or more genes</td><td>Description</td><td colspan="2">Example</td></tr><tr><td>Epistasis</td><td>The phenotypic expression of one gene affects the expression of another gene</td><td colspan="2">BbEe × bEe</td></tr><tr><td>Polygenic inheritance</td><td>A single phenotypic character is affected by two or more genes</td><td colspan="2">AaBbCc × AaBbCc</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[90, 761, 473, 813]]<|/det|>
+- The expression of a genotype can be affected by environmental influences, resulting in a range of phenotypes. Polygenic characters that are also influenced by the environment are called multifactorial characters.
+
+<|ref|>text<|/ref|><|det|>[[90, 814, 484, 855]]<|/det|>
+- An organism’s overall phenotype reflects its overall genotype and unique environmental history. Even in more complex inheritance patterns, Mendel’s fundamental laws still apply.
+
+<|ref|>text<|/ref|><|det|>[[88, 862, 486, 915]]<|/det|>
+Which genetic relationships listed in the first column of the two tables above are demonstrated by the inheritance pattern of the ABO blood group alleles? For each genetic relationship, explain why this inheritance pattern is or is not an example.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 45, 640, 60]]<|/det|>
+## CONCEPT 14.4
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 65, 894, 97]]<|/det|>
+## Many human traits follow Mendelian patterns of inheritance (pp. 284–290)
+
+<|ref|>text<|/ref|><|det|>[[532, 111, 936, 151]]<|/det|>
+• Analysis of family pedigrees can be used to deduce the possible genotypes of individuals and make predictions about future offspring. Such predictions are statistical probabilities rather than certainties.
+
+<|ref|>image<|/ref|><|det|>[[533, 155, 884, 380]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 387, 930, 428], [533, 433, 926, 486]]<|/det|>
+• Many genetic disorders are inherited as simple recessive traits. Most affected (homozygous recessive) individuals are children of phenotypically normal, heterozygous carriers.
+• The sickle-cell allele has probably persisted for evolutionary reasons: Homozygotes have sickle-cell disease, but heterozygotes have an advantage because one copy of the sickle-cell allele reduces both the frequency and severity of malaria attacks.
+
+<|ref|>image<|/ref|><|det|>[[533, 491, 933, 614]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 623, 935, 675], [533, 676, 936, 713]]<|/det|>
+- Lethal dominant alleles are eliminated from the population if affected people die before reproducing. Nonlethal dominant alleles and lethal ones that strike relatively late in life can be inherited in a Mendelian way.
+- Many human diseases are multifactorial—that is, they have both genetic and environmental components and do not follow simple Mendelian inheritance patterns.
+
+<|ref|>text<|/ref|><|det|>[[533, 713, 934, 817], [531, 825, 921, 916]]<|/det|>
+- Using family histories, genetic counselors help couples determine the probability that their children will have genetic disorders. Genetic testing can be performed after birth.
+Both members of a couple know that they are carriers of the cystic fibrosis allele. None of their three children have cystic fibrosis, but any one of them might be a carrier. The couple would like to have a fourth child but are worried that he or she would very likely have the disease, since the first three do not. What would you tell the couple? Would it remove some uncertainty from their prediction if they could find out whether the three children are carriers?
+? Which genetic relationships listed in the first column of the two tables above are demonstrated by the inheritance pattern of the ABO blood group alleles? For each genetic relationship, explain why this inheritance pattern is or is not an example.

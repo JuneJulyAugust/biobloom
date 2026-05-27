@@ -1,0 +1,59 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 225]]<|/det|>
+genomic imprinting represents a kind of evolved “competition” between males (who benefit from larger offspring more likely to pass on the father’s genes) and female mammals (who benefit from smaller offspring during birth). In experiments with mice, embryos engineered to inherit both copies of certain chromosomes from the same parent usually die before birth, whether that parent is male or female. Normal development seems to require that embryonic cells have exactly one active copy—not zero, not two—of certain genes. The association of improper imprinting with abnormal development and certain cancers has stimulated ongoing studies of how different genes are imprinted.
+
+<|ref|>image<|/ref|><|det|>[[89, 241, 115, 258]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[116, 245, 321, 285], [115, 243, 320, 284]]<|/det|>
+Mastering Biology
+Interview with Shirley Tilghman:
+Discovering imprinted genes
+☑ Mastering Biology
+Interview with Shirley Tilghman: Discovering imprinted genes
+
+<|ref|>image<|/ref|><|det|>[[415, 239, 465, 287]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 317, 375, 336]]<|/det|>
+## Inheritance of Organelle Genes
+
+<|ref|>text<|/ref|><|det|>[[88, 341, 491, 555]]<|/det|>
+Although our focus in this chapter has been on the chromosomal basis of inheritance, we end with an important amendment: Not all of a eukaryotic cell’s genes are located on nuclear chromosomes, or even in the nucleus; some genes are located in organelles in the cytoplasm. Because they are outside the nucleus, these genes are sometimes called extranuclear genes or cytoplasmic genes. Mitochondria, as well as chloroplasts and other plastids in plants, contain small circular DNA molecules that carry a number of genes. These organelles reproduce themselves and transmit their genes to daughter organelles. Genes on organelle DNA are not distributed to offspring according to the same rules that direct the distribution of nuclear chromosomes during meiosis, so they do not display Mendelian inheritance.
+
+<|ref|>text<|/ref|><|det|>[[88, 556, 495, 838]]<|/det|>
+The first hint that extranuclear genes exist came from studies by the German scientist Carl Correns on the inheritance of yellow or white patches on the leaves of an otherwise green plant. In 1909, he observed that the coloration of the offspring was determined only by the maternal parent (the source of eggs) and not by the paternal parent (the source of sperm). Subsequent research showed that such coloration patterns, or variegation (Figure 15.18), are due to mutations in genes controlling pigmentation that are located in the DNA circles in the organelles called plastids (see Concept 6.5). In most plants, a zygote receives all its plastids from the cytoplasm of the egg and none from the sperm, which contributes little more than a handful of chloroplasts. An egg may contain plastids with different alleles for a pigmentation gene. As the zygote develops, plastids containing wild-type or mutant pigmentation genes are distributed randomly to daughter cells. The pattern of leaf coloration exhibited by a plant depends on the ratio
+
+<|ref|>text<|/ref|><|det|>[[88, 838, 450, 837]]<|/det|>
+of wild-type to mutant plastids in its various tissues.
+
+<|ref|>image<|/ref|><|det|>[[10, 819, 201, 998]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[230, 846, 491, 941], [530, 42, 935, 373]]<|/det|>
+Figure 15.18 A painted nettle
+
+The variegated (patterned) leaves on this colesus plant (Plectranthus scutellarioides) result from mutations that affect expression of pigment genes located in plastids, which generally are inherited from the maternal parent.
+Similar material inheritance is also the rule for mitochondrial genes in most animals and plants, because the mitochondria passed on to a zygote come from the cytoplasm of the egg. (The few mitochondrial contributed by the sperm appear to be destroyed in the egg.) The products of most mitochondrial genes help make up some of the protein complexes of the electron transport chain and ATP synthase (see Figure 9.14). Defects in one or more of these proteins, therefore, reduce the amount of ATP the cell can make and have been shown to cause a number of human disorders in as many as one out of every 5,000 births. Because the parts of the body most susceptible to energy deprivation are the nervous system and the muscles, most mitochondria diseases primarily affect these systems. For example, mitochondrial myopathy causes weakness, intolerance of exercise, and muscle deterioration. Another mitochondrial disorder is Leber’s hereditary optic neuropathy, which can produce sudden blindness in people as young as their 20s or 30s. The four mutations found thus far to cause this disorder affect oxidative phosphorylation during cellular respiration, a crucial function for the cell (see Concept 9.4).
+
+<|ref|>text<|/ref|><|det|>[[530, 375, 935, 621]]<|/det|>
+The fact that mitochondrial disorders are inherited only from the mother suggests a way to avoid passing along these disorders. The chromosomes from the egg of an affected mother they have successfully carried out this procedure on human eggs. In 2016, clinics in Mexico and China reported the births of such “three-parent” babies. In the United Kingdom, this procedure was approved for use in 2017. In the United States, approval by the relevant federal agencies has not yet occurred.
+
+<|ref|>text<|/ref|><|det|>[[530, 606, 933, 739]]<|/det|>
+approved by the relevant federal agencies has not yet occurred.
+
+In addition to the rarer diseases clearly caused by defects in mitochondrial DNA, mitochondrial mutations inherited from a person’s mother may contribute to at least some types of diabetes and heart disease, as well as to other disorders that commonly debilitate the elderly, such as Alzheimer’s disease. In the course of a lifetime, new mutations gradually accumulate in our mitochondrial DNA, and some researchers think that these mutations play a role in the normal aging process.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 753, 688, 767]]<|/det|>
+## CONCEPT CHECK 15.5
+
+<|ref|>text<|/ref|><|det|>[[533, 774, 921, 827]]<|/det|>
+1. Gene dosage—the number of copies of a gene that are actively being expressed—is important to proper development. Identify and describe two processes that establish the proper dosage of certain genes.
+
+<|ref|>text<|/ref|><|det|>[[533, 829, 925, 881]]<|/det|>
+2. Reciprocal crosses between two primrose varieties, A and B, produced the following results: A female × B male → offspring with all green (nonvariegated) leaves; B female × A male → offspring with patterned (variegated) leaves. Explain these results.
+
+<|ref|>text<|/ref|><|det|>[[533, 884, 918, 924]]<|/det|>
+3. WHAT IF? Mitochondrial genes are critical to the energy metabolism of cells, but mitochondrial disorders caused by mutations in these genes are generally not lethal. Why not?
+
+<|ref|>text<|/ref|><|det|>[[707, 928, 920, 941]]<|/det|>
+For suggested answers, see Appendix A.

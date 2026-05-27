@@ -1,0 +1,33 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 495, 358]]<|/det|>
+The Triple Response to Mechanical Stress Imagine a pea seedling pushing upward through the soil, only to come up against a stone. As it pushes against the obstacle, the stress in its delicate tip induces the seedling to produce ethylene. The hormone then instigates a growth maneuver known as the triple response that enables the shoot to avoid the obstacle. The three parts of this response are a slowing of stem elongation, a thickening of the stem (which makes it stronger), and a curvature that causes the stem to start growing horizontally. As the effects of the initial ethylene pulse lessen, the stem resumes vertical growth. If it again contacts a barrier, another burst of ethylene is released, and horizontal growth resumes. However, if the upward touch detects no solid object, then ethylene production decreases, and the stem, now clear of the obstacle, resumes its normal upward growth. It is ethylene that induces the stem to grow horizontally rather than the physical obstruction itself; when ethylene is applied to normal seedlings growing free of physical impediments, they still undergo the triple response (Figure 39.12).
+
+<|ref|>text<|/ref|><|det|>[[88, 359, 495, 525]]<|/det|>
+Studies of Arabidopsis mutants with abnormal triple responses are an example of how biologists identify a signal transduction pathway. Scientists isolated ethylene-insensitive (ein) mutants, which fail to undergo the triple response after exposure to ethylene (Figure 39.13a). Some types of ein mutants are insensitive to ethylene because they lack a functional ethylene receptor. Mutants of a different sort undergo the triple response even out of soil, in the air, where there are no physical obstacles. Some of these mutants have a regulatory defect that causes them to produce ethylene
+
+<|ref|>figure_title<|/ref|><|det|>[[90, 559, 486, 629]]<|/det|>
+Figure 39.12 The ethylene-induced triple response. In response to ethylene, a gaseous plant hormone, germinating pea seedlings grown in the dark undergo the triple response—slowing of stem elongation, stem thickening, and horizontal stem growth. The response is greater with increased ethylene concentration.
+
+<|ref|>image<|/ref|><|det|>[[94, 637, 488, 920]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 43, 933, 57]]<|/det|>
+Figure 39.13 Ethylene triple-response Arabidopsis mutants.
+
+<|ref|>image<|/ref|><|det|>[[534, 63, 936, 326]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 334, 730, 385], [739, 335, 936, 386]]<|/det|>
+(a) ein mutant. An ethylene-insensitive (ein) mutant fails to undergo the triple response in the presence of ethylene.
+(b) ctr mutant. A constitutive triple-response (ctr) mutant undergoes the triple response even in the absence of ethylene.
+
+<|ref|>text<|/ref|><|det|>[[531, 392, 916, 432]]<|/det|>
+VISUAL SKILLS If the ein single mutation is combined with an ethylene-overproducing (eto) mutation, would the phenotype of the double mutant be different from that of the single mutant? Explain.
+
+<|ref|>text<|/ref|><|det|>[[530, 457, 920, 621]]<|/det|>
+at rates 20 times normal. The phenotype of such ethylene-overproducing (eto) mutants can be restored to wild-type by treating the seedlings with inhibitors of ethylene response.
+
+<|ref|>text<|/ref|><|det|>[[530, 622, 920, 771]]<|/det|>
+The affected gene in ctr mutants codes for a protein kinase. The fact that this mutation activates the ethylene response suggests that the normal kinase product of the wild-type allele is a negative regulator of ethylene signal transduction. Thus, binding of the hormone ethylene to the ethylene receptor normally leads to inactivation of the kinase, and the inactivation of this negative regulator allows synthesis of the proteins required for the triple response.
+
+<|ref|>text<|/ref|><|det|>[[530, 779, 925, 928]]<|/det|>
+Senescence Consider the shedding of a leaf in autumn or the death of an annual after flowering. Or think about the final step in differentiation of a vessel element, when its living contents are destroyed, leaving a hollow tube behind. Such events involve senescence—the programmed death of certain cells or organs or the entire plant. Cells, organs, and plants genetically programmed to die on a schedule do not simply shut down cellular machinery and await death. Instead, at the molecular level, the onset of programmed cell

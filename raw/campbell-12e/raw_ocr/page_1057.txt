@@ -1,0 +1,58 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 345, 126]]<|/det|>
+▶ Figure 47.17 Convergent extension of a sheet of cells. In this simplified diagram, the cells elongate coordinately in a particular direction and crawl between each other (convergence) as the sheet becomes longer and narrower (extension).
+
+<|ref|>image<|/ref|><|det|>[[378, 45, 935, 150]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 125, 684, 165], [760, 124, 919, 166]]<|/det|>
+Convergence
+
+Cells elongate and crawl between each other.
+Extension
+
+The sheet of cells becomes longer and narrower.
+
+<|ref|>text<|/ref|><|det|>[[88, 235, 483, 267]]<|/det|>
+larval growth, and is then eliminated during metamorphosis into the adult form (see Figure 45.22).
+
+<|ref|>text<|/ref|><|det|>[[88, 269, 496, 434]]<|/det|>
+Apoptosis may also occur when a large set of cells is formed, but only a subset has the properties required for further function. Such is the case in both nervous and immune system development. In the vertebrate nervous system, for instance, many more neurons are produced during development than exist in the adult. Neurons that make functional connections with other neurons typically survive; many of the rest undergo apoptosis. Similarly, in the adaptive immune system, self-reactive cells—cells with the potential to attack the animal itself rather than invading pathogens—are often eliminated by apoptosis.
+
+<|ref|>text<|/ref|><|det|>[[88, 435, 495, 665]]<|/det|>
+Some cells that undergo apoptosis don’t seem to have any function. Why do such cells form? The answer can be found by considering the evolution of amphibians, birds, and mammals. When these groups began to diverge during evolution, the basic developmental program for making a vertebrate body was already in place. The differences in present-day body forms arose through modification of that common developmental program. For example, the shared developmental program generates webbing between the embryonic digits, but in many birds and mammals, including humans, the webbing is eliminated by apoptosis (see Figure 11.21). This is one reason why such different adult forms arise from early vertebrate embryos that look so much alike.
+
+<|ref|>text<|/ref|><|det|>[[88, 650, 487, 733]]<|/det|>
+early vertebrate embryos that look so much alike.
+
+CONCEPT CHECK 47.2
+
+1. In the frog embryo, convergent extension elongates the notochord. Explain how the words convergent and extension apply to this process.
+
+<|ref|>text<|/ref|><|det|>[[89, 767, 444, 808]]<|/det|>
+1. In the frog embryo, convergent extension elongates the notochord. Explain how the words convergent and extension apply to this process.
+
+<|ref|>text<|/ref|><|det|>[[89, 809, 473, 862]]<|/det|>
+2. WHAT IF? Predict what would happen if, just before neural tube formation, you treated frog embryos with a drug that enters all the cells of the embryo and blocks the function of microfilaments.
+
+<|ref|>text<|/ref|><|det|>[[89, 865, 456, 905]]<|/det|>
+3. MAKE CONNECTIONS Unlike some other types of developmental abnormalities, neural tube defects are largely preventable. Explain (see Figure 41.4).
+
+<|ref|>sub_title<|/ref|><|det|>[[538, 245, 653, 261]]<|/det|>
+## CONCEPT 47.3
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 278, 875, 350]]<|/det|>
+## Cytoplasmics determinants and inductive signals regulate cell fate
+
+<|ref|>text<|/ref|><|det|>[[530, 359, 930, 558]]<|/det|>
+During embryonic development, cells arise by division, take up particular locations in the body, and become specialized in structure and function. Where a cell resides, how it appears, and what it does define its development fate.
+
+Developmental biologists use the terms determination to refer to the process by which a cell or group of cells becomes committed to a particle that undergoes differentiation to refer to the resulting specialization in structure and function. You may find it useful for cells within a tissue, differ from one another by expressing distinct sets of genes from their shared genome.
+
+<|ref|>text<|/ref|><|det|>[[530, 558, 935, 690]]<|/det|>
+Every diploid cell formed during an animal’s development has the same genome. With the exception of certain mature immune cells, the collection of genes present in a given cell is the same throughout the cell’s life. How, then, do cells acquire different fates? As discussed in Concept 18.4, particular tissues, and often cells within a tissue, differ from one another by expressing distinct sets of genes from their shared genome.
+
+<|ref|>text<|/ref|><|det|>[[530, 691, 935, 839]]<|/det|>
+Even animals that display widely differing body plans share many basic mechanisms of development and often use a common set of regulatory genes. For example, the gene that specifies where eyes form in a vertebrate embryo has a close counterpart with a nearly identical function in the fruit fly Drosophila melanogaster. Indeed, when the gene from a mouse is experimentally introduced into a fly embryo, the mouse gene directs eye formation wherever it is expressed in the fly.
+
+<|ref|>text<|/ref|><|det|>[[530, 840, 935, 924]]<|/det|>
+A major focus of developmental biology is to uncover the mechanisms that direct the differences in gene expression underlying developmental fates. As one step toward this goal, scientists often seek to trace tissues and cell types back to their origins in the early embryo.

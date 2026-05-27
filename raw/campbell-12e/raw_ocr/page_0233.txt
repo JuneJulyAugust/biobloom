@@ -1,0 +1,161 @@
+<|ref|>sub_title<|/ref|><|det|>[[98, 47, 362, 64]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[87, 84, 481, 112]]<|/det|>
+1. Binding of a signaling molecule to which type of receptor leads directly to a change in the distribution of substances on opposite sides of the membrane?
+
+<|ref|>text<|/ref|><|det|>[[118, 113, 480, 127]]<|/det|>
+(A) intracellular receptor
+
+<|ref|>text<|/ref|><|det|>[[118, 130, 480, 144]]<|/det|>
+(B) G protein-coupled receptor
+
+<|ref|>text<|/ref|><|det|>[[118, 145, 480, 185]]<|/det|>
+(C) phosphorylated receptor tyrosine kinase dimer  
+(D) ligand-gated ion channel
+
+<|ref|>text<|/ref|><|det|>[[97, 146, 480, 181]]<|/det|>
+2. The activation of receptor tyrosine kinases is characterized by (A) dimerization and phosphorylation.
+
+<|ref|>text<|/ref|><|det|>[[118, 186, 262, 198]]<|/det|>
+(B) dimerization and IP \( _{3} \)  binding.
+
+<|ref|>text<|/ref|><|det|>[[118, 199, 300, 212]]<|/det|>
+(C) a phosphorylation cascade.
+
+<|ref|>text<|/ref|><|det|>[[118, 213, 288, 226]]<|/det|>
+(D) GTP hydrolysis.
+
+<|ref|>text<|/ref|><|det|>[[97, 243, 480, 257]]<|/det|>
+3. Lipid-soluble signaling molecules, such as aldosterone, cross
+
+<|ref|>text<|/ref|><|det|>[[118, 257, 348, 270]]<|/det|>
+the membranes of all cells but affect only target cells because
+
+<|ref|>text<|/ref|><|det|>[[118, 270, 333, 283]]<|/det|>
+(A) only target cells retain the appropriate DNA segments.
+
+<|ref|>text<|/ref|><|det|>[[118, 283, 313, 296]]<|/det|>
+(B) intracellular receptors are present only in target cells.
+
+<|ref|>text<|/ref|><|det|>[[118, 286, 300, 298]]<|/det|>
+(B) intracellular receptors are present only in target cells.
+
+<|ref|>text<|/ref|><|det|>[[118, 298, 245, 311]]<|/det|>
+(C) only target cells have enzymes that break down aldosterone.
+
+<|ref|>text<|/ref|><|det|>[[118, 312, 475, 327]]<|/det|>
+(D) only in target cells is aldosterone able to initiate the phos-
+
+<|ref|>text<|/ref|><|det|>[[118, 328, 475, 342]]<|/det|>
+phorylation cascade that turns genes on.
+
+<|ref|>text<|/ref|><|det|>[[98, 347, 449, 359]]<|/det|>
+4. Consider this pathway: epinephrine → G protein-coupled
+
+<|ref|>text<|/ref|><|det|>[[118, 360, 444, 372]]<|/det|>
+receptor → G protein → adenylyl cyclase → cAMP. Identify the
+
+<|ref|>text<|/ref|><|det|>[[118, 373, 440, 385]]<|/det|>
+second messenger.
+
+<|ref|>text<|/ref|><|det|>[[118, 386, 480, 399]]<|/det|>
+(A) cAMP (C) GTP
+
+<|ref|>text<|/ref|><|det|>[[118, 400, 468, 412]]<|/det|>
+(B) G protein (D) adenyl cyclase
+
+<|ref|>text<|/ref|><|det|>[[98, 416, 480, 454]]<|/det|>
+5. Which of the following occurs during apoptosis?
+(A) lysis of the cell
+
+<|ref|>text<|/ref|><|det|>[[118, 455, 380, 468]]<|/det|>
+(B) direct contact between signaling cells
+
+<|ref|>text<|/ref|><|det|>[[118, 469, 300, 482]]<|/det|>
+(C) fragmentation of the DNA
+
+<|ref|>text<|/ref|><|det|>[[118, 470, 440, 483]]<|/det|>
+(D) release of proteases outside the cell
+
+<|ref|>text<|/ref|><|det|>[[98, 487, 405, 501]]<|/det|>
+5. Which of the following occurs during apoptosis?
+
+<|ref|>text<|/ref|><|det|>[[118, 503, 225, 515]]<|/det|>
+(A) lysis of the cell
+
+<|ref|>text<|/ref|><|det|>[[118, 516, 354, 529]]<|/det|>
+(B) direct contact between signaling cells
+
+<|ref|>text<|/ref|><|det|>[[118, 530, 293, 542]]<|/det|>
+(C) fragmentation of the DNA
+
+<|ref|>text<|/ref|><|det|>[[118, 543, 339, 556]]<|/det|>
+(D) release of proteases outside the cell
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 565, 355, 581]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[98, 586, 496, 613]]<|/det|>
+6. Which observation suggested to Sutherland the involvement of a second messenger in epinephrine’s effect on liver cells?
+
+<|ref|>text<|/ref|><|det|>[[118, 614, 472, 639]]<|/det|>
+(A) Enzymatic activity was proportional to the amount of calcium added to a cell-free extract.
+
+<|ref|>text<|/ref|><|det|>[[118, 640, 465, 653]]<|/det|>
+(B) Receptor studies indicated that epinephrine was a ligand.
+
+<|ref|>text<|/ref|><|det|>[[118, 654, 476, 679]]<|/det|>
+(C) Glycogen breakdown was observed only when epinephrine was administered to intact cells.
+
+<|ref|>text<|/ref|><|det|>[[118, 681, 476, 707]]<|/det|>
+(D) Glycogen breakdown was observed only when epinephrine and glycogen phosphorylase were mixed.
+
+<|ref|>text<|/ref|><|det|>[[98, 712, 481, 737]]<|/det|>
+7. Protein phosphorylation is commonly involved with which of the following?
+
+<|ref|>text<|/ref|><|det|>[[118, 739, 388, 752]]<|/det|>
+(A) ligand binding by receptor tyrosine kinases.
+
+<|ref|>text<|/ref|><|det|>[[118, 753, 380, 765]]<|/det|>
+(B) activation of G protein-coupled receptors.
+
+<|ref|>text<|/ref|><|det|>[[118, 766, 363, 779]]<|/det|>
+(C) activation of protein kinase molecules.
+
+<|ref|>text<|/ref|><|det|>[[118, 780, 342, 792]]<|/det|>
+(D) release of Ca \( ^{2+} \)  from the ER lumen.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 802, 359, 818]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[98, 824, 450, 837]]<|/det|>
+8. DRAW IT Draw the following apoptotic pathway, which
+
+<|ref|>text<|/ref|><|det|>[[117, 837, 490, 928], [539, 43, 930, 84]]<|/det|>
+operates in human immune cells. A death signal is received when a molecule called Fas binds its cell-surface receptor. The binding of many Fas molecules to receptors causes receptor clustering. The intracellular regions of the receptors, when together, bind proteins called adaptor proteins. These in turn bind to inactive molecules of caspase-8, which become activated and then activate caspase-3. Once activated, caspase-3 initiates apoptosis.
+9. EVOLUTION CONNECTION Identify the evolutionary mechanisms that might account for the origin and persistence of cell-to-cell signaling systems in prokaryotes.
+
+<|ref|>text<|/ref|><|det|>[[539, 93, 935, 222]]<|/det|>
+10. SCIENTIFIC INQUIRY Epinephrine initiates a signal transduction pathway that produces cyclic AMP (cAMP) and leads to the breakdown of glycogen to glucose, a major energy source for cells. But glycogen breakdown is only part of the fight-or-flight response that epinephrine brings about; the overall effect on the body includes an increase in heart rate and alertness, as well as a burst of energy. Given that caffeine blocks the activity of cAMP phosphodiesterase, propose a mechanism by which caffeine ingestion leads to heightened alertness and sleeplessness.
+
+<|ref|>text<|/ref|><|det|>[[539, 232, 933, 300]]<|/det|>
+11. SCIENCE, TECHNOLOGY, AND SOCIETY The aging process is thought to be initiated at the cellular level. Among the changes that can occur after a certain number of cell divisions is the loss of a cell’s ability to respond to growth factors and other signals. Much research into aging is aimed at understanding such losses, with the ultimate goal of extending the human life span. Not everyone, however,
+
+<|ref|>text<|/ref|><|det|>[[539, 300, 910, 361]]<|/det|>
+The aging process that is desirable goal. If life expectancy were greatly increased, discuss what might be the social and ecological consequences.
+
+<|ref|>text<|/ref|><|det|>[[538, 371, 933, 487]]<|/det|>
+12. WRITE ABOUT A THEME: ORGANIZATION The properties of life emerge at the biological level of the cell. The highly regulated process of apoptosis is not simply the destruction of a cell; it is also an emergent property. Write a short essay (about 100–150 words) that briefly explains the role of apoptosis in the development and proper functioning of an animal, and describe how this form of programmed cell death is a process that emerges from the orderly integration of signaling pathways.
+
+<|ref|>sub_title<|/ref|><|det|>[[539, 497, 781, 510]]<|/det|>
+## 13. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[544, 512, 925, 685]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[556, 705, 935, 897]]<|/det|>
+There are five basic tastes—sour, salty, sweet, bitter, and the resulting change in membrane potential (see Concept 7.4) sends the “salty” signal to the brain. Umami is a savory taste generated by glutamate (glutamic acid, found in monosodium glutamate, or MSG), which is used as a flavor enhancer in foods such as taco-flavored tortilla chips. The glutamate receptor is a GPCR, which, when bound, initiates a signaling pathway that ends with a cellular response, perceived by you as “taste.” If you eat a regular potato chip and then rinse your mouth, you will no longer taste salt. But if you eat a flavored tortilla chip and then rinse, the taste persists. (Try it!) Propose a possible explanation for this difference.
+
+<|ref|>text<|/ref|><|det|>[[531, 914, 741, 927]]<|/det|>
+For selected answers, see Appendix A.

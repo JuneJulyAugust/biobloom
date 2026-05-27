@@ -1,0 +1,32 @@
+<|ref|>text<|/ref|><|det|>[[62, 43, 460, 224]]<|/det|>
+Among the first pharmaceutical products manufactured in this way were human insulin and human growth hormone (HGH). Some 2 million people with diabetes in the United States depend on insulin treatment to control their disease. Human growth hormone has been a boon to children born with a form of dwarfism caused by inadequate amounts of HGH, as well as helping patients with AIDS gain weight. Another important pharmaceutical product produced by genetic engineering is tissue plasminogen activator (TPA). If administered shortly after a heart attack, TPA helps dissolve blood clots and reduces the risk of subsequent heart attacks.
+
+<|ref|>text<|/ref|><|det|>[[62, 232, 463, 464]]<|/det|>
+Protein Production by “Pharm” Animals In some cases, instead of using cell systems to produce large quantities of protein products, pharmaceutical scientists can use whole organisms. To do this, they use a transgene, a gene that has been transferred into one organism from another. They first remove eggs from a female of the recipient species and fertilize them in vitro. Meanwhile, they clone these desired gene from a donor organism. They then inject the cloned DNA directly into the nuclei of the fertilized eggs. Some of the cells integrate the foreign DNA, the transgene, into their genome and are able to express the foreign gene. The engineered embryos that arise from these zygotes are then surgically implanted in a surrogate female. If an embryo develops successfully, the result is a transgenic organism that expresses its new, “foreign” gene.
+
+<|ref|>text<|/ref|><|det|>[[62, 465, 466, 597]]<|/det|>
+Assuming that the introduced gene encodes a protein desired in large quantities, transgenic animals can act as pharmaceutical “factories.” For example, a transgene for a human blood protein such as antithrombin, which prevents blood clots, can be inserted into the genome of a goat in such a way that the transgene’s product is secreted in the animal’s milk (Figure 20.23). The protein is then purified from the milk (which is easier than purification from a cell culture). Such
+
+<|ref|>text<|/ref|><|det|>[[62, 620, 463, 716]]<|/det|>
+Figure 20.23 Goats as “pharm” animals. This transgenic goat carries a gene for a human blood protein, antithrombin, which she secretes in her milk. Patients with a rare hereditary disorder in which this protein is lacking suffer from formation of blood clots in their blood vessels. Easily purified from the goat’s milk, the protein is used to prevent blood clots in these patients during surgery or childbirth.
+
+<|ref|>image<|/ref|><|det|>[[66, 720, 465, 905]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 43, 901, 92]]<|/det|>
+proteins must be tested to ensure that they (or contaminants from the farm animals) will not cause allergic reactions or other adverse effects in patients who receive them.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 115, 857, 133]]<|/det|>
+## Forensic Evidence and Genetic Profiles
+
+<|ref|>text<|/ref|><|det|>[[505, 139, 904, 287]]<|/det|>
+In violent crimes, body fluids or small pieces of tissue may be left at the scene or on the clothes or other possessions of the victim or assailant. If enough blood, semen, or tissue is available, forensic laboratories can determine the blood type or tissue type by using antibodies to detect specific cell-surface proteins. However, such tests require fairly fresh samples in relatively large amounts. Also, because many people have the same blood or tissue type, this approach can only exclude a suspect; it cannot provide strong evidence of guilt.
+
+<|ref|>text<|/ref|><|det|>[[505, 288, 907, 537]]<|/det|>
+DNA testing, on the other hand, can identify the guilty individual with a high degree of certainty because the DNA sequence of every person is unique (except for identical twins). Genetic markers that vary in the population can be analyzed for a given person to determine that individual’s unique set of genetic markers, or genetic profile. (This term is preferred over “DNA fingerprint” by forensic scientists, who want to emphasize the heritable aspect of these markers rather than the fact that they produce a pattern on a gel that, like a fingerprint, is visually recognizable.) The FBI started applying DNA technology to forensics in 1988, using a method involving gel electrophoresis and nucleic acid hybridization to detect similarities and differences in
+
+<|ref|>sub_title<|/ref|><|det|>[[507, 549, 815, 564]]<|/det|>
+## ▶ Mastering Biology Animation: Genetic Profiles
+
+<|ref|>text<|/ref|><|det|>[[505, 579, 908, 911]]<|/det|>
+Today, forensic scientists use an even more sensitive method that takes advantage of variations in length of genetic markers called sIl-ort tandem repeats (STRs). These are tandemly repeated units of two- to five-nucleotide sequences in specific regions of the genome. The number of repeats at this locus on each homolog (These two genotypes can be expressed by the two repeat numbers: 30,15 and 18,18.) PCR is used to amplify particular STRs, using sets of primers that are labeled with colored fluorescent tags; the length of the region, and thus the number of repeats, can then be determined by electrophoresis. The PCR step allows use of this method even when the DNA is in poor condition or available only in minute quantities: A tissue sample containing as few as 20 cells can be sufficient.

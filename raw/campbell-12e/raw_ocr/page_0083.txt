@@ -1,0 +1,65 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 490, 207]]<|/det|>
+hydrophobic regions face outward toward the solvent. Other denaturation agents include chemicals that disrupt the hydrogen bonds, ionic bonds, and disulfide bridges that maintain a protein’s shape. Denaturation can also result from excessive heat, which agitates the polypeptide chain enough to overpower the weak interactions that stabilize the structure. The white of an egg becomes opaque during cooking because the denatured proteins are insoluble and solidify. This also explains why excessively high fevers can be fatal: Proteins in the blood tend to denature at very high body temperatures.
+
+<|ref|>text<|/ref|><|det|>[[88, 209, 490, 392]]<|/det|>
+When a protein in a test-tube solution has been denatured by heat or chemicals, it can sometimes return to its functional shape when the denaturing agent is removed. (Sometimes this is not possible: For example, a fried egg will not become liquefied when placed back into the refrigerator!) We can conclude that the information for building specific shape is intrinsic to the protein’s primary structure; this is often the case for small proteins. The sequence of amino acids determines the protein’s shape—where an  \( \alpha \)  helix can form, where  \( \beta \)  pleated sheets can exist, where disulfide bridges are located, where ionic bonds can form, and so on. But how does protein folding occur in the cell?
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 410, 290, 427]]<|/det|>
+## Protein Folding in the Cell
+
+<|ref|>text<|/ref|><|det|>[[88, 431, 490, 646]]<|/det|>
+Biochemists now know the amino acid sequence for about 160 million proteins, with about 4.5–5 million added each month, and the three-dimensional shape for about 40,000. Researchers have tried to correlate the primary structure of many proteins with their three-dimensional structure to discover the rules of protein folding. Unfortunately, however, the protein-folding process is not that simple. Most proteins probably go through several intermediate structures on their way to a stable shape, and looking at the mature structure does not reveal the stages of folding required to achieve that form. However, biochemists have developed methods for tracking a protein through such stages and learning more about this important process.
+
+<|ref|>text<|/ref|><|det|>[[88, 647, 492, 762]]<|/det|>
+Misfolding of polypeptides in cells is a serious problem that has come under increasing scrutiny by medical researchers. Many diseases—such as cystic fibrosis, Alzheimer’s, Parkinson’s, and mad cow disease—are associated with an accumulation of misfolded proteins. In fact, misfolded versions of the trans-thyretin protein featured in Figure 5.18 have been implicated in several diseases, including one form of senile dementia.
+
+<|ref|>text<|/ref|><|det|>[[88, 763, 491, 929]]<|/det|>
+Even when scientists have a correctly folded protein in hand, determining its exact three-dimensional structure is not simple, for a single protein has thousands of atoms. The method most commonly used to determine the 3-D structure of a protein is X-ray crystallography, which depends on the diffraction of an X-ray beam by the atoms of a crystallized molecule. Using this technique, scientists can build a 3-D model that shows the exact position of every atom in a protein molecule (Figure 5.21). Nuclear magnetic resonance (NMR) spectroscopy, cryo-electron microscopy (cryo-EM; see Concept 6.1)
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 47, 792, 64]]<|/det|>
+## Figure 5.21 Research Method
+
+<|ref|>sub_title<|/ref|><|det|>[[546, 72, 732, 90]]<|/det|>
+## X-Ray Crystallography
+
+<|ref|>text<|/ref|><|det|>[[545, 102, 911, 144]]<|/det|>
+Application Scientists use X-ray crystallography to determine the three-dimensional (3-D) structure of macromolecules such as nucleic acids and proteins.
+
+<|ref|>text<|/ref|><|det|>[[544, 149, 923, 217]]<|/det|>
+Technique Researchers aim an X-ray beam through a crystallized protein or nuclei acid. The atoms of the crystal diffract (bend) the X-rays into an orderly array that a digital detector records as a pattern of spots called an X-ray diffraction pattern, an example of which is shown here.
+
+<|ref|>image<|/ref|><|det|>[[550, 225, 940, 328]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[545, 354, 715, 500]]<|/det|>
+Results Using data from X-ray diffraction patterns and the sequence of monomers determined by chemical methods, researchers can build a 3-D computer model of the macromolecule being studied, such as the four-subsunit protein transthytren (see Figure 5.18) shown here.
+
+<|ref|>image<|/ref|><|det|>[[740, 333, 940, 343]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[545, 540, 920, 572]]<|/det|>
+and bioinformatics (see Concept 5.6) are complementary approaches to understanding protein structure and function.
+
+<|ref|>image<|/ref|><|det|>[[721, 348, 936, 500]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[538, 573, 933, 738]]<|/det|>
+The structure of some proteins is difficult to determine for a simple reason: A growing body of biochemical research has revealed that a significant number of proteins, or regions of proteins, do not have a distinct 3-D structure until they interact with a target protein or other molecule. Their flexibility and indefinite structure are important for their function, which may require binding with different targets at different times. These proteins, which may account for 20–30% of mammalian proteins, are called intrinsically disordered proteins and are the focus of current research.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 750, 682, 764]]<|/det|>
+## CONCEPT CHECK 5.4
+
+<|ref|>text<|/ref|><|det|>[[539, 770, 904, 797]]<|/det|>
+1. What parts of a polypeptide participate in the bonds that hold together secondary structure? Tertiary structure?
+
+<|ref|>text<|/ref|><|det|>[[538, 800, 916, 839]]<|/det|>
+2. Thus far in the chapter, the Greek letters  \( \alpha \)  and  \( \beta \)  have been used to specify at least three different pairs of structures. Name and briefly describe them.
+
+<|ref|>text<|/ref|><|det|>[[538, 842, 915, 869]]<|/det|>
+3. Each amino acid has a carboxyl group and an amino group. Are these groups present in a polypeptide? Explain.
+
+<|ref|>text<|/ref|><|det|>[[538, 871, 902, 911]]<|/det|>
+4. WHAT IF? Where would you expect a polypeptide region rich in the amino acids valine, leucine, and isoleucine to be located in a folded polypeptide? Explain.
+
+<|ref|>text<|/ref|><|det|>[[700, 915, 919, 928]]<|/det|>
+For suggested answers, see Appendix A.

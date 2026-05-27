@@ -1,0 +1,59 @@
+<|ref|>text<|/ref|><|det|>[[60, 43, 461, 99]]<|/det|>
+Figure 12.13 Mechanisms of cell division in several groups of organisms. Some unicellular eukaryotes existing today have mechanisms of cell division that may resemble intermediate steps in the evolution of mitosis. Except for (a), cell walls are not shown.
+
+<|ref|>image<|/ref|><|det|>[[109, 115, 400, 178]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[66, 185, 456, 249], [70, 402, 457, 476]]<|/det|>
+(a) Bacteria. During binary fission in bacteria, the origins of the daughter chromosomes move to opposite ends of the cell. The mechanism involves polymerization of actin-like molecules and possibly proteins that may anchor the daughter chromosomes to specific sites on the plasma membrane.
+(b) Dinoflagellates. In unicellular eukaryotes called dinoflagellates, the chromosomes attach to the nuclear envelope, which remains intact during cell division. Microtubules pass through the nucleus inside cytoplasmic tunnels, reinforcing the spatial orientation of the nucleus, which then divides in a process reminiscent of bacterial binary fission.
+
+<|ref|>image<|/ref|><|det|>[[123, 262, 420, 400]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[70, 631, 450, 695], [69, 843, 459, 895]]<|/det|>
+(c) Diatoms and some yeasts. In these two other groups of unicellular eukaryotes, the nuclear envelope also remains intact during cell division. In these organisms, the microtubules form a spindle within the nucleus. Microtubules separate the chromosomes, and the nucleus splits into two daughter nuclei.
+(d) Most eukaryotes. In most other eukaryotes, including plants and animals, the spindle forms outside the nucleus, and the nuclear envelope breaks down during mitosis. Microtubules separate the chromosomes, and two nuclear envelopes then form.
+
+<|ref|>image<|/ref|><|det|>[[123, 708, 424, 837]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[61, 911, 450, 939], [512, 66, 894, 106]]<|/det|>
+Mastering Biology Video: Nuclear Envelope Breakdown and Formation During Mitosis in C. elegans, a Eukaryote
+1. How many chromosomes are shown in the illustration in Figure 12.8? Are they duplicated? How many chromatids are shown?
+
+<|ref|>text<|/ref|><|det|>[[512, 108, 833, 123]]<|/det|>
+2. Compare cytokinesis in animal cells and plant cells.
+
+<|ref|>text<|/ref|><|det|>[[512, 125, 873, 152]]<|/det|>
+3. During which stages of the cell cycle does a chromosome consist of two identical chromatids?
+
+<|ref|>text<|/ref|><|det|>[[512, 154, 886, 194]]<|/det|>
+4. Compare the roles of tubulin and actin during eukaryotic cell division with the roles of tubulin-like and actin-like proteins during bacterial binary fission.
+
+<|ref|>text<|/ref|><|det|>[[512, 196, 888, 223]]<|/det|>
+5. A kinetochore has been compared to a coupling device that connects a motor to the cargo that it moves. Explain.
+
+<|ref|>text<|/ref|><|det|>[[512, 225, 891, 265]]<|/det|>
+6. MAKE CONNECTIONS What other functions do actin and tubulin carry out? Name the proteins they interact with to do so. (Review Figures 6.21a and 6.26a.)
+
+<|ref|>text<|/ref|><|det|>[[676, 270, 892, 283]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[515, 310, 624, 327]]<|/det|>
+## CONCEPT 12.3
+
+<|ref|>title<|/ref|><|det|>[[508, 336, 810, 407]]<|/det|>
+# The eukaryotic cell cycle is regulated by a molecular control system
+
+<|ref|>text<|/ref|><|det|>[[506, 412, 901, 629]]<|/det|>
+The timing and rate of cell division in different parts of a plant or animal are crucial to normal growth, development, and maintenance. The frequency of cell division varies with the type of cell. For example, human skin cells divide frequently throughout life, whereas liver cells maintain the ability to divide but keep it in reserve until an appropriate need arises—say, to repair a wound. Some of the most specialized cells, such as fully formed nerve cells and muscle cells, do not divide at all in a mature human. These cell cycle differences result from regulation at the molecular level. The mechanisms of this regulation are of great interest, not only to understand the life cycles of normal cells but also to learn how cancer cells manage to escape the usual controls.
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 650, 775, 670]]<|/det|>
+## The Cell Cycle Control System
+
+<|ref|>text<|/ref|><|det|>[[506, 675, 905, 906]]<|/det|>
+What controls the cell cycle? In the early 1970s, a variety of experiments led to the hypothesis that the cell cycle is driven by specific signaling molecules present in the cytoplasm. Some of the first strong evidence for this hypothesis came from experiments with mammalian cells grown in culture. In these experiments, two cell types were fused to form a single cell with two nuclei (Figure 12.14). If one of the original cells was in the S phase and the other was in  \( G_{1} \) , the  \( G_{1} \)  nucleus immediately entered the S phase, as though stimulated by signaling molecules present in the cytoplasm of the first cell. Similarly, if a cell undergoing mitosis (M phase) was fused with another cell in any stage of its cell cycle, even  \( G_{1} \) , the second nucleus immediately entered mitosis, with condensation of the chromatin and formation of a mitotic spindle.
+
+<|ref|>text<|/ref|><|det|>[[507, 907, 880, 939]]<|/det|>
+The experiment shown in Figure 12.14 and other experiments on animal cells and yeasts demonstrated that the

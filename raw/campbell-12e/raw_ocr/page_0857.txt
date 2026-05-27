@@ -1,0 +1,59 @@
+<|ref|>sub_title<|/ref|><|det|>[[108, 50, 275, 65]]<|/det|>
+## Figure 39.16 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[107, 71, 415, 105]]<|/det|>
+## How does the order of red and far-red illumination affect seed germination?
+
+<|ref|>text<|/ref|><|det|>[[106, 117, 486, 185]]<|/det|>
+Results The bar below each photo indicates the sequence of red light exposure, far-red light exposure, and darkness. The germination rate increased greatly in groups of seeds that were last exposed to red light (left). Germination was inhibited in groups of seeds that were last exposed to far-red light (right).
+
+<|ref|>text<|/ref|><|det|>[[106, 191, 484, 271]]<|/det|>
+Results The bar below each photo indicates the sequence of red light exposure, far-red light exposure, and darkness. The germination rate increased greatly in groups of seeds that were last exposed to red light (left). Germination was inhibited in groups of seeds that were last exposed to far-red light (right).
+
+<|ref|>image<|/ref|><|det|>[[110, 273, 475, 576]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[107, 584, 456, 618]]<|/det|>
+Data from H. Borthwick et al., A reversible photoreaction controlling seed germination, Proceedings of the National Academy of Sciences USA 38:662–666 (1952).
+
+<|ref|>text<|/ref|><|det|>[[106, 624, 470, 678]]<|/det|>
+Conclusion Red light stimulates germination, and far-red light inhibits germination. The final light exposure is the determining factor. The effects of red and far-red light are reversible.
+
+<|ref|>text<|/ref|><|det|>[[106, 684, 480, 738]]<|/det|>
+WHAT IF? Phytochrome responds faster to red light than to far-red light. If the seeds had been placed in white light instead of the dark environment, red light and far-red light treatments would have been different?
+
+<|ref|>text<|/ref|><|det|>[[95, 780, 491, 913]]<|/det|>
+How does phytochrome switching explain light-induced germination in nature? Plants synthesize phytochrome as  \( P_{r} \) , and if seeds are kept in the dark, the pigment remains almost entirely in the  \( P_{r} \)  form (see Figure 39.17). Sunlight contains both red light and far-red light, but the conversion to  \( P_{fr} \)  is faster than the conversion to  \( P_{r} \) . Therefore, the ratio of  \( P_{fr} \)  to  \( P_{r} \)  increases in the sunlight. When seeds are exposed to adequate sunlight, the production and accumulation of  \( P_{fr} \)  trigger their germination.
+
+<|ref|>figure_title<|/ref|><|det|>[[802, 121, 941, 133]]<|/det|>
+Responses to Pfr:
+
+<|ref|>figure_title<|/ref|><|det|>[[802, 132, 915, 145]]<|/det|>
+• Seed germination
+
+<|ref|>text<|/ref|><|det|>[[802, 144, 940, 168]]<|/det|>
+• Inhibition of vertical growth and stimulation of branching
+
+<|ref|>text<|/ref|><|det|>[[802, 167, 940, 180]]<|/det|>
+• Setting internal clocks
+
+<|ref|>text<|/ref|><|det|>[[802, 179, 940, 192]]<|/det|>
+• Control of flowering
+
+<|ref|>image<|/ref|><|det|>[[533, 120, 944, 250]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[534, 276, 812, 293]]<|/det|>
+## Phyochromes and Shade Avoidance
+
+<|ref|>text<|/ref|><|det|>[[532, 297, 926, 578]]<|/det|>
+The phytochrome system also provides the plant with information about the quality of light. Because sunlight includes both red and far-red radiation, during the day the  \( P_{r} \leftrightarrow P_{fr} \)  interconversion reaches a dynamic equilibrium, with the ratio of the two phytochrome forms indicating the relative amounts of red and far-red light. This sensing mechanism allows far-red light to pass. The shift in the ratio of red to far-red light induces the tree to allocate more of its resources to growing taller. In contrast, direct sunlight increases the proportion of  \( P_{fr} \) , which stimulates branching and inhibits vertical growth.
+
+<|ref|>text<|/ref|><|det|>[[532, 595, 917, 678]]<|/det|>
+In addition to helping plants detect light, phytochrome helps a plant keep track of the passage of days and seasons. To understand phytochrome’s role in these timekeeping processes, we must first examine the nature of the plant’s internal clock.
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 706, 901, 726]]<|/det|>
+## Biological Clocks and Circadian Rhythms
+
+<|ref|>text<|/ref|><|det|>[[531, 730, 930, 913]]<|/det|>
+Many plant processes, such as transpiration and the synthesis of certain enzymes, undergo a daily oscillation. Some of these cyclic variations are responses to the changes in light levels and temperature that accompany the 24-hour cycle of day and night. We can control these external factors by growing plants in growth chambers under rigidly maintained conditions of light and temperature. But even under artificially constant conditions, many physiological processes in plants, such as the opening and closing of stomata and the production of photosynthetic enzymes, continue to oscillate with a frequency of about 24 hours. For example, many

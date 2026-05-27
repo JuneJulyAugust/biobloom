@@ -1,0 +1,125 @@
+<|ref|>text<|/ref|><|det|>[[85, 43, 480, 191]]<|/det|>
+viruses can interfere with gene regulation in several ways if they integrate their genetic material into the DNA of a cell. Viral integration may donate an oncogene to the cell, disrupt a tumor-suppressor gene, or convert a proto-oncogene to an oncogene. Some viruses produce proteins that inactivate p53 and other tumor-suppressor proteins, making the cell more prone to becoming cancerous. Viruses are powerful biological agents; you’ll learn more about them in Chapter 19.
+
+<|ref|>text<|/ref|><|det|>[[87, 201, 404, 217]]<|/det|>
+Mastering Biology Animation: Causes of Cancer
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 250, 420, 301]]<|/det|>
+## 18 Chapter Review
+
+<|ref|>sub_title<|/ref|><|det|>[[99, 330, 366, 348]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[90, 360, 471, 389]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[96, 404, 195, 418]]<|/det|>
+## CONCEPT 18.1
+
+<|ref|>text<|/ref|><|det|>[[90, 424, 450, 455]]<|/det|>
+Bacteria often respond to environmental change by regulating transcription (pp. 366–370)
+
+<|ref|>text<|/ref|><|det|>[[91, 460, 480, 539]]<|/det|>
+- Cells control metabolism by regulating enzyme activity or the expression of genes coding for enzymes. In bacteria, genes are often clustered into operons, with one promoter serving several adjacent genes. An operator site on the DNA switches the operon on or off, resulting in coordinate regulation of the genes.
+
+<|ref|>image<|/ref|><|det|>[[163, 545, 415, 680]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 690, 490, 768], [91, 776, 194, 798]]<|/det|>
+- Both repressible and inducible operons are examples of negative gene regulation. In either type of operon, binding of a specific repressor protein to the operator shuts off transcription. (The repressor is encoded by a separate regulatory gene.) In a repressible operon (usually encoding anabolic enzymes), the repressor is active when bound to a corepressor, often the end product of the pathway.
+Repressible operon:
+
+<|ref|>image<|/ref|><|det|>[[91, 775, 492, 890]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[90, 902, 486, 942], [540, 66, 896, 119]]<|/det|>
+- In an inducible operon (usually encoding catabolic enzymes), binding of an inducer to an innately active repressor inactivates the repressor and turns on transcription.
+1. Cancer-promoting mutations are likely to have different effects on the activity of proteins encoded by proto-oncogenes than they do on proteins encoded by tumor-suppressor genes. Explain.
+
+<|ref|>text<|/ref|><|det|>[[539, 121, 899, 147]]<|/det|>
+2. Under what circumstances is cancer considered to have a hereditary component?
+
+<|ref|>text<|/ref|><|det|>[[539, 150, 916, 203]]<|/det|>
+3. MAKE CONNECTIONS The p53 protein can activate genes involved in apoptosis. Review Concept 11.5, and discuss how mutations in genes coding for proteins that function in apoptosis could contribute to cancer.
+
+<|ref|>text<|/ref|><|det|>[[700, 207, 917, 220]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[581, 265, 904, 292]]<|/det|>
+Go to Mastering Biology for Assignments, the eText, the Study Area, and Dynamic Study Modules.
+
+<|ref|>image<|/ref|><|det|>[[519, 250, 570, 310]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 333, 586, 355], [650, 335, 713, 357]]<|/det|>
+Inducible operon:
+Genes not expressed
+
+<|ref|>text<|/ref|><|det|>[[860, 336, 916, 358]]<|/det|>
+Genes expressed
+
+<|ref|>image<|/ref|><|det|>[[540, 364, 950, 429]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[539, 437, 930, 476], [538, 480, 920, 507]]<|/det|>
+• Some operons have positive gene regulation via a stimulatory activator protein (such as CRP, when activated by cyclic AMP), binds to a site within the promoter and stimulates transcription.
+Compare and contrast the roles of a corepressor and an inducer in negative regulation of an operon.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 518, 640, 532]]<|/det|>
+## CONCEPT 18.2
+
+<|ref|>text<|/ref|><|det|>[[539, 537, 890, 568]]<|/det|>
+Eukaryotic gene expression is regulated at many stages (pp. 370–379)
+
+<|ref|>text<|/ref|><|det|>[[540, 575, 680, 618], [541, 619, 666, 660]]<|/det|>
+Chromatin modification
+
+• Genes in highly compacted chromatin are generally not transcribed.
+
+<|ref|>text<|/ref|><|det|>[[541, 661, 681, 683]]<|/det|>
+• DNA methylation generally reduces transcription.
+
+<|ref|>image<|/ref|><|det|>[[680, 576, 749, 682]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[753, 585, 910, 608], [754, 609, 828, 649]]<|/det|>
+DNA control elements in enhancers bind specific transcription factors.
+Binding of the DNA enables activators to contact proteins at the promoter, initiating transcription.
+
+<|ref|>image<|/ref|><|det|>[[752, 608, 930, 682]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[754, 650, 910, 681], [755, 680, 911, 692]]<|/det|>
+Binding of the DNA enables activators to contact proteins at the promoter, initiating transcription.
+• Coordinate regulation in each cell type:
+
+<|ref|>image<|/ref|><|det|>[[540, 690, 750, 800]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[755, 693, 831, 714], [844, 692, 928, 715]]<|/det|>
+Primary RNA transcript
+
+<|ref|>text<|/ref|><|det|>[[755, 745, 861, 770]]<|/det|>
+• Activation of translation can be controlled via regulation of initiation factors.
+
+<|ref|>text<|/ref|><|det|>[[755, 772, 800, 783]]<|/det|>
+mRNA
+
+<|ref|>text<|/ref|><|det|>[[844, 745, 870, 755]]<|/det|>
+OR
+
+<|ref|>image<|/ref|><|det|>[[540, 799, 750, 891]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[541, 860, 688, 892], [754, 841, 935, 863]]<|/det|>
+• Each mRNA has a characteristic life span, determined in part by sequences in the 5' and 3' UTRs.
+• Initiation of translation can be controlled via regulation of initiation factors.
+
+<|ref|>text<|/ref|><|det|>[[754, 875, 920, 887]]<|/det|>
+Protein processing and degradation
+
+<|ref|>text<|/ref|><|det|>[[754, 889, 914, 910]]<|/det|>
+• Protein processing and degradation are subject to regulation.
+
+<|ref|>text<|/ref|><|det|>[[539, 915, 922, 942]]<|/det|>
+Describe what happens in a cell for a gene specific to that cell type to be transcribed.

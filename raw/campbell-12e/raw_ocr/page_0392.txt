@@ -1,0 +1,59 @@
+<|ref|>sub_title<|/ref|><|det|>[[68, 47, 362, 71]]<|/det|>
+## MAKE CONNECTIONS
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 82, 521, 111]]<|/det|>
+## Genomics, Cell Signaling, and Cancer
+
+<|ref|>text<|/ref|><|det|>[[60, 128, 525, 245], [61, 246, 285, 262]]<|/det|>
+Modern medicine that melds genome-wide molecular studies with cell-signaling research is transforming the treatment of many diseases, such as breast cancer. Using microarray analysis (see Figure 20.13) and other techniques, researchers measured the relative levels of mRNA transcripts for every gene in hundreds of breast cancer tumor samples. They identified four major subtypes of breast cancer that differ in their expression of three signal receptors involved in regulating cell growth and division:
+• Estrogen receptor alpha (ERα)
+
+<|ref|>text<|/ref|><|det|>[[61, 261, 264, 275], [60, 274, 515, 304]]<|/det|>
+• Progesterone receptor (PR)
+- HER2, a type of receptor called a receptor tyrosine kinase (RTK); other RTKs are also present, such as HER3
+
+<|ref|>text<|/ref|><|det|>[[60, 306, 523, 367]]<|/det|>
+(ERα and PR are steroid receptors; see Figure 11.9.) The absence or excess expression of these receptors can cause aberrant cell signaling, leading in some cases to inappropriate cell division, which can contribute to cancer (see Figure 18.24).
+
+<|ref|>image<|/ref|><|det|>[[536, 60, 997, 355]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[610, 361, 922, 390]]<|/det|>
+A research scientist examines DNA-sequencing data from breast cancer samples.
+
+<|ref|>sub_title<|/ref|><|det|>[[512, 469, 848, 490]]<|/det|>
+## Normal Breast Cells in a Milk Duct
+
+<|ref|>text<|/ref|><|det|>[[511, 491, 825, 519]]<|/det|>
+In a normal breast cell, the three signal receptors are at normal levels (indicated by +):
+
+<|ref|>text<|/ref|><|det|>[[512, 518, 560, 531], [513, 530, 552, 543]]<|/det|>
+• ERα+
+• PR+
+
+<|ref|>text<|/ref|><|det|>[[512, 542, 571, 557]]<|/det|>
+• HER2+
+
+<|ref|>text<|/ref|><|det|>[[844, 515, 898, 544]]<|/det|>
+Duct interior
+
+<|ref|>text<|/ref|><|det|>[[74, 565, 115, 596]]<|/det|>
+Milk duct
+
+<|ref|>text<|/ref|><|det|>[[740, 548, 821, 590]]<|/det|>
+Estrogen receptor alpha (ERα)
+
+<|ref|>text<|/ref|><|det|>[[75, 754, 166, 785]]<|/det|>
+Mammary gland lobule
+
+<|ref|>text<|/ref|><|det|>[[740, 600, 864, 631]]<|/det|>
+Progesterone receptor (PR)
+
+<|ref|>text<|/ref|><|det|>[[375, 760, 504, 791]]<|/det|>
+Epithelial milk-secreting cell
+
+<|ref|>text<|/ref|><|det|>[[412, 911, 490, 928]]<|/det|>
+Support cell
+
+<|ref|>text<|/ref|><|det|>[[584, 897, 671, 925]]<|/det|>
+Extracellular matrix

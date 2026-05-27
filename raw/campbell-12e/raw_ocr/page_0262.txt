@@ -1,0 +1,68 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 43, 380, 80]]<|/det|>
+## Crossing Over and Synapsis During Prophase I
+
+<|ref|>text<|/ref|><|det|>[[62, 82, 451, 181]]<|/det|>
+Prophase I of meiosis is a very busy time. The prophase I cell shown in Figure 13.8 is at a point fairly late in prophase I, when pairing of homologous chromosomes, crossing over, and chromosome condensation have already taken place. The sequence of events leading up to that point is shown in more detail in Figure 13.9.
+
+<|ref|>text<|/ref|><|det|>[[62, 182, 461, 430]]<|/det|>
+After interphase, the chromosomes have been duplicated and the sister chromatids are held together by proteins called cohesins (purple). Each pair of homologs associate along their length. The DNA molecules of two nonsister chromatids are broken at precisely corresponding points. The chromatin of the chromosomes starts to condense.
+
+<|ref|>text<|/ref|><|det|>[[62, 431, 461, 444]]<|/det|>
+ \( ^{2} \)  These points where crossing over has just occurred become
+
+<|ref|>text<|/ref|><|det|>[[62, 444, 461, 567]]<|/det|>
+visible as chiasmata (singular, chiasma) after the synaptonemal complex disassembles and the homologs move slightly apart from each other. The homologs remain attached because sister chromatids are still held together by sister chromatid cohesion, even though some of the DNA may no longer be attached to its original chromosomal DNA. At least one crossover per chromosome must occur in order for the homologous pair to stay together as it moves to the metaphase I plate, for reasons that will be explained shortly.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 621, 400, 640]]<|/det|>
+## A Comparison of Mitosis and Meiosis
+
+<|ref|>text<|/ref|><|det|>[[62, 644, 461, 777]]<|/det|>
+Figure 13.10 summarizes the key differences between meiosis and mitosis in diploid cells. Meiosis produces four cells and reduces the number of chromosome sets from two (diploid) to one (haploid), whereas mitosis produces two cells and conserves the number of chromosome sets. Meiosis produces cells that differ genetically from the parent cell and from each other, whereas mitosis produces daughter cells that are genetically identical to their parent cell and to each other.
+
+<|ref|>text<|/ref|><|det|>[[81, 777, 437, 793]]<|/det|>
+Three events unique to meiosis occur during meiosis I:
+
+<|ref|>text<|/ref|><|det|>[[75, 802, 454, 868]]<|/det|>
+1. Synapsis and crossing over. During prophase I, duplicated homologs pair up and crossing over occurs as described previously and in Figure 13.9. Synapsis and crossing over do not occur during prophase of mitosis.
+
+<|ref|>text<|/ref|><|det|>[[74, 872, 465, 938]]<|/det|>
+2. Alignment of homologous pairs at the metaphase plate. At metaphase I of meiosis, pairs of homologs are positioned at the metaphase plate, rather than individual chromosomes, as in metaphase of mitosis.
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 43, 876, 70]]<|/det|>
+Figure 13.9 Crossing over and synapsis in prophase I: a closer look.
+
+<|ref|>image<|/ref|><|det|>[[508, 80, 909, 195]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 198, 856, 273], [504, 277, 847, 320]]<|/det|>
+1 After interphase, the chromosomes have been duplicated, and sister chromatids are held together by proteins called cohesins (purple). Each pair of homologs associate along their length. The DNA molecules of two nonsister chromatids are broken at precisely corresponding points. The chromatin of the chromosomes starts to condense.
+Synaptonemal complex forming
+
+<|ref|>image<|/ref|><|det|>[[504, 277, 812, 353]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 360, 900, 398], [504, 361, 899, 399]]<|/det|>
+2 A zipper-like protein complex, the synaptonemal complex (green), begins to form, attaching one homolog to the other. The chromatin continues to condense.
+3 A zipper-like protein complex, the synaptonemal complex (green), begins to form, attaching one homolog to the other. The chromatin continues to condense.
+
+<|ref|>image<|/ref|><|det|>[[505, 395, 933, 500]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[504, 540, 840, 604], [505, 717, 872, 805]]<|/det|>
+3 The synaptonemal complex is fully formed; the two homologs are said to be in synapsis. During synapsis, the DNA breaks are closed up when each broken end is joined to the corresponding segment of the nonsister chromatid, producing crossovers.
+4 After the synaptonemal complex disassembles, the homologs move slightly apart from each other but remain attached because of sister chromatid cohesion, even though some of the DNA may no longer be attached to its original chromosome. The points of attachment where crossovers have occurred show up as chiasmata. The chromosomes continue to condense as they move toward the metaphase plate.
+
+<|ref|>image<|/ref|><|det|>[[504, 610, 852, 707]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[505, 813, 800, 828], [514, 855, 904, 939]]<|/det|>
+VISUAL SKILLS Label the four DNA breaks in step 2.
+3. Separation of homologs. At anaphase I of meiosis, the duplicated chromosomes of each homologous pair move toward opposite poles, but the sister chromatids of each duplicated chromosome remain attached. In anaphase of mitosis, by contrast, sister chromatids separate.
+
+<|ref|>image<|/ref|><|det|>[[504, 812, 515, 826]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 841, 901, 938]]<|/det|>
+3. Separation of homologs. At anaphase I of meiosis, the duplicated chromosomes of each homologous pair move toward opposite poles, but the sister chromatids of each duplicated chromosome remain attached. In anaphase of mitosis, by contrast, sister chromatids separate.
+
+<|ref|>image<|/ref|><|det|>[[504, 854, 515, 867]]<|/det|>

@@ -1,0 +1,35 @@
+<|ref|>figure_title<|/ref|><|det|>[[66, 44, 405, 59]]<|/det|>
+Figure 12.10 Cytokinesis in animal and plant cells.
+
+<|ref|>image<|/ref|><|det|>[[69, 66, 470, 450]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[72, 463, 344, 479]]<|/det|>
+(b) Cell plate formation in a plant cell (TEM)
+
+<|ref|>image<|/ref|><|det|>[[70, 488, 451, 892]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 907, 343, 934]]<|/det|>
+Mastering Biology Animation: Cytokinesis Video: Cytokinesis in an Animal Cell
+
+<|ref|>text<|/ref|><|det|>[[504, 43, 907, 141]]<|/det|>
+vesicles collect inside the cell plate as it grows (Figure 12.10b). The cell plate enlarges until its surrounding membrane fuses with the plasma membrane along the perimeter of the cell. Two daughter cells result, each with its own plasma membrane. Meanwhile, a new cell wall arising from the contents of the cell plate forms between the daughter cells.
+
+<|ref|>text<|/ref|><|det|>[[504, 142, 900, 191]]<|/det|>
+Figure 12.11 is a series of micrographs of a dividing plant cell. Examining this figure will help you review mitosis and cytokinesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 215, 736, 233]]<|/det|>
+## Binary Fission in Bacteria
+
+<|ref|>text<|/ref|><|det|>[[504, 238, 907, 354]]<|/det|>
+Prokaryotes (bacteria and archaea) can undergo a type of reproduction in which the cell grows to roughly double its size and then divides to form two cells. The term binary fission, meaning “division in half,” refers to this process and to the asexual reproduction of single-celled eukaryotes, such as the amoeba in Figure 12.2a. However, the process in eukaryotes involves mitosis, while that in prokaryotes does not.
+
+<|ref|>text<|/ref|><|det|>[[504, 355, 904, 503]]<|/det|>
+In bacteria, most genes are carried on a single bacterial chromosome that consists of a circular DNA molecule and associated proteins. Although bacteria are smaller and simpler than eukaryotic cells, the challenge of replicating their genomes in an orderly fashion and distributing the copies equally to two daughter cells is still formidable. For example, when it is fully stretched out, the chromosome of the bacterium Escherichia coli is about 500 times as long as the cell. For such a long chromosome to fit within the cell, it must be highly coiled and folded.
+
+<|ref|>text<|/ref|><|det|>[[504, 503, 901, 686]]<|/det|>
+In some bacteria, the process of cell division is initiated when the DNA of the bacterial chromosome begins to replicate at a specific place on the chromosome called the origin of replication, producing two origins. As the chromosome continues to replicate, one origin moves rapidly toward the opposite end of the cell (Figure 12.12). While the chromosome is replicating, the cell elongates. When replication is complete and the bacterium has reached about twice its initial size, proteins cause its plasma membrane to pinch inward, dividing the parent bacterial cell into two daughter cells. In this way, each cell inherits a complete genome.
+
+<|ref|>text<|/ref|><|det|>[[504, 686, 907, 936]]<|/det|>
+Using the techniques of modern DNA technology to tag the origins of replication with molecules that glow green in fluorescence microscopy (see Figure 6.3), researchers have directly observed the movement of bacterial chromosomes. This important role has been identified. Polymerization of one protein resembling eukaryotic actin apparently functions

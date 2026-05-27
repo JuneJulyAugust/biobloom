@@ -1,0 +1,65 @@
+<|ref|>text<|/ref|><|det|>[[88, 43, 490, 174]]<|/det|>
+from islands are unbanded or intermediate. Banding color-ation is an inherited trait, determined by a few loci (with alleles that encode bands being dominant to alleles that encode the absence of bands). On islands, water snakes live along rocky shorelines, while on the mainland, they live in marshes. Snakes without bands are more well camouflaged in island habitats than are snakes with bands. Hence, on islands, snakes without bands survive at higher rates than do snakes with bands.
+
+<|ref|>text<|/ref|><|det|>[[88, 175, 490, 374]]<|/det|>
+These data indicate that snakes without bands are favored by natural selection in island populations. Thus, we might expect that all snakes on islands would lack bands. Why is this not the case? The answer lies in gene flow from the mainland. In any given year, three to ten snakes from the mainland swim to the islands and join the populations there. As a result, each year such migrants transfer alleles for banded coloration from the mainland (where nearly all snakes have bands) to the islands. This ongoing gene flow has prevented selection from removing all of the alleles for banded coloration from island populations—thereby preventing island populations from adapting fully to local conditions.
+
+<|ref|>text<|/ref|><|det|>[[88, 375, 488, 525]]<|/det|>
+Gene flow can also transfer alleles that improve the ability of populations to adapt to local conditions. For example, gene flow has resulted in the worldwide spread of several insecticide resistance alleles in the mosquito Culex pipiens, a vector of West Nile virus and other diseases. Each of these alleles has a unique genetic signature that allowed researchers to document that it arose by mutation in only one or a few geographic locations. In the present study, these alleles increased because they provided insecticide resistance.
+
+<|ref|>text<|/ref|><|det|>[[88, 525, 488, 572]]<|/det|>
+These alleles were then transferred by gene flow to other populations exposed to insecticides, where again, their frequencies increased as a result of natural selection.
+
+<|ref|>text<|/ref|><|det|>[[88, 574, 485, 689]]<|/det|>
+Finally, gene flow has become an increasingly important agent of evolutionary change in human populations. Humans today move much more freely about the world than in the past. As a result, mating is more common between members of populations that previously had very little contact, leading to an exchange of alleles and fewer genetic differences between those populations.
+
+<|ref|>text<|/ref|><|det|>[[90, 695, 463, 722]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: Natural Selection, Genetic Drift, and Gene Flow
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 739, 235, 753]]<|/det|>
+## CONCEPT CHECK 23.3
+
+<|ref|>text<|/ref|><|det|>[[90, 759, 463, 787]]<|/det|>
+1. In what sense is natural selection more “predictable” than genetic drift?
+
+<|ref|>text<|/ref|><|det|>[[90, 789, 475, 829]]<|/det|>
+2. Distinguish genetic drift from gene flow in terms of (a) how they occur and (b) their implications for future genetic variation in a population.
+
+<|ref|>text<|/ref|><|det|>[[90, 831, 473, 922]]<|/det|>
+3. WHAT IF? Suppose two plant populations exchange pollen and seeds. In one population, individuals of genotype AA are most common (9,000 AA, 900 Aa, 100 aa), while the opposite is true in the other population (100 AA, 900 Aa, 9,000 aa). If neither allele has a selective advantage, what will happen over time to the allele and genotype frequencies of these populations?
+
+<|ref|>text<|/ref|><|det|>[[260, 926, 476, 939]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 45, 650, 62]]<|/det|>
+## CONCEPT 23.4
+
+<|ref|>sub_title<|/ref|><|det|>[[528, 71, 861, 143]]<|/det|>
+## Natural selection is the only mechanism that consistently causes adaptive evolution
+
+<|ref|>text<|/ref|><|det|>[[527, 148, 931, 265]]<|/det|>
+Evolution by natural selection is a blend of chance and “sorting”: chance in the creation of new genetic variations (as in mutation) and sorting as natural selection favors some alleles over others. Because of this favoring process, the outcome of natural selection is not random. Instead, natural selection consistently increases the frequencies of alleles that provide reproductive advantage, thus leading to adaptive evolution.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 287, 825, 306]]<|/det|>
+## Natural Selection: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[528, 311, 930, 361]]<|/det|>
+To see how natural selection can cause adaptive evolution, we’ll begin with the concept of relative fitness and the different ways that selection acts on an organism’s phenotype.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 374, 653, 390]]<|/det|>
+## Relative Fitness
+
+<|ref|>text<|/ref|><|det|>[[527, 395, 928, 709]]<|/det|>
+The phrases “struggle for existence” and “survival of the fittest” are commonly used to describe natural selection, but these expressions are misleading if always taken to mean direct competitive contests among individuals. There are animal species in which individuals, usually the males, lock horns or otherwise do combat to determine mating privilege. But reproductive change is generally more subtle and depends on many factors besides outright battle. For example, a barnacle that is more efficient at collecting food than its neighbors may have greater stores of energy and hence be able to produce a larger number of eggs. A moth may have more offspring than other moths in the same population because its body colors are directly correlated with their reproductive success. This is a direct result of the competition for resources between these populations.
+
+<|ref|>text<|/ref|><|det|>[[528, 710, 929, 810]]<|/det|>
+Although we often refer to the relative fitness of a genotype, remember that the entity that is subjected to natural selection is the whole organism, not the individual. The relative fitness: the contribution an individual makes to the gene pool of the next generation relative to the contributions of other individuals.
+
+<|ref|>sub_title<|/ref|><|det|>[[529, 822, 897, 839]]<|/det|>
+## Directional, Disruptive, and Stabilizing Selection
+
+<|ref|>text<|/ref|><|det|>[[528, 843, 930, 909]]<|/det|>
+Natural selection can alter the frequency distribution of heritable traits in three ways, depending on which phenotypes in a population are favored: through directional selection, disruptive selection, and stabilizing selection.
+
+<|ref|>text<|/ref|><|det|>[[529, 910, 907, 942]]<|/det|>
+Directional selection occurs when conditions favor individuals exhibiting one extreme of a phenotypic

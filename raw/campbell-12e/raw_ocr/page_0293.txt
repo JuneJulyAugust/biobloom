@@ -1,0 +1,76 @@
+<|ref|>text<|/ref|><|det|>[[99, 42, 455, 82]]<|/det|>
+8. What is the probability that each of the following pairs of parents will produce the indicated offspring? (Assume independent assortment of all gene pairs.)
+
+<|ref|>text<|/ref|><|det|>[[118, 83, 310, 96]]<|/det|>
+(a) AABbCC × aabbcc → AaBbCc
+
+<|ref|>text<|/ref|><|det|>[[118, 96, 320, 109]]<|/det|>
+(b) AABbCc × AaBbCc → AAbbCC
+
+<|ref|>text<|/ref|><|det|>[[118, 110, 319, 122]]<|/det|>
+(c) AaBbCc × AaBbCc → AaBbCc
+
+<|ref|>text<|/ref|><|det|>[[118, 123, 315, 136]]<|/det|>
+(d) aaBbCC × AABbcc → AaBbCc
+
+<|ref|>text<|/ref|><|det|>[[99, 142, 490, 221]]<|/det|>
+9. Keisha and Jerome each have a sibling with sickle-cell disease. Neither Keisha nor Jerome or any of their parents have the disease, and none of them have ever been tested to see if they carry the sickle-cell allele. Based on this incomplete information, calculate the probability that if this couple has a child, the child will have sickle-cell disease.
+
+<|ref|>text<|/ref|><|det|>[[92, 229, 310, 356]]<|/det|>
+10. In 1981, a stray black cat with unusual rounded, curled-back ears was adopted by a family in California. Thousands of descendants of the cat have since been born, and cat fanciers have developed the curl cat into a show breed. Suppose you owned the first curl cat and
+
+<|ref|>image<|/ref|><|det|>[[320, 229, 470, 344]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[118, 356, 480, 409], [92, 416, 481, 494]]<|/det|>
+wanted to develop a true-breeding variety. How would you determine whether the curl allele is dominant or recessive? How would you obtain true-breeding curl cats? How could you be sure they are true-breeding?
+11. In tigers, a recessive allele of a particular gene causes both an absence of fur pigmentation (a white tiger) and a cross-eyed condition. If two phenotypically normal tigers that are heterozygous at this locus are mated, what percentage of their offspring will be cross-eyed? What percentage of tigers with crossed eyes will also be white?
+
+<|ref|>text<|/ref|><|det|>[[92, 500, 486, 579]]<|/det|>
+12. In maize (corn) plants, a dominant allele I inhibits kernel color, while the recessive allele i permits color when homozygous. At a different locus, the dominant allele P causes purple kernel color, while the homozygous recessive genotype pp causes red kernels. If plants heterozygous at both loci are crossed, what will be the phenotypic ratio of the offspring?
+
+<|ref|>text<|/ref|><|det|>[[92, 585, 490, 689]]<|/det|>
+13. The pedigree below traces the inheritance of alkaptonuria, a biochemical disorder. Affected individuals, indicated here by the colored circles and squares, are unable to metabolize a substance called alkapton, which colors the urine and stains body tissues. Does alkaptonuria appear to be caused by a dominant allele or by a recessive allele? Fill in the genotypes of the individuals whose genotypes can be deduced. What genotypes are possible for each of the other individuals?
+
+<|ref|>image<|/ref|><|det|>[[123, 695, 449, 857]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[92, 873, 465, 939], [555, 42, 933, 70]]<|/det|>
+14. Imagine that you are a genetic counselor, and a couple planning to start a family comes to you for information. Charles was married once before, and he and his first wife had a child with cystic fibrosis. The brother of his current wife, Elaine, died of cystic fibrosis. What is the probability that Charles and Elaine will have a baby with cystic fibrosis? (Neither Charles, nor their parents have cystic fibrosis.)
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 82, 800, 98]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[532, 104, 930, 182]]<|/det|>
+15. EVOLUTION CONNECTION Over the past half century, there has been a trend in the United States and other developed countries for people to marry and start families later in life than did their parents and grandparents. What effects might this trend have on the incidence (frequency) of late-acting dominant lethal alleles in the population?
+
+<|ref|>text<|/ref|><|det|>[[532, 186, 933, 250]]<|/det|>
+16. SCIENTIFIC INQUIRY You are handed a mystery pea plant with tall stems and axial flowers and asked to determine its genotype as quickly as possible. You know that the allele for tall stems (T) is dominant to that for dwarf stems (t) and that the allele for axial flowers (A) is dominant to that for terminal flowers (a).
+
+<|ref|>text<|/ref|><|det|>[[555, 252, 920, 265]]<|/det|>
+(a) Identify all the possible genotypes for your mystery plant.
+
+<|ref|>text<|/ref|><|det|>[[555, 265, 920, 292]]<|/det|>
+(b) Describe the one cross you would do in your garden to determine the exact genotype of your mystery plant.
+
+<|ref|>text<|/ref|><|det|>[[555, 292, 933, 332]]<|/det|>
+(c) While waiting for the results of your cross, you predict the results for each possible genotype listed in part a. Explain how you do this and why this is not called “performing a cross.”
+
+<|ref|>text<|/ref|><|det|>[[555, 333, 921, 360]]<|/det|>
+(d) Explain how the results of your cross and your predictions will help you learn the genotype of your mystery plant.
+
+<|ref|>text<|/ref|><|det|>[[532, 363, 928, 454]]<|/det|>
+17. WRITE ABOUT A THEME: INFORMATION The continuity of life is based on heritable information in the form of DNA. In a short essay (100–150 words), explain how the passage of genes from parents to offspring, in the form of particular alleles, ensures perpetuation of parental traits in offspring and, at the same time, genetic variation among offspring. Use genetic terms in your explanation.
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 459, 783, 473]]<|/det|>
+## 18. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[559, 477, 848, 739]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 748, 933, 827], [532, 838, 743, 852]]<|/det|>
+Just for fun, imagine that “shirt-striping” is a phenotypic character caused by a single gene. Construct a genetic explanation for the appearance of the family in the above photograph, consistent with their “shirt phenotypes.” Include in your answer the presumed allele combinations for “shirt-striping” in each family member. Identify the inheritance pattern shown by the child.
+For selected answers, see Appendix A.
+
+<|ref|>text<|/ref|><|det|>[[536, 870, 930, 927]]<|/det|>
+Explore Scientific Papers with Science in the Classroom MAAAS What genes affect skin color? Go to “A Golden Fish Reveals Pigmentation Loss in Europeans” at www.scienceintheclassroom.org. ➔ Instructors: Questions can be assigned in Mastering Biology.

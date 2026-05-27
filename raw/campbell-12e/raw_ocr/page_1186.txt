@@ -1,0 +1,77 @@
+<|ref|>sub_title<|/ref|><|det|>[[61, 48, 277, 66]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 75, 460, 118]]<|/det|>
+## Making a Bar Graph and a Line Graph to Interpret Data
+
+<|ref|>text<|/ref|><|det|>[[60, 127, 463, 221]]<|/det|>
+How Do Salinity and Competition Affect the Distribution of Plants in an Estuary? Field observations show that Spartina patens (salt marsh hay) is a dominant plant in salt marshes and Typha angustifolia (cattail) is a dominant plant in freshwater marshes. In this exercise, you will graph and interpret data from an experiment that examined the influence of an abiotic factor, salinity, and a biotic factor, competition, on the growth of these two species.
+
+<|ref|>text<|/ref|><|det|>[[60, 228, 460, 323]]<|/det|>
+How the Experiment Was Done Researchers planted S. patens and T. angustifolia in salt marshes and freshwater with and without neighboring plants. After two growing seasons (1.5 years), they measured the biomass of each species in each treatment. The researchers also grew both species in a greenhouse at six salinity levels and measured the biomass at each level after eight weeks.
+
+<|ref|>figure_title<|/ref|><|det|>[[61, 331, 433, 358]]<|/det|>
+Data from the Field Experiment (averages of 16 replicate samples)
+
+<|ref|>table<|/ref|><|det|>[[64, 360, 468, 463]]<|/det|>
+<table><tr><td rowspan="3"></td><td colspan="4">Average Biomass (g/100 cm²)</td></tr><tr><td colspan="2">Spartina patens</td><td colspan="2">Typha angustifolia</td></tr><tr><td>Salt Marshes</td><td>Freshwater Marshes</td><td>Salt Marshes</td><td>Freshwater Marshes</td></tr><tr><td>With neighbors</td><td>8</td><td>3</td><td>0</td><td>18</td></tr><tr><td>Without neighbors</td><td>10</td><td>20</td><td>0</td><td>33</td></tr></table>
+
+<|ref|>figure_title<|/ref|><|det|>[[62, 475, 330, 489]]<|/det|>
+Data from the Greenhouse Experiment
+
+<|ref|>table<|/ref|><|det|>[[64, 491, 469, 544]]<|/det|>
+<table><tr><td>Salinity (parts per thousand)</td><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><td>% maximum biomass (S. patens)</td><td>77</td><td>40</td><td>29</td><td>17</td><td>9</td><td>0</td></tr><tr><td>% maximum biomass (T. angustifolia)</td><td>80</td><td>20</td><td>10</td><td>0</td><td>0</td><td>0</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[61, 549, 461, 572]]<|/det|>
+Data from C. M. Crain et al., Physical and biotic drivers of plant distribution across estuarine salinity gradients, Ecology 85:2539–2549 (2004).
+
+<|ref|>text<|/ref|><|det|>[[60, 607, 459, 790]]<|/det|>
+Too much light can also limit the survival of organisms. In some ecosystems, such as deserts, high light levels can increase temperature stress if animals and plants are unable to avoid the light or to cool themselves through evaporation (see Figure 40.12). At high elevations, the sun’s rays are more likely to damage DNA and proteins because the atmosphere is thinner, absorbing less ultraviolet (UV) radiation. Damage from UV radiation, combined with other abiotic stresses, prevents trees from surviving above a certain elevation, resulting in the appearance of a tree line on mountain slopes (Figure 52.23).
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 802, 175, 819]]<|/det|>
+## Rocks and Soil
+
+<|ref|>text<|/ref|><|det|>[[60, 823, 458, 923]]<|/det|>
+In terrestrial environments, the pH, mineral composition, and physical structure of rocks and soil limit the distribution of plants and thus of the animals that feed on them, contributing to the patchiness of terrestrial ecosystems. The pH of soil can limit the distribution of organisms directly, through extreme acidic or basic conditions, or indirectly, by affecting
+
+<|ref|>image<|/ref|><|det|>[[530, 65, 700, 280]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[540, 293, 653, 306]]<|/det|>
+▲ Spartina patens
+
+<|ref|>image<|/ref|><|det|>[[710, 85, 870, 300]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[711, 305, 844, 319]]<|/det|>
+▲ Typha angustifolia
+
+<|ref|>sub_title<|/ref|><|det|>[[508, 322, 666, 336]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[506, 338, 904, 391]]<|/det|>
+1. Make a bar graph of the data from the field experiment. (For additional information about graphs, see the Scientific Skills Review in Appendix D.) What do these data indicate about the salinity tolerances of S. patens and T. angustifolia?
+
+<|ref|>text<|/ref|><|det|>[[506, 393, 904, 433]]<|/det|>
+2. What do the data from the field experiment indicate about the effect of competition on the growth of these two species? Which species was limited more by competition?
+
+<|ref|>text<|/ref|><|det|>[[506, 435, 901, 475]]<|/det|>
+3. Make a line graph of the data from the greenhouse experiment. Decide which values constitute the dependent and independent variables, and use these values to set up the axes of your graph.
+
+<|ref|>text<|/ref|><|det|>[[506, 476, 895, 543]]<|/det|>
+4. (a) In the field, S. patens is typically absent from freshwater marshes. Based on the data, does this appear to be due to a salinity increase in Spartina patens? Explain.
+
+<|ref|>text<|/ref|><|det|>[[506, 544, 873, 572]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[500, 606, 898, 655]]<|/det|>
+the solubility of toxins and nutrients. Soil phosphorus, for instance, is relatively insoluble in basic soils and precipitates into forms unavailable to plants.
+
+<|ref|>text<|/ref|><|det|>[[500, 656, 896, 739]]<|/det|>
+In a river, the composition of rocks and soil that make up the substrate (riverbed) can affect water chemistry, which in turn influences the resident organisms. In freshwater and marine environments, the structure of the substrate determines the organisms that can attach to it or burrow into it.
+
+<|ref|>text<|/ref|><|det|>[[500, 754, 906, 824]]<|/det|>
+▼ Figure 52.23 Alpine tree line in Banff National Park, Canada.
+Organisms living at high elevations are exposed not only to high levels of ultraviolet radiation but also to freezing temperatures, moisture deficits, and strong winds. Above the tree line, the combination of such factors restricts the growth and survival of trees.
+
+<|ref|>image<|/ref|><|det|>[[510, 830, 904, 998]]<|/det|>

@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[89, 43, 472, 74]]<|/det|>
+gas exchange in the capillary beds, blood enters veins and returns to the heart.
+
+<|ref|>text<|/ref|><|det|>[[89, 76, 490, 208]]<|/det|>
+In single circulation, blood that leaves the heart passes through two capillary beds before returning to the heart. When blood flows through a capillary bed, blood pressure drops substantially, for reasons we’ll explain later in the chapter. The blood pressure drop in the gills limits the rate of blood flow in the rest of the animal’s body. As the animal swims, however, the contraction and relaxation of its muscles help accelerate the relatively sluggish pace of circulation.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 229, 235, 245]]<|/det|>
+## Double Circulation
+
+<|ref|>text<|/ref|><|det|>[[89, 251, 488, 366]]<|/det|>
+The circulatory systems of amphibians, reptiles, and mammals have two circuits of blood flow, an arrangement called double circulation (Figure 42.4b and c). In animals with double circulation, the pumps for the two circuits are combined into a single organ, the heart. Having both pumps within a single heart simplifies coordination of the pumping cycles.
+
+<|ref|>text<|/ref|><|det|>[[89, 367, 481, 515]]<|/det|>
+In one circuit, the right side of the heart pumps oxygen-poor blood to the capillary beds of the gas exchange tissues, where there is a net movement of  \( O_{2} \)  into the blood and of  \( CO_{2} \)  out of the blood. In most vertebrates, including reptiles and mammals, this is called the pulmonary circuit (from the Latin pulmo, lung) because gas exchange takes place in the lungs. For many amphibians, it is called the pulmocutaneous circuit because gas exchange takes place in capillaries in both the lungs and the skin.
+
+<|ref|>text<|/ref|><|det|>[[89, 516, 480, 630]]<|/det|>
+The other circuit, called the systemic circuit, begins with the left side of the heart pumping oxygen-enriched blood from the gas exchange tissues to capillary beds in organs and tissues throughout the body. Following the exchange of  \( O_{2} \)  and  \( CO_{2} \) , as well as nutrients and waste products, the now oxygen-poor blood returns to the heart, completing the circuit.
+
+<|ref|>text<|/ref|><|det|>[[89, 632, 491, 765]]<|/det|>
+Double circulation provides a vigorous flow of blood to the brain, muscles, and other organs because the heart repressurizes the blood after it passes through the capillary beds of the lungs or skin. Indeed, blood pressure is often much higher in the systemic circuit than in the gas exchange circuit. By contrast, in single circulation the blood flows under reduced pressure directly from the gas exchange organs to other organs.
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 785, 428, 802]]<|/det|>
+## Evolutionary Variation in Double Circulation
+
+<|ref|>text<|/ref|><|det|>[[89, 807, 483, 906], [530, 42, 933, 75]]<|/det|>
+EVOLUTION Some vertebrates with double circulation are intermittent breathers. For example, amphibians and many reptiles fill their lungs with air periodically, passing long periods either without gas exchange or by relying on another gas exchange tissue, typically the skin. A variety of adaptations found among intermittent breathers enable their circulatory systems to temporarily bypass the lungs in part or in whole:
+
+<|ref|>text<|/ref|><|det|>[[539, 85, 936, 266]]<|/det|>
+- Frogs and other amphibians have a heart with three chambers—two atria and one ventricle (see Figure 42.4b). A ridge within the ventricle diverts most (about 90%) of the oxygen-rich blood from the left atrium into the systemic circuit and most of the oxygen-poor blood from the right atrium into the pulmocutaneous circuit. When a frog is underwater, it takes advantage of the incomplete division of the ventricle, largely shutting off blood flow to its temporarily ineffective lungs. Blood flow continues to the skin, which acts as the sole site of gas exchange while the frog is submerged.
+
+<|ref|>text<|/ref|><|det|>[[539, 268, 933, 381]]<|/det|>
+- In the three-chambered heart of turtles, snakes, and lizards, an incomplete septum partially divides the single ventricle into right and left chambers. Two major arteries, called aortas, lead to the systemic circulation. As with amphibians, the circulatory system enables control of the relative amount of blood flowing to the lungs and the rest of the body.
+
+<|ref|>text<|/ref|><|det|>[[539, 383, 933, 482]]<|/det|>
+- In alligators, camins, and other crocodilians, the ventricles are divided by a complete septum, but the pulmonary and systemic circuits connect where the arteries exit the heart. This connection allows arterial valves to shunt blood flow away from the lungs temporarily, such as when the animal is underwater.
+
+<|ref|>text<|/ref|><|det|>[[529, 491, 931, 656]]<|/det|>
+Double circulation provides a vigorous flow of blood to the brain, muscles, and other organs because the heart repressurizes the blood after it passes through the capillary beds of the lungs or skin. Indeed, blood pressure is often much higher in the systemic circuit than in the gas exchange circuit. By contrast, in single circulation the blood flows under reduced pressure directly from the gas exchange organs to other organs.
+
+<|ref|>text<|/ref|><|det|>[[529, 658, 930, 855]]<|/det|>
+How has natural selection shaped the double circulation of birds and mammals? As endotherms, they use about ten times as much energy as equal-sized ectotherms (see Concept 40.4). Their circulatory systems therefore need to deliver about ten times as much fuel and  \( O_{2} \)  to their tissues and remove tens of thousands of calories from the body in each cycle. In contrast, birds and mammals have a large-scale traffic of substances that are not needed for their survival. The heart is the most efficient way to transport these substances.
+
+<|ref|>text<|/ref|><|det|>[[529, 856, 921, 906]]<|/det|>
+In the next section, we’ll restrict our focus to circulation in mammals and to the anatomy and physiology of the key circulatory organ—the heart.

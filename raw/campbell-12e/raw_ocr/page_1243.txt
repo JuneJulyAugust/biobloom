@@ -1,0 +1,74 @@
+<|ref|>sub_title<|/ref|><|det|>[[99, 70, 456, 106]]<|/det|>
+## Which nutrient limits phytoplankton production along the coast of Long Island?
+
+<|ref|>text<|/ref|><|det|>[[105, 118, 480, 239]]<|/det|>
+Experiment Pollution from duck farms concentrated near Moriches Bay adds both nitrogen and phosphorus to the coastal water off Long Island, New York. To determine which nutrient limits phytoplankton growth in this area, John Rytter and William Dunstan, of the Woods Hole Oceanographic Institution, cultured the phytoplankton Nannochloris atomus with water collected from several sites, identified as A through G. They added either ammonium  \( \left(\mathrm{NH}_{4}^{+}\right) \) or phosphate  \( \left(\mathrm{PO}_{4}^{3-}\right) \) to some of the cultures.
+
+<|ref|>text<|/ref|><|det|>[[105, 244, 468, 285]]<|/det|>
+Results The addition of ammonium caused heavy phytoplankton growth in the cultures, but the addition of phosphate did not.
+
+<|ref|>image<|/ref|><|det|>[[112, 293, 480, 525]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[105, 538, 481, 594], [106, 597, 480, 622]]<|/det|>
+Conclusion Nitrogen is the nutrient that limits phytoplankton growth in this ecosystem because adding phosphorus did not increase Nannochloris growth, whereas adding nitrogen increased phytoplankton density dramatically.
+Data from J. H. Rytter and W. M. Dunstan, Nitrogen, phosphorus, and eutrophication in the coastal marine environment, Science 171:1008–1013 (1971).
+
+<|ref|>text<|/ref|><|det|>[[106, 625, 480, 665]]<|/det|>
+WHAT IF? Predict how the results would change if water samples were drawn from areas where new duck farms had greatly increased the amount of pollution in the water. Explain.
+
+<|ref|>text<|/ref|><|det|>[[90, 709, 496, 873]]<|/det|>
+On the flip side, areas of upwelling, where deep, nutrient-rich waters circulate to the ocean surface, have exceptionally high primary production. This fact supports their determination of marine primary productivity. Because upwelling stimulates growth of the phytoplankton that form the base of marine food webs, upwelling areas typically host highly productive, diverse ecosystems and are prime fishing locations. The largest areas of upwelling occur in the Southern Ocean (also called the Antarctic Ocean), along the equator, and in the coastal waters off Peru, California, and parts of western Africa.
+
+<|ref|>text<|/ref|><|det|>[[90, 874, 485, 941]]<|/det|>
+Nutrient limitation is also common in freshwater lakes. During the 1970s, scientists showed that the sewage and fertilizer runoff from farms and lawns adds considerable nutrients to lakes, promoting the growth of primary producers.
+
+<|ref|>table<|/ref|><|det|>[[530, 50, 933, 202]]<|/det|>
+<table><tr><td colspan="2">Table 55.1 Nutrient Enrichment Experiment for Sargasso Sea</td></tr><tr><td>Nutrients Added to Experimental Culture</td><td>Relative Uptake of  \( {}^{14} \) C by Cultures*</td></tr><tr><td>None (controls)</td><td>1.00</td></tr><tr><td>Nitrogen (N) + phosphorus (P) only</td><td>1.10</td></tr><tr><td>N + P + metals, including Fe</td><td>12.90</td></tr><tr><td>N + P + Fe</td><td>12.00</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[531, 207, 848, 222]]<|/det|>
+ \( ^{*} \) 14C uptake by cultures measures primary production.
+
+<|ref|>text<|/ref|><|det|>[[530, 225, 911, 264]]<|/det|>
+Data from D. W. Menzel and J. H. Rytter, Nutrients limiting the production of phytoplankton in the Sargasso Sea, with special reference to iron, Deep Sea Research 7:276–281 (1961).
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 273, 690, 287]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[529, 275, 926, 329]]<|/det|>
+INTERPRET THE DATA The element molybdenum (Mo) is another micronutrient that can limit primary production in the oceans. If the researchers found the following results for additions of Mo, what would you conclude about its relative importance for growth?
+
+<|ref|>equation<|/ref|><|det|>[[540, 335, 870, 350]]<|/det|>
+ \[ N+P+Mo:\quad6.0\quad N+P+Fe+Mo:\quad72.0 \] 
+
+<|ref|>text<|/ref|><|det|>[[529, 374, 916, 439]]<|/det|>
+micronutrient that can limit primary production in the oceans. If the researchers found the following results for additions of Mo, what would you conclude about its relative importance for growth?
+
+<|ref|>text<|/ref|><|det|>[[529, 440, 916, 540]]<|/det|>
+When the primary producers die, their bodies are broken down by aerobic decomposers. This depletes the water of much or all of its oxygen, killing large numbers of fish and causing the loss of many fish species from the lakes.
+
+<|ref|>text<|/ref|><|det|>[[529, 543, 916, 541]]<|/det|>
+To prevent such fish kills, scientists need to know which
+
+<|ref|>text<|/ref|><|det|>[[529, 543, 916, 540]]<|/det|>
+micronutrient is responsible. While nitrogen rarely limits pri-
+
+<|ref|>text<|/ref|><|det|>[[529, 540, 916, 541]]<|/det|>
+micronutrient is responsible. While nitrogen rarely limits pri-
+
+<|ref|>text<|/ref|><|det|>[[529, 541, 916, 555]]<|/det|>
+matory production in lakes, many whole-lake experiments
+
+<|ref|>text<|/ref|><|det|>[[529, 555, 916, 570]]<|/det|>
+showed that phosphorus availability limited cyanobacterial
+
+<|ref|>sub_title<|/ref|><|det|>[[530, 557, 900, 596]]<|/det|>
+## Primary Production in Terrestrial Ecosystems
+
+<|ref|>text<|/ref|><|det|>[[529, 601, 926, 684]]<|/det|>
+At regional and global scales, temperature and moisture are the main factors controlling primary production in terrestrial ecosystems. Primary production is greater in wetter ecosystems, as shown for the plot of NPP and annual precipitation in Figure 55.7. NPP also increases with temperature and the
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 701, 920, 730]]<|/det|>
+▼ Figure 55.7 A global relationship between NPP and mean annual precipitation for terrestrial ecosystems.
+
+<|ref|>image<|/ref|><|det|>[[536, 736, 933, 930]]<|/det|>

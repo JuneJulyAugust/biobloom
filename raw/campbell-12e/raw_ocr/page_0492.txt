@@ -1,0 +1,47 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 459, 92]]<|/det|>
+for Hardy-Weinberg equilibrium states that if a population is not evolving at a locus with two alleles, the three genotypes will appear in the following proportions:
+
+<|ref|>equation<|/ref|><|det|>[[60, 99, 444, 174]]<|/det|>
+ \[ \begin{aligned}&p^{2}\quad&+&\quad&2pq\quad&+\quad&q^{2}&=&1\\ &\begin{aligned}\\ &Expected&&Expected&&Expected&&\end{aligned} \\&of genotype&&of genotype&&of genotype\\ &C^{R}C^{R}&&&&C^{W}C^{W}&\\ &\end{aligned}\\ \] 
+
+<|ref|>text<|/ref|><|det|>[[59, 181, 464, 497]]<|/det|>
+Note that for a locus with two alleles, only three genotypes are possible (in this case,  \( C^{R}C^{R} \) ,  \( C^{R}C^{W} \) , and  \( C^{W}C^{W} \) ). As a result, the sum of the frequencies of the three genotypes must equal 1 (100%) in any population regardless of whether the population is in Hardy-Weinberg equilibrium. The key point is that a population is in Hardy-Weinberg equilibrium only if the observed genotype frequency of one homozygote is  \( p^{2} \) , and the observed frequency of the other homozygote is  \( q^{2} \) , as suggested by Figure 23.8, if a population such as our wildflowers is in Hardy-Weinberg equilibrium and its members continue to mate randomly generation after generation, allele and genotype frequencies will remain constant. The system operates somewhat like a deck of cards: No matter how many times the deck is reshuffled to deal out new hands, the deck itself remains the same. Aces do not grow more numerous than jacks. And the repeated shuffling of a population’s gene pool over the generations cannot, in itself, change the frequency of one allele relative to another.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 509, 395, 526]]<|/det|>
+## Conditions for Hardy-Weinberg Equilibrium
+
+<|ref|>text<|/ref|><|det|>[[59, 531, 460, 614]]<|/det|>
+The Hardy-Weinberg approach describes a population that is not evolving. This can occur if a population meets all five of the conditions for Hardy-Weinberg equilibrium listed in Table 23.1. But in nature, the allele and genotype frequencies of a population often do change over time. Such changes
+
+<|ref|>table<|/ref|><|det|>[[64, 636, 460, 904]]<|/det|>
+<table><tr><td colspan="2">Table 23.1 Conditions for Hardy-Weinberg Equilibrium</td></tr><tr><td>Condition</td><td>Consequence if Condition Does Not Hold</td></tr><tr><td>1. No mutations</td><td>The gene pool is modified if mutations occur or if entire genes are deleted or duplicated.</td></tr><tr><td>2. Random mating</td><td>If individuals mate within a subset of the population, such as near neighbors or close relatives (inbreeding), random mixing of gametes does not occur and genotype frequencies change.</td></tr><tr><td>3. No natural selection</td><td>Allele frequencies change when individuals with different genotypes show consistent differences in their survival or reproductive success.</td></tr><tr><td>4. Extremely large population size</td><td>In small populations, allele frequencies fluctuate by chance over time (genetic drift).</td></tr><tr><td>5. No gene flow</td><td>By moving alleles into or out of populations, gene flow can alter allele frequencies.</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[61, 914, 461, 930]]<|/det|>
+Mastering Biology Animation: Causes of Evolutionary Change
+
+<|ref|>text<|/ref|><|det|>[[504, 42, 872, 75]]<|/det|>
+can occur when at least one of the conditions for Hardy-Weinberg equilibrium is not met.
+
+<|ref|>text<|/ref|><|det|>[[503, 76, 907, 208]]<|/det|>
+Although departure from the conditions in Table 23.1 is common—resulting in evolutionary change—it is also common for natural populations to be in Hardy-Weinberg equilibrium for specific genes. One way this can happen is if selection alters allele frequencies at some loci but not others. In addition, some populations evolve so slowly that the changes in their allele and genotype frequencies are difficult to distinguish from those predicted for a non-evolving population.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 221, 810, 239]]<|/det|>
+## Applying the Hardy-Weinberg Equation
+
+<|ref|>text<|/ref|><|det|>[[503, 242, 902, 441]]<|/det|>
+The Hardy-Weinberg equation is often used as an initial test of whether evolution is occurring in a population (Concept Check 23.2, question 3 is an example). The equation also has medical applications, such as estimating the percentage of a population carrying the allele for an inherited disease. For example, consider phenylketonuria (PKU), a metabolic disorder that results from homozygous for a recessive allele. This disorder occurs in about one out of every 10,000 babies born in the United States. Left untreated, PKU results in mental disability and other problems. (As described in Concept 14.4, newborns are now routinely tested for PKU, and symptoms can be largely avoided with a diet very low in phenylalanine.)
+
+<|ref|>text<|/ref|><|det|>[[503, 442, 905, 706]]<|/det|>
+To apply the Hardy-Weinberg equation, we must assume that no new PKU mutations are being introduced into the population (condition 1) and that people neither choose their mates on the basis of whether or not they carry this gene nor generally mate with close relatives (condition 2). We must also ignore any effects of differential survival and reproductive success among PKU genotypes (condition 3) and assume that there are no effects of genetic drift (condition 4) or of gene flow from other populations into the United States (condition 5). These assumptions are reasonable: The mutation rate for the PKU gene is low, inbreeding and other forms of nonrandom mating are not common in the United States, selection occurs only against the rare homozygous (and then only if dietary restrictions are not followed), the U.S. population is very large, and populations outside the country have PKU allele frequencies similar to those seen in the United States.
+
+<|ref|>text<|/ref|><|det|>[[503, 707, 896, 856]]<|/det|>
+If all these assumptions hold, then the frequency of individuals in the population born with PKU will correspond to  \( q^{2} \)  in the Hardy-Weinberg equation ( \( q^{2} = \text{frequency of homozygotes} \) ). Because the allele is recessive, we must estimate the number of heterozygotes rather than counting them directly as we did with the pink flowers. Recall that there is one PKU occurrence per 10,000 births, which indicates that  \( q^{2} = 0.0001 \) . Thus, the frequency (q) of the recessive allele for PKU is
+
+<|ref|>equation<|/ref|><|det|>[[630, 864, 777, 880]]<|/det|>
+ \[ q=\sqrt{0.0001}=0.01 \] 
+
+<|ref|>text<|/ref|><|det|>[[504, 887, 789, 904]]<|/det|>
+and the frequency of the dominant allele is
+
+<|ref|>equation<|/ref|><|det|>[[603, 913, 808, 930]]<|/det|>
+ \[ p=1-q=1-0.01=0.99 \]

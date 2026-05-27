@@ -21,7 +21,7 @@ IMAGE_LINE_RE = re.compile(r"(?m)^!\[[^\]]*\]\([^)]+\)\s*$")
 
 
 def generate_question_pages(
-    corpus_root: Union[str, Path] = "raw/markdown",
+    corpus_root: Union[str, Path] = "raw/usabo-open-exam/markdown",
     wiki_root: Union[str, Path] = "wiki/usabo-open-exam",
 ) -> dict[str, int]:
     """Generate one full-text private wiki page per parsed official question."""
@@ -145,7 +145,7 @@ def render_question_page(
 
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--corpus-root", default="raw/markdown")
+    parser.add_argument("--corpus-root", default="raw/usabo-open-exam/markdown")
     parser.add_argument("--wiki-root", default="wiki/usabo-open-exam")
     args = parser.parse_args(argv)
     result = generate_question_pages(args.corpus_root, args.wiki_root)
@@ -174,7 +174,7 @@ def _rewrite_image_links(text: str, year: int) -> str:
         target = match.group(2)
         if target.startswith(("http://", "https://", "../")):
             return match.group(0)
-        return f"{match.group(1)}../../../../raw/markdown/{year}/{target}{match.group(3)}"
+        return f"{match.group(1)}../../../../raw/usabo-open-exam/markdown/{year}/{target}{match.group(3)}"
 
     return IMAGE_LINK_RE.sub(replace, text)
 
@@ -201,7 +201,7 @@ def _write_questions_index(questions_root: Path, year_dirs: list[Path]) -> None:
     lines = [
         "# Per-Question Records",
         "",
-        "Private full-text records generated from `raw/markdown`.",
+        "Private full-text records generated from `raw/usabo-open-exam/markdown`.",
         "",
         *[f"- [{year_dir.name}]({year_dir.name}/index.md)" for year_dir in year_dirs if year_dir.name.isdigit()],
         "",

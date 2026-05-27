@@ -1,0 +1,42 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 486, 141]]<|/det|>
+on mutations due to DNA damage. If mutations do accumulate and the cell survives through many divisions—as is more likely if the p53 tumor-suppressor gene is defective or missing—cancer may ensue. The many functions of p53 suggest a complex picture of regulation in normal cells, one that we do not yet fully understand.
+
+<|ref|>text<|/ref|><|det|>[[89, 142, 492, 292]]<|/det|>
+A recent study of elephants may underscore the protective role of p53. The incidence of cancer among elephants in zoo-based studies has been estimated at about 3%, compared with closer to 30% for humans. Genome sequencing revealed that elephants have 20 copies of the p53 gene, compared to one copy in humans, other mammals, and even manatees, elephants' closest living relatives. The occurrence of tumor underlyings reasons, but the correlation between low cancer rate and extra copies of the p53 gene bears further investigation.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 306, 339, 334]]<|/det|>
+## Mastering Biology HHMI Animation: Using p53 to Fight Cancer
+
+<|ref|>image<|/ref|><|det|>[[365, 303, 427, 333]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[89, 344, 492, 494], [528, 42, 935, 290]]<|/det|>
+For the present, the diagrams in Figure 18.24 and Figure 18.25 are an accurate view of how mutations can contribute to cancer, but we still don’t know exactly how a particular cell becomes a cancer cell. Recent studies have shown, for instance, that DNA methylation and histone modification patterns in normal cells differ from those in cancer cells and that miRNAs probably participate in cancer development. There is still a lot to learn, and you and your classmates may be the ones to make important discoveries about cancer biology.
+The model of a multistep path to cancer is well supported by studies of one of the best-understood types of human cancer: colorectal cancer, which affects the colon and/or rectum. About 140,000 new cases of colorectal cancer are diagnosed each year in the United States, and the disease causes 50,000 deaths per year. Like most cancers, colorectal cancer develops gradually (Figure 18.26). The first sign is often a polyp, a small, benign growth in the colon lining. The cells of the polyp look normal, although they divide unusually frequently. The tumor grows and may eventually become malignant, invading other tissues. The development of a malignant tumor is paralleled by a gradual accumulation of mutations that convert proto-oncogenes to oncogenes and knock out tumor-suppressor genes. A ras oncogene and a mutated p53 tumor suppressor gene are often involved.
+
+<|ref|>text<|/ref|><|det|>[[528, 291, 931, 455]]<|/det|>
+About half a dozen changes must occur at the DNA level for a cell to become fully cancerous. These changes usually include the appearance of at least one active oncogene and the mutation or loss of several tumor-suppressor genes. Furthermore, since mutant tumor-suppressor alleles are usually recessive, in most cases mutations must knock out both alleles in a cell’s genome to block tumor suppression. (Most oncogenes, on the other hand, behave as dominant alleles.)
+
+<|ref|>sub_title<|/ref|><|det|>[[90, 512, 375, 550]]<|/det|>
+## The Multistep Model of Cancer Development
+
+<|ref|>text<|/ref|><|det|>[[528, 456, 931, 656]]<|/det|>
+Since we understand the progression of this type of cancer, routine screenings (colonoscopies, for example) are recommended to identify and remove any suspicious polyps. The colorectal cancer mortality rate has been declining for the past 20 years due to increased screening and improved treatments. Treatments for other cancers have improved as well. Advances in the sequencing of DNA and mRNA allow medical researchers to compare the genes expressed by different types of tumors and by the same type in different people. These comparisons have led to personalized treatments based on the molecular characteristics of a person’s tumor; Figure 18.27 shows how this approach has been applied to breast cancer.
+
+<|ref|>text<|/ref|><|det|>[[89, 555, 488, 655]]<|/det|>
+More than one somatic mutation or epigenetic change is generally needed to produce all the changes characteristic of a full-fledged cancer cell. This may help explain why the incidence of cancer increases greatly with age. If cancer results from an accumulation of mutations that occur throughout life, then the longer we live, the more likely we are to develop cancer.
+
+<|ref|>image<|/ref|><|det|>[[95, 666, 936, 930]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[340, 684, 928, 754]]<|/det|>
+Figure 18.26 A multistep model for the development of colorectal cancer. This type of cancer is one of the best understood. Changes in a tumor parallel a series of genetic changes, including mutations affecting several tumor-suppressor genes (such as p53) and the ras proto-oncogene. Mutations of tumor-suppressor genes often entail loss (deletion) of the gene. APC stands for adenomatous polyposis coli, and SMAD4 is a gene involved in signaling that results in apoptosis.
+
+<|ref|>text<|/ref|><|det|>[[340, 900, 432, 928]]<|/det|>
+Small benign growth (polyp)
+
+<|ref|>text<|/ref|><|det|>[[580, 900, 690, 928]]<|/det|>
+Larger benign growth (adenoma)
+
+<|ref|>text<|/ref|><|det|>[[810, 900, 916, 927]]<|/det|>
+Malignant tumor (carcinoma)

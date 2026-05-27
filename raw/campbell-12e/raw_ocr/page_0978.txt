@@ -1,0 +1,52 @@
+<|ref|>text<|/ref|><|det|>[[59, 43, 451, 174]]<|/det|>
+For both an albatross and a human, maintaining fluid balance requires that the relative concentrations of water and solutes be kept within narrow limits. In addition, ions such as sodium and calcium must be kept at concentrations that permit normal activity of muscles, neurons, and other body cells. Homeostasis thus requires osmoregulation, the general term for the processes by which animals control solute concentrations and balance water gain and loss.
+
+<|ref|>text<|/ref|><|det|>[[59, 176, 456, 325]]<|/det|>
+In safeguarding their internal fluids, animals must also deal with ammonia, a toxic metabolite produced by the dismantling of nitrogenous (nitrogen-containing) molecules, chiefly proteins and nucleic acids. Several mechanisms have evolved for ridding the body of nitrogenous metabolites and other metabolic waste products, a process called excretion. Because systems for osmoregulation and excretion are structurally and functionally linked in many animals, we’ll consider both of these processes in this chapter.
+
+<|ref|>sub_title<|/ref|><|det|>[[66, 366, 175, 382]]<|/det|>
+## CONCEPT 44.1
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 393, 450, 440]]<|/det|>
+## Osmoregulation balances the uptake and loss of water and solutes
+
+<|ref|>text<|/ref|><|det|>[[60, 445, 472, 512]]<|/det|>
+Osmoregulation requires controlled movement of water and solutes across plasma membrane. Ultimately, the driving force for the movement of both water and solutes is a concentration gradient of one or more solutes across the membrane.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 534, 288, 553]]<|/det|>
+## Osmosis and Osmolarity
+
+<|ref|>text<|/ref|><|det|>[[60, 558, 468, 656]]<|/det|>
+Water enters and leaves cells by osmosis, which occurs when two solutions separated by a membrane different in total solute concentration. The unit of measurement for solute concentration is osmolarity, the number of moles of solute per liter of solution. The osmolarity of human blood is about 300 milliosmoles per liter (mOsm/L), whereas that of seawater is about 1,000 mOsm/L.
+
+<|ref|>text<|/ref|><|det|>[[60, 658, 468, 839]]<|/det|>
+Two solutions with the same osmolarity are said to be isoosmotic. If a selectively permeable membrane separates the solutions, water molecules will continually cross the membrane at equal rates in both directions. Thus, there is no net movement of water by osmosis between isoosmotic solutions. When two solutions differ in osmolarity, the solution with the higher concentration of solutes is said to be hyperosmotic, and the more dilute solution is said to be hypoosmotic. Water flows by osmosis from a hypoosmotic solution to a hyperosmotic one, thus reducing the concentration difference for both solutes and free water (see the diagram on the first page of the chapter).
+
+<|ref|>text<|/ref|><|det|>[[60, 840, 465, 922]]<|/det|>
+In this chapter, we use the terms isoosmotic, hypoosmotic, and hyperosmotic, which refer specifically to osmolarity, instead of isotonic, hypotonic, and hypertonic. The latter set of terms applies to the response of animal cells—whether they swell or shrink—in solutions of known solute concentrations.
+
+<|ref|>sub_title<|/ref|><|det|>[[503, 42, 800, 81]]<|/det|>
+## Osmoregulatory Challenges and Mechanisms
+
+<|ref|>text<|/ref|><|det|>[[502, 87, 903, 201]]<|/det|>
+An animal can maintain water balance in two ways. One is to be an osmoconformer: to be isoosmotic with its surroundings. All osmoconformers are marine animals. Because an osmoconformer’s internal osmolarity is the same as that of its environment, there is no tendency to gain or lose water. Many osmoconformers live in water that has a stable composition and hence have a constant internal osmolarity.
+
+<|ref|>text<|/ref|><|det|>[[502, 203, 905, 383]]<|/det|>
+The second way to maintain water balance is to be an osmoregulator: to control internal osmolarity independent of that of the external environment. In a hypoosmotic environment, an osmoregulator must discharge excess water. In a hyperosmotic environment, it must instead take in water to offset osmotic loss. Osmoregulation enables animals to live in environments that are uninhabitable for osmoconformers, such as freshwater and terrestrial habitats, or to move between marine and freshwater environments (Figure 44.2).
+
+<|ref|>text<|/ref|><|det|>[[502, 369, 906, 533]]<|/det|>
+terrestrial habitats, or to move between marine and freshwater environments (Figure 44.2).
+
+<|ref|>text<|/ref|><|det|>[[502, 534, 888, 582]]<|/det|>
+Next, we’ll examine adaptations for osmoregulation that have evolved in marine, freshwater, and terrestrial animals.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 597, 632, 613]]<|/det|>
+## Marine Animals
+
+<|ref|>text<|/ref|><|det|>[[502, 618, 900, 651]]<|/det|>
+Most marine invertebrates are osmoconformers. Their osmolarity is the same as that of seawater. Therefore, they face no
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 672, 899, 700]]<|/det|>
+Figure 44.2 Sockeye salmon (Oncorhynchus nerka), osmoregulators that migrate between rivers and the ocean.
+
+<|ref|>image<|/ref|><|det|>[[507, 706, 987, 917]]<|/det|>

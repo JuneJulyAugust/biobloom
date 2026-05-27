@@ -1,0 +1,57 @@
+<|ref|>sub_title<|/ref|><|det|>[[100, 70, 550, 90]]<|/det|>
+## Sequencing by Synthesis: Next-Generation Sequencing
+
+<|ref|>image<|/ref|><|det|>[[101, 100, 201, 220]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[194, 159, 400, 199], [195, 215, 371, 243]]<|/det|>
+1 Genomic DNA is fragmented, and fragments of 300 base pairs are selected.
+2 Each fragment is placed in a droplet with a bead.
+
+<|ref|>image<|/ref|><|det|>[[101, 245, 201, 315]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[195, 258, 229, 273], [194, 298, 459, 351]]<|/det|>
+3 Many copies of each fragment are made using a technique called PCR (see Figure 20.7). One million identical copies are made and attached by their 5' end to the bead.
+
+<|ref|>image<|/ref|><|det|>[[101, 328, 201, 397]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[195, 385, 481, 426], [515, 111, 920, 166]]<|/det|>
+4 The bead is placed into a small well along with DNA polymerases and primers that can hybridize to the 3' end of the single (template) strand.
+Application In current next-generation sequencing techniques, each fragment is about 300 nucleotides long; by sequencing the fragments in parallel, about 2 billion nucleotides can be sequenced in 24 hours.
+
+<|ref|>text<|/ref|><|det|>[[515, 169, 818, 184]]<|/det|>
+Technique See numbered steps and diagrams.
+
+<|ref|>text<|/ref|><|det|>[[514, 187, 918, 268]]<|/det|>
+Results Each of the 2,000 wells in the multiwell plate, which holds a different fragment, yields a different sequence. The results for one fragment are shown below as a “flow-gram.” The sequences of the entire set of fragments are analyzed using computer software, which “stitches” them together into a whole sequence—here, an entire genome.
+
+<|ref|>image<|/ref|><|det|>[[516, 273, 911, 406]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[195, 386, 480, 426], [515, 421, 928, 502]]<|/det|>
+4 The bead is placed into a small well along with DNA polymerases and primers that can hybridize to the 3' end of the single (template) strand.
+INTERPRET THE DATA If the template strand has two or more identical nucleotides in a row, their complementary nucleotides will be added one after the other in the same flow step. How are two or more of the same nucleotide (in a row) detected in the flow-gram? (See sample on the right.) Write out the sequence of the first 25 nucleotides in the flow-gram above, starting from the left. (Ignore the very short lines.)
+
+<|ref|>image<|/ref|><|det|>[[100, 430, 480, 571]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[515, 517, 918, 582], [415, 516, 911, 583]]<|/det|>
+5 The well is one of 2 million on a multiwell plate, each containing a different DNA fragment to be sequenced. A solution of one of the four nucleotides required for DNA synthesis (deoxynucleoside triphosphates, or dNTPs) is added to all wells and then washed off. This is done sequentially for all four nucleotides: dATP, dTTP, dGTP, and then dCTP. The entire process is then repeated over and over again.
+6 In each well, if the next base on the template strand (T in this example) is complementary to the added nucleotide (A, here), the nucleotide is joined to the growing strand, releasing PP \( _{i} \) , which causes a flash of light that is recorded.
+
+<|ref|>image<|/ref|><|det|>[[80, 587, 350, 830]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[96, 836, 339, 926], [375, 835, 590, 925]]<|/det|>
+6 In each well, if the next base on the template strand (T in this example) is complementary to the added nucleotide (A, here), the nucleotide is joined to the growing strand, releasing PP \( _{i} \) , which causes a flash of light that is recorded.
+7 The nucleotide is washed off and a different nucleotide (dTTP, here) is added. If the nucleotide is not complementary to the next template base (G, here), it is not joined to the strand, no reaction occurs, and there is no flash.
+
+<|ref|>image<|/ref|><|det|>[[360, 587, 510, 830]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[625, 836, 944, 900]]<|/det|>
+8 The process of adding and washing off the four nucleotides is repeated until every fragment has a complete complementary strand. The pattern of flashes reveals the sequence of the original fragment in each well.
+
+<|ref|>image<|/ref|><|det|>[[616, 587, 940, 828]]<|/det|>

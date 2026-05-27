@@ -1,0 +1,53 @@
+<|ref|>text<|/ref|><|det|>[[91, 42, 488, 138]]<|/det|>
+Figure 35.31 Phase change in Muehlenbeckia australis. This native climbing vine of New Zealand has two types of leaves: fiddle-shaped juvenile leaves (top) and oval, smooth-margined mature leaves. This dual foliage reflects a phase change in the development of the apical meristem of each shoot. Once a node forms, the developmental phase—juvenile or adult—is fixed; fiddle-shaped leaves do not mature into oval-shaped leaves.
+
+<|ref|>image<|/ref|><|det|>[[152, 144, 430, 298]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[151, 302, 223, 315]]<|/det|>
+Juvenile leaf
+
+<|ref|>image<|/ref|><|det|>[[152, 328, 430, 482]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[151, 487, 220, 500]]<|/det|>
+Mature leaf
+
+<|ref|>text<|/ref|><|det|>[[90, 508, 488, 757]]<|/det|>
+vegetative stage to an adult reproductive stage. In animals, the developmental changes take place throughout the entire organism, such as when a larva develops into an adult animal. In contrast, plant developmental stages, called phases, occur within a single region, the shoot apical meristem. The morphological changes that arise from these transitions in shoot apical meristem activity are called phase changes. In the transition from a juvenile phase to an adult phase, some species exhibit conspicuous changes in leaf shape (Figure 35.31). Juvenile nodes and internodes retain their juvenile status even after the shoot apical meristem of the main shoot has changed to the adult phase. Therefore, any new leaves that develop on branches that emerge from axillary buds at juvenile nodes will also be juvenile, even though the apical meristem of the stem’s main axis may have been producing mature nodes for years.
+
+<|ref|>text<|/ref|><|det|>[[91, 757, 480, 823]]<|/det|>
+If environmental conditions permit, an adult plant is induced to flower. Biologists have made great progress in explaining the genetic control of floral development—the topic of the next section.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 846, 353, 866]]<|/det|>
+## Genetic Control of Flowering
+
+<|ref|>text<|/ref|><|det|>[[90, 870, 482, 936], [530, 43, 933, 190]]<|/det|>
+Flower formation involves a phase change from vegetative growth to reproductive growth. This transition is triggered by a combination of environmental cues, such as day length, and internal signals, such as hormones. (You will learn more about the roles of these signals in flowering in Concept 39.3.) Unlike vegetative growth, which is indeterminate, floral growth is usually determinate: The production of a flower by a shoot apical meristem generally stops the primary growth of that shoot. The transition from vegetative growth to flowering is associated with the switching on of flower-inducing genes. The protein products of these genes are transcription factors that regulate the genes required for the conversion of the indeterminate vegetative meristems to determinate floral meristems.
+
+<|ref|>text<|/ref|><|det|>[[530, 192, 935, 473]]<|/det|>
+When a shoot apical meristem is induced to flower, the order of each primordium’s emergence determines its development into a specific type of floral organ—a sepal, petal, stamen, or carpel (see Figure 30.8 to review basic flower structure). These floral organs form four whorls that can be described roughly as concentric “circles” when viewed from above. Sepals form the first (outermost) whorl; petals form the second; stamens form the third; and carpels form the fourth (innermost) whorl. Plant biologists have identified several genes that encode transcription factors that regulate the development of this characteristic floral pattern. Positional information determines which genes are expressed in a particular floral organ primordium. The result is the development of an emerging floral primordium into a specific floral organ. A mutation in a flower-inducing gene can cause abnormal transition from a juvenile phase to an adult phase, some species exhibit conspicuous changes in leaf shape (Figure 35.31). Juvenile nodes and internodes retain their juvenile status even after the shoot apical meristem of the main shoot has changed to the adult phase. Therefore, any new leaves that develop on branches that emerge from axillary buds at juvenile nodes will also be juvenile, even though the apical meristem of the stem’s
+
+<|ref|>text<|/ref|><|det|>[[531, 473, 936, 489]]<|/det|>
+main buds produce showier flowers that are prized by gardeners.
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 520, 890, 547]]<|/det|>
+Figure 35.32 Genes and pattern formation in flower development.
+
+<|ref|>image<|/ref|><|det|>[[534, 553, 760, 705]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[532, 714, 770, 767], [531, 780, 769, 868]]<|/det|>
+Abnormal Arabidopsis flower.
+Arabidopsis normally has four whorls of floral parts: sepals (Se), petals (Pe) and stamens (St), and carpels (Ca).
+Abnormal Arabidopsis flower.
+Researchers have identified several mutations that cause abnormal flowers to develop. This flower has an extra set of petals in place of stamens and an internal flower where normal plants have carpels.
+
+<|ref|>image<|/ref|><|det|>[[768, 553, 951, 734]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 880, 773, 933], [780, 750, 800, 762]]<|/det|>
+MAKE CONNECTIONS Provide another example of a homeotic gene mutation that leads to organs being produced in the wrong place (see Concept 18.4).
+Se
+
+<|ref|>image<|/ref|><|det|>[[780, 755, 952, 930]]<|/det|>

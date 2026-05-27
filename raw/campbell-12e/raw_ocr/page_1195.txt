@@ -1,0 +1,61 @@
+<|ref|>text<|/ref|><|det|>[[88, 42, 620, 71]]<|/det|>
+Figure 53.6 Using genetic profiles from loggerhead turtle eggshells to identify which female laid the eggs.
+
+<|ref|>text<|/ref|><|det|>[[86, 77, 296, 92]]<|/det|>
+Part 1: Developing the Database:
+
+<|ref|>image<|/ref|><|det|>[[91, 98, 488, 275]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 281, 266, 307], [338, 189, 497, 240]]<|/det|>
+Skin samples are collected from female loggerhead turtles.
+In a lab, DNA is extracted from each skin sample, and short tandem repeats at 14 loci are amplified by PCR.
+
+<|ref|>text<|/ref|><|det|>[[504, 127, 624, 178]]<|/det|>
+A genetic profile is determined for each turtle and stored in a database.
+
+<|ref|>text<|/ref|><|det|>[[88, 313, 365, 329]]<|/det|>
+Part 2: Comparing Samples to the Database:
+
+<|ref|>image<|/ref|><|det|>[[640, 79, 930, 240]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[568, 276, 770, 329], [793, 277, 924, 316]]<|/det|>
+The genetic profile of the eggshell is compared with an established database containing genetic profiles of adult female loggerhead turtles.
+A match identifies the female that laid the eggs in the nest.
+
+<|ref|>image<|/ref|><|det|>[[90, 334, 540, 504]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 515, 255, 529], [87, 528, 230, 541]]<|/det|>
+An eggshell is collected from a loggerhead turtle nest.
+
+<|ref|>text<|/ref|><|det|>[[88, 549, 686, 577]]<|/det|>
+VISUAL SKILLS Use the profiles displayed in the figure to determine which breeding female laid the eggs in the nest from which eggshell sample #74 was taken.
+
+<|ref|>text<|/ref|><|det|>[[86, 608, 491, 673]]<|/det|>
+specific female. This approach allowed them to determine how many of the 198 females were breeding—and how many offspring each female produced—without having to disturb the females during egg laying.
+
+<|ref|>text<|/ref|><|det|>[[86, 674, 490, 855]]<|/det|>
+Reproductive output for sexual organisms such as birds and mammals is typically measured as the average number of female offspring produced by the females in a given age-group. For some organisms, the number of offspring for each female can be counted directly; alternatively, molecular methods can be used (see Figure 53.6). Researchers directly counted the offspring of the Belding's ground squirrels, which begin to reproduce at age 1 year. The squirrels' reproductive output rises to a peak at 4–5 years of age and then gradually falls off in older females (see Table 53.1).
+
+<|ref|>text<|/ref|><|det|>[[86, 857, 476, 923], [530, 608, 933, 691]]<|/det|>
+Age-specific reproductive rates vary considerably by species. Squirrels, for example, have a litter of two to six young once a year for less than a decade, whereas oak trees drop thousands of acorns each year for tens or hundreds of years. Mussels and other invertebrates may release millions of eggs and sperm in a spawning cycle. However, a high reproductive rate will not lead to rapid population growth unless conditions are near ideal for the growth and survival of offspring, as you’ll learn in the next section.
+
+<|ref|>image<|/ref|><|det|>[[533, 355, 927, 495]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 708, 686, 723]]<|/det|>
+## CONCEPT CHECK 53.1
+
+<|ref|>text<|/ref|><|det|>[[535, 729, 918, 769]]<|/det|>
+1. DRAW IT Each female of a particular fish species produces millions of eggs per year. Draw and label the most likely survivorship curve for this species, and explain your choice.
+
+<|ref|>text<|/ref|><|det|>[[535, 771, 916, 849]]<|/det|>
+2. WHAT IF? Suppose you are constructing a life table for a population of Belding’s ground squirrels (see Table 53.1). If 485 individuals are alive at the start of year 0–1 and 218 are still alive at the start of year 1–2, what is the proportion alive at the start of each of these years (see column 3 in Table 53.1)?
+
+<|ref|>text<|/ref|><|det|>[[535, 851, 918, 905]]<|/det|>
+3. MAKE CONNECTIONS A male stickleback fish attacks other males that invade its nesting territory (see Figure 51.2a). Predict the likely pattern of dispersion for male sticklebacks, and explain your reasoning.
+
+<|ref|>text<|/ref|><|det|>[[699, 908, 919, 922]]<|/det|>
+For suggested answers, see Appendix A.

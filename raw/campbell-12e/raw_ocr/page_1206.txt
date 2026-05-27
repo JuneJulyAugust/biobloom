@@ -1,0 +1,45 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 463, 124]]<|/det|>
+terminal twigs of small shrubs such as willow and birch in winter, although why this food supply might cycle in 10-year intervals is uncertain. Second, the cycles may be due to predator-prey interactions. Many predators other than lynx eat hares, and they may overexploit their prey.
+
+<|ref|>text<|/ref|><|det|>[[60, 126, 463, 273]]<|/det|>
+Let’s consider the evidence for the two hypotheses. If hare cycles are due to winter food shortage, then the cycles should stop if extra food is provided to a field population. Researchers conducted such experiments in the Yukon for 20 years—over two hare cycles. They found that hare populations in the areas used to cycle in the same way as the unfed control populations. Therefore, food supplies alone do not cause the hare cycles shown in Figure 53.19, so we can reject the hypothesis.
+
+<|ref|>text<|/ref|><|det|>[[60, 275, 465, 458]]<|/det|>
+To study the effects of predation, ecologists used radio collars to track individual hares to determine why they died. Predators, including lynx, coyotes, hawks, and owls, killed 95% of the hares in such studies. None of the hare appeared to have died of starvation. These data support the second hypothesis. When ecologists set up electric fences to exclude predators from certain areas, the collapse in survival that normally occurs in the decline phase of the cycle was nearly eliminated. Overexploitation by predators thus seems to be an essential part of snowshoe hare cycles; without predator, it is unlikely that hare populations would cycle in northern Canada.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 470, 422, 487]]<|/det|>
+## Immigration, Emigration, and Metapopulations
+
+<|ref|>text<|/ref|><|det|>[[60, 490, 460, 573]]<|/det|>
+So far, our discussion of population dynamics has focused mainly on the contributions of births and deaths. However, immigration and emigration also influence populations. When a population becomes crowded and resource competition increases, emigration often increases.
+
+<|ref|>text<|/ref|><|det|>[[60, 575, 460, 739]]<|/det|>
+Immigration and emigration are particularly important when a number of local populations are linked, forming a metapopulation. Local populations in a metapopulation can be thought of as occupying discrete patches of suitable habitat in a sea of otherwise unsuitable habitat. Such patches vary in size, quality, and isolation from other patches, factors that influence how many individuals move among the populations. If one population becomes extinct, the patch it occupied may be recolonized by immigrants from another population.
+
+<|ref|>text<|/ref|><|det|>[[60, 740, 465, 888]]<|/det|>
+The Glanville fritillary (Melitaea cinxia) illustrates the movement of individuals between populations. On average, this butterfly is found in about 500 meadows across the Åland Islands of Finland, but its potential habitat in the islands is much larger, approximately 4,000 suitable patches. New populations of the butterfly regularly appear and existing populations become extinct, constantly shifting the locations of the 500 colonized patches (Figure 53.20). The species persists in a balance of local extinctions and recolonizations.
+
+<|ref|>text<|/ref|><|det|>[[60, 889, 430, 922], [504, 43, 902, 90]]<|/det|>
+An individual’s ability to move between populations depends on a number of factors, including its genetic
+▼ Figure 53.20 The Glanville fritillary: a metapopulation. On the Åland Islands, local populations of this butterfly (filled circles) are found in only a fraction of the
+
+<|ref|>text<|/ref|><|det|>[[504, 90, 722, 138]]<|/det|>
+suitable habitat patches at any given time. Individuals can move between local populations and colonize unoccupied patches (open circles).
+
+<|ref|>image<|/ref|><|det|>[[506, 90, 910, 414]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[774, 378, 901, 409]]<|/det|>
+• Occupied patch
+• Unoccupied patch
+
+<|ref|>text<|/ref|><|det|>[[502, 458, 904, 673], [503, 674, 700, 789]]<|/det|>
+makeup. One gene that has a strong effect on the Glanville fritillary’s ability to move is Pgi, which codes for the enzyme phosphoglucomiserase. This enzyme catalyzes the second step of glycolysis (see Figure 9.8), and its activity correlates with the rate of CO \( _{2} \)  production from respiration by the butterflies. Ecologists studied butterflies known to be heterozygous or homozygous for a single nucleotide polymorphism in Pgi. They tracked the movements of individual butterflies using radar and transponders attached to the butterfly’s wings. The results indicate that Pgi is a key factor in determining an individual’s ability to move, from 10 m to 4 km, in a single butterfly. The results also indicate that the movement of individuals is influenced by their genetic background, as well as environmental factors such as temperature and altitude.
+
+<|ref|>text<|/ref|><|det|>[[503, 790, 700, 922]]<|/det|>
+The metapopulation concept underscores the significance of immigration and emigration for the Glanville fritillary and many other species. It also helps ecologists understand population dynamics and gene
+
+<|ref|>text<|/ref|><|det|>[[712, 687, 885, 728]]<|/det|>
+▼ A Glanville fritillary (Melitaea cinxia) wearing a tracking transponder.
+
+<|ref|>image<|/ref|><|det|>[[707, 730, 904, 920]]<|/det|>

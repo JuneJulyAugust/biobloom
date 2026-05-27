@@ -1,0 +1,40 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 43, 377, 61]]<|/det|>
+## The Role of Oxygen in Metabolism
+
+<|ref|>text<|/ref|><|det|>[[62, 67, 463, 233]]<|/det|>
+Prokaryotic metabolism also varies with respect to oxygen ( \( O_{2} \) ). Obligate aerobes must use  \( O_{2} \)  for cellular respiration and cannot grow without it. Obligate anaerobes, on the other hand, are poisoned by  \( O_{2} \) . Some obligate anaerobes live exclusively by fermentation; others extract chemical energy by anaerobic respiration, in which substances other than  \( O_{2} \) , such as nitrate ions ( \( NO_{3}^{-} \) ) or sulfate ions ( \( SO_{4}^{2-} \) ), accept electrons at the “downhill” end of electron transport chains. Facultative anaerobes use  \( O_{2} \)  if it is present but can also carry out fermentation or anaerobic respiration in an anaerobic environment.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 252, 261, 270]]<|/det|>
+## Nitrogen Metabolism
+
+<|ref|>text<|/ref|><|det|>[[62, 275, 467, 457]]<|/det|>
+Nitrogen is essential for the production of amino acids and nucleic acids in all organisms. Whereas eukaryotes can obtain nitrogen only from a limited group of nitrogen compounds, prokaryotes can metabolize nitrogen in many forms. For example, some cyanobacteria and some methanogens (various archaea) convert atmospheric nitrogen  \( \left(\mathrm{N}_{2}\right) \)  to ammonia  \( \left(\mathrm{NH}_{3}\right) \) , a process called nitrogen fixation. The cells can then incorporate this “fixed” nitrogen into amino acids and other organic molecules. In terms of nutrition, nitrogen-fixing cyanobacteria are some of the most self-sufficient organisms since they need only light,  \( CO_{2} \) ,  \( N_{2} \) , water, and some minerals to grow.
+
+<|ref|>text<|/ref|><|det|>[[62, 458, 468, 558]]<|/det|>
+Nitrogen fixation has a large impact on other organisms. For example, nitrogen-fixing prokaryotes can increase the nitrogen available to plants, which cannot use atmospheric nitrogen but can use the nitrogen compounds that the prokaryotes produce from ammonia. Concept 55.4 discusses this and other essential roles that prokaryotes play in the nitrogen cycles of ecosystems.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 575, 277, 594]]<|/det|>
+## Metabolic Cooperation
+
+<|ref|>text<|/ref|><|det|>[[62, 598, 466, 880]]<|/det|>
+Cooperation between prokaryotic cells allows them to use environmental resources they could not use as individual cells. In some cases, this cooperation takes place between specialized cells of a filament. For instance, the cyanobacterium Anabaena has genes that encode proteins for photosynthesis and for nitrogen fixation. However, a single cell cannot carry out both processes at the same time because photosynthesis produces  \( O_{2} \) , which inactivates the enzymes involved in nitrogen fixation. Instead of living as isolated cells, Anabaena forms filamentous chains (Figure 27.14). Most cells in a filament carry out only photosynthesis, while a few specialized cells called heterocysts (sometimes called heterocytes) carry out only nitrogen fixation. Each heterocyst is surrounded by a thickened cell wall that restricts entry of  \( O_{2} \)  produced by neighboring photosynthetic cells. Intercellular connections allow heterocysts to transport fixed nitrogen to neighboring cells and to receive carbohydrates.
+
+<|ref|>text<|/ref|><|det|>[[63, 881, 446, 930]]<|/det|>
+Metabolic cooperation among the cells of one or more prokaryotic species often occurs in surface-coating colonies known as biofilms. Cells in a biofilm secrete signaling
+
+<|ref|>image<|/ref|><|det|>[[508, 22, 899, 193]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[505, 203, 900, 245]]<|/det|>
+▲ Figure 27.14 Metabolic cooperation in a prokaryote. In the filamentous freshwater cyanobacterium Anabaena, heterocysts fix nitrogen, while the other cells carry out photosynthesis (LM).
+
+<|ref|>text<|/ref|><|det|>[[504, 262, 899, 376]]<|/det|>
+molecules that recruit nearby cells, causing the colonies to grow. The cells also produce polysaccharides and proteins that stick the cells to the substrate and to one another; these polysaccharides and proteins form the capsule, or slime layer, mentioned earlier in the chapter. Channels in the biofilm allow nutrients to reach cells in the interior and wastes to be expelled.
+
+<|ref|>text<|/ref|><|det|>[[504, 377, 901, 610]]<|/det|>
+Biofilms are common in nature, but they can cause a wide range of problems for humans. For example, biofilms growing in pipes slow the flow of liquids such as water or oil and degrade the pipes themselves. Biofilms also corrode boat hulls, oil platforms, and many other structures and industrial products. In medical settings, biofilms can contaminate contact lenses, catheters, pacemakers, heart valves, artificial joints, and many other devices. They also contribute to tooth decay and a wide range of chronic infections (Figure 27.15), some of which can be lethal. Many biofilms can evade host immune responses and are extremely resistant to antibiotics, making them hard to treat. Altogether, each year biofilms cause billions of dollars in damage and inflict tens of millions of people with chronic infections.
+
+<|ref|>text<|/ref|><|det|>[[504, 628, 905, 722]]<|/det|>
+Figure 27.15 Pseudomonas aeruginosa forming a biofilm (colorized SEM). This widespread bacterial species can be found in soil and water and as part of the normal community in the human intestines. P. aeruginosa can cause serious infections of other human organs, including the skin, urinary tract, and lungs. These infections can be difficult to treat, in part because the bacteria can grow as biofilms that have increased resistance to antibiotics.
+
+<|ref|>image<|/ref|><|det|>[[508, 728, 902, 959]]<|/det|>

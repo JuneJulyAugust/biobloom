@@ -1,0 +1,55 @@
+<|ref|>sub_title<|/ref|><|det|>[[62, 43, 148, 60]]<|/det|>
+## Cytokinins
+
+<|ref|>text<|/ref|><|det|>[[61, 64, 464, 297]]<|/det|>
+Trial-and-error attempts to find chemical additives that would enhance the growth and development of plant cells in tissue culture led to the discovery of cytokines. In the 1940s, researchers stimulated the growth of plant embryos in culture by adding coconut milk, the liquid endosperm of a coconut's giant seed. Subsequent researchers found that they could induce cultured tobacco cells to divide by adding degraded DNA samples. The active ingredients of both experimental additives were modified forms of adenine, a component of nucleic acids. These growth regulators were named cytokinins because they stimulate cytokinesis, or cell division. The most common natural cytokinin is zeatin, so named because it was discovered first in maize (Zea mays). Cytokinins influence cell division, cell differentiation, and apical dominance.
+
+<|ref|>text<|/ref|><|det|>[[61, 304, 465, 564], [62, 565, 339, 619]]<|/det|>
+Control of Cell Division and Differentiation Cytokinins are produced in actively growing tissues, particularly in roots, embryos, and fruits. Cytokinins produced in root cells reach their target tissues by moving up the plant in the xylem sap. Acting in concert with auxin, cytokinin stimulate cell division and influence the pathway of differentiation. The effects of cytokines in cells growing in tissue culture provide clues about how this class of hormones may function in an intact plant. When a piece of parenchyma tissue from a stem is cultured in the absence of cytokines, the cells grow very large but do not undergo mitosis. But if cytokinin are added along with auxin, the cells divide. Cytokinins alone have no effect. The ratio of cytokinin to auxin controls cell differentiation. When the concentrations of these two hormones are at certain levels, the mass of cells continues to grow, but it remains a cluster of undifferentiated cells called a callus (see Figure 38.15). If cytokinin levels increase, shoot buds develop from the callus. If auxin levels increase, roots form.
+
+<|ref|>text<|/ref|><|det|>[[61, 627, 339, 891]]<|/det|>
+Control of Apical Dominance Apical dominance, the ability of the apical bud to suppress the development of axillary buds, is under the control of sugar and various plant hormones, including auxin, cytokinin, and strigolactones. The sugar demand of the shoot tip is critical for maintaining apical dominance.
+
+<|ref|>text<|/ref|><|det|>[[62, 893, 319, 925], [352, 567, 891, 623]]<|/det|>
+Three plant hormones—auxin, cytokinin, and strigolactones—play a role
+▼ Figure 39.8 Effects on apical dominance of removing the apical bud. Apical dominances refer to the inhibition of the growth of axillary buds by the apical bud of a plant shoot. Removal of the apical bud enables lateral branches to grow. Multiple hormones play a role in this process, including auxin, cytokinin, and strigolactones.
+
+<|ref|>text<|/ref|><|det|>[[375, 656, 502, 707]]<|/det|>
+The apical bud is a preferred sugar sink and a major site of auxin biosynthesis.
+
+<|ref|>text<|/ref|><|det|>[[368, 716, 503, 789]]<|/det|>
+Auxin moving downward from the apical bud grows towards the root and triggers a growth of auxin biosynthesis.
+
+<|ref|>text<|/ref|><|det|>[[352, 801, 502, 875]]<|/det|>
+Cytokinin coming from the root antagonizes the actions of auxin and strigolactone, allowing for a limited amount of axillary bud growth.
+
+<|ref|>text<|/ref|><|det|>[[361, 875, 502, 924], [504, 42, 910, 257]]<|/det|>
+Therefore, the axillary buds farthest from the apex are increasingly elongated.
+in determining the extent to which specific axillary buds elongate (Figure 39.8). In an intact plant, auxin transported down the shoot from the apical bud indirectly inhibits axillary buds from growing, causing a shoot to lengthen at the expense of lateral branching. The polar flow of auxin down the shoot triggers the synthesis of strigolactones, which directly repress bud growth. Meanwhile, cytokinin entering the shoot system from roots counter the action of auxin and strigolactones by signaling axillary buds to begin growing. Thus, in an intact plant, the cytokinin-rich axillary buds closer to the base of the plant tend to be longer than the auxin-rich axillary buds closer to the apical bud. Mutants that overproduce cytokinin or plants treated with cytolines tend to be bushy than normal.
+
+<|ref|>text<|/ref|><|det|>[[505, 258, 904, 360]]<|/det|>
+Removing the apical bud, a major site of auxin biosynthesis, causes the auxin and strigolactone levels in the stem to wane, particularly in those regions close to the cut surface (see Figure 39.8). This causes the axillary buds closest to the cut surface to grow most vigorously, and one of these axillary buds will eventually take over as the new apical bud. Applying auxin to the cut surface of the shoot tip resuppresses the growth of the lateral buds.
+
+<|ref|>text<|/ref|><|det|>[[505, 397, 908, 481]]<|/det|>
+Anti-aging Effects Cytokinins slow the aging of certain plant organs by inhibiting protein breakdown, stimulating RNA and protein synthesis, and mobilizing nutrients from surrounding tissues. If leaves removed from a plant are dipped in a cytokinin solution, they stay green much longer than otherwise.
+
+<|ref|>sub_title<|/ref|><|det|>[[506, 498, 600, 515]]<|/det|>
+## Gibberellins
+
+<|ref|>text<|/ref|><|det|>[[505, 519, 891, 553]]<|/det|>
+In the early 1900s, farmers in Asia noticed that some rice seedlings in their paddies grew so tall and spindly that they
+
+<|ref|>text<|/ref|><|det|>[[504, 630, 894, 678]]<|/det|>
+Removal of the apical bud allows remaining buds to receive more sugars for growth. Auxin and strigolactone levels also decline, particularly near the cut surface. This decline allows the topmost axillary buds in particular to
+
+<|ref|>text<|/ref|><|det|>[[504, 678, 890, 693]]<|/det|>
+grow and take over as the new apical bud.
+
+<|ref|>text<|/ref|><|det|>[[519, 910, 700, 923]]<|/det|>
+Plant with apical bud intact
+
+<|ref|>image<|/ref|><|det|>[[512, 690, 902, 910]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[722, 909, 901, 923]]<|/det|>
+Plant with apical bud removed

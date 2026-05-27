@@ -1,0 +1,80 @@
+<|ref|>sub_title<|/ref|><|det|>[[65, 50, 272, 59]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 66, 430, 109]]<|/det|>
+## Using Protein Sequence Data to Test an Evolutionary Hypothesis
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 117, 415, 131]]<|/det|>
+## Did Aphids Acquire Their Ability to Make Carotenoids
+
+<|ref|>text<|/ref|><|det|>[[61, 131, 468, 302]]<|/det|>
+Through Horizontal Gene Transfer? Carotenoids are colored molecules that have diverse functions in many organisms, such as photosynthesis in plants and light detection in animals. Plants and many microorganisms can synthesize carotenoids from scratch, but animals generally cannot (they must obtain carotenoids from their diet). One exception is the pea aphid Acyrthosiphon pisum, a small, plant-dwelling insect whose genome includes a full set of genes for the enzymes needed to make carotenoids. Because other animals lack these genes, it is unlikely that aphids inherited them from a single-celled common ancestor shared with microorgan-isms and plants. So where did they come from? Evolutionary biolo-gists hypothesized that an aphid ancestor acquired these genes by horizontal gene transfer from distantly related organisms.
+
+<|ref|>text<|/ref|><|det|>[[61, 311, 464, 404]]<|/det|>
+How the Experiment Was Done Scientists obtained the DNA sequences for the carotenoid-biosynthesis genes from several species, including aphids, fungi, bacteria, and plants. A computer “translated” these sequences into amino acid sequences of the encoded polypeptides and aligned the amino acid sequences. This allowed the team to compare the corresponding polypeptide-tides in the different organisms.
+
+<|ref|>text<|/ref|><|det|>[[61, 413, 459, 467], [504, 65, 678, 171]]<|/det|>
+Data from the Experiment The sequences below show the first 60 amino acids of one polypeptide of the carotenoid-biosynthesis enzymes in the plant Arabidopsis thaliana (bottom) and the corresponding amino acids in five nonplant species, using the one-letter abbreviations for the amino acids (see Figure 5.14). A dash (−) indicates a gap inserted in a sequence to optimize its alignment with the corresponding sequence in Arabidopsis.
+
+<|ref|>image<|/ref|><|det|>[[690, 50, 885, 157]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 186, 667, 200]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[506, 205, 896, 245]]<|/det|>
+1. In the rows of data for the organisms being compared with the aphid, highlight the amino acids that are identical to the corresponding amino acids in the aphid.
+
+<|ref|>text<|/ref|><|det|>[[506, 247, 900, 287]]<|/det|>
+2. Which organism has the most amino acids in common with the aphid? Rank the partial polypeptides from the other four organisms in degree of similarity to that of the aphid.
+
+<|ref|>text<|/ref|><|det|>[[506, 289, 900, 342]]<|/det|>
+3. (a) Do these data support the hypothesis that aphids acquired the gene for this polypeptide by horizontal gene transfer? Why or why not? (b) If horizontal gene transfer did occur, what type of organism is likely to have been the source?
+
+<|ref|>text<|/ref|><|det|>[[506, 344, 901, 357]]<|/det|>
+4. What additional sequence data would support your hypothesis?
+
+<|ref|>text<|/ref|><|det|>[[506, 359, 907, 386]]<|/det|>
+5. How would you account for the similarities between the aphid sequence and the sequences for the bacteria and plant?
+
+<|ref|>text<|/ref|><|det|>[[506, 396, 871, 424]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[505, 432, 897, 467]]<|/det|>
+Data from Nancy A. Moran, Yale University. See N. A. Moran and T. Jarvik, Lateral transfer of genes from fungi underlies carotenoid production in aphids, Science 328:624–627 (2010).
+
+<|ref|>table<|/ref|><|det|>[[66, 479, 500, 604]]<|/det|>
+<table><tr><td>Organism</td><td colspan="6">Alignments of Amino Acid Sequences</td></tr><tr><td>Acyrthosiphon (aphid)</td><td>IKIIIGSGV</td><td>GGTAAARLS</td><td>KKGFQVEVYE</td><td>KNSYNGGRCS</td><td></td><td></td></tr><tr><td>Ustilago (fungus)</td><td>KKVVIIGAGA</td><td>GGTALAARLG</td><td>RRGYSTVLE</td><td>KNSFGGGRCS</td><td></td><td></td></tr><tr><td>Gibberella (fungus)</td><td>KSVIIGAGV</td><td>GGVSTAARLA</td><td>KAGFKVTILE</td><td>KNDFTGGRCS</td><td></td><td></td></tr><tr><td>Staphylococcus (bacterium)</td><td>MKIAVIGAGV</td><td>TGLAAAARIA</td><td>SQGHEVTIFE</td><td>KNNNVGGRMIN</td><td>QLK-KDGFTF</td><td>DMGPTI---VM</td></tr><tr><td>Pantoea (bacterium)</td><td>KRTFVIAGAF</td><td>GGLALAIRLO</td><td>AAGIATTVLE</td><td>QHDKPGGRAY</td><td>VWQ-DQGFTF</td><td>DAGPTV---IT</td></tr><tr><td>Arabidopsis (plant)</td><td>WDAVVIGGGH</td><td>NGLTAAAYLA</td><td>RGGLSVAYLE</td><td>RRHVIGGAAV</td><td>TEEIVPGFKF</td><td>SRCSYLQGLI</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[65, 632, 310, 714]]<|/det|>
+Figure 26.23 A tangled web of life.
+Horizontal gene transfer may have been so common in the early history of life that the base of a “tree of life” might be more accurately portrayed as a tangled web.
+
+<|ref|>text<|/ref|><|det|>[[72, 793, 145, 820]]<|/det|>
+Ancestral cell populations
+
+<|ref|>image<|/ref|><|det|>[[60, 627, 465, 936]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[501, 632, 900, 731], [508, 748, 770, 789]]<|/det|>
+connected branches (Figure 26.23). Although scientists continue to debate how best to portray the earliest steps in the history of life, in recent decades there have been many exciting discoveries about evolutionary events that occurred over time. We’ll explore such discoveries in the rest of this unit, beginning with Earth’s earliest inhabitants, the prokaryotes.
+Mastering Biology
+Interview with Nancy Moran: Studying symbioses and horizontal gene transfer
+
+<|ref|>image<|/ref|><|det|>[[825, 745, 881, 794]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[510, 815, 657, 828]]<|/det|>
+## CONCEPT CHECK 26.6
+
+<|ref|>text<|/ref|><|det|>[[506, 835, 900, 849]]<|/det|>
+1. Why is the kingdom Monera no longer considered a valid taxon?
+
+<|ref|>text<|/ref|><|det|>[[506, 852, 892, 879]]<|/det|>
+2. Explain why phylogenies based on different genes can yield different branching patterns for the tree of all life.
+
+<|ref|>text<|/ref|><|det|>[[506, 882, 895, 921]]<|/det|>
+3. MAKE CONNECTIONS Explain how the origin of eukaryotes is thought to have represented a fusion of organisms, leading to extensive horizontal gene transfer. (See Figure 25.10.)
+
+<|ref|>text<|/ref|><|det|>[[677, 925, 892, 938]]<|/det|>
+For suggested answers, see Appendix A.

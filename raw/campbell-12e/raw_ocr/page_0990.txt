@@ -1,0 +1,29 @@
+<|ref|>image<|/ref|><|det|>[[168, 48, 900, 500]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 202, 339, 390], [64, 391, 275, 511]]<|/det|>
+▶ Figure 44.14 How the human kidney concentrates urine. Two solutes contribute to the osmolarity of the interstitial fluid. NaCl (used as shorthand here to refer collectively to  \( Na^{+} \) and  \( Cl^{-} \) ) and urea. The loop of Henle maintains the interstitial gradient of NaCl, which increases continuously in concentration from the cortex to the inner medulla. Urea diffuses into the interstitial fluid of the medulla from the collecting duct (although most of the urea in the filtrate remains in the collecting duct and is excreted). The filtrate makes three trips between the cortex and medulla: first down, then up, and then down again in the collecting duct. As the filtrate flows in the collecting duct past interstitial fluid of increasing osmolarity, more water moves out of the duct by osmosis. The loss of water concentrates the solutes, including urea, that will be excreted in
+
+<|ref|>text<|/ref|><|det|>[[64, 511, 140, 510]]<|/det|>
+the urine.
+
+<|ref|>figure_title<|/ref|><|det|>[[63, 515, 567, 543]]<|/det|>
+WHAT IF? The drug furosemide blocks the cotransporters for  \( Na^{+} \) and  \( Cl^{-} \) in the ascending limb of the loop of Henle. What effect would you expect this drug to have on urine volume?
+
+<|ref|>text<|/ref|><|det|>[[63, 575, 463, 673]]<|/det|>
+(Figure 44.14). Filtrate passing from Bowman’s capsule to the proximal tubule has about the same osmolarity as blood. A large amount of water and salt is reabsorbed from the filtrate as it flows through the proximal tubule in the renal cortex. As a result, the filtrate’s volume decreases substantially, but its osmolarity remains about the same.
+
+<|ref|>text<|/ref|><|det|>[[63, 674, 465, 822]]<|/det|>
+As the filtrate flows from cortex to medulla in the descending limb of the loop of Henle, water leaves the tubule by osmosis. Solutes, including NaCl, become more concentrated, increasing the osmolarity of the filtrate. Diffusion of salt out of the tubule is maximized as the filtrate rounds the curve and enters the ascending limb, which is permeable to salt but not to water. NaCl diffusing from the descending limb helps maintain a high osmolarity in the interstitial fluid of the renal medulla.
+
+<|ref|>text<|/ref|><|det|>[[63, 823, 455, 924]]<|/det|>
+The loop of Henle and surrounding capillaries act as a type of countercurrent system to generate the steep osmotic gradient between the medulla and cortex. Recall that some endotherms have a countercurrent heat exchanger that reduces heat loss and that countercurrent gas exchange in fish gills maximizes oxygen absorption (see Figures 40.13
+
+<|ref|>figure_title<|/ref|><|det|>[[620, 516, 881, 533]]<|/det|>
+→ Mastering Biology Figure Walkthrough
+
+<|ref|>text<|/ref|><|det|>[[504, 575, 904, 757]]<|/det|>
+and 42.21). In those cases, the countercurrent mechanisms involve passive movement along either an oxygen concentration gradient or a heat gradient. In contrast, the countercurrent system of the loop of Henle involves active transport and thus an expenditure of energy. The active transport of NaCl from the filtrate in the upper part of the ascending limb of the loop maintains a high salt concentration in the interior of the kidney, enabling the kidney to form concentrated urine. Such countercurrent systems, which expend energy to create concentration gradients, are called countercurrent multiplier systems.
+
+<|ref|>text<|/ref|><|det|>[[504, 757, 899, 924]]<|/det|>
+What prevents the capillaries of the vasa recta from dissipating the gradient by carrying away the high concentration of NaCl in the medulla’s interstitial fluid? As shown in Figure 44.12, the descending and ascending vessels of the vasa recta carry blood in opposite directions through the kidney’s osmolarity gradient. As the descending vessel conveys blood toward the inner medulla, water is lost from the blood and NaCl is gained by diffusion. These net fluxes are reversed as blood flows back toward the cortex in the ascending vessel of the vasa recta, with water reentering the

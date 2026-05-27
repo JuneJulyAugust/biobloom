@@ -1,0 +1,38 @@
+<|ref|>table<|/ref|><|det|>[[94, 49, 490, 258]]<|/det|>
+<table><tr><td colspan="3">Table 50.1 Types of Skeletal Muscle Fibers</td></tr><tr><td></td><td>Slow-Twitch</td><td colspan="2">Fast-Twitch</td></tr><tr><td></td><td>Oxidative</td><td>Oxidative</td><td>Glycolytic</td></tr><tr><td>Contraction speed</td><td>Slow</td><td>Fast</td><td></td></tr><tr><td>Major ATP source</td><td>Aerobic respiration</td><td>Aerobic respiration</td><td>Glycolysis</td></tr><tr><td>Rate of fatigue</td><td>Slow</td><td>Intermediate</td><td>Fast</td></tr><tr><td>Mitochondria</td><td>Many</td><td>Many</td><td>Few</td></tr><tr><td>Myoglobin content</td><td>High (red muscle)</td><td>High (red muscle)</td><td>Low (white muscle)</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[89, 301, 477, 401]]<|/det|>
+as their primary source of ATP and fatigue more readily than oxidative fibers. These two fiber types are readily apparent in the muscle of poultry and fish: The dark meat (red muscle) is made up of oxidative fibers rich in myoglobin, and the light meat (white muscle) is composed of glycolytic fibers.
+
+<|ref|>text<|/ref|><|det|>[[89, 408, 480, 540]]<|/det|>
+Fast-Twitch and Slow-Twitch Fibers Muscle fibers vary in the speed with which they contract: Fast-twitch fibers develop tension two to three times faster than slow-twitch fibers. Fast fibers enable brief, rapid, powerful contractions. Compared with a fast fiber, a slow fiber has less sarcoplasmic reticulum and pumps  \( Ca^{2+} \)  more slowly. Because  \( Ca^{2+} \)  remains in the cytosol longer, a muscle slow fiber develops tension two to three times faster than fast fibers.
+
+<|ref|>text<|/ref|><|det|>[[89, 541, 486, 639]]<|/det|>
+The difference in contraction speed between slow-twitch and fast-twitch fibers mainly reflects the rate at which their myosin heads hydrolyze ATP. However, there isn’t a one-to-one relationship between contraction speed and ATP source. Whereas all slow-twitch fibers are oxidative, fast-twitch fibers can be either glycolytic or oxidative.
+
+<|ref|>text<|/ref|><|det|>[[89, 641, 490, 805]]<|/det|>
+Most human skeletal muscles contain both fast-twitch and slow-twitch fibers, although the muscles of the eye and hand are exclusively fast-twitch. In a muscle that has a mixture of fast and slow fibers, the relative proportions of each are genetically determined. However, if such a muscle is used repeatedly for activities requiring high endurance, some fast glycolytic fibers can develop into fast oxidative fibers. Because fast oxidative fibers fatigue more slowly than fast-twitch or slow-twitch, the result will be a muscle that is more resistant to fatigue.
+
+<|ref|>text<|/ref|><|det|>[[89, 806, 488, 922]]<|/det|>
+Some vertebrates have skeletal muscle fibers that twitch at rates far faster than any human muscle. For example, super-fast muscles produce a rattlesnake’s rattle and a dove’s coo. Even faster are the muscles surrounding the gas-filled swim bladder of the male oyster toadfish (Figure 50.34). In producing its “boat whistle” mating call, the toadfish can contract and relax these muscles more than 200 times per second!
+
+<|ref|>figure_title<|/ref|><|det|>[[530, 42, 916, 84]]<|/det|>
+Figure 50.34 Specialization of skeletal muscles. The male oyster toadfish (Opsanus tau) uses superfast muscles to produce its mating call.
+
+<|ref|>image<|/ref|><|det|>[[533, 90, 933, 333]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 385, 738, 405]]<|/det|>
+## Other Types of Muscle
+
+<|ref|>text<|/ref|><|det|>[[530, 409, 912, 491]]<|/det|>
+Although all muscles share the same fundamental mechanism of contraction—actin and myosin filaments sliding past each other—there are many different types of muscle. Vertebrates, for example, have cardiac muscle and smooth muscle in addition to skeletal muscle (see Figure 40.5).
+
+<|ref|>text<|/ref|><|det|>[[530, 492, 925, 723]]<|/det|>
+Vertebrate cardiac muscle is found only in the heart and, like skeletal muscle, is striated. Unlike the cells of skeletal muscle fibers, some cardiac muscle cells can initiate rhythmic depolarization and contraction without nervous system input. Normally, however, cells in one part of the heart act as a pacemaker to initiate contraction. Signals from the pacemaker spread throughout the heart because specialized regions called internacated disks electrically couple each cardiac muscle cell to the adjacent cells. It is this coupling that enables action potentials generated in one part of the heart to trigger contraction throughout the organ. Although these action potentials last up to 20 times longer than those of skeletal muscle fibers, a long refractory period prevents summation and tetanus.
+
+<|ref|>text<|/ref|><|det|>[[530, 724, 933, 856]]<|/det|>
+Smooth muscle in vertebrates is found in the walls of heart to trigger contraction throughout the organ. Although these action potentials are not regularly arrayed along the length of the cell. Instead, the thick filaments are scattered throughout the cytoplasm, and the thin filaments are attached to
+
+<|ref|>text<|/ref|><|det|>[[530, 857, 932, 923]]<|/det|>
+Smooth muscle cells lack striations because their actin and myosin filaments are not regularly arrayed along the length of the cell. Instead, the thick filaments are scattered throughout the cytoplasm, and the thin filaments are attached to

@@ -1,0 +1,80 @@
+<|ref|>sub_title<|/ref|><|det|>[[84, 50, 304, 67]]<|/det|>
+## Scientific Skills Exercise
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 76, 396, 98]]<|/det|>
+## Interpreting a Change in Slope
+
+<|ref|>text<|/ref|><|det|>[[84, 105, 480, 186]]<|/det|>
+What Causes the End of Cleavage in a Frog Embryo? For a frog embryo in the cleavage stage, the cell cycle consists mainly of the S (DNA synthesis) and M (mitosis) phases. However, after the 12th cell division, G \( _{1} \)  and G \( _{2} \)  phases appear, and the cells grow, producing proteins and cytoplasmic organelles. What triggers this change?
+
+<|ref|>text<|/ref|><|det|>[[84, 194, 490, 288]]<|/det|>
+How the Experiments Were Done Researchers tested the hypothesis that a mechanism for counting cell divisions determines when cleavage ends. They let frog embryos take up radioactively labeled nucleosides, either thymidine (to measure DNA synthesis) or uridine (to measure RNA synthesis). They then repeated the experiments in the presence of cytochalasin B, a chemical that prevents cell division by blocking cleavage furrow formation and cytokinesis.
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 296, 274, 310]]<|/det|>
+## Data from the Experiments
+
+<|ref|>image<|/ref|><|det|>[[99, 312, 485, 562]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 619, 234, 633]]<|/det|>
+## CONCEPT CHECK 47.1
+
+<|ref|>text<|/ref|><|det|>[[87, 639, 453, 666]]<|/det|>
+1. How does the fertilization envelope form in sea urchins? What is its function?
+
+<|ref|>text<|/ref|><|det|>[[87, 668, 465, 696]]<|/det|>
+2. WHAT IF? Predict what would happen if Ca^{2+} was injected into an unfertilized sea urchin egg.
+
+<|ref|>text<|/ref|><|det|>[[87, 698, 465, 739]]<|/det|>
+3. MAKE CONNECTIONS Review Figure 12.16 on cell cycle control. Would you expect MPF (maturation-promoting factor) activity to remain steady during cleavage? Explain.
+
+<|ref|>text<|/ref|><|det|>[[257, 742, 475, 756]]<|/det|>
+For suggested answers, see Appendix A.
+
+<|ref|>sub_title<|/ref|><|det|>[[97, 784, 205, 799]]<|/det|>
+## CONCEPT 47.2
+
+<|ref|>sub_title<|/ref|><|det|>[[85, 809, 446, 881]]<|/det|>
+## Morphogenesis in animals involves specific changes in cell shape, position, and survival
+
+<|ref|>text<|/ref|><|det|>[[84, 885, 484, 935]]<|/det|>
+The cellular and tissue-based processes that are called morphogenesis and by which the animal body takes shape occur over the last two stages of embryonic development.
+
+<|ref|>image<|/ref|><|det|>[[585, 80, 870, 207]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 234, 691, 248]]<|/det|>
+## INTERPRET THE DATA
+
+<|ref|>text<|/ref|><|det|>[[532, 251, 897, 279]]<|/det|>
+1. How does the use of particular labeled nucleosides allow independent measurement of DNA and RNA synthesis?
+
+<|ref|>text<|/ref|><|det|>[[532, 280, 888, 307]]<|/det|>
+2. Describe the changes in synthesis that occur at the end of cleavage (time point 5 corresponds to cell division 12).
+
+<|ref|>text<|/ref|><|det|>[[532, 309, 900, 362]]<|/det|>
+3. Comparing the rate of DNA synthesis with and without cytochalasin B, the researchers hypothesized that the toxin increases diffusion of thymidine into the embryos. Explain their logic.
+
+<|ref|>text<|/ref|><|det|>[[532, 364, 935, 391]]<|/det|>
+4. Do the data support the hypothesis that the timing of the end of cleavage depends on counting cell divisions? Explain.
+
+<|ref|>text<|/ref|><|det|>[[532, 393, 933, 485]]<|/det|>
+5. In a separate experiment, researchers disrupted the block to polyspermy, generating embryos with seven to ten sperm nuclei. At the end of cleavage, these embryos had the same nucleus-to-cytoplasm ratio as the wild-type embryos, but cleavage ended at the 10th cell division rather than the 12th cell division. What does this result indicate about the timing of the end of cleavage?
+
+<|ref|>text<|/ref|><|det|>[[531, 497, 933, 532]]<|/det|>
+Data from J. Newport and M. Kirschner, A major developmental transition in early Xenopus embryos: I. Characterization and timing of cellular changes at the midblastula stage, Cell 30:675–686 (1982).
+
+<|ref|>image<|/ref|><|det|>[[533, 546, 553, 562]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[555, 547, 900, 575]]<|/det|>
+Instructors: A version of this Scientific Skills Exercise can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[530, 623, 937, 707]]<|/det|>
+During gastrulation, a set of cells at or near the surface of the blastula moves to an interior location, cell layers are established, and a primitive digestive tube is formed. Further transformation occurs during organogenesis, the formation of organs. We will discuss these two stages in turn.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 729, 649, 747]]<|/det|>
+## Gastrulation
+
+<|ref|>text<|/ref|><|det|>[[529, 753, 936, 937]]<|/det|>
+Gastrulation is a dramatic reorganization of the hollow blastula into a two-layered or three-layered embryo called a gastrula. Cells move during gastrulation, taking up new positions and often acquiring new neighbors. Figure 47.8 will help you visualize these complex three-dimensional changes. The cell layers produced are collectively called the embryonic germ layers (from the Latin germen, to sprout or germinate). In the late gastrula, ectoderm forms the outer layer and endoderm forms the lining of the digestive tract. In a few radially symmetric animals, only these two germ layers form during gastrulation. Such animals are called

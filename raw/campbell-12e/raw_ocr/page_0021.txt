@@ -1,0 +1,60 @@
+<|ref|>sub_title<|/ref|><|det|>[[101, 72, 590, 104]]<|/det|>
+## Does camouflage affect predation rates on two populations of mice?
+
+<|ref|>text<|/ref|><|det|>[[105, 116, 640, 197]]<|/det|>
+Results For each habitat, the researchers calculated the percentage of attacked models that were camouflaged or non-camouflaged. In both habitats, the model whose pattern did not match their surroundings suffered much higher “predation” than did the camouflaged models.
+
+<|ref|>text<|/ref|><|det|>[[105, 202, 640, 256]]<|/det|>
+Results For each habitat, the researchers calculated the percentage of attacked models that were camouflaged or non-camouflaged. In both habitats, the model whose pattern did not match their surroundings suffered much higher “predation” than did the camouflaged models.
+
+<|ref|>image<|/ref|><|det|>[[110, 264, 648, 492]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[105, 507, 633, 549], [104, 552, 625, 576]]<|/det|>
+Conclusion The results are consistent with the researchers' prediction: that mouse models with camouflage coloration would be attacked less often than non-camouflaged mouse models. Thus, the experiment supports the camouflage hypothesis.
+
+Data from S. N. Vignieri, J. G. Larson, and H. E. Hoekstra, The selective advantage of crypsis in mice, Evolution 64:2153–2158 (2010).
+
+<|ref|>text<|/ref|><|det|>[[105, 584, 628, 637]]<|/det|>
+INTERPRET THE DATA The bars indicate the percentage of the attacked models that were either light or dark. Assume 100 mouse models were attacked in each habitat. For the beach habitat, how many were light models? Dark models? Answer the same questions for the inland habitat. Do the results of the experiment support the camouflage hypothesis? Explain.
+
+<|ref|>image<|/ref|><|det|>[[108, 644, 130, 661]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[131, 648, 423, 688], [105, 724, 488, 856]]<|/det|>
+Mastering Biology
+Interview with Hopi Hoekstra: Investigating the genetics and natural selection of mouse coat color
+In our example, the color of the mouse model was the independent variable—the fact that the coat colors were measured in response to changes in the types of available food. (Their variable; in this case, the researchers measured the amount of predation in response to variation in color of the mouse model. Note also that the experimental and control groups differ in only one independent variable: color.
+
+<|ref|>image<|/ref|><|det|>[[420, 640, 480, 691]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[104, 857, 485, 923], [664, 43, 929, 108]]<|/det|>
+As a result, the researchers could rule out other factors as causes of the more frequent attacks on the non-camouflaged mice—such as different numbers of predators or different temperatures in the different test areas. The clever experimental design left coloration as the only factor that could account for the low predation rate on models camouflaged with respect to the surrounding environment.
+
+<|ref|>text<|/ref|><|det|>[[664, 110, 928, 292]]<|/det|>
+A common misconception is that the term controlled experiment means that scientists control all features of the experimental environment. But that’s impossible in field research and can be very difficult even in highly regulated laboratory environments. Researchers usually “control” unwanted variables not by eliminating them through environmental regulation, but by canceling out their effects by using control groups.
+
+<|ref|>image<|/ref|><|det|>[[666, 300, 686, 317]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[687, 301, 919, 328]]<|/det|>
+## Mastering Biology Animation: Introduction to Experimental Design
+
+<|ref|>sub_title<|/ref|><|det|>[[666, 352, 847, 370]]<|/det|>
+## Theories in Science
+
+<|ref|>text<|/ref|><|det|>[[664, 376, 935, 475]]<|/det|>
+“It’s just a theory!” Our everyday use of the term theory often implies an untested speculation. But the term theory has a different meaning in science. What is a scientific theory, and how is it different from a hypothesis or from mere speculation?
+
+<|ref|>text<|/ref|><|det|>[[664, 476, 936, 657]]<|/det|>
+First, a scientific theory is much broader in scope than a hypothesis. This is a hypothesis: “Coat coloration well-matched to their habitat is an adaptation that protects mice from predators.” But this is a theory: “Evolutionary adaptations arise by natural selection.” This theory proposes that natural selection is the evolutionary mechanism that accounts for an enormous variety of adaptations, of which coat color in mice is but one example.
+
+<|ref|>text<|/ref|><|det|>[[664, 658, 930, 722]]<|/det|>
+Second, a theory is general enough to spin off many new, testable hypotheses. For example, the theory of natural selection motivated two researchers at
+
+<|ref|>text<|/ref|><|det|>[[531, 724, 936, 790]]<|/det|>
+Princeton University, Peter and Rosemary Grant, to test the specific hypothesis that the beaks of Galápagos finches evolve in response to changes in the types of available food. (Their results supported their hypothesis; see Figure 23.2.)
+
+<|ref|>text<|/ref|><|det|>[[530, 791, 937, 924]]<|/det|>
+And third, compared to any one hypothesis, a theory is generally supported by a much greater body of evidence. The theory of natural selection has been supported by a vast quantity of evidence, with more being found every day, and has not been contradicted by any scientific data. Those theories that become widely adopted in science (such as the theory of natural selection and the theory of gravity) explain a great diversity of observations and are supported by a vast accumulation of evidence.

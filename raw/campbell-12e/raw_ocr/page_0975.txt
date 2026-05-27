@@ -1,0 +1,125 @@
+<|ref|>sub_title<|/ref|><|det|>[[96, 46, 198, 60]]<|/det|>
+## CONCEPT 43.2
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 66, 466, 97]]<|/det|>
+## In adaptive immunity, receptors provide pathogen-specific recognition (pp. 957–963)
+
+<|ref|>text<|/ref|><|det|>[[90, 103, 476, 144]]<|/det|>
+• Adaptive immunity relies on two types of lymphocytes: B cells and T cells. Lymphocytes have cell-surface antigens receptors for foreign molecules (antigens). All receptor
+
+<|ref|>text<|/ref|><|det|>[[102, 143, 320, 346]]<|/det|>
+proteins on a single B or T cell are the same, but there are millions of B and T cells in the body that differ in the foreign molecules that their receptors recognize. Upon infection, B and T cells specific for the pathogen are activated. Some T cells help other lymphocytes; others kill infected host cells. B cells called plasma cells produce soluble proteins called antibodies, which bind to foreign molecules and cells.
+
+<|ref|>image<|/ref|><|det|>[[333, 160, 499, 325]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[112, 345, 320, 346], [111, 347, 315, 360]]<|/det|>
+same pathogen.
+• Recognition of foreign molecules by B cells and T cells involves
+
+<|ref|>text<|/ref|><|det|>[[110, 358, 490, 460]]<|/det|>
+the binding of variable regions of receptors to an epitope, a small region of an antigen. B cells and antibodies recognize epitopes on the surface of antigens circulating in the blood or lymph. T cells recognize protein epitopes in small antigen fragments (peptides) that are presented on the surface of host cells by major histocompatibility complex (MHC) molecules. This interaction activates a T cell, enabling it to participate in adaptive immunity.
+
+<|ref|>text<|/ref|><|det|>[[91, 460, 488, 513]]<|/det|>
+- The four major characteristics of B and T cell development are the generation of cell diversity, self-tolerance, proliferation, and immunological memory. Proliferation and memory are both based on clonal selection, illustrated here for B cells:
+
+<|ref|>image<|/ref|><|det|>[[94, 518, 497, 901]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[88, 911, 475, 938], [540, 46, 641, 60]]<|/det|>
+Why is the adaptive immune response to an initial infection slower than the innate response?
+CONCEPT 43.3
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 65, 927, 97]]<|/det|>
+## Adaptive immunity defends against infection of body fluids and body cells (pp. 963–970)
+
+<|ref|>text<|/ref|><|det|>[[532, 103, 936, 207]]<|/det|>
+• Helper T cells interact with antigen fragments displayed by class II MHC molecules on the surface of antigen-presenting cells: dendritic cells, macrophages, and B cells. Activated helper T cells secrete cytokines that stimulate other lymphocytes. In the humoral immune response, antibodies help eliminate antigens by facilitating phagocytosis and complement-mediated lysis. In the cell-mediated immune response, activated cytotoxic T cells trigger destruction of infected cells.
+
+<|ref|>text<|/ref|><|det|>[[532, 206, 930, 244]]<|/det|>
+• Active immunity develops in response to infection or to immunization. The transfer of antibodies in passive immunity provides immediate, short-term protection.
+
+<|ref|>text<|/ref|><|det|>[[532, 244, 933, 296]]<|/det|>
+- Issues of cell transfer differ from one person to another as subject to immune rejection. In tissue grafts and organ transplants, MHC molecules stimulate rejection. Lymphocytes in bone marrow transplants may cause a graft-versus-host reaction.
+
+<|ref|>text<|/ref|><|det|>[[532, 304, 914, 332]]<|/det|>
+? Is immunological memory after a natural infection fundamentally different from immunological memory after vaccination? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[533, 344, 640, 358]]<|/det|>
+## CONCEPT 43.4
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 364, 895, 395]]<|/det|>
+## Disruptions in immune system function can elicit or exacerbate disease (pp. 970–974)
+
+<|ref|>text<|/ref|><|det|>[[532, 402, 930, 491]]<|/det|>
+- In allergies, such as hay fever, the interaction of antibodies and allergens triggers immune cells to release histamine and other mediators that cause vascular changes and allergic symptoms. Loss of self-tolerance can lead to autoimmune diseases, such as multiple sclerosis. Inborn immunodeficiency results from defects that interfere with innate, humoral, or cell-mediated defenses.
+
+<|ref|>text<|/ref|><|det|>[[532, 491, 925, 518]]<|/det|>
+- Antigenic variation, latency, and direct assault on the immune system allow some pathogens to thwart immune responses.
+
+<|ref|>text<|/ref|><|det|>[[532, 526, 883, 540]]<|/det|>
+? Is being infected with HIV the same as having AIDS? Explain.
+
+<|ref|>sub_title<|/ref|><|det|>[[540, 556, 800, 573]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[532, 586, 927, 613]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 625, 882, 641]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[534, 647, 842, 661]]<|/det|>
+1. Which of these is absent from insect immunity?
+
+<|ref|>text<|/ref|><|det|>[[555, 661, 757, 674]]<|/det|>
+(A) the tail
+
+<|ref|>text<|/ref|><|det|>[[555, 675, 768, 687]]<|/det|>
+(B) the heavy-chain region
+
+<|ref|>text<|/ref|><|det|>[[555, 688, 768, 701]]<|/det|>
+(C) variable region of natural killer cells
+
+<|ref|>text<|/ref|><|det|>[[555, 702, 749, 714]]<|/det|>
+(C) phagocytosis by hemocytes
+
+<|ref|>text<|/ref|><|det|>[[555, 702, 750, 716]]<|/det|>
+(C) phagocytosis by hemocytes
+
+<|ref|>text<|/ref|><|det|>[[555, 702, 802, 716]]<|/det|>
+(C) phagocytosis by hemocytes
+
+<|ref|>text<|/ref|><|det|>[[555, 717, 802, 715]]<|/det|>
+(D) production of antimicrobial peptides
+
+<|ref|>text<|/ref|><|det|>[[539, 720, 919, 745]]<|/det|>
+2. An epitope associates with which part of an antigen receptor or antibody?
+
+<|ref|>text<|/ref|><|det|>[[555, 747, 626, 760]]<|/det|>
+(A) the tail
+
+<|ref|>text<|/ref|><|det|>[[555, 761, 810, 774]]<|/det|>
+(B) the heavy-chain region
+
+<|ref|>text<|/ref|><|det|>[[555, 775, 930, 801]]<|/det|>
+(C) variable region of natural killer cells  
+(D) the light-chain constant regions only
+
+<|ref|>text<|/ref|><|det|>[[539, 805, 935, 831]]<|/det|>
+2. An epitope associates with which part of an antigen receptor or antibody?
+
+<|ref|>text<|/ref|><|det|>[[555, 833, 910, 847]]<|/det|>
+(A) B cells confer active immunity; cytotoxic T cells confer
+
+<|ref|>text<|/ref|><|det|>[[555, 847, 700, 859]]<|/det|>
+passive immunity.
+
+<|ref|>text<|/ref|><|det|>[[555, 860, 884, 886]]<|/det|>
+(B) B cells respond the first time a pathogen is present; cytotoxic T cells respond subsequent times.
+
+<|ref|>text<|/ref|><|det|>[[555, 887, 903, 913]]<|/det|>
+(C) B cells secrete antibodies against a pathogen; cytotoxic T cells kill pathogen-infected host cells.
+
+<|ref|>text<|/ref|><|det|>[[555, 914, 900, 940]]<|/det|>
+(D) B cells carry out the cell-mediated response; cytotoxic T cells carry out the humoral response.

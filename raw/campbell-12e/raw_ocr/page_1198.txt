@@ -1,0 +1,44 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 456, 107]]<|/det|>
+suitable nesting sites can all be limiting factors. For example, the carrying capacity for bats may be high in a habitat with abundant flying insects and roosting sites but lower where there is abundant food but fewer suitable shelters.
+
+<|ref|>text<|/ref|><|det|>[[59, 109, 465, 275]]<|/det|>
+Crowding and resource limitation can have a profound effect on population growth rate. If individuals cannot obtain sufficient resources to reproduce, then the per capita birth rate will decline. Similarly, if starvation or disease increases with density, then the per capita death rate may increase. Falling per capita birth rates or rising per capita death rates will cause the per capita rate of population growth to drop, a very different situation from the constant per capita growth rate  \( (r) \)  seen in a population that is growing exponentially.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 296, 310, 315]]<|/det|>
+## The Logistic Growth Model
+
+<|ref|>text<|/ref|><|det|>[[60, 320, 465, 402]]<|/det|>
+We can modify our mathematical model so that the per capita population growth rate decreases as N increases. In the logistic population growth model, the per capita rate of population growth approaches zero as the population size nears the carrying capacity (K).
+
+<|ref|>text<|/ref|><|det|>[[60, 403, 465, 551]]<|/det|>
+To construct the logistic model, we start with the exponential population growth model and add an expression that reduces the per capita rate of population growth as N increases. If the carrying capacity is K, then  \( K - N \)  is the number of additional individuals the environment can support, and  \( (K - N)/K \)  is the fraction of K that is still available for population growth. By multiplying the exponential rate of population growth rN by  \( (K - N)/K \) , we modify the change in population size as N increases:
+
+<|ref|>equation<|/ref|><|det|>[[214, 557, 339, 587]]<|/det|>
+ \[ \frac{dN}{dt}=rN\frac{(K-N)}{K} \] 
+
+<|ref|>text<|/ref|><|det|>[[60, 592, 460, 873]]<|/det|>
+When N is small compared to K, the term \((K - N)/K\) is close to 1. In this scenario, the per capita rate of population growth, \(r[(K - N)/K]\), will be close to (but slightly less than) r, the intrinsic rate of increase seen in exponential population growth. But when N is large and resources are limiting, then \((K - N)/K\) is close to 0, and the per capita population growth rate is small. When N equals K, the population stops growing. Table 53.2 shows calculations of population growth rate for a hypothetical population.
+
+<|ref|>text<|/ref|><|det|>[[60, 874, 445, 923]]<|/det|>
+As shown in Figure 53.9, the logistic model of population growth produces a sigmoid (S-shaped) growth curve when N is plotted over time (the red line). New individuals
+
+<|ref|>figure_title<|/ref|><|det|>[[512, 52, 870, 82]]<|/det|>
+Table 53.2 Logistic Growth of a Hypothetical Population (K = 1,500)
+
+<|ref|>table<|/ref|><|det|>[[505, 82, 904, 315]]<|/det|>
+<table><tr><td>Population Size (N)</td><td>Intrinsic Rate of Increase (r)</td><td colspan="2">K - N/K</td><td>Per Capita Population Growth Rate,  \( \frac{(K - N)}{K} \)</td><td>Population Growth Rate, *rN  \( \frac{(K - N)}{K} \)</td></tr><tr><td>25</td><td>1.0</td><td>0.983</td><td colspan="2">0.983</td><td>+25</td></tr><tr><td>100</td><td>1.0</td><td colspan="2">0.933</td><td>0.933</td><td>+93</td></tr><tr><td>250</td><td>1.0</td><td colspan="2">0.833</td><td>0.833</td><td>+208</td></tr><tr><td>500</td><td>1.0</td><td colspan="2">0.667</td><td>0.667</td><td>+333</td></tr><tr><td>750</td><td>1.0</td><td colspan="2">0.500</td><td>0.500</td><td>+375</td></tr><tr><td>1,000</td><td>1.0</td><td colspan="2">0.333</td><td>0.333</td><td>+333</td></tr><tr><td>1,500</td><td>1.0</td><td colspan="2">0.000</td><td>0.000</td><td>0</td></tr><tr><td colspan="6">*Rounded to the nearest whole number.</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[503, 342, 904, 425]]<|/det|>
+Figure 53.9 Population growth predicted by the logistic model. The rate of population growth decreases as population size (N) approaches the carrying capacity (K) of the environment. The red line shows logistic growth in a population where r = 1.0 and K = 1,500 individuals. For comparison, the blue line illustrates a population continuing to grow exponentially with the same r.
+
+<|ref|>image<|/ref|><|det|>[[508, 432, 902, 704]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 718, 865, 734]]<|/det|>
+Mastering Biology BioFlix \( ^{®} \)  Animation: Logistic Growth
+
+<|ref|>text<|/ref|><|det|>[[503, 757, 900, 873]]<|/det|>
+are added to the population most rapidly at intermediate population sizes, when there is not only a breeding population of substantial size, but also lots of available space and other resources in the environment. The number of individuals added to the population decreases dramatically as N approaches K. As a result, the population growth rate (dN/dt) also decreases as N approaches K.
+
+<|ref|>text<|/ref|><|det|>[[503, 874, 905, 923]]<|/det|>
+Note that we haven’t said anything yet about why the population growth produces a sigmoid (S-shaped) growth curve when N is plotted over time (the red line). New individuals

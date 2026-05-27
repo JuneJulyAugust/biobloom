@@ -1,0 +1,94 @@
+<|ref|>figure_title<|/ref|><|det|>[[88, 42, 459, 71]]<|/det|>
+Figure 8.6 Free energy changes ( \( \Delta G \) ) in exergonic and endergonic reactions.
+
+<|ref|>image<|/ref|><|det|>[[90, 80, 483, 301]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[99, 320, 468, 336]]<|/det|>
+(b) Endergonic reaction: energy required, nonspontaneous
+
+<|ref|>image<|/ref|><|det|>[[91, 339, 483, 536]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[89, 549, 459, 577]]<|/det|>
+Mastering Biology Animation: Exergonic and Endergonic Reactions
+
+<|ref|>text<|/ref|><|det|>[[88, 610, 483, 659]]<|/det|>
+represents the maximum amount of work the reaction can perform.* The greater the decrease in free energy, the greater the amount of work that can be done.
+
+<|ref|>text<|/ref|><|det|>[[88, 660, 480, 692]]<|/det|>
+We can use the overall reaction for cellular respiration as an example:
+
+<|ref|>equation<|/ref|><|det|>[[170, 697, 410, 729]]<|/det|>
+ \[ \begin{aligned}&C_{6}H_{12}O_{6}+6\ O_{2}\rightarrow6\ CO_{2}+6\ H_{2}O\\&\Delta G=-686\ kcal/mol(-2,870\ kJ/mol)\\ \end{aligned} \] 
+
+<|ref|>text<|/ref|><|det|>[[88, 734, 487, 834], [531, 43, 929, 75]]<|/det|>
+For each mole (180 g) of glucose broken down by respiration under what are called “standard conditions” (1 M of each reactant and product, 25°C, pH 7), 686 kcal (2,870 kJ) of energy is made available for work. Because energy must be conserved, the chemical products of respiration store 686 kcal less free energy per mole than the reactants. The products are, in a sense, the spent exhaust of a process that tapped the free energy stored in the bonds of the sugar molecules.
+
+<|ref|>text<|/ref|><|det|>[[530, 76, 933, 174]]<|/det|>
+It is important to realize that the breaking of bonds does not release energy; on the contrary, as you will soon see, it requires energy. The phrase “energy stored in bonds” is shorthand for the potential energy that can be released when new bonds are formed after the original bonds break, as long as the products are of lower free energy than the reactants.
+
+<|ref|>text<|/ref|><|det|>[[530, 175, 922, 190]]<|/det|>
+An endergonic reaction is one that absorbs free
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 175]]<|/det|>
+energy from its surroundings (Figure 8.6b). Because
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 922, 190]]<|/det|>
+energy from its surroundings (Figure 8.6b). Because
+
+<|ref|>text<|/ref|><|det|>[[530, 190, 923, 189]]<|/det|>
+this kind of reaction essentially stores free energy in
+
+<|ref|>text<|/ref|><|det|>[[530, 190, 920, 191]]<|/det|>
+molecules (G increases), \(\Delta G\) is positive. Such reactions are
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 920, 190]]<|/det|>
+molecules (G increases), \(\Delta G\) is positive. Such reactions are
+
+<|ref|>text<|/ref|><|det|>[[530, 190, 920, 191]]<|/det|>
+non-spontaneous and the amount of energy required to drive the reaction. If a chemical pro-
+
+<|ref|>text<|/ref|><|det|>[[530, 191, 888, 205]]<|/det|>
+cess is exergonic (downhill), releasing energy in one direc-
+
+<|ref|>text<|/ref|><|det|>[[530, 205, 910, 223]]<|/det|>
+tion, then the reverse process must be endergonic (uphill),
+
+<|ref|>text<|/ref|><|det|>[[530, 223, 920, 238]]<|/det|>
+using energy. A reversible process cannot be downhill in
+
+<|ref|>text<|/ref|><|det|>[[530, 239, 920, 255]]<|/det|>
+both directions. If \(\Delta G = -686 \text{ kcal/mol}\) for respiration,
+
+<|ref|>text<|/ref|><|det|>[[530, 255, 916, 272]]<|/det|>
+which converts glucose and oxygen to CO \( _{2} \)  and H \( _{2} \) O, then
+
+<|ref|>text<|/ref|><|det|>[[530, 272, 912, 289]]<|/det|>
+the reverse process—the conversion of CO \( _{2} \)  and H \( _{2} \) O to
+
+<|ref|>text<|/ref|><|det|>[[530, 290, 914, 306]]<|/det|>
+glucose and oxygen ( \( O_{2} \) )—must be strongly endergonic,
+
+<|ref|>text<|/ref|><|det|>[[530, 306, 901, 321]]<|/det|>
+with \(\Delta G = +686 \text{ kcal/mol}\). Such a reaction would never
+
+<|ref|>text<|/ref|><|det|>[[530, 322, 900, 337]]<|/det|>
+happen by itself.
+
+<|ref|>text<|/ref|><|det|>[[530, 339, 911, 422]]<|/det|>
+How, then, do plants make sugar? They get the required energy (686 kcal to make a mole of glucose) by capturing light from the sun and converting its energy to chemical energy. Next, in a long series of exergonic steps, they gradually spend that chemical energy to assemble glucose molecules.
+
+<|ref|>text<|/ref|><|det|>[[530, 424, 937, 507]]<|/det|>
+How, then, do plants make sugar? They get the required energy (686 kcal to make a mole of glucose) by capturing light from the sun and converting its energy to chemical energy. Next, in a long series of exergonic steps, they gradually spend that chemical energy to assemble glucose molecules.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 519, 753, 536]]<|/det|>
+## Equilibrium and Metabolism
+
+<|ref|>text<|/ref|><|det|>[[529, 541, 936, 692]]<|/det|>
+Reactions in an isolated system eventually reach equilibrium and can then do no work, as illustrated by the isolated hydroelectric system in Figure 8.7. The chemical reactions of metabolism are reversible, and they, too, would reach equilibrium if they occurred in the isolation of a test tube. Because systems at equilibrium are at a minimum of G and can do no work, a cell that has reached metabolic equilibrium is dead! The fact that metabolism as a whole is never at equilibrium is one of the defining features of life.
+
+<|ref|>text<|/ref|><|det|>[[530, 715, 929, 771]]<|/det|>
+Figure 8.7 Equilibria and work in an isolated hydroelectric system. Water flowing downhill turns a turbine that drives a generator providing electricity to a lightbulb, but only until the system reaches equilibrium.
+
+<|ref|>image<|/ref|><|det|>[[535, 778, 930, 898]]<|/det|>

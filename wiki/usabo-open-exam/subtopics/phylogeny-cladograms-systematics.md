@@ -34,7 +34,7 @@ Heaviest figure-coupled subtopic in the corpus (legacy `data_figure_table` share
 
 ## Modern Phylogenetics Vocabulary
 
-Per `raw/markdown/analysis/open_exam_analysis_gemini.md` §3B and `open_exam_analysis_claude.md` §2, Recent exams shift from taxonomic memorization to interpretive items over molecular data. Students should be fluent in:
+Per `raw/usabo-open-exam/markdown/analysis/open_exam_analysis_gemini.md` §3B and `open_exam_analysis_claude.md` §2, Recent exams shift from taxonomic memorization to interpretive items over molecular data. Students should be fluent in:
 
 - Molecular clocks: rate × time = number of substitutions.
 - dN/dS (ω) interpretation across coding regions.

@@ -1,0 +1,60 @@
+<|ref|>text<|/ref|><|det|>[[62, 42, 465, 207]]<|/det|>
+Although mechanisms for conservative or dispersive DNA replication are not easy to devise, these models remained possibilities until they could be ruled out. After two years of preliminary work at the California Institute of Technology in the late 1950s, Matthew Meselson and Franklin Stahl devised a clever experiment that distinguished between the three models, described in Figure 16.12. Their results supported the semiconservative model of DNA replication, as predicted by Watson and Crick, and their experiment is widely recognized among biologists as a classic example of elegant design.
+
+<|ref|>text<|/ref|><|det|>[[62, 208, 464, 258]]<|/det|>
+The basic principle of DNA replication is conceptually simple. However, the actual process involves some complicated biochemical gymnastics, as we will now see.
+
+<|ref|>sub_title<|/ref|><|det|>[[64, 281, 348, 300]]<|/det|>
+## DNA Replication: A Closer Look
+
+<|ref|>text<|/ref|><|det|>[[62, 305, 465, 570]]<|/det|>
+The bacterium E. coli has a single chromosome of about 4.6 million nucleotide pairs. In a favorable environment, an E. coli cell can copy all of this DNA and divide to form two genetically identical daughter cells in considerably less than an hour. Each of your somatic cells has 46 DNA molecules in its nucleus, one long double-helical molecule per chromosome. In all, that represents about 6 billion nucleotide pairs, or over 1,000 times more DNA than is found in most bacterial cells. If we were to print the one-letter symbols for these bases (A, G, C, and T) the size of the type you are now reading, the 6 billion nucleotide pairs of information in a diploid human cell would fill about 1,400 biology textbooks. Yet it takes one of your cells just a few hours to copy all of this DNA during S phase of interphase. This replication of an enormous amount of genetic information is achieved with very few errors—only about one per 10 billion nucleotides. The copying of DNA is remarkable in its speed and accuracy.
+
+<|ref|>text<|/ref|><|det|>[[62, 570, 464, 703]]<|/det|>
+More than a dozen enzymes and other proteins participate in DNA replication. Much more is known about how this “replication machine” works in bacteria (such as  \( E.\ coli \) ) than in eukaryotes, and we will describe the basic steps of the process for  \( E.\ coli \) , except where otherwise noted. What scientists have learned about eukaryotic DNA replication suggests, however, that most of the process is fundamentally similar for prokaryotes and eukaryotes.
+
+<|ref|>sub_title<|/ref|><|det|>[[63, 715, 182, 732]]<|/det|>
+## Getting Started
+
+<|ref|>text<|/ref|><|det|>[[61, 736, 465, 937]]<|/det|>
+The replication of chromosomal DNA begins at particular sites called origins of replication, short stretches of DNA that have a specific sequence of nucleotides. The E. coli chromosome, like many other bacterial chromosomes, is circular and has a single origin. Proteins that initiate DNA replication recognize this sequence and attach to the DNA, separating the two strands and opening up a replication “bubble” (Figure 16.13a). Replication of DNA then proceeds in both directions until the entire molecule is copied. In contrast to a bacterial chromosome, a eukaryotic chromosome may have hundreds or even a few thousand replication origins. Multiple replication bubbles form and eventually fuse, thus speeding up the copying of the very
+
+<|ref|>sub_title<|/ref|><|det|>[[518, 46, 696, 64]]<|/det|>
+## ✓ Figure 16.12 Inquiry
+
+<|ref|>text<|/ref|><|det|>[[514, 71, 894, 105]]<|/det|>
+Does DNA replication follow the conservative, semiconservative, or dispersive model?
+
+<|ref|>text<|/ref|><|det|>[[513, 118, 894, 226]]<|/det|>
+Experiment Matthew Meselson and Franklin Stahl cultured E. coli for several generations in a medium containing nucleotide precursors labeled with a heavy isotope of nitrogen,  \( {}^{15} \) N. They then transferred the bacteria to a medium with only  \( {}^{14} \) N, a lighter isotope. They took one sample after the first DNA replication and another after the second replication. They extracted DNA from the bacteria in the samples and then centrifuged each DNA sample to separate DNA of different densities.
+
+<|ref|>image<|/ref|><|det|>[[516, 234, 904, 395]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 408, 901, 515], [516, 523, 600, 537]]<|/det|>
+Conclusion Meselson and Stahl compared their results to those predicted by each of the three models in Figure 16.11, as shown below. The first replication in the  \( {}^{14} \) N medium produced a band of many molecules of hybrid ( \( {}^{15} \) N- \( {}^{14} \) N) DNA. This result eliminated the conservative model. The second replication produced both light and hybrid DNA, a result that refuted the dispersive model and supported the semiconservative model. They
+Conclusions
+
+<|ref|>text<|/ref|><|det|>[[514, 523, 900, 515]]<|/det|>
+Conclusion Meselson and Stahl compared their results to
+
+<|ref|>text<|/ref|><|det|>[[514, 530, 600, 595]]<|/det|>
+Conservative model
+
+<|ref|>text<|/ref|><|det|>[[514, 639, 631, 667]]<|/det|>
+Semiconservative model
+
+<|ref|>text<|/ref|><|det|>[[514, 720, 586, 748]]<|/det|>
+Dispersive model
+
+<|ref|>image<|/ref|><|det|>[[515, 523, 900, 765]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 776, 896, 800], [515, 804, 875, 832]]<|/det|>
+Data from M. Meselson and F. W. Stahl, The replication of DNA in Escherichia coli, Proceedings of the National Academy of Sciences USA 44:671–682 (1958). INQUIRY IN ACTION Read and analyze the original paper in Inquiry in Action: Interpreting Scientific Papers.
+
+<|ref|>text<|/ref|><|det|>[[515, 835, 875, 864]]<|/det|>
+Instructors: A related Experimental Inquiry Tutorial can be assigned in Mastering Biology.
+
+<|ref|>text<|/ref|><|det|>[[514, 868, 892, 922]]<|/det|>
+WHAT IF? If Meselson and Stahl had first grown the cells in  \( {}^{14} \) N-containing medium and then moved them into  \( {}^{15} \) N-containing medium before taking samples, what would have been the result after each of the two replications?

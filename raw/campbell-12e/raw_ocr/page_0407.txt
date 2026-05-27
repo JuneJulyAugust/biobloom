@@ -1,0 +1,61 @@
+<|ref|>text<|/ref|><|det|>[[92, 63, 250, 127], [258, 43, 375, 59]]<|/det|>
+1 The envelope glycoproteins enable the virus to bind to specific receptors (not shown) on certain white blood cells.
+Glycoprotein
+
+<|ref|>text<|/ref|><|det|>[[255, 135, 328, 162]]<|/det|>
+Reverse transcriptase
+
+<|ref|>text<|/ref|><|det|>[[390, 44, 475, 59]]<|/det|>
+Viral envelope
+
+<|ref|>text<|/ref|><|det|>[[430, 77, 476, 91]]<|/det|>
+Capsid
+
+<|ref|>text<|/ref|><|det|>[[390, 103, 483, 140]]<|/det|>
+RNA (two identical strands)
+
+<|ref|>text<|/ref|><|det|>[[390, 160, 401, 172]]<|/det|>
+HIV
+
+<|ref|>sub_title<|/ref|><|det|>[[525, 42, 931, 140]]<|/det|>
+## ✓ Figure 19.9 The replicative cycle of HIV, the retrovirus that causes AIDS. The photos on the left (artificially colored TEMs) show HIV entering and leaving a human white blood cell. See Figure 7.8 for the cell-surface proteins that act as receptors for HIV. Note in step 6 that DNA synthesized from the viral RNA genome is integrated as a provirus into the host cell chromosomal DNA, a characteristic unique to retroviruses.
+
+<|ref|>text<|/ref|><|det|>[[300, 184, 426, 222]]<|/det|>
+The virus fuses with the host cell's plasma membrane.
+
+<|ref|>image<|/ref|><|det|>[[99, 188, 950, 844]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[100, 800, 235, 816], [277, 804, 459, 844]]<|/det|>
+New HIV leaving a cell
+
+ \( ^{12} \) New viruses, with viral envelope glycoproteins, bud from the host cell.
+
+<|ref|>text<|/ref|><|det|>[[92, 867, 396, 908], [525, 186, 824, 225]]<|/det|>
+MAKE CONECTIONS Describe what is known about binding of HIV to immune system cells. (See Figure 7.8.) How was this discovered?
+3 The capsid proteins are removed, releasing the viral proteins, RNA, and reverse transcriptase.
+
+<|ref|>text<|/ref|><|det|>[[700, 235, 912, 289]]<|/det|>
+5 Reverse transcriptase catalyzes the synthesis of a second DNA strand complementary to the first.
+
+<|ref|>text<|/ref|><|det|>[[829, 306, 936, 407]]<|/det|>
+6 The double-stranded DNA is incorporated as a provirus into the cell’s DNA.
+
+<|ref|>text<|/ref|><|det|>[[829, 422, 933, 499]]<|/det|>
+6 The double-stranded DNA is incorporated as a provirus into the cell’s DNA.
+
+<|ref|>text<|/ref|><|det|>[[829, 514, 950, 640]]<|/det|>
+7 Proviral genes are transcribed into RNA molecules, which serve as genomes for progeny viruses and as mRNAs for translation into viral protein.
+
+<|ref|>text<|/ref|><|det|>[[829, 650, 928, 690]]<|/det|>
+8 Viral envelope glycoproteins are made in the ER.
+
+<|ref|>text<|/ref|><|det|>[[763, 696, 940, 736]]<|/det|>
+9 Viral capsid proteins and reverse transcriptase are made in the cytosol.
+
+<|ref|>text<|/ref|><|det|>[[700, 774, 865, 815]]<|/det|>
+10 Vesicles transport the glycoproteins to the cell’s plasma membrane.
+
+<|ref|>text<|/ref|><|det|>[[460, 870, 831, 900]]<|/det|>
+Mastering Biology HHMI Animation: HIV Replicative Cycle  
+Animation: Retrovirus (HIV) Replicative Cycle

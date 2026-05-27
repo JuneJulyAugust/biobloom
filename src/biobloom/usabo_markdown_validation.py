@@ -156,7 +156,7 @@ def classify_answer(value: Optional[str]) -> AnswerEntry:
 
 
 def validate_exam_directory(year_dir: Union[str, Path]) -> ExamValidationReport:
-    """Validate one `raw/markdown/YYYY` exam directory."""
+    """Validate one `raw/usabo-open-exam/markdown/YYYY` exam directory."""
     exam_dir = Path(year_dir)
     year = _year_from_dir(exam_dir)
     exam_path = _find_exam_markdown(exam_dir, year)
@@ -216,7 +216,7 @@ def validate_exam_directory(year_dir: Union[str, Path]) -> ExamValidationReport:
     )
 
 
-def validate_corpus(root: Union[str, Path] = "raw/markdown") -> list[ExamValidationReport]:
+def validate_corpus(root: Union[str, Path] = "raw/usabo-open-exam/markdown") -> list[ExamValidationReport]:
     """Validate every year directory under a Markdown corpus root."""
     root_path = Path(root)
     reports = []
@@ -231,7 +231,7 @@ def report_to_dict(report: ExamValidationReport) -> dict[str, object]:
 
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("root", nargs="?", default="raw/markdown", help="Corpus root or one year directory")
+    parser.add_argument("root", nargs="?", default="raw/usabo-open-exam/markdown", help="Corpus root or one year directory")
     parser.add_argument("--json", action="store_true", help="Write JSON instead of a text summary")
     args = parser.parse_args(argv)
 

@@ -1,0 +1,35 @@
+<|ref|>text<|/ref|><|det|>[[88, 39, 470, 71]]<|/det|>
+kinase can cause abnormal cell division and contribute to the development of cancer.
+
+<|ref|>text<|/ref|><|det|>[[88, 73, 489, 322]]<|/det|>
+Equally important in the phosphorylation cascade are the protein phosphatases, enzymes that can rapidly dephosphorylation. By dephosphorylating and thus inactivating protein kinases, phosphatases provide the mechanism for turning off the signal transduction pathway when the initial signal is no longer present. Phosphatases also make the protein kinases available for reuse, enabling the cell to respond again to an extracellular signal. The phosphorylation-dephosphorylation system acts as a molecular switch in the cell, turning activities on or off, or up or down, as required. At any given moment, the activity of a protein regulated by phosphorylation depends on the balance in the cell between active kinase molecules and active phosphatase molecules.
+
+<|ref|>sub_title<|/ref|><|det|>[[89, 333, 324, 372]]<|/det|>
+## Small Molecules and Ions as Second Messengers
+
+<|ref|>text<|/ref|><|det|>[[88, 376, 492, 643], [530, 42, 930, 75]]<|/det|>
+Not all components of signal transduction pathways are proteins. Many signaling pathways also involve small, nonprotein, water-soluble molecules or ions called second messengers. (The pathway’s “first messenger” is considered to be the extracellular signaling molecule—the ligand—that binds to the membrane receptor.) Because they are small and water-soluble, they can readily spread through regions of the cell by diffusion. For example, as we’ll see shortly, a second messenger called cyclic AMP carries the signal initiated by epinephrine from the plasma membrane of a liver or muscle cell into the cell’s interior, where the signal eventually brings about glycogen breakdown. Second messengers participate in pathways that are initiated by both G protein-coupled receptors and receptor tyrosine kinases. The two most common second messengers are cyclic AMP and calcium ions,  \( Ca^{2+} \) . A large variety of relay proteins respond to changes in the cytosolic concentration of one or the other of these second messengers.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 89, 627, 106]]<|/det|>
+## Cyclic AMP
+
+<|ref|>text<|/ref|><|det|>[[529, 111, 936, 475]]<|/det|>
+Having discovered that epinephrine somehow causes glycogen breakdown within cells, Earl Sutherland next looked for a second messenger that transmits the signal from the plasma membrane to the metabolic machinery in the cytoplasm. He found that binding of epinephrine to the G protein-coupled receptor (GPCR) in the plasma membrane results in a rise in the cytosolic concentration of cyclic AMP; cyclic adenosine monophosphate), a small molecule produced from ATP. As shown in Figure 11.11, an enzyme embedded in the plasma membrane, adenyl cyclase (also known as adenylyl cyclase), converts ATP to cAMP in response to an extracellular signal—in this case, provided by epinephrine. When epinephrine outside the cell binds to a GPCR, it activates a G protein that in turn activates adenylyl cyclase. Adenylyl cyclase can then catalyze the synthesis of many molecules of cAMP. In this way, the normal cellular concentration of cAMP can be boosted 20-fold in a matter of seconds. The subsequent research has revealed that epinephrine is only one of many hormones and may other signaling molecules that lead to activation of adenyl cyclase by G proteins and formation of cAMP (Figure 11.12). The immediate effect of an elevation in cAMP level is usually the activation of a serine/threonine kinase called protein kinase A. The activated protein kinase A then phosphorylates various other proteins, depending on the cell type.
+
+<|ref|>text<|/ref|><|det|>[[530, 475, 935, 642]]<|/det|>
+Subsequent research has revealed that epinephrine is only one of many hormones and may other signaling molecules that lead to activation of adenyl cyclase by G proteins and formation of cAMP (Figure 11.12). The immediate effect of an elevation in cAMP level is usually the activation of a serine/threonine kinase called protein kinase A. The activated protein kinase A then phosphorylates various other proteins, depending on the cell type. (The complete pathway for epinephrine’s stimulation of glycogen breakdown is shown later, in Figure 11.16.)
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 689, 639, 745]]<|/det|>
+▼ Figure 11.11 Cyclic AMP. The second messenger cyclic AMP (cAMP) is made from ATP by adenylyl cyclase, an enzyme embedded in the plasma membrane. The phosphate group in cAMP is attached to both the 5' and the 3' carbons; cAMP's cyclic arrangement is the basis for its name. cAMP is inactivated by phosphodiesterase, an enzyme that converts it to AMP.
+
+<|ref|>image<|/ref|><|det|>[[90, 752, 844, 862]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[88, 874, 440, 902]]<|/det|>
+WHAT IF? What would happen if a molecule that inactivated phosphodiesterase were introduced into the cell?
+
+<|ref|>figure_title<|/ref|><|det|>[[650, 784, 666, 797]]<|/det|>
+P
+
+<|ref|>figure_title<|/ref|><|det|>[[780, 838, 819, 852]]<|/det|>
+AMP

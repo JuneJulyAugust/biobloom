@@ -1,0 +1,56 @@
+<|ref|>sub_title<|/ref|><|det|>[[75, 48, 247, 64]]<|/det|>
+## Figure 28.26 Inquiry
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 71, 393, 88]]<|/det|>
+## What is the root of the eukaryotic tree?
+
+<|ref|>text<|/ref|><|det|>[[73, 103, 457, 315]]<|/det|>
+Experiment Responding to the difficulty in determining the root of the eukaryotic phylogenetic tree, Romain Derelle and colleagues used a new approach. They studied 39 nuclear genes that eukaryotes acquired by horizontal gene transfer from a single bacterial source: the alpha proteobacterium endosymbiont that gave rise to the mitochondrial genome. These 39 genes were known to be orthologous (see Figure 26.18). As a result, differences among these genes reflect the history of speciation events that have occurred since the eukaryotes began to diverge from their last common ancestor—making these genes well suited for inferring the root of the eukaryotic tree. Derelle and colleagues obtained the sequences of these genes for 67 species of eukaryotes representing a wide range of eukaryotic taxa. Those sequences were then used to infer evolutionary relationships among the four eukaryotic supergroups shown in Figure 28.5.
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 320, 133, 334]]<|/det|>
+## Results
+
+<|ref|>image<|/ref|><|det|>[[78, 336, 444, 492]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[75, 504, 454, 559]]<|/det|>
+Conclusion The results show that Excavata, SAR, and Archaeplastida form a clade, which supports the hypothesis that the root of the tree is located between the unikonts and all other eukaryotes.
+
+<|ref|>text<|/ref|><|det|>[[75, 563, 455, 587]]<|/det|>
+Data from R. Derelle et al., Bacterial proteins pinpoint a single eukaryotic root, Proceedings of the National Academy of Sciences USA 112:E693–699 (2015).
+
+<|ref|>text<|/ref|><|det|>[[74, 592, 447, 645]]<|/det|>
+WHAT IF? Other recent evidence indicates that the root of the eukaryotic tree may lie between a clade that includes unikonts and excavates and all other eukaryotes. Draw the tree suggested by this result.
+
+<|ref|>text<|/ref|><|det|>[[63, 697, 460, 831]]<|/det|>
+(ordinates (Figure 28.26). Results from this approach indicate that Excavata, SAR, and Archaeplastida share a more recent common ancestor than any of them does with Unikonta. This suggests that the root of the tree is located between the unikonts and all other eukaryotes, which implies that the unicots were the first eukaryotic supergroup to diverge from all other eukaryotes. This idea remains controversial and will require more supporting evidence to be widely accepted.
+
+<|ref|>sub_title<|/ref|><|det|>[[65, 853, 200, 871]]<|/det|>
+## Amoebozoans
+
+<|ref|>text<|/ref|><|det|>[[64, 876, 453, 942]]<|/det|>
+The amoebozoan clade includes many species of amoebas that have lobe- or tube-shaped pseudopodia rather than the threadlike pseudopodia found in rhizarians. Amoebozoans include tubulinids, slime molds, and entamoebas.
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 42, 588, 59]]<|/det|>
+## Tubulinids
+
+<|ref|>text<|/ref|><|det|>[[503, 64, 907, 181]]<|/det|>
+Tubulinids constitute a large and varied group of amoebozoans that have lobe- or tube-shaped pseudopodia. These unicellular protists are ubiquitous in soil as well as freshwater and marine environments. Most are heterotrophs that actively seek and consume bacteria and other protists; one such tubulinid species, Amoeba proteus, is shown in Figure 28.5. Some tubulinids also feed on detritus (nonliving organic matter).
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 193, 604, 210]]<|/det|>
+## Slime Molds
+
+<|ref|>text<|/ref|><|det|>[[503, 214, 904, 348]]<|/det|>
+Slime molds, or mycetozoans (from the Latin, meaning “fungus animals”), once were thought to be fungi because, like fungi, they produce fruiting bodies that aid in spore dispersal. However, DNA sequences analyses indicate that the resemblance between slime molds and fungi is a case of evolutionary convergence. Slime molds have diverged into two main branches, plasmodial slimes and cellular slime molds. We’ll compare their characteristics and life cycles.
+
+<|ref|>text<|/ref|><|det|>[[503, 354, 904, 604]]<|/det|>
+Plasmodial Slime Molds Many plasmodial slime molds are brightly colored, often yellow or orange (Figure 28.27). As they grow, they form a mass called a plasmodium, which can be many centimeters in diameter. (Don’t confuse a slime mold’s plasmodium with the genus Plasmodium, which includes the parasitic apicomplexan that causes malaria.) Despite its size, the plasmodium is not multicellular; it is a single mass of cytoplasm that is undivided by plasma membranes and that contains many nuclei. This “supercell” is the product of mitotic nuclear divisions that are not followed by cytokine-sis. The plasmodium extends pseudopodia through moist soil, leaf mulch, or rotting logs, engulfing food particles by phagocytosis as it grows. If the habitat begins to dry up or there is no food left, the plasmodium stops growing and differentiates into fruiting bodies that in sexual reproduction.
+
+<|ref|>text<|/ref|><|det|>[[504, 613, 621, 708]]<|/det|>
+▶ Figure 28.27 A mature plasmodium, the feeding stage in the life cycle of a plasmodial slime mold.
+
+<|ref|>image<|/ref|><|det|>[[650, 614, 904, 772]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 793, 903, 944]]<|/det|>
+Cellular Slime Molds The life cycle of the protists called cellular slime molds can prompt us to question what it means to be an individual organism. The feeding stage of these organisms consists of solitary cells that function individually, but when food is depleted, the cells form a slug-like aggregate that functions as a unit (Figure 28.28). Unlike the feeding stage (plasmodium) of a plasmodial slime mold, these aggregated cells remain separated by their individual plasma membranes. Ultimately, the aggregated cells form an asexual fruiting body.

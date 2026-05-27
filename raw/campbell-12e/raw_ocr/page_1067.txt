@@ -1,0 +1,88 @@
+<|ref|>title<|/ref|><|det|>[[80, 35, 670, 131]]<|/det|>
+# 48 Neurons, Synapses,
+and Signaling
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 163, 243, 183]]<|/det|>
+## KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[88, 191, 365, 236]]<|/det|>
+48.1 Neuron structure and organization reflect function in information transfer p. 1068
+
+<|ref|>text<|/ref|><|det|>[[88, 241, 339, 287]]<|/det|>
+48.3 Action potentials are the signals conducted by axons p. 1072
+
+<|ref|>text<|/ref|><|det|>[[88, 292, 346, 322]]<|/det|>
+48.4 Neurons communicate with other cells at synapses p. 1077
+
+<|ref|>image<|/ref|><|det|>[[378, 150, 998, 392]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 389, 175, 408]]<|/det|>
+## Study Tip
+
+<|ref|>text<|/ref|><|det|>[[87, 412, 361, 566]]<|/det|>
+Make a table: The term potential is central to understanding neuronal signaling, as it provides the driving force for both electrical and chemical signaling. Fill in a table like this one as you read to help you distinguish characteristics of a resting potential, graded potential, and action potential, as well as chemical potentials for sodium and potassium ion concentrations.
+
+<|ref|>figure_title<|/ref|><|det|>[[424, 402, 950, 472]]<|/det|>
+Figure 48.1 This cone snail (Conus geographus) is slow-moving, but a dangerous hunter. Delivering venom with a hollow, harpoon-like tooth, it can paralyze a fish almost instantaneously. Scuba divers picking up a cone snail have died from a single injection. Underlying the fast-acting, lethal nature of the venom is an ability to block information transfer by neurons, specialized cells of the nervous system.
+
+<|ref|>table<|/ref|><|det|>[[91, 575, 373, 714]]<|/det|>
+<table><tr><td colspan="2">Membrane potentials of a neuron</td><td>Occurs in cell body?</td><td>Occurs in axon?</td><td>Variable strength?</td></tr><tr><td>Electrical</td><td>Resting</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Electrical</td><td>Graded</td><td></td><td></td><td></td></tr><tr><td>Electrical</td><td>Action</td><td></td><td></td><td></td></tr><tr><td>Chemical</td><td>\( [Na^{+}] \)</td><td></td><td></td><td></td></tr><tr><td>Chemical</td><td>\( [K^{+}] \)</td><td></td><td></td><td></td></tr></table>
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 741, 336, 762]]<|/det|>
+## Go to Mastering Biology
+
+<|ref|>text<|/ref|><|det|>[[89, 767, 343, 781]]<|/det|>
+For Students (in eText and Study Area)
+
+<|ref|>text<|/ref|><|det|>[[92, 781, 268, 795]]<|/det|>
+• Get Ready for Chapter 48
+
+<|ref|>text<|/ref|><|det|>[[92, 796, 363, 809]]<|/det|>
+• BioFlix® Animation: How Neurons Work
+
+<|ref|>text<|/ref|><|det|>[[92, 809, 364, 824]]<|/det|>
+• BioFlix® Animation: How Synapses Work
+
+<|ref|>text<|/ref|><|det|>[[90, 829, 366, 843]]<|/det|>
+For Instructors to Assign (in Item Library)
+
+<|ref|>text<|/ref|><|det|>[[92, 844, 366, 872]]<|/det|>
+• Scientific Skills Exercise: Interpreting Data Values Expressed in Scientific Notation
+
+<|ref|>text<|/ref|><|det|>[[90, 877, 300, 905]]<|/det|>
+Ready-to-Go Teaching Module (in Instructor Resources)
+
+<|ref|>text<|/ref|><|det|>[[92, 906, 297, 921]]<|/det|>
+• Resting and Action Potentials
+
+<|ref|>sub_title<|/ref|><|det|>[[481, 503, 866, 522]]<|/det|>
+## How does a neuron transmit information?
+
+<|ref|>text<|/ref|><|det|>[[435, 528, 914, 557]]<|/det|>
+A neuron receives information, transmits it along an extension called an axon, and transmits the information to other cells via specialized junctions called synapses.
+
+<|ref|>image<|/ref|><|det|>[[410, 571, 930, 777]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[425, 776, 480, 812], [426, 813, 540, 828]]<|/det|>
+SYNAPSE
+
+<|ref|>text<|/ref|><|det|>[[425, 871, 468, 897]]<|/det|>
+Synaptic terminal
+
+<|ref|>text<|/ref|><|det|>[[425, 930, 516, 943]]<|/det|>
+Neurotransmitter
+
+<|ref|>text<|/ref|><|det|>[[700, 686, 927, 755]]<|/det|>
+Electrical signals along axon
+
+Electrical impulses travel in one direction only. Every impulse is identical, but the frequency of signaling varies.
+
+<|ref|>text<|/ref|><|det|>[[720, 756, 760, 769]]<|/det|>
+Axon
+
+<|ref|>text<|/ref|><|det|>[[770, 831, 916, 896]]<|/det|>
+Output from neuron Received by muscles,
+glands,
+or other neurons

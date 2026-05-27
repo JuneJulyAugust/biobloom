@@ -1,0 +1,30 @@
+<|ref|>image<|/ref|><|det|>[[78, 45, 250, 374]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[264, 197, 491, 400], [101, 424, 478, 472]]<|/det|>
+Figure 25.3 Did life originate in deep-sea alkaline vents? The first organic compounds may have arisen in warm alkaline vents similar to this one from the 40,000-year-old “Lost City” vent field in the mid-Atlantic Ocean. These vents contain hydrocarbons and are full of tiny pores (inset) lined with iron and other catalytic minerals. Early oceans were acidic, so a pH gradient would have formed between the interior of the vents and the surrounding ocean water. Energy for the synthesis of organic compounds could have been harnessed from this pH gradient.
+to reanalyze molecules that Miller had saved from one of his experiments. They found that numerous amino acids had formed under conditions that simulated a volcanic eruption.
+
+<|ref|>image<|/ref|><|det|>[[267, 44, 480, 189]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[101, 474, 488, 621], [100, 623, 491, 839]]<|/det|>
+Another hypothesis is that organic compounds were first produced in deep-sea hydrothermal vents, areas on the seafloor where heated water and minerals gush from Earth’s interior into the ocean. Some of these vents, known as “black smokers,” release water so hot (300–400°C) that organic compounds formed there may have been unstable. But other deep-sea vents, called alkaline vents, release water that has a high pH (9–11) and is warm (40–90°C) rather than hot, an environment that may have been more suitable for the origin of life (Figure 25.3).
+Studies related to the volcanic atmosphere and alkaline vent hypotheses show that the abiotic synthesis of organic molecules is possible under various conditions. Another source of organic molecules may have been meteorites. For example, fragments of the Murchison meteorite also contained other key organic molecules, including lipids, simple sugars, and nitrogenous bases such as uricil.
+
+<|ref|>sub_title<|/ref|><|det|>[[101, 860, 425, 879]]<|/det|>
+## Abiotic Synthesis of Macromolecules
+
+<|ref|>text<|/ref|><|det|>[[100, 884, 470, 934], [529, 43, 930, 292]]<|/det|>
+The presence of small organic molecules, such as amino acids and nitrogenous bases, is not sufficient for the emergence of life as we know it. Every cell has many types of macromolecules, including enzymes and other proteins and the nucleic acids needed for self-replication. Could such macromolecules have formed on early Earth? A 2016 study demonstrated that one key step, the abiotic synthesis of RNA’s two purine bases, adenine (A) and guanine (G), can occur spontaneously from simple precursor molecules; the abiotic synthesis of the smaller cytosine (C) and uracil (U) bases was accomplished in 2009. In addition, by dripping solutions of amino acids or RNA nucleotides onto hot sand, clay, or rock, researchers have produced polymers of these molecules. The polymers formed spontaneously, without the help of enzymes or ribosomes. Unlike proteins, the amino acid poly-mers are a complex mix of linked and cross-linked amino acids. Still, it is possible that such polymers acted as weak catalysts for a variety of chemical reactions on early Earth.
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 314, 626, 331]]<|/det|>
+## Protocells
+
+<|ref|>text<|/ref|><|det|>[[529, 337, 929, 602]]<|/det|>
+All organisms must be able to carry out both reproduction and energy processing (metabolism). DNA molecules carry genetic information, including the instructions needed to replicate themselves accurately during reproduction. But DNA replication requires elaborate enzymatic machinery, along with an abundant supply of nucleotide building blocks provided by the cell’s metabolism. This suggests that self-replicating molecules and a metabolic source of building blocks may have appeared together in early protocells. The necessary conditions for life are met in vesicles, fluid-filled compartments enclosed by a membrane-like structure.
+
+Recent experiments show that abiotically produced vesicles can exhibit certain properties of life, including simple reproduction and metabolism, as well as the maintenance of an internal chemical environment different from that of their surroundings (Figure 25.4).
+
+<|ref|>text<|/ref|><|det|>[[529, 603, 931, 935]]<|/det|>
+For example, vesicles can form spontaneously when lipids or other organic molecules are added to water. When this occurs, molecules that have both a hydrophobic region and a hydrophilic region can organize into a bilayer similar to the lipid bilayer of a plasma membrane. Adding substances such as montmorillonite, a soft mineral clay produced by the weathering of volcanic ash, greatly increases the rate of vesicle self-assembly (see Figure 25.4a). This clay, which is thought to have been common on early Earth, provides surfaces on which organic molecules become concentrated, increasing the likelihood that the molecules will react with each other and form vesicles. Abiotically produced vesicles can “reproduce” on their own (see Figure 25.4b), and they can increase in size (“grow”) without dilution of their contents. Vesicles also can absorb montmorillonite particles, including those on which RNA and other organic molecules have become attached (see Figure 25.4c). Finally, experiments have shown that some vesicles have a selectively permeable bilayer and can perform metabolic reactions using an external source of reagents—another important prerequisite for life.

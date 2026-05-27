@@ -1,0 +1,175 @@
+<|ref|>text<|/ref|><|det|>[[70, 42, 463, 68]]<|/det|>
+- Bacteria have various ways of defending themselves against phage infections, including the CRISPR-Cas system.
+
+<|ref|>text<|/ref|><|det|>[[70, 69, 461, 120]]<|/det|>
+- Many animal viruses have an envelope. Retroviruses (such as HIV) use the enzyme reverse transcriptase to copy their RNA genome into DNA, which can be integrated into the host genome as a provirus.
+
+<|ref|>text<|/ref|><|det|>[[70, 120, 450, 159]]<|/det|>
+- Describe enzymes that are not found in most cells but are necessary for the replication of certain types of viruses.
+
+<|ref|>text<|/ref|><|det|>[[68, 168, 455, 194]]<|/det|>
+☑ Describe enzymes that are not found in most cells but are necessary for the replication of certain types of viruses.
+
+<|ref|>sub_title<|/ref|><|det|>[[69, 224, 170, 239]]<|/det|>
+## CONCEPT 19.3
+
+<|ref|>sub_title<|/ref|><|det|>[[67, 244, 395, 275]]<|/det|>
+## Viruses and prions are formidable pathogens in animals and plants (pp. 408–413)
+
+<|ref|>text<|/ref|><|det|>[[68, 281, 457, 320]]<|/det|>
+- Symptoms of viral diseases may be caused by direct viral harm to cells or by the body’s immune response. Vaccines stimulate the immune system to defend the host against specific viruses.
+
+<|ref|>text<|/ref|><|det|>[[68, 320, 455, 345]]<|/det|>
+- An epidemic, a widespread outbreak of a disease, can become a pandemic, a global epidemic.
+
+<|ref|>text<|/ref|><|det|>[[68, 346, 460, 421]]<|/det|>
+- Outbreaks of emerging viral diseases in humans are usually not new, but rather are caused by existing viruses that expand their host territory. The H1N1 2009 flu virus was a new combination of pig, human, and avian viral genes that caused a pandemic. The H5N1 avian flu virus has the potential to cause a high-mortality flu pandemic.
+
+<|ref|>text<|/ref|><|det|>[[68, 422, 432, 459]]<|/det|>
+- Viruses enter plant cells through damaged cell walls (horizontal transmission) or are inherited from a parent (vertical transmission).
+
+<|ref|>text<|/ref|><|det|>[[68, 460, 444, 486]]<|/det|>
+- Prions are slow-acting, virtually indestructible infectious proteins that cause brain diseases in mammals.
+
+<|ref|>text<|/ref|><|det|>[[68, 496, 460, 522]]<|/det|>
+What aspect of an RNA virus makes it more likely than a DNA virus to become an emerging virus?
+
+<|ref|>sub_title<|/ref|><|det|>[[75, 564, 333, 581]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[68, 595, 434, 635]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[68, 647, 410, 663]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[71, 669, 458, 695]]<|/det|>
+1. Which of the following characteristics, structures, or processes is common to both bacteria and viruses?
+
+<|ref|>text<|/ref|><|det|>[[95, 696, 188, 708]]<|/det|>
+(A) metabolism
+
+<|ref|>text<|/ref|><|det|>[[95, 709, 212, 722]]<|/det|>
+(B) ribosomes
+
+<|ref|>text<|/ref|><|det|>[[95, 723, 359, 736]]<|/det|>
+(C) genetic material composed of nucleic acid
+
+<|ref|>text<|/ref|><|det|>[[95, 736, 189, 749]]<|/det|>
+(D) cell division
+
+<|ref|>text<|/ref|><|det|>[[71, 754, 241, 767]]<|/det|>
+2. Emerging viruses arise by
+
+<|ref|>text<|/ref|><|det|>[[94, 769, 281, 781]]<|/det|>
+(A) mutation of existing viruses.
+
+<|ref|>text<|/ref|><|det|>[[94, 782, 400, 795]]<|/det|>
+(B) the spread of existing viruses to new host species.
+
+<|ref|>text<|/ref|><|det|>[[94, 796, 433, 821]]<|/det|>
+(C) the spread of existing viruses more widely within their host species.
+
+<|ref|>text<|/ref|><|det|>[[95, 822, 206, 835]]<|/det|>
+(D) all of the above.
+
+<|ref|>text<|/ref|><|det|>[[71, 840, 408, 866]]<|/det|>
+3. To cause a human pandemic, the H5N1 avian flu virus would have to
+
+<|ref|>text<|/ref|><|det|>[[95, 868, 349, 881]]<|/det|>
+(A) spread to primates such as chimpanzees.
+
+<|ref|>text<|/ref|><|det|>[[95, 882, 390, 895]]<|/det|>
+(B) develop into a virus with a different host range.
+
+<|ref|>text<|/ref|><|det|>[[95, 895, 411, 908]]<|/det|>
+(C) become capable of human-to-human transmission.
+
+<|ref|>text<|/ref|><|det|>[[95, 909, 304, 922]]<|/det|>
+(D) become much more pathogenic.
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 43, 772, 60]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[515, 66, 896, 105]]<|/det|>
+4. A bacterium is infected with an experimentally constructed bacteriophage composed of the T2 phage protein coat and T4 phage DNA. The new phages produced would have
+
+<|ref|>text<|/ref|><|det|>[[532, 105, 700, 118], [733, 104, 900, 117]]<|/det|>
+(A) T2 protein and T4 DNA.
+(C) T2 protein and T2 DNA.
+
+<|ref|>text<|/ref|><|det|>[[532, 118, 700, 132], [733, 117, 900, 131]]<|/det|>
+(B) T4 protein and T2 DNA.
+(D) T4 protein and T4 DNA.
+
+<|ref|>text<|/ref|><|det|>[[515, 136, 904, 164]]<|/det|>
+5. RNA viruses require their own supply of certain enzymes because (A) host cells rapidly destroy the virus.
+
+<|ref|>text<|/ref|><|det|>[[532, 165, 899, 178]]<|/det|>
+(B) host cells lack enzymes that can replicate the viral genome.
+
+<|ref|>text<|/ref|><|det|>[[533, 178, 844, 191]]<|/det|>
+(C) these enzymes translate viral mRNA into proteins.
+
+<|ref|>text<|/ref|><|det|>[[533, 191, 830, 204]]<|/det|>
+(D) these enzymes penetrate host cell membranes.
+
+<|ref|>text<|/ref|><|det|>[[515, 209, 891, 248]]<|/det|>
+6. DRAW IT Redraw Figure 19.8 to show the replicative cycle of a virus with a single-stranded genome that can function as mRNA (a class IV virus).
+
+<|ref|>sub_title<|/ref|><|det|>[[504, 261, 770, 277]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[515, 282, 901, 373]]<|/det|>
+7. EVOLUTION CONNECTION The success of some viruses lies in their ability to evolve rapidly within the host. Such viruses evade the host’s defenses by mutating and producing many altered progeny viruses before the body can mount an attack. Thus, the viruses present late in infection differ from those that initially infected the body. Discuss this as an example of evolution in microcosm. Which viral lineages tend to predominate?
+
+<|ref|>text<|/ref|><|det|>[[514, 377, 903, 469]]<|/det|>
+8. SCIENTIFIC INQUIRY When bacteria infect an animal, the number of bacteria in the body increases in an exponential fashion (graph A). After infection by a virulent animal virus with a lytic replicative cycle, there is no evidence of infection for a while. Later, however, the number of viruses rises suddenly and subsequently increases in a series of steps (graph B). Explain the difference in the curves.
+
+<|ref|>image<|/ref|><|det|>[[523, 477, 700, 592]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[550, 580, 576, 593]]<|/det|>
+Time
+
+<|ref|>image<|/ref|><|det|>[[724, 477, 901, 592]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[514, 606, 902, 672]]<|/det|>
+9. WRITE ABOUT A THEME: ORGANIZATION While viruses are considered by most scientists to be nonliving, they do show some characteristics of life, including the correlation of structure and function. In a short essay (100–150 words), discuss how the structure of a virus correlates with its function.
+
+<|ref|>text<|/ref|><|det|>[[515, 677, 752, 690]]<|/det|>
+10. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[531, 696, 666, 770]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[670, 694, 901, 771], [533, 770, 805, 784]]<|/det|>
+patient (the reasons for someone exposed to the flu or could show some characteristics of life, including the correlation of structure and function. Explain how this drug could prevent infection in
+Oseltamivir (Tamiflu), an antiviral
+
+<|ref|>text<|/ref|><|det|>[[668, 771, 901, 785]]<|/det|>
+drug prescribed for the flu, inhibits the
+
+<|ref|>text<|/ref|><|det|>[[668, 785, 901, 801]]<|/det|>
+enzyme neuraminidase. Explain how
+
+<|ref|>text<|/ref|><|det|>[[668, 801, 750, 814]]<|/det|>
+this drug could
+
+<|ref|>text<|/ref|><|det|>[[668, 815, 715, 826]]<|/det|>
+someone exposed
+
+<|ref|>text<|/ref|><|det|>[[519, 796, 715, 810]]<|/det|>
+patient (the reasons for someone exposed to the flu or could
+
+<|ref|>text<|/ref|><|det|>[[519, 828, 710, 841]]<|/det|>
+Explore Scientific Papers with Science in the Classroom
+
+<|ref|>text<|/ref|><|det|>[[519, 852, 901, 879]]<|/det|>
+How can genomics help track the Ebola virus?
+Go to “Ebola Outbreak Traced to the Funeral of a Traditional Healer”
+
+<|ref|>text<|/ref|><|det|>[[519, 880, 901, 910]]<|/det|>
+at www.scienceintheclassroom.org.
+→ Instructors: Questions can be assigned in Mastering Biology.

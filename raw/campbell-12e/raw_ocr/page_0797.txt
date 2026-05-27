@@ -1,0 +1,48 @@
+<|ref|>figure_title<|/ref|><|det|>[[91, 43, 482, 70]]<|/det|>
+▼ Figure 36.13 Partially open stomata in the epidermis of a bean (Phaseolus) leaf.
+
+<|ref|>image<|/ref|><|det|>[[94, 78, 490, 291]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[91, 299, 480, 339]]<|/det|>
+VISUAL SKILLS If the micrograph above is of a section of epidermis 500 µm by 300 µm, what is the stomatal density of this bean leaf? Give your answer in number of stomata per square centimeter.
+
+<|ref|>text<|/ref|><|det|>[[90, 349, 493, 614]]<|/det|>
+Stomatal density can be under both genetic and environmental control. As a result of evolution by natural selection, shade-tolerant species tend to have lower stomatal densities than shade-intolerant species because  \( CO_{2} \)  uptake doesn’t limit photosynthesis under shady conditions. Stomatal density, however, can also be regulated by environmental changes. Low  \( CO_{2} \)  levels during leaf development, for example, lead to increased stomatal densities in many species, an adaptation that facilitates  \( CO_{2} \)  uptake under these conditions. By measuring the stomatal density of leaf fossils, scientists have gained insight into the levels of atmospheric  \( CO_{2} \)  in past climates. A recent British survey found that stomatal density of many woodland species has decreased since 1927, when a similar survey was made. This observation is consistent with other findings that atmospheric  \( CO_{2} \)  levels increased dramatically during the late 1900s.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 634, 491, 653]]<|/det|>
+## Mechanisms of Stomatal Opening and Closing
+
+<|ref|>text<|/ref|><|det|>[[90, 658, 490, 790]]<|/det|>
+When guard cells take in water from neighboring cells by osmosis, they become more turgid. In most angiosperm guard cells, the cell walls facing the stomatal pore are thicker, and the cellulose microfibrils are oriented in a direction that causes the guard cells to bow outward when turgid (Figure 36.14a). This bowing outwardly accumulates K⁺ from pore between the guard cells. When the cell loses water and becomes flaccid, they become less bowed, and the pore closes.
+
+<|ref|>text<|/ref|><|det|>[[90, 791, 482, 924], [530, 43, 929, 142]]<|/det|>
+The changes in turgor pressure in guard cells result primarily from the reversible absorption and loss of  \( K^{+} \) . Stomata open when guard cells actively accumulate  \( K^{+} \) from neighboring epidermal cells (Figure 36.14b). The flow of  \( K^{+} \) across the plasma membrane of the guard cell is coupled to the generation of a membrane potential by proton pumps (see Figure 36.6a). Stomatal opening correlates with active transport of  \( H^{+} \) out of the guard cell. The resulting voltage (membrane potential) drives  \( K^{+} \) into the cell through specific membrane channels. The absorption of  \( K^{+} \) causes the water potential to become more negative within the guard cells, and the cells become more turgid as water enters by osmosis. Because most of the  \( K^{+} \) and water are stored in the vacuole, the vacuolar membrane also plays a role in regulating guard
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 171, 933, 186]]<|/det|>
+▼ Figure 36.14 Mechanisms of stomatal opening and closing.
+
+<|ref|>image<|/ref|><|det|>[[532, 193, 728, 381]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 383, 725, 397]]<|/det|>
+Guard cells turgid/Stoma open
+
+<|ref|>image<|/ref|><|det|>[[732, 193, 928, 381]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[733, 383, 936, 397]]<|/det|>
+Guard cells flaccid/Stoma closed
+
+<|ref|>image<|/ref|><|det|>[[533, 404, 728, 570]]<|/det|>
+
+
+<|ref|>figure_title<|/ref|><|det|>[[531, 581, 935, 669]]<|/det|>
+(a) Changes in guard cell shape and stomatal opening and closing (surface view). Guard cells of a typical angiosperm are illustrated in their turgid (stoma open) and flaccid (stoma closed) states. The radial orientation of cellulose microfibrils in the cell walls causes the guard cells to increase more in length than width when turgor increases. Since the two guard cells are tightly joined at their tips, they bow outward when turgid, causing the stomatal pore to open.
+
+<|ref|>image<|/ref|><|det|>[[732, 403, 928, 570]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[531, 858, 925, 923], [530, 857, 926, 922]]<|/det|>
+(b) Role of potassium ions ( \( K^{+} \) ) in stomatal opening and closing. The transport of  \( K^{+} \) (symbolized here as red dots) across the plasma membrane and vacuolar membrane causes the turgor changes of guard cells. The uptake of anions, such as malate and chloride ions (not shown), also contributes to guard cell swelling.
+(b) Role of potassium ions ( \( K^{+} \) ) in stomatal opening and closing. The transport of  \( K^{+} \) (symbolized here as red dots) across the plasma membrane and vacuolar membrane causes the turgor changes of guard cells. The uptake of anions, such as malate and chloride ions (not shown), also contributes to guard cell swelling.

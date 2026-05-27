@@ -1,0 +1,116 @@
+<|ref|>sub_title<|/ref|><|det|>[[100, 48, 363, 66]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[89, 80, 481, 108]]<|/det|>
+1. Three of the following are evidence that charophytes are the closest algal relatives of plants. Select the exception.
+
+<|ref|>text<|/ref|><|det|>[[112, 109, 480, 124]]<|/det|>
+(A) similar sperm structure  
+(B) the presence of chloroplasts
+
+<|ref|>text<|/ref|><|det|>[[112, 125, 480, 140]]<|/det|>
+(C) similarities in cell wall formation during cell division
+
+<|ref|>text<|/ref|><|det|>[[112, 140, 450, 154]]<|/det|>
+(D) genetic similarities in chloroplasts
+
+<|ref|>text<|/ref|><|det|>[[99, 143, 480, 224]]<|/det|>
+(D) genetic similarities in chloroplasts
+
+2. Which of the following characteristics of plants is absent in their closest relatives, the charophyte algae?
+
+(A) chlorophyll b
+
+(B) cellulose in cell walls
+(C) sexual reproduction
+(D) alternation of multicellular generations
+
+<|ref|>text<|/ref|><|det|>[[99, 227, 470, 310]]<|/det|>
+3. In plants, which of the following are produced by meiosis?
+(A) haploid gametes
+(B) diploid gametes
+(C) haploid spores
+(D) diploid spores
+
+<|ref|>text<|/ref|><|det|>[[99, 314, 395, 396]]<|/det|>
+3. In plants, which of the following are produced by meiosis?
+(A) haploid gametes
+(B) diploid gametes
+(C) haploid spores
+(D) diploid spores
+
+<|ref|>text<|/ref|><|det|>[[99, 399, 383, 468]]<|/det|>
+4. Microphylls are found in which plant group?
+(A) lycophytes  
+(B) liverworts  
+(C) ferns  
+(D) hornworts
+
+<|ref|>sub_title<|/ref|><|det|>[[95, 483, 355, 499]]<|/det|>
+## Levels 3-4: Applying/Analyzing
+
+<|ref|>text<|/ref|><|det|>[[99, 505, 483, 556]]<|/det|>
+5. Suppose an efficient conducting system evolved in a moss that could transport water and other materials as high as a tall tree. Which of the following statements about “trees” of such a species would be true?
+
+<|ref|>text<|/ref|><|det|>[[114, 557, 435, 570]]<|/det|>
+(A) Spore dispersal distances would probably decrease.
+
+<|ref|>text<|/ref|><|det|>[[114, 571, 420, 584]]<|/det|>
+(B) Females could produce only one archegonium.
+
+<|ref|>text<|/ref|><|det|>[[114, 584, 456, 598]]<|/det|>
+(C) Unless its body parts were strengthened, such a “tree”
+
+<|ref|>text<|/ref|><|det|>[[115, 598, 310, 611]]<|/det|>
+would probably flop over.
+
+<|ref|>text<|/ref|><|det|>[[114, 612, 463, 637]]<|/det|>
+(D) Individuals would probably compete less effectively for access to light.
+
+<|ref|>text<|/ref|><|det|>[[99, 642, 419, 668]]<|/det|>
+6. Identify each of the following structures as haploid or diploid.
+
+<|ref|>text<|/ref|><|det|>[[114, 670, 203, 683]]<|/det|>
+a. sporophyte
+
+<|ref|>text<|/ref|><|det|>[[114, 684, 168, 697]]<|/det|>
+b. spore
+
+<|ref|>text<|/ref|><|det|>[[114, 698, 214, 711]]<|/det|>
+c. gametophyte
+
+<|ref|>text<|/ref|><|det|>[[114, 712, 184, 725]]<|/det|>
+d. zygote
+
+<|ref|>text<|/ref|><|det|>[[99, 728, 490, 832]]<|/det|>
+7. EVOLUTION CONNECTION • DRAW IT Draw a phylogenetic tree that represents our current understanding of evolution. The relationships between a moss, a gymnosperm, a lycophyte, and a fern. Use a charophyte alga as the outgroup. (See Figure 26.5 to review phylogenetic trees.) Label each branch point of the phylogeny with at least one derived character unique to the clade descended from the common ancestor represented by the branch point.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 43, 800, 59]]<|/det|>
+## Levels 5-6: Evaluating/Creating
+
+<|ref|>text<|/ref|><|det|>[[535, 65, 939, 169]]<|/det|>
+8. SCIENTIFIC INQUIRY • INTERPRET THE DATA The feather moss Pleurozium schreberi harbors species of symbiotic nitrogen-fixing bacteria. Scientists studying this moss in northern forests found that the percentage of the ground surface “covered” by the moss increased from about 5% in forests that burned 35 to 41 years ago to about 70% in forests that burned 170 or more years ago. From mosses growing in these forests, they also obtained the following data on nitrogen fixation:
+
+<|ref|>table<|/ref|><|det|>[[559, 174, 912, 388]]<|/det|>
+<table><tr><td>Age (years after fire)</td><td>N fixation rate [kg N/(ha  \( \cdot \)  yr)]</td></tr><tr><td>35</td><td>0.001</td></tr><tr><td>41</td><td>0.005</td></tr><tr><td>78</td><td>0.08</td></tr><tr><td>101</td><td>0.3</td></tr><tr><td>124</td><td>0.9</td></tr><tr><td>170</td><td>2.0</td></tr><tr><td>220</td><td>1.3</td></tr><tr><td>244</td><td>2.1</td></tr><tr><td>270</td><td>1.6</td></tr><tr><td>300</td><td>3.0</td></tr><tr><td>355</td><td>2.3</td></tr><tr><td colspan="2">Data from O. Zackrisson et al., Nitrogen fixation increases with successional age in boreal forests, Ecology 85:3327-3334 (2006).</td></tr></table>
+
+<|ref|>text<|/ref|><|det|>[[560, 403, 923, 429]]<|/det|>
+(a) Use the data to draw a line graph, with age on the x-axis and the nitrogen fixation rate on the y-axis.
+
+<|ref|>text<|/ref|><|det|>[[560, 430, 926, 497]]<|/det|>
+(b) Along with the nitrogen added by nitrogen fixation, about 1 kg of nitrogen per hectare per year is deposited into north-ern forests from the atmosphere as rain and small particles. Evaluate the extent to which Pleurozium affects nitrogen availability in northern forests of different ages.
+
+<|ref|>text<|/ref|><|det|>[[536, 501, 932, 592]]<|/det|>
+9. WRITE ABOUT A THEME: INTERACTIONS Giant lycophyte trees had microphylls, whereas ferns and seed plants have megaphylls. Write a short essay (100–150 words) describing how a forest of lycophyte trees may have differed from a forest of large ferns or seed plants. In your answer, consider how the type of forest may have affected interactions among small plants growing beneath the tall ones.
+
+<|ref|>sub_title<|/ref|><|det|>[[537, 597, 781, 610]]<|/det|>
+## 10. SYNTHESIZE YOUR KNOWLEDGE
+
+<|ref|>image<|/ref|><|det|>[[560, 614, 934, 763]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[559, 770, 928, 811]]<|/det|>
+These stomata are from the leaf of a common horsetail. Describe how stomata and other adaptations facilitated life on land and ultimately led to the formation of the first forests.
+
+<|ref|>text<|/ref|><|det|>[[532, 821, 741, 835]]<|/det|>
+For selected answers, see Appendix A.

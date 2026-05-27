@@ -1,0 +1,34 @@
+<|ref|>sub_title<|/ref|><|det|>[[63, 42, 146, 60]]<|/det|>
+## Polyploidy
+
+<|ref|>text<|/ref|><|det|>[[62, 64, 464, 180]]<|/det|>
+A species may originate from an accident during cell division that results in extra sets of chromosomes, a condition called polyploidy. Polyploid speciation occasionally occurs in animals; for example, the gray tree frog Hyla versicolor (see Figure 23.16) is thought to have originated in this way. However, polyploidy is far more common in plants. In fact, botanists estimate that more than 80% of the plant species alive today are
+
+<|ref|>text<|/ref|><|det|>[[63, 180, 230, 228]]<|/det|>
+descended from ancestors that formed by polyploid speciation.
+
+<|ref|>text<|/ref|><|det|>[[63, 230, 240, 495]]<|/det|>
+Two distinct forms of polyploidy have been observed in plant (and a few animal) populations. An autopolyploid (from the Greek autos, self) is an individual that has more than two chromosome sets that are all derived from a single species. In plants, for example, a failure of cell division could double a cell’s chromosome number from the original number (2n) to a tetraploid number (4n) (Figure 24.9).
+
+<|ref|>figure_title<|/ref|><|det|>[[253, 198, 456, 227]]<|/det|>
+▼ Figure 24.9 Sympatric speciation by autopolyploidy.
+
+<|ref|>image<|/ref|><|det|>[[252, 231, 465, 488]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[62, 496, 464, 611], [61, 612, 466, 827]]<|/det|>
+A tetraploid can produce fertile tetraploid offspring by self-pollinating or by mating with other tetraploids. In addition, the tetraploids are reproductively isolated from 2n plants of the original population because the triploid (3n) offspring of such unions have reduced fertility. Thus, in just one generation, autopolyploidy can generate reproductive isolation without any geographic separation.
+A second form of polyploidy can occur when two different species interbreed and produce hybrid offspring. Most such hybrids are sterile because the set of chromosomes from one species cannot pair during meiosis with the set of chromosomes from the other species. However, an infertile hybrid may be able to propagate itself asexually (as many plants can do). In subsequent generations, various mechanisms can change a sterile hybrid into a fertile polyploid called an allopolyploid (Figure 24.10). The allopolyploids are fertile when mating with each other but cannot interbreed with either parent species; thus, they represent a new biological species. The new species has a diploid chromosome number equal to the sum of the diploid chromosome numbers of the two parent species.
+
+<|ref|>text<|/ref|><|det|>[[62, 828, 460, 927]]<|/det|>
+Although it can be challenging to study speciation in the field, scientists have documented at least five new plant species that have originated by polyploid speciation since 1850. One of these examples involves the origin of a new species of goatsbeard plant (genus Tragopogon) in the Pacific Northwest. Tragopogon first arrived in the region when humans introduced
+
+<|ref|>figure_title<|/ref|><|det|>[[504, 42, 896, 125]]<|/det|>
+▼ Figure 24.10 One mechanism for allopolyploid speciation in plants. Most hybrids are sterile because their chromosomes are not homologous and cannot pair during meiosis. However, such a hybrid may be able to reproduce asexually. This diagram traces one mechanism by which sterile hybrids can give rise to fertile allopolyploids that are members of a new species.
+
+<|ref|>image<|/ref|><|det|>[[508, 133, 888, 580]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[503, 595, 905, 827], [504, 828, 894, 927]]<|/det|>
+three European species in the early 1900s: T. pratensis, T. dubius, and T. porrifolius. These three species are now common in the Pacific Northwest and many other parts of North America. In 1950, a new Tragopogon species was discovered near the Idaho-Washington border, a region where all three European species also were found. Genetic analyses revealed that this new species, Tragopogon miscellus, is an allopolyploid that originated from a hybrid of two of the European species (Figure 24.11). Although the T. miscellus population grows mainly by reproduction of its own members, hybridization between the parent species (followed by a mitotic or meiotic error that doubles the chromosome number) continues to add new members to the T. miscellus population. Later, scientists discovered another new Tragopogon species, T. mirus, which also arose by polyploid speciation.
+Many important agricultural crops—such as oats, cotton, potatoes, tobacco, and wheat—are polyploids. For example, the wheat used for bread, Triticum aestivum, is an allohexaploid (six sets of chromosomes, two sets from each of three different species). The events that eventually led to modern wheat probably began about 8,000 years ago in the Middle

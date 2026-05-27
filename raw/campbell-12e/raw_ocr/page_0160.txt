@@ -1,0 +1,41 @@
+<|ref|>text<|/ref|><|det|>[[59, 42, 451, 75]]<|/det|>
+Concepts 18.1 and 18.2) or, as discussed here, by regulating the activity of enzymes once they are made.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 94, 361, 113]]<|/det|>
+## Allosteric Regulation of Enzymes
+
+<|ref|>text<|/ref|><|det|>[[59, 117, 468, 267]]<|/det|>
+In many cases, the molecules that naturally regulate enzyme activity in a cell behave something like reversible noncompetitive inhibitors (see Figure 8.18c): These regulatory molecules change an enzyme’s shape and the functioning of its active site by binding to a site elsewhere on the molecule, via noncovalent interactions. Allosteric regulation is the term used to describe any case in which a protein’s function at one site is affected by the binding of a regulatory molecule to a separate site. It may result in either inhibition or stimulation of an enzyme’s activity.
+
+<|ref|>sub_title<|/ref|><|det|>[[60, 277, 333, 294]]<|/det|>
+## Allosteric Activation and Inhibition
+
+<|ref|>text<|/ref|><|det|>[[59, 298, 466, 546]]<|/det|>
+Most enzymes known to be allosterically regulated are constructed from two or more subunits, each composed of a polypeptide chain with its own active site. The entire complex oscillates between two different shapes, one catalytically active and the other inactive (Figure 8.20a). In this simplest kind of allosteric regulation, an activating or inhibiting regulatory molecule binds to a regulatory site (sometimes called an allosteric site), often located where subunits join. The binding of an activator to a regulatory site stabilizes the shape that has functional active sites, whereas the binding of an inhibitor stabilizes the inactive form of the enzyme. The subunits of an allosteric enzyme fit together in such a way that a shape change in one subunit is transmitted to all others. Through this interaction of subunits, a single activator or inhibitor molecule that binds to one regulatory site will affect the active sites of all subunits.
+
+<|ref|>text<|/ref|><|det|>[[59, 547, 465, 860]]<|/det|>
+Fluctuating concentrations of regulators can cause a sophisticated pattern of response in the activity of cellular enzymes. The products of ATP hydrolysis (ADP and  \( \left(\overline{\mathrm{O}}\right) \) ), for example, play a complex role in balancing the flow of traffic between anabolic and catabolic pathways by their effects on key enzymes. ATP binds to several catabolic enzymes allosterically, lowering their affinity for substrate and thus inhibiting their activity. ADP, however, functions as an activator of the same enzymes. This is logical because catabolism functions in regenerating ATP. If ATP production lags behind its use, ADP accumulates and activates the enzymes that speed up catabolism, producing more ATP. If the supply of ATP exceeds demand, then catabolism slows down as ATP molecules accumulate and bind to the same enzymes, inhibiting them. (You’ll see specific examples of this type of regulation when you learn about cellular respiration in the next chapter; see, for example, Figure 9.19.) ATP, ADP, and other related molecules also affect key enzymes in anabolic pathways. In this way, allosteric enzymes control the rates of important reactions in both sorts of metabolic pathways.
+
+<|ref|>text<|/ref|><|det|>[[59, 862, 465, 928]]<|/det|>
+In another kind of allosteric activation, a substrate molecule binding to one active site in a multisubunit enzyme triggers a shape change in all the subunits, thereby increasing catalytic activity at the other active sites (Figure 8.20b).
+
+<|ref|>figure_title<|/ref|><|det|>[[508, 42, 864, 58]]<|/det|>
+Figure 8.20 Allosteric regulation of enzyme activity.
+
+<|ref|>image<|/ref|><|det|>[[508, 66, 911, 476]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[516, 480, 899, 507]]<|/det|>
+At low concentrations, activators and inhibitors dissociate from the enzyme. The enzyme can then oscillate again.
+
+<|ref|>image<|/ref|><|det|>[[510, 520, 911, 737]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[516, 743, 896, 771]]<|/det|>
+The inactive form shown on the left oscillates with the active form when the active form is not stabilized by substrate.
+
+<|ref|>text<|/ref|><|det|>[[505, 795, 910, 894]]<|/det|>
+Called cooperativity, this mechanism amplifies the response of enzymes to substrates: One substrate molecule primes an enzyme to act on additional substrate molecules more readily. Cooperativity is considered allosteric regulation because even though substrate is binding to an active site, its binding affects catalysis in another active site.
+
+<|ref|>text<|/ref|><|det|>[[506, 895, 910, 928]]<|/det|>
+Although hemoglobin is not an enzyme (it carries  \( O_{2} \)  rather than catalyzing a reaction), classic studies of hemoglobin

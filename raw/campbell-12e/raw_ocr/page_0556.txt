@@ -1,0 +1,62 @@
+<|ref|>text<|/ref|><|det|>[[60, 82, 596, 113], [625, 81, 895, 124]]<|/det|>
+A phylogenetic tree visually represents a hypothesis of how a group of organisms are related. This figure explores how the way a tree is drawn conveys information.
+☑ Instructors: Additional questions related to this Visualizing Figure can be assigned in Mastering Biology.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 130, 307, 148]]<|/det|>
+## Parts of a Phylogenetic Tree
+
+<|ref|>text<|/ref|><|det|>[[60, 149, 280, 248]]<|/det|>
+This tree shows how the five groups of organisms at the tips of the branches, called taxa, are related. Each branch point represents the common ancestor of the evolutionary lineages diverging from it.
+
+<|ref|>text<|/ref|><|det|>[[130, 253, 275, 307]]<|/det|>
+This branch point represents the common ancestor of all the animal groups shown in this tree.
+
+<|ref|>text<|/ref|><|det|>[[62, 336, 290, 376]]<|/det|>
+1. According to this tree, which group or groups of organisms are most closely related to frogs?
+
+<|ref|>text<|/ref|><|det|>[[61, 379, 295, 419]]<|/det|>
+2. Label the part of the diagram that represents the most recent common ancestor of frogs and humans.
+
+<|ref|>image<|/ref|><|det|>[[300, 150, 601, 400]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[621, 139, 896, 204], [622, 238, 860, 278]]<|/det|>
+Each horizontal branch represents an evolutionary lineage. The length of the branch is arbitrary unless the diagram specifies that branch lengths represent information such as time or amount of genetic change (see Figure 26.13).
+Each position along a branch represents an ancestor in the lineage leading to the taxon named at the tip.
+
+<|ref|>text<|/ref|><|det|>[[621, 315, 896, 380]]<|/det|>
+Chimps and humans are an example of sister taxa, groups of organisms that share a common ancestor that is not shared by any other group. The members of a sister group are each other's closest relatives.
+
+<|ref|>sub_title<|/ref|><|det|>[[61, 434, 377, 451]]<|/det|>
+## Alternative Forms of Tree Diagrams
+
+<|ref|>text<|/ref|><|det|>[[60, 452, 472, 537]]<|/det|>
+These diagrams are referred to as “trees” because they use the visual analogy of branches to represent evolutionary lineages diverging over time. In this text, trees are usually drawn horizontally, as shown above, but the same tree can be drawn vertically or diagonally without changing the relationships it conveys.
+
+<|ref|>text<|/ref|><|det|>[[61, 548, 290, 575]]<|/det|>
+3. How many sister taxa are shown in these two trees? Identify them.
+
+<|ref|>text<|/ref|><|det|>[[61, 578, 325, 605]]<|/det|>
+4. Redraw the horizontal tree in Figure 26.2 as a vertical tree and a diagonal tree.
+
+<|ref|>image<|/ref|><|det|>[[508, 442, 911, 612]]<|/det|>
+
+
+<|ref|>sub_title<|/ref|><|det|>[[62, 631, 210, 667]]<|/det|>
+## Rotating Around Branch Points
+
+<|ref|>text<|/ref|><|det|>[[61, 669, 230, 865]]<|/det|>
+Rotating the branches of a tree around a branch point does not change what they convey about evolutionary relationships. As a result, the order in which the lineages have diverged from common ancestors.
+
+<|ref|>image<|/ref|><|det|>[[240, 630, 670, 897]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[274, 830, 430, 895], [555, 648, 666, 724]]<|/det|>
+Note: The order of the taxa does NOT represent a sequence of evolution “leading to” the last taxon shown (in this tree, humans).
+If you rotate the branches of the tree at left around the three blue points, the result is the tree at right.
+
+<|ref|>image<|/ref|><|det|>[[680, 627, 941, 833]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[681, 839, 909, 904]]<|/det|>
+5. Redraw the tree above, rotating around the green branch point. Identify the two closest relatives of humans as shown in each of the three trees. Explain your answer.

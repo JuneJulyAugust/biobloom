@@ -1,0 +1,161 @@
+<|ref|>sub_title<|/ref|><|det|>[[99, 121, 365, 138]]<|/det|>
+## SUMMARY OF KEY CONCEPTS
+
+<|ref|>text<|/ref|><|det|>[[87, 152, 470, 179]]<|/det|>
+To review key terms, go to the Vocabulary Self-Quiz in the Mastering Biology eText or Study Area, or go to goo.gl/zkjz9t.
+
+<|ref|>sub_title<|/ref|><|det|>[[98, 189, 195, 203]]<|/det|>
+## CONCEPT 16.1
+
+<|ref|>sub_title<|/ref|><|det|>[[87, 209, 383, 224]]<|/det|>
+## DNA is the genetic material (pp. 315–320)
+
+<|ref|>text<|/ref|><|det|>[[87, 230, 420, 255]]<|/det|>
+• Experiments with bacteria and with phages provided the first strong evidence that the genetic material is DNA.
+
+<|ref|>text<|/ref|><|det|>[[87, 247, 495, 295]]<|/det|>
+• Watson and Crick deduced that DNA is a double helix and built a structural model. Two antiparallel sugar-phosphate chains wind around the outside of the molecule; the nitrogenous bases project
+
+<|ref|>text<|/ref|><|det|>[[100, 296, 270, 334]]<|/det|>
+into the interior, where they hydrogen-bond in specific pairs, A with T, G with C.
+
+<|ref|>image<|/ref|><|det|>[[275, 295, 492, 407]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[140, 346, 274, 359], [396, 315, 490, 327]]<|/det|>
+Sugar-phosphate backbone
+Nitrogenous bases
+
+<|ref|>text<|/ref|><|det|>[[340, 386, 428, 399]]<|/det|>
+Hydrogen bond
+
+<|ref|>text<|/ref|><|det|>[[86, 420, 470, 459]]<|/det|>
+What does it mean when we say that the two DNA strands in the double helix are antiparallel? What would an end of the double helix look like if the strands were parallel?
+
+<|ref|>sub_title<|/ref|><|det|>[[88, 478, 196, 492]]<|/det|>
+## CONCEPT 16.2
+
+<|ref|>sub_title<|/ref|><|det|>[[86, 498, 478, 528]]<|/det|>
+## Many proteins work together in DNA replication and repair (pp. 320–329)
+
+<|ref|>text<|/ref|><|det|>[[87, 535, 488, 587]]<|/det|>
+- The Meselson-Stahl experiment showed that DNA replication is semiconservative: The parental molecule unwinds, and each strand then serves as a template for the synthesis of a new strand according to base-pairing rules.
+
+<|ref|>text<|/ref|><|det|>[[87, 586, 473, 600]]<|/det|>
+• DNA replication at one replication fork is summarized here:
+
+<|ref|>text<|/ref|><|det|>[[88, 605, 228, 628]]<|/det|>
+DNA pol III synthesizes leading strand continuously
+
+<|ref|>image<|/ref|><|det|>[[88, 625, 500, 805]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[87, 808, 490, 859], [88, 860, 492, 911]]<|/det|>
+• DNA polymerases proofread new DNA, replacing incorrect nucleotides. In mismatch repair, enzymes correct errors that persist.
+Nucleotide excision repair is a process by which nucleases cut out and other enzymes replace damaged stretches of DNA.
+• The ends of eukaryotic chromosomal DNA get shorter with each round of replication. The presence of telomeres, repetitive sequences at the ends of linear DNA molecules, postpones the erosion of genes. Telomerase catalyzes the lengthening of telomeres in germ cells.
+
+<|ref|>text<|/ref|><|det|>[[87, 915, 450, 941]]<|/det|>
+Compare DNA replication on the leading and lagging strands, including similarities and differences.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 118, 639, 132]]<|/det|>
+## CONCEPT 16.3
+
+<|ref|>sub_title<|/ref|><|det|>[[531, 138, 909, 170]]<|/det|>
+## A chromosome consists of a DNA molecule packed together with proteins (pp. 330–332)
+
+<|ref|>text<|/ref|><|det|>[[532, 175, 929, 202]]<|/det|>
+- The chromosome of most bacterial species is a circular DNA molecule with some associated proteins, making up the nucleoid.
+
+<|ref|>text<|/ref|><|det|>[[532, 202, 933, 291]]<|/det|>
+- The chromatin making up a eukaryotic chromosome is composed of DNA, histones, and other proteins. The histones bind to each other and to the DNA to form nucleosomes, the most basic units of DNA packing, which exist as part of the 10-nm fiber. Histone tails extend outward from each bead-like nucleosome core. Additional coiling and folding lead ultimately to the highly condensed chromatin of the metaphase chromosome.
+
+<|ref|>text<|/ref|><|det|>[[532, 291, 929, 356]]<|/det|>
+- Chromosomes occupy restricted areas in the interphase nucleus. In interphase cells, most 10-nm fiber chromatin is loosely arranged (euchromatin), but some is more densely arranged (heterochromatin). Euchromatin, but not heterochromatin, is generally accessible for gene transcription.
+
+<|ref|>text<|/ref|><|det|>[[532, 363, 920, 390]]<|/det|>
+Describe the levels of chromatin packing you’d expect to see in an interphase nucleus.
+
+<|ref|>sub_title<|/ref|><|det|>[[536, 426, 802, 443]]<|/det|>
+## TEST YOUR UNDERSTANDING
+
+<|ref|>text<|/ref|><|det|>[[532, 456, 928, 483]]<|/det|>
+For more multiple-choice questions, go to the Practice Test in the Mastering Biology eText or Study Area, or go to goo.gl/GruWRg.
+
+<|ref|>sub_title<|/ref|><|det|>[[532, 495, 882, 511]]<|/det|>
+## Levels 1-2: Remembering/Understanding
+
+<|ref|>text<|/ref|><|det|>[[536, 517, 891, 543]]<|/det|>
+1. In his work with pneumonia-causing bacteria and mice, Griffith found that
+
+<|ref|>text<|/ref|><|det|>[[556, 544, 914, 570]]<|/det|>
+(A) the protein coat from pathogenic cells was able to transform nonpathogenic cells.
+
+<|ref|>text<|/ref|><|det|>[[556, 570, 866, 583]]<|/det|>
+(B) heat-killed pathogenic cells caused pneumonia.
+
+<|ref|>text<|/ref|><|det|>[[556, 584, 915, 610]]<|/det|>
+(C) some substance from pathogenic cells was transferred to nonpathogenic cells, making them pathogenic.
+
+<|ref|>text<|/ref|><|det|>[[556, 611, 907, 624]]<|/det|>
+(D) the polysaccharide coat of bacteria caused pneumonia.
+
+<|ref|>text<|/ref|><|det|>[[536, 629, 906, 655]]<|/det|>
+2. What is the basis for the difference in how the leading and lagging strands of DNA molecules are synthesized?
+
+<|ref|>text<|/ref|><|det|>[[556, 656, 900, 670]]<|/det|>
+(A) The origins of replication occur only at the 5' end.
+
+<|ref|>text<|/ref|><|det|>[[556, 670, 916, 695]]<|/det|>
+(B) Helicases and single-strand binding proteins work at the 5' end.
+
+<|ref|>text<|/ref|><|det|>[[556, 696, 933, 722]]<|/det|>
+(C) DNA polymerase can join new nucleotides only to the 3' end of a pre-existing strand, and the strands are antiparallel.
+
+<|ref|>text<|/ref|><|det|>[[556, 723, 857, 737]]<|/det|>
+(D) DNA ligase works only in the 3' → 5'direction.
+
+<|ref|>text<|/ref|><|det|>[[536, 741, 925, 766]]<|/det|>
+3. In analyzing the number of different bases in a DNA sample, which result would be consistent with the base-pairing rules?
+
+<|ref|>text<|/ref|><|det|>[[557, 768, 616, 781]]<|/det|>
+(A) A = G
+
+<|ref|>text<|/ref|><|det|>[[556, 782, 660, 795]]<|/det|>
+(B) A + G = C + T
+
+<|ref|>text<|/ref|><|det|>[[761, 768, 860, 781]]<|/det|>
+(C) A + T = G + C
+
+<|ref|>text<|/ref|><|det|>[[761, 782, 820, 795]]<|/det|>
+(D) A = C
+
+<|ref|>text<|/ref|><|det|>[[536, 800, 910, 814]]<|/det|>
+4. The elongation of the leading strand during DNA synthesis
+
+<|ref|>text<|/ref|><|det|>[[556, 816, 832, 829]]<|/det|>
+(A) progresses away from the replication fork.
+
+<|ref|>text<|/ref|><|det|>[[556, 829, 761, 842]]<|/det|>
+(B) occurs in the 3' → 5' direction.
+
+<|ref|>text<|/ref|><|det|>[[556, 842, 750, 855]]<|/det|>
+(C) produces Okazaki fragments.
+
+<|ref|>text<|/ref|><|det|>[[556, 856, 836, 869]]<|/det|>
+(D) depends on the action of DNA polymerase.
+
+<|ref|>text<|/ref|><|det|>[[536, 873, 832, 887]]<|/det|>
+5. In a nucleosome, the DNA is wrapped around
+
+<|ref|>text<|/ref|><|det|>[[557, 888, 636, 901]]<|/det|>
+(A) histones.
+
+<|ref|>text<|/ref|><|det|>[[557, 902, 648, 915]]<|/det|>
+(B) ribosomes.
+
+<|ref|>text<|/ref|><|det|>[[557, 916, 718, 929]]<|/det|>
+(C) polymerase molecules.
+
+<|ref|>text<|/ref|><|det|>[[557, 930, 685, 942]]<|/det|>
+(D) a thymine dimer.

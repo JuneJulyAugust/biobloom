@@ -1,0 +1,67 @@
+<|ref|>text<|/ref|><|det|>[[89, 42, 483, 92]]<|/det|>
+more than two alleles, or when a single gene produces multiple phenotypes. We will describe examples of each of these situations in this section.
+
+<|ref|>sub_title<|/ref|><|det|>[[91, 106, 264, 123]]<|/det|>
+## Degrees of Dominance
+
+<|ref|>text<|/ref|><|det|>[[90, 127, 495, 242]]<|/det|>
+Alleles can show different degrees of dominance and recessive in relation to each other. In Mendel’s classic pea crosses, the  \( F_{1} \)  offspring always looked like one of the two parental varieties because one allele in a pair showed complete dominance over the other. In such situations, zygote are indistinguishable (see Figure 14.6).
+
+<|ref|>text<|/ref|><|det|>[[90, 243, 492, 440]]<|/det|>
+For some genes, however, neither allele is completely dominant, and the  \( F_{1} \)  hybrids have a phenotype somewhere between those of the two parental varieties. This phenomenon, called incomplete dominance, is seen when red snapdragons are crossed with white snapdragons: All the  \( F_{1} \)  hybrids have pink flowers (Figure 14.10). This third, intermediate phenotype results from flowers of the heterozygotes having less red pigment than the red homozygotes. (This is unlike the case of Mendel’s pea plants, where the Pp heterozygotes make enough pigment for the flowers to be purple, indistinguishable from those of PP plants.)
+
+<|ref|>text<|/ref|><|det|>[[90, 426, 492, 640]]<|/det|>
+indistinguishable from those of PP plants.)
+
+<|ref|>text<|/ref|><|det|>[[90, 642, 490, 641]]<|/det|>
+In fact, interbreeding  \( F_{1} \)  hybrids produced by the pink-flowered
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 490, 641]]<|/det|>
+phenotypic ratio of one red to two pink to one white. (Because
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 490, 640]]<|/det|>
+heterozygotes have a separate phenotype from homozygotes,
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 490, 640]]<|/det|>
+the genotypic and phenotypic ratios for the F₂ generation are
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 490, 641]]<|/det|>
+the same, 1:2:1.) The segregation of the red-flower and white-
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 490, 640]]<|/det|>
+the same, 1:2:1.) The segregation of the red-flower and white-
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 490, 641]]<|/det|>
+flower alleles in the gametes produced by the pink-flowered
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 490, 641]]<|/det|>
+plants confirms that the alleles for flower color are heritable
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 490, 640]]<|/det|>
+factors that maintain their identity in the hybrids; that is, that
+
+<|ref|>text<|/ref|><|det|>[[90, 640, 390, 641]]<|/det|>
+the factors are discrete rather than “blendable.”
+
+<|ref|>text<|/ref|><|det|>[[90, 641, 490, 640]]<|/det|>
+the factors are discrete rather than “blendable.”
+
+<|ref|>text<|/ref|><|det|>[[89, 641, 490, 924], [528, 42, 931, 138]]<|/det|>
+Another variation on dominance relationships between alleles is called codominance; in this variation, the two alleles each affect the phenotype in separate, distinguishable ways. For example, the human MN blood group is determined by codominant alleles for two specific molecules located on the surface of red blood cells, the M and N molecules. A single gene (L), for which two allele variants are possible (\(M^{L}\) or \(N\)), determines the phenotype of this blood group. Individuals homozygous for the \(M^{L}\) allele (\(M^{L}M\)) have red blood cells with only M molecules; individuals homozygous for the \(N\) allele (\(L^{N}N\)) have red blood cells with only N molecules. But both M and N molecules are present on the red blood cells of individuals heterozygous for the \(M\) and \(N\) alleles (\(L^{M}L^{N}\)). Note that the MN phenotype is not intermediate between the M and N phenotypes, which distinguishes codominance from incomplete dominance. Rather, both \(M\) and \(N\) phenotypes are exhibited by heterozygotes, since both molecules are present.
+▼ Figure 14.10 Incomplete dominance in snapdragon color. When red snapdragons are crossed with white ones, the  \( F_{1} \)  hybrids have pink flowers. Segregation of alleles into gametes of the  \( F_{1} \)  plants results in an  \( F_{2} \)  generation with a 1:2:1 ratio for both genotype and phenotype. Neither allele is dominant, so rather than using upper- and lowercase letters, we use the letter C with a superscript to indicate an allele for flower color:  \( C^{R} \)  for red and  \( C^{W} \)  for white.
+
+<|ref|>image<|/ref|><|det|>[[536, 148, 933, 570]]<|/det|>
+
+
+<|ref|>text<|/ref|><|det|>[[530, 590, 920, 631], [531, 640, 887, 666]]<|/det|>
+Suppose a classmate argues that this figure supports the blending hypothesis for inheritance. What might your classmate say, and how would you respond?
+Mastering Biology Animation: Incomplete Dominance in “MendAliens”
+
+<|ref|>text<|/ref|><|det|>[[530, 690, 831, 705]]<|/det|>
+The Relationship Between Dominance and
+
+<|ref|>text<|/ref|><|det|>[[529, 707, 925, 889]]<|/det|>
+Phenotype We’ve now seen that the relative effects of two alleles range from complete dominance of one allele to in- and N molecules are present on the red blood cells of individuals heterozygous for the M and N alleles ( \( L^{M}L^{N} \) ). Note that the MN phenotype is not intermediate between the M and N phenotypes, which distinguishes codominant from incomplete dominance. Rather, both M and N phenotypes are exhibited by heterozygotes, since both molecules are present.
+
+<|ref|>text<|/ref|><|det|>[[530, 890, 904, 923]]<|/det|>
+To illustrate the relationship between dominance and phenotype, we can use one of the characters Mendel
