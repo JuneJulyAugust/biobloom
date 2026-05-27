@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 0 |
-| Remaining | 1082 |
+| Tagged (`primary_chapter` set) | 50 |
+| Remaining | 1032 |
 
 ---
 
@@ -37,10 +37,22 @@ against the catalog → commit.
 
 | Year | Status | Notes |
 | --- | --- | --- |
-| 2024 | not started | validation batch — do first, get sign-off |
+| 2024 | done | 50 Q classified; awaiting user quality sign-off |
 | 2003–2023 | not started | after validation sign-off |
 
-**Next action:** build the catalog (plan Task 2), then classify 2024 (Task 3).
+**Next action:** user reviews 2024 sample; on approval, classify 2023 (then earlier years).
+
+### 2024 boundary calls (for consistency in later years)
+- Western blot / gel technique that hinges on a biology concept → primary = the
+  concept chapter, technique chapter secondary (Q2: protein subunits ch05 > ch20).
+- "Which structure binds X" where X names machinery (ribosome/16S) → primary the
+  process chapter if the stem is about the process (Q4 translation ch17), the
+  organelle as secondary (ch06).
+- Hardy-Weinberg / pedigree / probability items → primary the genetics chapter that
+  owns the model (ch23 HW, ch15 sex-linked), ch14 probability as secondary.
+- Plant hormone + genetics crosses (Q16) → ch39 primary, ch14 secondary.
+- Ambiguous Q24 (tryptophan/sleep): chose ch05 amino acids primary (the
+  discriminating fact is the amino acid), ch41 nutrition secondary.
 
 ---
 
