@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 297 |
-| Remaining | 785 |
+| Tagged (`primary_chapter` set) | 347 |
+| Remaining | 735 |
 
 ---
 
@@ -43,9 +43,10 @@ against the catalog → commit.
 | 2021 | done | 50 Q |
 | 2020 | done | 50 Q |
 | 2019 | done | 47 Q (48-50 absent in source) |
-| 2003–2018 | not started | classifying descending (2018 next) |
+| 2018 | done | 50 Q |
+| 2003–2017 | not started | classifying descending (2017 next) |
 
-**Next action:** classify 2018, then 2017 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2017, then 2016 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -59,6 +60,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Plant hormone + genetics crosses (Q16) → ch39 primary, ch14 secondary.
 - Ambiguous Q24 (tryptophan/sleep): chose ch05 amino acids primary (the
   discriminating fact is the amino acid), ch41 nutrition secondary.
+
+### 2018 boundary calls
+- Regulatory DNA / expression changes in plant traits → ch18 primary when the
+  discriminating rule is gene regulation, with ch17 secondary only for mutation-type
+  reasoning (Q13).
+- Method surfaces stay secondary when the biological inference is regulatory
+  logic (Q14 microarray: ch18 primary, ch20 secondary).
+- Conservation genetics terms split by question center: effective population size
+  for minimum viable population → ch56 primary, ch23 secondary (Q47).
 
 ---
 
