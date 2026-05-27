@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 547 |
-| Remaining | 535 |
+| Tagged (`primary_chapter` set) | 597 |
+| Remaining | 485 |
 
 ---
 
@@ -48,9 +48,10 @@ against the catalog → commit.
 | 2016 | done | 50 Q |
 | 2015 | done | 50 Q |
 | 2014 | done | 50 Q |
-| 2003–2013 | not started | classifying descending (2013 next) |
+| 2013 | done | 50 Q |
+| 2003–2012 | not started | classifying descending (2012 next) |
 
-**Next action:** classify 2013, then 2012 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2012, then 2011 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -114,6 +115,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Broad organism ecology and evolution are kept distinct: allele-frequency migration
   and selection modes → ch23; coevolution/Red Queen → ch22; ecosystem pyramids →
   ch55 (Q34, Q38, Q45-Q46).
+
+### 2013 boundary calls
+- Protein stability/degradation questions stay in ch05 unless the question is really
+  about regulation of expression or replication damage (Q1, Q3-Q8).
+- Organism examples do not override the mechanism: Euglena contractile vacuole is
+  osmoregulation ch44 primary; whelk-dropping crows and strawberry selection are
+  optimal foraging ch51 primary (Q30-Q32).
+- Speciation/polyploidy and species-concept items use ch24 primary; map-distance and
+  sex-linked inheritance remain ch15 primary (Q34, Q37, Q39-Q43).
 
 ---
 
