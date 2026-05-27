@@ -10,8 +10,8 @@ study system ([proposal.md](../../proposal.md) §2).
   anchors, so pillar 3 operates on **tagged** questions.
 - **Feeds:** Pillar 5 (web app: read a chapter → practice its questions with full
   explanations).
-- **Corpus:** 1082 question pages; currently 297 tagged (2019–2024). Pillar 3 covers
-  tagged questions; untagged years are unblocked as pillar 2 finishes them.
+- **Corpus:** 1082 question pages, all tagged by pillar 2 (`primary_chapter` set on
+  every question, 2003–2024). Pillar 3 can therefore cover the entire corpus.
 
 ---
 
@@ -108,8 +108,8 @@ A question's analysis is done when:
 2. Every biological claim is grounded in a concept page or `(chXX, book_page N)`.
 3. Answer-key irregularities (`answer_key_status`) are flagged, not hidden.
 
-Non-goals: authored questions (pillar 4); web app (pillar 5); analyzing untagged
-questions (blocked on pillar 2); changing pillar 2 fields.
+Non-goals: authored questions (pillar 4); web app (pillar 5); changing pillar 2
+fields.
 
 ---
 
@@ -127,6 +127,7 @@ comm -23 \
   <(grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | sort)
 ```
 
+With all 1082 questions tagged, the candidate set for analysis is the whole corpus.
 A living log `docs/campbell-wiki/pillar3-analysis-log.md` records per-batch status,
 recurring explanation conventions, and the next batch — so a fresh session or another
 model resumes cold (read spec → read log → analyze next batch → commit).

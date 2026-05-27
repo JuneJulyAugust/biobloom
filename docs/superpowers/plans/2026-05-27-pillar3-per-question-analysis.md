@@ -50,7 +50,7 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l   # analyzed
 ## Coverage
 | Metric | Count |
 | --- | --- |
-| Tagged (pillar 2) | 297 |
+| Tagged (pillar 2) | 1082 |
 | Analyzed | 0 |
 
 ## Batches
@@ -204,5 +204,5 @@ git commit -m "docs(pillar3): update analysis coverage"
 
 - **Distractor-role tags:** spec §6 leaves these out for now (prose-only). Revisit if
   pillar 5 needs structured distractor metadata.
-- **Untagged years (2003–2018):** blocked on pillar 2; pillar 3 picks them up as they
-  are tagged.
+- **Whole corpus available:** all 1082 questions are tagged (pillar 2 complete,
+  2003–2024), so analysis is not blocked anywhere.
