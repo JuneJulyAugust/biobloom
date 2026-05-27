@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 597 |
-| Remaining | 485 |
+| Tagged (`primary_chapter` set) | 647 |
+| Remaining | 435 |
 
 ---
 
@@ -49,9 +49,10 @@ against the catalog → commit.
 | 2015 | done | 50 Q |
 | 2014 | done | 50 Q |
 | 2013 | done | 50 Q |
-| 2003–2012 | not started | classifying descending (2012 next) |
+| 2012 | done | 50 Q |
+| 2003–2011 | not started | classifying descending (2011 next) |
 
-**Next action:** classify 2012, then 2011 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2011, then 2010 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -124,6 +125,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
   optimal foraging ch51 primary (Q30-Q32).
 - Speciation/polyploidy and species-concept items use ch24 primary; map-distance and
   sex-linked inheritance remain ch15 primary (Q34, Q37, Q39-Q43).
+
+### 2012 boundary calls
+- Membrane permeability and channel-selectivity questions use ch07 primary even when
+  the discriminating side chain is an amino acid (Q1, Q5, Q7).
+- Technique-only protein separation questions use ch20 primary; protein chemistry is
+  secondary when the method is the tested rule (Q2).
+- Comparative animal physiology stays mechanism-first: fish gill gradients → ch42,
+  countercurrent heat exchange → ch40, loop-of-Henle/antidiuretic hormone → ch44
+  (Q10, Q25, Q27, Q30).
 
 ---
 
