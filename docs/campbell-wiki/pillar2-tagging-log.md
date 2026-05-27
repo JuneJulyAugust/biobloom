@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 347 |
-| Remaining | 735 |
+| Tagged (`primary_chapter` set) | 397 |
+| Remaining | 685 |
 
 ---
 
@@ -44,9 +44,10 @@ against the catalog → commit.
 | 2020 | done | 50 Q |
 | 2019 | done | 47 Q (48-50 absent in source) |
 | 2018 | done | 50 Q |
-| 2003–2017 | not started | classifying descending (2017 next) |
+| 2017 | done | 50 Q |
+| 2003–2016 | not started | classifying descending (2016 next) |
 
-**Next action:** classify 2017, then 2016 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2016, then 2015 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -69,6 +70,17 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
   logic (Q14 microarray: ch18 primary, ch20 secondary).
 - Conservation genetics terms split by question center: effective population size
   for minimum viable population → ch56 primary, ch23 secondary (Q47).
+
+### 2017 boundary calls
+- Sequencing-read and barcode arithmetic items → ch20 primary when the
+  discriminating work is sequencing/count interpretation, with genome annotation
+  or mutation mechanics secondary only when needed (Q38-Q41).
+- Endocrine disorders caused by autoantibodies → ch45 primary when hormone
+  feedback/receptor activation is the center, ch43 secondary for immune mechanism
+  (Q25).
+- Structure-vs-process items follow the tested invariant: virus capsid packaging
+  Q1 is ch19 primary with protein chemistry secondary; steroid receptor signaling
+  Q20 is ch45 primary with receptor signaling secondary.
 
 ---
 
