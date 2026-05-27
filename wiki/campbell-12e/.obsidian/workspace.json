@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ch25-the-history-of-life-on-earth/concepts/fossil-record-dating-and-geologic-time.md",
+                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "fossil-record-dating-and-geologic-time"
+              "title": "concept_essential_nutrients"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ch25-the-history-of-life-on-earth/concepts/fossil-record-dating-and-geologic-time.md",
+                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for fossil-record-dating-and-geologic-time"
+              "title": "Backlinks for concept_essential_nutrients"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ch25-the-history-of-life-on-earth/concepts/fossil-record-dating-and-geologic-time.md",
+                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from fossil-record-dating-and-geologic-time"
+              "title": "Outgoing links from concept_essential_nutrients"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ch25-the-history-of-life-on-earth/concepts/fossil-record-dating-and-geologic-time.md",
+                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of fossil-record-dating-and-geologic-time"
+              "title": "Outline of concept_essential_nutrients"
             }
           }
         ]
@@ -183,43 +183,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "90c661830b9da205",
+  "active": "124a8e868547d687",
   "lastOpenFiles": [
-    "ch23-the-evolution-of-populations/figures/figure-23-2-5-microevolution-and-variation.md",
-    "ch26-phylogeny-and-the-tree-of-life/misconceptions.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-21-23-three-domains-and-hgt.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-19-20-molecular-clocks.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-18-orthologs-paralogs.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-13-15-branch-lengths-and-tree-methods.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-10-12-clades-and-derived-characters.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-7-9-homology-analogy-and-alignment.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures/figure-26-2-6-tree-reading.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/tree-of-life-three-domains-and-horizontal-gene-transfer.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/molecular-clocks-and-divergence-time.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/genome-evolution-orthologs-and-paralogs.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/tree-building-parsimony-likelihood-and-hypotheses.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/cladistics-shared-derived-characters-and-clades.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/homology-analogy-and-molecular-data.md",
-    "ch26-phylogeny-and-the-tree-of-life/concepts/taxonomy-and-phylogenetic-tree-interpretation.md",
-    "ch26-phylogeny-and-the-tree-of-life/index.md",
-    "ch24-the-origin-of-species/concepts/hybrid-zones-and-outcomes.md",
-    "ch25-the-history-of-life-on-earth/misconceptions.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-29-30-novelties-and-trends.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-24-27-evo-devo.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-18-23-extinction-and-radiation.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-17-continental-drift.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-11-13-multicellularity-cambrian-land.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-9-10-oxygen-and-endosymbiosis.md",
-    "ch25-the-history-of-life-on-earth/figures/figure-25-5-8-fossils-and-time.md",
-    "ch26-phylogeny-and-the-tree-of-life/figures",
-    "ch26-phylogeny-and-the-tree-of-life/concepts",
-    "ch26-phylogeny-and-the-tree-of-life",
-    "ch25-the-history-of-life-on-earth/figures",
-    "ch25-the-history-of-life-on-earth/concepts",
-    "ch25-the-history-of-life-on-earth",
-    "ch24-the-origin-of-species/figures",
-    "ch24-the-origin-of-species/concepts",
-    "ch24-the-origin-of-species",
-    "ch23-the-evolution-of-populations/figures"
+    "ch27-bacteria-and-archaea/concepts/prokaryotic-ecological-impact.md",
+    "ch27-bacteria-and-archaea/concepts/prokaryotic-lineages.md",
+    "ch27-bacteria-and-archaea/concepts/prokaryotic-metabolic-adaptations.md",
+    "ch27-bacteria-and-archaea/concepts/prokaryotic-genetic-diversity.md",
+    "ch27-bacteria-and-archaea/concepts/prokaryote-structure.md",
+    "ch31-fungi/concepts/concept_31.1_fungi_nutrition_structure.md",
+    "ch30-plant-diversity-ii/concepts/concept_angiosperm_flowers.md",
+    "ch56-conservation-biology-and-global-change/index.md",
+    "ch56-conservation-biology-and-global-change/misconceptions.md",
+    "ch56-conservation-biology-and-global-change/concepts/conservation-strategies.md",
+    "ch56-conservation-biology-and-global-change/concepts/global-climate-change.md",
+    "ch56-conservation-biology-and-global-change/concepts/invasive-species.md",
+    "ch56-conservation-biology-and-global-change/concepts/habitat-loss-fragmentation.md",
+    "ch56-conservation-biology-and-global-change/concepts/biodiversity-threats.md",
+    "ch55-ecosystems-and-restoration-ecology/index.md",
+    "ch55-ecosystems-and-restoration-ecology/misconceptions.md",
+    "ch55-ecosystems-and-restoration-ecology/figures/figure-55-14-nitrogen-cycle.md",
+    "ch55-ecosystems-and-restoration-ecology/concepts/restoration-ecology.md",
+    "ch55-ecosystems-and-restoration-ecology/concepts/human-impact-nutrients.md",
+    "ch55-ecosystems-and-restoration-ecology/concepts/biogeochemical-cycles.md",
+    "ch55-ecosystems-and-restoration-ecology/concepts/trophic-efficiency.md",
+    "ch55-ecosystems-and-restoration-ecology/concepts/energy-flow-productivity.md",
+    "ch50-sensory-and-motor-mechanisms/index.md",
+    "ch50-sensory-and-motor-mechanisms/misconceptions.md",
+    "ch50-sensory-and-motor-mechanisms/figures/figure-50-26-sarcomere-structure.md",
+    "ch50-sensory-and-motor-mechanisms/concepts/locomotion-skeletal-systems.md",
+    "ch56-conservation-biology-and-global-change/figures",
+    "ch56-conservation-biology-and-global-change/concepts",
+    "ch56-conservation-biology-and-global-change",
+    "ch55-ecosystems-and-restoration-ecology/figures",
+    "ch55-ecosystems-and-restoration-ecology/concepts",
+    "ch55-ecosystems-and-restoration-ecology",
+    "ch50-sensory-and-motor-mechanisms/figures",
+    "ch50-sensory-and-motor-mechanisms/concepts",
+    "ch50-sensory-and-motor-mechanisms",
+    "ch47-animal-development/figures"
   ]
 }
