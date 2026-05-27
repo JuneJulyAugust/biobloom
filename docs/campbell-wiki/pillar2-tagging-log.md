@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 647 |
-| Remaining | 435 |
+| Tagged (`primary_chapter` set) | 697 |
+| Remaining | 385 |
 
 ---
 
@@ -50,9 +50,10 @@ against the catalog → commit.
 | 2014 | done | 50 Q |
 | 2013 | done | 50 Q |
 | 2012 | done | 50 Q |
-| 2003–2011 | not started | classifying descending (2011 next) |
+| 2011 | done | 50 Q |
+| 2003–2010 | not started | classifying descending (2010 next) |
 
-**Next action:** classify 2011, then 2010 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2010, then 2009 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -134,6 +135,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Comparative animal physiology stays mechanism-first: fish gill gradients → ch42,
   countercurrent heat exchange → ch40, loop-of-Henle/antidiuretic hormone → ch44
   (Q10, Q25, Q27, Q30).
+
+### 2011 boundary calls
+- General chemical-bonding questions can use ch02 primary when they cut across DNA,
+  water, enzyme binding, and protein folding rather than testing one molecule class
+  (Q1).
+- Basic lab quantification without a Campbell biotechnology-specific method uses
+  ch01/scientific-inquiry primary (Q4).
+- Social behavior questions involving reciprocal altruism or relatedness use ch51
+  primary, with Mendelian probability secondary only for pedigree arithmetic (Q31-Q32).
 
 ---
 
