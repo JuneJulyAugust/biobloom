@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 697 |
-| Remaining | 385 |
+| Tagged (`primary_chapter` set) | 747 |
+| Remaining | 335 |
 
 ---
 
@@ -51,9 +51,10 @@ against the catalog → commit.
 | 2013 | done | 50 Q |
 | 2012 | done | 50 Q |
 | 2011 | done | 50 Q |
-| 2003–2010 | not started | classifying descending (2010 next) |
+| 2010 | done | 50 Q |
+| 2003–2009 | not started | classifying descending (2009 next) |
 
-**Next action:** classify 2010, then 2009 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2009, then 2008 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -144,6 +145,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
   ch01/scientific-inquiry primary (Q4).
 - Social behavior questions involving reciprocal altruism or relatedness use ch51
   primary, with Mendelian probability secondary only for pedigree arithmetic (Q31-Q32).
+
+### 2010 boundary calls
+- Mixed membrane/osmoregulation questions use ch07 primary when permeability is the
+  shared rule, with kidney regulation secondary if antidiuretic hormone is only one
+  statement in the set (Q7).
+- Climate/coral bleaching items use ch56 primary when temperature-change effects are
+  the tested cause, even when the example includes coral symbionts (Q19).
+- Multi-domain false-statement items are anchored to the answer-determining concept,
+  not every true distractor domain (Q22, Q31, Q35).
 
 ---
 
