@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 150 |
-| Remaining | 932 |
+| Tagged (`primary_chapter` set) | 200 |
+| Remaining | 882 |
 
 ---
 
@@ -40,9 +40,10 @@ against the catalog → commit.
 | 2024 | done | 50 Q; validation batch, user-approved |
 | 2023 | done | 50 Q |
 | 2022 | done | 50 Q |
-| 2003–2021 | not started | classifying descending (2021 next) |
+| 2021 | done | 50 Q |
+| 2003–2020 | not started | classifying descending (2020 next) |
 
-**Next action:** classify 2021, then 2020 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2020, then 2019 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
