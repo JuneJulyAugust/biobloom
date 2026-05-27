@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 397 |
-| Remaining | 685 |
+| Tagged (`primary_chapter` set) | 447 |
+| Remaining | 635 |
 
 ---
 
@@ -45,9 +45,10 @@ against the catalog → commit.
 | 2019 | done | 47 Q (48-50 absent in source) |
 | 2018 | done | 50 Q |
 | 2017 | done | 50 Q |
-| 2003–2016 | not started | classifying descending (2016 next) |
+| 2016 | done | 50 Q |
+| 2003–2015 | not started | classifying descending (2015 next) |
 
-**Next action:** classify 2016, then 2015 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2015, then 2014 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -81,6 +82,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Structure-vs-process items follow the tested invariant: virus capsid packaging
   Q1 is ch19 primary with protein chemistry secondary; steroid receptor signaling
   Q20 is ch45 primary with receptor signaling secondary.
+
+### 2016 boundary calls
+- Molecular biology apparatus questions split by tested concept: expression vectors
+  and restriction digests → ch20 primary; operon complementation logic → ch18 primary
+  (Q3, Q6, Q36).
+- Phylogenetic-tree interpretation, even when the organism is memorable, stays ch26
+  primary; organism chapter is secondary only when it carries useful context (Q39-Q40).
+- Population-genetic diversity, drift, and sex-ratio fitness questions → ch23 primary;
+  behavior chapters are secondary only when the model is Hamilton's rule or mating
+  strategy (Q37-Q43).
 
 ---
 
