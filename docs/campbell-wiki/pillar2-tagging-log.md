@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 797 |
-| Remaining | 285 |
+| Tagged (`primary_chapter` set) | 847 |
+| Remaining | 235 |
 
 ---
 
@@ -53,9 +53,10 @@ against the catalog → commit.
 | 2011 | done | 50 Q |
 | 2010 | done | 50 Q |
 | 2009 | done | 50 Q |
-| 2003–2008 | not started | classifying descending (2008 next) |
+| 2008 | done | 50 Q |
+| 2003–2007 | not started | classifying descending (2007 next) |
 
-**Next action:** classify 2008, then 2007 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2007, then 2006 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -166,6 +167,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Environmental-impact and ecosystem-chemistry items split by level: lawns/resource
   use → ch56/ch55, stratified lake chemistry → ch52/ch55, ocean carbon/productivity
   → ch55 (Q19, Q22, Q38, Q43).
+
+### 2008 boundary calls
+- Repeated concepts from later years kept the same anchors: polygenic height → ch14,
+  tree-house branch height → ch35, mitochondrial ATP synthase poison → ch09 (Q5,
+  Q8, Q22).
+- Comparative anatomy/homology items use ch22/ch34 when the tested rule is analogy
+  or vertebrate traits, not the specific animal example alone (Q6, Q24).
+- Graph-reading distribution items use ch52 primary when altitude/temperature/biome
+  context determines species occurrence, with population-distribution secondary
+  (Q49-Q50).
 
 ---
 
