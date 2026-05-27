@@ -63,3 +63,6 @@ against the catalog → commit.
 - 2026-05-27 — Selection pivoted from keyword scan to **model-driven** classification
   grounded in a chapter+concept catalog. Unit of work = year-batch; validate on 2024
   before scaling.
+- 2026-05-27 — Normalized all 360 concept slugs to kebab-case (`refactor(wiki)`),
+  renaming 68 snake_case/dotted/prefixed pages. Concept anchors now resolve with a
+  single pattern `[a-z0-9-]+` — no per-chapter/per-year regex needed.
