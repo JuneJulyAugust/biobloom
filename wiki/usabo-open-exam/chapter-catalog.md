@@ -255,28 +255,28 @@ wiki changes.
 - ch28/unikonta-amoebozoans — Unikonta: Amoebozoans
 
 ## ch29 — Plant Diversity I: How Plants Colonized Land
-- ch29/alternation_of_generations — Alternation of Generations
-- ch29/bryophyte_diversity_ecology — Bryophyte Diversity and Ecology
-- ch29/bryophyte_life_cycle — Bryophyte Life Cycle & Gametophyte Dominance
-- ch29/plant_derived_traits — Derived Traits of Plants (Embryophytes)
-- ch29/plant_origins_charophytes — Plant Origins and Charophyte Ancestry
-- ch29/seedless_vascular_plants — Seedless Vascular Plants and the First Forests
-- ch29/vascular_plant_traits — Origins and Traits of Vascular Plants
+- ch29/alternation-of-generations — Alternation of Generations
+- ch29/bryophyte-diversity-ecology — Bryophyte Diversity and Ecology
+- ch29/bryophyte-life-cycle — Bryophyte Life Cycle & Gametophyte Dominance
+- ch29/plant-derived-traits — Derived Traits of Plants (Embryophytes)
+- ch29/plant-origins-charophytes — Plant Origins and Charophyte Ancestry
+- ch29/seedless-vascular-plants — Seedless Vascular Plants and the First Forests
+- ch29/vascular-plant-traits — Origins and Traits of Vascular Plants
 
 ## ch30 — Plant Diversity II: The Evolution of Seed Plants
-- ch30/concept_angiosperm_flowers — Angiosperm Flowers: Reproductive Adaptations
-- ch30/concept_angiosperm_life_cycle_double_fertilization — Angiosperm Life Cycle and Double Fertilization
-- ch30/concept_fruits_seed_dispersal — Fruits and Seed Dispersal
-- ch30/concept_gymnosperms — Gymnosperms: Diversity and Life Cycle
-- ch30/concept_seed_plants_human_welfare — Seed Plants and Human Welfare
-- ch30/concept_seed_pollen_evolution — Seeds and Pollen as Terrestrial Adaptations
+- ch30/angiosperm-flowers — Angiosperm Flowers: Reproductive Adaptations
+- ch30/angiosperm-life-cycle-double-fertilization — Angiosperm Life Cycle and Double Fertilization
+- ch30/fruits-seed-dispersal — Fruits and Seed Dispersal
+- ch30/gymnosperms — Gymnosperms: Diversity and Life Cycle
+- ch30/seed-plants-human-welfare — Seed Plants and Human Welfare
+- ch30/seed-pollen-evolution — Seeds and Pollen as Terrestrial Adaptations
 
 ## ch31 — Fungi
-- ch31/concept_31.1_fungi_nutrition_structure — Fungi Nutrition and Structure
-- ch31/concept_31.2_fungi_reproduction — Fungal Reproduction and Life Cycles
-- ch31/concept_31.3_fungi_evolutionary_origin — Evolutionary Origin of Fungi
-- ch31/concept_31.4_fungal_lineages — Fungal Lineages and Diversity
-- ch31/concept_31.5_ecological_roles_fungi — Ecological Roles and Human Uses of Fungi
+- ch31/fungi-nutrition-structure — Fungi Nutrition and Structure
+- ch31/fungi-reproduction — Fungal Reproduction and Life Cycles
+- ch31/fungi-evolutionary-origin — Evolutionary Origin of Fungi
+- ch31/fungal-lineages — Fungal Lineages and Diversity
+- ch31/ecological-roles-fungi — Ecological Roles and Human Uses of Fungi
 
 ## ch32 — An Overview of Animal Diversity
 - ch32/animal-body-plans — Animal Body Plans and Cavities
@@ -296,20 +296,20 @@ wiki changes.
 - ch33/porifera — Porifera (Sponges)
 
 ## ch34 — The Origin and Evolution of Vertebrates
-- ch34/concept-amniotes — Amniotes and the Terrestrial Adaptation
-- ch34/concept-chordates — Chordate Characteristics and Invertebrate Chordates
-- ch34/concept-gnathostomes — Gnathostomes and the Evolution of Jaws
-- ch34/concept-hominins — Human Evolution and Hominins
-- ch34/concept-mammals — Mammalian Evolution and Diversity
-- ch34/concept-tetrapods — Tetrapods and the Colonization of Land
-- ch34/concept-vertebrates — The Origin of Vertebrates and Jawless Fishes
+- ch34/amniotes — Amniotes and the Terrestrial Adaptation
+- ch34/chordates — Chordate Characteristics and Invertebrate Chordates
+- ch34/gnathostomes — Gnathostomes and the Evolution of Jaws
+- ch34/hominins — Human Evolution and Hominins
+- ch34/mammals — Mammalian Evolution and Diversity
+- ch34/tetrapods — Tetrapods and the Colonization of Land
+- ch34/vertebrates — The Origin of Vertebrates and Jawless Fishes
 
 ## ch35 — Vascular Plant Structure, Growth, and Development
-- ch35/meristems_and_growth — Meristems and Plant Growth
-- ch35/plant_development — Plant Development, Morphogenesis, and Pattern Formation
-- ch35/plant_organs_tissues_cells — Plant Organs, Tissues, and Cells
-- ch35/primary_growth — Primary Growth and Anatomy
-- ch35/secondary_growth — Secondary Growth and Wood Formation
+- ch35/meristems-and-growth — Meristems and Plant Growth
+- ch35/plant-development — Plant Development, Morphogenesis, and Pattern Formation
+- ch35/plant-organs-tissues-cells — Plant Organs, Tissues, and Cells
+- ch35/primary-growth — Primary Growth and Anatomy
+- ch35/secondary-growth — Secondary Growth and Wood Formation
 
 ## ch36 — Resource Acquisition and Transport in Vascular Plants
 - ch36/long-distance-transport-xylem — Ascent of Xylem Sap (Cohesion-Tension Hypothesis)
@@ -320,11 +320,11 @@ wiki changes.
 - ch36/water-potential — Water Potential and Osmosis
 
 ## ch37 — Soil and Plant Nutrition
-- ch37/c01_soil_composition — Soil Composition and Cation Exchange
-- ch37/c02_plant_macronutrients_micronutrients — Plant Macronutrients and Micronutrients
-- ch37/c03_nitrogen_cycle_and_fixation — Soil Bacteria and the Nitrogen Cycle
-- ch37/c04_mycorrhizae — Mycorrhizal Associations
-- ch37/c05_unusual_nutritional_adaptations — Unusual Nutritional Adaptations (Epiphytes, Parasites, Carnivores)
+- ch37/soil-composition — Soil Composition and Cation Exchange
+- ch37/plant-macronutrients-micronutrients — Plant Macronutrients and Micronutrients
+- ch37/nitrogen-cycle-and-fixation — Soil Bacteria and the Nitrogen Cycle
+- ch37/mycorrhizae — Mycorrhizal Associations
+- ch37/unusual-nutritional-adaptations — Unusual Nutritional Adaptations (Epiphytes, Parasites, Carnivores)
 
 ## ch38 — Angiosperm Reproduction and Biotechnology
 - ch38/angiosperm-life-cycle — The Angiosperm Life Cycle and Double Fertilization
@@ -335,29 +335,29 @@ wiki changes.
 - ch38/seed-development-and-dormancy — Seed Development and Dormancy
 
 ## ch39 — Plant Responses to Internal and External Signals
-- ch39/photomorphogenesis_and_photoreceptors — Photomorphogenesis and Photoreceptors
-- ch39/photoperiodism_and_flowering — Photoperiodism and Flowering
-- ch39/plant_defenses_against_herbivores — Plant Defenses Against Herbivores
-- ch39/plant_hormones — Plant Hormones
-- ch39/plant_immunity_and_pathogen_defense — Plant Immunity and Pathogen Defense
-- ch39/plant_responses_to_abiotic_stress — Plant Responses to Abiotic Stress
-- ch39/plant_tropisms_and_mechanical_responses — Plant Tropisms and Mechanical Responses
-- ch39/signal_transduction_in_plants — Signal Transduction in Plants
+- ch39/photomorphogenesis-and-photoreceptors — Photomorphogenesis and Photoreceptors
+- ch39/photoperiodism-and-flowering — Photoperiodism and Flowering
+- ch39/plant-defenses-against-herbivores — Plant Defenses Against Herbivores
+- ch39/plant-hormones — Plant Hormones
+- ch39/plant-immunity-and-pathogen-defense — Plant Immunity and Pathogen Defense
+- ch39/plant-responses-to-abiotic-stress — Plant Responses to Abiotic Stress
+- ch39/plant-tropisms-and-mechanical-responses — Plant Tropisms and Mechanical Responses
+- ch39/signal-transduction-in-plants — Signal Transduction in Plants
 
 ## ch40 — Basic Principles of Animal Form and Function
-- ch40/c40_1_animal_form_function — Animal Form, Function, and Exchange
-- ch40/c40_2_animal_tissues — Animal Tissues: Epithelial, Connective, Muscle, and Nervous
-- ch40/c40_3_homeostasis — Homeostasis and Feedback Control
-- ch40/c40_4_thermoregulation — Thermoregulation
-- ch40/c40_5_bioenergetics — Animal Bioenergetics and Metabolic Rate
+- ch40/animal-form-function — Animal Form, Function, and Exchange
+- ch40/animal-tissues — Animal Tissues: Epithelial, Connective, Muscle, and Nervous
+- ch40/homeostasis — Homeostasis and Feedback Control
+- ch40/thermoregulation — Thermoregulation
+- ch40/bioenergetics — Animal Bioenergetics and Metabolic Rate
 
 ## ch41 — Animal Nutrition
-- ch41/concept_essential_nutrients — Essential Nutrients and Dietary Requirements
-- ch41/concept_evolutionary_adaptations_digestion — Evolutionary Adaptations of Vertebrate Digestive Systems
-- ch41/concept_food_processing_stages — Stages of Food Processing and Digestive Compartments
-- ch41/concept_mammalian_digestion — Mammalian Digestive System: Oral Cavity and Stomach
-- ch41/concept_regulation_digestion_appetite — Homeostatic Regulation of Digestion, Energy Storage, and Appetite
-- ch41/concept_small_intestine_absorption — Digestion and Absorption in the Small Intestine
+- ch41/essential-nutrients — Essential Nutrients and Dietary Requirements
+- ch41/evolutionary-adaptations-digestion — Evolutionary Adaptations of Vertebrate Digestive Systems
+- ch41/food-processing-stages — Stages of Food Processing and Digestive Compartments
+- ch41/mammalian-digestion — Mammalian Digestive System: Oral Cavity and Stomach
+- ch41/regulation-digestion-appetite — Homeostatic Regulation of Digestion, Energy Storage, and Appetite
+- ch41/small-intestine-absorption — Digestion and Absorption in the Small Intestine
 
 ## ch42 — Circulation and Gas Exchange
 - ch42/blood-components — Blood Composition and Clotting
@@ -377,12 +377,12 @@ wiki changes.
 - ch43/lymphocyte-development — Lymphocyte Development and Clonal Selection
 
 ## ch44 — Osmoregulation and Excretion
-- ch44/hormonal_control_osmoregulation — Hormonal Control of Osmoregulation
-- ch44/invertebrate_excretion — Invertebrate Excretory Systems
-- ch44/nephron_function — Nephron Function & The Two-Solute Model
-- ch44/nitrogenous_wastes — Nitrogenous Wastes
-- ch44/osmoregulation_basics — Principles of Osmoregulation
-- ch44/vertebrate_kidney_anatomy — Vertebrate Kidney Anatomy
+- ch44/hormonal-control-osmoregulation — Hormonal Control of Osmoregulation
+- ch44/invertebrate-excretion — Invertebrate Excretory Systems
+- ch44/nephron-function — Nephron Function & The Two-Solute Model
+- ch44/nitrogenous-wastes — Nitrogenous Wastes
+- ch44/osmoregulation-basics — Principles of Osmoregulation
+- ch44/vertebrate-kidney-anatomy — Vertebrate Kidney Anatomy
 
 ## ch45 — Hormones and the Endocrine System
 - ch45/adrenal-glands — Adrenal Glands and Stress Response
@@ -395,7 +395,7 @@ wiki changes.
 - ch46/anatomy — Human Reproductive Anatomy
 - ch46/contraception — Contraception and Reproductive Technologies
 - ch46/gametogenesis — Gametogenesis
-- ch46/hormonal_control — Hormonal Control of Reproductive Cycles
+- ch46/hormonal-control — Hormonal Control of Reproductive Cycles
 - ch46/pregnancy — Fertilization, Pregnancy, and Birth
 - ch46/strategies — Animal Reproduction Strategies
 
@@ -413,13 +413,13 @@ wiki changes.
 - ch48/synaptic-transmission — Synaptic Transmission and Neurotransmitters
 
 ## ch49 — Nervous Systems
-- ch49/cerebral_cortex_lobes — Cerebral Cortex Lobes and Processing
-- ch49/glial_cells — Glial Cells
-- ch49/language_lateralization — Language and Lateralization
-- ch49/nervous_system_disorders — Nervous System Disorders
-- ch49/nervous_system_organization — Nervous System Organization
-- ch49/neuronal_plasticity_ltp — Neuronal Plasticity and Long-Term Potentiation (LTP)
-- ch49/vertebrate_brain_regions — Vertebrate Brain Regions
+- ch49/cerebral-cortex-lobes — Cerebral Cortex Lobes and Processing
+- ch49/glial-cells — Glial Cells
+- ch49/language-lateralization — Language and Lateralization
+- ch49/nervous-system-disorders — Nervous System Disorders
+- ch49/nervous-system-organization — Nervous System Organization
+- ch49/neuronal-plasticity-ltp — Neuronal Plasticity and Long-Term Potentiation (LTP)
+- ch49/vertebrate-brain-regions — Vertebrate Brain Regions
 
 ## ch50 — Sensory and Motor Mechanisms
 - ch50/chemoreception-other-senses — Chemoreception and Other Senses

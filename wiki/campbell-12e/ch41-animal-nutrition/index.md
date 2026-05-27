@@ -4,12 +4,12 @@ This chapter explores how animals fulfill their nutritional requirements, from f
 
 ## Concepts
 
-1. **[Essential Nutrients and Dietary Requirements](concepts/concept_essential_nutrients.md)**: Details the four classes of essential nutrients (amino acids, fatty acids, vitamins, minerals) and the physiological consequences of malnutrition versus undernourishment.
-2. **[Stages of Food Processing and Digestive Compartments](concepts/concept_food_processing_stages.md)**: Outlines ingestion, digestion, absorption, and elimination, contrasting intracellular digestion with extracellular digestion in gastrovascular cavities and alimentary canals.
-3. **[Mammalian Digestive System: Oral Cavity and Stomach](concepts/concept_mammalian_digestion.md)**: Traces the pathway of food into the stomach, focusing on the biochemical mechanics of gastric juice (HCl and pepsin) and protection against self-digestion.
-4. **[Digestion and Absorption in the Small Intestine](concepts/concept_small_intestine_absorption.md)**: Covers the vital enzymatic contributions of the pancreas and liver, and the distinct absorptive pathways for water-soluble nutrients versus dietary fats.
-5. **[Evolutionary Adaptations of Vertebrate Digestive Systems](concepts/concept_evolutionary_adaptations_digestion.md)**: Correlates dentition and alimentary canal dimensions with diet, highlighting mutualistic relationships with the microbiome in herbivores (e.g., ruminants, hindgut fermenters).
-6. **[Homeostatic Regulation of Digestion, Energy Storage, and Appetite](concepts/concept_regulation_digestion_appetite.md)**: Details the hormonal feedback loops governing digestive secretions, glucose homeostasis (insulin/glucagon), and satiety (ghrelin, leptin, PYY).
+1. **[Essential Nutrients and Dietary Requirements](concepts/essential-nutrients.md)**: Details the four classes of essential nutrients (amino acids, fatty acids, vitamins, minerals) and the physiological consequences of malnutrition versus undernourishment.
+2. **[Stages of Food Processing and Digestive Compartments](concepts/food-processing-stages.md)**: Outlines ingestion, digestion, absorption, and elimination, contrasting intracellular digestion with extracellular digestion in gastrovascular cavities and alimentary canals.
+3. **[Mammalian Digestive System: Oral Cavity and Stomach](concepts/mammalian-digestion.md)**: Traces the pathway of food into the stomach, focusing on the biochemical mechanics of gastric juice (HCl and pepsin) and protection against self-digestion.
+4. **[Digestion and Absorption in the Small Intestine](concepts/small-intestine-absorption.md)**: Covers the vital enzymatic contributions of the pancreas and liver, and the distinct absorptive pathways for water-soluble nutrients versus dietary fats.
+5. **[Evolutionary Adaptations of Vertebrate Digestive Systems](concepts/evolutionary-adaptations-digestion.md)**: Correlates dentition and alimentary canal dimensions with diet, highlighting mutualistic relationships with the microbiome in herbivores (e.g., ruminants, hindgut fermenters).
+6. **[Homeostatic Regulation of Digestion, Energy Storage, and Appetite](concepts/regulation-digestion-appetite.md)**: Details the hormonal feedback loops governing digestive secretions, glucose homeostasis (insulin/glucagon), and satiety (ghrelin, leptin, PYY).
 
 ## Key Figures
 

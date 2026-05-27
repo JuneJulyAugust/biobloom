@@ -7,7 +7,7 @@ This chapter explores the immense diversity of animal reproductive strategies, c
 - [Animal Reproduction Strategies](concepts/strategies.md)
 - [Human Reproductive Anatomy](concepts/anatomy.md)
 - [Gametogenesis](concepts/gametogenesis.md)
-- [Hormonal Control of Reproductive Cycles](concepts/hormonal_control.md)
+- [Hormonal Control of Reproductive Cycles](concepts/hormonal-control.md)
 - [Fertilization, Pregnancy, and Birth](concepts/pregnancy.md)
 - [Contraception and Reproductive Technologies](concepts/contraception.md)
 

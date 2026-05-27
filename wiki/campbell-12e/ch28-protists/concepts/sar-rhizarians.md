@@ -1,5 +1,5 @@
 ---
-id: "sar-rhizarians"
+id: sar-rhizarians
 type: "structure"
 title: "SAR Clade: Rhizarians"
 chapter: "28"

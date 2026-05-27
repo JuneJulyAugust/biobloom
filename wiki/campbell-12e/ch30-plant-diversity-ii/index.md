@@ -4,12 +4,12 @@
 This chapter covers the evolutionary milestones that enabled seed plants to become the dominant producers on land. It explores the key terrestrial adaptations of seeds and pollen, the massive reduction of the gametophyte generation, and the structural innovations of gymnosperms and angiosperms. Special focus is given to the life cycles of pines and flowering plants, the coevolution of flowers/fruits with animals, and the critical importance of seed plants to human welfare.
 
 ## Concept Pages
-*   [Seeds and Pollen as Terrestrial Adaptations](concepts/concept_seed_pollen_evolution.md)
-*   [Gymnosperms: Diversity and Life Cycle](concepts/concept_gymnosperms.md)
-*   [Angiosperm Flowers: Reproductive Adaptations](concepts/concept_angiosperm_flowers.md)
-*   [Angiosperm Life Cycle and Double Fertilization](concepts/concept_angiosperm_life_cycle_double_fertilization.md)
-*   [Fruits and Seed Dispersal](concepts/concept_fruits_seed_dispersal.md)
-*   [Seed Plants and Human Welfare](concepts/concept_seed_plants_human_welfare.md)
+*   [Seeds and Pollen as Terrestrial Adaptations](concepts/seed-pollen-evolution.md)
+*   [Gymnosperms: Diversity and Life Cycle](concepts/gymnosperms.md)
+*   [Angiosperm Flowers: Reproductive Adaptations](concepts/angiosperm-flowers.md)
+*   [Angiosperm Life Cycle and Double Fertilization](concepts/angiosperm-life-cycle-double-fertilization.md)
+*   [Fruits and Seed Dispersal](concepts/fruits-seed-dispersal.md)
+*   [Seed Plants and Human Welfare](concepts/seed-plants-human-welfare.md)
 
 ## Figure Pages
 *   [Figure 30.3: From ovule to seed in a gymnosperm](figures/figure_30_3.md)

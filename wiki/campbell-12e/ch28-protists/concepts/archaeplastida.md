@@ -1,5 +1,5 @@
 ---
-id: "archaeplastida"
+id: archaeplastida
 type: "structure"
 title: "Archaeplastida: Red and Green Algae"
 chapter: "28"

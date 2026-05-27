@@ -10,7 +10,7 @@ learning_objectives:
 usabo_relevance: medium
 related:
   - gametogenesis
-  - hormonal_control
+  - hormonal-control
 source_anchors:
   - "[book_page 1025]"
   - "[book_page 1026]"
@@ -72,4 +72,4 @@ Knowledge of reproductive anatomy is essential for understanding fertility, game
 
 ## Related
 - gametogenesis
-- hormonal_control
+- hormonal-control

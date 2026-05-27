@@ -9,7 +9,7 @@ learning_objectives:
   - Describe reproductive technologies like IVF and prenatal diagnostics.
 usabo_relevance: low
 related:
-  - hormonal_control
+  - hormonal-control
   - pregnancy
 source_anchors:
   - "[book_page 1037]"
@@ -65,5 +65,5 @@ Understanding contraception directly applies knowledge of the HPG axis and repro
 - Look out for questions asking which contraceptive method provides protection against STIs (only barrier methods like condoms).
 
 ## Related
-- hormonal_control
+- hormonal-control
 - pregnancy

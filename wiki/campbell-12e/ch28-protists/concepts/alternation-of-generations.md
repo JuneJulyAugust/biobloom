@@ -1,5 +1,5 @@
 ---
-id: "alternation-of-generations"
+id: alternation-of-generations
 type: "process"
 title: "Alternation of Generations in Brown Algae"
 chapter: "28"

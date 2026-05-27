@@ -1,5 +1,5 @@
 ---
-id: "unikonta-amoebozoans"
+id: unikonta-amoebozoans
 type: "structure"
 title: "Unikonta: Amoebozoans"
 chapter: "28"

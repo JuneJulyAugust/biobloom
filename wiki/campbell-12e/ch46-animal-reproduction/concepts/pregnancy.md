@@ -10,7 +10,7 @@ learning_objectives:
 usabo_relevance: medium
 related:
   - anatomy
-  - hormonal_control
+  - hormonal-control
 source_anchors:
   - "[book_page 1035]"
   - "[book_page 1036]"
@@ -78,4 +78,4 @@ Labor occurs in three stages:
 
 ## Related
 - anatomy
-- hormonal_control
+- hormonal-control

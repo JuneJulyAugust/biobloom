@@ -37,13 +37,13 @@
 - **Misconception:** Estradiol only ever acts as a negative feedback inhibitor on the hypothalamus and pituitary.
 - **Correction:** While low levels of estradiol exert negative feedback, the massive spike in estradiol right before ovulation acts via positive feedback to cause the LH surge required for ovulation.
 - **Family:** Endocrine Feedback Loops
-- **Linked Concept:** [Hormonal Control of Reproductive Cycles](../concepts/hormonal_control.md)
+- **Linked Concept:** [Hormonal Control of Reproductive Cycles](../concepts/hormonal-control.md)
 
 <a id="menstruation-trigger"></a>
 - **Misconception:** Menstruation occurs because reproductive hormone levels rise too high.
 - **Correction:** Menstruation is triggered by the rapid *drop* in ovarian hormones (estradiol and progesterone) when the corpus luteum disintegrates.
 - **Family:** Endocrine Regulation
-- **Linked Concept:** [Hormonal Control of Reproductive Cycles](../concepts/hormonal_control.md)
+- **Linked Concept:** [Hormonal Control of Reproductive Cycles](../concepts/hormonal-control.md)
 
 <a id="fetal-blood-mixing"></a>
 - **Misconception:** The mother's blood flows directly into the fetus's circulatory system.

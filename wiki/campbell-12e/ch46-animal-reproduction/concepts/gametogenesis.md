@@ -10,7 +10,7 @@ learning_objectives:
 usabo_relevance: high
 related:
   - anatomy
-  - hormonal_control
+  - hormonal-control
 source_anchors:
   - "[book_page 1027]"
   - "[book_page 1028]"
@@ -76,4 +76,4 @@ The fundamental differences in gametogenesis between sexes underlie the divergen
 
 ## Related
 - anatomy
-- hormonal_control
+- hormonal-control

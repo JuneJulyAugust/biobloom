@@ -10,14 +10,14 @@ Plants, despite being sessile, are highly responsive to their environments. Beca
 
 ## Core Concepts
 
-* **[Signal Transduction in Plants](concepts/signal_transduction_in_plants.md)**: The foundational pathways (Reception \(\rightarrow\) Transduction \(\rightarrow\) Response) by which plants process internal and external cues.
-* **[Plant Hormones](concepts/plant_hormones.md)**: The chemical messengers (Auxin, Cytokinins, Gibberellins, ABA, Ethylene) that coordinate growth, development, and responses to stimuli.
-* **[Photomorphogenesis and Photoreceptors](concepts/photomorphogenesis_and_photoreceptors.md)**: How plants use blue-light receptors and phytochromes to detect the presence, direction, intensity, and wavelength of light.
-* **[Photoperiodism and Flowering](concepts/photoperiodism_and_flowering.md)**: How plants use the length of the night to measure seasons and time their flowering.
-* **[Plant Tropisms and Mechanical Responses](concepts/plant_tropisms_and_mechanical_responses.md)**: Growth and movement in response to gravity (gravitropism) and touch (thigmotropism).
-* **[Plant Responses to Abiotic Stress](concepts/plant_responses_to_abiotic_stress.md)**: Physiological adaptations to non-living stresses like drought, flooding, salt, heat, and cold.
-* **[Plant Immunity and Pathogen Defense](concepts/plant_immunity_and_pathogen_defense.md)**: The two-tiered immune system (PTI and ETI) and systemic acquired resistance (SAR).
-* **[Plant Defenses Against Herbivores](concepts/plant_defenses_against_herbivores.md)**: A multi-level defense strategy, ranging from molecular toxins to community-level recruitment of predatory wasps.
+* **[Signal Transduction in Plants](concepts/signal-transduction-in-plants.md)**: The foundational pathways (Reception \(\rightarrow\) Transduction \(\rightarrow\) Response) by which plants process internal and external cues.
+* **[Plant Hormones](concepts/plant-hormones.md)**: The chemical messengers (Auxin, Cytokinins, Gibberellins, ABA, Ethylene) that coordinate growth, development, and responses to stimuli.
+* **[Photomorphogenesis and Photoreceptors](concepts/photomorphogenesis-and-photoreceptors.md)**: How plants use blue-light receptors and phytochromes to detect the presence, direction, intensity, and wavelength of light.
+* **[Photoperiodism and Flowering](concepts/photoperiodism-and-flowering.md)**: How plants use the length of the night to measure seasons and time their flowering.
+* **[Plant Tropisms and Mechanical Responses](concepts/plant-tropisms-and-mechanical-responses.md)**: Growth and movement in response to gravity (gravitropism) and touch (thigmotropism).
+* **[Plant Responses to Abiotic Stress](concepts/plant-responses-to-abiotic-stress.md)**: Physiological adaptations to non-living stresses like drought, flooding, salt, heat, and cold.
+* **[Plant Immunity and Pathogen Defense](concepts/plant-immunity-and-pathogen-defense.md)**: The two-tiered immune system (PTI and ETI) and systemic acquired resistance (SAR).
+* **[Plant Defenses Against Herbivores](concepts/plant-defenses-against-herbivores.md)**: A multi-level defense strategy, ranging from molecular toxins to community-level recruitment of predatory wasps.
 
 ## Key Themes
 * **Signal Amplification**: Small stimuli or trace amounts of hormones can induce massive physiological changes via second messengers and enzyme cascades.

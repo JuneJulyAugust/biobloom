@@ -1,5 +1,5 @@
 ---
-id: "excavata"
+id: excavata
 type: "structure"
 title: "Excavata: Diplomonads, Parabasalids, and Euglenozoans"
 chapter: "28"

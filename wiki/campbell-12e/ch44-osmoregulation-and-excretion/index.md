@@ -10,12 +10,12 @@ This chapter covers the physiological mechanisms animals use to maintain osmotic
 
 ## Concepts
 
-- [Principles of Osmoregulation](./concepts/osmoregulation_basics.md)
-- [Nitrogenous Wastes](./concepts/nitrogenous_wastes.md)
-- [Invertebrate Excretory Systems](./concepts/invertebrate_excretion.md)
-- [Vertebrate Kidney Anatomy](./concepts/vertebrate_kidney_anatomy.md)
-- [Nephron Function & The Two-Solute Model](./concepts/nephron_function.md)
-- [Hormonal Control of Osmoregulation](./concepts/hormonal_control_osmoregulation.md)
+- [Principles of Osmoregulation](./concepts/osmoregulation-basics.md)
+- [Nitrogenous Wastes](./concepts/nitrogenous-wastes.md)
+- [Invertebrate Excretory Systems](./concepts/invertebrate-excretion.md)
+- [Vertebrate Kidney Anatomy](./concepts/vertebrate-kidney-anatomy.md)
+- [Nephron Function & The Two-Solute Model](./concepts/nephron-function.md)
+- [Hormonal Control of Osmoregulation](./concepts/hormonal-control-osmoregulation.md)
 
 ## Key Pathways & Diagrams
 - **Sandy Inland Mouse Water Balance:** Demonstrates extreme homeostatic regulation in a desert environment.

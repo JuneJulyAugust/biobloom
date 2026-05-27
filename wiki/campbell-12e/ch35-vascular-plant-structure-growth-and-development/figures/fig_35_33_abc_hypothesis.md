@@ -3,7 +3,7 @@ figure_id: fig_35_33
 title: "The ABC hypothesis for the functioning of genes in flower development"
 chapter: "35"
 related_concepts:
-  - plant_development
+  - plant-development
 ---
 
 ## Figure Description

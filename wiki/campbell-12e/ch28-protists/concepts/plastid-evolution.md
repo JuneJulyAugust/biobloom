@@ -1,5 +1,5 @@
 ---
-id: "plastid-evolution"
+id: plastid-evolution
 type: "process"
 title: "Plastid Evolution: Primary and Secondary Endosymbiosis"
 chapter: "28"

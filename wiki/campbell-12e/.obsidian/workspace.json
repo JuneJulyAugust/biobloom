@@ -11,14 +11,10 @@
             "id": "90c661830b9da205",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "concept_essential_nutrients"
+              "title": "New tab"
             }
           }
         ]
@@ -94,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for concept_essential_nutrients"
+              "title": "Backlinks"
             }
           },
           {
@@ -113,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ch41-animal-nutrition/concepts/concept_essential_nutrients.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from concept_essential_nutrients"
+              "title": "Outgoing links"
             }
           },
           {
@@ -185,32 +179,32 @@
   },
   "active": "124a8e868547d687",
   "lastOpenFiles": [
-    "ch27-bacteria-and-archaea/concepts/prokaryotic-ecological-impact.md",
-    "ch27-bacteria-and-archaea/concepts/prokaryotic-lineages.md",
-    "ch27-bacteria-and-archaea/concepts/prokaryotic-metabolic-adaptations.md",
-    "ch27-bacteria-and-archaea/concepts/prokaryotic-genetic-diversity.md",
-    "ch27-bacteria-and-archaea/concepts/prokaryote-structure.md",
-    "ch31-fungi/concepts/concept_31.1_fungi_nutrition_structure.md",
-    "ch30-plant-diversity-ii/concepts/concept_angiosperm_flowers.md",
-    "ch56-conservation-biology-and-global-change/index.md",
-    "ch56-conservation-biology-and-global-change/misconceptions.md",
-    "ch56-conservation-biology-and-global-change/concepts/conservation-strategies.md",
-    "ch56-conservation-biology-and-global-change/concepts/global-climate-change.md",
-    "ch56-conservation-biology-and-global-change/concepts/invasive-species.md",
-    "ch56-conservation-biology-and-global-change/concepts/habitat-loss-fragmentation.md",
-    "ch56-conservation-biology-and-global-change/concepts/biodiversity-threats.md",
-    "ch55-ecosystems-and-restoration-ecology/index.md",
-    "ch55-ecosystems-and-restoration-ecology/misconceptions.md",
-    "ch55-ecosystems-and-restoration-ecology/figures/figure-55-14-nitrogen-cycle.md",
-    "ch55-ecosystems-and-restoration-ecology/concepts/restoration-ecology.md",
-    "ch55-ecosystems-and-restoration-ecology/concepts/human-impact-nutrients.md",
-    "ch55-ecosystems-and-restoration-ecology/concepts/biogeochemical-cycles.md",
-    "ch55-ecosystems-and-restoration-ecology/concepts/trophic-efficiency.md",
-    "ch55-ecosystems-and-restoration-ecology/concepts/energy-flow-productivity.md",
-    "ch50-sensory-and-motor-mechanisms/index.md",
-    "ch50-sensory-and-motor-mechanisms/misconceptions.md",
-    "ch50-sensory-and-motor-mechanisms/figures/figure-50-26-sarcomere-structure.md",
-    "ch50-sensory-and-motor-mechanisms/concepts/locomotion-skeletal-systems.md",
+    "ch49-nervous-systems/concepts/vertebrate-brain-regions.md",
+    "ch49-nervous-systems/concepts/neuronal-plasticity-ltp.md",
+    "ch49-nervous-systems/concepts/nervous-system-organization.md",
+    "ch49-nervous-systems/concepts/nervous-system-disorders.md",
+    "ch49-nervous-systems/concepts/language-lateralization.md",
+    "ch49-nervous-systems/concepts/glial-cells.md",
+    "ch49-nervous-systems/concepts/cerebral-cortex-lobes.md",
+    "ch46-animal-reproduction/concepts/hormonal-control.md",
+    "ch44-osmoregulation-and-excretion/concepts/vertebrate-kidney-anatomy.md",
+    "ch44-osmoregulation-and-excretion/concepts/osmoregulation-basics.md",
+    "ch44-osmoregulation-and-excretion/concepts/nitrogenous-wastes.md",
+    "ch44-osmoregulation-and-excretion/concepts/nephron-function.md",
+    "ch44-osmoregulation-and-excretion/concepts/invertebrate-excretion.md",
+    "ch44-osmoregulation-and-excretion/concepts/hormonal-control-osmoregulation.md",
+    "ch41-animal-nutrition/concepts/small-intestine-absorption.md",
+    "ch41-animal-nutrition/concepts/regulation-digestion-appetite.md",
+    "ch41-animal-nutrition/concepts/mammalian-digestion.md",
+    "ch41-animal-nutrition/concepts/food-processing-stages.md",
+    "ch41-animal-nutrition/concepts/evolutionary-adaptations-digestion.md",
+    "ch41-animal-nutrition/concepts/essential-nutrients.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/bioenergetics.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/thermoregulation.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/homeostasis.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/animal-tissues.md",
+    "ch40-basic-principles-of-animal-form-and-function/concepts/animal-form-function.md",
+    "ch39-plant-responses-to-internal-and-external-signals/concepts/signal-transduction-in-plants.md",
     "ch56-conservation-biology-and-global-change/figures",
     "ch56-conservation-biology-and-global-change/concepts",
     "ch56-conservation-biology-and-global-change",

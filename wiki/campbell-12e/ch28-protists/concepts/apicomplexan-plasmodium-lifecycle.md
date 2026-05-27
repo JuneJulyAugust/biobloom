@@ -1,5 +1,5 @@
 ---
-id: "apicomplexan-plasmodium-lifecycle"
+id: apicomplexan-plasmodium-lifecycle
 type: "process"
 title: "The Plasmodium Life Cycle: Malaria"
 chapter: "28"

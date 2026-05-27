@@ -1,5 +1,5 @@
 ---
-id: "sar-stramenopiles"
+id: sar-stramenopiles
 type: "structure"
 title: "SAR Clade: Stramenopiles"
 chapter: "28"

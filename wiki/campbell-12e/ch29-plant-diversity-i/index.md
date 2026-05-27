@@ -8,13 +8,13 @@ title: "Chapter 29: Plant Diversity I: How Plants Colonized Land"
 This chapter explores the monumental evolutionary transition of plants from aquatic green algae to terrestrial habitats. It outlines the specific derived traits that allowed plants to survive desiccation and gravity, the distinction between bryophytes (nonvascular) and early vascular plants, and the ecological consequences of these ancient colonizers—including their role in forming the first forests and drastically altering Earth's climate.
 
 ## Concept Pages
-- [Plant Origins and Charophyte Ancestry](concepts/plant_origins_charophytes.md)
-- [Derived Traits of Plants](concepts/plant_derived_traits.md)
-- [Alternation of Generations](concepts/alternation_of_generations.md)
-- [Bryophyte Life Cycle & Gametophyte Dominance](concepts/bryophyte_life_cycle.md)
-- [Bryophyte Diversity and Ecology](concepts/bryophyte_diversity_ecology.md)
-- [Origins and Traits of Vascular Plants](concepts/vascular_plant_traits.md)
-- [Seedless Vascular Plants and the First Forests](concepts/seedless_vascular_plants.md)
+- [Plant Origins and Charophyte Ancestry](concepts/plant-origins-charophytes.md)
+- [Derived Traits of Plants](concepts/plant-derived-traits.md)
+- [Alternation of Generations](concepts/alternation-of-generations.md)
+- [Bryophyte Life Cycle & Gametophyte Dominance](concepts/bryophyte-life-cycle.md)
+- [Bryophyte Diversity and Ecology](concepts/bryophyte-diversity-ecology.md)
+- [Origins and Traits of Vascular Plants](concepts/vascular-plant-traits.md)
+- [Seedless Vascular Plants and the First Forests](concepts/seedless-vascular-plants.md)
 
 ## Key Figures
 - [Figure 29.5: Alternation of Generations](figures/fig_29_5_alternation_of_generations.md)
