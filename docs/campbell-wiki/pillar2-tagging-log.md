@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 447 |
-| Remaining | 635 |
+| Tagged (`primary_chapter` set) | 497 |
+| Remaining | 585 |
 
 ---
 
@@ -46,9 +46,10 @@ against the catalog → commit.
 | 2018 | done | 50 Q |
 | 2017 | done | 50 Q |
 | 2016 | done | 50 Q |
-| 2003–2015 | not started | classifying descending (2015 next) |
+| 2015 | done | 50 Q |
+| 2003–2014 | not started | classifying descending (2014 next) |
 
-**Next action:** classify 2015, then 2014 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2014, then 2013 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -92,6 +93,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Population-genetic diversity, drift, and sex-ratio fitness questions → ch23 primary;
   behavior chapters are secondary only when the model is Hamilton's rule or mating
   strategy (Q37-Q43).
+
+### 2015 boundary calls
+- Experimental-control questions without a more specific biological mechanism use
+  ch01/scientific-inquiry as primary, with the organism chapter secondary only for
+  context (Q19).
+- Plant diversity questions split by tested rule: land-plant derived traits → ch29;
+  seed/spore and angiosperm dominance details → ch30; anatomy traits → ch35 (Q11-Q14).
+- Taxonomy true/false blocks use the organism chapter as primary when the named
+  clades carry the discriminating fact, with ch26 secondary for tree interpretation
+  (Q47-Q50).
 
 ---
 
