@@ -244,15 +244,15 @@ wiki changes.
 - ch27/prokaryotic-metabolic-adaptations — Prokaryotic Nutritional and Metabolic Adaptations
 
 ## ch28 — Protists
-- ch28/"alternation-of-generations" — Alternation of Generations in Brown Algae
-- ch28/"apicomplexan-plasmodium-lifecycle" — The Plasmodium Life Cycle: Malaria
-- ch28/"archaeplastida" — Archaeplastida: Red and Green Algae
-- ch28/"excavata" — Excavata: Diplomonads, Parabasalids, and Euglenozoans
-- ch28/"plastid-evolution" — Plastid Evolution: Primary and Secondary Endosymbiosis
-- ch28/"sar-alveolates" — SAR Clade: Alveolates
-- ch28/"sar-rhizarians" — SAR Clade: Rhizarians
-- ch28/"sar-stramenopiles" — SAR Clade: Stramenopiles
-- ch28/"unikonta-amoebozoans" — Unikonta: Amoebozoans
+- ch28/alternation-of-generations — Alternation of Generations in Brown Algae
+- ch28/apicomplexan-plasmodium-lifecycle — The Plasmodium Life Cycle: Malaria
+- ch28/archaeplastida — Archaeplastida: Red and Green Algae
+- ch28/excavata — Excavata: Diplomonads, Parabasalids, and Euglenozoans
+- ch28/plastid-evolution — Plastid Evolution: Primary and Secondary Endosymbiosis
+- ch28/sar-alveolates — SAR Clade: Alveolates
+- ch28/sar-rhizarians — SAR Clade: Rhizarians
+- ch28/sar-stramenopiles — SAR Clade: Stramenopiles
+- ch28/unikonta-amoebozoans — Unikonta: Amoebozoans
 
 ## ch29 — Plant Diversity I: How Plants Colonized Land
 - ch29/alternation_of_generations — Alternation of Generations
@@ -272,11 +272,11 @@ wiki changes.
 - ch30/concept_seed_pollen_evolution — Seeds and Pollen as Terrestrial Adaptations
 
 ## ch31 — Fungi
-- ch31/"concept_31.1_fungi_nutrition_structure" — Fungi Nutrition and Structure
-- ch31/"concept_31.2_fungi_reproduction" — Fungal Reproduction and Life Cycles
-- ch31/"concept_31.3_fungi_evolutionary_origin" — Evolutionary Origin of Fungi
-- ch31/"concept_31.4_fungal_lineages" — Fungal Lineages and Diversity
-- ch31/"concept_31.5_ecological_roles_fungi" — Ecological Roles and Human Uses of Fungi
+- ch31/concept_31.1_fungi_nutrition_structure — Fungi Nutrition and Structure
+- ch31/concept_31.2_fungi_reproduction — Fungal Reproduction and Life Cycles
+- ch31/concept_31.3_fungi_evolutionary_origin — Evolutionary Origin of Fungi
+- ch31/concept_31.4_fungal_lineages — Fungal Lineages and Diversity
+- ch31/concept_31.5_ecological_roles_fungi — Ecological Roles and Human Uses of Fungi
 
 ## ch32 — An Overview of Animal Diversity
 - ch32/animal-body-plans — Animal Body Plans and Cavities
