@@ -281,6 +281,24 @@ Use `pending` while the [Concept Wiki](../../docs/campbell-wiki/concept-wiki-des
 
 The legacy field name `campbell_links` is still valid in older records but should be migrated to `source_anchors.campbell` during review.
 
+### `primary_chapter` / `secondary_chapters` (pillar 2)
+
+Question→chapter map ([pillar 2 design](../../docs/superpowers/specs/2026-05-26-pillar2-question-chapter-map-design.md)).
+
+- `primary_chapter`: exactly one Campbell chapter slug (`ch01`..`ch56`, matching the
+  `wiki/campbell-12e/chNN-...` prefix) — the chapter the question *mainly* tests.
+  The sentinel `pending` (or an absent field) means "not yet tagged"; this is how
+  coverage is measured.
+- `secondary_chapters`: list of chapter slugs the question also draws on; `[]` when
+  none; most-relevant first.
+
+`source_anchors.campbell` entries (pillar 2) use the form `chXX/<concept-slug>`,
+where `<concept-slug>` is a concept page `id:` under
+`wiki/campbell-12e/chXX-.../concepts/`. List the concepts a question draws on
+(pointers only — full analysis is pillar 3). If a touched chapter has no concept
+page for the idea, list the chapter under `secondary_chapters` and omit a slug;
+never invent a slug. The legacy `campbell_links` field migrates here when touched.
+
 ## Aggregate Tables
 
 Subtopic and stage tables on other pages should follow this column order so they can be diffed against the analysis CSVs:
