@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 997 |
-| Remaining | 85 |
+| Tagged (`primary_chapter` set) | 1047 |
+| Remaining | 35 |
 
 ---
 
@@ -57,9 +57,10 @@ against the catalog → commit.
 | 2007 | done | 50 Q |
 | 2006 | done | 50 Q |
 | 2005 | done | 50 Q |
-| 2003–2004 | not started | classifying descending (2004 next) |
+| 2004 | done | 50 Q |
+| 2003 | not started | final pending year |
 
-**Next action:** classify 2004, then 2003. Per year: read raw stems →
+**Next action:** classify 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -210,6 +211,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Organism examples stay secondary when the actual answer is a cross-cutting rule:
   eosinophils → immunity primary with platyhelminth secondary, anadromous migration
   → behavior/foraging primary (Q21, Q44).
+
+### 2004 boundary calls
+- Hormone and nervous-system questions use the regulatory circuit as primary, with
+  organ examples secondary only when needed (cortisol feedback, parasympathetic
+  function, urine volume regulation; Q1, Q6, Q22).
+- Molecular-method items use ch20 as primary when the method interpretation is the
+  question itself (ethidium bromide gels, RNA blot expression assay; Q16, Q25).
+- Ecology examples keep mechanism primary: inverted biomass and productivity → ch55,
+  vole crowding/population growth → ch53, lake phytoplankton zones → ch52 (Q11, Q12,
+  Q31, Q36).
 
 ---
 
