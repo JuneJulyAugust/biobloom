@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 747 |
-| Remaining | 335 |
+| Tagged (`primary_chapter` set) | 797 |
+| Remaining | 285 |
 
 ---
 
@@ -52,9 +52,10 @@ against the catalog → commit.
 | 2012 | done | 50 Q |
 | 2011 | done | 50 Q |
 | 2010 | done | 50 Q |
-| 2003–2009 | not started | classifying descending (2009 next) |
+| 2009 | done | 50 Q |
+| 2003–2008 | not started | classifying descending (2008 next) |
 
-**Next action:** classify 2009, then 2008 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2008, then 2007 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -154,6 +155,17 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
   the tested cause, even when the example includes coral symbionts (Q19).
 - Multi-domain false-statement items are anchored to the answer-determining concept,
   not every true distractor domain (Q22, Q31, Q35).
+
+### 2009 boundary calls
+- Disregarded/ambiguous answer-key items still receive biology anchors when the stem
+  has a clear concept, but the key uncertainty remains in existing answer metadata
+  (Q26).
+- Physiological disease examples use the mechanism chapter as primary: Graves disease
+  → ch45 with immune disruption secondary; diabetic insulin response → ch45 with
+  kidney effects secondary (Q12, Q26).
+- Environmental-impact and ecosystem-chemistry items split by level: lawns/resource
+  use → ch56/ch55, stratified lake chemistry → ch52/ch55, ocean carbon/productivity
+  → ch55 (Q19, Q22, Q38, Q43).
 
 ---
 
