@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 897 |
-| Remaining | 185 |
+| Tagged (`primary_chapter` set) | 947 |
+| Remaining | 135 |
 
 ---
 
@@ -55,9 +55,10 @@ against the catalog → commit.
 | 2009 | done | 50 Q |
 | 2008 | done | 50 Q |
 | 2007 | done | 50 Q |
-| 2003–2006 | not started | classifying descending (2006 next) |
+| 2006 | done | 50 Q |
+| 2003–2005 | not started | classifying descending (2005 next) |
 
-**Next action:** classify 2006, then 2005 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2005, then 2004 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -187,6 +188,16 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Plant transport/storage questions split by tissue path: long-distance xylem → ch36,
   Golgi/cell-wall formation → ch06/ch35, root storage parenchyma → ch35/ch36
   (Q29-Q33).
+
+### 2006 boundary calls
+- General chemistry/quantitative items stay in early foundation chapters when no
+  organism-level concept controls the answer (Q4 first-order half-life, Q15 molarity).
+- Method examples defer to the biological mechanism when the method is incidental:
+  recombinant insulin → ch20 with endocrine secondary, phage sulfur labeling → virus
+  structure primary (Q1, Q7).
+- Physiology mechanism questions use the organ-system chapter as primary, with
+  molecular or neural anchors secondary only when they explain the mechanism (Q26,
+  Q28, Q30, Q34).
 
 ---
 
