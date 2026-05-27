@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 50 |
-| Remaining | 1032 |
+| Tagged (`primary_chapter` set) | 100 |
+| Remaining | 982 |
 
 ---
 
@@ -37,10 +37,12 @@ against the catalog → commit.
 
 | Year | Status | Notes |
 | --- | --- | --- |
-| 2024 | done | 50 Q classified; awaiting user quality sign-off |
-| 2003–2023 | not started | after validation sign-off |
+| 2024 | done | 50 Q; validation batch, user-approved |
+| 2023 | done | 50 Q |
+| 2003–2022 | not started | classifying descending (2022 next) |
 
-**Next action:** user reviews 2024 sample; on approval, classify 2023 (then earlier years).
+**Next action:** classify 2022, then 2021 … down to 2003. Per year: read raw stems →
+classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
 - Western blot / gel technique that hinges on a biology concept → primary = the
