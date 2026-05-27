@@ -1,309 +1,260 @@
-# Pillar 2 — Question→Chapter Map (Ch6 Pilot) Implementation Plan
+# Pillar 2 — Question→Chapter Map (Model-Driven) Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Tag every Campbell-Ch6 USABO question with `primary_chapter` /
-`secondary_chapters` / concept anchors on its own question page, and produce the
-derived Ch6 chapter→questions view.
+**Goal:** Tag every USABO question with `primary_chapter` / `secondary_chapters` /
+concept anchors by having the model classify each question against a compact
+catalog of the Campbell wiki — reasoning, not keyword matching.
 
-**Architecture:** Question pages (`wiki/usabo-open-exam/questions/YYYY/QNN.md`)
-are the single source of truth. The chapter→questions list (`chapter-map.md`) is
-derived. Selection is keyword-scan over raw markdown (existing tags too sparse),
-then human/agent judgment per the structure-vs-process boundary rules. Tagging is
-judgment work, not unit-testable; each task is verified by grep/resolution checks.
+**Architecture:** Build a chapter+concept catalog from the wiki index pages. The
+model reads catalog + question (stem/options) and returns primary/secondary/concept
+slugs, written to the question page frontmatter (single source of truth). Runs in
+year-batches; validate on one year, then scale. Resumable via the tagging log.
 
-**Tech Stack:** Markdown + YAML frontmatter; bash (grep) for scanning and
-verification. No new runtime code in the pilot (chapter-map generator deferred).
+**Tech Stack:** Markdown + YAML frontmatter; bash (grep) for catalog build and
+verification. Agent-driven classification in-session (no API script in this plan).
 
 **Spec:** [2026-05-26-pillar2-question-chapter-map-design.md](../specs/2026-05-26-pillar2-question-chapter-map-design.md)
-**Log:** [pillar2-tagging-log.md](../../campbell-wiki/pillar2-tagging-log.md) — update as you go; it is the resume anchor.
+**Log:** [pillar2-tagging-log.md](../../campbell-wiki/pillar2-tagging-log.md) — resume anchor; update per year-batch.
 
 ---
 
 ## File map
 
-- Modify: `wiki/usabo-open-exam/schema.md` — document the three fields.
-- Modify (many): `wiki/usabo-open-exam/questions/YYYY/QNN.md` — frontmatter only,
-  for Ch6-primary questions and questions where Ch6 is secondary.
-- Create: `wiki/usabo-open-exam/chapter-map.md` — derived Ch6 section.
-- Modify: `docs/campbell-wiki/pillar2-tagging-log.md` — candidates, decisions, status.
+- Done: `wiki/usabo-open-exam/schema.md` — fields documented (Task 1, committed).
+- Create: `wiki/usabo-open-exam/chapter-catalog.md` — grounding catalog (Task 2).
+- Modify (many): `wiki/usabo-open-exam/questions/YYYY/QNN.md` — frontmatter only.
+- Create: `wiki/usabo-open-exam/chapter-map.md` — derived view (Task 5).
+- Modify: `docs/campbell-wiki/pillar2-tagging-log.md` — per-year status + coverage.
 
-Reference (read-only): `raw/usabo-open-exam/markdown/*/*.md` (full stems),
-`wiki/campbell-12e/ch06-a-tour-of-the-cell/concepts/*.md` (concept slugs).
-
-Valid Ch6 concept slugs (for `source_anchors.campbell` as `ch06/<slug>`):
-`microscopy-and-cell-study`, `surface-area-to-volume`,
-`prokaryotic-vs-eukaryotic-cells`, `nucleus-and-ribosomes`, `endomembrane-system`,
-`mitochondria-and-chloroplasts`, `cytoskeleton`,
-`extracellular-structures-and-junctions`.
+Read-only grounding: `wiki/campbell-12e/index.md`, each
+`wiki/campbell-12e/chNN-.../index.md`, concept `id:`/`title:` frontmatter.
 
 ---
 
-## Task 1: Document the new fields in schema.md
+## Task 1: Schema fields — DONE
+
+Committed (`docs(schema): add pillar 2 primary_chapter/secondary_chapters fields`).
+No action.
+
+---
+
+## Task 2: Build the chapter+concept catalog
 
 **Files:**
-- Modify: `wiki/usabo-open-exam/schema.md`
+- Create: `wiki/usabo-open-exam/chapter-catalog.md`
 
-- [ ] **Step 1: Confirm current state**
+- [ ] **Step 1: Extract chapter slugs + titles**
 
-Run: `grep -n "primary_chapter\|secondary_chapters" wiki/usabo-open-exam/schema.md`
-Expected: no output (fields not documented yet).
+```bash
+for d in wiki/campbell-12e/ch*/; do
+  slug=$(basename "$d" | grep -oE '^ch[0-9]{2}');
+  title=$(grep -m1 '^title:' "$d/index.md" | sed 's/^title: *//; s/"//g');
+  echo "$slug — $title";
+done | sort
+```
 
-- [ ] **Step 2: Add the fields to the Per-Question Record section**
+- [ ] **Step 2: Extract each chapter's concept slugs + one-line descriptions**
 
-In `wiki/usabo-open-exam/schema.md`, add a new subsection after the
-`### source_anchors` block:
+For each chapter dir, read concept `id:` and `title:`, plus the one-line summary
+already present in the chapter `index.md` "Concept Pages" list. Pull descriptions:
+
+```bash
+for d in wiki/campbell-12e/ch*/concepts/; do
+  for f in "$d"*.md; do
+    id=$(grep -m1 '^id:' "$f" | sed 's/^id: *//');
+    chap=$(grep -m1 '^chapter:' "$f" | sed 's/^chapter: *//');
+    title=$(grep -m1 '^title:' "$f" | sed 's/^title: *//');
+    echo "$chap/$id — $title";
+  done;
+done | sort
+```
+
+- [ ] **Step 3: Write the catalog**
+
+Create `wiki/usabo-open-exam/chapter-catalog.md`. One block per chapter (slug +
+title), then its concepts as `chXX/slug — short description`. Prefer the richer
+one-line descriptions from each chapter `index.md` "Concept Pages" list over bare
+titles where available. Header note:
 
 ```markdown
-### `primary_chapter` / `secondary_chapters` (pillar 2)
+# Campbell Chapter + Concept Catalog (pillar 2 grounding)
 
-Question→chapter map ([pillar 2 design](../../docs/superpowers/specs/2026-05-26-pillar2-question-chapter-map-design.md)).
-
-- `primary_chapter`: exactly one Campbell chapter slug (`ch01`..`ch56`, matching the
-  `wiki/campbell-12e/chNN-...` prefix) — the chapter the question *mainly* tests.
-  The sentinel `pending` (or an absent field) means "not yet tagged"; this is how
-  coverage is measured.
-- `secondary_chapters`: list of chapter slugs the question also draws on; `[]` when
-  none; most-relevant first.
-
-`source_anchors.campbell` entries (pillar 2) use the form `chXX/<concept-slug>`,
-where `<concept-slug>` is a concept page `id:` under
-`wiki/campbell-12e/chXX-.../concepts/`. List the concepts a question draws on
-(pointers only — full analysis is pillar 3). If a touched chapter has no concept
-page for the idea, list the chapter under `secondary_chapters` and omit a slug;
-never invent a slug. The legacy `campbell_links` field migrates here when touched.
+Distilled from wiki/campbell-12e index + concept frontmatter. The model selects
+primary/secondary chapters and concept slugs FROM this catalog when classifying
+questions (pillar 2 design §4). Regenerate when the wiki changes.
 ```
 
-- [ ] **Step 3: Verify**
-
-Run: `grep -n "primary_chapter\|secondary_chapters\|chXX/<concept-slug>" wiki/usabo-open-exam/schema.md`
-Expected: matches in the new subsection.
-
-- [ ] **Step 4: Commit**
+- [ ] **Step 4: Verify coverage — all 56 chapters present, slugs resolve**
 
 ```bash
-git add wiki/usabo-open-exam/schema.md
-git commit -m "docs(schema): add pillar 2 primary_chapter/secondary_chapters fields"
-```
-
----
-
-## Task 2: Build the Ch6 keyword set and scan for candidates
-
-**Files:**
-- Modify: `docs/campbell-wiki/pillar2-tagging-log.md`
-
-- [ ] **Step 1: Derive the keyword set from Ch6 concept pages**
-
-Run: `grep -rhi "^title:\|^# " wiki/campbell-12e/ch06-a-tour-of-the-cell/concepts/*.md`
-Use the titles + the seed list in the log to finalize a keyword set. Seed (extend
-if a concept page surfaces another term):
-
-```
-golgi, lysosom, endoplasmic reticulum, endomembrane, mitochondri, chloroplast,
-cytoskeleton, microtubule, microfilament, intermediate filament, centrosome,
-flagell, cilia, organelle, nucleolus, nuclear envelope, nuclear pore, ribosom,
-rough ER, smooth ER, electron microscop, light microscop, cell fractionation,
-plasmodesma, desmosome, tight junction, gap junction, cell wall,
-extracellular matrix, surface area, vacuole, peroxisome
-```
-
-- [ ] **Step 2: Scan raw markdown per year for candidate questions**
-
-Run (from repo root):
-
-```bash
-for f in raw/usabo-open-exam/markdown/2*/2*_OpenExam.md; do
-  echo "=== $f ===";
-  grep -niE "golgi|lysosom|endoplasmic|endomembrane|mitochondri|chloroplast|cytoskeleton|microtubule|microfilament|centrosome|flagell|cilia|organelle|nucleolus|nuclear (envelope|pore)|ribosom|electron microscop|cell fractionation|plasmodesma|desmosome|tight junction|gap junction|cell wall|extracellular matrix|peroxisome|vacuole" "$f";
+grep -cE '^ch[0-9]{2} ' wiki/usabo-open-exam/chapter-catalog.md   # expect 56
+# every concept slug in the catalog must resolve to a real page:
+for s in $(grep -oE 'ch[0-9]{2}/[a-z0-9-]+' wiki/usabo-open-exam/chapter-catalog.md | sort -u); do
+  chap=${s%%/*}; slug=${s#*/};
+  ls wiki/campbell-12e/${chap}-*/concepts/${slug}.md >/dev/null 2>&1 || echo "MISSING: $s";
 done
 ```
+Expected: `56`, and no `MISSING` lines.
 
-For each hit, identify the enclosing question number (raw stems are numbered, e.g.
-`2.` / `### 2.`). Use a context grep to find the question header above a hit:
-`grep -nE "^#{0,3} *[0-9]+\." raw/usabo-open-exam/markdown/2024/2024_OpenExam.md`
-then map hit line numbers to the nearest preceding question number.
-
-- [ ] **Step 3: Record candidates in the log**
-
-Edit `docs/campbell-wiki/pillar2-tagging-log.md` ch06 entry: set status
-`in progress`, paste the final keyword set, and list candidate `YYYY-QNN` IDs.
-
-- [ ] **Step 4: Commit**
+- [ ] **Step 5: Commit**
 
 ```bash
-git add docs/campbell-wiki/pillar2-tagging-log.md
-git commit -m "docs(pillar2): record ch06 keyword set and candidate questions"
+git add wiki/usabo-open-exam/chapter-catalog.md
+git commit -m "feat(pillar2): chapter+concept catalog for question classification"
 ```
 
 ---
 
-## Task 3: Classify each candidate and tag the question pages
-
-Do this in **year-batches** (commit per year) so progress is durable across
-sessions. For each candidate `YYYY-QNN`:
+## Task 3: Classify the validation batch (year 2024)
 
 **Files:**
-- Modify: `wiki/usabo-open-exam/questions/YYYY/QNN.md` (frontmatter only)
+- Modify: `wiki/usabo-open-exam/questions/2024/QNN.md` (frontmatter only)
 - Modify: `docs/campbell-wiki/pillar2-tagging-log.md`
 
-- [ ] **Step 1: Read the question stem + options**
+- [ ] **Step 1: Load grounding + the year's questions**
 
-Read `wiki/usabo-open-exam/questions/YYYY/QNN.md`. Decide using the boundary table
-in the spec §4: is Ch6 (cell *structure/tour*) what it MAINLY tests?
-- mitochondria/chloroplast *structure*, organelle ID, endomembrane, cytoskeleton,
-  microscopy, SA:V, junctions/ECM → **primary ch06**.
-- respiration/ATP → ch09; photosynthesis → ch10; membrane transport → ch07;
-  signaling → ch11; cell cycle → ch12; translation → ch17 → **ch06 is secondary**.
+Read `wiki/usabo-open-exam/chapter-catalog.md` (full) and the 2024 stems/options:
+`raw/usabo-open-exam/markdown/2024/2024_OpenExam.md` (full text) — cross-reference
+question numbers to `wiki/usabo-open-exam/questions/2024/QNN.md`.
 
-- [ ] **Step 2: Edit the frontmatter**
+- [ ] **Step 2: Classify each 2024 question**
 
-For a Ch6-primary question, set (replacing the `pending` source_anchors.campbell
-list with real slugs):
+For each question, decide using catalog + biology reasoning + the structure-vs-process
+boundary discipline (spec §4):
+- `primary_chapter`: the single chapter it MAINLY tests.
+- `secondary_chapters`: genuine cross-chapter touches (`[]` if none).
+- `campbell_concepts`: `chXX/<slug>` from the catalog the question draws on; coarse
+  (omit slug) when no concept page fits.
 
-```yaml
-primary_chapter: ch06
-secondary_chapters: []          # add other chapter slugs if it genuinely crosses
-source_anchors:
-  campbell:
-    - ch06/cytoskeleton         # use only slugs from the valid list in the file map
-```
+- [ ] **Step 3: Write frontmatter per question**
 
-For a question that only *touches* Ch6 (primary is elsewhere), set its true
-primary and add ch06 as secondary:
+Edit each `wiki/usabo-open-exam/questions/2024/QNN.md`:
 
 ```yaml
-primary_chapter: ch17
-secondary_chapters: [ch06]
+primary_chapter: ch20
+secondary_chapters: [ch05, ch06]
 source_anchors:
   campbell:
     - ch06/nucleus-and-ribosomes
 ```
+Set `secondary_chapters: []` when none. Replace the `pending` campbell list with
+resolved slugs, or leave a single coarse note when no slug fits. Touch no other
+fields and no question text.
 
-Leave all other frontmatter fields untouched. Do not edit the question text.
-
-- [ ] **Step 3: Verify the concept slugs resolve**
-
-For each `ch06/<slug>` you wrote, confirm the concept page exists:
-
-```bash
-ls wiki/campbell-12e/ch06-a-tour-of-the-cell/concepts/<slug>.md
-```
-Expected: the file exists. If not, you invented a slug — fix it (use the valid
-list) or drop the anchor.
-
-- [ ] **Step 4: Update the log for this question**
-
-In the ch06 ledger entry, move the ID into "Assigned primary", "Assigned ch06 as
-secondary", or "Rejected" (with a one-line process-vs-structure reason).
-
-- [ ] **Step 5: Commit the year-batch**
+- [ ] **Step 4: Verify the batch**
 
 ```bash
-git add wiki/usabo-open-exam/questions/YYYY/ docs/campbell-wiki/pillar2-tagging-log.md
-git commit -m "feat(pillar2): tag ch06 questions for YYYY"
+# no pending primary left in 2024
+grep -rl '^primary_chapter: pending\|primary_chapter:$' wiki/usabo-open-exam/questions/2024/ ; echo "(empty = good)"
+# every primary is a real chapter slug
+grep -rh '^primary_chapter:' wiki/usabo-open-exam/questions/2024/ | grep -vE 'ch[0-5][0-9]' && echo "BAD SLUG" || echo "slugs ok"
+# every campbell anchor resolves
+for s in $(grep -rhoE 'ch[0-9]{2}/[a-z0-9-]+' wiki/usabo-open-exam/questions/2024/ | sort -u); do
+  chap=${s%%/*}; slug=${s#*/};
+  ls wiki/campbell-12e/${chap}-*/concepts/${slug}.md >/dev/null 2>&1 || echo "MISSING ANCHOR: $s";
+done
+```
+Expected: empty pending list, `slugs ok`, no `MISSING ANCHOR`.
+
+- [ ] **Step 5: Update log + commit**
+
+In the log, mark 2024 `done`, bump coverage, note any recurring boundary call.
+
+```bash
+git add wiki/usabo-open-exam/questions/2024/ docs/campbell-wiki/pillar2-tagging-log.md
+git commit -m "feat(pillar2): classify 2024 questions to chapters (validation batch)"
 ```
 
-Repeat Task 3 until every candidate is classified.
+- [ ] **Step 6: STOP — present 2024 results for user sign-off**
+
+Show a sample of assignments. Do not proceed to Task 4 until the user approves the
+quality of the validation batch.
 
 ---
 
-## Task 4: Author the derived Ch6 chapter-map section
+## Task 4: Classify remaining years (repeat per year)
+
+Only after Task 3 sign-off. For each year in 2003–2023 (any order; recent years are
+richer), repeat Task 3 Steps 1–5 against that year's files. Commit per year. Update
+the log's per-year table after each.
+
+Watch points carried from validation:
+- 2003 has 35 questions / 4 options; some years have disregarded/`OR`/multi-answer
+  keys — classify by stem content regardless of key oddities.
+- Keep the structure-vs-process discipline; record any new recurring call in the log.
+
+---
+
+## Task 5: Author the derived chapter-map
 
 **Files:**
 - Create: `wiki/usabo-open-exam/chapter-map.md`
 
-- [ ] **Step 1: Collect tagged questions from frontmatter**
+- [ ] **Step 1: Aggregate from frontmatter**
 
 ```bash
-grep -rl '^primary_chapter: ch06' wiki/usabo-open-exam/questions/   # primary set
-grep -rl 'secondary_chapters:.*ch06\|- ch06' wiki/usabo-open-exam/questions/  # secondary set
+grep -rl '^primary_chapter: ch06' wiki/usabo-open-exam/questions/        # primary per chapter
+grep -rlE 'secondary_chapters:.*ch06|- ch06' wiki/usabo-open-exam/questions/  # secondary
 ```
+Repeat per chapter that has questions (or script it later, spec §5).
 
 - [ ] **Step 2: Write the file**
-
-Create `wiki/usabo-open-exam/chapter-map.md`:
 
 ```markdown
 # USABO Question → Campbell Chapter Map
 
-Derived from question-page frontmatter (source of truth). Regenerate when tags
-change. See [pillar 2 design](../../docs/superpowers/specs/2026-05-26-pillar2-question-chapter-map-design.md).
+Derived from question-page frontmatter (source of truth). See
+[pillar 2 design](../../docs/superpowers/specs/2026-05-26-pillar2-question-chapter-map-design.md).
 
 ## ch06 — A Tour of the Cell
-
 ### Primary
-- [[questions/YYYY/QNN]] — one-line topic
-...
-
+- [[questions/2024/Q01]] — organelle not bound by phospholipid bilayer
 ### Also relevant (secondary)
-- [[questions/YYYY/QNN]] — one-line topic (primary: chNN)
-...
+- [[questions/2024/Q04]] — streptomycin/16S rRNA (primary: ch17)
 ```
-
-Fill from Step 1's results; one line per question.
+One line per question; fill from Step 1.
 
 - [ ] **Step 3: Verify links resolve**
-
-For each `questions/YYYY/QNN` listed, confirm the file exists:
 
 ```bash
 for q in $(grep -oE 'questions/[0-9]{4}/Q[0-9]{2}' wiki/usabo-open-exam/chapter-map.md | sort -u); do
   test -f "wiki/usabo-open-exam/$q.md" || echo "MISSING: $q";
 done
 ```
-Expected: no `MISSING` output.
+Expected: no `MISSING`.
 
 - [ ] **Step 4: Commit**
 
 ```bash
 git add wiki/usabo-open-exam/chapter-map.md
-git commit -m "feat(pillar2): derived ch06 chapter→questions map"
+git commit -m "feat(pillar2): derived chapter→questions map"
 ```
 
 ---
 
-## Task 5: Finalize the log and verify pilot acceptance
+## Task 6: Finalize log + coverage
 
-**Files:**
-- Modify: `docs/campbell-wiki/pillar2-tagging-log.md`
-
-- [ ] **Step 1: Update coverage + ch06 status**
-
-Run the coverage check and write the numbers into the log's Coverage table; set the
-ch06 entry status to `done`:
+- [ ] **Step 1: Coverage check**
 
 ```bash
-echo "tagged: $(grep -rl '^primary_chapter: ch' wiki/usabo-open-exam/questions/ | wc -l)"
+echo "tagged: $(grep -rl '^primary_chapter: ch' wiki/usabo-open-exam/questions/ | wc -l) / 1082"
 ```
 
-- [ ] **Step 2: Verify all pilot acceptance criteria (spec §7)**
-
-```bash
-# (1) every ch06-primary question has non-pending campbell anchors
-for f in $(grep -rl '^primary_chapter: ch06' wiki/usabo-open-exam/questions/); do
-  grep -q 'campbell:' "$f" && grep -A3 'campbell:' "$f" | grep -q 'ch06/' || echo "NO ANCHOR: $f";
-done
-# (5) schema documents the fields
-grep -q 'primary_chapter' wiki/usabo-open-exam/schema.md || echo "SCHEMA MISSING FIELDS"
-```
-Expected: no `NO ANCHOR` / `SCHEMA MISSING` lines (a Ch6-primary question with no
-suitable concept page is the only allowed exception — note it in the log).
-
-- [ ] **Step 3: Commit**
+- [ ] **Step 2: Update log table, commit**
 
 ```bash
 git add docs/campbell-wiki/pillar2-tagging-log.md
-git commit -m "docs(pillar2): ch06 pilot complete; coverage updated"
+git commit -m "docs(pillar2): update coverage; pillar 2 corpus tagged"
 ```
 
 ---
 
 ## Notes / deferred
 
-- **chapter-map generator script:** deferred (spec §5). The pilot hand-authors the
-  Ch6 section. When scaling beyond a few chapters, add a read-only aggregator under
-  `src/` that scans frontmatter → regenerates `chapter-map.md`; build it TDD with a
-  fixture of 2-3 mock question files.
-- **Other chapters:** out of pilot scope. The same Task 2→4 loop repeats per chapter
-  using the log; the boundary discipline (structure vs process) generalizes.
+- **chapter-map generator script:** deferred (spec §5). When scaling, add a
+  read-only aggregator under `src/` (TDD with 2–3 fixture question files) that
+  regenerates `chapter-map.md` from frontmatter.
+- **API classification pipeline:** the agent-driven choice keeps it in-session. If
+  later automated, a `src/` script sending catalog + question to the Claude API and
+  parsing the YAML reply implements the same design.

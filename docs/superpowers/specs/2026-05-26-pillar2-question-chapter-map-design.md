@@ -30,6 +30,10 @@ These were settled during brainstorming and are not open questions:
    view is **derived** from the question pages.
 3. **Concept anchors reuse the existing field.** The schema already reserves
    `source_anchors.campbell` (currently `pending`). We fill it — no new field.
+4. **Selection is model-driven, not keyword-driven.** The model reads each question
+   and reasons about which chapter it tests, grounded in a compact chapter+concept
+   catalog distilled from the wiki (§4). Keyword scanning is rejected: it
+   over-recalls and silently misses implied-chapter questions.
 
 ---
 
@@ -84,28 +88,66 @@ enough to run across 1082 questions.
 
 ---
 
-## 4. Chapter assignment method
+## 4. Chapter assignment method — model-driven, wiki-grounded
 
-Existing per-question tags are unreliable for selection: only ~25 of 1082 pages
-have `subtopics`/`knowledge_pillars` filled; the rest are `[]`/`pending`. So
-selection is keyword-driven, not tag-driven.
+Selection is **not** keyword matching. Keyword search has no understanding: it
+over-recalls ("vacuole" appears in physiology questions) and silently misses
+questions whose chapter is implied, not named. Instead the model reads each
+question and reasons about which chapter it tests, grounded in the textbook wiki we
+built.
 
-Per chapter, the workflow is:
+The model cannot hold all 56 chapters' full pages in context per question, so the
+grounding is a compact **chapter+concept catalog** distilled from the wiki index
+pages.
 
-1. **Build a keyword set** for the chapter from its concept pages
-   (`wiki/campbell-12e/chXX/concepts/*.md` titles + key terms).
-2. **Scan raw markdown** (`raw/usabo-open-exam/markdown/*/*.md`, the immutable
-   source) for those keywords to produce a candidate question list. Raw markdown is
-   used (not the wiki pages) because it carries the full stem text.
-3. **Read each candidate** and decide: is this chapter what the question *mainly*
-   tests? If yes → `primary_chapter`. If it only touches the chapter →
-   `secondary_chapters` on whatever its primary is.
-4. **Fill** `secondary_chapters` and `source_anchors.campbell` per §2–§3.
+### The catalog (grounding artifact)
 
-### Chapter boundary rules (Ch6 pilot)
+`wiki/usabo-open-exam/chapter-catalog.md` — generated from
+`wiki/campbell-12e/index.md` and each chapter's `index.md` + concept `id:`/`title:`
+frontmatter. One block per chapter:
 
-Ch6 "A Tour of the Cell" is **structure/tour only**. Adjacent chapters own the
-*processes*, and a keyword match alone does not make a question Ch6:
+```text
+ch06 — A Tour of the Cell
+  concepts:
+    ch06/microscopy-and-cell-study — light vs electron microscopy; fractionation
+    ch06/surface-area-to-volume — why cells stay small
+    ch06/nucleus-and-ribosomes — nuclear envelope/pores; ribosome structure
+    ch06/endomembrane-system — ER, Golgi, lysosomes, vesicle traffic
+    ch06/mitochondria-and-chloroplasts — structure + endosymbiont theory
+    ch06/cytoskeleton — microtubules/microfilaments; motor proteins
+    ...
+```
+
+The whole catalog (~56 chapters × ~7 concepts, one line each) fits in a single
+prompt. Because the model selects slugs **from the catalog**, it cannot invent
+slugs — grounding is enforced by construction.
+
+### Per-question classification
+
+For each question the model is given: the catalog + the question stem and options
+(from the wiki page, or raw markdown for full text). It returns:
+
+```yaml
+primary_chapter: ch06
+secondary_chapters: [ch17]
+campbell_concepts: [ch06/nucleus-and-ribosomes]
+```
+
+These map directly onto the frontmatter fields in §2 (`campbell_concepts` →
+`source_anchors.campbell`). The model assigns the single best-fit primary by what
+the question *mainly* tests, lists genuine cross-chapter touches as secondary, and
+anchors concepts only when the catalog has a matching slug (else chapter-level only,
+per §3).
+
+Classification runs in **year-batches** (one exam year at a time) so the work is
+durable and reviewable; this naturally tags the whole corpus across all chapters,
+and any single chapter's question set falls out by filtering the results.
+
+### Chapter boundary discipline (structure vs process)
+
+The model must respect that a chapter mentioned on the surface is not always the
+chapter tested. Ch6 "A Tour of the Cell" is **structure/tour only**; adjacent
+chapters own the *processes*:
 
 | Surface cue | Likely primary chapter | Not Ch6 because |
 | --- | --- | --- |
@@ -164,39 +206,49 @@ grep -rl '^primary_chapter: ch' wiki/usabo-open-exam/questions/ | wc -l
 ### Living progress log
 
 `docs/campbell-wiki/pillar2-tagging-log.md` is an agent-maintained ledger that lets
-a fresh session resume without re-deriving context. It records, per chapter:
+a fresh session resume without re-deriving context. Because classification runs by
+year-batch, it records:
 
-- status (`not started` / `in progress` / `done`),
-- the keyword set used for the scan (so the scan is reproducible),
-- the candidate question IDs found,
-- which were assigned primary vs secondary vs rejected, with one-line reasons for
-  non-obvious calls,
-- a "next action" line for the in-progress chapter.
+- a per-year status table (`done` / `in progress` / `not started`) for 2003–2024,
+- the running coverage count,
+- one-line notes on non-obvious calls or recurring boundary decisions,
+- a "next action" line naming the next year to classify.
 
-Resume protocol for a new session: read this spec → read the progress log → pick the
-in-progress or next chapter → continue from its "next action". Commit after each
-chapter (or each year-batch within a chapter) so progress is durable.
+Resume protocol for a new session: read this spec → read the progress log → confirm
+the catalog exists → classify the next pending year against the catalog → commit.
+Commit after each year-batch so progress is durable.
 
 ---
 
-## 7. Pilot scope and acceptance
+## 7. Scope and acceptance
 
-**Pilot chapter: ch06** (matches pillar 1's pilot). Estimated pool ~10–25 questions
-across 2003–2024.
+The model-driven pass assigns a primary chapter to **every** question, so the unit
+of work is the year-batch, not a single chapter. To control risk, validate before
+scaling:
 
-Done when:
+- **Validation batch (first):** classify one exam year (start with **2024**, which
+  has clear cell-biology items). Confirm the catalog grounds the model well, the
+  primary/secondary/concept calls are biologically right, and the frontmatter writes
+  cleanly. Get user sign-off on quality.
+- **Full corpus (after sign-off):** classify the remaining years, one batch at a
+  time, resumable via the log.
+- **Ch06 view:** once enough batches are done, `chapter-map.md`'s ch06 section
+  (and every other chapter's) falls out by filtering frontmatter — no separate ch06
+  pass.
 
-1. Every question whose primary content is Ch6 has `primary_chapter: ch06` and
-   best-effort `source_anchors.campbell` slugs into Ch6 concept pages.
-2. Questions that merely touch Ch6 carry `ch06` in their `secondary_chapters`
-   (primary set to their true chapter).
-3. `chapter-map.md` has a populated Ch6 section.
-4. The progress log's Ch6 entry is complete and shows the keyword set + decisions.
-5. `schema.md` documents `primary_chapter`, `secondary_chapters`, and the
-   `source_anchors.campbell` `chXX/<slug>` convention.
+A batch is done when, for every question in the year:
 
-Non-goals: tagging other chapters (pilot only), pillar-3 prose, the generator
-script (optional), web-app wiring.
+1. `primary_chapter` is a valid chapter slug (no `pending` left in the batch).
+2. `secondary_chapters` lists genuine cross-chapter touches (`[]` is fine).
+3. `source_anchors.campbell` holds `chXX/<slug>` anchors that resolve to real
+   concept pages (or is left coarse when no concept page fits, per §3).
+4. The log's per-year table marks the year `done` and coverage is updated.
+
+Repo-wide prerequisites (once): the catalog exists (§4); `schema.md` documents the
+fields (§8).
+
+Non-goals: pillar-3 prose, the chapter-map generator script (optional, §5), web-app
+wiring.
 
 ---
 
