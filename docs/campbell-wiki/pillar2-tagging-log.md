@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 1047 |
-| Remaining | 35 |
+| Tagged (`primary_chapter` set) | 1082 |
+| Remaining | 0 |
 
 ---
 
@@ -58,10 +58,10 @@ against the catalog → commit.
 | 2006 | done | 50 Q |
 | 2005 | done | 50 Q |
 | 2004 | done | 50 Q |
-| 2003 | not started | final pending year |
+| 2003 | done | 35 Q |
 
-**Next action:** classify 2003. Per year: read raw stems →
-classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
+**Next action:** all available question years are tagged. Run follow-up audits or
+review sampling before downstream use.
 
 ### 2024 boundary calls (for consistency in later years)
 - Western blot / gel technique that hinges on a biology concept → primary = the
@@ -221,6 +221,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Ecology examples keep mechanism primary: inverted biomass and productivity → ch55,
   vole crowding/population growth → ch53, lake phytoplankton zones → ch52 (Q11, Q12,
   Q31, Q36).
+
+### 2003 boundary calls
+- Compact molecular recall follows the exact mechanism: HIV reverse transcriptase →
+  virus/HIV, promoters/transcription → ch17, prokaryote traits → ch27 (Q1-Q3).
+- Steroid hormone membrane diffusion follows the same convention as later years:
+  membrane permeability primary, endocrine signaling secondary (Q19).
+- Behavior/navigation items without a narrower catalog concept use the behavior
+  chapter anchor closest to the tested rule: habituation and migration cues → ch51
+  animal learning (Q29, Q31).
 
 ---
 
