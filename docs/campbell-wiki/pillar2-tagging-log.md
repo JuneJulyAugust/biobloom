@@ -28,8 +28,8 @@ against the catalog → commit.
 | Metric | Count |
 | --- | --- |
 | Total questions | 1082 |
-| Tagged (`primary_chapter` set) | 847 |
-| Remaining | 235 |
+| Tagged (`primary_chapter` set) | 897 |
+| Remaining | 185 |
 
 ---
 
@@ -54,9 +54,10 @@ against the catalog → commit.
 | 2010 | done | 50 Q |
 | 2009 | done | 50 Q |
 | 2008 | done | 50 Q |
-| 2003–2007 | not started | classifying descending (2007 next) |
+| 2007 | done | 50 Q |
+| 2003–2006 | not started | classifying descending (2006 next) |
 
-**Next action:** classify 2007, then 2006 … down to 2003. Per year: read raw stems →
+**Next action:** classify 2006, then 2005 … down to 2003. Per year: read raw stems →
 classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 
 ### 2024 boundary calls (for consistency in later years)
@@ -177,6 +178,15 @@ classify against catalog → `/tmp/apply_year.py YYYY` → verify → commit.
 - Graph-reading distribution items use ch52 primary when altitude/temperature/biome
   context determines species occurrence, with population-distribution secondary
   (Q49-Q50).
+
+### 2007 boundary calls
+- Method/measurement questions use ch01 primary when the tested rule is experimental
+  design or estimation rather than the biological specimen itself (Q24-Q25, Q36).
+- Disregarded pedigree items still get ch14 anchors because the stem is a clear
+  inheritance-mode problem; answer uncertainty stays in answer-key metadata (Q14).
+- Plant transport/storage questions split by tissue path: long-distance xylem → ch36,
+  Golgi/cell-wall formation → ch06/ch35, root storage parenchyma → ch35/ch36
+  (Q29-Q33).
 
 ---
 
