@@ -90,7 +90,7 @@ questions (pillar 2 design §4). Regenerate when the wiki changes.
 ```bash
 grep -cE '^ch[0-9]{2} ' wiki/usabo-open-exam/chapter-catalog.md   # expect 56
 # every concept slug in the catalog must resolve to a real page:
-for s in $(grep -oE 'ch[0-9]{2}/[a-z0-9-]+' wiki/usabo-open-exam/chapter-catalog.md | sort -u); do
+for s in $(grep -oE 'ch[0-9]{2}/[a-z0-9_-]+' wiki/usabo-open-exam/chapter-catalog.md | sort -u); do
   chap=${s%%/*}; slug=${s#*/};
   ls wiki/campbell-12e/${chap}-*/concepts/${slug}.md >/dev/null 2>&1 || echo "MISSING: $s";
 done
@@ -150,7 +150,7 @@ grep -rl '^primary_chapter: pending\|primary_chapter:$' wiki/usabo-open-exam/que
 # every primary is a real chapter slug
 grep -rh '^primary_chapter:' wiki/usabo-open-exam/questions/2024/ | grep -vE 'ch[0-5][0-9]' && echo "BAD SLUG" || echo "slugs ok"
 # every campbell anchor resolves
-for s in $(grep -rhoE 'ch[0-9]{2}/[a-z0-9-]+' wiki/usabo-open-exam/questions/2024/ | sort -u); do
+for s in $(grep -rhoE 'ch[0-9]{2}/[a-z0-9_-]+' wiki/usabo-open-exam/questions/2024/ | sort -u); do
   chap=${s%%/*}; slug=${s#*/};
   ls wiki/campbell-12e/${chap}-*/concepts/${slug}.md >/dev/null 2>&1 || echo "MISSING ANCHOR: $s";
 done
