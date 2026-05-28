@@ -16,8 +16,9 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | 2023 Q1-Q10 | done | pilot completed and verified |
 | 2023 Q11-Q50 (year pass) | done | completed and flagged several key conflicts (Q23, Q25, Q27, Q31, Q41, Q45) |
 | 2022 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/extraction caveats (Q12, Q17, Q31, Q33, Q50) |
+| 2021 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q11, Q16, Q25, Q36) |
 
-**Next action:** Review and commit 2021, then continue remaining years one year at a time.
+**Next action:** Review and commit 2020, then continue remaining years one year at a time.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.
