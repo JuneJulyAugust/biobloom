@@ -6,23 +6,29 @@ import {
   Lightbulb,
   RotateCcw,
 } from 'lucide-react'
+import { useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 
-import type { ChapterDetail, StudyQuestion } from '@/lib/study/types'
+import { MarkdownContent } from '@/components/markdown-content'
+import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 
 type StudentStudyWorkspaceProps = {
   chapters: ChapterDetail[]
+  studentId: string
 }
 
 type QuestionPracticeCardProps = {
   chapter: ChapterDetail
   hasNextQuestion: boolean
   hasPreviousQuestion: boolean
+  latestAttempt?: QuestionAttempt
   onNextQuestion: () => void
   onPreviousQuestion: () => void
+  onAttemptSubmitted: (questionId: string, attempt: QuestionAttempt) => void
   question: StudyQuestion
   questionIndex: number
   questionCount: number
+  studentId: string
 }
 
 type AnalysisSectionProps = {
@@ -46,19 +52,45 @@ function correctAnswerText(question: StudyQuestion) {
   return correctChoices.map((choice) => `${choice.label}. ${choice.text}`).join('; ')
 }
 
-export function StudentStudyWorkspace({ chapters }: StudentStudyWorkspaceProps) {
+function attemptsFromChapters(chapters: ChapterDetail[]) {
+  return Object.fromEntries(
+    chapters.flatMap((chapter) =>
+      allChapterQuestions(chapter)
+        .filter((question) => question.latestAttempt)
+        .map((question) => [question.id, question.latestAttempt as QuestionAttempt]),
+    ),
+  )
+}
+
+export function StudentStudyWorkspace({ chapters, studentId }: StudentStudyWorkspaceProps) {
+  const router = useRouter()
+  const [attemptsByQuestionId, setAttemptsByQuestionId] = useState<Record<string, QuestionAttempt>>(
+    () => attemptsFromChapters(chapters),
+  )
   const [selectedChapterId, setSelectedChapterId] = useState(chapters[0]?.id)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(
-    allChapterQuestions(chapters[0])[0]?.id ?? null,
+    chapters[0] ? allChapterQuestions(chapters[0])[0]?.id ?? null : null,
   )
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
-  const questions = useMemo(() => allChapterQuestions(selectedChapter), [selectedChapter])
+  const questions = useMemo(
+    () => (selectedChapter ? allChapterQuestions(selectedChapter) : []),
+    [selectedChapter],
+  )
   const selectedQuestion =
     questions.find((question) => question.id === selectedQuestionId) ?? questions[0]
-  const selectedQuestionIndex = questions.findIndex((question) => question.id === selectedQuestion.id)
-  const authoredCount = selectedChapter.authoredQuestions.length
-  const officialCount = selectedChapter.officialQuestions.length
+  const selectedQuestionIndex = questions.findIndex((question) => question.id === selectedQuestion?.id)
+  const authoredCount = selectedChapter?.authoredQuestions.length ?? 0
+  const officialCount = selectedChapter?.officialQuestions.length ?? 0
+
+  if (!chapters.length || !selectedChapter || !selectedQuestion) {
+    return (
+      <section className="emptyPanel" aria-labelledby="empty-study-title">
+        <h2 id="empty-study-title">No study content loaded</h2>
+        <p>Run migrations and import Markdown content to start a local test session.</p>
+      </section>
+    )
+  }
 
   function selectChapter(chapterId: string) {
     const chapter = chapters.find((candidate) => candidate.id === chapterId) ?? chapters[0]
@@ -135,12 +167,18 @@ export function StudentStudyWorkspace({ chapters }: StudentStudyWorkspaceProps) 
             chapter={selectedChapter}
             hasNextQuestion={selectedQuestionIndex < questions.length - 1}
             hasPreviousQuestion={selectedQuestionIndex > 0}
-            key={selectedQuestion.id}
+            key={`${selectedQuestion.id}:${attemptsByQuestionId[selectedQuestion.id]?.id ?? 'new'}`}
+            onAttemptSubmitted={(questionId, attempt) => {
+              setAttemptsByQuestionId((attempts) => ({ ...attempts, [questionId]: attempt }))
+              router.refresh()
+            }}
             onNextQuestion={() => selectQuestionByOffset(1)}
             onPreviousQuestion={() => selectQuestionByOffset(-1)}
             question={selectedQuestion}
             questionCount={questions.length}
             questionIndex={selectedQuestionIndex}
+            studentId={studentId}
+            latestAttempt={attemptsByQuestionId[selectedQuestion.id]}
           />
         </div>
       </section>
@@ -152,19 +190,25 @@ function QuestionPracticeCard({
   chapter,
   hasNextQuestion,
   hasPreviousQuestion,
+  latestAttempt,
+  onAttemptSubmitted,
   onNextQuestion,
   onPreviousQuestion,
   question,
   questionIndex,
   questionCount,
+  studentId,
 }: QuestionPracticeCardProps) {
   const [visibleHintCount, setVisibleHintCount] = useState(0)
-  const [selectedChoiceIds, setSelectedChoiceIds] = useState<string[]>([])
-  const [submittedChoiceIds, setSubmittedChoiceIds] = useState<string[] | null>(null)
+  const [selectedChoiceIds, setSelectedChoiceIds] = useState<string[]>(
+    latestAttempt?.selectedChoiceIds ?? [],
+  )
+  const [submittedAttempt, setSubmittedAttempt] = useState<QuestionAttempt | null>(
+    latestAttempt ?? null,
+  )
+  const [isSubmitting, setIsSubmitting] = useState(false)
   const isMultiAnswer = question.correctChoiceIds.length > 1
-  const isCorrect = submittedChoiceIds
-    ? sameChoiceSet(submittedChoiceIds, question.correctChoiceIds)
-    : false
+  const isCorrect = submittedAttempt?.isCorrect ?? false
   const correctAnswer = correctAnswerText(question)
   const analysisSections = [
     { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
@@ -177,7 +221,7 @@ function QuestionPracticeCard({
   ]
 
   function toggleChoice(choiceId: string) {
-    if (submittedChoiceIds) return
+    if (submittedAttempt) return
 
     if (!isMultiAnswer) {
       setSelectedChoiceIds([choiceId])
@@ -189,6 +233,40 @@ function QuestionPracticeCard({
         ? choiceIds.filter((id) => id !== choiceId)
         : [...choiceIds, choiceId],
     )
+  }
+
+  async function submitAnswer() {
+    setIsSubmitting(true)
+
+    try {
+      const response = await fetch('/api/study/attempts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          studentId,
+          questionId: question.id,
+          selectedChoiceIds,
+        }),
+      })
+
+      if (!response.ok) throw new Error(await response.text())
+
+      const attempt = (await response.json()) as QuestionAttempt
+      setSubmittedAttempt(attempt)
+      onAttemptSubmitted(question.id, attempt)
+    } catch {
+      const localAttempt: QuestionAttempt = {
+        id: 0,
+        questionId: question.id,
+        selectedChoiceIds,
+        isCorrect: sameChoiceSet(selectedChoiceIds, question.correctChoiceIds),
+        submittedAt: new Date().toISOString(),
+      }
+      setSubmittedAttempt(localAttempt)
+      onAttemptSubmitted(question.id, localAttempt)
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   return (
@@ -230,7 +308,7 @@ function QuestionPracticeCard({
       <div className="questionHeader">
         <div>
           <h2 id="active-question-title">{question.title}</h2>
-          <p>{question.prompt}</p>
+          <MarkdownContent markdown={question.promptMarkdown} />
         </div>
         <div className="difficultyPill">
           <CircleHelp aria-hidden="true" size={15} />
@@ -244,14 +322,15 @@ function QuestionPracticeCard({
           <label className="choiceItem" key={choice.id}>
             <input
               checked={selectedChoiceIds.includes(choice.id)}
-              disabled={submittedChoiceIds !== null}
+              disabled={submittedAttempt !== null}
               name={question.id}
               onChange={() => toggleChoice(choice.id)}
               type={isMultiAnswer ? 'checkbox' : 'radio'}
             />
-            <span>
-              <strong>{choice.label}.</strong> {choice.text}
-            </span>
+            <div className="choiceBody">
+              <strong>{choice.label}.</strong>
+              <MarkdownContent className="choiceMarkdown" markdown={choice.markdown} />
+            </div>
           </label>
         ))}
       </fieldset>
@@ -269,11 +348,11 @@ function QuestionPracticeCard({
         ) : null}
         <button
           className="primaryAction"
-          disabled={selectedChoiceIds.length === 0 || submittedChoiceIds !== null}
-          onClick={() => setSubmittedChoiceIds(selectedChoiceIds)}
+          disabled={selectedChoiceIds.length === 0 || submittedAttempt !== null || isSubmitting}
+          onClick={submitAnswer}
           type="button"
         >
-          Submit answer
+          {isSubmitting ? 'Submitting...' : 'Submit answer'}
         </button>
       </div>
 
@@ -286,7 +365,7 @@ function QuestionPracticeCard({
         ))}
       </div>
 
-      {submittedChoiceIds ? (
+      {submittedAttempt ? (
         <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
           <h3>{isCorrect ? 'Correct' : 'Not yet'}</h3>
           <div className="analysisHeader">
@@ -328,18 +407,18 @@ function QuestionPracticeCard({
         </section>
       ) : null}
 
-      {submittedChoiceIds ? (
+      {submittedAttempt ? (
         <button
           className="secondaryAction compact"
           onClick={() => {
             setVisibleHintCount(0)
             setSelectedChoiceIds([])
-            setSubmittedChoiceIds(null)
+            setSubmittedAttempt(null)
           }}
           type="button"
         >
           <RotateCcw aria-hidden="true" size={16} />
-          Try again
+          Practice again
         </button>
       ) : null}
     </article>

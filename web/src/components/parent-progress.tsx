@@ -25,7 +25,7 @@ export function ParentProgressPanel({ progress }: ParentProgressProps) {
     (sum, chapter) => sum + chapter.wrongQueueCount,
     0,
   )
-  const completion = Math.round((answered / total) * 100)
+  const completion = total ? Math.round((answered / total) * 100) : 0
 
   return (
     <section aria-labelledby="parent-progress-title" className="parentPanel">
@@ -76,9 +76,11 @@ export function ParentProgressPanel({ progress }: ParentProgressProps) {
       <section aria-labelledby="weak-concepts-title">
         <h3 id="weak-concepts-title">Watch list</h3>
         <div className="tagList">
-          {student.weakConcepts.map((concept) => (
-            <span key={concept}>{concept}</span>
-          ))}
+          {student.weakConcepts.length ? (
+            student.weakConcepts.map((concept) => <span key={concept}>{concept}</span>)
+          ) : (
+            <span>No weak concepts yet</span>
+          )}
         </div>
       </section>
     </section>

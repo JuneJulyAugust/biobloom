@@ -26,6 +26,7 @@ type QuestionRow = {
   source_order: number
   title: string
   prompt: string
+  prompt_markdown: string
   difficulty: string
   correct_choice_ids: string[]
   concept_ids: string[]
@@ -40,6 +41,7 @@ type ChoiceRow = {
   choice_id: string
   label: string
   body: string
+  body_markdown: string
   position: number
 }
 
@@ -58,12 +60,22 @@ type AnalysisSectionRow = {
   items: unknown
 }
 
+type AttemptRow = {
+  id: number
+  student_id: string
+  question_id: string
+  selected_choice_ids: string[]
+  is_correct: boolean
+  submitted_at: string | Date
+}
+
 export type PostgresStudyRows = {
   chapters: ChapterRow[]
   questions: QuestionRow[]
   choices: ChoiceRow[]
   hints: HintRow[]
   analysisSections: AnalysisSectionRow[]
+  attempts?: AttemptRow[]
 }
 
 export type StudyAppData = {
@@ -105,6 +117,7 @@ function choicesForQuestion(questionId: string, rows: ChoiceRow[]): Choice[] {
       id: row.choice_id,
       label: row.label,
       text: row.body,
+      markdown: row.body_markdown,
     }))
 }
 
@@ -135,12 +148,14 @@ function questionFromRow(
   choices: ChoiceRow[],
   hints: HintRow[],
   analysisSections: AnalysisSectionRow[],
+  latestAttempt?: AttemptRow,
 ): StudyQuestion {
   return {
     id: row.id,
     kind: row.kind as QuestionKind,
     title: row.title,
     prompt: row.prompt,
+    promptMarkdown: row.prompt_markdown,
     choices: choicesForQuestion(row.id, choices),
     correctChoiceIds: row.correct_choice_ids,
     conceptIds: row.concept_ids,
@@ -153,10 +168,20 @@ function questionFromRow(
       readMore: row.read_more,
     },
     analysis: analysisForQuestion(row.id, analysisSections),
+    latestAttempt: latestAttempt
+      ? {
+          id: latestAttempt.id,
+          questionId: latestAttempt.question_id,
+          selectedChoiceIds: latestAttempt.selected_choice_ids,
+          isCorrect: latestAttempt.is_correct,
+          submittedAt: toIsoString(latestAttempt.submitted_at),
+        }
+      : undefined,
   }
 }
 
 export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
+  const latestAttempts = latestAttemptsByQuestion(rows.attempts ?? [], 'student-demo')
   const chapters = rows.chapters
     .slice()
     .sort((left, right) => left.number - right.number)
@@ -164,9 +189,22 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
       const chapterQuestions = rows.questions
         .filter((question) => question.chapter_id === chapter.id)
         .sort((left, right) => left.source_order - right.source_order)
-        .map((question) => questionFromRow(question, rows.choices, rows.hints, rows.analysisSections))
+        .map((question) =>
+          questionFromRow(
+            question,
+            rows.choices,
+            rows.hints,
+            rows.analysisSections,
+            latestAttempts.get(question.id),
+          ),
+        )
       const authoredQuestions = chapterQuestions.filter((question) => question.kind === 'authored')
       const officialQuestions = chapterQuestions.filter((question) => question.kind === 'official')
+      const authoredAnswered = authoredQuestions.filter((question) => question.latestAttempt).length
+      const officialAnswered = officialQuestions.filter((question) => question.latestAttempt).length
+      const wrongQueueCount = chapterQuestions.filter(
+        (question) => question.latestAttempt && !question.latestAttempt.isCorrect,
+      ).length
 
       return {
         id: chapter.id,
@@ -174,11 +212,11 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
         title: chapter.title,
         focus: chapter.focus,
         progress: {
-          authoredAnswered: 0,
+          authoredAnswered,
           authoredTotal: authoredQuestions.length,
-          officialAnswered: 0,
+          officialAnswered,
           officialTotal: officialQuestions.length,
-          wrongQueueCount: 0,
+          wrongQueueCount,
         },
         essentials: [],
         concepts: [],
@@ -186,6 +224,23 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
         officialQuestions,
       }
     })
+
+  const latestAttemptQuestions = new Map(
+    chapters.flatMap((chapter) =>
+      [...chapter.authoredQuestions, ...chapter.officialQuestions]
+        .filter((question) => question.latestAttempt)
+        .map((question) => [question.id, question]),
+    ),
+  )
+  const recentActivity = [...latestAttempts.values()]
+    .sort(compareAttemptDescending)
+    .slice(0, 5)
+    .map((attempt) => {
+      const question = latestAttemptQuestions.get(attempt.question_id)
+      const result = attempt.is_correct ? 'Correct' : 'Needs review'
+      return `${result}: ${question?.title ?? attempt.question_id}`
+    })
+  const weakConcepts = topWeakConcepts(chapters)
 
   return {
     chapters,
@@ -198,16 +253,57 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
           chapters: chapters.map((chapter) => ({
             chapterId: chapter.id,
             chapterTitle: chapter.title,
-            answered: 0,
+            answered: chapter.progress.authoredAnswered + chapter.progress.officialAnswered,
             total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
-            wrongQueueCount: 0,
+            wrongQueueCount: chapter.progress.wrongQueueCount,
           })),
-          weakConcepts: [],
-          recentActivity: [],
+          weakConcepts,
+          recentActivity,
         },
       ],
     },
   }
+}
+
+function latestAttemptsByQuestion(attempts: AttemptRow[], studentId: string) {
+  const latestAttempts = new Map<string, AttemptRow>()
+
+  for (const attempt of attempts.filter((row) => row.student_id === studentId).sort(compareAttemptDescending)) {
+    if (!latestAttempts.has(attempt.question_id)) {
+      latestAttempts.set(attempt.question_id, attempt)
+    }
+  }
+
+  return latestAttempts
+}
+
+function compareAttemptDescending(left: AttemptRow, right: AttemptRow) {
+  const leftTime = new Date(left.submitted_at).getTime()
+  const rightTime = new Date(right.submitted_at).getTime()
+  return rightTime - leftTime || right.id - left.id
+}
+
+function toIsoString(value: string | Date) {
+  return value instanceof Date ? value.toISOString() : value
+}
+
+function topWeakConcepts(chapters: ChapterDetail[]) {
+  const counts = new Map<string, number>()
+
+  for (const chapter of chapters) {
+    for (const question of [...chapter.authoredQuestions, ...chapter.officialQuestions]) {
+      if (!question.latestAttempt || question.latestAttempt.isCorrect) continue
+
+      for (const conceptId of question.conceptIds) {
+        counts.set(conceptId, (counts.get(conceptId) ?? 0) + 1)
+      }
+    }
+  }
+
+  return [...counts.entries()]
+    .sort(([leftId, leftCount], [rightId, rightCount]) => rightCount - leftCount || leftId.localeCompare(rightId))
+    .slice(0, 5)
+    .map(([conceptId]) => conceptId)
 }
 
 export async function loadPostgresStudyAppData(databaseUrl: string): Promise<StudyAppData> {
@@ -227,6 +323,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
           source_order,
           title,
           prompt,
+          prompt_markdown,
           difficulty,
           correct_choice_ids,
           concept_ids,
@@ -239,7 +336,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
       `,
     )
     const choices = await client.query<ChoiceRow>(
-      'select question_id, choice_id, label, body, position from question_choices order by question_id, position',
+      'select question_id, choice_id, label, body, body_markdown, position from question_choices order by question_id, position',
     )
     const hints = await client.query<HintRow>(
       'select question_id, position, title, body from question_hints order by question_id, position',
@@ -251,6 +348,19 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
         order by question_id, position
       `,
     )
+    const attempts = await client.query<AttemptRow>(
+      `
+        select
+          id::int,
+          student_id,
+          question_id,
+          selected_choice_ids,
+          is_correct,
+          submitted_at
+        from question_attempts
+        order by submitted_at desc, id desc
+      `,
+    )
 
     return mapPostgresStudyAppData({
       chapters: chapters.rows,
@@ -258,6 +368,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
       choices: choices.rows,
       hints: hints.rows,
       analysisSections: analysisSections.rows,
+      attempts: attempts.rows,
     })
   } finally {
     await client.end()

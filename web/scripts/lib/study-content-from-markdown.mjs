@@ -146,7 +146,7 @@ function conceptsFromFrontMatter(frontMatter, chapterId) {
   return [...new Set(matches)]
 }
 
-function parseChoiceBlock(markdown) {
+function parseChoiceBlock(markdown, filePath, repoRoot) {
   const lines = markdown.split('\n')
   const promptLines = []
   const choices = []
@@ -164,9 +164,10 @@ function parseChoiceBlock(markdown) {
       if (tableBlock.choices.length) {
         if (currentChoice) choices.push(currentChoice)
         currentChoice = null
-        choices.push(...tableBlock.choices)
+        choices.push(...tableBlock.choices.map((choice) => rewriteChoiceMarkdown(choice, filePath, repoRoot)))
       } else if (currentChoice) {
         currentChoice.text = cleanInlineMarkdown(`${currentChoice.text} ${tableBlock.lines.join(' ')}`)
+        currentChoice.markdown = rewriteMarkdownAssetLinks(`${currentChoice.markdown} ${tableBlock.lines.join('\n')}`, filePath, repoRoot)
       } else {
         promptLines.push(...tableBlock.lines)
       }
@@ -184,21 +185,25 @@ function parseChoiceBlock(markdown) {
         id: choiceMatch[1].toLowerCase(),
         label: choiceMatch[1],
         text: cleanInlineMarkdown(choiceMatch[2]),
+        markdown: rewriteMarkdownAssetLinks(choiceMatch[2], filePath, repoRoot),
       }
       continue
     }
 
     if (currentChoice) {
       currentChoice.text = cleanInlineMarkdown(`${currentChoice.text} ${line}`)
+      currentChoice.markdown = rewriteMarkdownAssetLinks(`${currentChoice.markdown} ${line}`, filePath, repoRoot)
     } else {
       promptLines.push(line.replace(/^###\s+\d+\.\s*/, ''))
     }
   }
 
   if (currentChoice) choices.push(currentChoice)
+  const promptMarkdown = rewriteMarkdownAssetLinks(promptLines.join('\n\n'), filePath, repoRoot)
 
   return {
     prompt: cleanInlineMarkdown(promptLines.join(' ')),
+    promptMarkdown,
     choices,
   }
 }
@@ -237,9 +242,17 @@ function parseMarkdownTableBlock(lines, startIndex) {
     id: row[0].toLowerCase(),
     label: row[0].toUpperCase(),
     text: cleanInlineMarkdown(choiceTextFromTableRow(row, headerRow)),
+    markdown: choiceTextFromTableRow(row, headerRow),
   }))
 
   return { lines: tableLines, choices, nextIndex }
+}
+
+function rewriteChoiceMarkdown(choice, filePath, repoRoot) {
+  return {
+    ...choice,
+    markdown: rewriteMarkdownAssetLinks(choice.markdown, filePath, repoRoot),
+  }
 }
 
 function tableCells(line) {
@@ -264,6 +277,23 @@ function choiceTextFromTableRow(row, headerRow) {
     })
     .filter(Boolean)
     .join(' | ')
+}
+
+function rewriteMarkdownAssetLinks(markdown, filePath, repoRoot) {
+  return markdown.replace(/!\[([^\]]*)]\(([^)]+)\)/g, (_match, alt, url) => {
+    return `![${alt}](${contentAssetUrl(url, filePath, repoRoot)})`
+  })
+}
+
+function contentAssetUrl(url, filePath, repoRoot) {
+  if (/^(?:https?:|data:|\/)/i.test(url)) return url
+
+  const resolvedPath = path.resolve(path.dirname(filePath), url)
+  const relativePath = path.relative(repoRoot, resolvedPath)
+
+  if (relativePath.startsWith('..') || path.isAbsolute(relativePath)) return url
+
+  return `/api/content-assets/${relativePath.split(path.sep).map(encodeURIComponent).join('/')}`
 }
 
 function parseAnswerIds(answer) {
@@ -294,7 +324,7 @@ async function parseAuthoredQuestion(filePath, chapterId, repoRoot) {
   const frontMatter = yamlBlock(markdown)
   const questionId = scalar(frontMatter, 'question_id')
   const questionSection = markdownSection(markdown, 'Question')
-  const parsedQuestion = parseChoiceBlock(questionSection)
+  const parsedQuestion = parseChoiceBlock(questionSection, filePath, repoRoot)
   const answerIds = parseAnswerIds(markdown.match(/^### Answer\s*[-—]\s*([A-Z+]+)/m)?.[1] ?? '')
 
   validateQuestion(filePath, questionId, parsedQuestion, answerIds, repoRoot)
@@ -304,6 +334,7 @@ async function parseAuthoredQuestion(filePath, chapterId, repoRoot) {
     kind: 'authored',
     title: titleFromPrompt(questionId, parsedQuestion.prompt),
     prompt: parsedQuestion.prompt,
+    promptMarkdown: parsedQuestion.promptMarkdown,
     choices: parsedQuestion.choices,
     correctChoiceIds: answerIds,
     conceptIds: conceptsFromFrontMatter(frontMatter, chapterId),
@@ -324,7 +355,7 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
   const frontMatter = yamlBlock(markdown)
   const questionId = scalar(frontMatter, 'question_id')
   const officialText = markdownSection(markdown, 'Official Question Text')
-  const parsedQuestion = parseChoiceBlock(officialText)
+  const parsedQuestion = parseChoiceBlock(officialText, filePath, repoRoot)
   const answerIds = parseAnswerIds(scalar(frontMatter, 'answer_key'))
   const answerKeyStatus = scalar(frontMatter, 'answer_key_status')
 
@@ -335,6 +366,7 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
     kind: 'official',
     title: titleFromPrompt(questionId.replace('-', ' '), parsedQuestion.prompt),
     prompt: parsedQuestion.prompt,
+    promptMarkdown: parsedQuestion.promptMarkdown,
     choices: parsedQuestion.choices,
     correctChoiceIds: answerIds,
     conceptIds: conceptsFromFrontMatter(frontMatter, chapterId),

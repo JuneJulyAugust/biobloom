@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react'
 
+import { AdminPanel } from '@/components/admin-panel'
 import { ParentProgressPanel } from '@/components/parent-progress'
 import { RoleSwitcher } from '@/components/role-switcher'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
@@ -37,10 +38,12 @@ export function AppShell({ chapters, parentProgress }: AppShellProps) {
         />
       </header>
 
-      {activeSession.role === 'parent' ? (
+      {activeSession.role === 'admin' ? (
+        <AdminPanel chapterCount={chapters.length} />
+      ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (
-        <StudentStudyWorkspace chapters={chapters} />
+        <StudentStudyWorkspace chapters={chapters} studentId={activeSession.id} />
       )}
     </main>
   )

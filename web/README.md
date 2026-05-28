@@ -36,6 +36,7 @@ npm run dev:db
 npm run sync:mock-data
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
 ```
 
 ## Local PostgreSQL
@@ -53,6 +54,12 @@ Apply the schema and import Markdown content:
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+```
+
+Clear imported content and study attempts when testing from scratch:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
 ```
 
 Check imported question counts:
@@ -79,7 +86,11 @@ temporary alias list also accepts `xufango@gmai.com` for Fang.
 - Move through questions with Previous/Next, the number strip, or Jump to question.
 - Answer in the main question workspace.
 - Reveal hints, submit, and read the real Markdown-derived analysis.
+- Submitted answers are persisted in local PostgreSQL when running `npm run dev:db`.
+- Reopening a submitted question shows the latest submitted answer and analysis.
+- Use Practice again to create another attempt without deleting history.
 - Switch to Fang to view parent progress.
+- Switch to Admin to clear local content and study tables for a clean test cycle.
 
 ## Current Fixture Content
 

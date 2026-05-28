@@ -6,6 +6,15 @@ export type Choice = {
   id: string
   label: string
   text: string
+  markdown: string
+}
+
+export type QuestionAttempt = {
+  id: number
+  questionId: string
+  selectedChoiceIds: string[]
+  isCorrect: boolean
+  submittedAt: string
 }
 
 export type Hint = {
@@ -35,6 +44,7 @@ export type StudyQuestion = {
   kind: QuestionKind
   title: string
   prompt: string
+  promptMarkdown: string
   choices: Choice[]
   correctChoiceIds: string[]
   conceptIds: string[]
@@ -42,6 +52,7 @@ export type StudyQuestion = {
   hints: Hint[]
   explanation: Explanation
   analysis: QuestionAnalysis
+  latestAttempt?: QuestionAttempt
 }
 
 export type ChapterConcept = {

@@ -21,6 +21,7 @@ describe('PostgreSQL study data mapper', () => {
           source_order: 1,
           title: 'ch15-AQ001',
           prompt: 'A rare recessive allele is located on the X chromosome.',
+          prompt_markdown: 'A rare recessive allele is located on the X chromosome.',
           difficulty: 'foundation',
           correct_choice_ids: ['a'],
           concept_ids: ['ch15/sex-linked-inheritance'],
@@ -36,6 +37,7 @@ describe('PostgreSQL study data mapper', () => {
           choice_id: 'a',
           label: 'A',
           body: 'Affected males are much more common than affected females.',
+          body_markdown: 'Affected males are much more common than affected females.',
           position: 1,
         },
       ],
@@ -56,19 +58,47 @@ describe('PostgreSQL study data mapper', () => {
           items: ['Fathers pass their X chromosome to daughters, not sons.'],
         },
       ],
+      attempts: [
+        {
+          id: 1,
+          student_id: 'student-demo',
+          question_id: 'ch15-AQ001',
+          selected_choice_ids: ['b'],
+          is_correct: false,
+          submitted_at: '2026-05-28T16:00:00.000Z',
+        },
+      ],
     })
 
     expect(data.chapters).toHaveLength(1)
+    expect(data.chapters[0].authoredQuestions[0].promptMarkdown).toBe(
+      'A rare recessive allele is located on the X chromosome.',
+    )
     expect(data.chapters[0].authoredQuestions[0].choices[0].text).toBe(
       'Affected males are much more common than affected females.',
     )
+    expect(data.chapters[0].authoredQuestions[0].choices[0].markdown).toBe(
+      'Affected males are much more common than affected females.',
+    )
+    expect(data.chapters[0].authoredQuestions[0].latestAttempt).toMatchObject({
+      selectedChoiceIds: ['b'],
+      isCorrect: false,
+    })
+    expect(data.chapters[0].progress).toMatchObject({
+      authoredAnswered: 1,
+      wrongQueueCount: 1,
+    })
     expect(data.chapters[0].authoredQuestions[0].analysis.whatYouNeedToKnow).toContain(
       'Fathers pass their X chromosome to daughters, not sons.',
     )
     expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
       chapterId: 'ch15',
-      answered: 0,
+      answered: 1,
       total: 1,
+      wrongQueueCount: 1,
     })
+    expect(data.parentProgress.students[0].weakConcepts).toEqual([
+      'ch15/sex-linked-inheritance',
+    ])
   })
 })

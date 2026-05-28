@@ -8,31 +8,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ001: description correctly matches a level of protein structure?",
     "prompt": "Which description correctly matches a level of protein structure?",
+    "promptMarkdown": "Which description correctly matches a level of protein structure?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Primary structure is the amino acid sequence."
+        "text": "Primary structure is the amino acid sequence.",
+        "markdown": "Primary structure is the amino acid sequence."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Secondary structure is the assembly of several polypeptide chains."
+        "text": "Secondary structure is the assembly of several polypeptide chains.",
+        "markdown": "Secondary structure is the assembly of several polypeptide chains."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Tertiary structure is only the order of amino acids."
+        "text": "Tertiary structure is only the order of amino acids.",
+        "markdown": "Tertiary structure is only the order of amino acids."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Quaternary structure is present in every protein."
+        "text": "Quaternary structure is present in every protein.",
+        "markdown": "Quaternary structure is present in every protein."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Primary structure is held together mainly by hydrogen bonds between side chains."
+        "text": "Primary structure is held together mainly by hydrogen bonds between side chains.",
+        "markdown": "Primary structure is held together mainly by hydrogen bonds between side chains."
       }
     ],
     "correctChoiceIds": [
@@ -97,31 +103,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ002: An alpha helix is stabilized mainly by hydrogen bonds between which part",
     "prompt": "An alpha helix is stabilized mainly by hydrogen bonds between which parts of a polypeptide?",
+    "promptMarkdown": "An alpha helix is stabilized mainly by hydrogen bonds between which parts of a polypeptide?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Backbone atoms"
+        "text": "Backbone atoms",
+        "markdown": "Backbone atoms"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Only nonpolar side chains"
+        "text": "Only nonpolar side chains",
+        "markdown": "Only nonpolar side chains"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Only sulfur atoms in cysteine side chains"
+        "text": "Only sulfur atoms in cysteine side chains",
+        "markdown": "Only sulfur atoms in cysteine side chains"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Phosphate groups"
+        "text": "Phosphate groups",
+        "markdown": "Phosphate groups"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Separate polypeptide subunits"
+        "text": "Separate polypeptide subunits",
+        "markdown": "Separate polypeptide subunits"
       }
     ],
     "correctChoiceIds": [
@@ -185,31 +197,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ003: A student says, \"Beta sheets form because neighboring R groups hydrogen-",
     "prompt": "A student says, \"Beta sheets form because neighboring R groups hydrogen-bond to each other.\" What is the best correction?",
+    "promptMarkdown": "A student says, \"Beta sheets form because neighboring R groups hydrogen-bond to each other.\" What is the best correction?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Beta sheets are stabilized by hydrogen bonds between backbone atoms."
+        "text": "Beta sheets are stabilized by hydrogen bonds between backbone atoms.",
+        "markdown": "Beta sheets are stabilized by hydrogen bonds between backbone atoms."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Beta sheets are stabilized only by covalent disulfide bridges."
+        "text": "Beta sheets are stabilized only by covalent disulfide bridges.",
+        "markdown": "Beta sheets are stabilized only by covalent disulfide bridges."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Beta sheets form only when several polypeptide chains assemble."
+        "text": "Beta sheets form only when several polypeptide chains assemble.",
+        "markdown": "Beta sheets form only when several polypeptide chains assemble."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Beta sheets are primary structure because they are sequences."
+        "text": "Beta sheets are primary structure because they are sequences.",
+        "markdown": "Beta sheets are primary structure because they are sequences."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Beta sheets form from phosphodiester linkages."
+        "text": "Beta sheets form from phosphodiester linkages.",
+        "markdown": "Beta sheets form from phosphodiester linkages."
       }
     ],
     "correctChoiceIds": [
@@ -273,31 +291,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ004: interaction is most directly associated with tertiary structure?",
     "prompt": "Which interaction is most directly associated with tertiary structure?",
+    "promptMarkdown": "Which interaction is most directly associated with tertiary structure?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Hydrophobic clustering of nonpolar side chains inside the protein"
+        "text": "Hydrophobic clustering of nonpolar side chains inside the protein",
+        "markdown": "Hydrophobic clustering of nonpolar side chains inside the protein"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "A peptide bond between adjacent amino acids"
+        "text": "A peptide bond between adjacent amino acids",
+        "markdown": "A peptide bond between adjacent amino acids"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Hydrogen bonds between backbone atoms in an alpha helix"
+        "text": "Hydrogen bonds between backbone atoms in an alpha helix",
+        "markdown": "Hydrogen bonds between backbone atoms in an alpha helix"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Base pairing between nucleotides"
+        "text": "Base pairing between nucleotides",
+        "markdown": "Base pairing between nucleotides"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A glycosidic linkage between sugars"
+        "text": "A glycosidic linkage between sugars",
+        "markdown": "A glycosidic linkage between sugars"
       }
     ],
     "correctChoiceIds": [
@@ -361,31 +385,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ005: Hemoglobin contains four polypeptide subunits",
     "prompt": "Hemoglobin contains four polypeptide subunits. Which level of structure describes this four-subunit assembly?",
+    "promptMarkdown": "Hemoglobin contains four polypeptide subunits. Which level of structure describes this four-subunit assembly?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Primary"
+        "text": "Primary",
+        "markdown": "Primary"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Secondary"
+        "text": "Secondary",
+        "markdown": "Secondary"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Tertiary"
+        "text": "Tertiary",
+        "markdown": "Tertiary"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Quaternary"
+        "text": "Quaternary",
+        "markdown": "Quaternary"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Glycosidic"
+        "text": "Glycosidic",
+        "markdown": "Glycosidic"
       }
     ],
     "correctChoiceIds": [
@@ -449,31 +479,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ006: protein would definitely lack quaternary structure?",
     "prompt": "Which protein would definitely lack quaternary structure?",
+    "promptMarkdown": "Which protein would definitely lack quaternary structure?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A protein made from a single polypeptide chain"
+        "text": "A protein made from a single polypeptide chain",
+        "markdown": "A protein made from a single polypeptide chain"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Hemoglobin with four subunits"
+        "text": "Hemoglobin with four subunits",
+        "markdown": "Hemoglobin with four subunits"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Collagen with three chains"
+        "text": "Collagen with three chains",
+        "markdown": "Collagen with three chains"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "A protein complex with two different polypeptides"
+        "text": "A protein complex with two different polypeptides",
+        "markdown": "A protein complex with two different polypeptides"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A membrane receptor made of multiple chains"
+        "text": "A membrane receptor made of multiple chains",
+        "markdown": "A membrane receptor made of multiple chains"
       }
     ],
     "correctChoiceIds": [
@@ -537,31 +573,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ007: In sickle-cell disease, one glutamic acid in beta-globin is replaced by",
     "prompt": "In sickle-cell disease, one glutamic acid in beta-globin is replaced by valine. Which level of protein structure changes first?",
+    "promptMarkdown": "In sickle-cell disease, one glutamic acid in beta-globin is replaced by valine. Which level of protein structure changes first?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Primary structure"
+        "text": "Primary structure",
+        "markdown": "Primary structure"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Only quaternary structure"
+        "text": "Only quaternary structure",
+        "markdown": "Only quaternary structure"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Only membrane bilayer structure"
+        "text": "Only membrane bilayer structure",
+        "markdown": "Only membrane bilayer structure"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Only carbohydrate linkage"
+        "text": "Only carbohydrate linkage",
+        "markdown": "Only carbohydrate linkage"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "No structural level changes"
+        "text": "No structural level changes",
+        "markdown": "No structural level changes"
       }
     ],
     "correctChoiceIds": [
@@ -625,31 +667,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ008: A protein sample is heated, then cooled",
     "prompt": "A protein sample is heated, then cooled. The table shows the result. Which conclusion is best supported? | Step | Observation | | --- | --- | | Before heating | Enzyme is active | | After heating | Enzyme is inactive | | After cooling | Amino acid sequence is unchanged, enzyme remains inactive |",
+    "promptMarkdown": "A protein sample is heated, then cooled. The table shows the result. Which conclusion is best supported?\n\n| Step | Observation |\n\n| --- | --- |\n\n| Before heating | Enzyme is active |\n\n| After heating | Enzyme is inactive |\n\n| After cooling | Amino acid sequence is unchanged, enzyme remains inactive |",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Heating likely disrupted folding without cutting the amino acid chain apart."
+        "text": "Heating likely disrupted folding without cutting the amino acid chain apart.",
+        "markdown": "Heating likely disrupted folding without cutting the amino acid chain apart."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Heating converted the protein into a nucleic acid."
+        "text": "Heating converted the protein into a nucleic acid.",
+        "markdown": "Heating converted the protein into a nucleic acid."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Cooling always restores every protein to full activity."
+        "text": "Cooling always restores every protein to full activity.",
+        "markdown": "Cooling always restores every protein to full activity."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "The primary sequence must have been completely hydrolyzed."
+        "text": "The primary sequence must have been completely hydrolyzed.",
+        "markdown": "The primary sequence must have been completely hydrolyzed."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The protein gained quaternary structure only after cooling."
+        "text": "The protein gained quaternary structure only after cooling.",
+        "markdown": "The protein gained quaternary structure only after cooling."
       }
     ],
     "correctChoiceIds": [
@@ -713,31 +761,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ009: A native protein has two identical polypeptide subunits",
     "prompt": "A native protein has two identical polypeptide subunits. Each subunit has a mass of 30 kDa. Under denaturing SDS-PAGE conditions, which band size would each unfolded subunit most directly produce?",
+    "promptMarkdown": "A native protein has two identical polypeptide subunits. Each subunit has a mass of 30 kDa. Under denaturing SDS-PAGE conditions, which band size would each unfolded subunit most directly produce?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "15 kDa"
+        "text": "15 kDa",
+        "markdown": "15 kDa"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "30 kDa"
+        "text": "30 kDa",
+        "markdown": "30 kDa"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "60 kDa"
+        "text": "60 kDa",
+        "markdown": "60 kDa"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "90 kDa"
+        "text": "90 kDa",
+        "markdown": "90 kDa"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "120 kDa"
+        "text": "120 kDa",
+        "markdown": "120 kDa"
       }
     ],
     "correctChoiceIds": [
@@ -801,31 +855,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ010: Two cysteine side chains within the same folded polypeptide chain form a",
     "prompt": "Two cysteine side chains within the same folded polypeptide chain form a covalent S-S bond. Which structural level is most directly stabilized?",
+    "promptMarkdown": "Two cysteine side chains within the same folded polypeptide chain form a covalent S-S bond. Which structural level is most directly stabilized?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Primary only"
+        "text": "Primary only",
+        "markdown": "Primary only"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Secondary only"
+        "text": "Secondary only",
+        "markdown": "Secondary only"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Tertiary structure"
+        "text": "Tertiary structure",
+        "markdown": "Tertiary structure"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Carbohydrate structure"
+        "text": "Carbohydrate structure",
+        "markdown": "Carbohydrate structure"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Nucleotide base pairing"
+        "text": "Nucleotide base pairing",
+        "markdown": "Nucleotide base pairing"
       }
     ],
     "correctChoiceIds": [
@@ -889,31 +949,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ011: A chemical disrupts hydrogen bonds, ionic bonds, and hydrophobic interac",
     "prompt": "A chemical disrupts hydrogen bonds, ionic bonds, and hydrophobic interactions in a protein but does not hydrolyze peptide bonds. Which structural level or feature is least directly affected?",
+    "promptMarkdown": "A chemical disrupts hydrogen bonds, ionic bonds, and hydrophobic interactions in a protein but does not hydrolyze peptide bonds. Which structural level or feature is least directly affected?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Primary structure"
+        "text": "Primary structure",
+        "markdown": "Primary structure"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Secondary structure"
+        "text": "Secondary structure",
+        "markdown": "Secondary structure"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Tertiary structure"
+        "text": "Tertiary structure",
+        "markdown": "Tertiary structure"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Quaternary structure"
+        "text": "Quaternary structure",
+        "markdown": "Quaternary structure"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Fully active native conformation"
+        "text": "Fully active native conformation",
+        "markdown": "Fully active native conformation"
       }
     ],
     "correctChoiceIds": [
@@ -977,31 +1043,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ012: set of groups is bonded to the central alpha carbon of a standard amino",
     "prompt": "Which set of groups is bonded to the central alpha carbon of a standard amino acid?",
+    "promptMarkdown": "Which set of groups is bonded to the central alpha carbon of a standard amino acid?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Amino group, carboxyl group, hydrogen, and R group"
+        "text": "Amino group, carboxyl group, hydrogen, and R group",
+        "markdown": "Amino group, carboxyl group, hydrogen, and R group"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Two phosphates, one sugar, and one base"
+        "text": "Two phosphates, one sugar, and one base",
+        "markdown": "Two phosphates, one sugar, and one base"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Glycerol and three fatty acids"
+        "text": "Glycerol and three fatty acids",
+        "markdown": "Glycerol and three fatty acids"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Two glucose monomers and water"
+        "text": "Two glucose monomers and water",
+        "markdown": "Two glucose monomers and water"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Four fused carbon rings"
+        "text": "Four fused carbon rings",
+        "markdown": "Four fused carbon rings"
       }
     ],
     "correctChoiceIds": [
@@ -1065,31 +1137,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ013: A soluble protein folds in water",
     "prompt": "A soluble protein folds in water. Where are many nonpolar amino acid side chains most likely found?",
+    "promptMarkdown": "A soluble protein folds in water. Where are many nonpolar amino acid side chains most likely found?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Buried in the protein interior"
+        "text": "Buried in the protein interior",
+        "markdown": "Buried in the protein interior"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Exposed on the surface to maximize water contact"
+        "text": "Exposed on the surface to maximize water contact",
+        "markdown": "Exposed on the surface to maximize water contact"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "In the sugar-phosphate backbone"
+        "text": "In the sugar-phosphate backbone",
+        "markdown": "In the sugar-phosphate backbone"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Only at the N-terminus"
+        "text": "Only at the N-terminus",
+        "markdown": "Only at the N-terminus"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Only in peptide bonds"
+        "text": "Only in peptide bonds",
+        "markdown": "Only in peptide bonds"
       }
     ],
     "correctChoiceIds": [
@@ -1153,31 +1231,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ014: A student says, \"If pH is higher than a side chain's pKa, that side chai",
     "prompt": "A student says, \"If pH is higher than a side chain's pKa, that side chain is mostly protonated.\" For histidine, the protonated side chain is positively charged and the deprotonated side chain is uncharged. What is the best correction?",
+    "promptMarkdown": "A student says, \"If pH is higher than a side chain's pKa, that side chain is mostly protonated.\" For histidine, the protonated side chain is positively charged and the deprotonated side chain is uncharged. What is the best correction?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Above its pKa, the histidine side chain is mostly deprotonated and uncharged."
+        "text": "Above its pKa, the histidine side chain is mostly deprotonated and uncharged.",
+        "markdown": "Above its pKa, the histidine side chain is mostly deprotonated and uncharged."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Above its pKa, the histidine side chain is always 100% protonated."
+        "text": "Above its pKa, the histidine side chain is always 100% protonated.",
+        "markdown": "Above its pKa, the histidine side chain is always 100% protonated."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "pH and pKa cannot affect amino acid side-chain charge."
+        "text": "pH and pKa cannot affect amino acid side-chain charge.",
+        "markdown": "pH and pKa cannot affect amino acid side-chain charge."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Histidine becomes a nucleotide when it loses a proton."
+        "text": "Histidine becomes a nucleotide when it loses a proton.",
+        "markdown": "Histidine becomes a nucleotide when it loses a proton."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The peptide backbone must be hydrolyzed before histidine can change charge."
+        "text": "The peptide backbone must be hydrolyzed before histidine can change charge.",
+        "markdown": "The peptide backbone must be hydrolyzed before histidine can change charge."
       }
     ],
     "correctChoiceIds": [
@@ -1241,31 +1325,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ015: A peptide bond forms between two amino acids when which reaction occurs?",
     "prompt": "A peptide bond forms between two amino acids when which reaction occurs?",
+    "promptMarkdown": "A peptide bond forms between two amino acids when which reaction occurs?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Dehydration links the carboxyl group of one amino acid to the amino group of another."
+        "text": "Dehydration links the carboxyl group of one amino acid to the amino group of another.",
+        "markdown": "Dehydration links the carboxyl group of one amino acid to the amino group of another."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Hydrolysis links two R groups by adding water."
+        "text": "Hydrolysis links two R groups by adding water.",
+        "markdown": "Hydrolysis links two R groups by adding water."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Base pairing joins amino acids by hydrogen bonds."
+        "text": "Base pairing joins amino acids by hydrogen bonds.",
+        "markdown": "Base pairing joins amino acids by hydrogen bonds."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "A glycosidic linkage joins two amino groups."
+        "text": "A glycosidic linkage joins two amino groups.",
+        "markdown": "A glycosidic linkage joins two amino groups."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A phosphodiester bond joins two fatty acids."
+        "text": "A phosphodiester bond joins two fatty acids.",
+        "markdown": "A phosphodiester bond joins two fatty acids."
       }
     ],
     "correctChoiceIds": [
@@ -1329,31 +1419,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ016: A short polypeptide is made from 6 amino acids",
     "prompt": "A short polypeptide is made from 6 amino acids. How many peptide bonds form, and how many water molecules are released during formation?",
+    "promptMarkdown": "A short polypeptide is made from 6 amino acids. How many peptide bonds form, and how many water molecules are released during formation?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "5 peptide bonds and 5 water molecules"
+        "text": "5 peptide bonds and 5 water molecules",
+        "markdown": "5 peptide bonds and 5 water molecules"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "6 peptide bonds and 6 water molecules"
+        "text": "6 peptide bonds and 6 water molecules",
+        "markdown": "6 peptide bonds and 6 water molecules"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "5 peptide bonds and 6 water molecules"
+        "text": "5 peptide bonds and 6 water molecules",
+        "markdown": "5 peptide bonds and 6 water molecules"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "6 peptide bonds and 5 water molecules"
+        "text": "6 peptide bonds and 5 water molecules",
+        "markdown": "6 peptide bonds and 5 water molecules"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "12 peptide bonds and 12 water molecules"
+        "text": "12 peptide bonds and 12 water molecules",
+        "markdown": "12 peptide bonds and 12 water molecules"
       }
     ],
     "correctChoiceIds": [
@@ -1417,31 +1513,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ017: A table classifies three amino acid side chains",
     "prompt": "A table classifies three amino acid side chains. Which residue is most likely to be buried inside a soluble protein? | Residue | Side-chain property | | --- | --- | | X | nonpolar | | Y | acidic | | Z | basic |",
+    "promptMarkdown": "A table classifies three amino acid side chains. Which residue is most likely to be buried inside a soluble protein?\n\n| Residue | Side-chain property |\n\n| --- | --- |\n\n| X | nonpolar |\n\n| Y | acidic |\n\n| Z | basic |",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "X"
+        "text": "X",
+        "markdown": "X"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Y"
+        "text": "Y",
+        "markdown": "Y"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Z"
+        "text": "Z",
+        "markdown": "Z"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Y and Z equally, because charged groups avoid water"
+        "text": "Y and Z equally, because charged groups avoid water",
+        "markdown": "Y and Z equally, because charged groups avoid water"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "None, because all side chains must be outside the protein"
+        "text": "None, because all side chains must be outside the protein",
+        "markdown": "None, because all side chains must be outside the protein"
       }
     ],
     "correctChoiceIds": [
@@ -1505,31 +1607,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ018: A polypeptide has a free amino group at one end and a free carboxyl grou",
     "prompt": "A polypeptide has a free amino group at one end and a free carboxyl group at the other. What are these ends called?",
+    "promptMarkdown": "A polypeptide has a free amino group at one end and a free carboxyl group at the other. What are these ends called?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "N-terminus and C-terminus"
+        "text": "N-terminus and C-terminus",
+        "markdown": "N-terminus and C-terminus"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "5-prime end and 3-prime end"
+        "text": "5-prime end and 3-prime end",
+        "markdown": "5-prime end and 3-prime end"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Head and tail of a phospholipid"
+        "text": "Head and tail of a phospholipid",
+        "markdown": "Head and tail of a phospholipid"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Alpha and beta glucose"
+        "text": "Alpha and beta glucose",
+        "markdown": "Alpha and beta glucose"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Purine and pyrimidine ends"
+        "text": "Purine and pyrimidine ends",
+        "markdown": "Purine and pyrimidine ends"
       }
     ],
     "correctChoiceIds": [
@@ -1593,31 +1701,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ019: do R groups matter so much for protein folding?",
     "prompt": "Why do R groups matter so much for protein folding?",
+    "promptMarkdown": "Why do R groups matter so much for protein folding?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "They differ among amino acids and create interactions that help determine the final 3-D shape."
+        "text": "They differ among amino acids and create interactions that help determine the final 3-D shape.",
+        "markdown": "They differ among amino acids and create interactions that help determine the final 3-D shape."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "They are the only atoms in the peptide backbone."
+        "text": "They are the only atoms in the peptide backbone.",
+        "markdown": "They are the only atoms in the peptide backbone."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "They replace peptide bonds during protein synthesis."
+        "text": "They replace peptide bonds during protein synthesis.",
+        "markdown": "They replace peptide bonds during protein synthesis."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "They are the sugar-phosphate backbone of DNA."
+        "text": "They are the sugar-phosphate backbone of DNA.",
+        "markdown": "They are the sugar-phosphate backbone of DNA."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They always point to the protein interior regardless of chemistry."
+        "text": "They always point to the protein interior regardless of chemistry.",
+        "markdown": "They always point to the protein interior regardless of chemistry."
       }
     ],
     "correctChoiceIds": [
@@ -1681,31 +1795,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ020: A student says, \"The side chains form the repeating protein backbone.\" W",
     "prompt": "A student says, \"The side chains form the repeating protein backbone.\" Which correction is best?",
+    "promptMarkdown": "A student says, \"The side chains form the repeating protein backbone.\" Which correction is best?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The backbone is the repeating chain; side chains branch off it."
+        "text": "The backbone is the repeating chain; side chains branch off it.",
+        "markdown": "The backbone is the repeating chain; side chains branch off it."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The side chains form the repeating chain, and the backbone branches off them."
+        "text": "The side chains form the repeating chain, and the backbone branches off them.",
+        "markdown": "The side chains form the repeating chain, and the backbone branches off them."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The backbone is made of nitrogenous bases."
+        "text": "The backbone is made of nitrogenous bases.",
+        "markdown": "The backbone is made of nitrogenous bases."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Side chains are peptide bonds."
+        "text": "Side chains are peptide bonds.",
+        "markdown": "Side chains are peptide bonds."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The backbone exists only in lipids."
+        "text": "The backbone exists only in lipids.",
+        "markdown": "The backbone exists only in lipids."
       }
     ],
     "correctChoiceIds": [
@@ -1769,31 +1889,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ021: shared property groups fats, phospholipids, and steroids together as lip",
     "prompt": "What shared property groups fats, phospholipids, and steroids together as lipids?",
+    "promptMarkdown": "What shared property groups fats, phospholipids, and steroids together as lipids?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "They are mostly hydrophobic and mix poorly with water."
+        "text": "They are mostly hydrophobic and mix poorly with water.",
+        "markdown": "They are mostly hydrophobic and mix poorly with water."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "They are all polymers of repeating amino acids."
+        "text": "They are all polymers of repeating amino acids.",
+        "markdown": "They are all polymers of repeating amino acids."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "They all contain a sugar-phosphate backbone."
+        "text": "They all contain a sugar-phosphate backbone.",
+        "markdown": "They all contain a sugar-phosphate backbone."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "They all have peptide bonds."
+        "text": "They all have peptide bonds.",
+        "markdown": "They all have peptide bonds."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They all dissolve easily in water because they are highly charged."
+        "text": "They all dissolve easily in water because they are highly charged.",
+        "markdown": "They all dissolve easily in water because they are highly charged."
       }
     ],
     "correctChoiceIds": [
@@ -1857,31 +1983,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ022: are many plant oils liquid at room temperature?",
     "prompt": "Why are many plant oils liquid at room temperature?",
+    "promptMarkdown": "Why are many plant oils liquid at room temperature?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Their unsaturated fatty acids have cis double bonds that kink the tails and reduce tight packing."
+        "text": "Their unsaturated fatty acids have cis double bonds that kink the tails and reduce tight packing.",
+        "markdown": "Their unsaturated fatty acids have cis double bonds that kink the tails and reduce tight packing."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Their saturated fatty acids have no double bonds and pack tightly."
+        "text": "Their saturated fatty acids have no double bonds and pack tightly.",
+        "markdown": "Their saturated fatty acids have no double bonds and pack tightly."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "They are made mostly of amino acids."
+        "text": "They are made mostly of amino acids.",
+        "markdown": "They are made mostly of amino acids."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "They contain beta 1-4 glycosidic linkages."
+        "text": "They contain beta 1-4 glycosidic linkages.",
+        "markdown": "They contain beta 1-4 glycosidic linkages."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They have four fused carbon rings."
+        "text": "They have four fused carbon rings.",
+        "markdown": "They have four fused carbon rings."
       }
     ],
     "correctChoiceIds": [
@@ -1945,31 +2077,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ023: A student says, \"A phospholipid is just a fat with three fatty acid tail",
     "prompt": "A student says, \"A phospholipid is just a fat with three fatty acid tails.\" Which correction is best?",
+    "promptMarkdown": "A student says, \"A phospholipid is just a fat with three fatty acid tails.\" Which correction is best?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A fat has three fatty acid tails; a phospholipid has two tails and a phosphate-containing head."
+        "text": "A fat has three fatty acid tails; a phospholipid has two tails and a phosphate-containing head.",
+        "markdown": "A fat has three fatty acid tails; a phospholipid has two tails and a phosphate-containing head."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "A fat has two tails and a phosphate head; a phospholipid has three tails."
+        "text": "A fat has two tails and a phosphate head; a phospholipid has three tails.",
+        "markdown": "A fat has two tails and a phosphate head; a phospholipid has three tails."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Both are polymers of glucose."
+        "text": "Both are polymers of glucose.",
+        "markdown": "Both are polymers of glucose."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Both contain peptide bonds between amino acids."
+        "text": "Both contain peptide bonds between amino acids.",
+        "markdown": "Both contain peptide bonds between amino acids."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A phospholipid is a steroid with four fused rings."
+        "text": "A phospholipid is a steroid with four fused rings.",
+        "markdown": "A phospholipid is a steroid with four fused rings."
       }
     ],
     "correctChoiceIds": [
@@ -2033,31 +2171,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ024: phospholipids are placed in water, why do they tend to form bilayers?",
     "prompt": "When phospholipids are placed in water, why do they tend to form bilayers?",
+    "promptMarkdown": "When phospholipids are placed in water, why do they tend to form bilayers?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Hydrophilic heads face water while hydrophobic tails avoid water by pointing inward."
+        "text": "Hydrophilic heads face water while hydrophobic tails avoid water by pointing inward.",
+        "markdown": "Hydrophilic heads face water while hydrophobic tails avoid water by pointing inward."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Hydrophobic tails face water while heads hide inside."
+        "text": "Hydrophobic tails face water while heads hide inside.",
+        "markdown": "Hydrophobic tails face water while heads hide inside."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Peptide bonds force phospholipids into alpha helices."
+        "text": "Peptide bonds force phospholipids into alpha helices.",
+        "markdown": "Peptide bonds force phospholipids into alpha helices."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "All phospholipids become fully dissolved as separate charged molecules."
+        "text": "All phospholipids become fully dissolved as separate charged molecules.",
+        "markdown": "All phospholipids become fully dissolved as separate charged molecules."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Steroid rings pair with complementary bases."
+        "text": "Steroid rings pair with complementary bases.",
+        "markdown": "Steroid rings pair with complementary bases."
       }
     ],
     "correctChoiceIds": [
@@ -2121,31 +2265,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ025: Humans digest starch much more easily than cellulose mainly because huma",
     "prompt": "Humans digest starch much more easily than cellulose mainly because human enzymes can hydrolyze which linkage type?",
+    "promptMarkdown": "Humans digest starch much more easily than cellulose mainly because human enzymes can hydrolyze which linkage type?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Alpha linkages between glucose units"
+        "text": "Alpha linkages between glucose units",
+        "markdown": "Alpha linkages between glucose units"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Beta 1-4 linkages in cellulose"
+        "text": "Beta 1-4 linkages in cellulose",
+        "markdown": "Beta 1-4 linkages in cellulose"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Peptide bonds between amino acids"
+        "text": "Peptide bonds between amino acids",
+        "markdown": "Peptide bonds between amino acids"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Phosphodiester bonds between nucleotides"
+        "text": "Phosphodiester bonds between nucleotides",
+        "markdown": "Phosphodiester bonds between nucleotides"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Ester linkages in triacylglycerols only"
+        "text": "Ester linkages in triacylglycerols only",
+        "markdown": "Ester linkages in triacylglycerols only"
       }
     ],
     "correctChoiceIds": [
@@ -2209,31 +2359,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ026: Two glucose molecules, each C6H12O6, join by dehydration to form maltose",
     "prompt": "Two glucose molecules, each C6H12O6, join by dehydration to form maltose. What is the formula of maltose?",
+    "promptMarkdown": "Two glucose molecules, each C6H12O6, join by dehydration to form maltose. What is the formula of maltose?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "C12H24O12"
+        "text": "C12H24O12",
+        "markdown": "C12H24O12"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "C12H22O11"
+        "text": "C12H22O11",
+        "markdown": "C12H22O11"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "C6H10O5"
+        "text": "C6H10O5",
+        "markdown": "C6H10O5"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "C12H20O10"
+        "text": "C12H20O10",
+        "markdown": "C12H20O10"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "C18H36O18"
+        "text": "C18H36O18",
+        "markdown": "C18H36O18"
       }
     ],
     "correctChoiceIds": [
@@ -2297,31 +2453,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ027: components make up a nucleotide?",
     "prompt": "Which components make up a nucleotide?",
+    "promptMarkdown": "Which components make up a nucleotide?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Pentose sugar, nitrogenous base, and phosphate group"
+        "text": "Pentose sugar, nitrogenous base, and phosphate group",
+        "markdown": "Pentose sugar, nitrogenous base, and phosphate group"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glycerol and three fatty acids"
+        "text": "Glycerol and three fatty acids",
+        "markdown": "Glycerol and three fatty acids"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Amino group, carboxyl group, hydrogen, and R group"
+        "text": "Amino group, carboxyl group, hydrogen, and R group",
+        "markdown": "Amino group, carboxyl group, hydrogen, and R group"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Two glucose molecules joined by a glycosidic bond"
+        "text": "Two glucose molecules joined by a glycosidic bond",
+        "markdown": "Two glucose molecules joined by a glycosidic bond"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Four fused carbon rings"
+        "text": "Four fused carbon rings",
+        "markdown": "Four fused carbon rings"
       }
     ],
     "correctChoiceIds": [
@@ -2385,31 +2547,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ028: A DNA strand is written 5-prime-AGTC-3-prime, where 5-prime and 3-prime",
     "prompt": "A DNA strand is written 5-prime-AGTC-3-prime, where 5-prime and 3-prime are direction labels. Which complementary strand is correctly paired and antiparallel?",
+    "promptMarkdown": "A DNA strand is written 5-prime-AGTC-3-prime, where 5-prime and 3-prime are direction labels. Which complementary strand is correctly paired and antiparallel?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "3-prime-TCAG-5-prime"
+        "text": "3-prime-TCAG-5-prime",
+        "markdown": "3-prime-TCAG-5-prime"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "5-prime-TCAG-3-prime"
+        "text": "5-prime-TCAG-3-prime",
+        "markdown": "5-prime-TCAG-3-prime"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "3-prime-AGTC-5-prime"
+        "text": "3-prime-AGTC-5-prime",
+        "markdown": "3-prime-AGTC-5-prime"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "5-prime-UCAG-3-prime"
+        "text": "5-prime-UCAG-3-prime",
+        "markdown": "5-prime-UCAG-3-prime"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "3-prime-GACT-5-prime"
+        "text": "3-prime-GACT-5-prime",
+        "markdown": "3-prime-GACT-5-prime"
       }
     ],
     "correctChoiceIds": [
@@ -2473,31 +2641,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ029: statement correctly summarizes polymer synthesis and breakdown in Chapte",
     "prompt": "Which statement correctly summarizes polymer synthesis and breakdown in Chapter 5?",
+    "promptMarkdown": "Which statement correctly summarizes polymer synthesis and breakdown in Chapter 5?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Dehydration builds polymers by removing water; hydrolysis breaks polymers by adding water."
+        "text": "Dehydration builds polymers by removing water; hydrolysis breaks polymers by adding water.",
+        "markdown": "Dehydration builds polymers by removing water; hydrolysis breaks polymers by adding water."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Hydrolysis builds polymers by removing water; dehydration breaks polymers by adding water."
+        "text": "Hydrolysis builds polymers by removing water; dehydration breaks polymers by adding water.",
+        "markdown": "Hydrolysis builds polymers by removing water; dehydration breaks polymers by adding water."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Lipids are the main true polymers of repeating fatty acid monomers."
+        "text": "Lipids are the main true polymers of repeating fatty acid monomers.",
+        "markdown": "Lipids are the main true polymers of repeating fatty acid monomers."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Dehydration and hydrolysis both build polymers."
+        "text": "Dehydration and hydrolysis both build polymers.",
+        "markdown": "Dehydration and hydrolysis both build polymers."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Polymers can be built only from thousands of different monomer types."
+        "text": "Polymers can be built only from thousands of different monomer types.",
+        "markdown": "Polymers can be built only from thousands of different monomer types."
       }
     ],
     "correctChoiceIds": [
@@ -2561,31 +2735,37 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch05-AQ030: can a high fever reduce the activity of some enzymes?",
     "prompt": "Why can a high fever reduce the activity of some enzymes?",
+    "promptMarkdown": "Why can a high fever reduce the activity of some enzymes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Heat can denature the enzyme, changing its shape so it no longer binds its target well."
+        "text": "Heat can denature the enzyme, changing its shape so it no longer binds its target well.",
+        "markdown": "Heat can denature the enzyme, changing its shape so it no longer binds its target well."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Heat always hydrolyzes every peptide bond into free amino acids."
+        "text": "Heat always hydrolyzes every peptide bond into free amino acids.",
+        "markdown": "Heat always hydrolyzes every peptide bond into free amino acids."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Heat turns enzymes into carbohydrates."
+        "text": "Heat turns enzymes into carbohydrates.",
+        "markdown": "Heat turns enzymes into carbohydrates."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Heat makes enzymes consumed by the reactions they catalyze."
+        "text": "Heat makes enzymes consumed by the reactions they catalyze.",
+        "markdown": "Heat makes enzymes consumed by the reactions they catalyze."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Heat changes DNA thymine into uracil inside the enzyme."
+        "text": "Heat changes DNA thymine into uracil inside the enzyme.",
+        "markdown": "Heat changes DNA thymine into uracil inside the enzyme."
       }
     ],
     "correctChoiceIds": [
@@ -2652,26 +2832,31 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2003 Q23: two functional groups are always found in amino acids?",
     "prompt": "Which two functional groups are always found in amino acids?",
+    "promptMarkdown": "Which two functional groups are always found in amino acids?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Amine and sulfhydryl"
+        "text": "Amine and sulfhydryl",
+        "markdown": "Amine and sulfhydryl"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Sulfhydryl and carboxyl"
+        "text": "Sulfhydryl and carboxyl",
+        "markdown": "Sulfhydryl and carboxyl"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Carboxyl and amine"
+        "text": "Carboxyl and amine",
+        "markdown": "Carboxyl and amine"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Alcohol and aldehyde"
+        "text": "Alcohol and aldehyde",
+        "markdown": "Alcohol and aldehyde"
       }
     ],
     "correctChoiceIds": [
@@ -2755,31 +2940,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2004 Q05: The quaternary structure of a protein is determined by:",
     "prompt": "The quaternary structure of a protein is determined by:",
+    "promptMarkdown": "The quaternary structure of a protein is determined by:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "interactions between distant amino acids of the same polypeptide."
+        "text": "interactions between distant amino acids of the same polypeptide.",
+        "markdown": "interactions between distant amino acids of the same polypeptide."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "interactions between close amino acids of the same polypeptide."
+        "text": "interactions between close amino acids of the same polypeptide.",
+        "markdown": "interactions between close amino acids of the same polypeptide."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "interactions between amino acids of different polypeptide chains."
+        "text": "interactions between amino acids of different polypeptide chains.",
+        "markdown": "interactions between amino acids of different polypeptide chains."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "the arrangement of the alpha helices and beta sheets in the protein."
+        "text": "the arrangement of the alpha helices and beta sheets in the protein.",
+        "markdown": "the arrangement of the alpha helices and beta sheets in the protein."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "binding of a coenzyme or cofactor to the protein."
+        "text": "binding of a coenzyme or cofactor to the protein.",
+        "markdown": "binding of a coenzyme or cofactor to the protein."
       }
     ],
     "correctChoiceIds": [
@@ -2867,31 +3058,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2004 Q14: An amphipathic molecule is a molecule that is characterized by:",
     "prompt": "An amphipathic molecule is a molecule that is characterized by:",
+    "promptMarkdown": "An amphipathic molecule is a molecule that is characterized by:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "2 different forms that are mirror images of each othe."
+        "text": "2 different forms that are mirror images of each othe.",
+        "markdown": "2 different forms that are mirror images of each othe."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "an amino group."
+        "text": "an amino group.",
+        "markdown": "an amino group."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "a hydrophilic end and a hydrophobic end."
+        "text": "a hydrophilic end and a hydrophobic end.",
+        "markdown": "a hydrophilic end and a hydrophobic end."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "a positively charged end and a negatively charged end."
+        "text": "a positively charged end and a negatively charged end.",
+        "markdown": "a positively charged end and a negatively charged end."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "rarely being found in cell membranes."
+        "text": "rarely being found in cell membranes.",
+        "markdown": "rarely being found in cell membranes."
       }
     ],
     "correctChoiceIds": [
@@ -2976,31 +3173,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2004 Q15: The function of a molecular chaperone is to:",
     "prompt": "The function of a molecular chaperone is to:",
+    "promptMarkdown": "The function of a molecular chaperone is to:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "act as an energy source during the polymerization of amino acids into a polypeptide."
+        "text": "act as an energy source during the polymerization of amino acids into a polypeptide.",
+        "markdown": "act as an energy source during the polymerization of amino acids into a polypeptide."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "act as a carrier molecule and bring “activated” monomers to a polymer for incorporation."
+        "text": "act as a carrier molecule and bring “activated” monomers to a polymer for incorporation.",
+        "markdown": "act as a carrier molecule and bring “activated” monomers to a polymer for incorporation."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "bind to specific structures on the polypeptide in order to assist the folding of a protein into its correct three dimensional shape."
+        "text": "bind to specific structures on the polypeptide in order to assist the folding of a protein into its correct three dimensional shape.",
+        "markdown": "bind to specific structures on the polypeptide in order to assist the folding of a protein into its correct three dimensional shape."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "unfold proteins with the incorrect three-dimensional shape and refold them into the proper shape."
+        "text": "unfold proteins with the incorrect three-dimensional shape and refold them into the proper shape.",
+        "markdown": "unfold proteins with the incorrect three-dimensional shape and refold them into the proper shape."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "transport rRNA from the nucleus to the cytoplasm."
+        "text": "transport rRNA from the nucleus to the cytoplasm.",
+        "markdown": "transport rRNA from the nucleus to the cytoplasm."
       }
     ],
     "correctChoiceIds": [
@@ -3086,31 +3289,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2006 Q02: Isolated RNA molecules are generally less stable than DNA at physiologic",
     "prompt": "Isolated RNA molecules are generally less stable than DNA at physiological pH because:",
+    "promptMarkdown": "Isolated RNA molecules are generally less stable than DNA at physiological pH because:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "RNA has ribose."
+        "text": "RNA has ribose.",
+        "markdown": "RNA has ribose."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "RNU is always linear."
+        "text": "RNU is always linear.",
+        "markdown": "RNU is always linear."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "RNA has U instead of T."
+        "text": "RNA has U instead of T.",
+        "markdown": "RNA has U instead of T."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "RNA is usually single stranded."
+        "text": "RNA is usually single stranded.",
+        "markdown": "RNA is usually single stranded."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "there are many more RNAse enzymes."
+        "text": "there are many more RNAse enzymes.",
+        "markdown": "there are many more RNAse enzymes."
       }
     ],
     "correctChoiceIds": [
@@ -3197,31 +3406,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2006 Q16: Replacement of a lysine with a glycine in a protein could result in all",
     "prompt": "Replacement of a lysine with a glycine in a protein could result in all of the following EXCEPT a :",
+    "promptMarkdown": "Replacement of a lysine with a glycine in a protein could result in all of the following EXCEPT a :",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "change in the quaternary structure of the protein."
+        "text": "change in the quaternary structure of the protein.",
+        "markdown": "change in the quaternary structure of the protein."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "change in the secondary structure of the protein."
+        "text": "change in the secondary structure of the protein.",
+        "markdown": "change in the secondary structure of the protein."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "loss of catalytic activity of the protein."
+        "text": "loss of catalytic activity of the protein.",
+        "markdown": "loss of catalytic activity of the protein."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "loss of a negatively charged side chain."
+        "text": "loss of a negatively charged side chain.",
+        "markdown": "loss of a negatively charged side chain."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "loss of the protein’s ability to interact with other proteins."
+        "text": "loss of the protein’s ability to interact with other proteins.",
+        "markdown": "loss of the protein’s ability to interact with other proteins."
       }
     ],
     "correctChoiceIds": [
@@ -3311,31 +3526,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q01: Both amino acids and nucleotides form complex chains",
     "prompt": "Both amino acids and nucleotides form complex chains. Select all the answers below that are accurate.",
+    "promptMarkdown": "Both amino acids and nucleotides form complex chains. Select all the answers below that are accurate.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The chains formed by both have polar phosphate groups."
+        "text": "The chains formed by both have polar phosphate groups.",
+        "markdown": "The chains formed by both have polar phosphate groups."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Both contain peptide bonds."
+        "text": "Both contain peptide bonds.",
+        "markdown": "Both contain peptide bonds."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Both contain nitrogen."
+        "text": "Both contain nitrogen.",
+        "markdown": "Both contain nitrogen."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "The chains formed by both can be lysed by trypsin."
+        "text": "The chains formed by both can be lysed by trypsin.",
+        "markdown": "The chains formed by both can be lysed by trypsin."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The sequence of chains both form from preexisting templates."
+        "text": "The sequence of chains both form from preexisting templates.",
+        "markdown": "The sequence of chains both form from preexisting templates."
       }
     ],
     "correctChoiceIds": [
@@ -3427,31 +3648,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q16: of the following carbohydrates contain α-1, 4-linkages?",
     "prompt": "Which of the following carbohydrates contain α-1, 4-linkages?",
+    "promptMarkdown": "Which of the following carbohydrates contain α-1, 4-linkages?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "amylose"
+        "text": "amylose",
+        "markdown": "amylose"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Cellulose"
+        "text": "Cellulose",
+        "markdown": "Cellulose"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Deoxyarabinose"
+        "text": "Deoxyarabinose",
+        "markdown": "Deoxyarabinose"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Glucose"
+        "text": "Glucose",
+        "markdown": "Glucose"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Hexose"
+        "text": "Hexose",
+        "markdown": "Hexose"
       }
     ],
     "correctChoiceIds": [
@@ -3539,31 +3766,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q25: Select ALL of the following associations that are accurate.",
     "prompt": "Select ALL of the following associations that are accurate.",
+    "promptMarkdown": "Select ALL of the following associations that are accurate.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Tryptophan, tyrosine and phenylalanine – aromatic amino acids which absorb UV light."
+        "text": "Tryptophan, tyrosine and phenylalanine – aromatic amino acids which absorb UV light.",
+        "markdown": "Tryptophan, tyrosine and phenylalanine – aromatic amino acids which absorb UV light."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "L-Isoleucine – most hydrophobic."
+        "text": "L-Isoleucine – most hydrophobic.",
+        "markdown": "L-Isoleucine – most hydrophobic."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "L-Histidine – side chain can shift pKs, at physiologic pH can act as either an acid or a base."
+        "text": "L-Histidine – side chain can shift pKs, at physiologic pH can act as either an acid or a base.",
+        "markdown": "L-Histidine – side chain can shift pKs, at physiologic pH can act as either an acid or a base."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "L-Lysine -amphipathic"
+        "text": "L-Lysine -amphipathic",
+        "markdown": "L-Lysine -amphipathic"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "L-Proline is known as an “a-helix breaker” and is found in tight turns."
+        "text": "L-Proline is known as an “a-helix breaker” and is found in tight turns.",
+        "markdown": "L-Proline is known as an “a-helix breaker” and is found in tight turns."
       }
     ],
     "correctChoiceIds": [
@@ -3662,31 +3895,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q33: of the following interactions is most responsible for the structural sta",
     "prompt": "Which of the following interactions is most responsible for the structural stability of soluble globular proteins?",
+    "promptMarkdown": "Which of the following interactions is most responsible for the structural stability of soluble globular proteins?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Dipole-dipole interactions."
+        "text": "Dipole-dipole interactions.",
+        "markdown": "Dipole-dipole interactions."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Electrostatic interactions."
+        "text": "Electrostatic interactions.",
+        "markdown": "Electrostatic interactions."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Hydrogen bonds."
+        "text": "Hydrogen bonds.",
+        "markdown": "Hydrogen bonds."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "The Hydrophobic Effect."
+        "text": "The Hydrophobic Effect.",
+        "markdown": "The Hydrophobic Effect."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Van der Waal force."
+        "text": "Van der Waal force.",
+        "markdown": "Van der Waal force."
       }
     ],
     "correctChoiceIds": [
@@ -3773,31 +4012,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q38: The majority of proteins exist as homo-oligomers rather than hetero-olig",
     "prompt": "The majority of proteins exist as homo-oligomers rather than hetero-oligomers. That is, their quaternary structure is composed of two or more identical polypeptides rather than two or more different polypeptides. Which of the following is not a reason that quaternary structures are homo-oligomers?",
+    "promptMarkdown": "The majority of proteins exist as homo-oligomers rather than hetero-oligomers. That is, their quaternary structure is composed of two or more identical polypeptides rather than two or more different polypeptides. Which of the following is not a reason that quaternary structures are homo-oligomers?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Aggregation of identical subunits gives rise to symmetry and possible allosteric interactions."
+        "text": "Aggregation of identical subunits gives rise to symmetry and possible allosteric interactions.",
+        "markdown": "Aggregation of identical subunits gives rise to symmetry and possible allosteric interactions."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "A slow post-translational process favors a quaternary structure with the homo-oligomers held together by covalent bonds."
+        "text": "A slow post-translational process favors a quaternary structure with the homo-oligomers held together by covalent bonds.",
+        "markdown": "A slow post-translational process favors a quaternary structure with the homo-oligomers held together by covalent bonds."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Homodimers may increase binding specificity and stability."
+        "text": "Homodimers may increase binding specificity and stability.",
+        "markdown": "Homodimers may increase binding specificity and stability."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Homo-oligomerization results in a genetic savings with lower energy demand."
+        "text": "Homo-oligomerization results in a genetic savings with lower energy demand.",
+        "markdown": "Homo-oligomerization results in a genetic savings with lower energy demand."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The presence of two identical catalytic subunits in a single protein may lower the activation energy of the reaction."
+        "text": "The presence of two identical catalytic subunits in a single protein may lower the activation energy of the reaction.",
+        "markdown": "The presence of two identical catalytic subunits in a single protein may lower the activation energy of the reaction."
       }
     ],
     "correctChoiceIds": [
@@ -3890,31 +4135,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2011 Q03: Listed are three statements about lipids",
     "prompt": "Listed are three statements about lipids. 1. Lipids are made up of polymers of fatty acids 2. Lipids are hydrophobic 3. Lipids that are made up of fatty acids with a high degree of saturation are more likely to be solids at room temperature Choose the most accurate statement from below:",
+    "promptMarkdown": "Listed are three statements about lipids.\n\n1. Lipids are made up of polymers of fatty acids\n\n2. Lipids are hydrophobic\n\n3. Lipids that are made up of fatty acids with a high degree of saturation are more likely to be solids at room temperature Choose the most accurate statement from below:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Statements 1 and 2 are true"
+        "text": "Statements 1 and 2 are true",
+        "markdown": "Statements 1 and 2 are true"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Statements 1 and 3 are true"
+        "text": "Statements 1 and 3 are true",
+        "markdown": "Statements 1 and 3 are true"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Statements 2 and 3 are true"
+        "text": "Statements 2 and 3 are true",
+        "markdown": "Statements 2 and 3 are true"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Only statement 2 is true"
+        "text": "Only statement 2 is true",
+        "markdown": "Only statement 2 is true"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "All three statements are true"
+        "text": "All three statements are true",
+        "markdown": "All three statements are true"
       }
     ],
     "correctChoiceIds": [
@@ -4004,31 +4255,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2011 Q06: Amino acids and nucleotides form complex polymers",
     "prompt": "Amino acids and nucleotides form complex polymers. Select ALL the statements that are TRUE (Select all that apply).",
+    "promptMarkdown": "Amino acids and nucleotides form complex polymers. Select ALL the statements that are TRUE (Select all that apply).",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Both contain peptide bonds"
+        "text": "Both contain peptide bonds",
+        "markdown": "Both contain peptide bonds"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Both contain nitrogen"
+        "text": "Both contain nitrogen",
+        "markdown": "Both contain nitrogen"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Both may form helical structures"
+        "text": "Both may form helical structures",
+        "markdown": "Both may form helical structures"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Nucleotides and amino acids form branched polymers"
+        "text": "Nucleotides and amino acids form branched polymers",
+        "markdown": "Nucleotides and amino acids form branched polymers"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Both contain phosphate groups"
+        "text": "Both contain phosphate groups",
+        "markdown": "Both contain phosphate groups"
       }
     ],
     "correctChoiceIds": [
@@ -4122,26 +4379,31 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2011 Q17: Bacteria including cyanobacteria accumulate a glycogen-like polysacchari",
     "prompt": "Bacteria including cyanobacteria accumulate a glycogen-like polysaccharide for storing glucose. Which of the following can reasonably explain the evolution of storage polysaccharides? The common ancestor of plants and animals could synthesize:",
+    "promptMarkdown": "Bacteria including cyanobacteria accumulate a glycogen-like polysaccharide for storing glucose. Which of the following can reasonably explain the evolution of storage polysaccharides?\n\nThe common ancestor of plants and animals could synthesize:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Both amylopectin and glycogen, but plants have lost the ability of glycogen synthesis during evolution"
+        "text": "Both amylopectin and glycogen, but plants have lost the ability of glycogen synthesis during evolution",
+        "markdown": "Both amylopectin and glycogen, but plants have lost the ability of glycogen synthesis during evolution"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Both amylopectin and glycogen, but animals have lost the ability of amylopectin synthesis"
+        "text": "Both amylopectin and glycogen, but animals have lost the ability of amylopectin synthesis",
+        "markdown": "Both amylopectin and glycogen, but animals have lost the ability of amylopectin synthesis"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Amylopectin but not glycogen, and animals have acquired the ability of glycogen synthesis"
+        "text": "Amylopectin but not glycogen, and animals have acquired the ability of glycogen synthesis",
+        "markdown": "Amylopectin but not glycogen, and animals have acquired the ability of glycogen synthesis"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Glycogen but not amylopectin, and plants have acquired the ability of amylopectin synthesis"
+        "text": "Glycogen but not amylopectin, and plants have acquired the ability of amylopectin synthesis",
+        "markdown": "Glycogen but not amylopectin, and plants have acquired the ability of amylopectin synthesis"
       }
     ],
     "correctChoiceIds": [
@@ -4226,31 +4488,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2011 Q42: Replacement of a lysine with a glycine in a protein could result in all",
     "prompt": "Replacement of a lysine with a glycine in a protein could result in all of the following EXCEPT a:",
+    "promptMarkdown": "Replacement of a lysine with a glycine in a protein could result in all of the following EXCEPT a:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Change in the quaternary structure of the protein"
+        "text": "Change in the quaternary structure of the protein",
+        "markdown": "Change in the quaternary structure of the protein"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Change in the secondary structure of the protein"
+        "text": "Change in the secondary structure of the protein",
+        "markdown": "Change in the secondary structure of the protein"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Loss of catalytic activity of the protein"
+        "text": "Loss of catalytic activity of the protein",
+        "markdown": "Loss of catalytic activity of the protein"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Loss of a negatively charged side chain"
+        "text": "Loss of a negatively charged side chain",
+        "markdown": "Loss of a negatively charged side chain"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Loss of the protein’s ability to interact with other proteins"
+        "text": "Loss of the protein’s ability to interact with other proteins",
+        "markdown": "Loss of the protein’s ability to interact with other proteins"
       }
     ],
     "correctChoiceIds": [
@@ -4341,31 +4609,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2012 Q03: The tiny hairs on a gecko's toes enable it to climb walls",
     "prompt": "The tiny hairs on a gecko's toes enable it to climb walls. The hairs are made of hydrophobic keratin and adhere to surfaces via van der Waals interaction. At the tiny interface where the gecko's toe hairs touch the surface it climbs, which amino acid are you LEAST likely to find?",
+    "promptMarkdown": "The tiny hairs on a gecko's toes enable it to climb walls. The hairs are made of hydrophobic keratin and adhere to surfaces via van der Waals interaction. At the tiny interface where the gecko's toe hairs touch the surface it climbs, which amino acid are you LEAST likely to find?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Isoleucine"
+        "text": "Isoleucine",
+        "markdown": "Isoleucine"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Leucine"
+        "text": "Leucine",
+        "markdown": "Leucine"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Valine"
+        "text": "Valine",
+        "markdown": "Valine"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Phenylalanine"
+        "text": "Phenylalanine",
+        "markdown": "Phenylalanine"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Serine | Choice | Structure | | ---------------- | -------------------------------------------------------- | | A. Isoleucine | [Figure: A. Isoleucine structure] | | B. Leucine | [Figure: B. Leucine structure] | | C. Valine | [Figure: C. Valine structure] | | D. Phenylalanine | [Figure: D. Phenylalanine structure] | | E. Serine | [Figure: E. Serine structure] |"
+        "text": "Serine | Choice | Structure | | ---------------- | -------------------------------------------------------- | | A. Isoleucine | [Figure: A. Isoleucine structure] | | B. Leucine | [Figure: B. Leucine structure] | | C. Valine | [Figure: C. Valine structure] | | D. Phenylalanine | [Figure: D. Phenylalanine structure] | | E. Serine | [Figure: E. Serine structure] |",
+        "markdown": "Serine | Choice           | Structure                                                |\n| ---------------- | -------------------------------------------------------- |\n| A. Isoleucine    | ![A. Isoleucine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image01.png)    |\n| B. Leucine       | ![B. Leucine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image04.png)       |\n| C. Valine        | ![C. Valine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image05.png)        |\n| D. Phenylalanine | ![D. Phenylalanine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image02.png) |\n| E. Serine        | ![E. Serine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image03.png)        |"
       }
     ],
     "correctChoiceIds": [
@@ -4458,31 +4732,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2012 Q06: While preparing to teach an organic chemistry class, Professor Dacb has",
     "prompt": "While preparing to teach an organic chemistry class, Professor Dacb has managed to mix up several beakers. He has taken samples from each beaker and enlisted your help in identifying them. Below are the results of a series of reagent tests. | Beaker | Biuret | Benedict's | Ninhydrin | Iodine | Sudan | | -----: | ------ | --------------- | ----------- | ------------- | ----------- | | 1 | Blue | Blue | Blue | Orange | Rather pale | | 2 | Blue | Blue | Pale yellow | Red-orange | Red-orange | | 3 | Purple | Blue | Pale yellow | Orange | Rather pale | | 4 | Blue | Red precipitate | Pale yellow | Orange-yellow | Rather pale | | 5 | Blue | Blue | Pale yellow | Orange | Rather pale | Which of the following correctly matches each beaker to its possible contents?",
+    "promptMarkdown": "While preparing to teach an organic chemistry class, Professor Dacb has managed to mix up several beakers. He has taken samples from each beaker and enlisted your help in identifying them. Below are the results of a series of reagent tests.\n\n| Beaker | Biuret | Benedict's      | Ninhydrin   | Iodine        | Sudan       |\n\n| -----: | ------ | --------------- | ----------- | ------------- | ----------- |\n\n|      1 | Blue   | Blue            | Blue        | Orange        | Rather pale |\n\n|      2 | Blue   | Blue            | Pale yellow | Red-orange    | Red-orange  |\n\n|      3 | Purple | Blue            | Pale yellow | Orange        | Rather pale |\n\n|      4 | Blue   | Red precipitate | Pale yellow | Orange-yellow | Rather pale |\n\n|      5 | Blue   | Blue            | Pale yellow | Orange        | Rather pale |\n\nWhich of the following correctly matches each beaker to its possible contents?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "1: Gelatin, 2: Corn oil, 3: A solution of asparagine, 4: A solution of glucose, 5: A solution of sucrose"
+        "text": "1: Gelatin, 2: Corn oil, 3: A solution of asparagine, 4: A solution of glucose, 5: A solution of sucrose",
+        "markdown": "1: Gelatin, 2: Corn oil, 3: A solution of asparagine, 4: A solution of glucose, 5: A solution of sucrose"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "1: Gelatin, 2: Triglycerides, 3: A solution of asparagine, 4: A solution of sucrose, 5: A solution of glucose"
+        "text": "1: Gelatin, 2: Triglycerides, 3: A solution of asparagine, 4: A solution of sucrose, 5: A solution of glucose",
+        "markdown": "1: Gelatin, 2: Triglycerides, 3: A solution of asparagine, 4: A solution of sucrose, 5: A solution of glucose"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "1: A solution of asparagine, 2: Triglycerides, 3: Gelatin, 4: A solution of glucose, 5: A solution of sucrose"
+        "text": "1: A solution of asparagine, 2: Triglycerides, 3: Gelatin, 4: A solution of glucose, 5: A solution of sucrose",
+        "markdown": "1: A solution of asparagine, 2: Triglycerides, 3: Gelatin, 4: A solution of glucose, 5: A solution of sucrose"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "1: A solution of sucrose, 2: Corn oil, 3: A solution of glucose, 4: A solution of asparagine, 5: Gelatin"
+        "text": "1: A solution of sucrose, 2: Corn oil, 3: A solution of glucose, 4: A solution of asparagine, 5: Gelatin",
+        "markdown": "1: A solution of sucrose, 2: Corn oil, 3: A solution of glucose, 4: A solution of asparagine, 5: Gelatin"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "1: A solution of glucose, 2: Triglycerides, 3: A solution of sucrose, 4: A solution of asparagine, 5: Gelatin"
+        "text": "1: A solution of glucose, 2: Triglycerides, 3: A solution of sucrose, 4: A solution of asparagine, 5: Gelatin",
+        "markdown": "1: A solution of glucose, 2: Triglycerides, 3: A solution of sucrose, 4: A solution of asparagine, 5: Gelatin"
       }
     ],
     "correctChoiceIds": [
@@ -4582,31 +4862,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q03: of the following correctly describes how the lifespan of a protein is re",
     "prompt": "Which of the following correctly describes how the lifespan of a protein is regulated?",
+    "promptMarkdown": "Which of the following correctly describes how the lifespan of a protein is regulated?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The part of the sequence coded for by the UTR tags it for destruction."
+        "text": "The part of the sequence coded for by the UTR tags it for destruction.",
+        "markdown": "The part of the sequence coded for by the UTR tags it for destruction."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Giant protein complexes called ubiquitins destroy proteins after they have remained in the cell for a certain time."
+        "text": "Giant protein complexes called ubiquitins destroy proteins after they have remained in the cell for a certain time.",
+        "markdown": "Giant protein complexes called ubiquitins destroy proteins after they have remained in the cell for a certain time."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Proteins are methylated over time; heavily methylated proteins are destroyed by proteasomes."
+        "text": "Proteins are methylated over time; heavily methylated proteins are destroyed by proteasomes.",
+        "markdown": "Proteins are methylated over time; heavily methylated proteins are destroyed by proteasomes."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Proteins are tagged with ubiquitins, which are recognized by proteasomes; the proteasomes destroy the proteins."
+        "text": "Proteins are tagged with ubiquitins, which are recognized by proteasomes; the proteasomes destroy the proteins.",
+        "markdown": "Proteins are tagged with ubiquitins, which are recognized by proteasomes; the proteasomes destroy the proteins."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Proteins tagged with methyl groups are destroyed by ubiquitins."
+        "text": "Proteins tagged with methyl groups are destroyed by ubiquitins.",
+        "markdown": "Proteins tagged with methyl groups are destroyed by ubiquitins."
       }
     ],
     "correctChoiceIds": [
@@ -4693,31 +4979,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q04: Of the following amino acids, which is least likely to form strong inter",
     "prompt": "Of the following amino acids, which is least likely to form strong interactions with other amino acids that contribute to the tertiary structure of a given protein?",
+    "promptMarkdown": "Of the following amino acids, which is least likely to form strong interactions with other amino acids that contribute to the tertiary structure of a given protein?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Histidine"
+        "text": "Histidine",
+        "markdown": "Histidine"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glutamate"
+        "text": "Glutamate",
+        "markdown": "Glutamate"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Cysteine"
+        "text": "Cysteine",
+        "markdown": "Cysteine"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Glycine"
+        "text": "Glycine",
+        "markdown": "Glycine"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Serine"
+        "text": "Serine",
+        "markdown": "Serine"
       }
     ],
     "correctChoiceIds": [
@@ -4806,31 +5098,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q08: Below are the structures of five amino acids",
     "prompt": "Below are the structures of five amino acids. Select the amino acid that would contribute most significantly to stability of the tertiary structure of a protein.",
+    "promptMarkdown": "Below are the structures of five amino acids. Select the amino acid that would contribute most significantly to stability of the tertiary structure of a protein.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Structure: [Figure: Question 8 figure 1]"
+        "text": "Structure: [Figure: Question 8 figure 1]",
+        "markdown": "Structure: ![Question 8 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image01.png)"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Structure: [Figure: Question 8 figure 2]"
+        "text": "Structure: [Figure: Question 8 figure 2]",
+        "markdown": "Structure: ![Question 8 figure 2](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image03.png)"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Structure: [Figure: Question 8 figure 3]"
+        "text": "Structure: [Figure: Question 8 figure 3]",
+        "markdown": "Structure: ![Question 8 figure 3](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image04.png)"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Structure: [Figure: Question 8 figure 4]"
+        "text": "Structure: [Figure: Question 8 figure 4]",
+        "markdown": "Structure: ![Question 8 figure 4](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image02.png)"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Structure: [Figure: Question 8 figure 5]"
+        "text": "Structure: [Figure: Question 8 figure 5]",
+        "markdown": "Structure: ![Question 8 figure 5](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image05.png)"
       }
     ],
     "correctChoiceIds": [
@@ -4919,31 +5217,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2014 Q10: of the following is not a way for the cell to avoid accumulation of dama",
     "prompt": "Which of the following is not a way for the cell to avoid accumulation of damaged and/or malformed proteins?",
+    "promptMarkdown": "Which of the following is not a way for the cell to avoid accumulation of damaged and/or malformed proteins?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Chaperonins."
+        "text": "Chaperonins.",
+        "markdown": "Chaperonins."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Ubiquitination."
+        "text": "Ubiquitination.",
+        "markdown": "Ubiquitination."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Nucleotide excision repair."
+        "text": "Nucleotide excision repair.",
+        "markdown": "Nucleotide excision repair."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Proofreading DNA polymerases."
+        "text": "Proofreading DNA polymerases.",
+        "markdown": "Proofreading DNA polymerases."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Dicer."
+        "text": "Dicer.",
+        "markdown": "Dicer."
       }
     ],
     "correctChoiceIds": [
@@ -5031,31 +5335,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2016 Q07: Compound C is a single organic biomolecule with an important role in pla",
     "prompt": "Compound C is a single organic biomolecule with an important role in plant metabolism. Solutions of C in four separate test tubes yield the following results when combined with the reagents listed: Ninhydrin - Blue Biuret reagent - Blue Tollens' reagent - Clear Lugol's solution - Brown Addition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
+    "promptMarkdown": "Compound C is a single organic biomolecule with an important role in plant metabolism.\n\nSolutions of C in four separate test tubes yield the following results when combined with the reagents listed: Ninhydrin - Blue Biuret reagent - Blue Tollens' reagent - Clear Lugol's solution - Brown Addition of a hydrolytic enzyme to a fresh tube of compound C results in a solution that, when combined with Tollen's reagent, forms a silvery precipitate. Which of the following is a possible identity for Compound C?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Amino acid; serine."
+        "text": "Amino acid; serine.",
+        "markdown": "Amino acid; serine."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Monosaccharide; glucose."
+        "text": "Monosaccharide; glucose.",
+        "markdown": "Monosaccharide; glucose."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Peptide; glutathione."
+        "text": "Peptide; glutathione.",
+        "markdown": "Peptide; glutathione."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Disaccharide; sucrose."
+        "text": "Disaccharide; sucrose.",
+        "markdown": "Disaccharide; sucrose."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Polysaccharide; amylose."
+        "text": "Polysaccharide; amylose.",
+        "markdown": "Polysaccharide; amylose."
       }
     ],
     "correctChoiceIds": [
@@ -5146,31 +5456,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2016 Q09: Suppose you have solutions of the following amino acids buffered at a pH",
     "prompt": "Suppose you have solutions of the following amino acids buffered at a pH of 7.0. In which of the s olutions would the major species have no net charge? SELECT ALL THAT APPLY",
+    "promptMarkdown": "Suppose you have solutions of the following amino acids buffered at a pH of 7.0. In which of the s olutions would the major species have no net charge? SELECT ALL THAT APPLY",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Histidine (6.0)"
+        "text": "Histidine (6.0)",
+        "markdown": "Histidine (6.0)"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glutamic Acid (4.2)"
+        "text": "Glutamic Acid (4.2)",
+        "markdown": "Glutamic Acid (4.2)"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Cysteine (8.3)"
+        "text": "Cysteine (8.3)",
+        "markdown": "Cysteine (8.3)"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Isoleucine (>14)"
+        "text": "Isoleucine (>14)",
+        "markdown": "Isoleucine (>14)"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Lysine (10.0)"
+        "text": "Lysine (10.0)",
+        "markdown": "Lysine (10.0)"
       }
     ],
     "correctChoiceIds": [
@@ -5258,31 +5574,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2017 Q03: The structure shown is an example of a(n)… (Select the BEST answer.) [Fi",
     "prompt": "The structure shown is an example of a(n)… (Select the BEST answer.) [Figure: Question 3 figure 1]",
+    "promptMarkdown": "The structure shown is an example of a(n)… (Select the BEST answer.)\n\n![Question 3 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2017/images/page01_image01.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Carbohydrate."
+        "text": "Carbohydrate.",
+        "markdown": "Carbohydrate."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Lipid."
+        "text": "Lipid.",
+        "markdown": "Lipid."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Nucleic acid."
+        "text": "Nucleic acid.",
+        "markdown": "Nucleic acid."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Saturated lipid."
+        "text": "Saturated lipid.",
+        "markdown": "Saturated lipid."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Unsaturated lipid."
+        "text": "Unsaturated lipid.",
+        "markdown": "Unsaturated lipid."
       }
     ],
     "correctChoiceIds": [
@@ -5368,31 +5690,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2018 Q30: two amino acids are the least likely to occur in the middle of an alpha",
     "prompt": "Which two amino acids are the least likely to occur in the middle of an alpha helical protein structure?",
+    "promptMarkdown": "Which two amino acids are the least likely to occur in the middle of an alpha helical protein structure?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Glycine and lysine."
+        "text": "Glycine and lysine.",
+        "markdown": "Glycine and lysine."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glycine and proline."
+        "text": "Glycine and proline.",
+        "markdown": "Glycine and proline."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Lysine and proline."
+        "text": "Lysine and proline.",
+        "markdown": "Lysine and proline."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Methionine and lysine."
+        "text": "Methionine and lysine.",
+        "markdown": "Methionine and lysine."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Methionine and proline."
+        "text": "Methionine and proline.",
+        "markdown": "Methionine and proline."
       }
     ],
     "correctChoiceIds": [
@@ -5479,31 +5807,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2018 Q34: of the following amino-acid substitutions is LEAST likely to be disrupti",
     "prompt": "Which of the following amino-acid substitutions is LEAST likely to be disruptive to protein function?",
+    "promptMarkdown": "Which of the following amino-acid substitutions is LEAST likely to be disruptive to protein function?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Lysine to glycine."
+        "text": "Lysine to glycine.",
+        "markdown": "Lysine to glycine."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Cysteine to leucine."
+        "text": "Cysteine to leucine.",
+        "markdown": "Cysteine to leucine."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Alanine to proline."
+        "text": "Alanine to proline.",
+        "markdown": "Alanine to proline."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Aspartate to valine."
+        "text": "Aspartate to valine.",
+        "markdown": "Aspartate to valine."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Alanine to valine."
+        "text": "Alanine to valine.",
+        "markdown": "Alanine to valine."
       }
     ],
     "correctChoiceIds": [
@@ -5591,31 +5925,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2019 Q03: Polypeptides like membrane transport proteins have a 3-D structure",
     "prompt": "Polypeptides like membrane transport proteins have a 3-D structure. Hydrogen bonding between the amino and carboxyl groups of individual amino acids most likely affects:",
+    "promptMarkdown": "Polypeptides like membrane transport proteins have a 3-D structure. Hydrogen bonding between the amino and carboxyl groups of individual amino acids most likely affects:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Polar interactions between R-groups."
+        "text": "Polar interactions between R-groups.",
+        "markdown": "Polar interactions between R-groups."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Polar interactions in the tertiary structure."
+        "text": "Polar interactions in the tertiary structure.",
+        "markdown": "Polar interactions in the tertiary structure."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Primary structure via non-polar interactions."
+        "text": "Primary structure via non-polar interactions.",
+        "markdown": "Primary structure via non-polar interactions."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Primary structure via covalent bonding."
+        "text": "Primary structure via covalent bonding.",
+        "markdown": "Primary structure via covalent bonding."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Secondary structure via polar interactions."
+        "text": "Secondary structure via polar interactions.",
+        "markdown": "Secondary structure via polar interactions."
       }
     ],
     "correctChoiceIds": [
@@ -5704,31 +6044,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2019 Q08: Collagen is usually a triple helix made of three peptide strands with an",
     "prompt": "Collagen is usually a triple helix made of three peptide strands with an amino acid motif of either Gly-Pro-X or Gly-X-Hyp, where X is any amino acid and Hyp is hydroxyproline. Which of the following explanations of collagen chemistry is TRUE?",
+    "promptMarkdown": "Collagen is usually a triple helix made of three peptide strands with an amino acid motif of either Gly-Pro-X or Gly-X-Hyp, where X is any amino acid and Hyp is hydroxyproline. Which of the following explanations of collagen chemistry is TRUE?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A mutation of glycine to a different amino acid in the collagen gene will be recessive because of its limited effects on wild-type collagen molecules."
+        "text": "A mutation of glycine to a different amino acid in the collagen gene will be recessive because of its limited effects on wild-type collagen molecules.",
+        "markdown": "A mutation of glycine to a different amino acid in the collagen gene will be recessive because of its limited effects on wild-type collagen molecules."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glycine side chain increases hydrogen bonding between the helices due to its small size."
+        "text": "Glycine side chain increases hydrogen bonding between the helices due to its small size.",
+        "markdown": "Glycine side chain increases hydrogen bonding between the helices due to its small size."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Hydroxyproline’s additional hydroxyl group allows the formation of hydrogen bonds to stabilize tight left-handed helices."
+        "text": "Hydroxyproline’s additional hydroxyl group allows the formation of hydrogen bonds to stabilize tight left-handed helices.",
+        "markdown": "Hydroxyproline’s additional hydroxyl group allows the formation of hydrogen bonds to stabilize tight left-handed helices."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Non-motif regions of collagen are dedicated to cross-linking within collagen to help the triple helices to coil together in a superhelix."
+        "text": "Non-motif regions of collagen are dedicated to cross-linking within collagen to help the triple helices to coil together in a superhelix.",
+        "markdown": "Non-motif regions of collagen are dedicated to cross-linking within collagen to help the triple helices to coil together in a superhelix."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The high proline content allows the three alpha-helices in collagen to bond into a triple helix."
+        "text": "The high proline content allows the three alpha-helices in collagen to bond into a triple helix.",
+        "markdown": "The high proline content allows the three alpha-helices in collagen to bond into a triple helix."
       }
     ],
     "correctChoiceIds": [
@@ -5816,31 +6162,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q08: Using your extensive lab skills, you isolate a small peptide from the br",
     "prompt": "Using your extensive lab skills, you isolate a small peptide from the brain of a species of Hymenoptera, which you name BRNB33. You decide to obtain the amino acid sequence of the peptide using tandem mass spectrometry in order to learn more about its structure. John, your lab intern, accidentally mixes up the sequence of BRNB33 with that of four other peptides! Not wanting to lose his job, John frantically tries to figure out which peptide sequence is the correct one. He knows that BRNB33 functions in the cytosol, and binds to HNKY7 and PNKY3, two proteins with very strong negative charges. Which of the following peptide sequences is most likely that of BRNB33? | Amino acid | $\\text{pKa}_1$ | $\\text{pKa}_2$ | $\\text{pKa}_3$ | pI | | :------------ | :------------- | :------------- | :------------- | :---- | | Glycine | 2.34 | 9.60 | --- | 5.97 | | Alanine | 2.34 | 9.69 | --- | 6.00 | | Valine | 2.32 | 9.62 | --- | 5.96 | | Leucine | 2.36 | 9.60 | --- | 5.98 | | Isoleucine | 2.36 | 9.60 | --- | 6.02 | | Methionine | 2.28 | 9.21 | --- | 5.74 | | Proline | 1.99 | 10.60 | --- | 6.30 | | Phenylalanine | 1.83 | 9.13 | --- | 5.48 | | Tryptophan | 2.83 | 9.39 | --- | 5.89 | | Asparagine | 2.02 | 8.80 | --- | 5.41 | | Glutamine | 2.17 | 9.13 | --- | 5.65 | | Serine | 2.21 | 9.15 | --- | 5.68 | | Threonine | 2.09 | 9.10 | --- | 5.60 | | Tyrosine | 2.20 | 9.11 | --- | 5.66 | | Cysteine | 1.96 | 8.18 | --- | 5.07 | | Aspartic acid | 1.88 | 9.60 | 3.65 | 2.77 | | Glutamic acid | 2.19 | 9.67 | 4.25 | 3.22 | | Lysine | 2.18 | 8.95 | 10.53 | 9.74 | | Arginine | 2.17 | 9.04 | 12.48 | 10.76 | | Histidine | 1.82 | 9.17 | 6.00 | 7.59 |",
+    "promptMarkdown": "Using your extensive lab skills, you isolate a small peptide from the brain of a species of Hymenoptera, which you name BRNB33. You decide to obtain the amino acid sequence of the peptide using tandem mass spectrometry in order to learn more about its structure. John, your lab intern, accidentally mixes up the sequence of BRNB33 with that of four other peptides! Not wanting to lose his job, John frantically tries to figure out which peptide sequence is the correct one. He knows that BRNB33 functions in the cytosol, and binds to HNKY7 and PNKY3, two proteins with very strong negative charges. Which of the following peptide sequences is most likely that of BRNB33?\n\n| Amino acid    | $\\text{pKa}_1$ | $\\text{pKa}_2$ | $\\text{pKa}_3$ | pI    |\n\n| :------------ | :------------- | :------------- | :------------- | :---- |\n\n| Glycine       | 2.34           | 9.60           | ---            | 5.97  |\n\n| Alanine       | 2.34           | 9.69           | ---            | 6.00  |\n\n| Valine        | 2.32           | 9.62           | ---            | 5.96  |\n\n| Leucine       | 2.36           | 9.60           | ---            | 5.98  |\n\n| Isoleucine    | 2.36           | 9.60           | ---            | 6.02  |\n\n| Methionine    | 2.28           | 9.21           | ---            | 5.74  |\n\n| Proline       | 1.99           | 10.60          | ---            | 6.30  |\n\n| Phenylalanine | 1.83           | 9.13           | ---            | 5.48  |\n\n| Tryptophan    | 2.83           | 9.39           | ---            | 5.89  |\n\n| Asparagine    | 2.02           | 8.80           | ---            | 5.41  |\n\n| Glutamine     | 2.17           | 9.13           | ---            | 5.65  |\n\n| Serine        | 2.21           | 9.15           | ---            | 5.68  |\n\n| Threonine     | 2.09           | 9.10           | ---            | 5.60  |\n\n| Tyrosine      | 2.20           | 9.11           | ---            | 5.66  |\n\n| Cysteine      | 1.96           | 8.18           | ---            | 5.07  |\n\n| Aspartic acid | 1.88           | 9.60           | 3.65           | 2.77  |\n\n| Glutamic acid | 2.19           | 9.67           | 4.25           | 3.22  |\n\n| Lysine        | 2.18           | 8.95           | 10.53          | 9.74  |\n\n| Arginine      | 2.17           | 9.04           | 12.48          | 10.76 |\n\n| Histidine     | 1.82           | 9.17           | 6.00           | 7.59  |",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "VLCGDCEAHLHH."
+        "text": "VLCGDCEAHLHH.",
+        "markdown": "VLCGDCEAHLHH."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "GAVDREFLKEDA."
+        "text": "GAVDREFLKEDA.",
+        "markdown": "GAVDREFLKEDA."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "HYHTCHHWHILH."
+        "text": "HYHTCHHWHILH.",
+        "markdown": "HYHTCHHWHILH."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "GPFMILKCRYTK."
+        "text": "GPFMILKCRYTK.",
+        "markdown": "GPFMILKCRYTK."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "TEYSRKRGAVIDF."
+        "text": "TEYSRKRGAVIDF.",
+        "markdown": "TEYSRKRGAVIDF."
       }
     ],
     "correctChoiceIds": [
@@ -5931,31 +6283,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q10: Ion-exchange chromatography is a widely-used method of purifying protein",
     "prompt": "Ion-exchange chromatography is a widely-used method of purifying proteins (or other analytes) based on their charge. The stationary phase is an ion exchange resin loaded with charged functional groups that slows down charged proteins flowing through the column. These charged proteins can then be eluted and further purified. Which of the following is FALSE regarding ion-exchange chromatography?",
+    "promptMarkdown": "Ion-exchange chromatography is a widely-used method of purifying proteins (or other analytes) based on their charge. The stationary phase is an ion exchange resin loaded with charged functional groups that slows down charged proteins flowing through the column. These charged proteins can then be eluted and further purified. Which of the following is FALSE regarding ion-exchange chromatography?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "In cation exchange chromatography, positively-charged proteins are attracted to the negatively-charged stationary phase."
+        "text": "In cation exchange chromatography, positively-charged proteins are attracted to the negatively-charged stationary phase.",
+        "markdown": "In cation exchange chromatography, positively-charged proteins are attracted to the negatively-charged stationary phase."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "In cation exchange chromatography, lowering the pH of the mobile phase buffer will elute the bound protein from the column."
+        "text": "In cation exchange chromatography, lowering the pH of the mobile phase buffer will elute the bound protein from the column.",
+        "markdown": "In cation exchange chromatography, lowering the pH of the mobile phase buffer will elute the bound protein from the column."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "A protein rich in aspartic acid would be purified through anion exchange chromatography."
+        "text": "A protein rich in aspartic acid would be purified through anion exchange chromatography.",
+        "markdown": "A protein rich in aspartic acid would be purified through anion exchange chromatography."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Charged proteins can be eluted through a gradient of linearly increasing salt concentration; proteins with lower net charge will elute first."
+        "text": "Charged proteins can be eluted through a gradient of linearly increasing salt concentration; proteins with lower net charge will elute first.",
+        "markdown": "Charged proteins can be eluted through a gradient of linearly increasing salt concentration; proteins with lower net charge will elute first."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The pH of the mobile phase buffer (before eluting) must be between the isoelectric point (pI) of the charged molecule (the one being purified from the mobile phase) and the pKa of the charged functional group on the stationary phase. % Ecology (5 Questions)"
+        "text": "The pH of the mobile phase buffer (before eluting) must be between the isoelectric point (pI) of the charged molecule (the one being purified from the mobile phase) and the pKa of the charged functional group on the stationary phase. % Ecology (5 Questions)",
+        "markdown": "The pH of the mobile phase buffer (before eluting) must be between the isoelectric point (pI) of the charged molecule (the one being purified from the mobile phase) and the pKa of the charged functional group on the stationary phase. % Ecology (5 Questions)"
       }
     ],
     "correctChoiceIds": [
@@ -6046,31 +6404,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2021 Q06: of the following amino acids is most likely to be found within, NOT on t",
     "prompt": "Which of the following amino acids is most likely to be found within, NOT on the surface of, a soluble protein?",
+    "promptMarkdown": "Which of the following amino acids is most likely to be found within, NOT on the surface of, a soluble protein?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Amino Acid Structure: [Figure: Choice A]"
+        "text": "Amino Acid Structure: [Figure: Choice A]",
+        "markdown": "Amino Acid Structure: ![Choice A](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question06_choiceA.png)"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Amino Acid Structure: [Figure: Choice B]"
+        "text": "Amino Acid Structure: [Figure: Choice B]",
+        "markdown": "Amino Acid Structure: ![Choice B](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question06_choiceB.png)"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Amino Acid Structure: [Figure: Choice C]"
+        "text": "Amino Acid Structure: [Figure: Choice C]",
+        "markdown": "Amino Acid Structure: ![Choice C](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question06_choiceC.png)"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Amino Acid Structure: [Figure: Choice D]"
+        "text": "Amino Acid Structure: [Figure: Choice D]",
+        "markdown": "Amino Acid Structure: ![Choice D](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question06_choiceD.png)"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Amino Acid Structure: [Figure: Choice E]"
+        "text": "Amino Acid Structure: [Figure: Choice E]",
+        "markdown": "Amino Acid Structure: ![Choice E](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question06_choiceE.png)"
       }
     ],
     "correctChoiceIds": [
@@ -6163,31 +6527,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2022 Q05: You are working in a drug discovery lab that is developing small-molecul",
     "prompt": "You are working in a drug discovery lab that is developing small-molecule inhibitors of the telom-erase protein as a potential cancer therapy. Shown below is a model of the key catalytic site of the human telomerase protein. You are responsible for designing a tripeptide molecule that can bind to residues Lys 626, Val 867, and Asp 868. Which of the following tripeptides will bind the strongest to these three amino acids? Assume that the first amino acid in the tripeptide will bind to K626, the second amino acid will bind to V867, and the third will bind to D868. [Figure: Question 5 figure 1] Figure 1. Human telomerase protein indicating key catalytic site. Created using Biorender.com",
+    "promptMarkdown": "You are working in a drug discovery lab that is developing small-molecule inhibitors of the telom-erase protein as a potential cancer therapy. Shown below is a model of the key catalytic site of the human telomerase protein. You are responsible for designing a tripeptide molecule that can bind to residues Lys 626, Val 867, and Asp 868. Which of the following tripeptides will bind the strongest to these three amino acids? Assume that the first amino acid in the tripeptide will bind to K626, the second amino acid will bind to V867, and the third will bind to D868.\n\n![Question 5 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2022/images/question05_figure1.png)\n\nFigure 1. Human telomerase protein indicating key catalytic site. Created using Biorender.com",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Asp - Ser - His."
+        "text": "Asp - Ser - His.",
+        "markdown": "Asp - Ser - His."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glu - Pro - Asn."
+        "text": "Glu - Pro - Asn.",
+        "markdown": "Glu - Pro - Asn."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Asp - Val - Glu."
+        "text": "Asp - Val - Glu.",
+        "markdown": "Asp - Val - Glu."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Glu - Ile - Arg."
+        "text": "Glu - Ile - Arg.",
+        "markdown": "Glu - Ile - Arg."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Arg - Ser - Phe."
+        "text": "Arg - Ser - Phe.",
+        "markdown": "Arg - Ser - Phe."
       }
     ],
     "correctChoiceIds": [
@@ -6278,31 +6648,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q07: of the following statements is TRUE?",
     "prompt": "Which of the following statements is TRUE?",
+    "promptMarkdown": "Which of the following statements is TRUE?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Amino acids found in regions of regular secondary structure always have phi bond angles that are equal to their psi bond angles."
+        "text": "Amino acids found in regions of regular secondary structure always have phi bond angles that are equal to their psi bond angles.",
+        "markdown": "Amino acids found in regions of regular secondary structure always have phi bond angles that are equal to their psi bond angles."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Disulfide bridges decrease the effective local concentration of amino acid residues."
+        "text": "Disulfide bridges decrease the effective local concentration of amino acid residues.",
+        "markdown": "Disulfide bridges decrease the effective local concentration of amino acid residues."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The amine group of a right-handed alpha-helix residue forms a hydrogen bond with the carbonyl of the amino acid four residues earlier."
+        "text": "The amine group of a right-handed alpha-helix residue forms a hydrogen bond with the carbonyl of the amino acid four residues earlier.",
+        "markdown": "The amine group of a right-handed alpha-helix residue forms a hydrogen bond with the carbonyl of the amino acid four residues earlier."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Each amino acid in a right-handed helix is hydrogen bonded to an amino acid above and below it in the helix."
+        "text": "Each amino acid in a right-handed helix is hydrogen bonded to an amino acid above and below it in the helix.",
+        "markdown": "Each amino acid in a right-handed helix is hydrogen bonded to an amino acid above and below it in the helix."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Every third amino acid residue in a helix is either proline or hydroxyproline."
+        "text": "Every third amino acid residue in a helix is either proline or hydroxyproline.",
+        "markdown": "Every third amino acid residue in a helix is either proline or hydroxyproline."
       }
     ],
     "correctChoiceIds": [
@@ -6392,31 +6768,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q08: According to Levinthal's paradox, polypeptide chains can fold in almost",
     "prompt": "According to Levinthal's paradox, polypeptide chains can fold in almost an infinite number of ways after they are translated. When polypeptide chains are translated, they are almost uniquely folded into a single conformation. This is due to the presence of which of the following?",
+    "promptMarkdown": "According to Levinthal's paradox, polypeptide chains can fold in almost an infinite number of ways after they are translated. When polypeptide chains are translated, they are almost uniquely folded into a single conformation. This is due to the presence of which of the following?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Chaperonins."
+        "text": "Chaperonins.",
+        "markdown": "Chaperonins."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Proteasomes."
+        "text": "Proteasomes.",
+        "markdown": "Proteasomes."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Ribosomal interactions with polypeptide."
+        "text": "Ribosomal interactions with polypeptide.",
+        "markdown": "Ribosomal interactions with polypeptide."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Ubiquitination."
+        "text": "Ubiquitination.",
+        "markdown": "Ubiquitination."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Untranslated regions on the RNA."
+        "text": "Untranslated regions on the RNA.",
+        "markdown": "Untranslated regions on the RNA."
       }
     ],
     "correctChoiceIds": [
@@ -6510,31 +6892,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q10: The hydrocarbon chain in the top triglyceride above has &#95;&#95;&#95;&",
     "prompt": "The hydrocarbon chain in the top triglyceride above has &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;; the hydrocarbon chain in the bottom triglyceride has &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;. [Figure: Question 10 figure]",
+    "promptMarkdown": "The hydrocarbon chain in the top triglyceride above has &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;; the hydrocarbon chain in the bottom triglyceride has &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;.\n\n![Question 10 figure](/api/content-assets/raw/usabo-open-exam/markdown/2023/images/question10_hydrocarbon_chains.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Double bonds and saturated; no double bonds and is unsaturated."
+        "text": "Double bonds and saturated; no double bonds and is unsaturated.",
+        "markdown": "Double bonds and saturated; no double bonds and is unsaturated."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "No double bonds and is saturated; double bonds and is unsaturated."
+        "text": "No double bonds and is saturated; double bonds and is unsaturated.",
+        "markdown": "No double bonds and is saturated; double bonds and is unsaturated."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "No double bonds and is unsaturated; double bonds and is saturated."
+        "text": "No double bonds and is unsaturated; double bonds and is saturated.",
+        "markdown": "No double bonds and is unsaturated; double bonds and is saturated."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Double bonds and is unsaturated; double bonds and is unsaturated."
+        "text": "Double bonds and is unsaturated; double bonds and is unsaturated.",
+        "markdown": "Double bonds and is unsaturated; double bonds and is unsaturated."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Double bonds and is unsaturated; no double bonds and is saturated."
+        "text": "Double bonds and is unsaturated; no double bonds and is saturated.",
+        "markdown": "Double bonds and is unsaturated; no double bonds and is saturated."
       }
     ],
     "correctChoiceIds": [
@@ -6619,31 +7007,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2024 Q02: You want to isolate a protein with a known MW of 60 kDa from cellular ly",
     "prompt": "You want to isolate a protein with a known MW of 60 kDa from cellular lysate. You begin by running a Western Blot on a ladder (Lane 1) and with your sample (Lane 2). Which of the following statements could explain your results? Image Credit: G. Ren [Figure: Question 2 figure 1]",
+    "promptMarkdown": "You want to isolate a protein with a known MW of 60 kDa from cellular lysate. You begin by running a Western Blot on a ladder (Lane 1) and with your sample (Lane 2). Which of the following statements could explain your results? Image Credit: G. Ren\n\n![Question 2 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2024/images/question02_figure1.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "You used a nonspecific secondary antibody that resulted in blotting of the wrong protein"
+        "text": "You used a nonspecific secondary antibody that resulted in blotting of the wrong protein",
+        "markdown": "You used a nonspecific secondary antibody that resulted in blotting of the wrong protein"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "You used a nonspecific primary antibody that resulted in the blotting of the wrong protein"
+        "text": "You used a nonspecific primary antibody that resulted in the blotting of the wrong protein",
+        "markdown": "You used a nonspecific primary antibody that resulted in the blotting of the wrong protein"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Your protein is composed of multiple subunits"
+        "text": "Your protein is composed of multiple subunits",
+        "markdown": "Your protein is composed of multiple subunits"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "You forgot to block"
+        "text": "You forgot to block",
+        "markdown": "You forgot to block"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "You didn’t transfer onto nitrocellulose for a long enough time"
+        "text": "You didn’t transfer onto nitrocellulose for a long enough time",
+        "markdown": "You didn’t transfer onto nitrocellulose for a long enough time"
       }
     ],
     "correctChoiceIds": [
@@ -6734,31 +7128,37 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2024 Q24: You notice that a patient is having trouble sleeping regularly",
     "prompt": "You notice that a patient is having trouble sleeping regularly. After performing lab tests, you notice that he has a shortage of a certain amino acid. Which of the following amino acids is likely depleted?",
+    "promptMarkdown": "You notice that a patient is having trouble sleeping regularly. After performing lab tests, you notice that he has a shortage of a certain amino acid. Which of the following amino acids is likely depleted?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Alanine"
+        "text": "Alanine",
+        "markdown": "Alanine"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Glutamate"
+        "text": "Glutamate",
+        "markdown": "Glutamate"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Glycine"
+        "text": "Glycine",
+        "markdown": "Glycine"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Tryptophan"
+        "text": "Tryptophan",
+        "markdown": "Tryptophan"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Tyrosine"
+        "text": "Tyrosine",
+        "markdown": "Tyrosine"
       }
     ],
     "correctChoiceIds": [
@@ -6850,31 +7250,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ001: A rare recessive allele is located on the X chromosome",
     "prompt": "A rare recessive allele is located on the X chromosome. In a large family, which observation most strongly supports that the trait is X-linked recessive rather than autosomal recessive?",
+    "promptMarkdown": "A rare recessive allele is located on the X chromosome. In a large family, which observation most strongly supports that the trait is X-linked recessive rather than autosomal recessive?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Affected males are much more common than affected females."
+        "text": "Affected males are much more common than affected females.",
+        "markdown": "Affected males are much more common than affected females."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Affected males always transmit the trait to their sons."
+        "text": "Affected males always transmit the trait to their sons.",
+        "markdown": "Affected males always transmit the trait to their sons."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Affected females are impossible."
+        "text": "Affected females are impossible.",
+        "markdown": "Affected females are impossible."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Only mothers can carry the allele."
+        "text": "Only mothers can carry the allele.",
+        "markdown": "Only mothers can carry the allele."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The trait appears in every generation with no skipped generations."
+        "text": "The trait appears in every generation with no skipped generations.",
+        "markdown": "The trait appears in every generation with no skipped generations."
       }
     ],
     "correctChoiceIds": [
@@ -6938,31 +7344,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ002: A woman is heterozygous for an X-linked recessive allele and her partner",
     "prompt": "A woman is heterozygous for an X-linked recessive allele and her partner has the normal allele on his X chromosome. What is the probability that a son will be affected?",
+    "promptMarkdown": "A woman is heterozygous for an X-linked recessive allele and her partner has the normal allele on his X chromosome. What is the probability that a son will be affected?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "0%"
+        "text": "0%",
+        "markdown": "0%"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "25%"
+        "text": "25%",
+        "markdown": "25%"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "50%"
+        "text": "50%",
+        "markdown": "50%"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "75%"
+        "text": "75%",
+        "markdown": "75%"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "100%"
+        "text": "100%",
+        "markdown": "100%"
       }
     ],
     "correctChoiceIds": [
@@ -7026,31 +7438,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ003: A father is affected by an X-linked recessive disorder",
     "prompt": "A father is affected by an X-linked recessive disorder. The mother is a carrier. What is the probability that their daughter will be affected?",
+    "promptMarkdown": "A father is affected by an X-linked recessive disorder. The mother is a carrier. What is the probability that their daughter will be affected?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "0%"
+        "text": "0%",
+        "markdown": "0%"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "25%"
+        "text": "25%",
+        "markdown": "25%"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "50%"
+        "text": "50%",
+        "markdown": "50%"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "75%"
+        "text": "75%",
+        "markdown": "75%"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "100%"
+        "text": "100%",
+        "markdown": "100%"
       }
     ],
     "correctChoiceIds": [
@@ -7114,31 +7532,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ004: For a typical XY male, which statement is most precise for an X-linked r",
     "prompt": "For a typical XY male, which statement is most precise for an X-linked recessive allele?",
+    "promptMarkdown": "For a typical XY male, which statement is most precise for an X-linked recessive allele?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "He can be an unaffected carrier because the Y chromosome masks the allele."
+        "text": "He can be an unaffected carrier because the Y chromosome masks the allele.",
+        "markdown": "He can be an unaffected carrier because the Y chromosome masks the allele."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "He is affected if his single X chromosome carries the recessive allele."
+        "text": "He is affected if his single X chromosome carries the recessive allele.",
+        "markdown": "He is affected if his single X chromosome carries the recessive allele."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "He must inherit the recessive allele from both parents to be affected."
+        "text": "He must inherit the recessive allele from both parents to be affected.",
+        "markdown": "He must inherit the recessive allele from both parents to be affected."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "He passes the recessive X-linked allele to all sons."
+        "text": "He passes the recessive X-linked allele to all sons.",
+        "markdown": "He passes the recessive X-linked allele to all sons."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "He cannot pass the allele to any child."
+        "text": "He cannot pass the allele to any child.",
+        "markdown": "He cannot pass the allele to any child."
       }
     ],
     "correctChoiceIds": [
@@ -7202,31 +7626,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ005: A father has an X-linked recessive condition",
     "prompt": "A father has an X-linked recessive condition. His partner has two normal X chromosomes. Which outcome is expected for their children?",
+    "promptMarkdown": "A father has an X-linked recessive condition. His partner has two normal X chromosomes. Which outcome is expected for their children?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "All sons affected and all daughters unaffected noncarriers."
+        "text": "All sons affected and all daughters unaffected noncarriers.",
+        "markdown": "All sons affected and all daughters unaffected noncarriers."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "All sons unaffected and all daughters carriers."
+        "text": "All sons unaffected and all daughters carriers.",
+        "markdown": "All sons unaffected and all daughters carriers."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Half of sons affected and half of daughters affected."
+        "text": "Half of sons affected and half of daughters affected.",
+        "markdown": "Half of sons affected and half of daughters affected."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "All sons carriers and all daughters affected."
+        "text": "All sons carriers and all daughters affected.",
+        "markdown": "All sons carriers and all daughters affected."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "All children affected."
+        "text": "All children affected.",
+        "markdown": "All children affected."
       }
     ],
     "correctChoiceIds": [
@@ -7290,31 +7720,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ006: An affected male with an X-linked recessive disorder has children with a",
     "prompt": "An affected male with an X-linked recessive disorder has children with a female who is not a carrier. Which statement about their daughters is correct?",
+    "promptMarkdown": "An affected male with an X-linked recessive disorder has children with a female who is not a carrier. Which statement about their daughters is correct?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Each daughter has a 50% chance to be a carrier."
+        "text": "Each daughter has a 50% chance to be a carrier.",
+        "markdown": "Each daughter has a 50% chance to be a carrier."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "All daughters will be carriers."
+        "text": "All daughters will be carriers.",
+        "markdown": "All daughters will be carriers."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "All daughters will be affected."
+        "text": "All daughters will be affected.",
+        "markdown": "All daughters will be affected."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "No daughter can inherit the allele."
+        "text": "No daughter can inherit the allele.",
+        "markdown": "No daughter can inherit the allele."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Daughters inherit the father's Y chromosome."
+        "text": "Daughters inherit the father's Y chromosome.",
+        "markdown": "Daughters inherit the father's Y chromosome."
       }
     ],
     "correctChoiceIds": [
@@ -7378,31 +7814,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ007: A rare X-linked trait appears in every daughter of an affected father, e",
     "prompt": "A rare X-linked trait appears in every daughter of an affected father, even when the mother is unaffected. Sons of that father are unaffected. Which inheritance pattern best fits?",
+    "promptMarkdown": "A rare X-linked trait appears in every daughter of an affected father, even when the mother is unaffected. Sons of that father are unaffected. Which inheritance pattern best fits?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "X-linked dominant"
+        "text": "X-linked dominant",
+        "markdown": "X-linked dominant"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "X-linked recessive with an unaffected noncarrier mother"
+        "text": "X-linked recessive with an unaffected noncarrier mother",
+        "markdown": "X-linked recessive with an unaffected noncarrier mother"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Autosomal recessive"
+        "text": "Autosomal recessive",
+        "markdown": "Autosomal recessive"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Mitochondrial inheritance"
+        "text": "Mitochondrial inheritance",
+        "markdown": "Mitochondrial inheritance"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Y-linked inheritance"
+        "text": "Y-linked inheritance",
+        "markdown": "Y-linked inheritance"
       }
     ],
     "correctChoiceIds": [
@@ -7466,31 +7908,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ008: is a typical XY male described as hemizygous for most X-linked genes?",
     "prompt": "Why is a typical XY male described as hemizygous for most X-linked genes?",
+    "promptMarkdown": "Why is a typical XY male described as hemizygous for most X-linked genes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "He has two identical copies of every X-linked gene."
+        "text": "He has two identical copies of every X-linked gene.",
+        "markdown": "He has two identical copies of every X-linked gene."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "He has one allele for many X-linked loci because the Y lacks corresponding alleles."
+        "text": "He has one allele for many X-linked loci because the Y lacks corresponding alleles.",
+        "markdown": "He has one allele for many X-linked loci because the Y lacks corresponding alleles."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "His X chromosome is inactive in every body cell."
+        "text": "His X chromosome is inactive in every body cell.",
+        "markdown": "His X chromosome is inactive in every body cell."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "He inherits one X chromosome from each parent."
+        "text": "He inherits one X chromosome from each parent.",
+        "markdown": "He inherits one X chromosome from each parent."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "His X-linked alleles are always dominant."
+        "text": "His X-linked alleles are always dominant.",
+        "markdown": "His X-linked alleles are always dominant."
       }
     ],
     "correctChoiceIds": [
@@ -7554,31 +8002,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ009: A student says, \"A male with one recessive allele on his X chromosome sh",
     "prompt": "A student says, \"A male with one recessive allele on his X chromosome should be unaffected because his Y chromosome can carry a dominant allele.\" What is the best correction?",
+    "promptMarkdown": "A student says, \"A male with one recessive allele on his X chromosome should be unaffected because his Y chromosome can carry a dominant allele.\" What is the best correction?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Correct; all Y chromosomes carry dominant versions of X-linked genes."
+        "text": "Correct; all Y chromosomes carry dominant versions of X-linked genes.",
+        "markdown": "Correct; all Y chromosomes carry dominant versions of X-linked genes."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Incorrect; for most X-linked genes, the Y chromosome does not carry a matching allele."
+        "text": "Incorrect; for most X-linked genes, the Y chromosome does not carry a matching allele.",
+        "markdown": "Incorrect; for most X-linked genes, the Y chromosome does not carry a matching allele."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Correct only for daughters, because daughters inherit the Y chromosome."
+        "text": "Correct only for daughters, because daughters inherit the Y chromosome.",
+        "markdown": "Correct only for daughters, because daughters inherit the Y chromosome."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Incorrect because recessive alleles are always expressed in every organism."
+        "text": "Incorrect because recessive alleles are always expressed in every organism.",
+        "markdown": "Incorrect because recessive alleles are always expressed in every organism."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Correct because the Y chromosome inactivates the X chromosome."
+        "text": "Correct because the Y chromosome inactivates the X chromosome.",
+        "markdown": "Correct because the Y chromosome inactivates the X chromosome."
       }
     ],
     "correctChoiceIds": [
@@ -7642,31 +8096,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ010: An unaffected couple has an affected son with a rare X-linked recessive",
     "prompt": "An unaffected couple has an affected son with a rare X-linked recessive disorder. Which inference is most likely?",
+    "promptMarkdown": "An unaffected couple has an affected son with a rare X-linked recessive disorder. Which inference is most likely?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The father must be an unaffected carrier."
+        "text": "The father must be an unaffected carrier.",
+        "markdown": "The father must be an unaffected carrier."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The mother is likely a carrier."
+        "text": "The mother is likely a carrier.",
+        "markdown": "The mother is likely a carrier."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The son inherited the affected X chromosome from his father."
+        "text": "The son inherited the affected X chromosome from his father.",
+        "markdown": "The son inherited the affected X chromosome from his father."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Both parents must be affected."
+        "text": "Both parents must be affected.",
+        "markdown": "Both parents must be affected."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "All future daughters must be affected."
+        "text": "All future daughters must be affected.",
+        "markdown": "All future daughters must be affected."
       }
     ],
     "correctChoiceIds": [
@@ -7730,31 +8190,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ011: In a diploid organism, which description matches trisomy?",
     "prompt": "In a diploid organism, which description matches trisomy?",
+    "promptMarkdown": "In a diploid organism, which description matches trisomy?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "One chromosome is missing, giving 2n - 1."
+        "text": "One chromosome is missing, giving 2n - 1.",
+        "markdown": "One chromosome is missing, giving 2n - 1."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "One chromosome is present in three copies, giving 2n + 1."
+        "text": "One chromosome is present in three copies, giving 2n + 1.",
+        "markdown": "One chromosome is present in three copies, giving 2n + 1."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Three complete sets of chromosomes are present, giving 3n."
+        "text": "Three complete sets of chromosomes are present, giving 3n.",
+        "markdown": "Three complete sets of chromosomes are present, giving 3n."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "A chromosome segment is reversed within the same chromosome."
+        "text": "A chromosome segment is reversed within the same chromosome.",
+        "markdown": "A chromosome segment is reversed within the same chromosome."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A chromosome segment moves to a nonhomologous chromosome."
+        "text": "A chromosome segment moves to a nonhomologous chromosome.",
+        "markdown": "A chromosome segment moves to a nonhomologous chromosome."
       }
     ],
     "correctChoiceIds": [
@@ -7818,31 +8284,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ012: If homologous chromosomes fail to separate during meiosis I, what gamete",
     "prompt": "If homologous chromosomes fail to separate during meiosis I, what gamete pattern is expected after meiosis II?",
+    "promptMarkdown": "If homologous chromosomes fail to separate during meiosis I, what gamete pattern is expected after meiosis II?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "All gametes have the normal chromosome number."
+        "text": "All gametes have the normal chromosome number.",
+        "markdown": "All gametes have the normal chromosome number."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Two gametes have n + 1 and two gametes have n - 1 for that chromosome."
+        "text": "Two gametes have n + 1 and two gametes have n - 1 for that chromosome.",
+        "markdown": "Two gametes have n + 1 and two gametes have n - 1 for that chromosome."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "One gamete has n + 1, one has n - 1, and two are normal."
+        "text": "One gamete has n + 1, one has n - 1, and two are normal.",
+        "markdown": "One gamete has n + 1, one has n - 1, and two are normal."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "All gametes have n + 1."
+        "text": "All gametes have n + 1.",
+        "markdown": "All gametes have n + 1."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "All gametes have n - 1."
+        "text": "All gametes have n - 1.",
+        "markdown": "All gametes have n - 1."
       }
     ],
     "correctChoiceIds": [
@@ -7906,31 +8378,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ013: A plant cell has three complete sets of chromosomes",
     "prompt": "A plant cell has three complete sets of chromosomes. Which term best describes this condition?",
+    "promptMarkdown": "A plant cell has three complete sets of chromosomes. Which term best describes this condition?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Monosomy"
+        "text": "Monosomy",
+        "markdown": "Monosomy"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Trisomy"
+        "text": "Trisomy",
+        "markdown": "Trisomy"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Triploidy"
+        "text": "Triploidy",
+        "markdown": "Triploidy"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Deletion"
+        "text": "Deletion",
+        "markdown": "Deletion"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Inversion"
+        "text": "Inversion",
+        "markdown": "Inversion"
       }
     ],
     "correctChoiceIds": [
@@ -7994,31 +8472,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ014: A chromosome segment breaks off and attaches to a nonhomologous chromoso",
     "prompt": "A chromosome segment breaks off and attaches to a nonhomologous chromosome. Which alteration occurred?",
+    "promptMarkdown": "A chromosome segment breaks off and attaches to a nonhomologous chromosome. Which alteration occurred?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Deletion"
+        "text": "Deletion",
+        "markdown": "Deletion"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Duplication"
+        "text": "Duplication",
+        "markdown": "Duplication"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Inversion"
+        "text": "Inversion",
+        "markdown": "Inversion"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Translocation"
+        "text": "Translocation",
+        "markdown": "Translocation"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Nondisjunction"
+        "text": "Nondisjunction",
+        "markdown": "Nondisjunction"
       }
     ],
     "correctChoiceIds": [
@@ -8083,31 +8567,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ015: A meiosis error produces four gametes with the chromosome 12 counts show",
     "prompt": "A meiosis error produces four gametes with the chromosome 12 counts shown below. Which event best explains the pattern? | Gamete | Chromosome 12 count | | --- | --- | | 1 | n + 1 | | 2 | n + 1 | | 3 | n - 1 | | 4 | n - 1 |",
+    "promptMarkdown": "A meiosis error produces four gametes with the chromosome 12 counts shown below. Which event best explains the pattern?\n\n| Gamete | Chromosome 12 count |\n\n| --- | --- |\n\n| 1 | n + 1 |\n\n| 2 | n + 1 |\n\n| 3 | n - 1 |\n\n| 4 | n - 1 |",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Normal meiosis"
+        "text": "Normal meiosis",
+        "markdown": "Normal meiosis"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Nondisjunction of homologous chromosomes in meiosis I"
+        "text": "Nondisjunction of homologous chromosomes in meiosis I",
+        "markdown": "Nondisjunction of homologous chromosomes in meiosis I"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Nondisjunction of sister chromatids in meiosis II"
+        "text": "Nondisjunction of sister chromatids in meiosis II",
+        "markdown": "Nondisjunction of sister chromatids in meiosis II"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "A deletion on chromosome 12"
+        "text": "A deletion on chromosome 12",
+        "markdown": "A deletion on chromosome 12"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Crossing over between homologs"
+        "text": "Crossing over between homologs",
+        "markdown": "Crossing over between homologs"
       }
     ],
     "correctChoiceIds": [
@@ -8171,31 +8661,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ016: condition is commonly taught as the only whole-chromosome monosomy a per",
     "prompt": "Which condition is commonly taught as the only whole-chromosome monosomy a person can survive with?",
+    "promptMarkdown": "Which condition is commonly taught as the only whole-chromosome monosomy a person can survive with?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Down syndrome, trisomy 21"
+        "text": "Down syndrome, trisomy 21",
+        "markdown": "Down syndrome, trisomy 21"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Turner syndrome, XO / 45,X"
+        "text": "Turner syndrome, XO / 45,X",
+        "markdown": "Turner syndrome, XO / 45,X"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Klinefelter syndrome, XXY"
+        "text": "Klinefelter syndrome, XXY",
+        "markdown": "Klinefelter syndrome, XXY"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Cri du chat, chromosome 5 deletion"
+        "text": "Cri du chat, chromosome 5 deletion",
+        "markdown": "Cri du chat, chromosome 5 deletion"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Chronic myelogenous leukemia, Philadelphia chromosome"
+        "text": "Chronic myelogenous leukemia, Philadelphia chromosome",
+        "markdown": "Chronic myelogenous leukemia, Philadelphia chromosome"
       }
     ],
     "correctChoiceIds": [
@@ -8260,31 +8756,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ017: does it mean for two genes to be genetically linked?",
     "prompt": "What does it mean for two genes to be genetically linked?",
+    "promptMarkdown": "What does it mean for two genes to be genetically linked?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "They are located close together on the same chromosome and tend to be inherited together."
+        "text": "They are located close together on the same chromosome and tend to be inherited together.",
+        "markdown": "They are located close together on the same chromosome and tend to be inherited together."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "They are both located on sex chromosomes."
+        "text": "They are both located on sex chromosomes.",
+        "markdown": "They are both located on sex chromosomes."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "They always produce the same phenotype."
+        "text": "They always produce the same phenotype.",
+        "markdown": "They always produce the same phenotype."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "They are alleles of the same gene."
+        "text": "They are alleles of the same gene.",
+        "markdown": "They are alleles of the same gene."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They recombine in more than 50% of offspring."
+        "text": "They recombine in more than 50% of offspring.",
+        "markdown": "They recombine in more than 50% of offspring."
       }
     ],
     "correctChoiceIds": [
@@ -8348,31 +8850,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ018: In a testcross, 82 offspring have parental phenotypes and 18 offspring h",
     "prompt": "In a testcross, 82 offspring have parental phenotypes and 18 offspring have recombinant phenotypes. What is the recombination frequency between the two genes?",
+    "promptMarkdown": "In a testcross, 82 offspring have parental phenotypes and 18 offspring have recombinant phenotypes. What is the recombination frequency between the two genes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "9%"
+        "text": "9%",
+        "markdown": "9%"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "18%"
+        "text": "18%",
+        "markdown": "18%"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "41%"
+        "text": "41%",
+        "markdown": "41%"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "50%"
+        "text": "50%",
+        "markdown": "50%"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "82%"
+        "text": "82%",
+        "markdown": "82%"
       }
     ],
     "correctChoiceIds": [
@@ -8436,31 +8944,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ019: Two genes show about 50% recombination in many offspring",
     "prompt": "Two genes show about 50% recombination in many offspring. What is the best interpretation?",
+    "promptMarkdown": "Two genes show about 50% recombination in many offspring. What is the best interpretation?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "They are strongly linked and adjacent."
+        "text": "They are strongly linked and adjacent.",
+        "markdown": "They are strongly linked and adjacent."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "They behave as unlinked genes, either on different chromosomes or very far apart on one chromosome."
+        "text": "They behave as unlinked genes, either on different chromosomes or very far apart on one chromosome.",
+        "markdown": "They behave as unlinked genes, either on different chromosomes or very far apart on one chromosome."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "They must be on the Y chromosome."
+        "text": "They must be on the Y chromosome.",
+        "markdown": "They must be on the Y chromosome."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "They recombine in every meiosis."
+        "text": "They recombine in every meiosis.",
+        "markdown": "They recombine in every meiosis."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They are alleles of the same gene."
+        "text": "They are alleles of the same gene.",
+        "markdown": "They are alleles of the same gene."
       }
     ],
     "correctChoiceIds": [
@@ -8524,31 +9038,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ020: A linkage map says two genes are 12 map units apart",
     "prompt": "A linkage map says two genes are 12 map units apart. What does that mean in the simplest interpretation?",
+    "promptMarkdown": "A linkage map says two genes are 12 map units apart. What does that mean in the simplest interpretation?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The genes are separated by exactly 12 base pairs."
+        "text": "The genes are separated by exactly 12 base pairs.",
+        "markdown": "The genes are separated by exactly 12 base pairs."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "About 12% of offspring are recombinant for those genes."
+        "text": "About 12% of offspring are recombinant for those genes.",
+        "markdown": "About 12% of offspring are recombinant for those genes."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The genes are on different chromosomes."
+        "text": "The genes are on different chromosomes.",
+        "markdown": "The genes are on different chromosomes."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "The genes never cross over."
+        "text": "The genes never cross over.",
+        "markdown": "The genes never cross over."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The genes are alleles of one locus."
+        "text": "The genes are alleles of one locus.",
+        "markdown": "The genes are alleles of one locus."
       }
     ],
     "correctChoiceIds": [
@@ -8612,31 +9132,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ021: Assume a simple map and ignore double crossovers",
     "prompt": "Assume a simple map and ignore double crossovers. Three genes A, B, and C have map distances A-B = 5, B-C = 8, and A-C = 13. Which gene is in the middle?",
+    "promptMarkdown": "Assume a simple map and ignore double crossovers. Three genes A, B, and C have map distances A-B = 5, B-C = 8, and A-C = 13. Which gene is in the middle?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A"
+        "text": "A",
+        "markdown": "A"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "B"
+        "text": "B",
+        "markdown": "B"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "C"
+        "text": "C",
+        "markdown": "C"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "All three are at the same locus."
+        "text": "All three are at the same locus.",
+        "markdown": "All three are at the same locus."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The order cannot be inferred because all values are below 50%."
+        "text": "The order cannot be inferred because all values are below 50%.",
+        "markdown": "The order cannot be inferred because all values are below 50%."
       }
     ],
     "correctChoiceIds": [
@@ -8700,31 +9226,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ022: In a linked-gene testcross, two offspring phenotype classes are much mor",
     "prompt": "In a linked-gene testcross, two offspring phenotype classes are much more common than the other two. What do the common classes usually represent?",
+    "promptMarkdown": "In a linked-gene testcross, two offspring phenotype classes are much more common than the other two. What do the common classes usually represent?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Recombinant classes produced by crossing over"
+        "text": "Recombinant classes produced by crossing over",
+        "markdown": "Recombinant classes produced by crossing over"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Parental classes that preserve the original allele combinations"
+        "text": "Parental classes that preserve the original allele combinations",
+        "markdown": "Parental classes that preserve the original allele combinations"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "New mutations in the offspring"
+        "text": "New mutations in the offspring",
+        "markdown": "New mutations in the offspring"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Only offspring that inherited sex chromosomes"
+        "text": "Only offspring that inherited sex chromosomes",
+        "markdown": "Only offspring that inherited sex chromosomes"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Evidence that the genes are on different chromosomes"
+        "text": "Evidence that the genes are on different chromosomes",
+        "markdown": "Evidence that the genes are on different chromosomes"
       }
     ],
     "correctChoiceIds": [
@@ -8788,31 +9320,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ023: statement best describes genomic imprinting?",
     "prompt": "Which statement best describes genomic imprinting?",
+    "promptMarkdown": "Which statement best describes genomic imprinting?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A gene's expression can depend on whether the allele was inherited from the mother or father."
+        "text": "A gene's expression can depend on whether the allele was inherited from the mother or father.",
+        "markdown": "A gene's expression can depend on whether the allele was inherited from the mother or father."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "All genes on one X chromosome are permanently deleted in female mammals."
+        "text": "All genes on one X chromosome are permanently deleted in female mammals.",
+        "markdown": "All genes on one X chromosome are permanently deleted in female mammals."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Mitochondrial genes are inherited equally from both parents."
+        "text": "Mitochondrial genes are inherited equally from both parents.",
+        "markdown": "Mitochondrial genes are inherited equally from both parents."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Crossing over creates new alleles by changing the DNA sequence of every gene."
+        "text": "Crossing over creates new alleles by changing the DNA sequence of every gene.",
+        "markdown": "Crossing over creates new alleles by changing the DNA sequence of every gene."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Aneuploidy changes whole sets of chromosomes."
+        "text": "Aneuploidy changes whole sets of chromosomes.",
+        "markdown": "Aneuploidy changes whole sets of chromosomes."
       }
     ],
     "correctChoiceIds": [
@@ -8876,31 +9414,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ024: A human mitochondrial DNA mutation is present in a mother but absent in",
     "prompt": "A human mitochondrial DNA mutation is present in a mother but absent in the father. Which inheritance pattern is most expected?",
+    "promptMarkdown": "A human mitochondrial DNA mutation is present in a mother but absent in the father. Which inheritance pattern is most expected?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Only sons can inherit the mutation."
+        "text": "Only sons can inherit the mutation.",
+        "markdown": "Only sons can inherit the mutation."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Only daughters can inherit the mutation."
+        "text": "Only daughters can inherit the mutation.",
+        "markdown": "Only daughters can inherit the mutation."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "All children may inherit the mutation from the mother."
+        "text": "All children may inherit the mutation from the mother.",
+        "markdown": "All children may inherit the mutation from the mother."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "No children can inherit the mutation because mitochondria lack DNA."
+        "text": "No children can inherit the mutation because mitochondria lack DNA.",
+        "markdown": "No children can inherit the mutation because mitochondria lack DNA."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Only children who inherit the father's Y chromosome can inherit the mutation."
+        "text": "Only children who inherit the father's Y chromosome can inherit the mutation.",
+        "markdown": "Only children who inherit the father's Y chromosome can inherit the mutation."
       }
     ],
     "correctChoiceIds": [
@@ -8964,31 +9508,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ025: is genomic imprinting not the same as X-linked inheritance?",
     "prompt": "Why is genomic imprinting not the same as X-linked inheritance?",
+    "promptMarkdown": "Why is genomic imprinting not the same as X-linked inheritance?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Imprinting concerns parent-of-origin expression and often affects autosomal genes, while X-linked inheritance concerns genes on the X chromosome."
+        "text": "Imprinting concerns parent-of-origin expression and often affects autosomal genes, while X-linked inheritance concerns genes on the X chromosome.",
+        "markdown": "Imprinting concerns parent-of-origin expression and often affects autosomal genes, while X-linked inheritance concerns genes on the X chromosome."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Imprinting can occur only in mitochondrial DNA, while X-linked inheritance occurs only in chloroplasts."
+        "text": "Imprinting can occur only in mitochondrial DNA, while X-linked inheritance occurs only in chloroplasts.",
+        "markdown": "Imprinting can occur only in mitochondrial DNA, while X-linked inheritance occurs only in chloroplasts."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Imprinting always affects males but never females."
+        "text": "Imprinting always affects males but never females.",
+        "markdown": "Imprinting always affects males but never females."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "X-linked inheritance requires DNA methylation of all autosomes."
+        "text": "X-linked inheritance requires DNA methylation of all autosomes.",
+        "markdown": "X-linked inheritance requires DNA methylation of all autosomes."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "They are the same process with two names."
+        "text": "They are the same process with two names.",
+        "markdown": "They are the same process with two names."
       }
     ],
     "correctChoiceIds": [
@@ -9052,31 +9602,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ026: In the typical mammalian X-Y system, which gamete determines whether the",
     "prompt": "In the typical mammalian X-Y system, which gamete determines whether the zygote is chromosomally XX or XY?",
+    "promptMarkdown": "In the typical mammalian X-Y system, which gamete determines whether the zygote is chromosomally XX or XY?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The egg, because it can carry either X or Y."
+        "text": "The egg, because it can carry either X or Y.",
+        "markdown": "The egg, because it can carry either X or Y."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The sperm, because it can carry either X or Y."
+        "text": "The sperm, because it can carry either X or Y.",
+        "markdown": "The sperm, because it can carry either X or Y."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Both gametes equally, because both can carry Y."
+        "text": "Both gametes equally, because both can carry Y.",
+        "markdown": "Both gametes equally, because both can carry Y."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Neither gamete; sex is always determined by temperature."
+        "text": "Neither gamete; sex is always determined by temperature.",
+        "markdown": "Neither gamete; sex is always determined by temperature."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The egg, because it carries SRY."
+        "text": "The egg, because it carries SRY.",
+        "markdown": "The egg, because it carries SRY."
       }
     ],
     "correctChoiceIds": [
@@ -9140,31 +9696,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ027: In birds, females are ZW and males are ZZ",
     "prompt": "In birds, females are ZW and males are ZZ. Which statement correctly identifies the heterogametic sex, meaning the sex that makes two kinds of gametes?",
+    "promptMarkdown": "In birds, females are ZW and males are ZZ. Which statement correctly identifies the heterogametic sex, meaning the sex that makes two kinds of gametes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The male is the heterogametic sex because he makes Z and W sperm."
+        "text": "The male is the heterogametic sex because he makes Z and W sperm.",
+        "markdown": "The male is the heterogametic sex because he makes Z and W sperm."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The female is the heterogametic sex because she makes Z and W eggs."
+        "text": "The female is the heterogametic sex because she makes Z and W eggs.",
+        "markdown": "The female is the heterogametic sex because she makes Z and W eggs."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "All offspring receive a W chromosome from the father."
+        "text": "All offspring receive a W chromosome from the father.",
+        "markdown": "All offspring receive a W chromosome from the father."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Bird sex is determined by a Y chromosome."
+        "text": "Bird sex is determined by a Y chromosome.",
+        "markdown": "Bird sex is determined by a Y chromosome."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Both sexes are haploid."
+        "text": "Both sexes are haploid.",
+        "markdown": "Both sexes are haploid."
       }
     ],
     "correctChoiceIds": [
@@ -9228,31 +9790,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ028: A female mammal is heterozygous for an X-linked coat-color gene",
     "prompt": "A female mammal is heterozygous for an X-linked coat-color gene. Why can she show patches of two coat colors?",
+    "promptMarkdown": "A female mammal is heterozygous for an X-linked coat-color gene. Why can she show patches of two coat colors?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Different cells randomly inactivate different X chromosomes early in development."
+        "text": "Different cells randomly inactivate different X chromosomes early in development.",
+        "markdown": "Different cells randomly inactivate different X chromosomes early in development."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Every cell deletes both X chromosomes."
+        "text": "Every cell deletes both X chromosomes.",
+        "markdown": "Every cell deletes both X chromosomes."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The Y chromosome switches colors in different tissues."
+        "text": "The Y chromosome switches colors in different tissues.",
+        "markdown": "The Y chromosome switches colors in different tissues."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Crossing over occurs in every skin cell after birth."
+        "text": "Crossing over occurs in every skin cell after birth.",
+        "markdown": "Crossing over occurs in every skin cell after birth."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Mitochondria carry the coat-color gene in alternating cells."
+        "text": "Mitochondria carry the coat-color gene in alternating cells.",
+        "markdown": "Mitochondria carry the coat-color gene in alternating cells."
       }
     ],
     "correctChoiceIds": [
@@ -9316,31 +9884,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ029: is the main purpose of X inactivation in female mammals?",
     "prompt": "What is the main purpose of X inactivation in female mammals?",
+    "promptMarkdown": "What is the main purpose of X inactivation in female mammals?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "To make female cells express roughly the same dose of most X-linked genes as male cells."
+        "text": "To make female cells express roughly the same dose of most X-linked genes as male cells.",
+        "markdown": "To make female cells express roughly the same dose of most X-linked genes as male cells."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "To remove all X-linked genes from female cells."
+        "text": "To remove all X-linked genes from female cells.",
+        "markdown": "To remove all X-linked genes from female cells."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "To make males form two Barr bodies per cell."
+        "text": "To make males form two Barr bodies per cell.",
+        "markdown": "To make males form two Barr bodies per cell."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "To turn autosomes into sex chromosomes."
+        "text": "To turn autosomes into sex chromosomes.",
+        "markdown": "To turn autosomes into sex chromosomes."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "To ensure the same maternal X is active in every female cell."
+        "text": "To ensure the same maternal X is active in every female cell.",
+        "markdown": "To ensure the same maternal X is active in every female cell."
       }
     ],
     "correctChoiceIds": [
@@ -9404,31 +9978,37 @@ export const ch15AuthoredQuestions: StudyQuestion[] = [
     "kind": "authored",
     "title": "ch15-AQ030: statement best summarizes the chromosome theory of inheritance?",
     "prompt": "Which statement best summarizes the chromosome theory of inheritance?",
+    "promptMarkdown": "Which statement best summarizes the chromosome theory of inheritance?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Genes are located at specific loci on chromosomes, and chromosome behavior during meiosis explains Mendelian inheritance."
+        "text": "Genes are located at specific loci on chromosomes, and chromosome behavior during meiosis explains Mendelian inheritance.",
+        "markdown": "Genes are located at specific loci on chromosomes, and chromosome behavior during meiosis explains Mendelian inheritance."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Genes float freely in the cytoplasm and randomly enter gametes."
+        "text": "Genes float freely in the cytoplasm and randomly enter gametes.",
+        "markdown": "Genes float freely in the cytoplasm and randomly enter gametes."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Only sex-linked genes are carried on chromosomes."
+        "text": "Only sex-linked genes are carried on chromosomes.",
+        "markdown": "Only sex-linked genes are carried on chromosomes."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Chromosomes are inherited from the father only."
+        "text": "Chromosomes are inherited from the father only.",
+        "markdown": "Chromosomes are inherited from the father only."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Independent assortment occurs because sister chromatids separate in meiosis II."
+        "text": "Independent assortment occurs because sister chromatids separate in meiosis II.",
+        "markdown": "Independent assortment occurs because sister chromatids separate in meiosis II."
       }
     ],
     "correctChoiceIds": [
@@ -9496,31 +10076,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2005 Q26: Color-blindness is a recessive, X-linked trait",
     "prompt": "Color-blindness is a recessive, X-linked trait. A couple, who are both blood type A and who both have normal vision, have a son who is blood type O and colorblind. What is the probability that their next child will be a daughter who is blood type O and has normal vision?",
+    "promptMarkdown": "Color-blindness is a recessive, X-linked trait. A couple, who are both blood type A and who both have normal vision, have a son who is blood type O and colorblind. What is the probability that their next child will be a daughter who is blood type O and has normal vision?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "1/2"
+        "text": "1/2",
+        "markdown": "1/2"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "1/4"
+        "text": "1/4",
+        "markdown": "1/4"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "1/8"
+        "text": "1/8",
+        "markdown": "1/8"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "1/16"
+        "text": "1/16",
+        "markdown": "1/16"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "zero - not possible"
+        "text": "zero - not possible",
+        "markdown": "zero - not possible"
       }
     ],
     "correctChoiceIds": [
@@ -9606,31 +10192,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2006 Q14: The cause of trisomy 21 is:",
     "prompt": "The cause of trisomy 21 is:",
+    "promptMarkdown": "The cause of trisomy 21 is:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "error during meiosis."
+        "text": "error during meiosis.",
+        "markdown": "error during meiosis."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "chromosomal insertion."
+        "text": "chromosomal insertion.",
+        "markdown": "chromosomal insertion."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "error during mitosis."
+        "text": "error during mitosis.",
+        "markdown": "error during mitosis."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "incomplete duplication of chromosome 21."
+        "text": "incomplete duplication of chromosome 21.",
+        "markdown": "incomplete duplication of chromosome 21."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "over duplication of chromosome 21."
+        "text": "over duplication of chromosome 21.",
+        "markdown": "over duplication of chromosome 21."
       }
     ],
     "correctChoiceIds": [
@@ -9715,31 +10307,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2006 Q19: The above pedigree results from a rare SEX-LINKED disease",
     "prompt": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child, noted with a ?, will have the disease?",
+    "promptMarkdown": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child, noted with a ?, will have the disease?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "50% if it is a girl; 50% if it is a boy"
+        "text": "50% if it is a girl; 50% if it is a boy",
+        "markdown": "50% if it is a girl; 50% if it is a boy"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "0% if it is a girl; 50% if it is a boy"
+        "text": "0% if it is a girl; 50% if it is a boy",
+        "markdown": "0% if it is a girl; 50% if it is a boy"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "50% if it is a girl; 0% if it is a boy"
+        "text": "50% if it is a girl; 0% if it is a boy",
+        "markdown": "50% if it is a girl; 0% if it is a boy"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "0% if it is a girl; 0% if it is a boy"
+        "text": "0% if it is a girl; 0% if it is a boy",
+        "markdown": "0% if it is a girl; 0% if it is a boy"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "0% if it is a girl; 25% if it is a boy"
+        "text": "0% if it is a girl; 25% if it is a boy",
+        "markdown": "0% if it is a girl; 25% if it is a boy"
       }
     ],
     "correctChoiceIds": [
@@ -9825,31 +10423,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2008 Q12: In one form of Muscular Dystrophy, a sex-linked allele is the cause of t",
     "prompt": "In one form of Muscular Dystrophy, a sex-linked allele is the cause of the disorder. In this recessive form of the disorder the victims are almost invariably boys, who usually die before puberty. Why is this disorder almost never encountered in girls?",
+    "promptMarkdown": "In one form of Muscular Dystrophy, a sex-linked allele is the cause of the disorder. In this recessive form of the disorder the victims are almost invariably boys, who usually die before puberty. Why is this disorder almost never encountered in girls?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Sex-linked allele cannot be inherited from mother to daughter."
+        "text": "Sex-linked allele cannot be inherited from mother to daughter.",
+        "markdown": "Sex-linked allele cannot be inherited from mother to daughter."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Nondisjunction does not occur in females, but does so in males."
+        "text": "Nondisjunction does not occur in females, but does so in males.",
+        "markdown": "Nondisjunction does not occur in females, but does so in males."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Sex-linked traits are never seen in girls."
+        "text": "Sex-linked traits are never seen in girls.",
+        "markdown": "Sex-linked traits are never seen in girls."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Males with the allele tend not to live long enough to reproduce."
+        "text": "Males with the allele tend not to live long enough to reproduce.",
+        "markdown": "Males with the allele tend not to live long enough to reproduce."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The Y chromosome is the site of the allele."
+        "text": "The Y chromosome is the site of the allele.",
+        "markdown": "The Y chromosome is the site of the allele."
       }
     ],
     "correctChoiceIds": [
@@ -9936,31 +10540,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2009 Q24: You are a genetic counselor and a couple has come to you asking your adv",
     "prompt": "You are a genetic counselor and a couple has come to you asking your advice. The female of the couple, Jane, has a rare disease of the eye that causes blindness at puberty. In addition, all of Jane's siblings have this disease. Jane's mother has the disease as do both of Jane's maternal uncles and her maternal grandmother. Jane's father does not have the disease nor does Jane's maternal grandfather. The male of the couple, Joe, has no history of this disease in his family. Using only the above information, what is the probability the couple's son will go blind at puberty?",
+    "promptMarkdown": "You are a genetic counselor and a couple has come to you asking your advice. The female of the couple, Jane, has a rare disease of the eye that causes blindness at puberty. In addition, all of Jane's siblings have this disease. Jane's mother has the disease as do both of Jane's maternal uncles and her maternal grandmother. Jane's father does not have the disease nor does Jane's maternal grandfather. The male of the couple, Joe, has no history of this disease in his family. Using only the above information, what is the probability the couple's son will go blind at puberty?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Most likely 100%"
+        "text": "Most likely 100%",
+        "markdown": "Most likely 100%"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Most likely 50%"
+        "text": "Most likely 50%",
+        "markdown": "Most likely 50%"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Most likely 25%"
+        "text": "Most likely 25%",
+        "markdown": "Most likely 25%"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Most likely 12.5%"
+        "text": "Most likely 12.5%",
+        "markdown": "Most likely 12.5%"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Most likely 6.25%"
+        "text": "Most likely 6.25%",
+        "markdown": "Most likely 6.25%"
       }
     ],
     "correctChoiceIds": [
@@ -10045,31 +10655,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2009 Q50: The above pedigree results from a rare SEX-LINKED disease",
     "prompt": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child denoted by “?”, will have the disease?",
+    "promptMarkdown": "The above pedigree results from a rare SEX-LINKED disease. If individual 1 and 2 have a baby, what is the likelihood that the child denoted by “?”, will have the disease?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "50% if it is a girl; 50% if it is a boy"
+        "text": "50% if it is a girl; 50% if it is a boy",
+        "markdown": "50% if it is a girl; 50% if it is a boy"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "0% if it is a girl; 50% if it is a boy"
+        "text": "0% if it is a girl; 50% if it is a boy",
+        "markdown": "0% if it is a girl; 50% if it is a boy"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "50% if it is a girl; 0% if it is a boy"
+        "text": "50% if it is a girl; 0% if it is a boy",
+        "markdown": "50% if it is a girl; 0% if it is a boy"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "0% if it is a girl; 0% if it is a boy"
+        "text": "0% if it is a girl; 0% if it is a boy",
+        "markdown": "0% if it is a girl; 0% if it is a boy"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "0% if it is a girl; 25% if it is a boy # Answer Key Extraction method: plain_key | Question | Answer | | -------: | :---------- | | 1 | A | | 2 | E | | 3 | B | | 4 | C | | 5 | C | | 6 | B | | 7 | D | | 8 | E | | 9 | D | | 10 | A | | 11 | C | | 12 | C | | 13 | A | | 14 | C | | 15 | A | | 16 | E | | 17 | B | | 18 | E | | 19 | A | | 20 | D | | 21 | A OR B | | 22 | D | | 23 | B OR D | | 24 | A | | 25 | B | | 26 | DISREGARDED | | 27 | B | | 28 | A | | 29 | D | | 30 | DISREGARDED | | 31 | A | | 32 | C | | 33 | A | | 34 | A | | 35 | B | | 36 | C | | 37 | C | | 38 | E | | 39 | B | | 40 | B | | 41 | E | | 42 | C | | 43 | A | | 44 | D | | 45 | B | | 46 | D | | 47 | E | | 48 | D | | 49 | B | | 50 | B |"
+        "text": "0% if it is a girl; 25% if it is a boy # Answer Key Extraction method: plain_key | Question | Answer | | -------: | :---------- | | 1 | A | | 2 | E | | 3 | B | | 4 | C | | 5 | C | | 6 | B | | 7 | D | | 8 | E | | 9 | D | | 10 | A | | 11 | C | | 12 | C | | 13 | A | | 14 | C | | 15 | A | | 16 | E | | 17 | B | | 18 | E | | 19 | A | | 20 | D | | 21 | A OR B | | 22 | D | | 23 | B OR D | | 24 | A | | 25 | B | | 26 | DISREGARDED | | 27 | B | | 28 | A | | 29 | D | | 30 | DISREGARDED | | 31 | A | | 32 | C | | 33 | A | | 34 | A | | 35 | B | | 36 | C | | 37 | C | | 38 | E | | 39 | B | | 40 | B | | 41 | E | | 42 | C | | 43 | A | | 44 | D | | 45 | B | | 46 | D | | 47 | E | | 48 | D | | 49 | B | | 50 | B |",
+        "markdown": "0% if it is a girl; 25% if it is a boy # Answer Key Extraction method: `plain_key` | Question | Answer      |\n| -------: | :---------- |\n|        1 | A           |\n|        2 | E           |\n|        3 | B           |\n|        4 | C           |\n|        5 | C           |\n|        6 | B           |\n|        7 | D           |\n|        8 | E           |\n|        9 | D           |\n|       10 | A           |\n|       11 | C           |\n|       12 | C           |\n|       13 | A           |\n|       14 | C           |\n|       15 | A           |\n|       16 | E           |\n|       17 | B           |\n|       18 | E           |\n|       19 | A           |\n|       20 | D           |\n|       21 | A OR B      |\n|       22 | D           |\n|       23 | B OR D      |\n|       24 | A           |\n|       25 | B           |\n|       26 | DISREGARDED |\n|       27 | B           |\n|       28 | A           |\n|       29 | D           |\n|       30 | DISREGARDED |\n|       31 | A           |\n|       32 | C           |\n|       33 | A           |\n|       34 | A           |\n|       35 | B           |\n|       36 | C           |\n|       37 | C           |\n|       38 | E           |\n|       39 | B           |\n|       40 | B           |\n|       41 | E           |\n|       42 | C           |\n|       43 | A           |\n|       44 | D           |\n|       45 | B           |\n|       46 | D           |\n|       47 | E           |\n|       48 | D           |\n|       49 | B           |\n|       50 | B           |"
       }
     ],
     "correctChoiceIds": [
@@ -10156,31 +10772,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2010 Q12: A homozygous black-eye, white-coat, short-hair mouse is mated to a homoz",
     "prompt": "A homozygous black-eye, white-coat, short-hair mouse is mated to a homozygous brown-eye, brown-coat, long-hair mouse. One of the resulting F1 animals is mated to a homozygous brown-eye, brown- coat, long-hair mouse. Given the following offspring from the second mating, what is the recombination frequency with respect to eye and coat color? 243 black-eye, white-coat, short-hair 220 brown-eye, brown-coat, long-hair 200 brown-eye, brown-coat, short-hair 187 black-eye, white-coat, long-hair 49 brown-eye, white-coat, short-hair 42 black-eye, brown-coat, long-hair 36 brown-eye, white-coat, short-hair 23 black-eye, brown-coat, short-hair",
+    "promptMarkdown": "A homozygous black-eye, white-coat, short-hair mouse is mated to a homozygous brown-eye, brown-coat, long-hair mouse. One of the resulting F1 animals is mated to a homozygous brown-eye, brown- coat, long-hair mouse. Given the following offspring from the second mating, what is the recombination frequency with respect to eye and coat color?\n\n243 black-eye, white-coat, short-hair\n\n220 brown-eye, brown-coat, long-hair\n\n200 brown-eye, brown-coat, short-hair\n\n187 black-eye, white-coat, long-hair\n\n49 brown-eye, white-coat, short-hair\n\n42 black-eye, brown-coat, long-hair\n\n36 brown-eye, white-coat, short-hair\n\n23 black-eye, brown-coat, short-hair",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "5%"
+        "text": "5%",
+        "markdown": "5%"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "15%"
+        "text": "15%",
+        "markdown": "15%"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "25%"
+        "text": "25%",
+        "markdown": "25%"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "46%"
+        "text": "46%",
+        "markdown": "46%"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "75%"
+        "text": "75%",
+        "markdown": "75%"
       }
     ],
     "correctChoiceIds": [
@@ -10270,31 +10892,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2011 Q33: of the following statements is incorrect regarding hemophilia, a materna",
     "prompt": "Which of the following statements is incorrect regarding hemophilia, a maternally inherited sex linked trait?",
+    "promptMarkdown": "Which of the following statements is *incorrect* regarding hemophilia, a maternally inherited sex linked trait?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A son of a normal non-carrier mother, will not be affected by hemophilia even if the father has the disease."
+        "text": "A son of a normal non-carrier mother, will not be affected by hemophilia even if the father has the disease.",
+        "markdown": "A son of a normal non-carrier mother, will not be affected by hemophilia even if the father has the disease."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "A daughter of the same parents will be a heterozygous carrier."
+        "text": "A daughter of the same parents will be a heterozygous carrier.",
+        "markdown": "A daughter of the same parents will be a heterozygous carrier."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Males are considered to be hemizygous."
+        "text": "Males are considered to be hemizygous.",
+        "markdown": "Males are considered to be hemizygous."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "If a female has a hemophilic gene on one of her chromosomes, she will not show signs of the disease."
+        "text": "If a female has a hemophilic gene on one of her chromosomes, she will not show signs of the disease.",
+        "markdown": "If a female has a hemophilic gene on one of her chromosomes, she will not show signs of the disease."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A son will be protected from the disease if neither parent shows any symptoms."
+        "text": "A son will be protected from the disease if neither parent shows any symptoms.",
+        "markdown": "A son will be protected from the disease if neither parent shows any symptoms."
       }
     ],
     "correctChoiceIds": [
@@ -10382,31 +11010,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2012 Q34: A certain plant you are studying has alleles R and r for pointed and rou",
     "prompt": "A certain plant you are studying has alleles R and r for pointed and round leaves, and alleles B and b for blue and white petals. You perform a cross between homozygous dominant (RRBB) and homozygous recessive (rrbb) plants. The offspring are then crossed with a homozygous recessive (rrbb) plant. You observe the results. 1600 offspring are produced. Which of the following data is CLOSEST to what you would expect given a recombination frequency of 25%?",
+    "promptMarkdown": "A certain plant you are studying has alleles R and r for pointed and round leaves, and alleles B and b for blue and white petals. You perform a cross between homozygous dominant (RRBB) and homozygous recessive (rrbb) plants. The offspring are then crossed with a homozygous recessive (rrbb) plant. You observe the results. 1600 offspring are produced. Which of the following data is CLOSEST to what you would expect given a recombination frequency of 25%?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "100 rrbb, 300 rrBb, 300 Rrbb, 900 RrBb"
+        "text": "100 rrbb, 300 rrBb, 300 Rrbb, 900 RrBb",
+        "markdown": "100 rrbb, 300 rrBb, 300 Rrbb, 900 RrBb"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "600 rrbb, 600 rrBb, 200 Rrbb, 200 RrBb"
+        "text": "600 rrbb, 600 rrBb, 200 Rrbb, 200 RrBb",
+        "markdown": "600 rrbb, 600 rrBb, 200 Rrbb, 200 RrBb"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "200 rrbb, 200 rrBb, 600 Rrbb, 600 RrBb"
+        "text": "200 rrbb, 200 rrBb, 600 Rrbb, 600 RrBb",
+        "markdown": "200 rrbb, 200 rrBb, 600 Rrbb, 600 RrBb"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "900 rrbb, 300 rrBb, 300 Rrbb, 100 RrBb"
+        "text": "900 rrbb, 300 rrBb, 300 Rrbb, 100 RrBb",
+        "markdown": "900 rrbb, 300 rrBb, 300 Rrbb, 100 RrBb"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "600 rrbb, 200 rrBb, 200 Rrbb, 600 RrBb"
+        "text": "600 rrbb, 200 rrBb, 200 Rrbb, 600 RrBb",
+        "markdown": "600 rrbb, 200 rrBb, 200 Rrbb, 600 RrBb"
       }
     ],
     "correctChoiceIds": [
@@ -10496,31 +11130,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2012 Q37: A male child with Klinefelter’s syndrome is found to be color-blind (a r",
     "prompt": "A male child with Klinefelter’s syndrome is found to be color-blind (a recessive X-linked trait). Both the mother and father have normal vision. How can this be explained?",
+    "promptMarkdown": "A male child with Klinefelter’s syndrome is found to be color-blind (a recessive X-linked trait). Both the mother and father have normal vision. How can this be explained?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Nondisjunction during the mother’s meiosis I"
+        "text": "Nondisjunction during the mother’s meiosis I",
+        "markdown": "Nondisjunction during the mother’s meiosis I"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Nondisjunction during the mother’s meiosis II"
+        "text": "Nondisjunction during the mother’s meiosis II",
+        "markdown": "Nondisjunction during the mother’s meiosis II"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Nondisjunction during the father’s meiosis I"
+        "text": "Nondisjunction during the father’s meiosis I",
+        "markdown": "Nondisjunction during the father’s meiosis I"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Nondisjunction during the father’s meiosis II"
+        "text": "Nondisjunction during the father’s meiosis II",
+        "markdown": "Nondisjunction during the father’s meiosis II"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Failure of X inactivation in the child"
+        "text": "Failure of X inactivation in the child",
+        "markdown": "Failure of X inactivation in the child"
       }
     ],
     "correctChoiceIds": [
@@ -10611,31 +11251,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2012 Q41: An individual with Turner Syndrome would have which of the following sex",
     "prompt": "An individual with Turner Syndrome would have which of the following sex chromosomes arrangements?",
+    "promptMarkdown": "An individual with Turner Syndrome would have which of the following sex chromosomes arrangements?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "XO"
+        "text": "XO",
+        "markdown": "XO"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "XXYY"
+        "text": "XXYY",
+        "markdown": "XXYY"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "XXXXY"
+        "text": "XXXXY",
+        "markdown": "XXXXY"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "YO"
+        "text": "YO",
+        "markdown": "YO"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "XXX"
+        "text": "XXX",
+        "markdown": "XXX"
       }
     ],
     "correctChoiceIds": [
@@ -10724,31 +11370,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q34: of the following is NOT a reason that Drosophila melanogaster was origin",
     "prompt": "Which of the following is NOT a reason that Drosophila melanogaster was originally used as a model organism in Thomas Morgan’s 1907 genetics experiments?",
+    "promptMarkdown": "Which of the following is NOT a reason that Drosophila melanogaster was originally used as a model organism in Thomas Morgan’s 1907 genetics experiments?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Generation time is brief."
+        "text": "Generation time is brief.",
+        "markdown": "Generation time is brief."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "It has only four chromosomes, which are easily visible."
+        "text": "It has only four chromosomes, which are easily visible.",
+        "markdown": "It has only four chromosomes, which are easily visible."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "It reproduces prolifically."
+        "text": "It reproduces prolifically.",
+        "markdown": "It reproduces prolifically."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "It was easy to manipulate genetically."
+        "text": "It was easy to manipulate genetically.",
+        "markdown": "It was easy to manipulate genetically."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "It is a relatively simple organism to breed in the lab."
+        "text": "It is a relatively simple organism to breed in the lab.",
+        "markdown": "It is a relatively simple organism to breed in the lab."
       }
     ],
     "correctChoiceIds": [
@@ -10836,31 +11488,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q37: X-linked agammaglobulinaemia is a rare X-linked disorder that interferes",
     "prompt": "X-linked agammaglobulinaemia is a rare X-linked disorder that interferes with the body’s ability to fight infection. A man with X-linked agammaglobulinaemia marries a woman who is not affected. Which of the following best predicts their children’s potential for inheriting X-linked agammaglobulinaemia?",
+    "promptMarkdown": "X-linked agammaglobulinaemia is a rare X-linked disorder that interferes with the body’s ability to fight infection. A man with X-linked agammaglobulinaemia marries a woman who is not affected. Which of the following best predicts their children’s potential for inheriting X-linked agammaglobulinaemia?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "All their children, regardless of sex, will have X-linked agammaglobulinaemia."
+        "text": "All their children, regardless of sex, will have X-linked agammaglobulinaemia.",
+        "markdown": "All their children, regardless of sex, will have X-linked agammaglobulinaemia."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "All their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers."
+        "text": "All their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers.",
+        "markdown": "All their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Approximately 50% of their daughters will have X-linked agammaglobulinaemia, and all their sons will be normal."
+        "text": "Approximately 50% of their daughters will have X-linked agammaglobulinaemia, and all their sons will be normal.",
+        "markdown": "Approximately 50% of their daughters will have X-linked agammaglobulinaemia, and all their sons will be normal."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Approximately 50% of their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers."
+        "text": "Approximately 50% of their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers.",
+        "markdown": "Approximately 50% of their sons will have X-linked agammaglobulinaemia, and all their daughters will be carriers."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "None of their children will have X-linked agammaglobulinaemia, but their daughters will be carriers."
+        "text": "None of their children will have X-linked agammaglobulinaemia, but their daughters will be carriers.",
+        "markdown": "None of their children will have X-linked agammaglobulinaemia, but their daughters will be carriers."
       }
     ],
     "correctChoiceIds": [
@@ -10947,31 +11605,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2013 Q40: You are studying the four genes E, F, G, H",
     "prompt": "You are studying the four genes E, F, G, H. In the chart below, you will find the crossing over frequencies for each pair of genes. | | F | G | H | | --- | --- | --- | --- | | E | 22 | 17 | 12 | | F | | 5 | 10 | | G | | | 5 | Which of the following expresses the gene sequence on the chromosome?",
+    "promptMarkdown": "You are studying the four genes E, F, G, H. In the chart below, you will find the crossing over frequencies for each pair of genes.\n\n|     | F   | G   | H   |\n\n| --- | --- | --- | --- |\n\n| E   | 22  | 17  | 12  |\n\n| F   |     | 5   | 10  |\n\n| G   |     |     | 5   |\n\nWhich of the following expresses the gene sequence on the chromosome?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "EGFH"
+        "text": "EGFH",
+        "markdown": "EGFH"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "EGHF"
+        "text": "EGHF",
+        "markdown": "EGHF"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "EHGF"
+        "text": "EHGF",
+        "markdown": "EHGF"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "EFGH"
+        "text": "EFGH",
+        "markdown": "EFGH"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "EFHG"
+        "text": "EFHG",
+        "markdown": "EFHG"
       }
     ],
     "correctChoiceIds": [
@@ -11056,26 +11720,31 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2014 Q35: Chromosome segregation is an important step in both mitosis and meiosis",
     "prompt": "Chromosome segregation is an important step in both mitosis and meiosis. Determine if the following statements are true or false. If response A, B, C, or D is TRUE, bubble that response letter on your scantron. If it is FALSE, do NOT bubble the response letter. Each correct response is valued at 0.25 points.",
+    "promptMarkdown": "Chromosome segregation is an important step in both mitosis and meiosis. Determine if the following statements are true or false. If response A, B, C, or D is TRUE, bubble that response letter on your scantron. If it is FALSE, do NOT bubble the response letter.\n\nEach correct response is valued at 0.25 points.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Abnormalities in sex chromosome segregation in humans are always fatal. True or False"
+        "text": "Abnormalities in sex chromosome segregation in humans are always fatal. True or False",
+        "markdown": "Abnormalities in sex chromosome segregation in humans are always fatal. True or False"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "In most mammals and birds, males have XY sex chromosomes. True or False"
+        "text": "In most mammals and birds, males have XY sex chromosomes. True or False",
+        "markdown": "In most mammals and birds, males have XY sex chromosomes. True or False"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Down’s Syndrome is often caused by a chromosome segregation error. True or False"
+        "text": "Down’s Syndrome is often caused by a chromosome segregation error. True or False",
+        "markdown": "Down’s Syndrome is often caused by a chromosome segregation error. True or False"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "It is not uncommon for plants to have more than 2 copies of each chromosome. True or False"
+        "text": "It is not uncommon for plants to have more than 2 copies of each chromosome. True or False",
+        "markdown": "It is not uncommon for plants to have more than 2 copies of each chromosome. True or False"
       }
     ],
     "correctChoiceIds": [
@@ -11159,31 +11828,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2014 Q36: of the following is a genetic variation of Klinefelter’s Syndrome?",
     "prompt": "Which of the following is a genetic variation of Klinefelter’s Syndrome?",
+    "promptMarkdown": "Which of the following is a genetic variation of Klinefelter’s Syndrome?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "XXX."
+        "text": "XXX.",
+        "markdown": "XXX."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "XO."
+        "text": "XO.",
+        "markdown": "XO."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "XXO."
+        "text": "XXO.",
+        "markdown": "XXO."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "XXXO."
+        "text": "XXXO.",
+        "markdown": "XXXO."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "XXYY."
+        "text": "XXYY.",
+        "markdown": "XXYY."
       }
     ],
     "correctChoiceIds": [
@@ -11273,31 +11948,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2015 Q35: A farmer purchases F1 hybrid seed",
     "prompt": "A farmer purchases F1 hybrid seed. This seed contains four heterozygous loci that give a significant increase in crop yield when compared to either homozygote. Two of these loci are on the same chromosome and show partial linkage. If the farmer allows the F1 plants to self- fertilize, what is the probability that a seed from the resulting F2 generation has all four heterozygous loci?",
+    "promptMarkdown": "A farmer purchases F1 hybrid seed. This seed contains four heterozygous loci that give a significant increase in crop yield when compared to either homozygote. Two of these loci are on the same chromosome and show partial linkage. If the farmer allows the F1 plants to self- fertilize, what is the probability that a seed from the resulting F2 generation has all four heterozygous loci?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "At least 1/2."
+        "text": "At least 1/2.",
+        "markdown": "At least 1/2."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Between 1/2 and 1/4."
+        "text": "Between 1/2 and 1/4.",
+        "markdown": "Between 1/2 and 1/4."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Between 1/4 and 1/8."
+        "text": "Between 1/4 and 1/8.",
+        "markdown": "Between 1/4 and 1/8."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Between 1/8 and 1/16."
+        "text": "Between 1/8 and 1/16.",
+        "markdown": "Between 1/8 and 1/16."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Less than 1/16."
+        "text": "Less than 1/16.",
+        "markdown": "Less than 1/16."
       }
     ],
     "correctChoiceIds": [
@@ -11384,31 +12065,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2016 Q42: true-breeding, brown female flies with wild-type wings are mated to true",
     "prompt": "When true-breeding, brown female flies with wild-type wings are mated to true-breeding, black male flies with vestigial wings, the F1 offspring have the following phenotypes, with the numbers of male and females approximately equal in each phenotypic class: 781 brown flies with wild-type wings 769 black flies with vestigial wings 23 brown flies with vestigial wings 27 black flies with wild-type wings You had expected there to be equal numbers of offspring in each phenotypic class. Which of the following best explains the deviation?",
+    "promptMarkdown": "When true-breeding, brown female flies with wild-type wings are mated to true-breeding, black male flies with vestigial wings, the F1 offspring have the following phenotypes, with the numbers of male and females approximately equal in each phenotypic class:\n\n781 brown flies with wild-type wings\n\n769 black flies with vestigial wings\n\n23 brown flies with vestigial wings\n\n27 black flies with wild-type wings\n\nYou had expected there to be equal numbers of offspring in each phenotypic class. Which of the following best explains the deviation?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Small sample sizes frequently cause large differences between expected and observed offspring ratios."
+        "text": "Small sample sizes frequently cause large differences between expected and observed offspring ratios.",
+        "markdown": "Small sample sizes frequently cause large differences between expected and observed offspring ratios."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "One or both of the genes is sex-linked."
+        "text": "One or both of the genes is sex-linked.",
+        "markdown": "One or both of the genes is sex-linked."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The alleles responsible for body color and wing size are linked."
+        "text": "The alleles responsible for body color and wing size are linked.",
+        "markdown": "The alleles responsible for body color and wing size are linked."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Spontaneous mutation caused some individuals carrying the allele for vestigial wings to revert to wild-type wings, and vice versa."
+        "text": "Spontaneous mutation caused some individuals carrying the allele for vestigial wings to revert to wild-type wings, and vice versa.",
+        "markdown": "Spontaneous mutation caused some individuals carrying the allele for vestigial wings to revert to wild-type wings, and vice versa."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Meiotic drive causes certain chromosomes to preferentially be passed on to the next generation. ."
+        "text": "Meiotic drive causes certain chromosomes to preferentially be passed on to the next generation. .",
+        "markdown": "Meiotic drive causes certain chromosomes to preferentially be passed on to the next generation. ."
       }
     ],
     "correctChoiceIds": [
@@ -11496,31 +12183,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2018 Q35: Prader-Willi syndrome and Angelman Syndrome can each occur due to a dele",
     "prompt": "Prader-Willi syndrome and Angelman Syndrome can each occur due to a deletion in the same part of chromosome 15. However, Prader-Willi syndrome will result if the defective chromosome was inherited from the father, while Angelman syndrome results if it was inherited from the mother. Identify the answer choice below that also exemplifies a similar inheritance pattern.",
+    "promptMarkdown": "Prader-Willi syndrome and Angelman Syndrome can each occur due to a deletion in the same part of chromosome 15. However, Prader-Willi syndrome will result if the defective chromosome was inherited from the father, while Angelman syndrome results if it was inherited from the mother. Identify the answer choice below that also exemplifies a similar inheritance pattern.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Inheritance of Flower Color in Peas"
+        "text": "Inheritance of Flower Color in Peas",
+        "markdown": "Inheritance of Flower Color in Peas"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Inheritance of Flower Color in Snapdragons"
+        "text": "Inheritance of Flower Color in Snapdragons",
+        "markdown": "Inheritance of Flower Color in Snapdragons"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Inheritance of the Igf-2 gene in Mice"
+        "text": "Inheritance of the Igf-2 gene in Mice",
+        "markdown": "Inheritance of the Igf-2 gene in Mice"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Inheritance of X-linked Color Blindness in Humans"
+        "text": "Inheritance of X-linked Color Blindness in Humans",
+        "markdown": "Inheritance of X-linked Color Blindness in Humans"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Inheritance of Height in Humans"
+        "text": "Inheritance of Height in Humans",
+        "markdown": "Inheritance of Height in Humans"
       }
     ],
     "correctChoiceIds": [
@@ -11606,31 +12299,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2018 Q40: Eye color in fruit fly shows an X linked recessive mode of inheritance w",
     "prompt": "Eye color in fruit fly shows an X linked recessive mode of inheritance with red being the dominant phenotype and white being the recessive phenotype. Which of the following mating experiments best prove this observation?",
+    "promptMarkdown": "Eye color in fruit fly shows an X linked recessive mode of inheritance with red being the dominant phenotype and white being the recessive phenotype. Which of the following mating experiments best prove this observation?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Mate a heterozygous red-eye female fly with a red-eye male fly."
+        "text": "Mate a heterozygous red-eye female fly with a red-eye male fly.",
+        "markdown": "Mate a heterozygous red-eye female fly with a red-eye male fly."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Mate a homozygous red-eye female fly with a white-eye male fly."
+        "text": "Mate a homozygous red-eye female fly with a white-eye male fly.",
+        "markdown": "Mate a homozygous red-eye female fly with a white-eye male fly."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Mate a white-eye female fly with a red-eye male fly."
+        "text": "Mate a white-eye female fly with a red-eye male fly.",
+        "markdown": "Mate a white-eye female fly with a red-eye male fly."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Mate a white- eye female fly with a white-eye male fly."
+        "text": "Mate a white- eye female fly with a white-eye male fly.",
+        "markdown": "Mate a white- eye female fly with a white-eye male fly."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Mate a heterozygous red-eye female fly with a white-eye male fly."
+        "text": "Mate a heterozygous red-eye female fly with a white-eye male fly.",
+        "markdown": "Mate a heterozygous red-eye female fly with a white-eye male fly."
       }
     ],
     "correctChoiceIds": [
@@ -11716,31 +12415,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2018 Q43: The following are the results of a trihybrid cross",
     "prompt": "The following are the results of a trihybrid cross. | Phenotype | Count | | :-------- | :---- | | vcv+ct+ | 580 | | v+cvct | 592 | | vcvct+ | 45 | | v+cv+ct | 40 | | vcvct | 89 | | v+cv+ct+ | 94 | | vcv+ct | 3 | | v+cvct+ | 5 | Which of the following correctly shows the correct chromosomal map and distance (in CM) between the three genes?",
+    "promptMarkdown": "The following are the results of a trihybrid cross.\n\n| Phenotype | Count |\n\n| :-------- | :---- |\n\n| vcv+ct+   | 580   |\n\n| v+cvct    | 592   |\n\n| vcvct+    | 45    |\n\n| v+cv+ct   | 40    |\n\n| vcvct     | 89    |\n\n| v+cv+ct+  | 94    |\n\n| vcv+ct    | 3     |\n\n| v+cvct+   | 5     |\n\nWhich of the following correctly shows the correct chromosomal map and distance (in CM) between the three genes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "v(13.2)ct(6.4)cv."
+        "text": "v(13.2)ct(6.4)cv.",
+        "markdown": "v(13.2)ct(6.4)cv."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "cv(13.2)ct(6.4)v."
+        "text": "cv(13.2)ct(6.4)v.",
+        "markdown": "cv(13.2)ct(6.4)v."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "ct(13.2)v(6.4)cv."
+        "text": "ct(13.2)v(6.4)cv.",
+        "markdown": "ct(13.2)v(6.4)cv."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "ct(6.4)v(13.2)cv."
+        "text": "ct(6.4)v(13.2)cv.",
+        "markdown": "ct(6.4)v(13.2)cv."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "v(6.4)cv(13.2)ct."
+        "text": "v(6.4)cv(13.2)ct.",
+        "markdown": "v(6.4)cv(13.2)ct."
       }
     ],
     "correctChoiceIds": [
@@ -11827,31 +12532,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2019 Q41: The frequency of crossing over between linked genes A and B is 35 percen",
     "prompt": "The frequency of crossing over between linked genes A and B is 35 percent; between B and C, 10 percent, between C and D 15 percent; between C and A, 25 percent; between D and B, 25 percent. What is the sequence of the genes on the chromosome?",
+    "promptMarkdown": "The frequency of crossing over between linked genes A and B is 35 percent; between B and C, 10 percent, between C and D 15 percent; between C and A, 25 percent; between D and B, 25 percent. What is the sequence of the genes on the chromosome?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "ABCD."
+        "text": "ABCD.",
+        "markdown": "ABCD."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "ABDC."
+        "text": "ABDC.",
+        "markdown": "ABDC."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "ACBD."
+        "text": "ACBD.",
+        "markdown": "ACBD."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "ACDB."
+        "text": "ACDB.",
+        "markdown": "ACDB."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "ADCB."
+        "text": "ADCB.",
+        "markdown": "ADCB."
       }
     ],
     "correctChoiceIds": [
@@ -11937,31 +12648,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q34: Fragile X syndrome (FXS) is the most common inherited cause of intellect",
     "prompt": "Fragile X syndrome (FXS) is the most common inherited cause of intellectual disability (ID). In addition to ID, people with FXS tend to have large ears and poor muscle tone, and a significant proportion have attention-deficit hyperactivity disorder. FXS is caused by mutations in the FMR1 gene, which is located on the X chromosome and encodes the FMR protein (FMRP). FMRP is important for brain development. The mutation in FMR1 that results in FXS causes methylation of this normally unmethylated gene. As a result, FXS is inherited as an X-linked dominant disorder with reduced penetrance. Based on this information, which of the following statements about FXS is TRUE?",
+    "promptMarkdown": "Fragile X syndrome (FXS) is the most common inherited cause of intellectual disability (ID). In addition to ID, people with FXS tend to have large ears and poor muscle tone, and a significant proportion have attention-deficit hyperactivity disorder. FXS is caused by mutations in the FMR1 gene, which is located on the X chromosome and encodes the FMR protein (FMRP). FMRP is important for brain development. The mutation in FMR1 that results in FXS causes methylation of this normally unmethylated gene. As a result, FXS is inherited as an X-linked dominant disorder with reduced penetrance. Based on this information, which of the following statements about FXS is TRUE?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Females are likely to be more affected than males."
+        "text": "Females are likely to be more affected than males.",
+        "markdown": "Females are likely to be more affected than males."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Females and males are likely to be equally affected."
+        "text": "Females and males are likely to be equally affected.",
+        "markdown": "Females and males are likely to be equally affected."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Males are likely to be more affected than females."
+        "text": "Males are likely to be more affected than females.",
+        "markdown": "Males are likely to be more affected than females."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "It is impossible to determine whether females or males are more likely to be affected."
+        "text": "It is impossible to determine whether females or males are more likely to be affected.",
+        "markdown": "It is impossible to determine whether females or males are more likely to be affected."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "People with FXS make more FMRP than people without FXS."
+        "text": "People with FXS make more FMRP than people without FXS.",
+        "markdown": "People with FXS make more FMRP than people without FXS."
       }
     ],
     "correctChoiceIds": [
@@ -12053,31 +12770,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q35: Fragile X was named because, when looking at karyotypes of people with F",
     "prompt": "Fragile X was named because, when looking at karyotypes of people with FXS, the ends of the X-chromosomes looked broken. It turns out that this appearance is due to having a larger-than-usual number of CGG repeats in the 5’ noncoding region of FMR1. People without FXS typically have about 5-44 repeats. Expansions of this region from one generation to the next lead to more repeats, categorized as follows: - 45-54 CGG repeats: “Intermediate”: not associated with any known medical problems, but additional expansions may lead to premutations in future generations. - 55-200 CGG repeats: “Premutation”: people with premutations are at risk for the adult-onset neurological disorder FXTAS (Fragile X-associated tremor/ataxia syndrome). People with FXTAS can develop problems in middle age with balance, memory, tremors, and other neurological and psychiatric symptoms. In addition, premutations can be unstable and can expand to full mutations when passed to the next generation (typically, from a mother to her child). - $> 200$ CGG repeats: “Full mutation”: people with full mutations are at high risk of having FXS. The following question refers to the pedigree chart shown below. Circles and squares indicate females and males, respectively. Open symbols indicate apparently clinically normal people, and filled symbols indicate people with FXS. Hatched symbols indicate people with FXTAS. Roman numerals indicate generation, and Arabic numerals indicate individuals within a generation; thus, III-2 indicates Individual 2 within Generation III-the male with FXS. Individual II-1 is 30 years old. Her children II-1, III-2, and III-3 are 7 years, 4 years, and 1 month of age, respectively. “Mutated” below encompasses both premutations and full mutations. [Figure: Question 35 figure 1] Which of the following statements is TRUE?",
+    "promptMarkdown": "Fragile X was named because, when looking at karyotypes of people with FXS, the ends of the X-chromosomes looked broken. It turns out that this appearance is due to having a larger-than-usual number of CGG repeats in the 5’ noncoding region of FMR1. People without FXS typically have about 5-44 repeats. Expansions of this region from one generation to the next lead to more repeats, categorized as follows:\n\n- 45-54 CGG repeats: “Intermediate”: not associated with any known medical problems, but additional expansions may lead to premutations in future generations.\n\n- 55-200 CGG repeats: “Premutation”: people with premutations are at risk for the adult-onset neurological disorder FXTAS (Fragile X-associated tremor/ataxia syndrome). People with FXTAS can develop problems in middle age with balance, memory, tremors, and other neurological and psychiatric symptoms. In addition, premutations can be unstable and can expand to full mutations when passed to the next generation (typically, from a mother to her child).\n\n- $> 200$ CGG repeats: “Full mutation”: people with full mutations are at high risk of having FXS.\n\nThe following question refers to the pedigree chart shown below. Circles and squares indicate females and males, respectively. Open symbols indicate apparently clinically normal people, and filled symbols indicate people with FXS. Hatched symbols indicate people with FXTAS. Roman numerals indicate generation, and Arabic numerals indicate individuals within a generation; thus, III-2 indicates Individual 2 within Generation III-the male with FXS. Individual II-1 is 30 years old. Her children II-1, III-2, and III-3 are 7 years, 4 years, and 1 month of age, respectively. “Mutated” below encompasses both premutations and full mutations.\n\n![Question 35 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2020/images/question35_figure1.png)\n\nWhich of the following statements is TRUE?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "I-1 has a 50% chance of having inherited a mutated FMR1 from her mother."
+        "text": "I-1 has a 50% chance of having inherited a mutated FMR1 from her mother.",
+        "markdown": "I-1 has a 50% chance of having inherited a mutated FMR1 from her mother."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "III-1 has a 50% chance of having inherited a mutated FMR1 from her father."
+        "text": "III-1 has a 50% chance of having inherited a mutated FMR1 from her father.",
+        "markdown": "III-1 has a 50% chance of having inherited a mutated FMR1 from her father."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "III-2 has a 75% chance of having inherited a mutated FMR1 from his mother."
+        "text": "III-2 has a 75% chance of having inherited a mutated FMR1 from his mother.",
+        "markdown": "III-2 has a 75% chance of having inherited a mutated FMR1 from his mother."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "III-3 has a 25% chance of having inherited a mutated FMR1 from his father."
+        "text": "III-3 has a 25% chance of having inherited a mutated FMR1 from his father.",
+        "markdown": "III-3 has a 25% chance of having inherited a mutated FMR1 from his father."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "II-1 is at risk of developing FXTAS."
+        "text": "II-1 is at risk of developing FXTAS.",
+        "markdown": "II-1 is at risk of developing FXTAS."
       }
     ],
     "correctChoiceIds": [
@@ -12167,31 +12890,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q37: The pedigree below depicts the inheritance of a rare disease through thr",
     "prompt": "The pedigree below depicts the inheritance of a rare disease through three generations of a family. What is the most likely mode of inheritance? [Figure: Question 37 figure 1]",
+    "promptMarkdown": "The pedigree below depicts the inheritance of a rare disease through three generations of a family. What is the most likely mode of inheritance?\n\n![Question 37 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2020/images/question37_figure1.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Autosomal recessive."
+        "text": "Autosomal recessive.",
+        "markdown": "Autosomal recessive."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Autosomal dominant."
+        "text": "Autosomal dominant.",
+        "markdown": "Autosomal dominant."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "X-linked recessive."
+        "text": "X-linked recessive.",
+        "markdown": "X-linked recessive."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Y-linked dominant."
+        "text": "Y-linked dominant.",
+        "markdown": "Y-linked dominant."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Mitochondrial."
+        "text": "Mitochondrial.",
+        "markdown": "Mitochondrial."
       }
     ],
     "correctChoiceIds": [
@@ -12280,31 +13009,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2020 Q42: In the aquatic snail Lymnaea peregra, the shell is typically shaped in a",
     "prompt": "In the aquatic snail Lymnaea peregra, the shell is typically shaped in a right-handed spiral, or clockwise viewed from above; these snails are dextral. However, in some snails, the entire body is inverted and the shell has a left-handed spiral; these snails are sinistral. A true-breeding sinistral female is crossed with a true-breeding dextral male, producing all sinistral offspring. The F1 generation is self-crossed, producing all dextral offspring. Which of the following is FALSE regarding the inheritance of the dextral and sinistral phenotypes in L. peregra? [Figure: Question 42 figure 1]",
+    "promptMarkdown": "In the aquatic snail Lymnaea peregra, the shell is typically shaped in a right-handed spiral, or clockwise viewed from above; these snails are dextral. However, in some snails, the entire body is inverted and the shell has a left-handed spiral; these snails are sinistral. A true-breeding sinistral female is crossed with a true-breeding dextral male, producing all sinistral offspring. The F1 generation is self-crossed, producing all dextral offspring. Which of the following is FALSE regarding the inheritance of the dextral and sinistral phenotypes in L. peregra?\n\n![Question 42 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2020/images/question42_figure1.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The inheritance of the dextral and sinistral phenotypes is an example of the maternal effect."
+        "text": "The inheritance of the dextral and sinistral phenotypes is an example of the maternal effect.",
+        "markdown": "The inheritance of the dextral and sinistral phenotypes is an example of the maternal effect."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The dextral phenotype is dominant to the sinistral phenotype"
+        "text": "The dextral phenotype is dominant to the sinistral phenotype",
+        "markdown": "The dextral phenotype is dominant to the sinistral phenotype"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "If an F1 female is crossed with a true-breeding sinistral male, the ratio of sinistral offspring to dextral offspring would be 1:1."
+        "text": "If an F1 female is crossed with a true-breeding sinistral male, the ratio of sinistral offspring to dextral offspring would be 1:1.",
+        "markdown": "If an F1 female is crossed with a true-breeding sinistral male, the ratio of sinistral offspring to dextral offspring would be 1:1."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Neither the genotype nor the phenotype of the father affects the phenotypes of the immediate offspring."
+        "text": "Neither the genotype nor the phenotype of the father affects the phenotypes of the immediate offspring.",
+        "markdown": "Neither the genotype nor the phenotype of the father affects the phenotypes of the immediate offspring."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "If the F2 generation were randomly self-crossed, one quarter of the crosses would produce all sinistral offspring."
+        "text": "If the F2 generation were randomly self-crossed, one quarter of the crosses would produce all sinistral offspring.",
+        "markdown": "If the F2 generation were randomly self-crossed, one quarter of the crosses would produce all sinistral offspring."
       }
     ],
     "correctChoiceIds": [
@@ -12393,31 +13128,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2021 Q36: Two haploid yeast cells are us",
     "prompt": "Two haploid yeast cells are us. One can grow on a medium without leucine and is resistant to amphotericin. The other cell needs leucine supplemented medium for growth and is sensitive to amphotericin. These two yeast cells are mated to produce diploids, which then sporulate to form a tetrad. Four types of tetrads (all the cells of the tetrads have the same phenotype) are seen: | Need Leucine to grow? | Amphotericin resistant? | Number of tetrads | | --------------------- | ----------------------- | ----------------- | | Yes | Yes | 25 | | Yes | No | 27 | | No | Yes | 26 | | No | No | 28 | What can be concluded about the genes coding for leucine synthesis and amphotericin sensitivity in yeast (assume amphotericin resistance is encoded by the chromosomal DNA, not the plasmid DNA)?",
+    "promptMarkdown": "Two haploid yeast cells are us. One can grow on a medium without leucine and is resistant to amphotericin. The other cell needs leucine supplemented medium for growth and is sensitive to amphotericin. These two yeast cells are mated to produce diploids, which then sporulate to form a tetrad. Four types of tetrads (all the cells of the tetrads have the same phenotype) are seen:\n\n| Need Leucine to grow? | Amphotericin resistant? | Number of tetrads |\n\n| --------------------- | ----------------------- | ----------------- |\n\n| Yes                   | Yes                     | 25                |\n\n| Yes                   | No                      | 27                |\n\n| No                    | Yes                     | 26                |\n\n| No                    | No                      | 28                |\n\nWhat can be concluded about the genes coding for leucine synthesis and amphotericin sensitivity in yeast (assume amphotericin resistance is encoded by the chromosomal DNA, not the plasmid DNA)?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "The genes have a distance 25cM between them and are on the same chromosome."
+        "text": "The genes have a distance 25cM between them and are on the same chromosome.",
+        "markdown": "The genes have a distance 25cM between them and are on the same chromosome."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "The genes have a distance 12.5 cM between them and are on the same chromosome."
+        "text": "The genes have a distance 12.5 cM between them and are on the same chromosome.",
+        "markdown": "The genes have a distance 12.5 cM between them and are on the same chromosome."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "The genes are unlinked from their centromeres and are on separate chromosomes."
+        "text": "The genes are unlinked from their centromeres and are on separate chromosomes.",
+        "markdown": "The genes are unlinked from their centromeres and are on separate chromosomes."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "The gene for leucine synthesis is tightly linked to the centromere and is on a different chromosome than the gene for amphotericin resistance."
+        "text": "The gene for leucine synthesis is tightly linked to the centromere and is on a different chromosome than the gene for amphotericin resistance.",
+        "markdown": "The gene for leucine synthesis is tightly linked to the centromere and is on a different chromosome than the gene for amphotericin resistance."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The genes are tightly linked to their centromeres and are on separate chromosomes."
+        "text": "The genes are tightly linked to their centromeres and are on separate chromosomes.",
+        "markdown": "The genes are tightly linked to their centromeres and are on separate chromosomes."
       }
     ],
     "correctChoiceIds": [
@@ -12510,31 +13251,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2021 Q39: Genes A, B, C, and D are linked on the same chromosome",
     "prompt": "Genes A, B, C, and D are linked on the same chromosome. Genes A and B have a recombination frequency of 5%, genes A and D have a recombination frequency of 11%, genes B and C have a recombination frequency of 17%, and genes C and D have a recombination frequency of 23%. Which of the following is the most likely order of these genes on the chromosome?",
+    "promptMarkdown": "Genes A, B, C, and D are linked on the same chromosome. Genes A and B have a recombination frequency of 5%, genes A and D have a recombination frequency of 11%, genes B and C have a recombination frequency of 17%, and genes C and D have a recombination frequency of 23%. Which of the following is the most likely order of these genes on the chromosome?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "ABCD."
+        "text": "ABCD.",
+        "markdown": "ABCD."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "ACBD."
+        "text": "ACBD.",
+        "markdown": "ACBD."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "BCAD."
+        "text": "BCAD.",
+        "markdown": "BCAD."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "CABD."
+        "text": "CABD.",
+        "markdown": "CABD."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "CBAD."
+        "text": "CBAD.",
+        "markdown": "CBAD."
       }
     ],
     "correctChoiceIds": [
@@ -12623,31 +13370,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2021 Q41: Lesch-Nyhan syndrome is a recessive X-linked disorder",
     "prompt": "Lesch-Nyhan syndrome is a recessive X-linked disorder. People with Lesch-Nyhan syndrome exhibit high uric acid levels and neurological symptoms like chewing their fingers and lips. A woman whose parents are healthy and whose brother has Lesch-Nyhan syndrome marries a normal man. What is the probability that her first child will have Lesch-Nyhan syndrome?",
+    "promptMarkdown": "Lesch-Nyhan syndrome is a recessive X-linked disorder. People with Lesch-Nyhan syndrome exhibit high uric acid levels and neurological symptoms like chewing their fingers and lips. A woman whose parents are healthy and whose brother has Lesch-Nyhan syndrome marries a normal man. What is the probability that her first child will have Lesch-Nyhan syndrome?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "0%."
+        "text": "0%.",
+        "markdown": "0%."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "6.25%."
+        "text": "6.25%.",
+        "markdown": "6.25%."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "12.5%."
+        "text": "12.5%.",
+        "markdown": "12.5%."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "25%."
+        "text": "25%.",
+        "markdown": "25%."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "50%."
+        "text": "50%.",
+        "markdown": "50%."
       }
     ],
     "correctChoiceIds": [
@@ -12736,31 +13489,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2021 Q42",
     "prompt": ". Your Biology teacher gives you the following pedigree. She asks you to make one change to the pedigree so that it shows the mitochondrial mode of inheritance. Which individual would you change? [Figure: Question 42 figure 1]",
+    "promptMarkdown": ". Your Biology teacher gives you the following pedigree. She asks you to make one change to the pedigree so that it shows the mitochondrial mode of inheritance. Which individual would you change?\n\n![Question 42 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2021/images/question42_figure1.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Make Individual 3 affected."
+        "text": "Make Individual 3 affected.",
+        "markdown": "Make Individual 3 affected."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Make Individual 7 unaffected."
+        "text": "Make Individual 7 unaffected.",
+        "markdown": "Make Individual 7 unaffected."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Make Individual 8 affected."
+        "text": "Make Individual 8 affected.",
+        "markdown": "Make Individual 8 affected."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Make Individual 10 unaffected."
+        "text": "Make Individual 10 unaffected.",
+        "markdown": "Make Individual 10 unaffected."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Make Individual 11 affected."
+        "text": "Make Individual 11 affected.",
+        "markdown": "Make Individual 11 affected."
       }
     ],
     "correctChoiceIds": [
@@ -12850,31 +13609,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2022 Q35: Abby is a calico cat who is heterozygous at an X-linked locus, where one",
     "prompt": "Abby is a calico cat who is heterozygous at an X-linked locus, where one allele specifies black fur and the other specifies orange fur. Her mate, Vern, is white and has a null allele at that same locus. One member of the litter they produced was a rare black-and-orange male calico kitten. In which parent and in which division did nondisjunction occur?",
+    "promptMarkdown": "Abby is a calico cat who is heterozygous at an X-linked locus, where one allele specifies black fur and the other specifies orange fur. Her mate, Vern, is white and has a null allele at that same locus. One member of the litter they produced was a rare black-and-orange male calico kitten. In which parent and in which division did nondisjunction occur?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Abby, first division."
+        "text": "Abby, first division.",
+        "markdown": "Abby, first division."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Vern, first division."
+        "text": "Vern, first division.",
+        "markdown": "Vern, first division."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Vern, second division."
+        "text": "Vern, second division.",
+        "markdown": "Vern, second division."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Abby, second division."
+        "text": "Abby, second division.",
+        "markdown": "Abby, second division."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Nondisjunction must have occurred in both parents, but the division is unknown."
+        "text": "Nondisjunction must have occurred in both parents, but the division is unknown.",
+        "markdown": "Nondisjunction must have occurred in both parents, but the division is unknown."
       }
     ],
     "correctChoiceIds": [
@@ -12965,31 +13730,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2022 Q37: Judson is studying the heredity of various traits in octopuses",
     "prompt": "Judson is studying the heredity of various traits in octopuses. First, he crosses a true breeding Blue Happy octopus with a true breeding Green Angry octopus and gets an F1 generation of 100% Blue Happy octopuses. When he crosses the F1 generation with itself, however, he gets the following offspring counts for each set of traits: | Phenotype | Count | | :----------- | :---- | | Blue, Happy | 70 | | Blue, Angry | 6 | | Green, Happy | 5 | | Green, Angry | 19 | If the Blue/Green gene and Happy/Angry gene are at two separate loci on the same chromosome, which of the following numbers is closest to the recombination frequency between these two genes?",
+    "promptMarkdown": "Judson is studying the heredity of various traits in octopuses. First, he crosses a true breeding Blue Happy octopus with a true breeding Green Angry octopus and gets an F1 generation of 100% Blue Happy octopuses. When he crosses the F1 generation with itself, however, he gets the following offspring counts for each set of traits:\n\n| Phenotype    | Count |\n\n| :----------- | :---- |\n\n| Blue, Happy  | 70    |\n\n| Blue, Angry  | 6     |\n\n| Green, Happy | 5     |\n\n| Green, Angry | 19    |\n\nIf the Blue/Green gene and Happy/Angry gene are at two separate loci on the same chromosome, which of the following numbers is closest to the recombination frequency between these two genes?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "0.06."
+        "text": "0.06.",
+        "markdown": "0.06."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "0.12."
+        "text": "0.12.",
+        "markdown": "0.12."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "0.18."
+        "text": "0.18.",
+        "markdown": "0.18."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "0.24."
+        "text": "0.24.",
+        "markdown": "0.24."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "0.30."
+        "text": "0.30.",
+        "markdown": "0.30."
       }
     ],
     "correctChoiceIds": [
@@ -13079,31 +13850,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2022 Q39: Cats come in a large range of colors and patterns",
     "prompt": "Cats come in a large range of colors and patterns. One such pattern is known as tortoiseshell, in which X-linked inactivation causes apparent codominance, resulting in a mottled pattern of orange and black hairs. Can phenotypically male cats demonstrate a tortoiseshell or calico coloration?",
+    "promptMarkdown": "Cats come in a large range of colors and patterns. One such pattern is known as tortoiseshell, in which X-linked inactivation causes apparent codominance, resulting in a mottled pattern of orange and black hairs. Can phenotypically male cats demonstrate a tortoiseshell or calico coloration?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Yes, but roughly 3/4 of cats demonstrating tortoiseshell coloration are expected to be female."
+        "text": "Yes, but roughly 3/4 of cats demonstrating tortoiseshell coloration are expected to be female.",
+        "markdown": "Yes, but roughly 3/4 of cats demonstrating tortoiseshell coloration are expected to be female."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "No, phenotypically male cats only have one X chromosome."
+        "text": "No, phenotypically male cats only have one X chromosome.",
+        "markdown": "No, phenotypically male cats only have one X chromosome."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Yes, a small proportion of cats with XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration."
+        "text": "Yes, a small proportion of cats with XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration.",
+        "markdown": "Yes, a small proportion of cats with XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Yes, a large proportion of cats have XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration."
+        "text": "Yes, a large proportion of cats have XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration.",
+        "markdown": "Yes, a large proportion of cats have XXY, mosaicism, or de la Chapelle (XX male) syndrome could display both male sex characteristics and mottled coloration."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Yes, coat color is determined by the fetal environment before birth."
+        "text": "Yes, coat color is determined by the fetal environment before birth.",
+        "markdown": "Yes, coat color is determined by the fetal environment before birth."
       }
     ],
     "correctChoiceIds": [
@@ -13194,31 +13971,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q34: chromosomal abnormality is most likely to require FISH for its diagnosis",
     "prompt": "Which chromosomal abnormality is most likely to require FISH for its diagnosis?",
+    "promptMarkdown": "Which chromosomal abnormality is most likely to require FISH for its diagnosis?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "A Robertsonian translocation."
+        "text": "A Robertsonian translocation.",
+        "markdown": "A Robertsonian translocation."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "A monosomy."
+        "text": "A monosomy.",
+        "markdown": "A monosomy."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "A trisomy."
+        "text": "A trisomy.",
+        "markdown": "A trisomy."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "A pericentric inversion."
+        "text": "A pericentric inversion.",
+        "markdown": "A pericentric inversion."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "A microdeletion."
+        "text": "A microdeletion.",
+        "markdown": "A microdeletion."
       }
     ],
     "correctChoiceIds": [
@@ -13309,31 +14092,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q35: A female is an unbalanced carrier of a duplication of part of the q arm",
     "prompt": "A female is an unbalanced carrier of a duplication of part of the q arm (long arm) of one X chromosome. What X inactivation pattern would you expect in this patient?",
+    "promptMarkdown": "A female is an unbalanced carrier of a duplication of part of the q arm (long arm) of one X chromosome. What X inactivation pattern would you expect in this patient?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Random X inactivation."
+        "text": "Random X inactivation.",
+        "markdown": "Random X inactivation."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Nonrandom X inactivation where the normal X is preferentially inactivated."
+        "text": "Nonrandom X inactivation where the normal X is preferentially inactivated.",
+        "markdown": "Nonrandom X inactivation where the normal X is preferentially inactivated."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Nonrandom X inactivation where the abnormal X is preferentially inactivated."
+        "text": "Nonrandom X inactivation where the abnormal X is preferentially inactivated.",
+        "markdown": "Nonrandom X inactivation where the abnormal X is preferentially inactivated."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Inactivation of just the duplicated region on the abnormal X-chromosome."
+        "text": "Inactivation of just the duplicated region on the abnormal X-chromosome.",
+        "markdown": "Inactivation of just the duplicated region on the abnormal X-chromosome."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "X-inactivation pattern depends upon the tissue you are analyzing."
+        "text": "X-inactivation pattern depends upon the tissue you are analyzing.",
+        "markdown": "X-inactivation pattern depends upon the tissue you are analyzing."
       }
     ],
     "correctChoiceIds": [
@@ -13422,36 +14211,43 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q37: Hemophilia is an X-linked recessive genetic disorder with $X^H$ denoting",
     "prompt": "Hemophilia is an X-linked recessive genetic disorder with $X^H$ denoting the hemophilia allele and $X$ denoting the non-hemophilia allele. If a man and a woman have a son with Klinefelter's syndrome and hemophilia as well as a son with neither Klinefelter's nor hemophilia, which of the following options could NOT have been the genotype of the parents?",
+    "promptMarkdown": "Hemophilia is an X-linked recessive genetic disorder with $X^H$ denoting the hemophilia allele and $X$ denoting the non-hemophilia allele. If a man and a woman have a son with Klinefelter's syndrome and hemophilia as well as a son with neither Klinefelter's nor hemophilia, which of the following options could NOT have been the genotype of the parents?",
     "choices": [
       {
         "id": "i",
         "label": "I",
-        "text": "$XX$ and $X^HY$. II. $X^HX$ and $X^HY$. III. $X^HX$ and $XY$."
+        "text": "$XX$ and $X^HY$. II. $X^HX$ and $X^HY$. III. $X^HX$ and $XY$.",
+        "markdown": "$XX$ and $X^HY$. II. $X^HX$ and $X^HY$. III. $X^HX$ and $XY$."
       },
       {
         "id": "a",
         "label": "A",
-        "text": "Only I."
+        "text": "Only I.",
+        "markdown": "Only I."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Only II."
+        "text": "Only II.",
+        "markdown": "Only II."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Only III."
+        "text": "Only III.",
+        "markdown": "Only III."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "I and III."
+        "text": "I and III.",
+        "markdown": "I and III."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "II and III."
+        "text": "II and III.",
+        "markdown": "II and III."
       }
     ],
     "correctChoiceIds": [
@@ -13543,31 +14339,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q39: Flanking the region of $E",
     "prompt": "Flanking the region of $E. coli$ with two repeats of the sequence GTGGTGTAA would make it prone to a:",
+    "promptMarkdown": "Flanking the region of $E. coli$ with two repeats of the sequence GTGGTGTAA would make it prone to a:",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Deletion."
+        "text": "Deletion.",
+        "markdown": "Deletion."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Duplication."
+        "text": "Duplication.",
+        "markdown": "Duplication."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Frameshift mutation."
+        "text": "Frameshift mutation.",
+        "markdown": "Frameshift mutation."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Inversion."
+        "text": "Inversion.",
+        "markdown": "Inversion."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "Missense mutation."
+        "text": "Missense mutation.",
+        "markdown": "Missense mutation."
       }
     ],
     "correctChoiceIds": [
@@ -13660,31 +14462,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2023 Q41: A young man with small hands, feet and genitals is grossly overweight",
     "prompt": "A young man with small hands, feet and genitals is grossly overweight. His parents indicate that he is continually hungry, always eating, and hoarding and stealing food. He and his parents underwent genetic testing. The linked image above shows the results of a PCR analysis of two microsatellite markers (highly polymorphic short tandem repeat) on Chromosome 1 and Chromosome 15 from all three. What disorder is the son likely to have and what is its likely cause? [Figure: Question 41 figure]",
+    "promptMarkdown": "A young man with small hands, feet and genitals is grossly overweight. His parents indicate that he is continually hungry, always eating, and hoarding and stealing food. He and his parents underwent genetic testing. The linked image above shows the results of a PCR analysis of two microsatellite markers (highly polymorphic short tandem repeat) on Chromosome 1 and Chromosome 15 from all three. What disorder is the son likely to have and what is its likely cause?\n\n![Question 41 figure](/api/content-assets/raw/usabo-open-exam/markdown/2023/images/question41_microsatellite_markers.png)",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "Prader-Willi syndrome/microdeletion."
+        "text": "Prader-Willi syndrome/microdeletion.",
+        "markdown": "Prader-Willi syndrome/microdeletion."
       },
       {
         "id": "b",
         "label": "B",
-        "text": "Prader-Willi syndrome/uniparental disomy."
+        "text": "Prader-Willi syndrome/uniparental disomy.",
+        "markdown": "Prader-Willi syndrome/uniparental disomy."
       },
       {
         "id": "c",
         "label": "C",
-        "text": "Angelman syndrome/microdeletion."
+        "text": "Angelman syndrome/microdeletion.",
+        "markdown": "Angelman syndrome/microdeletion."
       },
       {
         "id": "d",
         "label": "D",
-        "text": "Angelman syndrome/uniparental disomy."
+        "text": "Angelman syndrome/uniparental disomy.",
+        "markdown": "Angelman syndrome/uniparental disomy."
       },
       {
         "id": "e",
         "label": "E",
-        "text": "The results show no evidence of a genetic disorder."
+        "text": "The results show no evidence of a genetic disorder.",
+        "markdown": "The results show no evidence of a genetic disorder."
       }
     ],
     "correctChoiceIds": [
@@ -13769,31 +14577,37 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "kind": "official",
     "title": "2024 Q35: Parents Judith and Sonny go to a genetic counselor because they are plan",
     "prompt": "Parents Judith and Sonny go to a genetic counselor because they are planning to grow their family. They are concerned, however, because Judith has a family history of X-linked color blindness. Her father was color blind, and so was her mother’s father. Sonny is color blind, but their daughter, Dotty, has completely normal vision just like her mother. Judith is already pregnant with their son, Judson and wants to know if she should ask for the stop signs in her neighborhood to be changed to blue to better accommodate their son. What is the probability that Judson will NOT be color blind?",
+    "promptMarkdown": "Parents Judith and Sonny go to a genetic counselor because they are planning to grow their family. They are concerned, however, because Judith has a family history of X-linked color blindness. Her father was color blind, and so was her mother’s father. Sonny is color blind, but their daughter, Dotty, has completely normal vision just like her mother. Judith is already pregnant with their son, Judson and wants to know if she should ask for the stop signs in her neighborhood to be changed to blue to better accommodate their son. What is the probability that Judson will NOT be color blind?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "1/4"
+        "text": "1/4",
+        "markdown": "1/4"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "1/3"
+        "text": "1/3",
+        "markdown": "1/3"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "1/2"
+        "text": "1/2",
+        "markdown": "1/2"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "2/3"
+        "text": "2/3",
+        "markdown": "2/3"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "1"
+        "text": "1",
+        "markdown": "1"
       }
     ],
     "correctChoiceIds": [

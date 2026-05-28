@@ -1,0 +1,32 @@
+import { submitQuestionAttempt } from '@/lib/study/postgres-actions'
+
+export async function POST(request: Request) {
+  if (process.env.BIOBLOOM_DATA_SOURCE !== 'postgres' || !process.env.DATABASE_URL) {
+    return Response.json({ error: 'PostgreSQL data source is not configured.' }, { status: 503 })
+  }
+
+  const body = await request.json()
+  if (!isSubmitBody(body)) {
+    return Response.json({ error: 'Invalid attempt payload.' }, { status: 400 })
+  }
+
+  const attempt = await submitQuestionAttempt(process.env.DATABASE_URL, body)
+  return Response.json(attempt)
+}
+
+function isSubmitBody(value: unknown): value is {
+  questionId: string
+  selectedChoiceIds: string[]
+  studentId: string
+} {
+  if (!value || typeof value !== 'object') return false
+
+  const body = value as Record<string, unknown>
+  return (
+    typeof body.questionId === 'string' &&
+    typeof body.studentId === 'string' &&
+    Array.isArray(body.selectedChoiceIds) &&
+    body.selectedChoiceIds.length > 0 &&
+    body.selectedChoiceIds.every((choiceId) => typeof choiceId === 'string')
+  )
+}

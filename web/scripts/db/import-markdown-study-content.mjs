@@ -26,10 +26,10 @@ async function insertQuestionChildren(client, question) {
   for (const [index, choice] of question.choices.entries()) {
     await client.query(
       `
-        insert into question_choices (question_id, choice_id, label, body, position)
-        values ($1, $2, $3, $4, $5)
+        insert into question_choices (question_id, choice_id, label, body, body_markdown, position)
+        values ($1, $2, $3, $4, $5, $6)
       `,
-      [question.id, choice.id, choice.label, choice.text, index + 1],
+      [question.id, choice.id, choice.label, choice.text, choice.markdown, index + 1],
     )
   }
 
@@ -96,6 +96,7 @@ try {
           source_order,
           title,
           prompt,
+          prompt_markdown,
           difficulty,
           correct_choice_ids,
           concept_ids,
@@ -105,13 +106,14 @@ try {
           read_more,
           updated_at
         )
-        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, now())
+        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, now())
         on conflict (id) do update set
           chapter_id = excluded.chapter_id,
           kind = excluded.kind,
           source_order = excluded.source_order,
           title = excluded.title,
           prompt = excluded.prompt,
+          prompt_markdown = excluded.prompt_markdown,
           difficulty = excluded.difficulty,
           correct_choice_ids = excluded.correct_choice_ids,
           concept_ids = excluded.concept_ids,
@@ -128,6 +130,7 @@ try {
         question.sourceOrder,
         question.title,
         question.prompt,
+        question.promptMarkdown,
         question.difficulty,
         question.correctChoiceIds,
         question.conceptIds,

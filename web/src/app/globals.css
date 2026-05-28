@@ -1,3 +1,5 @@
+@import "katex/dist/katex.min.css";
+
 :root {
   --accent: #6f8f45;
   --accent-strong: #4f6f2f;
@@ -217,7 +219,9 @@ button {
 }
 
 .questionCard,
-.parentPanel {
+.parentPanel,
+.adminPanel,
+.emptyPanel {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -372,8 +376,70 @@ button {
 }
 
 .choiceItem span,
+.choiceBody,
 .questionHeader p {
   overflow-wrap: anywhere;
+}
+
+.choiceBody {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.choiceMarkdown p,
+.markdownContent p {
+  margin: 0;
+}
+
+.markdownContent {
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 12px 0 0;
+  max-width: 920px;
+}
+
+.choiceMarkdown {
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.markdownContent table,
+.choiceMarkdown table {
+  border-collapse: collapse;
+  display: block;
+  margin: 14px 0;
+  max-width: 100%;
+  overflow-x: auto;
+  width: fit-content;
+}
+
+.markdownContent th,
+.markdownContent td,
+.choiceMarkdown th,
+.choiceMarkdown td {
+  border: 1px solid var(--border);
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.markdownContent th,
+.choiceMarkdown th {
+  background: var(--surface-muted);
+  font-weight: 650;
+}
+
+.markdownContent img,
+.choiceMarkdown img {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: block;
+  height: auto;
+  margin-top: 10px;
+  max-height: 360px;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .choiceItem:has(input:checked) {
@@ -537,11 +603,70 @@ button {
   text-transform: uppercase;
 }
 
-.parentPanel {
+.parentPanel,
+.adminPanel,
+.emptyPanel {
   display: flex;
   flex-direction: column;
   gap: 24px;
   padding: 24px;
+}
+
+.adminPanel,
+.emptyPanel {
+  margin: 0 auto;
+  max-width: 860px;
+  width: 100%;
+}
+
+.adminPanel h2,
+.emptyPanel h2 {
+  font-size: 28px;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.adminPanel p,
+.emptyPanel p {
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 6px 0 0;
+}
+
+.adminSummary {
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+}
+
+.dangerAction {
+  align-items: center;
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  border-radius: 10px;
+  color: #8c3d20;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 10px 14px;
+  width: fit-content;
+}
+
+.dangerAction:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.successText {
+  color: var(--accent-strong) !important;
+}
+
+.errorText {
+  color: #8c3d20 !important;
 }
 
 .parentHeader {
