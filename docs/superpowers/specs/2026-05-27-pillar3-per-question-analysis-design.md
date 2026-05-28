@@ -73,6 +73,9 @@ stripping jargon and scenario fluff. (She often can't parse the stem — start h
 *Formula-first: the crisp, ready-to-use definitions and the key rule/principle for
 this question — handed over, not derived. Bullet form, plain language.*
 
+**CRITICAL ENHANCEMENT: Broader Concept Coverage**
+Expand beyond just the narrow rule. Include related fundamental concepts that provide a complete picture of the biological system in question.
+
 **Define every term that appears in the stem and in every option** — including
 technical adjectives, verbs, and scenario words ("denaturing," "quaternary," "serum
 albumin," "ionizable"). She often *thinks* she knows a word and doesn't; assume she
@@ -80,15 +83,15 @@ doesn't.
 
 - **Axon** — the long fiber of a neuron that carries the action potential away from
   the cell body toward other cells (ch48, book_page 1047).
-- **Rule:** <the one principle that cracks this question, stated as a usable rule>.
+- **Broader Concept:** <Explain the larger biological context or system at play>.
+- **Rule:** <the principle that cracks this question, stated as a usable rule>.
 - ...
 
 ### Word roots / memory hooks
-*Short etymology hooks for the technical terms above — Latin/Greek roots mapped to
-meaning, so the jargon sticks. One short line each, only for terms that benefit.*
-- **Nucleolus** — Latin for "little nucleus" (*-olus* = small).
-- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule."
-- **Peroxisome** — "peroxide body" (*-some* = body).
+*Short etymology hooks and vivid, sticky memory hooks (mnemonics, visual analogies) for every complex term.*
+- **Nucleolus** — Latin for "little nucleus" (*-olus* = small). *Memory hook: The "little nucleus" is a tiny factory inside the big nucleus, printing out ribosome parts.*
+- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule." *Memory hook: The mighty chondrion—the powerhouse that threads energy through the cell.*
+- **Peroxisome** — "peroxide body" (*-some* = body). *Memory hook: It handles toxic peroxide spills like a hazmat team.*
 
 ### Hints (three levels, reveal one at a time)
 1. **Orient** — which fact above is the one to use here. Gives away no answer.
@@ -100,12 +103,12 @@ meaning, so the jargon sticks. One short line each, only for terms that benefit.
 choices (active recall).*
 
 ### Reasoning walkthrough
-*Explicit chain of thought from stem to answer — models both question-reading and
-biology reasoning.*
-1. Reading the stem: it is really asking ...
-2. The rule that applies is ...
-3. Apply it to the options: ... eliminate ...
-4. Therefore the answer is C.
+*Explicit chain of thought from stem to answer — expanded into a robust, step-by-step cognitive model highlighting how to avoid common pitfalls.*
+1. **Deconstruct the stem:** What is the core biological question hidden behind the scenario?
+2. **Identify the biological principle:** Which concept applies here? Why?
+3. **Evaluate the options:** Apply the principle to evaluate each option.
+4. **Identify pitfalls:** What is the common misconception or trap that the distractors are trying to exploit?
+5. **Conclude:** Therefore, the answer is C.
 
 ### Answer — C
 *Why C is correct, taught in full with the textbook explanation inline and a citation
@@ -124,7 +127,7 @@ biology reasoning.*
   quantitative | negation-trap | integration>.
 
 ### Read more
-(chXX, book_page N–M) for the full treatment; concept page: [[chXX/slug]].
+(chXX, book_page N–M) for the full treatment; concept page: [[chXX/slug]]. *CRITICAL: Before citing, double check that the cited book_page actually contains the biological fact being taught.*
 ```
 
 Rules:
