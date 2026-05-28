@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 2
+- Complete chapters: 3
 - In-progress chapters: 0
-- Not-started chapters: 54
-- Authored questions: 60
+- Not-started chapters: 53
+- Authored questions: 90
 - Target questions: 976
-- Remaining questions: 916
+- Remaining questions: 886
 
 ## Next Batches
 
-- **high_demand**: ch14, ch42, ch23, ch51, ch20, ch18
+- **high_demand**: ch42, ch23, ch51, ch20, ch18
 - **standard_demand**: ch45, ch06, ch35, ch54, ch27, ch43, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
@@ -22,7 +22,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch14 | not_started | 0 | 30 | 30 | high | 66 | 23 |
 | ch42 | not_started | 0 | 30 | 30 | high | 65 | 19 |
 | ch23 | not_started | 0 | 30 | 30 | high | 58 | 23 |
 | ch51 | not_started | 0 | 30 | 30 | high | 58 | 19 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch56 | not_started | 0 | 12 | 12 | floor | 5 | 3 |
 | ch04 | not_started | 0 | 12 | 12 | floor | 3 | 2 |
 | ch05 | complete | 30 | 30 | 0 | high | 76 | 23 |
+| ch14 | complete | 30 | 30 | 0 | high | 66 | 23 |
 | ch15 | complete | 30 | 30 | 0 | high | 46 | 24 |
 
 ## Concept Targets
@@ -391,6 +391,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch05-the-structure-and-function-of-large-biological-molecules/authored-questions`
+
+### ch14 - Chapter 14 — Mendel and the Gene Idea
+
+- Authored: 30 / 30
+- Demand bucket: high
+- Authored directory: `ch14-mendel-and-the-gene-idea/authored-questions`
 
 ### ch15 - Chapter 15 — The Chromosomal Basis of Inheritance
 

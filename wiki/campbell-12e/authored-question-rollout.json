@@ -1288,7 +1288,7 @@
       "title": "Chapter 13 \u2014 Meiosis and Sexual Life Cycles"
     },
     "ch14": {
-      "authored_question_count": 0,
+      "authored_question_count": 30,
       "authored_question_dir": "ch14-mendel-and-the-gene-idea/authored-questions",
       "chapter": "ch14",
       "chapter_path": "ch14-mendel-and-the-gene-idea",
@@ -1457,8 +1457,8 @@
         "rule_application": 7
       },
       "recent_primary_secondary_count": 23,
-      "remaining_question_count": 30,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 30,
       "title": "Chapter 14 \u2014 Mendel and the Gene Idea"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch14",
         "ch42",
         "ch23",
         "ch51",
@@ -5586,12 +5585,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 60,
+    "authored_question_count": 90,
     "chapter_count": 56,
-    "complete_chapter_count": 2,
+    "complete_chapter_count": 3,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 54,
-    "remaining_question_count": 916,
+    "not_started_chapter_count": 53,
+    "remaining_question_count": 886,
     "target_question_count": 976
   }
 }
