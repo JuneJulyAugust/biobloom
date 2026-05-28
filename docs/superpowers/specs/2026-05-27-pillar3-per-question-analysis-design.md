@@ -1,34 +1,60 @@
 # Pillar 3 — Per-Question Analysis (Design)
 
-For each USABO Open Exam question, write a comprehensive, textbook-grounded
-explanation: what it tests, why the keyed answer is correct, why each distractor is
-wrong, and links into the Campbell concept wiki. This is pillar 3 of the 5-pillar
-study system ([proposal.md](../../proposal.md) §2).
+For each USABO Open Exam question, write a **self-contained, textbook-grounded
+teaching analysis**: define the vocabulary, give graduated hints, walk the reasoning
+chain, explain the keyed answer and every distractor, and point to textbook pages for
+deeper study. This is pillar 3 of the 5-pillar study system
+([proposal.md](../../proposal.md) §2).
 
 - **Depends on:** Pillar 1 (concept wiki, complete) and Pillar 2 (question→chapter
-  map). A question can only be grounded once it has a `primary_chapter` and concept
-  anchors, so pillar 3 operates on **tagged** questions.
-- **Feeds:** Pillar 5 (web app: read a chapter → practice its questions with full
-  explanations).
-- **Corpus:** 1082 question pages, all tagged by pillar 2 (`primary_chapter` set on
-  every question, 2003–2024). Pillar 3 can therefore cover the entire corpus.
+  map — all 1082 questions tagged, 2003–2024). Pillar 2 anchors tell pillar 3 which
+  concept pages to read per question.
+- **Feeds:** Pillar 4 (flashcards — the Key-terms block below is the flashcard
+  source) and Pillar 5 (web app: read a chapter → practice with graduated hints and
+  full explanations).
+
+## Learner profile (drives every choice below)
+
+The student is in 9th grade (finished AP Biology in 8th), scored 13 on the USABO 2026
+Open Exam, and is aiming for the **semifinal by 10th grade**. She studies **solo**
+(her parent can't help with biology), ~8 h/week in school plus a ~2.5-month summer
+full-time push (the main window). Critically:
+- She often **cannot recall a basic definition when she sees a question** (blanked on
+  "axon"/"synapse").
+- She **cannot reliably parse what a question is asking** — plain reading
+  comprehension + general reasoning are a real bottleneck, independent of biology.
+- She is a **formula-first learner**: hand her the rule and she applies it (like
+  algebra); she dislikes derivations and **drowns in Campbell's "text flood,"** where
+  the key definition is buried in prose.
+- USABO's real difficulty is **reasoning**, but she needs the vocabulary and a clear
+  question-reading first.
+
+Consequences for the analysis format:
+- **Decode the question first** — restate the stem in plain words before any biology.
+- **Formula-first** — hand her the crisp, ready-to-use definition/rule; never make
+  her derive or dig it out of prose.
+- **Teach inline**, not via links — a link chased mid-problem is useless if the term
+  isn't already in her head. Repetition across questions is a **feature**, not DRY waste.
+- **Model the reasoning**, including domain-general "how to read and attack" moves.
+- **Tone:** clear, concise, accurate, easy to understand. No rambling.
 
 ---
 
-## 1. Locked decisions (carried from pillar 2, consistent by design)
+## 1. Locked decisions
 
 1. **Analysis lives on the question page.** Append an `## Analysis` section to each
-   `questions/YYYY/QNN.md`. The question page stays the single source of truth — same
-   rule pillar 2 established. No separate analysis files (would duplicate the
-   question id and drift); no per-chapter analysis docs.
-2. **Model-driven, wiki-grounded.** The model reads the question + its
-   `primary_chapter`/`secondary_chapters`/`source_anchors.campbell` concept pages and
-   writes the analysis, citing Campbell `book_page` anchors. Same "agent maintains the
-   wiki" approach as pillars 1–2; no generation script.
-3. **Answer is given, not guessed.** The `answer_key` field already holds the keyed
-   answer. The analysis explains that answer; it does not re-derive a different one.
-   Where `answer_key_status` is `disregarded`/`or_answer`/`multi_answer`/`missing`,
-   the analysis flags the irregularity rather than asserting a single key.
+   `questions/YYYY/QNN.md`; the question page stays the single source of truth (same
+   rule as pillar 2). No separate analysis files.
+2. **Self-contained teaching, not pointers.** Embed textbook explanations and define
+   every needed term inline. Wiki links and page refs are *additions* for going
+   deeper — never a *substitute* for the explanation. (This reverses an earlier draft
+   that said "link, don't restate.")
+3. **Model-driven, wiki-grounded.** The model reads the question + the concept pages
+   named in its pillar 2 `source_anchors.campbell` and writes the analysis, citing
+   `book_page` anchors. No generation script (matches pillars 1–2).
+4. **Answer is given, not guessed.** Use the `answer_key` field; explain that answer.
+   For irregular `answer_key_status` (`disregarded`/`or_answer`/`multi_answer`/
+   `missing`), flag it rather than asserting a single key.
 
 ---
 
@@ -39,110 +65,187 @@ Appended after the official question text on each question page:
 ```markdown
 ## Analysis
 
-**What it tests:** <one or two sentences naming the concept and the reasoning skill>.
+### In plain words
+*Restate what the question is actually asking, in one or two simple sentences,
+stripping jargon and scenario fluff. (She often can't parse the stem — start here.)*
 
-**Correct answer — C.** <why C is right, grounded in the concept, with a Campbell
-citation (chXX, book_page N)>.
+### What you need to know
+*Formula-first: the crisp, ready-to-use definitions and the key rule/principle for
+this question — handed over, not derived. Bullet form, plain language.*
 
-**Why the others are wrong:**
-- **A.** <specific reason this distractor fails>
-- **B.** <reason>
-- **D.** <reason>
-- **E.** <reason>
+**Define every term that appears in the stem and in every option** — including
+technical adjectives, verbs, and scenario words ("denaturing," "quaternary," "serum
+albumin," "ionizable"). She often *thinks* she knows a word and doesn't; assume she
+doesn't.
 
-**Concept anchors:** [[ch06/endomembrane-system]], [[ch06/nucleus-and-ribosomes]]
-(from the pillar 2 `source_anchors.campbell` list).
+- **Axon** — the long fiber of a neuron that carries the action potential away from
+  the cell body toward other cells (ch48, book_page 1047).
+- **Rule:** <the one principle that cracks this question, stated as a usable rule>.
+- ...
 
-**Approach (optional):** <one line on how a strong student should attack this — e.g.
-"eliminate by membrane structure," "set up the Hardy-Weinberg equation first">.
+### Word roots / memory hooks
+*Short etymology hooks for the technical terms above — Latin/Greek roots mapped to
+meaning, so the jargon sticks. One short line each, only for terms that benefit.*
+- **Nucleolus** — Latin for "little nucleus" (*-olus* = small).
+- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule."
+- **Peroxisome** — "peroxide body" (*-some* = body).
+
+### Hints (three levels, reveal one at a time)
+1. **Orient** — which fact above is the one to use here. Gives away no answer.
+2. **Concept** — restate the rule in the wording the question is actually using.
+3. **Apply** — how to use it against the options. Stops just short of the answer.
+
+### Try it yourself
+*One reworded, open-ended prompt that tests true understanding before she sees the
+choices (active recall).*
+
+### Reasoning walkthrough
+*Explicit chain of thought from stem to answer — models both question-reading and
+biology reasoning.*
+1. Reading the stem: it is really asking ...
+2. The rule that applies is ...
+3. Apply it to the options: ... eliminate ...
+4. Therefore the answer is C.
+
+### Answer — C
+*Why C is correct, taught in full with the textbook explanation inline and a citation
+(chXX, book_page N).*
+
+**Each option:**
+- **A** — wrong because ... **Trap:** <the misconception it exploits>.
+- **B** — wrong because ...
+- **C** — correct (see above).
+- **D** — wrong because ...
+- **E** — wrong because ...
+
+### Gap check
+- **You needed to recall:** <the specific facts/concepts the question assumed>.
+- **Reasoning skill:** <data-interpretation | elimination | mechanism-chain |
+  quantitative | negation-trap | integration>.
+
+### Read more
+(chXX, book_page N–M) for the full treatment; concept page: [[chXX/slug]].
 ```
 
 Rules:
-- **Every claim grounded.** Each correctness/incorrectness statement should trace to
-  a concept page or a `(chXX, book_page N)` citation. The quality bar matches the
-  concept wiki: biologically correct, source-anchored, clearly explained
-  ([proposal.md](../../proposal.md) §8).
-- **Option-by-option is required** for single-answer items. For Roman-numeral,
-  select-all, true/false, and shared-stem formats (`format_tags`), explain each
-  statement/option group instead.
-- **Link, don't restate.** Point into the concept wiki with `[[chXX/slug]]` rather
-  than re-teaching the whole concept. Pillar 3 is the bridge from a question to the
-  wiki, not a duplicate of it.
-- **Private full text is fine** (repository is private, [proposal.md](../../proposal.md) §5).
+- **Reading level: 5000-word English vocabulary.** A learner with that vocabulary
+  should fully understand the analysis. Plain English; define any jargon the moment
+  it appears; no assumed words.
+- **Define every term in the stem and every option.** Include technical adjectives,
+  verbs, and scenario words ("denaturing," "quaternary," "serum albumin," "ionizable,"
+  "hyperactive"). She often *thinks* she knows a word and doesn't — assume she doesn't.
+- **Word-root hooks for technical terms** so the jargon sticks (Latin/Greek root +
+  meaning, one short line each).
+- **Three hint levels are required** — Orient → Concept → Apply. Do not collapse to
+  two; the final hint stops just short of the answer.
+- **Self-contained.** A student who remembers nothing should be able to learn the
+  question fully from this section alone.
+- **Grounded.** Every biological claim traces to a concept page or `(chXX, book_page
+  N)`. Quality bar matches the concept wiki: biologically correct, source-anchored,
+  clearly explained ([proposal.md](../../proposal.md) §8).
+- **Option-by-option is required.** For Roman-numeral / select-all / true-false /
+  shared-stem `format_tags`, explain each statement or group instead of a flat A–E
+  list.
+- **Reasoning over recall.** The walkthrough must show *how concepts combine to reach
+  the answer*, since reasoning is the actual USABO skill.
+- Private full text is allowed (repository is private, [proposal.md](../../proposal.md) §5).
 
 ---
 
 ## 3. Grounding workflow (per question)
 
-1. Read the question stem + options and its `answer_key`.
+1. Read the stem + options and the `answer_key`.
 2. Read the concept pages named in `source_anchors.campbell` (and the
-   `primary_chapter` index if no slug fits), plus `secondary_chapters` pages when the
-   question is integrative.
-3. Write the `## Analysis` section per §2, citing `book_page` anchors found on those
-   concept pages.
-4. If the concept pages do not cover what the question needs, note the gap (do not
-   invent biology); this surfaces concept-wiki coverage holes for later.
+   `primary_chapter`/`secondary_chapters` pages for integrative items). Pull the
+   definitions and `book_page` facts the question needs.
+3. Write the `## Analysis` section per §2.
+4. If a concept page lacks what the question needs, note the gap (do not invent
+   biology) — it flags a concept-wiki hole to fill later.
 
-Because pillar 2 already resolved each question to its concepts, pillar 3 does not
-re-search the whole wiki — it reads a known, small set of pages per question.
+Pillar 2 already resolved each question to its concepts, so pillar 3 reads a known,
+small set of pages per question rather than searching the whole wiki.
 
 ---
 
 ## 4. Scope and acceptance
 
-Pillar 3 runs per **chapter** so a chapter becomes end-to-end usable (the proposal's
-"one chapter fully usable" milestone): a student reads the chapter, then practices
-its mapped questions with full explanations.
+**Pilot: 2024 Q1–Q10 only.** Produce the full self-contained analysis for these ten
+questions, then **stop for the parent to review** the depth, tone, and usefulness
+before any scaling. Build order beyond the pilot (chapter-by-chapter, even pass over
+all tagged questions) is deferred until the pilot format is approved.
 
-- **Validation batch (first):** analyze ~10 questions spanning several chapters (e.g.
-  2024 Q1–Q10) to lock the `## Analysis` format and the grounding depth. Get user
-  sign-off on one worked example before scaling.
-- **Pilot chapter:** analyze every question whose `primary_chapter` is the pilot
-  chapter (**ch06**), completing that chapter end-to-end across pillars 1→2→3.
-- **Scale:** analyze the remaining tagged questions, batched by chapter (preferred)
-  or by year, resumable via the log.
+A question's analysis is done when it has an `## Analysis` section containing:
+1. **In plain words** — the stem restated in simple language.
+2. **What you need to know** — formula-first definitions/rule, **every term in the
+   stem and every option** defined from the textbook (including technical
+   adjectives, verbs, scenario words).
+3. **Word roots / memory hooks** — short Latin/Greek-root etymology for the
+   technical terms.
+4. **Hints — three levels** (Orient → Concept → Apply).
+5. **Try-it-yourself** active-recall prompt.
+6. **Reasoning walkthrough** — explicit chain of thought to the answer.
+7. **Answer + every option** explained, each distractor's trap named.
+8. **Gap check** (what to recall + reasoning-skill tag).
+9. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
+10. Every biological claim grounded; answer-key irregularities flagged; reading
+    level fits a 5000-word vocabulary; tone clear, concise, accurate.
 
-A question's analysis is done when:
-1. It has an `## Analysis` section with: what-it-tests, correct-answer rationale,
-   option-by-option treatment, and at least one `[[chXX/slug]]` concept link.
-2. Every biological claim is grounded in a concept page or `(chXX, book_page N)`.
-3. Answer-key irregularities (`answer_key_status`) are flagged, not hidden.
-
-Non-goals: authored questions (pillar 4); web app (pillar 5); changing pillar 2
-fields.
+Non-goals: authored questions (pillar 4); flashcard UI / spaced repetition (pillar 4
+— but the Key-terms block is authored to be flashcard-ready); web app (pillar 5);
+changing pillar 2 fields; scaling beyond the 10-question pilot before review.
 
 ---
 
 ## 5. Resumability
 
-Same model as pillar 2. Source of truth for progress is the presence of an
-`## Analysis` section on a question page:
+Source of truth for progress is the presence of an `## Analysis` section:
 
 ```bash
-# analyzed questions
 grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
-# candidates = tagged but not yet analyzed
-comm -23 \
-  <(grep -rl '^primary_chapter: ch' wiki/usabo-open-exam/questions/ | sort) \
-  <(grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | sort)
 ```
 
-With all 1082 questions tagged, the candidate set for analysis is the whole corpus.
-A living log `docs/campbell-wiki/pillar3-analysis-log.md` records per-batch status,
-recurring explanation conventions, and the next batch — so a fresh session or another
-model resumes cold (read spec → read log → analyze next batch → commit).
+A living log `docs/campbell-wiki/pillar3-analysis-log.md` records batch status and
+recurring teaching conventions, so a fresh session resumes cold (read spec → read log
+→ analyze next batch → commit). For the pilot the log just tracks the 10 questions.
 
 ---
 
-## 6. Open decisions for review
+## 6. Decisions resolved (from parent review)
 
-1. **Pilot unit:** ch06-primary questions (chapter-complete, but only a handful), or
-   a full year (2024, broader format validation)? Recommendation: validate format on
-   2024 Q1–Q10, then complete ch06.
-2. **Depth ceiling:** how long should an analysis be? Recommendation: tight — 2–6
-   sentences of rationale plus the option list, linking out to the wiki rather than
-   re-teaching. Confirm this matches how Cindy will study.
-3. **Distractor labeling:** reuse the retired `distractor_roles` vocabulary
-   (vocab_swap, half_mechanism, …) as tags on each wrong option, or keep prose-only?
-   Recommendation: prose-only for pillar 3; tags can be revisited if the app needs
-   them.
+- **Format:** self-contained teaching that **leads with a plain-words restatement of
+  the question** and **formula-first facts**, then graduated hints, active recall,
+  reasoning chain, option traps, gap check, page refs. (Reversed "link, don't
+  restate.")
+- **Tone:** clear, concise, accurate, easy to understand.
+- **Pilot:** 2024 Q1–Q10 only, then parent review.
+- **Prioritization:** none — even pass (no per-question weak-area data available).
+- **Flashcards:** deferred to pillar 4; the "What you need to know" block is written to
+  be harvestable as flashcards later.
+- **Goal/logistics:** semifinal by 10th grade; solo study; ~2.5-month summer is the
+  main push — analyses serve both foundation-building and reasoning skill.
+
+---
+
+## 7. Recommended companion artifact (proposal — needs go-ahead)
+
+The learner's biggest stated pain is being **lost in Campbell's "text flood."** The
+single highest-leverage companion to per-question analyses is a **per-chapter
+"Essentials" quick-reference sheet**: a one-page, formula-first distillation of each
+chapter's must-know definitions, rules, and processes — the exact opposite of the
+discursive textbook. It is derived from the existing concept wiki (pillar 1), so it is
+aggregation, not new biology.
+
+```text
+wiki/campbell-12e/chXX-.../essentials.md
+  # Chapter X Essentials
+  ## Must-know terms (term — one-line definition)
+  ## Key rules / formulas (the usable principles)
+  ## Processes at a glance (ordered steps, no prose)
+  ## Common traps
+```
+
+This would give her a place to build the foundation fast over the summer, feed pillar
+4 flashcards directly, and shorten every per-question "What you need to know" block
+(which can point to it). **Decision needed:** build essentials sheets (and if so, as a
+pillar-1 addition or alongside pillar 3)? Defaulting to *not* building them until
+approved, to keep the pilot focused.
