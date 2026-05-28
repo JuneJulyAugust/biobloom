@@ -12,7 +12,8 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | --- | --- | --- |
 | 2024 Q1–Q10 (pilot) | done | full self-contained format |
 | 2024 Q1–Q20 (rubric-first enhancement pilot) | done | added Core rule and Why this question is hard sections; toned hooks; standardized official-key caveat wording |
-| All remaining questions (rubric-first enhancement scale) | done | added Core rule and Why this question is hard to the remaining 1062 analyses; standardized official-key caveat wording where detected |
+| All remaining questions (rubric-first enhancement scale) | done | first scale pass added Core rule and Why this question is hard to the remaining 1062 analyses; standardized official-key caveat wording where detected |
+| All remaining questions (Q01-Q20-style deep enhancement scale) | done | second scale pass deepened What you need to know with Broader Concept/Rule bullets, added explicit roots/hooks, rebuilt five-step reasoning walkthroughs, and restored official question block fidelity |
 | 2024 Q11–Q50 (year pass) | done | continued pilot format; flagged likely key/text issues in Q26, Q27, Q33, Q34 |
 | Essentials sheets (all Campbell chapters) | done | 56 chapter quick references at `wiki/campbell-12e/ch*/essentials.md`; ch06 pilot preserved |
 | 2023 Q1-Q10 | done | pilot completed and verified |
@@ -38,9 +39,9 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | 2004 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q01, Q09, Q21, Q32, Q41, Q47) |
 | 2003 Q1-Q35 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q04, Q07, Q13, Q15, Q28, Q30, Q34) |
 
-**Next action:** Parent review of the rubric-first enhancement style across a few
+**Next action:** Parent review of the deep enhancement style across a few
 representative years; then decide whether any year needs hand-tuned wording beyond
-the parser-assisted scale pass.
+the parser-assisted deep pass.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.

@@ -69,6 +69,10 @@ Appended after the official question text on each question page:
 *Restate what the question is actually asking, in one or two simple sentences,
 stripping jargon and scenario fluff. (She often can't parse the stem — start here.)*
 
+### Core rule
+*One crisp rule, formula, or decision test that solves the question. This is the
+student's first usable handle before the details.*
+
 ### What you need to know
 *Formula-first: the crisp, ready-to-use definitions and the key rule/principle for
 this question — handed over, not derived. Bullet form, plain language.*
@@ -102,11 +106,17 @@ doesn't.
 *One reworded, open-ended prompt that tests true understanding before she sees the
 choices (active recall).*
 
+### Why this question is hard
+*One sentence naming the trap: vocabulary bait, negation, route tracing, Roman
+numerals, exception handling, quantitative conversion, image interpretation,
+timing, or mechanism ordering.*
+
 ### Reasoning walkthrough
 *Explicit reasoning walkthrough from stem to answer — expanded into a robust, step-by-step cognitive model highlighting how to avoid common pitfalls.*
 1. **Deconstruct the stem:** State the core biological question in plain language.
 2. **Identify the biological principle:** State the concept that applies and why.
-3. **Evaluate the options:** Apply the principle to evaluate each option.
+3. **Evaluate the options/statements:** Apply the principle to evaluate each option
+   or Roman-numeral statement.
 4. **Identify pitfalls:** What is the common misconception or trap that the distractors are trying to exploit?
 5. **Conclude:** Therefore, the answer is C.
 
@@ -172,25 +182,26 @@ small set of pages per question rather than searching the whole wiki.
 
 ## 4. Scope and acceptance
 
-**Pilot: 2024 Q1–Q10 only.** Produce the full self-contained analysis for these ten
-questions, then **stop for the parent to review** the depth, tone, and usefulness
-before any scaling. Build order beyond the pilot (chapter-by-chapter, even pass over
-all tagged questions) is deferred until the pilot format is approved.
+**Historical pilot:** 2024 Q1–Q10 established the first full self-contained format.
+**Current enhancement pilot:** 2024 Q01–Q20 defines the rubric-first enhancement
+standard used for the remaining questions.
 
 A question's analysis is done when it has an `## Analysis` section containing:
 1. **In plain words** — the stem restated in simple language.
-2. **What you need to know** — formula-first definitions/rule, **every term in the
+2. **Core rule** — one crisp rule that solves the question.
+3. **What you need to know** — formula-first definitions/rule, **every term in the
    stem and every option** defined from the textbook (including technical
    adjectives, verbs, scenario words).
-3. **Word roots / memory hooks** — short Latin/Greek-root etymology for the
+4. **Word roots / memory hooks** — short Latin/Greek-root etymology for the
    technical terms.
-4. **Hints — three levels** (Orient → Concept → Apply).
-5. **Try-it-yourself** active-recall prompt.
-6. **Reasoning walkthrough** — explicit, student-facing reasoning path to the answer.
-7. **Answer + every option** explained, each distractor's trap named.
-8. **Gap check** (what to recall + reasoning-skill tag).
-9. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
-10. Every biological claim grounded; answer-key irregularities flagged; reading
+5. **Hints — three levels** (Orient → Concept → Apply).
+6. **Try-it-yourself** active-recall prompt.
+7. **Why this question is hard** — one sentence naming the exam trap.
+8. **Reasoning walkthrough** — explicit, student-facing reasoning path to the answer.
+9. **Answer + every option** explained, each distractor's trap named.
+10. **Gap check** (what to recall + reasoning-skill tag).
+11. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
+12. Every biological claim grounded; answer-key irregularities flagged; reading
     level fits a 5000-word vocabulary; tone clear, concise, accurate.
 
 Non-goals: authored questions (pillar 4); flashcard UI / spaced repetition (pillar 4
