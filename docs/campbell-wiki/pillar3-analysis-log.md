@@ -21,8 +21,9 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | 2019 Q1-Q47 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q05, Q17, Q20, Q22) |
 | 2018 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q11, Q29, Q39) |
 | 2017 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q04, Q12, Q16, Q40, Q43, Q44, Q48) |
+| 2015 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q02, Q11, Q14, Q33) |
 
-**Next action:** Continue with 2016, then remaining years one year at a time.
+**Next action:** Review and commit 2014, then 2016 when ready.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.
