@@ -22,6 +22,10 @@ evolutionary trends. (ch25, book_page 526, book_page 529, book_page 532, book_pa
 5. **25.5** - Body-form changes can result from developmental gene sequence and regulation changes (p. 544).
 6. **25.6** - Evolution is not goal oriented (p. 547).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/origin-of-life-chemistry-protocells-and-rna]] - organic synthesis, macromolecules, protocells, and RNA world.

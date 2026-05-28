@@ -20,6 +20,10 @@ them, and three shuffling mechanisms make every offspring genetically unique. (c
 3. **13.3** — Meiosis reduces the number of chromosome sets from diploid to haploid (p. 259).
 4. **13.4** — Genetic variation produced in sexual life cycles contributes to evolution (p. 265).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/inheritance-and-sexual-vs-asexual]] — genes, loci, genome; asexual clones vs

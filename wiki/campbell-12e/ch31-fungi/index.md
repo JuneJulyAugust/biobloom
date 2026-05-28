@@ -2,6 +2,10 @@
 
 This chapter explores the immense diversity, unique structural adaptations, and critical ecological roles of fungi. Fungi are essential heterotrophs that digest food externally, shaping the carbon cycle and establishing symbiotic relationships with nearly all plants.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Fungi Nutrition and Structure](concepts/fungi-nutrition-structure.md)
 - [Fungal Reproduction and Life Cycles](concepts/fungi-reproduction.md)

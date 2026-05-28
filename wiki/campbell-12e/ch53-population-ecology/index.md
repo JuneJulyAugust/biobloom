@@ -6,6 +6,10 @@ title: "Chapter 53: Population Ecology"
 ## Overview
 This chapter explores population ecology, the study of how biotic and abiotic factors influence the density, dispersion, and size of populations. It introduces fundamental models of population growth (exponential and logistic) and examines the factors that regulate population dynamics in nature, culminating in an analysis of the human population.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Population Dispersion](concepts/population-dispersion.md)
 - [Survivorship Curves](concepts/survivorship-curves.md)

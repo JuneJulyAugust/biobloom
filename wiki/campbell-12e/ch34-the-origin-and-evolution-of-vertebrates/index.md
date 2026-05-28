@@ -7,6 +7,10 @@ title: "Chapter 34: The Origin and Evolution of Vertebrates"
 
 Welcome to the concept wiki for Chapter 34. This chapter traces the evolutionary history of the vertebrates, from their origins as small, jawless suspension feeders to the immense diversity of modern gnathostomes, tetrapods, and amniotes, culminating in the evolution of hominins.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [chordates](concepts/chordates.md): Identifies the foundational traits of chordates and introduces the invertebrate lancelets and tunicates.
 - [vertebrates](concepts/vertebrates.md): Explores the evolution of the skull and backbone, highlighting the extant jawless cyclostomes.

@@ -22,6 +22,10 @@ molecular control system whose failure produces cancer. (ch12, book_page 234)
 (The OCR'd Key Concepts list on p. 234 duplicated 12.2/12.3; the printed concept
 headings on pp. 235, 237, and 244 give the correct three-concept structure.)
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/chromosomes-and-genome-organization]] — genome, chromatin, duplicated

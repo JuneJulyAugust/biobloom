@@ -22,6 +22,10 @@ groups that give each molecule its distinctive behavior. (ch4, book_page 56, boo
 3. **4.3** — A few chemical groups are key to molecular function (pp. 62–64): the seven
    functional groups and ATP.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/organic-chemistry-and-the-origin-of-life]] — organic chemistry as carbon

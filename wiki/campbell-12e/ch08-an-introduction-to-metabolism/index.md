@@ -23,6 +23,10 @@ those reactions. (ch8, book_page 143)
 4. **8.4** — Enzymes speed up metabolic reactions by lowering energy barriers (p. 153).
 5. **8.5** — Regulation of enzyme activity helps control metabolism (p. 159).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/metabolism-and-energy]] — metabolism, metabolic pathways, catabolic vs

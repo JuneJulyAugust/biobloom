@@ -25,6 +25,10 @@ fermentation provides an O₂-free alternative. (ch9, book_page 164)
 6. **9.6** — Glycolysis and the citric acid cycle connect to many other metabolic
    pathways (p. 182).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/redox-and-electron-carriers]] — oxidation/reduction, NAD⁺/NADH, why oxidation

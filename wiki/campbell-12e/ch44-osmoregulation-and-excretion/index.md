@@ -8,6 +8,10 @@ description: "How animals balance water, solutes, and excrete nitrogenous wastes
 
 This chapter covers the physiological mechanisms animals use to maintain osmotic balance and eliminate metabolic wastes.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [Principles of Osmoregulation](./concepts/osmoregulation-basics.md)

@@ -3,6 +3,10 @@
 ## Overview
 This chapter covers the evolutionary milestones that enabled seed plants to become the dominant producers on land. It explores the key terrestrial adaptations of seeds and pollen, the massive reduction of the gametophyte generation, and the structural innovations of gymnosperms and angiosperms. Special focus is given to the life cycles of pines and flowering plants, the coevolution of flowers/fruits with animals, and the critical importance of seed plants to human welfare.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 *   [Seeds and Pollen as Terrestrial Adaptations](concepts/seed-pollen-evolution.md)
 *   [Gymnosperms: Diversity and Life Cycle](concepts/gymnosperms.md)

@@ -23,6 +23,10 @@ Calvin cycle in the stroma uses them to fix CO₂ into sugar. (ch10, book_page 1
    (p. 203).
 6. **10.6** — Photosynthesis is essential for life on Earth: a review (p. 206).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/photosynthesis-overview-and-chloroplasts]] — autotrophs, chloroplast

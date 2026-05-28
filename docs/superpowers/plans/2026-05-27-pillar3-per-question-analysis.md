@@ -195,30 +195,31 @@ parent. **Do not scale** until the format and depth are approved.
 
 ---
 
-## Task 3: Pilot Essentials quick-reference sheet (ch06)
+## Task 3: Essentials quick-reference sheets (all chapters)
 
-Companion artifact (spec §7): a one-page, formula-first distillation of a chapter,
-the antidote to Campbell's "text flood." Pilot on **ch06** (the pilot chapter) for
-review before scaling to other chapters.
+Companion artifact (spec §7): a one-page, formula-first distillation of each chapter,
+the antidote to Campbell's "text flood." Scope expanded on 2026-05-28 from the
+original **ch06** pilot to one Essentials sheet for every Campbell chapter.
 
 **Files:**
-- Create: `wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md`
+- Create: `wiki/campbell-12e/ch*/essentials.md` for every chapter missing one.
+- Modify: `wiki/campbell-12e/ch*/index.md` to link each chapter's Essentials sheet.
 
-- [ ] **Step 1: Distill from the ch06 concept pages**
+- [x] **Step 1: Distill from the chapter concept pages**
 
-Read `wiki/campbell-12e/ch06-a-tour-of-the-cell/concepts/*.md` and pull only the
-must-know items. No prose derivation — formula-first.
+Read each `wiki/campbell-12e/ch*/concepts/*.md` collection and pull only the
+must-know terms, rules, process hooks, and traps. No prose derivation — formula-first.
 
-- [ ] **Step 2: Write the sheet**
+- [x] **Step 2: Write the sheets**
 
 ```markdown
 ---
 type: essentials
-chapter: ch06
-title: "Chapter 6 Essentials — A Tour of the Cell"
+chapter: chNN
+title: "Chapter N Essentials — <chapter title>"
 ---
 
-# Chapter 6 Essentials — A Tour of the Cell
+# Chapter N Essentials — <chapter title>
 
 ## Must-know terms
 - **<term>** — <one-line definition> (book_page N)
@@ -235,24 +236,25 @@ title: "Chapter 6 Essentials — A Tour of the Cell"
 - <misconception to avoid>
 ```
 
-Keep it to roughly one screen. Define every term in plain language; cite `book_page`.
+Keep each page compact. Define terms in plain language; cite `book_page` and link
+back to source concept pages.
 
-- [ ] **Step 3: Verify book_page citations exist in the concept layer**
-
-```bash
-grep -c 'book_page' wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md
-```
-Expected: > 0; spot-check a couple against the concept pages.
-
-- [ ] **Step 4: Commit**
+- [x] **Step 3: Verify book_page citations exist in the generated layer**
 
 ```bash
-git add wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md
-git commit -m "feat(pillar3): pilot Essentials quick-reference sheet for ch06"
+grep -rl '^type: essentials' wiki/campbell-12e/ch*/essentials.md | wc -l
+grep -L 'book_page' wiki/campbell-12e/ch*/essentials.md
+```
+Expected: 56 Essentials sheets; no missing `book_page` output.
+
+- [x] **Step 4: Commit**
+
+```bash
+git add wiki/campbell-12e docs/campbell-wiki/pillar3-analysis-log.md docs/superpowers/plans/2026-05-27-pillar3-per-question-analysis.md
+git commit -m "feat(pillar3): add Essentials quick-reference sheets"
 ```
 
-Present alongside the analysis pilot for parent review. Scale to other chapters only
-after approval.
+Present alongside the per-question analyses as the chapter-level quick-reference layer.
 
 ---
 
@@ -260,7 +262,7 @@ after approval.
 
 - **Scaling analyses:** after pilot approval — even pass over all 1082 tagged
   questions, chapter by chapter, same format, resumable via the log.
-- **Scaling Essentials:** after ch06 approval — one `essentials.md` per chapter,
-  same format.
+- **Scaling Essentials:** complete — one `essentials.md` per chapter, linked from
+  each chapter index.
 - **Flashcards:** pillar 4. The "What you need to know" blocks and Essentials sheets
   are authored to be harvestable into flashcards then.

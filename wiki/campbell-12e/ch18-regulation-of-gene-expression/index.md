@@ -20,6 +20,10 @@ programs, and cancer genetics. (ch18, book_page 365)
 4. **18.4** — Differential gene expression leads to different cell types (p. 381).
 5. **18.5** — Cancer results from genetic changes that affect cell-cycle control (p. 388).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/operon-regulation]] — trp/lac operons, repressors, corepressors, inducers, CRP.

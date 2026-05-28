@@ -8,6 +8,10 @@ title: "Basic Principles of Animal Form and Function"
 ## Overview
 This chapter introduces the fundamental concepts of animal anatomy, physiology, and bioenergetics. It explores how physical laws constrain the size and shape of animals and how highly folded internal structures maximize surface area for exchange. The chapter details the four basic tissue types (epithelial, connective, muscle, nervous) that construct organ systems. It also examines how animals maintain internal balance (homeostasis) through feedback control, specifically detailing thermoregulation and the bioenergetics of metabolic scaling.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Animal Form, Function, and Exchange](concepts/animal-form-function.md)
 - [Animal Tissues: Epithelial, Connective, Muscle, and Nervous](concepts/animal-tissues.md)

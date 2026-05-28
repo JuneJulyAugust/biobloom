@@ -24,6 +24,10 @@ a compound whose behavior follows from its atoms and how they are bonded.
    chemical bonding between atoms (pp. 36–40).
 4. **2.4** — Chemical reactions make and break chemical bonds (pp. 40–41).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/elements-and-compounds]] — elements vs compounds; emergent properties;

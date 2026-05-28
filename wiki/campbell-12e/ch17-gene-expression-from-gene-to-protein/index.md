@@ -20,6 +20,10 @@ and function. (ch17, book_page 335)
 4. **17.4** — Translation is the RNA-directed synthesis of a polypeptide (p. 347).
 5. **17.5** — Small-scale mutations can affect protein structure and function (p. 357).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/gene-expression-overview]] — Beadle and Tatum; transcription, translation, and genotype-to-phenotype logic.

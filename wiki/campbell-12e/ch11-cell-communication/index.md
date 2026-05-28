@@ -24,6 +24,10 @@ the life-or-death decision of apoptosis. (ch11, book_page 212, book_page 213)
    cytoplasmic activities (p. 226).
 5. **11.5** — Apoptosis requires integration of multiple cell-signaling pathways (p. 229).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/cell-signaling-overview-and-evolution]] — three stages; evolution (quorum

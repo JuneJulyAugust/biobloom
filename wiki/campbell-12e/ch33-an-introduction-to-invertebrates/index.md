@@ -6,6 +6,10 @@ title: "Chapter 33: An Introduction to Invertebrates"
 
 Welcome to the concept wiki for Chapter 33. Invertebrates are animals that lack a backbone. They account for over 95% of known animal species and occupy almost every habitat on Earth. This chapter explores the immense diversity of invertebrate forms, from basal lineages lacking true tissues to highly complex predators.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Porifera (Sponges)](concepts/porifera.md): Basal animals without true tissues that rely on specialized cells like choanocytes and amoebocytes for filter feeding.
 - [Cnidaria](concepts/cnidaria.md): Ancient eumetazoans featuring radial symmetry, diploblasty, and specialized stinging cells (cnidocytes). Includes Medusozoans (jellies) and Anthozoans (corals).

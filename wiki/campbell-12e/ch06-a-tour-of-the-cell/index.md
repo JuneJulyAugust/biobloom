@@ -30,6 +30,10 @@ idea that a cell is greater than the sum of its parts. (ch6, book_page 93)
    cellular activities (pp. 118–121).
 8. **6.8** — A cell is greater than the sum of its parts (p. 121).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/microscopy-and-cell-study]] — light vs electron microscopy;

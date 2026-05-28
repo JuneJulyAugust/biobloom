@@ -2,6 +2,10 @@
 
 This chapter explores how animals fulfill their nutritional requirements, from feeding mechanisms and sequential food processing to the evolutionary adaptations of the digestive tract and the homeostatic regulation of metabolism and appetite.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 1. **[Essential Nutrients and Dietary Requirements](concepts/essential-nutrients.md)**: Details the four classes of essential nutrients (amino acids, fatty acids, vitamins, minerals) and the physiological consequences of malnutrition versus undernourishment.

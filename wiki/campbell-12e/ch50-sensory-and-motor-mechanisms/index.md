@@ -9,6 +9,10 @@ chapter: 50
 
 Chapter 50 covers sensory reception and transduction, mechanoreception and hearing, chemoreception and other senses, vision and phototransduction, muscle contraction, and locomotion. Pages 1107–1138 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/sensory-reception]] — receptor potentials, sensory adaptation, receptor classification

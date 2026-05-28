@@ -7,6 +7,10 @@ title: "Animal Behavior"
 
 This chapter covers the proximate and ultimate causes of animal behavior, exploring how organisms sense and respond to their environments, learn from experiences, and evolve complex strategies for survival and reproduction.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [[fixed-action-patterns]]: Fixed Action Patterns & Innate Behaviors
 - [[animal-communication]]: Animal Signals and Communication

@@ -7,6 +7,10 @@ title: "Chapter 27: Bacteria and Archaea"
 ## Overview
 This chapter explores the origins, vast diversity, and immense ecological impact of the prokaryotic domains: Bacteria and Archaea. Despite being microscopic and lacking membrane-bound organelles, prokaryotes exhibit an astounding array of structural, nutritional, and metabolic adaptations. These adaptations have allowed them to colonize almost every environment on Earth. By examining their rapid reproduction, mechanisms for genetic recombination, and varied metabolic pathways, we understand how prokaryotes play fundamental roles in biogeochemical cycling, symbiotic relationships, and both beneficial and harmful interactions with humans.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 - **[Concept 27.1: Prokaryote Structure and Functional Adaptations](concepts/prokaryote-structure.md)**
   Structural components like the peptidoglycan cell wall, capsules, endospores, and flagella that drive prokaryotic success.

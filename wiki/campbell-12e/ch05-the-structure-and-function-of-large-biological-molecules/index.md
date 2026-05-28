@@ -25,6 +25,10 @@ determines function**. (ch5, book_page 66)
 6. **5.6** — Genomics and proteomics have transformed biological inquiry and
    applications (pp. 86–89).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/macromolecules-and-polymers]] — monomers/polymers; dehydration vs

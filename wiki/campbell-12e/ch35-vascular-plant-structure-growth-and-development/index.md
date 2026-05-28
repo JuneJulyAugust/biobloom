@@ -8,6 +8,10 @@ description: "Overview of plant organs, tissues, cells, primary and secondary gr
 
 This chapter explores the hierarchical organization of vascular plants, detailing how cells form tissues, tissues form organs, and organs form the whole plant. It contrasts the indeterminate growth of plants with the determinate growth of animals, driven by apical and lateral meristems. The chapter covers the structural anatomy of primary growth in roots, stems, and leaves, and secondary growth in woody plants. Finally, it examines the genetic and cellular mechanisms underlying plant development, morphogenesis, and pattern formation.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Plant Organs, Tissues, and Cells](concepts/plant-organs-tissues-cells.md): The structural hierarchy and specialized cell types of the plant body.
 - [Meristems and Plant Growth](concepts/meristems-and-growth.md): The nature of indeterminate growth and the role of apical and lateral meristems.

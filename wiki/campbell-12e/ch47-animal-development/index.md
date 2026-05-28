@@ -9,6 +9,10 @@ chapter: 47
 
 Chapter 47 covers the key events of animal development from fertilization through pattern formation: gamete fusion and polyspermy blocks, cleavage and gastrulation, organogenesis, morphogenesis mechanisms, and developmental signaling including Spemann's organizer and Hox genes. Pages 1043–1066 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/fertilization]] — acrosomal reaction, fast and slow blocks to polyspermy, egg activation

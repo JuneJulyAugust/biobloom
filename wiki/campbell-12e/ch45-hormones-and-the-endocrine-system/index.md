@@ -9,6 +9,10 @@ chapter: 45
 
 Chapter 45 covers endocrine signaling mechanisms, hormone chemical classes and their receptor pathways, the hypothalamus-pituitary axis, and the major endocrine glands and their roles in homeostasis. Pages 999–1018 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/endocrine-signaling-overview]] — signaling types, hormone classes, water-soluble vs lipid-soluble pathways

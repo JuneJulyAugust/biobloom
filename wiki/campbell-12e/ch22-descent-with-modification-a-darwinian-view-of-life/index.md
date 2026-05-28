@@ -19,6 +19,10 @@ and biogeography. (ch22, book_page 469, book_page 476, book_page 477)
 2. **22.2** - Descent with modification by natural selection explains adaptation, unity, and diversity (p. 471).
 3. **22.3** - Evolution is supported by direct observations, homology, fossils, and biogeography (p. 476).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/pre-darwinian-and-lamarckian-views]] - Aristotle, Linnaeus, Cuvier, Hutton, Lyell, Lamarck, and why deep time mattered.

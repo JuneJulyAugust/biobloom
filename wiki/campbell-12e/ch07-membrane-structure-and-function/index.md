@@ -24,6 +24,10 @@ as the bridge between them. (ch7, book_page 126)
 5. **7.5** — Bulk transport across the plasma membrane occurs by exocytosis and
    endocytosis (pp. 139–141).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/fluid-mosaic-model]] — amphipathic bilayer + protein mosaic; held by

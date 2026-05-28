@@ -7,6 +7,10 @@ chapter: 48
 
 This chapter explains how neurons transmit information using electrical impulses and chemical signals. It covers the structural adaptations of neurons, the generation and maintenance of the resting potential, the generation and propagation of action potentials, and the intricate mechanisms of synaptic transmission.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 *   [Neuron Structure and Organization](concepts/neuron-structure-and-organization.md): Overview of neuron anatomy and information processing circuits (sensory, integration, motor).

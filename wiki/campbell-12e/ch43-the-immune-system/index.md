@@ -2,6 +2,10 @@
 
 This chapter details the mechanisms by which animals defend against pathogens, balancing rapid innate responses with highly specific, memory-forming adaptive immunity. Understanding this dual system is crucial for grasping both normal physiology and immune-related diseases.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [Innate Immunity](concepts/innate-immunity.md)

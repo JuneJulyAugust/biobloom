@@ -8,6 +8,10 @@ chapter: 37
 
 This chapter explores how plants acquire the necessary water and minerals from the soil. It delves into the physical and chemical properties of soil, the essential nutrients required for plant growth, and the complex mutualistic relationships plants form with soil bacteria and fungi to secure these nutrients. Finally, it highlights the fascinating evolutionary adaptations of plants in extreme, nutrient-poor environments.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [soil-composition.md](concepts/soil-composition.md)
 - [plant-macronutrients-micronutrients.md](concepts/plant-macronutrients-micronutrients.md)

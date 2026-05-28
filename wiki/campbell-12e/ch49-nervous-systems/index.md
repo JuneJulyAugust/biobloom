@@ -24,3 +24,7 @@ Welcome to the concept wiki for Chapter 49. This chapter explores the intricate 
 - [The Knee-Jerk Reflex (Figure 49.5/49.6)](figures/page_1088_fig_1.md)
 - [Cortical Mapping / Homunculus (Figure 49.17)](figures/page_1097_fig_2.md)
 - [Addiction and the Reward System (Figure 49.24)](figures/page_1103_fig_1.md)
+
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.

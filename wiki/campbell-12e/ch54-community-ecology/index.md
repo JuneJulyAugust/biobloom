@@ -8,6 +8,10 @@ description: "Synthesis of community interactions, diversity, succession, and bi
 
 This chapter explores how species interact within a biological community and how these interactions, along with environmental factors and disturbances, shape community structure and diversity.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Interspecific Interactions](concepts/interspecific-interactions.md)
 - [Competitive Exclusion & Niches](concepts/competitive-exclusion-niche.md)

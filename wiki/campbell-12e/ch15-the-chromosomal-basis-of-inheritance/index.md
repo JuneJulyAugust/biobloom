@@ -26,6 +26,10 @@ chromosomal errors and parent-of-origin effects produce non-Mendelian patterns. 
 headings on pp. 298, 301, 306, and 310 give the correct structure: 15.2 = sex-linked
 genes, 15.3 = linked genes.)
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/chromosome-theory-of-inheritance]] — Sutton/Boveri; Morgan's white-eyed fly;

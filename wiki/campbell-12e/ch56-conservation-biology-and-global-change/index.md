@@ -9,6 +9,10 @@ chapter: 56
 
 Chapter 56 covers the biodiversity crisis, threats to biodiversity (habitat loss, invasive species, overexploitation, climate change, ozone depletion), and conservation strategies (population genetics, landscape ecology, sustainable development). Pages 1260–1287 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/biodiversity-threats]] — three levels of biodiversity, extinction rates, HIPPO threats

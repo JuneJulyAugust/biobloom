@@ -18,6 +18,10 @@ HIV, and viral/prion disease. (ch19, book_page 398)
 2. **19.2** — Viruses replicate only in host cells (p. 401).
 3. **19.3** — Viruses and prions are formidable pathogens in animals and plants (p. 408).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/virus-structure-and-genomes]] — capsids, envelopes, DNA/RNA genomes, host range.

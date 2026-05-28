@@ -6,6 +6,10 @@ title: "Chapter 28: Protists"
 
 This chapter explores the immense diversity of protists, the most structurally and functionally varied group of eukaryotes. It details the evolutionary impacts of primary and secondary endosymbiosis and organizes the protistan lineages into four current eukaryotic supergroups: Excavata, SAR, Archaeplastida, and Unikonta.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Plastid Evolution: Primary and Secondary Endosymbiosis](concepts/plastid-evolution.md)
 - [Excavata: Diplomonads, Parabasalids, and Euglenozoans](concepts/excavata.md)

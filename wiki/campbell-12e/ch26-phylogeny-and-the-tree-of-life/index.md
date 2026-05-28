@@ -22,6 +22,10 @@ clocks, and revising the tree of life with new data. (ch26, book_page 554, book_
 5. **26.5** - Molecular clocks help track evolutionary time (p. 566).
 6. **26.6** - The tree of life changes as new data arrive (p. 568).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/taxonomy-and-phylogenetic-tree-interpretation]] - binomials, hierarchy, tree parts, sister taxa, roots, and limits.

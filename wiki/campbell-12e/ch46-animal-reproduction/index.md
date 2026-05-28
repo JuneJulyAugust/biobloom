@@ -3,6 +3,10 @@
 ## Overview
 This chapter explores the immense diversity of animal reproductive strategies, contrasting asexual and sexual reproduction and highlighting evolutionary puzzles like the "twofold cost" of sex. It details the complex anatomy and gametogenesis processes of the human male and female reproductive systems. A significant focus is placed on the precise hormonal feedback loops (HPG axis) that govern reproductive cycles, as well as the physiological events of fertilization, fetal development, childbirth, and modern reproductive technologies.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Animal Reproduction Strategies](concepts/strategies.md)
 - [Human Reproductive Anatomy](concepts/anatomy.md)

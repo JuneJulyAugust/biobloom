@@ -19,6 +19,10 @@ by natural selection, genetic drift, and gene flow. (ch23, book_page 487, book_p
 3. **23.3** - Natural selection, genetic drift, and gene flow alter allele frequencies (p. 493).
 4. **23.4** - Natural selection is the only mechanism that consistently causes adaptive evolution (p. 497).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/genetic-variation-sources]] - nucleotide variation, neutral variation, nonheritable phenotypes, mutation, gene duplication, and sexual recombination.

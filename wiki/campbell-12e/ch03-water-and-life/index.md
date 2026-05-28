@@ -27,6 +27,10 @@ These three concepts are split into eight study pages below: Concept 3.2's "four
 emergent properties" become four focused pages (with heat of vaporization separated from
 specific heat), and Concept 3.3 splits acids/bases/pH from buffers/ocean acidification.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/water-polarity-and-hydrogen-bonding]] — bent polar molecule; δ−/δ+ regions;

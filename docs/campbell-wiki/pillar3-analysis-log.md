@@ -12,7 +12,7 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | --- | --- | --- |
 | 2024 Q1–Q10 (pilot) | done | full self-contained format |
 | 2024 Q11–Q50 (year pass) | done | continued pilot format; flagged likely key/text issues in Q26, Q27, Q33, Q34 |
-| ch06 Essentials sheet (pilot) | done | `wiki/campbell-12e/ch06-.../essentials.md` |
+| Essentials sheets (all Campbell chapters) | done | 56 chapter quick references at `wiki/campbell-12e/ch*/essentials.md`; ch06 pilot preserved |
 | 2023 Q1-Q10 | done | pilot completed and verified |
 | 2023 Q11-Q50 (year pass) | done | completed and flagged several key conflicts (Q23, Q25, Q27, Q31, Q41, Q45) |
 | 2022 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/extraction caveats (Q12, Q17, Q31, Q33, Q50) |
@@ -36,7 +36,8 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | 2004 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q01, Q09, Q21, Q32, Q41, Q47) |
 | 2003 Q1-Q35 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q04, Q07, Q13, Q15, Q28, Q30, Q34) |
 
-**Next action:** Run final repository-level audit for all completed per-question analyses.
+**Next action:** Review the generated all-chapter Essentials layer for any chapter that
+needs hand-tuned wording beyond the concept-page extraction.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.

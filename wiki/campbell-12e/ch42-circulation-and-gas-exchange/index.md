@@ -9,6 +9,10 @@ chapter: 42
 
 Chapter 42 covers the diversity of circulatory systems, mammalian cardiovascular physiology (heart, vessels, blood), and respiratory physiology (gas exchange surfaces, breathing mechanics, gas transport). Pages 921–951 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/circulatory-systems]] — open vs closed systems, single vs double circulation, heart chamber evolution

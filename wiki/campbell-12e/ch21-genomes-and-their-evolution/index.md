@@ -21,6 +21,10 @@ families, duplication, rearrangement, and comparative genomics. (ch21, book_page
 5. **21.5** — Duplication, rearrangement, and mutation contribute to genome evolution (p. 454).
 6. **21.6** — Comparing genomes gives clues to evolution and development (p. 459).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/genome-sequencing-and-bioinformatics]] — shotgun sequencing, databases, gene finding, systems biology.

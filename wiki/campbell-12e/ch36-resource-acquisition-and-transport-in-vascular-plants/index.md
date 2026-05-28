@@ -3,6 +3,10 @@
 ## Overview
 This chapter explores the mechanisms by which vascular plants acquire resources from their environment and transport them throughout their bodies. It covers the physical principles of water potential, short-distance cellular transport, the passive bulk flow of xylem sap driven by transpiration, stomatal regulation, the active transport of sugars in the phloem, and the dynamic communication network of the symplast.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 - [Water Potential and Osmosis](concepts/water-potential.md): The physical property predicting the direction of water flow based on solute concentration and physical pressure.
 - [Short-Distance Transport](concepts/short-distance-transport.md): The role of proton pumps, membrane potential, and cotransport in plant cellular transport.

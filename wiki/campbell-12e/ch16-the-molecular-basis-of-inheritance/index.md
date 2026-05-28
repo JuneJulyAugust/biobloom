@@ -19,6 +19,10 @@ packing into chromatin. (ch16, book_page 314)
 2. **16.2** — Many proteins work together in DNA replication and repair (p. 320).
 3. **16.3** — A chromosome consists of a DNA molecule packed together with proteins (p. 330).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/dna-as-genetic-material]] — Griffith transformation, Hershey-Chase phage

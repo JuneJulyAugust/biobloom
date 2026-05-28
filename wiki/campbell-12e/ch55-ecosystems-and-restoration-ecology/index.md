@@ -9,6 +9,10 @@ chapter: 55
 
 Chapter 55 covers energy flow through ecosystems, primary productivity, trophic efficiency, biogeochemical cycles, human impacts on nutrient cycling, and restoration ecology. Pages 1238–1259 of Campbell Biology 12e.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concepts
 
 - [[concepts/energy-flow-productivity]] — GPP, NPP, NEP, limiting factors in aquatic and terrestrial ecosystems

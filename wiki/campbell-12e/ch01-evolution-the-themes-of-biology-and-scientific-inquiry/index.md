@@ -22,6 +22,10 @@ through **scientific inquiry**. (ch1, book_page 2, book_page 3)
 4. **1.4** — Science benefits from a cooperative approach and diverse viewpoints
    (pp. 22–24).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/unifying-themes-of-biology]] — the five themes (Organization, Information,

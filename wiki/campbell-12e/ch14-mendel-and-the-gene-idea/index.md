@@ -21,6 +21,10 @@ these laws to more complex patterns and to human genetics. (ch14, book_page 269)
    Mendelian genetics (p. 278).
 4. **14.4** — Many human traits follow Mendelian patterns of inheritance (p. 284).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/mendel-and-law-of-segregation]] — Mendel's method; alleles; dominant/recessive;

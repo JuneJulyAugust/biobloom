@@ -19,6 +19,10 @@ quickly or genetically simply new species can form. (ch24, book_page 507, book_p
 3. **24.3** - Hybrid zones reveal factors that cause reproductive isolation (p. 516).
 4. **24.4** - Speciation can occur rapidly or slowly and can involve few or many genes (p. 520).
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 
 - [[concepts/biological-species-and-species-concepts]] - biological species concept, gene flow, and alternative species definitions.

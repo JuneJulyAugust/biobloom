@@ -7,6 +7,10 @@ title: "Chapter 29: Plant Diversity I: How Plants Colonized Land"
 ## Overview
 This chapter explores the monumental evolutionary transition of plants from aquatic green algae to terrestrial habitats. It outlines the specific derived traits that allowed plants to survive desiccation and gravity, the distinction between bryophytes (nonvascular) and early vascular plants, and the ecological consequences of these ancient colonizers—including their role in forming the first forests and drastically altering Earth's climate.
 
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
+
 ## Concept Pages
 - [Plant Origins and Charophyte Ancestry](concepts/plant-origins-charophytes.md)
 - [Derived Traits of Plants](concepts/plant-derived-traits.md)

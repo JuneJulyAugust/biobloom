@@ -24,3 +24,7 @@ Plants, despite being sessile, are highly responsive to their environments. Beca
 * **Hormonal Antagonism**: Plant development is rarely controlled by a single hormone; it is usually dictated by the *ratio* and antagonistic interactions of multiple hormones (e.g., auxin vs. cytokinin, ABA vs. gibberellins).
 * **Light as Information**: Light is not just an energy source for photosynthesis; it is the primary environmental cue dictating plant morphology and phenology.
 * **Systemic Signaling**: Localized stimuli (like a pathogen infection or an herbivore bite) trigger whole-plant responses via mobile signals (like salicylic acid or volatile terpenoids).
+
+## Essentials
+
+- [[essentials]] — formula-first quick reference for this chapter.
