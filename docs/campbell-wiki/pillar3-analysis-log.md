@@ -31,6 +31,7 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | 2009 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q01, Q02, Q05, Q21, Q22, Q23, Q26, Q30, Q33, Q41, Q43, Q45, Q49, Q50) |
 | 2008 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q03, Q28, Q34, Q43, Q44, Q50) |
 | 2007 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q14, Q38, Q49, Q50) |
+| 2006 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/text caveats (Q12, Q18, Q26, Q40, Q46) |
 
 **Next action:** Review and commit remaining in-flight years, then continue unstarted years one year at a time.
 
