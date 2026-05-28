@@ -231,7 +231,7 @@
       "title": "Chapter 4 \u2014 Carbon and the Molecular Diversity of Life"
     },
     "ch05": {
-      "authored_question_count": 0,
+      "authored_question_count": 30,
       "authored_question_dir": "ch05-the-structure-and-function-of-large-biological-molecules/authored-questions",
       "chapter": "ch05",
       "chapter_path": "ch05-the-structure-and-function-of-large-biological-molecules",
@@ -395,8 +395,8 @@
         "rule_application": 7
       },
       "recent_primary_secondary_count": 23,
-      "remaining_question_count": 30,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 30,
       "title": "Chapter 5 \u2014 The Structure and Function of Large Biological Molecules"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch05",
         "ch14",
         "ch42",
         "ch23",
@@ -5587,12 +5586,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 30,
+    "authored_question_count": 60,
     "chapter_count": 56,
-    "complete_chapter_count": 1,
+    "complete_chapter_count": 2,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 55,
-    "remaining_question_count": 946,
+    "not_started_chapter_count": 54,
+    "remaining_question_count": 916,
     "target_question_count": 976
   }
 }
