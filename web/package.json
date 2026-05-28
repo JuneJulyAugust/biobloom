@@ -1,18 +1,22 @@
 {
   "name": "biobloom-web",
   "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "private": true,
+    "scripts": {
+      "dev": "next dev",
+      "dev:db": "BIOBLOOM_DATA_SOURCE=postgres next dev",
+      "build": "next build",
     "start": "next start",
     "test": "vitest",
     "lint": "eslint .",
-    "sync:mock-data": "node scripts/sync-markdown-fixtures.mjs"
+    "sync:mock-data": "node scripts/sync-markdown-fixtures.mjs",
+    "db:migrate": "node scripts/db/apply-migrations.mjs",
+    "db:import": "node scripts/db/import-markdown-study-content.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.17.0",
     "next": "^16.2.6",
+    "pg": "^8.21.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
@@ -22,6 +26,7 @@
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
     "@types/node": "^25.9.1",
+    "@types/pg": "^8.20.0",
     "@types/react": "^19.2.15",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.2",

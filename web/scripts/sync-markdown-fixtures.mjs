@@ -1,345 +1,38 @@
-import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { loadStudyContentFromMarkdown } from './lib/study-content-from-markdown.mjs'
+
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url))
 const webRoot = path.resolve(scriptDirectory, '..')
-const repoRoot = path.resolve(webRoot, '..')
-
-const chapters = {
-  ch05: {
-    authoredDirectory:
-      'wiki/campbell-12e/ch05-the-structure-and-function-of-large-biological-molecules/authored-questions',
-    exportedAuthoredName: 'ch05AuthoredQuestions',
-    exportedOfficialName: 'ch05OfficialQuestions',
-  },
-  ch15: {
-    authoredDirectory: 'wiki/campbell-12e/ch15-the-chromosomal-basis-of-inheritance/authored-questions',
-    exportedAuthoredName: 'ch15AuthoredQuestions',
-    exportedOfficialName: 'ch15OfficialQuestions',
-  },
-}
-
 const outputPath = path.join(webRoot, 'src/lib/study/generated-question-fixtures.ts')
 
-function markdownSection(markdown, heading) {
-  const pattern = new RegExp(`^## ${escapeRegExp(heading)}\\s*$`, 'm')
-  const match = markdown.match(pattern)
-  if (!match || match.index === undefined) return ''
-  const start = match.index + match[0].length
-  const rest = markdown.slice(start)
-  const next = rest.search(/^## /m)
-  return (next === -1 ? rest : rest.slice(0, next)).trim()
-}
-
-function markdownSubsection(markdown, heading) {
-  const pattern = new RegExp(`^### ${escapeRegExp(heading)}\\s*$`, 'm')
-  const match = markdown.match(pattern)
-  if (!match || match.index === undefined) return ''
-  const start = match.index + match[0].length
-  const rest = markdown.slice(start)
-  const next = rest.search(/^#{2,3} /m)
-  return (next === -1 ? rest : rest.slice(0, next)).trim()
-}
-
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-}
-
-function firstParagraph(markdown) {
-  const stripped = markdown
-    .split('\n')
-    .filter((line) => line.trim() && !line.trim().startsWith('- **'))
-    .filter((line) => !line.trim().startsWith('**Each option'))
-    .join('\n')
-    .split(/\n{2,}/)[0]
-
-  return cleanInlineMarkdown(stripped || markdown)
-}
-
-function cleanInlineMarkdown(value) {
-  return value
-    .replace(/!\[([^\]]*)]\(([^)]+)\)/g, (_, alt) => `[Figure: ${alt || 'image'}]`)
-    .replace(/\[([^\]]+)]\(([^)]+)\)/g, '$1')
-    .replace(/\[\[([^\]]+)]]/g, '$1')
-    .replace(/\*\*([^*]+)\*\*/g, '$1')
-    .replace(/\*([^*]+)\*/g, '$1')
-    .replace(/`([^`]+)`/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim()
-}
-
-function cleanAnalysisLine(value) {
-  return cleanInlineMarkdown(
-    value
-      .replace(/^\s*(?:[-*]\s+|\d+\.\s+)/, '')
-      .replace(/^#{1,6}\s+/, '')
-      .trim(),
-  )
-}
-
-function analysisLines(markdown) {
-  return markdown
-    .split('\n')
-    .map(cleanAnalysisLine)
-    .filter(Boolean)
-}
-
-function answerSection(markdown) {
-  const headingMatch = markdown.match(/^### Answer\s*[-—]\s*[A-Z+]+\s*$/m)
-  if (!headingMatch || headingMatch.index === undefined) return ''
-
-  const rest = markdown.slice(headingMatch.index + headingMatch[0].length)
-  const next = rest.search(/^#{2,3} /m)
-  return (next === -1 ? rest : rest.slice(0, next)).trim()
-}
-
-function answerSummary(markdown) {
-  const section = answerSection(markdown)
-  const markerIndex = section.search(/^\*\*Each option:\*\*\s*$/m)
-  return firstParagraph(markerIndex === -1 ? section : section.slice(0, markerIndex))
-}
-
-function optionAnalysisLines(markdown) {
-  const section = answerSection(markdown)
-  const markerMatch = section.match(/^\*\*Each option:\*\*\s*$/m)
-  if (!markerMatch || markerMatch.index === undefined) return []
-
-  return analysisLines(section.slice(markerMatch.index + markerMatch[0].length))
-}
-
-function parseQuestionAnalysis(markdown) {
-  return {
-    whatYouNeedToKnow: analysisLines(markdownSubsection(markdown, 'What you need to know')),
-    memoryHooks: analysisLines(markdownSubsection(markdown, 'Word roots / memory hooks')),
-    tryItYourself: analysisLines(markdownSubsection(markdown, 'Try it yourself')),
-    whyThisQuestionIsHard: analysisLines(markdownSubsection(markdown, 'Why this question is hard')),
-    reasoningWalkthrough: analysisLines(markdownSubsection(markdown, 'Reasoning walkthrough')),
-    optionAnalysis: optionAnalysisLines(markdown),
-    gapCheck: analysisLines(markdownSubsection(markdown, 'Gap check')),
-  }
-}
-
-function titleFromPrompt(questionId, prompt) {
-  const compact = cleanInlineMarkdown(prompt)
-    .replace(/^(Which|What|When|Where|Why|How)\s+/i, '')
-    .replace(/[?.:;]\s.*$/, '')
-    .slice(0, 72)
-    .trim()
-
-  return compact ? `${questionId}: ${compact}` : questionId
-}
-
-function yamlBlock(markdown) {
-  return markdown.match(/```yaml\n([\s\S]*?)\n```/)?.[1] ?? ''
-}
-
-function scalar(frontMatter, key) {
-  return frontMatter.match(new RegExp(`^${escapeRegExp(key)}:\\s*(.+)$`, 'm'))?.[1]?.replace(/^"|"$/g, '').trim() ?? ''
-}
-
-function conceptsFromFrontMatter(frontMatter, chapterId) {
-  const matches = [...frontMatter.matchAll(/-\s+(ch\d+\/[^\s]+)/g)]
-    .map((match) => match[1].replace(/[",]$/g, ''))
-    .filter((value) => value.startsWith(`${chapterId}/`))
-
-  return [...new Set(matches)]
-}
-
-function parseChoiceBlock(markdown) {
-  const promptLines = []
-  const choices = []
-  let currentChoice = null
-
-  for (const rawLine of markdown.split('\n')) {
-    const line = rawLine.trim()
-    if (!line) continue
-
-    const choiceMatch =
-      line.match(/^(?:-\s+\[[ xX]\]\s+)?\*\*([A-Z])\.\*\*\s*(.+)$/) ??
-      line.match(/^([A-Z])\.\s+(.+)$/) ??
-      line.match(/^\|\s*([A-Z])\s*\|\s*(.+?)\s*\|$/)
-
-    if (choiceMatch) {
-      if (currentChoice) choices.push(currentChoice)
-      currentChoice = {
-        id: choiceMatch[1].toLowerCase(),
-        label: choiceMatch[1],
-        text: cleanInlineMarkdown(choiceMatch[2]),
-      }
-      continue
-    }
-
-    if (currentChoice) {
-      currentChoice.text = cleanInlineMarkdown(`${currentChoice.text} ${line}`)
-    } else {
-      promptLines.push(line.replace(/^###\s+\d+\.\s*/, ''))
-    }
-  }
-
-  if (currentChoice) choices.push(currentChoice)
-
-  return {
-    prompt: cleanInlineMarkdown(promptLines.join(' ')),
-    choices,
-  }
-}
-
-function parseAnswerIds(answer) {
-  return [...answer.toUpperCase().matchAll(/[A-Z]/g)].map((match) => match[0].toLowerCase())
-}
-
-function parseHints(markdown) {
-  const hints = markdown
-    .split('\n')
-    .map((line) => line.match(/^(?:-\s+|\d+\.\s+\*\*[^*]+\*\*\s*[—-]\s*)(.+)$/)?.[1])
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((body, index) => ({
-      title: index === 0 ? 'Orient' : 'Concept',
-      body: cleanInlineMarkdown(body),
-    }))
-
-  return hints.length
-    ? hints
-    : [
-        { title: 'Orient', body: 'Read the stem and identify the biological rule being tested.' },
-        { title: 'Concept', body: 'Eliminate choices that violate that rule before calculating.' },
-      ]
-}
-
-async function parseAuthoredQuestion(filePath, chapterId) {
-  const markdown = await readFile(filePath, 'utf8')
-  const frontMatter = yamlBlock(markdown)
-  const questionId = scalar(frontMatter, 'question_id')
-  const questionSection = markdownSection(markdown, 'Question')
-  const parsedQuestion = parseChoiceBlock(questionSection)
-  const answerIds = parseAnswerIds(markdown.match(/^### Answer\s*[-—]\s*([A-Z+]+)/m)?.[1] ?? '')
-
-  validateQuestion(filePath, questionId, parsedQuestion, answerIds)
-
-  return {
-    id: questionId,
-    kind: 'authored',
-    title: titleFromPrompt(questionId, parsedQuestion.prompt),
-    prompt: parsedQuestion.prompt,
-    choices: parsedQuestion.choices,
-    correctChoiceIds: answerIds,
-    conceptIds: conceptsFromFrontMatter(frontMatter, chapterId),
-    difficulty: scalar(frontMatter, 'difficulty') || 'authored',
-    hints: parseHints(markdownSubsection(markdown, 'Hints')),
-    explanation: {
-      plainWords: firstParagraph(markdownSubsection(markdown, 'In plain words')),
-      coreRule: firstParagraph(markdownSubsection(markdown, 'Core rule')),
-      answer: answerSummary(markdown),
-      readMore: conceptsFromFrontMatter(frontMatter, chapterId),
-    },
-    analysis: parseQuestionAnalysis(markdown),
-  }
-}
-
-async function parseOfficialQuestion(filePath, chapterId) {
-  const markdown = await readFile(filePath, 'utf8')
-  const frontMatter = yamlBlock(markdown)
-  const questionId = scalar(frontMatter, 'question_id')
-  const officialText = markdownSection(markdown, 'Official Question Text')
-  const parsedQuestion = parseChoiceBlock(officialText)
-  const answerIds = parseAnswerIds(scalar(frontMatter, 'answer_key'))
-  const answerKeyStatus = scalar(frontMatter, 'answer_key_status')
-
-  validateQuestion(filePath, questionId, parsedQuestion, answerIds)
-
-  return {
-    id: questionId,
-    kind: 'official',
-    title: titleFromPrompt(questionId.replace('-', ' '), parsedQuestion.prompt),
-    prompt: parsedQuestion.prompt,
-    choices: parsedQuestion.choices,
-    correctChoiceIds: answerIds,
-    conceptIds: conceptsFromFrontMatter(frontMatter, chapterId),
-    difficulty: answerKeyStatus === 'multi_answer' ? 'USABO multi-answer' : 'USABO',
-    hints: parseHints(markdownSubsection(markdown, 'Hints')),
-    explanation: {
-      plainWords: firstParagraph(markdownSubsection(markdown, 'In plain words')),
-      coreRule: firstParagraph(markdownSubsection(markdown, 'Core rule')),
-      answer: answerSummary(markdown),
-      readMore: conceptsFromFrontMatter(frontMatter, chapterId),
-    },
-    analysis: parseQuestionAnalysis(markdown),
-  }
-}
-
-function validateQuestion(filePath, questionId, parsedQuestion, answerIds) {
-  const relativePath = path.relative(repoRoot, filePath)
-
-  if (!questionId) throw new Error(`${relativePath}: missing question_id`)
-  if (!parsedQuestion.prompt) throw new Error(`${relativePath}: missing prompt`)
-  if (parsedQuestion.choices.length < 2) throw new Error(`${relativePath}: expected at least two choices`)
-  if (!answerIds.length) throw new Error(`${relativePath}: missing answer key`)
-
-  const choiceIds = new Set(parsedQuestion.choices.map((choice) => choice.id))
-  for (const answerId of answerIds) {
-    if (!choiceIds.has(answerId)) {
-      throw new Error(`${relativePath}: answer ${answerId} does not match a parsed choice`)
-    }
-  }
-}
-
-async function authoredQuestionsForChapter(chapterId) {
-  const chapter = chapters[chapterId]
-  const directory = path.join(repoRoot, chapter.authoredDirectory)
-  const files = (await readdir(directory))
-    .filter((file) => /^Q\d+\.md$/.test(file))
-    .sort()
-    .map((file) => path.join(directory, file))
-
-  return Promise.all(files.map((file) => parseAuthoredQuestion(file, chapterId)))
-}
-
-async function officialQuestionsForChapter(chapterId) {
-  const questionRoot = path.join(repoRoot, 'wiki/usabo-open-exam/questions')
-  const yearDirectories = (await readdir(questionRoot, { withFileTypes: true }))
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => entry.name)
-    .sort()
-  const parsedQuestions = []
-
-  for (const year of yearDirectories) {
-    const yearDirectory = path.join(questionRoot, year)
-    const files = (await readdir(yearDirectory))
-      .filter((file) => /^Q\d+\.md$/.test(file))
-      .sort((left, right) => questionNumber(left) - questionNumber(right))
-
-    for (const file of files) {
-      const filePath = path.join(yearDirectory, file)
-      const frontMatter = yamlBlock(await readFile(filePath, 'utf8'))
-      if (scalar(frontMatter, 'primary_chapter') === chapterId) {
-        parsedQuestions.push(await parseOfficialQuestion(filePath, chapterId))
-      }
-    }
-  }
-
-  return parsedQuestions
-}
-
-function questionNumber(fileName) {
-  return Number(fileName.match(/\d+/)?.[0] ?? 0)
+const exportNamesByChapter = {
+  ch05: {
+    authored: 'ch05AuthoredQuestions',
+    official: 'ch05OfficialQuestions',
+  },
+  ch15: {
+    authored: 'ch15AuthoredQuestions',
+    official: 'ch15OfficialQuestions',
+  },
 }
 
 function renderQuestions(name, questions) {
   return `export const ${name}: StudyQuestion[] = ${JSON.stringify(questions, null, 2)}\n`
 }
 
+const content = await loadStudyContentFromMarkdown()
 const sections = [
   "import type { StudyQuestion } from './types'\n",
   '// Generated by scripts/sync-markdown-fixtures.mjs. Do not edit by hand.\n',
 ]
 
-for (const chapterId of Object.keys(chapters)) {
-  const authored = await authoredQuestionsForChapter(chapterId)
-  const official = await officialQuestionsForChapter(chapterId)
-  sections.push(renderQuestions(chapters[chapterId].exportedAuthoredName, authored))
-  sections.push(renderQuestions(chapters[chapterId].exportedOfficialName, official))
+for (const chapter of content.chapters) {
+  const names = exportNamesByChapter[chapter.id]
+  sections.push(renderQuestions(names.authored, chapter.authoredQuestions))
+  sections.push(renderQuestions(names.official, chapter.officialQuestions))
 }
 
 await writeFile(outputPath, `${sections.join('\n')}\n`, 'utf8')

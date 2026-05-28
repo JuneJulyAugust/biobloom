@@ -7,7 +7,7 @@ import Page from '@/app/page'
 describe('parent view', () => {
   it('switches to parent view and shows student progress', async () => {
     const user = userEvent.setup()
-    render(<Page />)
+    render(await Page())
 
     await user.click(screen.getByRole('button', { name: 'Fang' }))
 

@@ -1,7 +1,7 @@
 # BioBloom Web App
 
-Local frontend prototype for Pillar 5. This app is currently fixture-data only: no
-real authentication, database, backend persistence, or Markdown sync is wired yet.
+Local prototype for Pillar 5. The app can run from fixture data, and the next
+local development path imports ch05/ch15 Markdown question files into PostgreSQL.
 
 ## Start Locally
 
@@ -20,13 +20,45 @@ http://localhost:3000
 
 If port `3000` is busy, Next.js will print the port it chose.
 
+To run against local PostgreSQL after import:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run dev:db
+```
+
 ## Useful Commands
 
 ```bash
 npm test -- --run
 npm run lint
 npm run build
+npm run dev:db
 npm run sync:mock-data
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+```
+
+## Local PostgreSQL
+
+Install PostgreSQL on macOS with Homebrew:
+
+```bash
+brew install postgresql@16
+brew services start postgresql@16
+createdb biobloom_dev
+```
+
+Apply the schema and import Markdown content:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+```
+
+Check imported question counts:
+
+```bash
+psql postgres://localhost/biobloom_dev -c "select chapter_id, count(*) from questions group by chapter_id order by chapter_id;"
 ```
 
 ## Local Mock Users
@@ -43,10 +75,10 @@ temporary alias list also accepts `xufango@gmai.com` for Fang.
 
 ## Current Study Flow
 
-- Select a chapter from the left study navigation.
-- Select an authored or USABO question from the question list.
+- Select a chapter from the top chapter control.
+- Move through questions with Previous/Next, the number strip, or Jump to question.
 - Answer in the main question workspace.
-- Reveal hints, submit, and read the explanation.
+- Reveal hints, submit, and read the real Markdown-derived analysis.
 - Switch to Fang to view parent progress.
 
 ## Current Fixture Content
@@ -66,6 +98,7 @@ the current fixture preserves their Markdown text placeholders.
 
 - High-level design: `../docs/superpowers/specs/2026-05-28-pillar5-web-app-design.md`
 - Phase 0 plan: `../docs/superpowers/plans/2026-05-28-pillar5-phase0-local-frontend.md`
+- Local PostgreSQL plan: `../docs/superpowers/plans/2026-05-28-pillar5-local-postgres-import.md`
 
-Add backend, database, content sync, and deployment instructions here as those
-pieces are implemented.
+Add authentication, progress persistence, and deployment instructions here as
+those pieces are implemented.

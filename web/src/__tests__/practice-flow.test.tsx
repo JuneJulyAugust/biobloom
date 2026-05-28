@@ -7,7 +7,7 @@ import Page from '@/app/page'
 describe('practice flow', () => {
   it('reveals hints, accepts an answer, and shows explanation feedback', async () => {
     const user = userEvent.setup()
-    render(<Page />)
+    render(await Page())
 
     await user.selectOptions(screen.getByLabelText('Chapter'), 'ch15')
     await user.click(screen.getByRole('button', { name: /Show hint/ }))

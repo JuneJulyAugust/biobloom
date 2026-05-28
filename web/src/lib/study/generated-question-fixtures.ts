@@ -1416,23 +1416,8 @@ export const ch05AuthoredQuestions: StudyQuestion[] = [
     "id": "ch05-AQ017",
     "kind": "authored",
     "title": "ch05-AQ017: A table classifies three amino acid side chains",
-    "prompt": "A table classifies three amino acid side chains. Which residue is most likely to be buried inside a soluble protein? | Residue | Side-chain property | | --- | --- |",
+    "prompt": "A table classifies three amino acid side chains. Which residue is most likely to be buried inside a soluble protein? | Residue | Side-chain property | | --- | --- | | X | nonpolar | | Y | acidic | | Z | basic |",
     "choices": [
-      {
-        "id": "x",
-        "label": "X",
-        "text": "nonpolar"
-      },
-      {
-        "id": "y",
-        "label": "Y",
-        "text": "acidic"
-      },
-      {
-        "id": "z",
-        "label": "Z",
-        "text": "basic"
-      },
       {
         "id": "a",
         "label": "A",
@@ -4820,32 +4805,32 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "id": "2013-Q08",
     "kind": "official",
     "title": "2013 Q08: Below are the structures of five amino acids",
-    "prompt": "Below are the structures of five amino acids. Select the amino acid that would contribute most significantly to stability of the tertiary structure of a protein. | Choice | Structure | | ------ | ------------------------------------------------- |",
+    "prompt": "Below are the structures of five amino acids. Select the amino acid that would contribute most significantly to stability of the tertiary structure of a protein.",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "[Figure: Question 8 figure 1]"
+        "text": "Structure: [Figure: Question 8 figure 1]"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "[Figure: Question 8 figure 2]"
+        "text": "Structure: [Figure: Question 8 figure 2]"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "[Figure: Question 8 figure 3]"
+        "text": "Structure: [Figure: Question 8 figure 3]"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "[Figure: Question 8 figure 4]"
+        "text": "Structure: [Figure: Question 8 figure 4]"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "[Figure: Question 8 figure 5]"
+        "text": "Structure: [Figure: Question 8 figure 5]"
       }
     ],
     "correctChoiceIds": [
@@ -6060,32 +6045,32 @@ export const ch05OfficialQuestions: StudyQuestion[] = [
     "id": "2021-Q06",
     "kind": "official",
     "title": "2021 Q06: of the following amino acids is most likely to be found within, NOT on t",
-    "prompt": "Which of the following amino acids is most likely to be found within, NOT on the surface of, a soluble protein? | Choice | Amino Acid Structure | | :----: | :----------------------------------------- |",
+    "prompt": "Which of the following amino acids is most likely to be found within, NOT on the surface of, a soluble protein?",
     "choices": [
       {
         "id": "a",
         "label": "A",
-        "text": "[Figure: Choice A]"
+        "text": "Amino Acid Structure: [Figure: Choice A]"
       },
       {
         "id": "b",
         "label": "B",
-        "text": "[Figure: Choice B]"
+        "text": "Amino Acid Structure: [Figure: Choice B]"
       },
       {
         "id": "c",
         "label": "C",
-        "text": "[Figure: Choice C]"
+        "text": "Amino Acid Structure: [Figure: Choice C]"
       },
       {
         "id": "d",
         "label": "D",
-        "text": "[Figure: Choice D]"
+        "text": "Amino Acid Structure: [Figure: Choice D]"
       },
       {
         "id": "e",
         "label": "E",
-        "text": "[Figure: Choice E]"
+        "text": "Amino Acid Structure: [Figure: Choice E]"
       }
     ],
     "correctChoiceIds": [
@@ -10961,23 +10946,8 @@ export const ch15OfficialQuestions: StudyQuestion[] = [
     "id": "2013-Q40",
     "kind": "official",
     "title": "2013 Q40: You are studying the four genes E, F, G, H",
-    "prompt": "You are studying the four genes E, F, G, H. In the chart below, you will find the crossing over frequencies for each pair of genes. | | F | G | H | | --- | --- | --- | --- |",
+    "prompt": "You are studying the four genes E, F, G, H. In the chart below, you will find the crossing over frequencies for each pair of genes. | | F | G | H | | --- | --- | --- | --- | | E | 22 | 17 | 12 | | F | | 5 | 10 | | G | | | 5 | Which of the following expresses the gene sequence on the chromosome?",
     "choices": [
-      {
-        "id": "e",
-        "label": "E",
-        "text": "22 | 17 | 12"
-      },
-      {
-        "id": "f",
-        "label": "F",
-        "text": "| 5 | 10"
-      },
-      {
-        "id": "g",
-        "label": "G",
-        "text": "| | 5 Which of the following expresses the gene sequence on the chromosome?"
-      },
       {
         "id": "a",
         "label": "A",

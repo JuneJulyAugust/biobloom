@@ -7,7 +7,7 @@ import Page from '@/app/page'
 describe('student workflow', () => {
   it('keeps chapter selection compact and the active question central', async () => {
     const user = userEvent.setup()
-    render(<Page />)
+    render(await Page())
 
     expect(screen.getByRole('heading', { name: 'BioBloom' })).toBeInTheDocument()
     expect(screen.getByRole('navigation', { name: 'Question navigator' })).toBeInTheDocument()
@@ -29,7 +29,7 @@ describe('student workflow', () => {
 
   it('supports previous, next, and direct question jumping', async () => {
     const user = userEvent.setup()
-    render(<Page />)
+    render(await Page())
 
     await user.click(screen.getByRole('button', { name: /Next question/ }))
     expect(screen.getByText(/Question 2 of 67/)).toBeInTheDocument()
