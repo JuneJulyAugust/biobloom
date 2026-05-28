@@ -1963,7 +1963,7 @@
       "title": "Chapter 19 \u2014 Viruses"
     },
     "ch20": {
-      "authored_question_count": 0,
+      "authored_question_count": 30,
       "authored_question_dir": "ch20-dna-tools-and-biotechnology/authored-questions",
       "chapter": "ch20",
       "chapter_path": "ch20-dna-tools-and-biotechnology",
@@ -2069,8 +2069,8 @@
         "rule_application": 7
       },
       "recent_primary_secondary_count": 21,
-      "remaining_question_count": 30,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 30,
       "title": "Chapter 20 \u2014 DNA Tools and Biotechnology"
     },
@@ -5518,7 +5518,6 @@
     {
       "chapters": [
         "ch23",
-        "ch20",
         "ch18"
       ],
       "name": "high_demand"
@@ -5583,12 +5582,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 150,
+    "authored_question_count": 180,
     "chapter_count": 56,
-    "complete_chapter_count": 5,
+    "complete_chapter_count": 6,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 51,
-    "remaining_question_count": 826,
+    "not_started_chapter_count": 50,
+    "remaining_question_count": 796,
     "target_question_count": 976
   }
 }

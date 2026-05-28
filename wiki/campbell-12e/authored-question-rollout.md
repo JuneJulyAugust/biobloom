@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 5
+- Complete chapters: 6
 - In-progress chapters: 0
-- Not-started chapters: 51
-- Authored questions: 150
+- Not-started chapters: 50
+- Authored questions: 180
 - Target questions: 976
-- Remaining questions: 826
+- Remaining questions: 796
 
 ## Next Batches
 
-- **high_demand**: ch23, ch20, ch18
+- **high_demand**: ch23, ch18
 - **standard_demand**: ch45, ch06, ch35, ch54, ch27, ch43, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
@@ -23,7 +23,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
 | ch23 | not_started | 0 | 30 | 30 | high | 58 | 23 |
-| ch20 | not_started | 0 | 30 | 30 | high | 46 | 21 |
 | ch18 | not_started | 0 | 30 | 30 | high | 41 | 17 |
 | ch45 | not_started | 0 | 20 | 20 | standard | 49 | 11 |
 | ch06 | not_started | 0 | 20 | 20 | standard | 46 | 13 |
@@ -78,6 +77,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch42 | complete | 30 | 30 | 0 | high | 65 | 19 |
 | ch51 | complete | 30 | 30 | 0 | high | 58 | 19 |
 | ch15 | complete | 30 | 30 | 0 | high | 46 | 24 |
+| ch20 | complete | 30 | 30 | 0 | high | 46 | 21 |
 
 ## Concept Targets
 
@@ -403,6 +403,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch15-the-chromosomal-basis-of-inheritance/authored-questions`
+
+### ch20 - Chapter 20 — DNA Tools and Biotechnology
+
+- Authored: 30 / 30
+- Demand bucket: high
+- Authored directory: `ch20-dna-tools-and-biotechnology/authored-questions`
 
 ### ch42 - ch42-circulation-and-gas-exchange
 
