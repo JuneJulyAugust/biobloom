@@ -10,7 +10,8 @@ navigation fast.
 
 - The local pilot student is Cindy.
 - The local user id is `student-demo`.
-- The local role switcher stands in for authentication until real auth is added.
+- Local development uses a mock sign-in adapter. Cindy can sign in with `cindy`
+  or `cindy.cute.xu@gmail.com`.
 
 ## Core Invariants
 
@@ -27,12 +28,15 @@ navigation fast.
 ### 1. Start a Study Session
 
 1. Cindy opens the app.
-2. The app starts in the student workspace.
-3. Cindy sees chapter controls, question controls, and the first question.
+2. Cindy signs in with her local alias or email.
+3. The app opens Cindy's student workspace.
+4. Cindy sees chapter controls, question controls, and the first question.
 
 Acceptance criteria:
 
+- Study content is not visible before sign-in.
 - The active workspace is Cindy's student workspace.
+- The header shows Cindy is signed in.
 - The first loaded chapter shows authored and USABO question counts.
 - The question card is visible without scrolling past unrelated chapter cards.
 

@@ -71,18 +71,25 @@ psql postgres://localhost/biobloom_dev -c "select chapter_id, count(*) from ques
 
 ## Local Mock Users
 
-The local prototype uses a role switcher instead of real login.
+The local prototype uses a small sign-in form backed by seeded mock users. It is
+not production authentication, but it keeps the role boundary visible while local
+backend work continues.
 
 - Student: Cindy, `cindy.cute.xu@gmail.com`
 - Parent: Fang, `xufango@gmail.com`
 - Admin: Admin, `xufango@gmail.com`
 
-Alias matching for later local-auth work is case-insensitive. `Fang`, `fang`,
-`fAng`, `cindy`, and the emails above resolve to the expected mock user. The
-temporary alias list also accepts `xufango@gmai.com` for Fang.
+Alias matching is case-insensitive. `Fang`, `fang`, `fAng`, `cindy`, and the
+emails above resolve to local users. The temporary alias list also accepts
+`xufango@gmai.com` for Fang.
+
+Because Fang and Admin intentionally share `xufango@gmail.com`, that email opens
+a workspace chooser. Use `fang` to go straight to the parent dashboard and
+`admin` to go straight to the admin workspace.
 
 ## Current Study Flow
 
+- Sign in as Cindy, Fang, or Admin.
 - Select a chapter from the top chapter control.
 - Move through questions with Previous/Next, the number strip, or Jump to question.
 - Answer in the main question workspace.
@@ -90,8 +97,8 @@ temporary alias list also accepts `xufango@gmai.com` for Fang.
 - Submitted answers are persisted in local PostgreSQL when running `npm run dev:db`.
 - Reopening a submitted question shows the latest submitted answer and analysis.
 - Use Practice again to create another attempt without deleting history.
-- Switch to Fang to view parent progress.
-- Switch to Admin to clear local content and study tables for a clean test cycle.
+- Sign out and sign in as Fang to view parent progress.
+- Sign out and sign in as Admin to clear local content and study tables for a clean test cycle.
 
 ## Student End-to-End Tests
 
@@ -103,8 +110,10 @@ DATABASE_URL=postgres://localhost/biobloom_dev npm run e2e
 
 The test suite migrates the database, clears and re-imports ch05/ch15 content for
 each case, starts the built Next.js app on port `3100`, and drives the app as
-Cindy. Use cases are documented in
-`../docs/superpowers/specs/2026-05-28-student-role-use-cases.md`.
+Cindy, Fang, and Admin. Use cases are documented in:
+
+- `../docs/superpowers/specs/2026-05-28-student-role-use-cases.md`
+- `../docs/superpowers/specs/2026-05-28-parent-admin-use-cases.md`
 
 ## Current Fixture Content
 
@@ -116,8 +125,8 @@ Markdown:
 
 Run `npm run sync:mock-data` after changing source Markdown. The script regenerates
 `src/lib/study/generated-question-fixtures.ts` from authored-question Markdown and
-USABO question Markdown. Image and math rendering are still frontend work items;
-the current fixture preserves their Markdown text placeholders.
+USABO question Markdown. The app renders Markdown tables, figures, and math-ready
+notation through the shared Markdown renderer.
 
 ## Design Notes
 

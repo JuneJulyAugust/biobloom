@@ -3,11 +3,13 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
 import Page from '@/app/page'
+import { signInAs } from '@/test/sign-in'
 
 describe('student workflow', () => {
   it('keeps chapter selection compact and the active question central', async () => {
     const user = userEvent.setup()
     render(await Page())
+    await signInAs(user, 'cindy')
 
     expect(screen.getByRole('heading', { name: 'BioBloom' })).toBeInTheDocument()
     expect(screen.getByRole('navigation', { name: 'Question navigator' })).toBeInTheDocument()
@@ -30,6 +32,7 @@ describe('student workflow', () => {
   it('supports previous, next, and direct question jumping', async () => {
     const user = userEvent.setup()
     render(await Page())
+    await signInAs(user, 'cindy')
 
     await user.click(screen.getByRole('button', { name: /Next question/ }))
     expect(screen.getByText(/Question 2 of 67/)).toBeInTheDocument()

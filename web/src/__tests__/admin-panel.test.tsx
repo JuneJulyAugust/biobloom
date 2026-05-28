@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import { AppShell } from '@/components/app-shell'
+import { signInAs } from '@/test/sign-in'
 
 const fetchMock = vi.fn()
 
@@ -21,7 +22,7 @@ describe('admin panel', () => {
 
     render(<AppShell chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
 
-    await user.click(screen.getByRole('button', { name: 'Admin' }))
+    await signInAs(user, 'admin')
     await user.click(screen.getByRole('button', { name: /Clear local database/ }))
 
     expect(fetchMock).toHaveBeenCalledWith('/api/admin/reset', { method: 'POST' })

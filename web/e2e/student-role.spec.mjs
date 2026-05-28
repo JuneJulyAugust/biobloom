@@ -1,10 +1,12 @@
-import { execFileSync } from 'node:child_process'
-import { fileURLToPath } from 'node:url'
-
 import { expect, test } from '@playwright/test'
 
-const databaseUrl = process.env.DATABASE_URL ?? 'postgres://localhost/biobloom_dev'
-const webRoot = fileURLToPath(new URL('..', import.meta.url))
+import {
+  clearDatabase,
+  latestAttemptSummary,
+  migrateDatabase,
+  resetDatabase,
+} from './support/local-db.mjs'
+import { signInAs } from './support/local-auth.mjs'
 
 test.describe.configure({ mode: 'serial' })
 
@@ -22,6 +24,7 @@ test.afterAll(() => {
 
 test('student starts a session and chooses a chapter', async ({ page }) => {
   await page.goto('/')
+  await signInAs(page, 'cindy')
 
   await expect(page.getByRole('heading', { name: 'BioBloom' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
@@ -37,6 +40,7 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
 
 test('student navigates questions and reveals hints', async ({ page }) => {
   await page.goto('/')
+  await signInAs(page, 'cindy')
 
   await page.getByRole('button', { name: /Next question/ }).click()
   await expect(page.getByText('Question 2 of 67')).toBeVisible()
@@ -57,6 +61,7 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 
 test('student submits, revisits submitted state, and practices again', async ({ page }) => {
   await page.goto('/')
+  await signInAs(page, 'cindy')
   await page.getByLabel('Chapter').selectOption('ch15')
 
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
@@ -91,6 +96,7 @@ test('student submits, revisits submitted state, and practices again', async ({ 
 
 test('student submits a multi-answer question as a choice set', async ({ page }) => {
   await page.goto('/')
+  await signInAs(page, 'cindy')
   await page.getByLabel('Jump to question').selectOption('2010-Q25')
 
   await expect(page.getByText('Choose all that apply')).toBeVisible()
@@ -117,6 +123,7 @@ test('student submits a multi-answer question as a choice set', async ({ page })
 
 test('student studies table and figure questions rendered from Markdown', async ({ page }) => {
   await page.goto('/')
+  await signInAs(page, 'cindy')
   await page.getByLabel('Chapter').selectOption('ch15')
   await page.getByLabel('Jump to question').selectOption('2013-Q40')
 
@@ -146,76 +153,8 @@ test('student sees an empty content state after local tables are cleared', async
   clearDatabase()
 
   await page.goto('/')
+  await signInAs(page, 'cindy')
 
   await expect(page.getByRole('heading', { name: 'No study content loaded' })).toBeVisible()
   await expect(page.getByText(/Run migrations and import Markdown content/)).toBeVisible()
 })
-
-function migrateDatabase() {
-  runNpmScript('db:migrate')
-}
-
-function resetDatabase() {
-  runNpmScript('db:clear')
-  runNpmScript('db:import')
-}
-
-function clearDatabase() {
-  runNpmScript('db:clear')
-}
-
-function runNpmScript(script) {
-  execFileSync('npm', ['run', script], {
-    cwd: webRoot,
-    env: {
-      ...process.env,
-      DATABASE_URL: databaseUrl,
-    },
-    stdio: 'pipe',
-  })
-}
-
-async function latestAttemptSummary(questionId) {
-  const output = execFileSync(
-    'psql',
-    [
-      databaseUrl,
-      '-tA',
-      '-c',
-      `
-        select
-          json_build_object(
-            'attempts', count(*) over (),
-            'isCorrect', is_correct,
-            'selectedChoiceIds', selected_choice_ids
-          )
-        from question_attempts
-        where student_id = 'student-demo' and question_id = '${sqlString(questionId)}'
-        order by submitted_at desc, id desc
-        limit 1;
-      `,
-    ],
-    {
-      env: {
-        ...process.env,
-        DATABASE_URL: databaseUrl,
-      },
-      encoding: 'utf8',
-    },
-  )
-  const trimmedOutput = output.trim()
-
-  if (!trimmedOutput) {
-    return {
-      attempts: 0,
-      isCorrect: false,
-      selectedChoiceIds: [],
-    }
-  }
-
-  return JSON.parse(trimmedOutput)
-}
-
-function sqlString(value) {
-  return value.replaceAll("'", "''")
-}

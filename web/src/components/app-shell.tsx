@@ -1,12 +1,22 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useMemo, useSyncExternalStore } from 'react'
 
 import { AdminPanel } from '@/components/admin-panel'
+import { LocalLogin } from '@/components/local-login'
 import { ParentProgressPanel } from '@/components/parent-progress'
-import { RoleSwitcher } from '@/components/role-switcher'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
-import { mockSessions } from '@/lib/auth/mock-session'
+import {
+  clearLocalSessionId,
+  getLocalSessionServerSnapshot,
+  getLocalSessionSnapshot,
+  subscribeToLocalSession,
+  writeLocalSessionId,
+} from '@/lib/auth/local-session-store'
+import {
+  findMockSessionById,
+  type MockSession,
+} from '@/lib/auth/mock-session'
 import type { ParentProgress, ChapterDetail } from '@/lib/study/types'
 
 type AppShellProps = {
@@ -22,14 +32,38 @@ export function AppShell({
   initialQuestionId,
   parentProgress,
 }: AppShellProps) {
-  const [activeSession, setActiveSession] = useState(mockSessions[0])
+  const localSessionId = useSyncExternalStore(
+    subscribeToLocalSession,
+    getLocalSessionSnapshot,
+    getLocalSessionServerSnapshot,
+  )
+  const activeSession = useMemo(
+    () => (localSessionId ? findMockSessionById(localSessionId) ?? null : null),
+    [localSessionId],
+  )
   const activeParentProgress = useMemo(
     () => ({
       ...parentProgress,
-      parentId: activeSession.id,
+      parentId: activeSession?.id ?? parentProgress.parentId,
     }),
-    [activeSession.id, parentProgress],
+    [activeSession?.id, parentProgress],
   )
+
+  function handleLogin(session: MockSession) {
+    writeLocalSessionId(session.id)
+  }
+
+  function handleSignOut() {
+    clearLocalSessionId()
+  }
+
+  if (!activeSession) {
+    return (
+      <main className="appShell authShell">
+        <LocalLogin onLogin={handleLogin} />
+      </main>
+    )
+  }
 
   return (
     <main className="appShell">
@@ -38,11 +72,12 @@ export function AppShell({
           <h1>BioBloom</h1>
           <p>Local frontend prototype for chapter-first USABO preparation.</p>
         </div>
-        <RoleSwitcher
-          activeSession={activeSession}
-          onSelectSession={setActiveSession}
-          sessions={mockSessions}
-        />
+        <div className="sessionPanel" aria-label="Signed-in user">
+          <span>Signed in as {activeSession.displayName}</span>
+          <button className="secondaryAction compact" onClick={handleSignOut} type="button">
+            Sign out
+          </button>
+        </div>
       </header>
 
       {activeSession.role === 'admin' ? (

@@ -74,29 +74,108 @@ button {
   margin-top: 4px;
 }
 
-.roleSwitcher {
+.authShell {
+  align-items: center;
+  justify-content: center;
+}
+
+.authPanel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgb(35 36 34 / 5%);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 560px;
+  padding: 32px;
+  width: 100%;
+}
+
+.authPanel h1,
+.authPanel h2,
+.authPanel p {
+  margin: 0;
+}
+
+.authPanel h1 {
+  font-size: 36px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.authPanel > p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.authForm {
+  display: grid;
+  gap: 8px;
+}
+
+.authForm label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.authInputRow {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.authInputRow input {
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  min-width: 0;
+  padding: 10px 12px;
+}
+
+.workspaceChoices {
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.workspaceChoices h2 {
+  font-size: 22px;
+  font-weight: 620;
+  letter-spacing: 0;
+}
+
+.workspaceChoiceList {
+  display: grid;
+  gap: 10px;
+}
+
+.workspaceChoice {
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.workspaceChoice span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sessionPanel {
   align-items: center;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: 0 8px 24px rgb(35 36 34 / 5%);
   display: flex;
-  gap: 3px;
+  gap: 10px;
   padding: 4px;
 }
 
-.roleButton {
-  background: transparent;
-  border: 0;
-  border-radius: 9px;
+.sessionPanel span {
   color: var(--muted);
-  cursor: pointer;
-  padding: 8px 12px;
-}
-
-.roleButton.active {
-  background: var(--accent-soft);
-  color: var(--accent-strong);
+  padding-left: 8px;
 }
 
 .studyWorkspace {
@@ -747,8 +826,12 @@ button {
     flex-direction: column;
   }
 
-  .roleSwitcher {
+  .sessionPanel {
     width: fit-content;
+  }
+
+  .authInputRow {
+    grid-template-columns: 1fr;
   }
 
   .studyWorkspace {

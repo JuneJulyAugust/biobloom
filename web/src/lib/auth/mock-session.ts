@@ -8,6 +8,8 @@ export type MockSession = {
   aliases: string[]
 }
 
+export const localSessionStorageKey = 'biobloom.localSessionId'
+
 export const mockSessions: MockSession[] = [
   {
     id: 'student-demo',
@@ -32,9 +34,17 @@ export const mockSessions: MockSession[] = [
   },
 ]
 
+export function findMockSessionById(sessionId: string) {
+  return mockSessions.find((session) => session.id === sessionId)
+}
+
 export function findMockSessionByLogin(login: string) {
+  return findMockSessionsByLogin(login)[0]
+}
+
+export function findMockSessionsByLogin(login: string) {
   const normalizedLogin = login.trim().toLowerCase()
-  return mockSessions.find((session) =>
+  return mockSessions.filter((session) =>
     [session.displayName, session.email, ...session.aliases].some(
       (alias) => alias.toLowerCase() === normalizedLogin,
     ),

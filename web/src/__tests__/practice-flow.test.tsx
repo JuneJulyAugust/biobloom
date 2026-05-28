@@ -3,11 +3,13 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
 import Page from '@/app/page'
+import { signInAs } from '@/test/sign-in'
 
 describe('practice flow', () => {
   it('reveals hints, accepts an answer, and shows explanation feedback', async () => {
     const user = userEvent.setup()
     render(await Page())
+    await signInAs(user, 'cindy')
 
     await user.selectOptions(screen.getByLabelText('Chapter'), 'ch15')
     await user.click(screen.getByRole('button', { name: /Show hint/ }))

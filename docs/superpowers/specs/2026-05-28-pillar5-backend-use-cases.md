@@ -4,7 +4,7 @@ Status: Implementation guide for the local PostgreSQL backend milestone.
 
 ## Assumptions
 
-- Local development uses the mock role switcher until real authentication is added.
+- Local development uses a mock sign-in adapter until real authentication is added.
 - Cindy maps to `student-demo`; Fang maps to `parent-demo`; Admin maps to `admin-demo`.
 - The repository Markdown remains the authoring source of truth.
 - PostgreSQL is the local serving database.
@@ -15,12 +15,13 @@ Status: Implementation guide for the local PostgreSQL backend milestone.
 ### Student Practices a Question
 
 1. Cindy opens the app.
-2. Cindy selects a chapter and a question.
-3. The app renders the question prompt, answer choices, tables, and figures from database content.
-4. Cindy selects one or more choices.
-5. Cindy submits the answer.
-6. The backend records an immutable attempt with selected choices, correctness, and timestamp.
-7. The app shows the submitted state and the real analysis.
+2. Cindy signs in with her local alias or email.
+3. Cindy selects a chapter and a question.
+4. The app renders the question prompt, answer choices, tables, and figures from database content.
+5. Cindy selects one or more choices.
+6. Cindy submits the answer.
+7. The backend records an immutable attempt with selected choices, correctness, and timestamp.
+8. The app shows the submitted state and the real analysis.
 
 Expected behavior:
 
@@ -42,7 +43,7 @@ Expected behavior:
 
 ### Parent Reviews Progress
 
-1. Fang opens the parent view.
+1. Fang signs in to the parent view.
 2. The app summarizes Cindy's progress by chapter.
 3. Fang sees answered totals and wrong-question queue counts.
 4. Fang sees weak concepts derived from the latest incorrect attempts.
@@ -55,7 +56,7 @@ Expected behavior:
 
 ### Admin Clears Local Data
 
-1. Admin opens the admin view.
+1. Admin signs in to the admin view.
 2. Admin clicks the reset action.
 3. The backend clears imported content tables and study progress tables.
 4. The app reports that the local database is empty.
@@ -89,11 +90,12 @@ Included now:
 - Student attempt persistence for the local Cindy profile.
 - Parent progress derived from attempts.
 - Admin reset endpoint and local admin panel.
+- Mock local sign-in for Cindy, Fang, and Admin.
 
 Deferred:
 
 - Real authentication.
-- Authorization checks beyond local mock role intent.
+- Server-enforced authorization checks beyond local mock role intent.
 - Hosted private asset storage.
 - Full math rendering validation across every source file.
 - Longitudinal analytics dashboards.
