@@ -185,9 +185,72 @@ parent. **Do not scale** until the format and depth are approved.
 
 ---
 
+## Task 3: Pilot Essentials quick-reference sheet (ch06)
+
+Companion artifact (spec §7): a one-page, formula-first distillation of a chapter,
+the antidote to Campbell's "text flood." Pilot on **ch06** (the pilot chapter) for
+review before scaling to other chapters.
+
+**Files:**
+- Create: `wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md`
+
+- [ ] **Step 1: Distill from the ch06 concept pages**
+
+Read `wiki/campbell-12e/ch06-a-tour-of-the-cell/concepts/*.md` and pull only the
+must-know items. No prose derivation — formula-first.
+
+- [ ] **Step 2: Write the sheet**
+
+```markdown
+---
+type: essentials
+chapter: ch06
+title: "Chapter 6 Essentials — A Tour of the Cell"
+---
+
+# Chapter 6 Essentials — A Tour of the Cell
+
+## Must-know terms
+- **<term>** — <one-line definition> (book_page N)
+...
+
+## Key rules
+- <usable principle, one line> (book_page N)
+...
+
+## Processes at a glance
+- <ordered steps, no prose> (book_page N)
+
+## Common traps
+- <misconception to avoid>
+```
+
+Keep it to roughly one screen. Define every term in plain language; cite `book_page`.
+
+- [ ] **Step 3: Verify book_page citations exist in the concept layer**
+
+```bash
+grep -c 'book_page' wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md
+```
+Expected: > 0; spot-check a couple against the concept pages.
+
+- [ ] **Step 4: Commit**
+
+```bash
+git add wiki/campbell-12e/ch06-a-tour-of-the-cell/essentials.md
+git commit -m "feat(pillar3): pilot Essentials quick-reference sheet for ch06"
+```
+
+Present alongside the analysis pilot for parent review. Scale to other chapters only
+after approval.
+
+---
+
 ## Notes / deferred
 
-- **Scaling:** after pilot approval — even pass over all 1082 tagged questions,
-  chapter by chapter, same format, resumable via the log.
-- **Flashcards:** pillar 4. The Key-terms block is authored to be harvestable into
-  flashcards then.
+- **Scaling analyses:** after pilot approval — even pass over all 1082 tagged
+  questions, chapter by chapter, same format, resumable via the log.
+- **Scaling Essentials:** after ch06 approval — one `essentials.md` per chapter,
+  same format.
+- **Flashcards:** pillar 4. The "What you need to know" blocks and Essentials sheets
+  are authored to be harvestable into flashcards then.
