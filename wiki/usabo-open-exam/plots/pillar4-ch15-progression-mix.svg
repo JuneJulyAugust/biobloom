@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:18px;font-weight:700}.label{fill:#222}.value{fill:#222}</style>
+<text class="title" x="20" y="30">ch15 progression mix</text>
+<text class="label" x="20" y="72">bridge_reasoning</text>
+<rect x="260" y="56" width="620" height="18" fill="#4f6f9f" />
+<text class="value" x="886" y="70">8</text>
+<text class="label" x="20" y="98">rule_application</text>
+<rect x="260" y="82" width="620" height="18" fill="#4f6f9f" />
+<text class="value" x="886" y="96">8</text>
+<text class="label" x="20" y="124">misconception_repair</text>
+<rect x="260" y="108" width="465" height="18" fill="#4f6f9f" />
+<text class="value" x="731" y="122">6</text>
+<text class="label" x="20" y="150">foundation_recall</text>
+<rect x="260" y="134" width="387" height="18" fill="#4f6f9f" />
+<text class="value" x="653" y="148">5</text>
+<text class="label" x="20" y="176">quantitative</text>
+<rect x="260" y="160" width="155" height="18" fill="#4f6f9f" />
+<text class="value" x="421" y="174">2</text>
+<text class="label" x="20" y="202">data_figure</text>
+<rect x="260" y="186" width="77" height="18" fill="#4f6f9f" />
+<text class="value" x="343" y="200">1</text>
+</svg>

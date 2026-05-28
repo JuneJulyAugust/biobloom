@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:18px;font-weight:700}.label{fill:#222}.value{fill:#222}</style>
+<text class="title" x="20" y="30">ch15 concept demand</text>
+<text class="label" x="20" y="72">sex-linked-inheritance</text>
+<rect x="260" y="56" width="620" height="18" fill="#4f6f9f" />
+<text class="value" x="886" y="70">10</text>
+<text class="label" x="20" y="98">chromosome-alterations</text>
+<rect x="260" y="82" width="372" height="18" fill="#4f6f9f" />
+<text class="value" x="638" y="96">6</text>
+<text class="label" x="20" y="124">linkage-and-recombination</text>
+<rect x="260" y="108" width="372" height="18" fill="#4f6f9f" />
+<text class="value" x="638" y="122">6</text>
+<text class="label" x="20" y="150">nonmendelian-inheritance</text>
+<rect x="260" y="134" width="186" height="18" fill="#4f6f9f" />
+<text class="value" x="452" y="148">3</text>
+<text class="label" x="20" y="176">sex-determination-systems</text>
+<rect x="260" y="160" width="124" height="18" fill="#4f6f9f" />
+<text class="value" x="390" y="174">2</text>
+<text class="label" x="20" y="202">x-inactivation</text>
+<rect x="260" y="186" width="124" height="18" fill="#4f6f9f" />
+<text class="value" x="390" y="200">2</text>
+<text class="label" x="20" y="228">chromosome-theory-of-inheritance</text>
+<rect x="260" y="212" width="62" height="18" fill="#4f6f9f" />
+<text class="value" x="328" y="226">1</text>
+</svg>

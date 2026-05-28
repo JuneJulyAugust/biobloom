@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="738" viewBox="0 0 960 738">
+<style>text{font-family:Arial,sans-serif;font-size:12px}.title{font-size:18px;font-weight:700}.label{fill:#222}.value{fill:#222}</style>
+<text class="title" x="20" y="30">Primary + secondary chapter distribution</text>
+<text class="label" x="20" y="72">ch05</text>
+<rect x="260" y="56" width="620" height="18" fill="#4f6f9f" />
+<text class="value" x="886" y="70">76</text>
+<text class="label" x="20" y="98">ch14</text>
+<rect x="260" y="82" width="538" height="18" fill="#4f6f9f" />
+<text class="value" x="804" y="96">66</text>
+<text class="label" x="20" y="124">ch42</text>
+<rect x="260" y="108" width="530" height="18" fill="#4f6f9f" />
+<text class="value" x="796" y="122">65</text>
+<text class="label" x="20" y="150">ch23</text>
+<rect x="260" y="134" width="473" height="18" fill="#4f6f9f" />
+<text class="value" x="739" y="148">58</text>
+<text class="label" x="20" y="176">ch51</text>
+<rect x="260" y="160" width="473" height="18" fill="#4f6f9f" />
+<text class="value" x="739" y="174">58</text>
+<text class="label" x="20" y="202">ch45</text>
+<rect x="260" y="186" width="399" height="18" fill="#4f6f9f" />
+<text class="value" x="665" y="200">49</text>
+<text class="label" x="20" y="228">ch06</text>
+<rect x="260" y="212" width="375" height="18" fill="#4f6f9f" />
+<text class="value" x="641" y="226">46</text>
+<text class="label" x="20" y="254">ch15</text>
+<rect x="260" y="238" width="375" height="18" fill="#4f6f9f" />
+<text class="value" x="641" y="252">46</text>
+<text class="label" x="20" y="280">ch20</text>
+<rect x="260" y="264" width="375" height="18" fill="#4f6f9f" />
+<text class="value" x="641" y="278">46</text>
+<text class="label" x="20" y="306">ch35</text>
+<rect x="260" y="290" width="367" height="18" fill="#4f6f9f" />
+<text class="value" x="633" y="304">45</text>
+<text class="label" x="20" y="332">ch54</text>
+<rect x="260" y="316" width="342" height="18" fill="#4f6f9f" />
+<text class="value" x="608" y="330">42</text>
+<text class="label" x="20" y="358">ch18</text>
+<rect x="260" y="342" width="334" height="18" fill="#4f6f9f" />
+<text class="value" x="600" y="356">41</text>
+<text class="label" x="20" y="384">ch27</text>
+<rect x="260" y="368" width="334" height="18" fill="#4f6f9f" />
+<text class="value" x="600" y="382">41</text>
+<text class="label" x="20" y="410">ch43</text>
+<rect x="260" y="394" width="334" height="18" fill="#4f6f9f" />
+<text class="value" x="600" y="408">41</text>
+<text class="label" x="20" y="436">ch10</text>
+<rect x="260" y="420" width="318" height="18" fill="#4f6f9f" />
+<text class="value" x="584" y="434">39</text>
+<text class="label" x="20" y="462">ch36</text>
+<rect x="260" y="446" width="318" height="18" fill="#4f6f9f" />
+<text class="value" x="584" y="460">39</text>
+<text class="label" x="20" y="488">ch07</text>
+<rect x="260" y="472" width="310" height="18" fill="#4f6f9f" />
+<text class="value" x="576" y="486">38</text>
+<text class="label" x="20" y="514">ch09</text>
+<rect x="260" y="498" width="301" height="18" fill="#4f6f9f" />
+<text class="value" x="567" y="512">37</text>
+<text class="label" x="20" y="540">ch16</text>
+<rect x="260" y="524" width="301" height="18" fill="#4f6f9f" />
+<text class="value" x="567" y="538">37</text>
+<text class="label" x="20" y="566">ch44</text>
+<rect x="260" y="550" width="301" height="18" fill="#4f6f9f" />
+<text class="value" x="567" y="564">37</text>
+<text class="label" x="20" y="592">ch48</text>
+<rect x="260" y="576" width="285" height="18" fill="#4f6f9f" />
+<text class="value" x="551" y="590">35</text>
+<text class="label" x="20" y="618">ch17</text>
+<rect x="260" y="602" width="277" height="18" fill="#4f6f9f" />
+<text class="value" x="543" y="616">34</text>
+<text class="label" x="20" y="644">ch41</text>
+<rect x="260" y="628" width="277" height="18" fill="#4f6f9f" />
+<text class="value" x="543" y="642">34</text>
+<text class="label" x="20" y="670">ch39</text>
+<rect x="260" y="654" width="269" height="18" fill="#4f6f9f" />
+<text class="value" x="535" y="668">33</text>
+<text class="label" x="20" y="696">ch38</text>
+<rect x="260" y="680" width="252" height="18" fill="#4f6f9f" />
+<text class="value" x="518" y="694">31</text>
+</svg>

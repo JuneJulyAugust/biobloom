@@ -20,6 +20,7 @@ dependencies = [
 [project.scripts]
 usabo-validate-markdown = "biobloom.usabo_markdown_validation:main"
 usabo-generate-question-wiki = "biobloom.usabo_question_wiki:main"
+usabo-pillar4-demand = "biobloom.pillar4_chapter_demand:main"
 campbell-ocr = "biobloom.campbell_ocr_pipeline:main"
 
 [project.optional-dependencies]
