@@ -83,8 +83,14 @@ git push origin main
 
 *(Do not start until the Q01-Q20 pilot is reviewed.)*
 
-- [ ] **Step 1: Choose the scaling method**
+- [x] **Step 1: Choose the scaling method**
 Prefer a year-by-year pass with a verification checkpoint after each year. Use subagents only when the platform supports strong review and the parent approves the style; otherwise execute inline in small batches.
 
-- [ ] **Step 2: Run the same rubric checks**
+- [x] **Step 2: Run the same rubric checks**
 Every scaled batch must preserve official text, include `### Core rule`, include `### Why this question is hard`, retain five-step reasoning, and pass whitespace/link checks before commit.
+
+**Completion note (2026-05-28):** Applied the rubric-first enhancement to the remaining
+1062 analyses with a parser-assisted pass. The pass inserted `### Core rule` after
+plain-words decoding, inserted `### Why this question is hard` after active recall,
+kept official question text untouched, and standardized detected official-key caveat
+phrasing.

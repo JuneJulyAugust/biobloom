@@ -88,8 +88,8 @@ doesn't.
 - ...
 
 ### Word roots / memory hooks
-*Short etymology hooks and vivid, sticky memory hooks (mnemonics, visual analogies) for every complex term.*
-- **Nucleolus** — Latin for "little nucleus" (*-olus* = small). *Memory hook: The "little nucleus" is a tiny factory inside the big nucleus, printing out ribosome parts.*
+*Short etymology hooks and calm, sticky memory hooks (roots, simple images, or concise mnemonics) for every complex term.*
+- **Nucleolus** — Latin for "little nucleus" (*-olus* = small). *Memory hook: The nucleolus is the ribosome-assembly region inside the nucleus.*
 - **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule." *Memory hook: Mitochondria thread energy through the cell by making ATP.*
 - **Peroxisome** — "peroxide body" (*-some* = body). *Memory hook: Peroxisomes handle peroxide and other reactive molecules.*
 
