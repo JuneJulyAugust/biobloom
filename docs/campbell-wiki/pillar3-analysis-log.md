@@ -10,15 +10,17 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 ## Status
 | Batch | Status | Notes |
 | --- | --- | --- |
-| 2024 Q1–Q10 (pilot) | done | full self-contained format; awaiting parent review |
+| 2024 Q1–Q10 (pilot) | done | full self-contained format |
+| 2024 Q11–Q50 (year pass) | done | continued pilot format; flagged likely key/text issues in Q26, Q27, Q33, Q34 |
 | ch06 Essentials sheet (pilot) | done | `wiki/campbell-12e/ch06-.../essentials.md` |
-| scale (after review) | blocked | even pass, chapter-by-chapter |
+| 2023 year pass | next | continue year-by-year with the same template and key-quality checks |
 
-**Next action:** parent reviews 2024 Q1–Q10 + ch06 essentials. On approval, scale
-analyses chapter-by-chapter and add an essentials.md per chapter.
+**Next action:** run the same year-pass workflow on 2023 questions, preserving
+the 2024 analysis template and flagging apparent key/text conflicts inline.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.
 - **Formula-first**: hand over the rule/definition, don't derive (she's lost in textbook prose).
 - Self-contained: define every term in stem/options inline.
 - Tone: clear, concise, accurate.
+- If an official key or stem appears inconsistent with the biological rule, keep the official key visible but flag the issue directly in the analysis.
