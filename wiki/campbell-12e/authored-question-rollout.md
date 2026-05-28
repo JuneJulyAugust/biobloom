@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 10
+- Complete chapters: 11
 - In-progress chapters: 0
-- Not-started chapters: 46
-- Authored questions: 280
+- Not-started chapters: 45
+- Authored questions: 300
 - Target questions: 976
-- Remaining questions: 696
+- Remaining questions: 676
 
 ## Next Batches
 
-- **standard_demand**: ch35, ch54, ch27, ch43, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch35, ch54, ch27, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
@@ -24,7 +24,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch35 | not_started | 0 | 20 | 20 | standard | 45 | 13 |
 | ch54 | not_started | 0 | 20 | 20 | standard | 42 | 11 |
 | ch27 | not_started | 0 | 20 | 20 | standard | 41 | 13 |
-| ch43 | not_started | 0 | 20 | 20 | standard | 41 | 21 |
 | ch10 | not_started | 0 | 20 | 20 | standard | 39 | 7 |
 | ch36 | not_started | 0 | 20 | 20 | standard | 39 | 16 |
 | ch07 | not_started | 0 | 20 | 20 | standard | 38 | 5 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch18 | complete | 30 | 30 | 0 | high | 41 | 17 |
 | ch45 | complete | 20 | 20 | 0 | standard | 49 | 11 |
 | ch06 | complete | 20 | 20 | 0 | standard | 46 | 13 |
+| ch43 | complete | 20 | 20 | 0 | standard | 41 | 21 |
 
 ## Concept Targets
 
@@ -432,6 +432,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch42-circulation-and-gas-exchange/authored-questions`
+
+### ch43 - Chapter 43: The Immune System
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch43-the-immune-system/authored-questions`
 
 ### ch45 - ch45-hormones-and-the-endocrine-system
 
