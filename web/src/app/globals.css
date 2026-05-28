@@ -201,7 +201,7 @@ button {
   align-items: end;
   display: grid;
   gap: 12px;
-  grid-template-columns: minmax(240px, 0.8fr) minmax(280px, 1.2fr) auto;
+  grid-template-columns: minmax(220px, 0.7fr) minmax(300px, 1.3fr) auto auto;
   padding: 14px;
   width: 100%;
 }

@@ -103,6 +103,7 @@ export function StudentStudyWorkspace({
   const selectedQuestionIndex = questions.findIndex((question) => question.id === selectedQuestion?.id)
   const authoredCount = selectedChapter?.authoredQuestions.length ?? 0
   const officialCount = selectedChapter?.officialQuestions.length ?? 0
+  const submittedCount = questions.filter((question) => attemptsByQuestionId[question.id]).length
 
   if (!chapters.length || !selectedChapter || !selectedQuestion) {
     return (
@@ -174,6 +175,13 @@ export function StudentStudyWorkspace({
             ))}
           </select>
         </label>
+
+        <div className="controlSummary" aria-label="Chapter progress">
+          <strong>
+            {submittedCount} / {questions.length}
+          </strong>
+          <span>submitted / total</span>
+        </div>
 
         <div className="controlSummary" aria-label="Question set summary">
           <strong>{questions.length}</strong>
@@ -346,7 +354,7 @@ function QuestionPracticeCard({
 
       <div className="questionHeader">
         <div>
-          <h2 id="active-question-title">{question.title}</h2>
+          <h2 id="active-question-title">{question.id}</h2>
           <MarkdownContent markdown={question.promptMarkdown} />
         </div>
         <div className="difficultyPill">

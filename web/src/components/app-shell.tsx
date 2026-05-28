@@ -70,7 +70,6 @@ export function AppShell({
       <header className="topBar">
         <div>
           <h1>BioBloom</h1>
-          <p>Local frontend prototype for chapter-first USABO preparation.</p>
         </div>
         <div className="sessionPanel" aria-label="Signed-in user">
           <span>Signed in as {activeSession.displayName}</span>

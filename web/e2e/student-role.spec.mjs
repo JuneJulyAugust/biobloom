@@ -28,12 +28,16 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
 
   await expect(page.getByRole('heading', { name: 'BioBloom' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
+  await expect(page.getByText('Local frontend prototype for chapter-first USABO preparation.')).toHaveCount(0)
   await expect(page.getByText('Question 1 of 67')).toBeVisible()
+  await expect(page.getByLabel('Chapter progress')).toContainText('0 / 67')
+  await expect(page.getByLabel('Chapter progress')).toContainText('submitted / total')
   await expect(page.getByLabel('Question set summary')).toContainText('30 authored, 37 USABO')
 
-  await page.getByLabel('Chapter').selectOption('ch15')
+  await page.locator('#chapter-select').selectOption('ch15')
 
   await expect(page.getByText('Question 1 of 69')).toBeVisible()
+  await expect(page.getByLabel('Chapter progress')).toContainText('0 / 69')
   await expect(page.getByRole('heading', { name: /ch15-AQ001/ })).toBeVisible()
   await expect(page.getByRole('button', { name: /USABO question 31/ })).toBeVisible()
 })
@@ -50,10 +54,16 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 
   await page.getByLabel('Jump to question').selectOption('2010-Q01')
 
-  await expect(page.getByRole('heading', { name: /2010 Q01/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '2010-Q01' })).toBeVisible()
   await expect(page.getByText('Choose all that apply')).toBeVisible()
   await expect(page.getByRole('checkbox')).toHaveCount(5)
 
+  await page.getByLabel('Jump to question').selectOption('ch05-AQ006')
+
+  await expect(page.getByRole('heading', { name: 'ch05-AQ006' })).toBeVisible()
+  await expect(page.getByText('Which protein would definitely lack quaternary structure?')).toBeVisible()
+
+  await page.getByLabel('Jump to question').selectOption('2010-Q01')
   await page.getByRole('button', { name: /Show hint/ }).click()
 
   await expect(page.getByText('Orient')).toBeVisible()
@@ -62,12 +72,13 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 test('student submits, revisits submitted state, and practices again', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
-  await page.getByLabel('Chapter').selectOption('ch15')
+  await page.locator('#chapter-select').selectOption('ch15')
 
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
 
   await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByLabel('Chapter progress')).toContainText('1 / 69')
   await expect(page.getByRole('radio', { name: /Affected males always transmit/ })).toBeDisabled()
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 1,
@@ -124,7 +135,7 @@ test('student submits a multi-answer question as a choice set', async ({ page })
 test('student studies table and figure questions rendered from Markdown', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
-  await page.getByLabel('Chapter').selectOption('ch15')
+  await page.locator('#chapter-select').selectOption('ch15')
   await page.getByLabel('Jump to question').selectOption('2013-Q40')
 
   const table = page.getByRole('table')
@@ -132,7 +143,7 @@ test('student studies table and figure questions rendered from Markdown', async 
   await expect(page.getByRole('radio', { name: /EFHG/ })).toBeVisible()
   await expect(page.getByRole('radio')).toHaveCount(5)
 
-  await page.getByLabel('Chapter').selectOption('ch05')
+  await page.locator('#chapter-select').selectOption('ch05')
   await page.getByLabel('Jump to question').selectOption('2013-Q08')
 
   const figure = page.getByRole('img', { name: 'Question 8 figure 1' })
