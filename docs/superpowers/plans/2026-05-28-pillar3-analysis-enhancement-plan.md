@@ -2,41 +2,89 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Enhance the existing analyses for all 1082 questions with broader concept coverage, vivid memory hooks, conversational clarity, explicit reasoning paths, and verified textbook references.
+**Goal:** Upgrade the existing analyses with a rubric-first quality pass: preserve official question fidelity, keep the teaching self-contained, add a crisp learner-facing core rule, train the exam-skill trap, and avoid noisy or gimmicky explanations.
 
-**Architecture:** Same as the initial pass, but applying the enhanced spec. The parent agent will direct a subagent (or use a script) to rewrite the `## Analysis` sections.
+**Architecture:** Do not bulk rewrite blindly. First run a hand-reviewed 2024 Q01-Q20 pilot that defines the new enhancement standard, then scale only after parent review. The analysis stays on each question page; the log records pilot status and recurring conventions.
 
-**Spec:** [2026-05-27-pillar3-per-question-analysis-design.md](../specs/2026-05-27-pillar3-per-question-analysis-design.md) (Updated 2026-05-28)
+**Spec:** [2026-05-27-pillar3-per-question-analysis-design.md](../specs/2026-05-27-pillar3-per-question-analysis-design.md) (updated 2026-05-28)
 
 ---
 
-## Task 1: Re-Pilot 2024 Q01–Q10
+## Quality Rubric For Enhanced Analyses
+
+Each enhanced question should pass this checklist:
+
+- Official question text, heading number, options, and checkbox syntax are unchanged.
+- `### In plain words` decodes the task before teaching biology.
+- `### Core rule` gives one formula-first sentence or short bullet that tells the learner exactly what rule solves the question.
+- `### What you need to know` defines the stem terms, answer-choice terms, hidden tested concepts, `Broader Concept:`, and `Rule:`.
+- `### Word roots / memory hooks` gives roots or calm hooks for technical words; avoid jokes, brand-like hooks, or hooks that distract from the biology.
+- `### Why this question is hard` names the exam trap in one sentence: negation, route tracing, Roman numerals, vocabulary bait, exception handling, quantitative conversion, image interpretation, timing, or mechanism ordering.
+- `### Reasoning walkthrough` keeps the explicit five-step structure: deconstruct, principle, options/statements, pitfalls, conclude.
+- `### Answer` explains the keyed answer and every distractor or Roman-numeral statement.
+- Official-key problems use a consistent `**Official-key caveat:**` sentence instead of hiding uncertainty.
+- `### Read more` citations are tied to the fact taught, not merely the chapter.
+
+---
+
+## Task 1: Rubric-First 2024 Q01-Q20 Pilot
 
 **Files:**
-- Modify: `wiki/usabo-open-exam/questions/2024/Q01.md` … `Q10.md`
+- Modify: `wiki/usabo-open-exam/questions/2024/Q01.md` ... `Q20.md`
+- Modify: `docs/campbell-wiki/pillar3-analysis-log.md`
+- Modify: `docs/superpowers/plans/2026-05-28-pillar3-analysis-enhancement-plan.md`
 
-- [ ] **Step 1: Re-analyze using the new spec**
-Read the existing `## Analysis` and rewrite it to explicitly include:
-- `Broader Concept:` alongside the `Rule:`.
-- Vivid, associative memory hooks in the `Word roots / memory hooks` section.
-- Conversational, simple language.
-- Explicit `1. Deconstruct the stem`, `2. Identify the biological principle`, `3. Evaluate the options`, `4. Identify pitfalls`, `5. Conclude` steps in the reasoning walkthrough.
-- Verification that `book_page` citations actually contain the stated facts.
+- [ ] **Step 1: Preserve official text fidelity**
+Before editing an analysis, confirm that `## Official Question Text`, the `### N.` heading, and checkbox options match the source block. Do not revise official wording even when it has awkward spacing or typos.
 
-- [ ] **Step 2: Commit and Stop for Review**
+- [ ] **Step 2: Add the learner-facing core rule**
+For each Q01-Q20 analysis, insert `### Core rule` after `### In plain words`. The core rule should be one sentence or two short bullets. It must be specific enough to solve the question without reading the whole explanation.
+
+- [ ] **Step 3: Add the exam-skill trap line**
+For each Q01-Q20 analysis, insert `### Why this question is hard` after `### Try it yourself`. Keep it short and specific to the question. This is not another biology paragraph; it names the thinking failure the question is designed to exploit.
+
+- [ ] **Step 4: Tighten hooks and caveats**
+Review Q01-Q20 for gimmicky hooks, misleading analogies, overconfident official-key treatment, and missing hidden concepts. Replace distracting hooks with calm roots or simple images. Use `**Official-key caveat:**` where the answer key is biologically context-dependent.
+
+- [ ] **Step 5: Update the log**
+Update `docs/campbell-wiki/pillar3-analysis-log.md` to mark the 2024 Q01-Q20 rubric-first pilot done and record the new conventions:
+- core rule after plain-words decoding
+- why-hard line after active recall
+- calm hooks over cute hooks
+- explicit official-key caveats
+
+- [ ] **Step 6: Verify the pilot**
+
 ```bash
-git add wiki/usabo-open-exam/questions/2024/Q0[1-9].md wiki/usabo-open-exam/questions/2024/Q10.md
-git commit -m "feat(pillar3): enhanced 2024 Q1-Q10 pilot with broader coverage and deeper reasoning"
+for n in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20; do
+  f=wiki/usabo-open-exam/questions/2024/Q$n.md
+  grep -q '^## Official Question Text' "$f" || echo "MISSING official text $n"
+  grep -q '^### Core rule' "$f" || echo "MISSING core rule $n"
+  grep -q '^### Why this question is hard' "$f" || echo "MISSING why-hard $n"
+  grep -q '^### Reasoning walkthrough' "$f" || echo "MISSING reasoning $n"
+  grep -q '^### Answer' "$f" || echo "MISSING answer $n"
+done
+git diff --check
 ```
-Present to the parent.
+
+Expected: no output from the loop and no output from `git diff --check`.
+
+- [ ] **Step 7: Commit and push**
+
+```bash
+git add docs/superpowers/plans/2026-05-28-pillar3-analysis-enhancement-plan.md docs/campbell-wiki/pillar3-analysis-log.md wiki/usabo-open-exam/questions/2024/Q{01..20}.md
+git commit -m "feat(pillar3): pilot rubric-first 2024 analysis enhancements"
+git push origin main
+```
 
 ---
 
-## Task 2: Scale Enhancement to All 1082 Questions
+## Task 2: Scale Enhancement After Parent Review
 
-*(To be executed only after Task 1 pilot is approved.)*
+*(Do not start until the Q01-Q20 pilot is reviewed.)*
 
-- [ ] **Step 1: Orchestrate bulk processing**
-Use Python script orchestrating the LLM, or chunk into batches via subagents (e.g., one year per subagent task).
-- [ ] **Step 2: Verify and Commit**
-Verify format consistency via `grep` for the new headers (`Broader Concept:`, `Deconstruct the stem:`, etc.).
+- [ ] **Step 1: Choose the scaling method**
+Prefer a year-by-year pass with a verification checkpoint after each year. Use subagents only when the platform supports strong review and the parent approves the style; otherwise execute inline in small batches.
+
+- [ ] **Step 2: Run the same rubric checks**
+Every scaled batch must preserve official text, include `### Core rule`, include `### Why this question is hard`, retain five-step reasoning, and pass whitespace/link checks before commit.

@@ -11,6 +11,7 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | Batch | Status | Notes |
 | --- | --- | --- |
 | 2024 Q1–Q10 (pilot) | done | full self-contained format |
+| 2024 Q1–Q20 (rubric-first enhancement pilot) | done | added Core rule and Why this question is hard sections; toned hooks; standardized official-key caveat wording |
 | 2024 Q11–Q50 (year pass) | done | continued pilot format; flagged likely key/text issues in Q26, Q27, Q33, Q34 |
 | Essentials sheets (all Campbell chapters) | done | 56 chapter quick references at `wiki/campbell-12e/ch*/essentials.md`; ch06 pilot preserved |
 | 2023 Q1-Q10 | done | pilot completed and verified |
@@ -41,7 +42,10 @@ needs hand-tuned wording beyond the concept-page extraction.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.
+- Add **Core rule** immediately after plain-words decoding — one crisp rule that solves the question.
 - **Formula-first**: hand over the rule/definition, don't derive (she's lost in textbook prose).
 - Self-contained: define every term in stem/options inline.
+- Add **Why this question is hard** after active recall — name the exam trap in one sentence.
+- Prefer calm word roots and direct memory hooks over cute or brand-like hooks.
 - Tone: clear, concise, accurate.
-- If an official key or stem appears inconsistent with the biological rule, keep the official key visible but flag the issue directly in the analysis.
+- If an official key or stem appears inconsistent with the biological rule, keep the official key visible and use an explicit **Official-key caveat** sentence.
