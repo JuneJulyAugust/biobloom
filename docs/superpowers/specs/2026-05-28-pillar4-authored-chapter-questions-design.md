@@ -62,13 +62,20 @@ The data phase produces a structured data artifact plus a human-readable report
 before any question authoring:
 
 ```text
+wiki/usabo-open-exam/plots/pillar4-primary-chapter-distribution.svg
+wiki/usabo-open-exam/plots/pillar4-primary-secondary-distribution.svg
+wiki/usabo-open-exam/plots/pillar4-recent-distribution.svg
+wiki/usabo-open-exam/plots/pillar4-ch15-concept-demand.svg
+wiki/usabo-open-exam/plots/pillar4-ch15-bridge-coverage.svg
+wiki/usabo-open-exam/plots/pillar4-ch15-progression-mix.svg
 wiki/usabo-open-exam/pillar4-chapter-demand.json
 wiki/usabo-open-exam/pillar4-chapter-demand.md
 ```
 
 The JSON file is the canonical machine-readable artifact for downstream authoring
-agents and scripts. The Markdown report is for human review and must be generated
-from the same in-memory data so the two artifacts cannot drift.
+agents and scripts. The Markdown report is for human review and must include both
+tables and plots, generated from the same in-memory data so the artifacts cannot
+drift.
 
 The report uses the existing source of truth:
 
@@ -96,6 +103,18 @@ The report must include:
 - **Reasoning-skill profile:** per chapter, count data/figure, experimental,
   quantitative, multi-statement, elimination, and negation patterns when available.
 - **Recommended authored-question allocation:** per chapter and per concept.
+
+The Markdown report must include embedded SVG plots for the main comparisons:
+
+- primary chapter distribution,
+- primary+secondary chapter distribution,
+- recent primary+secondary chapter distribution,
+- `ch15` concept demand,
+- `ch15` historical bridge coverage by concept,
+- and `ch15` recommended progression-stage mix.
+
+Plots are explanatory, not the source of truth. The JSON data and Markdown tables
+remain the exact values; plots visualize those values for review.
 
 The JSON artifact must expose exact quotas and bridge seeds without requiring a
 reader to parse Markdown tables. Its top-level shape:
