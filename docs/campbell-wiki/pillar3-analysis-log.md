@@ -15,8 +15,9 @@ grep -rl '^## Analysis' wiki/usabo-open-exam/questions/ | wc -l
 | ch06 Essentials sheet (pilot) | done | `wiki/campbell-12e/ch06-.../essentials.md` |
 | 2023 Q1-Q10 | done | pilot completed and verified |
 | 2023 Q11-Q50 (year pass) | done | completed and flagged several key conflicts (Q23, Q25, Q27, Q31, Q41, Q45) |
+| 2022 Q1-Q50 (year pass) | done | full 2024-style pass with page citations; flagged key/extraction caveats (Q12, Q17, Q31, Q33, Q50) |
 
-**Next action:** All 2023 and 2024 Open Exam questions are complete. Await next pillar instruction.
+**Next action:** Review and commit 2021, then continue remaining years one year at a time.
 
 ## Teaching conventions
 - Lead with **In plain words** (decode the stem) — she struggles to parse questions.
