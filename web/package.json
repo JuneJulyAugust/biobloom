@@ -8,6 +8,8 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest",
+    "e2e": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres next build && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} playwright test",
+    "e2e:headed": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres next build && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} playwright test --headed",
     "lint": "eslint .",
     "sync:mock-data": "node scripts/sync-markdown-fixtures.mjs",
     "db:migrate": "node scripts/db/apply-migrations.mjs",
@@ -27,6 +29,7 @@
     "remark-math": "^6.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.60.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",

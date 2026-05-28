@@ -169,7 +169,7 @@ function parseChoiceBlock(markdown, filePath, repoRoot) {
         currentChoice.text = cleanInlineMarkdown(`${currentChoice.text} ${tableBlock.lines.join(' ')}`)
         currentChoice.markdown = rewriteMarkdownAssetLinks(`${currentChoice.markdown} ${tableBlock.lines.join('\n')}`, filePath, repoRoot)
       } else {
-        promptLines.push(...tableBlock.lines)
+        promptLines.push(tableBlock.lines.join('\n'))
       }
 
       continue

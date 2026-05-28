@@ -14,6 +14,8 @@ import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/
 
 type StudentStudyWorkspaceProps = {
   chapters: ChapterDetail[]
+  initialChapterId?: string
+  initialQuestionId?: string
   studentId: string
 }
 
@@ -62,15 +64,34 @@ function attemptsFromChapters(chapters: ChapterDetail[]) {
   )
 }
 
-export function StudentStudyWorkspace({ chapters, studentId }: StudentStudyWorkspaceProps) {
+function initialSelection(
+  chapters: ChapterDetail[],
+  initialChapterId: string | undefined,
+  initialQuestionId: string | undefined,
+) {
+  const chapter = chapters.find((candidate) => candidate.id === initialChapterId) ?? chapters[0]
+  const questions = chapter ? allChapterQuestions(chapter) : []
+  const question = questions.find((candidate) => candidate.id === initialQuestionId) ?? questions[0]
+
+  return {
+    chapterId: chapter?.id,
+    questionId: question?.id ?? null,
+  }
+}
+
+export function StudentStudyWorkspace({
+  chapters,
+  initialChapterId,
+  initialQuestionId,
+  studentId,
+}: StudentStudyWorkspaceProps) {
   const router = useRouter()
+  const initial = initialSelection(chapters, initialChapterId, initialQuestionId)
   const [attemptsByQuestionId, setAttemptsByQuestionId] = useState<Record<string, QuestionAttempt>>(
     () => attemptsFromChapters(chapters),
   )
-  const [selectedChapterId, setSelectedChapterId] = useState(chapters[0]?.id)
-  const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(
-    chapters[0] ? allChapterQuestions(chapters[0])[0]?.id ?? null : null,
-  )
+  const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
+  const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
   const questions = useMemo(
@@ -94,13 +115,31 @@ export function StudentStudyWorkspace({ chapters, studentId }: StudentStudyWorks
 
   function selectChapter(chapterId: string) {
     const chapter = chapters.find((candidate) => candidate.id === chapterId) ?? chapters[0]
+    const questionId = allChapterQuestions(chapter)[0]?.id ?? null
     setSelectedChapterId(chapter.id)
-    setSelectedQuestionId(allChapterQuestions(chapter)[0]?.id ?? null)
+    setSelectedQuestionId(questionId)
+    replaceStudyUrl(chapter.id, questionId)
   }
 
   function selectQuestionByOffset(offset: number) {
     const nextQuestion = questions[selectedQuestionIndex + offset]
-    if (nextQuestion) setSelectedQuestionId(nextQuestion.id)
+    if (!nextQuestion) return
+
+    setSelectedQuestionId(nextQuestion.id)
+    replaceStudyUrl(selectedChapter.id, nextQuestion.id)
+  }
+
+  function selectQuestion(questionId: string) {
+    setSelectedQuestionId(questionId)
+    replaceStudyUrl(selectedChapter.id, questionId)
+  }
+
+  function replaceStudyUrl(chapterId: string, questionId: string | null) {
+    const params = new URLSearchParams()
+    params.set('chapter', chapterId)
+    if (questionId) params.set('question', questionId)
+
+    router.replace(`/?${params.toString()}`, { scroll: false })
   }
 
   return (
@@ -125,7 +164,7 @@ export function StudentStudyWorkspace({ chapters, studentId }: StudentStudyWorks
           <span>Jump to question</span>
           <select
             id="question-select"
-            onChange={(event) => setSelectedQuestionId(event.target.value)}
+            onChange={(event) => selectQuestion(event.target.value)}
             value={selectedQuestion.id}
           >
             {questions.map((question, index) => (
@@ -151,7 +190,7 @@ export function StudentStudyWorkspace({ chapters, studentId }: StudentStudyWorks
               aria-label={`${questionKindLabel(question)} question ${index + 1}: ${question.title}`}
               className={question.id === selectedQuestion.id ? 'questionNumber active' : 'questionNumber'}
               key={question.id}
-              onClick={() => setSelectedQuestionId(question.id)}
+              onClick={() => selectQuestion(question.id)}
               type="button"
             >
               <span>{index + 1}</span>

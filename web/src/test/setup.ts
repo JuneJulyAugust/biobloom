@@ -5,6 +5,7 @@ import { afterEach, vi } from 'vitest'
 vi.mock('next/navigation', () => ({
   useRouter: () => ({
     refresh: vi.fn(),
+    replace: vi.fn(),
   }),
 }))
 

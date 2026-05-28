@@ -24,6 +24,7 @@ describe('Markdown study content loader', () => {
     const question = content.questions.find((candidate) => candidate.id === '2013-Q40')
 
     expect(question?.prompt).toContain('Which of the following expresses the gene sequence')
+    expect(question?.promptMarkdown).toContain('|     | F   | G   | H   |\n| --- | --- | --- | --- |')
     expect(question?.promptMarkdown).toContain('| E   | 22  | 17  | 12  |')
     expect(question?.promptMarkdown).toContain('Which of the following expresses the gene sequence')
     expect(question?.choices.map((choice) => choice.id)).toEqual(['a', 'b', 'c', 'd', 'e'])

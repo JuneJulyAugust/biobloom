@@ -30,6 +30,7 @@ DATABASE_URL=postgres://localhost/biobloom_dev npm run dev:db
 
 ```bash
 npm test -- --run
+npm run e2e
 npm run lint
 npm run build
 npm run dev:db
@@ -91,6 +92,19 @@ temporary alias list also accepts `xufango@gmai.com` for Fang.
 - Use Practice again to create another attempt without deleting history.
 - Switch to Fang to view parent progress.
 - Switch to Admin to clear local content and study tables for a clean test cycle.
+
+## Student End-to-End Tests
+
+Run the student role browser tests against local PostgreSQL:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run e2e
+```
+
+The test suite migrates the database, clears and re-imports ch05/ch15 content for
+each case, starts the built Next.js app on port `3100`, and drives the app as
+Cindy. Use cases are documented in
+`../docs/superpowers/specs/2026-05-28-student-role-use-cases.md`.
 
 ## Current Fixture Content
 

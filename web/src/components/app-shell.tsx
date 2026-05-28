@@ -11,10 +11,17 @@ import type { ParentProgress, ChapterDetail } from '@/lib/study/types'
 
 type AppShellProps = {
   chapters: ChapterDetail[]
+  initialChapterId?: string
+  initialQuestionId?: string
   parentProgress: ParentProgress
 }
 
-export function AppShell({ chapters, parentProgress }: AppShellProps) {
+export function AppShell({
+  chapters,
+  initialChapterId,
+  initialQuestionId,
+  parentProgress,
+}: AppShellProps) {
   const [activeSession, setActiveSession] = useState(mockSessions[0])
   const activeParentProgress = useMemo(
     () => ({
@@ -43,7 +50,12 @@ export function AppShell({ chapters, parentProgress }: AppShellProps) {
       ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (
-        <StudentStudyWorkspace chapters={chapters} studentId={activeSession.id} />
+        <StudentStudyWorkspace
+          chapters={chapters}
+          initialChapterId={initialChapterId}
+          initialQuestionId={initialQuestionId}
+          studentId={activeSession.id}
+        />
       )}
     </main>
   )
