@@ -2213,7 +2213,7 @@
       "title": "Chapter 22 - Descent with Modification: A Darwinian View of Life"
     },
     "ch23": {
-      "authored_question_count": 0,
+      "authored_question_count": 30,
       "authored_question_dir": "ch23-the-evolution-of-populations/authored-questions",
       "chapter": "ch23",
       "chapter_path": "ch23-the-evolution-of-populations",
@@ -2357,8 +2357,8 @@
         "rule_application": 8
       },
       "recent_primary_secondary_count": 23,
-      "remaining_question_count": 30,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 30,
       "title": "Chapter 23 - The Evolution of Populations"
     },
@@ -5517,12 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch23"
-      ],
-      "name": "high_demand"
-    },
-    {
-      "chapters": [
         "ch45",
         "ch06",
         "ch35",
@@ -5581,12 +5575,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 210,
+    "authored_question_count": 240,
     "chapter_count": 56,
-    "complete_chapter_count": 7,
+    "complete_chapter_count": 8,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 49,
-    "remaining_question_count": 766,
+    "not_started_chapter_count": 48,
+    "remaining_question_count": 736,
     "target_question_count": 976
   }
 }
