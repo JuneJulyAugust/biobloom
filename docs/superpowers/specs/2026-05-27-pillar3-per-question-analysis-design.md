@@ -90,8 +90,8 @@ doesn't.
 ### Word roots / memory hooks
 *Short etymology hooks and vivid, sticky memory hooks (mnemonics, visual analogies) for every complex term.*
 - **Nucleolus** — Latin for "little nucleus" (*-olus* = small). *Memory hook: The "little nucleus" is a tiny factory inside the big nucleus, printing out ribosome parts.*
-- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule." *Memory hook: The mighty chondrion—the powerhouse that threads energy through the cell.*
-- **Peroxisome** — "peroxide body" (*-some* = body). *Memory hook: It handles toxic peroxide spills like a hazmat team.*
+- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule." *Memory hook: Mitochondria thread energy through the cell by making ATP.*
+- **Peroxisome** — "peroxide body" (*-some* = body). *Memory hook: Peroxisomes handle peroxide and other reactive molecules.*
 
 ### Hints (three levels, reveal one at a time)
 1. **Orient** — which fact above is the one to use here. Gives away no answer.
@@ -103,9 +103,9 @@ doesn't.
 choices (active recall).*
 
 ### Reasoning walkthrough
-*Explicit chain of thought from stem to answer — expanded into a robust, step-by-step cognitive model highlighting how to avoid common pitfalls.*
-1. **Deconstruct the stem:** What is the core biological question hidden behind the scenario?
-2. **Identify the biological principle:** Which concept applies here? Why?
+*Explicit reasoning walkthrough from stem to answer — expanded into a robust, step-by-step cognitive model highlighting how to avoid common pitfalls.*
+1. **Deconstruct the stem:** State the core biological question in plain language.
+2. **Identify the biological principle:** State the concept that applies and why.
 3. **Evaluate the options:** Apply the principle to evaluate each option.
 4. **Identify pitfalls:** What is the common misconception or trap that the distractors are trying to exploit?
 5. **Conclude:** Therefore, the answer is C.
@@ -186,7 +186,7 @@ A question's analysis is done when it has an `## Analysis` section containing:
    technical terms.
 4. **Hints — three levels** (Orient → Concept → Apply).
 5. **Try-it-yourself** active-recall prompt.
-6. **Reasoning walkthrough** — explicit chain of thought to the answer.
+6. **Reasoning walkthrough** — explicit, student-facing reasoning path to the answer.
 7. **Answer + every option** explained, each distractor's trap named.
 8. **Gap check** (what to recall + reasoning-skill tag).
 9. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
