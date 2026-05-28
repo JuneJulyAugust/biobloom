@@ -50,16 +50,25 @@ Consequences:
    `## Analysis` section with the same core structure as USABO question analyses:
    plain-words decoding, core rule, what to know, hints, active recall,
    walkthrough, answer, distractor traps, gap check, and read-more anchors.
-6. **Multi-agent review after drafting.** Generation creates candidates; role review
+6. **Bridge-first drafting.** Historical USABO bridge questions are selected before
+   a stem is drafted, so the authored item intentionally prepares the student for
+   real mapped questions.
+7. **Multi-agent review after drafting.** Generation creates candidates; role review
    decides whether a question is accepted, revised, or rejected.
 
 ## 3. Data Analysis Phase
 
-The data phase produces a read-only report before any question authoring:
+The data phase produces a structured data artifact plus a human-readable report
+before any question authoring:
 
 ```text
+wiki/usabo-open-exam/pillar4-chapter-demand.json
 wiki/usabo-open-exam/pillar4-chapter-demand.md
 ```
+
+The JSON file is the canonical machine-readable artifact for downstream authoring
+agents and scripts. The Markdown report is for human review and must be generated
+from the same in-memory data so the two artifacts cannot drift.
 
 The report uses the existing source of truth:
 
@@ -88,6 +97,31 @@ The report must include:
   quantitative, multi-statement, elimination, and negation patterns when available.
 - **Recommended authored-question allocation:** per chapter and per concept.
 
+The JSON artifact must expose exact quotas and bridge seeds without requiring a
+reader to parse Markdown tables. Its top-level shape:
+
+```json
+{
+  "generated_from": {
+    "question_root": "wiki/usabo-open-exam/questions",
+    "recent_years": [2018, 2019, 2020, 2021, 2022, 2023, 2024]
+  },
+  "chapters": {
+    "ch15": {
+      "recommended_question_count": 30,
+      "demand_bucket": "high",
+      "concepts": [
+        {
+          "concept": "ch15/sex-linked-inheritance",
+          "recommended_question_count": 5,
+          "historical_bridges": ["2024-Q35"]
+        }
+      ]
+    }
+  }
+}
+```
+
 Early read-only profiling of the existing corpus showed that all 1082 parsed
 questions are tagged and analyzed; `secondary_chapters` are common enough to include
 in allocation; and `ch04` has no primary historical questions, so the allocation
@@ -102,7 +136,8 @@ Each chapter receives:
 - **Minimum floor:** 12 authored questions.
 - **Standard target:** 20 authored questions for moderate-demand chapters.
 - **High-demand target:** 30 authored questions for frequent or recent chapters.
-- **Very-high-demand target:** 36–40 only when the data strongly supports it.
+- **Very-high-demand target:** 36 authored questions by default; may increase to 40
+  only when human review records a reason in the demand report.
 
 The demand score should be computed from normalized evidence:
 
@@ -115,6 +150,11 @@ demand =
 + 0.10 * reasoning_complexity_share
 ```
 
+Each share is normalized across chapters for that metric. For example,
+`primary_share` is the chapter's primary-question count divided by the total primary
+question count; `recent_primary_plus_secondary_share` is the chapter's recent
+primary+secondary count divided by the total recent primary+secondary count.
+
 Rules:
 
 - `primary_share` prevents secondary mentions from overwhelming what the exam mainly
@@ -126,6 +166,21 @@ Rules:
   students need calculations, diagrams, experiments, or multi-step reasoning.
 - No chapter may fall below the floor unless we explicitly decide the chapter should
   not be practiced.
+
+Bucket mapping:
+
+| Demand rule | Bucket | Target |
+| --- | --- | --- |
+| `demand >= 0.050` | very_high | 36 |
+| `0.030 <= demand < 0.050` | high | 30 |
+| `0.015 <= demand < 0.030` | standard | 20 |
+| `demand < 0.015` | floor | 12 |
+| `primary_share == 0` and `recent_primary_plus_secondary_share < 0.015` | floor | 12 |
+
+If a chapter lands near a threshold, the deterministic score still controls the
+initial allocation; human review can adjust the target only by recording a note in
+the demand report. The only allowed automatic targets are 12, 20, 30, and 36; a
+manual review may raise a `very_high` chapter from 36 to 40.
 
 For `ch15`, the first pilot should target **30 questions** unless the final data
 report argues for a smaller or larger count.
@@ -150,9 +205,9 @@ The `index.md` file is the chapter control panel:
 ```markdown
 # Chapter 15 Authored Questions
 
-| ID | Concept | Skill | Difficulty | Status | Historical bridge |
-| --- | --- | --- | --- | --- | --- |
-| ch15-AQ001 | linkage-and-recombination | map-distance calculation | foundation | accepted | real IDs from the demand report |
+| ID | Concept | Progression | Skill | Difficulty | Status | Historical bridge |
+| --- | --- | --- | --- | --- | --- | --- |
+| ch15-AQ001 | ch15/sex-linked-inheritance | rule_application | sex-linked probability | foundation | accepted | 2024-Q35 |
 ```
 
 Each question file uses one YAML frontmatter block with these required fields:
@@ -161,18 +216,21 @@ Each question file uses one YAML frontmatter block with these required fields:
 question_id: ch15-AQ001
 chapter: ch15
 concepts:
-  - ch15/linkage-and-recombination
+  - ch15/sex-linked-inheritance
 source_anchors:
   campbell:
-    - ch15/linkage-and-recombination
+    - ch15/sex-linked-inheritance
     - book_page 299
-historical_bridges: []
+historical_bridges:
+  - 2024-Q35
+bridge_objective: "Practice the sex-linked inheritance rule in a simpler one-step setup before attempting the historical bridge."
 question_type: single_answer
+progression_stage: rule_application
 skill:
-  - map_distance_calculation
+  - sex_linked_probability
 difficulty: foundation
 misconceptions:
-  - recombination_frequency_equals_physical_distance
+  - treating_fathers_as_carriers_for_x_linked_traits
 status: draft
 review:
   middle_school_student: pending
@@ -182,9 +240,18 @@ review:
   exam_ramp: pending
 ```
 
-`historical_bridges` starts empty only while a draft is being written. An accepted
-question must list at least one real `YYYY-QNN` bridge unless the chapter concept has
-no historical bridge in the demand report.
+The authoring seed must be chosen before the stem is drafted:
+
+1. Pick the concept and quota from `pillar4-chapter-demand.json`.
+2. Pick at least one `historical_bridges` ID from that concept's bridge list.
+3. Write `bridge_objective` in one sentence: what smaller skill this authored
+   question teaches before the student attempts the historical bridge.
+4. Draft the question and analysis from that seed.
+
+`historical_bridges: []` is allowed only when the demand report shows no historical
+bridge for the target concept. An accepted question must either list at least one
+real `YYYY-QNN` bridge or carry `bridge_objective: "No historical bridge; foundation
+coverage for an untested chapter concept."`
 
 Use `ch15-AQNNN` IDs so authored questions never collide with official
 `YYYY-QNN` IDs.
@@ -220,17 +287,30 @@ The analysis should be slightly shorter than a real USABO analysis when the conc
 is simple, but it must not omit the teaching moves Cindy needs: plain-language
 decoding, formula-first rule, hints, option traps, and source anchors.
 
+`progression_stage` must use one of these enum values:
+
+- `foundation_recall`
+- `rule_application`
+- `misconception_repair`
+- `bridge_reasoning`
+- `data_figure`
+- `quantitative`
+
 ## 7. Question Mix
 
 Each chapter allocation should be split into a small progression:
 
-1. **Foundation recall:** definitions and direct recognition.
-2. **Rule application:** one-step use of a model or decision rule.
-3. **Misconception repair:** plausible wrong ideas made explicit.
-4. **Bridge reasoning:** simplified versions of the reasoning moves seen in mapped
+1. **`foundation_recall`:** definitions and direct recognition.
+2. **`rule_application`:** one-step use of a model or decision rule.
+3. **`misconception_repair`:** plausible wrong ideas made explicit.
+4. **`bridge_reasoning`:** simplified versions of the reasoning moves seen in mapped
    USABO questions.
-5. **Data/figure or quantitative practice:** included only where the chapter's
-   historical pattern justifies it.
+5. **`data_figure`:** graph, figure, pedigree, table, or image interpretation.
+6. **`quantitative`:** calculations, proportions, map distances, probabilities, or
+   numerical prediction.
+
+The chapter index and JSON demand artifact must count questions by
+`progression_stage` so the pilot mix can be verified mechanically.
 
 For `ch15`, the expected pilot mix is:
 
@@ -240,8 +320,8 @@ For `ch15`, the expected pilot mix is:
 - X inactivation.
 - Chromosome number and structure alterations.
 - Organelle inheritance, imprinting, and other non-Mendelian exceptions.
-- One-step and two-step calculations, but at a lower difficulty than official USABO
-  questions.
+- One-step and two-step calculations under `quantitative`, but at a lower difficulty
+  than official USABO questions.
 
 ## 8. Multi-Agent Review
 
@@ -258,6 +338,12 @@ Each drafted question is reviewed by role, with one tight responsibility per rol
 - **Exam-ramp reviewer:** checks whether the item prepares Cindy for the linked
   historical USABO questions without becoming too hard.
 
+These are logical review responsibilities. For the `ch15` pilot, keep all five
+responsibilities and record a separate outcome for each role. The implementation may
+batch multiple roles into one model call if the output still preserves separate
+role verdicts and comments. At larger scale, roles may be merged only after the
+pilot shows that a merge preserves the same defect detection quality.
+
 Review outcomes:
 
 - `accepted`: all major concerns resolved.
@@ -271,10 +357,12 @@ Do not count a question toward the chapter allocation until it is `accepted`.
 
 The `ch15` pilot is complete when:
 
-1. The chapter demand report exists and includes the tables listed in §3.
+1. The chapter demand JSON and Markdown report exist and include the data listed in
+   §3.
 2. `ch15` has an authored-question index and the approved pilot count.
 3. Each authored question has valid frontmatter, an original stem, five options, a
-   correct answer, same-style analysis, source anchors, and historical bridges.
+   correct answer, same-style analysis, source anchors, progression stage, and
+   historical bridges selected before drafting.
 4. Multi-agent review marks each counted question `accepted`.
 5. The bank covers the major `ch15` concepts and the high-frequency historical
    bridges identified by the data report.
