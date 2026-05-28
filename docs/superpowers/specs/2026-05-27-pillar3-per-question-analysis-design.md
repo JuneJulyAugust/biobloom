@@ -72,14 +72,28 @@ stripping jargon and scenario fluff. (She often can't parse the stem — start h
 ### What you need to know
 *Formula-first: the crisp, ready-to-use definitions and the key rule/principle for
 this question — handed over, not derived. Bullet form, plain language.*
+
+**Define every term that appears in the stem and in every option** — including
+technical adjectives, verbs, and scenario words ("denaturing," "quaternary," "serum
+albumin," "ionizable"). She often *thinks* she knows a word and doesn't; assume she
+doesn't.
+
 - **Axon** — the long fiber of a neuron that carries the action potential away from
   the cell body toward other cells (ch48, book_page 1047).
 - **Rule:** <the one principle that cracks this question, stated as a usable rule>.
 - ...
 
-### Hints (reveal one at a time)
+### Word roots / memory hooks
+*Short etymology hooks for the technical terms above — Latin/Greek roots mapped to
+meaning, so the jargon sticks. One short line each, only for terms that benefit.*
+- **Nucleolus** — Latin for "little nucleus" (*-olus* = small).
+- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "granule."
+- **Peroxisome** — "peroxide body" (*-some* = body).
+
+### Hints (three levels, reveal one at a time)
 1. **Orient** — which fact above is the one to use here. Gives away no answer.
-2. **Apply** — how to use it against the options. Stops just short of the answer.
+2. **Concept** — restate the rule in the wording the question is actually using.
+3. **Apply** — how to use it against the options. Stops just short of the answer.
 
 ### Try it yourself
 *One reworded, open-ended prompt that tests true understanding before she sees the
@@ -114,13 +128,21 @@ biology reasoning.*
 ```
 
 Rules:
+- **Reading level: 5000-word English vocabulary.** A learner with that vocabulary
+  should fully understand the analysis. Plain English; define any jargon the moment
+  it appears; no assumed words.
+- **Define every term in the stem and every option.** Include technical adjectives,
+  verbs, and scenario words ("denaturing," "quaternary," "serum albumin," "ionizable,"
+  "hyperactive"). She often *thinks* she knows a word and doesn't — assume she doesn't.
+- **Word-root hooks for technical terms** so the jargon sticks (Latin/Greek root +
+  meaning, one short line each).
+- **Three hint levels are required** — Orient → Concept → Apply. Do not collapse to
+  two; the final hint stops just short of the answer.
 - **Self-contained.** A student who remembers nothing should be able to learn the
-  question fully from this section alone. Define jargon the moment it appears.
+  question fully from this section alone.
 - **Grounded.** Every biological claim traces to a concept page or `(chXX, book_page
   N)`. Quality bar matches the concept wiki: biologically correct, source-anchored,
   clearly explained ([proposal.md](../../proposal.md) §8).
-- **Graduated hints are mandatory** and must be independently revealable (pillar 5
-  shows them one at a time).
 - **Option-by-option is required.** For Roman-numeral / select-all / true-false /
   shared-stem `format_tags`, explain each statement or group instead of a flat A–E
   list.
@@ -154,16 +176,19 @@ all tagged questions) is deferred until the pilot format is approved.
 
 A question's analysis is done when it has an `## Analysis` section containing:
 1. **In plain words** — the stem restated in simple language.
-2. **What you need to know** — formula-first definitions/rule, every needed term
-   defined from the textbook.
-3. **Graduated hints** (orient → apply).
-4. **Try-it-yourself** active-recall prompt.
-5. **Reasoning walkthrough** — explicit chain of thought to the answer.
-6. **Answer + every option** explained, each distractor's trap named.
-7. **Gap check** (what to recall + reasoning-skill tag).
-8. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
-9. Every biological claim grounded; answer-key irregularities flagged; tone clear,
-   concise, accurate.
+2. **What you need to know** — formula-first definitions/rule, **every term in the
+   stem and every option** defined from the textbook (including technical
+   adjectives, verbs, scenario words).
+3. **Word roots / memory hooks** — short Latin/Greek-root etymology for the
+   technical terms.
+4. **Hints — three levels** (Orient → Concept → Apply).
+5. **Try-it-yourself** active-recall prompt.
+6. **Reasoning walkthrough** — explicit chain of thought to the answer.
+7. **Answer + every option** explained, each distractor's trap named.
+8. **Gap check** (what to recall + reasoning-skill tag).
+9. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
+10. Every biological claim grounded; answer-key irregularities flagged; reading
+    level fits a 5000-word vocabulary; tone clear, concise, accurate.
 
 Non-goals: authored questions (pillar 4); flashcard UI / spaced repetition (pillar 4
 — but the Key-terms block is authored to be flashcard-ready); web app (pillar 5);

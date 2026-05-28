@@ -92,10 +92,12 @@ question's `source_anchors.campbell` (see the File map list). Note the definitio
 - [ ] **Step 2: Append the `## Analysis` section**
 
 Follow the spec §2 template exactly, in this order: **In plain words → What you need
-to know (formula-first definitions + rule) → Hints (orient / apply) → Try it yourself
-→ Reasoning walkthrough → Answer + every option (name each distractor's trap) → Gap
+to know (formula-first, every stem-and-option term defined) → Word roots / memory
+hooks → Hints (Orient / Concept / Apply — three levels) → Try it yourself →
+Reasoning walkthrough → Answer + every option (name each distractor's trap) → Gap
 check (recall list + reasoning-skill tag) → Read more (book_page refs + optional
-[[chXX/slug]])**. Tone: clear, concise, accurate.
+[[chXX/slug]])**. Reading level: 5000-word English vocabulary; tone clear, concise,
+accurate.
 
 Worked reference — 2024-Q01 (*"Which organelle is not directly bound by a
 phospholipid bilayer?"*, answer C, anchors ch06/nucleus-and-ribosomes,
@@ -105,26 +107,34 @@ ch06/endomembrane-system):
 ## Analysis
 
 ### In plain words
-Of these five cell parts, which one does NOT have its own membrane wrapped around it?
+Of these five cell parts, which one is NOT wrapped in its own membrane?
 
 ### What you need to know
-- **Phospholipid bilayer** — the double lipid sheet that forms a cell's membranes. An
-  organelle "bound by" one is wrapped in its own membrane (ch06, book_page 98).
-- **Nucleolus** — a dense spot *inside* the nucleus where ribosomal RNA is made and
-  ribosome parts are assembled. It is just rRNA + protein, **not** wrapped in a
-  membrane (ch06, book_page 102).
-- **Rule:** most organelles are membrane-bound; the nucleolus (and ribosomes) are
-  built from RNA + protein and have **no** membrane of their own.
-- Mitochondria = double membrane; nucleus = nuclear envelope (double); peroxisome =
-  single membrane; vacuole = tonoplast membrane (ch06, book_page 102, 108–109).
+- **Membrane** — a thin barrier sheet around a cell or organelle, made of a double layer of lipid molecules (ch06, book_page 98).
+- **Phospholipid bilayer** — that double sheet of lipid molecules itself. An organelle "bound by a phospholipid bilayer" is wrapped in such a sheet.
+- **Organelle** — a tiny working part inside a cell, usually with its own membrane (ch06, book_page 97).
+- **Mitochondrion** — the energy-producing organelle; bounded by **two** membranes (ch06, book_page 110).
+- **Nucleus** — the storage of the cell's DNA; bounded by a double membrane called the nuclear envelope (ch06, book_page 102).
+- **Nucleolus** — a dense spot **inside** the nucleus where ribosome parts are built. It is just RNA + protein, with **no** membrane of its own (ch06, book_page 102).
+- **Peroxisome** — a small organelle that breaks down certain fats and toxins; has one membrane (ch06, book_page 108).
+- **Vacuole** — a storage sac in a cell; bounded by a single membrane (the tonoplast in plants) (ch06, book_page 108).
+- **Rule:** most organelles are membrane-bound; the **nucleolus and ribosomes** are built from RNA + protein and have **no** membrane.
+
+### Word roots / memory hooks
+- **Organelle** — "little organ" (*-elle* = small).
+- **Mitochondrion** — Gk. *mitos* "thread" + *chondros* "grain" → thread-like grains.
+- **Nucleus** — L. "kernel"; **Nucleolus** = "little nucleus" (*-olus* = small).
+- **Peroxisome** — "peroxide body" (*-some* = body) → handles peroxide.
+- **Vacuole** — L. *vacuus* "empty" → an empty-looking sac.
+- **Phospho-lipid bi-layer** — "phosphate fat, two-layer."
 
 ### Hints
-1. **Orient** — the question wants the one part that has no membrane of its own.
-2. **Apply** — cross off every choice that has a membrane; the leftover is the answer.
+1. **Orient** — the question wants the one part with no membrane of its own.
+2. **Concept** — only RNA-and-protein structures (nucleolus, ribosomes) have no membrane; all the other listed organelles do.
+3. **Apply** — cross off every choice that has a membrane; the leftover is the answer.
 
 ### Try it yourself
-Name two cell structures that are NOT enclosed by a membrane, and say what they are
-made of.
+Name two cell structures that are NOT enclosed by a membrane, and say what they are made of.
 
 ### Reasoning walkthrough
 1. Reading the stem: find the structure lacking its own phospholipid-bilayer membrane.
@@ -163,7 +173,7 @@ Produce the same depth for Q02–Q10, reading each one's own anchor pages.
 for n in 01 02 03 04 05 06 07 08 09 10; do
   f=wiki/usabo-open-exam/questions/2024/Q$n.md
   grep -q '^## Analysis' "$f" || echo "MISSING analysis $n"
-  for h in '### In plain words' '### What you need to know' '### Hints' '### Reasoning walkthrough' '### Answer' '### Gap check'; do
+  for h in '### In plain words' '### What you need to know' '### Word roots' '### Hints' '### Reasoning walkthrough' '### Answer' '### Gap check'; do
     grep -qF "$h" "$f" || echo "MISSING '$h' in $n"
   done
 done
