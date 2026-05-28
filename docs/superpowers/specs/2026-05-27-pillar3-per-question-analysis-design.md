@@ -16,17 +16,27 @@ deeper study. This is pillar 3 of the 5-pillar study system
 ## Learner profile (drives every choice below)
 
 The student is in 9th grade (finished AP Biology in 8th), scored 13 on the USABO 2026
-Open Exam, and is aiming for the **semifinal by 10th grade**. Critically, she often
-**cannot recall a basic definition when she sees a question** (e.g. blanked on
-"axon"/"synapse"). USABO's real difficulty is **reasoning**, but she needs the
-vocabulary in working memory before she can reason.
+Open Exam, and is aiming for the **semifinal by 10th grade**. She studies **solo**
+(her parent can't help with biology), ~8 h/week in school plus a ~2.5-month summer
+full-time push (the main window). Critically:
+- She often **cannot recall a basic definition when she sees a question** (blanked on
+  "axon"/"synapse").
+- She **cannot reliably parse what a question is asking** — plain reading
+  comprehension + general reasoning are a real bottleneck, independent of biology.
+- She is a **formula-first learner**: hand her the rule and she applies it (like
+  algebra); she dislikes derivations and **drowns in Campbell's "text flood,"** where
+  the key definition is buried in prose.
+- USABO's real difficulty is **reasoning**, but she needs the vocabulary and a clear
+  question-reading first.
 
-Consequences:
-- Analyses must **teach inline**, not point away. A link she has to chase mid-problem
-  is useless if the term isn't in her head.
-- Repetition of the same definition across many questions is a **feature** (it builds
-  the foundation), not DRY waste.
-- Every analysis must model **how to reason**, not just state the fact.
+Consequences for the analysis format:
+- **Decode the question first** — restate the stem in plain words before any biology.
+- **Formula-first** — hand her the crisp, ready-to-use definition/rule; never make
+  her derive or dig it out of prose.
+- **Teach inline**, not via links — a link chased mid-problem is useless if the term
+  isn't already in her head. Repetition across questions is a **feature**, not DRY waste.
+- **Model the reasoning**, including domain-general "how to read and attack" moves.
+- **Tone:** clear, concise, accurate, easy to understand. No rambling.
 
 ---
 
@@ -55,29 +65,31 @@ Appended after the official question text on each question page:
 ```markdown
 ## Analysis
 
-### Key terms
-*Every term a student must know to read this question, defined in plain language from
-the textbook. Self-contained — assume she remembers nothing.*
+### In plain words
+*Restate what the question is actually asking, in one or two simple sentences,
+stripping jargon and scenario fluff. (She often can't parse the stem — start here.)*
+
+### What you need to know
+*Formula-first: the crisp, ready-to-use definitions and the key rule/principle for
+this question — handed over, not derived. Bullet form, plain language.*
 - **Axon** — the long fiber of a neuron that carries the action potential away from
   the cell body toward other cells (ch48, book_page 1047).
-- **Synapse** — the junction where a neuron passes a signal to another cell ...
+- **Rule:** <the one principle that cracks this question, stated as a usable rule>.
 - ...
 
 ### Hints (reveal one at a time)
-1. **Orient** — what the question is actually asking, and where in the book to look
-   (chXX, book_page N). Gives away no biology.
-2. **Concept** — the key idea or definition needed to crack it.
-3. **Apply** — how to use that concept against the options. Stops just short of naming
-   the answer.
+1. **Orient** — which fact above is the one to use here. Gives away no answer.
+2. **Apply** — how to use it against the options. Stops just short of the answer.
 
 ### Try it yourself
 *One reworded, open-ended prompt that tests true understanding before she sees the
 choices (active recall).*
 
 ### Reasoning walkthrough
-*Explicit chain of thought from stem to answer — the model of expert reasoning.*
-1. The question gives ... so it is asking ...
-2. The relevant concept is ... which means ...
+*Explicit chain of thought from stem to answer — models both question-reading and
+biology reasoning.*
+1. Reading the stem: it is really asking ...
+2. The rule that applies is ...
 3. Apply it to the options: ... eliminate ...
 4. Therefore the answer is C.
 
@@ -141,14 +153,17 @@ before any scaling. Build order beyond the pilot (chapter-by-chapter, even pass 
 all tagged questions) is deferred until the pilot format is approved.
 
 A question's analysis is done when it has an `## Analysis` section containing:
-1. **Key terms** — every term in the stem/options defined from the textbook.
-2. **Graduated hints** (orient → concept → apply).
-3. **Try-it-yourself** active-recall prompt.
-4. **Reasoning walkthrough** — explicit chain of thought to the answer.
-5. **Answer + every option** explained, each distractor's trap named.
-6. **Gap check** (what to recall + reasoning-skill tag).
-7. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
-8. Every biological claim grounded; answer-key irregularities flagged.
+1. **In plain words** — the stem restated in simple language.
+2. **What you need to know** — formula-first definitions/rule, every needed term
+   defined from the textbook.
+3. **Graduated hints** (orient → apply).
+4. **Try-it-yourself** active-recall prompt.
+5. **Reasoning walkthrough** — explicit chain of thought to the answer.
+6. **Answer + every option** explained, each distractor's trap named.
+7. **Gap check** (what to recall + reasoning-skill tag).
+8. **Read more** — `(chXX, book_page N)` refs (+ optional `[[chXX/slug]]`).
+9. Every biological claim grounded; answer-key irregularities flagged; tone clear,
+   concise, accurate.
 
 Non-goals: authored questions (pillar 4); flashcard UI / spaced repetition (pillar 4
 — but the Key-terms block is authored to be flashcard-ready); web app (pillar 5);
@@ -172,12 +187,40 @@ recurring teaching conventions, so a fresh session resumes cold (read spec → r
 
 ## 6. Decisions resolved (from parent review)
 
-- **Format:** self-contained teaching with key-terms, graduated hints, active recall,
+- **Format:** self-contained teaching that **leads with a plain-words restatement of
+  the question** and **formula-first facts**, then graduated hints, active recall,
   reasoning chain, option traps, gap check, page refs. (Reversed "link, don't
   restate.")
+- **Tone:** clear, concise, accurate, easy to understand.
 - **Pilot:** 2024 Q1–Q10 only, then parent review.
-- **Prioritization:** none — even pass over questions (no weak-area targeting for now).
-- **Flashcards:** deferred to pillar 4; pillar 3's Key-terms block is written to be
-  harvestable as flashcards later.
-- **Goal context:** semifinal by 10th grade — analyses serve both foundation-building
-  and reasoning/exam skill.
+- **Prioritization:** none — even pass (no per-question weak-area data available).
+- **Flashcards:** deferred to pillar 4; the "What you need to know" block is written to
+  be harvestable as flashcards later.
+- **Goal/logistics:** semifinal by 10th grade; solo study; ~2.5-month summer is the
+  main push — analyses serve both foundation-building and reasoning skill.
+
+---
+
+## 7. Recommended companion artifact (proposal — needs go-ahead)
+
+The learner's biggest stated pain is being **lost in Campbell's "text flood."** The
+single highest-leverage companion to per-question analyses is a **per-chapter
+"Essentials" quick-reference sheet**: a one-page, formula-first distillation of each
+chapter's must-know definitions, rules, and processes — the exact opposite of the
+discursive textbook. It is derived from the existing concept wiki (pillar 1), so it is
+aggregation, not new biology.
+
+```text
+wiki/campbell-12e/chXX-.../essentials.md
+  # Chapter X Essentials
+  ## Must-know terms (term — one-line definition)
+  ## Key rules / formulas (the usable principles)
+  ## Processes at a glance (ordered steps, no prose)
+  ## Common traps
+```
+
+This would give her a place to build the foundation fast over the summer, feed pillar
+4 flashcards directly, and shorten every per-question "What you need to know" block
+(which can point to it). **Decision needed:** build essentials sheets (and if so, as a
+pillar-1 addition or alongside pillar 3)? Defaulting to *not* building them until
+approved, to keep the pilot focused.
