@@ -4417,7 +4417,7 @@
       "title": "Chapter 44: Osmoregulation and Excretion"
     },
     "ch45": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch45-hormones-and-the-endocrine-system/authored-questions",
       "chapter": "ch45",
       "chapter_path": "ch45-hormones-and-the-endocrine-system",
@@ -4533,8 +4533,8 @@
         "rule_application": 5
       },
       "recent_primary_secondary_count": 11,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "ch45-hormones-and-the-endocrine-system"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch45",
         "ch06",
         "ch35",
         "ch54",
@@ -5575,12 +5574,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 240,
+    "authored_question_count": 260,
     "chapter_count": 56,
-    "complete_chapter_count": 8,
+    "complete_chapter_count": 9,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 48,
-    "remaining_question_count": 736,
+    "not_started_chapter_count": 47,
+    "remaining_question_count": 716,
     "target_question_count": 976
   }
 }

@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 8
+- Complete chapters: 9
 - In-progress chapters: 0
-- Not-started chapters: 48
-- Authored questions: 240
+- Not-started chapters: 47
+- Authored questions: 260
 - Target questions: 976
-- Remaining questions: 736
+- Remaining questions: 716
 
 ## Next Batches
 
-- **standard_demand**: ch45, ch06, ch35, ch54, ch27, ch43, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch06, ch35, ch54, ch27, ch43, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch45 | not_started | 0 | 20 | 20 | standard | 49 | 11 |
 | ch06 | not_started | 0 | 20 | 20 | standard | 46 | 13 |
 | ch35 | not_started | 0 | 20 | 20 | standard | 45 | 13 |
 | ch54 | not_started | 0 | 20 | 20 | standard | 42 | 11 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch15 | complete | 30 | 30 | 0 | high | 46 | 24 |
 | ch20 | complete | 30 | 30 | 0 | high | 46 | 21 |
 | ch18 | complete | 30 | 30 | 0 | high | 41 | 17 |
+| ch45 | complete | 20 | 20 | 0 | standard | 49 | 11 |
 
 ## Concept Targets
 
@@ -426,6 +426,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch42-circulation-and-gas-exchange/authored-questions`
+
+### ch45 - ch45-hormones-and-the-endocrine-system
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch45-hormones-and-the-endocrine-system/authored-questions`
 
 ### ch51 - Chapter 51: Animal Behavior
 
