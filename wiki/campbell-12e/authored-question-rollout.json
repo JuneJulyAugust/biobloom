@@ -1,0 +1,5598 @@
+{
+  "chapters": {
+    "ch01": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch01-evolution-the-themes-of-biology-and-scientific-inquiry/authored-questions",
+      "chapter": "ch01",
+      "chapter_path": "ch01-evolution-the-themes-of-biology-and-scientific-inquiry",
+      "concept_targets": [
+        {
+          "concept": "ch01/scientific-inquiry",
+          "historical_bridges": [
+            "2006-Q32",
+            "2007-Q24",
+            "2007-Q25",
+            "2007-Q36",
+            "2011-Q04",
+            "2015-Q19",
+            "2015-Q42",
+            "2023-Q30"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 11
+        },
+        {
+          "concept": "ch01/energy-flow-and-chemical-cycling",
+          "historical_bridges": [
+            "2005-Q16"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.004708,
+      "demand_bucket": "floor",
+      "primary_count": 7,
+      "primary_secondary_count": 9,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 1 \u2014 Evolution, the Themes of Biology, and Scientific Inquiry"
+    },
+    "ch02": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch02-the-chemical-context-of-life/authored-questions",
+      "chapter": "ch02",
+      "chapter_path": "ch02-the-chemical-context-of-life",
+      "concept_targets": [
+        {
+          "concept": "ch02/ionic-and-weak-bonds",
+          "historical_bridges": [
+            "2010-Q23",
+            "2011-Q01",
+            "2019-Q04"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch02/chemical-reactions-and-equilibrium",
+          "historical_bridges": [
+            "2006-Q04"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch02/covalent-bonds",
+          "historical_bridges": [
+            "2023-Q09"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch02/isotopes-and-radioactivity",
+          "historical_bridges": [
+            "2010-Q26"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.003719,
+      "demand_bucket": "floor",
+      "primary_count": 5,
+      "primary_secondary_count": 6,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 2 \u2014 The Chemical Context of Life"
+    },
+    "ch03": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch03-water-and-life/authored-questions",
+      "chapter": "ch03",
+      "chapter_path": "ch03-water-and-life",
+      "concept_targets": [
+        {
+          "concept": "ch03/acids-bases-and-ph",
+          "historical_bridges": [
+            "2005-Q15",
+            "2007-Q06",
+            "2007-Q43",
+            "2008-Q13",
+            "2009-Q42",
+            "2010-Q10",
+            "2010-Q43",
+            "2011-Q02",
+            "2011-Q05",
+            "2011-Q21",
+            "2013-Q24",
+            "2016-Q01",
+            "2016-Q09",
+            "2016-Q27",
+            "2017-Q22",
+            "2018-Q03",
+            "2024-Q03"
+          ],
+          "historical_question_count": 17,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch03/buffers-and-ocean-acidification",
+          "historical_bridges": [
+            "2010-Q43"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch03/ice-floats",
+          "historical_bridges": [
+            "2016-Q01"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch03/temperature-moderation-specific-heat",
+          "historical_bridges": [
+            "2016-Q01"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch03/water-polarity-and-hydrogen-bonding",
+          "historical_bridges": [
+            "2011-Q01",
+            "2016-Q01"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch03/water-the-solvent-of-life",
+          "historical_bridges": [
+            "2006-Q15"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.007133,
+      "demand_bucket": "floor",
+      "primary_count": 8,
+      "primary_secondary_count": 19,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 3 \u2014 Water and Life"
+    },
+    "ch04": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch04-carbon-and-the-molecular-diversity-of-life/authored-questions",
+      "chapter": "ch04",
+      "chapter_path": "ch04-carbon-and-the-molecular-diversity-of-life",
+      "concept_targets": [
+        {
+          "concept": "ch04/organic-chemistry-and-the-origin-of-life",
+          "historical_bridges": [
+            "2005-Q07"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 12
+        }
+      ],
+      "demand": 0.002556,
+      "demand_bucket": "floor",
+      "primary_count": 0,
+      "primary_secondary_count": 3,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 4 \u2014 Carbon and the Molecular Diversity of Life"
+    },
+    "ch05": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch05-the-structure-and-function-of-large-biological-molecules/authored-questions",
+      "chapter": "ch05",
+      "chapter_path": "ch05-the-structure-and-function-of-large-biological-molecules",
+      "concept_targets": [
+        {
+          "concept": "ch05/protein-structure-levels",
+          "historical_bridges": [
+            "2003-Q20",
+            "2004-Q05",
+            "2004-Q15",
+            "2004-Q23",
+            "2004-Q37",
+            "2006-Q07",
+            "2006-Q16",
+            "2006-Q34",
+            "2009-Q33",
+            "2010-Q03",
+            "2010-Q13",
+            "2010-Q25",
+            "2010-Q33",
+            "2010-Q38",
+            "2011-Q01",
+            "2011-Q06",
+            "2011-Q07",
+            "2011-Q42",
+            "2012-Q02",
+            "2012-Q03",
+            "2012-Q06",
+            "2013-Q01",
+            "2013-Q03",
+            "2013-Q04",
+            "2013-Q08",
+            "2014-Q10",
+            "2015-Q06",
+            "2017-Q01",
+            "2018-Q06",
+            "2018-Q30",
+            "2018-Q34",
+            "2019-Q03",
+            "2019-Q08",
+            "2020-Q08",
+            "2021-Q06",
+            "2022-Q05",
+            "2023-Q07",
+            "2024-Q02"
+          ],
+          "historical_question_count": 38,
+          "recommended_question_count": 11
+        },
+        {
+          "concept": "ch05/amino-acids-and-peptide-bonds",
+          "historical_bridges": [
+            "2003-Q04",
+            "2003-Q23",
+            "2004-Q05",
+            "2006-Q16",
+            "2007-Q42",
+            "2008-Q19",
+            "2010-Q01",
+            "2010-Q25",
+            "2011-Q06",
+            "2011-Q42",
+            "2012-Q03",
+            "2012-Q05",
+            "2012-Q06",
+            "2012-Q08",
+            "2013-Q04",
+            "2013-Q08",
+            "2016-Q09",
+            "2017-Q01",
+            "2018-Q29",
+            "2018-Q30",
+            "2018-Q34",
+            "2018-Q41",
+            "2020-Q01",
+            "2020-Q08",
+            "2020-Q10",
+            "2021-Q06",
+            "2022-Q02",
+            "2022-Q05",
+            "2024-Q03",
+            "2024-Q24"
+          ],
+          "historical_question_count": 30,
+          "recommended_question_count": 9
+        },
+        {
+          "concept": "ch05/lipids",
+          "historical_bridges": [
+            "2004-Q14",
+            "2005-Q20",
+            "2006-Q08",
+            "2008-Q04",
+            "2010-Q11",
+            "2011-Q03",
+            "2012-Q04",
+            "2012-Q06",
+            "2014-Q07",
+            "2014-Q21",
+            "2017-Q03",
+            "2018-Q27",
+            "2023-Q10",
+            "2024-Q05"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch05/carbohydrates",
+          "historical_bridges": [
+            "2006-Q11",
+            "2010-Q16",
+            "2011-Q17",
+            "2012-Q06",
+            "2014-Q07",
+            "2016-Q07"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch05/nucleic-acids",
+          "historical_bridges": [
+            "2004-Q48",
+            "2006-Q02",
+            "2007-Q40",
+            "2010-Q01",
+            "2011-Q06"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch05/macromolecules-and-polymers",
+          "historical_bridges": [
+            "2013-Q03",
+            "2016-Q07"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch05/protein-functions-and-denaturation",
+          "historical_bridges": [
+            "2023-Q08"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.045846,
+      "demand_bucket": "high",
+      "primary_count": 37,
+      "primary_secondary_count": 76,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 2,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 7
+      },
+      "recent_primary_secondary_count": 23,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 5 \u2014 The Structure and Function of Large Biological Molecules"
+    },
+    "ch06": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch06-a-tour-of-the-cell/authored-questions",
+      "chapter": "ch06",
+      "chapter_path": "ch06-a-tour-of-the-cell",
+      "concept_targets": [
+        {
+          "concept": "ch06/endomembrane-system",
+          "historical_bridges": [
+            "2005-Q03",
+            "2005-Q14",
+            "2007-Q30",
+            "2008-Q31",
+            "2010-Q05",
+            "2011-Q02",
+            "2017-Q08",
+            "2021-Q02",
+            "2024-Q01",
+            "2024-Q07"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch06/cytoskeleton",
+          "historical_bridges": [
+            "2007-Q45",
+            "2013-Q09",
+            "2014-Q02",
+            "2014-Q04",
+            "2014-Q18",
+            "2015-Q21",
+            "2017-Q26",
+            "2018-Q01",
+            "2018-Q02",
+            "2020-Q02"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch06/extracellular-structures-and-junctions",
+          "historical_bridges": [
+            "2003-Q18",
+            "2007-Q45",
+            "2013-Q26",
+            "2014-Q09",
+            "2018-Q01",
+            "2019-Q11",
+            "2022-Q07",
+            "2024-Q07"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch06/mitochondria-and-chloroplasts",
+          "historical_bridges": [
+            "2005-Q18",
+            "2005-Q22",
+            "2005-Q32",
+            "2007-Q11",
+            "2008-Q22",
+            "2010-Q46",
+            "2011-Q08",
+            "2023-Q16"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch06/microscopy-and-cell-study",
+          "historical_bridges": [
+            "2005-Q14",
+            "2007-Q24",
+            "2015-Q09",
+            "2020-Q05"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch06/nucleus-and-ribosomes",
+          "historical_bridges": [
+            "2006-Q08",
+            "2014-Q03",
+            "2016-Q05",
+            "2024-Q01",
+            "2024-Q04",
+            "2024-Q06"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch06/prokaryotic-vs-eukaryotic-cells",
+          "historical_bridges": [
+            "2005-Q39",
+            "2006-Q05",
+            "2007-Q20",
+            "2014-Q04",
+            "2015-Q09"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch06/surface-area-to-volume",
+          "historical_bridges": [
+            "2009-Q39"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.027577,
+      "demand_bucket": "standard",
+      "primary_count": 24,
+      "primary_secondary_count": 46,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 13,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 6 \u2014 A Tour of the Cell"
+    },
+    "ch07": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch07-membrane-structure-and-function/authored-questions",
+      "chapter": "ch07",
+      "chapter_path": "ch07-membrane-structure-and-function",
+      "concept_targets": [
+        {
+          "concept": "ch07/selective-permeability",
+          "historical_bridges": [
+            "2003-Q04",
+            "2003-Q19",
+            "2003-Q24",
+            "2005-Q50",
+            "2006-Q03",
+            "2006-Q09",
+            "2006-Q10",
+            "2010-Q07",
+            "2010-Q11",
+            "2012-Q01",
+            "2012-Q05",
+            "2014-Q25",
+            "2016-Q05",
+            "2018-Q06"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch07/active-transport",
+          "historical_bridges": [
+            "2006-Q10",
+            "2008-Q47",
+            "2010-Q41",
+            "2010-Q48",
+            "2011-Q26",
+            "2014-Q24",
+            "2015-Q28",
+            "2015-Q29",
+            "2015-Q30",
+            "2015-Q31",
+            "2016-Q26"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch07/fluid-mosaic-model",
+          "historical_bridges": [
+            "2003-Q04",
+            "2003-Q19",
+            "2004-Q14",
+            "2005-Q20",
+            "2006-Q03",
+            "2010-Q11",
+            "2012-Q07",
+            "2014-Q07"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch07/membrane-fluidity",
+          "historical_bridges": [
+            "2005-Q20",
+            "2008-Q04",
+            "2008-Q42",
+            "2009-Q31",
+            "2012-Q07"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch07/membrane-proteins",
+          "historical_bridges": [
+            "2012-Q05",
+            "2012-Q09",
+            "2014-Q07",
+            "2016-Q05",
+            "2018-Q06",
+            "2022-Q02"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch07/passive-transport-and-diffusion",
+          "historical_bridges": [
+            "2003-Q24",
+            "2005-Q04",
+            "2005-Q50",
+            "2010-Q41",
+            "2011-Q26",
+            "2012-Q01"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch07/bulk-transport",
+          "historical_bridges": [
+            "2020-Q27"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch07/osmosis-and-tonicity",
+          "historical_bridges": [
+            "2010-Q07",
+            "2017-Q07",
+            "2021-Q10",
+            "2023-Q02"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.017836,
+      "demand_bucket": "standard",
+      "primary_count": 24,
+      "primary_secondary_count": 38,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 5,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 7 \u2014 Membrane Structure and Function"
+    },
+    "ch08": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch08-an-introduction-to-metabolism/authored-questions",
+      "chapter": "ch08",
+      "chapter_path": "ch08-an-introduction-to-metabolism",
+      "concept_targets": [
+        {
+          "concept": "ch08/enzyme-active-site-and-specificity",
+          "historical_bridges": [
+            "2003-Q20",
+            "2008-Q46",
+            "2011-Q09",
+            "2011-Q10"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch08/enzyme-regulation",
+          "historical_bridges": [
+            "2003-Q20",
+            "2009-Q07",
+            "2010-Q24",
+            "2011-Q09",
+            "2011-Q10"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch08/metabolism-and-energy",
+          "historical_bridges": [
+            "2004-Q44",
+            "2013-Q10",
+            "2014-Q06"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch08/atp-and-energy-coupling",
+          "historical_bridges": [
+            "2004-Q44"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch08/enzyme-environment-and-inhibitors",
+          "historical_bridges": [
+            "2008-Q46",
+            "2013-Q01"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch08/enzymes-and-activation-energy",
+          "historical_bridges": [
+            "2013-Q01"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch08/free-energy-and-spontaneity",
+          "historical_bridges": [
+            "2017-Q06"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.005466,
+      "demand_bucket": "floor",
+      "primary_count": 9,
+      "primary_secondary_count": 11,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 0,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 8 \u2014 An Introduction to Metabolism"
+    },
+    "ch09": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch09-cellular-respiration-and-fermentation/authored-questions",
+      "chapter": "ch09",
+      "chapter_path": "ch09-cellular-respiration-and-fermentation",
+      "concept_targets": [
+        {
+          "concept": "ch09/oxidative-phosphorylation-chemiosmosis",
+          "historical_bridges": [
+            "2005-Q18",
+            "2005-Q32",
+            "2007-Q17",
+            "2007-Q41",
+            "2008-Q22",
+            "2010-Q46",
+            "2014-Q28",
+            "2017-Q16",
+            "2018-Q04",
+            "2018-Q07",
+            "2018-Q08",
+            "2018-Q09",
+            "2018-Q10",
+            "2019-Q09",
+            "2020-Q09",
+            "2021-Q09",
+            "2023-Q05",
+            "2024-Q10",
+            "2024-Q22"
+          ],
+          "historical_question_count": 19,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch09/glycolysis",
+          "historical_bridges": [
+            "2003-Q12",
+            "2004-Q30",
+            "2009-Q08",
+            "2009-Q35",
+            "2010-Q06",
+            "2014-Q06",
+            "2015-Q05",
+            "2021-Q25"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch09/fermentation-and-anaerobic",
+          "historical_bridges": [
+            "2009-Q08",
+            "2009-Q35",
+            "2015-Q05",
+            "2021-Q25",
+            "2023-Q05"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch09/metabolic-integration-and-regulation",
+          "historical_bridges": [
+            "2005-Q45",
+            "2010-Q09",
+            "2014-Q06",
+            "2014-Q21",
+            "2018-Q29",
+            "2019-Q05"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch09/pyruvate-oxidation-and-citric-acid-cycle",
+          "historical_bridges": [
+            "2003-Q12",
+            "2004-Q26",
+            "2014-Q28",
+            "2018-Q29",
+            "2023-Q06"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch09/redox-and-electron-carriers",
+          "historical_bridges": [
+            "2009-Q08",
+            "2015-Q05",
+            "2018-Q04",
+            "2021-Q09",
+            "2024-Q10"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch09/atp-accounting",
+          "historical_bridges": [
+            "2004-Q26",
+            "2007-Q41"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch09/overview-stages-of-respiration",
+          "historical_bridges": [
+            "2007-Q35",
+            "2011-Q13",
+            "2018-Q46"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.026166,
+      "demand_bucket": "standard",
+      "primary_count": 29,
+      "primary_secondary_count": 37,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 16,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 9 \u2014 Cellular Respiration and Fermentation"
+    },
+    "ch10": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch10-photosynthesis/authored-questions",
+      "chapter": "ch10",
+      "chapter_path": "ch10-photosynthesis",
+      "concept_targets": [
+        {
+          "concept": "ch10/calvin-cycle",
+          "historical_bridges": [
+            "2003-Q33",
+            "2003-Q34",
+            "2004-Q30",
+            "2004-Q38",
+            "2007-Q46",
+            "2010-Q42",
+            "2011-Q18",
+            "2013-Q13",
+            "2013-Q17",
+            "2016-Q13",
+            "2017-Q11",
+            "2017-Q15",
+            "2022-Q16"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch10/light-reactions-and-photosystems",
+          "historical_bridges": [
+            "2004-Q38",
+            "2006-Q44",
+            "2007-Q46",
+            "2010-Q14",
+            "2010-Q28",
+            "2011-Q13",
+            "2011-Q47",
+            "2013-Q13",
+            "2016-Q12",
+            "2016-Q16",
+            "2017-Q15",
+            "2017-Q16",
+            "2021-Q12"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch10/photosynthesis-overview-and-chloroplasts",
+          "historical_bridges": [
+            "2004-Q38",
+            "2005-Q16",
+            "2005-Q24",
+            "2007-Q08",
+            "2010-Q14",
+            "2010-Q28",
+            "2011-Q08",
+            "2011-Q18",
+            "2012-Q14",
+            "2014-Q12",
+            "2014-Q17",
+            "2016-Q12",
+            "2017-Q15",
+            "2018-Q46",
+            "2022-Q16"
+          ],
+          "historical_question_count": 15,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch10/light-and-photosynthetic-pigments",
+          "historical_bridges": [
+            "2005-Q24",
+            "2007-Q13",
+            "2013-Q11",
+            "2014-Q13",
+            "2019-Q13",
+            "2022-Q45"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch10/photorespiration-c4-cam",
+          "historical_bridges": [
+            "2013-Q17",
+            "2015-Q18",
+            "2016-Q11",
+            "2017-Q11",
+            "2020-Q19",
+            "2021-Q16"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch10/chemiosmosis-chloroplast-vs-mitochondria",
+          "historical_bridges": [
+            "2006-Q44",
+            "2017-Q16",
+            "2021-Q12"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.021507,
+      "demand_bucket": "standard",
+      "primary_count": 26,
+      "primary_secondary_count": 39,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 10 \u2014 Photosynthesis"
+    },
+    "ch11": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch11-cell-communication/authored-questions",
+      "chapter": "ch11",
+      "chapter_path": "ch11-cell-communication",
+      "concept_targets": [
+        {
+          "concept": "ch11/signal-reception-receptors",
+          "historical_bridges": [
+            "2010-Q04",
+            "2011-Q19",
+            "2013-Q25",
+            "2017-Q04",
+            "2017-Q05",
+            "2017-Q20",
+            "2019-Q20",
+            "2022-Q08",
+            "2024-Q06"
+          ],
+          "historical_question_count": 9,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch11/apoptosis",
+          "historical_bridges": [
+            "2012-Q04",
+            "2016-Q10",
+            "2017-Q10",
+            "2020-Q03"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch11/second-messengers",
+          "historical_bridges": [
+            "2004-Q29",
+            "2018-Q21",
+            "2019-Q20"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch11/cell-signaling-overview-and-evolution",
+          "historical_bridges": [
+            "2022-Q07"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch11/cellular-response-and-regulation",
+          "historical_bridges": [
+            "2017-Q05"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch11/signal-transduction-cascades",
+          "historical_bridges": [
+            "2022-Q04"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010358,
+      "demand_bucket": "floor",
+      "primary_count": 10,
+      "primary_secondary_count": 17,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 11 \u2014 Cell Communication"
+    },
+    "ch12": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch12-the-cell-cycle/authored-questions",
+      "chapter": "ch12",
+      "chapter_path": "ch12-the-cell-cycle",
+      "concept_targets": [
+        {
+          "concept": "ch12/cancer-and-loss-of-control",
+          "historical_bridges": [
+            "2003-Q11",
+            "2003-Q14",
+            "2005-Q49",
+            "2014-Q11",
+            "2016-Q10",
+            "2017-Q10"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch12/cell-cycle-control-system",
+          "historical_bridges": [
+            "2003-Q11",
+            "2005-Q42",
+            "2005-Q49",
+            "2007-Q21",
+            "2007-Q23",
+            "2014-Q11",
+            "2017-Q35"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch12/cell-cycle-phases",
+          "historical_bridges": [
+            "2005-Q42",
+            "2007-Q21",
+            "2013-Q02",
+            "2015-Q03",
+            "2015-Q04",
+            "2015-Q07",
+            "2017-Q35"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch12/cytokinesis-and-binary-fission",
+          "historical_bridges": [
+            "2014-Q18",
+            "2018-Q02",
+            "2020-Q02",
+            "2023-Q01"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch12/chromosomes-and-genome-organization",
+          "historical_bridges": [
+            "2005-Q10",
+            "2008-Q11"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch12/mitosis-stages",
+          "historical_bridges": [
+            "2014-Q18"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch12/mitotic-spindle",
+          "historical_bridges": [
+            "2019-Q02"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010959,
+      "demand_bucket": "floor",
+      "primary_count": 15,
+      "primary_secondary_count": 21,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 4,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 12 \u2014 The Cell Cycle"
+    },
+    "ch13": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch13-meiosis-and-sexual-life-cycles/authored-questions",
+      "chapter": "ch13",
+      "chapter_path": "ch13-meiosis-and-sexual-life-cycles",
+      "concept_targets": [
+        {
+          "concept": "ch13/meiosis-stages",
+          "historical_bridges": [
+            "2004-Q45",
+            "2006-Q14",
+            "2011-Q23",
+            "2012-Q11",
+            "2012-Q37",
+            "2013-Q43",
+            "2014-Q35",
+            "2015-Q02",
+            "2015-Q10",
+            "2017-Q36",
+            "2017-Q43",
+            "2021-Q27"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch13/genetic-variation-sources",
+          "historical_bridges": [
+            "2004-Q45",
+            "2005-Q48",
+            "2008-Q17",
+            "2017-Q36",
+            "2019-Q37",
+            "2020-Q36",
+            "2021-Q27"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch13/chromosome-sets-haploid-diploid",
+          "historical_bridges": [
+            "2011-Q23"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch13/inheritance-and-sexual-vs-asexual",
+          "historical_bridges": [
+            "2020-Q36"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch13/meiosis-vs-mitosis",
+          "historical_bridges": [
+            "2015-Q10"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.009656,
+      "demand_bucket": "floor",
+      "primary_count": 9,
+      "primary_secondary_count": 17,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 4,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 13 \u2014 Meiosis and Sexual Life Cycles"
+    },
+    "ch14": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch14-mendel-and-the-gene-idea/authored-questions",
+      "chapter": "ch14",
+      "chapter_path": "ch14-mendel-and-the-gene-idea",
+      "concept_targets": [
+        {
+          "concept": "ch14/probability-rules",
+          "historical_bridges": [
+            "2004-Q35",
+            "2005-Q09",
+            "2005-Q26",
+            "2005-Q36",
+            "2007-Q14",
+            "2007-Q19",
+            "2008-Q05",
+            "2008-Q45",
+            "2008-Q48",
+            "2009-Q17",
+            "2009-Q23",
+            "2009-Q45",
+            "2009-Q49",
+            "2010-Q08",
+            "2010-Q32",
+            "2010-Q44",
+            "2011-Q32",
+            "2011-Q34",
+            "2012-Q34",
+            "2013-Q36",
+            "2014-Q37",
+            "2014-Q39",
+            "2014-Q40",
+            "2014-Q42",
+            "2014-Q43",
+            "2014-Q44",
+            "2015-Q35",
+            "2015-Q39",
+            "2015-Q40",
+            "2016-Q35",
+            "2018-Q36",
+            "2018-Q40",
+            "2018-Q43",
+            "2019-Q42",
+            "2022-Q40",
+            "2023-Q36",
+            "2023-Q42",
+            "2024-Q35"
+          ],
+          "historical_question_count": 38,
+          "recommended_question_count": 12
+        },
+        {
+          "concept": "ch14/human-mendelian-inheritance",
+          "historical_bridges": [
+            "2005-Q13",
+            "2005-Q25",
+            "2005-Q26",
+            "2006-Q19",
+            "2007-Q05",
+            "2007-Q14",
+            "2008-Q12",
+            "2008-Q27",
+            "2009-Q09",
+            "2009-Q23",
+            "2009-Q24",
+            "2009-Q45",
+            "2009-Q50",
+            "2010-Q32",
+            "2011-Q33",
+            "2013-Q36",
+            "2013-Q37",
+            "2014-Q44",
+            "2016-Q35",
+            "2018-Q36",
+            "2023-Q36",
+            "2023-Q40",
+            "2023-Q42",
+            "2024-Q38",
+            "2024-Q40"
+          ],
+          "historical_question_count": 25,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch14/extending-mendelism-multiple-genes-and-environment",
+          "historical_bridges": [
+            "2003-Q30",
+            "2005-Q09",
+            "2007-Q05",
+            "2008-Q05",
+            "2009-Q17",
+            "2009-Q49",
+            "2010-Q44",
+            "2014-Q39",
+            "2019-Q46",
+            "2021-Q34",
+            "2022-Q34",
+            "2022-Q40"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch14/extending-mendelism-single-gene",
+          "historical_bridges": [
+            "2003-Q30",
+            "2004-Q35",
+            "2005-Q13",
+            "2008-Q45",
+            "2009-Q09",
+            "2013-Q36",
+            "2014-Q42",
+            "2014-Q43",
+            "2014-Q44",
+            "2016-Q35",
+            "2019-Q42",
+            "2024-Q37",
+            "2024-Q38"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch14/genetic-vocabulary-and-testcross",
+          "historical_bridges": [
+            "2010-Q34",
+            "2014-Q40",
+            "2015-Q39",
+            "2022-Q36",
+            "2024-Q34"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch14/law-of-independent-assortment",
+          "historical_bridges": [
+            "2005-Q36",
+            "2007-Q19",
+            "2010-Q08",
+            "2011-Q34",
+            "2014-Q40"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch14/mendel-and-law-of-segregation",
+          "historical_bridges": [
+            "2010-Q34",
+            "2015-Q39",
+            "2022-Q36"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.041774,
+      "demand_bucket": "high",
+      "primary_count": 44,
+      "primary_secondary_count": 66,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 2,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 7
+      },
+      "recent_primary_secondary_count": 23,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 14 \u2014 Mendel and the Gene Idea"
+    },
+    "ch15": {
+      "authored_question_count": 30,
+      "authored_question_dir": "ch15-the-chromosomal-basis-of-inheritance/authored-questions",
+      "chapter": "ch15",
+      "chapter_path": "ch15-the-chromosomal-basis-of-inheritance",
+      "concept_targets": [
+        {
+          "concept": "ch15/sex-linked-inheritance",
+          "historical_bridges": [
+            "2005-Q25",
+            "2005-Q26",
+            "2006-Q19",
+            "2008-Q12",
+            "2008-Q45",
+            "2009-Q50",
+            "2011-Q33",
+            "2012-Q37",
+            "2013-Q37",
+            "2016-Q37",
+            "2018-Q40",
+            "2020-Q34",
+            "2020-Q35",
+            "2021-Q41",
+            "2023-Q37",
+            "2024-Q35",
+            "2024-Q40"
+          ],
+          "historical_question_count": 17,
+          "recommended_question_count": 10
+        },
+        {
+          "concept": "ch15/chromosome-alterations",
+          "historical_bridges": [
+            "2006-Q14",
+            "2012-Q37",
+            "2012-Q41",
+            "2014-Q35",
+            "2014-Q36",
+            "2017-Q43",
+            "2022-Q35",
+            "2023-Q34",
+            "2023-Q37",
+            "2023-Q39"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch15/linkage-and-recombination",
+          "historical_bridges": [
+            "2010-Q12",
+            "2012-Q34",
+            "2013-Q34",
+            "2013-Q40",
+            "2015-Q35",
+            "2016-Q42",
+            "2018-Q43",
+            "2019-Q41",
+            "2021-Q36",
+            "2021-Q39",
+            "2022-Q37"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch15/nonmendelian-inheritance",
+          "historical_bridges": [
+            "2009-Q24",
+            "2018-Q35",
+            "2020-Q37",
+            "2020-Q42",
+            "2021-Q42",
+            "2023-Q41"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch15/sex-determination-systems",
+          "historical_bridges": [
+            "2012-Q41",
+            "2014-Q35",
+            "2014-Q36",
+            "2022-Q39"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch15/x-inactivation",
+          "historical_bridges": [
+            "2020-Q34",
+            "2022-Q35",
+            "2022-Q39",
+            "2023-Q35"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch15/chromosome-theory-of-inheritance",
+          "historical_bridges": [
+            "2013-Q34"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.034414,
+      "demand_bucket": "high",
+      "primary_count": 39,
+      "primary_secondary_count": 46,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 1,
+        "foundation_recall": 5,
+        "misconception_repair": 6,
+        "quantitative": 2,
+        "rule_application": 8
+      },
+      "recent_primary_secondary_count": 24,
+      "remaining_question_count": 0,
+      "status": "complete",
+      "target_question_count": 30,
+      "title": "Chapter 15 \u2014 The Chromosomal Basis of Inheritance"
+    },
+    "ch16": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch16-the-molecular-basis-of-inheritance/authored-questions",
+      "chapter": "ch16",
+      "chapter_path": "ch16-the-molecular-basis-of-inheritance",
+      "concept_targets": [
+        {
+          "concept": "ch16/dna-double-helix-structure",
+          "historical_bridges": [
+            "2003-Q05",
+            "2009-Q01",
+            "2009-Q02",
+            "2011-Q01",
+            "2012-Q42",
+            "2013-Q06",
+            "2015-Q37",
+            "2016-Q04",
+            "2017-Q39",
+            "2018-Q05",
+            "2021-Q08"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch16/dna-proofreading-repair-telomeres",
+          "historical_bridges": [
+            "2003-Q14",
+            "2005-Q10",
+            "2008-Q11",
+            "2008-Q38",
+            "2010-Q39",
+            "2010-Q50",
+            "2013-Q02",
+            "2013-Q05",
+            "2014-Q08",
+            "2014-Q10",
+            "2016-Q10",
+            "2017-Q10"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch16/dna-replication-mechanism",
+          "historical_bridges": [
+            "2006-Q06",
+            "2010-Q50",
+            "2014-Q08",
+            "2015-Q03",
+            "2015-Q08",
+            "2016-Q04",
+            "2017-Q37",
+            "2020-Q11"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch16/dna-replication-overview",
+          "historical_bridges": [
+            "2005-Q10",
+            "2006-Q06",
+            "2008-Q11",
+            "2015-Q04",
+            "2015-Q07",
+            "2017-Q37",
+            "2018-Q05",
+            "2020-Q04"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch16/chromatin-and-chromosome-packing",
+          "historical_bridges": [
+            "2013-Q07",
+            "2013-Q35",
+            "2015-Q01",
+            "2018-Q16",
+            "2019-Q01"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch16/dna-as-genetic-material",
+          "historical_bridges": [
+            "2018-Q05"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.020134,
+      "demand_bucket": "standard",
+      "primary_count": 22,
+      "primary_secondary_count": 37,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 16 \u2014 The Molecular Basis of Inheritance"
+    },
+    "ch17": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch17-gene-expression-from-gene-to-protein/authored-questions",
+      "chapter": "ch17",
+      "chapter_path": "ch17-gene-expression-from-gene-to-protein",
+      "concept_targets": [
+        {
+          "concept": "ch17/mutations-and-crispr",
+          "historical_bridges": [
+            "2005-Q49",
+            "2006-Q17",
+            "2007-Q23",
+            "2013-Q05",
+            "2017-Q40",
+            "2018-Q13",
+            "2020-Q01",
+            "2022-Q10"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch17/transcription-mechanism",
+          "historical_bridges": [
+            "2003-Q02",
+            "2003-Q03",
+            "2006-Q11",
+            "2007-Q38",
+            "2007-Q40",
+            "2009-Q02",
+            "2009-Q21",
+            "2009-Q29"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch17/translation-mechanism",
+          "historical_bridges": [
+            "2004-Q04",
+            "2004-Q13",
+            "2006-Q11",
+            "2006-Q18",
+            "2010-Q03",
+            "2014-Q41",
+            "2016-Q03",
+            "2017-Q42",
+            "2019-Q39",
+            "2024-Q04",
+            "2024-Q09"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch17/genetic-code-and-reading-frame",
+          "historical_bridges": [
+            "2004-Q04",
+            "2006-Q18",
+            "2015-Q38",
+            "2017-Q42",
+            "2024-Q09"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch17/rna-processing",
+          "historical_bridges": [
+            "2004-Q48",
+            "2014-Q03",
+            "2014-Q05"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.018535,
+      "demand_bucket": "standard",
+      "primary_count": 17,
+      "primary_secondary_count": 34,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 10,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 17 \u2014 Gene Expression: From Gene to Protein"
+    },
+    "ch18": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch18-regulation-of-gene-expression/authored-questions",
+      "chapter": "ch18",
+      "chapter_path": "ch18-regulation-of-gene-expression",
+      "concept_targets": [
+        {
+          "concept": "ch18/eukaryotic-gene-regulation",
+          "historical_bridges": [
+            "2004-Q23",
+            "2004-Q25",
+            "2008-Q29",
+            "2011-Q19",
+            "2013-Q07",
+            "2013-Q35",
+            "2015-Q06",
+            "2017-Q05",
+            "2018-Q13",
+            "2018-Q14",
+            "2018-Q16",
+            "2021-Q01"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 10
+        },
+        {
+          "concept": "ch18/operon-regulation",
+          "historical_bridges": [
+            "2004-Q09",
+            "2006-Q17",
+            "2006-Q18",
+            "2016-Q03",
+            "2016-Q36",
+            "2018-Q37",
+            "2021-Q05",
+            "2022-Q06"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch18/cancer-gene-control",
+          "historical_bridges": [
+            "2003-Q11",
+            "2014-Q11",
+            "2015-Q06",
+            "2016-Q10",
+            "2017-Q10",
+            "2017-Q35",
+            "2020-Q39"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch18/developmental-gene-expression",
+          "historical_bridges": [
+            "2005-Q08",
+            "2010-Q37",
+            "2011-Q28",
+            "2017-Q34",
+            "2018-Q13",
+            "2024-Q14"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch18/noncoding-rna-regulation",
+          "historical_bridges": [
+            "2009-Q21",
+            "2014-Q10",
+            "2019-Q06"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.038075,
+      "demand_bucket": "high",
+      "primary_count": 20,
+      "primary_secondary_count": 41,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 2,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 7
+      },
+      "recent_primary_secondary_count": 17,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 18 \u2014 Regulation of Gene Expression"
+    },
+    "ch19": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch19-viruses/authored-questions",
+      "chapter": "ch19",
+      "chapter_path": "ch19-viruses",
+      "concept_targets": [
+        {
+          "concept": "ch19/virus-structure-and-genomes",
+          "historical_bridges": [
+            "2003-Q01",
+            "2004-Q13",
+            "2006-Q07",
+            "2014-Q41",
+            "2017-Q01",
+            "2017-Q42",
+            "2022-Q38"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch19/animal-viruses-and-hiv",
+          "historical_bridges": [
+            "2003-Q01",
+            "2015-Q08",
+            "2017-Q09",
+            "2019-Q10"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch19/viral-pathogens-and-prions",
+          "historical_bridges": [
+            "2008-Q36",
+            "2018-Q41",
+            "2019-Q10"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch19/viral-replicative-cycles",
+          "historical_bridges": [
+            "2004-Q13",
+            "2011-Q41",
+            "2014-Q38"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.008746,
+      "demand_bucket": "floor",
+      "primary_count": 9,
+      "primary_secondary_count": 16,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 5,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 19 \u2014 Viruses"
+    },
+    "ch20": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch20-dna-tools-and-biotechnology/authored-questions",
+      "chapter": "ch20",
+      "chapter_path": "ch20-dna-tools-and-biotechnology",
+      "concept_targets": [
+        {
+          "concept": "ch20/dna-sequencing-and-cloning",
+          "historical_bridges": [
+            "2004-Q16",
+            "2005-Q13",
+            "2008-Q27",
+            "2009-Q25",
+            "2015-Q36",
+            "2016-Q06",
+            "2016-Q08",
+            "2017-Q38",
+            "2017-Q39",
+            "2017-Q40",
+            "2017-Q41",
+            "2021-Q01"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch20/gene-expression-and-function-tools",
+          "historical_bridges": [
+            "2004-Q25",
+            "2007-Q38",
+            "2008-Q27",
+            "2008-Q29",
+            "2009-Q33",
+            "2010-Q13",
+            "2010-Q23",
+            "2011-Q07",
+            "2012-Q02",
+            "2016-Q03",
+            "2018-Q14",
+            "2021-Q04",
+            "2024-Q39"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch20/restriction-enzymes-and-recombinant-plasmids",
+          "historical_bridges": [
+            "2004-Q16",
+            "2006-Q01",
+            "2007-Q16",
+            "2008-Q15",
+            "2010-Q23",
+            "2011-Q41",
+            "2016-Q03",
+            "2016-Q06",
+            "2021-Q07",
+            "2021-Q37"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch20/biotechnology-applications",
+          "historical_bridges": [
+            "2006-Q01",
+            "2007-Q01",
+            "2008-Q15",
+            "2008-Q29",
+            "2024-Q05"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch20/pcr-and-dna-amplification",
+          "historical_bridges": [
+            "2015-Q36",
+            "2016-Q08",
+            "2021-Q03",
+            "2023-Q04"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch20/cloning-and-stem-cells",
+          "historical_bridges": [
+            "2022-Q03"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.039828,
+      "demand_bucket": "high",
+      "primary_count": 31,
+      "primary_secondary_count": 46,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 2,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 7
+      },
+      "recent_primary_secondary_count": 21,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 20 \u2014 DNA Tools and Biotechnology"
+    },
+    "ch21": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch21-genomes-and-their-evolution/authored-questions",
+      "chapter": "ch21",
+      "chapter_path": "ch21-genomes-and-their-evolution",
+      "concept_targets": [
+        {
+          "concept": "ch21/gene-duplication-and-genome-evolution",
+          "historical_bridges": [
+            "2016-Q38",
+            "2018-Q38",
+            "2018-Q42",
+            "2021-Q40"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch21/comparative-genomics-and-evo-devo",
+          "historical_bridges": [
+            "2018-Q38",
+            "2021-Q35"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch21/genome-sequencing-and-bioinformatics",
+          "historical_bridges": [
+            "2017-Q38"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.011837,
+      "demand_bucket": "floor",
+      "primary_count": 4,
+      "primary_secondary_count": 9,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 21 \u2014 Genomes and Their Evolution"
+    },
+    "ch22": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch22-descent-with-modification-a-darwinian-view-of-life/authored-questions",
+      "chapter": "ch22",
+      "chapter_path": "ch22-descent-with-modification-a-darwinian-view-of-life",
+      "concept_targets": [
+        {
+          "concept": "ch22/natural-selection-mechanism",
+          "historical_bridges": [
+            "2003-Q15",
+            "2006-Q20",
+            "2006-Q22",
+            "2007-Q34",
+            "2008-Q26",
+            "2008-Q36",
+            "2009-Q06",
+            "2009-Q48",
+            "2011-Q36",
+            "2011-Q38",
+            "2011-Q39",
+            "2013-Q38",
+            "2013-Q42",
+            "2013-Q44",
+            "2014-Q38",
+            "2014-Q45",
+            "2015-Q34",
+            "2015-Q37",
+            "2015-Q41",
+            "2016-Q31",
+            "2016-Q45",
+            "2016-Q46",
+            "2016-Q47",
+            "2017-Q31"
+          ],
+          "historical_question_count": 24,
+          "recommended_question_count": 9
+        },
+        {
+          "concept": "ch22/darwin-voyage-and-descent-with-modification",
+          "historical_bridges": [
+            "2004-Q39",
+            "2009-Q47"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch22/direct-observation-of-evolution",
+          "historical_bridges": [
+            "2008-Q26",
+            "2008-Q36",
+            "2011-Q39"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch22/fossil-record-convergence-and-biogeography",
+          "historical_bridges": [
+            "2005-Q19",
+            "2007-Q09",
+            "2008-Q06"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010698,
+      "demand_bucket": "floor",
+      "primary_count": 14,
+      "primary_secondary_count": 30,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 22 - Descent with Modification: A Darwinian View of Life"
+    },
+    "ch23": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch23-the-evolution-of-populations/authored-questions",
+      "chapter": "ch23",
+      "chapter_path": "ch23-the-evolution-of-populations",
+      "concept_targets": [
+        {
+          "concept": "ch23/gene-pools-and-hardy-weinberg",
+          "historical_bridges": [
+            "2003-Q06",
+            "2004-Q21",
+            "2004-Q46",
+            "2005-Q02",
+            "2005-Q48",
+            "2006-Q13",
+            "2007-Q02",
+            "2008-Q17",
+            "2008-Q32",
+            "2008-Q33",
+            "2008-Q34",
+            "2010-Q02",
+            "2011-Q35",
+            "2011-Q37",
+            "2013-Q41",
+            "2014-Q34",
+            "2019-Q34",
+            "2019-Q35",
+            "2019-Q36",
+            "2021-Q43",
+            "2022-Q43",
+            "2023-Q38",
+            "2024-Q36"
+          ],
+          "historical_question_count": 23,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch23/natural-selection-relative-fitness-and-modes",
+          "historical_bridges": [
+            "2003-Q15",
+            "2006-Q22",
+            "2007-Q34",
+            "2009-Q48",
+            "2011-Q36",
+            "2014-Q45",
+            "2015-Q38",
+            "2016-Q32",
+            "2016-Q37",
+            "2016-Q38",
+            "2016-Q43",
+            "2018-Q38",
+            "2020-Q38",
+            "2020-Q41",
+            "2020-Q47",
+            "2021-Q38",
+            "2022-Q47",
+            "2024-Q39",
+            "2024-Q42"
+          ],
+          "historical_question_count": 19,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch23/hardy-weinberg-testing-and-applications",
+          "historical_bridges": [
+            "2003-Q06",
+            "2004-Q21",
+            "2005-Q02",
+            "2006-Q13",
+            "2007-Q02",
+            "2008-Q33",
+            "2008-Q34",
+            "2010-Q02",
+            "2011-Q35",
+            "2011-Q37",
+            "2013-Q41",
+            "2024-Q36"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch23/sexual-selection-balancing-selection-and-constraints",
+          "historical_bridges": [
+            "2012-Q47",
+            "2012-Q48",
+            "2016-Q38",
+            "2016-Q43",
+            "2018-Q32",
+            "2020-Q41",
+            "2022-Q41"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch23/allele-frequency-change-mechanisms",
+          "historical_bridges": [
+            "2010-Q17",
+            "2012-Q40",
+            "2013-Q38",
+            "2014-Q34",
+            "2016-Q41",
+            "2024-Q41"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch23/genetic-drift-founder-and-bottleneck-effects",
+          "historical_bridges": [
+            "2010-Q17",
+            "2012-Q40",
+            "2016-Q41",
+            "2018-Q47"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch23/genetic-variation-sources",
+          "historical_bridges": [
+            "2009-Q06",
+            "2011-Q39",
+            "2015-Q38",
+            "2016-Q37",
+            "2022-Q47"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.03776,
+      "demand_bucket": "high",
+      "primary_count": 44,
+      "primary_secondary_count": 58,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 1,
+        "foundation_recall": 5,
+        "misconception_repair": 6,
+        "quantitative": 2,
+        "rule_application": 8
+      },
+      "recent_primary_secondary_count": 23,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 23 - The Evolution of Populations"
+    },
+    "ch24": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch24-the-origin-of-species/authored-questions",
+      "chapter": "ch24",
+      "chapter_path": "ch24-the-origin-of-species",
+      "concept_targets": [
+        {
+          "concept": "ch24/allopatric-speciation",
+          "historical_bridges": [
+            "2003-Q22",
+            "2006-Q20",
+            "2007-Q04",
+            "2010-Q15",
+            "2012-Q39"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch24/biological-species-and-species-concepts",
+          "historical_bridges": [
+            "2003-Q22",
+            "2005-Q12",
+            "2008-Q44",
+            "2010-Q47",
+            "2013-Q39"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch24/speciation-tempo-and-genetics",
+          "historical_bridges": [
+            "2005-Q31",
+            "2006-Q20",
+            "2010-Q15",
+            "2012-Q39"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch24/hybrid-zones-and-outcomes",
+          "historical_bridges": [
+            "2024-Q33"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch24/prezygotic-and-postzygotic-barriers",
+          "historical_bridges": [
+            "2005-Q12",
+            "2007-Q04"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch24/sympatric-speciation-by-polyploidy",
+          "historical_bridges": [
+            "2013-Q43"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.008214,
+      "demand_bucket": "floor",
+      "primary_count": 12,
+      "primary_secondary_count": 12,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 24 - The Origin of Species"
+    },
+    "ch25": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch25-the-history-of-life-on-earth/authored-questions",
+      "chapter": "ch25",
+      "chapter_path": "ch25-the-history-of-life-on-earth",
+      "concept_targets": [
+        {
+          "concept": "ch25/fossil-record-dating-and-geologic-time",
+          "historical_bridges": [
+            "2004-Q17",
+            "2008-Q20",
+            "2009-Q47",
+            "2010-Q26",
+            "2010-Q40",
+            "2012-Q43"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch25/oxygen-revolution-and-eukaryote-origins",
+          "historical_bridges": [
+            "2005-Q07",
+            "2005-Q22",
+            "2007-Q11",
+            "2007-Q47"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch25/evo-devo-body-form-and-novelty",
+          "historical_bridges": [
+            "2010-Q37",
+            "2015-Q42",
+            "2022-Q42"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch25/origin-of-life-chemistry-protocells-and-rna",
+          "historical_bridges": [
+            "2004-Q48",
+            "2005-Q07",
+            "2007-Q47"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch25/mass-extinctions-and-adaptive-radiations",
+          "historical_bridges": [
+            "2011-Q38"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch25/multicellularity-cambrian-explosion-and-land-colonization",
+          "historical_bridges": [
+            "2012-Q43"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.009629,
+      "demand_bucket": "floor",
+      "primary_count": 11,
+      "primary_secondary_count": 16,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 25 - The History of Life on Earth"
+    },
+    "ch26": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch26-phylogeny-and-the-tree-of-life/authored-questions",
+      "chapter": "ch26",
+      "chapter_path": "ch26-phylogeny-and-the-tree-of-life",
+      "concept_targets": [
+        {
+          "concept": "ch26/taxonomy-and-phylogenetic-tree-interpretation",
+          "historical_bridges": [
+            "2004-Q39",
+            "2004-Q47",
+            "2005-Q17",
+            "2005-Q31",
+            "2007-Q07",
+            "2011-Q50",
+            "2013-Q39",
+            "2015-Q47",
+            "2015-Q48",
+            "2016-Q39",
+            "2016-Q40",
+            "2017-Q50",
+            "2018-Q39",
+            "2022-Q50"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch26/cladistics-shared-derived-characters-and-clades",
+          "historical_bridges": [
+            "2004-Q47",
+            "2005-Q06",
+            "2005-Q17",
+            "2007-Q07",
+            "2008-Q24",
+            "2011-Q50",
+            "2020-Q49",
+            "2021-Q49"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch26/homology-analogy-and-molecular-data",
+          "historical_bridges": [
+            "2005-Q19",
+            "2009-Q25",
+            "2010-Q18",
+            "2021-Q50",
+            "2023-Q49",
+            "2024-Q50"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch26/molecular-clocks-and-divergence-time",
+          "historical_bridges": [
+            "2016-Q40"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch26/tree-building-parsimony-likelihood-and-hypotheses",
+          "historical_bridges": [
+            "2009-Q25",
+            "2010-Q18",
+            "2022-Q50"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.013772,
+      "demand_bucket": "floor",
+      "primary_count": 17,
+      "primary_secondary_count": 24,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 26 - Phylogeny and the Tree of Life"
+    },
+    "ch27": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch27-bacteria-and-archaea/authored-questions",
+      "chapter": "ch27",
+      "chapter_path": "ch27-bacteria-and-archaea",
+      "concept_targets": [
+        {
+          "concept": "ch27/prokaryote-structure",
+          "historical_bridges": [
+            "2003-Q02",
+            "2003-Q03",
+            "2004-Q04",
+            "2005-Q27",
+            "2005-Q39",
+            "2006-Q05",
+            "2007-Q16",
+            "2007-Q20",
+            "2008-Q26",
+            "2012-Q07",
+            "2013-Q09",
+            "2014-Q04",
+            "2014-Q09",
+            "2014-Q20",
+            "2014-Q38",
+            "2017-Q37",
+            "2018-Q49",
+            "2024-Q08"
+          ],
+          "historical_question_count": 18,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch27/prokaryotic-metabolic-adaptations",
+          "historical_bridges": [
+            "2004-Q18",
+            "2006-Q12",
+            "2006-Q35",
+            "2006-Q39",
+            "2009-Q43",
+            "2013-Q10",
+            "2015-Q37",
+            "2017-Q07",
+            "2017-Q45",
+            "2018-Q46",
+            "2020-Q40",
+            "2020-Q50",
+            "2021-Q44"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch27/prokaryotic-lineages",
+          "historical_bridges": [
+            "2006-Q37",
+            "2007-Q10",
+            "2014-Q09",
+            "2017-Q38",
+            "2018-Q49",
+            "2020-Q50"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch27/prokaryotic-genetic-diversity",
+          "historical_bridges": [
+            "2003-Q03",
+            "2005-Q27",
+            "2022-Q01",
+            "2022-Q09"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch27/prokaryotic-ecological-impact",
+          "historical_bridges": [
+            "2018-Q45"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.020339,
+      "demand_bucket": "standard",
+      "primary_count": 15,
+      "primary_secondary_count": 41,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 13,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 27: Bacteria and Archaea"
+    },
+    "ch28": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch28-protists/authored-questions",
+      "chapter": "ch28",
+      "chapter_path": "ch28-protists",
+      "concept_targets": [
+        {
+          "concept": "ch28/archaeplastida",
+          "historical_bridges": [
+            "2006-Q37",
+            "2007-Q10",
+            "2007-Q13",
+            "2013-Q16",
+            "2015-Q47",
+            "2017-Q12"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch28/sar-stramenopiles",
+          "historical_bridges": [
+            "2015-Q47",
+            "2016-Q40"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch28/excavata",
+          "historical_bridges": [
+            "2013-Q30"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch28/sar-alveolates",
+          "historical_bridges": [
+            "2010-Q39"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch28/unikonta-amoebozoans",
+          "historical_bridges": [
+            "2015-Q48"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.003436,
+      "demand_bucket": "floor",
+      "primary_count": 2,
+      "primary_secondary_count": 11,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 28: Protists"
+    },
+    "ch29": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch29-plant-diversity-i/authored-questions",
+      "chapter": "ch29",
+      "chapter_path": "ch29-plant-diversity-i",
+      "concept_targets": [
+        {
+          "concept": "ch29/seedless-vascular-plants",
+          "historical_bridges": [
+            "2003-Q25",
+            "2003-Q35",
+            "2004-Q50",
+            "2012-Q36",
+            "2014-Q50",
+            "2015-Q12",
+            "2015-Q49",
+            "2016-Q34",
+            "2024-Q13"
+          ],
+          "historical_question_count": 9,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch29/alternation-of-generations",
+          "historical_bridges": [
+            "2003-Q35",
+            "2004-Q50",
+            "2013-Q15",
+            "2014-Q50",
+            "2015-Q11"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch29/plant-derived-traits",
+          "historical_bridges": [
+            "2013-Q16",
+            "2014-Q17",
+            "2014-Q49",
+            "2015-Q14",
+            "2017-Q12",
+            "2018-Q50"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch29/vascular-plant-traits",
+          "historical_bridges": [
+            "2003-Q25",
+            "2004-Q50",
+            "2011-Q48",
+            "2012-Q36",
+            "2015-Q14"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch29/bryophyte-diversity-ecology",
+          "historical_bridges": [
+            "2016-Q34"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch29/bryophyte-life-cycle",
+          "historical_bridges": [
+            "2013-Q15",
+            "2014-Q50"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch29/plant-origins-charophytes",
+          "historical_bridges": [
+            "2013-Q16",
+            "2017-Q12",
+            "2018-Q50"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.008737,
+      "demand_bucket": "floor",
+      "primary_count": 11,
+      "primary_secondary_count": 18,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 29: Plant Diversity I: How Plants Colonized Land"
+    },
+    "ch30": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch30-plant-diversity-ii/authored-questions",
+      "chapter": "ch30",
+      "chapter_path": "ch30-plant-diversity-ii",
+      "concept_targets": [
+        {
+          "concept": "ch30/seed-pollen-evolution",
+          "historical_bridges": [
+            "2011-Q48",
+            "2013-Q12",
+            "2013-Q49",
+            "2015-Q11",
+            "2015-Q12",
+            "2015-Q14",
+            "2015-Q49",
+            "2016-Q34"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch30/gymnosperms",
+          "historical_bridges": [
+            "2008-Q41",
+            "2011-Q48",
+            "2013-Q12",
+            "2015-Q49",
+            "2016-Q34",
+            "2022-Q13"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch30/angiosperm-flowers",
+          "historical_bridges": [
+            "2004-Q39",
+            "2008-Q18",
+            "2013-Q49",
+            "2015-Q13",
+            "2016-Q34"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch30/angiosperm-life-cycle-double-fertilization",
+          "historical_bridges": [
+            "2004-Q33",
+            "2008-Q41",
+            "2012-Q12",
+            "2015-Q11"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch30/fruits-seed-dispersal",
+          "historical_bridges": [
+            "2015-Q12"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.006482,
+      "demand_bucket": "floor",
+      "primary_count": 9,
+      "primary_secondary_count": 15,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 30: Plant Diversity II: The Evolution of Seed Plants"
+    },
+    "ch31": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch31-fungi/authored-questions",
+      "chapter": "ch31",
+      "chapter_path": "ch31-fungi",
+      "concept_targets": [
+        {
+          "concept": "ch31/ecological-roles-fungi",
+          "historical_bridges": [
+            "2006-Q37",
+            "2006-Q49",
+            "2007-Q10"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch31/fungal-lineages",
+          "historical_bridges": [
+            "2012-Q18",
+            "2015-Q48",
+            "2024-Q48"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch31/fungi-nutrition-structure",
+          "historical_bridges": [
+            "2005-Q39",
+            "2007-Q20",
+            "2014-Q12"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch31/fungi-reproduction",
+          "historical_bridges": [
+            "2012-Q18",
+            "2024-Q48"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.003804,
+      "demand_bucket": "floor",
+      "primary_count": 5,
+      "primary_secondary_count": 9,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 31: Fungi"
+    },
+    "ch32": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch32-an-overview-of-animal-diversity/authored-questions",
+      "chapter": "ch32",
+      "chapter_path": "ch32-an-overview-of-animal-diversity",
+      "concept_targets": [
+        {
+          "concept": "ch32/protostome-vs-deuterostome",
+          "historical_bridges": [
+            "2003-Q16",
+            "2012-Q49",
+            "2015-Q50",
+            "2016-Q21",
+            "2016-Q49",
+            "2024-Q49"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch32/animal-body-plans",
+          "historical_bridges": [
+            "2003-Q16",
+            "2006-Q50",
+            "2016-Q50",
+            "2019-Q33",
+            "2022-Q49"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch32/animal-phylogeny",
+          "historical_bridges": [
+            "2006-Q50",
+            "2015-Q50",
+            "2024-Q49"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch32/animal-origins",
+          "historical_bridges": [
+            "2023-Q50"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.009193,
+      "demand_bucket": "floor",
+      "primary_count": 10,
+      "primary_secondary_count": 12,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 5,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "An Overview of Animal Diversity"
+    },
+    "ch33": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch33-an-introduction-to-invertebrates/authored-questions",
+      "chapter": "ch33",
+      "chapter_path": "ch33-an-introduction-to-invertebrates",
+      "concept_targets": [
+        {
+          "concept": "ch33/annelida",
+          "historical_bridges": [
+            "2009-Q05",
+            "2015-Q50",
+            "2017-Q45",
+            "2019-Q47"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch33/arthropoda",
+          "historical_bridges": [
+            "2009-Q20",
+            "2010-Q37",
+            "2010-Q40",
+            "2012-Q50",
+            "2015-Q50",
+            "2017-Q45"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch33/nematoda",
+          "historical_bridges": [
+            "2007-Q50",
+            "2015-Q19",
+            "2015-Q50",
+            "2016-Q50",
+            "2017-Q19",
+            "2019-Q47"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch33/cnidaria",
+          "historical_bridges": [
+            "2019-Q43"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch33/mollusca",
+          "historical_bridges": [
+            "2016-Q50"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch33/platyhelminthes",
+          "historical_bridges": [
+            "2005-Q21"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.008023,
+      "demand_bucket": "floor",
+      "primary_count": 7,
+      "primary_secondary_count": 16,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 4,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 33: An Introduction to Invertebrates"
+    },
+    "ch34": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch34-the-origin-and-evolution-of-vertebrates/authored-questions",
+      "chapter": "ch34",
+      "chapter_path": "ch34-the-origin-and-evolution-of-vertebrates",
+      "concept_targets": [
+        {
+          "concept": "ch34/mammals",
+          "historical_bridges": [
+            "2004-Q08",
+            "2008-Q06",
+            "2011-Q49",
+            "2011-Q50",
+            "2012-Q25",
+            "2012-Q38",
+            "2013-Q50",
+            "2015-Q34",
+            "2016-Q39",
+            "2017-Q49",
+            "2017-Q50"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch34/vertebrates",
+          "historical_bridges": [
+            "2003-Q17",
+            "2005-Q06",
+            "2005-Q33",
+            "2008-Q24",
+            "2011-Q29",
+            "2012-Q23",
+            "2012-Q35",
+            "2015-Q26"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch34/amniotes",
+          "historical_bridges": [
+            "2008-Q06",
+            "2012-Q22",
+            "2012-Q35",
+            "2012-Q38",
+            "2013-Q50",
+            "2015-Q23",
+            "2016-Q25"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch34/tetrapods",
+          "historical_bridges": [
+            "2012-Q26",
+            "2015-Q23",
+            "2015-Q24",
+            "2015-Q42",
+            "2016-Q22"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch34/chordates",
+          "historical_bridges": [
+            "2003-Q17",
+            "2004-Q08",
+            "2005-Q06",
+            "2008-Q24"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch34/hominins",
+          "historical_bridges": [
+            "2004-Q17"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010744,
+      "demand_bucket": "floor",
+      "primary_count": 13,
+      "primary_secondary_count": 27,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 0,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 34: The Origin and Evolution of Vertebrates"
+    },
+    "ch35": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch35-vascular-plant-structure-growth-and-development/authored-questions",
+      "chapter": "ch35",
+      "chapter_path": "ch35-vascular-plant-structure-growth-and-development",
+      "concept_targets": [
+        {
+          "concept": "ch35/plant-organs-tissues-cells",
+          "historical_bridges": [
+            "2004-Q10",
+            "2004-Q20",
+            "2005-Q35",
+            "2005-Q41",
+            "2006-Q11",
+            "2007-Q30",
+            "2007-Q33",
+            "2008-Q18",
+            "2009-Q04",
+            "2009-Q40",
+            "2011-Q12",
+            "2011-Q16",
+            "2014-Q49",
+            "2015-Q13",
+            "2015-Q17",
+            "2016-Q11",
+            "2017-Q13",
+            "2019-Q17",
+            "2021-Q18",
+            "2022-Q17",
+            "2023-Q12",
+            "2023-Q13"
+          ],
+          "historical_question_count": 22,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch35/secondary-growth",
+          "historical_bridges": [
+            "2004-Q43",
+            "2005-Q41",
+            "2008-Q08",
+            "2009-Q34",
+            "2009-Q40",
+            "2010-Q45",
+            "2017-Q13",
+            "2017-Q18",
+            "2018-Q18",
+            "2019-Q16",
+            "2020-Q15",
+            "2021-Q11",
+            "2024-Q17"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch35/meristems-and-growth",
+          "historical_bridges": [
+            "2004-Q43",
+            "2008-Q08",
+            "2009-Q36",
+            "2009-Q37",
+            "2010-Q45",
+            "2011-Q14",
+            "2012-Q45",
+            "2016-Q13",
+            "2016-Q17",
+            "2020-Q15"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch35/primary-growth",
+          "historical_bridges": [
+            "2009-Q37",
+            "2011-Q14",
+            "2011-Q16",
+            "2015-Q13",
+            "2016-Q17",
+            "2017-Q13",
+            "2017-Q18",
+            "2022-Q17"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch35/plant-development",
+          "historical_bridges": [
+            "2005-Q08",
+            "2008-Q30",
+            "2010-Q49",
+            "2014-Q14",
+            "2019-Q16"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.028265,
+      "demand_bucket": "standard",
+      "primary_count": 30,
+      "primary_secondary_count": 45,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 13,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 35: Vascular Plant Structure, Growth, and Development"
+    },
+    "ch36": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch36-resource-acquisition-and-transport-in-vascular-plants/authored-questions",
+      "chapter": "ch36",
+      "chapter_path": "ch36-resource-acquisition-and-transport-in-vascular-plants",
+      "concept_targets": [
+        {
+          "concept": "ch36/stomatal-regulation",
+          "historical_bridges": [
+            "2005-Q35",
+            "2006-Q38",
+            "2006-Q43",
+            "2007-Q25",
+            "2007-Q29",
+            "2009-Q04",
+            "2012-Q16",
+            "2012-Q45",
+            "2014-Q17",
+            "2020-Q18",
+            "2021-Q17",
+            "2022-Q11",
+            "2022-Q12",
+            "2024-Q12"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch36/water-potential",
+          "historical_bridges": [
+            "2003-Q26",
+            "2006-Q38",
+            "2009-Q04",
+            "2009-Q31",
+            "2011-Q11",
+            "2012-Q16",
+            "2014-Q15",
+            "2015-Q45",
+            "2016-Q18",
+            "2017-Q17",
+            "2019-Q14",
+            "2019-Q15"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch36/phloem-translocation",
+          "historical_bridges": [
+            "2006-Q46",
+            "2007-Q32",
+            "2007-Q33",
+            "2009-Q34",
+            "2010-Q42",
+            "2015-Q15",
+            "2022-Q15",
+            "2023-Q15"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch36/long-distance-transport-xylem",
+          "historical_bridges": [
+            "2003-Q26",
+            "2006-Q43",
+            "2007-Q29",
+            "2015-Q15",
+            "2017-Q17",
+            "2023-Q18"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch36/short-distance-transport",
+          "historical_bridges": [
+            "2007-Q32",
+            "2008-Q47",
+            "2016-Q18",
+            "2020-Q12",
+            "2023-Q17"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.024005,
+      "demand_bucket": "standard",
+      "primary_count": 25,
+      "primary_secondary_count": 39,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 16,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 36: Resource Acquisition and Transport in Vascular Plants"
+    },
+    "ch37": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch37-soil-and-plant-nutrition/authored-questions",
+      "chapter": "ch37",
+      "chapter_path": "ch37-soil-and-plant-nutrition",
+      "concept_targets": [
+        {
+          "concept": "ch37/plant-macronutrients-micronutrients",
+          "historical_bridges": [
+            "2007-Q31",
+            "2008-Q39",
+            "2012-Q15",
+            "2014-Q15",
+            "2016-Q15",
+            "2017-Q14",
+            "2020-Q17"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch37/nitrogen-cycle-and-fixation",
+          "historical_bridges": [
+            "2006-Q35",
+            "2006-Q39",
+            "2018-Q17",
+            "2020-Q16"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch37/soil-composition",
+          "historical_bridges": [
+            "2007-Q31",
+            "2012-Q15",
+            "2017-Q14"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch37/mycorrhizae",
+          "historical_bridges": [
+            "2006-Q49"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch37/unusual-nutritional-adaptations",
+          "historical_bridges": [
+            "2012-Q14"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.008854,
+      "demand_bucket": "floor",
+      "primary_count": 13,
+      "primary_secondary_count": 14,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 4,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 37: Soil and Plant Nutrition"
+    },
+    "ch38": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch38-angiosperm-reproduction-and-biotechnology/authored-questions",
+      "chapter": "ch38",
+      "chapter_path": "ch38-angiosperm-reproduction-and-biotechnology",
+      "concept_targets": [
+        {
+          "concept": "ch38/flower-structure-function",
+          "historical_bridges": [
+            "2005-Q08",
+            "2006-Q21",
+            "2006-Q47",
+            "2008-Q30",
+            "2009-Q28",
+            "2010-Q49",
+            "2011-Q15",
+            "2012-Q17",
+            "2013-Q11",
+            "2013-Q18",
+            "2014-Q14",
+            "2016-Q14",
+            "2019-Q40",
+            "2021-Q13",
+            "2021-Q15",
+            "2023-Q11",
+            "2023-Q14",
+            "2024-Q14"
+          ],
+          "historical_question_count": 18,
+          "recommended_question_count": 9
+        },
+        {
+          "concept": "ch38/angiosperm-life-cycle",
+          "historical_bridges": [
+            "2004-Q19",
+            "2004-Q33",
+            "2005-Q46",
+            "2006-Q47",
+            "2008-Q21",
+            "2009-Q28",
+            "2011-Q15",
+            "2016-Q14",
+            "2018-Q15",
+            "2020-Q13",
+            "2023-Q14"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch38/fruit-development-types",
+          "historical_bridges": [
+            "2005-Q30",
+            "2006-Q47",
+            "2013-Q18",
+            "2016-Q14"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch38/plant-biotechnology-and-genetic-engineering",
+          "historical_bridges": [
+            "2005-Q01",
+            "2007-Q01",
+            "2008-Q15",
+            "2012-Q11",
+            "2018-Q15"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch38/seed-development-and-dormancy",
+          "historical_bridges": [
+            "2007-Q44",
+            "2008-Q21",
+            "2012-Q12",
+            "2016-Q14"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.021789,
+      "demand_bucket": "standard",
+      "primary_count": 26,
+      "primary_secondary_count": 31,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 8,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 38: Angiosperm Reproduction and Biotechnology"
+    },
+    "ch39": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch39-plant-responses-to-internal-and-external-signals/authored-questions",
+      "chapter": "ch39",
+      "chapter_path": "ch39-plant-responses-to-internal-and-external-signals",
+      "concept_targets": [
+        {
+          "concept": "ch39/plant-hormones",
+          "historical_bridges": [
+            "2004-Q07",
+            "2006-Q45",
+            "2008-Q35",
+            "2009-Q36",
+            "2013-Q14",
+            "2014-Q16",
+            "2015-Q16",
+            "2016-Q13",
+            "2018-Q11",
+            "2018-Q12",
+            "2019-Q12",
+            "2020-Q14",
+            "2021-Q17",
+            "2024-Q11",
+            "2024-Q16"
+          ],
+          "historical_question_count": 15,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch39/photomorphogenesis-and-photoreceptors",
+          "historical_bridges": [
+            "2004-Q28",
+            "2006-Q48",
+            "2007-Q44",
+            "2008-Q03",
+            "2010-Q21",
+            "2013-Q14",
+            "2021-Q14",
+            "2022-Q18"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch39/photoperiodism-and-flowering",
+          "historical_bridges": [
+            "2004-Q28",
+            "2006-Q48",
+            "2008-Q03",
+            "2010-Q21",
+            "2012-Q13",
+            "2021-Q14",
+            "2022-Q14",
+            "2022-Q18"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch39/plant-responses-to-abiotic-stress",
+          "historical_bridges": [
+            "2004-Q27",
+            "2006-Q38",
+            "2008-Q42",
+            "2015-Q45",
+            "2016-Q16",
+            "2024-Q12"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch39/plant-tropisms-and-mechanical-responses",
+          "historical_bridges": [
+            "2004-Q07",
+            "2006-Q45",
+            "2012-Q13",
+            "2014-Q16",
+            "2015-Q16",
+            "2016-Q13"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch39/plant-defenses-against-herbivores",
+          "historical_bridges": [
+            "2015-Q17"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch39/plant-immunity-and-pathogen-defense",
+          "historical_bridges": [
+            "2024-Q15"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch39/signal-transduction-in-plants",
+          "historical_bridges": [
+            "2018-Q11",
+            "2018-Q12"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.029814,
+      "demand_bucket": "standard",
+      "primary_count": 30,
+      "primary_secondary_count": 33,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 13,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 39: Plant Responses to Internal and External Signals"
+    },
+    "ch40": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch40-basic-principles-of-animal-form-and-function/authored-questions",
+      "chapter": "ch40",
+      "chapter_path": "ch40-basic-principles-of-animal-form-and-function",
+      "concept_targets": [
+        {
+          "concept": "ch40/thermoregulation",
+          "historical_bridges": [
+            "2005-Q34",
+            "2006-Q27",
+            "2007-Q18",
+            "2011-Q29",
+            "2011-Q49",
+            "2012-Q25",
+            "2015-Q44",
+            "2023-Q26"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch40/animal-tissues",
+          "historical_bridges": [
+            "2005-Q38",
+            "2007-Q39",
+            "2009-Q44",
+            "2011-Q25",
+            "2020-Q28"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch40/animal-form-function",
+          "historical_bridges": [
+            "2015-Q44",
+            "2017-Q19",
+            "2020-Q07"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch40/bioenergetics",
+          "historical_bridges": [
+            "2005-Q34",
+            "2007-Q18",
+            "2022-Q24"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch40/homeostasis",
+          "historical_bridges": [
+            "2008-Q07"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010078,
+      "demand_bucket": "floor",
+      "primary_count": 13,
+      "primary_secondary_count": 18,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 5,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 40: Basic Principles of Animal Form and Function"
+    },
+    "ch41": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch41-animal-nutrition/authored-questions",
+      "chapter": "ch41",
+      "chapter_path": "ch41-animal-nutrition",
+      "concept_targets": [
+        {
+          "concept": "ch41/essential-nutrients",
+          "historical_bridges": [
+            "2004-Q03",
+            "2005-Q01",
+            "2006-Q26",
+            "2006-Q31",
+            "2007-Q01",
+            "2008-Q01",
+            "2010-Q06",
+            "2012-Q08",
+            "2012-Q21",
+            "2012-Q28",
+            "2013-Q20",
+            "2013-Q21",
+            "2014-Q13",
+            "2016-Q19",
+            "2016-Q20",
+            "2016-Q33",
+            "2017-Q27",
+            "2017-Q30",
+            "2018-Q19",
+            "2023-Q28"
+          ],
+          "historical_question_count": 20,
+          "recommended_question_count": 9
+        },
+        {
+          "concept": "ch41/small-intestine-absorption",
+          "historical_bridges": [
+            "2005-Q04",
+            "2007-Q26",
+            "2007-Q42",
+            "2011-Q25",
+            "2013-Q20",
+            "2013-Q28",
+            "2017-Q30",
+            "2018-Q27",
+            "2020-Q30",
+            "2024-Q30"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch41/mammalian-digestion",
+          "historical_bridges": [
+            "2006-Q25",
+            "2007-Q42",
+            "2008-Q02",
+            "2008-Q19",
+            "2012-Q28",
+            "2017-Q30",
+            "2019-Q24",
+            "2024-Q30"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch41/evolutionary-adaptations-digestion",
+          "historical_bridges": [
+            "2019-Q18"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch41/food-processing-stages",
+          "historical_bridges": [
+            "2006-Q25",
+            "2008-Q02",
+            "2019-Q24"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.021052,
+      "demand_bucket": "standard",
+      "primary_count": 27,
+      "primary_secondary_count": 34,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 8,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 41: Animal Nutrition"
+    },
+    "ch42": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch42-circulation-and-gas-exchange/authored-questions",
+      "chapter": "ch42",
+      "chapter_path": "ch42-circulation-and-gas-exchange",
+      "concept_targets": [
+        {
+          "concept": "ch42/mammalian-heart",
+          "historical_bridges": [
+            "2003-Q21",
+            "2009-Q13",
+            "2009-Q18",
+            "2011-Q49",
+            "2012-Q29",
+            "2012-Q38",
+            "2013-Q26",
+            "2013-Q50",
+            "2014-Q29",
+            "2016-Q28",
+            "2020-Q25",
+            "2022-Q20",
+            "2023-Q20",
+            "2023-Q21",
+            "2023-Q22",
+            "2023-Q24",
+            "2024-Q21"
+          ],
+          "historical_question_count": 17,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch42/breathing-ventilation",
+          "historical_bridges": [
+            "2005-Q05",
+            "2005-Q15",
+            "2007-Q03",
+            "2007-Q06",
+            "2008-Q10",
+            "2008-Q25",
+            "2008-Q43",
+            "2011-Q21",
+            "2011-Q30",
+            "2012-Q10",
+            "2012-Q38",
+            "2013-Q27",
+            "2016-Q22",
+            "2016-Q27",
+            "2017-Q22",
+            "2023-Q26"
+          ],
+          "historical_question_count": 16,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch42/gas-transport",
+          "historical_bridges": [
+            "2004-Q37",
+            "2005-Q15",
+            "2006-Q34",
+            "2007-Q06",
+            "2007-Q43",
+            "2008-Q13",
+            "2008-Q43",
+            "2011-Q21",
+            "2011-Q30",
+            "2013-Q24",
+            "2016-Q27",
+            "2017-Q22",
+            "2021-Q19",
+            "2021-Q26",
+            "2024-Q27"
+          ],
+          "historical_question_count": 15,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch42/blood-vessel-pressure",
+          "historical_bridges": [
+            "2006-Q26",
+            "2007-Q49",
+            "2008-Q16",
+            "2009-Q18",
+            "2011-Q27",
+            "2013-Q28",
+            "2014-Q25",
+            "2016-Q30",
+            "2017-Q27",
+            "2018-Q25",
+            "2019-Q25",
+            "2023-Q21",
+            "2023-Q22",
+            "2023-Q23"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch42/circulatory-systems",
+          "historical_bridges": [
+            "2003-Q21",
+            "2007-Q26",
+            "2008-Q16",
+            "2009-Q18",
+            "2009-Q41",
+            "2011-Q27",
+            "2012-Q29",
+            "2012-Q50",
+            "2013-Q28",
+            "2014-Q29",
+            "2016-Q28",
+            "2018-Q25",
+            "2024-Q21"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch42/blood-components",
+          "historical_bridges": [
+            "2004-Q02",
+            "2006-Q26",
+            "2006-Q34",
+            "2009-Q10",
+            "2011-Q49",
+            "2012-Q26",
+            "2014-Q03",
+            "2015-Q36",
+            "2020-Q26",
+            "2024-Q23"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch42/gas-exchange-surfaces",
+          "historical_bridges": [
+            "2009-Q41",
+            "2010-Q40",
+            "2012-Q10",
+            "2013-Q27",
+            "2014-Q25",
+            "2016-Q22",
+            "2023-Q26"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch42/heart-rhythm-control",
+          "historical_bridges": [
+            "2009-Q13",
+            "2013-Q26",
+            "2020-Q25"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.04048,
+      "demand_bucket": "high",
+      "primary_count": 49,
+      "primary_secondary_count": 65,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 2,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 7
+      },
+      "recent_primary_secondary_count": 19,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "ch42-circulation-and-gas-exchange"
+    },
+    "ch43": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch43-the-immune-system/authored-questions",
+      "chapter": "ch43",
+      "chapter_path": "ch43-the-immune-system",
+      "concept_targets": [
+        {
+          "concept": "ch43/humoral-and-cell-mediated-immunity",
+          "historical_bridges": [
+            "2004-Q34",
+            "2005-Q47",
+            "2006-Q23",
+            "2014-Q23",
+            "2014-Q27",
+            "2017-Q02",
+            "2018-Q20",
+            "2018-Q41",
+            "2019-Q07",
+            "2019-Q23",
+            "2020-Q24",
+            "2021-Q28",
+            "2022-Q28",
+            "2023-Q25",
+            "2024-Q25"
+          ],
+          "historical_question_count": 15,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch43/adaptive-immunity",
+          "historical_bridges": [
+            "2004-Q34",
+            "2006-Q23",
+            "2009-Q03",
+            "2014-Q23",
+            "2014-Q27",
+            "2017-Q25",
+            "2018-Q20",
+            "2018-Q24",
+            "2018-Q41",
+            "2019-Q07",
+            "2019-Q45",
+            "2020-Q24",
+            "2022-Q28",
+            "2024-Q20"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch43/innate-immunity",
+          "historical_bridges": [
+            "2004-Q02",
+            "2005-Q21",
+            "2005-Q28",
+            "2012-Q04",
+            "2013-Q25",
+            "2014-Q20",
+            "2017-Q08",
+            "2017-Q27",
+            "2018-Q24",
+            "2020-Q29",
+            "2021-Q29",
+            "2022-Q27",
+            "2023-Q03"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch43/immune-disruptions",
+          "historical_bridges": [
+            "2005-Q47",
+            "2007-Q28",
+            "2007-Q48",
+            "2008-Q01",
+            "2009-Q26",
+            "2014-Q23"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch43/lymphocyte-development",
+          "historical_bridges": [
+            "2009-Q03",
+            "2017-Q02",
+            "2020-Q06",
+            "2021-Q24",
+            "2024-Q20"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.029969,
+      "demand_bucket": "standard",
+      "primary_count": 31,
+      "primary_secondary_count": 41,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 21,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 43: The Immune System"
+    },
+    "ch44": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch44-osmoregulation-and-excretion/authored-questions",
+      "chapter": "ch44",
+      "chapter_path": "ch44-osmoregulation-and-excretion",
+      "concept_targets": [
+        {
+          "concept": "ch44/nephron-function",
+          "historical_bridges": [
+            "2004-Q22",
+            "2004-Q41",
+            "2006-Q33",
+            "2008-Q28",
+            "2009-Q11",
+            "2009-Q12",
+            "2010-Q29",
+            "2011-Q20",
+            "2012-Q27",
+            "2012-Q30",
+            "2013-Q29",
+            "2015-Q25",
+            "2016-Q24",
+            "2017-Q28",
+            "2019-Q21",
+            "2021-Q22",
+            "2022-Q21",
+            "2022-Q44",
+            "2024-Q22"
+          ],
+          "historical_question_count": 19,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch44/hormonal-control-osmoregulation",
+          "historical_bridges": [
+            "2006-Q33",
+            "2007-Q49",
+            "2008-Q37",
+            "2009-Q42",
+            "2010-Q07",
+            "2012-Q30",
+            "2020-Q21",
+            "2021-Q20",
+            "2022-Q29",
+            "2022-Q30"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch44/osmoregulation-basics",
+          "historical_bridges": [
+            "2004-Q03",
+            "2004-Q22",
+            "2004-Q41",
+            "2005-Q33",
+            "2005-Q38",
+            "2013-Q29",
+            "2013-Q30",
+            "2020-Q31",
+            "2022-Q26",
+            "2023-Q44"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch44/vertebrate-kidney-anatomy",
+          "historical_bridges": [
+            "2005-Q33",
+            "2010-Q29",
+            "2011-Q20",
+            "2012-Q28",
+            "2015-Q25",
+            "2016-Q24",
+            "2022-Q21",
+            "2022-Q26"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch44/nitrogenous-wastes",
+          "historical_bridges": [
+            "2004-Q03",
+            "2010-Q22"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.023977,
+      "demand_bucket": "standard",
+      "primary_count": 30,
+      "primary_secondary_count": 37,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 13,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 44: Osmoregulation and Excretion"
+    },
+    "ch45": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch45-hormones-and-the-endocrine-system/authored-questions",
+      "chapter": "ch45",
+      "chapter_path": "ch45-hormones-and-the-endocrine-system",
+      "concept_targets": [
+        {
+          "concept": "ch45/endocrine-signaling-overview",
+          "historical_bridges": [
+            "2003-Q19",
+            "2004-Q01",
+            "2005-Q28",
+            "2005-Q43",
+            "2006-Q03",
+            "2006-Q24",
+            "2007-Q22",
+            "2010-Q35",
+            "2011-Q19",
+            "2012-Q20",
+            "2013-Q22",
+            "2013-Q23",
+            "2014-Q32",
+            "2016-Q02",
+            "2017-Q20",
+            "2017-Q21",
+            "2017-Q24",
+            "2019-Q29"
+          ],
+          "historical_question_count": 18,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch45/adrenal-glands",
+          "historical_bridges": [
+            "2004-Q01",
+            "2004-Q06",
+            "2007-Q28",
+            "2007-Q49",
+            "2008-Q14",
+            "2008-Q40",
+            "2010-Q35",
+            "2010-Q36",
+            "2012-Q19",
+            "2013-Q23",
+            "2016-Q02",
+            "2017-Q21",
+            "2019-Q26",
+            "2021-Q23",
+            "2021-Q30",
+            "2024-Q28"
+          ],
+          "historical_question_count": 16,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch45/hypothalamus-pituitary",
+          "historical_bridges": [
+            "2004-Q01",
+            "2004-Q22",
+            "2006-Q33",
+            "2008-Q40",
+            "2012-Q19",
+            "2012-Q20",
+            "2012-Q30",
+            "2013-Q22",
+            "2014-Q19",
+            "2016-Q02",
+            "2018-Q28",
+            "2019-Q26",
+            "2021-Q23",
+            "2024-Q28"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch45/pancreatic-hormones",
+          "historical_bridges": [
+            "2005-Q45",
+            "2006-Q01",
+            "2008-Q07",
+            "2009-Q12",
+            "2010-Q09",
+            "2010-Q35",
+            "2014-Q21"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch45/thyroid-parathyroid",
+          "historical_bridges": [
+            "2008-Q37",
+            "2009-Q26",
+            "2010-Q35",
+            "2012-Q24",
+            "2014-Q19",
+            "2017-Q25",
+            "2020-Q23"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 2
+        }
+      ],
+      "demand": 0.026852,
+      "demand_bucket": "standard",
+      "primary_count": 29,
+      "primary_secondary_count": 49,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 11,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "ch45-hormones-and-the-endocrine-system"
+    },
+    "ch46": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch46-animal-reproduction/authored-questions",
+      "chapter": "ch46",
+      "chapter_path": "ch46-animal-reproduction",
+      "concept_targets": [
+        {
+          "concept": "ch46/gametogenesis",
+          "historical_bridges": [
+            "2011-Q23",
+            "2012-Q46",
+            "2014-Q30",
+            "2015-Q24",
+            "2015-Q26",
+            "2021-Q21"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch46/pregnancy",
+          "historical_bridges": [
+            "2005-Q43",
+            "2007-Q22",
+            "2007-Q48",
+            "2013-Q27"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch46/strategies",
+          "historical_bridges": [
+            "2006-Q32",
+            "2015-Q24",
+            "2015-Q26",
+            "2016-Q33"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch46/anatomy",
+          "historical_bridges": [
+            "2009-Q30"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.005822,
+      "demand_bucket": "floor",
+      "primary_count": 8,
+      "primary_secondary_count": 13,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 1,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 46: Animal Reproduction"
+    },
+    "ch47": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch47-animal-development/authored-questions",
+      "chapter": "ch47",
+      "chapter_path": "ch47-animal-development",
+      "concept_targets": [
+        {
+          "concept": "ch47/organogenesis",
+          "historical_bridges": [
+            "2010-Q27",
+            "2012-Q22",
+            "2012-Q23",
+            "2013-Q19",
+            "2015-Q22",
+            "2016-Q25",
+            "2016-Q28",
+            "2017-Q23",
+            "2017-Q29"
+          ],
+          "historical_question_count": 9,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch47/cleavage-gastrulation",
+          "historical_bridges": [
+            "2003-Q13",
+            "2012-Q49",
+            "2015-Q22",
+            "2016-Q21",
+            "2016-Q49",
+            "2017-Q23",
+            "2018-Q22",
+            "2019-Q22"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch47/pattern-formation",
+          "historical_bridges": [
+            "2011-Q28",
+            "2013-Q19",
+            "2015-Q21",
+            "2017-Q34",
+            "2019-Q22",
+            "2019-Q38",
+            "2024-Q18"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch47/fertilization",
+          "historical_bridges": [
+            "2014-Q30",
+            "2018-Q21",
+            "2018-Q22"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch47/morphogenesis-mechanisms",
+          "historical_bridges": [
+            "2015-Q21"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.013077,
+      "demand_bucket": "floor",
+      "primary_count": 14,
+      "primary_secondary_count": 22,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 5,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "ch47-animal-development"
+    },
+    "ch48": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch48-neurons-synapses-and-signaling/authored-questions",
+      "chapter": "ch48",
+      "chapter_path": "ch48-neurons-synapses-and-signaling",
+      "concept_targets": [
+        {
+          "concept": "ch48/resting-potential-and-ion-pumps",
+          "historical_bridges": [
+            "2006-Q09",
+            "2010-Q41",
+            "2010-Q48",
+            "2011-Q26",
+            "2012-Q09",
+            "2014-Q24",
+            "2015-Q28",
+            "2015-Q29",
+            "2015-Q30",
+            "2015-Q31",
+            "2016-Q26",
+            "2024-Q29"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch48/synaptic-transmission",
+          "historical_bridges": [
+            "2006-Q28",
+            "2006-Q30",
+            "2009-Q32",
+            "2010-Q04",
+            "2014-Q22",
+            "2014-Q26",
+            "2014-Q28",
+            "2014-Q33",
+            "2016-Q29",
+            "2016-Q30",
+            "2019-Q27",
+            "2022-Q22",
+            "2023-Q27"
+          ],
+          "historical_question_count": 13,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch48/action-potential-propagation",
+          "historical_bridges": [
+            "2011-Q24",
+            "2012-Q09",
+            "2014-Q01",
+            "2015-Q20",
+            "2015-Q27",
+            "2016-Q26",
+            "2019-Q28",
+            "2020-Q22"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch48/neuron-structure-and-organization",
+          "historical_bridges": [
+            "2003-Q07",
+            "2003-Q08",
+            "2010-Q27",
+            "2011-Q24",
+            "2014-Q01",
+            "2015-Q20",
+            "2015-Q27"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 4
+        }
+      ],
+      "demand": 0.018211,
+      "demand_bucket": "standard",
+      "primary_count": 22,
+      "primary_secondary_count": 35,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 7,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 48: Neurons, Synapses, and Signaling"
+    },
+    "ch49": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch49-nervous-systems/authored-questions",
+      "chapter": "ch49",
+      "chapter_path": "ch49-nervous-systems",
+      "concept_targets": [
+        {
+          "concept": "ch49/vertebrate-brain-regions",
+          "historical_bridges": [
+            "2005-Q05",
+            "2006-Q24",
+            "2007-Q03",
+            "2007-Q27",
+            "2008-Q25",
+            "2010-Q31",
+            "2010-Q35",
+            "2017-Q24",
+            "2017-Q29",
+            "2018-Q26"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch49/nervous-system-organization",
+          "historical_bridges": [
+            "2003-Q08",
+            "2004-Q06",
+            "2005-Q11",
+            "2006-Q24",
+            "2008-Q14",
+            "2010-Q31",
+            "2010-Q36",
+            "2014-Q32",
+            "2016-Q29",
+            "2016-Q30"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch49/cerebral-cortex-lobes",
+          "historical_bridges": [
+            "2007-Q27",
+            "2022-Q23",
+            "2024-Q26"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch49/glial-cells",
+          "historical_bridges": [
+            "2003-Q07"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.012693,
+      "demand_bucket": "floor",
+      "primary_count": 16,
+      "primary_secondary_count": 21,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 3,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 49: Nervous Systems"
+    },
+    "ch50": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch50-sensory-and-motor-mechanisms/authored-questions",
+      "chapter": "ch50",
+      "chapter_path": "ch50-sensory-and-motor-mechanisms",
+      "concept_targets": [
+        {
+          "concept": "ch50/muscle-contraction",
+          "historical_bridges": [
+            "2003-Q18",
+            "2006-Q28",
+            "2006-Q30",
+            "2008-Q43",
+            "2009-Q14",
+            "2009-Q32",
+            "2011-Q22",
+            "2011-Q30",
+            "2014-Q26",
+            "2017-Q26",
+            "2019-Q19",
+            "2020-Q20",
+            "2023-Q19",
+            "2024-Q19"
+          ],
+          "historical_question_count": 14,
+          "recommended_question_count": 7
+        },
+        {
+          "concept": "ch50/locomotion-skeletal-systems",
+          "historical_bridges": [
+            "2006-Q29",
+            "2009-Q14",
+            "2009-Q16",
+            "2009-Q30",
+            "2009-Q44",
+            "2012-Q35"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch50/vision",
+          "historical_bridges": [
+            "2003-Q09",
+            "2006-Q31",
+            "2014-Q13",
+            "2014-Q22",
+            "2016-Q23",
+            "2023-Q29"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch50/mechanoreception-hearing",
+          "historical_bridges": [
+            "2018-Q23",
+            "2022-Q19",
+            "2022-Q25"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch50/sensory-reception",
+          "historical_bridges": [
+            "2014-Q22",
+            "2016-Q23",
+            "2018-Q23"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch50/chemoreception-other-senses",
+          "historical_bridges": [
+            "2015-Q33"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.017319,
+      "demand_bucket": "standard",
+      "primary_count": 18,
+      "primary_secondary_count": 31,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 10,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "ch50-sensory-and-motor-mechanisms"
+    },
+    "ch51": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch51-animal-behavior/authored-questions",
+      "chapter": "ch51",
+      "chapter_path": "ch51-animal-behavior",
+      "concept_targets": [
+        {
+          "concept": "ch51/animal-learning",
+          "historical_bridges": [
+            "2003-Q29",
+            "2003-Q31",
+            "2006-Q42",
+            "2007-Q50",
+            "2009-Q15",
+            "2009-Q27",
+            "2012-Q32",
+            "2013-Q33",
+            "2014-Q31",
+            "2014-Q33",
+            "2015-Q32",
+            "2015-Q33",
+            "2017-Q33",
+            "2018-Q31",
+            "2019-Q30",
+            "2020-Q32",
+            "2022-Q32",
+            "2023-Q32"
+          ],
+          "historical_question_count": 18,
+          "recommended_question_count": 8
+        },
+        {
+          "concept": "ch51/inclusive-fitness",
+          "historical_bridges": [
+            "2005-Q23",
+            "2007-Q12",
+            "2008-Q48",
+            "2011-Q31",
+            "2011-Q32",
+            "2012-Q33",
+            "2013-Q45",
+            "2014-Q37",
+            "2015-Q40",
+            "2016-Q32",
+            "2020-Q33",
+            "2021-Q31"
+          ],
+          "historical_question_count": 12,
+          "recommended_question_count": 6
+        },
+        {
+          "concept": "ch51/optimal-foraging",
+          "historical_bridges": [
+            "2004-Q24",
+            "2005-Q29",
+            "2005-Q44",
+            "2007-Q15",
+            "2013-Q31",
+            "2013-Q32",
+            "2017-Q32",
+            "2021-Q33",
+            "2023-Q33",
+            "2024-Q32"
+          ],
+          "historical_question_count": 10,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch51/fixed-action-patterns",
+          "historical_bridges": [
+            "2004-Q49",
+            "2009-Q27",
+            "2012-Q31",
+            "2017-Q33",
+            "2019-Q31",
+            "2022-Q33",
+            "2023-Q31",
+            "2024-Q31"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch51/mating-systems",
+          "historical_bridges": [
+            "2004-Q32",
+            "2005-Q37",
+            "2012-Q46",
+            "2012-Q47",
+            "2012-Q48",
+            "2016-Q43",
+            "2018-Q32",
+            "2018-Q33"
+          ],
+          "historical_question_count": 8,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch51/animal-communication",
+          "historical_bridges": [
+            "2004-Q24",
+            "2004-Q49",
+            "2008-Q09",
+            "2019-Q32",
+            "2021-Q32",
+            "2022-Q31"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        }
+      ],
+      "demand": 0.040241,
+      "demand_bucket": "high",
+      "primary_count": 56,
+      "primary_secondary_count": 58,
+      "progression_mix": {
+        "bridge_reasoning": 8,
+        "data_figure": 1,
+        "foundation_recall": 5,
+        "misconception_repair": 5,
+        "quantitative": 3,
+        "rule_application": 8
+      },
+      "recent_primary_secondary_count": 19,
+      "remaining_question_count": 30,
+      "status": "not_started",
+      "target_question_count": 30,
+      "title": "Chapter 51: Animal Behavior"
+    },
+    "ch52": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch52-an-introduction-to-ecology-and-the-biosphere/authored-questions",
+      "chapter": "ch52",
+      "chapter_path": "ch52-an-introduction-to-ecology-and-the-biosphere",
+      "concept_targets": [
+        {
+          "concept": "ch52/aquatic-biomes",
+          "historical_bridges": [
+            "2003-Q32",
+            "2004-Q18",
+            "2004-Q31",
+            "2004-Q36",
+            "2009-Q19",
+            "2009-Q22",
+            "2009-Q43",
+            "2010-Q19",
+            "2017-Q45"
+          ],
+          "historical_question_count": 9,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch52/terrestrial-biomes",
+          "historical_bridges": [
+            "2004-Q27",
+            "2004-Q31",
+            "2008-Q49",
+            "2008-Q50",
+            "2011-Q44",
+            "2011-Q45",
+            "2012-Q45",
+            "2014-Q48",
+            "2015-Q18",
+            "2015-Q46",
+            "2017-Q46"
+          ],
+          "historical_question_count": 11,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch52/global-climate-patterns",
+          "historical_bridges": [
+            "2008-Q49",
+            "2008-Q50",
+            "2011-Q45",
+            "2014-Q48",
+            "2015-Q46",
+            "2017-Q46"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch52/species-distribution",
+          "historical_bridges": [
+            "2022-Q46"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.010591,
+      "demand_bucket": "floor",
+      "primary_count": 14,
+      "primary_secondary_count": 21,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 1,
+        "misconception_repair": 1,
+        "quantitative": 3,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 2,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "Chapter 52: An Introduction to Ecology and the Biosphere"
+    },
+    "ch53": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch53-population-ecology/authored-questions",
+      "chapter": "ch53",
+      "chapter_path": "ch53-population-ecology",
+      "concept_targets": [
+        {
+          "concept": "ch53/density-dependent-regulation",
+          "historical_bridges": [
+            "2003-Q10",
+            "2004-Q12",
+            "2013-Q47",
+            "2014-Q47",
+            "2018-Q44",
+            "2023-Q43",
+            "2024-Q45"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 5
+        },
+        {
+          "concept": "ch53/exponential-growth",
+          "historical_bridges": [
+            "2004-Q40",
+            "2006-Q12",
+            "2006-Q36",
+            "2018-Q44",
+            "2020-Q46"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch53/logistic-growth",
+          "historical_bridges": [
+            "2003-Q10",
+            "2006-Q36",
+            "2013-Q47",
+            "2014-Q47",
+            "2018-Q44",
+            "2024-Q45"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch53/population-dispersion",
+          "historical_bridges": [
+            "2008-Q49",
+            "2008-Q50",
+            "2011-Q46",
+            "2016-Q44",
+            "2021-Q46",
+            "2023-Q48"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch53/survivorship-curves",
+          "historical_bridges": [
+            "2017-Q48",
+            "2020-Q44",
+            "2021-Q47",
+            "2022-Q48"
+          ],
+          "historical_question_count": 4,
+          "recommended_question_count": 3
+        }
+      ],
+      "demand": 0.015931,
+      "demand_bucket": "standard",
+      "primary_count": 19,
+      "primary_secondary_count": 22,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 10,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 53: Population Ecology"
+    },
+    "ch54": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch54-community-ecology/authored-questions",
+      "chapter": "ch54",
+      "chapter_path": "ch54-community-ecology",
+      "concept_targets": [
+        {
+          "concept": "ch54/interspecific-interactions",
+          "historical_bridges": [
+            "2003-Q27",
+            "2004-Q12",
+            "2006-Q21",
+            "2006-Q41",
+            "2007-Q15",
+            "2008-Q09",
+            "2010-Q19",
+            "2010-Q39",
+            "2012-Q17",
+            "2013-Q42",
+            "2013-Q44",
+            "2014-Q38",
+            "2015-Q34",
+            "2015-Q41",
+            "2015-Q43",
+            "2016-Q31",
+            "2016-Q45",
+            "2016-Q46",
+            "2017-Q31",
+            "2018-Q45",
+            "2020-Q43",
+            "2020-Q45",
+            "2023-Q47",
+            "2024-Q46"
+          ],
+          "historical_question_count": 24,
+          "recommended_question_count": 12
+        },
+        {
+          "concept": "ch54/disturbance-and-diversity",
+          "historical_bridges": [
+            "2003-Q32",
+            "2010-Q20",
+            "2011-Q43",
+            "2013-Q48",
+            "2016-Q48",
+            "2017-Q44",
+            "2024-Q44"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch54/competitive-exclusion-niche",
+          "historical_bridges": [
+            "2009-Q46",
+            "2011-Q47",
+            "2013-Q46",
+            "2015-Q43",
+            "2023-Q46"
+          ],
+          "historical_question_count": 5,
+          "recommended_question_count": 2
+        },
+        {
+          "concept": "ch54/ecological-succession",
+          "historical_bridges": [
+            "2007-Q37",
+            "2011-Q40",
+            "2021-Q48"
+          ],
+          "historical_question_count": 3,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch54/island-equilibrium-model",
+          "historical_bridges": [
+            "2012-Q44"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 1
+        },
+        {
+          "concept": "ch54/trophic-structure-food-webs",
+          "historical_bridges": [
+            "2019-Q44",
+            "2024-Q43"
+          ],
+          "historical_question_count": 2,
+          "recommended_question_count": 1
+        }
+      ],
+      "demand": 0.022886,
+      "demand_bucket": "standard",
+      "primary_count": 28,
+      "primary_secondary_count": 42,
+      "progression_mix": {
+        "bridge_reasoning": 6,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 1,
+        "rule_application": 6
+      },
+      "recent_primary_secondary_count": 11,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "Chapter 54: Community Ecology"
+    },
+    "ch55": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch55-ecosystems-and-restoration-ecology/authored-questions",
+      "chapter": "ch55",
+      "chapter_path": "ch55-ecosystems-and-restoration-ecology",
+      "concept_targets": [
+        {
+          "concept": "ch55/energy-flow-productivity",
+          "historical_bridges": [
+            "2003-Q28",
+            "2004-Q11",
+            "2004-Q18",
+            "2004-Q31",
+            "2004-Q36",
+            "2005-Q16",
+            "2005-Q40",
+            "2006-Q40",
+            "2007-Q08",
+            "2007-Q35",
+            "2008-Q23",
+            "2008-Q39",
+            "2009-Q19",
+            "2010-Q30",
+            "2014-Q46",
+            "2017-Q47",
+            "2018-Q48"
+          ],
+          "historical_question_count": 17,
+          "recommended_question_count": 10
+        },
+        {
+          "concept": "ch55/biogeochemical-cycles",
+          "historical_bridges": [
+            "2004-Q42",
+            "2007-Q37",
+            "2009-Q22",
+            "2009-Q43",
+            "2018-Q46",
+            "2023-Q45",
+            "2024-Q47"
+          ],
+          "historical_question_count": 7,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch55/human-impact-nutrients",
+          "historical_bridges": [
+            "2004-Q42",
+            "2009-Q38",
+            "2013-Q48",
+            "2016-Q48",
+            "2020-Q48",
+            "2021-Q45"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        },
+        {
+          "concept": "ch55/trophic-efficiency",
+          "historical_bridges": [
+            "2003-Q28",
+            "2004-Q11",
+            "2010-Q30",
+            "2014-Q46",
+            "2017-Q47",
+            "2018-Q48"
+          ],
+          "historical_question_count": 6,
+          "recommended_question_count": 3
+        }
+      ],
+      "demand": 0.017099,
+      "demand_bucket": "standard",
+      "primary_count": 22,
+      "primary_secondary_count": 29,
+      "progression_mix": {
+        "bridge_reasoning": 5,
+        "data_figure": 1,
+        "foundation_recall": 3,
+        "misconception_repair": 3,
+        "quantitative": 3,
+        "rule_application": 5
+      },
+      "recent_primary_secondary_count": 6,
+      "remaining_question_count": 20,
+      "status": "not_started",
+      "target_question_count": 20,
+      "title": "ch55-ecosystems-and-restoration-ecology"
+    },
+    "ch56": {
+      "authored_question_count": 0,
+      "authored_question_dir": "ch56-conservation-biology-and-global-change/authored-questions",
+      "chapter": "ch56",
+      "chapter_path": "ch56-conservation-biology-and-global-change",
+      "concept_targets": [
+        {
+          "concept": "ch56/conservation-strategies",
+          "historical_bridges": [
+            "2018-Q47"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch56/global-climate-change",
+          "historical_bridges": [
+            "2010-Q19"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 4
+        },
+        {
+          "concept": "ch56/habitat-loss-fragmentation",
+          "historical_bridges": [
+            "2009-Q38"
+          ],
+          "historical_question_count": 1,
+          "recommended_question_count": 4
+        }
+      ],
+      "demand": 0.003333,
+      "demand_bucket": "floor",
+      "primary_count": 3,
+      "primary_secondary_count": 5,
+      "progression_mix": {
+        "bridge_reasoning": 3,
+        "data_figure": 1,
+        "foundation_recall": 2,
+        "misconception_repair": 2,
+        "quantitative": 1,
+        "rule_application": 3
+      },
+      "recent_primary_secondary_count": 3,
+      "remaining_question_count": 12,
+      "status": "not_started",
+      "target_question_count": 12,
+      "title": "ch56-conservation-biology-and-global-change"
+    }
+  },
+  "generated_from": {
+    "campbell_root": "wiki/campbell-12e",
+    "chapter_count": 56,
+    "demand_report": "wiki/usabo-open-exam/pillar4-chapter-demand.json"
+  },
+  "next_batches": [
+    {
+      "chapters": [
+        "ch05",
+        "ch14",
+        "ch42",
+        "ch23",
+        "ch51",
+        "ch20",
+        "ch18"
+      ],
+      "name": "high_demand"
+    },
+    {
+      "chapters": [
+        "ch45",
+        "ch06",
+        "ch35",
+        "ch54",
+        "ch27",
+        "ch43",
+        "ch10",
+        "ch36",
+        "ch07",
+        "ch09",
+        "ch16",
+        "ch44",
+        "ch48",
+        "ch17",
+        "ch41",
+        "ch39",
+        "ch38",
+        "ch50",
+        "ch55",
+        "ch53"
+      ],
+      "name": "standard_demand"
+    },
+    {
+      "chapters": [
+        "ch22",
+        "ch34",
+        "ch26",
+        "ch47",
+        "ch12",
+        "ch49",
+        "ch52",
+        "ch03",
+        "ch29",
+        "ch40",
+        "ch11",
+        "ch13",
+        "ch19",
+        "ch25",
+        "ch33",
+        "ch30",
+        "ch37",
+        "ch46",
+        "ch24",
+        "ch32",
+        "ch08",
+        "ch28",
+        "ch01",
+        "ch21",
+        "ch31",
+        "ch02",
+        "ch56",
+        "ch04"
+      ],
+      "name": "floor_demand"
+    }
+  ],
+  "summary": {
+    "authored_question_count": 30,
+    "chapter_count": 56,
+    "complete_chapter_count": 1,
+    "in_progress_chapter_count": 0,
+    "not_started_chapter_count": 55,
+    "remaining_question_count": 946,
+    "target_question_count": 976
+  }
+}
