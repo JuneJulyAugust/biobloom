@@ -78,7 +78,7 @@ def render_question_page(
     answer = answer_key.answers.get(block.number, "")
     answer_entry = classify_answer(answer)
     official_answer_ref = answer_key.path or source_markdown
-    question_text = _rewrite_image_links(block.text.strip(), year)
+    question_text = _normalize_question_text(_rewrite_image_links(block.text.strip(), year))
     stem_word_count = _stem_word_count(block.text)
     stage = _stage_for_year(year)
     format_tags = _format_tags(answer_entry.status.value)
@@ -177,6 +177,10 @@ def _rewrite_image_links(text: str, year: int) -> str:
         return f"{match.group(1)}../../../../raw/usabo-open-exam/markdown/{year}/{target}{match.group(3)}"
 
     return IMAGE_LINK_RE.sub(replace, text)
+
+
+def _normalize_question_text(text: str) -> str:
+    return "\n".join(line.rstrip() for line in text.splitlines())
 
 
 def _stem_word_count(text: str) -> int:

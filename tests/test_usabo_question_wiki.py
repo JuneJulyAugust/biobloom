@@ -46,3 +46,65 @@ def test_generate_question_pages_writes_full_text_question_page(tmp_path):
     assert "### 1. First question with figure" in text
     assert "../../../../raw/usabo-open-exam/markdown/2024/images/q1.png" in text
     assert "## Answer Key" not in text
+
+
+def test_generate_question_pages_keeps_shared_group_stems_with_each_question(tmp_path):
+    corpus_root = tmp_path / "raw" / "markdown"
+    year_dir = corpus_root / "2018"
+    year_dir.mkdir(parents=True)
+    (year_dir / "2018_OpenExam.md").write_text(
+        """# Exam
+
+### 20. Previous standalone question
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+- [ ] **C.** Gamma
+- [ ] **D.** Delta
+- [ ] **E.** Epsilon
+
+## Questions 21 & 22. Shared animal-development setup.
+
+Use this same setup for both questions.
+
+### 21. First grouped question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+- [ ] **C.** Gamma
+- [ ] **D.** Delta
+- [ ] **E.** Epsilon
+
+### 22. Second grouped question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+- [ ] **C.** Gamma
+- [ ] **D.** Delta
+- [ ] **E.** Epsilon
+
+## Answer Key
+
+| Question | Answer |
+| --- | --- |
+| 20 | A |
+| 21 | B |
+| 22 | C |
+""",
+        encoding="utf-8",
+    )
+    (year_dir / "answer_key.json").write_text(
+        json.dumps({"20": "A", "21": "B", "22": "C"}),
+        encoding="utf-8",
+    )
+
+    wiki_root = tmp_path / "wiki" / "usabo-open-exam"
+    generate_question_pages(corpus_root, wiki_root)
+
+    q20 = (wiki_root / "questions" / "2018" / "Q20.md").read_text(encoding="utf-8")
+    q21 = (wiki_root / "questions" / "2018" / "Q21.md").read_text(encoding="utf-8")
+    q22 = (wiki_root / "questions" / "2018" / "Q22.md").read_text(encoding="utf-8")
+
+    assert "Shared animal-development setup" not in q20
+    assert "Shared animal-development setup" in q21
+    assert "Shared animal-development setup" in q22

@@ -51,6 +51,89 @@ def test_extract_question_blocks_stops_last_block_before_answer_key():
     assert "## Answer Key" not in blocks[0].text
 
 
+def test_extract_question_blocks_stops_before_single_hash_answer_key():
+    markdown = """# Exam
+
+### 50. Final question
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+# Answer Key
+
+| Question | Answer |
+| 50 | A |
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    assert len(blocks) == 1
+    assert "# Answer Key" not in blocks[0].text
+
+
+def test_extract_question_blocks_stops_before_single_hash_explanations():
+    markdown = """# Exam
+
+### 50. Final question
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+# Explanations
+
+Explanation text from the source answer document.
+
+# Answer Key
+
+| Question | Answer |
+| 50 | A |
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    assert len(blocks) == 1
+    assert "# Explanations" not in blocks[0].text
+    assert "Explanation text" not in blocks[0].text
+
+
+def test_extract_question_blocks_attaches_shared_group_stem_to_each_target_question():
+    markdown = """# Exam
+
+### 20. Standalone previous question
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+## Questions 21 & 22. Shared sea urchin setup.
+
+Use the same fertilization experiment for both questions.
+
+- [ ] **A.** Shared option A
+- [ ] **B.** Shared option B
+- [ ] **C.** Shared option C
+- [ ] **D.** Shared option D
+- [ ] **E.** Shared option E
+
+### 21. First grouped question?
+
+### 22. Second grouped question?
+
+### 23. Standalone following question
+
+- [ ] **A.** Alpha
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    by_number = {block.number: block for block in blocks}
+    assert "Shared sea urchin setup" not in by_number[20].text
+    assert "Shared sea urchin setup" in by_number[21].text
+    assert "Shared sea urchin setup" in by_number[22].text
+    assert "Shared sea urchin setup" not in by_number[23].text
+    assert by_number[21].choices == ["A", "B", "C", "D", "E"]
+    assert by_number[22].choices == ["A", "B", "C", "D", "E"]
+
+
 def test_load_answer_key_accepts_flat_and_nested_json(tmp_path):
     flat_path = tmp_path / "answer_key.json"
     flat_path.write_text(json.dumps({"1": "A", "2": "B"}), encoding="utf-8")

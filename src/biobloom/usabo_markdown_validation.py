@@ -15,6 +15,12 @@ from typing import Union
 
 
 QUESTION_HEADING_RE = re.compile(r"(?m)^###\s+(\d{1,2})\.\s+")
+GROUP_QUESTION_HEADING_RE = re.compile(
+    r"(?m)^##\s+Questions?\s+"
+    r"(\d{1,2}(?:\s*(?:&|and|to|through|-|–|—|,)\s*\d{1,2})*)"
+    r"\b[^\n]*"
+)
+QUESTION_CONTENT_STOP_RE = re.compile(r"(?m)^(?:#+\s+Answer Key\b|#\s+Explanations?\b)")
 CHOICE_RE = re.compile(r"(?m)^-\s+\[[ xX]?\]\s+\*\*([A-E])\.\*\*")
 IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 ANSWER_TABLE_ROW_RE = re.compile(r"^\|\s*(\d{1,2})\s*\|\s*([A-E])\s*\|")
@@ -53,6 +59,14 @@ class QuestionBlock:
 
 
 @dataclass(frozen=True)
+class SharedQuestionContext:
+    start: int
+    end: int
+    question_numbers: set[int]
+    text: str
+
+
+@dataclass(frozen=True)
 class ExamValidationReport:
     year: int
     exam_path: str
@@ -77,19 +91,25 @@ class ExamValidationReport:
 
 def extract_question_blocks(markdown: str) -> list[QuestionBlock]:
     """Extract question blocks from converted Open Exam Markdown."""
-    matches = list(QUESTION_HEADING_RE.finditer(markdown))
+    content_stop = _question_content_stop(markdown)
+    question_markdown = markdown[:content_stop] if content_stop is not None else markdown
+    matches = list(QUESTION_HEADING_RE.finditer(question_markdown))
+    shared_contexts = _shared_question_contexts(question_markdown, matches)
     blocks: list[QuestionBlock] = []
-    answer_key_start = _answer_key_start(markdown)
 
     for index, match in enumerate(matches):
         start = match.start()
-        end = matches[index + 1].start() if index + 1 < len(matches) else len(markdown)
-        if answer_key_start is not None and end > answer_key_start:
-            end = answer_key_start
-        text = markdown[start:end]
+        next_question_start = matches[index + 1].start() if index + 1 < len(matches) else len(question_markdown)
+        end = min(next_question_start, _next_shared_context_start(shared_contexts, start, next_question_start))
+        number = int(match.group(1))
+        text = _question_text_with_shared_context(
+            question_markdown[start:end],
+            number,
+            shared_contexts,
+        )
         blocks.append(
             QuestionBlock(
-                number=int(match.group(1)),
+                number=number,
                 text=text,
                 choices=CHOICE_RE.findall(text),
                 image_paths=IMAGE_RE.findall(text),
@@ -99,6 +119,71 @@ def extract_question_blocks(markdown: str) -> list[QuestionBlock]:
     return blocks
 
 
+def _shared_question_contexts(
+    markdown: str,
+    question_matches: list[re.Match[str]],
+) -> list[SharedQuestionContext]:
+    contexts: list[SharedQuestionContext] = []
+    question_starts = [match.start() for match in question_matches]
+
+    for match in GROUP_QUESTION_HEADING_RE.finditer(markdown):
+        question_numbers = _parse_group_question_numbers(match.group(1))
+        if not question_numbers:
+            continue
+        following_question_starts = [start for start in question_starts if start > match.start()]
+        end = following_question_starts[0] if following_question_starts else len(markdown)
+        contexts.append(
+            SharedQuestionContext(
+                start=match.start(),
+                end=end,
+                question_numbers=question_numbers,
+                text=markdown[match.start():end].strip(),
+            )
+        )
+
+    return contexts
+
+
+def _parse_group_question_numbers(range_text: str) -> set[int]:
+    numbers = [int(value) for value in re.findall(r"\d{1,2}", range_text)]
+    if len(numbers) < 2:
+        return set()
+    if re.search(r"\b(?:to|through)\b|[-–—]", range_text):
+        first, last = numbers[0], numbers[-1]
+        if last < first:
+            return set()
+        return set(range(first, last + 1))
+    return set(numbers)
+
+
+def _next_shared_context_start(
+    contexts: list[SharedQuestionContext],
+    block_start: int,
+    next_question_start: int,
+) -> int:
+    starts = [
+        context.start for context in contexts
+        if block_start < context.start < next_question_start
+    ]
+    return min(starts, default=next_question_start)
+
+
+def _question_text_with_shared_context(
+    question_text: str,
+    question_number: int,
+    contexts: list[SharedQuestionContext],
+) -> str:
+    matching_contexts = [
+        context for context in contexts
+        if question_number in context.question_numbers
+    ]
+    if not matching_contexts:
+        return question_text
+
+    context = max(matching_contexts, key=lambda value: value.start)
+    return "\n\n".join([context.text, question_text.strip()])
+
+
 def extract_embedded_answer_key(markdown: str) -> dict[int, str]:
     """Extract a simple answer-key table embedded in Markdown, used by 2003."""
     answers: dict[int, str] = {}
@@ -106,10 +191,10 @@ def extract_embedded_answer_key(markdown: str) -> dict[int, str]:
 
     for line in markdown.splitlines():
         stripped = line.strip()
-        if stripped.startswith("## Answer Key"):
+        if re.match(r"^#+\s+Answer Key\b", stripped):
             in_answer_key = True
             continue
-        if in_answer_key and stripped.startswith("## ") and not stripped.startswith("## Answer Key"):
+        if in_answer_key and stripped.startswith("#") and not re.match(r"^#+\s+Answer Key\b", stripped):
             break
         if not in_answer_key:
             continue
@@ -279,8 +364,8 @@ def _load_answer_key_for_exam(exam_dir: Path, markdown: str) -> AnswerKey:
     return AnswerKey(path="", answers=embedded_answers, notes=["embedded Markdown answer table"])
 
 
-def _answer_key_start(markdown: str) -> Optional[int]:
-    match = re.search(r"(?m)^##\s+Answer Key\b", markdown)
+def _question_content_stop(markdown: str) -> Optional[int]:
+    match = QUESTION_CONTENT_STOP_RE.search(markdown)
     return match.start() if match else None
 
 
