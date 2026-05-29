@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 39
+- Complete chapters: 40
 - In-progress chapters: 0
-- Not-started chapters: 17
-- Authored questions: 772
+- Not-started chapters: 16
+- Authored questions: 784
 - Target questions: 976
-- Remaining questions: 204
+- Remaining questions: 192
 
 ## Next Batches
 
-- **floor_demand**: ch40, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch40 | not_started | 0 | 12 | 12 | floor | 18 | 5 |
 | ch13 | not_started | 0 | 12 | 12 | floor | 17 | 4 |
 | ch19 | not_started | 0 | 12 | 12 | floor | 16 | 5 |
 | ch25 | not_started | 0 | 12 | 12 | floor | 16 | 2 |
@@ -74,6 +73,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
 | ch03 | complete | 12 | 12 | 0 | floor | 19 | 2 |
 | ch29 | complete | 12 | 12 | 0 | floor | 18 | 2 |
+| ch40 | complete | 12 | 12 | 0 | floor | 18 | 5 |
 | ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
@@ -533,6 +533,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch39-plant-responses-to-internal-and-external-signals/authored-questions`
+
+### ch40 - Chapter 40: Basic Principles of Animal Form and Function
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch40-basic-principles-of-animal-form-and-function/authored-questions`
 
 ### ch41 - Chapter 41: Animal Nutrition
 
