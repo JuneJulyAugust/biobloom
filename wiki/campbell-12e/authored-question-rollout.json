@@ -4865,7 +4865,7 @@
       "title": "Chapter 49: Nervous Systems"
     },
     "ch50": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch50-sensory-and-motor-mechanisms/authored-questions",
       "chapter": "ch50",
       "chapter_path": "ch50-sensory-and-motor-mechanisms",
@@ -4959,8 +4959,8 @@
         "rule_application": 6
       },
       "recent_primary_secondary_count": 10,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "ch50-sensory-and-motor-mechanisms"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch50",
         "ch55",
         "ch53"
       ],
@@ -5558,12 +5557,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 580,
+    "authored_question_count": 600,
     "chapter_count": 56,
-    "complete_chapter_count": 25,
+    "complete_chapter_count": 26,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 31,
-    "remaining_question_count": 396,
+    "not_started_chapter_count": 30,
+    "remaining_question_count": 376,
     "target_question_count": 976
   }
 }

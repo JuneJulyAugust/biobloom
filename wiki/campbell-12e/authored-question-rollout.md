@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 25
+- Complete chapters: 26
 - In-progress chapters: 0
-- Not-started chapters: 31
-- Authored questions: 580
+- Not-started chapters: 30
+- Authored questions: 600
 - Target questions: 976
-- Remaining questions: 396
+- Remaining questions: 376
 
 ## Next Batches
 
-- **standard_demand**: ch50, ch55, ch53
+- **standard_demand**: ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch50 | not_started | 0 | 20 | 20 | standard | 31 | 10 |
 | ch55 | not_started | 0 | 20 | 20 | standard | 29 | 6 |
 | ch53 | not_started | 0 | 20 | 20 | standard | 22 | 10 |
 | ch22 | not_started | 0 | 12 | 12 | floor | 30 | 1 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch41 | complete | 20 | 20 | 0 | standard | 34 | 8 |
 | ch39 | complete | 20 | 20 | 0 | standard | 33 | 13 |
 | ch38 | complete | 20 | 20 | 0 | standard | 31 | 8 |
+| ch50 | complete | 20 | 20 | 0 | standard | 31 | 10 |
 
 ## Concept Targets
 
@@ -522,6 +522,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch48-neurons-synapses-and-signaling/authored-questions`
+
+### ch50 - ch50-sensory-and-motor-mechanisms
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch50-sensory-and-motor-mechanisms/authored-questions`
 
 ### ch51 - Chapter 51: Animal Behavior
 
