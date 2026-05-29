@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 55
+- Complete chapters: 56
 - In-progress chapters: 0
-- Not-started chapters: 1
-- Authored questions: 964
+- Not-started chapters: 0
+- Authored questions: 976
 - Target questions: 976
-- Remaining questions: 12
+- Remaining questions: 0
 
 ## Next Batches
 
-- **floor_demand**: ch04
+- All chapters have met their current targets.
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch04 | not_started | 0 | 12 | 12 | floor | 3 | 2 |
 | ch05 | complete | 30 | 30 | 0 | high | 76 | 23 |
 | ch14 | complete | 30 | 30 | 0 | high | 66 | 23 |
 | ch42 | complete | 30 | 30 | 0 | high | 65 | 19 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch31 | complete | 12 | 12 | 0 | floor | 9 | 1 |
 | ch02 | complete | 12 | 12 | 0 | floor | 6 | 2 |
 | ch56 | complete | 12 | 12 | 0 | floor | 5 | 3 |
+| ch04 | complete | 12 | 12 | 0 | floor | 3 | 2 |
 
 ## Concept Targets
 
@@ -401,6 +401,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch03-water-and-life/authored-questions`
+
+### ch04 - Chapter 4 — Carbon and the Molecular Diversity of Life
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch04-carbon-and-the-molecular-diversity-of-life/authored-questions`
 
 ### ch05 - Chapter 5 — The Structure and Function of Large Biological Molecules
 

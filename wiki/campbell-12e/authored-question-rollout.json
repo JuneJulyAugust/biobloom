@@ -198,7 +198,7 @@
       "title": "Chapter 3 \u2014 Water and Life"
     },
     "ch04": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch04-carbon-and-the-molecular-diversity-of-life/authored-questions",
       "chapter": "ch04",
       "chapter_path": "ch04-carbon-and-the-molecular-diversity-of-life",
@@ -225,8 +225,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 2,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 4 \u2014 Carbon and the Molecular Diversity of Life"
     },
@@ -5514,21 +5514,14 @@
     "chapter_count": 56,
     "demand_report": "wiki/usabo-open-exam/pillar4-chapter-demand.json"
   },
-  "next_batches": [
-    {
-      "chapters": [
-        "ch04"
-      ],
-      "name": "floor_demand"
-    }
-  ],
+  "next_batches": [],
   "summary": {
-    "authored_question_count": 964,
+    "authored_question_count": 976,
     "chapter_count": 56,
-    "complete_chapter_count": 55,
+    "complete_chapter_count": 56,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 1,
-    "remaining_question_count": 12,
+    "not_started_chapter_count": 0,
+    "remaining_question_count": 0,
     "target_question_count": 976
   }
 }
