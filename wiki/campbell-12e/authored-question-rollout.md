@@ -5,27 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 11
+- Complete chapters: 16
 - In-progress chapters: 0
-- Not-started chapters: 45
-- Authored questions: 300
+- Not-started chapters: 40
+- Authored questions: 400
 - Target questions: 976
-- Remaining questions: 676
+- Remaining questions: 576
 
 ## Next Batches
 
-- **standard_demand**: ch35, ch54, ch27, ch10, ch36, ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch35 | not_started | 0 | 20 | 20 | standard | 45 | 13 |
-| ch54 | not_started | 0 | 20 | 20 | standard | 42 | 11 |
-| ch27 | not_started | 0 | 20 | 20 | standard | 41 | 13 |
-| ch10 | not_started | 0 | 20 | 20 | standard | 39 | 7 |
-| ch36 | not_started | 0 | 20 | 20 | standard | 39 | 16 |
 | ch07 | not_started | 0 | 20 | 20 | standard | 38 | 5 |
 | ch09 | not_started | 0 | 20 | 20 | standard | 37 | 16 |
 | ch16 | not_started | 0 | 20 | 20 | standard | 37 | 7 |
@@ -76,7 +71,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch18 | complete | 30 | 30 | 0 | high | 41 | 17 |
 | ch45 | complete | 20 | 20 | 0 | standard | 49 | 11 |
 | ch06 | complete | 20 | 20 | 0 | standard | 46 | 13 |
+| ch35 | complete | 20 | 20 | 0 | standard | 45 | 13 |
+| ch54 | complete | 20 | 20 | 0 | standard | 42 | 11 |
+| ch27 | complete | 20 | 20 | 0 | standard | 41 | 13 |
 | ch43 | complete | 20 | 20 | 0 | standard | 41 | 21 |
+| ch10 | complete | 20 | 20 | 0 | standard | 39 | 7 |
+| ch36 | complete | 20 | 20 | 0 | standard | 39 | 16 |
 
 ## Concept Targets
 
@@ -397,6 +397,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Demand bucket: standard
 - Authored directory: `ch06-a-tour-of-the-cell/authored-questions`
 
+### ch10 - Chapter 10 — Photosynthesis
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch10-photosynthesis/authored-questions`
+
 ### ch14 - Chapter 14 — Mendel and the Gene Idea
 
 - Authored: 30 / 30
@@ -427,6 +433,24 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Demand bucket: high
 - Authored directory: `ch23-the-evolution-of-populations/authored-questions`
 
+### ch27 - Chapter 27: Bacteria and Archaea
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch27-bacteria-and-archaea/authored-questions`
+
+### ch35 - Chapter 35: Vascular Plant Structure, Growth, and Development
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch35-vascular-plant-structure-growth-and-development/authored-questions`
+
+### ch36 - Chapter 36: Resource Acquisition and Transport in Vascular Plants
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch36-resource-acquisition-and-transport-in-vascular-plants/authored-questions`
+
 ### ch42 - ch42-circulation-and-gas-exchange
 
 - Authored: 30 / 30
@@ -450,3 +474,9 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch51-animal-behavior/authored-questions`
+
+### ch54 - Chapter 54: Community Ecology
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch54-community-ecology/authored-questions`
