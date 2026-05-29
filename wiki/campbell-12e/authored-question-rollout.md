@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 42
+- Complete chapters: 43
 - In-progress chapters: 0
-- Not-started chapters: 14
-- Authored questions: 808
+- Not-started chapters: 13
+- Authored questions: 820
 - Target questions: 976
-- Remaining questions: 168
+- Remaining questions: 156
 
 ## Next Batches
 
-- **floor_demand**: ch19, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch19, ch33, ch30, ch37, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
@@ -26,7 +26,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch37 | not_started | 0 | 12 | 12 | floor | 14 | 4 |
 | ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
 | ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
-| ch32 | not_started | 0 | 12 | 12 | floor | 12 | 5 |
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
 | ch28 | not_started | 0 | 12 | 12 | floor | 11 | 1 |
 | ch01 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
@@ -75,6 +74,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
 | ch13 | complete | 12 | 12 | 0 | floor | 17 | 4 |
 | ch25 | complete | 12 | 12 | 0 | floor | 16 | 2 |
+| ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
@@ -515,6 +515,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch29-plant-diversity-i/authored-questions`
+
+### ch32 - An Overview of Animal Diversity
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch32-an-overview-of-animal-diversity/authored-questions`
 
 ### ch34 - Chapter 34: The Origin and Evolution of Vertebrates
 
