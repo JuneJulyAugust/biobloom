@@ -22,13 +22,15 @@ const chapterSources = {
   },
 }
 
-function markdownSection(markdown, heading) {
+const officialQuestionTextStopPattern = /^(?:#\s+|##\s+(?:Answer Key|Analysis|Calibration Review)\b)/m
+
+function markdownSection(markdown, heading, options = {}) {
   const pattern = new RegExp(`^## ${escapeRegExp(heading)}\\s*$`, 'm')
   const match = markdown.match(pattern)
   if (!match || match.index === undefined) return ''
   const start = match.index + match[0].length
   const rest = markdown.slice(start)
-  const next = rest.search(/^#{1,2} /m)
+  const next = rest.search(options.stopPattern ?? /^#{1,2} /m)
   return (next === -1 ? rest : rest.slice(0, next)).trim()
 }
 
@@ -433,7 +435,9 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
   const markdown = await readFile(filePath, 'utf8')
   const frontMatter = yamlBlock(markdown)
   const questionId = scalar(frontMatter, 'question_id')
-  const officialText = markdownSection(markdown, 'Official Question Text')
+  const officialText = markdownSection(markdown, 'Official Question Text', {
+    stopPattern: officialQuestionTextStopPattern,
+  })
   const answerIds = parseAnswerIds(scalar(frontMatter, 'answer_key'))
   const parsedQuestion = addSyntheticVisualChoices(
     parseChoiceBlock(officialText, filePath, repoRoot),

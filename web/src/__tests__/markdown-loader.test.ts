@@ -167,6 +167,10 @@ primary_chapter: ch05
 - [ ] **D.** Fourth option.
 - [ ] **E.** Fifth option.
 
+# Explanations
+
+Explanation text should not become part of the prompt or choices.
+
 # Answer Key
 
 | Question | Answer |
@@ -198,7 +202,68 @@ Second option is correct.
       'Fifth option.',
     ])
     expect(question?.choices.at(-1)?.markdown).not.toContain('Answer Key')
+    expect(question?.promptMarkdown).not.toContain('Explanations')
     expect(question?.promptMarkdown).not.toContain('Answer Key')
+  })
+
+  it('keeps shared grouped-question headings inside official question text', async () => {
+    const repoRoot = await mkdtemp(path.join(tmpdir(), 'biobloom-markdown-loader-'))
+    const authoredDirectory = path.join(
+      repoRoot,
+      'wiki/campbell-12e/ch05-the-structure-and-function-of-large-biological-molecules/authored-questions',
+    )
+    const questionDirectory = path.join(repoRoot, 'wiki/usabo-open-exam/questions/2099')
+    await mkdir(authoredDirectory, { recursive: true })
+    await mkdir(questionDirectory, { recursive: true })
+    await writeFile(
+      path.join(questionDirectory, 'Q21.md'),
+      `# 2099-Q21
+
+\`\`\`yaml
+question_id: 2099-Q21
+answer_key_status: normal
+answer_key: C
+primary_chapter: ch05
+\`\`\`
+
+## Official Question Text
+
+## Questions 21 & 22. Shared sea urchin fertilization setup.
+
+### 21. Which treatment still permits fertilization?
+
+- [ ] **A.** First treatment.
+- [ ] **B.** Second treatment.
+- [ ] **C.** Third treatment.
+- [ ] **D.** Fourth treatment.
+- [ ] **E.** Fifth treatment.
+
+## Analysis
+
+### In plain words
+Pick the treatment that does not block fertilization.
+
+### Core rule
+Shared setup belongs to every grouped question.
+
+### Answer — C
+Third treatment is correct.
+`,
+    )
+
+    const { loadStudyContentFromMarkdown } = await import('../../scripts/lib/study-content-from-markdown.mjs')
+    const content = await loadStudyContentFromMarkdown({ repoRoot, chapterIds: ['ch05'] })
+    const question = content.questions.find((candidate) => candidate.id === '2099-Q21')
+
+    expect(question?.promptMarkdown).toContain('Questions 21 & 22')
+    expect(question?.promptMarkdown).toContain('Which treatment still permits fertilization?')
+    expect(question?.choices.map((choice) => choice.text)).toEqual([
+      'First treatment.',
+      'Second treatment.',
+      'Third treatment.',
+      'Fourth treatment.',
+      'Fifth treatment.',
+    ])
   })
 
   it('rewrites figure links to app-served asset URLs', async () => {
