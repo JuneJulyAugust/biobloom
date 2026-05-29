@@ -5460,7 +5460,7 @@
       "title": "ch55-ecosystems-and-restoration-ecology"
     },
     "ch56": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch56-conservation-biology-and-global-change/authored-questions",
       "chapter": "ch56",
       "chapter_path": "ch56-conservation-biology-and-global-change",
@@ -5503,8 +5503,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 3,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "ch56-conservation-biology-and-global-change"
     }
@@ -5517,19 +5517,18 @@
   "next_batches": [
     {
       "chapters": [
-        "ch56",
         "ch04"
       ],
       "name": "floor_demand"
     }
   ],
   "summary": {
-    "authored_question_count": 952,
+    "authored_question_count": 964,
     "chapter_count": 56,
-    "complete_chapter_count": 54,
+    "complete_chapter_count": 55,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 2,
-    "remaining_question_count": 24,
+    "not_started_chapter_count": 1,
+    "remaining_question_count": 12,
     "target_question_count": 976
   }
 }
