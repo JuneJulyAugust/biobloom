@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 53
+- Complete chapters: 54
 - In-progress chapters: 0
-- Not-started chapters: 3
-- Authored questions: 940
+- Not-started chapters: 2
+- Authored questions: 952
 - Target questions: 976
-- Remaining questions: 36
+- Remaining questions: 24
 
 ## Next Batches
 
-- **floor_demand**: ch02, ch56, ch04
+- **floor_demand**: ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch02 | not_started | 0 | 12 | 12 | floor | 6 | 2 |
 | ch56 | not_started | 0 | 12 | 12 | floor | 5 | 3 |
 | ch04 | not_started | 0 | 12 | 12 | floor | 3 | 2 |
 | ch05 | complete | 30 | 30 | 0 | high | 76 | 23 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch01 | complete | 12 | 12 | 0 | floor | 9 | 1 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 | ch31 | complete | 12 | 12 | 0 | floor | 9 | 1 |
+| ch02 | complete | 12 | 12 | 0 | floor | 6 | 2 |
 
 ## Concept Targets
 
@@ -389,6 +389,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch01-evolution-the-themes-of-biology-and-scientific-inquiry/authored-questions`
+
+### ch02 - Chapter 2 — The Chemical Context of Life
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch02-the-chemical-context-of-life/authored-questions`
 
 ### ch03 - Chapter 3 — Water and Life
 

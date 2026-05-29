@@ -49,7 +49,7 @@
       "title": "Chapter 1 \u2014 Evolution, the Themes of Biology, and Scientific Inquiry"
     },
     "ch02": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch02-the-chemical-context-of-life/authored-questions",
       "chapter": "ch02",
       "chapter_path": "ch02-the-chemical-context-of-life",
@@ -102,8 +102,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 2,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 2 \u2014 The Chemical Context of Life"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch02",
         "ch56",
         "ch04"
       ],
@@ -5525,12 +5524,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 940,
+    "authored_question_count": 952,
     "chapter_count": 56,
-    "complete_chapter_count": 53,
+    "complete_chapter_count": 54,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 3,
-    "remaining_question_count": 36,
+    "not_started_chapter_count": 2,
+    "remaining_question_count": 24,
     "target_question_count": 976
   }
 }
