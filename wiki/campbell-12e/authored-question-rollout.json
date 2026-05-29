@@ -3709,7 +3709,7 @@
       "title": "Chapter 38: Angiosperm Reproduction and Biotechnology"
     },
     "ch39": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch39-plant-responses-to-internal-and-external-signals/authored-questions",
       "chapter": "ch39",
       "chapter_path": "ch39-plant-responses-to-internal-and-external-signals",
@@ -3831,8 +3831,8 @@
         "rule_application": 5
       },
       "recent_primary_secondary_count": 13,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 39: Plant Responses to Internal and External Signals"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch39",
         "ch38",
         "ch50",
         "ch55",
@@ -5560,12 +5559,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 540,
+    "authored_question_count": 560,
     "chapter_count": 56,
-    "complete_chapter_count": 23,
+    "complete_chapter_count": 24,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 33,
-    "remaining_question_count": 436,
+    "not_started_chapter_count": 32,
+    "remaining_question_count": 416,
     "target_question_count": 976
   }
 }
