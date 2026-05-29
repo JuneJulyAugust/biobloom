@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 44
+- Complete chapters: 45
 - In-progress chapters: 0
-- Not-started chapters: 12
-- Authored questions: 832
+- Not-started chapters: 11
+- Authored questions: 844
 - Target questions: 976
-- Remaining questions: 144
+- Remaining questions: 132
 
 ## Next Batches
 
-- **floor_demand**: ch19, ch33, ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch33, ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch19 | not_started | 0 | 12 | 12 | floor | 16 | 5 |
 | ch33 | not_started | 0 | 12 | 12 | floor | 16 | 4 |
 | ch30 | not_started | 0 | 12 | 12 | floor | 15 | 1 |
 | ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
@@ -72,6 +71,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch40 | complete | 12 | 12 | 0 | floor | 18 | 5 |
 | ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
 | ch13 | complete | 12 | 12 | 0 | floor | 17 | 4 |
+| ch19 | complete | 12 | 12 | 0 | floor | 16 | 5 |
 | ch25 | complete | 12 | 12 | 0 | floor | 16 | 2 |
 | ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
@@ -467,6 +467,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch18-regulation-of-gene-expression/authored-questions`
+
+### ch19 - Chapter 19 — Viruses
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch19-viruses/authored-questions`
 
 ### ch20 - Chapter 20 — DNA Tools and Biotechnology
 
