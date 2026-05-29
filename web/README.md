@@ -123,8 +123,10 @@ npm run test:coverage
 
 Coverage reports are written to `coverage/` with text, HTML, LCOV, and JSON
 summary outputs. GitHub Actions runs lint, coverage, production build, and
-PostgreSQL-backed Playwright tests on web app changes. The root repository
-README shows the web workflow badge.
+PostgreSQL-backed Playwright tests on web app changes. A separate GitHub CodeQL
+workflow scans `web/` with the `security-and-quality` query suite. The root
+repository README shows badges for web CI, the coverage gate, and CodeQL quality
+scanning.
 
 ## Local Mock Users
 

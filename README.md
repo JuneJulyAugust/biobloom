@@ -2,7 +2,7 @@
 
 [![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
 [![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)](web/vitest.config.ts)
-[![Web Code Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
+[![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml)
 
 BioBloom is a private, web-based learning system for Cindy's USABO Open Exam preparation while she studies *Campbell Biology, 12th Edition*.
 

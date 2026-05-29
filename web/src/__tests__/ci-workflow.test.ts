@@ -36,6 +36,27 @@ describe('web continuous integration configuration', () => {
     expect(workflow).toContain('playwright-report')
   })
 
+  it('adds GitHub CodeQL code-quality scanning for the web app', async () => {
+    const workflow = await readFile(
+      path.join(process.cwd(), '..', '.github/workflows/web-codeql.yml'),
+      'utf8',
+    )
+    const config = await readFile(
+      path.join(process.cwd(), '..', '.github/codeql/web-codeql-config.yml'),
+      'utf8',
+    )
+
+    expect(workflow).toContain('name: Web CodeQL Quality')
+    expect(workflow).toContain('github/codeql-action/init@v4')
+    expect(workflow).toContain('github/codeql-action/analyze@v4')
+    expect(workflow).toContain('languages: javascript-typescript')
+    expect(workflow).toContain('build-mode: none')
+    expect(workflow).toContain('security-events: write')
+    expect(config).toContain('uses: security-and-quality')
+    expect(config).toContain('- web')
+    expect(config).toContain('web/coverage')
+  })
+
   it('prepares PostgreSQL before Playwright starts polling the app server', async () => {
     const playwrightConfig = await readFile(path.join(process.cwd(), 'playwright.config.ts'), 'utf8')
 
@@ -61,6 +82,6 @@ describe('web continuous integration configuration', () => {
     expect(readme).toContain('[![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)]')
     expect(readme).toContain('https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml')
     expect(readme).toContain('[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)]')
-    expect(readme).toContain('[![Web Code Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)]')
+    expect(readme).toContain('[![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)]')
   })
 })

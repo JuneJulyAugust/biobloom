@@ -1,0 +1,13 @@
+name: BioBloom web CodeQL configuration
+
+queries:
+  - uses: security-and-quality
+
+paths:
+  - web
+
+paths-ignore:
+  - web/.next
+  - web/coverage
+  - web/node_modules
+  - web/test-results
