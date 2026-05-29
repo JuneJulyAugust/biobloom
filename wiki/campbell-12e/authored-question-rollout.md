@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 21
+- Complete chapters: 22
 - In-progress chapters: 0
-- Not-started chapters: 35
-- Authored questions: 500
+- Not-started chapters: 34
+- Authored questions: 520
 - Target questions: 976
-- Remaining questions: 476
+- Remaining questions: 456
 
 ## Next Batches
 
-- **standard_demand**: ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch17 | not_started | 0 | 20 | 20 | standard | 34 | 10 |
 | ch41 | not_started | 0 | 20 | 20 | standard | 34 | 8 |
 | ch39 | not_started | 0 | 20 | 20 | standard | 33 | 13 |
 | ch38 | not_started | 0 | 20 | 20 | standard | 31 | 8 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch16 | complete | 20 | 20 | 0 | standard | 37 | 7 |
 | ch44 | complete | 20 | 20 | 0 | standard | 37 | 13 |
 | ch48 | complete | 20 | 20 | 0 | standard | 35 | 7 |
+| ch17 | complete | 20 | 20 | 0 | standard | 34 | 10 |
 
 ## Concept Targets
 
@@ -432,6 +432,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch16-the-molecular-basis-of-inheritance/authored-questions`
+
+### ch17 - Chapter 17 — Gene Expression: From Gene to Protein
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch17-gene-expression-from-gene-to-protein/authored-questions`
 
 ### ch18 - Chapter 18 — Regulation of Gene Expression
 

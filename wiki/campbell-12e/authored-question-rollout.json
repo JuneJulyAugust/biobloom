@@ -1702,7 +1702,7 @@
       "title": "Chapter 16 \u2014 The Molecular Basis of Inheritance"
     },
     "ch17": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch17-gene-expression-from-gene-to-protein/authored-questions",
       "chapter": "ch17",
       "chapter_path": "ch17-gene-expression-from-gene-to-protein",
@@ -1791,8 +1791,8 @@
         "rule_application": 5
       },
       "recent_primary_secondary_count": 10,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 17 \u2014 Gene Expression: From Gene to Protein"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch17",
         "ch41",
         "ch39",
         "ch38",
@@ -5562,12 +5561,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 500,
+    "authored_question_count": 520,
     "chapter_count": 56,
-    "complete_chapter_count": 21,
+    "complete_chapter_count": 22,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 35,
-    "remaining_question_count": 476,
+    "not_started_chapter_count": 34,
+    "remaining_question_count": 456,
     "target_question_count": 976
   }
 }
