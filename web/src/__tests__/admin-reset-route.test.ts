@@ -1,11 +1,20 @@
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import { POST } from '@/app/api/admin/reset/route'
+
+const resetActions = vi.hoisted(() => ({
+  clearStudyDatabase: vi.fn(),
+  clearStudyDatabaseScope: vi.fn(),
+}))
+
+vi.mock('@/lib/study/postgres-actions', () => resetActions)
 
 const originalEnvironment = { ...process.env }
 
 afterEach(() => {
   process.env = { ...originalEnvironment }
+  resetActions.clearStudyDatabase.mockReset()
+  resetActions.clearStudyDatabaseScope.mockReset()
 })
 
 describe('admin reset route', () => {
@@ -14,11 +23,50 @@ describe('admin reset route', () => {
     process.env.DATABASE_URL = 'postgres://example.invalid/biobloom'
     delete process.env.BIOBLOOM_ENABLE_ADMIN_RESET
 
-    const response = await POST()
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'all' }),
+      method: 'POST',
+    }))
 
     expect(response.status).toBe(403)
     await expect(response.json()).resolves.toEqual({
       error: 'Admin reset is disabled for this deployment.',
     })
+  })
+
+  it('rejects unknown reset scopes before touching the database', async () => {
+    process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+    process.env.DATABASE_URL = 'postgres://example.invalid/biobloom'
+    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'everything' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(400)
+    await expect(response.json()).resolves.toEqual({
+      error: 'Invalid admin reset scope.',
+    })
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+  })
+
+  it('passes the requested reset scope to the database action', async () => {
+    process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+    process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+    resetActions.clearStudyDatabaseScope.mockResolvedValue(undefined)
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'study' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(200)
+    expect(resetActions.clearStudyDatabaseScope).toHaveBeenCalledWith(
+      'postgres://localhost/biobloom_dev',
+      'study',
+    )
+    await expect(response.json()).resolves.toEqual({ scope: 'study', status: 'cleared' })
   })
 })

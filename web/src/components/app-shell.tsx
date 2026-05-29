@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import { useMemo, useSyncExternalStore } from 'react'
 
 import { AdminPanel } from '@/components/admin-panel'
+import { BioBloomLogo, UserAvatar } from '@/components/brand'
 import { LocalLogin } from '@/components/local-login'
 import { ParentProgressPanel } from '@/components/parent-progress'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
@@ -50,6 +51,18 @@ export function AppShell({
     }),
     [activeSession?.id, parentProgress],
   )
+  const adminStats = useMemo(() => {
+    const questions = chapters.flatMap((chapter) => [
+      ...chapter.authoredQuestions,
+      ...chapter.officialQuestions,
+    ])
+
+    return {
+      chapterCount: chapters.length,
+      questionCount: questions.length,
+      submittedQuestionCount: questions.filter((question) => question.latestAttempt).length,
+    }
+  }, [chapters])
 
   function handleLogin(session: MockSession) {
     writeLocalSessionId(session.id)
@@ -72,10 +85,9 @@ export function AppShell({
   return (
     <main className="appShell">
       <header className="topBar">
-        <div>
-          <h1>BioBloom</h1>
-        </div>
+        <BioBloomLogo />
         <div className="sessionPanel" aria-label="Signed-in user">
+          <UserAvatar displayName={activeSession.displayName} role={activeSession.role} />
           <span>Signed in as {activeSession.displayName}</span>
           <button className="secondaryAction compact" onClick={handleSignOut} type="button">
             Sign out
@@ -84,7 +96,7 @@ export function AppShell({
       </header>
 
       {activeSession.role === 'admin' ? (
-        <AdminPanel chapterCount={chapters.length} />
+        <AdminPanel {...adminStats} />
       ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (

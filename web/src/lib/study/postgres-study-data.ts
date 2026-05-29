@@ -186,6 +186,9 @@ function questionFromRow(
 }
 
 export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
+  const studentAttempts = (rows.attempts ?? []).filter(
+    (attempt) => attempt.student_id === 'student-demo',
+  )
   const latestAttempts = latestAttemptsByQuestion(rows.attempts ?? [], 'student-demo')
   const chapters = rows.chapters
     .slice()
@@ -255,18 +258,60 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
         {
           studentId: 'student-demo',
           studentName: 'Cindy',
-          chapters: chapters.map((chapter) => ({
-            chapterId: chapter.id,
-            chapterTitle: chapter.title,
-            answered: chapter.progress.authoredAnswered + chapter.progress.officialAnswered,
-            total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
-            wrongQueueCount: chapter.progress.wrongQueueCount,
-          })),
+          chapters: chapters.map((chapter) => {
+            const chapterQuestions = [...chapter.authoredQuestions, ...chapter.officialQuestions]
+            const answered = chapter.progress.authoredAnswered + chapter.progress.officialAnswered
+            const timing = chapterTimingForQuestions(chapterQuestions, studentAttempts, answered)
+
+            return {
+              ...timing,
+              chapterId: chapter.id,
+              chapterTitle: chapter.title,
+              answered,
+              total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
+              wrongQueueCount: chapter.progress.wrongQueueCount,
+            }
+          }),
           weakConcepts,
           recentActivity,
         },
       ],
     },
+  }
+}
+
+function chapterTimingForQuestions(
+  questions: StudyQuestion[],
+  attempts: AttemptRow[],
+  answered: number,
+) {
+  const questionIds = new Set(questions.map((question) => question.id))
+  const chapterAttempts = attempts
+    .filter((attempt) => questionIds.has(attempt.question_id))
+    .sort(compareAttemptAscending)
+
+  if (!chapterAttempts.length) {
+    return {
+      activeSeconds: null,
+      completedAt: undefined,
+      firstSubmittedAt: undefined,
+      latestSubmittedAt: undefined,
+    }
+  }
+
+  const firstSubmittedAt = toIsoString(chapterAttempts[0].submitted_at)
+  const latestSubmittedAt = toIsoString(chapterAttempts[chapterAttempts.length - 1].submitted_at)
+  const activeSeconds = Math.max(
+    0,
+    Math.round((new Date(latestSubmittedAt).getTime() - new Date(firstSubmittedAt).getTime()) / 1000),
+  )
+  const completedAt = answered === questions.length ? latestSubmittedAt : undefined
+
+  return {
+    activeSeconds,
+    completedAt,
+    firstSubmittedAt,
+    latestSubmittedAt,
   }
 }
 
@@ -295,6 +340,12 @@ function compareAttemptDescending(left: AttemptRow, right: AttemptRow) {
   const leftTime = new Date(left.submitted_at).getTime()
   const rightTime = new Date(right.submitted_at).getTime()
   return rightTime - leftTime || right.id - left.id
+}
+
+function compareAttemptAscending(left: AttemptRow, right: AttemptRow) {
+  const leftTime = new Date(left.submitted_at).getTime()
+  const rightTime = new Date(right.submitted_at).getTime()
+  return leftTime - rightTime || left.id - right.id
 }
 
 function toIsoString(value: string | Date) {

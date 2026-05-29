@@ -86,9 +86,13 @@ export type ChapterDetail = ChapterSummary & {
 }
 
 export type ParentChapterProgress = {
+  activeSeconds: number | null
   chapterId: string
   chapterTitle: string
+  completedAt?: string
   answered: number
+  firstSubmittedAt?: string
+  latestSubmittedAt?: string
   total: number
   wrongQueueCount: number
 }

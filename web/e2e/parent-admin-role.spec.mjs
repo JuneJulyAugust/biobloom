@@ -59,9 +59,11 @@ test('admin clears local tables and the student sees the empty state', async ({ 
   await expect(page.getByText('Imported chapters')).toBeVisible()
   await expect(page.locator('.adminSummary')).toContainText('2')
 
-  await page.getByRole('button', { name: /Clear local database/ }).click()
+  await page.getByRole('button', { name: /Delete all/ }).click()
+  await expect(page.getByRole('dialog', { name: /Confirm delete all/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Confirm delete all' }).click()
 
-  await expect(page.getByText(/Local database tables cleared/)).toBeVisible()
+  await expect(page.getByText(/All local study data deleted/)).toBeVisible()
   await expect.poll(() => tableCounts()).toEqual({
     attempts: 0,
     chapters: 0,
@@ -77,7 +79,8 @@ test('admin clears local tables and the student sees the empty state', async ({ 
 test('admin reset is recoverable after content import', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'admin')
-  await page.getByRole('button', { name: /Clear local database/ }).click()
+  await page.getByRole('button', { name: /Delete all/ }).click()
+  await page.getByRole('button', { name: 'Confirm delete all' }).click()
   await expect.poll(() => tableCounts()).toEqual({
     attempts: 0,
     chapters: 0,

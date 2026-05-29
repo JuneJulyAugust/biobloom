@@ -29,6 +29,8 @@ export type SubmitQuestionAttemptInput = {
   studentId: string
 }
 
+export type StudyResetScope = 'all' | 'questions' | 'study'
+
 export class AttemptSubmissionError extends Error {
   constructor(
     message: string,
@@ -118,23 +120,36 @@ export async function submitQuestionAttempt(
 }
 
 export async function clearStudyDatabase(databaseUrl: string) {
+  await clearStudyDatabaseScope(databaseUrl, 'all')
+}
+
+export async function clearStudyDatabaseScope(databaseUrl: string, scope: StudyResetScope) {
   const client = new Client({ connectionString: databaseUrl })
   await client.connect()
 
   try {
-    await client.query(`
-      truncate table
-        question_attempts,
-        question_analysis_sections,
-        question_hints,
-        question_choices,
-        questions,
-        chapters
-      restart identity cascade
-    `)
+    if (scope === 'study') {
+      await client.query('truncate table question_attempts restart identity cascade')
+      return
+    }
+
+    await client.query(contentResetSql())
   } finally {
     await client.end()
   }
+}
+
+function contentResetSql() {
+  return `
+    truncate table
+      question_attempts,
+      question_analysis_sections,
+      question_hints,
+      question_choices,
+      questions,
+      chapters
+    restart identity cascade
+  `
 }
 
 function attemptFromRow(row: AttemptRow, attemptNumber: number): QuestionAttempt {

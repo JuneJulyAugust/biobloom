@@ -30,7 +30,9 @@
 
 body {
   margin: 0;
-  background: var(--background);
+  background:
+    linear-gradient(180deg, rgb(255 252 244 / 92%), rgb(244 237 218 / 92%)),
+    var(--background);
 }
 
 button,
@@ -59,20 +61,91 @@ button {
   justify-content: space-between;
 }
 
-.topBar h1,
-.topBar p {
+.brandMark h1,
+.brandMark p {
   margin: 0;
 }
 
-.topBar h1 {
+.brandMark {
+  align-items: center;
+  display: inline-flex;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brandMark svg {
+  border-radius: 14px;
+  flex: 0 0 auto;
+  height: 44px;
+  width: 44px;
+}
+
+.brandMark svg circle {
+  fill: var(--accent-soft);
+  stroke: var(--accent-border);
+  stroke-width: 1.5;
+}
+
+.brandMark svg path {
+  fill: none;
+  stroke: var(--accent-strong);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.6;
+}
+
+.brandText {
+  display: grid;
+  gap: 2px;
+}
+
+.brandMark h1 {
   font-size: 30px;
   font-weight: 650;
   letter-spacing: 0;
+  line-height: 1;
 }
 
-.topBar p {
+.brandMark small {
   color: var(--muted);
-  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.brandMark.compact svg {
+  height: 34px;
+  width: 34px;
+}
+
+.userAvatar {
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 720;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.userAvatar.student {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+}
+
+.userAvatar.parent {
+  background: var(--amber-soft);
+  border-color: var(--amber-border);
+  color: #7b5b18;
+}
+
+.userAvatar.admin {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+  color: #8c3d20;
 }
 
 .authShell {
@@ -154,13 +227,20 @@ button {
 }
 
 .workspaceChoice {
-  align-items: flex-start;
-  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
 }
 
-.workspaceChoice span {
+.workspaceChoice > span:not(.userAvatar) {
   color: var(--muted);
+  display: grid;
   font-size: 13px;
+  gap: 2px;
+  text-align: left;
+}
+
+.workspaceChoice small {
+  color: var(--muted);
 }
 
 .sessionPanel {
@@ -174,9 +254,8 @@ button {
   padding: 4px;
 }
 
-.sessionPanel span {
+.sessionPanel > span:not(.userAvatar) {
   color: var(--muted);
-  padding-left: 8px;
 }
 
 .studyWorkspace {
@@ -205,6 +284,31 @@ button {
   grid-template-columns: auto minmax(260px, 1fr) auto auto;
   padding: 14px;
   width: 100%;
+}
+
+.focusedStudyControls {
+  align-items: center;
+  grid-template-columns: auto minmax(220px, 1fr) auto auto auto auto;
+  padding: 12px;
+}
+
+.chapterContext {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.chapterContext span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+
+.chapterContext strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .controlGroup {
@@ -245,6 +349,36 @@ button {
   gap: 3px;
   min-width: 142px;
   padding: 9px 12px;
+}
+
+.focusProgress,
+.elapsedChip {
+  align-items: center;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  display: inline-flex;
+  gap: 8px;
+  min-height: 48px;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.focusProgress {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.focusProgress strong {
+  color: var(--text);
+}
+
+.focusProgress span {
+  color: #8c3d20;
+  font-size: 12px;
+  font-weight: 650;
 }
 
 .controlSummary strong {
@@ -517,8 +651,8 @@ button {
 .questionCard {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding: 28px;
+  gap: 16px;
+  padding: 20px;
 }
 
 .chapterSummaryPanel {
@@ -654,6 +788,39 @@ button {
   gap: 10px;
 }
 
+.practiceLayout {
+  align-items: start;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+}
+
+.questionDocument,
+.answerPanel {
+  min-width: 0;
+}
+
+.questionDocument {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.answerPanel {
+  align-self: start;
+  background: rgb(243 238 220 / 72%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: calc(100vh - 238px);
+  overflow: auto;
+  padding: 14px;
+  position: sticky;
+  top: 16px;
+}
+
 .typeBadge {
   border-radius: 999px;
   display: inline-flex;
@@ -707,13 +874,13 @@ button {
 }
 
 .questionHeader h2 {
-  font-size: 30px;
+  font-size: 25px;
   font-weight: 650;
   letter-spacing: 0;
 }
 
 .questionHeader p {
-  font-size: 19px;
+  font-size: 18px;
   line-height: 1.6;
   margin: 12px 0 0;
   max-width: 920px;
@@ -736,7 +903,7 @@ button {
   border: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   margin: 0;
   padding: 0;
 }
@@ -755,7 +922,7 @@ button {
   display: flex;
   gap: 10px;
   min-width: 0;
-  padding: 13px;
+  padding: 11px 12px;
 }
 
 .choiceItem span,
@@ -839,6 +1006,25 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+}
+
+.questionActions::before {
+  background: linear-gradient(180deg, rgb(243 238 220 / 0%), rgb(243 238 220));
+  content: "";
+  height: 18px;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: -18px;
+}
+
+.questionActions .primaryAction,
+.questionActions .secondaryAction {
+  position: relative;
+  z-index: 1;
 }
 
 .primaryAction,
@@ -1040,13 +1226,96 @@ button {
   margin: 6px 0 0;
 }
 
-.adminSummary {
+.adminSummary,
+.adminSummaryGrid {
   background: var(--surface-muted);
   border: 1px solid var(--border);
   border-radius: 10px;
+}
+
+.adminSummary {
   display: flex;
   justify-content: space-between;
   padding: 14px;
+}
+
+.adminSummaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+  padding: 0;
+}
+
+.adminSummaryGrid div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px;
+}
+
+.adminSummaryGrid div + div {
+  border-left: 1px solid var(--border);
+}
+
+.adminSummaryGrid span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.adminSummaryGrid strong {
+  font-size: 24px;
+}
+
+.adminActionGrid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.adminActionCard {
+  background: rgb(255 253 246 / 72%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+}
+
+.adminActionCard h3,
+.adminActionCard p,
+.deleteConfirmation h3,
+.deleteConfirmation p {
+  margin: 0;
+}
+
+.adminActionCard h3 {
+  font-size: 17px;
+}
+
+.adminActionCard p,
+.deleteConfirmation p {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.deleteConfirmation {
+  align-items: center;
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  border-radius: 12px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.confirmationActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
 }
 
 .dangerAction {
@@ -1094,7 +1363,7 @@ button {
   border-top: 1px solid var(--border);
   display: grid;
   gap: 0;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .parentMetric {
@@ -1118,6 +1387,32 @@ button {
   margin-top: 14px;
 }
 
+.parentTableWrap {
+  margin-top: 14px;
+  overflow-x: auto;
+}
+
+.parentChapterTable {
+  border-collapse: collapse;
+  min-width: 840px;
+  width: 100%;
+}
+
+.parentChapterTable th,
+.parentChapterTable td {
+  border-top: 1px solid var(--border);
+  padding: 13px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.parentChapterTable th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+
 .progressRow {
   align-items: center;
   border-top: 1px solid var(--border);
@@ -1132,6 +1427,26 @@ button {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 14px;
+}
+
+.parentInsightGrid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.activityList {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.activityList span {
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  padding: 9px 10px;
 }
 
 .tagList span {
@@ -1168,6 +1483,10 @@ button {
 
   .studyControls {
     align-items: stretch;
+    grid-template-columns: 1fr;
+  }
+
+  .focusedStudyControls {
     grid-template-columns: 1fr;
   }
 
@@ -1215,6 +1534,28 @@ button {
   .questionCard {
     max-width: 100%;
     padding: 20px;
+  }
+
+  .practiceLayout,
+  .adminActionGrid,
+  .adminSummaryGrid,
+  .parentInsightGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .answerPanel {
+    max-height: none;
+    position: static;
+  }
+
+  .adminSummaryGrid div + div {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .deleteConfirmation {
+    align-items: stretch;
+    flex-direction: column;
   }
 
   .questionHeader h2 {

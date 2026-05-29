@@ -101,8 +101,12 @@ describe('PostgreSQL study data mapper', () => {
       'Fathers pass their X chromosome to daughters, not sons.',
     )
     expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
+      activeSeconds: 300,
       chapterId: 'ch15',
+      completedAt: '2026-05-28T16:00:00.000Z',
       answered: 1,
+      firstSubmittedAt: '2026-05-28T15:55:00.000Z',
+      latestSubmittedAt: '2026-05-28T16:00:00.000Z',
       total: 1,
       wrongQueueCount: 1,
     })

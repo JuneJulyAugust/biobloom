@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from 'react'
 
+import { BioBloomLogo, UserAvatar } from '@/components/brand'
 import {
   findMockSessionsByLogin,
   type MockSession,
@@ -44,7 +45,7 @@ export function LocalLogin({ onLogin }: LocalLoginProps) {
   return (
     <section className="authPanel" aria-label="Local sign in">
       <p className="eyebrow">Private pilot</p>
-      <h1>BioBloom</h1>
+      <BioBloomLogo />
       <p>Sign in with a local family account.</p>
 
       <form className="authForm" onSubmit={handleSubmit}>
@@ -80,8 +81,11 @@ export function LocalLogin({ onLogin }: LocalLoginProps) {
                 onClick={() => onLogin(session)}
                 type="button"
               >
-                <strong>{session.displayName}</strong>
-                <span>{roleLabels[session.role]}</span>
+                <UserAvatar displayName={session.displayName} role={session.role} />
+                <span>
+                  <strong>{session.displayName}</strong>
+                  <small>{roleLabels[session.role]}</small>
+                </span>
               </button>
             ))}
           </div>

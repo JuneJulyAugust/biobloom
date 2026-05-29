@@ -50,6 +50,7 @@ export const mockParentProgress: ParentProgress = {
       studentId: 'student-demo',
       studentName: 'Cindy',
       chapters: mockChapters.map((chapter) => ({
+        activeSeconds: null,
         chapterId: chapter.id,
         chapterTitle: chapter.title,
         answered: chapter.progress.authoredAnswered + chapter.progress.officialAnswered,
