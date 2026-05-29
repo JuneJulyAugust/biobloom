@@ -3531,7 +3531,7 @@
       "title": "Chapter 36: Resource Acquisition and Transport in Vascular Plants"
     },
     "ch37": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch37-soil-and-plant-nutrition/authored-questions",
       "chapter": "ch37",
       "chapter_path": "ch37-soil-and-plant-nutrition",
@@ -3601,8 +3601,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 4,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 37: Soil and Plant Nutrition"
     },
@@ -5520,7 +5520,6 @@
         "ch19",
         "ch33",
         "ch30",
-        "ch37",
         "ch46",
         "ch24",
         "ch08",
@@ -5535,12 +5534,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 820,
+    "authored_question_count": 832,
     "chapter_count": 56,
-    "complete_chapter_count": 43,
+    "complete_chapter_count": 44,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 13,
-    "remaining_question_count": 156,
+    "not_started_chapter_count": 12,
+    "remaining_question_count": 144,
     "target_question_count": 976
   }
 }

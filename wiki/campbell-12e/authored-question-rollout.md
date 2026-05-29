@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 43
+- Complete chapters: 44
 - In-progress chapters: 0
-- Not-started chapters: 13
-- Authored questions: 820
+- Not-started chapters: 12
+- Authored questions: 832
 - Target questions: 976
-- Remaining questions: 156
+- Remaining questions: 144
 
 ## Next Batches
 
-- **floor_demand**: ch19, ch33, ch30, ch37, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch19, ch33, ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
@@ -23,7 +23,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch19 | not_started | 0 | 12 | 12 | floor | 16 | 5 |
 | ch33 | not_started | 0 | 12 | 12 | floor | 16 | 4 |
 | ch30 | not_started | 0 | 12 | 12 | floor | 15 | 1 |
-| ch37 | not_started | 0 | 12 | 12 | floor | 14 | 4 |
 | ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
 | ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
@@ -74,6 +73,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
 | ch13 | complete | 12 | 12 | 0 | floor | 17 | 4 |
 | ch25 | complete | 12 | 12 | 0 | floor | 16 | 2 |
+| ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
@@ -539,6 +539,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch36-resource-acquisition-and-transport-in-vascular-plants/authored-questions`
+
+### ch37 - Chapter 37: Soil and Plant Nutrition
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch37-soil-and-plant-nutrition/authored-questions`
 
 ### ch38 - Chapter 38: Angiosperm Reproduction and Biotechnology
 
