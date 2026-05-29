@@ -4695,7 +4695,7 @@
       "title": "ch47-animal-development"
     },
     "ch48": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch48-neurons-synapses-and-signaling/authored-questions",
       "chapter": "ch48",
       "chapter_path": "ch48-neurons-synapses-and-signaling",
@@ -4782,8 +4782,8 @@
         "rule_application": 6
       },
       "recent_primary_secondary_count": 7,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 48: Neurons, Synapses, and Signaling"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch48",
         "ch17",
         "ch41",
         "ch39",
@@ -5563,12 +5562,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 480,
+    "authored_question_count": 500,
     "chapter_count": 56,
-    "complete_chapter_count": 20,
+    "complete_chapter_count": 21,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 36,
-    "remaining_question_count": 496,
+    "not_started_chapter_count": 35,
+    "remaining_question_count": 476,
     "target_question_count": 976
   }
 }

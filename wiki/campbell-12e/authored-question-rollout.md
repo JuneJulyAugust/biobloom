@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 20
+- Complete chapters: 21
 - In-progress chapters: 0
-- Not-started chapters: 36
-- Authored questions: 480
+- Not-started chapters: 35
+- Authored questions: 500
 - Target questions: 976
-- Remaining questions: 496
+- Remaining questions: 476
 
 ## Next Batches
 
-- **standard_demand**: ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch48 | not_started | 0 | 20 | 20 | standard | 35 | 7 |
 | ch17 | not_started | 0 | 20 | 20 | standard | 34 | 10 |
 | ch41 | not_started | 0 | 20 | 20 | standard | 34 | 8 |
 | ch39 | not_started | 0 | 20 | 20 | standard | 33 | 13 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch09 | complete | 20 | 20 | 0 | standard | 37 | 16 |
 | ch16 | complete | 20 | 20 | 0 | standard | 37 | 7 |
 | ch44 | complete | 20 | 20 | 0 | standard | 37 | 13 |
+| ch48 | complete | 20 | 20 | 0 | standard | 35 | 7 |
 
 ## Concept Targets
 
@@ -492,6 +492,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch45-hormones-and-the-endocrine-system/authored-questions`
+
+### ch48 - Chapter 48: Neurons, Synapses, and Signaling
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch48-neurons-synapses-and-signaling/authored-questions`
 
 ### ch51 - Chapter 51: Animal Behavior
 
