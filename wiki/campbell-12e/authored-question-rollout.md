@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 51
+- Complete chapters: 52
 - In-progress chapters: 0
-- Not-started chapters: 5
-- Authored questions: 916
+- Not-started chapters: 4
+- Authored questions: 928
 - Target questions: 976
-- Remaining questions: 60
+- Remaining questions: 48
 
 ## Next Batches
 
-- **floor_demand**: ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch01 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
 | ch31 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
 | ch02 | not_started | 0 | 12 | 12 | floor | 6 | 2 |
 | ch56 | not_started | 0 | 12 | 12 | floor | 5 | 3 |
@@ -75,6 +74,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch08 | complete | 12 | 12 | 0 | floor | 11 | 0 |
 | ch28 | complete | 12 | 12 | 0 | floor | 11 | 1 |
+| ch01 | complete | 12 | 12 | 0 | floor | 9 | 1 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
@@ -383,6 +383,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch56 | ch56/habitat-loss-fragmentation | 4 | 1 | 2009-Q38 |
 
 ## Completed Chapter Details
+
+### ch01 - Chapter 1 — Evolution, the Themes of Biology, and Scientific Inquiry
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch01-evolution-the-themes-of-biology-and-scientific-inquiry/authored-questions`
 
 ### ch03 - Chapter 3 — Water and Life
 
