@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 47
+- Complete chapters: 48
 - In-progress chapters: 0
-- Not-started chapters: 9
-- Authored questions: 868
+- Not-started chapters: 8
+- Authored questions: 880
 - Target questions: 976
-- Remaining questions: 108
+- Remaining questions: 96
 
 ## Next Batches
 
-- **floor_demand**: ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
 | ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
 | ch28 | not_started | 0 | 12 | 12 | floor | 11 | 1 |
@@ -74,6 +73,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch33 | complete | 12 | 12 | 0 | floor | 16 | 4 |
 | ch30 | complete | 12 | 12 | 0 | floor | 15 | 1 |
 | ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
+| ch46 | complete | 12 | 12 | 0 | floor | 13 | 1 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
@@ -611,6 +611,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch45-hormones-and-the-endocrine-system/authored-questions`
+
+### ch46 - Chapter 46: Animal Reproduction
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch46-animal-reproduction/authored-questions`
 
 ### ch47 - ch47-animal-development
 
