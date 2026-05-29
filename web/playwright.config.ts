@@ -16,7 +16,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   webServer: {
-    command: `DATABASE_URL=${databaseUrl} BIOBLOOM_DATA_SOURCE=postgres npm run start -- -p ${port}`,
+    command: `DATABASE_URL=${databaseUrl} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true npm run start -- -p ${port}`,
     reuseExistingServer: !process.env.CI,
     timeout: 30_000,
     url: `http://127.0.0.1:${port}`,

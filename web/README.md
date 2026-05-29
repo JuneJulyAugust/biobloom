@@ -36,8 +36,10 @@ npm run lint
 npm run build
 npm run dev:db
 npm run sync:mock-data
+BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
 ```
 
@@ -54,8 +56,7 @@ createdb biobloom_dev
 Apply the schema and import the default local testing set:
 
 ```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
 ```
 
 To import every currently supported chapter and question instead:
@@ -74,6 +75,12 @@ Clear imported content and study attempts when testing from scratch:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
+```
+
+Verify a deployment-style PostgreSQL database before pointing a hosted app at it:
+
+```bash
+BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
 ```
 
 Check imported question counts:
@@ -99,6 +106,21 @@ emails above resolve to local users. The temporary alias list also accepts
 Because Fang and Admin intentionally share `xufango@gmail.com`, that email opens
 a workspace chooser. Use `fang` to go straight to the parent dashboard and
 `admin` to go straight to the admin workspace.
+
+## Private Site Gate
+
+The local family login is a role selector for the pilot. Hosted deployments also
+need a site-level password because Vercel Hobby production URLs are public.
+
+Set `BIOBLOOM_SITE_PASSWORD` to enable the private site gate. When the app is
+deployed on Vercel with `BIOBLOOM_DATA_SOURCE=postgres`, the app fails closed if
+that password is missing.
+
+For a non-Vercel host that is reachable outside your private network, also set:
+
+```bash
+BIOBLOOM_REQUIRE_SITE_PASSWORD=true
+```
 
 ## Current Study Flow
 
@@ -153,9 +175,10 @@ notation through the shared Markdown renderer.
 - High-level design: `../docs/superpowers/specs/2026-05-28-pillar5-web-app-design.md`
 - Phase 0 plan: `../docs/superpowers/plans/2026-05-28-pillar5-phase0-local-frontend.md`
 - Local PostgreSQL plan: `../docs/superpowers/plans/2026-05-28-pillar5-local-postgres-import.md`
-
-Add authentication, progress persistence, and deployment instructions here as
-those pieces are implemented.
+- Phase 3 deployment design: `../docs/superpowers/specs/2026-05-29-pillar5-phase3-deployment-design.md`
+- Phase 3 deployment plan: `../docs/superpowers/plans/2026-05-29-pillar5-phase3-vercel-supabase-deployment.md`
+- Deployment runbook: `DEPLOYMENT.md`
+- Deployment environment variable example: `env.deployment.example`
 
 ## Local Dev Notes
 
