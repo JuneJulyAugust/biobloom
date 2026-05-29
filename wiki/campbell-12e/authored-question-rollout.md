@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 35
+- Complete chapters: 36
 - In-progress chapters: 0
-- Not-started chapters: 21
-- Authored questions: 724
+- Not-started chapters: 20
+- Authored questions: 736
 - Target questions: 976
-- Remaining questions: 252
+- Remaining questions: 240
 
 ## Next Batches
 
-- **floor_demand**: ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch03 | not_started | 0 | 12 | 12 | floor | 19 | 2 |
 | ch29 | not_started | 0 | 12 | 12 | floor | 18 | 2 |
 | ch40 | not_started | 0 | 12 | 12 | floor | 18 | 5 |
 | ch11 | not_started | 0 | 12 | 12 | floor | 17 | 7 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch12 | complete | 12 | 12 | 0 | floor | 21 | 4 |
 | ch49 | complete | 12 | 12 | 0 | floor | 21 | 3 |
 | ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
+| ch03 | complete | 12 | 12 | 0 | floor | 19 | 2 |
 
 ## Concept Targets
 
@@ -383,6 +383,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch56 | ch56/habitat-loss-fragmentation | 4 | 1 | 2009-Q38 |
 
 ## Completed Chapter Details
+
+### ch03 - Chapter 3 — Water and Life
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch03-water-and-life/authored-questions`
 
 ### ch05 - Chapter 5 — The Structure and Function of Large Biological Molecules
 
