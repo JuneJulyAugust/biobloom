@@ -4788,7 +4788,7 @@
       "title": "Chapter 48: Neurons, Synapses, and Signaling"
     },
     "ch49": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch49-nervous-systems/authored-questions",
       "chapter": "ch49",
       "chapter_path": "ch49-nervous-systems",
@@ -4859,8 +4859,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 3,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 49: Nervous Systems"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch49",
         "ch52",
         "ch03",
         "ch29",
@@ -5545,12 +5544,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 700,
+    "authored_question_count": 712,
     "chapter_count": 56,
-    "complete_chapter_count": 33,
+    "complete_chapter_count": 34,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 23,
-    "remaining_question_count": 276,
+    "not_started_chapter_count": 22,
+    "remaining_question_count": 264,
     "target_question_count": 976
   }
 }
