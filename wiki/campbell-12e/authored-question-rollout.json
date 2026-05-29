@@ -2987,7 +2987,7 @@
       "title": "Chapter 30: Plant Diversity II: The Evolution of Seed Plants"
     },
     "ch31": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch31-fungi/authored-questions",
       "chapter": "ch31",
       "chapter_path": "ch31-fungi",
@@ -3045,8 +3045,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 1,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 31: Fungi"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch31",
         "ch02",
         "ch56",
         "ch04"
@@ -5526,12 +5525,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 928,
+    "authored_question_count": 940,
     "chapter_count": 56,
-    "complete_chapter_count": 52,
+    "complete_chapter_count": 53,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 4,
-    "remaining_question_count": 48,
+    "not_started_chapter_count": 3,
+    "remaining_question_count": 36,
     "target_question_count": 976
   }
 }
