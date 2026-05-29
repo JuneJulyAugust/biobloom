@@ -35,6 +35,25 @@ describe('web continuous integration configuration', () => {
     expect(workflow).toContain('playwright-report')
   })
 
+  it('prepares PostgreSQL before Playwright starts polling the app server', async () => {
+    const playwrightConfig = await readFile(path.join(process.cwd(), 'playwright.config.ts'), 'utf8')
+
+    expect(playwrightConfig).toContain('npm run db:bootstrap &&')
+    expect(playwrightConfig).toContain('npm run start -- -p ${port}')
+  })
+
+  it('gives the full Markdown import regression test enough CI time', async () => {
+    const markdownLoaderTest = await readFile(
+      path.join(process.cwd(), 'src/__tests__/markdown-loader.test.ts'),
+      'utf8',
+    )
+
+    expect(markdownLoaderTest).toContain(
+      'can discover and load authored questions from all Campbell chapters for full testing',
+    )
+    expect(markdownLoaderTest).toContain('20_000')
+  })
+
   it('shows the web workflow badge in the root README', async () => {
     const readme = await readFile(path.join(process.cwd(), '..', 'README.md'), 'utf8')
 
