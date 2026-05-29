@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 24
+- Complete chapters: 25
 - In-progress chapters: 0
-- Not-started chapters: 32
-- Authored questions: 560
+- Not-started chapters: 31
+- Authored questions: 580
 - Target questions: 976
-- Remaining questions: 416
+- Remaining questions: 396
 
 ## Next Batches
 
-- **standard_demand**: ch38, ch50, ch55, ch53
+- **standard_demand**: ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch38 | not_started | 0 | 20 | 20 | standard | 31 | 8 |
 | ch50 | not_started | 0 | 20 | 20 | standard | 31 | 10 |
 | ch55 | not_started | 0 | 20 | 20 | standard | 29 | 6 |
 | ch53 | not_started | 0 | 20 | 20 | standard | 22 | 10 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch17 | complete | 20 | 20 | 0 | standard | 34 | 10 |
 | ch41 | complete | 20 | 20 | 0 | standard | 34 | 8 |
 | ch39 | complete | 20 | 20 | 0 | standard | 33 | 13 |
+| ch38 | complete | 20 | 20 | 0 | standard | 31 | 8 |
 
 ## Concept Targets
 
@@ -474,6 +474,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch36-resource-acquisition-and-transport-in-vascular-plants/authored-questions`
+
+### ch38 - Chapter 38: Angiosperm Reproduction and Biotechnology
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch38-angiosperm-reproduction-and-biotechnology/authored-questions`
 
 ### ch39 - Chapter 39: Plant Responses to Internal and External Signals
 
