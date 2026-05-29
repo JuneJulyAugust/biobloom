@@ -2363,7 +2363,7 @@
       "title": "Chapter 23 - The Evolution of Populations"
     },
     "ch24": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch24-the-origin-of-species/authored-questions",
       "chapter": "ch24",
       "chapter_path": "ch24-the-origin-of-species",
@@ -2442,8 +2442,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 1,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 24 - The Origin of Species"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch24",
         "ch08",
         "ch28",
         "ch01",
@@ -5530,12 +5529,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 880,
+    "authored_question_count": 892,
     "chapter_count": 56,
-    "complete_chapter_count": 48,
+    "complete_chapter_count": 49,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 8,
-    "remaining_question_count": 96,
+    "not_started_chapter_count": 7,
+    "remaining_question_count": 84,
     "target_question_count": 976
   }
 }

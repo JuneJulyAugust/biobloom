@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 48
+- Complete chapters: 49
 - In-progress chapters: 0
-- Not-started chapters: 8
-- Authored questions: 880
+- Not-started chapters: 7
+- Authored questions: 892
 - Target questions: 976
-- Remaining questions: 96
+- Remaining questions: 84
 
 ## Next Batches
 
-- **floor_demand**: ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
 | ch28 | not_started | 0 | 12 | 12 | floor | 11 | 1 |
 | ch01 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
@@ -74,6 +73,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch30 | complete | 12 | 12 | 0 | floor | 15 | 1 |
 | ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
 | ch46 | complete | 12 | 12 | 0 | floor | 13 | 1 |
+| ch24 | complete | 12 | 12 | 0 | floor | 12 | 1 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
@@ -497,6 +497,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch23-the-evolution-of-populations/authored-questions`
+
+### ch24 - Chapter 24 - The Origin of Species
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch24-the-origin-of-species/authored-questions`
 
 ### ch25 - Chapter 25 - The History of Life on Earth
 
