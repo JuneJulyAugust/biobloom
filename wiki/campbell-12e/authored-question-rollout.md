@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 30
+- Complete chapters: 31
 - In-progress chapters: 0
-- Not-started chapters: 26
-- Authored questions: 664
+- Not-started chapters: 25
+- Authored questions: 676
 - Target questions: 976
-- Remaining questions: 312
+- Remaining questions: 300
 
 ## Next Batches
 
-- **floor_demand**: ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch26 | not_started | 0 | 12 | 12 | floor | 24 | 7 |
 | ch47 | not_started | 0 | 12 | 12 | floor | 22 | 5 |
 | ch12 | not_started | 0 | 12 | 12 | floor | 21 | 4 |
 | ch49 | not_started | 0 | 12 | 12 | floor | 21 | 3 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch53 | complete | 20 | 20 | 0 | standard | 22 | 10 |
 | ch22 | complete | 12 | 12 | 0 | floor | 30 | 1 |
 | ch34 | complete | 12 | 12 | 0 | floor | 27 | 0 |
+| ch26 | complete | 12 | 12 | 0 | floor | 24 | 7 |
 
 ## Concept Targets
 
@@ -461,6 +461,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch23-the-evolution-of-populations/authored-questions`
+
+### ch26 - Chapter 26 - Phylogeny and the Tree of Life
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch26-phylogeny-and-the-tree-of-life/authored-questions`
 
 ### ch27 - Chapter 27: Bacteria and Archaea
 
