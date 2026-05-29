@@ -5,16 +5,16 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 37
+- Complete chapters: 38
 - In-progress chapters: 0
-- Not-started chapters: 19
-- Authored questions: 748
+- Not-started chapters: 18
+- Authored questions: 760
 - Target questions: 976
-- Remaining questions: 228
+- Remaining questions: 216
 
 ## Next Batches
 
-- **floor_demand**: ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
@@ -34,7 +34,6 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
 | ch28 | not_started | 0 | 12 | 12 | floor | 11 | 1 |
 | ch01 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
-| ch21 | not_started | 0 | 12 | 12 | floor | 9 | 7 |
 | ch31 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
 | ch02 | not_started | 0 | 12 | 12 | floor | 6 | 2 |
 | ch56 | not_started | 0 | 12 | 12 | floor | 5 | 3 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
 | ch03 | complete | 12 | 12 | 0 | floor | 19 | 2 |
 | ch29 | complete | 12 | 12 | 0 | floor | 18 | 2 |
+| ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
 
@@ -461,6 +461,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch20-dna-tools-and-biotechnology/authored-questions`
+
+### ch21 - Chapter 21 — Genomes and Their Evolution
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch21-genomes-and-their-evolution/authored-questions`
 
 ### ch22 - Chapter 22 - Descent with Modification: A Darwinian View of Life
 
