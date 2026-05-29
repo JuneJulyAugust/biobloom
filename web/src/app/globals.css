@@ -1,21 +1,22 @@
 @import "katex/dist/katex.min.css";
 
 :root {
-  --accent: #6f8f45;
-  --accent-strong: #4f6f2f;
-  --accent-soft: #eef5df;
-  --accent-border: #cddcaf;
-  --amber-soft: #fff1d2;
-  --amber-border: #ecd39e;
-  --background: #fbf7ea;
-  --border: #ded5bc;
-  --border-strong: #cfc4a4;
+  --accent: #78975a;
+  --accent-strong: #4e6f3a;
+  --accent-soft: #edf5df;
+  --accent-border: #c9dcb2;
+  --amber-soft: #fff2d1;
+  --amber-border: #e9d09a;
+  --background: #faf5e8;
+  --border: #ddd4bc;
+  --border-strong: #c8bd9f;
   --danger-soft: #fff1ea;
   --danger-border: #efc9b7;
-  --muted: #74725f;
-  --surface: #fffdf4;
-  --surface-muted: #f4efdc;
-  --text: #26291f;
+  --muted: #77735f;
+  --shadow-soft: 0 14px 38px rgb(55 58 45 / 6%);
+  --surface: #fffdf6;
+  --surface-muted: #f3eedc;
+  --text: #25271f;
   color: var(--text);
   background: var(--background);
   font-family:
@@ -46,9 +47,9 @@ button {
 .appShell {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 22px;
   min-height: 100vh;
-  padding: 24px;
+  padding: 28px;
 }
 
 .topBar {
@@ -64,7 +65,7 @@ button {
 }
 
 .topBar h1 {
-  font-size: 34px;
+  font-size: 30px;
   font-weight: 650;
   letter-spacing: 0;
 }
@@ -182,9 +183,9 @@ button {
   align-items: start;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   margin: 0 auto;
-  max-width: 1120px;
+  max-width: 1180px;
   min-width: 0;
   width: 100%;
 }
@@ -194,14 +195,14 @@ button {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
-  box-shadow: 0 8px 30px rgb(35 36 34 / 4%);
+  box-shadow: var(--shadow-soft);
 }
 
 .studyControls {
   align-items: end;
   display: grid;
   gap: 12px;
-  grid-template-columns: minmax(260px, 1fr) auto auto;
+  grid-template-columns: auto minmax(260px, 1fr) auto auto;
   padding: 14px;
   width: 100%;
 }
@@ -348,13 +349,140 @@ button {
 
 .questionCard,
 .chapterSummaryPanel,
+.chapterDashboard,
 .parentPanel,
 .adminPanel,
 .emptyPanel {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
-  box-shadow: 0 8px 30px rgb(35 36 34 / 4%);
+  box-shadow: var(--shadow-soft);
+}
+
+.chapterDashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px;
+  width: 100%;
+}
+
+.chapterDashboardHeader {
+  align-items: flex-start;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.chapterDashboardHeader h2,
+.chapterDashboardHeader p {
+  margin: 0;
+}
+
+.chapterDashboardHeader h2 {
+  font-size: 34px;
+  font-weight: 660;
+  letter-spacing: 0;
+}
+
+.chapterDashboardHeader p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 8px;
+  max-width: 620px;
+}
+
+.dashboardStats {
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(104px, 1fr));
+  min-width: 430px;
+}
+
+.dashboardStats div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px 16px;
+}
+
+.dashboardStats div + div {
+  border-left: 1px solid var(--border);
+}
+
+.dashboardStats strong {
+  color: var(--text);
+  font-size: 24px;
+}
+
+.dashboardStats span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.chapterDashboardTableWrap {
+  overflow-x: auto;
+}
+
+.chapterDashboardTable {
+  border-collapse: collapse;
+  min-width: 880px;
+  width: 100%;
+}
+
+.chapterDashboardTable th,
+.chapterDashboardTable td {
+  border-top: 1px solid var(--border);
+  padding: 16px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.chapterDashboardTable th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+
+.chapterTitleCell,
+.chapterProgressCell {
+  display: grid;
+  gap: 7px;
+}
+
+.chapterTitleCell strong {
+  font-size: 16px;
+}
+
+.chapterTitleCell span {
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.chapterProgressCell > div:first-child {
+  color: var(--muted);
+  display: flex;
+  font-size: 13px;
+  justify-content: space-between;
+}
+
+.dashboardProgressTrack {
+  background: #e8e0c9;
+  border-radius: 999px;
+  height: 8px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.dashboardProgressTrack span {
+  background: linear-gradient(90deg, var(--accent), #9fb87a);
+  border-radius: inherit;
+  display: block;
+  height: 100%;
 }
 
 .questionHeader h2,
@@ -489,6 +617,12 @@ button {
 .statusPill.notSubmitted {
   background: var(--surface-muted);
   color: var(--muted);
+}
+
+.statusPill.inProgress {
+  background: var(--amber-soft);
+  border-color: var(--amber-border);
+  color: #7b5b18;
 }
 
 .playerControls {
@@ -746,6 +880,10 @@ button {
 
 .secondaryAction.compact {
   width: fit-content;
+}
+
+.compactAction {
+  white-space: nowrap;
 }
 
 .hintStack {
@@ -1031,6 +1169,28 @@ button {
   .studyControls {
     align-items: stretch;
     grid-template-columns: 1fr;
+  }
+
+  .chapterDashboard {
+    padding: 20px;
+  }
+
+  .chapterDashboardHeader,
+  .dashboardStats {
+    grid-template-columns: 1fr;
+  }
+
+  .chapterDashboardHeader h2 {
+    font-size: 28px;
+  }
+
+  .dashboardStats {
+    min-width: 0;
+  }
+
+  .dashboardStats div + div {
+    border-left: 0;
+    border-top: 1px solid var(--border);
   }
 
   .questionWorkspace {

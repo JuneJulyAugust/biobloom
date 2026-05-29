@@ -36,6 +36,9 @@ describe('student workflow', () => {
     await signInAs(user, 'cindy')
 
     expect(screen.getByRole('heading', { name: 'BioBloom' })).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
+
     expect(
       screen.queryByText('Local frontend prototype for chapter-first USABO preparation.'),
     ).not.toBeInTheDocument()
@@ -59,6 +62,7 @@ describe('student workflow', () => {
 
     render(await Page())
     await signInAs(user, 'cindy')
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
 
     await user.click(screen.getByRole('button', { name: /Next question/ }))
     expect(screen.getByText(/Question 2 of 6/)).toBeInTheDocument()
@@ -75,6 +79,8 @@ describe('student workflow', () => {
   it('uses ten-question navigator pages without a redundant jump menu', async () => {
     const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={[fullCh05Chapter]} studentId="student-demo" />)
+
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
 
     expect(screen.queryByLabelText('Jump to question')).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: '1-10' })).toBeInTheDocument()

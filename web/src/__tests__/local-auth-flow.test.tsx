@@ -17,7 +17,7 @@ describe('local auth flow', () => {
     await user.type(screen.getByLabelText('Email or name'), 'cindy')
     await user.click(screen.getByRole('button', { name: 'Sign in' }))
 
-    expect(await screen.findByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
+    expect(await screen.findByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.getByText('Signed in as Cindy')).toBeInTheDocument()
   })
 

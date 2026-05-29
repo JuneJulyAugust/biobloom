@@ -51,6 +51,18 @@ type QuestionStatus = {
   shortLabel: string
 }
 
+type StudentViewMode = 'dashboard' | 'practice' | 'summary'
+
+type ChapterDashboardMetrics = {
+  actionLabel: string
+  correctCount: number
+  percentComplete: number
+  status: QuestionStatus
+  submittedCount: number
+  totalCount: number
+  wrongCount: number
+}
+
 const QUESTION_NAV_PAGE_SIZE = 10
 
 function questionKindLabel(question: StudyQuestion) {
@@ -101,6 +113,84 @@ function attemptsFromChapters(chapters: ChapterDetail[]) {
   )
 }
 
+function chapterDashboardMetrics(
+  chapter: ChapterDetail,
+  attemptsByQuestionId: Record<string, QuestionAttempt>,
+): ChapterDashboardMetrics {
+  const questions = allChapterQuestions(chapter)
+  const attempts = questions
+    .map((question) => attemptsByQuestionId[question.id])
+    .filter((attempt): attempt is QuestionAttempt => attempt !== undefined)
+  const submittedCount = attempts.length
+  const correctCount = attempts.filter((attempt) => attempt.isCorrect).length
+  const wrongCount = attempts.filter((attempt) => !attempt.isCorrect).length
+  const percentComplete = questions.length
+    ? Math.round((submittedCount / questions.length) * 100)
+    : 0
+
+  if (submittedCount === 0) {
+    return {
+      actionLabel: `Start Chapter ${chapter.number}`,
+      correctCount,
+      percentComplete,
+      status: {
+        className: 'notSubmitted',
+        label: 'Not started',
+        shortLabel: 'New',
+      },
+      submittedCount,
+      totalCount: questions.length,
+      wrongCount,
+    }
+  }
+
+  if (submittedCount < questions.length) {
+    return {
+      actionLabel: `Continue Chapter ${chapter.number}`,
+      correctCount,
+      percentComplete,
+      status: {
+        className: 'inProgress',
+        label: 'In progress',
+        shortLabel: 'Active',
+      },
+      submittedCount,
+      totalCount: questions.length,
+      wrongCount,
+    }
+  }
+
+  if (wrongCount > 0) {
+    return {
+      actionLabel: `Review Chapter ${chapter.number}`,
+      correctCount,
+      percentComplete,
+      status: {
+        className: 'wrong',
+        label: 'Review ready',
+        shortLabel: 'Review',
+      },
+      submittedCount,
+      totalCount: questions.length,
+      wrongCount,
+    }
+  }
+
+  return {
+    actionLabel: `Review Chapter ${chapter.number}`,
+    correctCount,
+    percentComplete,
+    status: {
+      className: 'correct',
+      label: 'Complete',
+      shortLabel: 'Done',
+    },
+    submittedCount,
+    totalCount: questions.length,
+    wrongCount,
+  }
+}
+
 function initialSelection(
   chapters: ChapterDetail[],
   initialChapterId: string | undefined,
@@ -129,7 +219,9 @@ export function StudentStudyWorkspace({
   )
   const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
-  const [viewMode, setViewMode] = useState<'practice' | 'summary'>('practice')
+  const [viewMode, setViewMode] = useState<StudentViewMode>(
+    initialChapterId || initialQuestionId ? 'practice' : 'dashboard',
+  )
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
   const questions = useMemo(
@@ -215,9 +307,35 @@ export function StudentStudyWorkspace({
     router.replace(`/?${params.toString()}`, { scroll: false })
   }
 
+  function showChapterDashboard() {
+    setViewMode('dashboard')
+    router.replace('/', { scroll: false })
+  }
+
+  if (viewMode === 'dashboard') {
+    return (
+      <section className="studyWorkspace">
+        <ChapterDashboard
+          attemptsByQuestionId={attemptsByQuestionId}
+          chapters={chapters}
+          onSelectChapter={selectChapter}
+        />
+      </section>
+    )
+  }
+
   return (
     <section className="studyWorkspace">
       <section aria-label="Study controls" className="studyControls">
+        <button
+          className="secondaryAction summaryAction"
+          onClick={showChapterDashboard}
+          type="button"
+        >
+          <ArrowLeft aria-hidden="true" size={16} />
+          All chapters
+        </button>
+
         <label className="controlGroup" htmlFor="chapter-select">
           <span>Chapter</span>
           <select
@@ -331,6 +449,132 @@ export function StudentStudyWorkspace({
           )}
         </div>
       </section>
+    </section>
+  )
+}
+
+type ChapterDashboardProps = {
+  attemptsByQuestionId: Record<string, QuestionAttempt>
+  chapters: ChapterDetail[]
+  onSelectChapter: (chapterId: string) => void
+}
+
+function ChapterDashboard({
+  attemptsByQuestionId,
+  chapters,
+  onSelectChapter,
+}: ChapterDashboardProps) {
+  const chapterMetrics = chapters.map((chapter) => ({
+    chapter,
+    metrics: chapterDashboardMetrics(chapter, attemptsByQuestionId),
+  }))
+  const totalQuestions = chapterMetrics.reduce(
+    (count, { metrics }) => count + metrics.totalCount,
+    0,
+  )
+  const submittedQuestions = chapterMetrics.reduce(
+    (count, { metrics }) => count + metrics.submittedCount,
+    0,
+  )
+  const correctQuestions = chapterMetrics.reduce(
+    (count, { metrics }) => count + metrics.correctCount,
+    0,
+  )
+  const reviewReadyCount = chapterMetrics.filter(
+    ({ metrics }) =>
+      metrics.totalCount > 0 &&
+      metrics.submittedCount === metrics.totalCount &&
+      metrics.wrongCount > 0,
+  ).length
+
+  return (
+    <section className="chapterDashboard" aria-label="Chapter dashboard">
+      <div className="chapterDashboardHeader">
+        <div>
+          <p className="eyebrow">Student dashboard</p>
+          <h2>All chapters</h2>
+          <p>Pick up the next chapter, finish open work, and come back to review misses.</p>
+        </div>
+        <div className="dashboardStats" aria-label="Overall student progress">
+          <div>
+            <strong>
+              {submittedQuestions} / {totalQuestions}
+            </strong>
+            <span>submitted</span>
+          </div>
+          <div>
+            <strong>{correctQuestions}</strong>
+            <span>correct</span>
+          </div>
+          <div>
+            <strong>{reviewReadyCount}</strong>
+            <span>ready to review</span>
+          </div>
+        </div>
+      </div>
+
+      <div className="chapterDashboardTableWrap">
+        <table className="chapterDashboardTable">
+          <thead>
+            <tr>
+              <th>Chapter</th>
+              <th>Progress</th>
+              <th>Correct</th>
+              <th>Wrong</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {chapterMetrics.map(({ chapter, metrics }) => (
+              <tr key={chapter.id}>
+                <td>
+                  <div className="chapterTitleCell">
+                    <strong>Chapter {chapter.number}</strong>
+                    <span>{chapter.title}</span>
+                  </div>
+                </td>
+                <td>
+                  <div className="chapterProgressCell">
+                    <div>
+                      <span>
+                        {metrics.submittedCount} / {metrics.totalCount} submitted
+                      </span>
+                      <span>{metrics.percentComplete}%</span>
+                    </div>
+                    <div
+                      aria-label={`Chapter ${chapter.number} progress`}
+                      aria-valuemax={100}
+                      aria-valuemin={0}
+                      aria-valuenow={metrics.percentComplete}
+                      className="dashboardProgressTrack"
+                      role="progressbar"
+                    >
+                      <span style={{ width: `${metrics.percentComplete}%` }} />
+                    </div>
+                  </div>
+                </td>
+                <td>{metrics.correctCount} correct</td>
+                <td>{metrics.wrongCount} wrong</td>
+                <td>
+                  <span className={`statusPill ${metrics.status.className}`}>
+                    {metrics.status.label}
+                  </span>
+                </td>
+                <td>
+                  <button
+                    className="primaryAction compactAction"
+                    onClick={() => onSelectChapter(chapter.id)}
+                    type="button"
+                  >
+                    {metrics.actionLabel}
+                  </button>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </section>
   )
 }

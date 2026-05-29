@@ -88,7 +88,13 @@ function cloneQuestion(question: StudyQuestion, id: string): StudyQuestion {
 describe('submitted question state', () => {
   it('shows a guided first miss and allows one more try', async () => {
     const user = userEvent.setup()
-    render(<StudentStudyWorkspace chapters={[submittedChapter]} studentId="student-demo" />)
+    render(
+      <StudentStudyWorkspace
+        chapters={[submittedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
 
     const submittedChoice = screen.getByRole('radio', {
       name: /Affected females are much more common/,
@@ -139,7 +145,13 @@ describe('submitted question state', () => {
       ],
     }
 
-    render(<StudentStudyWorkspace chapters={[lockedChapter]} studentId="student-demo" />)
+    render(
+      <StudentStudyWorkspace
+        chapters={[lockedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
 
     expect(screen.getByRole('heading', { name: 'Marked for review' })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()
@@ -167,7 +179,13 @@ describe('submitted question state', () => {
       ],
     }
 
-    render(<StudentStudyWorkspace chapters={[reviewChapter]} studentId="student-demo" />)
+    render(
+      <StudentStudyWorkspace
+        chapters={[reviewChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
 
     expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
@@ -192,7 +210,13 @@ describe('submitted question state', () => {
       ],
     }
 
-    render(<StudentStudyWorkspace chapters={[exhaustedChapter]} studentId="student-demo" />)
+    render(
+      <StudentStudyWorkspace
+        chapters={[exhaustedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
 
     expect(screen.getByRole('heading', { name: 'Review complete' })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()

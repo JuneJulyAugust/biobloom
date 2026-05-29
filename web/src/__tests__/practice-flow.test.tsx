@@ -10,6 +10,7 @@ describe('practice flow', () => {
     const user = userEvent.setup()
     render(await Page())
     await signInAs(user, 'cindy')
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
 
     await user.click(screen.getByRole('button', { name: /Show hint/ }))
 
@@ -32,6 +33,7 @@ describe('practice flow', () => {
     const user = userEvent.setup()
     render(await Page())
     await signInAs(user, 'cindy')
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
 
     await user.click(screen.getByRole('radio', { name: /Secondary structure is the assembly/ }))
     await user.click(screen.getByRole('button', { name: /Submit answer/ }))

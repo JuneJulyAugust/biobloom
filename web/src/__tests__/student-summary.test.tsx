@@ -52,6 +52,8 @@ describe('student chapter summary', () => {
       />,
     )
 
+    await user.click(screen.getByRole('button', { name: 'Continue Chapter 5' }))
+
     expect(screen.getByRole('button', { name: /Authored question 1.*Wrong/ })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Authored question 2.*Not submitted/ })).toBeInTheDocument()
 

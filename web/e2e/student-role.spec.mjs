@@ -27,6 +27,10 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
   await signInAs(page, 'cindy')
 
   await expect(page.getByRole('heading', { name: 'BioBloom' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await expect(page.getByRole('row', { name: /Chapter 5.*0 \/ 67 submitted.*Not started/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
   await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
   await expect(page.getByText('Local frontend prototype for chapter-first USABO preparation.')).toHaveCount(0)
   await expect(page.getByText('Question 1 of 67')).toBeVisible()
@@ -44,6 +48,7 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
 test('student navigates questions and reveals hints', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('button', { name: /Next question/ }).click()
   await expect(page.getByText('Question 2 of 67')).toBeVisible()
@@ -64,7 +69,7 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 test('student unlocks wrong-question review only after submitting the full chapter', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
-  await page.locator('#chapter-select').selectOption('ch15')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
@@ -151,6 +156,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
 test('student uses the chapter summary table to inspect question status', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
