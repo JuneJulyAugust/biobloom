@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 29
+- Complete chapters: 30
 - In-progress chapters: 0
-- Not-started chapters: 27
-- Authored questions: 652
+- Not-started chapters: 26
+- Authored questions: 664
 - Target questions: 976
-- Remaining questions: 324
+- Remaining questions: 312
 
 ## Next Batches
 
-- **floor_demand**: ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch34 | not_started | 0 | 12 | 12 | floor | 27 | 0 |
 | ch26 | not_started | 0 | 12 | 12 | floor | 24 | 7 |
 | ch47 | not_started | 0 | 12 | 12 | floor | 22 | 5 |
 | ch12 | not_started | 0 | 12 | 12 | floor | 21 | 4 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch55 | complete | 20 | 20 | 0 | standard | 29 | 6 |
 | ch53 | complete | 20 | 20 | 0 | standard | 22 | 10 |
 | ch22 | complete | 12 | 12 | 0 | floor | 30 | 1 |
+| ch34 | complete | 12 | 12 | 0 | floor | 27 | 0 |
 
 ## Concept Targets
 
@@ -467,6 +467,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch27-bacteria-and-archaea/authored-questions`
+
+### ch34 - Chapter 34: The Origin and Evolution of Vertebrates
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch34-the-origin-and-evolution-of-vertebrates/authored-questions`
 
 ### ch35 - Chapter 35: Vascular Plant Structure, Growth, and Development
 
