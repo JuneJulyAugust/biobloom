@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 49
+- Complete chapters: 50
 - In-progress chapters: 0
-- Not-started chapters: 7
-- Authored questions: 892
+- Not-started chapters: 6
+- Authored questions: 904
 - Target questions: 976
-- Remaining questions: 84
+- Remaining questions: 72
 
 ## Next Batches
 
-- **floor_demand**: ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
 | ch28 | not_started | 0 | 12 | 12 | floor | 11 | 1 |
 | ch01 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
 | ch31 | not_started | 0 | 12 | 12 | floor | 9 | 1 |
@@ -75,6 +74,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch46 | complete | 12 | 12 | 0 | floor | 13 | 1 |
 | ch24 | complete | 12 | 12 | 0 | floor | 12 | 1 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
+| ch08 | complete | 12 | 12 | 0 | floor | 11 | 0 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
@@ -407,6 +407,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch07-membrane-structure-and-function/authored-questions`
+
+### ch08 - Chapter 8 — An Introduction to Metabolism
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch08-an-introduction-to-metabolism/authored-questions`
 
 ### ch09 - Chapter 9 — Cellular Respiration and Fermentation
 
