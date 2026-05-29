@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 38
+- Complete chapters: 39
 - In-progress chapters: 0
-- Not-started chapters: 18
-- Authored questions: 760
+- Not-started chapters: 17
+- Authored questions: 772
 - Target questions: 976
-- Remaining questions: 216
+- Remaining questions: 204
 
 ## Next Batches
 
-- **floor_demand**: ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch40, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
 | ch40 | not_started | 0 | 12 | 12 | floor | 18 | 5 |
-| ch11 | not_started | 0 | 12 | 12 | floor | 17 | 7 |
 | ch13 | not_started | 0 | 12 | 12 | floor | 17 | 4 |
 | ch19 | not_started | 0 | 12 | 12 | floor | 16 | 5 |
 | ch25 | not_started | 0 | 12 | 12 | floor | 16 | 2 |
@@ -75,6 +74,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
 | ch03 | complete | 12 | 12 | 0 | floor | 19 | 2 |
 | ch29 | complete | 12 | 12 | 0 | floor | 18 | 2 |
+| ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
@@ -419,6 +419,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch10-photosynthesis/authored-questions`
+
+### ch11 - Chapter 11 — Cell Communication
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch11-cell-communication/authored-questions`
 
 ### ch12 - Chapter 12 — The Cell Cycle
 
