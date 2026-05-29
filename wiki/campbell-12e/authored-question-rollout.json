@@ -2903,7 +2903,7 @@
       "title": "Chapter 29: Plant Diversity I: How Plants Colonized Land"
     },
     "ch30": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch30-plant-diversity-ii/authored-questions",
       "chapter": "ch30",
       "chapter_path": "ch30-plant-diversity-ii",
@@ -2981,8 +2981,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 1,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 30: Plant Diversity II: The Evolution of Seed Plants"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch30",
         "ch46",
         "ch24",
         "ch08",
@@ -5532,12 +5531,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 856,
+    "authored_question_count": 868,
     "chapter_count": 56,
-    "complete_chapter_count": 46,
+    "complete_chapter_count": 47,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 10,
-    "remaining_question_count": 120,
+    "not_started_chapter_count": 9,
+    "remaining_question_count": 108,
     "target_question_count": 976
   }
 }

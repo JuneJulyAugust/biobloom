@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 46
+- Complete chapters: 47
 - In-progress chapters: 0
-- Not-started chapters: 10
-- Authored questions: 856
+- Not-started chapters: 9
+- Authored questions: 868
 - Target questions: 976
-- Remaining questions: 120
+- Remaining questions: 108
 
 ## Next Batches
 
-- **floor_demand**: ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch30 | not_started | 0 | 12 | 12 | floor | 15 | 1 |
 | ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
 | ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
 | ch08 | not_started | 0 | 12 | 12 | floor | 11 | 0 |
@@ -73,6 +72,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch19 | complete | 12 | 12 | 0 | floor | 16 | 5 |
 | ch25 | complete | 12 | 12 | 0 | floor | 16 | 2 |
 | ch33 | complete | 12 | 12 | 0 | floor | 16 | 4 |
+| ch30 | complete | 12 | 12 | 0 | floor | 15 | 1 |
 | ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
@@ -521,6 +521,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch29-plant-diversity-i/authored-questions`
+
+### ch30 - Chapter 30: Plant Diversity II: The Evolution of Seed Plants
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch30-plant-diversity-ii/authored-questions`
 
 ### ch32 - An Overview of Animal Diversity
 
