@@ -208,6 +208,15 @@ function parseChoiceBlock(markdown, filePath, repoRoot) {
       continue
     }
 
+    if (/^###\s+\d+\.\s+/.test(line)) {
+      if (currentChoice) {
+        choices.push(currentChoice)
+        currentChoice = null
+      }
+      promptLines.push(line.replace(/^###\s+\d+\.\s*/, ''))
+      continue
+    }
+
     const choiceMatch =
       line.match(/^(?:-\s+\[[ xX]\]\s+)?\*\*([A-H])\.\*\*\s*(.+)$/) ??
       line.match(/^([A-H])\.\s+(.+)$/)

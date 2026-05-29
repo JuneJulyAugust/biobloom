@@ -137,6 +137,22 @@ describe('Markdown study content loader', () => {
     expect(parsedQuestion.choices.at(-1)?.markdown).not.toContain('Abbreviation')
   })
 
+  it('keeps individual grouped-question headings out of preceding shared choices', async () => {
+    const { parseQuestionTextMarkdown } = await import('../../scripts/lib/study-content-from-markdown.mjs')
+    const parsedQuestion = parseQuestionTextMarkdown(`
+## Questions 1 and 2. Use these choices.
+
+- [ ] **A.** Actin.
+- [ ] **B.** Myosin.
+
+### 1. Which protein binds integrins?
+`)
+
+    expect(parsedQuestion.promptMarkdown).toContain('Which protein binds integrins?')
+    expect(parsedQuestion.choices.map((choice) => choice.text)).toEqual(['Actin.', 'Myosin.'])
+    expect(parsedQuestion.choices.at(-1)?.markdown).not.toContain('integrins')
+  })
+
   it('stops official question text before top-level answer-key or explanation blocks', async () => {
     const repoRoot = await mkdtemp(path.join(tmpdir(), 'biobloom-markdown-loader-'))
     const authoredDirectory = path.join(
@@ -310,12 +326,13 @@ Third treatment is correct.
     const plantTreeQuestion = content.questions.find((question) => question.id === '2011-Q48')
 
     expect(integrinQuestion?.choices.map((choice) => `${choice.label}. ${choice.text}`)).toEqual([
-      'A. Actin',
-      'B. Myosin',
-      'C. Dynein',
-      'D. Kinesin',
-      'E. Cyclin',
+      'A. Actin.',
+      'B. Myosin.',
+      'C. Dynein.',
+      'D. Kinesin.',
+      'E. Cyclin.',
     ])
+    expect(integrinQuestion?.prompt).toContain('Integrins would most likely require firm attachment')
     expect(integrinQuestion?.correctChoiceIds).toEqual(['a'])
     expect(plantTreeQuestion?.choices.map((choice) => choice.text)).toEqual([
       'Choice A',
