@@ -5,23 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 26
+- Complete chapters: 27
 - In-progress chapters: 0
-- Not-started chapters: 30
-- Authored questions: 600
+- Not-started chapters: 29
+- Authored questions: 620
 - Target questions: 976
-- Remaining questions: 376
+- Remaining questions: 356
 
 ## Next Batches
 
-- **standard_demand**: ch55, ch53
+- **standard_demand**: ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch55 | not_started | 0 | 20 | 20 | standard | 29 | 6 |
 | ch53 | not_started | 0 | 20 | 20 | standard | 22 | 10 |
 | ch22 | not_started | 0 | 12 | 12 | floor | 30 | 1 |
 | ch34 | not_started | 0 | 12 | 12 | floor | 27 | 0 |
@@ -77,6 +76,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch39 | complete | 20 | 20 | 0 | standard | 33 | 13 |
 | ch38 | complete | 20 | 20 | 0 | standard | 31 | 8 |
 | ch50 | complete | 20 | 20 | 0 | standard | 31 | 10 |
+| ch55 | complete | 20 | 20 | 0 | standard | 29 | 6 |
 
 ## Concept Targets
 
@@ -540,3 +540,9 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch54-community-ecology/authored-questions`
+
+### ch55 - ch55-ecosystems-and-restoration-ecology
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch55-ecosystems-and-restoration-ecology/authored-questions`
