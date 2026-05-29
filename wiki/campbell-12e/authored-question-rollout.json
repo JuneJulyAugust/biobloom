@@ -5094,7 +5094,7 @@
       "title": "Chapter 51: Animal Behavior"
     },
     "ch52": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch52-an-introduction-to-ecology-and-the-biosphere/authored-questions",
       "chapter": "ch52",
       "chapter_path": "ch52-an-introduction-to-ecology-and-the-biosphere",
@@ -5168,8 +5168,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 2,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 52: An Introduction to Ecology and the Biosphere"
     },
@@ -5517,7 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch52",
         "ch03",
         "ch29",
         "ch40",
@@ -5544,12 +5543,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 712,
+    "authored_question_count": 724,
     "chapter_count": 56,
-    "complete_chapter_count": 34,
+    "complete_chapter_count": 35,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 22,
-    "remaining_question_count": 264,
+    "not_started_chapter_count": 21,
+    "remaining_question_count": 252,
     "target_question_count": 976
   }
 }

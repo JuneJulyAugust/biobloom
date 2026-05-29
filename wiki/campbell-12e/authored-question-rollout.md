@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 34
+- Complete chapters: 35
 - In-progress chapters: 0
-- Not-started chapters: 22
-- Authored questions: 712
+- Not-started chapters: 21
+- Authored questions: 724
 - Target questions: 976
-- Remaining questions: 264
+- Remaining questions: 252
 
 ## Next Batches
 
-- **floor_demand**: ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch52 | not_started | 0 | 12 | 12 | floor | 21 | 2 |
 | ch03 | not_started | 0 | 12 | 12 | floor | 19 | 2 |
 | ch29 | not_started | 0 | 12 | 12 | floor | 18 | 2 |
 | ch40 | not_started | 0 | 12 | 12 | floor | 18 | 5 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch47 | complete | 12 | 12 | 0 | floor | 22 | 5 |
 | ch12 | complete | 12 | 12 | 0 | floor | 21 | 4 |
 | ch49 | complete | 12 | 12 | 0 | floor | 21 | 3 |
+| ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
 
 ## Concept Targets
 
@@ -569,6 +569,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch51-animal-behavior/authored-questions`
+
+### ch52 - Chapter 52: An Introduction to Ecology and the Biosphere
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch52-an-introduction-to-ecology-and-the-biosphere/authored-questions`
 
 ### ch53 - Chapter 53: Population Ecology
 
