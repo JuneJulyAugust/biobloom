@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 45
+- Complete chapters: 46
 - In-progress chapters: 0
-- Not-started chapters: 11
-- Authored questions: 844
+- Not-started chapters: 10
+- Authored questions: 856
 - Target questions: 976
-- Remaining questions: 132
+- Remaining questions: 120
 
 ## Next Batches
 
-- **floor_demand**: ch33, ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch30, ch46, ch24, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch33 | not_started | 0 | 12 | 12 | floor | 16 | 4 |
 | ch30 | not_started | 0 | 12 | 12 | floor | 15 | 1 |
 | ch46 | not_started | 0 | 12 | 12 | floor | 13 | 1 |
 | ch24 | not_started | 0 | 12 | 12 | floor | 12 | 1 |
@@ -73,6 +72,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch13 | complete | 12 | 12 | 0 | floor | 17 | 4 |
 | ch19 | complete | 12 | 12 | 0 | floor | 16 | 5 |
 | ch25 | complete | 12 | 12 | 0 | floor | 16 | 2 |
+| ch33 | complete | 12 | 12 | 0 | floor | 16 | 4 |
 | ch37 | complete | 12 | 12 | 0 | floor | 14 | 4 |
 | ch32 | complete | 12 | 12 | 0 | floor | 12 | 5 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
@@ -527,6 +527,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch32-an-overview-of-animal-diversity/authored-questions`
+
+### ch33 - Chapter 33: An Introduction to Invertebrates
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch33-an-introduction-to-invertebrates/authored-questions`
 
 ### ch34 - Chapter 34: The Origin and Evolution of Vertebrates
 
