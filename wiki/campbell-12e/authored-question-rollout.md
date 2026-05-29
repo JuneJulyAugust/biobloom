@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 40
+- Complete chapters: 41
 - In-progress chapters: 0
-- Not-started chapters: 16
-- Authored questions: 784
+- Not-started chapters: 15
+- Authored questions: 796
 - Target questions: 976
-- Remaining questions: 192
+- Remaining questions: 180
 
 ## Next Batches
 
-- **floor_demand**: ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
+- **floor_demand**: ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch13 | not_started | 0 | 12 | 12 | floor | 17 | 4 |
 | ch19 | not_started | 0 | 12 | 12 | floor | 16 | 5 |
 | ch25 | not_started | 0 | 12 | 12 | floor | 16 | 2 |
 | ch33 | not_started | 0 | 12 | 12 | floor | 16 | 4 |
@@ -75,6 +74,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch29 | complete | 12 | 12 | 0 | floor | 18 | 2 |
 | ch40 | complete | 12 | 12 | 0 | floor | 18 | 5 |
 | ch11 | complete | 12 | 12 | 0 | floor | 17 | 7 |
+| ch13 | complete | 12 | 12 | 0 | floor | 17 | 4 |
 | ch21 | complete | 12 | 12 | 0 | floor | 9 | 7 |
 
 ## Concept Targets
@@ -431,6 +431,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 12 / 12
 - Demand bucket: floor
 - Authored directory: `ch12-the-cell-cycle/authored-questions`
+
+### ch13 - Chapter 13 — Meiosis and Sexual Life Cycles
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch13-meiosis-and-sexual-life-cycles/authored-questions`
 
 ### ch14 - Chapter 14 — Mendel and the Gene Idea
 
