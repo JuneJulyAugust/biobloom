@@ -9,11 +9,17 @@ export const mockRouter = {
   replace: vi.fn(),
 }
 
+export const mockRedirect = vi.fn((path: string) => {
+  throw new Error(`NEXT_REDIRECT:${path}`)
+})
+
 vi.mock('next/navigation', () => ({
+  redirect: mockRedirect,
   useRouter: () => mockRouter,
 }))
 
 afterEach(() => {
+  mockRedirect.mockReset()
   mockRouter.refresh.mockReset()
   mockRouter.replace.mockReset()
   clearLocalSessionId()

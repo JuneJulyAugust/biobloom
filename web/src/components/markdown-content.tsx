@@ -19,7 +19,7 @@ export function MarkdownContent({ className = 'markdownContent', markdown }: Mar
         components={{
           img: ({ alt, src }) => (
             // eslint-disable-next-line @next/next/no-img-element
-            <img alt={alt ?? ''} decoding="async" loading="lazy" src={src ?? ''} />
+            <img alt={alt} decoding="async" loading="lazy" src={src} />
           ),
         }}
       >

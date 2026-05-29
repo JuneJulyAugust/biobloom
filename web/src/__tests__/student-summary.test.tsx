@@ -93,7 +93,15 @@ describe('student chapter summary', () => {
     expect(screen.getByText(/Wrong-question review is unlocked/)).toBeInTheDocument()
     expect(practiceWrongQuestions).toBeEnabled()
 
-    await user.click(practiceWrongQuestions)
+    const thirdRow = screen.getByRole('row', { name: /3 ch05-AQ003 Authored Submitted Correct/ })
+    await user.click(within(thirdRow).getByRole('button', { name: 'Open' }))
+    expect(screen.getByRole('heading', { name: 'ch05-AQ003' })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
+
+    await user.click(screen.getByRole('button', {
+      name: /Review wrong questions \(1\)/,
+    }))
 
     expect(screen.getByRole('heading', { name: 'ch05-AQ001' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()

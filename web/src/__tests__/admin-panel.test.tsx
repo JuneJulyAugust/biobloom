@@ -9,6 +9,7 @@ const fetchMock = vi.fn()
 
 afterEach(() => {
   fetchMock.mockReset()
+  vi.unstubAllGlobals()
 })
 
 describe('admin panel', () => {
@@ -65,5 +66,28 @@ describe('admin panel', () => {
       headers: { 'Content-Type': 'application/json' },
       method: 'POST',
     })
+  })
+
+  it('can cancel a pending reset and reports reset failures', async () => {
+    const user = userEvent.setup()
+    vi.stubGlobal('fetch', fetchMock)
+    fetchMock.mockResolvedValue({
+      ok: false,
+      text: async () => 'reset failed',
+    })
+
+    render(<AppShell chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+
+    await signInAs(user, 'admin')
+    await user.click(screen.getByRole('button', { name: /Delete study data/ }))
+    await user.click(screen.getByRole('button', { name: 'Cancel' }))
+
+    expect(screen.queryByRole('dialog', { name: /Confirm delete study data/ })).not.toBeInTheDocument()
+    expect(fetchMock).not.toHaveBeenCalled()
+
+    await user.click(screen.getByRole('button', { name: /Delete study data/ }))
+    await user.click(screen.getByRole('button', { name: /^Confirm delete study data$/ }))
+
+    expect(await screen.findByText(/Could not clear the local database/)).toBeInTheDocument()
   })
 })

@@ -16,7 +16,8 @@ describe('web continuous integration configuration', () => {
     expect(vitestConfig).toContain("'lcov'")
     expect(vitestConfig).toContain("'json-summary'")
     expect(vitestConfig).toContain('thresholds')
-    expect(vitestConfig).toContain('statements: 80')
+    expect(vitestConfig).toContain('statements: 99.01')
+    expect(vitestConfig).toContain('branches: 99.01')
   })
 
   it('adds a GitHub Actions workflow for web checks and browser tests', async () => {

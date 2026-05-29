@@ -29,8 +29,9 @@ export function writeLocalSessionId(sessionId: string) {
   memorySessionId = sessionId
 
   try {
-    if (typeof window.localStorage?.setItem === 'function') {
-      window.localStorage.setItem(localSessionStorageKey, sessionId)
+    const storage = browserLocalStorage()
+    if (typeof storage?.setItem === 'function') {
+      storage.setItem(localSessionStorageKey, sessionId)
     }
   } catch {
     // Browser storage is optional for the local prototype; in-memory session still works.
@@ -43,8 +44,9 @@ export function clearLocalSessionId() {
   memorySessionId = ''
 
   try {
-    if (typeof window.localStorage?.removeItem === 'function') {
-      window.localStorage.removeItem(localSessionStorageKey)
+    const storage = browserLocalStorage()
+    if (typeof storage?.removeItem === 'function') {
+      storage.removeItem(localSessionStorageKey)
     }
   } catch {
     // Browser storage is optional for the local prototype; in-memory session still works.
@@ -55,8 +57,9 @@ export function clearLocalSessionId() {
 
 function readLocalSessionId() {
   try {
-    if (typeof window.localStorage?.getItem === 'function') {
-      return window.localStorage.getItem(localSessionStorageKey) ?? memorySessionId
+    const storage = browserLocalStorage()
+    if (typeof storage?.getItem === 'function') {
+      return storage.getItem(localSessionStorageKey) ?? memorySessionId
     }
   } catch {
     return memorySessionId
@@ -69,4 +72,8 @@ function notifyLocalSessionChange() {
   if (typeof window !== 'undefined') {
     window.dispatchEvent(new Event(localSessionChangeEvent))
   }
+}
+
+function browserLocalStorage() {
+  return typeof window === 'undefined' ? null : window.localStorage
 }

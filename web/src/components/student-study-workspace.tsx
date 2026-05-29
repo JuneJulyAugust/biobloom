@@ -307,7 +307,7 @@ export function StudentStudyWorkspace({
     [attemptsByQuestionId, questions],
   )
 
-  if (!chapters.length || !selectedChapter || !selectedQuestion) {
+  if (!chapters.length || !selectedChapter) {
     return (
       <section className="emptyPanel" aria-labelledby="empty-study-title">
         <h2 id="empty-study-title">No study content loaded</h2>
@@ -316,9 +316,8 @@ export function StudentStudyWorkspace({
     )
   }
 
-  function selectChapter(chapterId: string) {
-    const chapter = chapters.find((candidate) => candidate.id === chapterId) ?? chapters[0]
-    const questionId = allChapterQuestions(chapter)[0]?.id ?? null
+  function selectChapter(chapter: ChapterDetail) {
+    const questionId = allChapterQuestions(chapter)[0]!.id
     setSelectedChapterId(chapter.id)
     setSelectedQuestionId(questionId)
     setViewMode('practice')
@@ -326,8 +325,7 @@ export function StudentStudyWorkspace({
   }
 
   function selectQuestionByOffset(offset: number) {
-    const nextQuestion = questions[selectedQuestionIndex + offset]
-    if (!nextQuestion) return
+    const nextQuestion = questions[selectedQuestionIndex + offset]!
 
     setSelectedQuestionId(nextQuestion.id)
     setViewMode('practice')
@@ -341,25 +339,20 @@ export function StudentStudyWorkspace({
   }
 
   function selectQuestionGroup(pageIndex: number) {
-    const firstQuestion = questions[pageIndex * QUESTION_NAV_PAGE_SIZE]
-    if (!firstQuestion) return
-
-    selectQuestion(firstQuestion.id)
+    selectQuestion(questions[pageIndex * QUESTION_NAV_PAGE_SIZE]!.id)
   }
 
   function selectWrongQuestionPractice() {
-    const nextWrongQuestion = wrongQuestions[0]
-    if (!nextWrongQuestion) return
-
-    setSelectedQuestionId(nextWrongQuestion.id)
+    const questionId = wrongQuestions[0]!.id
+    setSelectedQuestionId(questionId)
     setViewMode('practice')
-    replaceStudyUrl(selectedChapter.id, nextWrongQuestion.id)
+    replaceStudyUrl(selectedChapter.id, questionId)
   }
 
-  function replaceStudyUrl(chapterId: string, questionId: string | null) {
+  function replaceStudyUrl(chapterId: string, questionId: string) {
     const params = new URLSearchParams()
     params.set('chapter', chapterId)
-    if (questionId) params.set('question', questionId)
+    params.set('question', questionId)
 
     router.replace(`/?${params.toString()}`, { scroll: false })
   }
@@ -377,6 +370,15 @@ export function StudentStudyWorkspace({
           chapters={chapters}
           onSelectChapter={selectChapter}
         />
+      </section>
+    )
+  }
+
+  if (!selectedQuestion) {
+    return (
+      <section className="emptyPanel" aria-labelledby="empty-study-title">
+        <h2 id="empty-study-title">No study content loaded</h2>
+        <p>Run migrations and import Markdown content to start a local test session.</p>
       </section>
     )
   }
@@ -515,7 +517,7 @@ export function StudentStudyWorkspace({
 type ChapterDashboardProps = {
   attemptsByQuestionId: Record<string, QuestionAttempt>
   chapters: ChapterDetail[]
-  onSelectChapter: (chapterId: string) => void
+  onSelectChapter: (chapter: ChapterDetail) => void
 }
 
 function ChapterDashboard({
@@ -623,7 +625,8 @@ function ChapterDashboard({
                 <td>
                   <button
                     className="primaryAction compactAction"
-                    onClick={() => onSelectChapter(chapter.id)}
+                    disabled={metrics.totalCount === 0}
+                    onClick={() => onSelectChapter(chapter)}
                     type="button"
                   >
                     {metrics.actionLabel}
@@ -777,7 +780,7 @@ function QuestionPracticeCard({
   const [submissionError, setSubmissionError] = useState<string | null>(null)
   const isMultiAnswer = question.correctChoiceIds.length > 1
   const isCorrect = submittedAttempt?.isCorrect ?? false
-  const submittedAttemptNumber = submittedAttempt?.attemptNumber ?? (submittedAttempt ? 1 : 0)
+  const submittedAttemptNumber = submittedAttempt?.attemptNumber ?? 0
   const canTryAgain =
     submittedAttempt !== null &&
     !isCorrect &&
@@ -827,8 +830,6 @@ function QuestionPracticeCard({
   }
 
   function toggleChoice(choiceId: string) {
-    if (submittedAttempt) return
-
     if (!isMultiAnswer) {
       setSelectedChoiceIds([choiceId])
       return

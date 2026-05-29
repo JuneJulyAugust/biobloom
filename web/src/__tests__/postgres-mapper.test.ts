@@ -3,6 +3,61 @@ import { describe, expect, it } from 'vitest'
 import { mapPostgresStudyAppData } from '@/lib/study/postgres-study-data'
 
 describe('PostgreSQL study data mapper', () => {
+  it('handles missing attempts and official questions without fabricating progress', () => {
+    const data = mapPostgresStudyAppData({
+      chapters: [
+        {
+          focus: 'Cell structure.',
+          id: 'ch06',
+          number: 6,
+          title: 'A Tour of the Cell',
+        },
+      ],
+      questions: [
+        {
+          ...questionRow('2012-Q03', 1, ['ch06/cell-structure']),
+          chapter_id: 'ch06',
+          kind: 'official',
+        },
+      ],
+      choices: [],
+      hints: [],
+      analysisSections: [],
+    })
+
+    expect(data.chapters[0].officialQuestions).toHaveLength(1)
+    expect(data.chapters[0].progress).toMatchObject({
+      authoredTotal: 0,
+      officialAnswered: 0,
+      officialTotal: 1,
+    })
+    expect(data.parentProgress.students[0].recentActivity).toEqual([])
+  })
+
+  it('keeps recent activity when an attempt references content that is no longer imported', () => {
+    const data = mapPostgresStudyAppData({
+      chapters: [],
+      questions: [],
+      choices: [],
+      hints: [],
+      analysisSections: [],
+      attempts: [
+        {
+          id: 1,
+          student_id: 'student-demo',
+          question_id: 'old-question',
+          selected_choice_ids: ['a'],
+          is_correct: false,
+          submitted_at: '2026-05-29T12:00:00.000Z',
+        },
+      ],
+    })
+
+    expect(data.parentProgress.students[0].recentActivity).toEqual([
+      'Needs review: old-question',
+    ])
+  })
+
   it('maps database rows into chapter details with rich question analysis', () => {
     const data = mapPostgresStudyAppData({
       chapters: [

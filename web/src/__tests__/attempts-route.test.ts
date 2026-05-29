@@ -79,6 +79,15 @@ describe('study attempts route', () => {
     })
   })
 
+  it('rethrows unexpected attempt service errors', async () => {
+    configurePostgres()
+    attemptActions.submitQuestionAttempt.mockRejectedValue(new Error('database offline'))
+
+    await expect(
+      POST(jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: ['b'], studentId: 'student-demo' })),
+    ).rejects.toThrow('database offline')
+  })
+
   it('passes valid attempt payloads to the submission service', async () => {
     configurePostgres()
     attemptActions.submitQuestionAttempt.mockResolvedValue({

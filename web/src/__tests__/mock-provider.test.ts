@@ -26,6 +26,10 @@ describe('mockStudyDataProvider', () => {
     expect(chapter.authoredQuestions.every((question) => question.prompt.length > 0)).toBe(true)
   })
 
+  it('rejects unknown chapter IDs', async () => {
+    await expect(mockStudyDataProvider.getChapter('ch99')).rejects.toThrow('Unknown chapter: ch99')
+  })
+
   it('uses real ch05 authored fixture questions', async () => {
     const chapter = await mockStudyDataProvider.getChapter('ch05')
 
@@ -54,5 +58,12 @@ describe('mockStudyDataProvider', () => {
 
     expect(progress.students).toHaveLength(1)
     expect(progress.students[0].chapters.map((chapter) => chapter.chapterId)).toContain('ch05')
+  })
+
+  it('returns an empty parent record for unknown parents', async () => {
+    await expect(mockStudyDataProvider.getParentProgress('other-parent')).resolves.toEqual({
+      parentId: 'other-parent',
+      students: [],
+    })
   })
 })

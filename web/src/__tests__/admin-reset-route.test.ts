@@ -18,6 +18,23 @@ afterEach(() => {
 })
 
 describe('admin reset route', () => {
+  it('rejects resets when PostgreSQL is not configured', async () => {
+    delete process.env.BIOBLOOM_DATA_SOURCE
+    delete process.env.DATABASE_URL
+    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'study' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(503)
+    await expect(response.json()).resolves.toEqual({
+      error: 'PostgreSQL data source is not configured.',
+    })
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+  })
+
   it('rejects reset unless the deployment explicitly enables it', async () => {
     process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
     process.env.DATABASE_URL = 'postgres://example.invalid/biobloom'
@@ -41,6 +58,23 @@ describe('admin reset route', () => {
 
     const response = await POST(new Request('http://localhost/api/admin/reset', {
       body: JSON.stringify({ scope: 'everything' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(400)
+    await expect(response.json()).resolves.toEqual({
+      error: 'Invalid admin reset scope.',
+    })
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+  })
+
+  it('rejects malformed JSON reset requests before touching the database', async () => {
+    process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+    process.env.DATABASE_URL = 'postgres://example.invalid/biobloom'
+    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: '{',
       method: 'POST',
     }))
 

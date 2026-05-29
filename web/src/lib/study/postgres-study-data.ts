@@ -328,7 +328,7 @@ function latestAttemptsByQuestion(attempts: AttemptRow[], studentId: string) {
     if (!latestAttempts.has(attempt.question_id)) {
       latestAttempts.set(attempt.question_id, {
         ...attempt,
-        attemptNumber: attemptCounts.get(attempt.question_id) ?? 1,
+        attemptNumber: attemptCounts.get(attempt.question_id)!,
       })
     }
   }

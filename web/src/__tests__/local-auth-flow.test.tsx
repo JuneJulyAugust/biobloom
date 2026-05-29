@@ -6,6 +6,17 @@ import Page from '@/app/page'
 import { mockRouter } from '@/test/setup'
 
 describe('local auth flow', () => {
+  it('shows a clear error when no local account matches the submitted login', async () => {
+    const user = userEvent.setup()
+    render(await Page())
+
+    await user.type(screen.getByLabelText('Email or name'), 'unknown learner')
+    await user.click(screen.getByRole('button', { name: 'Sign in' }))
+
+    expect(screen.getByRole('alert')).toHaveTextContent('No local account matches that name or email.')
+    expect(screen.queryByRole('heading', { name: 'Choose Workspace' })).not.toBeInTheDocument()
+  })
+
   it('requires a local family login before showing the student workspace', async () => {
     const user = userEvent.setup()
     render(await Page())
