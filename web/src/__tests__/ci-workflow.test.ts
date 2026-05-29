@@ -47,6 +47,7 @@ describe('web continuous integration configuration', () => {
     )
 
     expect(workflow).toContain('name: Web CodeQL Quality')
+    expect(workflow).toContain('actions/checkout@v5')
     expect(workflow).toContain('github/codeql-action/init@v4')
     expect(workflow).toContain('github/codeql-action/analyze@v4')
     expect(workflow).toContain('languages: javascript-typescript')
