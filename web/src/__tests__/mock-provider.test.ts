@@ -6,50 +6,46 @@ describe('mockStudyDataProvider', () => {
   it('returns visible chapters with progress summaries', async () => {
     const chapters = await mockStudyDataProvider.listChapters()
 
-    expect(chapters.map((chapter) => chapter.id)).toEqual(['ch05', 'ch15'])
-    expect(chapters[0].progress.authoredAnswered).toBeGreaterThan(0)
+    expect(chapters.map((chapter) => chapter.id)).toEqual(['ch05'])
+    expect(chapters[0].progress.authoredTotal).toBe(6)
   })
 
-  it('returns a chapter detail with authored and official questions', async () => {
-    const chapter = await mockStudyDataProvider.getChapter('ch15')
-
-    expect(chapter.title).toContain('Chromosomal Basis')
-    expect(chapter.authoredQuestions).toHaveLength(30)
-    expect(chapter.officialQuestions).toHaveLength(39)
-    expect(chapter.authoredQuestions.map((question) => question.id)).toContain('ch15-AQ030')
-    expect(chapter.officialQuestions.map((question) => question.id)).toContain('2024-Q35')
-    expect(chapter.officialQuestions.every((question) => question.prompt.length > 0)).toBe(true)
-  })
-
-  it('uses real ch05 authored and official fixture questions', async () => {
+  it('returns the six-question chapter 5 local testing slice', async () => {
     const chapter = await mockStudyDataProvider.getChapter('ch05')
 
-    expect(chapter.authoredQuestions).toHaveLength(30)
-    expect(chapter.officialQuestions).toHaveLength(37)
-    expect(chapter.authoredQuestions.map((question) => question.id)).toContain('ch05-AQ030')
-    expect(chapter.officialQuestions.map((question) => question.id)).toContain('2024-Q02')
-    expect(chapter.officialQuestions.every((question) => question.choices.length >= 2)).toBe(true)
+    expect(chapter.title).toContain('Large Biological Molecules')
+    expect(chapter.authoredQuestions.map((question) => question.id)).toEqual([
+      'ch05-AQ001',
+      'ch05-AQ002',
+      'ch05-AQ003',
+      'ch05-AQ004',
+      'ch05-AQ005',
+      'ch05-AQ006',
+    ])
+    expect(chapter.officialQuestions).toHaveLength(0)
+    expect(chapter.authoredQuestions.every((question) => question.prompt.length > 0)).toBe(true)
   })
 
-  it('preserves multi-answer official questions from source markdown', async () => {
+  it('uses real ch05 authored fixture questions', async () => {
     const chapter = await mockStudyDataProvider.getChapter('ch05')
-    const multiAnswer = chapter.officialQuestions.find((question) => question.id === '2010-Q01')
 
-    expect(multiAnswer?.correctChoiceIds).toEqual(['c', 'e'])
+    expect(chapter.authoredQuestions).toHaveLength(6)
+    expect(chapter.authoredQuestions.map((question) => question.id)).toContain('ch05-AQ006')
+    expect(chapter.authoredQuestions.every((question) => question.choices.length >= 2)).toBe(true)
   })
 
   it('preserves rich analysis sections from source markdown', async () => {
-    const chapter = await mockStudyDataProvider.getChapter('ch15')
-    const firstQuestion = chapter.authoredQuestions.find((question) => question.id === 'ch15-AQ001')
+    const chapter = await mockStudyDataProvider.getChapter('ch05')
+    const firstQuestion = chapter.authoredQuestions.find((question) => question.id === 'ch05-AQ001')
 
     expect(firstQuestion?.analysis.whatYouNeedToKnow).toContain(
-      'Fathers pass their X chromosome to daughters, not sons.',
+      'Primary means amino acid sequence.',
     )
     expect(firstQuestion?.analysis.reasoningWalkthrough).toContain(
-      "A male receives his X chromosome from his mother and has no second X allele to mask a recessive allele. That makes affected males more frequent than affected females. Father-to-son X transmission is impossible because sons receive the father's Y chromosome.",
+      'Primary structure is the linear amino acid sequence. Secondary structure is local folding, tertiary is one chain folded fully, and quaternary is an assembly of multiple chains.',
     )
     expect(firstQuestion?.analysis.optionAnalysis).toContain(
-      'A. Correct. Male bias is a classic clue for X-linked recessive inheritance.',
+      'A. Correct. Primary structure is amino acid sequence.',
     )
   })
 

@@ -1,10 +1,7 @@
-import {
-  ch05AuthoredQuestions,
-  ch05OfficialQuestions,
-  ch15AuthoredQuestions,
-  ch15OfficialQuestions,
-} from './generated-question-fixtures'
+import { ch05AuthoredQuestions } from './generated-question-fixtures'
 import type { ChapterDetail, ParentProgress } from './types'
+
+const localTestingQuestions = ch05AuthoredQuestions.slice(0, 6)
 
 export const mockChapters: ChapterDetail[] = [
   {
@@ -13,11 +10,11 @@ export const mockChapters: ChapterDetail[] = [
     title: 'The Structure and Function of Large Biological Molecules',
     focus: 'Protein, lipid, carbohydrate, and nucleic acid foundations.',
     progress: {
-      authoredAnswered: 12,
-      authoredTotal: ch05AuthoredQuestions.length,
-      officialAnswered: 8,
-      officialTotal: ch05OfficialQuestions.length,
-      wrongQueueCount: 5,
+      authoredAnswered: 0,
+      authoredTotal: localTestingQuestions.length,
+      officialAnswered: 0,
+      officialTotal: 0,
+      wrongQueueCount: 0,
     },
     essentials: [
       'Macromolecules are built from smaller monomers by dehydration reactions.',
@@ -41,45 +38,8 @@ export const mockChapters: ChapterDetail[] = [
         summary: 'Hydrophobic molecules that store energy and build membranes.',
       },
     ],
-    authoredQuestions: ch05AuthoredQuestions,
-    officialQuestions: ch05OfficialQuestions,
-  },
-  {
-    id: 'ch15',
-    number: 15,
-    title: 'The Chromosomal Basis of Inheritance',
-    focus: 'Sex linkage, recombination, chromosome alterations, and inheritance patterns.',
-    progress: {
-      authoredAnswered: 9,
-      authoredTotal: ch15AuthoredQuestions.length,
-      officialAnswered: 4,
-      officialTotal: ch15OfficialQuestions.length,
-      wrongQueueCount: 7,
-    },
-    essentials: [
-      'Genes on the same chromosome can be linked and separated by crossing over.',
-      'X-linked inheritance follows chromosome transmission, not equal parent contribution.',
-      'Chromosome alterations can change gene dosage or gene position.',
-    ],
-    concepts: [
-      {
-        id: 'ch15/sex-linked-inheritance',
-        title: 'Sex-linked Inheritance',
-        summary: 'How X and Y chromosome transmission changes inheritance patterns.',
-      },
-      {
-        id: 'ch15/linkage-and-recombination',
-        title: 'Linkage and Recombination',
-        summary: 'Why linked genes are inherited together unless crossing over separates them.',
-      },
-      {
-        id: 'ch15/x-inactivation',
-        title: 'X Inactivation',
-        summary: 'Random inactivation of one X chromosome creates dosage compensation and mosaicism.',
-      },
-    ],
-    authoredQuestions: ch15AuthoredQuestions,
-    officialQuestions: ch15OfficialQuestions,
+    authoredQuestions: localTestingQuestions,
+    officialQuestions: [],
   },
 ]
 
@@ -96,8 +56,8 @@ export const mockParentProgress: ParentProgress = {
         total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
         wrongQueueCount: chapter.progress.wrongQueueCount,
       })),
-      weakConcepts: ['ch15/sex-linked-inheritance', 'ch05/protein-structure-levels'],
-      recentActivity: ['Answered ch15-AQ001 correctly', 'Reviewed 2024-Q02 explanation'],
+      weakConcepts: [],
+      recentActivity: [],
     },
   ],
 }

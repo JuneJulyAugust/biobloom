@@ -18,7 +18,13 @@ navigation fast.
 - A question submission creates an attempt record; it does not overwrite history.
 - The latest attempt controls the visible submitted state for a question.
 - A question is in the wrong-question queue only when its latest attempt is wrong.
-- Practice again starts a new attempt and preserves earlier attempts.
+- A question allows two initial tries before it is held for wrong-question review.
+- Wrong-question review unlocks only after every question in the chapter has at
+  least one submitted attempt.
+- Wrong-question review allows two more tries.
+- Full answer-bearing analysis appears only after a correct answer or after four
+  wrong tries total.
+- Trying again starts a new attempt and preserves earlier attempts.
 - Markdown content must render as study content, not as raw source syntax, except
   where raw notation is the meaningful biology/math text.
 - The student interface should work from PostgreSQL, not only fixture data.
@@ -37,6 +43,8 @@ Acceptance criteria:
 - Study content is not visible before sign-in.
 - The active workspace is Cindy's student workspace.
 - The header shows Cindy is signed in.
+- Signing in clears any stale `chapter` and `question` query parameters from a
+  previous session.
 - The first loaded chapter shows authored and USABO question counts.
 - The question card is visible without scrolling past unrelated chapter cards.
 
@@ -57,13 +65,15 @@ Acceptance criteria:
 
 1. Cindy moves to the next question.
 2. Cindy moves back to the previous question.
-3. Cindy jumps directly to a later question by number/title.
+3. Cindy switches to another ten-question range and picks a later question by
+   number.
 
 Acceptance criteria:
 
 - Previous and Next update the question counter.
-- The direct jump selector updates the active question.
-- The horizontal question strip can select authored and USABO questions.
+- The range chips update which question numbers are visible.
+- The number grid can select authored and USABO questions without horizontal
+  scrolling.
 
 ### 4. Reveal Hints Before Submitting
 
@@ -82,8 +92,7 @@ Acceptance criteria:
 1. Cindy selects one answer.
 2. Cindy submits.
 3. The app stores the attempt in PostgreSQL.
-4. The app shows correctness, correct answer, plain-language explanation, core
-   rule, analysis sections, and read-more links.
+4. The app shows correctness and the analysis allowed by the attempt state.
 
 Acceptance criteria:
 
@@ -91,19 +100,26 @@ Acceptance criteria:
 - The selected answer is locked after submission.
 - A latest attempt exists in the database.
 - Reloading the page keeps the question submitted.
+- Correct answers reveal the correct answer and full analysis.
+- Wrong answers before the fourth wrong try show guided analysis without the
+  correct answer.
 
-### 6. Practice Again After Submission
+### 6. Try Again and Review Wrong Questions
 
-1. Cindy opens a submitted question.
-2. Cindy clicks Practice again.
-3. The previous selection clears.
-4. Cindy submits a new answer.
+1. Cindy submits a wrong answer.
+2. Cindy can try once more during initial practice.
+3. If the second initial try is still wrong, the question is held for review.
+4. After all chapter questions have been submitted, Cindy opens wrong-question
+   review from the chapter summary.
+5. Cindy gets two more tries on the wrong question.
 
 Acceptance criteria:
 
-- Practice again does not delete the earlier attempt.
+- Trying again does not delete the earlier attempt.
 - The latest attempt replaces the visible submitted state.
 - If the latest attempt is correct, the question leaves the wrong-question queue.
+- If the fourth total attempt is still wrong, the app reveals the full analysis
+  and keeps the question in review history.
 
 ### 7. Submit a Multi-Answer Question
 
@@ -129,6 +145,8 @@ Acceptance criteria:
 - The latest submitted choices are selected.
 - Inputs are disabled.
 - Analysis is visible without submitting again.
+- Signing out and signing back in resets the route to `/` instead of reusing the
+  previous study query parameters.
 
 ### 9. Study Questions With Tables
 
@@ -185,7 +203,7 @@ is explicitly testing persistence across reloads.
 | Navigate questions | Browser E2E |
 | Reveal hints | Browser E2E |
 | Submit single-answer question | Browser E2E plus database assertion |
-| Practice again | Browser E2E plus database assertion |
+| Try again and wrong-question review | Browser E2E plus database assertion |
 | Submit multi-answer question | Browser E2E plus database assertion |
 | Review submitted question | Browser E2E reload assertion |
 | Tables render correctly | Browser E2E |

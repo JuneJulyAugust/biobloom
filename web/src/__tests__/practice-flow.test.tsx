@@ -11,21 +11,54 @@ describe('practice flow', () => {
     render(await Page())
     await signInAs(user, 'cindy')
 
-    await user.selectOptions(screen.getByLabelText('Chapter'), 'ch15')
     await user.click(screen.getByRole('button', { name: /Show hint/ }))
 
     expect(screen.getByText(/Orient/)).toBeInTheDocument()
 
-    await user.click(screen.getByRole('radio', { name: /Affected males are much more common/ }))
+    await user.click(screen.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }))
     await user.click(screen.getByRole('button', { name: /Submit answer/ }))
 
     expect(screen.getByRole('heading', { name: 'Correct' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Question analysis' })).toBeInTheDocument()
     expect(screen.getByText('Correct answer')).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'What you need to know' })).toBeInTheDocument()
-    expect(screen.getByText('Fathers pass their X chromosome to daughters, not sons.')).toBeInTheDocument()
+    expect(screen.getByText('Primary means amino acid sequence.')).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Reasoning walkthrough' })).toBeInTheDocument()
-    expect(screen.getByText(/Male bias is a classic clue/)).toBeInTheDocument()
+    expect(screen.getByText(/Primary structure is the linear amino acid sequence/)).toBeInTheDocument()
     expect(screen.getByText(/Read more/)).toBeInTheDocument()
+  })
+
+  it('gives two initial tries without revealing the correct answer', async () => {
+    const user = userEvent.setup()
+    render(await Page())
+    await signInAs(user, 'cindy')
+
+    await user.click(screen.getByRole('radio', { name: /Secondary structure is the assembly/ }))
+    await user.click(screen.getByRole('button', { name: /Submit answer/ }))
+
+    expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
+    expect(screen.getByText('In plain words')).toBeInTheDocument()
+    expect(screen.getByText('Core rule')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'What you need to know' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Word roots / memory hooks' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Try it yourself' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Reasoning walkthrough' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Submit answer/ })).not.toBeInTheDocument()
+
+    expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Each option' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Gap check' })).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Try again/ }))
+    expect(screen.getByRole('button', { name: /Submit answer/ })).toBeInTheDocument()
+    await user.click(screen.getByRole('radio', { name: /Tertiary structure is only the order/ }))
+    await user.click(screen.getByRole('button', { name: /Submit answer/ }))
+
+    expect(screen.getByRole('heading', { name: 'Marked for review' })).toBeInTheDocument()
+    expect(screen.getByText(/Submit all 6 questions to unlock wrong-question review/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Submit answer/ })).not.toBeInTheDocument()
+    expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
   })
 })

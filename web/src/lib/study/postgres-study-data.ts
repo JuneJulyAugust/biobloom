@@ -69,6 +69,10 @@ type AttemptRow = {
   submitted_at: string | Date
 }
 
+type AttemptWithNumber = AttemptRow & {
+  attemptNumber: number
+}
+
 export type PostgresStudyRows = {
   chapters: ChapterRow[]
   questions: QuestionRow[]
@@ -148,7 +152,7 @@ function questionFromRow(
   choices: ChoiceRow[],
   hints: HintRow[],
   analysisSections: AnalysisSectionRow[],
-  latestAttempt?: AttemptRow,
+  latestAttempt?: AttemptWithNumber,
 ): StudyQuestion {
   return {
     id: row.id,
@@ -175,6 +179,7 @@ function questionFromRow(
           selectedChoiceIds: latestAttempt.selected_choice_ids,
           isCorrect: latestAttempt.is_correct,
           submittedAt: toIsoString(latestAttempt.submitted_at),
+          attemptNumber: latestAttempt.attemptNumber,
         }
       : undefined,
   }
@@ -266,11 +271,20 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
 }
 
 function latestAttemptsByQuestion(attempts: AttemptRow[], studentId: string) {
-  const latestAttempts = new Map<string, AttemptRow>()
+  const latestAttempts = new Map<string, AttemptWithNumber>()
+  const attemptCounts = new Map<string, number>()
+  const studentAttempts = attempts.filter((row) => row.student_id === studentId)
 
-  for (const attempt of attempts.filter((row) => row.student_id === studentId).sort(compareAttemptDescending)) {
+  for (const attempt of studentAttempts) {
+    attemptCounts.set(attempt.question_id, (attemptCounts.get(attempt.question_id) ?? 0) + 1)
+  }
+
+  for (const attempt of studentAttempts.sort(compareAttemptDescending)) {
     if (!latestAttempts.has(attempt.question_id)) {
-      latestAttempts.set(attempt.question_id, attempt)
+      latestAttempts.set(attempt.question_id, {
+        ...attempt,
+        attemptNumber: attemptCounts.get(attempt.question_id) ?? 1,
+      })
     }
   }
 

@@ -3,6 +3,7 @@ import {
   ArrowRight,
   BookOpen,
   CircleHelp,
+  ListChecks,
   Lightbulb,
   RotateCcw,
 } from 'lucide-react'
@@ -10,6 +11,11 @@ import { useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import {
+  INITIAL_ATTEMPT_LIMIT,
+  TOTAL_ATTEMPT_LIMIT,
+  attemptCounters,
+} from '@/lib/study/attempt-policy'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 
 type StudentStudyWorkspaceProps = {
@@ -24,6 +30,7 @@ type QuestionPracticeCardProps = {
   hasNextQuestion: boolean
   hasPreviousQuestion: boolean
   latestAttempt?: QuestionAttempt
+  isWrongPracticeUnlocked: boolean
   onNextQuestion: () => void
   onPreviousQuestion: () => void
   onAttemptSubmitted: (questionId: string, attempt: QuestionAttempt) => void
@@ -37,6 +44,14 @@ type AnalysisSectionProps = {
   items: string[]
   title: string
 }
+
+type QuestionStatus = {
+  className: string
+  label: string
+  shortLabel: string
+}
+
+const QUESTION_NAV_PAGE_SIZE = 10
 
 function questionKindLabel(question: StudyQuestion) {
   return question.kind === 'authored' ? 'Authored' : 'USABO'
@@ -52,6 +67,28 @@ function correctAnswerText(question: StudyQuestion) {
   )
 
   return correctChoices.map((choice) => `${choice.label}. ${choice.text}`).join('; ')
+}
+
+function statusForAttempt(attempt: QuestionAttempt | undefined): QuestionStatus {
+  if (!attempt) {
+    return {
+      className: 'notSubmitted',
+      label: 'Not submitted',
+      shortLabel: 'New',
+    }
+  }
+
+  return attempt.isCorrect
+    ? {
+        className: 'correct',
+        label: 'Correct',
+        shortLabel: 'Correct',
+      }
+    : {
+        className: 'wrong',
+        label: 'Wrong',
+        shortLabel: 'Wrong',
+      }
 }
 
 function attemptsFromChapters(chapters: ChapterDetail[]) {
@@ -92,6 +129,7 @@ export function StudentStudyWorkspace({
   )
   const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
+  const [viewMode, setViewMode] = useState<'practice' | 'summary'>('practice')
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
   const questions = useMemo(
@@ -101,9 +139,24 @@ export function StudentStudyWorkspace({
   const selectedQuestion =
     questions.find((question) => question.id === selectedQuestionId) ?? questions[0]
   const selectedQuestionIndex = questions.findIndex((question) => question.id === selectedQuestion?.id)
+  const navigatorPageCount = Math.ceil(questions.length / QUESTION_NAV_PAGE_SIZE)
+  const activeNavigatorPage = Math.max(0, Math.floor(selectedQuestionIndex / QUESTION_NAV_PAGE_SIZE))
+  const visibleNavigatorQuestions = questions.slice(
+    activeNavigatorPage * QUESTION_NAV_PAGE_SIZE,
+    (activeNavigatorPage + 1) * QUESTION_NAV_PAGE_SIZE,
+  )
   const authoredCount = selectedChapter?.authoredQuestions.length ?? 0
   const officialCount = selectedChapter?.officialQuestions.length ?? 0
   const submittedCount = questions.filter((question) => attemptsByQuestionId[question.id]).length
+  const isWrongPracticeUnlocked = submittedCount === questions.length
+  const wrongQuestions = useMemo(
+    () =>
+      questions.filter((question) => {
+        const attempt = attemptsByQuestionId[question.id]
+        return attempt && !attempt.isCorrect
+      }),
+    [attemptsByQuestionId, questions],
+  )
 
   if (!chapters.length || !selectedChapter || !selectedQuestion) {
     return (
@@ -119,6 +172,7 @@ export function StudentStudyWorkspace({
     const questionId = allChapterQuestions(chapter)[0]?.id ?? null
     setSelectedChapterId(chapter.id)
     setSelectedQuestionId(questionId)
+    setViewMode('practice')
     replaceStudyUrl(chapter.id, questionId)
   }
 
@@ -127,12 +181,30 @@ export function StudentStudyWorkspace({
     if (!nextQuestion) return
 
     setSelectedQuestionId(nextQuestion.id)
+    setViewMode('practice')
     replaceStudyUrl(selectedChapter.id, nextQuestion.id)
   }
 
   function selectQuestion(questionId: string) {
     setSelectedQuestionId(questionId)
+    setViewMode('practice')
     replaceStudyUrl(selectedChapter.id, questionId)
+  }
+
+  function selectQuestionGroup(pageIndex: number) {
+    const firstQuestion = questions[pageIndex * QUESTION_NAV_PAGE_SIZE]
+    if (!firstQuestion) return
+
+    selectQuestion(firstQuestion.id)
+  }
+
+  function selectWrongQuestionPractice() {
+    const nextWrongQuestion = wrongQuestions[0]
+    if (!nextWrongQuestion) return
+
+    setSelectedQuestionId(nextWrongQuestion.id)
+    setViewMode('practice')
+    replaceStudyUrl(selectedChapter.id, nextWrongQuestion.id)
   }
 
   function replaceStudyUrl(chapterId: string, questionId: string | null) {
@@ -161,21 +233,6 @@ export function StudentStudyWorkspace({
           </select>
         </label>
 
-        <label className="controlGroup questionJump" htmlFor="question-select">
-          <span>Jump to question</span>
-          <select
-            id="question-select"
-            onChange={(event) => selectQuestion(event.target.value)}
-            value={selectedQuestion.id}
-          >
-            {questions.map((question, index) => (
-              <option key={question.id} value={question.id}>
-                {index + 1}. {questionKindLabel(question)} {question.title}
-              </option>
-            ))}
-          </select>
-        </label>
-
         <div className="controlSummary" aria-label="Chapter progress">
           <strong>
             {submittedCount} / {questions.length}
@@ -183,53 +240,212 @@ export function StudentStudyWorkspace({
           <span>submitted / total</span>
         </div>
 
-        <div className="controlSummary" aria-label="Question set summary">
-          <strong>{questions.length}</strong>
-          <span>
-            {authoredCount} authored, {officialCount} USABO
-          </span>
-        </div>
+        <button
+          className={viewMode === 'summary' ? 'secondaryAction summaryAction activeAction' : 'secondaryAction summaryAction'}
+          onClick={() => setViewMode('summary')}
+          type="button"
+        >
+          <ListChecks aria-hidden="true" size={16} />
+          Chapter summary
+        </button>
       </section>
 
       <nav aria-label="Question navigator" className="questionNavigator">
+        {navigatorPageCount > 1 ? (
+          <div className="questionRangeTabs" aria-label="Question ranges">
+            {Array.from({ length: navigatorPageCount }, (_value, pageIndex) => {
+              const firstQuestionNumber = pageIndex * QUESTION_NAV_PAGE_SIZE + 1
+              const lastQuestionNumber = Math.min(
+                questions.length,
+                (pageIndex + 1) * QUESTION_NAV_PAGE_SIZE,
+              )
+
+              return (
+                <button
+                  className={pageIndex === activeNavigatorPage ? 'rangeTab active' : 'rangeTab'}
+                  key={firstQuestionNumber}
+                  onClick={() => selectQuestionGroup(pageIndex)}
+                  type="button"
+                >
+                  {firstQuestionNumber}-{lastQuestionNumber}
+                </button>
+              )
+            })}
+          </div>
+        ) : null}
         <div className="questionStrip">
-          {questions.map((question, index) => (
-            <button
-              aria-label={`${questionKindLabel(question)} question ${index + 1}: ${question.title}`}
-              className={question.id === selectedQuestion.id ? 'questionNumber active' : 'questionNumber'}
-              key={question.id}
-              onClick={() => selectQuestion(question.id)}
-              type="button"
-            >
-              <span>{index + 1}</span>
-              <small>{question.kind === 'authored' ? 'A' : 'U'}</small>
-            </button>
-          ))}
+          {visibleNavigatorQuestions.map((question, pageQuestionIndex) => {
+            const index = activeNavigatorPage * QUESTION_NAV_PAGE_SIZE + pageQuestionIndex
+            const status = statusForAttempt(attemptsByQuestionId[question.id])
+            const isActive = question.id === selectedQuestion.id
+
+            return (
+              <button
+                aria-label={`${questionKindLabel(question)} question ${index + 1}: ${question.title} - ${status.label}`}
+                className={`questionNumber ${status.className}${isActive ? ' active' : ''}`}
+                key={question.id}
+                onClick={() => selectQuestion(question.id)}
+                type="button"
+              >
+                <span>{index + 1}</span>
+                <small>{status.shortLabel}</small>
+              </button>
+            )
+          })}
         </div>
       </nav>
 
       <section aria-label="Question workspace" className="questionWorkspace">
         <div className="questionFocus">
-          <QuestionPracticeCard
-            chapter={selectedChapter}
-            hasNextQuestion={selectedQuestionIndex < questions.length - 1}
-            hasPreviousQuestion={selectedQuestionIndex > 0}
-            key={`${selectedQuestion.id}:${attemptsByQuestionId[selectedQuestion.id]?.id ?? 'new'}`}
-            onAttemptSubmitted={(questionId, attempt) => {
-              setAttemptsByQuestionId((attempts) => ({ ...attempts, [questionId]: attempt }))
-              router.refresh()
-            }}
-            onNextQuestion={() => selectQuestionByOffset(1)}
-            onPreviousQuestion={() => selectQuestionByOffset(-1)}
-            question={selectedQuestion}
-            questionCount={questions.length}
-            questionIndex={selectedQuestionIndex}
-            studentId={studentId}
-            latestAttempt={attemptsByQuestionId[selectedQuestion.id]}
-          />
+          {viewMode === 'summary' ? (
+            <ChapterQuestionSummary
+              attemptsByQuestionId={attemptsByQuestionId}
+              authoredCount={authoredCount}
+              chapter={selectedChapter}
+              isWrongPracticeUnlocked={isWrongPracticeUnlocked}
+              officialCount={officialCount}
+              onPracticeWrongQuestions={selectWrongQuestionPractice}
+              onSelectQuestion={selectQuestion}
+              questions={questions}
+              wrongQuestions={wrongQuestions}
+            />
+          ) : (
+            <QuestionPracticeCard
+              chapter={selectedChapter}
+              hasNextQuestion={selectedQuestionIndex < questions.length - 1}
+              hasPreviousQuestion={selectedQuestionIndex > 0}
+              isWrongPracticeUnlocked={isWrongPracticeUnlocked}
+              key={`${selectedQuestion.id}:${attemptsByQuestionId[selectedQuestion.id]?.id ?? 'new'}`}
+              onAttemptSubmitted={(questionId, attempt) => {
+                setAttemptsByQuestionId((attempts) => ({ ...attempts, [questionId]: attempt }))
+                router.refresh()
+              }}
+              onNextQuestion={() => selectQuestionByOffset(1)}
+              onPreviousQuestion={() => selectQuestionByOffset(-1)}
+              question={selectedQuestion}
+              questionCount={questions.length}
+              questionIndex={selectedQuestionIndex}
+              studentId={studentId}
+              latestAttempt={attemptsByQuestionId[selectedQuestion.id]}
+            />
+          )}
         </div>
       </section>
     </section>
+  )
+}
+
+type ChapterQuestionSummaryProps = {
+  attemptsByQuestionId: Record<string, QuestionAttempt>
+  authoredCount: number
+  chapter: ChapterDetail
+  isWrongPracticeUnlocked: boolean
+  officialCount: number
+  onPracticeWrongQuestions: () => void
+  onSelectQuestion: (questionId: string) => void
+  questions: StudyQuestion[]
+  wrongQuestions: StudyQuestion[]
+}
+
+function ChapterQuestionSummary({
+  attemptsByQuestionId,
+  authoredCount,
+  chapter,
+  isWrongPracticeUnlocked,
+  officialCount,
+  onPracticeWrongQuestions,
+  onSelectQuestion,
+  questions,
+  wrongQuestions,
+}: ChapterQuestionSummaryProps) {
+  return (
+    <article className="chapterSummaryPanel" aria-labelledby="chapter-summary-title">
+      <div className="summaryHeader">
+        <div>
+          <h2 id="chapter-summary-title">Chapter {chapter.number} Question Summary</h2>
+          <p>
+            {isWrongPracticeUnlocked
+              ? 'Wrong-question review is unlocked for this chapter.'
+              : `Submit all ${questions.length} questions to unlock wrong-question review.`}
+          </p>
+        </div>
+        <button
+          className="secondaryAction"
+          disabled={!isWrongPracticeUnlocked || wrongQuestions.length === 0}
+          onClick={onPracticeWrongQuestions}
+          type="button"
+        >
+          <RotateCcw aria-hidden="true" size={16} />
+          Review wrong questions ({wrongQuestions.length})
+        </button>
+      </div>
+
+      <div className="summaryMeta" aria-label="Chapter question mix">
+        <span>{authoredCount} authored</span>
+        <span>{officialCount} USABO</span>
+      </div>
+
+      <div className="summaryTableWrap">
+        <table className="questionSummaryTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Question</th>
+              <th>Type</th>
+              <th>Submitted</th>
+              <th>Result</th>
+              <th>Initial tries</th>
+              <th>Review tries</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {questions.map((question, index) => {
+              const attempt = attemptsByQuestionId[question.id]
+              const status = statusForAttempt(attempt)
+              const isWrong = attempt !== undefined && !attempt.isCorrect
+              const isLockedWrong = isWrong && !isWrongPracticeUnlocked
+              const counters = attemptCounters(attempt?.attemptNumber ?? 0)
+              const canPracticeWrong =
+                isWrong &&
+                isWrongPracticeUnlocked &&
+                (attempt?.attemptNumber ?? 0) < TOTAL_ATTEMPT_LIMIT
+              const actionLabel = !attempt
+                ? 'Start'
+                : canPracticeWrong
+                  ? 'Review'
+                  : isLockedWrong
+                    ? 'Locked'
+                    : 'Open'
+
+              return (
+                <tr key={question.id}>
+                  <td>{index + 1}</td>
+                  <td>{question.id}</td>
+                  <td>{questionKindLabel(question)}</td>
+                  <td>{attempt ? 'Submitted' : 'Not submitted'}</td>
+                  <td>
+                    <span className={`statusPill ${status.className}`}>{status.label}</span>
+                  </td>
+                  <td>{counters.initialTries}</td>
+                  <td>{counters.reviewTries}</td>
+                  <td>
+                    <button
+                      className="secondaryAction compact"
+                      disabled={isLockedWrong}
+                      onClick={() => onSelectQuestion(question.id)}
+                      type="button"
+                    >
+                      {actionLabel}
+                    </button>
+                  </td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+    </article>
   )
 }
 
@@ -237,6 +453,7 @@ function QuestionPracticeCard({
   chapter,
   hasNextQuestion,
   hasPreviousQuestion,
+  isWrongPracticeUnlocked,
   latestAttempt,
   onAttemptSubmitted,
   onNextQuestion,
@@ -254,10 +471,33 @@ function QuestionPracticeCard({
     latestAttempt ?? null,
   )
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submissionError, setSubmissionError] = useState<string | null>(null)
   const isMultiAnswer = question.correctChoiceIds.length > 1
   const isCorrect = submittedAttempt?.isCorrect ?? false
+  const submittedAttemptNumber = submittedAttempt?.attemptNumber ?? (submittedAttempt ? 1 : 0)
+  const canTryAgain =
+    submittedAttempt !== null &&
+    !isCorrect &&
+    submittedAttemptNumber < TOTAL_ATTEMPT_LIMIT &&
+    (submittedAttemptNumber < INITIAL_ATTEMPT_LIMIT || isWrongPracticeUnlocked)
+  const isWaitingForReview =
+    submittedAttempt !== null &&
+    !isCorrect &&
+    submittedAttemptNumber >= INITIAL_ATTEMPT_LIMIT &&
+    submittedAttemptNumber < TOTAL_ATTEMPT_LIMIT &&
+    !isWrongPracticeUnlocked
+  const isReviewComplete =
+    submittedAttempt !== null && !isCorrect && submittedAttemptNumber >= TOTAL_ATTEMPT_LIMIT
+  const shouldShowFullAnalysis = isCorrect || isReviewComplete
+  const feedbackTitle = isCorrect
+    ? 'Correct'
+    : isReviewComplete
+      ? 'Review complete'
+      : isWaitingForReview
+        ? 'Marked for review'
+        : 'Not yet'
   const correctAnswer = correctAnswerText(question)
-  const analysisSections = [
+  const fullAnalysisSections = [
     { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
     { title: 'Reasoning walkthrough', items: question.analysis.reasoningWalkthrough },
     { title: 'Each option', items: question.analysis.optionAnalysis },
@@ -266,6 +506,22 @@ function QuestionPracticeCard({
     { title: 'Memory hooks', items: question.analysis.memoryHooks },
     { title: 'Why this question is hard', items: question.analysis.whyThisQuestionIsHard },
   ]
+  const guidedAnalysisSections = [
+    { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
+    { title: 'Word roots / memory hooks', items: question.analysis.memoryHooks },
+    { title: 'Try it yourself', items: question.analysis.tryItYourself },
+    {
+      title: 'Reasoning walkthrough',
+      items: question.analysis.reasoningWalkthrough.slice(0, 3),
+    },
+  ]
+
+  function resetForRetry() {
+    setVisibleHintCount(0)
+    setSelectedChoiceIds([])
+    setSubmittedAttempt(null)
+    setSubmissionError(null)
+  }
 
   function toggleChoice(choiceId: string) {
     if (submittedAttempt) return
@@ -284,6 +540,7 @@ function QuestionPracticeCard({
 
   async function submitAnswer() {
     setIsSubmitting(true)
+    setSubmissionError(null)
 
     try {
       const response = await fetch('/api/study/attempts', {
@@ -296,7 +553,15 @@ function QuestionPracticeCard({
         }),
       })
 
-      if (!response.ok) throw new Error(await response.text())
+      if (!response.ok) {
+        if (response.status === 409) {
+          const body = (await response.json()) as { error?: string }
+          setSubmissionError(body.error ?? 'This attempt is not available yet.')
+          return
+        }
+
+        throw new Error(await response.text())
+      }
 
       const attempt = (await response.json()) as QuestionAttempt
       setSubmittedAttempt(attempt)
@@ -308,6 +573,7 @@ function QuestionPracticeCard({
         selectedChoiceIds,
         isCorrect: sameChoiceSet(selectedChoiceIds, question.correctChoiceIds),
         submittedAt: new Date().toISOString(),
+        attemptNumber: (submittedAttempt?.attemptNumber ?? latestAttempt?.attemptNumber ?? 0) + 1,
       }
       setSubmittedAttempt(localAttempt)
       onAttemptSubmitted(question.id, localAttempt)
@@ -352,6 +618,48 @@ function QuestionPracticeCard({
         <span>{isMultiAnswer ? 'Multi-answer' : 'Single answer'}</span>
       </div>
 
+      <details className="attemptRule">
+        <summary>
+          <CircleHelp aria-hidden="true" size={15} />
+          2 tries now, 2 review tries later
+        </summary>
+        <p>
+          A wrong answer shows guided help without the answer. Full analysis appears after a
+          correct answer, or after four wrong tries across initial practice and wrong-question
+          review.
+        </p>
+      </details>
+
+      {submittedAttempt ? (
+        <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
+          <div className="feedbackTop">
+            <h3>{feedbackTitle}</h3>
+            {canTryAgain ? (
+              <button
+                className="secondaryAction compact"
+                onClick={resetForRetry}
+                type="button"
+              >
+                <RotateCcw aria-hidden="true" size={16} />
+                Try again
+              </button>
+            ) : null}
+          </div>
+          {canTryAgain ? (
+            <p>Use the clues below, then try again without the answer being shown.</p>
+          ) : null}
+          {isWaitingForReview ? (
+            <p>Submit all {questionCount} questions to unlock wrong-question review.</p>
+          ) : null}
+          {isReviewComplete ? (
+            <p>
+              Four wrong tries are complete. Review the full explanation, then revisit the
+              source material before another study session.
+            </p>
+          ) : null}
+        </section>
+      ) : null}
+
       <div className="questionHeader">
         <div>
           <h2 id="active-question-title">{question.id}</h2>
@@ -382,26 +690,30 @@ function QuestionPracticeCard({
         ))}
       </fieldset>
 
-      <div className="questionActions">
-        {visibleHintCount < question.hints.length ? (
+      {!submittedAttempt ? (
+        <div className="questionActions">
+          {visibleHintCount < question.hints.length ? (
+            <button
+              className="secondaryAction"
+              onClick={() => setVisibleHintCount((count) => count + 1)}
+              type="button"
+            >
+              <Lightbulb aria-hidden="true" size={16} />
+              Show hint
+            </button>
+          ) : null}
           <button
-            className="secondaryAction"
-            onClick={() => setVisibleHintCount((count) => count + 1)}
+            className="primaryAction"
+            disabled={selectedChoiceIds.length === 0 || isSubmitting}
+            onClick={submitAnswer}
             type="button"
           >
-            <Lightbulb aria-hidden="true" size={16} />
-            Show hint
+            {isSubmitting ? 'Submitting...' : 'Submit answer'}
           </button>
-        ) : null}
-        <button
-          className="primaryAction"
-          disabled={selectedChoiceIds.length === 0 || submittedAttempt !== null || isSubmitting}
-          onClick={submitAnswer}
-          type="button"
-        >
-          {isSubmitting ? 'Submitting...' : 'Submit answer'}
-        </button>
-      </div>
+        </div>
+      ) : null}
+
+      {submissionError ? <p className="errorText">{submissionError}</p> : null}
 
       <div className="hintStack" aria-live="polite">
         {question.hints.slice(0, visibleHintCount).map((hint) => (
@@ -414,16 +726,17 @@ function QuestionPracticeCard({
 
       {submittedAttempt ? (
         <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
-          <h3>{isCorrect ? 'Correct' : 'Not yet'}</h3>
           <div className="analysisHeader">
-            <h4>Question analysis</h4>
-            {question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
+            <h4>{shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
+            {shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
           </div>
           <dl>
-            <div>
-              <dt>Correct answer</dt>
-              <dd>{correctAnswer}</dd>
-            </div>
+            {shouldShowFullAnalysis ? (
+              <div>
+                <dt>Correct answer</dt>
+                <dd>{correctAnswer}</dd>
+              </div>
+            ) : null}
             <div>
               <dt>In plain words</dt>
               <dd>{question.explanation.plainWords}</dd>
@@ -434,7 +747,7 @@ function QuestionPracticeCard({
             </div>
           </dl>
           <div className="analysisDetails">
-            {analysisSections.map((section) => (
+            {(shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections).map((section) => (
               <AnalysisSection
                 items={section.items}
                 key={section.title}
@@ -442,31 +755,20 @@ function QuestionPracticeCard({
               />
             ))}
           </div>
-          <strong>Read more</strong>
-          <ul>
-            {question.explanation.readMore.map((item) => (
-              <li key={item}>
-                <BookOpen aria-hidden="true" size={14} />
-                {item}
-              </li>
-            ))}
-          </ul>
+          {shouldShowFullAnalysis && question.explanation.readMore.length ? (
+            <>
+              <strong>Read more</strong>
+              <ul>
+                {question.explanation.readMore.map((item) => (
+                  <li key={item}>
+                    <BookOpen aria-hidden="true" size={14} />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
         </section>
-      ) : null}
-
-      {submittedAttempt ? (
-        <button
-          className="secondaryAction compact"
-          onClick={() => {
-            setVisibleHintCount(0)
-            setSelectedChoiceIds([])
-            setSubmittedAttempt(null)
-          }}
-          type="button"
-        >
-          <RotateCcw aria-hidden="true" size={16} />
-          Practice again
-        </button>
       ) : null}
     </article>
   )

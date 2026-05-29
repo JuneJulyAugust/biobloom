@@ -63,6 +63,14 @@ describe('PostgreSQL study data mapper', () => {
           id: 1,
           student_id: 'student-demo',
           question_id: 'ch15-AQ001',
+          selected_choice_ids: ['a'],
+          is_correct: true,
+          submitted_at: '2026-05-28T15:55:00.000Z',
+        },
+        {
+          id: 2,
+          student_id: 'student-demo',
+          question_id: 'ch15-AQ001',
           selected_choice_ids: ['b'],
           is_correct: false,
           submitted_at: '2026-05-28T16:00:00.000Z',
@@ -83,6 +91,7 @@ describe('PostgreSQL study data mapper', () => {
     expect(data.chapters[0].authoredQuestions[0].latestAttempt).toMatchObject({
       selectedChoiceIds: ['b'],
       isCorrect: false,
+      attemptNumber: 2,
     })
     expect(data.chapters[0].progress).toMatchObject({
       authoredAnswered: 1,

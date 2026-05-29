@@ -3,7 +3,31 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
 import Page from '@/app/page'
+import { StudentStudyWorkspace } from '@/components/student-study-workspace'
+import {
+  ch05AuthoredQuestions,
+  ch05OfficialQuestions,
+} from '@/lib/study/generated-question-fixtures'
+import type { ChapterDetail } from '@/lib/study/types'
 import { signInAs } from '@/test/sign-in'
+
+const fullCh05Chapter: ChapterDetail = {
+  id: 'ch05',
+  number: 5,
+  title: 'The Structure and Function of Large Biological Molecules',
+  focus: 'Protein, lipid, carbohydrate, and nucleic acid foundations.',
+  progress: {
+    authoredAnswered: 0,
+    authoredTotal: ch05AuthoredQuestions.length,
+    officialAnswered: 0,
+    officialTotal: ch05OfficialQuestions.length,
+    wrongQueueCount: 0,
+  },
+  essentials: [],
+  concepts: [],
+  authoredQuestions: ch05AuthoredQuestions,
+  officialQuestions: ch05OfficialQuestions,
+}
 
 describe('student workflow', () => {
   it('keeps chapter selection compact and the active question central', async () => {
@@ -19,42 +43,51 @@ describe('student workflow', () => {
     expect(screen.getByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
     expect(screen.getByLabelText('Chapter')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Next question/ })).toBeInTheDocument()
-    expect(screen.getByText(/Question 1 of 67/)).toBeInTheDocument()
-    expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('0 / 67')
+    expect(screen.getByText(/Question 1 of 6/)).toBeInTheDocument()
+    expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('0 / 6')
     expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('submitted / total')
+    expect(screen.queryByRole('option', { name: /Chapter 15/ })).not.toBeInTheDocument()
     expect(screen.queryByText(/Practice path/)).not.toBeInTheDocument()
     expect(screen.queryByLabelText('Current chapter')).not.toBeInTheDocument()
     expect(screen.queryByRole('complementary')).not.toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Essentials' })).not.toBeInTheDocument()
-
-    await user.selectOptions(screen.getByLabelText('Chapter'), 'ch15')
-
-    expect(screen.getByText(/Question 1 of 69/)).toBeInTheDocument()
-    expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('0 / 69')
-    expect(screen.getByRole('heading', { name: /ch15-AQ001/ })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /USABO question 31/ })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Authored question 6.*Not submitted/ })).toBeInTheDocument()
   })
 
-  it('supports previous, next, and direct question jumping', async () => {
+  it('supports previous, next, and direct question selection', async () => {
     const user = userEvent.setup()
+
     render(await Page())
     await signInAs(user, 'cindy')
 
     await user.click(screen.getByRole('button', { name: /Next question/ }))
-    expect(screen.getByText(/Question 2 of 67/)).toBeInTheDocument()
+    expect(screen.getByText(/Question 2 of 6/)).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: /Previous question/ }))
-    expect(screen.getByText(/Question 1 of 67/)).toBeInTheDocument()
+    expect(screen.getByText(/Question 1 of 6/)).toBeInTheDocument()
 
-    await user.selectOptions(screen.getByLabelText('Jump to question'), '2010-Q01')
-
-    expect(screen.getByRole('heading', { name: '2010-Q01' })).toBeInTheDocument()
-    expect(screen.getByText(/Choose all that apply/)).toBeInTheDocument()
-    expect(screen.getAllByRole('checkbox').length).toBeGreaterThan(1)
-
-    await user.selectOptions(screen.getByLabelText('Jump to question'), 'ch05-AQ006')
+    await user.click(screen.getByRole('button', { name: /Authored question 6:/ }))
 
     expect(screen.getByRole('heading', { name: 'ch05-AQ006' })).toBeInTheDocument()
     expect(screen.getByText('Which protein would definitely lack quaternary structure?')).toBeInTheDocument()
+  })
+
+  it('uses ten-question navigator pages without a redundant jump menu', async () => {
+    const user = userEvent.setup()
+    render(<StudentStudyWorkspace chapters={[fullCh05Chapter]} studentId="student-demo" />)
+
+    expect(screen.queryByLabelText('Jump to question')).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '1-10' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '11-20' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '61-67' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: '1-20' })).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Authored question 10:/ })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Authored question 11:/ })).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: '11-20' }))
+
+    expect(screen.getByRole('heading', { name: 'ch05-AQ011' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Authored question 20:/ })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Authored question 10:/ })).not.toBeInTheDocument()
   })
 })

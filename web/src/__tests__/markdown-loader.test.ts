@@ -1,3 +1,6 @@
+import { mkdir, mkdtemp, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 
 describe('Markdown study content loader', () => {
@@ -13,6 +16,42 @@ describe('Markdown study content loader', () => {
     expect(content.questions.find((question) => question.id === 'ch15-AQ001')?.analysis.whatYouNeedToKnow).toContain(
       'Fathers pass their X chromosome to daughters, not sons.',
     )
+  })
+
+  it('can load a small chapter 5 slice for local app testing', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({
+      chapterIds: ['ch05'],
+      questionLimitPerChapter: 6,
+    })
+
+    expect(content.chapters.map((chapter) => chapter.id)).toEqual(['ch05'])
+    expect(content.questions.map((question) => question.id)).toEqual([
+      'ch05-AQ001',
+      'ch05-AQ002',
+      'ch05-AQ003',
+      'ch05-AQ004',
+      'ch05-AQ005',
+      'ch05-AQ006',
+    ])
+  })
+
+  it('can load all chapter 5 questions and a six-question chapter 15 slice for local database testing', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({
+      chapterIds: ['ch05', 'ch15'],
+      questionLimitByChapter: {
+        ch15: 6,
+      },
+    })
+
+    expect(content.chapters.map((chapter) => chapter.id)).toEqual(['ch05', 'ch15'])
+    expect(content.questions.filter((question) => question.chapterId === 'ch05')).toHaveLength(67)
+    expect(content.questions.filter((question) => question.chapterId === 'ch15')).toHaveLength(6)
   })
 
   it('keeps data tables in the prompt instead of parsing them as choices', async () => {
@@ -31,6 +70,114 @@ describe('Markdown study content loader', () => {
     expect(question?.choices.at(-1)?.text).toBe('EFHG')
   })
 
+  it('keeps A/B/C data tables in the prompt when the first column is not a choice header', async () => {
+    const { parseQuestionTextMarkdown } = await import('../../scripts/lib/study-content-from-markdown.mjs')
+    const parsedQuestion = parseQuestionTextMarkdown(`
+### 38. Given population data for phenotypes A, B, and C, what is the relative fitness of Phenotype C?
+
+| Phenotype | Original | 2nd Generation |
+| --------- | -------- | -------------- |
+| A         | 33       | 105            |
+| B         | 17       | 31             |
+| C         | 50       | 115            |
+
+- [ ] **A.** 1.10.
+- [ ] **B.** 0.85.
+- [ ] **C.** 0.75.
+- [ ] **D.** 0.72.
+- [ ] **E.** 0.57.
+`)
+
+    expect(parsedQuestion.promptMarkdown).toContain('| Phenotype | Original | 2nd Generation |')
+    expect(parsedQuestion.choices.map((choice) => choice.text)).toEqual(['1.10.', '0.85.', '0.75.', '0.72.', '0.57.'])
+  })
+
+  it('keeps ordinary post-choice reference tables in the prompt', async () => {
+    const { parseQuestionTextMarkdown } = await import('../../scripts/lib/study-content-from-markdown.mjs')
+    const parsedQuestion = parseQuestionTextMarkdown(`
+### 6. Which sequence is likely for a channel? See chart below.
+
+- [ ] **A.** ALQQMMDSILDY.
+- [ ] **B.** ALILALMWWLLF.
+- [ ] **C.** FPPALGGLPFAMG.
+- [ ] **D.** LMQKPMDSLPDY.
+- [ ] **E.** LKMELAKMILLA.
+
+| Abbreviation | 1 letter abbreviation | Amino acid name |
+| ------------ | --------------------- | --------------- |
+| Ala          | A                     | Alanine         |
+| Gln          | Q                     | Glutamine       |
+`)
+
+    expect(parsedQuestion.promptMarkdown).toContain('| Abbreviation | 1 letter abbreviation | Amino acid name |')
+    expect(parsedQuestion.choices.at(-1)?.text).toBe('LKMELAKMILLA.')
+    expect(parsedQuestion.choices.at(-1)?.markdown).not.toContain('Abbreviation')
+  })
+
+  it('stops official question text before top-level answer-key or explanation blocks', async () => {
+    const repoRoot = await mkdtemp(path.join(tmpdir(), 'biobloom-markdown-loader-'))
+    const authoredDirectory = path.join(
+      repoRoot,
+      'wiki/campbell-12e/ch05-the-structure-and-function-of-large-biological-molecules/authored-questions',
+    )
+    const questionDirectory = path.join(repoRoot, 'wiki/usabo-open-exam/questions/2099')
+    await mkdir(authoredDirectory, { recursive: true })
+    await mkdir(questionDirectory, { recursive: true })
+    await writeFile(
+      path.join(questionDirectory, 'Q50.md'),
+      `# 2099-Q50
+
+\`\`\`yaml
+question_id: 2099-Q50
+answer_key_status: normal
+answer_key: B
+primary_chapter: ch05
+\`\`\`
+
+## Official Question Text
+
+### 50. Which statement is correct?
+
+- [ ] **A.** First option.
+- [ ] **B.** Second option.
+- [ ] **C.** Third option.
+- [ ] **D.** Fourth option.
+- [ ] **E.** Fifth option.
+
+# Answer Key
+
+| Question | Answer |
+| -------- | ------ |
+| 50       | B      |
+
+## Analysis
+
+### In plain words
+Choose the correct statement.
+
+### Core rule
+Use the answer key only for grading, not as question text.
+
+### Answer — B
+Second option is correct.
+`,
+    )
+
+    const { loadStudyContentFromMarkdown } = await import('../../scripts/lib/study-content-from-markdown.mjs')
+    const content = await loadStudyContentFromMarkdown({ repoRoot, chapterIds: ['ch05'] })
+    const question = content.questions.find((candidate) => candidate.id === '2099-Q50')
+
+    expect(question?.choices.map((choice) => choice.text)).toEqual([
+      'First option.',
+      'Second option.',
+      'Third option.',
+      'Fourth option.',
+      'Fifth option.',
+    ])
+    expect(question?.choices.at(-1)?.markdown).not.toContain('Answer Key')
+    expect(question?.promptMarkdown).not.toContain('Answer Key')
+  })
+
   it('rewrites figure links to app-served asset URLs', async () => {
     const { loadStudyContentFromMarkdown } = await import(
       '../../scripts/lib/study-content-from-markdown.mjs'
@@ -43,5 +190,25 @@ describe('Markdown study content loader', () => {
     expect(question?.choices[0].markdown).toBe(
       'Structure: ![Question 8 figure 1](/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image01.png)',
     )
+  })
+
+  it('attaches supplemental choice-structure table rows to their matching choices', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown()
+
+    const question = content.questions.find((candidate) => candidate.id === '2012-Q03')
+
+    expect(question?.choices.map((choice) => choice.id)).toEqual(['a', 'b', 'c', 'd', 'e'])
+    expect(question?.promptMarkdown).not.toContain('| Choice')
+    expect(question?.choices[0].markdown).toContain(
+      '![A. Isoleucine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image01.png)',
+    )
+    expect(question?.choices[4].text).toBe('Serine [Figure: E. Serine structure]')
+    expect(question?.choices[4].markdown).toContain(
+      '![E. Serine structure](/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image03.png)',
+    )
+    expect(question?.choices[4].markdown).not.toContain('| A. Isoleucine |')
   })
 })

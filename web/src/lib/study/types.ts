@@ -15,6 +15,7 @@ export type QuestionAttempt = {
   selectedChoiceIds: string[]
   isCorrect: boolean
   submittedAt: string
+  attemptNumber: number
 }
 
 export type Hint = {

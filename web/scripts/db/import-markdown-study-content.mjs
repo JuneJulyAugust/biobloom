@@ -22,6 +22,53 @@ function databaseUrl() {
   return process.env.DATABASE_URL
 }
 
+function chapterIdsFromEnvironment() {
+  const rawValue = process.env.BIOBLOOM_IMPORT_CHAPTER_IDS ?? 'ch05,ch15'
+  if (rawValue === 'all') return undefined
+
+  return rawValue
+    .split(',')
+    .map((chapterId) => chapterId.trim())
+    .filter(Boolean)
+}
+
+function questionLimitFromEnvironment() {
+  const rawValue = process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER ?? 'all'
+  if (rawValue === 'all') return undefined
+
+  const limit = Number(rawValue)
+  if (!Number.isInteger(limit) || limit < 1) {
+    throw new Error('BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER must be a positive integer or all')
+  }
+
+  return limit
+}
+
+function questionLimitByChapterFromEnvironment() {
+  const defaultLimitByChapter =
+    process.env.BIOBLOOM_IMPORT_CHAPTER_IDS || process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER
+      ? ''
+      : 'ch15:6'
+  const rawValue = process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER ?? defaultLimitByChapter
+  if (!rawValue) return {}
+
+  return Object.fromEntries(
+    rawValue
+      .split(',')
+      .map((item) => item.trim())
+      .filter(Boolean)
+      .map((item) => {
+        const [chapterId, rawLimit] = item.split(':').map((part) => part.trim())
+        const limit = Number(rawLimit)
+        if (!chapterId || !Number.isInteger(limit) || limit < 1) {
+          throw new Error('BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER must look like ch15:6')
+        }
+
+        return [chapterId, limit]
+      }),
+  )
+}
+
 async function insertQuestionChildren(client, question) {
   for (const [index, choice] of question.choices.entries()) {
     await client.query(
@@ -57,12 +104,22 @@ async function insertQuestionChildren(client, question) {
   }
 }
 
-const content = await loadStudyContentFromMarkdown()
+const content = await loadStudyContentFromMarkdown({
+  chapterIds: chapterIdsFromEnvironment(),
+  questionLimitByChapter: questionLimitByChapterFromEnvironment(),
+  questionLimitPerChapter: questionLimitFromEnvironment(),
+})
 const client = new Client({ connectionString: databaseUrl() })
 await client.connect()
 
 try {
   await client.query('begin')
+  const chapterIds = content.chapters.map((chapter) => chapter.id)
+  const questionIds = content.questions.map((question) => question.id)
+
+  if (chapterIds.length) {
+    await client.query('delete from chapters where not (id = any($1))', [chapterIds])
+  }
 
   for (const chapter of content.chapters) {
     await client.query(
@@ -79,7 +136,13 @@ try {
     )
   }
 
-  const questionIds = content.questions.map((question) => question.id)
+  if (chapterIds.length) {
+    await client.query(
+      'delete from questions where chapter_id = any($1) and not (id = any($2))',
+      [chapterIds, questionIds],
+    )
+  }
+
   if (questionIds.length) {
     await client.query('delete from question_analysis_sections where question_id = any($1)', [questionIds])
     await client.query('delete from question_hints where question_id = any($1)', [questionIds])

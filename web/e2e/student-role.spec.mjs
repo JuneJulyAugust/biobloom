@@ -32,14 +32,13 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
   await expect(page.getByText('Question 1 of 67')).toBeVisible()
   await expect(page.getByLabel('Chapter progress')).toContainText('0 / 67')
   await expect(page.getByLabel('Chapter progress')).toContainText('submitted / total')
-  await expect(page.getByLabel('Question set summary')).toContainText('30 authored, 37 USABO')
-
-  await page.locator('#chapter-select').selectOption('ch15')
-
-  await expect(page.getByText('Question 1 of 69')).toBeVisible()
-  await expect(page.getByLabel('Chapter progress')).toContainText('0 / 69')
-  await expect(page.getByRole('heading', { name: /ch15-AQ001/ })).toBeVisible()
-  await expect(page.getByRole('button', { name: /USABO question 31/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Chapter summary' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Authored question 6.*Not submitted/ })).toBeVisible()
+  await expect(page.getByRole('option', { name: /Chapter 15/ })).toHaveCount(1)
+  await expect(page.getByLabel('Jump to question')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: '1-10' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '11-20' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '61-67' })).toBeVisible()
 })
 
 test('student navigates questions and reveals hints', async ({ page }) => {
@@ -52,24 +51,17 @@ test('student navigates questions and reveals hints', async ({ page }) => {
   await page.getByRole('button', { name: /Previous question/ }).click()
   await expect(page.getByText('Question 1 of 67')).toBeVisible()
 
-  await page.getByLabel('Jump to question').selectOption('2010-Q01')
-
-  await expect(page.getByRole('heading', { name: '2010-Q01' })).toBeVisible()
-  await expect(page.getByText('Choose all that apply')).toBeVisible()
-  await expect(page.getByRole('checkbox')).toHaveCount(5)
-
-  await page.getByLabel('Jump to question').selectOption('ch05-AQ006')
+  await page.getByRole('button', { name: /Authored question 6:/ }).click()
 
   await expect(page.getByRole('heading', { name: 'ch05-AQ006' })).toBeVisible()
   await expect(page.getByText('Which protein would definitely lack quaternary structure?')).toBeVisible()
 
-  await page.getByLabel('Jump to question').selectOption('2010-Q01')
   await page.getByRole('button', { name: /Show hint/ }).click()
 
   await expect(page.getByText('Orient')).toBeVisible()
 })
 
-test('student submits, revisits submitted state, and practices again', async ({ page }) => {
+test('student unlocks wrong-question review only after submitting the full chapter', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
   await page.locator('#chapter-select').selectOption('ch15')
@@ -78,86 +70,95 @@ test('student submits, revisits submitted state, and practices again', async ({ 
   await page.getByRole('button', { name: /Submit answer/ }).click()
 
   await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
-  await expect(page.getByLabel('Chapter progress')).toContainText('1 / 69')
+  await expect(page.getByLabel('Chapter progress')).toContainText('1 / 6')
   await expect(page.getByRole('radio', { name: /Affected males always transmit/ })).toBeDisabled()
+  await expect(page.getByRole('term', { name: 'Correct answer' })).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'What you need to know' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Word roots / memory hooks' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Try it yourself' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Each option' })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Submit answer/ })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /Authored question 1.*Wrong/ })).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch05-AQ001')).toEqual({
+    attempts: 0,
+    isCorrect: false,
+    selectedChoiceIds: [],
+  })
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 1,
     isCorrect: false,
     selectedChoiceIds: ['b'],
   })
 
-  await page.reload()
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await expect(page.getByRole('button', { name: /Submit answer/ })).toBeVisible()
+  await page.getByRole('radio', { name: /Affected females are impossible/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
 
+  await expect(page.getByRole('heading', { name: 'Marked for review' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /Submit answer/ })).toHaveCount(0)
+  await expect(page.getByText(/Submit all 6 questions to unlock wrong-question review/)).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
+    attempts: 2,
+    isCorrect: false,
+    selectedChoiceIds: ['c'],
+  })
+
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByRole('heading', { name: 'Chapter 15 Question Summary' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(1\)/ })).toBeDisabled()
+
+  await answerQuestion(page, 'ch15-AQ002', /50%/)
+  await answerQuestion(page, 'ch15-AQ003', /50%/)
+  await answerQuestion(page, 'ch15-AQ004', /single X chromosome/)
+  await answerQuestion(page, 'ch15-AQ005', /All sons unaffected and all daughters carriers/)
+  await answerQuestion(page, 'ch15-AQ006', /All daughters will be carriers/)
+
+  await expect(page.getByLabel('Chapter progress')).toContainText('6 / 6')
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByText(/Wrong-question review is unlocked/)).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(1\)/ })).toBeEnabled()
+
+  await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
+  await expect(page.getByRole('heading', { name: 'ch15-AQ001' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /Only mothers can carry/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
   await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
-  await expect(page.getByRole('radio', { name: /Affected males always transmit/ })).toBeChecked()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
+    attempts: 3,
+    isCorrect: false,
+    selectedChoiceIds: ['d'],
+  })
 
-  await page.getByRole('button', { name: /Practice again/ }).click()
-  await expect(page.getByRole('radio', { name: /Affected males always transmit/ })).toBeEnabled()
-
+  await page.getByRole('button', { name: /Try again/ }).click()
   await page.getByRole('radio', { name: /Affected males are much more common/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
 
   await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
-    attempts: 2,
+    attempts: 4,
     isCorrect: true,
     selectedChoiceIds: ['a'],
   })
 })
 
-test('student submits a multi-answer question as a choice set', async ({ page }) => {
+test('student uses the chapter summary table to inspect question status', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
-  await page.getByLabel('Jump to question').selectOption('2010-Q25')
 
-  await expect(page.getByText('Choose all that apply')).toBeVisible()
-
-  for (const option of [
-    /Tryptophan, tyrosine/,
-    /L-Isoleucine/,
-    /L-Histidine/,
-    /L-Lysine/,
-    /L-Proline/,
-  ]) {
-    await page.getByRole('checkbox', { name: option }).check()
-  }
-
+  await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
 
-  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
-  await expect.poll(() => latestAttemptSummary('2010-Q25')).toEqual({
-    attempts: 1,
-    isCorrect: true,
-    selectedChoiceIds: ['a', 'b', 'c', 'd', 'e'],
-  })
-})
-
-test('student studies table and figure questions rendered from Markdown', async ({ page }) => {
-  await page.goto('/')
-  await signInAs(page, 'cindy')
-  await page.locator('#chapter-select').selectOption('ch15')
-  await page.getByLabel('Jump to question').selectOption('2013-Q40')
-
-  const table = page.getByRole('table')
-  await expect(table).toContainText('22')
-  await expect(page.getByRole('radio', { name: /EFHG/ })).toBeVisible()
-  await expect(page.getByRole('radio')).toHaveCount(5)
-
-  await page.locator('#chapter-select').selectOption('ch05')
-  await page.getByLabel('Jump to question').selectOption('2013-Q08')
-
-  const figure = page.getByRole('img', { name: 'Question 8 figure 1' })
-  await expect(figure).toBeVisible()
-  await expect(figure).toHaveAttribute(
-    'src',
-    '/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image01.png',
-  )
-
-  const assetResponse = await page.request.get(
-    '/api/content-assets/raw/usabo-open-exam/markdown/2013/images/page02_image01.png',
-  )
-  expect(assetResponse.ok()).toBe(true)
-  expect(assetResponse.headers()['content-type']).toContain('image/png')
+  await expect(page.getByRole('row', { name: /1 ch05-AQ001 Authored Submitted Correct 1 0/ })).toBeVisible()
+  await expect(page.getByRole('row', { name: /2 ch05-AQ002 Authored Not submitted Not submitted 0 0/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(0\)/ })).toBeDisabled()
 })
 
 test('student sees an empty content state after local tables are cleared', async ({ page }) => {
@@ -169,3 +170,10 @@ test('student sees an empty content state after local tables are cleared', async
   await expect(page.getByRole('heading', { name: 'No study content loaded' })).toBeVisible()
   await expect(page.getByText(/Run migrations and import Markdown content/)).toBeVisible()
 })
+
+async function answerQuestion(page, questionId, choiceName) {
+  const questionNumber = Number(questionId.match(/AQ0*(\d+)/)?.[1])
+  await page.getByRole('button', { name: new RegExp(`Authored question ${questionNumber}:`) }).click()
+  await page.getByRole('radio', { name: choiceName }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+}

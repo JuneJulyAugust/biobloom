@@ -1,5 +1,6 @@
 'use client'
 
+import { useRouter } from 'next/navigation'
 import { useMemo, useSyncExternalStore } from 'react'
 
 import { AdminPanel } from '@/components/admin-panel'
@@ -32,6 +33,7 @@ export function AppShell({
   initialQuestionId,
   parentProgress,
 }: AppShellProps) {
+  const router = useRouter()
   const localSessionId = useSyncExternalStore(
     subscribeToLocalSession,
     getLocalSessionSnapshot,
@@ -51,10 +53,12 @@ export function AppShell({
 
   function handleLogin(session: MockSession) {
     writeLocalSessionId(session.id)
+    router.replace('/', { scroll: false })
   }
 
   function handleSignOut() {
     clearLocalSessionId()
+    router.replace('/', { scroll: false })
   }
 
   if (!activeSession) {

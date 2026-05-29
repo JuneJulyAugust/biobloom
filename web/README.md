@@ -1,7 +1,8 @@
 # BioBloom Web App
 
-Local prototype for Pillar 5. The app can run from fixture data, and the next
-local development path imports ch05/ch15 Markdown question files into PostgreSQL.
+Local prototype for Pillar 5. The default local PostgreSQL import loads all
+chapter 5 questions plus a six-question chapter 15 slice so long-chapter
+navigation and short wrong-question review are both easy to test.
 
 ## Start Locally
 
@@ -50,11 +51,23 @@ brew services start postgresql@16
 createdb biobloom_dev
 ```
 
-Apply the schema and import Markdown content:
+Apply the schema and import the default local testing set:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
+```
+
+To import every currently supported chapter and question instead:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_CHAPTER_IDS=all BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER=all npm run db:import
+```
+
+To override per-chapter limits, pass comma-separated `chapter:limit` pairs:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
 ```
 
 Clear imported content and study attempts when testing from scratch:
@@ -90,13 +103,18 @@ a workspace chooser. Use `fang` to go straight to the parent dashboard and
 ## Current Study Flow
 
 - Sign in as Cindy, Fang, or Admin.
+- Signing in or signing out resets the browser URL to `/` so stale chapter and question query params do not linger across sessions.
 - Select a chapter from the top chapter control.
-- Move through questions with Previous/Next, the number strip, or Jump to question.
+- Move through questions with Previous/Next, 10-question range chips, and the number grid.
 - Answer in the main question workspace.
-- Reveal hints, submit, and read the real Markdown-derived analysis.
+- Reveal hints, submit, and read the allowed Markdown-derived guidance.
 - Submitted answers are persisted in local PostgreSQL when running `npm run dev:db`.
-- Reopening a submitted question shows the latest submitted answer and analysis.
-- Use Practice again to create another attempt without deleting history.
+- Reopening a submitted question shows the latest submitted answer state.
+- Use Chapter summary to inspect question status, result, and try count.
+- Each question allows two initial tries. Wrong answers show guided help without revealing the answer.
+- Wrong-question review unlocks only after every question in the chapter has been submitted.
+- Wrong questions then get two more review tries.
+- Full analysis appears after a correct answer, or after four wrong tries total.
 - Sign out and sign in as Fang to view parent progress.
 - Sign out and sign in as Admin to clear local content and study tables for a clean test cycle.
 
@@ -108,9 +126,9 @@ Run the student role browser tests against local PostgreSQL:
 DATABASE_URL=postgres://localhost/biobloom_dev npm run e2e
 ```
 
-The test suite migrates the database, clears and re-imports ch05/ch15 content for
-each case, starts the built Next.js app on port `3100`, and drives the app as
-Cindy, Fang, and Admin. Use cases are documented in:
+The test suite migrates the database, clears and re-imports the default local
+testing set for each case, starts the built Next.js app on port `3100`, and
+drives the app as Cindy, Fang, and Admin. Use cases are documented in:
 
 - `../docs/superpowers/specs/2026-05-28-student-role-use-cases.md`
 - `../docs/superpowers/specs/2026-05-28-parent-admin-use-cases.md`
@@ -118,10 +136,12 @@ Cindy, Fang, and Admin. Use cases are documented in:
 ## Current Fixture Content
 
 The prototype includes real-content fixtures generated from the repository
-Markdown:
+Markdown. The local mock app still uses a small chapter 5 slice for fast
+component tests. The local PostgreSQL import uses a larger test set.
 
-- Chapter 5: 30 accepted authored questions and 37 primary-chapter USABO questions.
-- Chapter 15: 30 accepted authored questions and 39 primary-chapter USABO questions.
+- Default PostgreSQL import: all chapter 5 questions and chapter 15 questions `ch15-AQ001` through `ch15-AQ006`.
+- Default mock slice: Chapter 5 authored questions `ch05-AQ001` through `ch05-AQ006`.
+- Full generated fixture set: Chapter 5 and Chapter 15 authored plus primary-chapter USABO questions.
 
 Run `npm run sync:mock-data` after changing source Markdown. The script regenerates
 `src/lib/study/generated-question-fixtures.ts` from authored-question Markdown and
@@ -136,3 +156,7 @@ notation through the shared Markdown renderer.
 
 Add authentication, progress persistence, and deployment instructions here as
 those pieces are implemented.
+
+## Local Dev Notes
+
+- `127.0.0.1` is allowed as a Next.js dev origin so local hydration and login work when the browser uses `http://127.0.0.1:3000`, not only `http://localhost:3000`.

@@ -1,4 +1,4 @@
-import { submitQuestionAttempt } from '@/lib/study/postgres-actions'
+import { AttemptSubmissionError, submitQuestionAttempt } from '@/lib/study/postgres-actions'
 
 export async function POST(request: Request) {
   if (process.env.BIOBLOOM_DATA_SOURCE !== 'postgres' || !process.env.DATABASE_URL) {
@@ -10,8 +10,16 @@ export async function POST(request: Request) {
     return Response.json({ error: 'Invalid attempt payload.' }, { status: 400 })
   }
 
-  const attempt = await submitQuestionAttempt(process.env.DATABASE_URL, body)
-  return Response.json(attempt)
+  try {
+    const attempt = await submitQuestionAttempt(process.env.DATABASE_URL, body)
+    return Response.json(attempt)
+  } catch (error) {
+    if (error instanceof AttemptSubmissionError) {
+      return Response.json({ error: error.message, reason: error.reason }, { status: 409 })
+    }
+
+    throw error
+  }
 }
 
 function isSubmitBody(value: unknown): value is {

@@ -24,29 +24,28 @@ test.afterAll(() => {
 })
 
 test('parent opens dashboard and reviews progress from latest attempts', async ({ page }) => {
-  await seedAttempt('ch15-AQ001', ['b'])
-  await seedAttempt('2010-Q25', ['a', 'b', 'c', 'd', 'e'])
+  await seedAttempt('ch05-AQ001', ['b'])
+  await seedAttempt('ch05-AQ002', ['a'])
 
   await page.goto('/')
   await signInAs(page, 'fang')
 
   await expect(page.getByRole('heading', { name: 'Parent Progress' })).toBeVisible()
   await expect(page.locator('.linkedStudent')).toHaveText('Cindy')
-  await expect(page.getByLabel('Cindy progress metrics')).toContainText('2 / 136')
+  await expect(page.getByLabel('Cindy progress metrics')).toContainText('2 / 73')
   await expect(page.getByLabel('Cindy progress metrics')).toContainText('1')
   await expect(page.getByText('The Structure and Function of Large Biological Molecules')).toBeVisible()
-  await expect(page.getByText('The Chromosomal Basis of Inheritance')).toBeVisible()
-  await expect(page.getByText('ch15/sex-linked-inheritance')).toBeVisible()
+  await expect(page.getByText('ch05/protein-structure-levels')).toBeVisible()
 })
 
 test('parent wrong queue follows the latest attempt, not old history', async ({ page }) => {
-  await seedAttempt('ch15-AQ001', ['b'])
-  await seedAttempt('ch15-AQ001', ['a'])
+  await seedAttempt('ch05-AQ001', ['b'])
+  await seedAttempt('ch05-AQ001', ['a'])
 
   await page.goto('/')
   await signInAs(page, 'fang')
 
-  await expect(page.getByLabel('Cindy progress metrics')).toContainText('1 / 136')
+  await expect(page.getByLabel('Cindy progress metrics')).toContainText('1 / 73')
   await expect(page.getByLabel('Cindy progress metrics')).toContainText('0')
   await expect(page.getByText('No weak concepts yet')).toBeVisible()
   expect(Number(queryText('select count(*) from question_attempts;').trim())).toBe(2)

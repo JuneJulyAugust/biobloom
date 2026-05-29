@@ -1,5 +1,6 @@
 import pg from 'pg'
 
+import { evaluateAttemptGate } from './attempt-policy'
 import type { QuestionAttempt } from './types'
 
 const { Client } = pg
@@ -12,10 +13,29 @@ type AttemptRow = {
   submitted_at: string | Date
 }
 
+type AttemptHistoryRow = {
+  attempt_count: number
+  latest_is_correct: boolean | null
+}
+
+type ChapterSubmissionRow = {
+  question_count: number
+  submitted_count: number
+}
+
 export type SubmitQuestionAttemptInput = {
   questionId: string
   selectedChoiceIds: string[]
   studentId: string
+}
+
+export class AttemptSubmissionError extends Error {
+  constructor(
+    message: string,
+    readonly reason: 'already_correct' | 'review_locked' | 'review_exhausted',
+  ) {
+    super(message)
+  }
 }
 
 export function isCorrectChoiceSet(selectedChoiceIds: string[], correctChoiceIds: string[]) {
@@ -33,12 +53,44 @@ export async function submitQuestionAttempt(
   await client.connect()
 
   try {
-    const question = await client.query<{ correct_choice_ids: string[] }>(
-      'select correct_choice_ids from questions where id = $1',
+    const question = await client.query<{ chapter_id: string; correct_choice_ids: string[] }>(
+      'select chapter_id, correct_choice_ids from questions where id = $1',
       [input.questionId],
     )
     if (!question.rowCount) {
       throw new Error(`Unknown question: ${input.questionId}`)
+    }
+    const attemptHistory = await client.query<AttemptHistoryRow>(
+      `
+        select
+          count(*)::int as attempt_count,
+          (array_agg(is_correct order by submitted_at desc, id desc))[1] as latest_is_correct
+        from question_attempts
+        where student_id = $1 and question_id = $2
+      `,
+      [input.studentId, input.questionId],
+    )
+    const chapterSubmissions = await client.query<ChapterSubmissionRow>(
+      `
+        select
+          count(distinct q.id)::int as question_count,
+          count(distinct a.question_id)::int as submitted_count
+        from questions q
+        left join question_attempts a
+          on a.question_id = q.id and a.student_id = $1
+        where q.chapter_id = $2
+      `,
+      [input.studentId, question.rows[0].chapter_id],
+    )
+    const gate = evaluateAttemptGate({
+      chapterQuestionCount: chapterSubmissions.rows[0].question_count,
+      chapterSubmittedCount: chapterSubmissions.rows[0].submitted_count,
+      latestIsCorrect: attemptHistory.rows[0].latest_is_correct ?? false,
+      totalAttempts: attemptHistory.rows[0].attempt_count,
+    })
+
+    if (!gate.allowed) {
+      throw new AttemptSubmissionError(attemptGateMessage(gate.reason), gate.reason)
     }
 
     const isCorrect = isCorrectChoiceSet(
@@ -59,7 +111,7 @@ export async function submitQuestionAttempt(
       [input.studentId, input.questionId, input.selectedChoiceIds, isCorrect],
     )
 
-    return attemptFromRow(inserted.rows[0])
+    return attemptFromRow(inserted.rows[0], gate.nextAttemptNumber)
   } finally {
     await client.end()
   }
@@ -85,12 +137,19 @@ export async function clearStudyDatabase(databaseUrl: string) {
   }
 }
 
-function attemptFromRow(row: AttemptRow): QuestionAttempt {
+function attemptFromRow(row: AttemptRow, attemptNumber: number): QuestionAttempt {
   return {
     id: row.id,
     questionId: row.question_id,
     selectedChoiceIds: row.selected_choice_ids,
     isCorrect: row.is_correct,
     submittedAt: row.submitted_at instanceof Date ? row.submitted_at.toISOString() : row.submitted_at,
+    attemptNumber,
   }
+}
+
+function attemptGateMessage(reason: AttemptSubmissionError['reason']) {
+  if (reason === 'already_correct') return 'This question is already correct.'
+  if (reason === 'review_locked') return 'Submit all chapter questions before wrong-question review.'
+  return 'This question has used all four attempts.'
 }

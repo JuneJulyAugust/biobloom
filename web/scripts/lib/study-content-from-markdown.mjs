@@ -28,7 +28,7 @@ function markdownSection(markdown, heading) {
   if (!match || match.index === undefined) return ''
   const start = match.index + match[0].length
   const rest = markdown.slice(start)
-  const next = rest.search(/^## /m)
+  const next = rest.search(/^#{1,2} /m)
   return (next === -1 ? rest : rest.slice(0, next)).trim()
 }
 
@@ -161,14 +161,19 @@ function parseChoiceBlock(markdown, filePath, repoRoot) {
       const tableBlock = parseMarkdownTableBlock(lines, lineIndex)
       lineIndex = tableBlock.nextIndex - 1
 
-      if (tableBlock.choices.length) {
+      if (tableBlock.choiceSupplements.length && currentChoice) {
+        choices.push(currentChoice)
+        currentChoice = null
+        appendChoiceSupplements(choices, tableBlock.choiceSupplements, filePath, repoRoot)
+      } else if (tableBlock.choices.length) {
         if (currentChoice) choices.push(currentChoice)
         currentChoice = null
         choices.push(...tableBlock.choices.map((choice) => rewriteChoiceMarkdown(choice, filePath, repoRoot)))
-      } else if (currentChoice) {
-        currentChoice.text = cleanInlineMarkdown(`${currentChoice.text} ${tableBlock.lines.join(' ')}`)
-        currentChoice.markdown = rewriteMarkdownAssetLinks(`${currentChoice.markdown} ${tableBlock.lines.join('\n')}`, filePath, repoRoot)
       } else {
+        if (currentChoice) {
+          choices.push(currentChoice)
+          currentChoice = null
+        }
         promptLines.push(tableBlock.lines.join('\n'))
       }
 
@@ -208,6 +213,13 @@ function parseChoiceBlock(markdown, filePath, repoRoot) {
   }
 }
 
+export function parseQuestionTextMarkdown(markdown, options = {}) {
+  const repoRoot = options.repoRoot ?? defaultRepoRoot
+  const filePath = options.filePath ?? path.join(repoRoot, 'wiki/usabo-open-exam/questions/test/Q00.md')
+
+  return parseChoiceBlock(markdown, filePath, repoRoot)
+}
+
 function isMarkdownTableLine(line) {
   return line.startsWith('|') && line.endsWith('|')
 }
@@ -224,34 +236,54 @@ function parseMarkdownTableBlock(lines, startIndex) {
   }
 
   const contentRows = tableLines.map(tableCells).filter((row) => !isTableSeparatorRow(row))
-  const firstChoiceIndex = contentRows.findIndex((row) => row[0]?.toUpperCase() === 'A')
+  const firstChoiceIndex = contentRows.findIndex((row) => parseChoiceTableCell(row[0])?.label === 'A')
   const candidateRows = firstChoiceIndex === -1 ? [] : contentRows.slice(firstChoiceIndex)
+  const headerRow = firstChoiceIndex > 0 ? contentRows[firstChoiceIndex - 1] : []
+  const hasChoiceHeader = headerRow[0]?.toLowerCase() === 'choice'
+  const usesChoiceNotation = candidateRows.every((row) => parseChoiceTableCell(row[0])?.hasChoiceNotation)
   const isChoiceTable =
     candidateRows.length >= 2 &&
+    (hasChoiceHeader || usesChoiceNotation) &&
     candidateRows.every((row, index) => {
       const expectedLabel = String.fromCharCode('A'.charCodeAt(0) + index)
-      return row[0]?.toUpperCase() === expectedLabel && row.slice(1).some(Boolean)
+      return parseChoiceTableCell(row[0])?.label === expectedLabel && row.slice(1).some(Boolean)
     })
 
   if (!isChoiceTable) {
-    return { lines: tableLines, choices: [], nextIndex }
+    return { lines: tableLines, choices: [], choiceSupplements: [], nextIndex }
   }
 
-  const headerRow = firstChoiceIndex > 0 ? contentRows[firstChoiceIndex - 1] : []
   const choices = candidateRows.map((row) => ({
-    id: row[0].toLowerCase(),
-    label: row[0].toUpperCase(),
+    id: parseChoiceTableCell(row[0]).label.toLowerCase(),
+    label: parseChoiceTableCell(row[0]).label,
     text: cleanInlineMarkdown(choiceTextFromTableRow(row, headerRow)),
     markdown: choiceTextFromTableRow(row, headerRow),
   }))
+  const choiceSupplements = candidateRows.map((row) => ({
+    id: parseChoiceTableCell(row[0]).label.toLowerCase(),
+    markdown: choiceSupplementFromTableRow(row),
+  }))
 
-  return { lines: tableLines, choices, nextIndex }
+  return { lines: tableLines, choices, choiceSupplements, nextIndex }
 }
 
 function rewriteChoiceMarkdown(choice, filePath, repoRoot) {
   return {
     ...choice,
     markdown: rewriteMarkdownAssetLinks(choice.markdown, filePath, repoRoot),
+  }
+}
+
+function appendChoiceSupplements(choices, supplements, filePath, repoRoot) {
+  const choicesById = new Map(choices.map((choice) => [choice.id, choice]))
+
+  for (const supplement of supplements) {
+    const choice = choicesById.get(supplement.id)
+    if (!choice || !supplement.markdown) continue
+
+    const rewrittenMarkdown = rewriteMarkdownAssetLinks(supplement.markdown, filePath, repoRoot)
+    choice.markdown = `${choice.markdown}\n\n${rewrittenMarkdown}`
+    choice.text = cleanInlineMarkdown(`${choice.text} ${supplement.markdown}`)
   }
 }
 
@@ -266,9 +298,21 @@ function isTableSeparatorRow(row) {
   return row.every((cell) => cell === '' || /^:?-{3,}:?$/.test(cell))
 }
 
+function parseChoiceTableCell(cell = '') {
+  const match = cell.trim().match(/^([A-Z])(?:\.\s*(.*))?$/i)
+  if (!match) return null
+
+  return {
+    label: match[1].toUpperCase(),
+    text: match[2]?.trim() ?? '',
+    hasChoiceNotation: /^[A-Z]\./i.test(cell.trim()),
+  }
+}
+
 function choiceTextFromTableRow(row, headerRow) {
-  const values = row.slice(1)
-  const headers = headerRow.slice(1)
+  const choiceCell = parseChoiceTableCell(row[0])
+  const values = choiceCell?.text ? [choiceCell.text, ...row.slice(1)] : row.slice(1)
+  const headers = choiceCell?.text ? ['', ...headerRow.slice(1)] : headerRow.slice(1)
 
   return values
     .map((value, index) => {
@@ -277,6 +321,10 @@ function choiceTextFromTableRow(row, headerRow) {
     })
     .filter(Boolean)
     .join(' | ')
+}
+
+function choiceSupplementFromTableRow(row) {
+  return row.slice(1).filter(Boolean).join('\n\n')
 }
 
 function rewriteMarkdownAssetLinks(markdown, filePath, repoRoot) {
@@ -445,26 +493,36 @@ function questionNumber(fileName) {
 
 export async function loadStudyContentFromMarkdown(options = {}) {
   const repoRoot = options.repoRoot ?? defaultRepoRoot
+  const chapterIds = options.chapterIds ?? Object.keys(chapterSources)
+  const questionLimitPerChapter = options.questionLimitPerChapter
+  const questionLimitByChapter = options.questionLimitByChapter ?? {}
   const chapters = []
   const questions = []
 
-  for (const chapterId of Object.keys(chapterSources)) {
+  for (const chapterId of chapterIds) {
     const source = chapterSources[chapterId]
+    if (!source) throw new Error(`Unknown chapter: ${chapterId}`)
+    const questionLimit = questionLimitByChapter[chapterId] ?? questionLimitPerChapter
+
     const authoredQuestions = await authoredQuestionsForChapter(chapterId, repoRoot)
     const officialQuestions = await officialQuestionsForChapter(chapterId, repoRoot)
-    const chapterQuestions = [...authoredQuestions, ...officialQuestions].map((question, index) => ({
+    const chapterQuestions = [...authoredQuestions, ...officialQuestions]
+      .slice(0, questionLimit)
+      .map((question, index) => ({
       ...question,
       chapterId,
       sourceOrder: index + 1,
     }))
+    const visibleAuthoredQuestions = chapterQuestions.filter((question) => question.kind === 'authored')
+    const visibleOfficialQuestions = chapterQuestions.filter((question) => question.kind === 'official')
 
     chapters.push({
       id: chapterId,
       number: source.number,
       title: source.title,
       focus: source.focus,
-      authoredQuestions,
-      officialQuestions,
+      authoredQuestions: visibleAuthoredQuestions,
+      officialQuestions: visibleOfficialQuestions,
     })
     questions.push(...chapterQuestions)
   }
