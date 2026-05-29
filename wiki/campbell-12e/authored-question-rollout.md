@@ -5,22 +5,21 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 36
+- Complete chapters: 37
 - In-progress chapters: 0
-- Not-started chapters: 20
-- Authored questions: 736
+- Not-started chapters: 19
+- Authored questions: 748
 - Target questions: 976
-- Remaining questions: 240
+- Remaining questions: 228
 
 ## Next Batches
 
-- **floor_demand**: ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
+- **floor_demand**: ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch29 | not_started | 0 | 12 | 12 | floor | 18 | 2 |
 | ch40 | not_started | 0 | 12 | 12 | floor | 18 | 5 |
 | ch11 | not_started | 0 | 12 | 12 | floor | 17 | 7 |
 | ch13 | not_started | 0 | 12 | 12 | floor | 17 | 4 |
@@ -76,6 +75,7 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch49 | complete | 12 | 12 | 0 | floor | 21 | 3 |
 | ch52 | complete | 12 | 12 | 0 | floor | 21 | 2 |
 | ch03 | complete | 12 | 12 | 0 | floor | 19 | 2 |
+| ch29 | complete | 12 | 12 | 0 | floor | 18 | 2 |
 
 ## Concept Targets
 
@@ -485,6 +485,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 20 / 20
 - Demand bucket: standard
 - Authored directory: `ch27-bacteria-and-archaea/authored-questions`
+
+### ch29 - Chapter 29: Plant Diversity I: How Plants Colonized Land
+
+- Authored: 12 / 12
+- Demand bucket: floor
+- Authored directory: `ch29-plant-diversity-i/authored-questions`
 
 ### ch34 - Chapter 34: The Origin and Evolution of Vertebrates
 
