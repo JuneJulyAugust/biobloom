@@ -40,6 +40,7 @@ npm run dev:db:full
 
 ```bash
 npm test -- --run
+npm run test:coverage
 npm run e2e
 npm run lint
 npm run build
@@ -111,6 +112,19 @@ Check imported question counts:
 ```bash
 psql postgres://localhost/biobloom_dev -c "select chapter_id, count(*) from questions group by chapter_id order by chapter_id;"
 ```
+
+## Coverage And Continuous Integration
+
+Run local unit coverage:
+
+```bash
+npm run test:coverage
+```
+
+Coverage reports are written to `coverage/` with text, HTML, LCOV, and JSON
+summary outputs. GitHub Actions runs lint, coverage, production build, and
+PostgreSQL-backed Playwright tests on web app changes. The root repository
+README shows the web workflow badge.
 
 ## Local Mock Users
 
