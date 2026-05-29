@@ -60,5 +60,7 @@ describe('web continuous integration configuration', () => {
 
     expect(readme).toContain('[![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)]')
     expect(readme).toContain('https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml')
+    expect(readme).toContain('[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)]')
+    expect(readme).toContain('[![Web Code Quality](https://img.shields.io/github/actions/workflow/status/JuneJulyAugust/biobloom/web.yml?branch=main&label=web%20code%20quality)]')
   })
 })
