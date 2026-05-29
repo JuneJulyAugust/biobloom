@@ -534,7 +534,7 @@
       "title": "Chapter 6 \u2014 A Tour of the Cell"
     },
     "ch07": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch07-membrane-structure-and-function/authored-questions",
       "chapter": "ch07",
       "chapter_path": "ch07-membrane-structure-and-function",
@@ -664,8 +664,8 @@
         "rule_application": 6
       },
       "recent_primary_secondary_count": 5,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 7 \u2014 Membrane Structure and Function"
     },
@@ -761,7 +761,7 @@
       "title": "Chapter 8 \u2014 An Introduction to Metabolism"
     },
     "ch09": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch09-cellular-respiration-and-fermentation/authored-questions",
       "chapter": "ch09",
       "chapter_path": "ch09-cellular-respiration-and-fermentation",
@@ -889,8 +889,8 @@
         "rule_application": 6
       },
       "recent_primary_secondary_count": 16,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 9 \u2014 Cellular Respiration and Fermentation"
     },
@@ -1590,7 +1590,7 @@
       "title": "Chapter 15 \u2014 The Chromosomal Basis of Inheritance"
     },
     "ch16": {
-      "authored_question_count": 0,
+      "authored_question_count": 20,
       "authored_question_dir": "ch16-the-molecular-basis-of-inheritance/authored-questions",
       "chapter": "ch16",
       "chapter_path": "ch16-the-molecular-basis-of-inheritance",
@@ -1696,8 +1696,8 @@
         "rule_application": 5
       },
       "recent_primary_secondary_count": 7,
-      "remaining_question_count": 20,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 20,
       "title": "Chapter 16 \u2014 The Molecular Basis of Inheritance"
     },
@@ -5517,9 +5517,6 @@
   "next_batches": [
     {
       "chapters": [
-        "ch07",
-        "ch09",
-        "ch16",
         "ch44",
         "ch48",
         "ch17",
@@ -5567,12 +5564,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 400,
+    "authored_question_count": 460,
     "chapter_count": 56,
-    "complete_chapter_count": 16,
+    "complete_chapter_count": 19,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 40,
-    "remaining_question_count": 576,
+    "not_started_chapter_count": 37,
+    "remaining_question_count": 516,
     "target_question_count": 976
   }
 }

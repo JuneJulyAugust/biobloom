@@ -5,25 +5,22 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 ## Summary
 
 - Chapters: 56
-- Complete chapters: 16
+- Complete chapters: 19
 - In-progress chapters: 0
-- Not-started chapters: 40
-- Authored questions: 400
+- Not-started chapters: 37
+- Authored questions: 460
 - Target questions: 976
-- Remaining questions: 576
+- Remaining questions: 516
 
 ## Next Batches
 
-- **standard_demand**: ch07, ch09, ch16, ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
+- **standard_demand**: ch44, ch48, ch17, ch41, ch39, ch38, ch50, ch55, ch53
 - **floor_demand**: ch22, ch34, ch26, ch47, ch12, ch49, ch52, ch03, ch29, ch40, ch11, ch13, ch19, ch25, ch33, ch30, ch37, ch46, ch24, ch32, ch08, ch28, ch01, ch21, ch31, ch02, ch56, ch04
 
 ## Chapter Status
 
 | Chapter | Status | Authored | Target | Remaining | Bucket | Primary + Secondary | Recent |
 | --- | --- | ---: | ---: | ---: | --- | ---: | ---: |
-| ch07 | not_started | 0 | 20 | 20 | standard | 38 | 5 |
-| ch09 | not_started | 0 | 20 | 20 | standard | 37 | 16 |
-| ch16 | not_started | 0 | 20 | 20 | standard | 37 | 7 |
 | ch44 | not_started | 0 | 20 | 20 | standard | 37 | 13 |
 | ch48 | not_started | 0 | 20 | 20 | standard | 35 | 7 |
 | ch17 | not_started | 0 | 20 | 20 | standard | 34 | 10 |
@@ -77,6 +74,9 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 | ch43 | complete | 20 | 20 | 0 | standard | 41 | 21 |
 | ch10 | complete | 20 | 20 | 0 | standard | 39 | 7 |
 | ch36 | complete | 20 | 20 | 0 | standard | 39 | 16 |
+| ch07 | complete | 20 | 20 | 0 | standard | 38 | 5 |
+| ch09 | complete | 20 | 20 | 0 | standard | 37 | 16 |
+| ch16 | complete | 20 | 20 | 0 | standard | 37 | 7 |
 
 ## Concept Targets
 
@@ -397,6 +397,18 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Demand bucket: standard
 - Authored directory: `ch06-a-tour-of-the-cell/authored-questions`
 
+### ch07 - Chapter 7 — Membrane Structure and Function
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch07-membrane-structure-and-function/authored-questions`
+
+### ch09 - Chapter 9 — Cellular Respiration and Fermentation
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch09-cellular-respiration-and-fermentation/authored-questions`
+
 ### ch10 - Chapter 10 — Photosynthesis
 
 - Authored: 20 / 20
@@ -414,6 +426,12 @@ Source of truth: `wiki/usabo-open-exam/pillar4-chapter-demand.json`.
 - Authored: 30 / 30
 - Demand bucket: high
 - Authored directory: `ch15-the-chromosomal-basis-of-inheritance/authored-questions`
+
+### ch16 - Chapter 16 — The Molecular Basis of Inheritance
+
+- Authored: 20 / 20
+- Demand bucket: standard
+- Authored directory: `ch16-the-molecular-basis-of-inheritance/authored-questions`
 
 ### ch18 - Chapter 18 — Regulation of Gene Expression
 
