@@ -56,6 +56,27 @@ describe('Markdown study content loader', () => {
     expect(content.questions.filter((question) => question.chapterId === 'ch15')).toHaveLength(6)
   })
 
+  it('can discover and load authored questions from all Campbell chapters for full testing', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({ chapterIds: 'all' })
+    const authoredQuestionCount = content.chapters.reduce(
+      (count, chapter) => count + chapter.authoredQuestions.length,
+      0,
+    )
+
+    expect(content.chapters).toHaveLength(56)
+    expect(content.chapters.map((chapter) => chapter.id).slice(0, 3)).toEqual([
+      'ch01',
+      'ch02',
+      'ch03',
+    ])
+    expect(content.chapters.at(-1)?.id).toBe('ch56')
+    expect(authoredQuestionCount).toBe(976)
+    expect(content.questions.find((question) => question.id === 'ch56-AQ001')).toBeDefined()
+  })
+
   it('keeps data tables in the prompt instead of parsing them as choices', async () => {
     const { loadStudyContentFromMarkdown } = await import(
       '../../scripts/lib/study-content-from-markdown.mjs'

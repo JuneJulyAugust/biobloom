@@ -2,7 +2,8 @@
 
 Local prototype for Pillar 5. The default local PostgreSQL import loads all
 chapter 5 questions plus a six-question chapter 15 slice so long-chapter
-navigation and short wrong-question review are both easy to test.
+navigation and short wrong-question review are both easy to test. A separate
+full profile loads all discovered chapter content for full application testing.
 
 ## Start Locally
 
@@ -19,12 +20,20 @@ Open:
 http://localhost:3000
 ```
 
-If port `3000` is busy, Next.js will print the port it chose.
+The dev server binds to `0.0.0.0`, so it is also reachable from another device
+on the same network at `http://<your-mac-ip>:3000`. If port `3000` is busy,
+Next.js will print the port it chose.
 
-To run against local PostgreSQL after import:
+To run against the lightweight local PostgreSQL database after import:
 
 ```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run dev:db
+npm run dev:db:light
+```
+
+To run against the full local PostgreSQL database after import:
+
+```bash
+npm run dev:db:full
 ```
 
 ## Useful Commands
@@ -35,12 +44,16 @@ npm run e2e
 npm run lint
 npm run build
 npm run dev:db
+npm run dev:db:light
+npm run dev:db:full
 npm run sync:mock-data
 BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
+npm run db:bootstrap:light
+npm run db:bootstrap:full
 ```
 
 ## Local PostgreSQL
@@ -51,21 +64,31 @@ Install PostgreSQL on macOS with Homebrew:
 brew install postgresql@16
 brew services start postgresql@16
 createdb biobloom_dev
+createdb biobloom_dev_light
+createdb biobloom_dev_full
 ```
 
-Apply the schema and import the default local testing set:
+Apply the schema and import the default local testing set into the legacy
+end-to-end test database:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
 ```
 
-To import every currently supported chapter and question instead:
+Create the lightweight frontend-interaction database:
 
 ```bash
-DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_CHAPTER_IDS=all BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER=all npm run db:import
+npm run db:bootstrap:light
 ```
 
-To override per-chapter limits, pass comma-separated `chapter:limit` pairs:
+Create the full application-testing database:
+
+```bash
+npm run db:bootstrap:full
+```
+
+The profile commands are wrappers around the same importer. To override
+chapters or per-chapter limits, pass explicit environment variables:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
@@ -162,6 +185,8 @@ Markdown. The local mock app still uses a small chapter 5 slice for fast
 component tests. The local PostgreSQL import uses a larger test set.
 
 - Default PostgreSQL import: all chapter 5 questions and chapter 15 questions `ch15-AQ001` through `ch15-AQ006`.
+- Light profile database: same as the default PostgreSQL import, stored in `biobloom_dev_light`.
+- Full profile database: all 56 Campbell chapters, 976 authored questions, and 1,074 practice-ready primary-chapter USABO questions, for 2,050 imported questions total.
 - Default mock slice: Chapter 5 authored questions `ch05-AQ001` through `ch05-AQ006`.
 - Full generated fixture set: Chapter 5 and Chapter 15 authored plus primary-chapter USABO questions.
 
@@ -169,6 +194,11 @@ Run `npm run sync:mock-data` after changing source Markdown. The script regenera
 `src/lib/study/generated-question-fixtures.ts` from authored-question Markdown and
 USABO question Markdown. The app renders Markdown tables, figures, and math-ready
 notation through the shared Markdown renderer.
+
+The full profile excludes official questions whose answer keys are marked
+`disregarded`, `missing`, or `or_answer`. The current grading model supports one
+accepted answer set per question; those official records need a separate answer
+model before they can become student-facing practice questions.
 
 ## Design Notes
 
@@ -179,6 +209,8 @@ notation through the shared Markdown renderer.
 - Phase 3 deployment plan: `../docs/superpowers/plans/2026-05-29-pillar5-phase3-vercel-supabase-deployment.md`
 - Deployment runbook: `DEPLOYMENT.md`
 - Deployment environment variable example: `env.deployment.example`
+- Full import profiles design: `../docs/superpowers/specs/2026-05-29-full-question-import-profiles-design.md`
+- Full import profiles plan: `../docs/superpowers/plans/2026-05-29-full-question-import-profiles.md`
 
 ## Local Dev Notes
 

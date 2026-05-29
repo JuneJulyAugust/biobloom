@@ -94,7 +94,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 1,
     isCorrect: false,
-    selectedChoiceIds: ['b'],
+    selectedChoiceIds: ['e'],
   })
 
   await page.getByRole('button', { name: /Try again/ }).click()
@@ -109,7 +109,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 2,
     isCorrect: false,
-    selectedChoiceIds: ['c'],
+    selectedChoiceIds: ['a'],
   })
 
   await page.getByRole('button', { name: 'Chapter summary' }).click()
@@ -139,7 +139,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 3,
     isCorrect: false,
-    selectedChoiceIds: ['d'],
+    selectedChoiceIds: ['b'],
   })
 
   await page.getByRole('button', { name: /Try again/ }).click()
@@ -150,7 +150,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
   await expect.poll(() => latestAttemptSummary('ch15-AQ001')).toEqual({
     attempts: 4,
     isCorrect: true,
-    selectedChoiceIds: ['a'],
+    selectedChoiceIds: ['c'],
   })
 })
 

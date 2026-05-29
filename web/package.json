@@ -3,10 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "dev:db": "BIOBLOOM_DATA_SOURCE=postgres next dev",
+    "dev": "next dev -H 0.0.0.0",
+    "dev:db": "BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
+    "dev:db:light": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_light} BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
+    "dev:db:full": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_full} BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -H 0.0.0.0",
     "test": "vitest",
     "e2e": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres next build && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} playwright test",
     "e2e:headed": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres next build && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} playwright test --headed",
@@ -15,7 +17,11 @@
     "deploy:check": "node scripts/deploy/check-deployment.mjs",
     "db:migrate": "node scripts/db/apply-migrations.mjs",
     "db:import": "node scripts/db/import-markdown-study-content.mjs",
+    "db:import:light": "BIOBLOOM_IMPORT_PROFILE=light node scripts/db/import-markdown-study-content.mjs",
+    "db:import:full": "BIOBLOOM_IMPORT_PROFILE=full node scripts/db/import-markdown-study-content.mjs",
     "db:bootstrap": "npm run db:migrate && npm run db:import",
+    "db:bootstrap:light": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_light} npm run db:migrate && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_light} npm run db:import:light",
+    "db:bootstrap:full": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_full} npm run db:migrate && DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_full} npm run db:import:full",
     "db:clear": "node scripts/db/clear-study-data.mjs"
   },
   "dependencies": {

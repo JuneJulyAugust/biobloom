@@ -1,5 +1,6 @@
 import pg from 'pg'
 
+import { resolveImportProfile } from '../lib/import-profile.mjs'
 import { loadStudyContentFromMarkdown } from '../lib/study-content-from-markdown.mjs'
 
 const { Client } = pg
@@ -20,53 +21,6 @@ function databaseUrl() {
   }
 
   return process.env.DATABASE_URL
-}
-
-function chapterIdsFromEnvironment() {
-  const rawValue = process.env.BIOBLOOM_IMPORT_CHAPTER_IDS ?? 'ch05,ch15'
-  if (rawValue === 'all') return undefined
-
-  return rawValue
-    .split(',')
-    .map((chapterId) => chapterId.trim())
-    .filter(Boolean)
-}
-
-function questionLimitFromEnvironment() {
-  const rawValue = process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER ?? 'all'
-  if (rawValue === 'all') return undefined
-
-  const limit = Number(rawValue)
-  if (!Number.isInteger(limit) || limit < 1) {
-    throw new Error('BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER must be a positive integer or all')
-  }
-
-  return limit
-}
-
-function questionLimitByChapterFromEnvironment() {
-  const defaultLimitByChapter =
-    process.env.BIOBLOOM_IMPORT_CHAPTER_IDS || process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER
-      ? ''
-      : 'ch15:6'
-  const rawValue = process.env.BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER ?? defaultLimitByChapter
-  if (!rawValue) return {}
-
-  return Object.fromEntries(
-    rawValue
-      .split(',')
-      .map((item) => item.trim())
-      .filter(Boolean)
-      .map((item) => {
-        const [chapterId, rawLimit] = item.split(':').map((part) => part.trim())
-        const limit = Number(rawLimit)
-        if (!chapterId || !Number.isInteger(limit) || limit < 1) {
-          throw new Error('BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER must look like ch15:6')
-        }
-
-        return [chapterId, limit]
-      }),
-  )
 }
 
 async function insertQuestionChildren(client, question) {
@@ -104,10 +58,11 @@ async function insertQuestionChildren(client, question) {
   }
 }
 
+const importProfile = resolveImportProfile()
 const content = await loadStudyContentFromMarkdown({
-  chapterIds: chapterIdsFromEnvironment(),
-  questionLimitByChapter: questionLimitByChapterFromEnvironment(),
-  questionLimitPerChapter: questionLimitFromEnvironment(),
+  chapterIds: importProfile.chapterIds,
+  questionLimitByChapter: importProfile.questionLimitByChapter,
+  questionLimitPerChapter: importProfile.questionLimitPerChapter,
 })
 const client = new Client({ connectionString: databaseUrl() })
 await client.connect()
@@ -208,6 +163,7 @@ try {
 
   await client.query('commit')
 
+  console.log(`Import profile: ${importProfile.profile}`)
   const counts = await client.query(`
     select chapter_id, count(*)::int as count
     from questions

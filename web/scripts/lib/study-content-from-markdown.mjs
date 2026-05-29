@@ -108,6 +108,28 @@ function optionAnalysisLines(markdown) {
   return analysisLines(section.slice(markerMatch.index + markerMatch[0].length))
 }
 
+function optionChoicesFromAnswerSection(markdown, fallbackNoun) {
+  const choices = []
+  const seenLabels = new Set()
+
+  for (const match of answerSection(markdown).matchAll(/^-\s+\*\*([A-Z])\.?\s*([^*]*)\*\*/gm)) {
+    const label = match[1]
+    if (seenLabels.has(label)) continue
+
+    const explicitText = cleanInlineMarkdown(match[2] ?? '')
+    const text = explicitText || `${fallbackNoun} ${label}`
+    seenLabels.add(label)
+    choices.push({
+      id: label.toLowerCase(),
+      label,
+      text,
+      markdown: text,
+    })
+  }
+
+  return choices
+}
+
 function parseQuestionAnalysis(markdown) {
   return {
     whatYouNeedToKnow: analysisLines(markdownSubsection(markdown, 'What you need to know')),
@@ -136,6 +158,10 @@ function yamlBlock(markdown) {
 
 function scalar(frontMatter, key) {
   return frontMatter.match(new RegExp(`^${escapeRegExp(key)}:\\s*(.+)$`, 'm'))?.[1]?.replace(/^"|"$/g, '').trim() ?? ''
+}
+
+function frontMatterBlock(markdown) {
+  return markdown.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? yamlBlock(markdown)
 }
 
 function conceptsFromFrontMatter(frontMatter, chapterId) {
@@ -181,8 +207,8 @@ function parseChoiceBlock(markdown, filePath, repoRoot) {
     }
 
     const choiceMatch =
-      line.match(/^(?:-\s+\[[ xX]\]\s+)?\*\*([A-Z])\.\*\*\s*(.+)$/) ??
-      line.match(/^([A-Z])\.\s+(.+)$/)
+      line.match(/^(?:-\s+\[[ xX]\]\s+)?\*\*([A-H])\.\*\*\s*(.+)$/) ??
+      line.match(/^([A-H])\.\s+(.+)$/)
 
     if (choiceMatch) {
       if (currentChoice) choices.push(currentChoice)
@@ -348,6 +374,11 @@ function parseAnswerIds(answer) {
   return [...answer.toUpperCase().matchAll(/[A-Z]/g)].map((match) => match[0].toLowerCase())
 }
 
+function hasPracticeReadyOfficialAnswer(frontMatter) {
+  const status = scalar(frontMatter, 'answer_key_status')
+  return status === 'normal' || status === 'multi_answer'
+}
+
 function parseHints(markdown) {
   const hints = markdown
     .split('\n')
@@ -403,8 +434,12 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
   const frontMatter = yamlBlock(markdown)
   const questionId = scalar(frontMatter, 'question_id')
   const officialText = markdownSection(markdown, 'Official Question Text')
-  const parsedQuestion = parseChoiceBlock(officialText, filePath, repoRoot)
   const answerIds = parseAnswerIds(scalar(frontMatter, 'answer_key'))
+  const parsedQuestion = addSyntheticVisualChoices(
+    parseChoiceBlock(officialText, filePath, repoRoot),
+    markdown,
+    answerIds,
+  )
   const answerKeyStatus = scalar(frontMatter, 'answer_key_status')
 
   validateQuestion(filePath, questionId, parsedQuestion, answerIds, repoRoot)
@@ -430,6 +465,23 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
   }
 }
 
+function addSyntheticVisualChoices(parsedQuestion, markdown, answerIds) {
+  const choiceIds = new Set(parsedQuestion.choices.map((choice) => choice.id))
+  const needsSyntheticChoices =
+    parsedQuestion.choices.length < 2 || answerIds.some((answerId) => !choiceIds.has(answerId))
+
+  if (!needsSyntheticChoices) return parsedQuestion
+
+  const noun = /\barrows?\b/i.test(parsedQuestion.prompt) ? 'Arrow' : 'Choice'
+  const choices = optionChoicesFromAnswerSection(markdown, noun)
+  if (choices.length < 2) return parsedQuestion
+
+  return {
+    ...parsedQuestion,
+    choices,
+  }
+}
+
 function validateQuestion(filePath, questionId, parsedQuestion, answerIds, repoRoot) {
   const relativePath = path.relative(repoRoot, filePath)
 
@@ -450,8 +502,8 @@ function validateQuestion(filePath, questionId, parsedQuestion, answerIds, repoR
   }
 }
 
-async function authoredQuestionsForChapter(chapterId, repoRoot) {
-  const chapter = chapterSources[chapterId]
+async function authoredQuestionsForChapter(chapterId, repoRoot, sources) {
+  const chapter = sources[chapterId]
   const directory = path.join(repoRoot, chapter.authoredDirectory)
   const files = (await readdir(directory))
     .filter((file) => /^Q\d+\.md$/.test(file))
@@ -478,7 +530,7 @@ async function officialQuestionsForChapter(chapterId, repoRoot) {
     for (const file of files) {
       const filePath = path.join(yearDirectory, file)
       const frontMatter = yamlBlock(await readFile(filePath, 'utf8'))
-      if (scalar(frontMatter, 'primary_chapter') === chapterId) {
+      if (scalar(frontMatter, 'primary_chapter') === chapterId && hasPracticeReadyOfficialAnswer(frontMatter)) {
         parsedQuestions.push(await parseOfficialQuestion(filePath, chapterId, repoRoot))
       }
     }
@@ -491,28 +543,109 @@ function questionNumber(fileName) {
   return Number(fileName.match(/\d+/)?.[0] ?? 0)
 }
 
+export async function discoverChapterSources(repoRoot = defaultRepoRoot) {
+  const campbellRoot = path.join(repoRoot, 'wiki/campbell-12e')
+  const entries = await readdir(campbellRoot, { withFileTypes: true })
+  const sources = []
+
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue
+
+    const match = entry.name.match(/^ch(\d{2})-/)
+    if (!match) continue
+
+    const chapterId = `ch${match[1]}`
+    const chapterDirectory = path.join(campbellRoot, entry.name)
+    const authoredDirectory = path.join(chapterDirectory, 'authored-questions')
+
+    try {
+      await readdir(authoredDirectory)
+    } catch {
+      continue
+    }
+
+    const indexMarkdown = await readChapterIndexMarkdown(chapterDirectory)
+    sources.push([
+      chapterId,
+      {
+        number: Number(match[1]),
+        title: chapterTitleFromIndex(indexMarkdown, Number(match[1]), entry.name),
+        focus: chapterFocusFromIndex(indexMarkdown),
+        authoredDirectory: path.relative(repoRoot, authoredDirectory),
+      },
+    ])
+  }
+
+  return Object.fromEntries(sources.sort((left, right) => left[1].number - right[1].number))
+}
+
+async function readChapterIndexMarkdown(chapterDirectory) {
+  try {
+    return await readFile(path.join(chapterDirectory, 'index.md'), 'utf8')
+  } catch {
+    return ''
+  }
+}
+
+function chapterTitleFromIndex(markdown, number, fallbackName) {
+  const rawTitle =
+    scalar(frontMatterBlock(markdown), 'title') ||
+    markdown.match(/^#\s+(.+)$/m)?.[1] ||
+    fallbackName.replace(/^ch\d+-/, '').replace(/-/g, ' ')
+  const title = cleanInlineMarkdown(rawTitle)
+    .replace(new RegExp(`^Chapter\\s+${number}\\s+[-\\u2013\\u2014:]\\s*`, 'i'), '')
+    .trim()
+
+  return title || cleanInlineMarkdown(rawTitle)
+}
+
+function chapterFocusFromIndex(markdown) {
+  const body = markdown
+    .replace(/^---\n[\s\S]*?\n---\s*/, '')
+    .replace(/^#\s+.+\n/, '')
+    .split(/\n##\s+/)[0]
+  const firstParagraphText = body
+    .split(/\n{2,}/)
+    .map((paragraph) => paragraph.trim())
+    .find(Boolean)
+
+  return cleanInlineMarkdown(firstParagraphText ?? '')
+}
+
+async function chapterSourcesForOptions(repoRoot, chapterIds) {
+  if (chapterIds === 'all') return discoverChapterSources(repoRoot)
+  if (Array.isArray(chapterIds) && chapterIds.some((chapterId) => !chapterSources[chapterId])) {
+    return { ...chapterSources, ...(await discoverChapterSources(repoRoot)) }
+  }
+
+  return chapterSources
+}
+
 export async function loadStudyContentFromMarkdown(options = {}) {
   const repoRoot = options.repoRoot ?? defaultRepoRoot
-  const chapterIds = options.chapterIds ?? Object.keys(chapterSources)
+  const sources = await chapterSourcesForOptions(repoRoot, options.chapterIds)
+  const chapterIds = options.chapterIds === 'all'
+    ? Object.keys(sources)
+    : options.chapterIds ?? Object.keys(chapterSources)
   const questionLimitPerChapter = options.questionLimitPerChapter
   const questionLimitByChapter = options.questionLimitByChapter ?? {}
   const chapters = []
   const questions = []
 
   for (const chapterId of chapterIds) {
-    const source = chapterSources[chapterId]
+    const source = sources[chapterId]
     if (!source) throw new Error(`Unknown chapter: ${chapterId}`)
     const questionLimit = questionLimitByChapter[chapterId] ?? questionLimitPerChapter
 
-    const authoredQuestions = await authoredQuestionsForChapter(chapterId, repoRoot)
+    const authoredQuestions = await authoredQuestionsForChapter(chapterId, repoRoot, sources)
     const officialQuestions = await officialQuestionsForChapter(chapterId, repoRoot)
     const chapterQuestions = [...authoredQuestions, ...officialQuestions]
       .slice(0, questionLimit)
       .map((question, index) => ({
-      ...question,
-      chapterId,
-      sourceOrder: index + 1,
-    }))
+        ...question,
+        chapterId,
+        sourceOrder: index + 1,
+      }))
     const visibleAuthoredQuestions = chapterQuestions.filter((question) => question.kind === 'authored')
     const visibleOfficialQuestions = chapterQuestions.filter((question) => question.kind === 'official')
 
