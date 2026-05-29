@@ -13,8 +13,10 @@ describe('Markdown study content loader', () => {
     expect(content.chapters.map((chapter) => chapter.id)).toEqual(['ch05', 'ch15'])
     expect(content.questions.filter((question) => question.chapterId === 'ch05')).toHaveLength(67)
     expect(content.questions.filter((question) => question.chapterId === 'ch15')).toHaveLength(69)
-    expect(content.questions.find((question) => question.id === 'ch15-AQ001')?.analysis.whatYouNeedToKnow).toContain(
-      'Fathers pass their X chromosome to daughters, not sons.',
+    expect(
+      content.questions.find((question) => question.id === 'ch15-AQ001')?.analysis.whatYouNeedToKnow,
+    ).toContain(
+      'Broader concept: Inheritance of X-Linked Genes. X-linked genes follow a distinctive pattern because males have only one X. Fathers pass X-linked alleles to all daughters, no sons; mothers pass them to both.',
     )
   })
 
