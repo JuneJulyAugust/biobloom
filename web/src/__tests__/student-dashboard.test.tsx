@@ -108,4 +108,58 @@ describe('student chapter dashboard', () => {
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'ch05-AQ001' })).not.toBeInTheDocument()
   })
+
+  it('distinguishes completed chapters from review-ready chapters', () => {
+    const completedQuestions = chapter15Questions.map((question) =>
+      withLatestAttempt(question, attempt(question.id, true)),
+    )
+    const reviewReadyQuestions = chapter5Questions.map((question, index) =>
+      withLatestAttempt(question, attempt(question.id, index !== 0)),
+    )
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...dashboardChapters[0],
+            progress: {
+              authoredAnswered: reviewReadyQuestions.length,
+              authoredTotal: reviewReadyQuestions.length,
+              officialAnswered: 0,
+              officialTotal: 0,
+              wrongQueueCount: 1,
+            },
+            authoredQuestions: reviewReadyQuestions,
+          },
+          {
+            ...dashboardChapters[1],
+            progress: {
+              authoredAnswered: completedQuestions.length,
+              authoredTotal: completedQuestions.length,
+              officialAnswered: 0,
+              officialTotal: 0,
+              wrongQueueCount: 0,
+            },
+            authoredQuestions: completedQuestions,
+          },
+        ]}
+        studentId="student-demo"
+      />,
+    )
+
+    expect(
+      screen.getByRole('row', {
+        name: /Chapter 5.*3 \/ 3 submitted.*2 correct.*1 wrong.*Review ready/i,
+      }),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByRole('row', {
+        name: /Chapter 15.*2 \/ 2 submitted.*2 correct.*0 wrong.*Complete/i,
+      }),
+    ).toBeInTheDocument()
+    expect(screen.getByRole('progressbar', { name: 'Chapter 15 progress' })).toHaveAttribute(
+      'aria-valuenow',
+      '100',
+    )
+  })
 })

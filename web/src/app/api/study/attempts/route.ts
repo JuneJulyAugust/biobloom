@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     return Response.json({ error: 'PostgreSQL data source is not configured.' }, { status: 503 })
   }
 
-  const body = await request.json()
+  const body = await request.json().catch(() => null)
   if (!isSubmitBody(body)) {
     return Response.json({ error: 'Invalid attempt payload.' }, { status: 400 })
   }

@@ -234,4 +234,43 @@ Second option is correct.
     )
     expect(question?.choices[4].markdown).not.toContain('| A. Isoleucine |')
   })
+
+  it('synthesizes selectable choices for official figure questions whose options live in analysis', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({ chapterIds: ['ch06', 'ch30'] })
+
+    const integrinQuestion = content.questions.find((question) => question.id === '2018-Q01')
+    const plantTreeQuestion = content.questions.find((question) => question.id === '2011-Q48')
+
+    expect(integrinQuestion?.choices.map((choice) => `${choice.label}. ${choice.text}`)).toEqual([
+      'A. Actin',
+      'B. Myosin',
+      'C. Dynein',
+      'D. Kinesin',
+      'E. Cyclin',
+    ])
+    expect(integrinQuestion?.correctChoiceIds).toEqual(['a'])
+    expect(plantTreeQuestion?.choices.map((choice) => choice.text)).toEqual([
+      'Choice A',
+      'Choice B',
+      'Choice C',
+      'Choice D',
+      'Choice E',
+    ])
+    expect(plantTreeQuestion?.correctChoiceIds).toEqual(['d'])
+  })
+
+  it('excludes official questions that are not ready for one-answer student practice', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({ chapterIds: ['ch06', 'ch24', 'ch51'] })
+    const questionIds = content.questions.map((question) => question.id)
+
+    expect(questionIds).not.toContain('2011-Q08')
+    expect(questionIds).not.toContain('2008-Q44')
+    expect(questionIds).not.toContain('2013-Q33')
+  })
 })

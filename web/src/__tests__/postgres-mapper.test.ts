@@ -114,4 +114,92 @@ describe('PostgreSQL study data mapper', () => {
       'ch15/sex-linked-inheritance',
     ])
   })
+
+  it('uses only the demo student latest attempts for progress, timing, and weak concepts', () => {
+    const data = mapPostgresStudyAppData({
+      chapters: [
+        {
+          id: 'ch05',
+          number: 5,
+          title: 'Large Biological Molecules',
+          focus: 'Macromolecules.',
+        },
+      ],
+      questions: [
+        questionRow('ch05-AQ001', 1, ['ch05/protein-structure-levels']),
+        questionRow('ch05-AQ002', 2, ['ch05/nucleic-acids']),
+      ],
+      choices: [],
+      hints: [],
+      analysisSections: [],
+      attempts: [
+        {
+          id: 1,
+          student_id: 'student-demo',
+          question_id: 'ch05-AQ001',
+          selected_choice_ids: ['b'],
+          is_correct: false,
+          submitted_at: '2026-05-29T12:00:00.000Z',
+        },
+        {
+          id: 2,
+          student_id: 'other-student',
+          question_id: 'ch05-AQ002',
+          selected_choice_ids: ['a'],
+          is_correct: false,
+          submitted_at: '2026-05-29T12:05:00.000Z',
+        },
+        {
+          id: 3,
+          student_id: 'student-demo',
+          question_id: 'ch05-AQ001',
+          selected_choice_ids: ['a'],
+          is_correct: true,
+          submitted_at: '2026-05-29T12:00:00.000Z',
+        },
+      ],
+    })
+
+    expect(data.chapters[0].authoredQuestions[0].latestAttempt).toMatchObject({
+      id: 3,
+      attemptNumber: 2,
+      isCorrect: true,
+      selectedChoiceIds: ['a'],
+    })
+    expect(data.chapters[0].authoredQuestions[1].latestAttempt).toBeUndefined()
+    expect(data.chapters[0].progress).toMatchObject({
+      authoredAnswered: 1,
+      authoredTotal: 2,
+      wrongQueueCount: 0,
+    })
+    expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
+      activeSeconds: 0,
+      answered: 1,
+      completedAt: undefined,
+      firstSubmittedAt: '2026-05-29T12:00:00.000Z',
+      latestSubmittedAt: '2026-05-29T12:00:00.000Z',
+      total: 2,
+      wrongQueueCount: 0,
+    })
+    expect(data.parentProgress.students[0].weakConcepts).toEqual([])
+  })
 })
+
+function questionRow(id: string, sourceOrder: number, conceptIds: string[]) {
+  return {
+    id,
+    chapter_id: 'ch05',
+    kind: 'authored',
+    source_order: sourceOrder,
+    title: id,
+    prompt: 'Prompt',
+    prompt_markdown: 'Prompt',
+    difficulty: 'foundation',
+    correct_choice_ids: ['a'],
+    concept_ids: conceptIds,
+    explanation_plain_words: '',
+    explanation_core_rule: '',
+    explanation_answer: '',
+    read_more: conceptIds,
+  }
+}

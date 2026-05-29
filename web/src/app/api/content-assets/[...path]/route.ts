@@ -9,16 +9,17 @@ export async function GET(
 ) {
   const params = await context.params
   const requestedPath = params.path.join('/')
+  const allowedRoot = allowedAssetRoots.find((root) => requestedPath.startsWith(`${root}/`))
 
-  if (!allowedAssetRoots.some((root) => requestedPath.startsWith(`${root}/`))) {
+  if (!allowedRoot) {
     return new Response('Not found', { status: 404 })
   }
 
-  const repoRoot = path.resolve(process.cwd(), '..')
-  const assetPath = path.resolve(repoRoot, requestedPath)
-  const relativePath = path.relative(repoRoot, assetPath)
+  const relativeAssetPath = requestedPath.slice(allowedRoot.length + 1)
+  const assetRoot = path.resolve(process.cwd(), '..', allowedRoot)
+  const assetPath = path.resolve(assetRoot, relativeAssetPath)
 
-  if (relativePath.startsWith('..') || path.isAbsolute(relativePath)) {
+  if (!isInsidePath(assetPath, assetRoot)) {
     return new Response('Not found', { status: 404 })
   }
 
@@ -33,6 +34,16 @@ export async function GET(
   } catch {
     return new Response('Not found', { status: 404 })
   }
+}
+
+function isInsidePath(filePath: string, rootPath: string) {
+  const relativePath = path.relative(rootPath, filePath)
+  return (
+    relativePath !== '' &&
+    relativePath !== '..' &&
+    !relativePath.startsWith(`..${path.sep}`) &&
+    !path.isAbsolute(relativePath)
+  )
 }
 
 function contentTypeForPath(filePath: string) {

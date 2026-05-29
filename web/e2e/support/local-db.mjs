@@ -17,8 +17,8 @@ export function clearDatabase() {
   runNpmScript('db:clear')
 }
 
-export function importContent() {
-  runNpmScript('db:import')
+export function importContent(script = 'db:import') {
+  runNpmScript(script)
 }
 
 export function runNpmScript(script) {
