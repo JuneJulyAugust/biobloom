@@ -2448,7 +2448,7 @@
       "title": "Chapter 24 - The Origin of Species"
     },
     "ch25": {
-      "authored_question_count": 0,
+      "authored_question_count": 12,
       "authored_question_dir": "ch25-the-history-of-life-on-earth/authored-questions",
       "chapter": "ch25",
       "chapter_path": "ch25-the-history-of-life-on-earth",
@@ -2527,8 +2527,8 @@
         "rule_application": 3
       },
       "recent_primary_secondary_count": 2,
-      "remaining_question_count": 12,
-      "status": "not_started",
+      "remaining_question_count": 0,
+      "status": "complete",
       "target_question_count": 12,
       "title": "Chapter 25 - The History of Life on Earth"
     },
@@ -5518,7 +5518,6 @@
     {
       "chapters": [
         "ch19",
-        "ch25",
         "ch33",
         "ch30",
         "ch37",
@@ -5537,12 +5536,12 @@
     }
   ],
   "summary": {
-    "authored_question_count": 796,
+    "authored_question_count": 808,
     "chapter_count": 56,
-    "complete_chapter_count": 41,
+    "complete_chapter_count": 42,
     "in_progress_chapter_count": 0,
-    "not_started_chapter_count": 15,
-    "remaining_question_count": 180,
+    "not_started_chapter_count": 14,
+    "remaining_question_count": 168,
     "target_question_count": 976
   }
 }
