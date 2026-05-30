@@ -1,86 +1,96 @@
 # BioBloom
 
+[![Vercel Preview](https://img.shields.io/badge/vercel-preview%20passing-000000?logo=vercel&logoColor=white)](https://vercel.com/fang-xu-s-projects/biobloom/4ShyuXLH9NFgKLXLW7kup5RqmdHE)
 [![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
-[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)](web/vitest.config.ts)
 [![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml)
+[![Release](https://img.shields.io/badge/release-v1.0.0-2f855a)](web/CHANGELOG.md)
 
-BioBloom is a private, web-based learning system for Cindy's USABO Open Exam preparation while she studies *Campbell Biology, 12th Edition*.
+BioBloom is a private biology practice companion for building real USABO-style
+reasoning, one concept at a time.
 
-The goal is not to generate random quizzes. The goal is to build an AI-assisted question pipeline and an adaptive practice system that can:
+It is not a random quiz pile. BioBloom is designed to help a student study
+Campbell Biology, practice competition-style questions, recover from mistakes,
+and come back stronger through targeted review.
 
-- generate high-quality multiple-choice practice
-- provide layered hints and clear explanations
-- diagnose wrong answers by misconception
-- surface targeted follow-up questions
-- support spaced review for weaker concepts
+## Open BioBloom
 
-## Project Direction
+| Site | Link | Purpose |
+|---|---|---|
+| Production | [biobloom-usbo.vercel.app](https://biobloom-usbo.vercel.app/) | Stable student-facing release |
+| Dev Preview | [biobloom-dev.vercel.app](https://biobloom-dev.vercel.app/) | Test new content, imports, and reset flows |
+| Release Log | [web/CHANGELOG.md](web/CHANGELOG.md) | What changed and why it matters |
+| Deployment Guide | [web/DEPLOYMENT.md](web/DEPLOYMENT.md) | How dev, production, Supabase, and Vercel fit together |
 
-The proposal frames the system as a loop:
+Both hosted sites are password-gated for the pilot.
 
-```text
-Campbell study progress
-  -> concept understanding
-  -> USABO-style practice questions
-  -> answers and feedback
-  -> misconception diagnosis
-  -> targeted repair questions
-  -> spaced review
-```
+## Why It Exists
 
-The main risk is question quality. The system should optimize for correctness, clarity, and USABO-style reasoning before it scales to a large question bank.
+Biology competition prep is not just memorizing more facts. Students need to
+notice patterns, reason from mechanisms, interpret experiments, and repair weak
+spots before they become habits.
 
-## Learning Model
-
-For each chapter, the system should support a mixed set of questions, usually around 60 to 80 total:
-
-- core-understanding questions
-- application and reasoning questions
-- data, graph, or experiment interpretation
-- quantitative questions where appropriate
-- misconception-targeted questions
-
-The mix should vary by topic. Genetics, for example, should lean harder on calculations and data interpretation than ecology.
-
-## Content Pipeline
-
-The intended content flow is:
+BioBloom supports that loop:
 
 ```text
-chapter notes
-  -> concept cards
-  -> question blueprints
-  -> candidate questions
-  -> validation
-  -> accepted question bank
+study a concept
+practice an exam-style question
+get guided help when wrong
+identify the misconception
+review the repaired idea later
 ```
 
-This project should generate structured, original content instead of copying official exams or textbook text.
+The product goal is simple: make steady biology study feel more directed, more
+honest, and more encouraging.
 
-## Quality Requirements
+## What BioBloom Does
 
-Each question should eventually carry metadata such as:
+- Presents focused USABO-style multiple-choice practice.
+- Uses layered hints instead of immediately giving away the answer.
+- Tracks attempts so progress becomes visible.
+- Separates the student workspace, parent progress view, and dev-only admin
+  reset tools.
+- Supports a small dev dataset for testing and a full production import for real
+  study.
 
-- chapter
-- concept
-- skill being tested
-- difficulty
-- reasoning type
-- misconception tags
-- hint ladder
-- source basis
+## BioBloom Log
 
-That metadata is what makes adaptive review and wrong-answer diagnosis useful.
+### v1.0.0 Release Candidate
 
-## Repository Notes
+Status: release PR open, dev preview deployment passing.
 
-- `docs/proposal.md` captures the product direction and constraints.
-- Raw source documents such as PDF and Word files should be stored with Git LFS.
-- The web app implementation has not started yet; this repository is being set up with the initial project scaffold.
+- Shipped the hosted deployment path on one Vercel project.
+- Connected Vercel Preview to the dev Supabase database and Vercel Production to
+  the production Supabase database.
+- Added the dev preview site and production site links.
+- Pinned Vercel to the Next.js framework preset so deployments use the correct
+  framework output.
+- Documented the GitFlow release path: release PR to `dev`, merge `dev` into
+  `main`, then tag the released `main` commit.
 
-## Next Steps
+Current deployment signal:
+[JuneJulyAugust/biobloom#8](https://github.com/JuneJulyAugust/biobloom/pull/8)
+reports `Vercel` as passing with "Deployment has completed."
 
-- define the technical design in `docs/design.md`
-- choose the web stack
-- model concepts, blueprints, and question metadata
-- implement the practice flow and review loop
+## For Builders
+
+Most app work happens in [web/](web/).
+
+```bash
+cd web
+npm install
+npm test -- --run
+npm run lint
+BIOBLOOM_SITE_PASSWORD=local-test npm run build
+```
+
+Release flow:
+
+```text
+feature or release branch -> PR to dev -> smoke test dev -> merge dev to main -> tag main
+```
+
+Content and operations references:
+
+- [Deployment runbook](web/DEPLOYMENT.md)
+- [Release changelog](web/CHANGELOG.md)
+- [Original product proposal](docs/proposal.md)
