@@ -71,6 +71,7 @@ export function AppShell({
 
   function handleSignOut() {
     clearLocalSessionId()
+    window.history.replaceState(null, '', '/')
     router.replace('/', { scroll: false })
   }
 
