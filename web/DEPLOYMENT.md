@@ -40,6 +40,10 @@ Store these in a password manager. Never commit them.
 | `PROD_DATABASE_URL` | Prod shell commands and Vercel Production env |
 | Optional deploy hook URLs | Password manager only |
 
+Important: `DEV_DATABASE_URL` and `PROD_DATABASE_URL` are local shell variable
+names only. In Vercel, the runtime key is always `DATABASE_URL`; it just has a
+different value per environment target.
+
 Database password tip: avoid `@`, `/`, `:`, `?`, and `#` to keep connection
 URLs simple.
 
@@ -70,6 +74,33 @@ PROD_DATABASE_URL='postgresql://postgres.<project-ref>:<password>@<pooler-host>:
 `uselibpqcompat=true` keeps `node-postgres` from treating `sslmode=require` as
 stricter certificate verification, which can fail against the Supabase pooler
 with `SELF_SIGNED_CERT_IN_CHAIN`.
+
+## Vercel Environment Variable Layout
+
+Configure one runtime key, `DATABASE_URL`, with environment-specific values:
+
+| Key | Vercel environment | Branch | Value |
+|---|---|---|---|
+| `DATABASE_URL` | Preview | all Preview branches, or custom branch `dev` | `<DEV_DATABASE_URL>` |
+| `DATABASE_URL` | Production | `main` | `<PROD_DATABASE_URL>` |
+| `BIOBLOOM_DATA_SOURCE` | Preview and Production | all | `postgres` |
+| `BIOBLOOM_SITE_PASSWORD` | Preview and Production | all | `<SITE_PASSWORD>` |
+| `BIOBLOOM_ENABLE_ADMIN_RESET` | Preview | same target as dev preview | `true` |
+
+Vercel allows the same key name in different environment targets. It does not
+allow adding a duplicate key to the exact same target. If you see:
+
+```text
+A variable with the name `DATABASE_URL` already exists for the target preview on branch undefined
+```
+
+then `DATABASE_URL` already exists for generic Preview. Edit that existing
+Preview variable, or delete it and recreate it. Do not add another generic
+Preview `DATABASE_URL`.
+
+If you want a dev-only Preview override, choose **Select a Custom Preview
+Branch** and select `dev`. Branch-specific Preview variables override the generic
+Preview value with the same name.
 
 ## 2. Create Dev Branch
 
@@ -157,7 +188,7 @@ Use Preview as the dev hosted environment.
    the tradeoff: non-`main` feature branches may also deploy as Preview and use
    Preview environment variables.
 7. Go to Project Settings -> Environment Variables.
-8. Add these variables scoped to Preview:
+8. Add these variables scoped to Preview.
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -165,6 +196,11 @@ DATABASE_URL=<DEV_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
+
+If `DATABASE_URL` already exists for Preview, open the existing row's menu and
+edit it instead of adding another one. The duplicate error means you are trying
+to create a second `DATABASE_URL` for the same Preview target. For a dev-only
+override, choose **Select a Custom Preview Branch** and select `dev`.
 
 9. Redeploy the dev preview after saving environment variables.
 
@@ -230,6 +266,10 @@ BIOBLOOM_DATA_SOURCE=postgres
 DATABASE_URL=<PROD_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 ```
+
+If Vercel warns that `DATABASE_URL` already exists, check the environment picker.
+You are probably still targeting Preview. Production needs its own
+`DATABASE_URL=<PROD_DATABASE_URL>` value.
 
 Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in Production.
 
@@ -321,6 +361,8 @@ psql 'TARGET_URL' < biobloom-prod-backup.sql
 | `npm` cannot find `package.json` | Run app commands from `web/` |
 | Shell says part of the URL is a command | Quote the database URL; `&` is shell syntax |
 | `SELF_SIGNED_CERT_IN_CHAIN` | Database URL includes `sslmode=require&uselibpqcompat=true` |
+| Duplicate `DATABASE_URL` for target Preview on branch `undefined` | Edit the existing generic Preview `DATABASE_URL`, or select custom branch `dev` |
+| Need production database URL but `DATABASE_URL` already exists | Add or edit `DATABASE_URL` scoped to Production, not Preview |
 | Dev site does not deploy after pushing `dev` | Preview Branch Tracking is disabled; click the dev deploy hook or enable Preview Branch Tracking |
 | Feature branch deploys use the dev database | Expected if Preview Branch Tracking is enabled; Preview env vars apply to preview deployments |
 | Dev site deploy log says `Branch: main` | You deployed Production or the dev domain is assigned to the wrong branch/environment |
