@@ -17,6 +17,8 @@
 - Set the web package release version to `1.0.0`.
 - Documented `DATABASE_URL` scoping across Vercel Preview and Production
   environments while keeping separate Supabase databases.
+- Documented the GitFlow release path: release PR to `dev`, merge `dev` to
+  `main`, then tag the released `main` commit.
 
 ### Fixed
 
