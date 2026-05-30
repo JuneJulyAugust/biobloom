@@ -228,45 +228,78 @@ DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY
 `BIOBLOOM_IMPORT_PROFILE` may be `light` or `full`. The explicit npm scripts set
 that for you.
 
-## Deploy A Light Version
+## Supabase Hosted Database URLs
+
+For Supabase, use the transaction pooler connection string and append
+`sslmode=require&uselibpqcompat=true`. The compatibility flag keeps
+`node-postgres` from treating `sslmode=require` as stricter certificate
+verification, which can fail against the Supabase pooler certificate chain.
+
+Save URLs in a password manager, not in source files:
+
+```bash
+DEV_DATABASE_URL='postgresql://postgres.<project-ref>:<password>@<pooler-host>:6543/postgres?sslmode=require&uselibpqcompat=true'
+PROD_DATABASE_URL='postgresql://postgres.<project-ref>:<password>@<pooler-host>:6543/postgres?sslmode=require&uselibpqcompat=true'
+```
+
+All hosted bootstrap commands still run from `web/`:
+
+```bash
+cd web
+```
+
+## Deploy Dev Light Version
 
 Use a light hosted deployment for private pilot testing, fast preview
-validation, or a conservative production dataset.
+validation, or resettable dev data.
 
 1. Create or choose a hosted PostgreSQL database.
-2. Run migrations and import the light profile:
+2. Set `DEV_DATABASE_URL` to the Supabase pooler URL above.
+3. Run migrations and import the default light profile:
 
 ```bash
-DATABASE_URL='HOSTED_DATABASE_URL_HERE' npm run db:bootstrap:light
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap
 ```
 
-3. Verify the hosted database before pointing the app at it:
+Expected import output includes Chapter 5 and a Chapter 15 sample:
+
+```text
+Import profile: light
+chapter_id  count
+ch05        67
+ch15        6
+```
+
+4. Verify the hosted database before pointing the app at it:
 
 ```bash
-DATABASE_URL='HOSTED_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
+DATABASE_URL="$DEV_DATABASE_URL" \
+  BIOBLOOM_DATA_SOURCE=postgres \
+  BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' \
+  npm run deploy:check
 ```
 
-4. Configure the hosting environment:
+5. Configure the hosting environment:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
-DATABASE_URL=HOSTED_DATABASE_URL_HERE
+DATABASE_URL=<DEV_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=SITE_PASSWORD_HERE
 ```
 
-5. For a dev/staging deployment only, optionally add:
+6. For dev/staging, add:
 
 ```text
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
 
-6. Build command:
+7. Build command:
 
 ```bash
 npm run build
 ```
 
-7. Start command for a self-hosted Node server:
+8. Start command for a self-hosted Node server:
 
 ```bash
 npm run start
@@ -276,40 +309,48 @@ On Vercel, set the project root directory to `web`, install command to
 `npm install`, and build command to `npm run build`. Leave
 `BIOBLOOM_ENABLE_ADMIN_RESET` unset for production.
 
-## Deploy A Full Version
+## Deploy Production Full Version
 
 Use a full hosted deployment when the database should contain all supported
 chapters and imported study guides.
 
 1. Create or choose a hosted PostgreSQL database separate from any light/pilot
    database.
-2. Run migrations and import the full profile:
+2. Set `PROD_DATABASE_URL` to the Supabase pooler URL above.
+3. Run migrations and import the full profile:
 
 ```bash
-DATABASE_URL='HOSTED_FULL_DATABASE_URL_HERE' npm run db:bootstrap:full
+DATABASE_URL="$PROD_DATABASE_URL" \
+  BIOBLOOM_IMPORT_PROFILE=full \
+  npm run db:bootstrap
 ```
 
-3. Verify the hosted full database:
+4. Verify the hosted full database:
 
 ```bash
-DATABASE_URL='HOSTED_FULL_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
+DATABASE_URL="$PROD_DATABASE_URL" \
+  BIOBLOOM_DATA_SOURCE=postgres \
+  BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' \
+  npm run deploy:check
 ```
 
-4. Configure the hosting environment:
+5. Configure the hosting environment:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
-DATABASE_URL=HOSTED_FULL_DATABASE_URL_HERE
+DATABASE_URL=<PROD_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=SITE_PASSWORD_HERE
 ```
 
-5. For a dev/staging deployment only, optionally add:
+6. For a dev/staging deployment only, optionally add:
 
 ```text
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
 
-6. Build and deploy with the same Next.js settings as the light version:
+Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in production.
+
+7. Build and deploy with the same Next.js settings as the light version:
 
 ```bash
 npm run build

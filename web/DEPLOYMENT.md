@@ -1,248 +1,138 @@
-# BioBloom Deployment Runbook
+# BioBloom Deployment
 
-This runbook is for the first private hosted pilot of the BioBloom web app.
-
-Target setup:
-
-- Production site for Cindy: stable, private, no destructive admin reset.
-- Dev site for Fang: private testing site, separate database, admin reset enabled.
-
-The first hosted deployment uses Vercel Hobby for the Next.js app and Supabase
-Free for PostgreSQL. The app remains platform-agnostic: any host that can run
-Next.js plus PostgreSQL can use the same migrations, import scripts, and
-environment variables.
-
-## Why Two Apps and Two Databases
-
-Use two Vercel projects and two Supabase projects.
+Use two Vercel projects and two Supabase databases:
 
 ```text
-Production:
-  Vercel project  biobloom-study-prod
-  Git branch      main
-  Supabase        biobloom-prod
-  Admin reset     disabled
-
-Dev:
-  Vercel project  biobloom-study-dev
-  Git branch      dev
-  Supabase        biobloom-dev
-  Admin reset     enabled
+dev  branch -> biobloom-study-dev  -> biobloom-dev
+main branch -> biobloom-study-prod -> biobloom-prod
 ```
 
-This keeps Cindy's production attempts safe while Fang tests imports, UI changes,
-and resets in dev.
+Finish dev end-to-end before starting production. Dev uses the light import
+profile for fast testing. Production uses the full import profile.
 
-Official docs checked May 29, 2026:
+## Quick Checklist
 
-- Vercel Git deployments and production branches:
-  https://vercel.com/docs/git
-- Vercel monorepo root directory setting:
-  https://vercel.com/docs/monorepos
-- Vercel Hobby plan:
-  https://vercel.com/docs/plans
-- Vercel Deployment Protection:
-  https://vercel.com/docs/deployment-protection
-- Vercel environment variables:
-  https://vercel.com/docs/environment-variables
-- Supabase Free project count:
-  https://supabase.com/docs/guides/platform/billing-on-supabase
-- Supabase PostgreSQL connection modes:
-  https://supabase.com/docs/guides/database/connecting-to-postgres
+```text
+[ ] 1. Shared prep: accounts, site password, local commands from web/
+[ ] 2. Create and push dev branch from current main
+[ ] 3. Bootstrap dev database with light import
+[ ] 4. Create dev Vercel project
+[ ] 5. Smoke test dev
+[ ] 6. Bootstrap production database with full import
+[ ] 7. Create production Vercel project
+[ ] 8. Smoke test production
+[ ] 9. Optional: create deploy-hook buttons
+```
 
-Important: Vercel Hobby can protect preview/deployment URLs with Vercel
-Authentication, but the production domain remains public. BioBloom therefore uses
-its own `BIOBLOOM_SITE_PASSWORD` gate for the pilot.
+## Secrets
 
-## What Is Already Implemented
+Store these in a password manager. Never commit them.
 
-- `npm run db:bootstrap`: applies migrations and imports Markdown study content.
-- `npm run deploy:check`: verifies deploy environment variables, schema, and
-  imported study content.
-- Site password gate:
-  - disabled for ordinary local development,
-  - enabled when `BIOBLOOM_SITE_PASSWORD` is set,
-  - fails closed on Vercel/PostgreSQL if `BIOBLOOM_SITE_PASSWORD` is missing.
-- Admin reset gate:
-  - `/api/admin/reset` works only when `BIOBLOOM_ENABLE_ADMIN_RESET=true`.
+| Secret | Where it goes |
+|---|---|
+| `SITE_PASSWORD` | Vercel env `BIOBLOOM_SITE_PASSWORD` for both projects |
+| `DEV_DATABASE_URL` | Dev shell commands and dev Vercel env |
+| `PROD_DATABASE_URL` | Prod shell commands and prod Vercel env |
+| Optional deploy hook URLs | Password manager only |
 
-## Before You Start
+Database password tip: avoid `@`, `/`, `:`, `?`, and `#` to keep connection
+URLs simple.
 
-You need:
+## 1. Shared Prep
 
-- Access to the GitHub repository.
-- A Vercel account.
-- A Supabase account.
-- Node.js and npm on your Mac.
-- PostgreSQL client tools are useful but not required for the app scripts.
-
-From the repository:
+All local app commands run from `web/`:
 
 ```bash
 cd web
-npm install
-npm test -- --run
-BIOBLOOM_SITE_PASSWORD=local-test npm run build
 ```
 
-If those pass, the code is locally ready for hosted setup.
+Create or confirm accounts:
 
-## Choose Passwords
+1. GitHub account has access to the BioBloom repository.
+2. Vercel account can import GitHub repositories.
+3. Supabase account can create projects.
+4. Choose one `SITE_PASSWORD` for the private app gate.
 
-Prepare three secrets and store them in a password manager:
+Supabase transaction pooler URLs need one extra query parameter for
+`node-postgres`. Quote the whole URL in shell commands because `&` has special
+meaning:
 
-- `BIOBLOOM_SITE_PASSWORD`: shared private site password for Fang and Cindy.
-- Supabase `biobloom-prod` database password.
-- Supabase `biobloom-dev` database password.
+```bash
+DEV_DATABASE_URL='postgresql://postgres.<project-ref>:<password>@<pooler-host>:6543/postgres?sslmode=require&uselibpqcompat=true'
+PROD_DATABASE_URL='postgresql://postgres.<project-ref>:<password>@<pooler-host>:6543/postgres?sslmode=require&uselibpqcompat=true'
+```
 
-For the database passwords, avoid characters that make connection URLs annoying
-for the first deployment, such as `@`, `/`, `:`, `?`, and `#`. A long random
-letters-and-numbers password is easiest. If you do use special characters, URL
-encode them before placing them inside `DATABASE_URL`.
+`uselibpqcompat=true` keeps `node-postgres` from treating `sslmode=require` as
+stricter certificate verification, which can fail against the Supabase pooler
+with `SELF_SIGNED_CERT_IN_CHAIN`.
 
-## Create Supabase Projects
+## 2. Create Dev Branch
 
-Supabase Free currently grants two free projects across organizations where you
-are an owner or administrator, which fits this pilot: one production project and
-one dev project.
+The dev Vercel project needs a real `dev` branch on GitHub.
 
-1. Go to https://supabase.com.
-2. Sign up or sign in. GitHub sign-in is convenient.
-3. Open the Supabase Dashboard.
-4. Create a new project:
-   - Project name: `biobloom-prod`
-   - Region: choose the closest US region available to you.
-   - Database password: use the production password from your password manager.
-5. Wait until the project finishes provisioning.
-6. Create a second project:
-   - Project name: `biobloom-dev`
-   - Region: use the same region as production.
-   - Database password: use the dev password from your password manager.
-7. Keep both project dashboard tabs open.
+If local `main` is already up to date, create and push `dev` from the repository
+root without switching away from your current branch:
 
-## Get Supabase Connection Strings
+```bash
+git branch dev main
+git push -u origin dev
+```
 
-Do this once for `biobloom-prod` and once for `biobloom-dev`.
+If `dev` already exists locally, do not recreate it. Push it instead:
 
-1. In the Supabase project dashboard, click `Connect`.
-2. Choose the PostgreSQL connection string option.
-3. For Vercel runtime traffic, use the `Transaction pooler` connection string.
-   Supabase documents transaction pooler mode as the fit for serverless or edge
-   functions with many transient connections.
-4. Replace `[YOUR-PASSWORD]` with the database password for that project.
-5. Add SSL if it is not already included:
+```bash
+git push -u origin dev
+```
+
+## 3. Bootstrap Dev Database
+
+Create Supabase project `biobloom-dev`, then copy its transaction pooler URL into
+`DEV_DATABASE_URL` using the quoted format from step 1.
+
+Run migrations and import the default light profile:
+
+```bash
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap
+```
+
+Expected import output includes Chapter 5 and a Chapter 15 sample:
 
 ```text
-?sslmode=require
+Import profile: light
+chapter_id  count
+ch05        67
+ch15        6
 ```
 
-If the URL already has query parameters, append:
-
-```text
-&sslmode=require
-```
-
-Save the final URLs temporarily in your password manager notes:
-
-```text
-PROD_DATABASE_URL=postgres://...
-DEV_DATABASE_URL=postgres://...
-```
-
-Do not commit these values.
-
-## Bootstrap the Dev Database
-
-From `web/` on your Mac:
+Verify dev database readiness:
 
 ```bash
-DATABASE_URL='DEV_DATABASE_URL_HERE' npm run db:bootstrap
+DATABASE_URL="$DEV_DATABASE_URL" \
+  BIOBLOOM_DATA_SOURCE=postgres \
+  BIOBLOOM_SITE_PASSWORD="$SITE_PASSWORD" \
+  npm run deploy:check
 ```
 
-The default import is intentionally useful for testing:
+## 4. Create Dev Vercel Project
 
-- all Chapter 5 questions,
-- six Chapter 15 questions.
+Use the current Vercel New Project flow:
 
-Verify dev:
+1. Open Vercel -> **New Project**.
+2. Under **Import Git Repository**, click **Continue with GitHub**.
+3. If prompted, authorize Vercel for the GitHub account or organization that owns BioBloom.
+4. Find the BioBloom repository and click **Import**.
+5. Configure the project:
 
-```bash
-DATABASE_URL='DEV_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
-```
+| Setting | Value |
+|---|---|
+| Project name | `biobloom-study-dev` |
+| Framework Preset | Next.js |
+| Root directory | `web` |
+| Build command | `npm run build` |
+| Install command | `npm install` |
+| Output Directory | leave empty / framework default; do not set `public` |
 
-Expected output is a JSON count object with at least one chapter, questions,
-choices, and migrations.
-
-## Bootstrap the Production Database
-
-For the first Cindy-facing production deployment, import Chapter 5 only. This keeps
-production conservative while Chapter 15 and future content are tested in dev.
-
-From `web/`:
-
-```bash
-DATABASE_URL='PROD_DATABASE_URL_HERE' BIOBLOOM_IMPORT_CHAPTER_IDS=ch05 BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER=all npm run db:bootstrap
-```
-
-Verify production:
-
-```bash
-DATABASE_URL='PROD_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
-```
-
-## Reimport Content Later
-
-Import all currently supported questions:
-
-```bash
-DATABASE_URL='DATABASE_URL_HERE' BIOBLOOM_IMPORT_CHAPTER_IDS=all BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER=all npm run db:import
-```
-
-Import a controlled chapter slice:
-
-```bash
-DATABASE_URL='DATABASE_URL_HERE' BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
-```
-
-Content import is safe to rerun. It updates imported content rows and does not
-delete student attempts.
-
-## Clear Dev From Scratch
-
-Use this only for dev unless you are intentionally wiping production.
-
-```bash
-DATABASE_URL='DEV_DATABASE_URL_HERE' npm run db:clear
-DATABASE_URL='DEV_DATABASE_URL_HERE' npm run db:bootstrap
-```
-
-The hosted dev admin panel can also clear data only when
-`BIOBLOOM_ENABLE_ADMIN_RESET=true` is set in the dev Vercel project.
-
-## Create Vercel Account
-
-1. Go to https://vercel.com.
-2. Sign up or sign in. GitHub sign-in is easiest because the project is in GitHub.
-3. When asked to import or connect GitHub, approve access to the BioBloom
-   repository.
-4. Stay on the Hobby plan for the pilot.
-
-Hobby is enough for this small personal study pilot, but remember: Hobby's
-production domain is publicly reachable. The BioBloom site password is required.
-
-## Create the Dev Vercel Project
-
-Create dev first so you can test without touching Cindy's production site.
-
-1. In Vercel, click `Add New...` -> `Project`.
-2. Import the BioBloom GitHub repository.
-3. Project name: `biobloom-study-dev`.
-4. Framework preset: `Next.js`.
-5. Root directory: `web`.
-6. Install command: `npm install`.
-7. Build command: `npm run build`.
-8. Output directory: leave default.
-9. Environment variables:
+6. Add Production environment variables:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -251,30 +141,69 @@ BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
 
-Apply these to the dev project's Production environment. Also apply
-`BIOBLOOM_SITE_PASSWORD` to Preview so any feature-branch preview is still gated.
-Only add the dev `DATABASE_URL` to Preview if you intentionally want preview
-branches to write to the shared dev database.
+7. Also add `BIOBLOOM_SITE_PASSWORD` to the Preview environment so feature-branch
+   previews stay gated.
+8. If Vercel shows production branch during setup, choose `dev`.
+9. Click **Deploy**.
+10. If setup did not show production branch, go to Project Settings ->
+    Environments -> Production -> Branch Tracking, set branch to `dev`, save,
+    then redeploy.
+11. If the first deploy log says `Branch: main`, branch tracking is still wrong;
+    fix it to `dev` before continuing.
+12. If the deploy says `No Output Directory named "public"`, clear the Output
+    Directory setting and confirm Framework Preset is Next.js. The repository also
+    includes `web/vercel.json` with `"framework": "nextjs"` to pin this.
 
-10. Set the production branch for this Vercel project:
-    - Preferred long-term branch: `dev`.
-    - If the `dev` branch does not exist yet, deploy the current Phase 3 branch
-      first, then switch to `dev` after the PR is merged and a `dev` branch is
-      created.
-11. Click `Deploy`.
+Do not move to production until dev passes the smoke test.
 
-## Create the Production Vercel Project
+## 5. Smoke Test Dev
 
-1. In Vercel, click `Add New...` -> `Project`.
-2. Import the same BioBloom GitHub repository.
-3. Project name: `biobloom-study-prod`.
-4. Framework preset: `Next.js`.
-5. Root directory: `web`.
-6. Install command: `npm install`.
-7. Build command: `npm run build`.
-8. Output directory: leave default.
-9. Production branch: `main`.
-10. Production environment variables:
+Open the dev Vercel URL. Confirm:
+
+- Site password gate appears.
+- Sign in as `cindy`; workspace loads and imported chapters are visible.
+- Sign in as `fang`; parent progress loads.
+- Sign in as `admin`; reset controls are visible.
+- Admin reset works in dev.
+
+## 6. Bootstrap Production Database
+
+Create Supabase project `biobloom-prod`, then copy its transaction pooler URL
+into `PROD_DATABASE_URL` using the quoted format from step 1.
+
+Run migrations and import the full profile:
+
+```bash
+DATABASE_URL="$PROD_DATABASE_URL" \
+  BIOBLOOM_IMPORT_PROFILE=full \
+  npm run db:bootstrap
+```
+
+Verify production database readiness:
+
+```bash
+DATABASE_URL="$PROD_DATABASE_URL" \
+  BIOBLOOM_DATA_SOURCE=postgres \
+  BIOBLOOM_SITE_PASSWORD="$SITE_PASSWORD" \
+  npm run deploy:check
+```
+
+## 7. Create Production Vercel Project
+
+Use **New Project** again, choose **Continue with GitHub**, import the same
+repository, and configure a separate production project.
+
+| Setting | Value |
+|---|---|
+| Project name | `biobloom-study-prod` |
+| Framework Preset | Next.js |
+| Root directory | `web` |
+| Build command | `npm run build` |
+| Install command | `npm install` |
+| Output Directory | leave empty / framework default; do not set `public` |
+| Production branch | `main` |
+
+Add Production environment variables:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -284,54 +213,36 @@ BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 
 Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in production.
 
-For the production Vercel project, also set `BIOBLOOM_SITE_PASSWORD` in Preview.
-Do not point Preview environment variables at the production database unless you
-intentionally want previews to use production data. The safer first setup is
-production database env only, plus the site password in both Production and
-Preview.
+Also add `BIOBLOOM_SITE_PASSWORD` to the Preview environment. Do not point
+Preview at the production database unless you intentionally want previews to
+read/write production data.
 
-11. Click `Deploy`.
+If Vercel shows production branch during setup, choose `main`. Otherwise confirm
+after deploy in Project Settings -> Environments -> Production -> Branch
+Tracking.
 
-## First Dev Smoke Test
+## 8. Smoke Test Production
 
-Open the dev Vercel URL.
+Open the production Vercel URL. Confirm:
 
-1. You should see the private site password page.
-2. Enter the site password.
-3. You should see the BioBloom local family sign-in page.
-4. Sign in as `cindy`.
-5. Confirm the student workspace loads.
-6. Confirm Chapter 5 appears with imported questions.
-7. Answer one question incorrectly.
-8. Confirm the app gives guided help but not full analysis after the first wrong
-   try.
-9. Try again.
-10. Sign out.
-11. Sign in as `fang`.
-12. Confirm parent progress loads.
-13. Sign out.
-14. Sign in as `admin`.
-15. Confirm local database controls are visible.
-16. If you want to reset dev, run the admin clear flow.
+- Site password gate appears.
+- Sign in as `cindy`; imported chapters load.
+- Sign in as `admin`; reset controls are not available.
+- Do not clear production data.
 
-## First Production Smoke Test
+After this passes, send Cindy only the production URL and site password.
 
-Open the production Vercel URL.
+## 9. Normal Workflow
 
-1. You should see the private site password page.
-2. Enter the site password.
-3. Sign in as `cindy`.
-4. Confirm Chapter 5 loads.
-5. Confirm production does not show admin reset unless you sign in as admin and the
-   environment has explicitly enabled it. For production, it should be disabled.
-6. Do not clear production.
+Once both Vercel projects exist:
 
-## Normal Delivery Workflow
+```text
+feature branch push -> Vercel preview deployment
+PR or merge to dev  -> Vercel dev deployment -> Fang smoke test
+merge dev to main   -> Vercel prod deployment -> Cindy uses prod
+```
 
-Use this once both Vercel projects exist.
-
-1. Make changes locally in a feature branch.
-2. Run local verification:
+Pre-merge checks:
 
 ```bash
 npm test -- --run
@@ -340,144 +251,79 @@ BIOBLOOM_SITE_PASSWORD=local-test npm run build
 npm run e2e
 ```
 
-3. Merge to `dev`.
-4. Vercel deploys the dev project.
-5. Fang tests the dev URL.
-6. If dev is good, merge to `main`.
-7. Vercel deploys the production project.
-8. Cindy keeps using the production URL.
+## Button Redeploy
 
-## Rollback
+Automatic Git deploys are the default. Use a button only when you need to
+redeploy the latest code on a branch after changing Vercel settings or
+environment variables.
 
-If a Vercel deployment is bad:
+Recommended first setup:
 
-1. Open the Vercel project.
-2. Go to `Deployments`.
-3. Select the last known good deployment.
-4. Use Vercel's rollback or promote option to restore it.
+1. In `biobloom-study-dev`: Settings -> Git -> Deploy Hooks.
+2. Create `deploy-dev-latest` for branch `dev`.
+3. In `biobloom-study-prod`: Settings -> Git -> Deploy Hooks.
+4. Create `deploy-prod-latest` for branch `main`.
+5. Save each hook URL in the password manager.
 
-If content import is bad:
-
-1. Fix the Markdown or importer locally.
-2. Re-run import against dev first.
-3. Verify dev.
-4. Re-run import against production only after dev is correct.
-
-Do not use `npm run db:clear` on production as a rollback method.
-
-## Export and Migration Path
-
-Because the database is PostgreSQL, you can export from Supabase and move to
-another PostgreSQL host later.
-
-Recommended export path:
-
-1. In Supabase, get the direct database connection string when your network
-   supports it.
-2. Run `pg_dump` from your Mac:
+Click option: save the hook URL as a private browser bookmark or macOS Shortcut.
+Command-line option:
 
 ```bash
-pg_dump 'DIRECT_PROD_DATABASE_URL_HERE' > biobloom-prod-backup.sql
+curl -X POST 'VERCEL_DEPLOY_HOOK_URL_HERE'
 ```
 
-3. Create a new PostgreSQL database on the target host.
-4. Restore:
+The hook deploys the latest commit on its configured branch. Treat hook URLs like
+secrets. Never trigger production until dev has passed smoke testing.
+
+## Common Commands
 
 ```bash
-psql 'TARGET_DATABASE_URL_HERE' < biobloom-prod-backup.sql
+# Bootstrap fresh (migrate + import)
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap
+
+# Reimport content (safe to rerun, preserves attempts)
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:import
+
+# Import specific chapters
+DATABASE_URL="$DEV_DATABASE_URL" BIOBLOOM_IMPORT_CHAPTER_IDS=ch05,ch15 npm run db:import
+
+# Clear dev (NEVER on prod)
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:clear
+DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap
+
+# Deploy check
+DATABASE_URL="$DEV_DATABASE_URL" BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD="$SITE_PASSWORD" npm run deploy:check
+
+# Export from Supabase (use direct connection, not pooler)
+pg_dump 'DIRECT_PROD_URL' > biobloom-prod-backup.sql
+psql 'TARGET_URL' < biobloom-prod-backup.sql
 ```
-
-5. Point the app at the new database:
-
-```bash
-DATABASE_URL='TARGET_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
-```
-
-Supabase documents direct connections as the right fit for single-session tools
-such as `pg_dump`, migrations, and backup/restore when the client supports IPv6.
-For Vercel runtime traffic, keep using the pooler connection.
-
-## Self-Hosted Linux or VPS Profile
-
-On a Linux workstation or VPS:
-
-1. Install Node.js and PostgreSQL.
-2. Clone the repository.
-3. From `web/`, run:
-
-```bash
-npm install
-DATABASE_URL='postgres://...' npm run db:bootstrap
-BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_REQUIRE_SITE_PASSWORD=true BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run build
-BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_REQUIRE_SITE_PASSWORD=true BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' DATABASE_URL='postgres://...' npm run start
-```
-
-4. Put a reverse proxy such as Caddy or nginx in front of the app for HTTPS.
-
-Use the same production/dev split: two databases, or at least two schemas with
-separate connection URLs.
 
 ## Troubleshooting
 
-### The Hosted Site Shows a Configuration Error
+| Symptom | Check |
+|---|---|
+| `npm` cannot find `package.json` | Run app commands from `web/` |
+| Shell says part of the URL is a command | Quote the database URL; `&` is shell syntax |
+| `SELF_SIGNED_CERT_IN_CHAIN` | Database URL includes `sslmode=require&uselibpqcompat=true` |
+| Dev site deploy log says `Branch: main` | Dev project Branch Tracking is wrong; set Production branch to `dev` |
+| Deploy says `No Output Directory named "public"` | Framework Preset must be Next.js and Output Directory must be empty/default, not `public` |
+| Site shows config error | Vercel env vars set? Redeployed after setting them? |
+| App shows mock data | `BIOBLOOM_DATA_SOURCE=postgres` is missing |
+| Admin reset missing | Correct for prod. For dev, verify `BIOBLOOM_ENABLE_ADMIN_RESET=true` then redeploy |
+| Wrong data on wrong site | Fix `DATABASE_URL` in Vercel, redeploy immediately |
 
-Check Vercel environment variables:
+## Rollback
 
-- `BIOBLOOM_DATA_SOURCE=postgres`
-- `DATABASE_URL` is set.
-- `BIOBLOOM_SITE_PASSWORD` is set.
+**Bad deployment:** Vercel -> Deployments -> pick last good deploy -> Promote or
+Rollback.
 
-Environment variable changes apply only to new deployments. Redeploy after saving
-them.
+**Bad content import:** Fix importer -> reimport dev first -> verify -> reimport
+production. Content import is idempotent: it updates rows and preserves attempts.
+Never `db:clear` on production.
 
-### The App Builds But Shows Mock Data
+## Export / Migrate Off Supabase
 
-`BIOBLOOM_DATA_SOURCE` is missing or not exactly `postgres`.
-
-### Database Connection Fails
-
-Check:
-
-- the Supabase project is running,
-- the password was inserted into the URL,
-- special characters in the password are URL encoded,
-- `sslmode=require` is included,
-- you used the dev URL for dev and production URL for production.
-
-### Admin Reset Is Disabled
-
-That is correct for production. For dev, set:
-
-```text
-BIOBLOOM_ENABLE_ADMIN_RESET=true
-```
-
-Then redeploy the dev Vercel project.
-
-### Wrong Site Points to Wrong Data
-
-Immediately fix the Vercel `DATABASE_URL` for that project and redeploy. Then
-inspect the database attempts before doing any reset.
-
-## Tomorrow Morning One-Shot Checklist
-
-```text
-[ ] Run local tests and build.
-[ ] Create Supabase prod project.
-[ ] Create Supabase dev project.
-[ ] Save both database passwords.
-[ ] Copy both transaction pooler connection strings.
-[ ] Bootstrap dev database.
-[ ] Bootstrap production database with Chapter 5 only.
-[ ] Run deploy check for dev.
-[ ] Run deploy check for production.
-[ ] Create Vercel dev project with root directory web.
-[ ] Add dev env vars, including admin reset enabled.
-[ ] Deploy dev.
-[ ] Smoke test dev.
-[ ] Create Vercel production project with root directory web.
-[ ] Add production env vars, leaving admin reset disabled.
-[ ] Deploy production.
-[ ] Smoke test production as Cindy.
-[ ] Send Cindy only the production URL and the site password.
-```
+PostgreSQL is portable. Dump from Supabase using a direct connection, not the
+pooler, then restore to any PostgreSQL host. Update `DATABASE_URL` and run
+`deploy:check` to confirm.

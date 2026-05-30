@@ -29,4 +29,58 @@ describe('deployment npm scripts', () => {
     expect(packageJson.scripts['db:bootstrap:full']).toContain('biobloom_dev_full')
     expect(packageJson.scripts['deploy:check']).toBe('node scripts/deploy/check-deployment.mjs')
   })
+
+  it('documents Supabase pooler SSL compatibility for node-postgres', async () => {
+    const deploymentRunbook = await readFile(
+      path.join(process.cwd(), 'DEPLOYMENT.md'),
+      'utf8',
+    )
+    const readme = await readFile(path.join(process.cwd(), 'README.md'), 'utf8')
+
+    expect(deploymentRunbook).toContain('sslmode=require')
+    expect(deploymentRunbook).toContain('uselibpqcompat=true')
+    expect(deploymentRunbook).toContain("DEV_DATABASE_URL='postgresql://")
+    expect(deploymentRunbook).toContain('DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap')
+    expect(deploymentRunbook).toContain('DATABASE_URL="$PROD_DATABASE_URL" \\')
+    expect(deploymentRunbook).toContain('Continue with GitHub')
+    expect(readme).toContain('sslmode=require&uselibpqcompat=true')
+    expect(readme).toContain('DATABASE_URL="$DEV_DATABASE_URL" npm run db:bootstrap')
+    expect(readme).toContain('BIOBLOOM_IMPORT_PROFILE=full')
+  })
+
+  it('keeps deployment runbook phases in dev then production order', async () => {
+    const deploymentRunbook = await readFile(
+      path.join(process.cwd(), 'DEPLOYMENT.md'),
+      'utf8',
+    )
+
+    const devBranchIndex = deploymentRunbook.indexOf('## 2. Create Dev Branch')
+    const devDatabaseIndex = deploymentRunbook.indexOf('## 3. Bootstrap Dev Database')
+    const devProjectIndex = deploymentRunbook.indexOf('## 4. Create Dev Vercel Project')
+    const prodDatabaseIndex = deploymentRunbook.indexOf('## 6. Bootstrap Production Database')
+    const prodProjectIndex = deploymentRunbook.indexOf('## 7. Create Production Vercel Project')
+
+    expect(devBranchIndex).toBeGreaterThan(-1)
+    expect(devDatabaseIndex).toBeGreaterThan(devBranchIndex)
+    expect(devProjectIndex).toBeGreaterThan(devDatabaseIndex)
+    expect(prodDatabaseIndex).toBeGreaterThan(devProjectIndex)
+    expect(prodProjectIndex).toBeGreaterThan(prodDatabaseIndex)
+    expect(deploymentRunbook).toContain('git branch dev main')
+    expect(deploymentRunbook).toContain('git push -u origin dev')
+  })
+
+  it('pins Vercel to the Next.js framework preset', async () => {
+    const vercelConfig = JSON.parse(
+      await readFile(path.join(process.cwd(), 'vercel.json'), 'utf8'),
+    ) as { framework?: string; outputDirectory?: string }
+    const deploymentRunbook = await readFile(
+      path.join(process.cwd(), 'DEPLOYMENT.md'),
+      'utf8',
+    )
+
+    expect(vercelConfig.framework).toBe('nextjs')
+    expect(vercelConfig.outputDirectory).not.toBe('public')
+    expect(deploymentRunbook).toContain('Framework Preset')
+    expect(deploymentRunbook).toContain('Output Directory')
+  })
 })
