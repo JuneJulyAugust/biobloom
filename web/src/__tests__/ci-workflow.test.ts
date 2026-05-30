@@ -53,6 +53,7 @@ describe('web continuous integration configuration', () => {
     expect(workflow).toContain('languages: javascript-typescript')
     expect(workflow).toContain('build-mode: none')
     expect(workflow).toContain('security-events: write')
+    expect(workflow).toContain('upload: false')
     expect(config).toContain('uses: security-and-quality')
     expect(config).toContain('- web')
     expect(config).toContain('web/coverage')
