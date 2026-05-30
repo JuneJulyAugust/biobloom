@@ -75,6 +75,10 @@ describe('deployment npm scripts', () => {
     expect(deploymentRunbook).toContain('git push -u origin dev')
     expect(deploymentRunbook).toContain('Use one Vercel project')
     expect(deploymentRunbook).toContain('Project name | `biobloom`')
+    expect(deploymentRunbook).toContain('open release PR to dev')
+    expect(deploymentRunbook).toContain('merge dev into main')
+    expect(deploymentRunbook).toContain('tag the released main commit')
+    expect(deploymentRunbook).toContain('Do not open release PRs directly to `main`')
     expect(deploymentRunbook).not.toContain('Create Production Vercel Project')
   })
 

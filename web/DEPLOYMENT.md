@@ -290,7 +290,7 @@ After this passes, send Cindy only the production URL and site password.
 
 ## 10. Normal Workflow
 
-Recommended first workflow:
+Feature workflow:
 
 ```text
 feature branch -> PR to dev
@@ -298,6 +298,24 @@ merge to dev   -> click dev deploy hook or rely on Preview Branch Tracking
 test dev URL   -> merge dev to main
 main deploy    -> production URL updates
 ```
+
+Release workflow:
+
+```text
+dev is tested
+create release branch from dev
+bump version and changelog on release branch
+open release PR to dev
+merge release PR into dev
+merge dev into main
+main deploys Production
+tag the released main commit
+push the tag
+```
+
+Do not open release PRs directly to `main`. `main` should receive production
+releases from `dev`, so the same commit has already passed the dev preview flow.
+Create and push the version tag only after `dev` has been merged into `main`.
 
 Pre-merge checks:
 
