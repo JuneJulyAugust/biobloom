@@ -1,16 +1,76 @@
 # BioBloom Web App
 
-Local prototype for Pillar 5. The default local PostgreSQL import loads all
-chapter 5 questions plus a six-question chapter 15 slice so long-chapter
-navigation and short wrong-question review are both easy to test. A separate
-full profile loads all discovered chapter content for full application testing.
+BioBloom is a private Campbell Biology question-practice and study-guide app.
+This directory contains the Next.js web app, local PostgreSQL import scripts,
+tests, and deployment checks.
 
-## Start Locally
+Run all commands below from `web/` unless a command says otherwise:
 
-From this directory:
+```bash
+cd web
+```
+
+## Current Status
+
+- Student dashboard is the main entry point.
+- Each chapter shows two separate actions: `Practice` and `Study guide`.
+- Practice stays focused on timed question work.
+- Study guides live outside the practice flow and can be opened from the
+  dashboard or from analysis `Read more` links.
+- Chapter study guides import and render `essentials.md`, concept Markdown files
+  under `concepts/`, and `misconceptions.md`.
+- Figure Markdown files are not imported into the study guide.
+- Question analysis `Read more` links can open the matching concept document in a
+  new browser tab without losing the current question.
+- The local PostgreSQL importer supports `light` and `full` profiles.
+- `light` imports all Chapter 5 questions plus six Chapter 15 questions.
+- `full` imports all currently supported Campbell chapters and practice-ready
+  questions.
+- Last local verification for this branch: `npm run test:coverage` passed with
+  100% statements, branches, functions, and lines.
+
+## Profiles At A Glance
+
+| Profile | Local database | Bootstrap command | Dev server command | Content |
+| --- | --- | --- | --- | --- |
+| Mock | none | none | `npm run dev` | generated in-repo mock data |
+| Light DB | `biobloom_dev` | `npm run db:bootstrap:light` | `npm run dev:db:light` | all ch05 + ch15 AQ001-AQ006 |
+| Full DB | `biobloom_dev_full` | `npm run db:bootstrap:full` | `npm run dev:db:full` | all supported imported content |
+
+Use the light profile for everyday local work. Use the full profile before
+testing chapter coverage, long navigation, or hosted full-content imports.
+
+## Prerequisites
+
+Install dependencies once:
 
 ```bash
 npm install
+```
+
+For PostgreSQL-backed workflows on macOS:
+
+```bash
+brew install postgresql@16
+brew services start postgresql@16
+```
+
+Create local databases once:
+
+```bash
+createdb biobloom_dev
+createdb biobloom_dev_full
+```
+
+If a database already exists, `createdb` may report that it already exists. That
+is fine.
+
+## Run Without Database
+
+This is the fastest UI smoke test. It uses mock/generated in-repo data and does
+not persist attempts to PostgreSQL.
+
+```bash
 npm run dev
 ```
 
@@ -20,129 +80,120 @@ Open:
 http://localhost:3000
 ```
 
-The dev server binds to `0.0.0.0`, so it is also reachable from another device
-on the same network at `http://<your-mac-ip>:3000`. If port `3000` is busy,
-Next.js will print the port it chose.
+The dev server binds to `0.0.0.0`, so another device on the same network can use:
 
-To run against the lightweight local PostgreSQL database after import:
+```text
+http://<your-mac-ip>:3000
+```
+
+## Light Local Workflow With Database
+
+Use this for the normal local development loop.
+
+1. Bootstrap the light database:
+
+```bash
+npm run db:bootstrap:light
+```
+
+2. Start the light PostgreSQL-backed dev server:
 
 ```bash
 npm run dev:db:light
 ```
 
-To run against the full local PostgreSQL database after import:
+3. Open:
 
-```bash
-npm run dev:db:full
+```text
+http://localhost:3000
 ```
 
-## Useful Commands
+This uses:
 
-```bash
-npm test -- --run
-npm run test:coverage
-npm run e2e
-npm run lint
-npm run build
-npm run dev:db
-npm run dev:db:light
-npm run dev:db:full
-npm run sync:mock-data
-BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
+```text
+DATABASE_URL=postgres://localhost/biobloom_dev
+BIOBLOOM_DATA_SOURCE=postgres
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+BIOBLOOM_IMPORT_PROFILE=light
 ```
 
-### Database Import Profiles
+The light profile imports all Chapter 5 questions and Chapter 15 authored
+questions `ch15-AQ001` through `ch15-AQ006`.
 
-The default and light commands intentionally use the same local database. This
-keeps the common local flow simple: bootstrap `biobloom_dev`, then run either
-`dev:db` or `dev:db:light`. The full profile uses a separate database so full
-testing never disturbs the fast local testing set.
+`npm run dev:db` is an alias-style local command that also uses
+`biobloom_dev`. Prefer `npm run dev:db:light` when you want the README and the
+command name to match exactly.
 
-| Profile | Command | Database | Content |
-|---------|---------|----------|---------|
-| Default (E2E) | `DATABASE_URL=... db:bootstrap` | `biobloom_dev` | All ch05 + 6 ch15 questions |
-| Light | `npm run db:bootstrap:light` | `biobloom_dev` | All ch05 + 6 ch15 questions |
-| Full | `npm run db:bootstrap:full` | `biobloom_dev_full` | All 56 chapters, ~2,050 questions |
+## Full Local Workflow With Database
 
-A bootstrap runs migrations then imports content. It is safe to rerun — content
-import is idempotent and does not touch student attempts.
+Use this when you need the full imported content set.
 
-### Clearing and Re-importing
-
-`db:clear` truncates all study data and content tables. It preserves migration
-tracking because schema history is database control metadata, not student
-content. After clearing, re-bootstrap to import content again:
+1. Bootstrap the full database:
 
 ```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
-```
-
-Or for a specific profile:
-
-```bash
-npm run db:bootstrap:light   # clear + re-import not needed unless schema changed
-npm run db:bootstrap:full    # same for full profile
-```
-
-If you only want to reset attempts without touching content:
-
-```bash
-# Via admin panel (dev only, BIOBLOOM_ENABLE_ADMIN_RESET=true)
-# Or via psql:
-psql postgres://localhost/biobloom_dev -c "truncate table question_attempts restart identity cascade"
-```
-
-### Re-importing After Schema Changes
-
-When migrations change (new columns, new tables), apply migrations, then
-re-import content if needed:
-
-```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
-```
-
-For a fully fresh local schema, drop and recreate the local database, then run
-`db:bootstrap`. Do not clear `schema_migrations` inside an existing schema.
-
-## Local PostgreSQL
-
-Install PostgreSQL on macOS with Homebrew:
-
-```bash
-brew install postgresql@16
-brew services start postgresql@16
-```
-
-Create the two local databases:
-
-```bash
-createdb biobloom_dev
-createdb biobloom_dev_full
-```
-
-Bootstrap each (migrations + content import):
-
-```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
 npm run db:bootstrap:full
 ```
 
-The `dev:db` and `dev:db:light` scripts choose `biobloom_dev` by default. The
-`dev:db:full` script chooses `biobloom_dev_full`. All three enable
-`BIOBLOOM_ENABLE_ADMIN_RESET=true` for local development only.
-
-To override chapters or per-chapter limits:
+2. Start the full PostgreSQL-backed dev server:
 
 ```bash
-DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
+npm run dev:db:full
 ```
 
-Verify a deployment-style PostgreSQL database before pointing a hosted app at it:
+3. Open:
+
+```text
+http://localhost:3000
+```
+
+This uses:
+
+```text
+DATABASE_URL=postgres://localhost/biobloom_dev_full
+BIOBLOOM_DATA_SOURCE=postgres
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+BIOBLOOM_IMPORT_PROFILE=full
+```
+
+The full profile imports all currently supported chapters, authored questions,
+practice-ready primary-chapter USABO questions, and chapter study-guide
+documents.
+
+## Reset Or Reimport Local Data
+
+The import scripts are safe to rerun. They update imported content and preserve
+student attempts unless you explicitly clear data.
+
+Re-run migrations and reimport light content:
 
 ```bash
-BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
+npm run db:bootstrap:light
+```
+
+Re-run migrations and reimport full content:
+
+```bash
+npm run db:bootstrap:full
+```
+
+Clear all study/content tables in the light database, then reimport:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
+npm run db:bootstrap:light
+```
+
+Clear all study/content tables in the full database, then reimport:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev_full npm run db:clear
+npm run db:bootstrap:full
+```
+
+Reset only attempts in the light database:
+
+```bash
+psql postgres://localhost/biobloom_dev -c "truncate table question_attempts restart identity cascade"
 ```
 
 Check imported question counts:
@@ -151,121 +202,290 @@ Check imported question counts:
 psql postgres://localhost/biobloom_dev -c "select chapter_id, count(*) from questions group by chapter_id order by chapter_id;"
 ```
 
-## Coverage And Continuous Integration
+## Import Overrides
 
-Run local unit coverage:
+Most work should use `db:bootstrap:light` or `db:bootstrap:full`. Use overrides
+only for a one-off dataset.
+
+Import one chapter:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_CHAPTER_IDS=ch05 npm run db:bootstrap
+```
+
+Import all chapters:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev_full BIOBLOOM_IMPORT_CHAPTER_IDS=all BIOBLOOM_IMPORT_QUESTION_LIMIT_PER_CHAPTER=all npm run db:bootstrap
+```
+
+Import a controlled chapter slice:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
+```
+
+`BIOBLOOM_IMPORT_PROFILE` may be `light` or `full`. The explicit npm scripts set
+that for you.
+
+## Deploy A Light Version
+
+Use a light hosted deployment for private pilot testing, fast preview
+validation, or a conservative production dataset.
+
+1. Create or choose a hosted PostgreSQL database.
+2. Run migrations and import the light profile:
+
+```bash
+DATABASE_URL='HOSTED_DATABASE_URL_HERE' npm run db:bootstrap:light
+```
+
+3. Verify the hosted database before pointing the app at it:
+
+```bash
+DATABASE_URL='HOSTED_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
+```
+
+4. Configure the hosting environment:
+
+```text
+BIOBLOOM_DATA_SOURCE=postgres
+DATABASE_URL=HOSTED_DATABASE_URL_HERE
+BIOBLOOM_SITE_PASSWORD=SITE_PASSWORD_HERE
+```
+
+5. For a dev/staging deployment only, optionally add:
+
+```text
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+```
+
+6. Build command:
+
+```bash
+npm run build
+```
+
+7. Start command for a self-hosted Node server:
+
+```bash
+npm run start
+```
+
+On Vercel, set the project root directory to `web`, install command to
+`npm install`, and build command to `npm run build`. Leave
+`BIOBLOOM_ENABLE_ADMIN_RESET` unset for production.
+
+## Deploy A Full Version
+
+Use a full hosted deployment when the database should contain all supported
+chapters and imported study guides.
+
+1. Create or choose a hosted PostgreSQL database separate from any light/pilot
+   database.
+2. Run migrations and import the full profile:
+
+```bash
+DATABASE_URL='HOSTED_FULL_DATABASE_URL_HERE' npm run db:bootstrap:full
+```
+
+3. Verify the hosted full database:
+
+```bash
+DATABASE_URL='HOSTED_FULL_DATABASE_URL_HERE' BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD='SITE_PASSWORD_HERE' npm run deploy:check
+```
+
+4. Configure the hosting environment:
+
+```text
+BIOBLOOM_DATA_SOURCE=postgres
+DATABASE_URL=HOSTED_FULL_DATABASE_URL_HERE
+BIOBLOOM_SITE_PASSWORD=SITE_PASSWORD_HERE
+```
+
+5. For a dev/staging deployment only, optionally add:
+
+```text
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+```
+
+6. Build and deploy with the same Next.js settings as the light version:
+
+```bash
+npm run build
+```
+
+Full imports are larger. Run the full import against a dev/staging database
+first, smoke test it, and then repeat the import for production.
+
+## Hosted Environment Variables
+
+Required for any PostgreSQL-backed hosted app:
+
+```text
+BIOBLOOM_DATA_SOURCE=postgres
+DATABASE_URL=<postgres connection string>
+BIOBLOOM_SITE_PASSWORD=<private site password>
+```
+
+Dev/staging only:
+
+```text
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+```
+
+Non-Vercel public hosts only:
+
+```text
+BIOBLOOM_REQUIRE_SITE_PASSWORD=true
+```
+
+Vercel/PostgreSQL deployments require `BIOBLOOM_SITE_PASSWORD` automatically.
+The app fails closed if that password is missing.
+
+## Source Content Maintenance
+
+Run this after changing source Markdown questions or official-question Markdown:
+
+```bash
+npm run sync:mock-data
+```
+
+This regenerates `src/lib/study/generated-question-fixtures.ts` for the mock
+data path. PostgreSQL-backed apps use the database import commands instead:
+
+```bash
+npm run db:bootstrap:light
+npm run db:bootstrap:full
+```
+
+## Verification Commands
+
+Run unit tests:
+
+```bash
+npm test -- --run
+```
+
+Run coverage:
 
 ```bash
 npm run test:coverage
 ```
 
-Coverage reports are written to `coverage/` with text, HTML, LCOV, and JSON
-summary outputs. GitHub Actions runs lint, coverage, production build, and
-PostgreSQL-backed Playwright tests on web app changes. A separate GitHub CodeQL
-workflow scans `web/` with the `security-and-quality` query suite. The root
-repository README shows badges for web CI, the coverage gate, and CodeQL quality
-scanning.
-
-## Local Mock Users
-
-The local prototype uses a small sign-in form backed by seeded mock users. It is
-not production authentication, but it keeps the role boundary visible while local
-backend work continues.
-
-- Student: Cindy, `cindy.cute.xu@gmail.com`
-- Parent: Fang, `xufango@gmail.com`
-- Admin: Admin, `xufango@gmail.com`
-
-Alias matching is case-insensitive. `Fang`, `fang`, `fAng`, `cindy`, and the
-emails above resolve to local users. The temporary alias list also accepts
-`xufango@gmai.com` for Fang.
-
-Because Fang and Admin intentionally share `xufango@gmail.com`, that email opens
-a workspace chooser. Use `fang` to go straight to the parent dashboard and
-`admin` to go straight to the admin workspace.
-
-## Private Site Gate
-
-The local family login is a role selector for the pilot. Hosted deployments also
-need a site-level password because Vercel Hobby production URLs are public.
-
-Set `BIOBLOOM_SITE_PASSWORD` to enable the private site gate. When the app is
-deployed on Vercel with `BIOBLOOM_DATA_SOURCE=postgres`, the app fails closed if
-that password is missing.
-
-For a non-Vercel host that is reachable outside your private network, also set:
+Run lint:
 
 ```bash
-BIOBLOOM_REQUIRE_SITE_PASSWORD=true
+npm run lint
 ```
 
-## Current Study Flow
+Run production build:
 
-- Sign in as Cindy, Fang, or Admin.
-- Signing in or signing out resets the browser URL to `/` so stale chapter and question query params do not linger across sessions.
-- Select a chapter from the top chapter control.
-- Move through questions with Previous/Next, 10-question range chips, and the number grid.
-- Answer in the main question workspace.
-- Reveal hints, submit, and read the allowed Markdown-derived guidance.
-- Submitted answers are persisted in local PostgreSQL when running `npm run dev:db`.
-- Reopening a submitted question shows the latest submitted answer state.
-- Use Chapter summary to inspect question status, result, and try count.
-- Each question allows two initial tries. Wrong answers show guided help without revealing the answer.
-- Wrong-question review unlocks only after every question in the chapter has been submitted.
-- Wrong questions then get two more review tries.
-- Full analysis appears after a correct answer, or after four wrong tries total.
-- Sign out and sign in as Fang to view parent progress.
-- Sign out and sign in as Admin to clear local content and study tables for a clean test cycle.
+```bash
+BIOBLOOM_SITE_PASSWORD=local-test npm run build
+```
 
-## Student End-to-End Tests
-
-Run the student role browser tests against local PostgreSQL:
+Run PostgreSQL-backed browser tests:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run e2e
 ```
 
-The test suite migrates the database, clears and re-imports the default local
-testing set for each case, starts the built Next.js app on port `3100`, and
-drives the app as Cindy, Fang, and Admin. Use cases are documented in:
+Run deployment check against a local or hosted PostgreSQL database:
 
-- `../docs/superpowers/specs/2026-05-28-student-role-use-cases.md`
-- `../docs/superpowers/specs/2026-05-28-parent-admin-use-cases.md`
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test npm run deploy:check
+```
 
-## Current Fixture Content
+The coverage report is written to `coverage/`.
 
-The prototype includes real-content fixtures generated from the repository
-Markdown. The local mock app still uses a small chapter 5 slice for fast
-component tests. The local PostgreSQL import uses a larger test set.
+## Local Users
 
-- Default PostgreSQL import: all chapter 5 questions and chapter 15 questions `ch15-AQ001` through `ch15-AQ006`.
-- Light profile database: same as the default PostgreSQL import, stored in `biobloom_dev`.
-- Full profile database: all 56 Campbell chapters, 976 authored questions, and 1,074 practice-ready primary-chapter USABO questions, for 2,050 imported questions total.
-- Default mock slice: Chapter 5 authored questions `ch05-AQ001` through `ch05-AQ006`.
-- Full generated fixture set: Chapter 5 and Chapter 15 authored plus primary-chapter USABO questions.
+The local pilot uses a simple role selector, not production authentication.
 
-Run `npm run sync:mock-data` after changing source Markdown. The script regenerates
-`src/lib/study/generated-question-fixtures.ts` from authored-question Markdown and
-USABO question Markdown. The app renders Markdown tables, figures, and math-ready
-notation through the shared Markdown renderer.
+| Role | Name | Login aliases |
+| --- | --- | --- |
+| Student | Cindy | `cindy`, `cindy.cute.xu@gmail.com` |
+| Parent | Fang | `fang`, `xufango@gmail.com` |
+| Admin | Admin | `admin`, `xufango@gmail.com` |
 
-The full profile excludes official questions whose answer keys are marked
-`disregarded`, `missing`, or `or_answer`. The current grading model supports one
-accepted answer set per question; those official records need a separate answer
-model before they can become student-facing practice questions.
+Alias matching is case-insensitive. Because Fang and Admin share
+`xufango@gmail.com`, that email opens a workspace chooser. Use `fang` or `admin`
+to go directly to one workspace.
 
-## Design Notes
+## Study Flow Smoke Test
 
-- High-level design: `../docs/superpowers/specs/2026-05-28-pillar5-web-app-design.md`
-- Phase 0 plan: `../docs/superpowers/plans/2026-05-28-pillar5-phase0-local-frontend.md`
-- Local PostgreSQL plan: `../docs/superpowers/plans/2026-05-28-pillar5-local-postgres-import.md`
-- Phase 3 deployment design: `../docs/superpowers/specs/2026-05-29-pillar5-phase3-deployment-design.md`
-- Phase 3 deployment plan: `../docs/superpowers/plans/2026-05-29-pillar5-phase3-vercel-supabase-deployment.md`
+1. Open the app.
+2. Pass the site password gate if the deployment has one.
+3. Sign in as `cindy`.
+4. Confirm the dashboard shows chapters.
+5. Use `Study guide` on a chapter row and confirm essentials, concepts, and
+   misconceptions render.
+6. Return to all chapters.
+7. Use `Practice` on a chapter row.
+8. Answer a question incorrectly and confirm guided help appears without the
+   final answer.
+9. Answer correctly and confirm full analysis appears.
+10. Use an analysis `Read more` link and confirm it opens the study-guide concept
+    without losing the original question tab.
+11. Sign out and sign in as `fang` to inspect parent progress.
+12. Sign out and sign in as `admin` only in a dev environment if you need reset
+    controls.
+
+## Troubleshooting
+
+### `DATABASE_URL is required`
+
+You ran a database script without a database URL. Use one of the profile scripts
+or set `DATABASE_URL` explicitly:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
+```
+
+### Hosted App Shows Mock Data
+
+Set:
+
+```text
+BIOBLOOM_DATA_SOURCE=postgres
+```
+
+Then redeploy.
+
+### Hosted App Shows A Password Configuration Error
+
+Set:
+
+```text
+BIOBLOOM_SITE_PASSWORD=<private password>
+```
+
+Then redeploy. Vercel/PostgreSQL deployments intentionally fail closed without
+this password.
+
+### Admin Reset Is Missing
+
+That is correct in production. For dev/staging only, set:
+
+```text
+BIOBLOOM_ENABLE_ADMIN_RESET=true
+```
+
+Then redeploy.
+
+### Full Import Feels Slow
+
+That is expected compared with the light profile. Use `db:bootstrap:light` for
+daily work and reserve `db:bootstrap:full` for full-content checks.
+
+### Port 3000 Is Busy
+
+Next.js prints the alternate port it selected. Open that URL instead.
+
+## Related Documents
+
 - Deployment runbook: `DEPLOYMENT.md`
-- Deployment environment variable example: `env.deployment.example`
-- Full import profiles design: `../docs/superpowers/specs/2026-05-29-full-question-import-profiles-design.md`
-- Full import profiles plan: `../docs/superpowers/plans/2026-05-29-full-question-import-profiles.md`
-
-## Local Dev Notes
-
-- `127.0.0.1` is allowed as a Next.js dev origin so local hydration and login work when the browser uses `http://127.0.0.1:3000`, not only `http://localhost:3000`.
+- Deployment environment example: `env.deployment.example`
+- Pillar 5 design: `../docs/superpowers/specs/2026-05-28-pillar5-web-app-design.md`
+- Current phase plan: `../docs/superpowers/plans/2026-05-30-pillar-5-study-content.md`
