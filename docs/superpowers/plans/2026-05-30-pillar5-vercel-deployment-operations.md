@@ -1,10 +1,10 @@
 # Pillar 5 Vercel Deployment Operations Plan
 
-Goal: set up a simple hosted pilot with one dev deployment, one production
-deployment, automatic Git deploys, and optional Vercel deploy-hook buttons.
+Goal: set up a simple hosted pilot with one Vercel project, one dev Preview
+deployment, one Production deployment, and optional Vercel deploy-hook buttons.
 
-Invariant: finish dev before production. Dev tracks `dev` and uses light data.
-Production tracks `main` and uses the full import.
+Invariant: finish dev before production. Preview uses the dev database and light
+data. Production uses the production database and full import.
 
 ## Files
 
@@ -65,7 +65,7 @@ git push -u origin dev
 
 Verification:
 
-- `dev` exists on GitHub before configuring the dev Vercel project.
+- `dev` exists on GitHub before configuring Preview dev.
 - The feature branch remains `codex/pillar-5-vercel-deployment`.
 
 ## Task 3: Fix the Vercel Output Contract
@@ -79,7 +79,7 @@ Verification:
 }
 ```
 
-- [ ] In `web/DEPLOYMENT.md`, set both Vercel projects to:
+- [ ] In `web/DEPLOYMENT.md`, set the Vercel project to:
 
 ```text
 Framework Preset: Next.js
@@ -87,12 +87,13 @@ Root directory: web
 Install command: npm install
 Build command: npm run build
 Output Directory: empty / framework default
+Production branch: main
 ```
 
 Verification:
 
 - Vercel does not look for an Output Directory named `public`.
-- The dev deployment log should show `Branch: dev`, not `Branch: main`.
+- Production deployments come from `main`.
 
 ## Task 4: Finish Dev First
 
@@ -113,9 +114,9 @@ DATABASE_URL="$DEV_DATABASE_URL" \
   npm run deploy:check
 ```
 
-- [ ] Create Vercel project `biobloom-study-dev`.
-- [ ] Set production branch to `dev`.
-- [ ] Set dev environment variables:
+- [ ] Create one Vercel project named `biobloom`.
+- [ ] Assign a Preview domain such as `biobloom-dev.vercel.app` to branch `dev`.
+- [ ] Set Preview environment variables:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -124,12 +125,17 @@ BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
 
-- [ ] Smoke test site password, `cindy`, `fang`, and dev-only admin reset.
+- [ ] Keep Preview Branch Tracking disabled for the first setup, unless automatic
+  deployments for all non-`main` preview branches are desired.
+- [ ] Create deploy hook `deploy-dev-latest` for branch `dev`.
+- [ ] Trigger the hook and smoke test site password, `cindy`, `fang`, and
+  dev-only admin reset.
 
 Verification:
 
 - Dev deploy passes before any production setup begins.
 - Dev database contains light data only.
+- The dev deployment log says branch `dev`.
 
 ## Task 5: Then Finish Production
 
@@ -152,9 +158,8 @@ DATABASE_URL="$PROD_DATABASE_URL" \
   npm run deploy:check
 ```
 
-- [ ] Create Vercel project `biobloom-study-prod`.
-- [ ] Set production branch to `main`.
-- [ ] Set production environment variables:
+- [ ] In the same Vercel project, confirm Production Branch Tracking is `main`.
+- [ ] Set Production environment variables:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -162,7 +167,7 @@ DATABASE_URL=<PROD_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 ```
 
-- [ ] Leave `BIOBLOOM_ENABLE_ADMIN_RESET` unset.
+- [ ] Leave `BIOBLOOM_ENABLE_ADMIN_RESET` unset in Production.
 - [ ] Smoke test site password and `cindy`; do not clear production data.
 
 Verification:
@@ -173,10 +178,9 @@ Verification:
 
 ## Task 6: Add Simple Redeploy Buttons
 
-- [ ] In `biobloom-study-dev`, create Vercel deploy hook
-  `deploy-dev-latest` for branch `dev`.
-- [ ] In `biobloom-study-prod`, create Vercel deploy hook
-  `deploy-prod-latest` for branch `main`.
+- [ ] In the `biobloom` Vercel project, create deploy hook `deploy-dev-latest`
+  for branch `dev`.
+- [ ] Optionally create deploy hook `deploy-prod-latest` for branch `main`.
 - [ ] Save hook URLs in the password manager only.
 - [ ] Use the dev hook first:
 
@@ -198,9 +202,9 @@ Verification:
 ## Task 7: Defer GitHub Button Workflow
 
 Do not add a GitHub Actions `workflow_dispatch` deploy button in the first
-setup. Vercel already deploys from Git, and deploy hooks cover manual redeploys
-after environment changes. Add GitHub Actions later only if the deploy-hook
-bookmark or shortcut feels insufficient.
+setup. Vercel already deploys Production from Git, and deploy hooks cover manual
+Preview redeploys. Add GitHub Actions later only if the deploy-hook bookmark or
+shortcut feels insufficient.
 
 ## Final Verification
 

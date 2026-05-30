@@ -1,14 +1,18 @@
 # BioBloom Deployment
 
-Use two Vercel projects and two Supabase databases:
+Use one Vercel project and two Supabase databases:
 
 ```text
-dev  branch -> biobloom-study-dev  -> biobloom-dev
-main branch -> biobloom-study-prod -> biobloom-prod
+main branch -> Vercel Production -> biobloom-prod -> production domain
+dev branch  -> Vercel Preview    -> biobloom-dev  -> dev preview domain
 ```
 
-Finish dev end-to-end before starting production. Dev uses the light import
-profile for fast testing. Production uses the full import profile.
+This is simpler than two Vercel projects. Vercel already separates Production and
+Preview environment variables inside one project, so the code can stay in one
+place while the databases stay separate.
+
+Finish dev end-to-end before production. Dev uses the light import profile for
+fast testing. Production uses the full import profile.
 
 ## Quick Checklist
 
@@ -16,12 +20,13 @@ profile for fast testing. Production uses the full import profile.
 [ ] 1. Shared prep: accounts, site password, local commands from web/
 [ ] 2. Create and push dev branch from current main
 [ ] 3. Bootstrap dev database with light import
-[ ] 4. Create dev Vercel project
-[ ] 5. Smoke test dev
-[ ] 6. Bootstrap production database with full import
-[ ] 7. Create production Vercel project
-[ ] 8. Smoke test production
-[ ] 9. Optional: create deploy-hook buttons
+[ ] 4. Create one Vercel project
+[ ] 5. Configure Preview for dev
+[ ] 6. Smoke test dev
+[ ] 7. Bootstrap production database with full import
+[ ] 8. Configure Production
+[ ] 9. Smoke test production
+[ ] 10. Optional: create deploy-hook buttons
 ```
 
 ## Secrets
@@ -30,9 +35,9 @@ Store these in a password manager. Never commit them.
 
 | Secret | Where it goes |
 |---|---|
-| `SITE_PASSWORD` | Vercel env `BIOBLOOM_SITE_PASSWORD` for both projects |
-| `DEV_DATABASE_URL` | Dev shell commands and dev Vercel env |
-| `PROD_DATABASE_URL` | Prod shell commands and prod Vercel env |
+| `SITE_PASSWORD` | Vercel env `BIOBLOOM_SITE_PASSWORD` for Preview and Production |
+| `DEV_DATABASE_URL` | Dev shell commands and Vercel Preview env |
+| `PROD_DATABASE_URL` | Prod shell commands and Vercel Production env |
 | Optional deploy hook URLs | Password manager only |
 
 Database password tip: avoid `@`, `/`, `:`, `?`, and `#` to keep connection
@@ -68,7 +73,7 @@ with `SELF_SIGNED_CERT_IN_CHAIN`.
 
 ## 2. Create Dev Branch
 
-The dev Vercel project needs a real `dev` branch on GitHub.
+The Vercel Preview dev site needs a real `dev` branch on GitHub.
 
 If local `main` is already up to date, create and push `dev` from the repository
 root without switching away from your current branch:
@@ -113,7 +118,7 @@ DATABASE_URL="$DEV_DATABASE_URL" \
   npm run deploy:check
 ```
 
-## 4. Create Dev Vercel Project
+## 4. Create One Vercel Project
 
 Use the current Vercel New Project flow:
 
@@ -125,14 +130,34 @@ Use the current Vercel New Project flow:
 
 | Setting | Value |
 |---|---|
-| Project name | `biobloom-study-dev` |
+| Project name | `biobloom` |
 | Framework Preset | Next.js |
 | Root directory | `web` |
 | Build command | `npm run build` |
 | Install command | `npm install` |
 | Output Directory | leave empty / framework default; do not set `public` |
+| Production branch | `main` |
 
-6. Add Production environment variables:
+6. Click **Deploy**.
+7. If the deploy says `No Output Directory named "public"`, clear the Output
+   Directory setting and confirm Framework Preset is Next.js. The repository also
+   includes `web/vercel.json` with `"framework": "nextjs"` to pin this.
+
+## 5. Configure Preview Dev
+
+Use Preview as the dev hosted environment.
+
+1. Go to Project Settings -> Domains.
+2. Add or confirm a dev domain such as `biobloom-dev.vercel.app`.
+3. Assign that domain to the Preview environment for branch `dev`.
+4. Go to Project Settings -> Environments -> Preview.
+5. For the first setup, keep Preview Branch Tracking disabled if you only want
+   dev deployments when you click the dev deploy hook.
+6. If you prefer automatic dev deployments, enable Preview Branch Tracking. Know
+   the tradeoff: non-`main` feature branches may also deploy as Preview and use
+   Preview environment variables.
+7. Go to Project Settings -> Environment Variables.
+8. Add these variables scoped to Preview:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -141,32 +166,33 @@ BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 BIOBLOOM_ENABLE_ADMIN_RESET=true
 ```
 
-7. Also add `BIOBLOOM_SITE_PASSWORD` to the Preview environment so feature-branch
-   previews stay gated.
-8. If Vercel shows production branch during setup, choose `dev`.
-9. Click **Deploy**.
-10. If setup did not show production branch, go to Project Settings ->
-    Environments -> Production -> Branch Tracking, set branch to `dev`, save,
-    then redeploy.
-11. If the first deploy log says `Branch: main`, branch tracking is still wrong;
-    fix it to `dev` before continuing.
-12. If the deploy says `No Output Directory named "public"`, clear the Output
-    Directory setting and confirm Framework Preset is Next.js. The repository also
-    includes `web/vercel.json` with `"framework": "nextjs"` to pin this.
+9. Redeploy the dev preview after saving environment variables.
+
+For a simple click-to-deploy dev flow, create the dev deploy hook now:
+
+1. Go to Project Settings -> Git -> Deploy Hooks.
+2. Create `deploy-dev-latest` for branch `dev`.
+3. Save the hook URL in the password manager.
+4. Trigger it when you want to deploy the latest `dev` branch:
+
+```bash
+curl -X POST 'DEV_VERCEL_DEPLOY_HOOK_URL_HERE'
+```
 
 Do not move to production until dev passes the smoke test.
 
-## 5. Smoke Test Dev
+## 6. Smoke Test Dev
 
-Open the dev Vercel URL. Confirm:
+Open the dev preview domain. Confirm:
 
 - Site password gate appears.
+- The deployment log says branch `dev`.
 - Sign in as `cindy`; workspace loads and imported chapters are visible.
 - Sign in as `fang`; parent progress loads.
 - Sign in as `admin`; reset controls are visible.
 - Admin reset works in dev.
 
-## 6. Bootstrap Production Database
+## 7. Bootstrap Production Database
 
 Create Supabase project `biobloom-prod`, then copy its transaction pooler URL
 into `PROD_DATABASE_URL` using the quoted format from step 1.
@@ -188,22 +214,16 @@ DATABASE_URL="$PROD_DATABASE_URL" \
   npm run deploy:check
 ```
 
-## 7. Create Production Vercel Project
+## 8. Configure Production
 
-Use **New Project** again, choose **Continue with GitHub**, import the same
-repository, and configure a separate production project.
+Use the same Vercel project, but configure the Production environment separately.
 
-| Setting | Value |
-|---|---|
-| Project name | `biobloom-study-prod` |
-| Framework Preset | Next.js |
-| Root directory | `web` |
-| Build command | `npm run build` |
-| Install command | `npm install` |
-| Output Directory | leave empty / framework default; do not set `public` |
-| Production branch | `main` |
-
-Add Production environment variables:
+1. Go to Project Settings -> Environments -> Production.
+2. Confirm Branch Tracking is `main`.
+3. Go to Project Settings -> Domains.
+4. Confirm the production domain is assigned to Production.
+5. Go to Project Settings -> Environment Variables.
+6. Add these variables scoped to Production:
 
 ```text
 BIOBLOOM_DATA_SOURCE=postgres
@@ -211,35 +231,32 @@ DATABASE_URL=<PROD_DATABASE_URL>
 BIOBLOOM_SITE_PASSWORD=<SITE_PASSWORD>
 ```
 
-Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in production.
+Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in Production.
 
-Also add `BIOBLOOM_SITE_PASSWORD` to the Preview environment. Do not point
-Preview at the production database unless you intentionally want previews to
-read/write production data.
+Redeploy Production after saving environment variables. The normal production
+deployment path is still Git: merging to `main` deploys Production.
 
-If Vercel shows production branch during setup, choose `main`. Otherwise confirm
-after deploy in Project Settings -> Environments -> Production -> Branch
-Tracking.
+## 9. Smoke Test Production
 
-## 8. Smoke Test Production
-
-Open the production Vercel URL. Confirm:
+Open the production domain. Confirm:
 
 - Site password gate appears.
+- The deployment log says branch `main`.
 - Sign in as `cindy`; imported chapters load.
 - Sign in as `admin`; reset controls are not available.
 - Do not clear production data.
 
 After this passes, send Cindy only the production URL and site password.
 
-## 9. Normal Workflow
+## 10. Normal Workflow
 
-Once both Vercel projects exist:
+Recommended first workflow:
 
 ```text
-feature branch push -> Vercel preview deployment
-PR or merge to dev  -> Vercel dev deployment -> Fang smoke test
-merge dev to main   -> Vercel prod deployment -> Cindy uses prod
+feature branch -> PR to dev
+merge to dev   -> click dev deploy hook or rely on Preview Branch Tracking
+test dev URL   -> merge dev to main
+main deploy    -> production URL updates
 ```
 
 Pre-merge checks:
@@ -253,17 +270,15 @@ npm run e2e
 
 ## Button Redeploy
 
-Automatic Git deploys are the default. Use a button only when you need to
-redeploy the latest code on a branch after changing Vercel settings or
-environment variables.
+Automatic Git deploys are the default for Production. Preview can be either
+automatic or click-to-deploy, depending on Preview Branch Tracking.
 
 Recommended first setup:
 
-1. In `biobloom-study-dev`: Settings -> Git -> Deploy Hooks.
-2. Create `deploy-dev-latest` for branch `dev`.
-3. In `biobloom-study-prod`: Settings -> Git -> Deploy Hooks.
-4. Create `deploy-prod-latest` for branch `main`.
-5. Save each hook URL in the password manager.
+1. One Vercel project: `biobloom`.
+2. Dev hook: `deploy-dev-latest` for branch `dev`.
+3. Optional production hook: `deploy-prod-latest` for branch `main`.
+4. Save hook URLs in the password manager.
 
 Click option: save the hook URL as a private browser bookmark or macOS Shortcut.
 Command-line option:
@@ -306,12 +321,14 @@ psql 'TARGET_URL' < biobloom-prod-backup.sql
 | `npm` cannot find `package.json` | Run app commands from `web/` |
 | Shell says part of the URL is a command | Quote the database URL; `&` is shell syntax |
 | `SELF_SIGNED_CERT_IN_CHAIN` | Database URL includes `sslmode=require&uselibpqcompat=true` |
-| Dev site deploy log says `Branch: main` | Dev project Branch Tracking is wrong; set Production branch to `dev` |
+| Dev site does not deploy after pushing `dev` | Preview Branch Tracking is disabled; click the dev deploy hook or enable Preview Branch Tracking |
+| Feature branch deploys use the dev database | Expected if Preview Branch Tracking is enabled; Preview env vars apply to preview deployments |
+| Dev site deploy log says `Branch: main` | You deployed Production or the dev domain is assigned to the wrong branch/environment |
 | Deploy says `No Output Directory named "public"` | Framework Preset must be Next.js and Output Directory must be empty/default, not `public` |
-| Site shows config error | Vercel env vars set? Redeployed after setting them? |
+| Site shows config error | Vercel env vars set for the correct environment? Redeployed after setting them? |
 | App shows mock data | `BIOBLOOM_DATA_SOURCE=postgres` is missing |
-| Admin reset missing | Correct for prod. For dev, verify `BIOBLOOM_ENABLE_ADMIN_RESET=true` then redeploy |
-| Wrong data on wrong site | Fix `DATABASE_URL` in Vercel, redeploy immediately |
+| Admin reset missing | Correct for Production. For Preview dev, verify `BIOBLOOM_ENABLE_ADMIN_RESET=true` then redeploy |
+| Wrong data on wrong site | Fix the scoped `DATABASE_URL` in Vercel, redeploy immediately |
 
 ## Rollback
 

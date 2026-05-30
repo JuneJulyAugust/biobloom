@@ -2,36 +2,37 @@
 
 Status: Ready for review before first hosted setup.
 
-This design turns the first BioBloom hosted deployment into a simple, repeatable
-operation:
+This design uses one Vercel project and two Supabase databases:
 
-- Vercel deploys automatically from Git.
-- Fang can manually redeploy the latest branch commit with a Vercel deploy hook.
-- Supabase schema/content changes remain explicit local commands, not hidden
-  Vercel build side effects.
+```text
+main branch -> Vercel Production -> biobloom-prod
+dev branch  -> Vercel Preview    -> biobloom-dev
+```
+
+Vercel separates Production and Preview environment variables inside one project.
+That is enough for the first BioBloom pilot, while Supabase still provides true
+data separation.
 
 ## Assumptions
 
-- `main` is the production branch and is up to date before this work starts.
-- A long-lived `dev` branch may need to be created before configuring the dev
-  Vercel project.
-- The web app lives under `web/`, so both Vercel projects use `web` as the root
-  directory.
+- `main` is the production branch.
+- `dev` is the long-lived pre-production branch.
+- The web app lives under `web/`, so the Vercel project root directory is `web`.
 - The first hosted pilot uses Vercel Hobby and Supabase Free.
 - Dev uses the light import profile: Chapter 5 plus a Chapter 15 sample.
 - Production uses the full import profile.
-- Dev can enable admin reset.
+- Dev can enable admin reset. Production cannot.
 
 ## Platform Facts Checked May 30, 2026
 
-- Vercel Git deployments create preview deployments for branch pushes and
-  production deployments when commits land on the configured production branch:
+- Vercel creates production deployments from the configured production branch and
+  preview deployments for other branches:
   https://vercel.com/docs/deployments/git
-- Vercel lets each project choose a production branch:
-  https://vercel.com/docs/deployments/git#production-branch
-- Vercel Preview environment variables apply to branches that do not match the
-  production branch:
-  https://vercel.com/docs/projects/environment-variables
+- Vercel provides Production and Preview environments, and each environment can
+  define its own environment variables:
+  https://vercel.com/docs/deployments/custom-environments
+- Vercel supports assigning domains to preview branches:
+  https://vercel.com/docs/deployments/git
 - Vercel monorepo projects require selecting the deployed root directory:
   https://vercel.com/docs/monorepos
 - Vercel deploy hooks trigger a deployment for a configured project/repository
@@ -43,30 +44,40 @@ operation:
 - Supabase Free currently grants two active free projects, enough for one dev and
   one production database:
   https://supabase.com/docs/guides/platform/billing-on-supabase
-- Supabase recommends transaction pooler mode for temporary/serverless application
-  traffic and direct connections for single-session tools such as dumps and
-  migrations when available:
+- Supabase recommends transaction pooler mode for temporary/serverless
+  application traffic and direct connections for single-session tools such as
+  dumps and migrations when available:
   https://supabase.com/docs/guides/database/connecting-to-postgres/serverless-drivers
 
 ## Core Invariants
 
-### Branch Decides the App Environment
+### Vercel Environment Decides the Database
 
-Each Vercel project tracks one production branch:
+The Vercel project has two hosted environments:
 
 ```text
-biobloom-study-dev  -> dev  -> biobloom-dev
-biobloom-study-prod -> main -> biobloom-prod
+Production -> DATABASE_URL=<PROD_DATABASE_URL> -> biobloom-prod
+Preview    -> DATABASE_URL=<DEV_DATABASE_URL>  -> biobloom-dev
 ```
 
-The branch is the deployment selector. A deploy hook or Git push must not choose a
-database dynamically; the Vercel project environment variables do that.
+The branch selects the Vercel environment. The Vercel environment variables
+select the database. Code does not choose the database dynamically.
 
 ### Databases Never Cross
 
 Dev and production use separate Supabase projects and separate `DATABASE_URL`
 values. Dev can clear/rebootstrap a small representative dataset. Production must
 never run `db:clear` and must not enable admin reset.
+
+### Preview Branch Tracking Is a Policy Choice
+
+If Preview Branch Tracking is enabled, non-`main` branch pushes can create
+Preview deployments and use Preview variables. That is convenient, but feature
+branches may write to the dev database.
+
+If Preview Branch Tracking is disabled, the dev site can still be deployed with a
+Vercel deploy hook for branch `dev`. That is the safer first setup because only
+intentional dev deploys touch the dev hosted database.
 
 ### Vercel Builds Do Not Mutate Supabase
 
@@ -76,7 +87,7 @@ bootstrap commands. Fang runs database setup from `web/` with an explicit
 
 ### Vercel Uses the Next.js Output Contract
 
-Both Vercel projects use the Next.js framework preset, root directory `web`, and
+The Vercel project uses the Next.js framework preset, root directory `web`, and
 the framework default output directory. The app must not set Vercel's Output
 Directory to `public`, because Next.js writes its deployable build artifacts under
 `.next`. The repository pins this with `web/vercel.json`:
@@ -87,51 +98,37 @@ Directory to `public`, because Next.js writes its deployable build artifacts und
 }
 ```
 
-### Button Redeploy Means Rebuild Latest Code
-
-The simplest button is a Vercel deploy hook:
-
-- dev hook: deploy latest `dev`
-- prod hook: deploy latest `main`
-
-Deploy hooks are branch-specific secret URLs. They are useful after changing
-Vercel environment variables or settings. The URL can be kept as a private
-bookmark, macOS Shortcut, or terminal command. It is not a substitute for merging
-code through the right branch.
-
 ## Recommended Approach
 
-Use Vercel Git deployments as the default and add deploy hooks after both projects
-exist.
+Use one Vercel project named `biobloom`.
 
-This keeps the first setup small:
+Recommended first setup:
 
-1. Push/merge code to the tracked branch.
-2. Vercel deploys automatically.
-3. If a redeploy is needed without a new commit, press the deploy hook button or
-   run `curl -X POST`.
+1. Production branch is `main`.
+2. Preview domain is assigned to branch `dev`.
+3. Preview environment variables point to `biobloom-dev`.
+4. Production environment variables point to `biobloom-prod`.
+5. Preview Branch Tracking stays disabled at first.
+6. A dev deploy hook deploys latest `dev` on demand.
+7. Production deploys automatically when `main` changes.
 
-Do not add a GitHub Actions deploy workflow for the first deployment. It would add
-new secrets and another operational path before there is a real need. If Fang later
-wants a GitHub `Run workflow` button, it can wrap the same deploy hook URLs.
+This keeps the operational model small and avoids a second Vercel project.
 
 ## Alternatives Considered
 
-### Git-Only Deployment
+### Two Vercel Projects
 
-Git-only is the smallest setup. It is enough for normal code changes because
-Vercel deploys automatically on branch pushes and merges.
+Two projects give completely separate project settings and deployment histories.
 
-Tradeoff: after changing an environment variable, Fang still needs to click
-redeploy in Vercel or push an empty commit.
+Tradeoff: it duplicates project setup and is unnecessary while Vercel
+environment variables already separate Preview and Production for this pilot.
 
-### Git Deployment Plus Deploy Hooks
+### Preview Branch Tracking Enabled
 
-Deploy hooks add one secret URL per environment and give Fang a repeatable manual
-redeploy trigger.
+This makes pushes to `dev` deploy automatically.
 
-Tradeoff: hook URLs must be protected like credentials, because Vercel does not
-require an auth header for them.
+Tradeoff: other non-`main` branches may also deploy as Preview and use the dev
+database. This is acceptable later if that behavior is wanted.
 
 ### GitHub Actions or Vercel CLI
 
@@ -149,18 +146,19 @@ are deferred until the deploy-hook flow feels insufficient.
    `sslmode=require&uselibpqcompat=true`.
 4. Bootstrap dev with the default light import profile.
 5. Verify the dev database with `npm run deploy:check`.
-6. Create `biobloom-study-dev` in Vercel with root `web`, production branch `dev`,
-   dev database env vars, site password, and admin reset enabled.
-7. Smoke test dev.
-8. Create `biobloom-prod` in Supabase.
-9. Save the production transaction pooler URL with
+6. Create one Vercel project named `biobloom` with root `web`, Next.js preset,
+   default output directory, and production branch `main`.
+7. Configure Preview with the dev database env vars, site password, admin reset,
+   and a dev branch domain.
+8. Create a dev deploy hook for branch `dev`.
+9. Smoke test dev.
+10. Create `biobloom-prod` in Supabase.
+11. Save the production transaction pooler URL with
    `sslmode=require&uselibpqcompat=true`.
-10. Bootstrap production with the full import profile.
-11. Verify the production database with `npm run deploy:check`.
-12. Create `biobloom-study-prod` in Vercel with root `web`, production branch
-   `main`, production database env vars, and admin reset omitted.
-13. Smoke test production as Cindy.
-14. Create deploy hooks and store them in the password manager.
+12. Bootstrap production with the full import profile.
+13. Verify the production database with `npm run deploy:check`.
+14. Configure Production with production database env vars and site password.
+15. Smoke test production as Cindy.
 
 ## Verification
 
@@ -198,6 +196,7 @@ with `sslrootcert` and `sslmode=verify-full`.
 
 ## Deferred Work
 
+- Enable Preview Branch Tracking for automatic non-production Git deploys.
 - GitHub `workflow_dispatch` button that calls the deploy hooks.
 - Automated production database migration/import from CI.
 - Per-user hosted authentication beyond the pilot site password and local family
