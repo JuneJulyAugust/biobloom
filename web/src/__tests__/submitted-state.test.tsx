@@ -71,6 +71,7 @@ const submittedChapter: ChapterDetail = {
           'Evaluate the options:',
           'Pattern - compare affected males and females.',
           'Find the chromosome that carries the allele.',
+          'A. Affected males are much more common than affected females.: keep it because this is the correct pattern.',
           'Compare the number of X chromosomes in each sex.',
           'Match the pattern to the answer choices.',
           'Check for father-to-son transmission.',
@@ -127,6 +128,11 @@ describe('submitted question state', () => {
     expect(screen.queryByRole('heading', { name: 'Each option' })).not.toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Gap check' })).not.toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Submit answer/ })).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('tab', { name: 'Reasoning walkthrough' }))
+
+    expect(screen.getByText(/compare affected males and females/)).toBeInTheDocument()
+    expect(screen.queryByText(/A\. Affected males/)).not.toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: /Try again/ }))
 

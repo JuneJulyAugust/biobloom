@@ -83,7 +83,7 @@ export function AppShell({
   }
 
   return (
-    <main className="appShell">
+    <main className={activeSession.role === 'student' ? 'appShell studentAppShell' : 'appShell'}>
       <header className="topBar">
         <BioBloomLogo />
         <div className="sessionPanel" aria-label="Signed-in user">

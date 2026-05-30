@@ -52,9 +52,13 @@ button {
 .appShell {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 14px;
   min-height: 100vh;
-  padding: 28px;
+  padding: 18px 24px 24px;
+}
+
+.studentAppShell {
+  position: relative;
 }
 
 .topBar {
@@ -62,6 +66,20 @@ button {
   display: flex;
   gap: 20px;
   justify-content: space-between;
+}
+
+@media (min-width: 1900px) {
+  .studentAppShell .topBar {
+    inset: 18px 24px auto;
+    pointer-events: none;
+    position: absolute;
+    z-index: 2;
+  }
+
+  .studentAppShell .brandMark,
+  .studentAppShell .sessionPanel {
+    pointer-events: auto;
+  }
 }
 
 .brandMark h1,
@@ -265,7 +283,7 @@ button {
   align-items: start;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
   margin: 0 auto;
   max-width: 1180px;
   min-width: 0;
@@ -367,8 +385,8 @@ button {
   display: inline-flex;
   gap: 8px;
   flex: 0 0 auto;
-  min-width: 202px;
-  width: 202px;
+  min-width: 242px;
+  width: 242px;
   justify-content: center;
   min-height: 80px;
   padding: 8px 12px;
@@ -378,7 +396,7 @@ button {
 .elapsedChip span {
   display: inline-block;
   font-variant-numeric: tabular-nums;
-  min-width: 108px;
+  min-width: 148px;
 }
 
 .controlSummary strong {

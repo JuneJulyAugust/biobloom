@@ -154,6 +154,85 @@ test('student unlocks wrong-question review only after submitting the full chapt
   })
 })
 
+test('student can review and correct the last wrong question after finishing chapter 15', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
+
+  await answerQuestion(page, 'ch15-AQ001', /Affected males are much more common/)
+  await answerQuestionWithRetry(page, 'ch15-AQ002', /25%/, /50%/)
+  await answerQuestion(page, 'ch15-AQ003', /50%/)
+  await answerQuestion(page, 'ch15-AQ004', /single X chromosome/)
+  await answerQuestion(page, 'ch15-AQ005', /All sons unaffected and all daughters carriers/)
+
+  await openQuestion(page, 'ch15-AQ006')
+  await page.getByRole('radio', { name: /Each daughter has a 50% chance to be a carrier/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /All daughters will be affected/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Marked for review' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toHaveCount(0)
+  await expect(page.getByText(/Open chapter summary to start wrong-question review/)).toBeVisible()
+  await expect(page.getByLabel('Chapter progress')).toContainText('6 / 6')
+  await expect(page.getByLabel('Chapter progress')).toContainText('1 wrong')
+  await expect(page.getByLabel('Chapter progress')).toContainText('Review ready')
+  await expect(page.getByRole('button', { name: /Authored question 6.*Wrong.*2 tries/ })).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch15-AQ006')).toEqual({
+    attempts: 2,
+    isCorrect: false,
+    selectedChoiceIds: ['a'],
+  })
+
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByRole('row', { name: /6 ch15-AQ006 Authored Submitted Wrong 2 0 Review/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(1\)/ })).toBeEnabled()
+
+  await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
+  await expect(page.getByRole('heading', { name: 'ch15-AQ006' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+
+  await page.getByRole('button', { name: /Authored question 6.*Wrong.*2 tries/ }).click()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /Daughters inherit the father's Y chromosome/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch15-AQ006')).toEqual({
+    attempts: 3,
+    isCorrect: false,
+    selectedChoiceIds: ['d'],
+  })
+
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /All daughters will be carriers/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+  await expect(page.getByLabel('Correct answer')).toContainText('C. All daughters will be carriers.')
+  await expect(page.getByLabel('Chapter progress')).toContainText('6 / 6')
+  await expect(page.getByLabel('Chapter progress')).toContainText('0 wrong')
+  await expect(page.getByLabel('Chapter progress')).toContainText('All correct')
+  await expect(page.getByRole('button', { name: /Authored question 6.*Correct.*4 tries/ })).toBeVisible()
+  await expect.poll(() => latestAttemptSummary('ch15-AQ006')).toEqual({
+    attempts: 4,
+    isCorrect: true,
+    selectedChoiceIds: ['c'],
+  })
+
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByRole('row', { name: /6 ch15-AQ006 Authored Submitted Correct 2 2 Open/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(0\)/ })).toBeDisabled()
+})
+
 test('student uses the chapter summary table to inspect question status', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
@@ -179,8 +258,21 @@ test('student sees an empty content state after local tables are cleared', async
 })
 
 async function answerQuestion(page, questionId, choiceName) {
-  const questionNumber = Number(questionId.match(/AQ0*(\d+)/)?.[1])
-  await page.getByRole('button', { name: new RegExp(`Authored question ${questionNumber}:`) }).click()
+  await openQuestion(page, questionId)
   await page.getByRole('radio', { name: choiceName }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
+}
+
+async function answerQuestionWithRetry(page, questionId, wrongChoiceName, correctChoiceName) {
+  await answerQuestion(page, questionId, wrongChoiceName)
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: correctChoiceName }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+}
+
+async function openQuestion(page, questionId) {
+  const questionNumber = Number(questionId.match(/AQ0*(\d+)/)?.[1])
+  await page.getByRole('button', { name: new RegExp(`Authored question ${questionNumber}:`) }).click()
 }

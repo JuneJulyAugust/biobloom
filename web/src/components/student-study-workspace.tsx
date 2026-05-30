@@ -94,6 +94,20 @@ function isEvaluateOptionsLeadIn(item: string) {
   return /^evaluate the options:?$/i.test(item.trim())
 }
 
+function isAnswerRevealingReasoningItem(item: string) {
+  const normalized = item
+    .trim()
+    .replace(/^[-*+]\s*/, '')
+    .replaceAll('**', '')
+    .trim()
+
+  return (
+    /^[A-E][.)]\s+/i.test(normalized) ||
+    /^Choice\s+[A-E]\b/i.test(normalized) ||
+    /\bcorrect answer\b/i.test(normalized)
+  )
+}
+
 function analysisItemMarkdown(item: string) {
   if (isEvaluateOptionsLeadIn(item)) return '**Evaluate the options:**'
   if (/^\s*[*_`#\[]/.test(item)) return item
@@ -429,9 +443,26 @@ export function StudentStudyWorkspace({
     replaceStudyUrl(selectedChapter.id, nextQuestion.id)
   }
 
-  function selectQuestion(questionId: string, nextPracticeMode: AttemptPhase = 'initial') {
+  function canReviewQuestion(questionId: string) {
+    const attempt = attemptsByQuestionId[questionId]
+
+    return (
+      isWrongPracticeUnlocked &&
+      attempt !== undefined &&
+      !attempt.isCorrect &&
+      attempt.attemptNumber < TOTAL_ATTEMPT_LIMIT
+    )
+  }
+
+  function nextQuestionPracticeMode(questionId: string, requestedPracticeMode?: AttemptPhase) {
+    if (requestedPracticeMode) return requestedPracticeMode
+    if (practiceMode === 'review' && canReviewQuestion(questionId)) return 'review'
+    return 'initial'
+  }
+
+  function selectQuestion(questionId: string, nextPracticeMode?: AttemptPhase) {
     setSelectedQuestionId(questionId)
-    setPracticeMode(nextPracticeMode)
+    setPracticeMode(nextQuestionPracticeMode(questionId, nextPracticeMode))
     setViewMode('practice')
     replaceStudyUrl(selectedChapter.id, questionId)
   }
@@ -936,7 +967,7 @@ function QuestionPracticeCard({
     {
       title: 'Reasoning walkthrough',
       items: question.analysis.reasoningWalkthrough
-        .filter((item) => !isEvaluateOptionsLeadIn(item))
+        .filter((item) => !isEvaluateOptionsLeadIn(item) && !isAnswerRevealingReasoningItem(item))
         .slice(0, 3),
     },
   ]
