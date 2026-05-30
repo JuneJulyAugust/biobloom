@@ -53,13 +53,15 @@ BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=pos
 
 ### Database Import Profiles
 
-Three import profiles target three databases. Each profile needs its own
-`createdb` step (see below) and its own `db:bootstrap` run before first use.
+The default and light commands intentionally use the same local database. This
+keeps the common local flow simple: bootstrap `biobloom_dev`, then run either
+`dev:db` or `dev:db:light`. The full profile uses a separate database so full
+testing never disturbs the fast local testing set.
 
 | Profile | Command | Database | Content |
 |---------|---------|----------|---------|
 | Default (E2E) | `DATABASE_URL=... db:bootstrap` | `biobloom_dev` | All ch05 + 6 ch15 questions |
-| Light | `npm run db:bootstrap:light` | `biobloom_dev_light` | All ch05 + 6 ch15 questions |
+| Light | `npm run db:bootstrap:light` | `biobloom_dev` | All ch05 + 6 ch15 questions |
 | Full | `npm run db:bootstrap:full` | `biobloom_dev_full` | All 56 chapters, ~2,050 questions |
 
 A bootstrap runs migrations then imports content. It is safe to rerun — content
@@ -113,11 +115,10 @@ brew install postgresql@16
 brew services start postgresql@16
 ```
 
-Create the three local databases:
+Create the two local databases:
 
 ```bash
 createdb biobloom_dev
-createdb biobloom_dev_light
 createdb biobloom_dev_full
 ```
 
@@ -125,13 +126,12 @@ Bootstrap each (migrations + content import):
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
-npm run db:bootstrap:light
 npm run db:bootstrap:full
 ```
 
-The `dev:db`, `dev:db:light`, and `dev:db:full` scripts choose their matching
-local database URL by default and enable `BIOBLOOM_ENABLE_ADMIN_RESET=true` for
-local development only.
+The `dev:db` and `dev:db:light` scripts choose `biobloom_dev` by default. The
+`dev:db:full` script chooses `biobloom_dev_full`. All three enable
+`BIOBLOOM_ENABLE_ADMIN_RESET=true` for local development only.
 
 To override chapters or per-chapter limits:
 
@@ -239,7 +239,7 @@ Markdown. The local mock app still uses a small chapter 5 slice for fast
 component tests. The local PostgreSQL import uses a larger test set.
 
 - Default PostgreSQL import: all chapter 5 questions and chapter 15 questions `ch15-AQ001` through `ch15-AQ006`.
-- Light profile database: same as the default PostgreSQL import, stored in `biobloom_dev_light`.
+- Light profile database: same as the default PostgreSQL import, stored in `biobloom_dev`.
 - Full profile database: all 56 Campbell chapters, 976 authored questions, and 1,074 practice-ready primary-chapter USABO questions, for 2,050 imported questions total.
 - Default mock slice: Chapter 5 authored questions `ch05-AQ001` through `ch05-AQ006`.
 - Full generated fixture set: Chapter 5 and Chapter 15 authored plus primary-chapter USABO questions.
