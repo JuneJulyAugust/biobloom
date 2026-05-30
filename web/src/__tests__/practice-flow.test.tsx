@@ -1,13 +1,18 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import Page from '@/app/page'
 import { signInAs } from '@/test/sign-in'
 
+afterEach(() => {
+  vi.unstubAllGlobals()
+})
+
 describe('practice flow', () => {
   it('reveals hints, accepts an answer, and shows explanation feedback', async () => {
     const user = userEvent.setup()
+    stubPrototypeAttemptFallback()
     render(await Page())
     await signInAs(user, 'cindy')
     await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
@@ -32,6 +37,7 @@ describe('practice flow', () => {
 
   it('gives two initial tries without revealing the correct answer', async () => {
     const user = userEvent.setup()
+    stubPrototypeAttemptFallback()
     render(await Page())
     await signInAs(user, 'cindy')
     await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
@@ -65,3 +71,14 @@ describe('practice flow', () => {
     expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
   })
 })
+
+function stubPrototypeAttemptFallback() {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn().mockResolvedValue({
+      json: async () => ({ error: 'PostgreSQL data source is not configured.' }),
+      ok: false,
+      status: 503,
+    }),
+  )
+}

@@ -67,6 +67,7 @@ type AttemptRow = {
   selected_choice_ids: string[]
   is_correct: boolean
   submitted_at: string | Date
+  attempt_number: number
 }
 
 type AttemptWithNumber = AttemptRow & {
@@ -317,18 +318,15 @@ function chapterTimingForQuestions(
 
 function latestAttemptsByQuestion(attempts: AttemptRow[], studentId: string) {
   const latestAttempts = new Map<string, AttemptWithNumber>()
-  const attemptCounts = new Map<string, number>()
-  const studentAttempts = attempts.filter((row) => row.student_id === studentId)
+  const studentAttempts = attempts
+    .filter((row) => row.student_id === studentId)
+    .sort(compareAttemptDescending)
 
   for (const attempt of studentAttempts) {
-    attemptCounts.set(attempt.question_id, (attemptCounts.get(attempt.question_id) ?? 0) + 1)
-  }
-
-  for (const attempt of studentAttempts.sort(compareAttemptDescending)) {
     if (!latestAttempts.has(attempt.question_id)) {
       latestAttempts.set(attempt.question_id, {
         ...attempt,
-        attemptNumber: attemptCounts.get(attempt.question_id)!,
+        attemptNumber: attempt.attempt_number,
       })
     }
   }
@@ -421,7 +419,8 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
           question_id,
           selected_choice_ids,
           is_correct,
-          submitted_at
+          submitted_at,
+          attempt_number
         from question_attempts
         order by submitted_at desc, id desc
       `,

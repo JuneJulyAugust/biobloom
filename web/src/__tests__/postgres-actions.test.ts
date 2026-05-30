@@ -29,6 +29,7 @@ afterEach(() => {
 describe('PostgreSQL attempt actions', () => {
   it('submits a gated correct attempt and closes the database client', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a', 'c'] }],
@@ -47,6 +48,7 @@ describe('PostgreSQL attempt actions', () => {
             question_id: 'ch05-AQ001',
             selected_choice_ids: ['c', 'a'],
             submitted_at: new Date('2026-05-29T15:00:00.000Z'),
+            attempt_number: 2,
           },
         ],
       })
@@ -63,13 +65,16 @@ describe('PostgreSQL attempt actions', () => {
       connectionString: 'postgres://localhost/biobloom_dev',
     })
     expect(postgres.client.connect).toHaveBeenCalledTimes(1)
-    expect(postgres.client.query).toHaveBeenCalledTimes(4)
-    expect(postgres.client.query.mock.calls[3][1]).toEqual([
+    expect(postgres.client.query).toHaveBeenCalledTimes(6)
+    expect(postgres.client.query.mock.calls[0][0]).toBe('begin')
+    expect(postgres.client.query.mock.calls[4][1]).toEqual([
       'student-demo',
       'ch05-AQ001',
       ['c', 'a'],
       true,
+      2,
     ])
+    expect(postgres.client.query.mock.calls[5][0]).toBe('commit')
     expect(attempt).toEqual({
       attemptNumber: 2,
       id: 42,
@@ -83,6 +88,7 @@ describe('PostgreSQL attempt actions', () => {
 
   it('submits a first attempt with null attempt history and string timestamps', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
@@ -101,6 +107,7 @@ describe('PostgreSQL attempt actions', () => {
             question_id: 'ch05-AQ001',
             selected_choice_ids: ['b'],
             submitted_at: '2026-05-29T15:05:00.000Z',
+            attempt_number: 1,
           },
         ],
       })
@@ -121,7 +128,9 @@ describe('PostgreSQL attempt actions', () => {
   })
 
   it('fails unknown questions before recording an attempt and still closes the client', async () => {
-    postgres.client.query.mockResolvedValueOnce({ rowCount: 0, rows: [] })
+    postgres.client.query
+      .mockResolvedValueOnce({})
+      .mockResolvedValueOnce({ rowCount: 0, rows: [] })
 
     const { submitQuestionAttempt } = await import('@/lib/study/postgres-actions')
 
@@ -134,12 +143,14 @@ describe('PostgreSQL attempt actions', () => {
       }),
     ).rejects.toThrow('Unknown question: missing-question')
 
-    expect(postgres.client.query).toHaveBeenCalledTimes(1)
+    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query.mock.calls[2][0]).toBe('rollback')
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
   it('rejects wrong-question review before the full chapter has been submitted', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
@@ -171,12 +182,14 @@ describe('PostgreSQL attempt actions', () => {
       message: 'Submit all chapter questions before wrong-question review.',
       reason: 'review_locked',
     })
-    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query).toHaveBeenCalledTimes(5)
+    expect(postgres.client.query.mock.calls[4][0]).toBe('rollback')
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
   it('rejects review attempts unless the client is in wrong-question review mode', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
@@ -201,12 +214,14 @@ describe('PostgreSQL attempt actions', () => {
       message: 'Open wrong-question review before using review attempts.',
       reason: 'review_mode_required',
     })
-    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query).toHaveBeenCalledTimes(5)
+    expect(postgres.client.query.mock.calls[4][0]).toBe('rollback')
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
   it('rejects additional attempts after a question is already correct', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
@@ -231,12 +246,14 @@ describe('PostgreSQL attempt actions', () => {
       message: 'This question is already correct.',
       reason: 'already_correct',
     })
-    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query).toHaveBeenCalledTimes(5)
+    expect(postgres.client.query.mock.calls[4][0]).toBe('rollback')
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
   it('rejects attempts after all four tries are used', async () => {
     postgres.client.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce({
         rowCount: 1,
         rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
@@ -261,6 +278,7 @@ describe('PostgreSQL attempt actions', () => {
       message: 'This question has used all four attempts.',
       reason: 'review_exhausted',
     })
+    expect(postgres.client.query.mock.calls.at(-1)?.[0]).toBe('rollback')
   })
 
   it('clears only study attempts when requested', async () => {
@@ -282,7 +300,9 @@ describe('PostgreSQL attempt actions', () => {
 
     expect(postgres.client.query).toHaveBeenCalledTimes(2)
     expect(postgres.client.query.mock.calls[0][0]).toContain('question_analysis_sections')
+    expect(postgres.client.query.mock.calls[0][0]).not.toContain('schema_migrations')
     expect(postgres.client.query.mock.calls[1][0]).toContain('chapters')
+    expect(postgres.client.query.mock.calls[1][0]).not.toContain('schema_migrations')
     expect(postgres.client.end).toHaveBeenCalledTimes(2)
   })
 })

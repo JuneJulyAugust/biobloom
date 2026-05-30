@@ -103,14 +103,20 @@ async function seedAttempt(questionId, selectedChoiceIds) {
       student_id,
       question_id,
       selected_choice_ids,
-      is_correct
+      is_correct,
+      attempt_number
     )
     select
       'student-demo',
-      id,
+      q.id,
       array[${selectedChoiceSql}]::text[],
-      correct_choice_ids = array[${selectedChoiceSql}]::text[]
-    from questions
-    where id = '${questionId}';
+      q.correct_choice_ids = array[${selectedChoiceSql}]::text[],
+      coalesce(
+        (select max(a.attempt_number) from question_attempts a
+         where a.student_id = 'student-demo' and a.question_id = '${questionId}'),
+        0
+      ) + 1
+    from questions q
+    where q.id = '${questionId}';
   `)
 }

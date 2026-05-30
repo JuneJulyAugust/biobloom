@@ -49,13 +49,60 @@ npm run dev:db:light
 npm run dev:db:full
 npm run sync:mock-data
 BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_SITE_PASSWORD=local-test DATABASE_URL=postgres://localhost/biobloom_dev npm run deploy:check
+```
+
+### Database Import Profiles
+
+Three import profiles target three databases. Each profile needs its own
+`createdb` step (see below) and its own `db:bootstrap` run before first use.
+
+| Profile | Command | Database | Content |
+|---------|---------|----------|---------|
+| Default (E2E) | `DATABASE_URL=... db:bootstrap` | `biobloom_dev` | All ch05 + 6 ch15 questions |
+| Light | `npm run db:bootstrap:light` | `biobloom_dev_light` | All ch05 + 6 ch15 questions |
+| Full | `npm run db:bootstrap:full` | `biobloom_dev_full` | All 56 chapters, ~2,050 questions |
+
+A bootstrap runs migrations then imports content. It is safe to rerun — content
+import is idempotent and does not touch student attempts.
+
+### Clearing and Re-importing
+
+`db:clear` truncates all study data and content tables. It preserves migration
+tracking because schema history is database control metadata, not student
+content. After clearing, re-bootstrap to import content again:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
+DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
+```
+
+Or for a specific profile:
+
+```bash
+npm run db:bootstrap:light   # clear + re-import not needed unless schema changed
+npm run db:bootstrap:full    # same for full profile
+```
+
+If you only want to reset attempts without touching content:
+
+```bash
+# Via admin panel (dev only, BIOBLOOM_ENABLE_ADMIN_RESET=true)
+# Or via psql:
+psql postgres://localhost/biobloom_dev -c "truncate table question_attempts restart identity cascade"
+```
+
+### Re-importing After Schema Changes
+
+When migrations change (new columns, new tables), apply migrations, then
+re-import content if needed:
+
+```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:migrate
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:import
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
-npm run db:bootstrap:light
-npm run db:bootstrap:full
 ```
+
+For a fully fresh local schema, drop and recreate the local database, then run
+`db:bootstrap`. Do not clear `schema_migrations` inside an existing schema.
 
 ## Local PostgreSQL
 
@@ -64,46 +111,32 @@ Install PostgreSQL on macOS with Homebrew:
 ```bash
 brew install postgresql@16
 brew services start postgresql@16
+```
+
+Create the three local databases:
+
+```bash
 createdb biobloom_dev
 createdb biobloom_dev_light
 createdb biobloom_dev_full
 ```
 
-Apply the schema and import the default local testing set into the legacy
-end-to-end test database:
+Bootstrap each (migrations + content import):
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev npm run db:bootstrap
-```
-
-Create the lightweight frontend-interaction database:
-
-```bash
 npm run db:bootstrap:light
-```
-
-Create the full application-testing database:
-
-```bash
 npm run db:bootstrap:full
 ```
 
 The `dev:db`, `dev:db:light`, and `dev:db:full` scripts choose their matching
 local database URL by default and enable `BIOBLOOM_ENABLE_ADMIN_RESET=true` for
-local development only, so the admin delete buttons can clear local study data
-without weakening hosted production.
+local development only.
 
-The profile commands are wrappers around the same importer. To override
-chapters or per-chapter limits, pass explicit environment variables:
+To override chapters or per-chapter limits:
 
 ```bash
 DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_IMPORT_QUESTION_LIMIT_BY_CHAPTER=ch15:6 npm run db:import
-```
-
-Clear imported content and study attempts when testing from scratch:
-
-```bash
-DATABASE_URL=postgres://localhost/biobloom_dev npm run db:clear
 ```
 
 Verify a deployment-style PostgreSQL database before pointing a hosted app at it:

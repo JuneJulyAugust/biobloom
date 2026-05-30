@@ -49,6 +49,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['a'],
           is_correct: false,
           submitted_at: '2026-05-29T12:00:00.000Z',
+          attempt_number: 1,
         },
       ],
     })
@@ -121,6 +122,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['a'],
           is_correct: true,
           submitted_at: '2026-05-28T15:55:00.000Z',
+          attempt_number: 1,
         },
         {
           id: 2,
@@ -129,6 +131,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['b'],
           is_correct: false,
           submitted_at: '2026-05-28T16:00:00.000Z',
+          attempt_number: 2,
         },
       ],
     })
@@ -195,6 +198,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['b'],
           is_correct: false,
           submitted_at: '2026-05-29T12:00:00.000Z',
+          attempt_number: 1,
         },
         {
           id: 2,
@@ -203,6 +207,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['a'],
           is_correct: false,
           submitted_at: '2026-05-29T12:05:00.000Z',
+          attempt_number: 1,
         },
         {
           id: 3,
@@ -211,6 +216,7 @@ describe('PostgreSQL study data mapper', () => {
           selected_choice_ids: ['a'],
           is_correct: true,
           submitted_at: '2026-05-29T12:00:00.000Z',
+          attempt_number: 2,
         },
       ],
     })

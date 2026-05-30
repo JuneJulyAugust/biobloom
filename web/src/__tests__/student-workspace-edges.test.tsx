@@ -289,7 +289,7 @@ describe('student workspace edge behavior', () => {
     expect(screen.queryByText('Read more')).not.toBeInTheDocument()
   })
 
-  it('falls back to local grading when an unexpected server error occurs in the prototype', async () => {
+  it('shows a submission error when an unexpected server error occurs', async () => {
     const user = userEvent.setup()
     vi.stubGlobal('fetch', fetchMock)
     fetchMock.mockResolvedValue({
@@ -309,8 +309,34 @@ describe('student workspace edge behavior', () => {
     await user.click(screen.getByRole('radio', { name: /Beta/ }))
     await user.click(screen.getByRole('button', { name: /Submit answer/ }))
 
-    expect(await screen.findByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
+    expect(await screen.findByText('database offline')).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Not yet' })).not.toBeInTheDocument()
   })
+
+  it('falls back to local grading when the server is not configured for postgres', async () => {
+    const user = userEvent.setup()
+    vi.stubGlobal('fetch', fetchMock)
+    fetchMock.mockResolvedValue({
+      ok: false,
+      status: 503,
+      json: async () => ({ error: 'PostgreSQL data source is not configured.' }),
+    })
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[chapterForQuestion(singleAnswerQuestion())]}
+        initialChapterId="ch99"
+        studentId="student-demo"
+      />,
+    )
+
+    await user.click(screen.getByRole('radio', { name: /Beta/ }))
+    await user.click(screen.getByRole('button', { name: /Submit answer/ }))
+
+    expect(await screen.findByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Show hint/ })).not.toBeInTheDocument()
+  })
+
 })
 
 function chapterForQuestion(question: StudyQuestion): ChapterDetail {

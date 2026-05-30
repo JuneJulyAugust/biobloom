@@ -13,11 +13,18 @@ import { useEffect, useMemo, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import {
-  INITIAL_ATTEMPT_LIMIT,
+  analysisItemMarkdown,
+  filterGuidedAnalysisItems,
+} from '@/lib/study/analysis-content'
+import {
   TOTAL_ATTEMPT_LIMIT,
   attemptCounters,
+  canReviewQuestion,
+  chapterProgressStatus,
+  computeQuestionFeedback,
+  resolveEntryPracticeMode,
   type AttemptPhase,
-} from '@/lib/study/attempt-policy'
+} from '@/lib/study/attempt-lifecycle'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 
 type StudentStudyWorkspaceProps = {
@@ -88,37 +95,6 @@ function correctAnswerText(question: StudyQuestion) {
   )
 
   return correctChoices.map((choice) => `${choice.label}. ${choice.text}`).join('; ')
-}
-
-function isEvaluateOptionsLeadIn(item: string) {
-  return /^evaluate the options:?$/i.test(item.trim())
-}
-
-function isAnswerRevealingReasoningItem(item: string) {
-  const normalized = item
-    .trim()
-    .replace(/^[-*+]\s*/, '')
-    .replaceAll('**', '')
-    .trim()
-
-  return (
-    /^[A-E][.)]\s+/i.test(normalized) ||
-    /^Choice\s+[A-E]\b/i.test(normalized) ||
-    /\bcorrect answer\b/i.test(normalized)
-  )
-}
-
-function analysisItemMarkdown(item: string) {
-  if (isEvaluateOptionsLeadIn(item)) return '**Evaluate the options:**'
-  if (/^\s*[*_`#\[]/.test(item)) return item
-
-  const match = item.match(/^([A-Z][A-Za-z0-9 /().-]{1,64}?)(\s+(?:-|–|—)\s+|:\s+)(.+)$/)
-  if (!match) return item
-
-  const [, term, separator, rest] = match
-  if (!term || !separator || !rest || term.trim().split(/\s+/).length > 6) return item
-
-  return `**${term.trim()}**${separator}${rest}`
 }
 
 function statusForAttempt(attempt: QuestionAttempt | undefined): QuestionStatus {
@@ -222,19 +198,6 @@ function useChapterElapsedSeconds(firstSubmittedAt: string | undefined) {
   }, [firstSubmittedAt])
 
   return elapsedSecondsSince(firstSubmittedAt, now)
-}
-
-function chapterProgressStatus(
-  submittedCount: number,
-  questionCount: number,
-  wrongCount: number,
-  reviewableWrongCount: number,
-) {
-  if (submittedCount === 0) return 'Not started'
-  if (submittedCount < questionCount) return 'In progress'
-  if (reviewableWrongCount > 0) return 'Review ready'
-  if (wrongCount > 0) return 'Review done'
-  return 'All correct'
 }
 
 function chapterDashboardMetrics(
@@ -409,12 +372,12 @@ export function StudentStudyWorkspace({
   const elapsedSeconds = isFirstRoundComplete
     ? elapsedSecondsBetween(chapterTiming.firstSubmittedAt, chapterTiming.latestSubmittedAt)
     : activeElapsedSeconds
-  const progressStatus = chapterProgressStatus(
+  const progressStatus = chapterProgressStatus({
     submittedCount,
-    questions.length,
-    wrongQuestions.length,
-    reviewableWrongQuestions.length,
-  )
+    questionCount: questions.length,
+    wrongCount: wrongQuestions.length,
+    reviewableWrongCount: reviewableWrongQuestions.length,
+  })
 
   if (!chapters.length || !selectedChapter) {
     return (
@@ -427,16 +390,15 @@ export function StudentStudyWorkspace({
 
   function selectChapter(chapter: ChapterDetail) {
     const chapterQuestions = allChapterQuestions(chapter)
-    const firstReviewableWrongQuestion = chapterQuestions.find((question) => {
-      const attempt = attemptsByQuestionId[question.id]
+    const chapterAttempts = chapterQuestions.map((q) => attemptsByQuestionId[q.id])
+    const isChapterComplete = chapterAttempts.every((a) => a !== undefined)
 
-      return (
-        attempt !== undefined &&
-        !attempt.isCorrect &&
-        chapterQuestions.every((chapterQuestion) => attemptsByQuestionId[chapterQuestion.id]) &&
-        attempt.attemptNumber < TOTAL_ATTEMPT_LIMIT
-      )
-    })
+    const firstReviewableWrongQuestion = chapterQuestions.find((question) =>
+      canReviewQuestion({
+        latestAttempt: attemptsByQuestionId[question.id] ?? null,
+        isWrongPracticeUnlocked: isChapterComplete,
+      }),
+    )
     const questionId = (firstReviewableWrongQuestion ?? chapterQuestions[0])?.id
 
     if (!questionId) return
@@ -450,33 +412,28 @@ export function StudentStudyWorkspace({
 
   function selectQuestionByOffset(offset: number) {
     const nextQuestion = questions[selectedQuestionIndex + offset]!
+    const mode = resolveEntryPracticeMode({
+      latestAttempt: attemptsByQuestionId[nextQuestion.id] ?? null,
+      currentPracticeMode: practiceMode,
+      isWrongPracticeUnlocked,
+    })
 
     setSelectedQuestionId(nextQuestion.id)
-    setPracticeMode('initial')
+    setPracticeMode(mode)
     setViewMode('practice')
     replaceStudyUrl(selectedChapter.id, nextQuestion.id)
   }
 
-  function canReviewQuestion(questionId: string) {
-    const attempt = attemptsByQuestionId[questionId]
-
-    return (
-      isWrongPracticeUnlocked &&
-      attempt !== undefined &&
-      !attempt.isCorrect &&
-      attempt.attemptNumber < TOTAL_ATTEMPT_LIMIT
-    )
-  }
-
-  function nextQuestionPracticeMode(questionId: string, requestedPracticeMode?: AttemptPhase) {
-    if (requestedPracticeMode) return requestedPracticeMode
-    if (practiceMode === 'review' && canReviewQuestion(questionId)) return 'review'
-    return 'initial'
-  }
-
   function selectQuestion(questionId: string, nextPracticeMode?: AttemptPhase) {
+    const mode = resolveEntryPracticeMode({
+      latestAttempt: attemptsByQuestionId[questionId] ?? null,
+      currentPracticeMode: practiceMode,
+      isWrongPracticeUnlocked,
+      requestedMode: nextPracticeMode,
+    })
+
     setSelectedQuestionId(questionId)
-    setPracticeMode(nextQuestionPracticeMode(questionId, nextPracticeMode))
+    setPracticeMode(mode)
     setViewMode('practice')
     replaceStudyUrl(selectedChapter.id, questionId)
   }
@@ -938,32 +895,17 @@ function QuestionPracticeCard({
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submissionError, setSubmissionError] = useState<string | null>(null)
   const isMultiAnswer = question.correctChoiceIds.length > 1
+
+  const feedback = computeQuestionFeedback({
+    latestAttempt: submittedAttempt
+      ? { isCorrect: submittedAttempt.isCorrect, attemptNumber: submittedAttempt.attemptNumber }
+      : null,
+    practiceMode,
+    isWrongPracticeUnlocked,
+  })
   const isCorrect = submittedAttempt?.isCorrect ?? false
-  const submittedAttemptNumber = submittedAttempt?.attemptNumber ?? 0
-  const canTryAgain =
-    submittedAttempt !== null &&
-    !isCorrect &&
-    (submittedAttemptNumber < INITIAL_ATTEMPT_LIMIT ||
-      (practiceMode === 'review' &&
-        isWrongPracticeUnlocked &&
-        submittedAttemptNumber < TOTAL_ATTEMPT_LIMIT))
-  const isWaitingForReview =
-    submittedAttempt !== null &&
-    !isCorrect &&
-    submittedAttemptNumber >= INITIAL_ATTEMPT_LIMIT &&
-    submittedAttemptNumber < TOTAL_ATTEMPT_LIMIT &&
-    practiceMode !== 'review'
-  const isReviewComplete =
-    submittedAttempt !== null && !isCorrect && submittedAttemptNumber >= TOTAL_ATTEMPT_LIMIT
-  const shouldShowFullAnalysis = isCorrect || isReviewComplete
   const canRevealHint = !isCorrect && visibleHintCount < question.hints.length
-  const feedbackTitle = isCorrect
-    ? 'Correct'
-    : isReviewComplete
-      ? 'Review complete'
-      : isWaitingForReview
-        ? 'Marked for review'
-        : 'Not yet'
+  const canRevealFeedbackHint = feedback.canRevealHint && canRevealHint
   const correctAnswer = correctAnswerText(question)
   const fullAnalysisSections = [
     { title: 'What you need to know', items: question.analysis.whatYouNeedToKnow },
@@ -980,9 +922,7 @@ function QuestionPracticeCard({
     { title: 'Try it yourself', items: question.analysis.tryItYourself },
     {
       title: 'Reasoning walkthrough',
-      items: question.analysis.reasoningWalkthrough
-        .filter((item) => !isEvaluateOptionsLeadIn(item) && !isAnswerRevealingReasoningItem(item))
-        .slice(0, 3),
+      items: filterGuidedAnalysisItems(question.analysis.reasoningWalkthrough, 3),
     },
   ]
 
@@ -1032,23 +972,35 @@ function QuestionPracticeCard({
           return
         }
 
+        if (response.status === 503) {
+          // No database configured — local grading for mock/fixture development
+          const localAttempt: QuestionAttempt = {
+            id: 0,
+            questionId: question.id,
+            selectedChoiceIds,
+            isCorrect:
+              question.correctChoiceIds.length === selectedChoiceIds.length &&
+              selectedChoiceIds.every((id) => question.correctChoiceIds.includes(id)),
+            submittedAt: new Date().toISOString(),
+            attemptNumber: (submittedAttempt?.attemptNumber ?? latestAttempt?.attemptNumber ?? 0) + 1,
+          }
+          setSubmittedAttempt(localAttempt)
+          onAttemptSubmitted(question.id, localAttempt)
+          return
+        }
+
         throw new Error(await response.text())
       }
 
       const attempt = (await response.json()) as QuestionAttempt
       setSubmittedAttempt(attempt)
       onAttemptSubmitted(question.id, attempt)
-    } catch {
-      const localAttempt: QuestionAttempt = {
-        id: 0,
-        questionId: question.id,
-        selectedChoiceIds,
-        isCorrect: sameChoiceSet(selectedChoiceIds, question.correctChoiceIds),
-        submittedAt: new Date().toISOString(),
-        attemptNumber: (submittedAttempt?.attemptNumber ?? latestAttempt?.attemptNumber ?? 0) + 1,
-      }
-      setSubmittedAttempt(localAttempt)
-      onAttemptSubmitted(question.id, localAttempt)
+    } catch (error) {
+      setSubmissionError(
+        error instanceof Error && error.message
+          ? error.message
+          : 'Could not submit answer. Please try again.',
+      )
     } finally {
       setIsSubmitting(false)
     }
@@ -1122,11 +1074,11 @@ function QuestionPracticeCard({
           {submittedAttempt ? (
             <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
               <div className="analysisHeader">
-                <h4>{shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
-                {shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
+                <h4>{feedback.shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
+                {feedback.shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
               </div>
               <dl>
-                {shouldShowFullAnalysis ? (
+                {feedback.shouldShowFullAnalysis ? (
                   <div aria-label="Correct answer" className="correctAnswerPanel">
                     <dt>Correct answer</dt>
                     <dd>{correctAnswer}</dd>
@@ -1142,9 +1094,9 @@ function QuestionPracticeCard({
                 </div>
               </dl>
               <AnalysisDeck
-                sections={shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
+                sections={feedback.shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
               />
-              {shouldShowFullAnalysis && question.explanation.readMore.length ? (
+              {feedback.shouldShowFullAnalysis && question.explanation.readMore.length ? (
                 <>
                   <strong>Read more</strong>
                   <ul>
@@ -1165,10 +1117,10 @@ function QuestionPracticeCard({
           {submittedAttempt ? (
             <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
               <div className="feedbackTop">
-                <h3>{feedbackTitle}</h3>
-                {canTryAgain || canRevealHint ? (
+                <h3>{feedback.heading}</h3>
+                {feedback.canTryAgain || canRevealFeedbackHint ? (
                   <div className="feedbackActions">
-                    {canRevealHint ? (
+                    {canRevealFeedbackHint ? (
                       <button
                         className="secondaryAction compact"
                         onClick={revealNextHint}
@@ -1178,7 +1130,7 @@ function QuestionPracticeCard({
                         Show hint
                       </button>
                     ) : null}
-                    {canTryAgain ? (
+                    {feedback.canTryAgain ? (
                       <button
                         className="secondaryAction compact"
                         onClick={resetForRetry}
@@ -1191,17 +1143,17 @@ function QuestionPracticeCard({
                   </div>
                 ) : null}
               </div>
-              {canTryAgain ? (
+              {feedback.canTryAgain ? (
                 <p>Use the clues, then try again without the answer being shown.</p>
               ) : null}
-              {isWaitingForReview ? (
+              {feedback.isLockedOut ? (
                 <p>
-                  {isWrongPracticeUnlocked
-                    ? 'Open chapter summary to start wrong-question review.'
-                    : `Submit all ${questionCount} questions to unlock wrong-question review.`}
+                  {feedback.lockoutReason === 'chapter_incomplete'
+                    ? `Submit all ${questionCount} questions to unlock wrong-question review.`
+                    : 'Open chapter summary to start wrong-question review.'}
                 </p>
               ) : null}
-              {isReviewComplete ? (
+              {feedback.heading === 'Review complete' ? (
                 <p>
                   Four wrong tries are complete. Review the full explanation, then revisit the
                   source material before another study session.
@@ -1309,8 +1261,4 @@ function AnalysisDeck({ sections }: { sections: AnalysisSectionProps[] }) {
       </section>
     </section>
   )
-}
-
-function sameChoiceSet(left: string[], right: string[]) {
-  return left.length === right.length && left.every((choiceId) => right.includes(choiceId))
 }

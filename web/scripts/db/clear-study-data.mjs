@@ -24,7 +24,7 @@ try {
       chapters
     restart identity cascade
   `)
-  console.log('Cleared local study and content tables.')
+  console.log('Cleared local study data and content tables.')
 } finally {
   await client.end()
 }

@@ -20,6 +20,8 @@
   --surface: #fffdf6;
   --surface-muted: #f3eedc;
   --text: #25271f;
+  --timer-digit-width: 148px;
+  --timer-chip-min-width: 242px;
   color: var(--text);
   background: var(--background);
   font-family:
@@ -385,8 +387,8 @@ button {
   display: inline-flex;
   gap: 8px;
   flex: 0 0 auto;
-  min-width: 242px;
-  width: 242px;
+  min-width: var(--timer-chip-min-width);
+  width: var(--timer-chip-min-width);
   justify-content: center;
   min-height: 80px;
   padding: 8px 12px;
@@ -396,7 +398,7 @@ button {
 .elapsedChip span {
   display: inline-block;
   font-variant-numeric: tabular-nums;
-  min-width: 148px;
+  min-width: var(--timer-digit-width);
 }
 
 .controlSummary strong {

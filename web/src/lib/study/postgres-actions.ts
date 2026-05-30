@@ -60,8 +60,9 @@ export async function submitQuestionAttempt(
   await client.connect()
 
   try {
+    await client.query('begin')
     const question = await client.query<{ chapter_id: string; correct_choice_ids: string[] }>(
-      'select chapter_id, correct_choice_ids from questions where id = $1',
+      'select chapter_id, correct_choice_ids from questions where id = $1 for update',
       [input.questionId],
     )
     if (!question.rowCount) {
@@ -105,21 +106,27 @@ export async function submitQuestionAttempt(
       input.selectedChoiceIds,
       question.rows[0].correct_choice_ids,
     )
-    const inserted = await client.query<AttemptRow>(
+    const inserted = await client.query<AttemptRow & { attempt_number: number }>(
       `
         insert into question_attempts (
           student_id,
           question_id,
           selected_choice_ids,
-          is_correct
+          is_correct,
+          attempt_number
         )
-        values ($1, $2, $3, $4)
-        returning id::int, question_id, selected_choice_ids, is_correct, submitted_at
+        values ($1, $2, $3, $4, $5)
+        returning id::int, question_id, selected_choice_ids, is_correct, submitted_at, attempt_number
       `,
-      [input.studentId, input.questionId, input.selectedChoiceIds, isCorrect],
+      [input.studentId, input.questionId, input.selectedChoiceIds, isCorrect, gate.nextAttemptNumber],
     )
 
-    return attemptFromRow(inserted.rows[0], gate.nextAttemptNumber)
+    const attempt = attemptFromRow(inserted.rows[0])
+    await client.query('commit')
+    return attempt
+  } catch (error) {
+    await Promise.resolve(client.query('rollback')).catch(() => {})
+    throw error
   } finally {
     await client.end()
   }
@@ -158,14 +165,14 @@ function contentResetSql() {
   `
 }
 
-function attemptFromRow(row: AttemptRow, attemptNumber: number): QuestionAttempt {
+function attemptFromRow(row: AttemptRow & { attempt_number: number }): QuestionAttempt {
   return {
     id: row.id,
     questionId: row.question_id,
     selectedChoiceIds: row.selected_choice_ids,
     isCorrect: row.is_correct,
     submittedAt: row.submitted_at instanceof Date ? row.submitted_at.toISOString() : row.submitted_at,
-    attemptNumber,
+    attemptNumber: row.attempt_number,
   }
 }
 
