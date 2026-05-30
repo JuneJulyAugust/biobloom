@@ -58,6 +58,52 @@ async function insertQuestionChildren(client, question) {
   }
 }
 
+function studyDocumentsForChapter(chapter) {
+  if (!chapter.studyGuide) return []
+
+  return [
+    chapter.studyGuide.essentials,
+    ...chapter.studyGuide.concepts,
+    chapter.studyGuide.misconceptions,
+  ]
+}
+
+async function insertChapterStudyDocuments(client, chapter) {
+  for (const document of studyDocumentsForChapter(chapter)) {
+    await client.query(
+      `
+        insert into chapter_study_documents (
+          chapter_id,
+          document_id,
+          kind,
+          title,
+          summary,
+          body_markdown,
+          position,
+          updated_at
+        )
+        values ($1, $2, $3, $4, $5, $6, $7, now())
+        on conflict (chapter_id, document_id) do update set
+          kind = excluded.kind,
+          title = excluded.title,
+          summary = excluded.summary,
+          body_markdown = excluded.body_markdown,
+          position = excluded.position,
+          updated_at = now()
+      `,
+      [
+        chapter.id,
+        document.id,
+        document.kind,
+        document.title,
+        document.summary,
+        document.markdown,
+        document.position,
+      ],
+    )
+  }
+}
+
 const importProfile = resolveImportProfile()
 const content = await loadStudyContentFromMarkdown({
   chapterIds: importProfile.chapterIds,
@@ -89,6 +135,14 @@ try {
       `,
       [chapter.id, chapter.number, chapter.title, chapter.focus],
     )
+  }
+
+  if (chapterIds.length) {
+    await client.query('delete from chapter_study_documents where chapter_id = any($1)', [chapterIds])
+  }
+
+  for (const chapter of content.chapters) {
+    await insertChapterStudyDocuments(client, chapter)
   }
 
   if (chapterIds.length) {

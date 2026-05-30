@@ -33,6 +33,12 @@ describe('practice flow', () => {
     expect(screen.queryByRole('heading', { name: 'Reasoning walkthrough' })).not.toBeInTheDocument()
     expect(screen.getByText(/Primary structure is the linear amino acid sequence/)).toBeInTheDocument()
     expect(screen.getByText(/Read more/)).toBeInTheDocument()
+    const readMoreLink = screen.getByRole('link', { name: 'Protein Structure Levels' })
+    expect(readMoreLink).toHaveAttribute(
+      'href',
+      '/?chapter=ch05&guide=ch05%2Fprotein-structure-levels',
+    )
+    expect(readMoreLink).toHaveAttribute('target', '_blank')
   })
 
   it('gives two initial tries without revealing the correct answer', async () => {

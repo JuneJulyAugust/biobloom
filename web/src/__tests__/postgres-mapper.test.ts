@@ -114,6 +114,35 @@ describe('PostgreSQL study data mapper', () => {
           items: ['Fathers pass their X chromosome to daughters, not sons.'],
         },
       ],
+      studyDocuments: [
+        {
+          body_markdown: '# Chapter 15 Essentials\n\nKey inheritance ideas.',
+          chapter_id: 'ch15',
+          document_id: 'ch15/essentials',
+          kind: 'essentials',
+          position: 1,
+          summary: 'Key inheritance ideas.',
+          title: 'Chapter 15 Essentials',
+        },
+        {
+          body_markdown: '## Core Idea\nSex-linked genes are located on sex chromosomes.',
+          chapter_id: 'ch15',
+          document_id: 'ch15/sex-linked-inheritance',
+          kind: 'concept',
+          position: 1,
+          summary: 'Sex-linked genes are located on sex chromosomes.',
+          title: 'Sex-Linked Inheritance',
+        },
+        {
+          body_markdown: '# Chapter 15 Misconceptions\n\nDominance is not sex linkage.',
+          chapter_id: 'ch15',
+          document_id: 'ch15/misconceptions',
+          kind: 'misconceptions',
+          position: 1,
+          summary: 'Dominance is not sex linkage.',
+          title: 'Chapter 15 Misconceptions',
+        },
+      ],
       attempts: [
         {
           id: 1,
@@ -157,6 +186,20 @@ describe('PostgreSQL study data mapper', () => {
     })
     expect(data.chapters[0].authoredQuestions[0].analysis.whatYouNeedToKnow).toContain(
       'Fathers pass their X chromosome to daughters, not sons.',
+    )
+    expect(data.chapters[0].studyGuide?.essentials.title).toBe('Chapter 15 Essentials')
+    expect(data.chapters[0].studyGuide?.concepts).toEqual([
+      {
+        id: 'ch15/sex-linked-inheritance',
+        kind: 'concept',
+        markdown: '## Core Idea\nSex-linked genes are located on sex chromosomes.',
+        position: 1,
+        summary: 'Sex-linked genes are located on sex chromosomes.',
+        title: 'Sex-Linked Inheritance',
+      },
+    ])
+    expect(data.chapters[0].studyGuide?.misconceptions.markdown).toContain(
+      'Dominance is not sex linkage.',
     )
     expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
       activeSeconds: 300,

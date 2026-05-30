@@ -26,10 +26,12 @@ import {
   type AttemptPhase,
 } from '@/lib/study/attempt-lifecycle'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
+import type { ChapterStudyDocument, ChapterStudyDocumentKind } from '@/lib/study/types'
 
 type StudentStudyWorkspaceProps = {
   chapters: ChapterDetail[]
   initialChapterId?: string
+  initialGuideId?: string
   initialQuestionId?: string
   studentId: string
 }
@@ -61,7 +63,8 @@ type QuestionStatus = {
   shortLabel: string
 }
 
-type StudentViewMode = 'dashboard' | 'practice' | 'summary'
+type StudentViewMode = 'dashboard' | 'practice' | 'summary' | 'guide'
+type StudyGuideSection = Exclude<ChapterStudyDocumentKind, 'concept'> | 'concept'
 
 type ChapterDashboardMetrics = {
   actionLabel: string
@@ -300,9 +303,40 @@ function initialSelection(
   }
 }
 
+function studyGuideDocuments(chapter: ChapterDetail | undefined) {
+  if (!chapter?.studyGuide) return []
+
+  return [
+    chapter.studyGuide.essentials,
+    ...chapter.studyGuide.concepts,
+    chapter.studyGuide.misconceptions,
+  ].filter((document) => document.markdown.trim())
+}
+
+function firstStudyGuideDocumentId(chapter: ChapterDetail | undefined) {
+  return studyGuideDocuments(chapter)[0]?.id ?? null
+}
+
+function studyGuideDocumentById(chapter: ChapterDetail, documentId: string) {
+  return studyGuideDocuments(chapter).find((document) => document.id === documentId)
+}
+
+function studyGuideHref(chapterId: string, documentId: string) {
+  const params = new URLSearchParams()
+  params.set('chapter', chapterId)
+  params.set('guide', documentId)
+
+  return `/?${params.toString()}`
+}
+
+function studyGuideSectionForKind(kind: ChapterStudyDocumentKind): StudyGuideSection {
+  return kind === 'concept' ? 'concept' : kind
+}
+
 export function StudentStudyWorkspace({
   chapters,
   initialChapterId,
+  initialGuideId,
   initialQuestionId,
   studentId,
 }: StudentStudyWorkspaceProps) {
@@ -314,11 +348,14 @@ export function StudentStudyWorkspace({
   const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
   const [viewMode, setViewMode] = useState<StudentViewMode>(
-    initialChapterId || initialQuestionId ? 'practice' : 'dashboard',
+    initialGuideId ? 'guide' : initialChapterId || initialQuestionId ? 'practice' : 'dashboard',
   )
   const [practiceMode, setPracticeMode] = useState<AttemptPhase>('initial')
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
+  const [selectedGuideId, setSelectedGuideId] = useState<string | null>(
+    () => initialGuideId ?? firstStudyGuideDocumentId(selectedChapter),
+  )
   const questions = useMemo(
     () => (selectedChapter ? allChapterQuestions(selectedChapter) : []),
     [selectedChapter],
@@ -405,6 +442,7 @@ export function StudentStudyWorkspace({
 
     setSelectedChapterId(chapter.id)
     setSelectedQuestionId(questionId)
+    setSelectedGuideId(firstStudyGuideDocumentId(chapter))
     setPracticeMode(firstReviewableWrongQuestion ? 'review' : 'initial')
     setViewMode('practice')
     replaceStudyUrl(chapter.id, questionId)
@@ -458,6 +496,25 @@ export function StudentStudyWorkspace({
     router.replace(`/?${params.toString()}`, { scroll: false })
   }
 
+  function replaceGuideUrl(chapterId: string, guideId: string) {
+    const params = new URLSearchParams()
+    params.set('chapter', chapterId)
+    params.set('guide', guideId)
+
+    router.replace(`/?${params.toString()}`, { scroll: false })
+  }
+
+  function showStudyGuide(chapter: ChapterDetail = selectedChapter, guideId?: string) {
+    const activeChapterGuideId = chapter.id === selectedChapter.id ? selectedGuideId : null
+    const documentId = guideId ?? activeChapterGuideId ?? firstStudyGuideDocumentId(chapter)
+    if (!documentId) return
+
+    setSelectedChapterId(chapter.id)
+    setSelectedGuideId(documentId)
+    setViewMode('guide')
+    replaceGuideUrl(chapter.id, documentId)
+  }
+
   function showChapterDashboard() {
     setViewMode('dashboard')
     setPracticeMode('initial')
@@ -470,13 +527,14 @@ export function StudentStudyWorkspace({
         <ChapterDashboard
           attemptsByQuestionId={attemptsByQuestionId}
           chapters={chapters}
+          onOpenStudyGuide={showStudyGuide}
           onSelectChapter={selectChapter}
         />
       </section>
     )
   }
 
-  if (!selectedQuestion) {
+  if (viewMode !== 'guide' && !selectedQuestion) {
     return (
       <section className="emptyPanel" aria-labelledby="empty-study-title">
         <h2 id="empty-study-title">No study content loaded</h2>
@@ -528,9 +586,10 @@ export function StudentStudyWorkspace({
           <ListChecks aria-hidden="true" size={16} />
           Chapter summary
         </button>
+
       </section>
 
-      <nav aria-label="Question navigator" className="questionNavigator">
+      {viewMode !== 'guide' ? <nav aria-label="Question navigator" className="questionNavigator">
         {navigatorPageCount > 1 ? (
           <div className="questionRangeTabs" aria-label="Question ranges">
             {Array.from({ length: navigatorPageCount }, (_value, pageIndex) => {
@@ -578,11 +637,17 @@ export function StudentStudyWorkspace({
             )
           })}
         </div>
-      </nav>
+      </nav> : null}
 
       <section aria-label="Question workspace" className="questionWorkspace">
         <div className="questionFocus">
-          {viewMode === 'summary' ? (
+          {viewMode === 'guide' ? (
+            <ChapterStudyGuideView
+              chapter={selectedChapter}
+              onSelectDocument={(documentId) => showStudyGuide(selectedChapter, documentId)}
+              selectedDocumentId={selectedGuideId}
+            />
+          ) : viewMode === 'summary' ? (
             <ChapterQuestionSummary
               attemptsByQuestionId={attemptsByQuestionId}
               authoredCount={authoredCount}
@@ -622,15 +687,121 @@ export function StudentStudyWorkspace({
   )
 }
 
+type ChapterStudyGuideViewProps = {
+  chapter: ChapterDetail
+  onSelectDocument: (documentId: string) => void
+  selectedDocumentId: string | null
+}
+
+function ChapterStudyGuideView({
+  chapter,
+  onSelectDocument,
+  selectedDocumentId,
+}: ChapterStudyGuideViewProps) {
+  const documents = studyGuideDocuments(chapter)
+  const selectedDocument =
+    documents.find((document) => document.id === selectedDocumentId) ?? documents[0]
+  const activeSection = selectedDocument
+    ? studyGuideSectionForKind(selectedDocument.kind)
+    : 'essentials'
+  const sections = ([
+    {
+      documents: chapter.studyGuide?.essentials.markdown.trim()
+        ? [chapter.studyGuide.essentials]
+        : [],
+      id: 'essentials',
+      label: 'Essentials',
+    },
+    {
+      documents: chapter.studyGuide?.concepts.filter((document) => document.markdown.trim()) ?? [],
+      id: 'concept',
+      label: 'Concepts',
+    },
+    {
+      documents: chapter.studyGuide?.misconceptions.markdown.trim()
+        ? [chapter.studyGuide.misconceptions]
+        : [],
+      id: 'misconceptions',
+      label: 'Misconceptions',
+    },
+  ] satisfies Array<{
+    documents: ChapterStudyDocument[]
+    id: StudyGuideSection
+    label: string
+  }>).filter((section) => section.documents.length > 0)
+  const activeDocuments =
+    sections.find((section) => section.id === activeSection)?.documents ?? documents
+
+  if (!selectedDocument) {
+    return (
+      <article className="chapterSummaryPanel" aria-labelledby="chapter-guide-title">
+        <h2 id="chapter-guide-title">Chapter {chapter.number} Study Guide</h2>
+        <p>No study-guide content is available for this chapter yet.</p>
+      </article>
+    )
+  }
+
+  return (
+    <article className="studyGuidePanel" aria-labelledby="chapter-guide-title">
+      <div className="studyGuideHeader">
+        <div>
+          <p className="eyebrow">Chapter reference</p>
+          <h2 id="chapter-guide-title">Chapter {chapter.number} Study Guide</h2>
+          <p>{chapter.title}</p>
+        </div>
+      </div>
+
+      <div className="studyGuideTabs" role="tablist" aria-label="Study guide sections">
+        {sections.map((section) => (
+          <button
+            aria-selected={section.id === activeSection}
+            className={section.id === activeSection ? 'analysisTab active' : 'analysisTab'}
+            key={section.id}
+            onClick={() => onSelectDocument(section.documents[0]!.id)}
+            role="tab"
+            type="button"
+          >
+            {section.label}
+          </button>
+        ))}
+      </div>
+
+      <div className="studyGuideLayout">
+        <nav aria-label="Study guide documents" className="studyGuideDocumentNav">
+          {activeDocuments.map((document) => (
+            <button
+              aria-label={document.title}
+              className={document.id === selectedDocument.id ? 'active' : ''}
+              key={document.id}
+              onClick={() => onSelectDocument(document.id)}
+              type="button"
+            >
+              <strong>{document.title}</strong>
+              {document.summary ? <span>{document.summary}</span> : null}
+            </button>
+          ))}
+        </nav>
+
+        <section className="studyGuideArticle" aria-label={selectedDocument.title}>
+          <h3>{selectedDocument.title}</h3>
+          <MarkdownContent className="studyGuideMarkdown" markdown={selectedDocument.markdown} />
+        </section>
+      </div>
+    </article>
+  )
+}
+
 type ChapterDashboardProps = {
   attemptsByQuestionId: Record<string, QuestionAttempt>
   chapters: ChapterDetail[]
+  onOpenStudyGuide: (chapter: ChapterDetail) => void
   onSelectChapter: (chapter: ChapterDetail) => void
 }
 
 function ChapterDashboard({
   attemptsByQuestionId,
   chapters,
+  onOpenStudyGuide,
   onSelectChapter,
 }: ChapterDashboardProps) {
   const chapterMetrics = chapters.map((chapter) => ({
@@ -691,7 +862,7 @@ function ChapterDashboard({
               <th>Correct</th>
               <th>Wrong</th>
               <th>Status</th>
-              <th>Action</th>
+              <th>Actions</th>
             </tr>
           </thead>
           <tbody>
@@ -731,14 +902,27 @@ function ChapterDashboard({
                   </span>
                 </td>
                 <td>
-                  <button
-                    className="primaryAction compactAction"
-                    disabled={metrics.totalCount === 0}
-                    onClick={() => onSelectChapter(chapter)}
-                    type="button"
-                  >
-                    {metrics.actionLabel}
-                  </button>
+                  <div className="dashboardActionGroup">
+                    <button
+                      aria-label={metrics.actionLabel}
+                      className="primaryAction compactAction"
+                      disabled={metrics.totalCount === 0}
+                      onClick={() => onSelectChapter(chapter)}
+                      type="button"
+                    >
+                      Practice
+                    </button>
+                    <button
+                      aria-label={`Study guide Chapter ${chapter.number}`}
+                      className="secondaryAction compactAction"
+                      disabled={!studyGuideDocuments(chapter).length}
+                      onClick={() => onOpenStudyGuide(chapter)}
+                      type="button"
+                    >
+                      <BookOpen aria-hidden="true" size={15} />
+                      Study guide
+                    </button>
+                  </div>
                 </td>
               </tr>
             ))}
@@ -1100,12 +1284,26 @@ function QuestionPracticeCard({
                 <>
                   <strong>Read more</strong>
                   <ul>
-                    {question.explanation.readMore.map((item) => (
-                      <li key={item}>
-                        <BookOpen aria-hidden="true" size={14} />
-                        {item}
-                      </li>
-                    ))}
+                    {question.explanation.readMore.map((item) => {
+                      const document = studyGuideDocumentById(chapter, item)
+
+                      return (
+                        <li key={item}>
+                          <BookOpen aria-hidden="true" size={14} />
+                          {document ? (
+                            <a
+                              href={studyGuideHref(chapter.id, document.id)}
+                              rel="noreferrer"
+                              target="_blank"
+                            >
+                              {document.title}
+                            </a>
+                          ) : (
+                            item
+                          )}
+                        </li>
+                      )
+                    })}
                   </ul>
                 </>
               ) : null}

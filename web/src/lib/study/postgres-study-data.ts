@@ -2,6 +2,9 @@ import pg from 'pg'
 
 import type {
   ChapterDetail,
+  ChapterStudyDocument,
+  ChapterStudyDocumentKind,
+  ChapterStudyGuide,
   Choice,
   Hint,
   ParentProgress,
@@ -60,6 +63,16 @@ type AnalysisSectionRow = {
   items: unknown
 }
 
+type StudyDocumentRow = {
+  chapter_id: string
+  document_id: string
+  kind: string
+  title: string
+  summary: string
+  body_markdown: string
+  position: number
+}
+
 type AttemptRow = {
   id: number
   student_id: string
@@ -80,6 +93,7 @@ export type PostgresStudyRows = {
   choices: ChoiceRow[]
   hints: HintRow[]
   analysisSections: AnalysisSectionRow[]
+  studyDocuments?: StudyDocumentRow[]
   attempts?: AttemptRow[]
 }
 
@@ -146,6 +160,52 @@ function analysisForQuestion(questionId: string, rows: AnalysisSectionRow[]): Qu
   }
 
   return analysis
+}
+
+function emptyStudyDocument(
+  chapterId: string,
+  kind: Exclude<ChapterStudyDocumentKind, 'concept'>,
+): ChapterStudyDocument {
+  return {
+    id: `${chapterId}/${kind}`,
+    kind,
+    title: '',
+    summary: '',
+    markdown: '',
+    position: 1,
+  }
+}
+
+function studyDocumentFromRow(row: StudyDocumentRow): ChapterStudyDocument {
+  return {
+    id: row.document_id,
+    kind: row.kind as ChapterStudyDocumentKind,
+    title: row.title,
+    summary: row.summary,
+    markdown: row.body_markdown,
+    position: row.position,
+  }
+}
+
+function studyGuideForChapter(chapterId: string, rows: StudyDocumentRow[]): ChapterStudyGuide {
+  const documents = rows
+    .filter((row) => row.chapter_id === chapterId)
+    .sort((left, right) => left.position - right.position)
+  const essentials = documents.find((row) => row.kind === 'essentials')
+  const misconceptions = documents.find((row) => row.kind === 'misconceptions')
+  const concepts = documents
+    .filter((row) => row.kind === 'concept')
+    .map(studyDocumentFromRow)
+
+  return {
+    essentials: essentials
+      ? studyDocumentFromRow(essentials)
+      : emptyStudyDocument(chapterId, 'essentials'),
+    concepts,
+    misconceptions: misconceptions
+      ? studyDocumentFromRow(misconceptions)
+      : emptyStudyDocument(chapterId, 'misconceptions'),
+  }
 }
 
 function questionFromRow(
@@ -229,6 +289,7 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
         },
         essentials: [],
         concepts: [],
+        studyGuide: studyGuideForChapter(chapter.id, rows.studyDocuments ?? []),
         authoredQuestions,
         officialQuestions,
       }
@@ -411,6 +472,13 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
         order by question_id, position
       `,
     )
+    const studyDocuments = await client.query<StudyDocumentRow>(
+      `
+        select chapter_id, document_id, kind, title, summary, body_markdown, position
+        from chapter_study_documents
+        order by chapter_id, kind, position
+      `,
+    )
     const attempts = await client.query<AttemptRow>(
       `
         select
@@ -432,6 +500,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
       choices: choices.rows,
       hints: hints.rows,
       analysisSections: analysisSections.rows,
+      studyDocuments: studyDocuments.rows,
       attempts: attempts.rows,
     })
   } finally {

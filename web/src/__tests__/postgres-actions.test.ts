@@ -148,6 +148,27 @@ describe('PostgreSQL attempt actions', () => {
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
+  it('continues after a rollback failure when the query has already failed', async () => {
+    postgres.client.query
+      .mockResolvedValueOnce({})
+      .mockResolvedValueOnce({ rowCount: 0, rows: [] })
+      .mockRejectedValueOnce(new Error('rollback failed'))
+
+    const { submitQuestionAttempt } = await import('@/lib/study/postgres-actions')
+
+    await expect(
+      submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'initial',
+        questionId: 'missing-question',
+        selectedChoiceIds: ['a'],
+        studentId: 'student-demo',
+      }),
+    ).rejects.toThrow('Unknown question: missing-question')
+
+    expect(postgres.client.query.mock.calls[2][0]).toBe('rollback')
+    expect(postgres.client.end).toHaveBeenCalledTimes(1)
+  })
+
   it('rejects wrong-question review before the full chapter has been submitted', async () => {
     postgres.client.query
       .mockResolvedValueOnce({})

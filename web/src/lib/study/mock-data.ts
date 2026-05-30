@@ -1,7 +1,52 @@
 import { ch05AuthoredQuestions } from './generated-question-fixtures'
-import type { ChapterDetail, ParentProgress } from './types'
+import type { ChapterDetail, ChapterStudyGuide, ParentProgress } from './types'
 
 const localTestingQuestions = ch05AuthoredQuestions.slice(0, 6)
+
+const ch05StudyGuide: ChapterStudyGuide = {
+  essentials: {
+    id: 'ch05/essentials',
+    kind: 'essentials',
+    markdown: '# Chapter 5 Essentials\n\nMacromolecules are built, folded, and used according to structure.',
+    position: 1,
+    summary: 'Macromolecules are built, folded, and used according to structure.',
+    title: 'Chapter 5 Essentials',
+  },
+  concepts: [
+    {
+      id: 'ch05/protein-structure-levels',
+      kind: 'concept',
+      markdown: '## Core Idea\nPrimary, secondary, tertiary, and quaternary structure describe different levels of protein organization.',
+      position: 1,
+      summary: 'Primary, secondary, tertiary, and quaternary structure describe protein organization.',
+      title: 'Protein Structure Levels',
+    },
+    {
+      id: 'ch05/amino-acids-and-peptide-bonds',
+      kind: 'concept',
+      markdown: '## Core Idea\nAmino acid sequence is linked by peptide bonds and read from N-terminus to C-terminus.',
+      position: 2,
+      summary: 'Amino acids form peptide-bonded polypeptides.',
+      title: 'Amino Acids and Peptide Bonds',
+    },
+    {
+      id: 'ch05/lipids',
+      kind: 'concept',
+      markdown: '## Core Idea\nLipids are hydrophobic molecules that store energy, build membranes, and act as signals.',
+      position: 3,
+      summary: 'Hydrophobic molecules that store energy and build membranes.',
+      title: 'Lipids',
+    },
+  ],
+  misconceptions: {
+    id: 'ch05/misconceptions',
+    kind: 'misconceptions',
+    markdown: '# Chapter 5 Misconceptions\n\nDo not confuse backbone bonds with side-chain interactions.',
+    position: 1,
+    summary: 'Do not confuse backbone bonds with side-chain interactions.',
+    title: 'Chapter 5 Misconceptions',
+  },
+}
 
 export const mockChapters: ChapterDetail[] = [
   {
@@ -38,6 +83,7 @@ export const mockChapters: ChapterDetail[] = [
         summary: 'Hydrophobic molecules that store energy and build membranes.',
       },
     ],
+    studyGuide: ch05StudyGuide,
     authoredQuestions: localTestingQuestions,
     officialQuestions: [],
   },

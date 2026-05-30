@@ -625,6 +625,157 @@ function chapterFocusFromIndex(markdown) {
   return cleanInlineMarkdown(firstParagraphText ?? '')
 }
 
+function stripFrontMatter(markdown) {
+  return markdown.replace(/^---\n[\s\S]*?\n---\s*/, '').trim()
+}
+
+function documentTitle(frontMatter, body, fallback) {
+  return cleanInlineMarkdown(scalar(frontMatter, 'title') || body.match(/^#\s+(.+)$/m)?.[1] || fallback)
+}
+
+function summaryFromMarkdown(body) {
+  const coreIdea = markdownSection(body, 'Core Idea')
+  const source = coreIdea || body
+  const paragraph = source
+    .split(/\n{2,}/)
+    .map((candidate) =>
+      candidate
+        .split('\n')
+        .filter((line) => !line.trim().startsWith('#'))
+        .join('\n')
+        .trim(),
+    )
+    .find(Boolean)
+
+  return firstParagraph(paragraph ?? '')
+}
+
+function titleFromSlug(slug) {
+  return slug
+    .replace(/\.md$/, '')
+    .split('/')
+    .at(-1)
+    .replace(/-/g, ' ')
+}
+
+function guideUrl(chapterId, guideId, fragment) {
+  const anchor = fragment ? `#${encodeURIComponent(fragment)}` : ''
+  return `/?chapter=${encodeURIComponent(chapterId)}&guide=${encodeURIComponent(guideId)}${anchor}`
+}
+
+function wikiLinkTarget(chapterId, rawTarget) {
+  const [rawPath, fragment] = rawTarget.trim().replace(/^\.\//, '').split('#')
+  const normalizedPath = rawPath.replace(/^(\.\.\/)+/, '')
+
+  if (normalizedPath.startsWith('figures/')) {
+    return {
+      href: '',
+      label: titleFromSlug(normalizedPath),
+    }
+  }
+
+  if (normalizedPath === 'essentials' || normalizedPath === 'misconceptions') {
+    return {
+      href: guideUrl(chapterId, `${chapterId}/${normalizedPath}`, fragment),
+      label: titleFromSlug(normalizedPath),
+    }
+  }
+
+  const conceptSlug = normalizedPath.startsWith('concepts/')
+    ? normalizedPath.replace(/^concepts\//, '')
+    : normalizedPath
+
+  return {
+    href: guideUrl(chapterId, `${chapterId}/${conceptSlug}`, fragment),
+    label: titleFromSlug(conceptSlug),
+  }
+}
+
+function rewriteWikiLinks(markdown, chapterId) {
+  return markdown.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?]]/g, (_match, target, explicitLabel) => {
+    const link = wikiLinkTarget(chapterId, target)
+    const label = explicitLabel?.trim() || link.label
+
+    return link.href ? `[${label}](${link.href})` : label
+  })
+}
+
+async function parseChapterDocument(filePath, chapterId, kind, fallbackTitle, position) {
+  const markdown = await readFile(filePath, 'utf8')
+  const frontMatter = frontMatterBlock(markdown)
+  const body = rewriteWikiLinks(stripFrontMatter(markdown), chapterId)
+  const rawId = kind === 'concept'
+    ? scalar(frontMatter, 'id') || path.basename(filePath, '.md')
+    : kind
+
+  return {
+    id: `${chapterId}/${rawId}`,
+    kind,
+    title: documentTitle(frontMatter, body, fallbackTitle),
+    summary: summaryFromMarkdown(body),
+    markdown: body,
+    position,
+  }
+}
+
+async function parseOptionalChapterDocument(filePath, chapterId, kind, fallbackTitle, position) {
+  try {
+    return await parseChapterDocument(filePath, chapterId, kind, fallbackTitle, position)
+  } catch (error) {
+    if (error?.code !== 'ENOENT') throw error
+
+    return {
+      id: `${chapterId}/${kind}`,
+      kind,
+      title: fallbackTitle,
+      summary: '',
+      markdown: '',
+      position,
+    }
+  }
+}
+
+async function parseChapterStudyGuide(chapterDirectory, chapterId) {
+  const conceptsDirectory = path.join(chapterDirectory, 'concepts')
+  let conceptFiles = []
+
+  try {
+    conceptFiles = (await readdir(conceptsDirectory))
+      .filter((file) => file.endsWith('.md'))
+      .sort()
+  } catch (error) {
+    if (error?.code !== 'ENOENT') throw error
+  }
+
+  return {
+    essentials: await parseOptionalChapterDocument(
+      path.join(chapterDirectory, 'essentials.md'),
+      chapterId,
+      'essentials',
+      'Essentials',
+      1,
+    ),
+    concepts: await Promise.all(
+      conceptFiles.map((file, index) =>
+        parseChapterDocument(
+          path.join(conceptsDirectory, file),
+          chapterId,
+          'concept',
+          file.replace(/-/g, ' ').replace(/\.md$/, ''),
+          index + 1,
+        ),
+      ),
+    ),
+    misconceptions: await parseOptionalChapterDocument(
+      path.join(chapterDirectory, 'misconceptions.md'),
+      chapterId,
+      'misconceptions',
+      'Misconceptions',
+      1,
+    ),
+  }
+}
+
 async function chapterSourcesForOptions(repoRoot, chapterIds) {
   if (chapterIds === 'all') return discoverChapterSources(repoRoot)
   if (Array.isArray(chapterIds) && chapterIds.some((chapterId) => !chapterSources[chapterId])) {
@@ -649,9 +800,11 @@ export async function loadStudyContentFromMarkdown(options = {}) {
     const source = sources[chapterId]
     if (!source) throw new Error(`Unknown chapter: ${chapterId}`)
     const questionLimit = questionLimitByChapter[chapterId] ?? questionLimitPerChapter
+    const chapterDirectory = path.dirname(path.join(repoRoot, source.authoredDirectory))
 
     const authoredQuestions = await authoredQuestionsForChapter(chapterId, repoRoot, sources)
     const officialQuestions = await officialQuestionsForChapter(chapterId, repoRoot)
+    const studyGuide = await parseChapterStudyGuide(chapterDirectory, chapterId)
     const chapterQuestions = [...authoredQuestions, ...officialQuestions]
       .slice(0, questionLimit)
       .map((question, index) => ({
@@ -667,6 +820,7 @@ export async function loadStudyContentFromMarkdown(options = {}) {
       number: source.number,
       title: source.title,
       focus: source.focus,
+      studyGuide,
       authoredQuestions: visibleAuthoredQuestions,
       officialQuestions: visibleOfficialQuestions,
     })
