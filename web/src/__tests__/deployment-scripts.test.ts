@@ -13,7 +13,7 @@ describe('deployment npm scripts', () => {
     expect(packageJson.scripts['dev:db']).toBe(
       'DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true next dev -H 0.0.0.0',
     )
-    expect(packageJson.scripts['dev:db:light']).toContain('biobloom_dev_light')
+    expect(packageJson.scripts['dev:db:light']).toContain('biobloom_dev')
     expect(packageJson.scripts['dev:db:full']).toContain('biobloom_dev_full')
     expect(packageJson.scripts['dev:db:light']).toContain('BIOBLOOM_ENABLE_ADMIN_RESET=true')
     expect(packageJson.scripts['dev:db:full']).toContain('BIOBLOOM_ENABLE_ADMIN_RESET=true')
@@ -25,7 +25,7 @@ describe('deployment npm scripts', () => {
     expect(packageJson.scripts['db:import:full']).toBe(
       'BIOBLOOM_IMPORT_PROFILE=full node scripts/db/import-markdown-study-content.mjs',
     )
-    expect(packageJson.scripts['db:bootstrap:light']).toContain('biobloom_dev_light')
+    expect(packageJson.scripts['db:bootstrap:light']).toContain('biobloom_dev')
     expect(packageJson.scripts['db:bootstrap:full']).toContain('biobloom_dev_full')
     expect(packageJson.scripts['deploy:check']).toBe('node scripts/deploy/check-deployment.mjs')
   })

@@ -263,6 +263,99 @@ test('student sees an empty content state after local tables are cleared', async
   await expect(page.getByText(/Run migrations and import Markdown content/)).toBeVisible()
 })
 
+test('guided analysis hides answer-revealing reasoning walkthrough items after a wrong answer', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  await page.getByRole('radio', { name: /Quaternary structure is present in every protein/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Guided review' })).toBeVisible()
+
+  await page.getByRole('tab', { name: 'Reasoning walkthrough' }).click()
+
+  // Pedagogical items are visible
+  await expect(page.getByText(/Deconstruct the stem/)).toBeVisible()
+  await expect(page.getByText(/Identify the biological principle/)).toBeVisible()
+  await expect(page.getByText(/Identify pitfalls/)).toBeVisible()
+
+  // Answer-revealing items are hidden
+  await expect(page.getByText('Evaluate the options:')).toHaveCount(0)
+  await expect(page.getByText(/A\. Quaternary structure/)).toHaveCount(0)
+  await expect(page.getByText(/B\. Primary structure is held/)).toHaveCount(0)
+  await expect(page.getByText(/C\. Primary structure is the amino acid sequence/)).toHaveCount(0)
+  await expect(page.getByText(/D\. Tertiary structure is only the order/)).toHaveCount(0)
+  await expect(page.getByText(/E\. Secondary structure is the assembly/)).toHaveCount(0)
+
+  // Correct answer is not revealed
+  await expect(page.getByLabel('Correct answer')).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'Each option' })).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'Gap check' })).toHaveCount(0)
+})
+
+test('submitted question survives page reload and shows the same answer state', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+  const currentUrl = page.url()
+
+  // Reload — mock session cookie survives, no re-sign-in needed
+  await page.reload()
+
+  // URL parameters survive reload
+  await expect(page).toHaveURL(currentUrl)
+
+  // Question is still shown as submitted (no login gate, already authenticated)
+  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+  await expect(page.getByLabel('Correct answer')).toBeVisible()
+  await expect(page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ })).toBeDisabled()
+})
+
+test('chapter summary shows accurate initial and review try counts across a full review cycle', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
+
+  // First question: get it wrong twice (uses both initial tries)
+  await openQuestion(page, 'ch15-AQ001')
+  await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /Affected females are impossible/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Marked for review' })).toBeVisible()
+
+  // Submit remaining questions correctly
+  await answerQuestion(page, 'ch15-AQ002', /50%/)
+  await answerQuestion(page, 'ch15-AQ003', /50%/)
+  await answerQuestion(page, 'ch15-AQ004', /single X chromosome/)
+  await answerQuestion(page, 'ch15-AQ005', /All sons unaffected and all daughters carriers/)
+  await answerQuestion(page, 'ch15-AQ006', /All daughters will be carriers/)
+
+  // Chapter summary should show correct counters: 2 initial, 0 review for the wrong question
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByRole('row', { name: /1 ch15-AQ001 Authored Submitted Wrong 2 0/ })).toBeVisible()
+
+  // Enter review mode and use one review try
+  await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
+  await page.getByRole('button', { name: /Try again/ }).click()
+  await page.getByRole('radio', { name: /Only mothers can carry/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+
+  // After one review try, counters show 2 initial, 1 review
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByRole('row', { name: /1 ch15-AQ001 Authored Submitted Wrong 2 1 Review/ })).toBeVisible()
+})
+
 async function answerQuestion(page, questionId, choiceName) {
   await openQuestion(page, questionId)
   await page.getByRole('radio', { name: choiceName }).click()
