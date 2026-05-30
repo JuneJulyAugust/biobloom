@@ -127,6 +127,12 @@ test('student unlocks wrong-question review only after submitting the full chapt
   await expect(page.getByText(/Wrong-question review is unlocked/)).toBeVisible()
   await expect(page.getByRole('button', { name: /Review wrong questions \(1\)/ })).toBeEnabled()
 
+  await page.getByRole('button', { name: 'All chapters' }).click()
+  await page.getByRole('button', { name: 'Review Chapter 15' }).click()
+  await expect(page.getByRole('heading', { name: 'ch15-AQ001' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
   await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
   await expect(page.getByRole('heading', { name: 'ch15-AQ001' })).toBeVisible()
   await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()

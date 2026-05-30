@@ -426,10 +426,24 @@ export function StudentStudyWorkspace({
   }
 
   function selectChapter(chapter: ChapterDetail) {
-    const questionId = allChapterQuestions(chapter)[0]!.id
+    const chapterQuestions = allChapterQuestions(chapter)
+    const firstReviewableWrongQuestion = chapterQuestions.find((question) => {
+      const attempt = attemptsByQuestionId[question.id]
+
+      return (
+        attempt !== undefined &&
+        !attempt.isCorrect &&
+        chapterQuestions.every((chapterQuestion) => attemptsByQuestionId[chapterQuestion.id]) &&
+        attempt.attemptNumber < TOTAL_ATTEMPT_LIMIT
+      )
+    })
+    const questionId = (firstReviewableWrongQuestion ?? chapterQuestions[0])?.id
+
+    if (!questionId) return
+
     setSelectedChapterId(chapter.id)
     setSelectedQuestionId(questionId)
-    setPracticeMode('initial')
+    setPracticeMode(firstReviewableWrongQuestion ? 'review' : 'initial')
     setViewMode('practice')
     replaceStudyUrl(chapter.id, questionId)
   }
