@@ -366,10 +366,19 @@ button {
   color: var(--muted);
   display: inline-flex;
   gap: 8px;
+  flex: 0 0 auto;
+  min-width: 202px;
+  width: 202px;
   justify-content: center;
   min-height: 80px;
   padding: 8px 12px;
   white-space: nowrap;
+}
+
+.elapsedChip span {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  min-width: 108px;
 }
 
 .controlSummary strong {
