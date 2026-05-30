@@ -389,7 +389,9 @@ test('sign out clears the study URL and returns to the sign-in page', async ({ p
 
   // Back at sign-in page with no study query params
   await expect(page.getByLabel('Email or name')).toBeVisible()
-  await expect(page).toHaveURL('http://127.0.0.1:3100/')
+  const signedOutUrl = new URL(page.url())
+  expect(signedOutUrl.pathname).toBe('/')
+  expect(signedOutUrl.search).toBe('')
 })
 
 test('all-correct chapter shows All correct status and disabled review button', async ({ page }) => {
