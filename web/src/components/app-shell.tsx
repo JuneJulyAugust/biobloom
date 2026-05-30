@@ -24,6 +24,7 @@ import type { ParentProgress, ChapterDetail } from '@/lib/study/types'
 type AppShellProps = {
   chapters: ChapterDetail[]
   initialChapterId?: string
+  initialGuideId?: string
   initialQuestionId?: string
   parentProgress: ParentProgress
 }
@@ -31,6 +32,7 @@ type AppShellProps = {
 export function AppShell({
   chapters,
   initialChapterId,
+  initialGuideId,
   initialQuestionId,
   parentProgress,
 }: AppShellProps) {
@@ -66,7 +68,6 @@ export function AppShell({
 
   function handleLogin(session: MockSession) {
     writeLocalSessionId(session.id)
-    router.replace('/', { scroll: false })
   }
 
   function handleSignOut() {
@@ -89,7 +90,10 @@ export function AppShell({
         <BioBloomLogo />
         <div className="sessionPanel" aria-label="Signed-in user">
           <UserAvatar displayName={activeSession.displayName} role={activeSession.role} />
-          <span>Signed in as {activeSession.displayName}</span>
+          <span className="sessionName">
+            <span className="sessionPrefix">Signed in as </span>
+            {activeSession.displayName}
+          </span>
           <button className="secondaryAction compact" onClick={handleSignOut} type="button">
             Sign out
           </button>
@@ -104,7 +108,9 @@ export function AppShell({
         <StudentStudyWorkspace
           chapters={chapters}
           initialChapterId={initialChapterId}
+          initialGuideId={initialGuideId}
           initialQuestionId={initialQuestionId}
+          key={initialGuideId ? `guide:${initialChapterId ?? ''}:${initialGuideId}` : 'workspace'}
           studentId={activeSession.id}
         />
       )}

@@ -40,6 +40,49 @@ describe('Markdown study content loader', () => {
     ])
   })
 
+  it('loads chapter study-guide Markdown without figure pages', async () => {
+    const { loadStudyContentFromMarkdown } = await import(
+      '../../scripts/lib/study-content-from-markdown.mjs'
+    )
+    const content = await loadStudyContentFromMarkdown({
+      chapterIds: ['ch05'],
+      questionLimitPerChapter: 1,
+    })
+    const chapter = content.chapters[0]
+
+    expect(chapter.studyGuide.essentials).toMatchObject({
+      id: 'ch05/essentials',
+      kind: 'essentials',
+      title: 'Chapter 5 Essentials — The Structure and Function of Large Biological Molecules',
+    })
+    expect(chapter.studyGuide.essentials.markdown).toContain('## Must-know terms')
+    expect(chapter.studyGuide.essentials.markdown).toContain(
+      '[protein structure levels](/?chapter=ch05&guide=ch05%2Fprotein-structure-levels)',
+    )
+    expect(chapter.studyGuide.essentials.markdown).not.toContain(
+      '[[concepts/protein-structure-levels]]',
+    )
+    expect(chapter.studyGuide.misconceptions).toMatchObject({
+      id: 'ch05/misconceptions',
+      kind: 'misconceptions',
+      title: 'Chapter 5 — Misconceptions',
+    })
+    expect(chapter.studyGuide.concepts.map((concept) => concept.id)).toContain(
+      'ch05/protein-structure-levels',
+    )
+
+    const proteinStructure = chapter.studyGuide.concepts.find(
+      (concept) => concept.id === 'ch05/protein-structure-levels',
+    )
+    expect(proteinStructure).toMatchObject({
+      kind: 'concept',
+      title: 'The Four Levels of Protein Structure',
+    })
+    expect(proteinStructure?.summary).toContain('A functional protein is a polypeptide')
+    expect(proteinStructure?.markdown).toContain('## Core Idea')
+    expect(chapter.studyGuide.concepts.some((concept) => concept.id.includes('/figure-'))).toBe(false)
+  })
+
   it('can load all chapter 5 questions and a six-question chapter 15 slice for local database testing', async () => {
     const { loadStudyContentFromMarkdown } = await import(
       '../../scripts/lib/study-content-from-markdown.mjs'

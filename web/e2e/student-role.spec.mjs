@@ -442,6 +442,89 @@ test('student can reveal multiple hints before submitting an answer', async ({ p
   await expect(page.getByText('Concept')).toBeVisible()
 })
 
+test('student opens chapter study guide from dashboard and views essentials', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+
+  await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
+
+  await expect(page.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeVisible()
+  await expect(page.locator('.studyGuideHeader').getByText('The Structure and Function of Large Biological Molecules')).toBeVisible()
+  await expect(page.getByRole('tab', { name: 'Essentials' })).toHaveAttribute('aria-selected', 'true')
+  await expect(page.getByRole('tab', { name: 'Concepts' })).toBeVisible()
+  await expect(page.getByRole('tab', { name: 'Misconceptions' })).toBeVisible()
+  await expect(page.locator('.studyGuideArticle').getByRole('heading', { name: /Essentials/ }).first()).toBeVisible()
+
+  // URL carries the guide parameter
+  await page.waitForURL(/\?chapter=/)
+  const url = new URL(page.url())
+  expect(url.searchParams.get('chapter')).toBe('ch05')
+  expect(url.searchParams.get('guide')).toBeTruthy()
+})
+
+test('student navigates between study guide sections and concept documents', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
+
+  // Switch to Concepts tab
+  await page.getByRole('tab', { name: 'Concepts' }).click()
+  await expect(page.getByRole('tab', { name: 'Concepts' })).toHaveAttribute('aria-selected', 'true')
+
+  // Sidebar lists concept documents
+  await expect(page.getByRole('button', { name: 'The Four Levels of Protein Structure' })).toBeVisible()
+
+  // Select a specific concept
+  await page.getByRole('button', { name: 'Lipids' }).click()
+  await expect(page.getByRole('heading', { name: 'Lipids' })).toBeVisible()
+
+  // Switch to Misconceptions tab
+  await page.getByRole('tab', { name: 'Misconceptions' }).click()
+  await expect(page.getByRole('tab', { name: 'Misconceptions' })).toHaveAttribute('aria-selected', 'true')
+  await expect(page.locator('.studyGuideArticle').getByRole('heading', { name: /Misconceptions/ }).first()).toBeVisible()
+})
+
+test('all chapters button returns to dashboard from study guide', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
+
+  await expect(page.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeVisible()
+
+  await page.getByRole('button', { name: 'All chapters' }).click()
+  await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toHaveCount(0)
+
+  // URL no longer carries guide or chapter params
+  await page.waitForURL('/')
+  const url = new URL(page.url())
+  expect(url.searchParams.get('guide')).toBeNull()
+  expect(url.searchParams.get('chapter')).toBeNull()
+})
+
+test('read more link in question analysis opens study guide in a new tab', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  // Answer ch05-AQ001 correctly
+  await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+
+  // Read-more link points to a study guide document
+  const readMoreLink = page.getByRole('link', { name: 'The Four Levels of Protein Structure' })
+  await expect(readMoreLink).toBeVisible()
+
+  const href = await readMoreLink.getAttribute('href')
+  expect(href).toContain('chapter=ch05')
+  expect(href).toContain('guide=')
+  expect(href).toContain('protein-structure-levels')
+  await expect(readMoreLink).toHaveAttribute('target', '_blank')
+  await expect(readMoreLink).toHaveAttribute('rel', 'noreferrer')
+})
+
 test('chapter timer appears after first submission and updates', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')

@@ -62,6 +62,23 @@ export type ChapterConcept = {
   summary: string
 }
 
+export type ChapterStudyDocumentKind = 'essentials' | 'concept' | 'misconceptions'
+
+export type ChapterStudyDocument = {
+  id: string
+  kind: ChapterStudyDocumentKind
+  title: string
+  summary: string
+  markdown: string
+  position: number
+}
+
+export type ChapterStudyGuide = {
+  essentials: ChapterStudyDocument
+  concepts: ChapterStudyDocument[]
+  misconceptions: ChapterStudyDocument
+}
+
 export type ChapterProgress = {
   authoredAnswered: number
   authoredTotal: number
@@ -81,6 +98,7 @@ export type ChapterSummary = {
 export type ChapterDetail = ChapterSummary & {
   essentials: string[]
   concepts: ChapterConcept[]
+  studyGuide?: ChapterStudyGuide
   authoredQuestions: StudyQuestion[]
   officialQuestions: StudyQuestion[]
 }

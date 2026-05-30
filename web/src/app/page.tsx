@@ -6,6 +6,7 @@ export const dynamic = 'force-dynamic'
 type PageProps = {
   searchParams?: Promise<{
     chapter?: string
+    guide?: string
     question?: string
   }>
 }
@@ -18,6 +19,7 @@ export default async function Page({ searchParams }: PageProps = {}) {
     <AppShell
       chapters={appData.chapters}
       initialChapterId={studyParams?.chapter}
+      initialGuideId={studyParams?.guide}
       initialQuestionId={studyParams?.question}
       parentProgress={appData.parentProgress}
     />

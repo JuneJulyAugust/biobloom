@@ -7,7 +7,12 @@ import {
   ch05AuthoredQuestions,
   ch15AuthoredQuestions,
 } from '@/lib/study/generated-question-fixtures'
-import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
+import type {
+  ChapterDetail,
+  ChapterStudyGuide,
+  QuestionAttempt,
+  StudyQuestion,
+} from '@/lib/study/types'
 
 function attempt(questionId: string, isCorrect: boolean): QuestionAttempt {
   return {
@@ -52,6 +57,7 @@ const dashboardChapters: ChapterDetail[] = [
     },
     essentials: [],
     concepts: [],
+    studyGuide: studyGuide(),
     authoredQuestions: chapter5Questions,
     officialQuestions: [],
   },
@@ -74,6 +80,34 @@ const dashboardChapters: ChapterDetail[] = [
   },
 ]
 
+function studyGuide(): ChapterStudyGuide {
+  return {
+    essentials: {
+      id: 'ch05/essentials',
+      kind: 'essentials',
+      markdown: '# Essential Rules\n\nAlpha controls the result.',
+      summary: 'Alpha controls the result.',
+      title: 'Essential Rules',
+    },
+    concepts: [
+      {
+        id: 'ch05/protein-structure-levels',
+        kind: 'concept',
+        markdown: '# Protein Structure Levels\n\nShape follows bonds.',
+        summary: 'Shape follows bonds.',
+        title: 'Protein Structure Levels',
+      },
+    ],
+    misconceptions: {
+      id: 'ch05/misconceptions',
+      kind: 'misconceptions',
+      markdown: '# Common Mixups\n\nDo not merge monomers.',
+      summary: 'Do not merge monomers.',
+      title: 'Common Mixups',
+    },
+  }
+}
+
 describe('student chapter dashboard', () => {
   it('starts on a dashboard with chapter progress and status', () => {
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
@@ -86,11 +120,15 @@ describe('student chapter dashboard', () => {
       name: /Chapter 5.*1 \/ 3 submitted.*1 correct.*0 wrong.*In progress/i,
     })
     expect(within(chapter5Row).getByRole('button', { name: 'Continue Chapter 5' })).toBeEnabled()
+    expect(within(chapter5Row).getByRole('button', { name: 'Study guide Chapter 5' })).toBeEnabled()
+    expect(within(chapter5Row).getByText('Practice')).toBeInTheDocument()
+    expect(within(chapter5Row).getByText('Study guide')).toBeInTheDocument()
 
     const chapter15Row = screen.getByRole('row', {
       name: /Chapter 15.*0 \/ 2 submitted.*0 correct.*0 wrong.*Not started/i,
     })
     expect(within(chapter15Row).getByRole('button', { name: 'Start Chapter 15' })).toBeEnabled()
+    expect(within(chapter15Row).getByRole('button', { name: 'Study guide Chapter 15' })).toBeDisabled()
   })
 
   it('opens practice from a chapter row and returns to all chapters', async () => {
@@ -107,6 +145,18 @@ describe('student chapter dashboard', () => {
 
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'ch05-AQ001' })).not.toBeInTheDocument()
+  })
+
+  it('opens a chapter study guide from the dashboard row', async () => {
+    const user = userEvent.setup()
+    render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
+
+    await user.click(screen.getByRole('button', { name: 'Study guide Chapter 5' }))
+
+    expect(screen.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Essentials' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getAllByRole('heading', { name: 'Essential Rules' }).length).toBeGreaterThan(0)
+    expect(screen.queryByRole('button', { name: 'Study guide Chapter 5' })).not.toBeInTheDocument()
   })
 
   it('distinguishes completed chapters from review-ready chapters', () => {

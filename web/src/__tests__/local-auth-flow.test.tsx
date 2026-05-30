@@ -29,15 +29,15 @@ describe('local auth flow', () => {
     await user.click(screen.getByRole('button', { name: 'Sign in' }))
 
     expect(await screen.findByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
-    expect(screen.getByText('Signed in as Cindy')).toBeInTheDocument()
+    expect(screen.getByLabelText('Signed-in user')).toHaveTextContent('Signed in as Cindy')
   })
 
-  it('clears study query parameters when signing in and signing out', async () => {
+  it('preserves study guide query parameters when signing in and clears them when signing out', async () => {
     const user = userEvent.setup()
     render(await Page({
       searchParams: Promise.resolve({
-        chapter: 'ch15',
-        question: 'ch15-AQ003',
+        chapter: 'ch05',
+        guide: 'ch05/essentials',
       }),
     }))
 
@@ -45,7 +45,8 @@ describe('local auth flow', () => {
     await user.click(screen.getByRole('button', { name: 'Sign in' }))
 
     expect(await screen.findByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
-    expect(mockRouter.replace).toHaveBeenCalledWith('/', { scroll: false })
+    expect(screen.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeInTheDocument()
+    expect(mockRouter.replace).not.toHaveBeenCalled()
 
     mockRouter.replace.mockClear()
     await user.click(screen.getByRole('button', { name: 'Sign out' }))
@@ -66,6 +67,6 @@ describe('local auth flow', () => {
     await user.click(screen.getByRole('button', { name: /Admin/ }))
 
     expect(await screen.findByRole('heading', { name: 'Local Database Controls' })).toBeInTheDocument()
-    expect(screen.getByText('Signed in as Admin')).toBeInTheDocument()
+    expect(screen.getByLabelText('Signed-in user')).toHaveTextContent('Signed in as Admin')
   })
 })

@@ -67,6 +67,19 @@ describe('PostgreSQL study data loader', () => {
       })
       .mockResolvedValueOnce({
         rows: [
+          {
+            body_markdown: '## Core Idea\nProteins fold by sequence.',
+            chapter_id: 'ch05',
+            document_id: 'ch05/protein',
+            kind: 'concept',
+            position: 1,
+            summary: 'Proteins fold by sequence.',
+            title: 'Protein Structure',
+          },
+        ],
+      })
+      .mockResolvedValueOnce({
+        rows: [
           attemptRow(1, 'ch05-AQ001', false, new Date('2026-05-29T12:00:00.000Z')),
           attemptRow(2, 'ch05-AQ002', false, '2026-05-29T12:05:00.000Z'),
         ],
@@ -78,8 +91,18 @@ describe('PostgreSQL study data loader', () => {
     expect(postgres.Client).toHaveBeenCalledWith({
       connectionString: 'postgres://localhost/biobloom_dev',
     })
-    expect(postgres.client.query).toHaveBeenCalledTimes(6)
+    expect(postgres.client.query).toHaveBeenCalledTimes(7)
     expect(data.chapters.map((chapter) => chapter.id)).toEqual(['ch05', 'ch06', 'ch15'])
+    expect(data.chapters[0].studyGuide?.concepts).toEqual([
+      {
+        id: 'ch05/protein',
+        kind: 'concept',
+        markdown: '## Core Idea\nProteins fold by sequence.',
+        position: 1,
+        summary: 'Proteins fold by sequence.',
+        title: 'Protein Structure',
+      },
+    ])
     expect(data.chapters[0].authoredQuestions.map((question) => question.id)).toEqual([
       'ch05-AQ001',
       'ch05-AQ002',

@@ -70,7 +70,7 @@ button {
   justify-content: space-between;
 }
 
-@media (min-width: 1900px) {
+@media (min-width: 1460px) {
   .studentAppShell .topBar {
     inset: 18px 24px auto;
     pointer-events: none;
@@ -81,6 +81,19 @@ button {
   .studentAppShell .brandMark,
   .studentAppShell .sessionPanel {
     pointer-events: auto;
+  }
+
+  .studentAppShell .sessionPrefix {
+    display: none;
+  }
+
+  .studentAppShell .sessionName {
+    color: var(--text);
+    font-weight: 600;
+    max-width: 88px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 }
 
@@ -281,6 +294,10 @@ button {
   color: var(--muted);
 }
 
+.sessionName {
+  white-space: nowrap;
+}
+
 .studyWorkspace {
   align-items: start;
   display: flex;
@@ -290,6 +307,10 @@ button {
   max-width: 1180px;
   min-width: 0;
   width: 100%;
+}
+
+.studentAppShell .studyWorkspace {
+  max-width: 1040px;
 }
 
 .studyControls,
@@ -525,6 +546,7 @@ button {
 
 .questionCard,
 .chapterSummaryPanel,
+.studyGuidePanel,
 .chapterDashboard,
 .parentPanel,
 .adminPanel,
@@ -646,6 +668,20 @@ button {
   justify-content: space-between;
 }
 
+.dashboardActionGroup {
+  align-items: stretch;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(2, minmax(112px, 1fr));
+  min-width: 256px;
+}
+
+.dashboardActionGroup .primaryAction,
+.dashboardActionGroup .secondaryAction {
+  justify-content: center;
+  width: 100%;
+}
+
 .dashboardProgressTrack {
   background: #e8e0c9;
   border-radius: 999px;
@@ -701,6 +737,153 @@ button {
   flex-direction: column;
   gap: 16px;
   padding: 24px;
+}
+
+.studyGuidePanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.studyGuideHeader h2,
+.studyGuideHeader p,
+.studyGuideArticle h3 {
+  margin: 0;
+}
+
+.studyGuideHeader h2 {
+  font-size: 28px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.studyGuideHeader p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.45;
+  margin-top: 6px;
+}
+
+.studyGuideTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.studyGuideLayout {
+  align-items: start;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
+}
+
+.studyGuideDocumentNav {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 250px);
+  overflow: auto;
+}
+
+.studyGuideDocumentNav button {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  text-align: left;
+}
+
+.studyGuideDocumentNav button:last-child {
+  border-bottom: 0;
+}
+
+.studyGuideDocumentNav button.active {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.studyGuideDocumentNav strong {
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+.studyGuideDocumentNav span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.studyGuideArticle {
+  min-width: 0;
+}
+
+.studyGuideArticle h3 {
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.studyGuideMarkdown {
+  font-size: 17px;
+  line-height: 1.65;
+  margin-top: 14px;
+  max-width: 860px;
+}
+
+.studyGuideMarkdown h1,
+.studyGuideMarkdown h2,
+.studyGuideMarkdown h3 {
+  line-height: 1.25;
+  margin: 22px 0 10px;
+}
+
+.studyGuideMarkdown h1:first-child,
+.studyGuideMarkdown h2:first-child,
+.studyGuideMarkdown h3:first-child {
+  margin-top: 0;
+}
+
+.studyGuideMarkdown p,
+.studyGuideMarkdown ul,
+.studyGuideMarkdown ol {
+  margin: 0 0 12px;
+}
+
+.studyGuideMarkdown li + li {
+  margin-top: 6px;
+}
+
+.studyGuideMarkdown table {
+  border-collapse: collapse;
+  display: block;
+  margin: 14px 0;
+  max-width: 100%;
+  overflow-x: auto;
+  width: fit-content;
+}
+
+.studyGuideMarkdown th,
+.studyGuideMarkdown td {
+  border: 1px solid var(--border);
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.studyGuideMarkdown th {
+  background: var(--surface-muted);
+  font-weight: 650;
+}
+
+.studyGuideMarkdown a {
+  color: var(--accent-strong);
+  font-weight: 650;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 .summaryHeader {
@@ -1637,10 +1820,15 @@ button {
   }
 
   .practiceLayout,
+  .studyGuideLayout,
   .adminActionGrid,
   .adminSummaryGrid,
   .parentInsightGrid {
     grid-template-columns: 1fr;
+  }
+
+  .studyGuideDocumentNav {
+    max-height: 260px;
   }
 
   .answerPanel {

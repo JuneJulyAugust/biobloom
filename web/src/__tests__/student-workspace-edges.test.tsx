@@ -1,9 +1,9 @@
-import { act, render, screen } from '@testing-library/react'
+import { act, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
-import type { ChapterDetail, StudyQuestion } from '@/lib/study/types'
+import type { ChapterDetail, ChapterStudyGuide, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 
 const fetchMock = vi.fn()
 
@@ -99,6 +99,319 @@ describe('student workspace edge behavior', () => {
 
     expect(screen.getByText('USABO')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /USABO question 1:/ })).toBeInTheDocument()
+  })
+
+  it('keeps the chapter study guide out of the practice controls', () => {
+    render(
+      <StudentStudyWorkspace
+        chapters={[chapterForQuestion(singleAnswerQuestion(), studyGuide())]}
+        initialChapterId="ch99"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: 'edge-Q001' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Study guide/ })).not.toBeInTheDocument()
+  })
+
+  it('opens a specific concept from the study-guide URL', () => {
+    render(
+      <StudentStudyWorkspace
+        chapters={[chapterForQuestion(singleAnswerQuestion(), studyGuide())]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/beta-concept"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: 'Chapter 99 Study Guide' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Concepts' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('button', { name: 'Beta Concept' })).toHaveClass('active')
+    expect(screen.getByRole('heading', { name: 'Beta Concept' })).toBeInTheDocument()
+    expect(screen.getAllByText('Beta distractors look tempting.').length).toBeGreaterThan(0)
+  })
+
+  it('opens the selected chapter study guide and ignores invalid guide identifiers', async () => {
+    const user = userEvent.setup()
+    const invalidGuideIdGuide = studyGuide()
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...chapterForQuestion(singleAnswerQuestion(), studyGuide()),
+            id: 'ch99',
+            number: 99,
+          },
+          {
+            ...chapterForQuestion(singleAnswerQuestion(), {
+              ...invalidGuideIdGuide,
+              essentials: {
+                ...invalidGuideIdGuide.essentials,
+                id: '',
+              },
+            }),
+            id: 'ch98',
+            number: 98,
+            title: 'Invalid study guide chapter',
+            focus: 'Invalid guide identifier.',
+          },
+        ]}
+        studentId="student-demo"
+      />,
+    )
+
+    await user.click(screen.getByRole('button', { name: 'Study guide Chapter 99' }))
+    expect(screen.getByRole('heading', { name: 'Chapter 99 Study Guide' })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'All chapters' }))
+    const invalidGuideButton = screen.getByRole('button', { name: 'Study guide Chapter 98' })
+    expect(invalidGuideButton).not.toBeDisabled()
+    await user.click(invalidGuideButton)
+
+    expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
+  })
+
+  it('renders empty elapsed time when completion timestamps are missing', () => {
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...chapterForQuestion({
+              ...singleAnswerQuestion(),
+              latestAttempt: {
+                attemptNumber: 1,
+                id: 1,
+                isCorrect: true,
+                questionId: 'edge-Q001',
+                selectedChoiceIds: ['a'],
+                submittedAt: '',
+              } as QuestionAttempt,
+            }),
+            id: 'ch99',
+            number: 99,
+            progress: {
+              authoredAnswered: 1,
+              authoredTotal: 1,
+              officialAnswered: 0,
+              officialTotal: 0,
+              wrongQueueCount: 0,
+            },
+          },
+        ]}
+        initialChapterId="ch99"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('Finished in Not started')
+  })
+
+  it('updates the rendered study-guide document when the guide route remounts the workspace', () => {
+    const chapter = chapterForQuestion(singleAnswerQuestion(), studyGuide())
+    const { rerender } = render(
+      <StudentStudyWorkspace
+        chapters={[chapter]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/essentials"
+        key="ch99/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getAllByRole('heading', { name: 'Essential Rules' }).length).toBeGreaterThan(0)
+
+    rerender(
+      <StudentStudyWorkspace
+        chapters={[chapter]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/beta-concept"
+        key="ch99/beta-concept"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('tab', { name: 'Concepts' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('button', { name: 'Beta Concept' })).toHaveClass('active')
+    expect(screen.getByRole('heading', { name: 'Beta Concept' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Essential Rules' })).not.toBeInTheDocument()
+  })
+
+  it('shows a no-guide placeholder when a chapter has an empty study guide', () => {
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...chapterForQuestion(singleAnswerQuestion()),
+            id: 'ch99-empty',
+            number: 99,
+            title: 'Empty Guide Chapter',
+            focus: 'No guide yet.',
+          },
+        ]}
+        initialChapterId="ch99-empty"
+        initialGuideId="ch99-empty/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(
+      screen.getByText('No study-guide content is available for this chapter yet.'),
+    ).toBeInTheDocument()
+  })
+
+  it('renders a study-guide button without document summary text', () => {
+    const essentialsGuide = studyGuide().essentials
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...chapterForQuestion(singleAnswerQuestion(), {
+              ...studyGuide(),
+              essentials: {
+                ...essentialsGuide,
+                summary: '',
+              },
+            }),
+            id: 'ch99',
+            number: 99,
+          },
+        ]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    const essentialsButton = screen.getByRole('button', { name: 'Essential Rules' })
+    expect(within(essentialsButton).queryByText('Alpha controls the result.')).not.toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: 'Essential Rules' })).toBeInTheDocument()
+  })
+
+  it('links bare study-guide misconception references to the chapter guide', () => {
+    const guide = studyGuide()
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          chapterForQuestion(singleAnswerQuestion(), {
+            ...guide,
+            essentials: {
+              ...guide.essentials,
+              markdown:
+                '# Essential Rules\n\n## Common traps\n- Confusing beta and alpha — see ../misconceptions#beta-confusion. Compare [linked trap](../misconceptions.md#linked-trap). Review concepts/alpha-concept. Same [document](.). Leave [missing trap](../missing#missing-trap) alone. ([beta concept](/?chapter=ch99&guide=ch99%2Fbeta-concept)).',
+            },
+          }),
+        ]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    const misconceptionLink = screen.getByRole('link', { name: 'beta confusion' })
+    const linkedTrapLink = screen.getByRole('link', { name: 'linked trap' })
+    const alphaConceptLink = screen.getByRole('link', { name: 'alpha concept' })
+    const sameDocumentLink = screen.getByRole('link', { name: 'document' })
+    const missingTrapLink = screen.getByRole('link', { name: 'missing trap' })
+    const conceptLink = screen.getByRole('link', { name: 'beta concept' })
+
+    expect(misconceptionLink).toHaveAttribute(
+      'href',
+      '/?chapter=ch99&guide=ch99%2Fmisconceptions#beta-confusion',
+    )
+    expect(linkedTrapLink).toHaveAttribute(
+      'href',
+      '/?chapter=ch99&guide=ch99%2Fmisconceptions#linked-trap',
+    )
+    expect(alphaConceptLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Falpha-concept')
+    expect(sameDocumentLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Fessentials')
+    expect(missingTrapLink).toHaveAttribute('href', '../missing#missing-trap')
+    expect(conceptLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Fbeta-concept')
+  })
+
+  it('selects dashboard chapter without question ids without switching view', async () => {
+    const user = userEvent.setup()
+    const malformedChapter = {
+      ...chapterForQuestion({
+        ...singleAnswerQuestion(),
+        id: '',
+      }),
+      id: 'ch99',
+      number: 99,
+      title: 'Malformed Chapter',
+      focus: 'Missing question id.',
+      progress: {
+        ...chapterForQuestion(singleAnswerQuestion()).progress,
+        authoredTotal: 1,
+      },
+    }
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[malformedChapter]}
+        studentId="student-demo"
+      />,
+    )
+
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 99' }))
+
+    expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
+  })
+
+  it('reports no wrong questions waiting when review is unlocked but the chapter is correct', async () => {
+    const user = userEvent.setup()
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          {
+            ...chapterForQuestion(singleAnswerQuestion()),
+            authoredQuestions: [
+              {
+                ...singleAnswerQuestion(),
+                latestAttempt: {
+                  attemptNumber: 1,
+                  id: 1,
+                  isCorrect: true,
+                  questionId: 'edge-Q001',
+                  selectedChoiceIds: ['a'],
+                  submittedAt: '2026-05-29T12:00:00.000Z',
+                } as QuestionAttempt,
+              },
+            ],
+          },
+        ]}
+        initialChapterId="ch99"
+        studentId="student-demo"
+      />,
+    )
+
+    await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
+
+    expect(screen.getByText('No wrong questions are waiting for review.')).toBeInTheDocument()
+  })
+
+  it('navigates between study guide sections and documents', async () => {
+    const user = userEvent.setup()
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[chapterForQuestion(singleAnswerQuestion(), studyGuide())]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('tab', { name: 'Concepts' })).toHaveAttribute('aria-selected', 'false')
+
+    await user.click(screen.getByRole('tab', { name: 'Concepts' }))
+    expect(screen.getByRole('tab', { name: 'Concepts' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('button', { name: 'Alpha Concept' })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Beta Concept' }))
+    expect(screen.getByRole('heading', { name: 'Beta Concept' })).toBeInTheDocument()
   })
 
   it('updates elapsed time on the practice timer interval', () => {
@@ -358,7 +671,7 @@ describe('student workspace edge behavior', () => {
 
 })
 
-function chapterForQuestion(question: StudyQuestion): ChapterDetail {
+function chapterForQuestion(question: StudyQuestion, guide?: ChapterStudyGuide): ChapterDetail {
   return {
     authoredQuestions: [question],
     concepts: [],
@@ -374,7 +687,47 @@ function chapterForQuestion(question: StudyQuestion): ChapterDetail {
       officialTotal: 0,
       wrongQueueCount: 0,
     },
+    studyGuide: guide,
     title: 'Coverage Edge Cases',
+  }
+}
+
+function studyGuide(): ChapterStudyGuide {
+  return {
+    essentials: {
+      id: 'ch99/essentials',
+      kind: 'essentials',
+      markdown: '# Essential Rules\n\nAlpha controls the result.',
+      position: 1,
+      summary: 'Alpha controls the result.',
+      title: 'Essential Rules',
+    },
+    concepts: [
+      {
+        id: 'ch99/alpha-concept',
+        kind: 'concept',
+        markdown: '## Core Idea\nAlpha is the target.',
+        position: 1,
+        summary: 'Alpha is the target.',
+        title: 'Alpha Concept',
+      },
+      {
+        id: 'ch99/beta-concept',
+        kind: 'concept',
+        markdown: '## Core Idea\nBeta distractors look tempting.',
+        position: 2,
+        summary: 'Beta distractors look tempting.',
+        title: 'Beta Concept',
+      },
+    ],
+    misconceptions: {
+      id: 'ch99/misconceptions',
+      kind: 'misconceptions',
+      markdown: '# Misconceptions\n\nBeta is not correct.',
+      position: 1,
+      summary: 'Beta is not correct.',
+      title: 'Misconceptions',
+    },
   }
 }
 
