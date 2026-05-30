@@ -95,6 +95,45 @@ test('admin reset is recoverable after content import', async ({ page }) => {
   await expect(page.locator('.adminSummary')).toContainText('2')
 })
 
+test('parent sees weak concepts derived from wrong answers', async ({ page }) => {
+  await seedAttempt('ch15-AQ001', ['a'])
+  await seedAttempt('ch15-AQ002', ['c'])
+
+  await page.goto('/')
+  await signInAs(page, 'fang')
+
+  await expect(page.getByRole('heading', { name: 'Parent Progress' })).toBeVisible()
+  // Weak concepts appear when there are wrong answers
+  await expect(page.getByText('ch15/sex-linked-inheritance')).toBeVisible()
+})
+
+test('parent sees per-chapter progress rows after activity in multiple chapters', async ({ page }) => {
+  await seedAttempt('ch05-AQ001', ['b'])
+  await seedAttempt('ch15-AQ001', ['a'])
+
+  await page.goto('/')
+  await signInAs(page, 'fang')
+
+  // Both chapters appear in parent progress with correct counts
+  await expect(page.getByText('The Structure and Function of Large Biological Molecules')).toBeVisible()
+  await expect(page.getByText('The Chromosomal Basis of Inheritance')).toBeVisible()
+  await expect(page.getByLabel('Cindy progress metrics')).toContainText('2 / 73')
+})
+
+test('admin panel displays accurate imported chapter and question counts', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'admin')
+
+  await expect(page.getByRole('heading', { name: 'Local Database Controls' })).toBeVisible()
+  await expect(page.getByText('Imported chapters')).toBeVisible()
+  // Light profile: 2 chapters (ch05, ch15), 73 questions (67 + 6)
+  await expect(page.locator('.adminSummary')).toContainText('2')
+  await expect(page.locator('.adminSummary')).toContainText('73')
+
+  // Admin can see the reset button
+  await expect(page.getByRole('button', { name: /Delete all/ })).toBeVisible()
+})
+
 async function seedAttempt(questionId, selectedChoiceIds) {
   const selectedChoiceSql = selectedChoiceIds.map((choiceId) => `'${choiceId}'`).join(',')
 

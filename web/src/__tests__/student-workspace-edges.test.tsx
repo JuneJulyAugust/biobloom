@@ -313,6 +313,25 @@ describe('student workspace edge behavior', () => {
     expect(screen.queryByRole('heading', { name: 'Not yet' })).not.toBeInTheDocument()
   })
 
+  it('shows a fallback error message when submission throws a non-Error value', async () => {
+    const user = userEvent.setup()
+    vi.stubGlobal('fetch', fetchMock)
+    fetchMock.mockRejectedValue('connection reset')
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[chapterForQuestion(singleAnswerQuestion())]}
+        initialChapterId="ch99"
+        studentId="student-demo"
+      />,
+    )
+
+    await user.click(screen.getByRole('radio', { name: /Alpha/ }))
+    await user.click(screen.getByRole('button', { name: /Submit answer/ }))
+
+    expect(await screen.findByText('Could not submit answer. Please try again.')).toBeInTheDocument()
+  })
+
   it('falls back to local grading when the server is not configured for postgres', async () => {
     const user = userEvent.setup()
     vi.stubGlobal('fetch', fetchMock)

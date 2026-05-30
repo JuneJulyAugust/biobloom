@@ -75,6 +75,19 @@ describe('local session store', () => {
     expect(getLocalSessionServerSnapshot()).toBe('')
   })
 
+  it('survives a storage object whose removeItem is missing without throwing', () => {
+    Object.defineProperty(window, 'localStorage', {
+      configurable: true,
+      value: {},
+    })
+
+    writeLocalSessionId('student-demo')
+    expect(getLocalSessionSnapshot()).toBe('student-demo')
+
+    clearLocalSessionId()
+    expect(getLocalSessionSnapshot()).toBe('')
+  })
+
   it('does not subscribe or dispatch browser events when rendered without a window', () => {
     vi.stubGlobal('window', undefined)
 

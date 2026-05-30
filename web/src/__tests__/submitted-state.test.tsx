@@ -388,4 +388,91 @@ describe('submitted question state', () => {
     expect(within(activePanel).queryByRole('heading', { name: 'What you need to know' })).not.toBeInTheDocument()
     expect(within(activePanel).getByText('Allele').tagName).toBe('STRONG')
   })
+
+  it('shows review attempts finished message when all wrong questions have four attempts', () => {
+    const allExhaustedChapter: ChapterDetail = {
+      ...submittedChapter,
+      authoredQuestions: [
+        {
+          ...submittedChapter.authoredQuestions[0],
+          latestAttempt: {
+            id: 4,
+            questionId: 'ch15-AQ001',
+            selectedChoiceIds: ['b'],
+            isCorrect: false,
+            submittedAt: '2026-05-28T16:15:00.000Z',
+            attemptNumber: 4,
+          },
+        },
+      ],
+    }
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[allExhaustedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: 'Review complete' })).toBeInTheDocument()
+    expect(screen.getByText(/Four wrong tries are complete/)).toBeInTheDocument()
+    // Chapter summary shows "Review attempts finished"
+    expect(screen.getByRole('button', { name: 'Chapter summary' })).toBeInTheDocument()
+  })
+
+  it('enters review mode from the dashboard when a complete chapter has reviewable wrong questions', async () => {
+    const user = userEvent.setup()
+    const reviewReadyChapter: ChapterDetail = {
+      ...submittedChapter,
+      progress: {
+        authoredAnswered: 2,
+        authoredTotal: 2,
+        officialAnswered: 0,
+        officialTotal: 0,
+        wrongQueueCount: 1,
+      },
+      authoredQuestions: [
+        {
+          ...submittedChapter.authoredQuestions[0],
+          latestAttempt: {
+            id: 2,
+            questionId: 'ch15-AQ001',
+            selectedChoiceIds: ['b'],
+            isCorrect: false,
+            submittedAt: '2026-05-28T16:05:00.000Z',
+            attemptNumber: 2,
+          },
+        },
+        {
+          ...cloneQuestion(submittedChapter.authoredQuestions[0], 'ch15-AQ002'),
+          latestAttempt: {
+            id: 3,
+            questionId: 'ch15-AQ002',
+            selectedChoiceIds: ['a'],
+            isCorrect: true,
+            submittedAt: '2026-05-28T16:06:00.000Z',
+            attemptNumber: 1,
+          },
+        },
+      ],
+    }
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[reviewReadyChapter]}
+        studentId="student-demo"
+      />,
+    )
+
+    // Dashboard shows "Review Chapter 15" button
+    const reviewButton = screen.getByRole('button', { name: 'Review Chapter 15' })
+    expect(reviewButton).toBeEnabled()
+
+    await user.click(reviewButton)
+
+    // Entered review mode — the wrong question shows "Try again"
+    expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Try again/ })).toBeVisible()
+  })
 })

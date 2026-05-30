@@ -46,3 +46,23 @@ test('student can open the dashboard and practice from the full question databas
   await page.getByRole('button', { name: '11-15' }).click()
   await expect(page.getByRole('button', { name: /USABO question 15.*Not submitted/ })).toBeVisible()
 })
+
+test('all 56 chapters are visible in the dashboard without rendering errors', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+
+  // Verify total question count and chapter boundaries.
+  await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
+
+  // First and last chapter rows are visible.
+  await expect(page.getByRole('row', { name: /Chapter 1\s/ })).toBeVisible()
+  await expect(page.getByRole('row', { name: /Chapter 56\s/ })).toBeVisible()
+
+  // Navigate into a chapter and back to confirm dashboard is reachable.
+  await page.getByRole('button', { name: 'Start Chapter 56' }).click()
+  await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
+
+  await page.getByRole('button', { name: 'All chapters' }).click()
+  await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
+})

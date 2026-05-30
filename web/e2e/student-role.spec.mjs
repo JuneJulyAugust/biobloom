@@ -356,6 +356,107 @@ test('chapter summary shows accurate initial and review try counts across a full
   await expect(page.getByRole('row', { name: /1 ch15-AQ001 Authored Submitted Wrong 2 1 Review/ })).toBeVisible()
 })
 
+test('question with a data table renders the table but does not treat rows as answer choices', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  // ch05-AQ008 has a markdown table in its prompt
+  await openQuestion(page, 'ch05-AQ008')
+
+  // Table renders as HTML table
+  await expect(page.locator('.questionDocument table')).toBeVisible()
+
+  // Answer choices are A/B/C/D/E, not table rows
+  const fieldset = page.locator('.choiceList')
+  await expect(fieldset.getByRole('radio')).toHaveCount(5)
+  await expect(fieldset.getByRole('radio').first()).toHaveAttribute('name', 'ch05-AQ008')
+})
+
+test('sign out clears the study URL and returns to the sign-in page', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  // Submit an answer so there is state to reset
+  await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  expect(page.url()).toContain('chapter=')
+  expect(page.url()).toContain('question=')
+
+  // Sign out
+  await page.getByRole('button', { name: 'Sign out' }).click()
+
+  // Back at sign-in page with no study query params
+  await expect(page.getByLabel('Email or name')).toBeVisible()
+  await expect(page).toHaveURL('http://127.0.0.1:3100/')
+})
+
+test('all-correct chapter shows All correct status and disabled review button', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
+
+  // Answer all 6 questions correctly
+  await answerQuestion(page, 'ch15-AQ001', /Affected males are much more common/)
+  await answerQuestion(page, 'ch15-AQ002', /50%/)
+  await answerQuestion(page, 'ch15-AQ003', /50%/)
+  await answerQuestion(page, 'ch15-AQ004', /single X chromosome/)
+  await answerQuestion(page, 'ch15-AQ005', /All sons unaffected and all daughters carriers/)
+  await answerQuestion(page, 'ch15-AQ006', /All daughters will be carriers/)
+
+  await expect(page.getByLabel('Chapter progress')).toContainText('All correct')
+  await expect(page.getByLabel('Chapter progress')).toContainText('0 wrong')
+
+  await page.getByRole('button', { name: 'Chapter summary' }).click()
+  await expect(page.getByText('No wrong questions are waiting for review.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /Review wrong questions \(0\)/ })).toBeDisabled()
+})
+
+test('wrong answer shows pedagogical guidance and Try again prompt', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  await page.getByRole('radio', { name: /Secondary structure is the assembly/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
+  await expect(page.getByText('Use the clues, then try again without the answer being shown.')).toBeVisible()
+  await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Show hint/ })).toBeVisible()
+})
+
+test('student can reveal multiple hints before submitting an answer', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 5' }).click()
+
+  // ch05-AQ001 has hints
+  await page.getByRole('button', { name: /Show hint/ }).click()
+  await expect(page.getByText('Orient')).toBeVisible()
+
+  await page.getByRole('button', { name: /Show hint/ }).click()
+  await expect(page.getByText('Concept')).toBeVisible()
+})
+
+test('chapter timer appears after first submission and updates', async ({ page }) => {
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
+
+  // No timer before any submission
+  await expect(page.getByLabel('Chapter elapsed time')).toHaveCount(0)
+
+  // Submit first answer
+  await page.getByRole('radio', { name: /Affected males are much more common/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+
+  // Timer appears after first submission (chapter has 6 questions, 1 submitted)
+  await expect(page.getByLabel('Chapter elapsed time')).toBeVisible()
+  await expect(page.getByLabel('Chapter elapsed time')).toContainText(/^\d+ sec/)
+})
+
 async function answerQuestion(page, questionId, choiceName) {
   await openQuestion(page, questionId)
   await page.getByRole('radio', { name: choiceName }).click()

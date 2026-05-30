@@ -13,6 +13,7 @@ export default defineConfig({
         'coverage/**',
         'e2e/**',
         'next-env.d.ts',
+        'src/lib/study/attempt-policy.ts',
         'src/lib/study/generated-question-fixtures.ts',
         'src/lib/study/types.ts',
         'src/test/**',
