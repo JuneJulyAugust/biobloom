@@ -90,7 +90,10 @@ export function AppShell({
         <BioBloomLogo />
         <div className="sessionPanel" aria-label="Signed-in user">
           <UserAvatar displayName={activeSession.displayName} role={activeSession.role} />
-          <span>Signed in as {activeSession.displayName}</span>
+          <span className="sessionName">
+            <span className="sessionPrefix">Signed in as </span>
+            {activeSession.displayName}
+          </span>
           <button className="secondaryAction compact" onClick={handleSignOut} type="button">
             Sign out
           </button>

@@ -70,7 +70,7 @@ button {
   justify-content: space-between;
 }
 
-@media (min-width: 1900px) {
+@media (min-width: 1460px) {
   .studentAppShell .topBar {
     inset: 18px 24px auto;
     pointer-events: none;
@@ -81,6 +81,19 @@ button {
   .studentAppShell .brandMark,
   .studentAppShell .sessionPanel {
     pointer-events: auto;
+  }
+
+  .studentAppShell .sessionPrefix {
+    display: none;
+  }
+
+  .studentAppShell .sessionName {
+    color: var(--text);
+    font-weight: 600;
+    max-width: 88px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 }
 
@@ -281,6 +294,10 @@ button {
   color: var(--muted);
 }
 
+.sessionName {
+  white-space: nowrap;
+}
+
 .studyWorkspace {
   align-items: start;
   display: flex;
@@ -290,6 +307,10 @@ button {
   max-width: 1180px;
   min-width: 0;
   width: 100%;
+}
+
+.studentAppShell .studyWorkspace {
+  max-width: 1040px;
 }
 
 .studyControls,

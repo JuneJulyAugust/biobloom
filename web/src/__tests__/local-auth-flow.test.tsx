@@ -29,7 +29,7 @@ describe('local auth flow', () => {
     await user.click(screen.getByRole('button', { name: 'Sign in' }))
 
     expect(await screen.findByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
-    expect(screen.getByText('Signed in as Cindy')).toBeInTheDocument()
+    expect(screen.getByLabelText('Signed-in user')).toHaveTextContent('Signed in as Cindy')
   })
 
   it('preserves study guide query parameters when signing in and clears them when signing out', async () => {
@@ -67,6 +67,6 @@ describe('local auth flow', () => {
     await user.click(screen.getByRole('button', { name: /Admin/ }))
 
     expect(await screen.findByRole('heading', { name: 'Local Database Controls' })).toBeInTheDocument()
-    expect(screen.getByText('Signed in as Admin')).toBeInTheDocument()
+    expect(screen.getByLabelText('Signed-in user')).toHaveTextContent('Signed in as Admin')
   })
 })
