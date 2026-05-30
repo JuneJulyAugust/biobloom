@@ -9,7 +9,6 @@ on:
   push:
     branches:
       - main
-      - codex/pillar-5-web-app
     paths:
       - '.github/codeql/**'
       - '.github/workflows/web-codeql.yml'
