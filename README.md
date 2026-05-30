@@ -1,5 +1,9 @@
 # BioBloom
 
+[![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
+[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)](web/vitest.config.ts)
+[![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml)
+
 BioBloom is a private, web-based learning system for Cindy's USABO Open Exam preparation while she studies *Campbell Biology, 12th Edition*.
 
 The goal is not to generate random quizzes. The goal is to build an AI-assisted question pipeline and an adaptive practice system that can:

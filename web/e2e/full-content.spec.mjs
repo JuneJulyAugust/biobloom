@@ -1,0 +1,52 @@
+import { expect, test } from '@playwright/test'
+
+import {
+  clearDatabase,
+  importContent,
+  migrateDatabase,
+  tableCounts,
+} from './support/local-db.mjs'
+import { signInAs } from './support/local-auth.mjs'
+
+test.describe.configure({ mode: 'serial' })
+
+test.beforeAll(() => {
+  migrateDatabase()
+})
+
+test.beforeEach(() => {
+  clearDatabase()
+  importContent('db:import:full')
+})
+
+test.afterAll(() => {
+  clearDatabase()
+})
+
+test('student can open the dashboard and practice from the full question database', async ({ page }) => {
+  expect(tableCounts()).toEqual({
+    attempts: 0,
+    chapters: 56,
+    questions: 2050,
+  })
+
+  await page.goto('/')
+  await signInAs(page, 'cindy')
+
+  await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
+  await expect(page.getByRole('row', { name: /Chapter 1.*0 \/ 19 submitted.*Not started/ })).toBeVisible()
+  await expect(page.getByRole('row', { name: /Chapter 56.*0 \/ 15 submitted.*Not started/ })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Start Chapter 56' }).click()
+
+  await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
+  await expect(page.getByText('Question 1 of 15')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'ch56-AQ001' })).toBeVisible()
+  await page.getByRole('button', { name: '11-15' }).click()
+  await expect(page.getByRole('button', { name: /USABO question 15.*Not submitted/ })).toBeVisible()
+
+  await page.getByRole('button', { name: 'All chapters' }).click()
+  await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
+})
