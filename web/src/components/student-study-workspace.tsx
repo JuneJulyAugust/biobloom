@@ -329,6 +329,114 @@ function studyGuideHref(chapterId: string, documentId: string) {
   return `/?${params.toString()}`
 }
 
+const bareStudyGuideReferencePattern =
+  /(^|[\s])((?:(?:\.\.\/|\.\/)+(?:concepts\/)?[a-z0-9][a-z0-9-]*(?:\.md)?(?:#[A-Za-z0-9_~:%-]+)?|concepts\/[a-z0-9][a-z0-9-]*(?:\.md)?(?:#[A-Za-z0-9_~:%-]+)?|(?:misconceptions|essentials)(?:\.md)?#[A-Za-z0-9_~:%-]+))(?=[.,;:)\]\s]|$)/gi
+
+const fencedCodeBlockPattern = /(```[\s\S]*?```)/g
+
+function studyGuideMarkdownForRendering(
+  chapter: ChapterDetail,
+  document: ChapterStudyDocument,
+) {
+  return document.markdown
+    .split(fencedCodeBlockPattern)
+    .map((part) => {
+      if (part.startsWith('```')) return part
+
+      return part.replace(bareStudyGuideReferencePattern, (match, prefix: string, href: string) => {
+        const resolvedHref = resolveStudyGuideMarkdownHref(chapter, document, href)
+        if (resolvedHref === href) return match
+
+        return `${prefix}[${studyGuideReferenceLabel(href)}](${href})`
+      })
+    })
+    .join('')
+}
+
+function resolveStudyGuideMarkdownHref(
+  chapter: ChapterDetail,
+  currentDocument: ChapterStudyDocument,
+  href: string,
+) {
+  if (!isRelativeStudyGuideHref(href)) return href
+
+  const target = studyGuideTargetForHref(chapter, currentDocument, href)
+  if (!target) return href
+
+  const resolvedHref = studyGuideHref(chapter.id, target.document.id)
+
+  return target.fragment ? `${resolvedHref}#${target.fragment}` : resolvedHref
+}
+
+function isRelativeStudyGuideHref(href: string) {
+  return (
+    !href.startsWith('#') &&
+    !href.startsWith('/') &&
+    !href.startsWith('//') &&
+    !/^[a-z][a-z0-9+.-]*:/i.test(href)
+  )
+}
+
+function studyGuideTargetForHref(
+  chapter: ChapterDetail,
+  currentDocument: ChapterStudyDocument,
+  href: string,
+) {
+  const { fragment, path } = splitHrefFragment(href)
+  const documentId = studyGuideDocumentIdForPath(chapter.id, currentDocument, path)
+  const document = documentId ? studyGuideDocumentById(chapter, documentId) : null
+
+  return document ? { document, fragment } : null
+}
+
+function splitHrefFragment(href: string) {
+  const hashIndex = href.indexOf('#')
+
+  if (hashIndex === -1) {
+    return { fragment: '', path: href }
+  }
+
+  return {
+    fragment: href.slice(hashIndex + 1),
+    path: href.slice(0, hashIndex),
+  }
+}
+
+function studyGuideDocumentIdForPath(
+  chapterId: string,
+  currentDocument: ChapterStudyDocument,
+  hrefPath: string,
+) {
+  const pathSegments = hrefPath
+    .trim()
+    .replace(/\\/g, '/')
+    .split('/')
+    .filter((segment) => segment && segment !== '.' && segment !== '..')
+
+  if (pathSegments[0] === 'concepts') {
+    pathSegments.shift()
+  }
+
+  const rawSlug = pathSegments.at(-1)?.replace(/\.md$/i, '') ?? ''
+  if (!rawSlug) return currentDocument.id
+
+  return `${chapterId}/${rawSlug}`
+}
+
+function studyGuideReferenceLabel(href: string) {
+  const { fragment, path } = splitHrefFragment(href)
+  const pathLabel = path
+    .replace(/\.md$/i, '')
+    .split('/')
+    .filter((segment) => segment && segment !== '.' && segment !== '..')
+    .at(-1)
+
+  return (fragment || pathLabel || 'study guide')
+    .replace(/[-_]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
 function studyGuideSectionForKind(kind: ChapterStudyDocumentKind): StudyGuideSection {
   return kind === 'concept' ? 'concept' : kind
 }
@@ -741,6 +849,8 @@ function ChapterStudyGuideView({
     )
   }
 
+  const renderedMarkdown = studyGuideMarkdownForRendering(chapter, selectedDocument)
+
   return (
     <article className="studyGuidePanel" aria-labelledby="chapter-guide-title">
       <div className="studyGuideHeader">
@@ -784,7 +894,11 @@ function ChapterStudyGuideView({
 
         <section className="studyGuideArticle" aria-label={selectedDocument.title}>
           <h3>{selectedDocument.title}</h3>
-          <MarkdownContent className="studyGuideMarkdown" markdown={selectedDocument.markdown} />
+          <MarkdownContent
+            className="studyGuideMarkdown"
+            markdown={renderedMarkdown}
+            resolveHref={(href) => resolveStudyGuideMarkdownHref(chapter, selectedDocument, href)}
+          />
         </section>
       </div>
     </article>

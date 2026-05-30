@@ -7,11 +7,16 @@ import remarkMath from 'remark-math'
 type MarkdownContentProps = {
   className?: string
   markdown: string
+  resolveHref?: (href: string) => string
 }
 
 const studyAnchorHrefPrefix = '#biobloom-anchor-'
 
-export function MarkdownContent({ className = 'markdownContent', markdown }: MarkdownContentProps) {
+export function MarkdownContent({
+  className = 'markdownContent',
+  markdown,
+  resolveHref,
+}: MarkdownContentProps) {
   const normalizedMarkdown = normalizeRawMarkdownAnchors(markdown)
   if (!normalizedMarkdown.trim()) return null
 
@@ -23,18 +28,19 @@ export function MarkdownContent({ className = 'markdownContent', markdown }: Mar
         components={{
           a: ({ children, href, node, ...props }) => {
             void node
-            const studyAnchorId = internalStudyAnchorId(href)
+            const resolvedHref = resolveMarkdownHref(href, resolveHref)
+            const studyAnchorId = internalStudyAnchorId(resolvedHref)
 
             if (studyAnchorId) {
               return <span aria-hidden="true" className="markdownAnchor" id={studyAnchorId} />
             }
 
-            return isAppInternalHref(href) ? (
-              <Link href={href} {...props}>
+            return isAppInternalHref(resolvedHref) ? (
+              <Link href={resolvedHref} {...props}>
                 {children}
               </Link>
             ) : (
-              <a href={href} {...props}>
+              <a href={resolvedHref} {...props}>
                 {children}
               </a>
             )
@@ -49,6 +55,15 @@ export function MarkdownContent({ className = 'markdownContent', markdown }: Mar
       </ReactMarkdown>
     </div>
   )
+}
+
+function resolveMarkdownHref(
+  href: string | undefined,
+  resolveHref: MarkdownContentProps['resolveHref'],
+) {
+  if (!href) return href
+
+  return resolveHref ? resolveHref(href) : href
 }
 
 function isAppInternalHref(href: unknown): href is string {

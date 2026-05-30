@@ -289,6 +289,48 @@ describe('student workspace edge behavior', () => {
     expect(screen.getByRole('heading', { level: 3, name: 'Essential Rules' })).toBeInTheDocument()
   })
 
+  it('links bare study-guide misconception references to the chapter guide', () => {
+    const guide = studyGuide()
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[
+          chapterForQuestion(singleAnswerQuestion(), {
+            ...guide,
+            essentials: {
+              ...guide.essentials,
+              markdown:
+                '# Essential Rules\n\n## Common traps\n- Confusing beta and alpha — see ../misconceptions#beta-confusion. Compare [linked trap](../misconceptions.md#linked-trap). Review concepts/alpha-concept. Same [document](.). Leave [missing trap](../missing#missing-trap) alone. ([beta concept](/?chapter=ch99&guide=ch99%2Fbeta-concept)).',
+            },
+          }),
+        ]}
+        initialChapterId="ch99"
+        initialGuideId="ch99/essentials"
+        studentId="student-demo"
+      />,
+    )
+
+    const misconceptionLink = screen.getByRole('link', { name: 'beta confusion' })
+    const linkedTrapLink = screen.getByRole('link', { name: 'linked trap' })
+    const alphaConceptLink = screen.getByRole('link', { name: 'alpha concept' })
+    const sameDocumentLink = screen.getByRole('link', { name: 'document' })
+    const missingTrapLink = screen.getByRole('link', { name: 'missing trap' })
+    const conceptLink = screen.getByRole('link', { name: 'beta concept' })
+
+    expect(misconceptionLink).toHaveAttribute(
+      'href',
+      '/?chapter=ch99&guide=ch99%2Fmisconceptions#beta-confusion',
+    )
+    expect(linkedTrapLink).toHaveAttribute(
+      'href',
+      '/?chapter=ch99&guide=ch99%2Fmisconceptions#linked-trap',
+    )
+    expect(alphaConceptLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Falpha-concept')
+    expect(sameDocumentLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Fessentials')
+    expect(missingTrapLink).toHaveAttribute('href', '../missing#missing-trap')
+    expect(conceptLink).toHaveAttribute('href', '/?chapter=ch99&guide=ch99%2Fbeta-concept')
+  })
+
   it('selects dashboard chapter without question ids without switching view', async () => {
     const user = userEvent.setup()
     const malformedChapter = {
