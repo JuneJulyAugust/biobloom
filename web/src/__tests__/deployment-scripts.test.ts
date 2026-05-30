@@ -10,9 +10,13 @@ describe('deployment npm scripts', () => {
     ) as { scripts: Record<string, string> }
 
     expect(packageJson.scripts['dev']).toBe('next dev -H 0.0.0.0')
-    expect(packageJson.scripts['dev:db']).toBe('BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0')
+    expect(packageJson.scripts['dev:db']).toBe(
+      'DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true next dev -H 0.0.0.0',
+    )
     expect(packageJson.scripts['dev:db:light']).toContain('biobloom_dev_light')
     expect(packageJson.scripts['dev:db:full']).toContain('biobloom_dev_full')
+    expect(packageJson.scripts['dev:db:light']).toContain('BIOBLOOM_ENABLE_ADMIN_RESET=true')
+    expect(packageJson.scripts['dev:db:full']).toContain('BIOBLOOM_ENABLE_ADMIN_RESET=true')
     expect(packageJson.scripts['start']).toBe('next start -H 0.0.0.0')
     expect(packageJson.scripts['db:bootstrap']).toBe('npm run db:migrate && npm run db:import')
     expect(packageJson.scripts['db:import:light']).toBe(

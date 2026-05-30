@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
-    "dev:db": "BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
-    "dev:db:light": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_light} BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
-    "dev:db:full": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_full} BIOBLOOM_DATA_SOURCE=postgres next dev -H 0.0.0.0",
+    "dev:db": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true next dev -H 0.0.0.0",
+    "dev:db:light": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_light} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true next dev -H 0.0.0.0",
+    "dev:db:full": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/biobloom_dev_full} BIOBLOOM_DATA_SOURCE=postgres BIOBLOOM_ENABLE_ADMIN_RESET=true next dev -H 0.0.0.0",
     "build": "next build",
     "start": "next start -H 0.0.0.0",
     "test": "vitest",

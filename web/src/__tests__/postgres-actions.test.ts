@@ -53,6 +53,7 @@ describe('PostgreSQL attempt actions', () => {
 
     const { submitQuestionAttempt } = await import('@/lib/study/postgres-actions')
     const attempt = await submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+      practiceMode: 'initial',
       questionId: 'ch05-AQ001',
       selectedChoiceIds: ['c', 'a'],
       studentId: 'student-demo',
@@ -106,6 +107,7 @@ describe('PostgreSQL attempt actions', () => {
 
     const { submitQuestionAttempt } = await import('@/lib/study/postgres-actions')
     const attempt = await submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+      practiceMode: 'initial',
       questionId: 'ch05-AQ001',
       selectedChoiceIds: ['b'],
       studentId: 'student-demo',
@@ -125,6 +127,7 @@ describe('PostgreSQL attempt actions', () => {
 
     await expect(
       submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'initial',
         questionId: 'missing-question',
         selectedChoiceIds: ['a'],
         studentId: 'student-demo',
@@ -155,6 +158,7 @@ describe('PostgreSQL attempt actions', () => {
     let rejection: unknown
     try {
       await submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'review',
         questionId: 'ch05-AQ001',
         selectedChoiceIds: ['b'],
         studentId: 'student-demo',
@@ -166,6 +170,36 @@ describe('PostgreSQL attempt actions', () => {
     expect(rejection).toMatchObject({
       message: 'Submit all chapter questions before wrong-question review.',
       reason: 'review_locked',
+    })
+    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.end).toHaveBeenCalledTimes(1)
+  })
+
+  it('rejects review attempts unless the client is in wrong-question review mode', async () => {
+    postgres.client.query
+      .mockResolvedValueOnce({
+        rowCount: 1,
+        rows: [{ chapter_id: 'ch05', correct_choice_ids: ['a'] }],
+      })
+      .mockResolvedValueOnce({
+        rows: [{ attempt_count: 2, latest_is_correct: false }],
+      })
+      .mockResolvedValueOnce({
+        rows: [{ question_count: 6, submitted_count: 6 }],
+      })
+
+    const { submitQuestionAttempt } = await import('@/lib/study/postgres-actions')
+
+    await expect(
+      submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'initial',
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: ['b'],
+        studentId: 'student-demo',
+      }),
+    ).rejects.toMatchObject({
+      message: 'Open wrong-question review before using review attempts.',
+      reason: 'review_mode_required',
     })
     expect(postgres.client.query).toHaveBeenCalledTimes(3)
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
@@ -188,6 +222,7 @@ describe('PostgreSQL attempt actions', () => {
 
     await expect(
       submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'initial',
         questionId: 'ch05-AQ001',
         selectedChoiceIds: ['a'],
         studentId: 'student-demo',
@@ -217,6 +252,7 @@ describe('PostgreSQL attempt actions', () => {
 
     await expect(
       submitQuestionAttempt('postgres://localhost/biobloom_dev', {
+        practiceMode: 'review',
         questionId: 'ch05-AQ001',
         selectedChoiceIds: ['b'],
         studentId: 'student-demo',

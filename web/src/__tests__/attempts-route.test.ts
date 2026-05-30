@@ -6,7 +6,11 @@ const attemptActions = vi.hoisted(() => {
   class AttemptSubmissionError extends Error {
     constructor(
       message: string,
-      readonly reason: 'already_correct' | 'review_locked' | 'review_exhausted',
+      readonly reason:
+        | 'already_correct'
+        | 'review_locked'
+        | 'review_exhausted'
+        | 'review_mode_required',
     ) {
       super(message)
     }
@@ -32,7 +36,14 @@ describe('study attempts route', () => {
     delete process.env.BIOBLOOM_DATA_SOURCE
     delete process.env.DATABASE_URL
 
-    const response = await POST(jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: ['a'], studentId: 'student-demo' }))
+    const response = await POST(
+      jsonRequest({
+        practiceMode: 'initial',
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: ['a'],
+        studentId: 'student-demo',
+      }),
+    )
 
     expect(response.status).toBe(503)
     await expect(response.json()).resolves.toEqual({
@@ -51,13 +62,29 @@ describe('study attempts route', () => {
       }),
     )
     const emptyChoicesResponse = await POST(
-      jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: [], studentId: 'student-demo' }),
+      jsonRequest({
+        practiceMode: 'initial',
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: [],
+        studentId: 'student-demo',
+      }),
+    )
+    const missingPracticeModeResponse = await POST(
+      jsonRequest({
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: ['a'],
+        studentId: 'student-demo',
+      }),
     )
 
     expect(malformedResponse.status).toBe(400)
     expect(emptyChoicesResponse.status).toBe(400)
+    expect(missingPracticeModeResponse.status).toBe(400)
     await expect(malformedResponse.json()).resolves.toEqual({ error: 'Invalid attempt payload.' })
     await expect(emptyChoicesResponse.json()).resolves.toEqual({ error: 'Invalid attempt payload.' })
+    await expect(missingPracticeModeResponse.json()).resolves.toEqual({
+      error: 'Invalid attempt payload.',
+    })
     expect(attemptActions.submitQuestionAttempt).not.toHaveBeenCalled()
   })
 
@@ -70,7 +97,14 @@ describe('study attempts route', () => {
       ),
     )
 
-    const response = await POST(jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: ['b'], studentId: 'student-demo' }))
+    const response = await POST(
+      jsonRequest({
+        practiceMode: 'review',
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: ['b'],
+        studentId: 'student-demo',
+      }),
+    )
 
     expect(response.status).toBe(409)
     await expect(response.json()).resolves.toEqual({
@@ -84,7 +118,14 @@ describe('study attempts route', () => {
     attemptActions.submitQuestionAttempt.mockRejectedValue(new Error('database offline'))
 
     await expect(
-      POST(jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: ['b'], studentId: 'student-demo' })),
+      POST(
+        jsonRequest({
+          practiceMode: 'initial',
+          questionId: 'ch05-AQ001',
+          selectedChoiceIds: ['b'],
+          studentId: 'student-demo',
+        }),
+      ),
     ).rejects.toThrow('database offline')
   })
 
@@ -99,10 +140,18 @@ describe('study attempts route', () => {
       submittedAt: '2026-05-29T12:00:00.000Z',
     })
 
-    const response = await POST(jsonRequest({ questionId: 'ch05-AQ001', selectedChoiceIds: ['c'], studentId: 'student-demo' }))
+    const response = await POST(
+      jsonRequest({
+        practiceMode: 'initial',
+        questionId: 'ch05-AQ001',
+        selectedChoiceIds: ['c'],
+        studentId: 'student-demo',
+      }),
+    )
 
     expect(response.status).toBe(200)
     expect(attemptActions.submitQuestionAttempt).toHaveBeenCalledWith('postgres://localhost/biobloom_test', {
+      practiceMode: 'initial',
       questionId: 'ch05-AQ001',
       selectedChoiceIds: ['c'],
       studentId: 'student-demo',

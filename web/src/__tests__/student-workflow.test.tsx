@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
@@ -45,10 +45,12 @@ describe('student workflow', () => {
     expect(screen.getByRole('navigation', { name: 'Question navigator' })).toBeInTheDocument()
     expect(screen.getByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
     expect(screen.getByLabelText('Chapter')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /Next question/ })).toBeInTheDocument()
+    const nextQuestionButton = screen.getByRole('button', { name: /Next question/ })
+    expect(nextQuestionButton).toBeInTheDocument()
+    expect(within(nextQuestionButton).queryByText('Next')).not.toBeInTheDocument()
     expect(screen.getByText(/Question 1 of 6/)).toBeInTheDocument()
     expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('0 / 6')
-    expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('submitted / total')
+    expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('0 wrong')
     expect(screen.queryByRole('option', { name: /Chapter 15/ })).not.toBeInTheDocument()
     expect(screen.queryByText(/Practice path/)).not.toBeInTheDocument()
     expect(screen.queryByLabelText('Current chapter')).not.toBeInTheDocument()

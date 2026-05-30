@@ -88,6 +88,11 @@ Create the full application-testing database:
 npm run db:bootstrap:full
 ```
 
+The `dev:db`, `dev:db:light`, and `dev:db:full` scripts choose their matching
+local database URL by default and enable `BIOBLOOM_ENABLE_ADMIN_RESET=true` for
+local development only, so the admin delete buttons can clear local study data
+without weakening hosted production.
+
 The profile commands are wrappers around the same importer. To override
 chapters or per-chapter limits, pass explicit environment variables:
 

@@ -23,6 +23,7 @@ export async function POST(request: Request) {
 }
 
 function isSubmitBody(value: unknown): value is {
+  practiceMode: 'initial' | 'review'
   questionId: string
   selectedChoiceIds: string[]
   studentId: string
@@ -32,6 +33,7 @@ function isSubmitBody(value: unknown): value is {
   const body = value as Record<string, unknown>
   return (
     typeof body.questionId === 'string' &&
+    (body.practiceMode === 'initial' || body.practiceMode === 'review') &&
     typeof body.studentId === 'string' &&
     Array.isArray(body.selectedChoiceIds) &&
     body.selectedChoiceIds.length > 0 &&

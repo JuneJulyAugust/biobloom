@@ -13,6 +13,9 @@
   --danger-soft: #fff1ea;
   --danger-border: #efc9b7;
   --muted: #77735f;
+  --review-soft: #f4edd8;
+  --review-border: #d8c99f;
+  --review-text: #6f633f;
   --shadow-soft: 0 14px 38px rgb(55 58 45 / 6%);
   --surface: #fffdf6;
   --surface-muted: #f3eedc;
@@ -288,7 +291,7 @@ button {
 
 .focusedStudyControls {
   align-items: center;
-  grid-template-columns: auto minmax(220px, 1fr) auto auto auto auto;
+  grid-template-columns: auto minmax(220px, 1fr) auto auto auto;
   padding: 12px;
 }
 
@@ -340,6 +343,7 @@ button {
 
 .controlSummary {
   align-items: flex-start;
+  align-self: stretch;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
   border-radius: 10px;
@@ -347,38 +351,25 @@ button {
   display: flex;
   flex-direction: column;
   gap: 3px;
+  justify-content: center;
+  min-height: 80px;
   min-width: 142px;
   padding: 9px 12px;
 }
 
-.focusProgress,
 .elapsedChip {
   align-items: center;
+  align-self: stretch;
   background: var(--surface-muted);
   border: 1px solid var(--border);
   border-radius: 10px;
   color: var(--muted);
   display: inline-flex;
   gap: 8px;
-  min-height: 48px;
+  justify-content: center;
+  min-height: 80px;
   padding: 8px 12px;
   white-space: nowrap;
-}
-
-.focusProgress {
-  align-items: flex-start;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.focusProgress strong {
-  color: var(--text);
-}
-
-.focusProgress span {
-  color: #8c3d20;
-  font-size: 12px;
-  font-weight: 650;
 }
 
 .controlSummary strong {
@@ -389,8 +380,16 @@ button {
   font-size: 12px;
 }
 
+.controlSummary em {
+  color: var(--muted);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 650;
+}
+
 .summaryAction {
   align-self: stretch;
+  min-height: 80px;
   white-space: nowrap;
 }
 
@@ -458,7 +457,11 @@ button {
 
 .questionNumber small {
   color: var(--muted);
+  display: grid;
   font-size: 11px;
+  gap: 1px;
+  line-height: 1.1;
+  text-align: center;
 }
 
 .questionNumber.active {
@@ -467,13 +470,23 @@ button {
 }
 
 .questionNumber.correct {
-  background: var(--accent-soft);
-  border-color: var(--accent-border);
+  background: var(--surface-muted);
+  border-color: var(--border);
 }
 
 .questionNumber.wrong {
-  background: var(--danger-soft);
-  border-color: var(--danger-border);
+  background: var(--review-soft);
+  border-color: var(--review-border);
+}
+
+.questionNumber.correct small {
+  color: var(--accent-strong);
+  font-weight: 650;
+}
+
+.questionNumber.wrong small {
+  color: var(--review-text);
+  font-weight: 650;
 }
 
 .questionNumber.notSubmitted {
@@ -644,7 +657,6 @@ button {
   flex-direction: column;
   gap: 10px;
   margin: 0 auto;
-  max-width: 1120px;
   width: 100%;
 }
 
@@ -743,9 +755,9 @@ button {
 }
 
 .statusPill.wrong {
-  background: var(--danger-soft);
-  border-color: var(--danger-border);
-  color: #8c3d20;
+  background: var(--review-soft);
+  border-color: var(--review-border);
+  color: var(--review-text);
 }
 
 .statusPill.notSubmitted {
@@ -777,7 +789,9 @@ button {
 }
 
 .playerButton {
-  width: 128px;
+  min-width: 44px;
+  padding-inline: 12px;
+  width: 48px;
 }
 
 .questionMeta {
@@ -1096,14 +1110,16 @@ button {
 
 .feedback.correct,
 .feedbackBanner.correct {
-  background: var(--accent-soft);
+  background: rgb(255 253 246 / 84%);
   border: 1px solid var(--accent-border);
+  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .feedback.incorrect,
 .feedbackBanner.incorrect {
-  background: var(--danger-soft);
-  border: 1px solid var(--danger-border);
+  background: rgb(255 253 246 / 80%);
+  border: 1px solid var(--review-border);
+  box-shadow: inset 3px 0 0 var(--review-border);
 }
 
 .feedback h3,
@@ -1120,6 +1136,13 @@ button {
   display: flex;
   gap: 12px;
   justify-content: space-between;
+}
+
+.feedbackActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
 }
 
 .feedbackTop h3 {
@@ -1148,6 +1171,13 @@ button {
   gap: 10px;
 }
 
+.correctAnswerPanel {
+  background: var(--surface-muted);
+  border: 1px solid var(--accent-border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
 .feedback dt {
   font-weight: 650;
 }
@@ -1156,21 +1186,39 @@ button {
   margin: 4px 0 0;
 }
 
-.analysisDetails {
+.analysisDeck {
   display: grid;
-  gap: 12px;
+  gap: 10px;
   margin: 14px 0;
+}
+
+.analysisTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.analysisTab {
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 7px 10px;
+}
+
+.analysisTab.active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+  font-weight: 650;
 }
 
 .analysisSection {
   background: rgb(255 253 244 / 72%);
   border: 1px solid var(--accent-border);
   border-radius: 10px;
-  padding: 12px;
-}
-
-.analysisSection h5 {
-  font-size: 14px;
+  padding: 16px;
 }
 
 .feedback ul {
@@ -1185,6 +1233,29 @@ button {
   align-items: center;
   display: flex;
   gap: 7px;
+}
+
+.feedback .analysisSection ul {
+  gap: 10px;
+  line-height: 1.55;
+}
+
+.feedback .analysisSection li {
+  align-items: flex-start;
+}
+
+.analysisMarkdown {
+  line-height: 1.55;
+  margin: 0;
+}
+
+.analysisMarkdown p {
+  margin: 0;
+}
+
+.analysisMarkdown strong {
+  color: var(--text);
+  font-weight: 720;
 }
 
 .eyebrow {

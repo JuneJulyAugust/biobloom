@@ -54,7 +54,7 @@ describe('student chapter summary', () => {
 
     await user.click(screen.getByRole('button', { name: 'Continue Chapter 5' }))
 
-    expect(screen.getByRole('button', { name: /Authored question 1.*Wrong/ })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Authored question 1.*Wrong.*1 try/ })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Authored question 2.*Not submitted/ })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
@@ -92,6 +92,13 @@ describe('student chapter summary', () => {
 
     expect(screen.getByText(/Wrong-question review is unlocked/)).toBeInTheDocument()
     expect(practiceWrongQuestions).toBeEnabled()
+
+    const firstRow = screen.getByRole('row', { name: /1 ch05-AQ001 Authored Submitted Wrong/ })
+    await user.click(within(firstRow).getByRole('button', { name: 'Review' }))
+    expect(screen.getByRole('heading', { name: 'ch05-AQ001' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
 
     const thirdRow = screen.getByRole('row', { name: /3 ch05-AQ003 Authored Submitted Correct/ })
     await user.click(within(thirdRow).getByRole('button', { name: 'Open' }))

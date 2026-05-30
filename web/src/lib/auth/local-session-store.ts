@@ -18,7 +18,7 @@ export function subscribeToLocalSession(onStoreChange: () => void) {
 }
 
 export function getLocalSessionSnapshot() {
-  return readLocalSessionId() ?? ''
+  return readLocalSessionId()
 }
 
 export function getLocalSessionServerSnapshot() {

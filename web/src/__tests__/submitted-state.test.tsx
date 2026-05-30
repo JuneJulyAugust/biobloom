@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
@@ -43,7 +43,16 @@ const submittedChapter: ChapterDetail = {
       correctChoiceIds: ['a'],
       conceptIds: ['ch15/sex-linked-inheritance'],
       difficulty: 'foundation',
-      hints: [],
+      hints: [
+        {
+          title: 'Level 1',
+          body: 'Compare X chromosome copy number.',
+        },
+        {
+          title: 'Level 2',
+          body: 'Look for the sex with only one X chromosome.',
+        },
+      ],
       explanation: {
         plainWords: 'Males have one X chromosome.',
         coreRule: 'X-linked recessive traits appear more often in males.',
@@ -51,11 +60,16 @@ const submittedChapter: ChapterDetail = {
         readMore: ['Chapter 15 sex linkage section'],
       },
       analysis: {
-        whatYouNeedToKnow: ['A male has only one X chromosome.'],
-        memoryHooks: ['XY means one X copy.'],
+        whatYouNeedToKnow: [
+          'Allele - one version of a gene.',
+          'A male has only one X chromosome.',
+        ],
+        memoryHooks: ['Hemizygous - one copy of an X-linked gene in a male.', 'XY means one X copy.'],
         tryItYourself: ['Predict the affected sex when the recessive allele is X-linked.'],
         whyThisQuestionIsHard: ['Dominant and recessive patterns can look similar in small families.'],
         reasoningWalkthrough: [
+          'Evaluate the options:',
+          'Pattern - compare affected males and females.',
           'Find the chromosome that carries the allele.',
           'Compare the number of X chromosomes in each sex.',
           'Match the pattern to the answer choices.',
@@ -104,10 +118,11 @@ describe('submitted question state', () => {
     expect(submittedChoice).toBeDisabled()
     expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
     expect(screen.getByText('In plain words')).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'What you need to know' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Word roots / memory hooks' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Try it yourself' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Reasoning walkthrough' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'What you need to know' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Word roots / memory hooks' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Try it yourself' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Reasoning walkthrough' })).toBeInTheDocument()
+    expect(screen.queryByText('Evaluate the options:')).not.toBeInTheDocument()
     expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Each option' })).not.toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Gap check' })).not.toBeInTheDocument()
@@ -119,6 +134,29 @@ describe('submitted question state', () => {
     expect(submittedChoice).not.toBeDisabled()
     expect(screen.queryByRole('heading', { name: 'Not yet' })).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Submit answer/ })).toBeInTheDocument()
+  })
+
+  it('keeps hint levels available after a wrong answer until the question is correct', async () => {
+    const user = userEvent.setup()
+    render(
+      <StudentStudyWorkspace
+        chapters={[submittedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('button', { name: /Show hint/ })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Show hint/ }))
+
+    expect(screen.getByText('Level 1')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Show hint/ })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Try again/ }))
+
+    expect(screen.getByText('Level 1')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Show hint/ })).toBeInTheDocument()
   })
 
   it('locks review after two initial wrong tries until the chapter is complete', async () => {
@@ -161,7 +199,8 @@ describe('submitted question state', () => {
     expect(screen.getByText(/Submit all 2 questions to unlock wrong-question review/)).toBeInTheDocument()
   })
 
-  it('keeps final review retry visible after three wrong attempts', () => {
+  it('keeps final review retry visible only after entering wrong-question review', async () => {
+    const user = userEvent.setup()
     const reviewChapter: ChapterDetail = {
       ...submittedChapter,
       authoredQuestions: [
@@ -187,9 +226,14 @@ describe('submitted question state', () => {
       />,
     )
 
-    expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Marked for review' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()
     expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Chapter summary/ }))
+    await user.click(screen.getByRole('button', { name: /Review wrong questions/ }))
+
+    expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
   })
 
   it('reveals full analysis after four wrong attempts', () => {
@@ -221,7 +265,121 @@ describe('submitted question state', () => {
     expect(screen.getByRole('heading', { name: 'Review complete' })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()
     expect(screen.getByText('Correct answer')).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Each option' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Gap check' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Each option' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Gap check' })).toBeInTheDocument()
+  })
+
+  it('does not spend review attempts from the last first-round question automatically', async () => {
+    const user = userEvent.setup()
+    const completedInitialChapter: ChapterDetail = {
+      ...submittedChapter,
+      progress: {
+        ...submittedChapter.progress,
+        authoredAnswered: 2,
+        authoredTotal: 2,
+      },
+      authoredQuestions: [
+        {
+          ...submittedChapter.authoredQuestions[0],
+          latestAttempt: {
+            id: 2,
+            questionId: 'ch15-AQ001',
+            selectedChoiceIds: ['b'],
+            isCorrect: false,
+            submittedAt: '2026-05-28T16:05:00.000Z',
+            attemptNumber: 2,
+          },
+        },
+        {
+          ...cloneQuestion(submittedChapter.authoredQuestions[0], 'ch15-AQ002'),
+          latestAttempt: {
+            id: 3,
+            questionId: 'ch15-AQ002',
+            selectedChoiceIds: ['a'],
+            isCorrect: true,
+            submittedAt: '2026-05-28T16:06:00.000Z',
+            attemptNumber: 1,
+          },
+        },
+      ],
+    }
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[completedInitialChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByRole('heading', { name: 'Marked for review' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Try again/ })).not.toBeInTheDocument()
+    expect(screen.getByText(/Open chapter summary to start wrong-question review/)).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Chapter summary/ }))
+    await user.click(screen.getByRole('button', { name: /Review wrong questions/ }))
+
+    expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
+  })
+
+  it('uses tabbed analysis cards and highlights the correct answer only in full analysis', async () => {
+    const user = userEvent.setup()
+    const exhaustedChapter: ChapterDetail = {
+      ...submittedChapter,
+      authoredQuestions: [
+        {
+          ...submittedChapter.authoredQuestions[0],
+          latestAttempt: {
+            id: 4,
+            questionId: 'ch15-AQ001',
+            selectedChoiceIds: ['b'],
+            isCorrect: false,
+            submittedAt: '2026-05-28T16:15:00.000Z',
+            attemptNumber: 4,
+          },
+        },
+      ],
+    }
+
+    render(
+      <StudentStudyWorkspace
+        chapters={[exhaustedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
+
+    expect(screen.getByLabelText('Correct answer')).toHaveTextContent(
+      'A. Affected males are much more common than affected females.',
+    )
+    expect(screen.getByRole('tab', { name: 'What you need to know' })).toHaveAttribute(
+      'aria-selected',
+      'true',
+    )
+    expect(screen.queryByRole('heading', { name: 'Each option' })).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('tab', { name: 'Each option' }))
+
+    expect(screen.queryByRole('heading', { name: 'Each option' })).not.toBeInTheDocument()
+    expect(screen.getByText('A is correct because males have one X chromosome.')).toBeInTheDocument()
+
+    await user.click(screen.getByRole('tab', { name: 'Reasoning walkthrough' }))
+
+    expect(screen.getByText('Evaluate the options:').tagName).toBe('STRONG')
+  })
+
+  it('emphasizes analysis terms without repeating the active tab title in the card', () => {
+    render(
+      <StudentStudyWorkspace
+        chapters={[submittedChapter]}
+        initialChapterId="ch15"
+        studentId="student-demo"
+      />,
+    )
+
+    const activePanel = screen.getByRole('tabpanel', { name: 'What you need to know' })
+
+    expect(within(activePanel).queryByRole('heading', { name: 'What you need to know' })).not.toBeInTheDocument()
+    expect(within(activePanel).getByText('Allele').tagName).toBe('STRONG')
   })
 })

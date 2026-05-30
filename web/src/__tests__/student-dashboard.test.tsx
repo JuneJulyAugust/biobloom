@@ -154,7 +154,7 @@ describe('student chapter dashboard', () => {
     ).toBeInTheDocument()
     expect(
       screen.getByRole('row', {
-        name: /Chapter 15.*2 \/ 2 submitted.*2 correct.*0 wrong.*Complete/i,
+        name: /Chapter 15.*2 \/ 2 submitted.*2 correct.*0 wrong.*Done/i,
       }),
     ).toBeInTheDocument()
     expect(screen.getByRole('progressbar', { name: 'Chapter 15 progress' })).toHaveAttribute(

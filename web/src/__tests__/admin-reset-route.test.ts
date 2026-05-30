@@ -85,22 +85,25 @@ describe('admin reset route', () => {
     expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
   })
 
-  it('passes the requested reset scope to the database action', async () => {
-    process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
-    process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
-    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
-    resetActions.clearStudyDatabaseScope.mockResolvedValue(undefined)
+  it.each(['study', 'questions', 'all'] as const)(
+    'passes the %s reset scope to the database action',
+    async (scope) => {
+      process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+      process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+      process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+      resetActions.clearStudyDatabaseScope.mockResolvedValue(undefined)
 
-    const response = await POST(new Request('http://localhost/api/admin/reset', {
-      body: JSON.stringify({ scope: 'study' }),
-      method: 'POST',
-    }))
+      const response = await POST(new Request('http://localhost/api/admin/reset', {
+        body: JSON.stringify({ scope }),
+        method: 'POST',
+      }))
 
-    expect(response.status).toBe(200)
-    expect(resetActions.clearStudyDatabaseScope).toHaveBeenCalledWith(
-      'postgres://localhost/biobloom_dev',
-      'study',
-    )
-    await expect(response.json()).resolves.toEqual({ scope: 'study', status: 'cleared' })
-  })
+      expect(response.status).toBe(200)
+      expect(resetActions.clearStudyDatabaseScope).toHaveBeenCalledWith(
+        'postgres://localhost/biobloom_dev',
+        scope,
+      )
+      await expect(response.json()).resolves.toEqual({ scope, status: 'cleared' })
+    },
+  )
 })

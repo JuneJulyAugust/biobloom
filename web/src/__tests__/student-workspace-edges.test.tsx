@@ -115,24 +115,41 @@ describe('student workspace edge behavior', () => {
         submittedAt: '2026-05-29T12:00:00.000Z',
       },
     }
+    const nextQuestion: StudyQuestion = {
+      ...singleAnswerQuestion(),
+      id: 'edge-Q002',
+      title: 'edge-Q002',
+    }
 
     try {
       render(
         <StudentStudyWorkspace
-          chapters={[chapterForQuestion(attemptedQuestion)]}
+          chapters={[
+            {
+              ...chapterForQuestion(attemptedQuestion),
+              authoredQuestions: [attemptedQuestion, nextQuestion],
+              progress: {
+                authoredAnswered: 1,
+                authoredTotal: 2,
+                officialAnswered: 0,
+                officialTotal: 0,
+                wrongQueueCount: 1,
+              },
+            },
+          ]}
           initialChapterId="ch99"
           studentId="student-demo"
         />,
       )
 
-      expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('10 min')
+      expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('10 min 0 sec')
 
       act(() => {
         vi.setSystemTime(new Date('2026-05-29T13:00:00.000Z'))
         vi.advanceTimersByTime(30_000)
       })
 
-      expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('1 h')
+      expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('1 h 0 min 30 sec')
     } finally {
       vi.useRealTimers()
     }
@@ -214,6 +231,7 @@ describe('student workspace edge behavior', () => {
       method: 'POST',
     })
     expect(JSON.parse(requestInit.body)).toEqual({
+      practiceMode: 'initial',
       questionId: 'edge-Q001',
       selectedChoiceIds: ['a'],
       studentId: 'student-demo',
@@ -266,7 +284,7 @@ describe('student workspace edge behavior', () => {
     await user.click(screen.getByRole('button', { name: /Submit answer/ }))
 
     expect(await screen.findByRole('heading', { name: 'Correct' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'What you need to know' })).toBeInTheDocument()
+    expect(screen.getByRole('tabpanel', { name: 'What you need to know' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Memory hooks' })).not.toBeInTheDocument()
     expect(screen.queryByText('Read more')).not.toBeInTheDocument()
   })

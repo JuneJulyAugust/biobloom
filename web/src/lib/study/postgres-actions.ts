@@ -1,6 +1,6 @@
 import pg from 'pg'
 
-import { evaluateAttemptGate } from './attempt-policy'
+import { evaluateAttemptGate, type AttemptPhase } from './attempt-policy'
 import type { QuestionAttempt } from './types'
 
 const { Client } = pg
@@ -24,6 +24,7 @@ type ChapterSubmissionRow = {
 }
 
 export type SubmitQuestionAttemptInput = {
+  practiceMode: AttemptPhase
   questionId: string
   selectedChoiceIds: string[]
   studentId: string
@@ -34,7 +35,11 @@ export type StudyResetScope = 'all' | 'questions' | 'study'
 export class AttemptSubmissionError extends Error {
   constructor(
     message: string,
-    readonly reason: 'already_correct' | 'review_locked' | 'review_exhausted',
+    readonly reason:
+      | 'already_correct'
+      | 'review_locked'
+      | 'review_exhausted'
+      | 'review_mode_required',
   ) {
     super(message)
   }
@@ -88,6 +93,7 @@ export async function submitQuestionAttempt(
       chapterQuestionCount: chapterSubmissions.rows[0].question_count,
       chapterSubmittedCount: chapterSubmissions.rows[0].submitted_count,
       latestIsCorrect: attemptHistory.rows[0].latest_is_correct ?? false,
+      requestedPhase: input.practiceMode,
       totalAttempts: attemptHistory.rows[0].attempt_count,
     })
 
@@ -166,5 +172,8 @@ function attemptFromRow(row: AttemptRow, attemptNumber: number): QuestionAttempt
 function attemptGateMessage(reason: AttemptSubmissionError['reason']) {
   if (reason === 'already_correct') return 'This question is already correct.'
   if (reason === 'review_locked') return 'Submit all chapter questions before wrong-question review.'
+  if (reason === 'review_mode_required') {
+    return 'Open wrong-question review before using review attempts.'
+  }
   return 'This question has used all four attempts.'
 }

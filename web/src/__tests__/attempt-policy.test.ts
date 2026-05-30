@@ -9,6 +9,7 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 1,
         latestIsCorrect: false,
+        requestedPhase: 'initial',
         totalAttempts: 1,
       }),
     ).toMatchObject({
@@ -25,11 +26,27 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 5,
         latestIsCorrect: false,
+        requestedPhase: 'review',
         totalAttempts: 2,
       }),
     ).toMatchObject({
       allowed: false,
       reason: 'review_locked',
+    })
+  })
+
+  it('requires the explicit review mode before spending review attempts', () => {
+    expect(
+      evaluateAttemptGate({
+        chapterQuestionCount: 6,
+        chapterSubmittedCount: 6,
+        latestIsCorrect: false,
+        requestedPhase: 'initial',
+        totalAttempts: 2,
+      }),
+    ).toMatchObject({
+      allowed: false,
+      reason: 'review_mode_required',
     })
   })
 
@@ -39,6 +56,7 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 6,
         latestIsCorrect: false,
+        requestedPhase: 'review',
         totalAttempts: 2,
       }),
     ).toMatchObject({
@@ -53,6 +71,7 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 6,
         latestIsCorrect: false,
+        requestedPhase: 'review',
         totalAttempts: 3,
       }),
     ).toMatchObject({
@@ -69,6 +88,7 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 6,
         latestIsCorrect: true,
+        requestedPhase: 'initial',
         totalAttempts: 1,
       }),
     ).toMatchObject({
@@ -81,6 +101,7 @@ describe('attempt policy', () => {
         chapterQuestionCount: 6,
         chapterSubmittedCount: 6,
         latestIsCorrect: false,
+        requestedPhase: 'review',
         totalAttempts: 4,
       }),
     ).toMatchObject({

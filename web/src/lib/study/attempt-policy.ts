@@ -8,6 +8,7 @@ export type AttemptGateInput = {
   chapterQuestionCount: number
   chapterSubmittedCount: number
   latestIsCorrect: boolean
+  requestedPhase: AttemptPhase
   totalAttempts: number
 }
 
@@ -20,7 +21,7 @@ export type AttemptGate =
     }
   | {
       allowed: false
-      reason: 'already_correct' | 'review_locked' | 'review_exhausted'
+      reason: 'already_correct' | 'review_locked' | 'review_exhausted' | 'review_mode_required'
     }
 
 export function evaluateAttemptGate(input: AttemptGateInput): AttemptGate {
@@ -43,6 +44,10 @@ export function evaluateAttemptGate(input: AttemptGateInput): AttemptGate {
 
   if (input.chapterSubmittedCount < input.chapterQuestionCount) {
     return { allowed: false, reason: 'review_locked' }
+  }
+
+  if (input.requestedPhase !== 'review') {
+    return { allowed: false, reason: 'review_mode_required' }
   }
 
   return {
