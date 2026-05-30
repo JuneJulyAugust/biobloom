@@ -17,7 +17,7 @@ and come back stronger through targeted review.
 
 | Site | Link | Purpose |
 |---|---|---|
-| Production | [biobloom-usbo.vercel.app](https://biobloom-usbo.vercel.app/) | Stable student-facing release |
+| Production | [biobloom-usabo.vercel.app](https://biobloom-usbo.vercel.app/) | Stable student-facing release |
 | Dev Preview | [biobloom-dev.vercel.app](https://biobloom-dev.vercel.app/) | Test new content, imports, and reset flows |
 | Release Log | [web/CHANGELOG.md](web/CHANGELOG.md) | What changed and why it matters |
 | Deployment Guide | [web/DEPLOYMENT.md](web/DEPLOYMENT.md) | How dev, production, Supabase, and Vercel fit together |
