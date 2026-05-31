@@ -16,8 +16,8 @@ export async function GET(
   }
 
   const relativeAssetPath = requestedPath.slice(allowedRoot.length + 1)
-  const assetRoot = path.resolve(process.cwd(), '..', allowedRoot)
-  const assetPath = path.resolve(assetRoot, relativeAssetPath)
+  const assetRoot = path.resolve(/* turbopackIgnore: true */ process.cwd(), '..', allowedRoot)
+  const assetPath = path.resolve(/* turbopackIgnore: true */ assetRoot, relativeAssetPath)
 
   if (!isInsidePath(assetPath, assetRoot)) {
     return new Response('Not found', { status: 404 })
