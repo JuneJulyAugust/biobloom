@@ -16,24 +16,39 @@ export async function GET(
   }
 
   const relativeAssetPath = requestedPath.slice(allowedRoot.length + 1)
-  const assetRoot = path.resolve(/* turbopackIgnore: true */ process.cwd(), '..', allowedRoot)
-  const assetPath = path.resolve(/* turbopackIgnore: true */ assetRoot, relativeAssetPath)
 
-  if (!isInsidePath(assetPath, assetRoot)) {
-    return new Response('Not found', { status: 404 })
+  for (const assetRoot of assetRootCandidates(allowedRoot)) {
+    const assetPath = path.resolve(/* turbopackIgnore: true */ assetRoot, relativeAssetPath)
+
+    if (!isInsidePath(assetPath, assetRoot)) {
+      return new Response('Not found', { status: 404 })
+    }
+
+    try {
+      const bytes = await readFile(assetPath)
+      return new Response(new Uint8Array(bytes), {
+        headers: {
+          'Content-Type': contentTypeForPath(assetPath),
+          'Cache-Control': 'private, max-age=3600',
+        },
+      })
+    } catch {
+      // The deployed bundle may use a different working directory than local dev.
+    }
   }
 
-  try {
-    const bytes = await readFile(assetPath)
-    return new Response(new Uint8Array(bytes), {
-      headers: {
-        'Content-Type': contentTypeForPath(assetPath),
-        'Cache-Control': 'private, max-age=3600',
-      },
-    })
-  } catch {
-    return new Response('Not found', { status: 404 })
-  }
+  return new Response('Not found', { status: 404 })
+}
+
+function assetRootCandidates(allowedRoot: string) {
+  return uniquePaths([
+    path.resolve(/* turbopackIgnore: true */ process.cwd(), '..', allowedRoot),
+    path.resolve(/* turbopackIgnore: true */ process.cwd(), allowedRoot),
+  ])
+}
+
+function uniquePaths(paths: string[]) {
+  return [...new Set(paths)]
 }
 
 function isInsidePath(filePath: string, rootPath: string) {
