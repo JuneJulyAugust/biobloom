@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.1 - 2026-05-30
+
+### Added
+
+- None
+
+### Changed
+
+- Bumped `web` package version to `1.0.1`.
+
+### Fixed
+
+- Fixed content asset image rendering on preview and production by ensuring USABO question
+  images are stored as deployable blobs rather than Git LFS pointers.
+
 ## v1.0.0 - 2026-05-30
 
 ### Added
