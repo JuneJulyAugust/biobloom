@@ -15,4 +15,16 @@ describe('next dev config', () => {
       ],
     })
   })
+
+  it('sets a revalidating public cache header for generated static study content', async () => {
+    await expect(nextConfig.headers?.()).resolves.toContainEqual({
+      source: '/study-content/:path*',
+      headers: [
+        {
+          key: 'Cache-Control',
+          value: 'public, max-age=3600, stale-while-revalidate=86400',
+        },
+      ],
+    })
+  })
 })

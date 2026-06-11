@@ -29,7 +29,7 @@ export async function GET(
       return new Response(new Uint8Array(bytes), {
         headers: {
           'Content-Type': contentTypeForPath(assetPath),
-          'Cache-Control': 'private, max-age=3600',
+          'Cache-Control': 'public, max-age=31536000, immutable',
         },
       })
     } catch {

@@ -13,7 +13,7 @@ afterEach(() => {
 })
 
 describe('content asset route', () => {
-  it('serves allowed private image assets with the expected content type', async () => {
+  it('serves allowed static image assets with the expected content type and cache policy', async () => {
     const response = await GET(new Request('http://localhost/api/content-assets/raw/usabo-open-exam/markdown/2012/images/page01_image01.png'), {
       params: Promise.resolve({
         path: ['raw', 'usabo-open-exam', 'markdown', '2012', 'images', 'page01_image01.png'],
@@ -22,7 +22,7 @@ describe('content asset route', () => {
 
     expect(response.status).toBe(200)
     expect(response.headers.get('Content-Type')).toBe('image/png')
-    expect(response.headers.get('Cache-Control')).toBe('private, max-age=3600')
+    expect(response.headers.get('Cache-Control')).toBe('public, max-age=31536000, immutable')
     expect((await response.arrayBuffer()).byteLength).toBeGreaterThan(0)
   })
 

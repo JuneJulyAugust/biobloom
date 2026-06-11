@@ -304,6 +304,8 @@ test('submitted question survives page reload and shows the same answer state', 
   await page.getByRole('button', { name: /Submit answer/ }).click()
 
   await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+  await expect.poll(() => page.url()).toContain('chapter=')
+  await expect.poll(() => page.url()).toContain('question=')
   const currentUrl = page.url()
 
   // Reload — mock session cookie survives, no re-sign-in needed
@@ -381,8 +383,8 @@ test('sign out clears the study URL and returns to the sign-in page', async ({ p
   // Submit an answer so there is state to reset
   await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()
-  expect(page.url()).toContain('chapter=')
-  expect(page.url()).toContain('question=')
+  await expect.poll(() => page.url()).toContain('chapter=')
+  await expect.poll(() => page.url()).toContain('question=')
 
   // Sign out
   await page.getByRole('button', { name: 'Sign out' }).click()

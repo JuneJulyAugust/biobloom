@@ -13,5 +13,6 @@ export async function loadStudyAppData(): Promise<StudyAppData> {
     throw new Error('DATABASE_URL is required when BIOBLOOM_DATA_SOURCE=postgres')
   }
 
-  return loadPostgresStudyAppData(process.env.DATABASE_URL)
+  const { loadStaticStudyAppData } = await import('./static-study-content')
+  return loadPostgresStudyAppData(process.env.DATABASE_URL, loadStaticStudyAppData())
 }
