@@ -4,13 +4,19 @@ const postgresLoader = vi.hoisted(() => ({
   loadPostgresStudyAppData: vi.fn(),
 }))
 
+const staticContent = vi.hoisted(() => ({
+  loadStaticStudyAppData: vi.fn(),
+}))
+
 vi.mock('@/lib/study/postgres-study-data', () => postgresLoader)
+vi.mock('@/lib/study/static-study-content', () => staticContent)
 
 const originalEnvironment = { ...process.env }
 
 afterEach(() => {
   process.env = { ...originalEnvironment }
   postgresLoader.loadPostgresStudyAppData.mockReset()
+  staticContent.loadStaticStudyAppData.mockReset()
 })
 
 describe('study app data loader', () => {
@@ -40,6 +46,11 @@ describe('study app data loader', () => {
   it('delegates to PostgreSQL when the data source and database URL are configured', async () => {
     process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
     process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+    const staticStudyData = {
+      chapters: [],
+      parentProgress: { parentId: 'parent-demo', students: [] },
+    }
+    staticContent.loadStaticStudyAppData.mockReturnValue(staticStudyData)
     postgresLoader.loadPostgresStudyAppData.mockResolvedValue({
       chapters: [],
       parentProgress: { parentId: 'parent-demo', students: [] },
@@ -54,6 +65,7 @@ describe('study app data loader', () => {
     })
     expect(postgresLoader.loadPostgresStudyAppData).toHaveBeenCalledWith(
       'postgres://localhost/biobloom_dev',
+      staticStudyData,
     )
   })
 })

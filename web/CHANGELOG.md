@@ -1,5 +1,29 @@
 # Changelog
 
+## v1.1.0 - 2026-06-11
+
+### Added
+
+- Added generated static study content under `public/study-content` for Vercel
+  deployment.
+- Added a local database usage measurement script for comparing legacy and
+  optimized study-app load egress.
+
+### Changed
+
+- Bumped `web` package version to `1.1.0`.
+- Changed PostgreSQL study loading to hydrate static study content with compact
+  chapter ID, question ID, and attempt reads.
+- Added public cache headers for generated study content and immutable content
+  assets.
+
+### Fixed
+
+- Reduced Supabase database egress by avoiding large runtime reads for study
+  prompts, choices, hints, explanations, and study guides.
+- Preserved light/full import and admin reset behavior by filtering static
+  content to the database-imported chapter and question scope.
+
 ## v1.0.1 - 2026-05-30
 
 ### Added

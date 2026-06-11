@@ -1,6 +1,6 @@
 {
   "name": "biobloom-web",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
@@ -16,6 +16,7 @@
     "lint": "eslint .",
     "sync:mock-data": "node scripts/sync-markdown-fixtures.mjs",
     "deploy:check": "node scripts/deploy/check-deployment.mjs",
+    "measure:db-usage": "node scripts/deploy/measure-database-usage.mjs",
     "db:migrate": "node scripts/db/apply-migrations.mjs",
     "db:import": "node scripts/db/import-markdown-study-content.mjs",
     "db:import:light": "BIOBLOOM_IMPORT_PROFILE=light node scripts/db/import-markdown-study-content.mjs",

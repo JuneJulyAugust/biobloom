@@ -10,6 +10,7 @@ import type {
   ParentProgress,
   QuestionAnalysis,
   QuestionKind,
+  QuestionAttempt,
   StudyQuestion,
 } from './types'
 
@@ -81,6 +82,15 @@ type AttemptRow = {
   is_correct: boolean
   submitted_at: string | Date
   attempt_number: number
+}
+
+type ContentScopeRow = {
+  id: string
+}
+
+type StaticContentScope = {
+  chapterIds: Set<string>
+  questionIds: Set<string>
 }
 
 type AttemptWithNumber = AttemptRow & {
@@ -430,11 +440,192 @@ function topWeakConcepts(chapters: ChapterDetail[]) {
     .map(([conceptId]) => conceptId)
 }
 
-export async function loadPostgresStudyAppData(databaseUrl: string): Promise<StudyAppData> {
+function questionWithLatestAttempt(
+  question: StudyQuestion,
+  latestAttempt?: AttemptWithNumber,
+): StudyQuestion {
+  const { latestAttempt: _existingLatestAttempt, ...questionWithoutAttempt } = question
+  void _existingLatestAttempt
+
+  return latestAttempt
+    ? {
+        ...questionWithoutAttempt,
+        latestAttempt: questionAttemptFromRow(latestAttempt),
+      }
+    : questionWithoutAttempt
+}
+
+function allChapterQuestions(chapter: ChapterDetail) {
+  return [...chapter.authoredQuestions, ...chapter.officialQuestions]
+}
+
+function filterStaticStudyAppDataByScope(
+  staticData: StudyAppData,
+  scope: StaticContentScope,
+): StudyAppData {
+  return {
+    ...staticData,
+    chapters: staticData.chapters
+      .filter((chapter) => scope.chapterIds.has(chapter.id))
+      .map((chapter) => ({
+        ...chapter,
+        authoredQuestions: chapter.authoredQuestions.filter((question) =>
+          scope.questionIds.has(question.id),
+        ),
+        officialQuestions: chapter.officialQuestions.filter((question) =>
+          scope.questionIds.has(question.id),
+        ),
+      })),
+  }
+}
+
+function questionAttemptFromRow(attempt: AttemptWithNumber): QuestionAttempt {
+  return {
+    id: attempt.id,
+    questionId: attempt.question_id,
+    selectedChoiceIds: attempt.selected_choice_ids,
+    isCorrect: attempt.is_correct,
+    submittedAt: toIsoString(attempt.submitted_at),
+    attemptNumber: attempt.attemptNumber,
+  }
+}
+
+export function hydrateStaticStudyAppDataWithAttempts(
+  staticData: StudyAppData,
+  attempts: AttemptRow[],
+  studentId = 'student-demo',
+): StudyAppData {
+  const visibleQuestionIds = new Set(
+    staticData.chapters.flatMap((chapter) =>
+      allChapterQuestions(chapter).map((question) => question.id),
+    ),
+  )
+  const visibleAttempts = attempts.filter((attempt) => visibleQuestionIds.has(attempt.question_id))
+  const latestAttempts = latestAttemptsByQuestion(visibleAttempts, studentId)
+  const studentAttempts = visibleAttempts.filter((attempt) => attempt.student_id === studentId)
+  const chapters = staticData.chapters.map((chapter): ChapterDetail => {
+    const authoredQuestions = chapter.authoredQuestions.map((question) =>
+      questionWithLatestAttempt(question, latestAttempts.get(question.id)),
+    )
+    const officialQuestions = chapter.officialQuestions.map((question) =>
+      questionWithLatestAttempt(question, latestAttempts.get(question.id)),
+    )
+    const authoredAnswered = authoredQuestions.filter((question) => question.latestAttempt).length
+    const officialAnswered = officialQuestions.filter((question) => question.latestAttempt).length
+    const chapterQuestions = [...authoredQuestions, ...officialQuestions]
+    const wrongQueueCount = chapterQuestions.filter(
+      (question) => question.latestAttempt && !question.latestAttempt.isCorrect,
+    ).length
+
+    return {
+      ...chapter,
+      progress: {
+        authoredAnswered,
+        authoredTotal: authoredQuestions.length,
+        officialAnswered,
+        officialTotal: officialQuestions.length,
+        wrongQueueCount,
+      },
+      authoredQuestions,
+      officialQuestions,
+    }
+  })
+  const latestAttemptQuestions = new Map(
+    chapters.flatMap((chapter) =>
+      allChapterQuestions(chapter)
+        .filter((question) => question.latestAttempt)
+        .map((question) => [question.id, question]),
+    ),
+  )
+  const recentActivity = [...latestAttempts.values()]
+    .sort(compareAttemptDescending)
+    .slice(0, 5)
+    .map((attempt) => {
+      const question = latestAttemptQuestions.get(attempt.question_id)!
+      const result = attempt.is_correct ? 'Correct' : 'Needs review'
+      return `${result}: ${question.title}`
+    })
+  const weakConcepts = topWeakConcepts(chapters)
+  const baseStudent = staticData.parentProgress.students[0]
+
+  return {
+    chapters,
+    parentProgress: {
+      parentId: staticData.parentProgress.parentId,
+      students: [
+        {
+          studentId,
+          studentName: baseStudent?.studentName ?? 'Cindy',
+          chapters: chapters.map((chapter) => {
+            const chapterQuestions = allChapterQuestions(chapter)
+            const answered = chapter.progress.authoredAnswered + chapter.progress.officialAnswered
+            const timing = chapterTimingForQuestions(chapterQuestions, studentAttempts, answered)
+
+            return {
+              ...timing,
+              chapterId: chapter.id,
+              chapterTitle: chapter.title,
+              answered,
+              total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
+              wrongQueueCount: chapter.progress.wrongQueueCount,
+            }
+          }),
+          weakConcepts,
+          recentActivity,
+        },
+      ],
+    },
+  }
+}
+
+async function loadPostgresAttempts(client: InstanceType<typeof Client>) {
+  const attempts = await client.query<AttemptRow>(
+    `
+      select
+        id::int,
+        student_id,
+        question_id,
+        selected_choice_ids,
+        is_correct,
+        submitted_at,
+        attempt_number
+      from question_attempts
+      order by submitted_at desc, id desc
+    `,
+  )
+
+  return attempts.rows
+}
+
+async function loadPostgresStaticContentScope(client: InstanceType<typeof Client>) {
+  const chapters = await client.query<ContentScopeRow>('select id from chapters order by number')
+  const questions = await client.query<ContentScopeRow>(
+    'select id from questions order by chapter_id, source_order',
+  )
+
+  return {
+    chapterIds: new Set(chapters.rows.map((row) => row.id)),
+    questionIds: new Set(questions.rows.map((row) => row.id)),
+  }
+}
+
+export async function loadPostgresStudyAppData(
+  databaseUrl: string,
+  staticData?: StudyAppData,
+): Promise<StudyAppData> {
   const client = new Client({ connectionString: databaseUrl })
   await client.connect()
 
   try {
+    if (staticData) {
+      const scope = await loadPostgresStaticContentScope(client)
+      const attempts = await loadPostgresAttempts(client)
+      return hydrateStaticStudyAppDataWithAttempts(
+        filterStaticStudyAppDataByScope(staticData, scope),
+        attempts,
+      )
+    }
+
     const chapters = await client.query<ChapterRow>(
       'select id, number, title, focus from chapters order by number',
     )
@@ -479,20 +670,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
         order by chapter_id, kind, position
       `,
     )
-    const attempts = await client.query<AttemptRow>(
-      `
-        select
-          id::int,
-          student_id,
-          question_id,
-          selected_choice_ids,
-          is_correct,
-          submitted_at,
-          attempt_number
-        from question_attempts
-        order by submitted_at desc, id desc
-      `,
-    )
+    const attempts = await loadPostgresAttempts(client)
 
     return mapPostgresStudyAppData({
       chapters: chapters.rows,
@@ -501,7 +679,7 @@ export async function loadPostgresStudyAppData(databaseUrl: string): Promise<Stu
       hints: hints.rows,
       analysisSections: analysisSections.rows,
       studyDocuments: studyDocuments.rows,
-      attempts: attempts.rows,
+      attempts,
     })
   } finally {
     await client.end()

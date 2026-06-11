@@ -1,4 +1,4 @@
-import { writeFile } from 'node:fs/promises'
+import { mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -7,6 +7,7 @@ import { loadStudyContentFromMarkdown } from './lib/study-content-from-markdown.
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url))
 const webRoot = path.resolve(scriptDirectory, '..')
 const outputPath = path.join(webRoot, 'src/lib/study/generated-question-fixtures.ts')
+const staticStudyContentPath = path.join(webRoot, 'public/study-content/study-app-data.json')
 
 const exportNamesByChapter = {
   ch05: {
@@ -23,6 +24,68 @@ function renderQuestions(name, questions) {
   return `export const ${name}: StudyQuestion[] = ${JSON.stringify(questions, null, 2)}\n`
 }
 
+function chapterProgress(chapter) {
+  return {
+    authoredAnswered: 0,
+    authoredTotal: chapter.authoredQuestions.length,
+    officialAnswered: 0,
+    officialTotal: chapter.officialQuestions.length,
+    wrongQueueCount: 0,
+  }
+}
+
+function chapterConcepts(chapter) {
+  return (chapter.studyGuide?.concepts ?? []).map((document) => ({
+    id: document.id,
+    title: document.title,
+    summary: document.summary,
+  }))
+}
+
+function staticChapter(chapter) {
+  const progress = chapterProgress(chapter)
+
+  return {
+    id: chapter.id,
+    number: chapter.number,
+    title: chapter.title,
+    focus: chapter.focus,
+    progress,
+    essentials: [],
+    concepts: chapterConcepts(chapter),
+    studyGuide: chapter.studyGuide,
+    authoredQuestions: chapter.authoredQuestions,
+    officialQuestions: chapter.officialQuestions,
+  }
+}
+
+function staticStudyAppData(content) {
+  const chapters = content.chapters.map(staticChapter)
+
+  return {
+    chapters,
+    parentProgress: {
+      parentId: 'parent-demo',
+      students: [
+        {
+          studentId: 'student-demo',
+          studentName: 'Cindy',
+          chapters: chapters.map((chapter) => ({
+            activeSeconds: null,
+            chapterId: chapter.id,
+            chapterTitle: chapter.title,
+            answered: 0,
+            total: chapter.progress.authoredTotal + chapter.progress.officialTotal,
+            wrongQueueCount: 0,
+          })),
+          weakConcepts: [],
+          recentActivity: [],
+        },
+      ],
+    },
+  }
+}
+
 const content = await loadStudyContentFromMarkdown()
 const sections = [
   "import type { StudyQuestion } from './types'\n",
@@ -37,4 +100,13 @@ for (const chapter of content.chapters) {
 
 await writeFile(outputPath, `${sections.join('\n')}\n`, 'utf8')
 
+const fullStaticContent = await loadStudyContentFromMarkdown({ chapterIds: 'all' })
+await mkdir(path.dirname(staticStudyContentPath), { recursive: true })
+await writeFile(
+  staticStudyContentPath,
+  JSON.stringify(staticStudyAppData(fullStaticContent)),
+  'utf8',
+)
+
 console.log(`Wrote ${path.relative(webRoot, outputPath)}`)
+console.log(`Wrote ${path.relative(webRoot, staticStudyContentPath)}`)
