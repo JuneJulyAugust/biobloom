@@ -129,6 +129,89 @@ describe('PostgreSQL study data loader', () => {
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
+  it('hydrates only database-imported static content by reading compact scope and attempt rows', async () => {
+    postgres.client.query
+      .mockResolvedValueOnce({
+        rows: [{ id: 'ch05' }],
+      })
+      .mockResolvedValueOnce({
+        rows: [{ id: 'ch05-AQ001' }],
+      })
+      .mockResolvedValueOnce({
+        rows: [
+          attemptRow(7, 'ch05-AQ001', false, '2026-05-29T12:00:00.000Z'),
+          attemptRow(8, 'ch05-AQ002', false, '2026-05-29T12:05:00.000Z'),
+        ],
+      })
+
+    const { loadPostgresStudyAppData } = await import('@/lib/study/postgres-study-data')
+    const data = await loadPostgresStudyAppData('postgres://localhost/biobloom_dev', {
+      chapters: [
+        {
+          focus: 'Macromolecules.',
+          id: 'ch05',
+          number: 5,
+          title: 'Large Biological Molecules',
+          progress: {
+            authoredAnswered: 0,
+            authoredTotal: 1,
+            officialAnswered: 0,
+            officialTotal: 0,
+            wrongQueueCount: 0,
+          },
+          essentials: [],
+          concepts: [],
+          authoredQuestions: [
+            staticQuestion('ch05-AQ001', 'Protein folding'),
+            staticQuestion('ch05-AQ002', 'Carbohydrate storage'),
+          ],
+          officialQuestions: [],
+        },
+        {
+          focus: 'Genomes.',
+          id: 'ch15',
+          number: 15,
+          title: 'Chromosomes',
+          progress: {
+            authoredAnswered: 0,
+            authoredTotal: 1,
+            officialAnswered: 0,
+            officialTotal: 0,
+            wrongQueueCount: 0,
+          },
+          essentials: [],
+          concepts: [],
+          authoredQuestions: [staticQuestion('ch15-AQ001', 'Chromosome inheritance')],
+          officialQuestions: [],
+        },
+      ],
+      parentProgress: { parentId: 'parent-demo', students: [] },
+    })
+
+    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query.mock.calls[0][0]).toContain('from chapters')
+    expect(postgres.client.query.mock.calls[1][0]).toContain('from questions')
+    expect(postgres.client.query.mock.calls[2][0]).toContain('from question_attempts')
+    expect(data.chapters.map((chapter) => chapter.id)).toEqual(['ch05'])
+    expect(data.chapters[0].authoredQuestions.map((question) => question.id)).toEqual(['ch05-AQ001'])
+    expect(data.chapters[0].authoredQuestions[0].latestAttempt).toMatchObject({
+      id: 7,
+      isCorrect: false,
+      questionId: 'ch05-AQ001',
+    })
+    expect(data.chapters[0].progress).toMatchObject({
+      authoredAnswered: 1,
+      authoredTotal: 1,
+      wrongQueueCount: 1,
+    })
+    expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
+      answered: 1,
+      chapterId: 'ch05',
+      total: 1,
+      wrongQueueCount: 1,
+    })
+  })
+
   it('closes the client when a database query fails', async () => {
     postgres.client.query.mockRejectedValueOnce(new Error('database unavailable'))
 
@@ -173,11 +256,42 @@ function choiceRow(questionId: string, choiceId: string, label: string, position
 
 function attemptRow(id: number, questionId: string, isCorrect: boolean, submittedAt: string | Date) {
   return {
+    attempt_number: id,
     id,
     is_correct: isCorrect,
     question_id: questionId,
     selected_choice_ids: ['b'],
     student_id: 'student-demo',
     submitted_at: submittedAt,
+  }
+}
+
+function staticQuestion(id: string, title: string) {
+  return {
+    id,
+    kind: 'authored' as const,
+    title,
+    prompt: title,
+    promptMarkdown: title,
+    choices: [],
+    correctChoiceIds: ['a'],
+    conceptIds: ['ch05/protein'],
+    difficulty: 'foundation' as const,
+    hints: [],
+    explanation: {
+      answer: '',
+      coreRule: '',
+      plainWords: '',
+      readMore: [],
+    },
+    analysis: {
+      gapCheck: [],
+      memoryHooks: [],
+      optionAnalysis: [],
+      reasoningWalkthrough: [],
+      tryItYourself: [],
+      whatYouNeedToKnow: [],
+      whyThisQuestionIsHard: [],
+    },
   }
 }
