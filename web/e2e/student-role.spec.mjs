@@ -304,6 +304,8 @@ test('submitted question survives page reload and shows the same answer state', 
   await page.getByRole('button', { name: /Submit answer/ }).click()
 
   await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
+  await expect.poll(() => page.url()).toContain('chapter=')
+  await expect.poll(() => page.url()).toContain('question=')
   const currentUrl = page.url()
 
   // Reload — mock session cookie survives, no re-sign-in needed

@@ -541,9 +541,9 @@ export function hydrateStaticStudyAppDataWithAttempts(
     .sort(compareAttemptDescending)
     .slice(0, 5)
     .map((attempt) => {
-      const question = latestAttemptQuestions.get(attempt.question_id)
+      const question = latestAttemptQuestions.get(attempt.question_id)!
       const result = attempt.is_correct ? 'Correct' : 'Needs review'
-      return `${result}: ${question?.title ?? attempt.question_id}`
+      return `${result}: ${question.title}`
     })
   const weakConcepts = topWeakConcepts(chapters)
   const baseStudent = staticData.parentProgress.students[0]

@@ -135,12 +135,13 @@ describe('PostgreSQL study data loader', () => {
         rows: [{ id: 'ch05' }],
       })
       .mockResolvedValueOnce({
-        rows: [{ id: 'ch05-AQ001' }],
+        rows: [{ id: 'ch05-AQ001' }, { id: 'ch05-AQ002' }, { id: 'ch05-OQ001' }],
       })
       .mockResolvedValueOnce({
         rows: [
           attemptRow(7, 'ch05-AQ001', false, '2026-05-29T12:00:00.000Z'),
-          attemptRow(8, 'ch05-AQ002', false, '2026-05-29T12:05:00.000Z'),
+          attemptRow(9, 'ch05-OQ001', true, '2026-05-29T12:10:00.000Z'),
+          attemptRow(10, 'ch15-AQ001', false, '2026-05-29T12:15:00.000Z'),
         ],
       })
 
@@ -165,7 +166,7 @@ describe('PostgreSQL study data loader', () => {
             staticQuestion('ch05-AQ001', 'Protein folding'),
             staticQuestion('ch05-AQ002', 'Carbohydrate storage'),
           ],
-          officialQuestions: [],
+          officialQuestions: [staticQuestion('ch05-OQ001', 'USABO protein folding', 'official')],
         },
         {
           focus: 'Genomes.',
@@ -193,21 +194,33 @@ describe('PostgreSQL study data loader', () => {
     expect(postgres.client.query.mock.calls[1][0]).toContain('from questions')
     expect(postgres.client.query.mock.calls[2][0]).toContain('from question_attempts')
     expect(data.chapters.map((chapter) => chapter.id)).toEqual(['ch05'])
-    expect(data.chapters[0].authoredQuestions.map((question) => question.id)).toEqual(['ch05-AQ001'])
+    expect(data.chapters[0].authoredQuestions.map((question) => question.id)).toEqual([
+      'ch05-AQ001',
+      'ch05-AQ002',
+    ])
+    expect(data.chapters[0].officialQuestions.map((question) => question.id)).toEqual(['ch05-OQ001'])
     expect(data.chapters[0].authoredQuestions[0].latestAttempt).toMatchObject({
       id: 7,
       isCorrect: false,
       questionId: 'ch05-AQ001',
     })
+    expect(data.chapters[0].authoredQuestions[1].latestAttempt).toBeUndefined()
+    expect(data.chapters[0].officialQuestions[0].latestAttempt).toMatchObject({
+      id: 9,
+      isCorrect: true,
+      questionId: 'ch05-OQ001',
+    })
     expect(data.chapters[0].progress).toMatchObject({
       authoredAnswered: 1,
-      authoredTotal: 1,
+      authoredTotal: 2,
+      officialAnswered: 1,
+      officialTotal: 1,
       wrongQueueCount: 1,
     })
     expect(data.parentProgress.students[0].chapters[0]).toMatchObject({
-      answered: 1,
+      answered: 2,
       chapterId: 'ch05',
-      total: 1,
+      total: 3,
       wrongQueueCount: 1,
     })
   })
@@ -266,10 +279,10 @@ function attemptRow(id: number, questionId: string, isCorrect: boolean, submitte
   }
 }
 
-function staticQuestion(id: string, title: string) {
+function staticQuestion(id: string, title: string, kind: 'authored' | 'official' = 'authored') {
   return {
     id,
-    kind: 'authored' as const,
+    kind,
     title,
     prompt: title,
     promptMarkdown: title,
