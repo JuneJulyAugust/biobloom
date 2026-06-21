@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.1.1 - 2026-06-21
+
+### Added
+
+- Added regression coverage for shared USABO question stems and leaked exam
+  section headings in per-question records.
+
+### Changed
+
+- Bumped `web` package version to `1.1.1`.
+
+### Fixed
+
+- Fixed USABO shared question stems so grouped prompts and figures appear on
+  each referenced target question instead of the preceding question.
+- Removed leaked exam section headings from 2021 and 2022 official question
+  text and refreshed static study content.
+
 ## v1.1.0 - 2026-06-11
 
 ### Added
