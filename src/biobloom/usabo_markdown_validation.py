@@ -15,8 +15,9 @@ from typing import Union
 
 
 QUESTION_HEADING_RE = re.compile(r"(?m)^###\s+(\d{1,2})\.\s+")
+SECTION_HEADING_RE = re.compile(r"(?m)^##\s+")
 GROUP_QUESTION_HEADING_RE = re.compile(
-    r"(?m)^##\s+Questions?\s+"
+    r"(?m)^##\s+.*?\bQuestions?\s*"
     r"(\d{1,2}(?:\s*(?:&|and|to|through|-|–|—|,)\s*\d{1,2})*)"
     r"\b[^\n]*"
 )
@@ -94,13 +95,14 @@ def extract_question_blocks(markdown: str) -> list[QuestionBlock]:
     content_stop = _question_content_stop(markdown)
     question_markdown = markdown[:content_stop] if content_stop is not None else markdown
     matches = list(QUESTION_HEADING_RE.finditer(question_markdown))
+    section_starts = [match.start() for match in SECTION_HEADING_RE.finditer(question_markdown)]
     shared_contexts = _shared_question_contexts(question_markdown, matches)
     blocks: list[QuestionBlock] = []
 
     for index, match in enumerate(matches):
         start = match.start()
         next_question_start = matches[index + 1].start() if index + 1 < len(matches) else len(question_markdown)
-        end = min(next_question_start, _next_shared_context_start(shared_contexts, start, next_question_start))
+        end = min(next_question_start, _next_section_heading_start(section_starts, start, next_question_start))
         number = int(match.group(1))
         text = _question_text_with_shared_context(
             question_markdown[start:end],
@@ -156,14 +158,14 @@ def _parse_group_question_numbers(range_text: str) -> set[int]:
     return set(numbers)
 
 
-def _next_shared_context_start(
-    contexts: list[SharedQuestionContext],
+def _next_section_heading_start(
+    section_starts: list[int],
     block_start: int,
     next_question_start: int,
 ) -> int:
     starts = [
-        context.start for context in contexts
-        if block_start < context.start < next_question_start
+        section_start for section_start in section_starts
+        if block_start < section_start < next_question_start
     ]
     return min(starts, default=next_question_start)
 

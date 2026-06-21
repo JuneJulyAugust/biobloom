@@ -134,6 +134,103 @@ Use the same fertilization experiment for both questions.
     assert by_number[22].choices == ["A", "B", "C", "D", "E"]
 
 
+def test_extract_question_blocks_attaches_shared_group_stem_when_questions_are_named_later():
+    markdown = """# Exam
+
+### 8. Previous standalone question
+
+- [ ] **A.** Alpha
+
+## Use the following pathway to answer Questions 9 and 10. Shared pathway setup.
+
+`A --(E1)--> B`
+
+### 9. First pathway question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+### 10. Second pathway question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    by_number = {block.number: block for block in blocks}
+    assert "Shared pathway setup" not in by_number[8].text
+    assert "Shared pathway setup" in by_number[9].text
+    assert "Shared pathway setup" in by_number[10].text
+    assert "`A --(E1)--> B`" in by_number[9].text
+    assert "`A --(E1)--> B`" in by_number[10].text
+
+
+def test_extract_question_blocks_attaches_shared_group_stem_without_space_after_questions():
+    markdown = """# Exam
+
+### 48. Previous standalone question
+
+- [ ] **A.** Alpha
+
+## Questions49 and 50: Use the following figure.
+
+![Figure](images/question49.png)
+
+### 49. First figure question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+### 50. Second figure question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    by_number = {block.number: block for block in blocks}
+    assert "Questions49 and 50" not in by_number[48].text
+    assert "Questions49 and 50" in by_number[49].text
+    assert "Questions49 and 50" in by_number[50].text
+    assert by_number[49].image_paths == ["images/question49.png"]
+    assert by_number[50].image_paths == ["images/question49.png"]
+
+
+def test_extract_question_blocks_does_not_keep_section_heading_before_shared_stem():
+    markdown = """# Exam
+
+### 48. Previous standalone question
+
+- [ ] **A.** Alpha
+
+## BIOSYSTEMATICS (5%, 2 questions)
+
+## Questions49 and 50: Use the following figure.
+
+![Figure](images/question49.png)
+
+### 49. First figure question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+
+### 50. Second figure question?
+
+- [ ] **A.** Alpha
+- [ ] **B.** Beta
+"""
+
+    blocks = extract_question_blocks(markdown)
+
+    by_number = {block.number: block for block in blocks}
+    assert "BIOSYSTEMATICS" not in by_number[48].text
+    assert "BIOSYSTEMATICS" not in by_number[49].text
+    assert "Questions49 and 50" in by_number[49].text
+    assert "Questions49 and 50" in by_number[50].text
+
+
 def test_load_answer_key_accepts_flat_and_nested_json(tmp_path):
     flat_path = tmp_path / "answer_key.json"
     flat_path.write_text(json.dumps({"1": "A", "2": "B"}), encoding="utf-8")
