@@ -1,6 +1,13 @@
 import json
+from pathlib import Path
+import re
 
 from biobloom.usabo_question_wiki import generate_question_pages
+
+
+EXAM_SECTION_HEADING_RE = re.compile(
+    r"(?m)^## [A-Z][A-Z0-9 &,/%()'’.-]+\([0-9]+%, [0-9]+ questions\)\s*$"
+)
 
 
 def test_generate_question_pages_writes_full_text_question_page(tmp_path):
@@ -108,3 +115,27 @@ Use this same setup for both questions.
     assert "Shared animal-development setup" not in q20
     assert "Shared animal-development setup" in q21
     assert "Shared animal-development setup" in q22
+
+
+def test_existing_question_pages_do_not_include_exam_section_headings_in_official_text():
+    question_root = Path("wiki/usabo-open-exam/questions")
+    leaked_headings: list[str] = []
+
+    for question_path in sorted(question_root.glob("*/Q*.md")):
+        markdown = question_path.read_text(encoding="utf-8")
+        official_text = _markdown_section(markdown, "Official Question Text")
+        if EXAM_SECTION_HEADING_RE.search(official_text):
+            leaked_headings.append(str(question_path))
+
+    assert leaked_headings == []
+
+
+def _markdown_section(markdown: str, heading: str) -> str:
+    marker = f"## {heading}"
+    start = markdown.find(marker)
+    if start == -1:
+        return ""
+    section_start = start + len(marker)
+    rest = markdown[section_start:]
+    next_heading = re.search(r"(?m)^## Analysis\b", rest)
+    return rest if next_heading is None else rest[:next_heading.start()]
