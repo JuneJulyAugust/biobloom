@@ -15,6 +15,39 @@ afterEach(() => {
 })
 
 describe('admin panel', () => {
+  it('shows chapter clearing while hiding bulk resets by default', async () => {
+    const user = userEvent.setup()
+    render(<AppShell chapters={mockChapters} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+    await signInAs(user, 'admin')
+
+    expect(screen.getByRole('button', { name: 'Clear chapter answers' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Delete study data' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Delete questions' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Delete all' })).not.toBeInTheDocument()
+  })
+
+  it.each(['json-error', 'html-error'])('handles an unsuccessful reset with a %s response', async (kind) => {
+    const user = userEvent.setup()
+    vi.stubGlobal('fetch', fetchMock)
+    fetchMock.mockResolvedValue({
+      ok: false,
+      status: 500,
+      json: async () => {
+        if (kind === 'html-error') throw new SyntaxError('Not JSON')
+        return { status: 'failed' }
+      },
+    })
+
+    render(<AppShell chapters={mockChapters} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+    await signInAs(user, 'admin')
+    await user.selectOptions(screen.getByLabelText('Chapter to clear'), 'ch05')
+    await user.click(screen.getByRole('button', { name: 'Clear chapter answers' }))
+    await user.click(screen.getByRole('button', { name: 'Confirm clear chapter answers' }))
+
+    expect(await screen.findByRole('alert')).toHaveTextContent('Could not complete the reset (HTTP 500). Please try again.')
+    expect(mockRouter.refresh).not.toHaveBeenCalled()
+  })
+
   it('requires a chapter and confirms its name before clearing answers', async () => {
     const user = userEvent.setup()
     vi.stubGlobal('fetch', fetchMock)
@@ -66,7 +99,7 @@ describe('admin panel', () => {
     expect(screen.getByLabelText('Chapter to clear')).toBeDisabled()
     failRequest(new Error('network failed'))
 
-    expect(await screen.findByText(/Could not clear the local database/)).toBeInTheDocument()
+    expect(await screen.findByRole('alert')).toHaveTextContent('Could not reach the server. Please try again.')
     expect(screen.getByRole('button', { name: 'Confirm clear chapter answers' })).toBeEnabled()
     expect(mockRouter.refresh).not.toHaveBeenCalled()
   })
@@ -86,7 +119,7 @@ describe('admin panel', () => {
       json: async () => ({ status: 'cleared' }),
     })
 
-    render(<AppShell chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+    render(<AppShell bulkResetEnabled chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
 
     await signInAs(user, 'admin')
     await user.click(screen.getByRole('button', { name: /Delete study data/ }))
@@ -112,7 +145,7 @@ describe('admin panel', () => {
       json: async () => ({ status: 'cleared' }),
     })
 
-    render(<AppShell chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+    render(<AppShell bulkResetEnabled chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
 
     await signInAs(user, 'admin')
     await user.click(screen.getByRole('button', { name: /Delete questions/ }))
@@ -138,10 +171,10 @@ describe('admin panel', () => {
     vi.stubGlobal('fetch', fetchMock)
     fetchMock.mockResolvedValue({
       ok: false,
-      text: async () => 'reset failed',
+      json: async () => ({ error: 'Admin reset is disabled for this deployment.' }),
     })
 
-    render(<AppShell chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
+    render(<AppShell bulkResetEnabled chapters={[]} parentProgress={{ parentId: 'parent-demo', students: [] }} />)
 
     await signInAs(user, 'admin')
     await user.click(screen.getByRole('button', { name: /Delete study data/ }))
@@ -153,6 +186,6 @@ describe('admin panel', () => {
     await user.click(screen.getByRole('button', { name: /Delete study data/ }))
     await user.click(screen.getByRole('button', { name: /^Confirm delete study data$/ }))
 
-    expect(await screen.findByText(/Could not clear the local database/)).toBeInTheDocument()
+    expect(await screen.findByRole('alert')).toHaveTextContent('Admin reset is disabled for this deployment.')
   })
 })

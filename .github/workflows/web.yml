@@ -109,6 +109,14 @@ jobs:
           DATABASE_URL: postgres://postgres@localhost:5432/biobloom_dev
         run: npm run e2e
 
+      - name: Production chapter reset without bulk resets
+        env:
+          DATABASE_URL: postgres://postgres@localhost:5432/biobloom_dev
+          BIOBLOOM_ENABLE_ADMIN_RESET: 'false'
+          BIOBLOOM_SITE_PASSWORD: local-test
+          PLAYWRIGHT_PORT: '3101'
+        run: npx playwright test e2e/production-admin-role.spec.mjs
+
       - name: Upload Playwright traces
         if: always()
         uses: actions/upload-artifact@v4

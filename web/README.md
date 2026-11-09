@@ -432,6 +432,12 @@ Run PostgreSQL-backed browser tests:
 DATABASE_URL=postgres://localhost/biobloom_dev npm run e2e
 ```
 
+After building, run the production chapter-reset regression against a local test database with the private-site password gate enabled and bulk resets disabled:
+
+```bash
+DATABASE_URL=postgres://localhost/biobloom_dev BIOBLOOM_ENABLE_ADMIN_RESET=false BIOBLOOM_SITE_PASSWORD=local-test PLAYWRIGHT_PORT=3101 npx playwright test e2e/production-admin-role.spec.mjs
+```
+
 Run deployment check against a local or hosted PostgreSQL database:
 
 ```bash
@@ -456,7 +462,7 @@ to go directly to one workspace.
 
 ## Study Flow Smoke Test
 
-In the Admin workspace, select a chapter under **Clear chapter answers**, then confirm the chapter name. This permanently deletes all students' submitted answers and retry history for that chapter while preserving imported content and answers in other chapters. Like the other reset controls, it requires PostgreSQL and `BIOBLOOM_ENABLE_ADMIN_RESET=true`.
+In the Admin workspace, select a chapter under **Clear chapter answers**, then confirm the chapter name. This permanently deletes all students' submitted answers and retry history for that chapter while preserving imported content and answers in other chapters. Chapter clearing requires PostgreSQL and works in production without `BIOBLOOM_ENABLE_ADMIN_RESET`. The existing private-site password gate protects the deployed app and API; the workspace selector does not provide separate server-side role authentication. The flag enables bulk resets of all study attempts or imported content and should remain unset in production.
 
 1. Open the app.
 2. Pass the site password gate if the deployment has one.
@@ -472,8 +478,7 @@ In the Admin workspace, select a chapter under **Clear chapter answers**, then c
 10. Use an analysis `Read more` link and confirm it opens the study-guide concept
     without losing the original question tab.
 11. Sign out and sign in as `fang` to inspect parent progress.
-12. Sign out and sign in as `admin` only in a dev environment if you need reset
-    controls.
+12. Sign out and sign in as `admin` to inspect chapter clearing. Use bulk reset controls only in a dev environment.
 
 ## Troubleshooting
 
@@ -507,9 +512,9 @@ BIOBLOOM_SITE_PASSWORD=<private password>
 Then redeploy. Vercel/PostgreSQL deployments intentionally fail closed without
 this password.
 
-### Admin Reset Is Missing
+### Bulk Reset Controls Are Missing
 
-That is correct in production. For dev/staging only, set:
+Chapter answer clearing is available with PostgreSQL in production. Bulk reset controls stay hidden and their API requests are rejected unless explicitly enabled. For dev/staging bulk resets only, set:
 
 ```text
 BIOBLOOM_ENABLE_ADMIN_RESET=true
