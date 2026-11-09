@@ -17,6 +17,7 @@ export default async function Page({ searchParams }: PageProps = {}) {
 
   return (
     <AppShell
+      bulkResetEnabled={process.env.BIOBLOOM_ENABLE_ADMIN_RESET === 'true'}
       chapters={appData.chapters}
       initialChapterId={studyParams?.chapter}
       initialGuideId={studyParams?.guide}
