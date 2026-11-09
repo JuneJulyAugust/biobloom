@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.2.0 - 2026-11-08
+
+### Added
+
+- Added an admin control to clear submitted answers and retry history for a selected chapter after confirming its name. Other chapters' answers and imported content are preserved, and students can begin the cleared chapter again with attempt 1.
+- Added regression coverage for chapter selection, confirmation, cancellation, reset failures, invalid chapter IDs, and chapter-specific deletion with PostgreSQL.
+
+### Changed
+
+- Bumped `web` package version to `1.2.0`.
+- Extended the admin reset endpoint with a chapter scope and required chapter ID, using the existing PostgreSQL configuration and admin reset deployment guards.
+
+### Fixed
+
+- None.
+
 ## v1.1.1 - 2026-06-21
 
 ### Added
