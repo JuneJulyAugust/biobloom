@@ -8,6 +8,7 @@ import type { StudyResetRequest } from '@/lib/study/postgres-actions'
 import type { ChapterSummary } from '@/lib/study/types'
 
 type AdminPanelProps = {
+  bulkResetEnabled: boolean
   chapterCount: number
   chapters: Pick<ChapterSummary, 'id' | 'number' | 'title'>[]
   questionCount: number
@@ -48,6 +49,7 @@ const deleteActions: (DeleteAction & { description: string; icon: typeof Databas
 ]
 
 export function AdminPanel({
+  bulkResetEnabled,
   chapterCount,
   chapters,
   questionCount,
@@ -57,11 +59,13 @@ export function AdminPanel({
   const [status, setStatus] = useState<'idle' | 'clearing' | 'cleared' | 'failed'>('idle')
   const [activeAction, setActiveAction] = useState<DeleteAction | null>(null)
   const [successMessage, setSuccessMessage] = useState('')
+  const [errorMessage, setErrorMessage] = useState('')
   const [selectedChapterId, setSelectedChapterId] = useState('')
   const selectedChapter = chapters.find((chapter) => chapter.id === selectedChapterId)
 
   async function clearDatabase(action: DeleteAction) {
     setStatus('clearing')
+    setErrorMessage('')
 
     try {
       const response = await fetch('/api/admin/reset', {
@@ -71,12 +75,20 @@ export function AdminPanel({
         headers: { 'Content-Type': 'application/json' },
         method: 'POST',
       })
-      if (!response.ok) throw new Error(await response.text())
+      if (!response.ok) {
+        const body = await response.json().catch(() => null)
+        setErrorMessage(typeof body?.error === 'string'
+          ? body.error
+          : `Could not complete the reset (HTTP ${response.status}). Please try again.`)
+        setStatus('failed')
+        return
+      }
       setSuccessMessage(action.successMessage)
       setStatus('cleared')
       setActiveAction(null)
       router.refresh()
     } catch {
+      setErrorMessage('Could not reach the server. Please try again.')
       setStatus('failed')
     }
   }
@@ -107,7 +119,7 @@ export function AdminPanel({
         </div>
       </div>
 
-      <div className="adminActionGrid">
+      {bulkResetEnabled ? <div className="adminActionGrid">
         {deleteActions.map((action) => {
           const Icon = action.icon
 
@@ -133,7 +145,7 @@ export function AdminPanel({
             </article>
           )
         })}
-      </div>
+      </div> : null}
 
       <article className="adminActionCard">
         <h3>Clear chapter answers</h3>
@@ -213,7 +225,7 @@ export function AdminPanel({
         <p className="successText">{successMessage}</p>
       ) : null}
       {status === 'failed' ? (
-        <p className="errorText">Could not clear the local database. Check the dev server environment.</p>
+        <p className="errorText" role="alert">{errorMessage}</p>
       ) : null}
     </section>
   )

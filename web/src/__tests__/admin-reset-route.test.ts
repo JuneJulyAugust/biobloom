@@ -20,10 +20,11 @@ afterEach(() => {
 })
 
 describe('admin reset route', () => {
-  it('passes only the selected chapter to the chapter answer action', async () => {
+  it.each([undefined, 'false', 'true'])('allows chapter-only resets with bulk reset setting %s', async (setting) => {
     process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
     process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
-    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+    if (setting === undefined) delete process.env.BIOBLOOM_ENABLE_ADMIN_RESET
+    else process.env.BIOBLOOM_ENABLE_ADMIN_RESET = setting
 
     const response = await POST(new Request('http://localhost/api/admin/reset', {
       body: JSON.stringify({ scope: 'chapter', chapterId: 'ch15' }),
@@ -58,8 +59,8 @@ describe('admin reset route', () => {
     },
   )
 
-  it.each([false, true])('keeps chapter resets behind the deployment guards (configured: %s)', async (configured) => {
-    process.env.BIOBLOOM_DATA_SOURCE = configured ? 'postgres' : 'mock'
+  it('requires PostgreSQL even for chapter-only resets', async () => {
+    process.env.BIOBLOOM_DATA_SOURCE = 'mock'
     process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
     delete process.env.BIOBLOOM_ENABLE_ADMIN_RESET
 
@@ -68,7 +69,7 @@ describe('admin reset route', () => {
       method: 'POST',
     }))
 
-    expect(response.status).toBe(configured ? 403 : 503)
+    expect(response.status).toBe(503)
     expect(resetActions.clearChapterAnswers).not.toHaveBeenCalled()
     expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
   })
@@ -90,13 +91,13 @@ describe('admin reset route', () => {
     expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
   })
 
-  it('rejects reset unless the deployment explicitly enables it', async () => {
+  it.each(['study', 'questions', 'all'])('rejects the %s reset unless the deployment explicitly enables bulk resets', async (scope) => {
     process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
     process.env.DATABASE_URL = 'postgres://example.invalid/biobloom'
     delete process.env.BIOBLOOM_ENABLE_ADMIN_RESET
 
     const response = await POST(new Request('http://localhost/api/admin/reset', {
-      body: JSON.stringify({ scope: 'all' }),
+      body: JSON.stringify({ scope }),
       method: 'POST',
     }))
 
@@ -104,6 +105,8 @@ describe('admin reset route', () => {
     await expect(response.json()).resolves.toEqual({
       error: 'Admin reset is disabled for this deployment.',
     })
+    expect(resetActions.clearChapterAnswers).not.toHaveBeenCalled()
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
   })
 
   it('rejects unknown reset scopes before touching the database', async () => {

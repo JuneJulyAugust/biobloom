@@ -85,7 +85,7 @@ Configure one runtime key, `DATABASE_URL`, with environment-specific values:
 | `DATABASE_URL` | Production | `main` | `<PROD_DATABASE_URL>` |
 | `BIOBLOOM_DATA_SOURCE` | Preview and Production | all | `postgres` |
 | `BIOBLOOM_SITE_PASSWORD` | Preview and Production | all | `<SITE_PASSWORD>` |
-| `BIOBLOOM_ENABLE_ADMIN_RESET` | Preview | same target as dev preview | `true` |
+| `BIOBLOOM_ENABLE_ADMIN_RESET` | Preview | same target as dev preview | `true` to enable bulk resets; chapter answer clearing does not require this flag |
 
 Vercel allows the same key name in different environment targets. It does not
 allow adding a duplicate key to the exact same target. If you see:
@@ -271,7 +271,7 @@ If Vercel warns that `DATABASE_URL` already exists, check the environment picker
 You are probably still targeting Preview. Production needs its own
 `DATABASE_URL=<PROD_DATABASE_URL>` value.
 
-Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in Production.
+Do not set `BIOBLOOM_ENABLE_ADMIN_RESET` in Production. Admins can clear one chapter's answers without this flag. Bulk resets of all attempts or imported content remain disabled, and their controls are hidden. The existing private-site password gate protects access to the deployed app and API; the workspace selector does not provide separate server-side role authentication.
 
 Redeploy Production after saving environment variables. The normal production
 deployment path is still Git: merging to `main` deploys Production.
@@ -283,7 +283,7 @@ Open the production domain. Confirm:
 - Site password gate appears.
 - The deployment log says branch `main`.
 - Sign in as `cindy`; imported chapters load.
-- Sign in as `admin`; reset controls are not available.
+- Sign in as `admin`; chapter answer clearing is available, and bulk reset controls are hidden.
 - Do not clear production data.
 
 After this passes, send Cindy only the production URL and site password.
@@ -387,7 +387,7 @@ psql 'TARGET_URL' < biobloom-prod-backup.sql
 | Deploy says `No Output Directory named "public"` | Framework Preset must be Next.js and Output Directory must be empty/default, not `public` |
 | Site shows config error | Vercel env vars set for the correct environment? Redeployed after setting them? |
 | App shows mock data | `BIOBLOOM_DATA_SOURCE=postgres` is missing |
-| Admin reset missing | Correct for Production. For Preview dev, verify `BIOBLOOM_ENABLE_ADMIN_RESET=true` then redeploy |
+| Bulk reset controls missing | Correct for Production. Chapter answer clearing stays available. For Preview dev bulk resets, verify `BIOBLOOM_ENABLE_ADMIN_RESET=true` then redeploy |
 | Wrong data on wrong site | Fix the scoped `DATABASE_URL` in Vercel, redeploy immediately |
 
 ## Rollback

@@ -22,6 +22,7 @@ import {
 import type { ParentProgress, ChapterDetail } from '@/lib/study/types'
 
 type AppShellProps = {
+  bulkResetEnabled?: boolean
   chapters: ChapterDetail[]
   initialChapterId?: string
   initialGuideId?: string
@@ -30,6 +31,7 @@ type AppShellProps = {
 }
 
 export function AppShell({
+  bulkResetEnabled = false,
   chapters,
   initialChapterId,
   initialGuideId,
@@ -101,7 +103,7 @@ export function AppShell({
       </header>
 
       {activeSession.role === 'admin' ? (
-        <AdminPanel {...adminStats} chapters={chapters} />
+        <AdminPanel {...adminStats} bulkResetEnabled={bulkResetEnabled} chapters={chapters} />
       ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (
