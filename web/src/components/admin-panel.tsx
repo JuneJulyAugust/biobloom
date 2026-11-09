@@ -4,24 +4,23 @@ import { Database, FileQuestion, ShieldAlert, Trash2 } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 
+import type { StudyResetRequest } from '@/lib/study/postgres-actions'
+import type { ChapterSummary } from '@/lib/study/types'
+
 type AdminPanelProps = {
   chapterCount: number
+  chapters: Pick<ChapterSummary, 'id' | 'number' | 'title'>[]
   questionCount: number
   submittedQuestionCount: number
 }
 
-type DeleteScope = 'all' | 'questions' | 'study'
-
 type DeleteAction = {
-  description: string
-  icon: typeof Database
-  scope: DeleteScope
   successMessage: string
   title: string
   warning: string
-}
+} & StudyResetRequest
 
-const deleteActions: DeleteAction[] = [
+const deleteActions: (DeleteAction & { description: string; icon: typeof Database })[] = [
   {
     description: 'Clear Cindy\'s attempts while keeping the current content set.',
     icon: Database,
@@ -50,6 +49,7 @@ const deleteActions: DeleteAction[] = [
 
 export function AdminPanel({
   chapterCount,
+  chapters,
   questionCount,
   submittedQuestionCount,
 }: AdminPanelProps) {
@@ -57,13 +57,17 @@ export function AdminPanel({
   const [status, setStatus] = useState<'idle' | 'clearing' | 'cleared' | 'failed'>('idle')
   const [activeAction, setActiveAction] = useState<DeleteAction | null>(null)
   const [successMessage, setSuccessMessage] = useState('')
+  const [selectedChapterId, setSelectedChapterId] = useState('')
+  const selectedChapter = chapters.find((chapter) => chapter.id === selectedChapterId)
 
   async function clearDatabase(action: DeleteAction) {
     setStatus('clearing')
 
     try {
       const response = await fetch('/api/admin/reset', {
-        body: JSON.stringify({ scope: action.scope }),
+        body: JSON.stringify(action.scope === 'chapter'
+          ? { scope: action.scope, chapterId: action.chapterId }
+          : { scope: action.scope }),
         headers: { 'Content-Type': 'application/json' },
         method: 'POST',
       })
@@ -130,6 +134,46 @@ export function AdminPanel({
           )
         })}
       </div>
+
+      <article className="adminActionCard">
+        <h3>Clear chapter answers</h3>
+        <p>Remove all submitted answers and retry history for one chapter. Other chapters and imported content stay available.</p>
+        <label className="controlGroup">
+          <span>Chapter to clear</span>
+          <select
+            disabled={status === 'clearing'}
+            onChange={(event) => setSelectedChapterId(event.target.value)}
+            value={selectedChapter?.id ?? ''}
+          >
+            <option value="">Select a chapter</option>
+            {chapters.map((chapter) => (
+              <option key={chapter.id} value={chapter.id}>
+                Chapter {chapter.number}: {chapter.title}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button
+          className="dangerAction"
+          disabled={!selectedChapter || status === 'clearing'}
+          onClick={() => {
+            if (!selectedChapter) return
+            const chapterLabel = `Chapter ${selectedChapter.number}: ${selectedChapter.title}`
+            setStatus('idle')
+            setActiveAction({
+              chapterId: selectedChapter.id,
+              scope: 'chapter',
+              successMessage: `Answers cleared for ${chapterLabel}.`,
+              title: 'Clear chapter answers',
+              warning: `This permanently removes all students' submitted answers and retry history for ${chapterLabel}. Other chapters and imported content are kept.`,
+            })
+          }}
+          type="button"
+        >
+          <Trash2 aria-hidden="true" size={16} />
+          Clear chapter answers
+        </button>
+      </article>
 
       {activeAction ? (
         <section

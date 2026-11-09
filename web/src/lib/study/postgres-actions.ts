@@ -32,6 +32,10 @@ export type SubmitQuestionAttemptInput = {
 
 export type StudyResetScope = 'all' | 'questions' | 'study'
 
+export type StudyResetRequest =
+  | { scope: StudyResetScope }
+  | { scope: 'chapter'; chapterId: string }
+
 export class AttemptSubmissionError extends Error {
   constructor(
     message: string,
@@ -134,6 +138,24 @@ export async function submitQuestionAttempt(
 
 export async function clearStudyDatabase(databaseUrl: string) {
   await clearStudyDatabaseScope(databaseUrl, 'all')
+}
+
+export async function clearChapterAnswers(databaseUrl: string, chapterId: string) {
+  const client = new Client({ connectionString: databaseUrl })
+  await client.connect()
+
+  try {
+    await client.query(
+      `
+        delete from question_attempts a
+        using questions q
+        where a.question_id = q.id and q.chapter_id = $1
+      `,
+      [chapterId],
+    )
+  } finally {
+    await client.end()
+  }
 }
 
 export async function clearStudyDatabaseScope(databaseUrl: string, scope: StudyResetScope) {

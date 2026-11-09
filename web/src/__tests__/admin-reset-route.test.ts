@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { POST } from '@/app/api/admin/reset/route'
 
 const resetActions = vi.hoisted(() => ({
+  clearChapterAnswers: vi.fn(),
   clearStudyDatabase: vi.fn(),
   clearStudyDatabaseScope: vi.fn(),
 }))
@@ -13,11 +14,65 @@ const originalEnvironment = { ...process.env }
 
 afterEach(() => {
   process.env = { ...originalEnvironment }
+  resetActions.clearChapterAnswers.mockReset()
   resetActions.clearStudyDatabase.mockReset()
   resetActions.clearStudyDatabaseScope.mockReset()
 })
 
 describe('admin reset route', () => {
+  it('passes only the selected chapter to the chapter answer action', async () => {
+    process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+    process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+    process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'chapter', chapterId: 'ch15' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(200)
+    expect(resetActions.clearChapterAnswers).toHaveBeenCalledWith(
+      'postgres://localhost/biobloom_dev', 'ch15',
+    )
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+    await expect(response.json()).resolves.toEqual({
+      scope: 'chapter', chapterId: 'ch15', status: 'cleared',
+    })
+  })
+
+  it.each([undefined, null, '', '   ', 15, {}, []])(
+    'rejects invalid chapter ID %j without clearing any data',
+    async (chapterId) => {
+      process.env.BIOBLOOM_DATA_SOURCE = 'postgres'
+      process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+      process.env.BIOBLOOM_ENABLE_ADMIN_RESET = 'true'
+
+      const response = await POST(new Request('http://localhost/api/admin/reset', {
+        body: JSON.stringify({ scope: 'chapter', chapterId }),
+        method: 'POST',
+      }))
+
+      expect(response.status).toBe(400)
+      expect(resetActions.clearChapterAnswers).not.toHaveBeenCalled()
+      expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+    },
+  )
+
+  it.each([false, true])('keeps chapter resets behind the deployment guards (configured: %s)', async (configured) => {
+    process.env.BIOBLOOM_DATA_SOURCE = configured ? 'postgres' : 'mock'
+    process.env.DATABASE_URL = 'postgres://localhost/biobloom_dev'
+    delete process.env.BIOBLOOM_ENABLE_ADMIN_RESET
+
+    const response = await POST(new Request('http://localhost/api/admin/reset', {
+      body: JSON.stringify({ scope: 'chapter', chapterId: 'ch15' }),
+      method: 'POST',
+    }))
+
+    expect(response.status).toBe(configured ? 403 : 503)
+    expect(resetActions.clearChapterAnswers).not.toHaveBeenCalled()
+    expect(resetActions.clearStudyDatabaseScope).not.toHaveBeenCalled()
+  })
+
   it('rejects resets when PostgreSQL is not configured', async () => {
     delete process.env.BIOBLOOM_DATA_SOURCE
     delete process.env.DATABASE_URL
