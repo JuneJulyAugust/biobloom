@@ -1,6 +1,7 @@
 import {
+  clearChapterAnswers,
   clearStudyDatabaseScope,
-  type StudyResetScope,
+  type StudyResetRequest,
 } from '@/lib/study/postgres-actions'
 
 export async function POST(request: Request) {
@@ -17,13 +18,21 @@ export async function POST(request: Request) {
     return Response.json({ error: 'Invalid admin reset scope.' }, { status: 400 })
   }
 
-  await clearStudyDatabaseScope(process.env.DATABASE_URL, body.scope)
+  if (body.scope === 'chapter') {
+    await clearChapterAnswers(process.env.DATABASE_URL, body.chapterId)
+    return Response.json({ scope: body.scope, chapterId: body.chapterId, status: 'cleared' })
+  } else {
+    await clearStudyDatabaseScope(process.env.DATABASE_URL, body.scope)
+  }
   return Response.json({ scope: body.scope, status: 'cleared' })
 }
 
-function isResetScopeBody(value: unknown): value is { scope: StudyResetScope } {
+function isResetScopeBody(value: unknown): value is StudyResetRequest {
   if (!value || typeof value !== 'object') return false
 
-  const scope = (value as Record<string, unknown>).scope
+  const { scope, chapterId } = value as Record<string, unknown>
+  if (scope === 'chapter') {
+    return typeof chapterId === 'string' && chapterId.trim().length > 0
+  }
   return scope === 'all' || scope === 'questions' || scope === 'study'
 }
