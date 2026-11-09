@@ -101,7 +101,7 @@ export function AppShell({
       </header>
 
       {activeSession.role === 'admin' ? (
-        <AdminPanel {...adminStats} />
+        <AdminPanel {...adminStats} chapters={chapters} />
       ) : activeSession.role === 'parent' ? (
         <ParentProgressPanel progress={activeParentProgress} />
       ) : (

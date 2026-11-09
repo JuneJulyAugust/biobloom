@@ -456,6 +456,8 @@ to go directly to one workspace.
 
 ## Study Flow Smoke Test
 
+In the Admin workspace, select a chapter under **Clear chapter answers**, then confirm the chapter name. This permanently deletes all students' submitted answers and retry history for that chapter while preserving imported content and answers in other chapters. Like the other reset controls, it requires PostgreSQL and `BIOBLOOM_ENABLE_ADMIN_RESET=true`.
+
 1. Open the app.
 2. Pass the site password gate if the deployment has one.
 3. Sign in as `cindy`.

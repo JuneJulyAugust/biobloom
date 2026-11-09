@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test'
 
 import {
   importContent,
+  latestAttemptSummary,
   migrateDatabase,
   queryText,
   resetDatabase,
@@ -93,6 +94,39 @@ test('admin reset is recoverable after content import', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Local Database Controls' })).toBeVisible()
   await expect(page.getByText('Imported chapters')).toBeVisible()
   await expect(page.locator('.adminSummary')).toContainText('2')
+})
+
+test('admin clears one chapter and the student can submit it again', async ({ page }) => {
+  await seedAttempt('ch15-AQ001', ['a'])
+  await seedAttempt('ch15-AQ001', ['b'])
+  await seedAttempt('ch15-AQ002', ['c'])
+  await seedAttempt('ch05-AQ001', ['b'])
+  const otherChapterAttempt = await latestAttemptSummary('ch05-AQ001')
+  const contentCounts = tableCounts()
+
+  await page.goto('/')
+  await signInAs(page, 'admin')
+  await expect(page.getByRole('button', { name: 'Clear chapter answers', exact: true })).toBeDisabled()
+  await page.getByLabel('Chapter to clear').selectOption('ch15')
+  await page.getByRole('button', { name: 'Clear chapter answers', exact: true }).click()
+  await expect(page.getByRole('dialog')).toContainText('Chapter 15: The Chromosomal Basis of Inheritance')
+  await page.getByRole('button', { name: 'Cancel', exact: true }).click()
+  expect(tableCounts()).toEqual(contentCounts)
+
+  await page.getByRole('button', { name: 'Clear chapter answers', exact: true }).click()
+  await page.getByRole('button', { name: 'Confirm clear chapter answers', exact: true }).click()
+  await expect(page.getByText(/Answers cleared for Chapter 15/)).toBeVisible()
+  await expect.poll(() => tableCounts()).toEqual({ ...contentCounts, attempts: 1 })
+  expect(await latestAttemptSummary('ch05-AQ001')).toEqual(otherChapterAttempt)
+  await expect(page.locator('.adminSummary > div').filter({ hasText: 'Submitted questions' }).locator('strong')).toHaveText('1')
+
+  await page.getByRole('button', { name: 'Sign out' }).click()
+  await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Start Chapter 15' }).click()
+  await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
+  await page.getByRole('button', { name: /Submit answer/ }).click()
+  await expect.poll(async () => (await latestAttemptSummary('ch15-AQ001')).attempts).toBe(1)
+  expect(queryText("select attempt_number from question_attempts where question_id = 'ch15-AQ001';").trim()).toBe('1')
 })
 
 test('parent sees weak concepts derived from wrong answers', async ({ page }) => {

@@ -313,6 +313,32 @@ describe('PostgreSQL attempt actions', () => {
     expect(postgres.client.end).toHaveBeenCalledTimes(1)
   })
 
+  it('deletes chapter attempts through the question relationship with a bound chapter ID', async () => {
+    const { clearChapterAnswers } = await import('@/lib/study/postgres-actions')
+    const chapterId = "ch15' OR true --"
+
+    await clearChapterAnswers('postgres://localhost/biobloom_dev', chapterId)
+
+    expect(postgres.client.query).toHaveBeenCalledTimes(1)
+    const [sql, parameters] = postgres.client.query.mock.calls[0]
+    expect(sql).toContain('delete from question_attempts a')
+    expect(sql).toContain('using questions q')
+    expect(sql).toContain('where a.question_id = q.id and q.chapter_id = $1')
+    expect(sql).not.toContain(chapterId)
+    expect(parameters).toEqual([chapterId])
+    expect(postgres.client.end).toHaveBeenCalledTimes(1)
+  })
+
+  it('reports chapter reset failures and closes the client', async () => {
+    const { clearChapterAnswers } = await import('@/lib/study/postgres-actions')
+    postgres.client.query.mockRejectedValue(new Error('delete failed'))
+
+    await expect(clearChapterAnswers('postgres://localhost/biobloom_dev', 'ch15'))
+      .rejects.toThrow('delete failed')
+
+    expect(postgres.client.end).toHaveBeenCalledTimes(1)
+  })
+
   it('clears questions and study content for question or all reset scopes', async () => {
     const { clearStudyDatabase, clearStudyDatabaseScope } = await import('@/lib/study/postgres-actions')
 
