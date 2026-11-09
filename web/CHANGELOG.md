@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.2.1 - 2026-11-08
+
+### Added
+
+- Added a production-mode browser regression covering chapter clearing and disabled bulk resets.
+
+### Changed
+
+- Bumped the web package version to `1.2.1`.
+- Hid bulk reset controls unless explicitly enabled and displayed server errors in the admin workspace.
+
+### Fixed
+
+- Allowed chapter answer clearing in production without enabling bulk resets.
+
 ## v1.2.0 - 2026-11-08
 
 ### Added
