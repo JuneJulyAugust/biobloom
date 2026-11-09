@@ -59,6 +59,7 @@ test('private production site allows chapter clearing and rejects every bulk res
   await expect(page.getByText(/Answers cleared for Chapter 15/)).toBeVisible()
   await expect.poll(() => tableCounts()).toEqual({ ...counts, attempts: 1 })
   expect(await latestAttemptSummary('ch05-AQ001')).toEqual(otherChapterAttempt)
+  await expect(page.locator('.adminSummary > div').filter({ hasText: 'Submitted questions' }).locator('strong')).toHaveText('1')
 
   await page.getByRole('button', { name: 'Sign out', exact: true }).click()
   await signInAs(page, 'cindy')
