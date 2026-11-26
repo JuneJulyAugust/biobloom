@@ -2,6 +2,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  ChevronRight,
   Clock3,
   CircleHelp,
   ListChecks,
@@ -12,6 +13,9 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { OpenMockWorkspace } from '@/components/open-mock-workspace'
+import { OpenQuestionReview } from '@/components/open-question-review'
+import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
 import {
   analysisItemMarkdown,
   filterGuidedAnalysisItems,
@@ -25,6 +29,8 @@ import {
   resolveEntryPracticeMode,
   type AttemptPhase,
 } from '@/lib/study/attempt-lifecycle'
+import { studyPartForChapter, studyParts } from '@/lib/study/study-parts'
+import type { MockOnlyPaper } from '@/lib/study/open-mock'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 import type { ChapterStudyDocument, ChapterStudyDocumentKind } from '@/lib/study/types'
 
@@ -33,6 +39,9 @@ type StudentStudyWorkspaceProps = {
   initialChapterId?: string
   initialGuideId?: string
   initialQuestionId?: string
+  initialStudyArea?: string
+  initialMockYear?: string
+  mockOnlyPapers?: MockOnlyPaper[]
   studentId: string
 }
 
@@ -63,7 +72,7 @@ type QuestionStatus = {
   shortLabel: string
 }
 
-type StudentViewMode = 'dashboard' | 'practice' | 'summary' | 'guide'
+type StudentViewMode = 'dashboard' | 'practice' | 'summary' | 'guide' | 'review' | 'mock'
 type StudyGuideSection = Exclude<ChapterStudyDocumentKind, 'concept'> | 'concept'
 
 type ChapterDashboardMetrics = {
@@ -76,6 +85,8 @@ type ChapterDashboardMetrics = {
   totalCount: number
   wrongCount: number
 }
+
+const otherStudyPart = { id: 'other', name: 'Other chapters', textbook: '', focus: false }
 
 type ChapterTiming = {
   firstSubmittedAt?: string
@@ -446,6 +457,9 @@ export function StudentStudyWorkspace({
   initialChapterId,
   initialGuideId,
   initialQuestionId,
+  initialStudyArea,
+  initialMockYear,
+  mockOnlyPapers,
   studentId,
 }: StudentStudyWorkspaceProps) {
   const router = useRouter()
@@ -453,11 +467,23 @@ export function StudentStudyWorkspace({
   const [attemptsByQuestionId, setAttemptsByQuestionId] = useState<Record<string, QuestionAttempt>>(
     () => attemptsFromChapters(chapters),
   )
+  const [newIncorrectAttempts, setNewIncorrectAttempts] = useState<Record<string, QuestionAttempt>>({})
   const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
   const [viewMode, setViewMode] = useState<StudentViewMode>(
-    initialGuideId ? 'guide' : initialChapterId || initialQuestionId ? 'practice' : 'dashboard',
+    () => {
+      if (initialStudyArea === 'mock' || initialStudyArea === 'review') return initialStudyArea
+      if (initialGuideId) return 'guide'
+      return initialChapterId || initialQuestionId ? 'practice' : 'dashboard'
+    },
   )
+  const [mockYear, setMockYear] = useState(initialMockYear ? Number(initialMockYear) : null)
+  const [expandedPart, setExpandedPart] = useState<string | null>(() => {
+    const partIds = new Set(chapters.map((chapter) => (studyPartForChapter(chapter.number) ?? otherStudyPart).id))
+    if (partIds.size === 1) return [...partIds][0]!
+    const startingChapter = chapters.find((chapter) => chapter.id === initialChapterId)
+    return startingChapter ? (studyPartForChapter(startingChapter.number) ?? otherStudyPart).id : null
+  })
   const [practiceMode, setPracticeMode] = useState<AttemptPhase>('initial')
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
@@ -626,33 +652,73 @@ export function StudentStudyWorkspace({
   function showChapterDashboard() {
     setViewMode('dashboard')
     setPracticeMode('initial')
-    router.replace('/', { scroll: false })
+    router.replace('/')
   }
 
-  if (viewMode === 'dashboard') {
+  function showMockYear(year: number | null, scroll = false) {
+    setMockYear(year)
+    router.replace(year ? `/?study=mock&year=${year}` : '/?study=mock', { scroll })
+  }
+
+  function showStudyArea(area: StudyArea) {
+    if (area === 'chapters') {
+      showChapterDashboard()
+      return
+    }
+    setViewMode(area)
+    if (area === 'mock') showMockYear(mockYear, true)
+    else router.replace('/?study=review')
+  }
+
+  const area = viewMode === 'mock' || viewMode === 'review' ? viewMode : 'chapters'
+
+  if (viewMode === 'dashboard' || viewMode === 'review' || viewMode === 'mock') {
     return (
-      <section className="studyWorkspace">
-        <ChapterDashboard
-          attemptsByQuestionId={attemptsByQuestionId}
-          chapters={chapters}
-          onOpenStudyGuide={showStudyGuide}
-          onSelectChapter={selectChapter}
-        />
-      </section>
+      <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
+        {viewMode === 'dashboard' ? (
+          <ChapterDashboard
+            attemptsByQuestionId={attemptsByQuestionId}
+            chapters={chapters}
+            expandedPart={expandedPart}
+            onTogglePart={(partId) => setExpandedPart(expandedPart === partId ? null : partId)}
+            onOpenStudyGuide={showStudyGuide}
+            onSelectChapter={selectChapter}
+          />
+        ) : viewMode === 'review' ? (
+          <OpenQuestionReview
+            chapters={chapters}
+            attempts={attemptsByQuestionId}
+            newIncorrectAttempts={newIncorrectAttempts}
+            guideHref={studyGuideHref}
+            studentId={studentId}
+          />
+        ) : (
+          <OpenMockWorkspace
+            chapters={chapters}
+            mockOnlyPapers={mockOnlyPapers}
+            studentId={studentId}
+            year={mockYear}
+            onSelectYear={showMockYear}
+            guideHref={studyGuideHref}
+          />
+        )}
+      </StudentWorkspaceLayout>
     )
   }
 
   if (viewMode !== 'guide' && !selectedQuestion) {
     return (
-      <section className="emptyPanel" aria-labelledby="empty-study-title">
-        <h2 id="empty-study-title">No study content loaded</h2>
-        <p>Run migrations and import Markdown content to start a local test session.</p>
-      </section>
+      <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
+        <section className="emptyPanel" aria-labelledby="empty-study-title">
+          <h2 id="empty-study-title">No study content loaded</h2>
+          <p>Run migrations and import Markdown content to start a local test session.</p>
+        </section>
+      </StudentWorkspaceLayout>
     )
   }
 
   return (
-    <section className="studyWorkspace">
+    <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
       <section aria-label="Study controls" className="studyControls focusedStudyControls">
         <button
           className="secondaryAction summaryAction"
@@ -777,6 +843,9 @@ export function StudentStudyWorkspace({
               key={`${selectedQuestion.id}:${attemptsByQuestionId[selectedQuestion.id]?.id ?? 'new'}`}
               onAttemptSubmitted={(questionId, attempt) => {
                 setAttemptsByQuestionId((attempts) => ({ ...attempts, [questionId]: attempt }))
+                if (selectedQuestion.kind === 'official' && !attempt.isCorrect) {
+                  setNewIncorrectAttempts((attempts) => ({ ...attempts, [questionId]: attempt }))
+                }
                 router.refresh()
               }}
               onNextQuestion={() => selectQuestionByOffset(1)}
@@ -791,7 +860,7 @@ export function StudentStudyWorkspace({
           )}
         </div>
       </section>
-    </section>
+    </StudentWorkspaceLayout>
   )
 }
 
@@ -905,23 +974,34 @@ function ChapterStudyGuideView({
   )
 }
 
-type ChapterDashboardProps = {
-  attemptsByQuestionId: Record<string, QuestionAttempt>
-  chapters: ChapterDetail[]
+type ChapterDashboardActions = {
   onOpenStudyGuide: (chapter: ChapterDetail) => void
   onSelectChapter: (chapter: ChapterDetail) => void
+}
+
+type ChapterDashboardProps = ChapterDashboardActions & {
+  attemptsByQuestionId: Record<string, QuestionAttempt>
+  chapters: ChapterDetail[]
+  expandedPart: string | null
+  onTogglePart: (partId: string) => void
 }
 
 function ChapterDashboard({
   attemptsByQuestionId,
   chapters,
-  onOpenStudyGuide,
-  onSelectChapter,
+  expandedPart,
+  onTogglePart,
+  ...actions
 }: ChapterDashboardProps) {
   const chapterMetrics = chapters.map((chapter) => ({
     chapter,
     metrics: chapterDashboardMetrics(chapter, attemptsByQuestionId),
+    partId: (studyPartForChapter(chapter.number) ?? otherStudyPart).id,
   }))
+  const parts = [...studyParts, otherStudyPart].map((part) => ({
+    ...part,
+    entries: chapterMetrics.filter((entry) => entry.partId === part.id),
+  })).filter((part) => part.entries.length)
   const totalQuestions = chapterMetrics.reduce(
     (count, { metrics }) => count + metrics.totalCount,
     0,
@@ -945,9 +1025,8 @@ function ChapterDashboard({
     <section className="chapterDashboard" aria-label="Chapter dashboard">
       <div className="chapterDashboardHeader">
         <div>
-          <p className="eyebrow">Student dashboard</p>
           <h2>All chapters</h2>
-          <p>Pick up the next chapter, finish open work, and come back to review misses.</p>
+          <p>Campbell Biology, 12th edition</p>
         </div>
         <div className="dashboardStats" aria-label="Overall student progress">
           <div>
@@ -962,88 +1041,141 @@ function ChapterDashboard({
           </div>
           <div>
             <strong>{reviewReadyCount}</strong>
-            <span>ready to review</span>
+            <span>chapters ready to review</span>
           </div>
         </div>
       </div>
 
-      <div className="chapterDashboardTableWrap">
-        <table className="chapterDashboardTable">
-          <thead>
-            <tr>
-              <th>Chapter</th>
-              <th>Progress</th>
-              <th>Correct</th>
-              <th>Wrong</th>
-              <th>Status</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
-          <tbody>
-            {chapterMetrics.map(({ chapter, metrics }) => (
-              <tr key={chapter.id}>
-                <td>
-                  <div className="chapterTitleCell">
-                    <strong>Chapter {chapter.number}</strong>
-                    <span>{chapter.title}</span>
+      {[{ title: 'Focus areas', focus: true }, { title: 'Additional parts', focus: false }].map(({ title, focus }) => {
+        const sectionParts = parts.filter((part) => part.focus === focus)
+        if (!sectionParts.length) return null
+
+        return (
+          <section key={title} className="chapterPartSection" aria-label={title}>
+            <h3>{title}</h3>
+            {sectionParts.map((part) => {
+              const expanded = part.id === expandedPart
+              const submitted = part.entries.reduce((count, { metrics }) => count + metrics.submittedCount, 0)
+              const total = part.entries.reduce((count, { metrics }) => count + metrics.totalCount, 0)
+              const descriptionId = `study-part-${part.id}-description`
+              const panelId = `study-part-${part.id}-chapters`
+
+              return (
+                <div className="chapterPart" key={part.id}>
+                  <button
+                    aria-controls={panelId}
+                    aria-describedby={descriptionId}
+                    aria-expanded={expanded}
+                    aria-label={part.name}
+                    className="chapterPartToggle"
+                    onClick={() => onTogglePart(part.id)}
+                    type="button"
+                  >
+                    <ChevronRight aria-hidden="true" size={20} />
+                    <span className="chapterPartName">{part.name}</span>
+                    <span className="chapterPartDescription" id={descriptionId}>
+                      {part.textbook && <span>{part.textbook}</span>}
+                      <span>{part.entries.length} {part.entries.length === 1 ? 'chapter' : 'chapters'}</span>
+                      <span>{submitted} / {total} submitted</span>
+                    </span>
+                  </button>
+                  <div id={panelId} hidden={!expanded}>
+                    {expanded && <ChapterPartTable entries={part.entries} {...actions} />}
                   </div>
-                </td>
-                <td>
-                  <div className="chapterProgressCell">
-                    <div>
-                      <span>
-                        {metrics.submittedCount} / {metrics.totalCount} submitted
-                      </span>
-                      <span>{metrics.percentComplete}%</span>
-                    </div>
-                    <div
-                      aria-label={`Chapter ${chapter.number} progress`}
-                      aria-valuemax={100}
-                      aria-valuemin={0}
-                      aria-valuenow={metrics.percentComplete}
-                      className="dashboardProgressTrack"
-                      role="progressbar"
-                    >
-                      <span style={{ width: `${metrics.percentComplete}%` }} />
-                    </div>
-                  </div>
-                </td>
-                <td>{metrics.correctCount} correct</td>
-                <td>{metrics.wrongCount} wrong</td>
-                <td>
-                  <span className={`statusPill ${metrics.status.className}`}>
-                    {metrics.status.label}
-                  </span>
-                </td>
-                <td>
-                  <div className="dashboardActionGroup">
-                    <button
-                      aria-label={metrics.actionLabel}
-                      className="primaryAction compactAction"
-                      disabled={metrics.totalCount === 0}
-                      onClick={() => onSelectChapter(chapter)}
-                      type="button"
-                    >
-                      Practice
-                    </button>
-                    <button
-                      aria-label={`Study guide Chapter ${chapter.number}`}
-                      className="secondaryAction compactAction"
-                      disabled={!studyGuideDocuments(chapter).length}
-                      onClick={() => onOpenStudyGuide(chapter)}
-                      type="button"
-                    >
-                      <BookOpen aria-hidden="true" size={15} />
-                      Study guide
-                    </button>
-                  </div>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+                </div>
+              )
+            })}
+          </section>
+        )
+      })}
     </section>
+  )
+}
+
+function ChapterPartTable({
+  entries,
+  onOpenStudyGuide,
+  onSelectChapter,
+}: ChapterDashboardActions & {
+  entries: { chapter: ChapterDetail; metrics: ChapterDashboardMetrics }[]
+}) {
+  return (
+    <div className="chapterDashboardTableWrap">
+      <table className="chapterDashboardTable">
+        <thead>
+          <tr>
+            <th>Chapter</th>
+            <th>Progress</th>
+            <th>Correct</th>
+            <th>Wrong</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {entries.map(({ chapter, metrics }) => (
+            <tr key={chapter.id}>
+              <td>
+                <div className="chapterTitleCell">
+                  <strong>Chapter {chapter.number}</strong>
+                  <span>{chapter.title}</span>
+                </div>
+              </td>
+              <td>
+                <div className="chapterProgressCell">
+                  <div>
+                    <span>
+                      {metrics.submittedCount} / {metrics.totalCount} submitted
+                    </span>
+                    <span>{metrics.percentComplete}%</span>
+                  </div>
+                  <div
+                    aria-label={`Chapter ${chapter.number} progress`}
+                    aria-valuemax={100}
+                    aria-valuemin={0}
+                    aria-valuenow={metrics.percentComplete}
+                    className="dashboardProgressTrack"
+                    role="progressbar"
+                  >
+                    <span style={{ width: `${metrics.percentComplete}%` }} />
+                  </div>
+                </div>
+              </td>
+              <td>{metrics.correctCount} correct</td>
+              <td>{metrics.wrongCount} wrong</td>
+              <td>
+                <span className={`statusPill ${metrics.status.className}`}>
+                  {metrics.status.label}
+                </span>
+              </td>
+              <td>
+                <div className="dashboardActionGroup">
+                  <button
+                    aria-label={metrics.actionLabel}
+                    className="primaryAction compactAction"
+                    disabled={metrics.totalCount === 0}
+                    onClick={() => onSelectChapter(chapter)}
+                    type="button"
+                  >
+                    Practice
+                  </button>
+                  <button
+                    aria-label={`Study guide Chapter ${chapter.number}`}
+                    className="secondaryAction compactAction"
+                    disabled={!studyGuideDocuments(chapter).length}
+                    onClick={() => onOpenStudyGuide(chapter)}
+                    type="button"
+                  >
+                    <BookOpen aria-hidden="true" size={15} />
+                    Study guide
+                  </button>
+                </div>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   )
 }
 

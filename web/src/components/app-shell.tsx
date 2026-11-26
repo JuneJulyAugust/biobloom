@@ -20,6 +20,7 @@ import {
   type MockSession,
 } from '@/lib/auth/mock-session'
 import type { ParentProgress, ChapterDetail } from '@/lib/study/types'
+import type { MockOnlyPaper } from '@/lib/study/open-mock'
 
 type AppShellProps = {
   bulkResetEnabled?: boolean
@@ -27,6 +28,9 @@ type AppShellProps = {
   initialChapterId?: string
   initialGuideId?: string
   initialQuestionId?: string
+  initialStudyArea?: string
+  initialMockYear?: string
+  mockOnlyPapers?: MockOnlyPaper[]
   parentProgress: ParentProgress
 }
 
@@ -36,6 +40,9 @@ export function AppShell({
   initialChapterId,
   initialGuideId,
   initialQuestionId,
+  initialStudyArea,
+  initialMockYear,
+  mockOnlyPapers,
   parentProgress,
 }: AppShellProps) {
   const router = useRouter()
@@ -112,6 +119,9 @@ export function AppShell({
           initialChapterId={initialChapterId}
           initialGuideId={initialGuideId}
           initialQuestionId={initialQuestionId}
+          initialStudyArea={initialStudyArea}
+          initialMockYear={initialMockYear}
+          mockOnlyPapers={mockOnlyPapers}
           key={initialGuideId ? `guide:${initialChapterId ?? ''}:${initialGuideId}` : 'workspace'}
           studentId={activeSession.id}
         />

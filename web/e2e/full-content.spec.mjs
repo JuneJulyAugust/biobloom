@@ -35,7 +35,9 @@ test('student can open the dashboard and practice from the full question databas
 
   await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
   await expect(page.getByLabel('Overall student progress')).toContainText('0 / 2050')
+  await page.getByRole('button', { name: 'Biosystematics', exact: true }).click()
   await expect(page.getByRole('row', { name: /Chapter 1.*0 \/ 19 submitted.*Not started/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Ecology', exact: true }).click()
   await expect(page.getByRole('row', { name: /Chapter 56.*0 \/ 15 submitted.*Not started/ })).toBeVisible()
 
   await page.getByRole('button', { name: 'Start Chapter 56' }).click()

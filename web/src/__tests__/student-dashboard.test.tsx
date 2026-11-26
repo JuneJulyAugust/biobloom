@@ -109,12 +109,18 @@ function studyGuide(): ChapterStudyGuide {
 }
 
 describe('student chapter dashboard', () => {
-  it('starts on a dashboard with chapter progress and status', () => {
+  it('organizes chapter progress and status into collapsible parts', async () => {
+    const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
 
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('navigation', { name: 'Question navigator' })).not.toBeInTheDocument()
     expect(screen.queryByRole('region', { name: 'Question workspace' })).not.toBeInTheDocument()
+    const cellBiology = screen.getByRole('button', { name: 'Cell biology', exact: true })
+    const genetics = screen.getByRole('button', { name: 'Genetics', exact: true })
+    expect(cellBiology).toHaveAttribute('aria-expanded', 'false')
+    expect(screen.queryByRole('table')).not.toBeInTheDocument()
+    await user.click(cellBiology)
 
     const chapter5Row = screen.getByRole('row', {
       name: /Chapter 5.*1 \/ 3 submitted.*1 correct.*0 wrong.*In progress/i,
@@ -124,6 +130,8 @@ describe('student chapter dashboard', () => {
     expect(within(chapter5Row).getByText('Practice')).toBeInTheDocument()
     expect(within(chapter5Row).getByText('Study guide')).toBeInTheDocument()
 
+    await user.click(genetics)
+    expect(cellBiology).toHaveAttribute('aria-expanded', 'false')
     const chapter15Row = screen.getByRole('row', {
       name: /Chapter 15.*0 \/ 2 submitted.*0 correct.*0 wrong.*Not started/i,
     })
@@ -135,6 +143,7 @@ describe('student chapter dashboard', () => {
     const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
 
+    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
     await user.click(screen.getByRole('button', { name: 'Continue Chapter 5' }))
 
     expect(screen.getByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
@@ -145,12 +154,14 @@ describe('student chapter dashboard', () => {
 
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'ch05-AQ001' })).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Cell biology', exact: true })).toHaveAttribute('aria-expanded', 'true')
   })
 
   it('opens a chapter study guide from the dashboard row', async () => {
     const user = userEvent.setup()
     render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
 
+    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
     await user.click(screen.getByRole('button', { name: 'Study guide Chapter 5' }))
 
     expect(screen.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeInTheDocument()
@@ -159,7 +170,8 @@ describe('student chapter dashboard', () => {
     expect(screen.queryByRole('button', { name: 'Study guide Chapter 5' })).not.toBeInTheDocument()
   })
 
-  it('distinguishes completed chapters from review-ready chapters', () => {
+  it('distinguishes completed chapters from review-ready chapters', async () => {
+    const user = userEvent.setup()
     const completedQuestions = chapter15Questions.map((question) =>
       withLatestAttempt(question, attempt(question.id, true)),
     )
@@ -197,11 +209,13 @@ describe('student chapter dashboard', () => {
       />,
     )
 
+    await user.click(screen.getByRole('button', { name: 'Cell biology', exact: true }))
     expect(
       screen.getByRole('row', {
         name: /Chapter 5.*3 \/ 3 submitted.*2 correct.*1 wrong.*Review ready/i,
       }),
     ).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Genetics', exact: true }))
     expect(
       screen.getByRole('row', {
         name: /Chapter 15.*2 \/ 2 submitted.*2 correct.*0 wrong.*Done/i,

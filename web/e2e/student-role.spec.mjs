@@ -28,6 +28,7 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
 
   await expect(page.getByRole('heading', { name: 'BioBloom' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Chapter dashboard' })).toBeVisible()
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await expect(page.getByRole('row', { name: /Chapter 5.*0 \/ 67 submitted.*Not started/ })).toBeVisible()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
@@ -49,6 +50,7 @@ test('student starts a session and chooses a chapter', async ({ page }) => {
 test('student navigates questions and reveals hints', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('button', { name: /Next question/ }).click()
@@ -70,6 +72,7 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 test('student unlocks wrong-question review only after submitting the full chapter', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
@@ -163,6 +166,7 @@ test('student unlocks wrong-question review only after submitting the full chapt
 test('student can review and correct the last wrong question after finishing chapter 15', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   await answerQuestion(page, 'ch15-AQ001', /Affected males are much more common/)
@@ -242,6 +246,7 @@ test('student can review and correct the last wrong question after finishing cha
 test('student uses the chapter summary table to inspect question status', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
@@ -266,6 +271,7 @@ test('student sees an empty content state after local tables are cleared', async
 test('guided analysis hides answer-revealing reasoning walkthrough items after a wrong answer', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('radio', { name: /Quaternary structure is present in every protein/ }).click()
@@ -298,6 +304,7 @@ test('guided analysis hides answer-revealing reasoning walkthrough items after a
 test('submitted question survives page reload and shows the same answer state', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('radio', { name: /Primary structure is the amino acid sequence/ }).click()
@@ -323,6 +330,7 @@ test('submitted question survives page reload and shows the same answer state', 
 test('chapter summary shows accurate initial and review try counts across a full review cycle', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   // First question: get it wrong twice (uses both initial tries)
@@ -361,6 +369,7 @@ test('chapter summary shows accurate initial and review try counts across a full
 test('question with a data table renders the table but does not treat rows as answer choices', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   // ch05-AQ008 has a markdown table in its prompt
@@ -378,6 +387,7 @@ test('question with a data table renders the table but does not treat rows as an
 test('sign out clears the study URL and returns to the sign-in page', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   // Submit an answer so there is state to reset
@@ -399,6 +409,7 @@ test('sign out clears the study URL and returns to the sign-in page', async ({ p
 test('all-correct chapter shows All correct status and disabled review button', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   // Answer all 6 questions correctly
@@ -420,6 +431,7 @@ test('all-correct chapter shows All correct status and disabled review button', 
 test('wrong answer shows pedagogical guidance and Try again prompt', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   await page.getByRole('radio', { name: /Secondary structure is the assembly/ }).click()
@@ -434,6 +446,7 @@ test('wrong answer shows pedagogical guidance and Try again prompt', async ({ pa
 test('student can reveal multiple hints before submitting an answer', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   // ch05-AQ001 has hints
@@ -448,6 +461,7 @@ test('student opens chapter study guide from dashboard and views essentials', as
   await page.goto('/')
   await signInAs(page, 'cindy')
 
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
 
   await expect(page.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeVisible()
@@ -467,6 +481,7 @@ test('student opens chapter study guide from dashboard and views essentials', as
 test('student navigates between study guide sections and concept documents', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
 
   // Switch to Concepts tab
@@ -489,6 +504,7 @@ test('student navigates between study guide sections and concept documents', asy
 test('all chapters button returns to dashboard from study guide', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Study guide Chapter 5' }).click()
 
   await expect(page.getByRole('heading', { name: 'Chapter 5 Study Guide' })).toBeVisible()
@@ -507,6 +523,7 @@ test('all chapters button returns to dashboard from study guide', async ({ page 
 test('read more link in question analysis opens study guide in a new tab', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Cell biology', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 5' }).click()
 
   // Answer ch05-AQ001 correctly
@@ -530,6 +547,7 @@ test('read more link in question analysis opens study guide in a new tab', async
 test('chapter timer appears after first submission and updates', async ({ page }) => {
   await page.goto('/')
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
 
   // No timer before any submission
