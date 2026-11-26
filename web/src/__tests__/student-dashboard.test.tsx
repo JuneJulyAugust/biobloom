@@ -147,13 +147,14 @@ describe('student chapter dashboard', () => {
     await user.click(screen.getByRole('button', { name: 'Continue Chapter 5' }))
 
     expect(screen.getByRole('region', { name: 'Question workspace' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'ch05-AQ001' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /^Question 1 of / })).toBeInTheDocument()
+    expect(screen.getByText('ch05-AQ001')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'All chapters' })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'All chapters' }))
 
     expect(screen.getByRole('region', { name: 'Chapter dashboard' })).toBeInTheDocument()
-    expect(screen.queryByRole('heading', { name: 'ch05-AQ001' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: /^Question 1 of / })).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Cell biology', exact: true })).toHaveAttribute('aria-expanded', 'true')
   })
 

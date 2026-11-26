@@ -2,7 +2,9 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Check,
   ChevronRight,
+  CircleCheck,
   Clock3,
   CircleHelp,
   ListChecks,
@@ -18,6 +20,7 @@ import { MarkdownContent } from '@/components/markdown-content'
 import { OpenMockWorkspace } from '@/components/open-mock-workspace'
 import { OpenQuestionReview } from '@/components/open-question-review'
 import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
+import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import {
   analysisItemMarkdown,
   filterGuidedAnalysisItems,
@@ -139,20 +142,6 @@ function attemptTryLabel(attemptNumber: number) {
   return attemptNumber === 1 ? '1 try' : `${attemptNumber} tries`
 }
 
-function navigatorStatusParts(attempt: QuestionAttempt | undefined) {
-  if (!attempt) {
-    return {
-      result: 'New',
-      tries: '',
-    }
-  }
-
-  return {
-    result: attempt.isCorrect ? 'Correct' : 'Wrong',
-    tries: attemptTryLabel(attempt.attemptNumber),
-  }
-}
-
 function attemptsFromChapters(chapters: ChapterDetail[]) {
   return Object.fromEntries(
     chapters.flatMap((chapter) =>
@@ -194,10 +183,12 @@ function formatElapsedTime(seconds: number | null) {
   if (seconds === null) return 'Not started'
 
   const totalSeconds = Math.max(0, Math.round(seconds))
+  const days = Math.floor(totalSeconds / 86400)
   const hours = Math.floor(totalSeconds / 3600)
   const minutes = Math.floor((totalSeconds % 3600) / 60)
   const remainingSeconds = totalSeconds % 60
 
+  if (days > 0) return `${days} d ${hours % 24} h`
   if (hours > 0) return `${hours} h ${minutes} min ${remainingSeconds} sec`
   if (minutes > 0) return `${minutes} min ${remainingSeconds} sec`
   return `${remainingSeconds} sec`
@@ -724,32 +715,33 @@ export function StudentStudyWorkspace({
 
   return (
     <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
-      <section aria-label="Study controls" className="studyControls focusedStudyControls">
-        <button
-          className="secondaryAction summaryAction"
-          onClick={showChapterDashboard}
-          type="button"
-        >
+      <section aria-label="Study controls" className="practiceBar">
+        <button className="prepBack practiceBack" onClick={showChapterDashboard} type="button">
           <ArrowLeft aria-hidden="true" size={16} />
           All chapters
         </button>
 
         <div className="chapterContext" aria-label="Chapter">
           <span>Chapter {selectedChapter.number}</span>
-          <strong>{selectedChapter.title}</strong>
+          <strong title={selectedChapter.title}>{selectedChapter.title}</strong>
         </div>
 
         <div className="controlSummary" aria-label="Chapter progress">
-          <strong>
-            {submittedCount} / {questions.length}
-          </strong>
-          <span>{wrongQuestions.length} wrong</span>
-          <em>{progressStatus}</em>
+          <div>
+            <strong>
+              {submittedCount} / {questions.length}
+            </strong>
+            <span>{wrongQuestions.length} wrong</span>
+            <em>{progressStatus}</em>
+          </div>
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${chapterDashboardMetrics(selectedChapter, attemptsByQuestionId).percentComplete}%` }} />
+          </span>
         </div>
 
         {shouldShowElapsedTime ? (
           <div className="elapsedChip" aria-label="Chapter elapsed time">
-            <Clock3 aria-hidden="true" size={16} />
+            <Clock3 aria-hidden="true" size={15} />
             <span>
               {isFirstRoundComplete ? 'Finished in ' : ''}
               {formatElapsedTime(elapsedSeconds)}
@@ -765,7 +757,6 @@ export function StudentStudyWorkspace({
           <ListChecks aria-hidden="true" size={16} />
           Chapter summary
         </button>
-
       </section>
 
       {viewMode !== 'guide' ? <nav aria-label="Question navigator" className="questionNavigator">
@@ -796,22 +787,22 @@ export function StudentStudyWorkspace({
             const index = activeNavigatorPage * QUESTION_NAV_PAGE_SIZE + pageQuestionIndex
             const attempt = attemptsByQuestionId[question.id]
             const status = statusForAttempt(attempt)
-            const statusParts = navigatorStatusParts(attempt)
             const isActive = question.id === selectedQuestion.id
+            const label = `${questionKindLabel(question)} question ${index + 1}: ${question.title} - ${status.label}${attempt ? `, ${attemptTryLabel(attempt.attemptNumber)}` : ''}`
+            const StatusIcon = attempt?.isCorrect ? Check : X
 
             return (
               <button
-                aria-label={`${questionKindLabel(question)} question ${index + 1}: ${question.title} - ${status.label}${attempt ? `, ${attemptTryLabel(attempt.attemptNumber)}` : ''}`}
+                aria-current={isActive ? 'step' : undefined}
+                aria-label={label}
                 className={`questionNumber ${status.className}${isActive ? ' active' : ''}`}
                 key={question.id}
                 onClick={() => selectQuestion(question.id)}
+                title={label}
                 type="button"
               >
                 <span>{index + 1}</span>
-                <small>
-                  <span>{statusParts.result}</span>
-                  {statusParts.tries ? <span>{statusParts.tries}</span> : null}
-                </small>
+                {attempt ? <StatusIcon aria-hidden="true" size={13} /> : null}
               </button>
             )
           })}
@@ -1467,221 +1458,253 @@ function QuestionPracticeCard({
     }
   }
 
+  const canSubmit = !submittedAttempt && selectedChoiceIds.length > 0 && !isSubmitting
+  const canContinue = submittedAttempt !== null && hasNextQuestion && !feedback.canTryAgain
+  const submittedResult = isCorrect ? 'correct' : 'incorrect'
+  const choiceLabels = question.choices.map((choice) => choice.label)
+
+  useStudyShortcuts(choiceLabels, (shortcut) => {
+    switch (shortcut.kind) {
+      case 'previous':
+        if (hasPreviousQuestion) onPreviousQuestion()
+        return
+      case 'next':
+        if (hasNextQuestion) onNextQuestion()
+        return
+      case 'choice':
+        if (!submittedAttempt) toggleChoice(question.choices[shortcut.index]!.id)
+        return
+      case 'submit':
+        if (canSubmit) void submitAnswer()
+        else if (canContinue) onNextQuestion()
+    }
+  })
+
   return (
     <article className="questionCard" aria-labelledby="active-question-title">
-      <div className="playerControls">
-        <button
-          aria-label="Previous question"
-          className="secondaryAction playerButton"
-          disabled={!hasPreviousQuestion}
-          onClick={onPreviousQuestion}
-          type="button"
-        >
-          <ArrowLeft aria-hidden="true" size={16} />
-        </button>
-        <strong>
-          Question {questionIndex + 1} of {questionCount}
-        </strong>
-        <button
-          aria-label="Next question"
-          className="secondaryAction playerButton"
-          disabled={!hasNextQuestion}
-          onClick={onNextQuestion}
-          type="button"
-        >
-          <ArrowRight aria-hidden="true" size={16} />
-        </button>
-      </div>
-
-      <div className="practiceLayout">
-        <section className="questionDocument" aria-label="Question prompt">
+      <header className="questionCardHeader">
+        <div>
           <div className="questionMeta">
             <span className={question.kind === 'authored' ? 'typeBadge authored' : 'typeBadge usabo'}>
               {questionKindLabel(question)}
             </span>
-            <span>Chapter {chapter.number}</span>
+            <span>{question.id}</span>
             <span>{isMultiAnswer ? 'Multi-answer' : 'Single answer'}</span>
             <span>{question.difficulty}</span>
           </div>
+          <h2 id="active-question-title">Question {questionIndex + 1} of {questionCount}</h2>
+        </div>
+        <div className="playerControls">
+          <button
+            aria-label="Previous question"
+            className="secondaryAction playerButton"
+            disabled={!hasPreviousQuestion}
+            onClick={onPreviousQuestion}
+            type="button"
+          >
+            <ArrowLeft aria-hidden="true" size={16} />
+          </button>
+          <button
+            aria-label="Next question"
+            className="secondaryAction playerButton"
+            disabled={!hasNextQuestion}
+            onClick={onNextQuestion}
+            type="button"
+          >
+            <ArrowRight aria-hidden="true" size={16} />
+          </button>
+        </div>
+      </header>
 
-          <div className="questionHeader">
-            <div>
-              <h2 id="active-question-title">{question.id}</h2>
-              <MarkdownContent markdown={question.promptMarkdown} />
+      <section className="questionDocument" aria-label="Question prompt">
+        <MarkdownContent markdown={question.promptMarkdown} />
+
+        <div className="hintStack" aria-live="polite">
+          {question.hints.slice(0, visibleHintCount).map((hint) => (
+            <div className="hintBox" key={hint.title}>
+              <strong>{hint.title}</strong>
+              <span>{hint.body}</span>
             </div>
-          </div>
+          ))}
+        </div>
+      </section>
 
-          <details className="attemptRule">
-            <summary>
-              <CircleHelp aria-hidden="true" size={15} />
-              2 tries now, 2 review tries later
-            </summary>
-            <p>
-              A wrong answer shows guided help without the answer. Full analysis appears after a
-              correct answer, or after four wrong tries across initial practice and wrong-question
-              review.
-            </p>
-          </details>
+      <section className="answerPanel" aria-label="Answer panel">
+        <fieldset className="choiceList">
+          <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
+          {question.choices.map((choice) => {
+            const isSelected = selectedChoiceIds.includes(choice.id)
 
-          <div className="hintStack" aria-live="polite">
-            {question.hints.slice(0, visibleHintCount).map((hint) => (
-              <div className="hintBox" key={hint.title}>
-                <strong>{hint.title}</strong>
-                <span>{hint.body}</span>
-              </div>
-            ))}
-          </div>
-
-          {submittedAttempt ? (
-            <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
-              <div className="analysisHeader">
-                <h4>{feedback.shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
-                {feedback.shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
-              </div>
-              <dl>
-                {feedback.shouldShowFullAnalysis ? (
-                  <div aria-label="Correct answer" className="correctAnswerPanel">
-                    <dt>Correct answer</dt>
-                    <dd>{correctAnswer}</dd>
-                  </div>
-                ) : null}
-                <div>
-                  <dt>In plain words</dt>
-                  <dd>{question.explanation.plainWords}</dd>
-                </div>
-                <div>
-                  <dt>Core rule</dt>
-                  <dd>{question.explanation.coreRule}</dd>
-                </div>
-              </dl>
-              <AnalysisDeck
-                sections={feedback.shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
-              />
-              {feedback.shouldShowFullAnalysis && question.explanation.readMore.length ? (
-                <>
-                  <strong>Read more</strong>
-                  <ul>
-                    {question.explanation.readMore.map((item) => {
-                      const document = studyGuideDocumentById(chapter, item)
-
-                      return (
-                        <li key={item}>
-                          <BookOpen aria-hidden="true" size={14} />
-                          {document ? (
-                            <a
-                              href={studyGuideHref(chapter.id, document.id)}
-                              rel="noreferrer"
-                              target="_blank"
-                            >
-                              {document.title}
-                            </a>
-                          ) : (
-                            item
-                          )}
-                        </li>
-                      )
-                    })}
-                  </ul>
-                </>
-              ) : null}
-            </section>
-          ) : null}
-        </section>
-
-        <section className="answerPanel" aria-label="Answer panel">
-          {submittedAttempt ? (
-            <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
-              <div className="feedbackTop">
-                <h3>{feedback.heading}</h3>
-                {feedback.canTryAgain || canRevealFeedbackHint ? (
-                  <div className="feedbackActions">
-                    {canRevealFeedbackHint ? (
-                      <button
-                        className="secondaryAction compact"
-                        onClick={revealNextHint}
-                        type="button"
-                      >
-                        <Lightbulb aria-hidden="true" size={16} />
-                        Show hint
-                      </button>
-                    ) : null}
-                    {feedback.canTryAgain ? (
-                      <button
-                        className="secondaryAction compact"
-                        onClick={resetForRetry}
-                        type="button"
-                      >
-                        <RotateCcw aria-hidden="true" size={16} />
-                        Try again
-                      </button>
-                    ) : null}
-                  </div>
-                ) : null}
-              </div>
-              {feedback.canTryAgain ? (
-                <p>Use the clues, then try again without the answer being shown.</p>
-              ) : null}
-              {feedback.isLockedOut ? (
-                <p>
-                  {feedback.lockoutReason === 'chapter_incomplete'
-                    ? `Submit all ${questionCount} questions to unlock wrong-question review.`
-                    : 'Open chapter summary to start wrong-question review.'}
-                </p>
-              ) : null}
-              {feedback.heading === 'Review complete' ? (
-                <p>
-                  Four wrong tries are complete. Review the full explanation, then revisit the
-                  source material before another study session.
-                </p>
-              ) : null}
-            </section>
-          ) : null}
-
-          <fieldset className="choiceList">
-            <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
-            {question.choices.map((choice) => (
-              <label className="choiceItem" key={choice.id}>
+            return (
+              <label
+                className="choiceItem"
+                data-answer-key={feedback.shouldShowFullAnalysis && question.correctChoiceIds.includes(choice.id)}
+                data-result={submittedAttempt && isSelected ? submittedResult : undefined}
+                data-selected={isSelected}
+                key={choice.id}
+              >
                 <input
-                  checked={selectedChoiceIds.includes(choice.id)}
+                  checked={isSelected}
                   disabled={submittedAttempt !== null}
                   name={question.id}
                   onChange={() => toggleChoice(choice.id)}
                   type={isMultiAnswer ? 'checkbox' : 'radio'}
                 />
-                <div className="choiceBody">
-                  <strong>{choice.label}.</strong>
-                  <MarkdownContent className="choiceMarkdown" markdown={choice.markdown} />
-                </div>
+                <span className="choiceLetter" aria-hidden="true">{choice.label}</span>
+                <MarkdownContent className="choiceMarkdown" markdown={choice.markdown} />
               </label>
-            ))}
-          </fieldset>
+            )
+          })}
+        </fieldset>
 
-          {!submittedAttempt ? (
-            <div className="questionActions">
-              {canRevealHint ? (
-                <button
-                  className="secondaryAction"
-                  onClick={revealNextHint}
-                  type="button"
-                >
-                  <Lightbulb aria-hidden="true" size={16} />
-                  Show hint
-                </button>
+        {submittedAttempt ? (
+          <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
+            <div className="feedbackTop">
+              {isCorrect ? <CircleCheck aria-hidden="true" size={22} /> : <Lightbulb aria-hidden="true" size={22} />}
+              <h3>{feedback.heading}</h3>
+              {feedback.canTryAgain || canRevealFeedbackHint || canContinue ? (
+                <div className="feedbackActions">
+                  {canRevealFeedbackHint ? (
+                    <button
+                      className="secondaryAction compact"
+                      onClick={revealNextHint}
+                      type="button"
+                    >
+                      <Lightbulb aria-hidden="true" size={16} />
+                      Show hint
+                    </button>
+                  ) : null}
+                  {feedback.canTryAgain ? (
+                    <button
+                      className="secondaryAction compact"
+                      onClick={resetForRetry}
+                      type="button"
+                    >
+                      <RotateCcw aria-hidden="true" size={16} />
+                      Try again
+                    </button>
+                  ) : null}
+                  {canContinue ? (
+                    <button className="primaryAction compact" onClick={onNextQuestion} type="button">
+                      Continue to question {questionIndex + 2}
+                      <ArrowRight aria-hidden="true" size={16} />
+                    </button>
+                  ) : null}
+                </div>
               ) : null}
+            </div>
+            {feedback.canTryAgain ? (
+              <p>Use the clues, then try again without the answer being shown.</p>
+            ) : null}
+            {feedback.isLockedOut ? (
+              <p>
+                {feedback.lockoutReason === 'chapter_incomplete'
+                  ? `Submit all ${questionCount} questions to unlock wrong-question review.`
+                  : 'Open chapter summary to start wrong-question review.'}
+              </p>
+            ) : null}
+            {feedback.heading === 'Review complete' ? (
+              <p>
+                Four wrong tries are complete. Review the full explanation, then revisit the
+                source material before another study session.
+              </p>
+            ) : null}
+          </section>
+        ) : (
+          <div className="questionActions">
+            <p className="shortcutHint">
+              Keys: {choiceLabels[0]}–{choiceLabels.at(-1)} choose · Enter submit · ← → move
+            </p>
+            {canRevealHint ? (
               <button
-                className="primaryAction"
-                disabled={selectedChoiceIds.length === 0 || isSubmitting}
-                onClick={submitAnswer}
+                className="secondaryAction"
+                onClick={revealNextHint}
                 type="button"
               >
-                {isSubmitting ? 'Submitting...' : 'Submit answer'}
+                <Lightbulb aria-hidden="true" size={16} />
+                Show hint
               </button>
-            </div>
-          ) : null}
+            ) : null}
+            <button
+              className="primaryAction"
+              disabled={!canSubmit}
+              onClick={submitAnswer}
+              type="button"
+            >
+              {isSubmitting ? 'Submitting...' : 'Submit answer'}
+            </button>
+          </div>
+        )}
 
-          {submissionError ? <p className="errorText">{submissionError}</p> : null}
+        {submissionError ? <p className="errorText">{submissionError}</p> : null}
+      </section>
+
+      {submittedAttempt ? (
+        <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
+          <div className="analysisHeader">
+            <h4>{feedback.shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
+            {feedback.shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
+          </div>
+          <dl>
+            {feedback.shouldShowFullAnalysis ? (
+              <div aria-label="Correct answer" className="correctAnswerPanel">
+                <dt>Correct answer</dt>
+                <dd>{correctAnswer}</dd>
+              </div>
+            ) : null}
+            <div>
+              <dt>In plain words</dt>
+              <dd>{question.explanation.plainWords}</dd>
+            </div>
+            <div>
+              <dt>Core rule</dt>
+              <dd>{question.explanation.coreRule}</dd>
+            </div>
+          </dl>
+          <AnalysisDeck
+            sections={feedback.shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
+          />
+          {feedback.shouldShowFullAnalysis && question.explanation.readMore.length ? (
+            <>
+              <strong>Read more</strong>
+              <ul>
+                {question.explanation.readMore.map((item) => {
+                  const document = studyGuideDocumentById(chapter, item)
+
+                  return (
+                    <li key={item}>
+                      <BookOpen aria-hidden="true" size={14} />
+                      {document ? (
+                        <a
+                          href={studyGuideHref(chapter.id, document.id)}
+                          rel="noreferrer"
+                          target="_blank"
+                        >
+                          {document.title}
+                        </a>
+                      ) : (
+                        item
+                      )}
+                    </li>
+                  )
+                })}
+              </ul>
+            </>
+          ) : null}
         </section>
-      </div>
+      ) : null}
+
+      <details className="attemptRule">
+        <summary>
+          <CircleHelp aria-hidden="true" size={15} />
+          2 tries now, 2 review tries later
+        </summary>
+        <p>
+          A wrong answer shows guided help without the answer. Full analysis appears after a
+          correct answer, or after four wrong tries across initial practice and wrong-question
+          review.
+        </p>
+      </details>
     </article>
   )
 }

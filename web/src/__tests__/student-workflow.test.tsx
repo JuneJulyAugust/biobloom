@@ -74,7 +74,8 @@ describe('student workflow', () => {
 
     await user.click(screen.getByRole('button', { name: /Authored question 6:/ }))
 
-    expect(screen.getByRole('heading', { name: 'ch05-AQ006' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Question 6 of 6' })).toBeInTheDocument()
+    expect(screen.getByText('ch05-AQ006')).toBeInTheDocument()
     expect(screen.getByText('Which protein would definitely lack quaternary structure?')).toBeInTheDocument()
   })
 
@@ -94,7 +95,7 @@ describe('student workflow', () => {
 
     await user.click(screen.getByRole('button', { name: '11-20' }))
 
-    expect(screen.getByRole('heading', { name: 'ch05-AQ011' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Question 11 of 67' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Authored question 20:/ })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Authored question 10:/ })).not.toBeInTheDocument()
   })

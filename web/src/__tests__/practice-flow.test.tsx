@@ -76,6 +76,47 @@ describe('practice flow', () => {
     expect(screen.queryByRole('button', { name: /Submit answer/ })).not.toBeInTheDocument()
     expect(screen.queryByText('Correct answer')).not.toBeInTheDocument()
   })
+
+  it('answers, continues, and moves between questions from the keyboard', async () => {
+    const user = userEvent.setup()
+    stubPrototypeAttemptFallback()
+    render(await Page())
+    await signInAs(user, 'cindy')
+    await user.click(screen.getByRole('button', { name: 'Start Chapter 5' }))
+
+    await user.keyboard('{ArrowLeft}{Enter}')
+    expect(screen.getByRole('heading', { name: 'Question 1 of 6' })).toBeInTheDocument()
+
+    await user.keyboard('b')
+    expect(screen.getByRole('radio', { name: /Secondary structure is the assembly/ })).toBeChecked()
+    await user.keyboard('a')
+    expect(screen.getByRole('radio', { name: /Primary structure is the amino acid sequence/ })).toBeChecked()
+    await user.keyboard('{Enter}')
+    expect(screen.getByRole('heading', { name: 'Correct' })).toBeInTheDocument()
+
+    await user.keyboard('b')
+    expect(screen.getByRole('radio', { name: /Primary structure is the amino acid sequence/ })).toBeChecked()
+    await user.keyboard('{Enter}')
+    expect(screen.getByRole('heading', { name: 'Question 2 of 6' })).toBeInTheDocument()
+
+    await user.keyboard('{ArrowLeft}')
+    expect(screen.getByRole('heading', { name: 'Question 1 of 6' })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: /Continue to question 2/ }))
+    expect(screen.getByRole('heading', { name: 'Question 2 of 6' })).toBeInTheDocument()
+
+    await user.keyboard('b{Enter}')
+    expect(screen.getByRole('heading', { name: 'Not yet' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Continue to question/ })).not.toBeInTheDocument()
+    await user.keyboard('{Enter}')
+    expect(screen.getByRole('heading', { name: 'Question 2 of 6' })).toBeInTheDocument()
+
+    await user.keyboard('{ArrowRight}z')
+    expect(screen.getByRole('heading', { name: 'Question 3 of 6' })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: /Authored question 6:/ }))
+    await user.keyboard('{ArrowRight}')
+    expect(screen.getByRole('heading', { name: 'Question 6 of 6' })).toBeInTheDocument()
+  })
 })
 
 function stubPrototypeAttemptFallback() {

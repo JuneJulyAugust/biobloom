@@ -95,14 +95,14 @@ describe('student chapter summary', () => {
 
     const firstRow = screen.getByRole('row', { name: /1 ch05-AQ001 Authored Submitted Wrong/ })
     await user.click(within(firstRow).getByRole('button', { name: 'Review' }))
-    expect(screen.getByRole('heading', { name: 'ch05-AQ001' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /^Question 1 of / })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
 
     const thirdRow = screen.getByRole('row', { name: /3 ch05-AQ003 Authored Submitted Correct/ })
     await user.click(within(thirdRow).getByRole('button', { name: 'Open' }))
-    expect(screen.getByRole('heading', { name: 'ch05-AQ003' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /^Question 3 of / })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Chapter summary' }))
 
@@ -110,7 +110,7 @@ describe('student chapter summary', () => {
       name: /Review wrong questions \(1\)/,
     }))
 
-    expect(screen.getByRole('heading', { name: 'ch05-AQ001' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /^Question 1 of / })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Try again/ })).toBeInTheDocument()
   })
 })
