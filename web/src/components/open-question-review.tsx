@@ -1,13 +1,13 @@
 import { ArrowLeft, ArrowRight, BookOpen, Check, Lightbulb, ListChecks } from 'lucide-react'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type Ref } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import {
-  allChapters,
-  allFocusAreas,
+  decemberReviewAreas,
   openQuestionsForReview,
+  otherReviewAreas,
+  type ReviewArea,
 } from '@/lib/study/open-question-review'
-import { studyParts } from '@/lib/study/study-parts'
 import type { ChapterDetail, QuestionAttempt } from '@/lib/study/types'
 
 type ReviewProps = {
@@ -52,12 +52,22 @@ export function OpenQuestionReview({
   chapters, attempts, newIncorrectAttempts, guideHref, studentId,
 }: ReviewProps) {
   const storageKey = `biobloom.reviewedOpenQuestions.${studentId}`
+  const areaStorageKey = `biobloom.openReviewArea.${studentId}`
   const [reviewed, setReviewed] = useState(() => readReviewed(storageKey))
   const [storageError, setStorageError] = useState(false)
-  const [area, setArea] = useState(allFocusAreas)
+  const [area, setArea] = useState<ReviewArea>(() => {
+    try {
+      const saved = window.localStorage.getItem(areaStorageKey)
+      return [...decemberReviewAreas, ...otherReviewAreas].find(({ id }) => id === saved)?.id ?? 'animal-physiology'
+    } catch {
+      return 'animal-physiology'
+    }
+  })
   const [filter, setFilter] = useState<typeof reviewFilters[number]['id']>('all')
   const [showReviewed, setShowReviewed] = useState(false)
   const [position, setPosition] = useState(0)
+  const questionHeading = useRef<HTMLHeadingElement>(null)
+  const moveFocus = useRef(false)
 
   const queue = useMemo(
     () => openQuestionsForReview(chapters, attempts, newIncorrectAttempts, area),
@@ -72,6 +82,36 @@ export function OpenQuestionReview({
   const visibleQueue = showReviewed ? filtered : remaining
   const index = Math.min(position, visibleQueue.length - 1)
   const item = visibleQueue[index]
+  const questionGroups = new Map<string | undefined, { entry: ReviewItem; index: number }[]>()
+  visibleQueue.forEach((entry, index) => {
+    const group = questionGroups.get(entry.recurringConceptId) ?? []
+    group.push({ entry, index })
+    questionGroups.set(entry.recurringConceptId, group)
+  })
+
+  useEffect(() => {
+    if (!moveFocus.current) return
+    moveFocus.current = false
+    questionHeading.current?.focus()
+  }, [item])
+
+  function goToQuestion(nextIndex: number) {
+    if (nextIndex === index) return
+    moveFocus.current = true
+    setPosition(nextIndex)
+  }
+
+  function selectArea(nextArea: ReviewArea) {
+    if (area === nextArea) return
+    setArea(nextArea)
+    setFilter('all')
+    setPosition(0)
+    try {
+      window.localStorage.setItem(areaStorageKey, nextArea)
+    } catch {
+      // The selection still applies for this visit when browser storage is unavailable.
+    }
+  }
 
   const concepts = useMemo(
     () => new Map(chapters.flatMap((chapter) => [
@@ -102,11 +142,17 @@ export function OpenQuestionReview({
     } catch {
       setStorageError(true)
     }
+    moveFocus.current = !showReviewed
     setReviewed(next)
     setPosition(index)
   }
 
-  const recurringConcept = item?.recurringConceptId ? concepts.get(item.recurringConceptId) : undefined
+  function tagLabel(id?: string) {
+    return id ? concepts.get(id) ?? id.slice(id.lastIndexOf('/') + 1).replaceAll('-', ' ') : 'Untagged questions'
+  }
+
+  const otherArea = otherReviewAreas.find(({ id }) => id === area)
+  const recurringConcept = item?.recurringConceptId ? tagLabel(item.recurringConceptId) : undefined
   const readingIds = item ? [...new Set([...item.question.explanation.readMore, ...item.question.conceptIds])] : []
   const reading = readingIds.flatMap((id) => {
     const target = guideDocuments.get(id)
@@ -120,26 +166,40 @@ export function OpenQuestionReview({
   }
 
   return (
-    <section className="prepWorkspace" aria-labelledby="open-review-title">
-      <header className="prepHero">
+    <section className="prepWorkspace reviewWorkspace" aria-labelledby="open-review-title">
+      <header className="prepHero prepHeroArtwork reviewHero">
         <div>
           <h2 id="open-review-title">Review Open questions</h2>
-          <p>Revisit misses and practice questions you’ve yet to submit. Topics tested in more exam years rise to the top.</p>
+          <p>Revisit missed and unsubmitted questions from past Open exams.</p>
         </div>
-        <span className="prepIcon"><ListChecks aria-hidden="true" size={26} /></span>
       </header>
       {storageError && <p className="prepNotice" role="alert">Your browser could not save review progress. Progress will last until you leave this view.</p>}
-      <div className="prepSplit">
-        <aside className="prepSurface prepRail" aria-label="Review queue">
-          <h3>Review queue</h3>
-          <label className="prepSelectLabel">
-            Review area
-            <select value={area} onChange={(event) => { setArea(event.target.value); setPosition(0) }}>
-              {[allFocusAreas, ...studyParts.map((part) => part.name), allChapters].map((name) => (
-                <option key={name}>{name}</option>
-              ))}
-            </select>
-          </label>
+      <section className="prepSurface reviewAreas" aria-labelledby="december-review-title">
+        <div className="reviewAreasHeader">
+          <h3 id="december-review-title">Focus areas</h3>
+          <select aria-label="Other review areas" value={otherArea?.id ?? ''} onChange={(event) => {
+            const nextArea = otherReviewAreas.find(({ id }) => id === event.target.value)
+            if (nextArea) selectArea(nextArea.id)
+          }}>
+            <option value="" disabled>Other areas</option>
+            {otherReviewAreas.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
+          </select>
+        </div>
+        <div className="reviewFocusAreas" role="group" aria-labelledby="december-review-title">
+          {decemberReviewAreas.map(({ id, name }) => (
+            <button key={id} aria-pressed={area === id} onClick={() => selectArea(id)} type="button">
+              {name}
+            </button>
+          ))}
+        </div>
+      </section>
+      <section className="prepSurface reviewQueue" aria-label="Review queue">
+        <div className="reviewProgress">
+          <p role="status">{remaining.length} to review · {reviewedCount} reviewed</p>
+          <progress aria-label="Review progress" max={Math.max(filtered.length, 1)} value={reviewedCount} />
+          {unsubmittedCount > 0 && <p>{unsubmittedCount} unsubmitted in this selection</p>}
+        </div>
+        <div className="reviewFilters">
           <div className="reviewTypeFilters" role="group" aria-label="Question type">
             {reviewFilters.map(({ id, label }) => (
               <button key={id} type="button" aria-pressed={filter === id} onClick={() => { setFilter(id); setPosition(0) }}>
@@ -147,45 +207,53 @@ export function OpenQuestionReview({
               </button>
             ))}
           </div>
-          <div className="reviewProgress">
-            <p role="status">{remaining.length} to review · {reviewedCount} reviewed</p>
-            <progress aria-label="Review progress" max={Math.max(filtered.length, 1)} value={reviewedCount} />
-            {unsubmittedCount > 0 && <p>{unsubmittedCount} unsubmitted in this selection</p>}
-          </div>
           <label className="reviewShowReviewed">
             <input type="checkbox" checked={showReviewed} onChange={(event) => { setShowReviewed(event.target.checked); setPosition(0) }} />
-            Show reviewed questions
+            Show reviewed
           </label>
-          {item && (
-            <label className="prepSelectLabel">
-              Question
-              <select value={index} onChange={(event) => setPosition(Number(event.target.value))}>
-                {visibleQueue.map((entry, entryIndex) => (
-                  <option key={entry.question.id} value={entryIndex}>
-                    {entryIndex + 1} of {visibleQueue.length} · {entry.question.id} · {statusLabels[entry.status]}
-                  </option>
-                ))}
-              </select>
-            </label>
-          )}
-        </aside>
+        </div>
+      </section>
+      <div className="reviewReader">
         {item ? (
-          <ReviewQuestion
-            key={reviewKey(item)}
-            item={item}
-            isReviewed={reviewed.includes(reviewKey(item))}
-            onToggleReviewed={() => toggleReviewed(item)}
-            recurringConcept={recurringConcept}
-            reading={reading}
-            position={index + 1}
-            total={visibleQueue.length}
-            onPrevious={index > 0 ? () => setPosition(index - 1) : undefined}
-            onNext={index + 1 < visibleQueue.length ? () => setPosition(index + 1) : undefined}
-          />
+          <>
+            <nav className="prepSurface reviewNavigator" aria-label="Review question navigation">
+              <label className="prepSelectLabel">
+                <span>Question</span>
+                <select aria-label="Question" value={index} onChange={(event) => goToQuestion(Number(event.target.value))}>
+                  {[...questionGroups].map(([tagId, group]) => (
+                    <optgroup key={tagId ?? ''} label={tagLabel(tagId)}>
+                      {group.map(({ entry, index }) => (
+                        <option key={entry.question.id} value={index}>
+                          {index + 1} of {visibleQueue.length} · {entry.question.id} · {reviewed.includes(reviewKey(entry)) ? 'Reviewed' : statusLabels[entry.status]}
+                        </option>
+                      ))}
+                    </optgroup>
+                  ))}
+                </select>
+              </label>
+              <div className="prepPagination">
+                <button aria-label="Previous question" className="secondaryAction compact" disabled={index <= 0} onClick={() => goToQuestion(index - 1)} type="button">
+                  <ArrowLeft aria-hidden="true" size={16} /> <span>Previous</span>
+                </button>
+                <button aria-label="Next question" className="secondaryAction compact" disabled={index + 1 >= visibleQueue.length} onClick={() => goToQuestion(index + 1)} type="button">
+                  <span>Next</span> <ArrowRight aria-hidden="true" size={16} />
+                </button>
+              </div>
+            </nav>
+            <ReviewQuestion
+              key={reviewKey(item)}
+              headingRef={questionHeading}
+              item={item}
+              isReviewed={reviewed.includes(reviewKey(item))}
+              onToggleReviewed={() => toggleReviewed(item)}
+              recurringConcept={recurringConcept}
+              reading={reading}
+            />
+          </>
         ) : (
           <div className="prepSurface prepEmpty">
             {filtered.length ? <Check aria-hidden="true" size={24} /> : <ListChecks aria-hidden="true" size={24} />}
-            <p>{filtered.length ? 'You reviewed every question in this selection.' : 'No Open questions match this selection.'}</p>
+            <h3 ref={questionHeading} tabIndex={-1}>{filtered.length ? 'You reviewed every question in this selection.' : 'No Open questions match this selection.'}</h3>
           </div>
         )}
       </div>
@@ -193,20 +261,21 @@ export function OpenQuestionReview({
   )
 }
 
-function ReviewQuestion({ item, isReviewed, onToggleReviewed, recurringConcept, reading, position, total, onPrevious, onNext }: {
+function ReviewQuestion({ headingRef, item, isReviewed, onToggleReviewed, recurringConcept, reading }: {
+  headingRef: Ref<HTMLHeadingElement>
   item: ReviewItem
   isReviewed: boolean
   onToggleReviewed: () => void
   recurringConcept?: string
   reading: { title: string; href: string }[]
-  position: number
-  total: number
-  onPrevious?: () => void
-  onNext?: () => void
 }) {
   const { chapter, question, status, incorrectAttempt, yearCount } = item
-  const [revealed, setRevealed] = useState(false)
+  const [result, setResult] = useState<'correct' | 'incorrect' | 'revealed' | null>(null)
+  const [selectedChoiceIds, setSelectedChoiceIds] = useState<string[]>([])
   const [visibleHintCount, setVisibleHintCount] = useState(0)
+  const explanationHeading = useRef<HTMLHeadingElement>(null)
+  const isMultiAnswer = question.correctChoiceIds.length > 1
+  const revealed = result !== null
   const keyLabels = question.choices
     .filter((choice) => question.correctChoiceIds.includes(choice.id))
     .map((choice) => choice.label)
@@ -214,30 +283,54 @@ function ReviewQuestion({ item, isReviewed, onToggleReviewed, recurringConcept, 
     .filter((choice) => incorrectAttempt?.selectedChoiceIds.includes(choice.id))
     .map((choice) => choice.label)
 
+  useEffect(() => {
+    if (revealed) explanationHeading.current?.focus()
+  }, [revealed])
+
+  function checkAnswer() {
+    const correct = selectedChoiceIds.length === question.correctChoiceIds.length &&
+      question.correctChoiceIds.every((id) => selectedChoiceIds.includes(id))
+    setResult(correct ? 'correct' : 'incorrect')
+  }
+
   return (
     <article className="prepSurface prepQuestion">
       <header className="prepQuestionHeader">
         <div>
           <div className="prepQuestionMeta">Chapter {chapter.number} · {chapter.title}</div>
-          <h3>{question.id}</h3>
+          <h3 ref={headingRef} tabIndex={-1}>{question.id}</h3>
         </div>
         <span className="prepBadge" data-tone={status === 'incorrect' ? 'amber' : status === 'corrected' ? 'green' : 'neutral'}>{statusLabels[status]}</span>
       </header>
-      {recurringConcept && yearCount > 1 && (
-        <p className="reviewConcept"><strong>{recurringConcept}</strong> was tagged in {yearCount} Open exam years in this review bank.</p>
+      {recurringConcept && (
+        <p className="reviewConcept"><strong>{recurringConcept}</strong>{yearCount > 1 && ` · Tagged in ${yearCount} Open exam years`}</p>
       )}
       <MarkdownContent markdown={question.promptMarkdown} />
-      <ul className="prepChoicesReadOnly">
-        {question.choices.map((choice) => (
-          <li className="prepChoice" key={choice.id} data-correct={revealed && question.correctChoiceIds.includes(choice.id)}>
-            <span className="prepChoiceLetter">{choice.label}</span>
-            <MarkdownContent className="prepChoiceText" markdown={choice.markdown} />
-          </li>
-        ))}
-      </ul>
+      <fieldset className="prepChoices" disabled={revealed}>
+        <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
+        {question.choices.map((choice) => {
+          const selected = selectedChoiceIds.includes(choice.id)
+          const correct = revealed && question.correctChoiceIds.includes(choice.id)
+          return (
+            <label className="prepChoice" key={choice.id} data-selected={selected} data-correct={correct} data-incorrect={revealed && selected && !correct}>
+              <input
+                checked={selected}
+                name={question.id}
+                onChange={() => setSelectedChoiceIds((previous) => isMultiAnswer
+                  ? (selected ? previous.filter((id) => id !== choice.id) : [...previous, choice.id])
+                  : [choice.id])}
+                type={isMultiAnswer ? 'checkbox' : 'radio'}
+              />
+              <span className="prepChoiceLetter">{choice.label}</span>
+              <MarkdownContent className="prepChoiceText" markdown={choice.markdown} />
+            </label>
+          )
+        })}
+      </fieldset>
       {revealed ? (
         <section className="prepExplanation reviewExplanation" aria-label="Worked explanation">
-          <h4>Worked explanation</h4>
+          <h4 ref={explanationHeading} tabIndex={-1}>Worked explanation</h4>
+          {result !== 'revealed' && <p className="reviewAnswerFeedback" data-correct={result === 'correct'}>{result === 'correct' ? 'Correct' : 'Incorrect'}</p>}
           <dl className="prepAnswerPair">
             {incorrectAttempt && (
               <div>
@@ -291,20 +384,14 @@ function ReviewQuestion({ item, isReviewed, onToggleReviewed, recurringConcept, 
             </div>
           ))}
           <div className="reviewActions">
+            <button className="primaryAction" disabled={selectedChoiceIds.length === 0} onClick={checkAnswer} type="button">Check answer</button>
             {visibleHintCount < question.hints.length && (
               <button className="secondaryAction" onClick={() => setVisibleHintCount(visibleHintCount + 1)} type="button"><Lightbulb aria-hidden="true" size={16} /> Show hint</button>
             )}
-            <button className="primaryAction" onClick={() => setRevealed(true)} type="button">Show worked explanation</button>
+            <button className="prepTextButton" onClick={() => setResult('revealed')} type="button">Show worked explanation</button>
           </div>
         </>
       )}
-      <nav className="prepQuestionFooter" aria-label="Review question navigation">
-        <span className="prepMuted">{position} of {total}</span>
-        <div className="prepPagination">
-          <button className="secondaryAction compact" disabled={!onPrevious} onClick={onPrevious} type="button"><ArrowLeft aria-hidden="true" size={16} /> Previous</button>
-          <button className="secondaryAction compact" disabled={!onNext} onClick={onNext} type="button">Next <ArrowRight aria-hidden="true" size={16} /></button>
-        </div>
-      </nav>
     </article>
   )
 }

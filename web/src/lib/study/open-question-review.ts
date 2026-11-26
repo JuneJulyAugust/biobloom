@@ -1,9 +1,13 @@
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from './types'
 
-import { studyPartForChapter } from './study-parts'
+import { studyPartForChapter, studyParts } from './study-parts'
 
-export const allFocusAreas = 'Four focus areas'
-export const allChapters = 'All chapters'
+type StudyPartId = typeof studyParts[number]['id']
+const decemberOrder = ['animal-physiology', 'genetics', 'cell-biology', 'plant-physiology'] as const satisfies readonly StudyPartId[]
+
+export const decemberReviewAreas = decemberOrder.flatMap((id) => studyParts.filter((part) => part.id === id))
+export const otherReviewAreas = [...studyParts.filter((part) => !part.focus), { id: 'other', name: 'Other chapters' } as const]
+export type ReviewArea = StudyPartId | 'other'
 
 const reviewPriority = { incorrect: 0, corrected: 1, unsubmitted: 2 } as const
 
@@ -21,10 +25,11 @@ export function openQuestionsForReview(
   chapters: ChapterDetail[],
   attempts: Record<string, QuestionAttempt>,
   newIncorrectAttempts: Record<string, QuestionAttempt>,
-  area: string,
+  area: ReviewArea,
 ): ReviewItem[] {
+  const areaChapters = chapters.filter((chapter) => (studyPartForChapter(chapter.number)?.id ?? 'other') === area)
   const yearsByConcept = new Map<string, Set<number>>()
-  for (const chapter of chapters) {
+  for (const chapter of areaChapters) {
     for (const question of chapter.officialQuestions) {
       const year = Number(question.id.split('-')[0])
       for (const concept of question.conceptIds) {
@@ -36,11 +41,9 @@ export function openQuestionsForReview(
   }
 
   const items: ReviewItem[] = []
-  for (const chapter of chapters) {
-    const part = studyPartForChapter(chapter.number)
-    if (area !== allChapters && !(area === allFocusAreas ? part?.focus : area === part?.name)) continue
-    // Hold unsubmitted plant questions while Cindy finishes this part.
-    const includeUnsubmitted = part?.focus && part.id !== 'plant-physiology'
+  // Hold unsubmitted plant questions while Cindy finishes this part.
+  const includeUnsubmitted = area !== 'plant-physiology' && decemberOrder.some((id) => id === area)
+  for (const chapter of areaChapters) {
 
     for (const question of chapter.officialQuestions) {
       const attempt = attempts[question.id]
@@ -72,8 +75,9 @@ export function openQuestionsForReview(
     }
   }
   return items.sort((a, b) =>
-    reviewPriority[a.status] - reviewPriority[b.status] ||
     b.yearCount - a.yearCount ||
+    (a.recurringConceptId ?? '').localeCompare(b.recurringConceptId ?? '') ||
+    reviewPriority[a.status] - reviewPriority[b.status] ||
     b.attemptNumber - a.attemptNumber ||
     a.question.id.localeCompare(b.question.id),
   )

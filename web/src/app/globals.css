@@ -1,25 +1,30 @@
 @import "katex/dist/katex.min.css";
 
 :root {
-  --accent: #78975a;
-  --accent-strong: #4e6f3a;
-  --accent-soft: #edf5df;
-  --accent-border: #c9dcb2;
-  --amber-soft: #fff2d1;
-  --amber-border: #e9d09a;
-  --background: #faf5e8;
-  --border: #ddd4bc;
-  --border-strong: #c8bd9f;
-  --danger-soft: #fff1ea;
-  --danger-border: #efc9b7;
-  --muted: #77735f;
-  --review-soft: #f4edd8;
-  --review-border: #d8c99f;
-  --review-text: #6f633f;
-  --shadow-soft: 0 14px 38px rgb(55 58 45 / 6%);
-  --surface: #fffdf6;
-  --surface-muted: #f3eedc;
-  --text: #25271f;
+  --accent: #276048;
+  --accent-strong: #173f32;
+  --accent-soft: #e5efe7;
+  --accent-border: #bbd5c3;
+  --amber-soft: #fff0dc;
+  --amber-border: #dcb688;
+  --background: #f1f1e9;
+  --border: #d6d9cf;
+  --border-strong: #aeb8aa;
+  --danger-soft: #fcece7;
+  --danger-border: #e6bdb0;
+  --muted: #56635a;
+  --review-soft: #f2eadb;
+  --review-border: #d2bc98;
+  --review-text: #654c32;
+  --shadow-soft: 0 2px 5px rgb(21 38 28 / 4%);
+  --pine: #142e25;
+  --lime: #dbec9d;
+  --rust: #ad432a;
+  --radius: 4px;
+  --display-font: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --surface: #fffef9;
+  --surface-muted: #edeee6;
+  --text: #182f26;
   --timer-digit-width: 148px;
   --timer-chip-min-width: 242px;
   color: var(--text);
@@ -35,9 +40,7 @@
 
 body {
   margin: 0;
-  background:
-    linear-gradient(180deg, rgb(255 252 244 / 92%), rgb(244 237 218 / 92%)),
-    var(--background);
+  background: var(--background);
 }
 
 button,
@@ -51,6 +54,11 @@ button {
   color: inherit;
 }
 
+:where(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: 2px;
+}
+
 .appShell {
   display: flex;
   flex-direction: column;
@@ -60,14 +68,17 @@ button {
 }
 
 .studentAppShell {
-  --student-layout-width: 1240px;
+  --student-layout-width: 1320px;
+  gap: 22px;
 }
 
 .topBar {
   align-items: center;
+  border-bottom: 1px solid var(--border-strong);
   display: flex;
   gap: 20px;
   justify-content: space-between;
+  padding-bottom: 14px;
 }
 
 @media (min-width: 1460px) {
@@ -98,7 +109,7 @@ button {
 }
 
 .brandMark svg {
-  border-radius: 14px;
+  border-radius: var(--radius);
   flex: 0 0 auto;
   height: 44px;
   width: 44px;
@@ -124,9 +135,10 @@ button {
 }
 
 .brandMark h1 {
-  font-size: 30px;
-  font-weight: 650;
-  letter-spacing: 0;
+  font-family: var(--display-font);
+  font-size: 31px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
   line-height: 1;
 }
 
@@ -180,7 +192,7 @@ button {
 .authPanel {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: 0 8px 30px rgb(35 36 34 / 5%);
   display: flex;
   flex-direction: column;
@@ -226,7 +238,7 @@ button {
 .authInputRow input {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--text);
   min-width: 0;
   padding: 10px 12px;
@@ -269,13 +281,8 @@ button {
 
 .sessionPanel {
   align-items: center;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgb(35 36 34 / 5%);
   display: flex;
   gap: 10px;
-  padding: 4px;
 }
 
 .sessionPanel > span:not(.userAvatar) {
@@ -307,7 +314,7 @@ button {
   align-items: start;
   display: grid;
   gap: 20px;
-  grid-template-columns: 180px minmax(0, 1fr);
+  grid-template-columns: 168px minmax(0, 1fr);
   margin-inline: auto;
   max-width: var(--student-layout-width);
   width: 100%;
@@ -321,7 +328,7 @@ button {
 .questionNavigator {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: var(--shadow-soft);
 }
 
@@ -377,7 +384,7 @@ button {
   appearance: none;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--text);
   min-width: 0;
   overflow: hidden;
@@ -391,7 +398,7 @@ button {
   align-self: stretch;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--accent-strong);
   display: flex;
   flex-direction: column;
@@ -407,7 +414,7 @@ button {
   align-self: stretch;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--muted);
   display: inline-flex;
   gap: 8px;
@@ -469,7 +476,7 @@ button {
 .rangeTab {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   color: var(--muted);
   cursor: pointer;
   padding: 6px 10px;
@@ -492,7 +499,7 @@ button {
   align-items: center;
   background: var(--surface-muted);
   border: 1px solid transparent;
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--muted);
   cursor: pointer;
   display: flex;
@@ -557,23 +564,29 @@ button {
 .emptyPanel {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: var(--shadow-soft);
 }
 
 .chapterDashboard {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-  padding: 28px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  display: grid;
+  gap: 24px;
   width: 100%;
 }
 
 .chapterDashboardHeader {
-  align-items: flex-start;
+  align-content: center;
+  background: linear-gradient(90deg, #102a21 6%, rgb(16 42 33 / 82%) 35%, transparent 75%),
+    url("/images/chapter-fern.jpg") center 43% / cover no-repeat, var(--pine);
+  border-left: 4px solid var(--lime);
+  border-radius: var(--radius);
+  color: var(--surface);
   display: grid;
-  gap: 20px;
-  grid-template-columns: minmax(0, 1fr) auto;
+  min-height: 200px;
+  padding: clamp(20px, 4vw, 48px);
 }
 
 .chapterDashboardHeader h2,
@@ -582,32 +595,32 @@ button {
 }
 
 .chapterDashboardHeader h2 {
-  font-size: 34px;
-  font-weight: 660;
-  letter-spacing: 0;
+  font-family: var(--display-font);
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
 }
 
 .chapterDashboardHeader p:not(.eyebrow) {
-  color: var(--muted);
+  color: #e2ebd8;
   line-height: 1.5;
   margin-top: 8px;
-  max-width: 620px;
 }
 
 .dashboardStats {
-  background: var(--surface-muted);
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: grid;
-  grid-template-columns: repeat(3, minmax(104px, 1fr));
-  min-width: 430px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .dashboardStats div {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  padding: 15px 16px;
+  padding: 16px clamp(9px, 2vw, 24px);
 }
 
 .dashboardStats div + div {
@@ -616,7 +629,9 @@ button {
 
 .dashboardStats strong {
   color: var(--text);
-  font-size: 24px;
+  font-family: var(--display-font);
+  font-size: clamp(18px, 3vw, 30px);
+  font-variant-numeric: tabular-nums;
 }
 
 .dashboardStats span {
@@ -625,20 +640,83 @@ button {
   font-weight: 650;
 }
 
+.chapterSearch {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.chapterSearch label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.chapterSearchField {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  color: var(--muted);
+  display: flex;
+  flex: 1 1 260px;
+  gap: 8px;
+  max-width: 480px;
+  padding-inline: 12px 5px;
+}
+
+.chapterSearchField input {
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  flex: 1;
+  min-height: 44px;
+  min-width: 0;
+}
+
+.chapterSearchField input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.chapterSearchField button {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 36px;
+  min-width: 36px;
+}
+
+.chapterSearchResults {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.chapterSearchResults > p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+  padding: 12px 16px;
+}
+
 .chapterPartSection {
   display: grid;
   gap: 8px;
 }
 
 .chapterPartSection > h3 {
-  color: var(--muted);
-  font-size: 14px;
-  margin: 0 0 3px;
+  font-family: var(--display-font);
+  font-size: 24px;
+  margin: 0 0 5px;
 }
 
 .chapterPart {
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   min-width: 0;
 }
 
@@ -646,25 +724,42 @@ button {
   align-items: center;
   background: transparent;
   border: 0;
-  border-radius: 9px;
+  border-radius: var(--radius);
   color: var(--text);
   cursor: pointer;
   display: grid;
   font: inherit;
-  gap: 8px 12px;
-  grid-template-columns: 20px minmax(0, 1fr);
-  padding: 13px 16px;
+  gap: 4px 16px;
+  grid-template-columns: minmax(0, 1fr) minmax(116px, 155px) 20px;
+  padding: 14px 16px;
   text-align: left;
   width: 100%;
 }
 
 .chapterPartToggle:hover,
 .chapterPartToggle[aria-expanded="true"] {
-  background: var(--surface-muted);
+  background: var(--accent-soft);
 }
 
 .chapterPartToggle[aria-expanded="true"] svg {
   transform: rotate(90deg);
+}
+
+.chapterPartToggle > svg,
+.chapterPartProgress {
+  grid-row: 1 / span 2;
+}
+
+.chapterPartToggle > svg {
+  grid-column: 3;
+}
+
+.chapterPartProgress {
+  color: var(--muted);
+  display: grid;
+  font-size: 12px;
+  gap: 5px;
+  grid-column: 2;
 }
 
 .chapterPartName {
@@ -678,7 +773,7 @@ button {
   flex-wrap: wrap;
   font-size: 13px;
   gap: 4px 16px;
-  grid-column: 2;
+  grid-column: 1;
 }
 
 .chapterDashboardTableWrap {
@@ -743,15 +838,15 @@ button {
 }
 
 .dashboardProgressTrack {
-  background: #e8e0c9;
-  border-radius: 999px;
-  height: 8px;
+  background: #e0e5dc;
+  border-radius: var(--radius);
+  height: 5px;
   overflow: hidden;
   width: 100%;
 }
 
 .dashboardProgressTrack span {
-  background: linear-gradient(90deg, var(--accent), #9fb87a);
+  background: var(--accent);
   border-radius: inherit;
   display: block;
   height: 100%;
@@ -880,7 +975,7 @@ button {
 
 .studyGuideDocumentNav {
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   display: flex;
   flex-direction: column;
   max-height: calc(100vh - 250px);
@@ -1022,7 +1117,7 @@ button {
 .summaryMeta span {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 6px 9px;
 }
 
@@ -1053,7 +1148,7 @@ button {
 
 .statusPill {
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   display: inline-flex;
   font-size: 12px;
   font-weight: 650;
@@ -1137,7 +1232,7 @@ button {
   align-self: start;
   background: rgb(243 238 220 / 72%);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1149,7 +1244,7 @@ button {
 }
 
 .typeBadge {
-  border-radius: 999px;
+  border-radius: var(--radius);
   display: inline-flex;
   font-size: 12px;
   font-weight: 650;
@@ -1170,7 +1265,7 @@ button {
 .attemptRule {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--muted);
   padding: 10px 12px;
 }
@@ -1218,7 +1313,7 @@ button {
   align-items: center;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   color: var(--muted);
   display: inline-flex;
   gap: 6px;
@@ -1244,7 +1339,7 @@ button {
   align-items: flex-start;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 11px;
+  border-radius: var(--radius);
   cursor: pointer;
   display: flex;
   gap: 10px;
@@ -1310,7 +1405,7 @@ button {
 .markdownContent img,
 .choiceMarkdown img {
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: var(--radius);
   display: block;
   height: auto;
   margin-top: 10px;
@@ -1357,7 +1452,7 @@ button {
 .primaryAction,
 .secondaryAction {
   align-items: center;
-  border-radius: 10px;
+  border-radius: var(--radius);
   cursor: pointer;
   display: inline-flex;
   gap: 8px;
@@ -1365,10 +1460,15 @@ button {
   padding: 10px 14px;
 }
 
+.secondaryAction:not(:disabled):hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
 .primaryAction {
   background: var(--accent);
   border: 1px solid var(--accent);
-  color: #fffdf4;
+  color: #fffef9;
 }
 
 .primaryAction:hover {
@@ -1408,7 +1508,7 @@ button {
 .hintBox {
   background: var(--accent-soft);
   border-left: 3px solid var(--accent);
-  border-radius: 10px;
+  border-radius: var(--radius);
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -1417,7 +1517,7 @@ button {
 
 .feedback,
 .feedbackBanner {
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 16px;
 }
 
@@ -1487,7 +1587,7 @@ button {
 .correctAnswerPanel {
   background: var(--surface-muted);
   border: 1px solid var(--accent-border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 12px;
 }
 
@@ -1514,7 +1614,7 @@ button {
 .analysisTab {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   color: var(--muted);
   cursor: pointer;
   padding: 7px 10px;
@@ -1530,7 +1630,7 @@ button {
 .analysisSection {
   background: rgb(255 253 244 / 72%);
   border: 1px solid var(--accent-border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 16px;
 }
 
@@ -1614,7 +1714,7 @@ button {
 .adminSummaryGrid {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
 }
 
 .adminSummary {
@@ -1660,7 +1760,7 @@ button {
 .adminActionCard {
   background: rgb(255 253 246 / 72%);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1688,7 +1788,7 @@ button {
   align-items: center;
   background: var(--danger-soft);
   border: 1px solid var(--danger-border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: flex;
   gap: 16px;
   justify-content: space-between;
@@ -1706,7 +1806,7 @@ button {
   align-items: center;
   background: var(--danger-soft);
   border: 1px solid var(--danger-border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: #8c3d20;
   cursor: pointer;
   display: inline-flex;
@@ -1828,7 +1928,7 @@ button {
 .activityList span {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   color: var(--muted);
   padding: 9px 10px;
 }
@@ -1836,7 +1936,7 @@ button {
 .tagList span {
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   color: var(--muted);
   padding: 8px 10px;
 }
@@ -1872,28 +1972,6 @@ button {
 
   .focusedStudyControls {
     grid-template-columns: 1fr;
-  }
-
-  .chapterDashboard {
-    padding: 20px;
-  }
-
-  .chapterDashboardHeader,
-  .dashboardStats {
-    grid-template-columns: 1fr;
-  }
-
-  .chapterDashboardHeader h2 {
-    font-size: 28px;
-  }
-
-  .dashboardStats {
-    min-width: 0;
-  }
-
-  .dashboardStats div + div {
-    border-left: 0;
-    border-top: 1px solid var(--border);
   }
 
   .questionWorkspace {
@@ -1971,9 +2049,9 @@ button {
 }
 
 .studyAreaNav {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  background: var(--pine);
+  border: 1px solid var(--pine);
+  border-radius: var(--radius);
   display: grid;
   gap: 4px;
   padding: 6px;
@@ -1985,8 +2063,8 @@ button {
   align-items: center;
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 9px;
-  color: var(--muted);
+  border-radius: var(--radius);
+  color: #dbe8dc;
   cursor: pointer;
   display: flex;
   font-size: 14px;
@@ -2002,14 +2080,18 @@ button {
 }
 
 .studyAreaNav button:hover {
-  background: var(--surface-muted);
-  color: var(--text);
+  background: #244238;
+  color: var(--surface);
 }
 
 .studyAreaNav button[aria-current="page"] {
-  background: var(--accent-soft);
-  border-color: var(--accent-border);
-  color: var(--accent-strong);
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--pine);
+}
+
+.studyAreaNav button:focus-visible {
+  outline-color: var(--surface);
 }
 
 @media (max-width: 1020px) {
@@ -2056,23 +2138,26 @@ button {
 .mockPaperCard {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius);
   min-width: 0;
 }
 
 .prepHero {
   align-items: center;
-  background: linear-gradient(110deg, var(--accent-soft), var(--surface));
-  border-color: var(--accent-border);
+  background: var(--pine);
+  border-color: var(--pine);
+  border-left: 4px solid var(--lime);
+  color: var(--surface);
   display: flex;
   gap: 14px;
   justify-content: space-between;
-  padding: 22px 24px;
+  padding: 24px 26px;
 }
 
 .prepHero h2,
 .mockIntro h2 {
-  color: var(--text);
+  font-family: var(--display-font);
+  font-weight: 600;
   font-size: clamp(24px, 4vw, 36px);
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -2080,17 +2165,41 @@ button {
 }
 
 .prepHero p {
-  color: #535e48;
+  color: #e1e9df;
   line-height: 1.45;
   margin: 8px 0 0;
   max-width: 65ch;
+}
+
+.prepHeroArtwork {
+  background: linear-gradient(90deg, var(--pine) 5%, rgb(20 46 37 / 94%) 33%, rgb(20 46 37 / 70%) 56%, transparent 90%),
+    var(--hero-art) center / cover no-repeat, var(--pine);
+  min-height: clamp(142px, 15vw, 184px);
+  padding-inline: clamp(18px, 4vw, 48px);
+}
+
+.prepHeroArtwork > div {
+  max-width: 65%;
+}
+
+.prepHeroArtwork h2 {
+  font-size: clamp(31px, 5vw, 49px);
+}
+
+.reviewHero {
+  --hero-art: url("/images/review-moss.jpg");
+}
+
+.mockLibraryHero {
+  --hero-art: url("/images/mock-ginkgo.jpg");
+  border-left-color: #edcf70;
 }
 
 .prepIcon {
   align-items: center;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
-  border-radius: 14px;
+  border-radius: var(--radius);
   color: var(--accent-strong);
   display: inline-flex;
   flex-shrink: 0;
@@ -2116,7 +2225,8 @@ button {
 
 .prepRail h3,
 .mockShelf h3 {
-  font-size: 17px;
+  font-family: var(--display-font);
+  font-size: 22px;
   letter-spacing: -0.015em;
   margin: 0;
 }
@@ -2136,6 +2246,7 @@ button {
 }
 
 .prepQuestionHeader h3 {
+  scroll-margin-top: 24px;
   font-size: clamp(20px, 3vw, 26px);
   line-height: 1.2;
   margin: 0;
@@ -2152,7 +2263,7 @@ button {
   align-items: center;
   background: var(--surface-muted);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius);
   color: #655d49;
   display: inline-flex;
   flex-shrink: 0;
@@ -2179,7 +2290,7 @@ button {
 .prepNotice {
   border-style: solid;
   border-width: 1px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   font-size: 14px;
   margin: 0;
   padding: 9px 12px;
@@ -2209,7 +2320,7 @@ button {
 }
 
 .prepChoicesReadOnly,
-.mockChoices {
+.prepChoices {
   border: 0;
   display: grid;
   gap: 7px;
@@ -2219,7 +2330,7 @@ button {
   padding: 0;
 }
 
-.mockChoices legend {
+.prepChoices legend {
   color: var(--muted);
   font-size: 13px;
   font-weight: 650;
@@ -2231,7 +2342,7 @@ button {
   align-items: start;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   display: flex;
   gap: 10px;
   min-height: 42px;
@@ -2239,11 +2350,11 @@ button {
   padding: 9px 11px;
 }
 
-label.prepChoice {
+label.prepChoice:has(input:enabled) {
   cursor: pointer;
 }
 
-label.prepChoice:hover {
+label.prepChoice:has(input:enabled):hover {
   border-color: var(--accent);
 }
 
@@ -2251,6 +2362,11 @@ label.prepChoice:hover {
 .prepChoice[data-correct="true"] {
   background: var(--accent-soft);
   border-color: var(--accent);
+}
+
+.prepChoice[data-incorrect="true"] {
+  background: var(--review-soft);
+  border-color: var(--review-border);
 }
 
 .prepChoice input {
@@ -2263,7 +2379,7 @@ label.prepChoice:hover {
 
 .prepChoiceLetter {
   background: var(--surface-muted);
-  border-radius: 6px;
+  border-radius: var(--radius);
   color: var(--accent-strong);
   flex-shrink: 0;
   font-size: 12px;
@@ -2300,7 +2416,7 @@ label.prepChoice:hover {
 .prepExplanation {
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: grid;
   gap: 12px;
   min-width: 0;
@@ -2337,7 +2453,7 @@ label.prepChoice:hover {
 
 .prepAnswerPair div {
   background: var(--surface);
-  border-radius: 8px;
+  border-radius: var(--radius);
   flex: 1 1 125px;
   padding: 8px 10px;
 }
@@ -2362,10 +2478,11 @@ label.prepChoice:hover {
   min-width: 0;
 }
 
-.prepSelectLabel select {
+.prepSelectLabel select,
+.reviewAreasHeader select {
   background: var(--surface);
   border: 1px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius: var(--radius);
   color: var(--text);
   cursor: pointer;
   min-width: 0;
@@ -2373,9 +2490,138 @@ label.prepChoice:hover {
   width: 100%;
 }
 
+.reviewAreas {
+  display: grid;
+  gap: 10px;
+  padding: 14px 18px;
+}
+
+.reviewAreasHeader {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.reviewAreasHeader h3 {
+  font-family: var(--display-font);
+  font-size: 21px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.reviewAreasHeader select {
+  font-size: 13px;
+  min-height: 40px;
+  width: 132px;
+}
+
+.reviewFocusAreas {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.reviewFocusAreas button {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  color: var(--accent-strong);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.reviewFocusAreas button:hover {
+  border-color: var(--accent-strong);
+}
+
+.reviewFocusAreas button[aria-pressed="true"] {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: var(--surface);
+}
+
+.reviewQueue {
+  align-items: center;
+  display: grid;
+  gap: 14px 22px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 14px 18px;
+}
+
+.reviewFilters {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.reviewFilters .reviewShowReviewed {
+  min-height: 40px;
+}
+
+.reviewReader {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.reviewNavigator {
+  align-items: center;
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 8px 12px;
+  position: sticky;
+  top: 6px;
+  z-index: 2;
+}
+
+.reviewNavigator .prepSelectLabel {
+  align-items: center;
+  flex: 0 1 330px;
+  gap: 9px;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.reviewNavigator .prepPagination {
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+.reviewNavigator :is(select, button) {
+  min-height: 42px;
+}
+
+.reviewReader > .prepQuestion {
+  padding-inline: clamp(16px, 4vw, 46px);
+}
+
+.reviewReader .prepQuestionHeader {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+}
+
+.reviewReader :is(.prepQuestionHeader h3, .prepEmpty h3, .reviewExplanation h4) {
+  scroll-margin-top: 88px;
+}
+
+.reviewReader .prepQuestion > .markdownContent,
+.reviewReader .prepChoiceText {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
 .reviewTypeFilters {
   background: var(--surface-muted);
-  border-radius: 9px;
+  border-radius: var(--radius);
   display: flex;
   gap: 3px;
   padding: 3px;
@@ -2384,7 +2630,7 @@ label.prepChoice:hover {
 .reviewTypeFilters button {
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 7px;
+  border-radius: var(--radius);
   color: var(--text);
   cursor: pointer;
   flex: 1;
@@ -2394,8 +2640,9 @@ label.prepChoice:hover {
 }
 
 .reviewTypeFilters button[aria-pressed="true"] {
-  background: var(--surface);
-  border-color: var(--border);
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
   font-weight: 700;
 }
 
@@ -2437,12 +2684,30 @@ label.prepChoice:hover {
 .reviewConcept,
 .reviewHint {
   background: var(--surface-muted);
-  border-radius: 8px;
+  border-radius: var(--radius);
   color: #655d49;
   font-size: 13px;
   line-height: 1.5;
   margin: 0;
   padding: 8px 11px;
+}
+
+.reviewConcept {
+  border-left: 3px solid var(--accent-border);
+}
+
+.reviewExplanation {
+  border-top: 3px solid var(--accent);
+}
+
+.reviewAnswerFeedback {
+  color: var(--accent-strong);
+  font-weight: 700;
+  margin: 0;
+}
+
+.reviewAnswerFeedback[data-correct="false"] {
+  color: var(--review-text);
 }
 
 .reviewHint h4 {
@@ -2491,34 +2756,51 @@ label.prepChoice:hover {
   gap: 9px;
 }
 
-.mockPaperGrid {
-  display: grid;
-  gap: 10px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 176px), 1fr));
+.mockPaperList {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
 }
 
 .mockPaperCard {
-  align-content: start;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  padding: 12px 14px;
+  align-items: center;
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  gap: 10px 20px;
+  grid-template-columns: 90px minmax(0, 1fr) minmax(116px, auto) minmax(140px, auto);
+  padding: 13px 18px;
 }
 
 .mockPaperCard[data-unavailable="true"] {
   background: var(--surface-muted);
 }
 
-.mockPaperCard header {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  justify-content: space-between;
+.mockPaperCard + .mockPaperCard {
+  border-top: 1px solid var(--border);
+}
+
+.mockPaperCard:focus-within,
+.mockPaperCard:hover {
+  background: var(--accent-soft);
+}
+
+.mockPaperCard > .prepBadge {
+  justify-self: start;
+}
+
+.mockPaperCard .secondaryAction {
+  min-height: 42px;
+}
+
+.mockPaperDetails {
+  display: grid;
+  gap: 3px;
 }
 
 .mockPaperCard h4 {
-  font-size: 25px;
+  font-family: var(--display-font);
+  font-size: 29px;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.03em;
   margin: 0;
@@ -2533,7 +2815,6 @@ label.prepChoice:hover {
 .mockPaperCard button,
 .mockUnavailable {
   justify-content: space-between;
-  margin-top: auto;
 }
 
 .mockCardScore {
@@ -2545,7 +2826,7 @@ label.prepChoice:hover {
 .mockUnavailable {
   align-items: center;
   border: 1px dashed var(--border-strong);
-  border-radius: 9px;
+  border-radius: var(--radius);
   color: #655d49;
   display: flex;
   font-size: 12px;
@@ -2573,7 +2854,7 @@ label.prepChoice:hover {
 .prepFacts span {
   align-items: center;
   background: var(--accent-soft);
-  border-radius: 9px;
+  border-radius: var(--radius);
   color: var(--accent-strong);
   display: flex;
   font-size: 14px;
@@ -2596,13 +2877,17 @@ label.prepChoice:hover {
   z-index: 3;
 }
 
+.mockSplit {
+  grid-template-columns: minmax(0, 1fr) minmax(204px, 240px);
+}
+
 .mockSplit > .prepQuestion {
-  grid-column: 2;
+  grid-column: 1;
   grid-row: 1;
 }
 
 .mockSplit > .prepRail {
-  grid-column: 1;
+  grid-column: 2;
   grid-row: 1;
 }
 
@@ -2618,7 +2903,7 @@ label.prepChoice:hover {
   align-items: center;
   background: var(--surface);
   border: 1px solid var(--accent-border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   color: var(--accent-strong);
   display: flex;
   flex-shrink: 0;
@@ -2658,7 +2943,7 @@ label.prepChoice:hover {
   align-items: center;
   background: var(--surface);
   border: 1px solid var(--border-strong);
-  border-radius: 7px;
+  border-radius: var(--radius);
   cursor: pointer;
   display: flex;
   font-size: 13px;
@@ -2709,7 +2994,7 @@ label.prepChoice:hover {
 
 .mockLegend i {
   border: 1px solid var(--border-strong);
-  border-radius: 3px;
+  border-radius: var(--radius);
   height: 10px;
   width: 10px;
 }
@@ -2733,13 +3018,14 @@ label.prepChoice:hover {
 }
 
 .mockScore {
-  color: var(--accent-strong);
+  color: #e1e9df;
   flex-shrink: 0;
   font-size: 14px;
   font-weight: 700;
 }
 
 .mockScore strong {
+  color: var(--lime);
   font-size: clamp(30px, 6vw, 52px);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.05em;
@@ -2750,7 +3036,11 @@ label.prepChoice:hover {
   display: none;
 }
 
-@media (max-width: 740px) {
+@media (max-width: 800px) {
+  .reviewFocusAreas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .prepSplit {
     grid-template-columns: 1fr;
   }
@@ -2781,16 +3071,118 @@ label.prepChoice:hover {
   }
 }
 
+@media (max-width: 640px) {
+  .prepHeroArtwork {
+    background-position: center, 64% center;
+  }
+
+  .prepHeroArtwork > div {
+    max-width: 76%;
+  }
+
+  .reviewAreas,
+  .reviewQueue {
+    padding: 12px;
+  }
+
+  .reviewQueue {
+    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reviewFilters {
+    align-items: center;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .reviewNavigator {
+    padding-inline: 8px;
+  }
+
+  .topBar {
+    align-items: center;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .topBar .sessionPrefix {
+    display: none;
+  }
+
+  .sessionName {
+    max-width: 85px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .chapterDashboard {
+    gap: 18px;
+  }
+
+  .chapterDashboardHeader {
+    background-position: center, 69% 43%;
+    min-height: 154px;
+  }
+
+  .chapterPartToggle {
+    grid-template-columns: minmax(0, 1fr) 20px;
+  }
+
+  .chapterPartProgress {
+    grid-column: 1;
+    grid-row: auto;
+    max-width: 190px;
+  }
+
+  .chapterPartToggle > svg {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .mockPaperCard {
+    column-gap: 12px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 12px;
+  }
+
+  .mockPaperCard > .prepBadge {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .mockPaperCard > :is(button, .mockUnavailable) {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+}
+
 @media (max-width: 480px) {
+  .reviewNavigator button span {
+    display: none;
+  }
+
+  .reviewNavigator button {
+    min-width: 42px;
+    padding-inline: 8px;
+  }
+
+  .reviewNavigator .prepSelectLabel {
+    gap: 6px;
+  }
+
+  .topBar .sessionName {
+    display: none;
+  }
+
   .prepHero,
   .prepQuestion {
     padding: 14px;
   }
-
-  .prepHero .prepIcon {
-    display: none;
-  }
-
 
   .prepQuestionHeader {
     flex-wrap: wrap;
@@ -2802,6 +3194,38 @@ label.prepChoice:hover {
   }
 
   .mockTimer svg {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .studentAppShell .topBar .brandMark {
+    gap: 7px;
+  }
+
+  .studentAppShell .topBar .brandMark svg {
+    height: 34px;
+    width: 34px;
+  }
+
+  .studentAppShell .topBar .brandMark h1 {
+    font-size: 25px;
+  }
+
+  .studentAppShell .topBar .sessionPanel button {
+    white-space: nowrap;
+  }
+
+  .reviewTypeFilters button {
+    font-size: 11px;
+    padding-inline: 2px;
+  }
+
+  .reviewNavigator .prepSelectLabel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reviewNavigator .prepSelectLabel span {
     display: none;
   }
 }

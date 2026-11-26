@@ -5,7 +5,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { StudentStudyWorkspace } from '@/components/student-study-workspace'
 import { ch05AuthoredQuestions } from '@/lib/study/generated-question-fixtures'
 import { mockChapters, mockParentProgress } from '@/lib/study/mock-data'
-import { allChapters, allFocusAreas, openQuestionsForReview } from '@/lib/study/open-question-review'
+import { openQuestionsForReview } from '@/lib/study/open-question-review'
 import { hydrateStaticStudyAppDataWithAttempts } from '@/lib/study/postgres-study-data'
 
 const conceptId = 'ch05/protein-structure-levels'
@@ -54,13 +54,11 @@ describe('Open question review', () => {
       },
     }
 
-    for (const area of [allFocusAreas, allChapters, 'Plant anatomy and physiology']) {
-      const queue = openQuestionsForReview(chapters, attempts, {}, area)
-      expect(queue.map(({ question }) => question.id)).toEqual([missed.id])
-    }
+    const queue = openQuestionsForReview(chapters, attempts, {}, 'plant-physiology')
+    expect(queue.map(({ question }) => question.id)).toEqual([missed.id])
   })
 
-  it('queues misses before unsubmitted focus questions and saves review completion in the browser', async () => {
+  it('keeps separate area queues, groups by tag, and saves review completion in the browser', async () => {
     const storage = new Map<string, string>()
     vi.stubGlobal('localStorage', {
       getItem: (key: string) => storage.get(key) ?? null,
@@ -78,7 +76,7 @@ describe('Open question review', () => {
           officialQuestion('2020-Q01'),
           officialQuestion('2021-Q01'),
           officialQuestion('2022-Q01'),
-          officialQuestion('2024-Q01'),
+          { ...officialQuestion('2024-Q01'), correctChoiceIds: ['a', 'c'] },
         ],
       }, {
         ...mockChapters[0],
@@ -107,22 +105,37 @@ describe('Open question review', () => {
 
     const { unmount } = render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
     await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
+    const focusAreas = within(screen.getByRole('group', { name: 'Focus areas' })).getAllByRole('button')
+    expect(focusAreas.map((button) => button.textContent)).toEqual([
+      'Animal anatomy and physiology', 'Genetics', 'Cell biology', 'Plant anatomy and physiology',
+    ])
+    expect(focusAreas[0]).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('status')).toHaveTextContent('0 to review')
+    await user.click(focusAreas[2])
     expect(screen.getByRole('status')).toHaveTextContent('5 to review')
     expect(screen.getByText('1 unsubmitted in this selection')).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: '2017-Q01' })).toBeInTheDocument()
-    expect(screen.getByText(/tagged in 6 Open exam years/)).toBeInTheDocument()
+    expect(screen.getByText(/tagged in 6 Open exam years/i)).toBeInTheDocument()
 
     const questionPicker = screen.getByRole('combobox', { name: 'Question' })
-    expect(within(questionPicker).getByRole('option', { name: /2022-Q01/ })).toBeInTheDocument()
-    expect(within(questionPicker).getAllByRole('option').at(-1)).toHaveTextContent('2024-Q01 · Unsubmitted')
+    const proteinGroup = within(questionPicker).getByRole('group', { name: 'Protein Structure Levels' })
+    expect(within(proteinGroup).getAllByRole('option').map((option) => (option as HTMLOptionElement).label.split(' · ')[1])).toEqual([
+      '2017-Q01', '2022-Q01', '2019-Q02', '2024-Q01',
+    ])
+    expect(within(questionPicker).getByRole('group', { name: 'Lipids' })).toHaveTextContent('2016-Q01')
     await user.selectOptions(questionPicker, within(questionPicker).getByRole('option', { name: /2019-Q02/ }))
     expect(screen.getByText('Corrected after a miss')).toBeInTheDocument()
     expect(screen.queryByText('Answer key')).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Check answer' })).toBeDisabled()
     await user.click(screen.getByRole('button', { name: 'Show hint' }))
     expect(screen.queryByText('Answer key')).not.toBeInTheDocument()
 
-    await user.click(screen.getByRole('button', { name: 'Show worked explanation' }))
+    const wrongChoice = screen.getByRole('radio', { name: /Secondary structure/ })
+    await user.click(wrongChoice)
+    expect(wrongChoice).toBeChecked()
+    await user.click(screen.getByRole('button', { name: 'Check answer' }))
     const explanation = within(screen.getByRole('region', { name: 'Worked explanation' }))
+    expect(explanation.getByText('Incorrect')).toBeInTheDocument()
     expect(explanation.getByText('Last incorrect answer').nextElementSibling).toHaveTextContent('B')
     expect(explanation.getByRole('link', { name: 'Protein Structure Levels' })).toHaveAttribute(
       'href', '/?chapter=ch05&guide=ch05%2Fprotein-structure-levels',
@@ -135,16 +148,24 @@ describe('Open question review', () => {
     await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
     expect(screen.getByRole('status')).toHaveTextContent('4 to review · 1 reviewed')
 
-    await user.selectOptions(screen.getByRole('combobox', { name: 'Review area' }), 'All chapters')
-    const allQuestions = within(screen.getByRole('combobox', { name: 'Question' }))
-    expect(allQuestions.getByRole('option', { name: /2024-Q03/ })).toBeInTheDocument()
-    expect(allQuestions.queryByRole('option', { name: /2024-Q02/ })).not.toBeInTheDocument()
-    await user.selectOptions(screen.getByRole('combobox', { name: 'Question' }), allQuestions.getByRole('option', { name: /2024-Q01/ }))
-    await user.click(screen.getByRole('button', { name: 'Show worked explanation' }))
+    const otherAreas = screen.getByRole('combobox', { name: 'Other review areas' })
+    expect(within(otherAreas).getAllByRole('option').filter((option) => !(option as HTMLOptionElement).disabled)).toHaveLength(4)
+    await user.selectOptions(otherAreas, 'ecology')
+    const ecologyQuestions = within(screen.getByRole('combobox', { name: 'Question' }))
+    expect(ecologyQuestions.getAllByRole('option')).toHaveLength(1)
+    expect(ecologyQuestions.getByRole('option', { name: /2024-Q03/ })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Cell biology' }))
+    const cellQuestions = screen.getByRole('combobox', { name: 'Question' })
+    await user.selectOptions(cellQuestions, within(cellQuestions).getByRole('option', { name: /2024-Q01/ }))
+    await user.click(screen.getByRole('checkbox', { name: /Tertiary structure/ }))
+    await user.click(screen.getByRole('checkbox', { name: /Primary structure is the amino acid sequence/ }))
+    await user.click(screen.getByRole('button', { name: 'Check answer' }))
     const unsubmittedExplanation = within(screen.getByRole('region', { name: 'Worked explanation' }))
+    expect(unsubmittedExplanation.getByText('Correct')).toBeInTheDocument()
     expect(unsubmittedExplanation.queryByText('Last incorrect answer')).not.toBeInTheDocument()
     expect(unsubmittedExplanation.getByText('Answer key')).toBeInTheDocument()
     await user.click(unsubmittedExplanation.getByRole('button', { name: 'Mark reviewed' }))
-    expect(screen.getByRole('status')).toHaveTextContent('4 to review · 2 reviewed')
+    expect(screen.getByRole('status')).toHaveTextContent('3 to review · 2 reviewed')
   })
 })

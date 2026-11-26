@@ -8,9 +8,11 @@ import {
   ListChecks,
   Lightbulb,
   RotateCcw,
+  Search,
+  X,
 } from 'lucide-react'
 import { useRouter } from 'next/navigation'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
 import { OpenMockWorkspace } from '@/components/open-mock-workspace'
@@ -478,6 +480,7 @@ export function StudentStudyWorkspace({
     },
   )
   const [mockYear, setMockYear] = useState(initialMockYear ? Number(initialMockYear) : null)
+  const [chapterSearch, setChapterSearch] = useState('')
   const [expandedPart, setExpandedPart] = useState<string | null>(() => {
     const partIds = new Set(chapters.map((chapter) => (studyPartForChapter(chapter.number) ?? otherStudyPart).id))
     if (partIds.size === 1) return [...partIds][0]!
@@ -680,6 +683,8 @@ export function StudentStudyWorkspace({
             attemptsByQuestionId={attemptsByQuestionId}
             chapters={chapters}
             expandedPart={expandedPart}
+            search={chapterSearch}
+            onSearchChange={setChapterSearch}
             onTogglePart={(partId) => setExpandedPart(expandedPart === partId ? null : partId)}
             onOpenStudyGuide={showStudyGuide}
             onSelectChapter={selectChapter}
@@ -983,6 +988,8 @@ type ChapterDashboardProps = ChapterDashboardActions & {
   attemptsByQuestionId: Record<string, QuestionAttempt>
   chapters: ChapterDetail[]
   expandedPart: string | null
+  search: string
+  onSearchChange: (search: string) => void
   onTogglePart: (partId: string) => void
 }
 
@@ -990,9 +997,14 @@ function ChapterDashboard({
   attemptsByQuestionId,
   chapters,
   expandedPart,
+  search,
+  onSearchChange,
   onTogglePart,
   ...actions
 }: ChapterDashboardProps) {
+  const searchInput = useRef<HTMLInputElement>(null)
+  const query = search.trim().toLowerCase()
+  const chapterNumber = query.match(/^(?:chapter\s+)?(\d+)$/)?.[1]
   const chapterMetrics = chapters.map((chapter) => ({
     chapter,
     metrics: chapterDashboardMetrics(chapter, attemptsByQuestionId),
@@ -1020,33 +1032,49 @@ function ChapterDashboard({
       metrics.submittedCount === metrics.totalCount &&
       metrics.reviewableWrongCount > 0,
   ).length
+  const matchingChapters = query ? chapterMetrics.filter(({ chapter }) => chapterNumber
+    ? chapter.number === Number(chapterNumber)
+    : chapter.title.toLowerCase().includes(query),
+  ) : []
 
   return (
     <section className="chapterDashboard" aria-label="Chapter dashboard">
-      <div className="chapterDashboardHeader">
+      <header className="chapterDashboardHeader">
+        <h2>All chapters</h2>
+        <p>Campbell Biology, 12th edition</p>
+      </header>
+      <div className="dashboardStats" aria-label="Overall student progress">
         <div>
-          <h2>All chapters</h2>
-          <p>Campbell Biology, 12th edition</p>
+          <strong>{submittedQuestions} / {totalQuestions}</strong>
+          <span>submitted</span>
         </div>
-        <div className="dashboardStats" aria-label="Overall student progress">
-          <div>
-            <strong>
-              {submittedQuestions} / {totalQuestions}
-            </strong>
-            <span>submitted</span>
-          </div>
-          <div>
-            <strong>{correctQuestions}</strong>
-            <span>correct</span>
-          </div>
-          <div>
-            <strong>{reviewReadyCount}</strong>
-            <span>chapters ready to review</span>
-          </div>
+        <div>
+          <strong>{correctQuestions}</strong>
+          <span>correct</span>
+        </div>
+        <div>
+          <strong>{reviewReadyCount}</strong>
+          <span>chapters ready to review</span>
         </div>
       </div>
-
-      {[{ title: 'Focus areas', focus: true }, { title: 'Additional parts', focus: false }].map(({ title, focus }) => {
+      <div className="chapterSearch">
+        <label htmlFor="chapter-search">Find a chapter</label>
+        <div className="chapterSearchField">
+          <Search aria-hidden="true" size={18} />
+          <input id="chapter-search" ref={searchInput} placeholder="Chapter number or title" type="search" value={search} onChange={(event) => onSearchChange(event.target.value)} />
+          {search && (
+            <button aria-label="Clear chapter search" type="button" onClick={() => { onSearchChange(''); searchInput.current?.focus() }}>
+              <X aria-hidden="true" size={18} />
+            </button>
+          )}
+        </div>
+      </div>
+      {query ? (
+        <section className="chapterSearchResults" aria-label="Chapter search results">
+          <p role="status">{matchingChapters.length ? `${matchingChapters.length} ${matchingChapters.length === 1 ? 'chapter' : 'chapters'} found` : 'No chapters match your search.'}</p>
+          {matchingChapters.length > 0 && <ChapterPartTable entries={matchingChapters} {...actions} />}
+        </section>
+      ) : [{ title: 'Focus areas', focus: true }, { title: 'Additional parts', focus: false }].map(({ title, focus }) => {
         const sectionParts = parts.filter((part) => part.focus === focus)
         if (!sectionParts.length) return null
 
@@ -1064,20 +1092,23 @@ function ChapterDashboard({
                 <div className="chapterPart" key={part.id}>
                   <button
                     aria-controls={panelId}
-                    aria-describedby={descriptionId}
+                    aria-describedby={`${descriptionId} ${panelId}-progress`}
                     aria-expanded={expanded}
                     aria-label={part.name}
                     className="chapterPartToggle"
                     onClick={() => onTogglePart(part.id)}
                     type="button"
                   >
-                    <ChevronRight aria-hidden="true" size={20} />
                     <span className="chapterPartName">{part.name}</span>
                     <span className="chapterPartDescription" id={descriptionId}>
                       {part.textbook && <span>{part.textbook}</span>}
                       <span>{part.entries.length} {part.entries.length === 1 ? 'chapter' : 'chapters'}</span>
-                      <span>{submitted} / {total} submitted</span>
                     </span>
+                    <span className="chapterPartProgress">
+                      <span id={`${panelId}-progress`}>{submitted} / {total} submitted</span>
+                      <span className="dashboardProgressTrack" aria-hidden="true"><span style={{ width: `${total ? 100 * submitted / total : 0}%` }} /></span>
+                    </span>
+                    <ChevronRight aria-hidden="true" size={20} />
                   </button>
                   <div id={panelId} hidden={!expanded}>
                     {expanded && <ChapterPartTable entries={part.entries} {...actions} />}

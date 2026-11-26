@@ -184,17 +184,16 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
 
   return (
     <>
-      <header className="prepHero">
+      <header className="prepHero prepHeroArtwork mockLibraryHero">
         <div>
           <h2>USABO Open mocks</h2>
-          <p>Take one paper at a time with a {openMockMinutes}-minute clock. Review your score and explanations after you finish.</p>
+          <p>Practice with a {openMockMinutes}-minute timer, then review your score and explanations.</p>
         </div>
-        <span className="prepIcon"><Clock3 aria-hidden="true" size={26} /></span>
       </header>
       {groups.map((group) => (
         <section className="mockShelf" aria-label={group.title} key={group.title}>
           <h3>{group.title}</h3>
-          <div className="mockPaperGrid">
+          <div className="mockPaperList">
             {group.papers.map((paper) => {
               const attempt = attempts[paper.year]
               const playable = isPlayable(paper)
@@ -209,14 +208,14 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
 
               return (
                 <article className="mockPaperCard" key={paper.year} data-unavailable={!playable}>
-                  <header>
-                    <h4>{paper.year}</h4>
-                    <span className="prepBadge" data-tone={finished ? 'green' : attempt || missing ? 'amber' : 'neutral'}>{status}</span>
-                  </header>
-                  {count > 0 && <p>{playable ? `${count} questions · ${openMockMinutes} min` : `${count} of ${openMockQuestionCount} questions loaded`}</p>}
-                  {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points</strong>}
-                  {attempt && !finished && playable && <span className="mockCardScore">{answeredCount(paper, attempt)} / {count} answered</span>}
-                  {missing && <span className="prepMuted">{missing} missing</span>}
+                  <h4>{paper.year}</h4>
+                  <div className="mockPaperDetails">
+                    {count > 0 && <p>{playable ? `${count} questions · ${openMockMinutes} min` : `${count} of ${openMockQuestionCount} questions loaded`}</p>}
+                    {result && <strong className="mockCardScore">{result.points} / {result.maximumPoints} points</strong>}
+                    {attempt && !finished && playable && <span className="mockCardScore">{answeredCount(paper, attempt)} / {count} answered</span>}
+                    {missing && <span className="prepMuted">{missing} missing</span>}
+                  </div>
+                  <span className="prepBadge" data-tone={finished ? 'green' : attempt || missing ? 'amber' : 'neutral'}>{status}</span>
                   {playable ? (
                     <button type="button" className="secondaryAction" aria-label={`${action} for ${paper.year}`} onClick={() => onOpen(paper.year)}>
                       {action}<ArrowRight aria-hidden="true" size={16} />
@@ -292,7 +291,7 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
           </header>
           <a className="mobileMockMapLink" href="#mock-question-map">Jump to question map</a>
           <MarkdownContent markdown={question.promptMarkdown} />
-          <fieldset className="mockChoices" key={question.id}>
+          <fieldset className="prepChoices" key={question.id}>
             <legend>{question.format === 'true-false' ? 'Select each true statement' : question.format === 'multiple' ? 'Choose all that apply' : 'Choose one answer'}</legend>
             {question.choices.map((choice) => (
               <label className="prepChoice" key={choice.id} data-selected={answer?.includes(choice.id) ?? false}>
@@ -386,6 +385,20 @@ function MockScorecard({ paper, attempt, guideHref, chapters }: {
   const [id, setId] = useState(
     () => (paper.questions.find((question) => !question.unscored && mockQuestionPoints(question, attempt.answers[question.id]) !== 1) ?? paper.questions[0]!).id,
   )
+  const questionHeading = useRef<HTMLHeadingElement>(null)
+  const moveFocus = useRef(false)
+  useEffect(() => {
+    if (!moveFocus.current) return
+    moveFocus.current = false
+    questionHeading.current?.focus()
+  }, [id])
+
+  function navigate(nextId: string) {
+    if (nextId === id) return
+    moveFocus.current = true
+    setId(nextId)
+  }
+
   const index = Math.max(0, paper.questions.findIndex((candidate) => candidate.id === id))
   const question = paper.questions[index]!
   const answer = attempt.answers[question.id]
@@ -409,7 +422,7 @@ function MockScorecard({ paper, attempt, guideHref, chapters }: {
       <div className="prepSplit mockSplit">
         <article className="prepSurface prepQuestion">
           <header className="prepQuestionHeader">
-            <h3>Question {question.number}</h3>
+            <h3 ref={questionHeading} tabIndex={-1}>Question {question.number}</h3>
             <span className="prepBadge" data-tone={points === null ? 'neutral' : points === 1 ? 'green' : 'amber'}>
               {points === null ? 'Unscored' : `${points} / 1 point`}
             </span>
@@ -442,14 +455,14 @@ function MockScorecard({ paper, attempt, guideHref, chapters }: {
           <nav className="prepQuestionFooter" aria-label="Result question navigation">
             <span className="prepMuted">{index + 1} of {paper.questions.length}</span>
             <div className="prepPagination">
-              <button className="secondaryAction compact" type="button" disabled={index === 0} onClick={() => setId(paper.questions[index - 1]!.id)}><ArrowLeft aria-hidden="true" size={16} /> Previous</button>
-              <button className="secondaryAction compact" type="button" disabled={index + 1 >= paper.questions.length} onClick={() => setId(paper.questions[index + 1]!.id)}>Next <ArrowRight aria-hidden="true" size={16} /></button>
+              <button className="secondaryAction compact" type="button" disabled={index === 0} onClick={() => navigate(paper.questions[index - 1]!.id)}><ArrowLeft aria-hidden="true" size={16} /> Previous</button>
+              <button className="secondaryAction compact" type="button" disabled={index + 1 >= paper.questions.length} onClick={() => navigate(paper.questions[index + 1]!.id)}>Next <ArrowRight aria-hidden="true" size={16} /></button>
             </div>
           </nav>
         </article>
         <aside className="prepSurface prepRail" id="mock-question-map" tabIndex={-1} aria-label="Answer breakdown">
           <h3>Answer breakdown</h3>
-          <MockQuestionMap paper={paper} attempt={attempt} currentId={question.id} onNavigate={setId} scored />
+          <MockQuestionMap paper={paper} attempt={attempt} currentId={question.id} onNavigate={navigate} scored />
           <div className="mockLegend"><span><i data-state="correct" /> Fully correct</span><span><i data-state="missed" /> Needs review</span><span><i /> Unanswered</span>{unscoredCount > 0 && <span><i data-state="unscored" /> Unscored</span>}</div>
         </aside>
       </div>
