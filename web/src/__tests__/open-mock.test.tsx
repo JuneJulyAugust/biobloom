@@ -123,6 +123,67 @@ describe('USABO Open mocks', () => {
     expect(screen.queryByRole('radio')).not.toBeInTheDocument()
   })
 
+  it('suggests the next paper, answers from the keyboard, and resumes the latest exam', async () => {
+    const storage = new Map<string, string>()
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => storage.get(key) ?? null,
+      setItem: (key: string, value: string) => storage.set(key, value),
+      removeItem: (key: string) => storage.delete(key),
+    })
+    const start = Date.now()
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(start)
+    const user = userEvent.setup()
+    const paperQuestions = (year: number) => Array.from({ length: 50 }, (_, index) =>
+      question(`${year}-Q${String(index + 1).padStart(2, '0')}`),
+    )
+    const chapters = [{ ...mockChapters[0], officialQuestions: [...paperQuestions(2022), ...paperQuestions(2023)] }]
+    render(<StudentStudyWorkspace chapters={chapters} initialStudyArea="mock" studentId="student-demo" />)
+
+    const suggestion = screen.getByRole('region', { name: '2023 USABO Open' })
+    expect(within(suggestion).getByText('Suggested next paper')).toBeInTheDocument()
+    await user.click(within(suggestion).getByRole('button', { name: 'Open paper' }))
+    expect(screen.getByRole('heading', { name: 'Keyboard' })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
+
+    await user.keyboard('a')
+    expect(screen.getAllByRole('radio')[0]).toBeChecked()
+    await user.keyboard('{ArrowLeft}')
+    expect(screen.getByRole('heading', { name: 'Question 1' })).toBeInTheDocument()
+    await user.keyboard('{ArrowRight}')
+    expect(screen.getByRole('heading', { name: 'Question 2' })).toBeInTheDocument()
+    await user.keyboard('{Enter}')
+    expect(screen.getByRole('heading', { name: 'Question 3' })).toBeInTheDocument()
+    await user.keyboard('{ArrowLeft}')
+    expect(screen.getByRole('heading', { name: 'Question 2' })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Question 50, unanswered' }))
+    await user.keyboard('{ArrowRight}')
+    expect(screen.getByRole('heading', { name: 'Question 50' })).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+    expect(within(screen.getByRole('region', { name: '2023 USABO Open' })).getByText('1 / 50 answered · 50:00 left'))
+      .toBeInTheDocument()
+    clock.mockReturnValue(start + 1_000)
+    await user.click(screen.getByRole('button', { name: 'Open paper for 2022' }))
+    await user.click(screen.getByRole('button', { name: 'Start 50-minute mock' }))
+    await user.click(screen.getByRole('button', { name: 'All mock exams' }))
+
+    const running = screen.getByRole('region', { name: '2022 USABO Open' })
+    expect(within(running).getByText('Exam in progress')).toBeInTheDocument()
+    await user.click(within(running).getByRole('button', { name: 'Resume exam' }))
+    expect(screen.getByRole('heading', { name: 'Question 1' })).toBeInTheDocument()
+  })
+
+  it('shows no next-paper suggestion when no paper can be played', () => {
+    render(<StudentStudyWorkspace
+      chapters={[{ ...mockChapters[0], officialQuestions: [] }]}
+      initialStudyArea="mock"
+      studentId="student-demo"
+    />)
+
+    expect(screen.getByRole('heading', { name: 'USABO Open mocks' })).toBeInTheDocument()
+    expect(screen.queryByText('Suggested next paper')).not.toBeInTheDocument()
+  })
+
   it('runs the 49-question 2026 import without chapter membership and shows help after submission', async () => {
     const user = userEvent.setup()
     const questions = Array.from({ length: 49 }, (_, index): MockQuestion => ({

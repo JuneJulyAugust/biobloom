@@ -1660,7 +1660,8 @@ button {
 }
 
 @media (hover: none), (max-width: 700px) {
-  .shortcutHint {
+  .shortcutHint,
+  .mockKeyboardHelp {
     display: none;
   }
 }
@@ -2563,6 +2564,10 @@ button {
   margin: 0;
 }
 
+.prepQuestionHeader h3:focus {
+  outline: none;
+}
+
 .prepQuestionMeta {
   color: var(--muted);
   font-size: 12px;
@@ -3155,11 +3160,84 @@ label.prepChoice:has(input:enabled):hover {
 
 .mockIntro {
   display: grid;
+  gap: clamp(20px, 4vw, 40px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  max-width: 960px;
+  padding: clamp(18px, 5vw, 36px);
+  width: 100%;
+}
+
+.mockIntroMain {
+  align-content: start;
+  display: grid;
   gap: 16px;
   justify-items: start;
-  max-width: 680px;
-  padding: clamp(18px, 5vw, 32px);
-  width: 100%;
+}
+
+.mockIntroMain .primaryAction {
+  margin-top: 8px;
+  min-height: 48px;
+  padding-inline: 22px;
+}
+
+.mockIntroGuide {
+  background: var(--surface-muted);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  padding: clamp(16px, 3vw, 24px);
+}
+
+.mockIntroGuide h3 {
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.mockIntroGuide h3 + ul {
+  margin-bottom: 8px;
+}
+
+.mockKeyboardHelp {
+  display: grid;
+  gap: 12px;
+}
+
+.mockKeys {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.mockKeys div {
+  align-items: center;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 96px minmax(0, 1fr);
+}
+
+.mockKeys dd {
+  color: var(--muted);
+  margin: 0;
+}
+
+kbd {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  color: var(--text);
+  display: inline-block;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  min-width: 24px;
+  padding: 5px 6px;
+  text-align: center;
 }
 
 .prepFacts {

@@ -4,6 +4,7 @@ import {
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import {
   emptyMockAttemptsSnapshot,
   mockAttemptsSnapshot,
@@ -128,20 +129,33 @@ export function OpenMockWorkspace({ chapters, mockOnlyPapers, studentId, year, o
           </button>
           {!attempt ? (
             <section className="prepSurface mockIntro" aria-labelledby="mock-year-title">
-              <span className="prepIcon"><ClipboardList aria-hidden="true" size={26} /></span>
-              <h2 id="mock-year-title">{paper.year} USABO Open</h2>
-              <div className="prepFacts">
-                <span><Clock3 aria-hidden="true" size={17} /> {openMockMinutes} minutes</span>
-                <span><ClipboardList aria-hidden="true" size={17} /> {paper.questions.length} questions</span>
+              <div className="mockIntroMain">
+                <span className="prepIcon"><ClipboardList aria-hidden="true" size={26} /></span>
+                <h2 id="mock-year-title">{paper.year} USABO Open</h2>
+                <div className="prepFacts">
+                  <span><Clock3 aria-hidden="true" size={17} /> {openMockMinutes} minutes</span>
+                  <span><ClipboardList aria-hidden="true" size={17} /> {paper.questions.length} questions</span>
+                </div>
+                {missingFromSource(paper) && <p className="prepNotice">{missingFromSource(paper)} missing from the source paper. The score uses the {paper.questions.length} available questions.</p>}
+                {unscoredCount > 0 && <p className="prepNotice">The score uses {paper.questions.length - unscoredCount} questions. The {unscoredCount} unscored questions are included in the exam and answer review.</p>}
+                <button type="button" className="primaryAction" onClick={start}><Play aria-hidden="true" size={16} /> Start {openMockMinutes}-minute mock</button>
               </div>
-              {missingFromSource(paper) && <p className="prepNotice">{missingFromSource(paper)} missing from the source paper. The score uses the {paper.questions.length} available questions.</p>}
-              {unscoredCount > 0 && <p className="prepNotice">The score uses {paper.questions.length - unscoredCount} questions. The {unscoredCount} unscored questions are included in the exam and answer review.</p>}
-              <ul className="mockRules">
-                <li>Jump between questions and flag any you want to revisit.</li>
-                <li>Your answers save in this browser. The timer keeps running if you leave or reload.</li>
-                <li>Submit when ready. When time runs out, your saved answers become final.</li>
-              </ul>
-              <button type="button" className="primaryAction" onClick={start}><Play aria-hidden="true" size={16} /> Start {openMockMinutes}-minute mock</button>
+              <div className="mockIntroGuide">
+                <h3>How it works</h3>
+                <ul className="mockRules">
+                  <li>Jump between questions and flag any you want to revisit.</li>
+                  <li>Your answers save in this browser. The timer keeps running if you leave or reload.</li>
+                  <li>Submit when ready. When time runs out, your saved answers become final.</li>
+                </ul>
+                <div className="mockKeyboardHelp">
+                  <h3>Keyboard</h3>
+                  <dl className="mockKeys">
+                    <div><dt><kbd>A</kbd>–<kbd>E</kbd></dt><dd>Choose an answer</dd></div>
+                    <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous or next question</dd></div>
+                    <div><dt><kbd>Enter</kbd></dt><dd>Next question</dd></div>
+                  </dl>
+                </div>
+              </div>
             </section>
           ) : isMockFinished(attempt, now) ? (
             <MockScorecard paper={paper} attempt={attempt} guideHref={guideHref} chapters={chapters} />
@@ -181,6 +195,7 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
     { title: 'Recent papers', papers: papers.slice(0, recentOpenYears.length) },
     { title: 'Earlier papers', papers: papers.slice(recentOpenYears.length) },
   ]
+  const nextStep = mockNextStep(papers, attempts, now)
 
   return (
     <>
@@ -190,6 +205,7 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
           <p>Practice with a {openMockMinutes}-minute timer, then review your score and explanations.</p>
         </div>
       </header>
+      {nextStep && <MockNextStepCard {...nextStep} now={now} onOpen={onOpen} />}
       {groups.map((group) => (
         <section className="mockShelf" aria-label={group.title} key={group.title}>
           <h3>{group.title}</h3>
@@ -231,6 +247,51 @@ function MockLibrary({ papers, attempts, now, onOpen }: {
   )
 }
 
+type MockNextStep = { paper: MockPaper; attempt?: MockAttempt }
+
+function mockNextStep(papers: MockPaper[], attempts: MockAttempts, now: number): MockNextStep | null {
+  const playable = papers.filter(isPlayable)
+  const running = playable
+    .flatMap((paper) => {
+      const attempt = attempts[paper.year]
+      return attempt && !isMockFinished(attempt, now) ? [{ paper, attempt }] : []
+    })
+    .toSorted((left, right) => right.attempt.startedAt - left.attempt.startedAt)[0]
+  if (running) return running
+  const fresh = playable
+    .filter((paper) => !attempts[paper.year] && !missingFromSource(paper))
+    .toSorted((left, right) => right.year - left.year)[0]
+  return fresh ? { paper: fresh } : null
+}
+
+function MockNextStepCard({ paper, attempt, now, onOpen }: MockNextStep & { now: number; onOpen: (year: number) => void }) {
+  const count = paper.questions.length
+
+  return (
+    <section className="upNextCard" aria-labelledby="mock-next-title">
+      <div className="upNextBody">
+        <p className="eyebrow">{attempt ? 'Exam in progress' : 'Suggested next paper'}</p>
+        <h3 id="mock-next-title">{paper.year} USABO Open</h3>
+        {attempt ? (
+          <div className="upNextProgress">
+            <span className="dashboardProgressTrack" aria-hidden="true">
+              <span style={{ width: `${(100 * answeredCount(paper, attempt)) / count}%` }} />
+            </span>
+            <span>{answeredCount(paper, attempt)} / {count} answered · {formatTimer(mockRemainingSeconds(attempt, now))} left</span>
+          </div>
+        ) : (
+          <p className="prepMuted">{count} questions · {openMockMinutes} minutes · Not attempted yet</p>
+        )}
+      </div>
+      <div className="upNextActions">
+        <button type="button" className="primaryAction" onClick={() => onOpen(paper.year)}>
+          {attempt ? 'Resume exam' : 'Open paper'}<ArrowRight aria-hidden="true" size={16} />
+        </button>
+      </div>
+    </section>
+  )
+}
+
 type MockExamProps = {
   paper: MockPaper
   attempt: MockAttempt
@@ -268,6 +329,20 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
       return next.length ? next : undefined
     })
   }
+
+  useStudyShortcuts(question.choices.map((choice) => choice.label), (shortcut) => {
+    switch (shortcut.kind) {
+      case 'choice':
+        choose(question.choices[shortcut.index]!.id)
+        return
+      case 'previous':
+        if (index > 0) navigate(paper.questions[index - 1]!.id)
+        return
+      case 'next':
+      case 'submit':
+        if (index + 1 < paper.questions.length) navigate(paper.questions[index + 1]!.id)
+    }
+  })
 
   return (
     <>
@@ -311,6 +386,7 @@ function MockExam({ paper, attempt, remainingSeconds, onNavigate, onFlag, onAnsw
               <button type="button" className="secondaryAction compact" onClick={() => onAnswer(question, () => [])}>Record all false</button>
             )}
             {answer !== undefined && <button type="button" className="prepTextButton" onClick={() => onAnswer(question, () => undefined)}>Clear answer</button>}
+            <p className="shortcutHint">Keys: A–E choose · Enter next · ← → move</p>
             <div className="prepPagination">
               <button className="secondaryAction compact" type="button" disabled={index === 0} onClick={() => navigate(paper.questions[index - 1]!.id)}><ArrowLeft aria-hidden="true" size={16} /> Previous</button>
               {index + 1 < paper.questions.length ? (
