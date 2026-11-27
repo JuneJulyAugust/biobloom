@@ -1,5 +1,6 @@
 import pg from 'pg'
 
+import type { MockOnlyPaper } from './open-mock'
 import type {
   ChapterDetail,
   ChapterStudyDocument,
@@ -110,6 +111,7 @@ export type PostgresStudyRows = {
 export type StudyAppData = {
   chapters: ChapterDetail[]
   parentProgress: ParentProgress
+  mockOnlyPapers?: MockOnlyPaper[]
 }
 
 const analysisKeys = [
@@ -224,6 +226,7 @@ function questionFromRow(
   hints: HintRow[],
   analysisSections: AnalysisSectionRow[],
   latestAttempt?: AttemptWithNumber,
+  lastIncorrectAttempt?: AttemptWithNumber,
 ): StudyQuestion {
   return {
     id: row.id,
@@ -243,16 +246,10 @@ function questionFromRow(
       readMore: row.read_more,
     },
     analysis: analysisForQuestion(row.id, analysisSections),
-    latestAttempt: latestAttempt
-      ? {
-          id: latestAttempt.id,
-          questionId: latestAttempt.question_id,
-          selectedChoiceIds: latestAttempt.selected_choice_ids,
-          isCorrect: latestAttempt.is_correct,
-          submittedAt: toIsoString(latestAttempt.submitted_at),
-          attemptNumber: latestAttempt.attemptNumber,
-        }
-      : undefined,
+    latestAttempt: latestAttempt && questionAttemptFromRow(latestAttempt),
+    ...(row.kind === 'official' && lastIncorrectAttempt
+      ? { lastIncorrectAttempt: questionAttemptFromRow(lastIncorrectAttempt) }
+      : {}),
   }
 }
 
@@ -261,6 +258,9 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
     (attempt) => attempt.student_id === 'student-demo',
   )
   const latestAttempts = latestAttemptsByQuestion(rows.attempts ?? [], 'student-demo')
+  const lastIncorrectAttempts = latestAttemptsByQuestion(
+    studentAttempts.filter((attempt) => !attempt.is_correct), 'student-demo',
+  )
   const chapters = rows.chapters
     .slice()
     .sort((left, right) => left.number - right.number)
@@ -275,6 +275,7 @@ export function mapPostgresStudyAppData(rows: PostgresStudyRows): StudyAppData {
             rows.hints,
             rows.analysisSections,
             latestAttempts.get(question.id),
+            lastIncorrectAttempts.get(question.id),
           ),
         )
       const authoredQuestions = chapterQuestions.filter((question) => question.kind === 'authored')
@@ -443,14 +444,23 @@ function topWeakConcepts(chapters: ChapterDetail[]) {
 function questionWithLatestAttempt(
   question: StudyQuestion,
   latestAttempt?: AttemptWithNumber,
+  lastIncorrectAttempt?: AttemptWithNumber,
 ): StudyQuestion {
-  const { latestAttempt: _existingLatestAttempt, ...questionWithoutAttempt } = question
+  const {
+    latestAttempt: _existingLatestAttempt,
+    lastIncorrectAttempt: _existingLastIncorrectAttempt,
+    ...questionWithoutAttempt
+  } = question
   void _existingLatestAttempt
+  void _existingLastIncorrectAttempt
 
   return latestAttempt
     ? {
         ...questionWithoutAttempt,
         latestAttempt: questionAttemptFromRow(latestAttempt),
+        ...(lastIncorrectAttempt
+          ? { lastIncorrectAttempt: questionAttemptFromRow(lastIncorrectAttempt) }
+          : {}),
       }
     : questionWithoutAttempt
 }
@@ -503,12 +513,15 @@ export function hydrateStaticStudyAppDataWithAttempts(
   const visibleAttempts = attempts.filter((attempt) => visibleQuestionIds.has(attempt.question_id))
   const latestAttempts = latestAttemptsByQuestion(visibleAttempts, studentId)
   const studentAttempts = visibleAttempts.filter((attempt) => attempt.student_id === studentId)
+  const lastIncorrectAttempts = latestAttemptsByQuestion(
+    studentAttempts.filter((attempt) => !attempt.is_correct), studentId,
+  )
   const chapters = staticData.chapters.map((chapter): ChapterDetail => {
     const authoredQuestions = chapter.authoredQuestions.map((question) =>
       questionWithLatestAttempt(question, latestAttempts.get(question.id)),
     )
     const officialQuestions = chapter.officialQuestions.map((question) =>
-      questionWithLatestAttempt(question, latestAttempts.get(question.id)),
+      questionWithLatestAttempt(question, latestAttempts.get(question.id), lastIncorrectAttempts.get(question.id)),
     )
     const authoredAnswered = authoredQuestions.filter((question) => question.latestAttempt).length
     const officialAnswered = officialQuestions.filter((question) => question.latestAttempt).length
@@ -620,10 +633,12 @@ export async function loadPostgresStudyAppData(
     if (staticData) {
       const scope = await loadPostgresStaticContentScope(client)
       const attempts = await loadPostgresAttempts(client)
-      return hydrateStaticStudyAppDataWithAttempts(
+      const data = hydrateStaticStudyAppDataWithAttempts(
         filterStaticStudyAppDataByScope(staticData, scope),
         attempts,
       )
+      const mockOnlyPapers = await client.query<MockOnlyPaper>('select year, questions from open_mock_papers')
+      return { ...data, mockOnlyPapers: mockOnlyPapers.rows }
     }
 
     const chapters = await client.query<ChapterRow>(
@@ -671,8 +686,9 @@ export async function loadPostgresStudyAppData(
       `,
     )
     const attempts = await loadPostgresAttempts(client)
+    const mockOnlyPapers = await client.query<MockOnlyPaper>('select year, questions from open_mock_papers')
 
-    return mapPostgresStudyAppData({
+    const data = mapPostgresStudyAppData({
       chapters: chapters.rows,
       questions: questions.rows,
       choices: choices.rows,
@@ -681,6 +697,7 @@ export async function loadPostgresStudyAppData(
       studyDocuments: studyDocuments.rows,
       attempts,
     })
+    return { ...data, mockOnlyPapers: mockOnlyPapers.rows }
   } finally {
     await client.end()
   }

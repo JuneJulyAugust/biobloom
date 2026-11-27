@@ -46,6 +46,7 @@ export function LocalLogin({ onLogin }: LocalLoginProps) {
     <section className="authPanel" aria-label="Local sign in">
       <p className="eyebrow">Private pilot</p>
       <BioBloomLogo />
+      <p className="authTagline">Chapter practice, study guides, and timed USABO Open mocks in one place.</p>
       <p>Sign in with a local family account.</p>
 
       <form className="authForm" onSubmit={handleSubmit}>

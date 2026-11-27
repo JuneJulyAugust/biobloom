@@ -2,7 +2,7 @@
 
 [![Vercel Preview](https://img.shields.io/badge/vercel-preview%20passing-000000?logo=vercel&logoColor=white)](https://vercel.com/fang-xu-s-projects/biobloom/4ShyuXLH9NFgKLXLW7kup5RqmdHE)
 [![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
-[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)](web/vitest.config.ts)
+[![Web Coverage Gate](https://img.shields.io/badge/web%20branch%20coverage-91%25%2B-brightgreen)](web/vitest.config.ts)
 [![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml)
 [![Release](https://img.shields.io/badge/release-v1.0.0-2f855a)](web/CHANGELOG.md)
 

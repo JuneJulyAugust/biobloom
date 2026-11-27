@@ -63,6 +63,7 @@ test('private production site allows chapter clearing and rejects every bulk res
 
   await page.getByRole('button', { name: 'Sign out', exact: true }).click()
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()

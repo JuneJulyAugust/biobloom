@@ -1,0 +1,70 @@
+import type { MockAttempt, MockAttempts } from './open-mock'
+
+const changeEvent = 'biobloom-open-mock-change'
+const emptySnapshot = '{}'
+
+function storageKey(studentId: string) {
+  return `biobloom.openMocks.v1.${studentId}`
+}
+
+export function subscribeToMockAttempts(onChange: () => void) {
+  window.addEventListener('storage', onChange)
+  window.addEventListener(changeEvent, onChange)
+  return () => {
+    window.removeEventListener('storage', onChange)
+    window.removeEventListener(changeEvent, onChange)
+  }
+}
+
+export function mockAttemptsSnapshot(studentId: string) {
+  try {
+    return window.localStorage.getItem(storageKey(studentId)) ?? emptySnapshot
+  } catch {
+    return emptySnapshot
+  }
+}
+
+export function emptyMockAttemptsSnapshot() {
+  return emptySnapshot
+}
+
+export function parseMockAttempts(snapshot: string): MockAttempts {
+  try {
+    const value: unknown = JSON.parse(snapshot)
+    if (value && typeof value === 'object' && !Array.isArray(value)) {
+      return Object.fromEntries(Object.entries(value).filter(([, attempt]) => isMockAttempt(attempt)))
+    }
+  } catch {
+    return {}
+  }
+  return {}
+}
+
+function isMockAttempt(value: unknown): value is MockAttempt {
+  if (!value || typeof value !== 'object') return false
+  const attempt = value as Partial<MockAttempt>
+  return typeof attempt.startedAt === 'number' &&
+    Number.isFinite(attempt.startedAt) &&
+    (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
+    typeof attempt.currentQuestionId === 'string' &&
+    Array.isArray(attempt.flagged) &&
+    Boolean(attempt.answers && typeof attempt.answers === 'object') &&
+    Object.values(attempt.answers ?? {}).every((answer) => Array.isArray(answer))
+}
+
+export function updateMockAttempt(
+  studentId: string,
+  year: number,
+  update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined,
+) {
+  const key = storageKey(studentId)
+  const attempts = parseMockAttempts(window.localStorage.getItem(key) ?? emptySnapshot)
+  const current = attempts[year]
+  const changedAt = Date.now()
+  const next = update(current, changedAt)
+  if (next && next !== current) {
+    window.localStorage.setItem(key, JSON.stringify({ ...attempts, [year]: next }))
+    window.dispatchEvent(new Event(changeEvent))
+  }
+  return changedAt
+}
