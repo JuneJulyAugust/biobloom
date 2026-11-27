@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.3.0 - 2026-11-26
+
+### Added
+
+- Added Open-question Review with separate focus areas, questions grouped by tag, answer checking, hints, and worked explanations.
+- Added timed USABO Open mock exams with saved browser progress, a question map, and score review.
+- Added 50 mock-only questions for 2025 and 49 for 2026, with figures, tables, and answer explanations. Three 2025 questions are unscored, and the 2026 source omits question 50.
+
+### Changed
+
+- Updated sign-in, the chapter dashboard, study guides, and the practice layout. Added keyboard shortcuts for practice and mocks.
+- Set web coverage floors to 91% for branches, 95% for functions, 97% for lines, and 96% for statements.
+- Bumped the web package version to `1.3.0`.
+
+### Fixed
+
+- Restored browser checks by pinning the Playwright runner to Ubuntu 24.04 and updating tests for the refreshed practice layout.
+
 ## v1.2.1 - 2026-11-08
 
 ### Added
