@@ -2658,12 +2658,14 @@ button {
   align-items: start;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 8px;
   display: flex;
-  gap: 10px;
-  min-height: 42px;
+  gap: 12px;
+  min-height: 50px;
   min-width: 0;
-  padding: 9px 11px;
+  padding: 11px 14px;
+  position: relative;
+  transition: border-color 120ms ease, background-color 120ms ease, box-shadow 120ms ease;
 }
 
 label.prepChoice:has(input:enabled) {
@@ -2672,43 +2674,71 @@ label.prepChoice:has(input:enabled) {
 
 label.prepChoice:has(input:enabled):hover {
   border-color: var(--accent);
+  box-shadow: 0 2px 8px rgb(21 38 28 / 6%);
+}
+
+label.prepChoice:has(input:focus-visible) {
+  outline: 2px solid var(--rust);
+  outline-offset: 2px;
 }
 
 .prepChoice[data-selected="true"],
 .prepChoice[data-correct="true"] {
   background: var(--accent-soft);
   border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
 }
 
 .prepChoice[data-incorrect="true"] {
   background: var(--review-soft);
   border-color: var(--review-border);
+  box-shadow: inset 0 0 0 1px var(--review-border);
 }
 
 .prepChoice input {
-  accent-color: var(--accent-strong);
-  flex-shrink: 0;
-  height: 17px;
-  margin: 3px 1px 0 0;
-  width: 17px;
+  height: 1px;
+  opacity: 0;
+  position: absolute;
+  width: 1px;
 }
 
 .prepChoiceLetter {
+  align-items: center;
   background: var(--surface-muted);
-  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  border-radius: 999px;
   color: var(--accent-strong);
+  display: inline-flex;
   flex-shrink: 0;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 750;
-  line-height: 22px;
-  min-width: 24px;
-  padding: 0 4px;
-  text-align: center;
+  height: 28px;
+  justify-content: center;
+  min-width: 28px;
+  padding: 0 6px;
+}
+
+.prepChoice:has(input[type="checkbox"]) .prepChoiceLetter {
+  border-radius: 7px;
+}
+
+.prepChoice[data-selected="true"] .prepChoiceLetter,
+.prepChoice[data-correct="true"] .prepChoiceLetter {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: var(--surface);
+}
+
+.prepChoice[data-incorrect="true"] .prepChoiceLetter {
+  background: var(--review-text);
+  border-color: var(--review-text);
+  color: var(--surface);
 }
 
 .prepChoiceText {
   flex: 1;
   line-height: 1.5;
+  padding-top: 2px;
 }
 
 .prepQuestionFooter,
