@@ -61,7 +61,7 @@ test('student navigates questions and reveals hints', async ({ page }) => {
 
   await page.getByRole('button', { name: /Authored question 6:/ }).click()
 
-  await expect(page.getByRole('heading', { name: 'ch05-AQ006' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Question workspace' }).getByText('ch05-AQ006', { exact: true })).toBeVisible()
   await expect(page.getByText('Which protein would definitely lack quaternary structure?')).toBeVisible()
 
   await page.getByRole('button', { name: /Show hint/ }).click()
@@ -132,12 +132,12 @@ test('student unlocks wrong-question review only after submitting the full chapt
 
   await page.getByRole('button', { name: 'All chapters' }).click()
   await page.getByRole('button', { name: 'Review Chapter 15' }).click()
-  await expect(page.getByRole('heading', { name: 'ch15-AQ001' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Question workspace' }).getByText('ch15-AQ001', { exact: true })).toBeVisible()
   await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
 
   await page.getByRole('button', { name: 'Chapter summary' }).click()
   await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
-  await expect(page.getByRole('heading', { name: 'ch15-AQ001' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Question workspace' }).getByText('ch15-AQ001', { exact: true })).toBeVisible()
   await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
 
   await page.getByRole('button', { name: /Try again/ }).click()
@@ -203,7 +203,7 @@ test('student can review and correct the last wrong question after finishing cha
   await expect(page.getByRole('button', { name: /Review wrong questions \(1\)/ })).toBeEnabled()
 
   await page.getByRole('button', { name: /Review wrong questions \(1\)/ }).click()
-  await expect(page.getByRole('heading', { name: 'ch15-AQ006' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Question workspace' }).getByText('ch15-AQ006', { exact: true })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Not yet' })).toBeVisible()
   await expect(page.getByRole('button', { name: /Try again/ })).toBeVisible()
 

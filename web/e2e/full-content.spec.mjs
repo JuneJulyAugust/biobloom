@@ -44,7 +44,7 @@ test('student can open the dashboard and practice from the full question databas
 
   await expect(page.getByRole('region', { name: 'Question workspace' })).toBeVisible()
   await expect(page.getByText('Question 1 of 15')).toBeVisible()
-  await expect(page.getByRole('heading', { name: 'ch56-AQ001' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Question workspace' }).getByText('ch56-AQ001', { exact: true })).toBeVisible()
   await page.getByRole('button', { name: '11-15' }).click()
   await expect(page.getByRole('button', { name: /USABO question 15.*Not submitted/ })).toBeVisible()
 
