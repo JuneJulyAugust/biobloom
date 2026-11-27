@@ -624,15 +624,15 @@ export function StudentStudyWorkspace({
     router.replace(`/?${params.toString()}`, { scroll: false })
   }
 
-  function replaceGuideUrl(chapterId: string, guideId: string) {
+  function replaceGuideUrl(chapterId: string, guideId: string, scroll: boolean) {
     const params = new URLSearchParams()
     params.set('chapter', chapterId)
     params.set('guide', guideId)
 
-    router.replace(`/?${params.toString()}`, { scroll: false })
+    router.replace(`/?${params.toString()}`, { scroll })
   }
 
-  function showStudyGuide(chapter: ChapterDetail = selectedChapter, guideId?: string) {
+  function showStudyGuide(chapter: ChapterDetail = selectedChapter, guideId?: string, scroll = false) {
     const activeChapterGuideId = chapter.id === selectedChapter.id ? selectedGuideId : null
     const documentId = guideId ?? activeChapterGuideId ?? firstStudyGuideDocumentId(chapter)
     if (!documentId) return
@@ -640,7 +640,7 @@ export function StudentStudyWorkspace({
     setSelectedChapterId(chapter.id)
     setSelectedGuideId(documentId)
     setViewMode('guide')
-    replaceGuideUrl(chapter.id, documentId)
+    replaceGuideUrl(chapter.id, documentId, scroll)
   }
 
   function showChapterDashboard() {
@@ -814,7 +814,7 @@ export function StudentStudyWorkspace({
           {viewMode === 'guide' ? (
             <ChapterStudyGuideView
               chapter={selectedChapter}
-              onSelectDocument={(documentId) => showStudyGuide(selectedChapter, documentId)}
+              onSelectDocument={(documentId, scroll) => showStudyGuide(selectedChapter, documentId, scroll)}
               selectedDocumentId={selectedGuideId}
             />
           ) : viewMode === 'summary' ? (
@@ -862,7 +862,7 @@ export function StudentStudyWorkspace({
 
 type ChapterStudyGuideViewProps = {
   chapter: ChapterDetail
-  onSelectDocument: (documentId: string) => void
+  onSelectDocument: (documentId: string, scroll?: boolean) => void
   selectedDocumentId: string | null
 }
 
@@ -871,9 +871,17 @@ function ChapterStudyGuideView({
   onSelectDocument,
   selectedDocumentId,
 }: ChapterStudyGuideViewProps) {
+  const documentNav = useRef<HTMLElement>(null)
   const documents = studyGuideDocuments(chapter)
   const selectedDocument =
     documents.find((document) => document.id === selectedDocumentId) ?? documents[0]
+
+  useEffect(() => {
+    const nav = documentNav.current
+    const active = nav?.querySelector('.active')
+    if (!nav || !active) return
+    nav.scrollLeft += active.getBoundingClientRect().left - nav.getBoundingClientRect().left
+  }, [selectedDocument?.id])
   const activeSection = selectedDocument
     ? studyGuideSectionForKind(selectedDocument.kind)
     : 'essentials'
@@ -915,6 +923,11 @@ function ChapterStudyGuideView({
   }
 
   const renderedMarkdown = studyGuideMarkdownForRendering(chapter, selectedDocument)
+  const documentIndex = documents.indexOf(selectedDocument)
+  const pages = [
+    { direction: 'Previous', document: documents[documentIndex - 1] },
+    { direction: 'Next', document: documents[documentIndex + 1] },
+  ]
 
   return (
     <article className="studyGuidePanel" aria-labelledby="chapter-guide-title">
@@ -942,7 +955,7 @@ function ChapterStudyGuideView({
       </div>
 
       <div className="studyGuideLayout">
-        <nav aria-label="Study guide documents" className="studyGuideDocumentNav">
+        <nav aria-label="Study guide documents" className="studyGuideDocumentNav" ref={documentNav}>
           {activeDocuments.map((document) => (
             <button
               aria-label={document.title}
@@ -964,6 +977,22 @@ function ChapterStudyGuideView({
             markdown={renderedMarkdown}
             resolveHref={(href) => resolveStudyGuideMarkdownHref(chapter, selectedDocument, href)}
           />
+          {documents.length > 1 ? (
+            <nav aria-label="Study guide pages" className="studyGuidePager">
+              {pages.map(({ direction, document }) => document ? (
+                <button
+                  aria-label={`${direction}: ${document.title}`}
+                  className={direction === 'Next' ? 'next' : ''}
+                  key={direction}
+                  onClick={() => onSelectDocument(document.id, true)}
+                  type="button"
+                >
+                  <span>{direction}</span>
+                  <strong>{document.title}</strong>
+                </button>
+              ) : null)}
+            </nav>
+          ) : null}
         </section>
       </div>
     </article>

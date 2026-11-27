@@ -13,6 +13,7 @@ import type {
   QuestionAttempt,
   StudyQuestion,
 } from '@/lib/study/types'
+import { mockRouter } from '@/test/setup'
 
 function attempt(questionId: string, isCorrect: boolean): QuestionAttempt {
   return {
@@ -169,6 +170,41 @@ describe('student chapter dashboard', () => {
     expect(screen.getByRole('tab', { name: 'Essentials' })).toHaveAttribute('aria-selected', 'true')
     expect(screen.getAllByRole('heading', { name: 'Essential Rules' }).length).toBeGreaterThan(0)
     expect(screen.queryByRole('button', { name: 'Study guide Chapter 5' })).not.toBeInTheDocument()
+  })
+
+  it('pages through study guide documents and returns to the top', async () => {
+    const user = userEvent.setup()
+    render(<StudentStudyWorkspace chapters={dashboardChapters} studentId="student-demo" />)
+
+    await user.click(screen.getByRole('button', { name: 'Cell biology' }))
+    await user.click(screen.getByRole('button', { name: 'Study guide Chapter 5' }))
+    const pager = screen.getByRole('navigation', { name: 'Study guide pages' })
+    expect(within(pager).queryByRole('button', { name: /^Previous/ })).not.toBeInTheDocument()
+
+    await user.click(within(pager).getByRole('button', { name: 'Next: Protein Structure Levels' }))
+
+    expect(screen.getByRole('region', { name: 'Protein Structure Levels' })).toBeInTheDocument()
+    expect(mockRouter.replace).toHaveBeenLastCalledWith(
+      '/?chapter=ch05&guide=ch05%2Fprotein-structure-levels',
+      { scroll: true },
+    )
+    expect(within(pager).getByRole('button', { name: 'Previous: Essential Rules' })).toBeEnabled()
+    expect(within(pager).getByRole('button', { name: 'Next: Common Mixups' })).toBeEnabled()
+  })
+
+  it('omits study guide paging for a single-document guide', async () => {
+    const user = userEvent.setup()
+    const guide = studyGuide()
+    const singleDocumentChapter = {
+      ...dashboardChapters[0],
+      studyGuide: { ...guide, concepts: [], misconceptions: { ...guide.misconceptions, markdown: '' } },
+    }
+    render(<StudentStudyWorkspace chapters={[singleDocumentChapter]} studentId="student-demo" />)
+
+    await user.click(screen.getByRole('button', { name: 'Read the Chapter 5 study guide' }))
+
+    expect(screen.getByRole('region', { name: 'Essential Rules' })).toBeInTheDocument()
+    expect(screen.queryByRole('navigation', { name: 'Study guide pages' })).not.toBeInTheDocument()
   })
 
   it('distinguishes completed chapters from review-ready chapters', async () => {
