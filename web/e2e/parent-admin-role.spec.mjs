@@ -122,6 +122,7 @@ test('admin clears one chapter and the student can submit it again', async ({ pa
 
   await page.getByRole('button', { name: 'Sign out' }).click()
   await signInAs(page, 'cindy')
+  await page.getByRole('button', { name: 'Genetics', exact: true }).click()
   await page.getByRole('button', { name: 'Start Chapter 15' }).click()
   await page.getByRole('radio', { name: /Affected males always transmit/ }).click()
   await page.getByRole('button', { name: /Submit answer/ }).click()

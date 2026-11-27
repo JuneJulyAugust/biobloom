@@ -8,6 +8,8 @@ type PageProps = {
     chapter?: string
     guide?: string
     question?: string
+    study?: string
+    year?: string
   }>
 }
 
@@ -22,6 +24,9 @@ export default async function Page({ searchParams }: PageProps = {}) {
       initialChapterId={studyParams?.chapter}
       initialGuideId={studyParams?.guide}
       initialQuestionId={studyParams?.question}
+      initialStudyArea={studyParams?.study}
+      initialMockYear={studyParams?.year}
+      mockOnlyPapers={appData.mockOnlyPapers}
       parentProgress={appData.parentProgress}
     />
   )

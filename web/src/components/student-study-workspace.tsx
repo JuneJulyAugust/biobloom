@@ -2,16 +2,25 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Check,
+  ChevronRight,
+  CircleCheck,
   Clock3,
   CircleHelp,
   ListChecks,
   Lightbulb,
   RotateCcw,
+  Search,
+  X,
 } from 'lucide-react'
 import { useRouter } from 'next/navigation'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { MarkdownContent } from '@/components/markdown-content'
+import { OpenMockWorkspace } from '@/components/open-mock-workspace'
+import { OpenQuestionReview } from '@/components/open-question-review'
+import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
+import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import {
   analysisItemMarkdown,
   filterGuidedAnalysisItems,
@@ -25,6 +34,8 @@ import {
   resolveEntryPracticeMode,
   type AttemptPhase,
 } from '@/lib/study/attempt-lifecycle'
+import { studyPartForChapter, studyParts } from '@/lib/study/study-parts'
+import type { MockOnlyPaper } from '@/lib/study/open-mock'
 import type { ChapterDetail, QuestionAttempt, StudyQuestion } from '@/lib/study/types'
 import type { ChapterStudyDocument, ChapterStudyDocumentKind } from '@/lib/study/types'
 
@@ -33,6 +44,9 @@ type StudentStudyWorkspaceProps = {
   initialChapterId?: string
   initialGuideId?: string
   initialQuestionId?: string
+  initialStudyArea?: string
+  initialMockYear?: string
+  mockOnlyPapers?: MockOnlyPaper[]
   studentId: string
 }
 
@@ -63,7 +77,7 @@ type QuestionStatus = {
   shortLabel: string
 }
 
-type StudentViewMode = 'dashboard' | 'practice' | 'summary' | 'guide'
+type StudentViewMode = 'dashboard' | 'practice' | 'summary' | 'guide' | 'review' | 'mock'
 type StudyGuideSection = Exclude<ChapterStudyDocumentKind, 'concept'> | 'concept'
 
 type ChapterDashboardMetrics = {
@@ -76,6 +90,8 @@ type ChapterDashboardMetrics = {
   totalCount: number
   wrongCount: number
 }
+
+const otherStudyPart = { id: 'other', name: 'Other chapters', textbook: '', focus: false }
 
 type ChapterTiming = {
   firstSubmittedAt?: string
@@ -126,20 +142,6 @@ function attemptTryLabel(attemptNumber: number) {
   return attemptNumber === 1 ? '1 try' : `${attemptNumber} tries`
 }
 
-function navigatorStatusParts(attempt: QuestionAttempt | undefined) {
-  if (!attempt) {
-    return {
-      result: 'New',
-      tries: '',
-    }
-  }
-
-  return {
-    result: attempt.isCorrect ? 'Correct' : 'Wrong',
-    tries: attemptTryLabel(attempt.attemptNumber),
-  }
-}
-
 function attemptsFromChapters(chapters: ChapterDetail[]) {
   return Object.fromEntries(
     chapters.flatMap((chapter) =>
@@ -181,10 +183,12 @@ function formatElapsedTime(seconds: number | null) {
   if (seconds === null) return 'Not started'
 
   const totalSeconds = Math.max(0, Math.round(seconds))
+  const days = Math.floor(totalSeconds / 86400)
   const hours = Math.floor(totalSeconds / 3600)
   const minutes = Math.floor((totalSeconds % 3600) / 60)
   const remainingSeconds = totalSeconds % 60
 
+  if (days > 0) return `${days} d ${hours % 24} h`
   if (hours > 0) return `${hours} h ${minutes} min ${remainingSeconds} sec`
   if (minutes > 0) return `${minutes} min ${remainingSeconds} sec`
   return `${remainingSeconds} sec`
@@ -446,6 +450,9 @@ export function StudentStudyWorkspace({
   initialChapterId,
   initialGuideId,
   initialQuestionId,
+  initialStudyArea,
+  initialMockYear,
+  mockOnlyPapers,
   studentId,
 }: StudentStudyWorkspaceProps) {
   const router = useRouter()
@@ -453,11 +460,24 @@ export function StudentStudyWorkspace({
   const [attemptsByQuestionId, setAttemptsByQuestionId] = useState<Record<string, QuestionAttempt>>(
     () => attemptsFromChapters(chapters),
   )
+  const [newIncorrectAttempts, setNewIncorrectAttempts] = useState<Record<string, QuestionAttempt>>({})
   const [selectedChapterId, setSelectedChapterId] = useState(initial.chapterId)
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(initial.questionId)
   const [viewMode, setViewMode] = useState<StudentViewMode>(
-    initialGuideId ? 'guide' : initialChapterId || initialQuestionId ? 'practice' : 'dashboard',
+    () => {
+      if (initialStudyArea === 'mock' || initialStudyArea === 'review') return initialStudyArea
+      if (initialGuideId) return 'guide'
+      return initialChapterId || initialQuestionId ? 'practice' : 'dashboard'
+    },
   )
+  const [mockYear, setMockYear] = useState(initialMockYear ? Number(initialMockYear) : null)
+  const [chapterSearch, setChapterSearch] = useState('')
+  const [expandedPart, setExpandedPart] = useState<string | null>(() => {
+    const partIds = new Set(chapters.map((chapter) => (studyPartForChapter(chapter.number) ?? otherStudyPart).id))
+    if (partIds.size === 1) return [...partIds][0]!
+    const startingChapter = chapters.find((chapter) => chapter.id === initialChapterId)
+    return startingChapter ? (studyPartForChapter(startingChapter.number) ?? otherStudyPart).id : null
+  })
   const [practiceMode, setPracticeMode] = useState<AttemptPhase>('initial')
   const selectedChapter =
     chapters.find((chapter) => chapter.id === selectedChapterId) ?? chapters[0]
@@ -604,15 +624,15 @@ export function StudentStudyWorkspace({
     router.replace(`/?${params.toString()}`, { scroll: false })
   }
 
-  function replaceGuideUrl(chapterId: string, guideId: string) {
+  function replaceGuideUrl(chapterId: string, guideId: string, scroll: boolean) {
     const params = new URLSearchParams()
     params.set('chapter', chapterId)
     params.set('guide', guideId)
 
-    router.replace(`/?${params.toString()}`, { scroll: false })
+    router.replace(`/?${params.toString()}`, { scroll })
   }
 
-  function showStudyGuide(chapter: ChapterDetail = selectedChapter, guideId?: string) {
+  function showStudyGuide(chapter: ChapterDetail = selectedChapter, guideId?: string, scroll = false) {
     const activeChapterGuideId = chapter.id === selectedChapter.id ? selectedGuideId : null
     const documentId = guideId ?? activeChapterGuideId ?? firstStudyGuideDocumentId(chapter)
     if (!documentId) return
@@ -620,65 +640,108 @@ export function StudentStudyWorkspace({
     setSelectedChapterId(chapter.id)
     setSelectedGuideId(documentId)
     setViewMode('guide')
-    replaceGuideUrl(chapter.id, documentId)
+    replaceGuideUrl(chapter.id, documentId, scroll)
   }
 
   function showChapterDashboard() {
     setViewMode('dashboard')
     setPracticeMode('initial')
-    router.replace('/', { scroll: false })
+    router.replace('/')
   }
 
-  if (viewMode === 'dashboard') {
+  function showMockYear(year: number | null, scroll = false) {
+    setMockYear(year)
+    router.replace(year ? `/?study=mock&year=${year}` : '/?study=mock', { scroll })
+  }
+
+  function showStudyArea(area: StudyArea) {
+    if (area === 'chapters') {
+      showChapterDashboard()
+      return
+    }
+    setViewMode(area)
+    if (area === 'mock') showMockYear(mockYear, true)
+    else router.replace('/?study=review')
+  }
+
+  const area = viewMode === 'mock' || viewMode === 'review' ? viewMode : 'chapters'
+
+  if (viewMode === 'dashboard' || viewMode === 'review' || viewMode === 'mock') {
     return (
-      <section className="studyWorkspace">
-        <ChapterDashboard
-          attemptsByQuestionId={attemptsByQuestionId}
-          chapters={chapters}
-          onOpenStudyGuide={showStudyGuide}
-          onSelectChapter={selectChapter}
-        />
-      </section>
+      <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
+        {viewMode === 'dashboard' ? (
+          <ChapterDashboard
+            attemptsByQuestionId={attemptsByQuestionId}
+            chapters={chapters}
+            expandedPart={expandedPart}
+            search={chapterSearch}
+            onSearchChange={setChapterSearch}
+            onTogglePart={(partId) => setExpandedPart(expandedPart === partId ? null : partId)}
+            onOpenStudyGuide={showStudyGuide}
+            onSelectChapter={selectChapter}
+          />
+        ) : viewMode === 'review' ? (
+          <OpenQuestionReview
+            chapters={chapters}
+            attempts={attemptsByQuestionId}
+            newIncorrectAttempts={newIncorrectAttempts}
+            guideHref={studyGuideHref}
+            studentId={studentId}
+          />
+        ) : (
+          <OpenMockWorkspace
+            chapters={chapters}
+            mockOnlyPapers={mockOnlyPapers}
+            studentId={studentId}
+            year={mockYear}
+            onSelectYear={showMockYear}
+            guideHref={studyGuideHref}
+          />
+        )}
+      </StudentWorkspaceLayout>
     )
   }
 
   if (viewMode !== 'guide' && !selectedQuestion) {
     return (
-      <section className="emptyPanel" aria-labelledby="empty-study-title">
-        <h2 id="empty-study-title">No study content loaded</h2>
-        <p>Run migrations and import Markdown content to start a local test session.</p>
-      </section>
+      <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
+        <section className="emptyPanel" aria-labelledby="empty-study-title">
+          <h2 id="empty-study-title">No study content loaded</h2>
+          <p>Run migrations and import Markdown content to start a local test session.</p>
+        </section>
+      </StudentWorkspaceLayout>
     )
   }
 
   return (
-    <section className="studyWorkspace">
-      <section aria-label="Study controls" className="studyControls focusedStudyControls">
-        <button
-          className="secondaryAction summaryAction"
-          onClick={showChapterDashboard}
-          type="button"
-        >
+    <StudentWorkspaceLayout area={area} onSelect={showStudyArea}>
+      <section aria-label="Study controls" className="practiceBar">
+        <button className="prepBack practiceBack" onClick={showChapterDashboard} type="button">
           <ArrowLeft aria-hidden="true" size={16} />
           All chapters
         </button>
 
         <div className="chapterContext" aria-label="Chapter">
           <span>Chapter {selectedChapter.number}</span>
-          <strong>{selectedChapter.title}</strong>
+          <strong title={selectedChapter.title}>{selectedChapter.title}</strong>
         </div>
 
         <div className="controlSummary" aria-label="Chapter progress">
-          <strong>
-            {submittedCount} / {questions.length}
-          </strong>
-          <span>{wrongQuestions.length} wrong</span>
-          <em>{progressStatus}</em>
+          <div>
+            <strong>
+              {submittedCount} / {questions.length}
+            </strong>
+            <span>{wrongQuestions.length} wrong</span>
+            <em>{progressStatus}</em>
+          </div>
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${chapterDashboardMetrics(selectedChapter, attemptsByQuestionId).percentComplete}%` }} />
+          </span>
         </div>
 
         {shouldShowElapsedTime ? (
           <div className="elapsedChip" aria-label="Chapter elapsed time">
-            <Clock3 aria-hidden="true" size={16} />
+            <Clock3 aria-hidden="true" size={15} />
             <span>
               {isFirstRoundComplete ? 'Finished in ' : ''}
               {formatElapsedTime(elapsedSeconds)}
@@ -694,7 +757,6 @@ export function StudentStudyWorkspace({
           <ListChecks aria-hidden="true" size={16} />
           Chapter summary
         </button>
-
       </section>
 
       {viewMode !== 'guide' ? <nav aria-label="Question navigator" className="questionNavigator">
@@ -725,22 +787,22 @@ export function StudentStudyWorkspace({
             const index = activeNavigatorPage * QUESTION_NAV_PAGE_SIZE + pageQuestionIndex
             const attempt = attemptsByQuestionId[question.id]
             const status = statusForAttempt(attempt)
-            const statusParts = navigatorStatusParts(attempt)
             const isActive = question.id === selectedQuestion.id
+            const label = `${questionKindLabel(question)} question ${index + 1}: ${question.title} - ${status.label}${attempt ? `, ${attemptTryLabel(attempt.attemptNumber)}` : ''}`
+            const StatusIcon = attempt?.isCorrect ? Check : X
 
             return (
               <button
-                aria-label={`${questionKindLabel(question)} question ${index + 1}: ${question.title} - ${status.label}${attempt ? `, ${attemptTryLabel(attempt.attemptNumber)}` : ''}`}
+                aria-current={isActive ? 'step' : undefined}
+                aria-label={label}
                 className={`questionNumber ${status.className}${isActive ? ' active' : ''}`}
                 key={question.id}
                 onClick={() => selectQuestion(question.id)}
+                title={label}
                 type="button"
               >
                 <span>{index + 1}</span>
-                <small>
-                  <span>{statusParts.result}</span>
-                  {statusParts.tries ? <span>{statusParts.tries}</span> : null}
-                </small>
+                {attempt ? <StatusIcon aria-hidden="true" size={13} /> : null}
               </button>
             )
           })}
@@ -752,7 +814,7 @@ export function StudentStudyWorkspace({
           {viewMode === 'guide' ? (
             <ChapterStudyGuideView
               chapter={selectedChapter}
-              onSelectDocument={(documentId) => showStudyGuide(selectedChapter, documentId)}
+              onSelectDocument={(documentId, scroll) => showStudyGuide(selectedChapter, documentId, scroll)}
               selectedDocumentId={selectedGuideId}
             />
           ) : viewMode === 'summary' ? (
@@ -777,6 +839,9 @@ export function StudentStudyWorkspace({
               key={`${selectedQuestion.id}:${attemptsByQuestionId[selectedQuestion.id]?.id ?? 'new'}`}
               onAttemptSubmitted={(questionId, attempt) => {
                 setAttemptsByQuestionId((attempts) => ({ ...attempts, [questionId]: attempt }))
+                if (selectedQuestion.kind === 'official' && !attempt.isCorrect) {
+                  setNewIncorrectAttempts((attempts) => ({ ...attempts, [questionId]: attempt }))
+                }
                 router.refresh()
               }}
               onNextQuestion={() => selectQuestionByOffset(1)}
@@ -791,13 +856,13 @@ export function StudentStudyWorkspace({
           )}
         </div>
       </section>
-    </section>
+    </StudentWorkspaceLayout>
   )
 }
 
 type ChapterStudyGuideViewProps = {
   chapter: ChapterDetail
-  onSelectDocument: (documentId: string) => void
+  onSelectDocument: (documentId: string, scroll?: boolean) => void
   selectedDocumentId: string | null
 }
 
@@ -806,9 +871,17 @@ function ChapterStudyGuideView({
   onSelectDocument,
   selectedDocumentId,
 }: ChapterStudyGuideViewProps) {
+  const documentNav = useRef<HTMLElement>(null)
   const documents = studyGuideDocuments(chapter)
   const selectedDocument =
     documents.find((document) => document.id === selectedDocumentId) ?? documents[0]
+
+  useEffect(() => {
+    const nav = documentNav.current
+    const active = nav?.querySelector('.active')
+    if (!nav || !active) return
+    nav.scrollLeft += active.getBoundingClientRect().left - nav.getBoundingClientRect().left
+  }, [selectedDocument?.id])
   const activeSection = selectedDocument
     ? studyGuideSectionForKind(selectedDocument.kind)
     : 'essentials'
@@ -850,6 +923,11 @@ function ChapterStudyGuideView({
   }
 
   const renderedMarkdown = studyGuideMarkdownForRendering(chapter, selectedDocument)
+  const documentIndex = documents.indexOf(selectedDocument)
+  const pages = [
+    { direction: 'Previous', document: documents[documentIndex - 1] },
+    { direction: 'Next', document: documents[documentIndex + 1] },
+  ]
 
   return (
     <article className="studyGuidePanel" aria-labelledby="chapter-guide-title">
@@ -877,7 +955,7 @@ function ChapterStudyGuideView({
       </div>
 
       <div className="studyGuideLayout">
-        <nav aria-label="Study guide documents" className="studyGuideDocumentNav">
+        <nav aria-label="Study guide documents" className="studyGuideDocumentNav" ref={documentNav}>
           {activeDocuments.map((document) => (
             <button
               aria-label={document.title}
@@ -899,29 +977,63 @@ function ChapterStudyGuideView({
             markdown={renderedMarkdown}
             resolveHref={(href) => resolveStudyGuideMarkdownHref(chapter, selectedDocument, href)}
           />
+          {documents.length > 1 ? (
+            <nav aria-label="Study guide pages" className="studyGuidePager">
+              {pages.map(({ direction, document }) => document ? (
+                <button
+                  aria-label={`${direction}: ${document.title}`}
+                  className={direction === 'Next' ? 'next' : ''}
+                  key={direction}
+                  onClick={() => onSelectDocument(document.id, true)}
+                  type="button"
+                >
+                  <span>{direction}</span>
+                  <strong>{document.title}</strong>
+                </button>
+              ) : null)}
+            </nav>
+          ) : null}
         </section>
       </div>
     </article>
   )
 }
 
-type ChapterDashboardProps = {
-  attemptsByQuestionId: Record<string, QuestionAttempt>
-  chapters: ChapterDetail[]
+type ChapterDashboardActions = {
   onOpenStudyGuide: (chapter: ChapterDetail) => void
   onSelectChapter: (chapter: ChapterDetail) => void
+}
+
+type ChapterDashboardProps = ChapterDashboardActions & {
+  attemptsByQuestionId: Record<string, QuestionAttempt>
+  chapters: ChapterDetail[]
+  expandedPart: string | null
+  search: string
+  onSearchChange: (search: string) => void
+  onTogglePart: (partId: string) => void
 }
 
 function ChapterDashboard({
   attemptsByQuestionId,
   chapters,
-  onOpenStudyGuide,
-  onSelectChapter,
+  expandedPart,
+  search,
+  onSearchChange,
+  onTogglePart,
+  ...actions
 }: ChapterDashboardProps) {
+  const searchInput = useRef<HTMLInputElement>(null)
+  const query = search.trim().toLowerCase()
+  const chapterNumber = query.match(/^(?:chapter\s+)?(\d+)$/)?.[1]
   const chapterMetrics = chapters.map((chapter) => ({
     chapter,
     metrics: chapterDashboardMetrics(chapter, attemptsByQuestionId),
+    partId: (studyPartForChapter(chapter.number) ?? otherStudyPart).id,
   }))
+  const parts = [...studyParts, otherStudyPart].map((part) => ({
+    ...part,
+    entries: chapterMetrics.filter((entry) => entry.partId === part.id),
+  })).filter((part) => part.entries.length)
   const totalQuestions = chapterMetrics.reduce(
     (count, { metrics }) => count + metrics.totalCount,
     0,
@@ -940,110 +1052,259 @@ function ChapterDashboard({
       metrics.submittedCount === metrics.totalCount &&
       metrics.reviewableWrongCount > 0,
   ).length
+  const matchingChapters = query ? chapterMetrics.filter(({ chapter }) => chapterNumber
+    ? chapter.number === Number(chapterNumber)
+    : chapter.title.toLowerCase().includes(query),
+  ) : []
+  const upNext = recommendedChapter(parts.flatMap((part) => part.entries), attemptsByQuestionId)
 
   return (
     <section className="chapterDashboard" aria-label="Chapter dashboard">
-      <div className="chapterDashboardHeader">
+      <header className="chapterDashboardHeader">
+        <h2>All chapters</h2>
+        <p>Campbell Biology, 12th edition</p>
+      </header>
+      <div className="dashboardStats" aria-label="Overall student progress">
         <div>
-          <p className="eyebrow">Student dashboard</p>
-          <h2>All chapters</h2>
-          <p>Pick up the next chapter, finish open work, and come back to review misses.</p>
+          <span>Questions</span>
+          <strong>{submittedQuestions} / {totalQuestions}</strong>
+          <span>submitted</span>
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${totalQuestions ? (100 * submittedQuestions) / totalQuestions : 0}%` }} />
+          </span>
         </div>
-        <div className="dashboardStats" aria-label="Overall student progress">
-          <div>
-            <strong>
-              {submittedQuestions} / {totalQuestions}
-            </strong>
-            <span>submitted</span>
-          </div>
-          <div>
-            <strong>{correctQuestions}</strong>
-            <span>correct</span>
-          </div>
-          <div>
-            <strong>{reviewReadyCount}</strong>
-            <span>ready to review</span>
-          </div>
+        <div>
+          <span>Accuracy</span>
+          <strong>{submittedQuestions ? `${Math.round((100 * correctQuestions) / submittedQuestions)}%` : '—'}</strong>
+          <span>{correctQuestions} correct</span>
+        </div>
+        <div>
+          <span>Review</span>
+          <strong>{reviewReadyCount}</strong>
+          <span>chapters ready to review</span>
         </div>
       </div>
+      {upNext ? <UpNextCard {...upNext} {...actions} /> : null}
+      <div className="chapterSearch">
+        <label htmlFor="chapter-search">Find a chapter</label>
+        <div className="chapterSearchField">
+          <Search aria-hidden="true" size={18} />
+          <input id="chapter-search" ref={searchInput} placeholder="Chapter number or title" type="search" value={search} onChange={(event) => onSearchChange(event.target.value)} />
+          {search && (
+            <button aria-label="Clear chapter search" type="button" onClick={() => { onSearchChange(''); searchInput.current?.focus() }}>
+              <X aria-hidden="true" size={18} />
+            </button>
+          )}
+        </div>
+      </div>
+      {query ? (
+        <section className="chapterSearchResults" aria-label="Chapter search results">
+          <p role="status">{matchingChapters.length ? `${matchingChapters.length} ${matchingChapters.length === 1 ? 'chapter' : 'chapters'} found` : 'No chapters match your search.'}</p>
+          {matchingChapters.length > 0 && <ChapterPartTable entries={matchingChapters} {...actions} />}
+        </section>
+      ) : [{ title: 'Focus areas', focus: true }, { title: 'Additional parts', focus: false }].map(({ title, focus }) => {
+        const sectionParts = parts.filter((part) => part.focus === focus)
+        if (!sectionParts.length) return null
 
-      <div className="chapterDashboardTableWrap">
-        <table className="chapterDashboardTable">
-          <thead>
-            <tr>
-              <th>Chapter</th>
-              <th>Progress</th>
-              <th>Correct</th>
-              <th>Wrong</th>
-              <th>Status</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
-          <tbody>
-            {chapterMetrics.map(({ chapter, metrics }) => (
-              <tr key={chapter.id}>
-                <td>
-                  <div className="chapterTitleCell">
-                    <strong>Chapter {chapter.number}</strong>
-                    <span>{chapter.title}</span>
+        return (
+          <section key={title} className="chapterPartSection" aria-label={title}>
+            <h3>{title}</h3>
+            {sectionParts.map((part) => {
+              const expanded = part.id === expandedPart
+              const submitted = part.entries.reduce((count, { metrics }) => count + metrics.submittedCount, 0)
+              const total = part.entries.reduce((count, { metrics }) => count + metrics.totalCount, 0)
+              const descriptionId = `study-part-${part.id}-description`
+              const panelId = `study-part-${part.id}-chapters`
+
+              return (
+                <div className="chapterPart" key={part.id}>
+                  <button
+                    aria-controls={panelId}
+                    aria-describedby={`${descriptionId} ${panelId}-progress`}
+                    aria-expanded={expanded}
+                    aria-label={part.name}
+                    className="chapterPartToggle"
+                    onClick={() => onTogglePart(part.id)}
+                    type="button"
+                  >
+                    <span className="chapterPartName">{part.name}</span>
+                    <span className="chapterPartDescription" id={descriptionId}>
+                      {part.textbook && <span>{part.textbook}</span>}
+                      <span>{part.entries.length} {part.entries.length === 1 ? 'chapter' : 'chapters'}</span>
+                    </span>
+                    <span className="chapterPartProgress">
+                      <span id={`${panelId}-progress`}>{submitted} / {total} submitted</span>
+                      <span className="dashboardProgressTrack" aria-hidden="true"><span style={{ width: `${total ? 100 * submitted / total : 0}%` }} /></span>
+                    </span>
+                    <ChevronRight aria-hidden="true" size={20} />
+                  </button>
+                  <div id={panelId} hidden={!expanded}>
+                    {expanded && <ChapterPartTable entries={part.entries} {...actions} />}
                   </div>
-                </td>
-                <td>
-                  <div className="chapterProgressCell">
-                    <div>
-                      <span>
-                        {metrics.submittedCount} / {metrics.totalCount} submitted
-                      </span>
-                      <span>{metrics.percentComplete}%</span>
-                    </div>
-                    <div
-                      aria-label={`Chapter ${chapter.number} progress`}
-                      aria-valuemax={100}
-                      aria-valuemin={0}
-                      aria-valuenow={metrics.percentComplete}
-                      className="dashboardProgressTrack"
-                      role="progressbar"
-                    >
-                      <span style={{ width: `${metrics.percentComplete}%` }} />
-                    </div>
-                  </div>
-                </td>
-                <td>{metrics.correctCount} correct</td>
-                <td>{metrics.wrongCount} wrong</td>
-                <td>
-                  <span className={`statusPill ${metrics.status.className}`}>
-                    {metrics.status.label}
-                  </span>
-                </td>
-                <td>
-                  <div className="dashboardActionGroup">
-                    <button
-                      aria-label={metrics.actionLabel}
-                      className="primaryAction compactAction"
-                      disabled={metrics.totalCount === 0}
-                      onClick={() => onSelectChapter(chapter)}
-                      type="button"
-                    >
-                      Practice
-                    </button>
-                    <button
-                      aria-label={`Study guide Chapter ${chapter.number}`}
-                      className="secondaryAction compactAction"
-                      disabled={!studyGuideDocuments(chapter).length}
-                      onClick={() => onOpenStudyGuide(chapter)}
-                      type="button"
-                    >
-                      <BookOpen aria-hidden="true" size={15} />
-                      Study guide
-                    </button>
-                  </div>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+                </div>
+              )
+            })}
+          </section>
+        )
+      })}
+    </section>
+  )
+}
+
+type ChapterEntry = { chapter: ChapterDetail; metrics: ChapterDashboardMetrics }
+type UpNext = ChapterEntry & { reason: 'continue' | 'review' | 'start' }
+
+function recommendedChapter(
+  entries: ChapterEntry[],
+  attemptsByQuestionId: Record<string, QuestionAttempt>,
+): UpNext | null {
+  const latestActivity = ({ chapter }: ChapterEntry) => Math.max(
+    ...allChapterQuestions(chapter).flatMap((question) => {
+      const attempt = attemptsByQuestionId[question.id]
+      return attempt ? [Date.parse(attempt.submittedAt)] : []
+    }),
+  )
+  const mostRecent = (candidates: ChapterEntry[]) =>
+    candidates.toSorted((left, right) => latestActivity(right) - latestActivity(left))[0]
+
+  const inProgress = mostRecent(entries.filter(({ metrics }) => metrics.status.className === 'inProgress'))
+  if (inProgress) return { ...inProgress, reason: 'continue' }
+  const reviewReady = mostRecent(entries.filter(({ metrics }) => metrics.status.className === 'wrong'))
+  if (reviewReady) return { ...reviewReady, reason: 'review' }
+  const fresh = entries.find(({ metrics }) => metrics.status.className === 'notSubmitted' && metrics.totalCount > 0)
+  return fresh ? { ...fresh, reason: 'start' } : null
+}
+
+const upNextCopy = {
+  continue: { eyebrow: 'Continue where you left off', action: 'Continue practice' },
+  review: { eyebrow: 'Ready for review', action: 'Review wrong questions' },
+  start: { eyebrow: 'Start here', action: 'Start practice' },
+} as const
+
+function UpNextCard({ chapter, metrics, reason, onOpenStudyGuide, onSelectChapter }: UpNext & ChapterDashboardActions) {
+  const copy = upNextCopy[reason]
+
+  return (
+    <section className="upNextCard" aria-labelledby="up-next-title">
+      <div className="upNextBody">
+        <p className="eyebrow">{copy.eyebrow}</p>
+        <h3 id="up-next-title">
+          <span>Chapter {chapter.number}</span> {chapter.title}
+        </h3>
+        <div className="upNextProgress">
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${metrics.percentComplete}%` }} />
+          </span>
+          <span>
+            {metrics.submittedCount} / {metrics.totalCount} submitted
+            {metrics.reviewableWrongCount > 0 ? ` · ${metrics.reviewableWrongCount} to review` : ''}
+          </span>
+        </div>
+      </div>
+      <div className="upNextActions">
+        <button className="primaryAction" onClick={() => onSelectChapter(chapter)} type="button">
+          {copy.action}
+          <ArrowRight aria-hidden="true" size={16} />
+        </button>
+        {studyGuideDocuments(chapter).length ? (
+          <button
+            aria-label={`Read the Chapter ${chapter.number} study guide`}
+            className="secondaryAction"
+            onClick={() => onOpenStudyGuide(chapter)}
+            type="button"
+          >
+            <BookOpen aria-hidden="true" size={16} />
+            Study guide
+          </button>
+        ) : null}
       </div>
     </section>
+  )
+}
+
+function ChapterPartTable({
+  entries,
+  onOpenStudyGuide,
+  onSelectChapter,
+}: ChapterDashboardActions & {
+  entries: ChapterEntry[]
+}) {
+  return (
+    <div className="chapterDashboardTableWrap">
+      <table className="chapterDashboardTable">
+        <thead>
+          <tr>
+            <th>Chapter</th>
+            <th>Progress</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {entries.map(({ chapter, metrics }) => (
+            <tr key={chapter.id}>
+              <td>
+                <div className="chapterTitleCell">
+                  <strong>Chapter {chapter.number}</strong>
+                  <span>{chapter.title}</span>
+                </div>
+              </td>
+              <td>
+                <div className="chapterProgressCell">
+                  <div>
+                    <span>
+                      {metrics.submittedCount} / {metrics.totalCount} submitted
+                    </span>
+                    <span>{metrics.percentComplete}%</span>
+                  </div>
+                  <div
+                    aria-label={`Chapter ${chapter.number} progress`}
+                    aria-valuemax={100}
+                    aria-valuemin={0}
+                    aria-valuenow={metrics.percentComplete}
+                    className="dashboardProgressTrack"
+                    role="progressbar"
+                  >
+                    <span style={{ width: `${metrics.percentComplete}%` }} />
+                  </div>
+                  <small>
+                    {metrics.correctCount} correct · {metrics.wrongCount} wrong
+                  </small>
+                </div>
+              </td>
+              <td>
+                <span className={`statusPill ${metrics.status.className}`}>
+                  {metrics.status.label}
+                </span>
+              </td>
+              <td>
+                <div className="dashboardActionGroup">
+                  <button
+                    aria-label={metrics.actionLabel}
+                    className="secondaryAction compactAction practiceRowAction"
+                    disabled={metrics.totalCount === 0}
+                    onClick={() => onSelectChapter(chapter)}
+                    type="button"
+                  >
+                    Practice
+                  </button>
+                  <button
+                    aria-label={`Study guide Chapter ${chapter.number}`}
+                    className="prepTextButton compactAction"
+                    disabled={!studyGuideDocuments(chapter).length}
+                    onClick={() => onOpenStudyGuide(chapter)}
+                    type="button"
+                  >
+                    <BookOpen aria-hidden="true" size={15} />
+                    Study guide
+                  </button>
+                </div>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   )
 }
 
@@ -1304,221 +1565,253 @@ function QuestionPracticeCard({
     }
   }
 
+  const canSubmit = !submittedAttempt && selectedChoiceIds.length > 0 && !isSubmitting
+  const canContinue = submittedAttempt !== null && hasNextQuestion && !feedback.canTryAgain
+  const submittedResult = isCorrect ? 'correct' : 'incorrect'
+  const choiceLabels = question.choices.map((choice) => choice.label)
+
+  useStudyShortcuts(choiceLabels, (shortcut) => {
+    switch (shortcut.kind) {
+      case 'previous':
+        if (hasPreviousQuestion) onPreviousQuestion()
+        return
+      case 'next':
+        if (hasNextQuestion) onNextQuestion()
+        return
+      case 'choice':
+        if (!submittedAttempt) toggleChoice(question.choices[shortcut.index]!.id)
+        return
+      case 'submit':
+        if (canSubmit) void submitAnswer()
+        else if (canContinue) onNextQuestion()
+    }
+  })
+
   return (
     <article className="questionCard" aria-labelledby="active-question-title">
-      <div className="playerControls">
-        <button
-          aria-label="Previous question"
-          className="secondaryAction playerButton"
-          disabled={!hasPreviousQuestion}
-          onClick={onPreviousQuestion}
-          type="button"
-        >
-          <ArrowLeft aria-hidden="true" size={16} />
-        </button>
-        <strong>
-          Question {questionIndex + 1} of {questionCount}
-        </strong>
-        <button
-          aria-label="Next question"
-          className="secondaryAction playerButton"
-          disabled={!hasNextQuestion}
-          onClick={onNextQuestion}
-          type="button"
-        >
-          <ArrowRight aria-hidden="true" size={16} />
-        </button>
-      </div>
-
-      <div className="practiceLayout">
-        <section className="questionDocument" aria-label="Question prompt">
+      <header className="questionCardHeader">
+        <div>
           <div className="questionMeta">
             <span className={question.kind === 'authored' ? 'typeBadge authored' : 'typeBadge usabo'}>
               {questionKindLabel(question)}
             </span>
-            <span>Chapter {chapter.number}</span>
+            <span>{question.id}</span>
             <span>{isMultiAnswer ? 'Multi-answer' : 'Single answer'}</span>
             <span>{question.difficulty}</span>
           </div>
+          <h2 id="active-question-title">Question {questionIndex + 1} of {questionCount}</h2>
+        </div>
+        <div className="playerControls">
+          <button
+            aria-label="Previous question"
+            className="secondaryAction playerButton"
+            disabled={!hasPreviousQuestion}
+            onClick={onPreviousQuestion}
+            type="button"
+          >
+            <ArrowLeft aria-hidden="true" size={16} />
+          </button>
+          <button
+            aria-label="Next question"
+            className="secondaryAction playerButton"
+            disabled={!hasNextQuestion}
+            onClick={onNextQuestion}
+            type="button"
+          >
+            <ArrowRight aria-hidden="true" size={16} />
+          </button>
+        </div>
+      </header>
 
-          <div className="questionHeader">
-            <div>
-              <h2 id="active-question-title">{question.id}</h2>
-              <MarkdownContent markdown={question.promptMarkdown} />
+      <section className="questionDocument" aria-label="Question prompt">
+        <MarkdownContent markdown={question.promptMarkdown} />
+
+        <div className="hintStack" aria-live="polite">
+          {question.hints.slice(0, visibleHintCount).map((hint) => (
+            <div className="hintBox" key={hint.title}>
+              <strong>{hint.title}</strong>
+              <span>{hint.body}</span>
             </div>
-          </div>
+          ))}
+        </div>
+      </section>
 
-          <details className="attemptRule">
-            <summary>
-              <CircleHelp aria-hidden="true" size={15} />
-              2 tries now, 2 review tries later
-            </summary>
-            <p>
-              A wrong answer shows guided help without the answer. Full analysis appears after a
-              correct answer, or after four wrong tries across initial practice and wrong-question
-              review.
-            </p>
-          </details>
+      <section className="answerPanel" aria-label="Answer panel">
+        <fieldset className="choiceList">
+          <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
+          {question.choices.map((choice) => {
+            const isSelected = selectedChoiceIds.includes(choice.id)
 
-          <div className="hintStack" aria-live="polite">
-            {question.hints.slice(0, visibleHintCount).map((hint) => (
-              <div className="hintBox" key={hint.title}>
-                <strong>{hint.title}</strong>
-                <span>{hint.body}</span>
-              </div>
-            ))}
-          </div>
-
-          {submittedAttempt ? (
-            <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
-              <div className="analysisHeader">
-                <h4>{feedback.shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
-                {feedback.shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
-              </div>
-              <dl>
-                {feedback.shouldShowFullAnalysis ? (
-                  <div aria-label="Correct answer" className="correctAnswerPanel">
-                    <dt>Correct answer</dt>
-                    <dd>{correctAnswer}</dd>
-                  </div>
-                ) : null}
-                <div>
-                  <dt>In plain words</dt>
-                  <dd>{question.explanation.plainWords}</dd>
-                </div>
-                <div>
-                  <dt>Core rule</dt>
-                  <dd>{question.explanation.coreRule}</dd>
-                </div>
-              </dl>
-              <AnalysisDeck
-                sections={feedback.shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
-              />
-              {feedback.shouldShowFullAnalysis && question.explanation.readMore.length ? (
-                <>
-                  <strong>Read more</strong>
-                  <ul>
-                    {question.explanation.readMore.map((item) => {
-                      const document = studyGuideDocumentById(chapter, item)
-
-                      return (
-                        <li key={item}>
-                          <BookOpen aria-hidden="true" size={14} />
-                          {document ? (
-                            <a
-                              href={studyGuideHref(chapter.id, document.id)}
-                              rel="noreferrer"
-                              target="_blank"
-                            >
-                              {document.title}
-                            </a>
-                          ) : (
-                            item
-                          )}
-                        </li>
-                      )
-                    })}
-                  </ul>
-                </>
-              ) : null}
-            </section>
-          ) : null}
-        </section>
-
-        <section className="answerPanel" aria-label="Answer panel">
-          {submittedAttempt ? (
-            <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
-              <div className="feedbackTop">
-                <h3>{feedback.heading}</h3>
-                {feedback.canTryAgain || canRevealFeedbackHint ? (
-                  <div className="feedbackActions">
-                    {canRevealFeedbackHint ? (
-                      <button
-                        className="secondaryAction compact"
-                        onClick={revealNextHint}
-                        type="button"
-                      >
-                        <Lightbulb aria-hidden="true" size={16} />
-                        Show hint
-                      </button>
-                    ) : null}
-                    {feedback.canTryAgain ? (
-                      <button
-                        className="secondaryAction compact"
-                        onClick={resetForRetry}
-                        type="button"
-                      >
-                        <RotateCcw aria-hidden="true" size={16} />
-                        Try again
-                      </button>
-                    ) : null}
-                  </div>
-                ) : null}
-              </div>
-              {feedback.canTryAgain ? (
-                <p>Use the clues, then try again without the answer being shown.</p>
-              ) : null}
-              {feedback.isLockedOut ? (
-                <p>
-                  {feedback.lockoutReason === 'chapter_incomplete'
-                    ? `Submit all ${questionCount} questions to unlock wrong-question review.`
-                    : 'Open chapter summary to start wrong-question review.'}
-                </p>
-              ) : null}
-              {feedback.heading === 'Review complete' ? (
-                <p>
-                  Four wrong tries are complete. Review the full explanation, then revisit the
-                  source material before another study session.
-                </p>
-              ) : null}
-            </section>
-          ) : null}
-
-          <fieldset className="choiceList">
-            <legend>{isMultiAnswer ? 'Choose all that apply' : 'Choose one answer'}</legend>
-            {question.choices.map((choice) => (
-              <label className="choiceItem" key={choice.id}>
+            return (
+              <label
+                className="choiceItem"
+                data-answer-key={feedback.shouldShowFullAnalysis && question.correctChoiceIds.includes(choice.id)}
+                data-result={submittedAttempt && isSelected ? submittedResult : undefined}
+                data-selected={isSelected}
+                key={choice.id}
+              >
                 <input
-                  checked={selectedChoiceIds.includes(choice.id)}
+                  checked={isSelected}
                   disabled={submittedAttempt !== null}
                   name={question.id}
                   onChange={() => toggleChoice(choice.id)}
                   type={isMultiAnswer ? 'checkbox' : 'radio'}
                 />
-                <div className="choiceBody">
-                  <strong>{choice.label}.</strong>
-                  <MarkdownContent className="choiceMarkdown" markdown={choice.markdown} />
-                </div>
+                <span className="choiceLetter" aria-hidden="true">{choice.label}</span>
+                <MarkdownContent className="choiceMarkdown" markdown={choice.markdown} />
               </label>
-            ))}
-          </fieldset>
+            )
+          })}
+        </fieldset>
 
-          {!submittedAttempt ? (
-            <div className="questionActions">
-              {canRevealHint ? (
-                <button
-                  className="secondaryAction"
-                  onClick={revealNextHint}
-                  type="button"
-                >
-                  <Lightbulb aria-hidden="true" size={16} />
-                  Show hint
-                </button>
+        {submittedAttempt ? (
+          <section className={isCorrect ? 'feedbackBanner correct' : 'feedbackBanner incorrect'}>
+            <div className="feedbackTop">
+              {isCorrect ? <CircleCheck aria-hidden="true" size={22} /> : <Lightbulb aria-hidden="true" size={22} />}
+              <h3>{feedback.heading}</h3>
+              {feedback.canTryAgain || canRevealFeedbackHint || canContinue ? (
+                <div className="feedbackActions">
+                  {canRevealFeedbackHint ? (
+                    <button
+                      className="secondaryAction compact"
+                      onClick={revealNextHint}
+                      type="button"
+                    >
+                      <Lightbulb aria-hidden="true" size={16} />
+                      Show hint
+                    </button>
+                  ) : null}
+                  {feedback.canTryAgain ? (
+                    <button
+                      className="secondaryAction compact"
+                      onClick={resetForRetry}
+                      type="button"
+                    >
+                      <RotateCcw aria-hidden="true" size={16} />
+                      Try again
+                    </button>
+                  ) : null}
+                  {canContinue ? (
+                    <button className="primaryAction compact" onClick={onNextQuestion} type="button">
+                      Continue to question {questionIndex + 2}
+                      <ArrowRight aria-hidden="true" size={16} />
+                    </button>
+                  ) : null}
+                </div>
               ) : null}
+            </div>
+            {feedback.canTryAgain ? (
+              <p>Use the clues, then try again without the answer being shown.</p>
+            ) : null}
+            {feedback.isLockedOut ? (
+              <p>
+                {feedback.lockoutReason === 'chapter_incomplete'
+                  ? `Submit all ${questionCount} questions to unlock wrong-question review.`
+                  : 'Open chapter summary to start wrong-question review.'}
+              </p>
+            ) : null}
+            {feedback.heading === 'Review complete' ? (
+              <p>
+                Four wrong tries are complete. Review the full explanation, then revisit the
+                source material before another study session.
+              </p>
+            ) : null}
+          </section>
+        ) : (
+          <div className="questionActions">
+            <p className="shortcutHint">
+              Keys: {choiceLabels[0]}–{choiceLabels.at(-1)} choose · Enter submit · ← → move
+            </p>
+            {canRevealHint ? (
               <button
-                className="primaryAction"
-                disabled={selectedChoiceIds.length === 0 || isSubmitting}
-                onClick={submitAnswer}
+                className="secondaryAction"
+                onClick={revealNextHint}
                 type="button"
               >
-                {isSubmitting ? 'Submitting...' : 'Submit answer'}
+                <Lightbulb aria-hidden="true" size={16} />
+                Show hint
               </button>
-            </div>
-          ) : null}
+            ) : null}
+            <button
+              className="primaryAction"
+              disabled={!canSubmit}
+              onClick={submitAnswer}
+              type="button"
+            >
+              {isSubmitting ? 'Submitting...' : 'Submit answer'}
+            </button>
+          </div>
+        )}
 
-          {submissionError ? <p className="errorText">{submissionError}</p> : null}
+        {submissionError ? <p className="errorText">{submissionError}</p> : null}
+      </section>
+
+      {submittedAttempt ? (
+        <section className={isCorrect ? 'feedback correct' : 'feedback incorrect'}>
+          <div className="analysisHeader">
+            <h4>{feedback.shouldShowFullAnalysis ? 'Question analysis' : 'Guided review'}</h4>
+            {feedback.shouldShowFullAnalysis && question.explanation.answer ? <p>{question.explanation.answer}</p> : null}
+          </div>
+          <dl>
+            {feedback.shouldShowFullAnalysis ? (
+              <div aria-label="Correct answer" className="correctAnswerPanel">
+                <dt>Correct answer</dt>
+                <dd>{correctAnswer}</dd>
+              </div>
+            ) : null}
+            <div>
+              <dt>In plain words</dt>
+              <dd>{question.explanation.plainWords}</dd>
+            </div>
+            <div>
+              <dt>Core rule</dt>
+              <dd>{question.explanation.coreRule}</dd>
+            </div>
+          </dl>
+          <AnalysisDeck
+            sections={feedback.shouldShowFullAnalysis ? fullAnalysisSections : guidedAnalysisSections}
+          />
+          {feedback.shouldShowFullAnalysis && question.explanation.readMore.length ? (
+            <>
+              <strong>Read more</strong>
+              <ul>
+                {question.explanation.readMore.map((item) => {
+                  const document = studyGuideDocumentById(chapter, item)
+
+                  return (
+                    <li key={item}>
+                      <BookOpen aria-hidden="true" size={14} />
+                      {document ? (
+                        <a
+                          href={studyGuideHref(chapter.id, document.id)}
+                          rel="noreferrer"
+                          target="_blank"
+                        >
+                          {document.title}
+                        </a>
+                      ) : (
+                        item
+                      )}
+                    </li>
+                  )
+                })}
+              </ul>
+            </>
+          ) : null}
         </section>
-      </div>
+      ) : null}
+
+      <details className="attemptRule">
+        <summary>
+          <CircleHelp aria-hidden="true" size={15} />
+          2 tries now, 2 review tries later
+        </summary>
+        <p>
+          A wrong answer shows guided help without the answer. Full analysis appears after a
+          correct answer, or after four wrong tries across initial practice and wrong-question
+          review.
+        </p>
+      </details>
     </article>
   )
 }

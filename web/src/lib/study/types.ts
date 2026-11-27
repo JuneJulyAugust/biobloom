@@ -54,6 +54,7 @@ export type StudyQuestion = {
   explanation: Explanation
   analysis: QuestionAnalysis
   latestAttempt?: QuestionAttempt
+  lastIncorrectAttempt?: QuestionAttempt
 }
 
 export type ChapterConcept = {

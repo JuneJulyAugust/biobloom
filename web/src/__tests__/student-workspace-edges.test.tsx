@@ -110,7 +110,7 @@ describe('student workspace edge behavior', () => {
       />,
     )
 
-    expect(screen.getByRole('heading', { name: 'edge-Q001' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /^Question 1 of / })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Study guide/ })).not.toBeInTheDocument()
   })
 

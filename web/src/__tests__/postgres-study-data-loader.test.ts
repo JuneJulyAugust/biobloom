@@ -84,6 +84,7 @@ describe('PostgreSQL study data loader', () => {
           attemptRow(2, 'ch05-AQ002', false, '2026-05-29T12:05:00.000Z'),
         ],
       })
+      .mockResolvedValueOnce({ rows: [] })
 
     const { loadPostgresStudyAppData } = await import('@/lib/study/postgres-study-data')
     const data = await loadPostgresStudyAppData('postgres://localhost/biobloom_dev')
@@ -91,7 +92,7 @@ describe('PostgreSQL study data loader', () => {
     expect(postgres.Client).toHaveBeenCalledWith({
       connectionString: 'postgres://localhost/biobloom_dev',
     })
-    expect(postgres.client.query).toHaveBeenCalledTimes(7)
+    expect(postgres.client.query).toHaveBeenCalledTimes(8)
     expect(data.chapters.map((chapter) => chapter.id)).toEqual(['ch05', 'ch06', 'ch15'])
     expect(data.chapters[0].studyGuide?.concepts).toEqual([
       {
@@ -144,6 +145,7 @@ describe('PostgreSQL study data loader', () => {
           attemptRow(10, 'ch15-AQ001', false, '2026-05-29T12:15:00.000Z'),
         ],
       })
+      .mockResolvedValueOnce({ rows: [{ year: 2026, questions: [] }] })
 
     const { loadPostgresStudyAppData } = await import('@/lib/study/postgres-study-data')
     const data = await loadPostgresStudyAppData('postgres://localhost/biobloom_dev', {
@@ -189,10 +191,12 @@ describe('PostgreSQL study data loader', () => {
       parentProgress: { parentId: 'parent-demo', students: [] },
     })
 
-    expect(postgres.client.query).toHaveBeenCalledTimes(3)
+    expect(postgres.client.query).toHaveBeenCalledTimes(4)
     expect(postgres.client.query.mock.calls[0][0]).toContain('from chapters')
     expect(postgres.client.query.mock.calls[1][0]).toContain('from questions')
     expect(postgres.client.query.mock.calls[2][0]).toContain('from question_attempts')
+    expect(postgres.client.query.mock.calls[3][0]).toContain('from open_mock_papers')
+    expect(data.mockOnlyPapers).toEqual([{ year: 2026, questions: [] }])
     expect(data.chapters.map((chapter) => chapter.id)).toEqual(['ch05'])
     expect(data.chapters[0].authoredQuestions.map((question) => question.id)).toEqual([
       'ch05-AQ001',

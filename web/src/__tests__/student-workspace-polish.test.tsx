@@ -127,6 +127,21 @@ describe('student workspace polish', () => {
     expect(screen.getByLabelText('Chapter progress')).toHaveTextContent('Review ready')
   })
 
+  it('shows multi-day chapter spans in days and hours', () => {
+    const completedChapter = chapterWithStartedAttempt()
+    completedChapter.authoredQuestions = [
+      completedChapter.authoredQuestions[0],
+      {
+        ...completedChapter.authoredQuestions[1],
+        latestAttempt: attempt(completedChapter.authoredQuestions[1].id, '2026-05-31T15:20:00.000Z', true),
+      },
+    ]
+
+    render(<StudentStudyWorkspace chapters={[completedChapter]} initialChapterId="ch05" studentId="student-demo" />)
+
+    expect(screen.getByLabelText('Chapter elapsed time')).toHaveTextContent('Finished in 2 d 3 h')
+  })
+
   it('marks a chapter done when all wrong questions have used the full review budget', () => {
     const exhaustedChapter = chapterWithStartedAttempt()
     exhaustedChapter.progress.authoredAnswered = 2
@@ -264,7 +279,8 @@ describe('student workspace polish', () => {
 
     await user.click(screen.getByRole('button', { name: /Review wrong questions \(1\)/ }))
 
-    expect(screen.getByRole('heading', { name: mixedChapter.authoredQuestions[1].id })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Question 2 of 2' })).toBeInTheDocument()
+    expect(screen.getByText(mixedChapter.authoredQuestions[1].id)).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Try again/i })).toBeInTheDocument()
   })
 

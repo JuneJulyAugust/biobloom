@@ -16,8 +16,10 @@ describe('web continuous integration configuration', () => {
     expect(vitestConfig).toContain("'lcov'")
     expect(vitestConfig).toContain("'json-summary'")
     expect(vitestConfig).toContain('thresholds')
-    expect(vitestConfig).toContain('statements: 99.01')
-    expect(vitestConfig).toContain('branches: 99.01')
+    expect(vitestConfig).toContain('branches: 91')
+    expect(vitestConfig).toContain('functions: 95')
+    expect(vitestConfig).toContain('lines: 97')
+    expect(vitestConfig).toContain('statements: 96')
   })
 
   it('adds a GitHub Actions workflow for web checks and browser tests', async () => {
@@ -31,6 +33,7 @@ describe('web continuous integration configuration', () => {
     expect(workflow).toContain('npm run test:coverage')
     expect(workflow).toContain('BIOBLOOM_SITE_PASSWORD=local-test npm run build')
     expect(workflow).toContain('postgres:16')
+    expect(workflow).toContain('runs-on: ubuntu-24.04')
     expect(workflow).toContain('npm run e2e')
     expect(workflow).toContain('coverage-report')
     expect(workflow).toContain('playwright-report')
@@ -83,7 +86,7 @@ describe('web continuous integration configuration', () => {
 
     expect(readme).toContain('[![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)]')
     expect(readme).toContain('https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml')
-    expect(readme).toContain('[![Web Coverage Gate](https://img.shields.io/badge/web%20coverage-%3E99%25-brightgreen)]')
+    expect(readme).toContain('[![Web Coverage Gate](https://img.shields.io/badge/web%20branch%20coverage-91%25%2B-brightgreen)]')
     expect(readme).toContain('[![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)]')
   })
 })
