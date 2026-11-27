@@ -185,14 +185,16 @@ button {
 
 .authShell {
   align-items: center;
+  background: linear-gradient(160deg, rgb(16 42 33 / 92%) 20%, rgb(16 42 33 / 62%)),
+    url("/images/chapter-fern.jpg") center / cover no-repeat, var(--pine);
   justify-content: center;
 }
 
 .authPanel {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: 0 8px 30px rgb(35 36 34 / 5%);
+  border-radius: 10px;
+  box-shadow: 0 24px 60px rgb(4 18 12 / 35%);
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -215,6 +217,17 @@ button {
 
 .authPanel > p:not(.eyebrow) {
   color: var(--muted);
+}
+
+.authPanel > p.authTagline {
+  color: var(--text);
+  font-family: var(--display-font);
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.authInputRow :is(input, button) {
+  min-height: 46px;
 }
 
 .authForm {
