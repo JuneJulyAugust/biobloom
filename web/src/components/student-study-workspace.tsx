@@ -1027,6 +1027,7 @@ function ChapterDashboard({
     ? chapter.number === Number(chapterNumber)
     : chapter.title.toLowerCase().includes(query),
   ) : []
+  const upNext = recommendedChapter(parts.flatMap((part) => part.entries), attemptsByQuestionId)
 
   return (
     <section className="chapterDashboard" aria-label="Chapter dashboard">
@@ -1036,18 +1037,25 @@ function ChapterDashboard({
       </header>
       <div className="dashboardStats" aria-label="Overall student progress">
         <div>
+          <span>Questions</span>
           <strong>{submittedQuestions} / {totalQuestions}</strong>
           <span>submitted</span>
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${totalQuestions ? (100 * submittedQuestions) / totalQuestions : 0}%` }} />
+          </span>
         </div>
         <div>
-          <strong>{correctQuestions}</strong>
-          <span>correct</span>
+          <span>Accuracy</span>
+          <strong>{submittedQuestions ? `${Math.round((100 * correctQuestions) / submittedQuestions)}%` : '—'}</strong>
+          <span>{correctQuestions} correct</span>
         </div>
         <div>
+          <span>Review</span>
           <strong>{reviewReadyCount}</strong>
           <span>chapters ready to review</span>
         </div>
       </div>
+      {upNext ? <UpNextCard {...upNext} {...actions} /> : null}
       <div className="chapterSearch">
         <label htmlFor="chapter-search">Find a chapter</label>
         <div className="chapterSearchField">
@@ -1114,12 +1122,83 @@ function ChapterDashboard({
   )
 }
 
+type ChapterEntry = { chapter: ChapterDetail; metrics: ChapterDashboardMetrics }
+type UpNext = ChapterEntry & { reason: 'continue' | 'review' | 'start' }
+
+function recommendedChapter(
+  entries: ChapterEntry[],
+  attemptsByQuestionId: Record<string, QuestionAttempt>,
+): UpNext | null {
+  const latestActivity = ({ chapter }: ChapterEntry) => Math.max(
+    ...allChapterQuestions(chapter).flatMap((question) => {
+      const attempt = attemptsByQuestionId[question.id]
+      return attempt ? [Date.parse(attempt.submittedAt)] : []
+    }),
+  )
+  const mostRecent = (candidates: ChapterEntry[]) =>
+    candidates.toSorted((left, right) => latestActivity(right) - latestActivity(left))[0]
+
+  const inProgress = mostRecent(entries.filter(({ metrics }) => metrics.status.className === 'inProgress'))
+  if (inProgress) return { ...inProgress, reason: 'continue' }
+  const reviewReady = mostRecent(entries.filter(({ metrics }) => metrics.status.className === 'wrong'))
+  if (reviewReady) return { ...reviewReady, reason: 'review' }
+  const fresh = entries.find(({ metrics }) => metrics.status.className === 'notSubmitted' && metrics.totalCount > 0)
+  return fresh ? { ...fresh, reason: 'start' } : null
+}
+
+const upNextCopy = {
+  continue: { eyebrow: 'Continue where you left off', action: 'Continue practice' },
+  review: { eyebrow: 'Ready for review', action: 'Review wrong questions' },
+  start: { eyebrow: 'Start here', action: 'Start practice' },
+} as const
+
+function UpNextCard({ chapter, metrics, reason, onOpenStudyGuide, onSelectChapter }: UpNext & ChapterDashboardActions) {
+  const copy = upNextCopy[reason]
+
+  return (
+    <section className="upNextCard" aria-labelledby="up-next-title">
+      <div className="upNextBody">
+        <p className="eyebrow">{copy.eyebrow}</p>
+        <h3 id="up-next-title">
+          <span>Chapter {chapter.number}</span> {chapter.title}
+        </h3>
+        <div className="upNextProgress">
+          <span className="dashboardProgressTrack" aria-hidden="true">
+            <span style={{ width: `${metrics.percentComplete}%` }} />
+          </span>
+          <span>
+            {metrics.submittedCount} / {metrics.totalCount} submitted
+            {metrics.reviewableWrongCount > 0 ? ` · ${metrics.reviewableWrongCount} to review` : ''}
+          </span>
+        </div>
+      </div>
+      <div className="upNextActions">
+        <button className="primaryAction" onClick={() => onSelectChapter(chapter)} type="button">
+          {copy.action}
+          <ArrowRight aria-hidden="true" size={16} />
+        </button>
+        {studyGuideDocuments(chapter).length ? (
+          <button
+            aria-label={`Read the Chapter ${chapter.number} study guide`}
+            className="secondaryAction"
+            onClick={() => onOpenStudyGuide(chapter)}
+            type="button"
+          >
+            <BookOpen aria-hidden="true" size={16} />
+            Study guide
+          </button>
+        ) : null}
+      </div>
+    </section>
+  )
+}
+
 function ChapterPartTable({
   entries,
   onOpenStudyGuide,
   onSelectChapter,
 }: ChapterDashboardActions & {
-  entries: { chapter: ChapterDetail; metrics: ChapterDashboardMetrics }[]
+  entries: ChapterEntry[]
 }) {
   return (
     <div className="chapterDashboardTableWrap">
@@ -1128,8 +1207,6 @@ function ChapterPartTable({
           <tr>
             <th>Chapter</th>
             <th>Progress</th>
-            <th>Correct</th>
-            <th>Wrong</th>
             <th>Status</th>
             <th>Actions</th>
           </tr>
@@ -1161,10 +1238,11 @@ function ChapterPartTable({
                   >
                     <span style={{ width: `${metrics.percentComplete}%` }} />
                   </div>
+                  <small>
+                    {metrics.correctCount} correct · {metrics.wrongCount} wrong
+                  </small>
                 </div>
               </td>
-              <td>{metrics.correctCount} correct</td>
-              <td>{metrics.wrongCount} wrong</td>
               <td>
                 <span className={`statusPill ${metrics.status.className}`}>
                   {metrics.status.label}
@@ -1174,7 +1252,7 @@ function ChapterPartTable({
                 <div className="dashboardActionGroup">
                   <button
                     aria-label={metrics.actionLabel}
-                    className="primaryAction compactAction"
+                    className="secondaryAction compactAction practiceRowAction"
                     disabled={metrics.totalCount === 0}
                     onClick={() => onSelectChapter(chapter)}
                     type="button"
@@ -1183,7 +1261,7 @@ function ChapterPartTable({
                   </button>
                   <button
                     aria-label={`Study guide Chapter ${chapter.number}`}
-                    className="secondaryAction compactAction"
+                    className="prepTextButton compactAction"
                     disabled={!studyGuideDocuments(chapter).length}
                     onClick={() => onOpenStudyGuide(chapter)}
                     type="button"

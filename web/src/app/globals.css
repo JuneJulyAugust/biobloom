@@ -592,35 +592,124 @@ button {
 }
 
 .dashboardStats {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
   display: grid;
+  gap: 12px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.dashboardStats div {
+.dashboardStats > div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 16px clamp(9px, 2vw, 24px);
-}
-
-.dashboardStats div + div {
-  border-left: 1px solid var(--border);
+  gap: 4px;
+  padding: 16px clamp(12px, 2vw, 22px);
 }
 
 .dashboardStats strong {
   color: var(--text);
   font-family: var(--display-font);
-  font-size: clamp(18px, 3vw, 30px);
+  font-size: clamp(22px, 3vw, 32px);
   font-variant-numeric: tabular-nums;
+  line-height: 1.1;
 }
 
 .dashboardStats span {
   color: var(--muted);
+  font-size: 13px;
+}
+
+.dashboardStats > div > span:first-child {
+  color: var(--accent-strong);
   font-size: 12px;
-  font-weight: 650;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dashboardStats .dashboardProgressTrack {
+  margin-top: 6px;
+}
+
+.upNextCard {
+  align-items: center;
+  background: linear-gradient(120deg, var(--surface) 55%, var(--accent-soft));
+  border: 1px solid var(--accent-border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgb(21 38 28 / 7%);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  justify-content: space-between;
+  padding: 20px clamp(16px, 3vw, 28px);
+}
+
+.upNextBody {
+  display: grid;
+  flex: 1 1 320px;
+  gap: 8px;
+  min-width: 0;
+}
+
+.upNextBody .eyebrow {
+  color: var(--accent-strong);
+  margin: 0;
+}
+
+.upNextBody h3 {
+  font-family: var(--display-font);
+  font-size: clamp(21px, 2.6vw, 27px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.upNextBody h3 span {
+  color: var(--muted);
+}
+
+.upNextProgress {
+  align-items: center;
+  color: var(--muted);
+  display: grid;
+  font-size: 13px;
+  gap: 6px 14px;
+  grid-template-columns: minmax(120px, 260px) auto;
+}
+
+.upNextProgress .dashboardProgressTrack {
+  height: 7px;
+}
+
+.upNextActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.upNextActions .primaryAction {
+  min-height: 46px;
+  padding-inline: 20px;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .upNextActions {
+    width: 100%;
+  }
+
+  .upNextActions .primaryAction {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .upNextActions .secondaryAction {
+    min-height: 46px;
+  }
 }
 
 .chapterSearch {
@@ -765,8 +854,12 @@ button {
 
 .chapterDashboardTable {
   border-collapse: collapse;
-  min-width: 880px;
+  min-width: 720px;
   width: 100%;
+}
+
+.chapterDashboardTable th:nth-child(2) {
+  width: 32%;
 }
 
 .chapterDashboardTable th,
@@ -806,18 +899,33 @@ button {
   justify-content: space-between;
 }
 
-.dashboardActionGroup {
-  align-items: stretch;
-  display: grid;
-  gap: 8px;
-  grid-template-columns: repeat(2, minmax(112px, 1fr));
-  min-width: 256px;
+.chapterProgressCell small {
+  color: var(--muted);
+  font-size: 12px;
 }
 
-.dashboardActionGroup .primaryAction,
-.dashboardActionGroup .secondaryAction {
-  justify-content: center;
-  width: 100%;
+.dashboardActionGroup {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+}
+
+.practiceRowAction {
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+  font-weight: 700;
+  min-width: 104px;
+}
+
+.chapterDashboardTable tbody tr:hover {
+  background: rgb(229 239 231 / 45%);
+}
+
+.chapterDashboardTable tbody tr:hover .practiceRowAction:enabled {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--surface);
 }
 
 .dashboardProgressTrack {
@@ -855,8 +963,8 @@ button {
   .chapterDashboardTable tr {
     border-top: 1px solid var(--border);
     display: grid;
-    gap: 8px 16px;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 16px;
+    grid-template-columns: minmax(0, 1fr) auto;
     padding: 14px 16px;
   }
 
@@ -865,14 +973,18 @@ button {
     padding: 0;
   }
 
-  .chapterDashboardTable td:nth-child(-n + 2),
+  .chapterDashboardTable td:nth-child(2),
   .chapterDashboardTable td:last-child {
     grid-column: 1 / -1;
   }
 
+  .chapterDashboardTable td:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
   .dashboardActionGroup {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    min-width: 0;
+    justify-content: space-between;
   }
 }
 
@@ -2834,8 +2946,14 @@ label.prepChoice:has(input:enabled):hover {
 }
 
 .prepBack:hover,
-.prepTextButton:hover {
+.prepTextButton:enabled:hover {
   text-decoration: underline;
+}
+
+.prepTextButton:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.55;
 }
 
 .mockShelf {
