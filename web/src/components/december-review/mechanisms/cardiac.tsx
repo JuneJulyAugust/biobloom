@@ -218,7 +218,7 @@ export function Excitation({ stage, progress }: Scene) {
       opacity={opacity}
     >
       <image
-        href="/review/physiology/vander-12-14-cardiac-excitation.png"
+        href="/review/physiology/vander-12-14-cardiac-excitation.webp"
         x="0"
         y="0"
         width="3332"

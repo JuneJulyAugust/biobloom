@@ -7,12 +7,10 @@ describe('next dev config', () => {
     expect(nextConfig.allowedDevOrigins).toContain('127.0.0.1')
   })
 
-  it('traces exam figures, selected textbook figures, and the review catalog', () => {
+  it('traces exam figures and the review catalog for the API routes', () => {
     expect(nextConfig.outputFileTracingRoot).toBeTypeOf('string')
     const assets = nextConfig.outputFileTracingIncludes?.['/api/content-assets/\\[\\.\\.\\.path\\]']
     expect(assets).toContain('../raw/usabo-open-exam/markdown/**/images/**/*')
-    expect(assets).toContain('../raw/campbell-12e/figures/page_0996_fig_1.png')
-    expect(assets?.filter((asset) => asset.includes('campbell-12e')).every((asset) => /\/page_\d{4}_fig_\d+\.png$/.test(asset))).toBe(true)
     expect(nextConfig.outputFileTracingIncludes?.['/api/study/review/content']).toContain('src/content/review/**/*.json')
     expect(nextConfig.outputFileTracingIncludes?.['/api/study/review/tutor']).toContain('src/content/review/**/*.json')
   })

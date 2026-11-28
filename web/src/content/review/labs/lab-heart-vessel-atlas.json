@@ -853,7 +853,7 @@
         "scenarioId": "pulmonary"
       },
       {
-        "src": "/review/physiology/vander-12-14-cardiac-excitation.png",
+        "src": "/review/physiology/vander-12-14-cardiac-excitation.webp",
         "alt": "Five heart cutaways with corresponding ECG traces show the SA node, atrial depolarization, AV conduction, ventricular depolarization and repolarization.",
         "caption": "Read the five hearts from left to right. Yellow shows depolarized tissue. Align atrial activation with P, ventricular activation with QRS, and ventricular recovery with T.",
         "source": {

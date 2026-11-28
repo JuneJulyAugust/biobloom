@@ -1,13 +1,12 @@
 import { act, cleanup, fireEvent, render, within } from '@testing-library/react'
 import { renderToStaticMarkup } from 'react-dom/server'
-import { existsSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { MechanismPlayer } from '@/components/december-review/lab-experiment'
 import { MechanismScene } from '@/components/december-review/lab-mechanisms'
 import { loadReviewCorpus } from '@/lib/review/load-review-corpus'
-import { reviewTextbookAssetPaths } from '@/lib/review/textbook-assets'
-import type { LabScenario } from '@/lib/review/content-schema'
+import { labCoverSource, type LabScenario } from '@/lib/review/content-schema'
 import complement from '@/content/review/labs/lab-complement-antibodies.json'
 
 afterEach(() => {
@@ -18,9 +17,16 @@ afterEach(() => {
 
 describe('guided lab illustrations', () => {
   it('renders every authored stage, including both endpoints, with finite coordinates', async () => {
-    const { labs } = await loadReviewCorpus(path.resolve('src/content/review'))
-    const assets = new Set<string>()
+    const { cards, concepts, labs } = await loadReviewCorpus(path.resolve('src/content/review'))
+    const assets = new Set(Object.values(concepts.lessons).map((lesson) => lesson.figure.src))
+    for (const card of cards) {
+      if (card.lesson?.figure) assets.add(card.lesson.figure.src)
+      for (const option of card.options) {
+        if (option.illustration) assets.add(option.illustration.src)
+      }
+    }
     for (const lab of labs) {
+      assets.add(labCoverSource(lab.id))
       for (const figure of lab.figures ?? []) assets.add(figure.src)
       for (const scenario of lab.experiment!.scenarios) {
         for (const [stage, frame] of scenario.frames.entries()) {
@@ -41,12 +47,12 @@ describe('guided lab illustrations', () => {
       }
     }
     for (const src of assets) {
-      if (src.startsWith('/api/content-assets/')) {
-        const asset = src.slice('/api/content-assets/'.length)
-        expect(reviewTextbookAssetPaths.has(asset), asset).toBe(true)
-        expect(existsSync(path.resolve('..', asset)), asset).toBe(true)
-      } else {
-        expect(existsSync(path.join('public', src)), src).toBe(true)
+      expect(src, src).toMatch(/^\/review\//)
+      const bytes = readFileSync(path.join('public', src))
+      expect(bytes.subarray(0, 42).toString(), src).not.toContain('https://git-lfs.github.com/spec/')
+      if (src.endsWith('.webp')) {
+        expect(bytes.subarray(0, 4).toString(), src).toBe('RIFF')
+        expect(bytes.subarray(8, 12).toString(), src).toBe('WEBP')
       }
     }
     const table = labs.find((l) => l.id === 'lab-codon-decoder')!.referenceTables![0]
@@ -63,7 +69,7 @@ describe('guided lab illustrations', () => {
     const { labs, concepts } = await loadReviewCorpus(path.resolve('src/content/review'))
     const heart = labs.find((lab) => lab.id === 'lab-heart-vessel-atlas')!
     const plate = heart.figures!.find((figure) => figure.scenarioId === 'excitation')!
-    expect(plate.src).toBe('/review/physiology/vander-12-14-cardiac-excitation.png')
+    expect(plate.src).toBe('/review/physiology/vander-12-14-cardiac-excitation.webp')
     expect(plate.source.label).toContain('Figure 12.14, p. 374')
     expect(concepts.lessons['cardiac-valves']!.figure.src).toBe(plate.src)
 

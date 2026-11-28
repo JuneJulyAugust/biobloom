@@ -280,7 +280,7 @@
       "title": "B-cell specificity, plasma cells, and memory",
       "foundations": "A B cell binds antigen using a receptor built from a paired heavy and light chain. After activation, the matching cell proliferates. Early plasma cells secrete antibodies, and memory cells speed a later response. A diverse B-cell population includes multiple light-chain types. A dominant group of mature B cells with a shared light-chain type and the same abnormal marker pattern suggests expansion of one clone.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0962_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0962_fig_2.webp",
         "alt": "Clonal selection gives rise to antibody-secreting plasma cells and long-lived memory B cells.",
         "caption": "Track the one B cell whose receptor matches the antigen through its two descendant cell types.",
         "source": {
@@ -939,7 +939,7 @@
       "title": "Peptide display and T-cell recognition",
       "foundations": "Class I major histocompatibility complex (MHC) displays intracellular peptides on most nucleated cells. The CD8 coreceptor helps cytotoxic T cells read these displays. Class II MHC on professional antigen-presenting cells normally activates matching CD4 helper cells. A superantigen can bridge class II MHC and many T-cell receptors outside normal peptide recognition.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0966_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0966_fig_2.webp",
         "alt": "A cytotoxic T cell recognizes a target displaying antigen and triggers its death.",
         "caption": "Locate the peptide in class I major histocompatibility complex on the target. Then trace contact and target death.",
         "source": {
@@ -1601,7 +1601,7 @@
       "title": "Parathyroid hormone raises blood calcium",
       "foundations": "Low blood calcium stimulates parathyroid hormone. It increases kidney calcium reabsorption, promotes phosphate excretion, and stimulates vitamin D activation. Active vitamin D increases intestinal calcium absorption. Sustained parathyroid hormone also promotes bone resorption indirectly, releasing calcium into blood. High blood calcium should normally reduce parathyroid hormone release.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1011_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1011_fig_1.webp",
         "alt": "Low blood calcium triggers parathyroid hormone, which acts through bone, kidney, and intestine.",
         "caption": "Find the kidney step that activates vitamin D. Then follow its effect on intestinal uptake.",
         "source": {
@@ -1825,7 +1825,7 @@
       "title": "Thyroid feedback and receptor stimulation",
       "foundations": "The hypothalamus makes thyrotropin-releasing hormone (TRH). It stimulates the anterior pituitary to secrete thyroid-stimulating hormone (TSH), which acts on the thyroid. Thyroid hormone increases metabolic activity and suppresses TRH and TSH. A stimulating antibody can switch on the TSH receptor even when the pituitary’s TSH is low.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1009_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1009_fig_1.webp",
         "alt": "Thyroid hormone inhibits both pituitary and hypothalamic release signals.",
         "caption": "Follow thyroid-stimulating hormone to the thyroid and follow the negative feedback arrows back.",
         "source": {
@@ -2041,7 +2041,7 @@
       "title": "Salt retention and renin feedback",
       "foundations": "The kidney releases renin when perfusion or effective circulating volume falls. Renin leads to angiotensin II, which constricts arterioles and stimulates adrenal aldosterone. Aldosterone acts on the late distal nephron to pull sodium out of tubular fluid and favor potassium secretion into urine. Sodium retention supports water retention and pressure. Volume recovery turns renin down. An adrenal source can keep releasing aldosterone after renin falls.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0996_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0996_fig_1.webp",
         "alt": "Renin release starts a signal that reaches the adrenal gland and returns to the kidney as aldosterone.",
         "caption": "Trace pressure recovery back to the kidney. The return arrow explains what happens to renin as volume is restored.",
         "source": {
@@ -2261,7 +2261,7 @@
       "title": "How the nephron builds and uses a salt gradient",
       "foundations": "The descending limb loses water to the salty medulla. The thick ascending limb is poorly permeable to water and reabsorbs salt, so the tubular fluid dilutes. Opposite flow through the two limbs builds a gradient that increases deeper in the medulla. A water-permeable collecting duct can then lose water to that gradient. Longer loops can support greater concentrating ability.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0990_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0990_fig_1.webp",
         "alt": "The loop of Henle builds the medullary osmotic gradient the collecting duct can use.",
         "caption": "Compare the dilute fluid leaving the ascending limb with the concentrated interstitial fluid at the bottom of the loop.",
         "source": {
@@ -2698,7 +2698,7 @@
       "title": "Filtration, reabsorption, secretion, and excretion",
       "foundations": "Glomerular filtration moves water and many small solutes from blood into the nephron. Reabsorption returns solutes to blood, and secretion moves additional substances into tubular fluid. The excreted amount equals filtered amount minus reabsorbed amount plus secreted amount. Plasma concentration and renal clearance measure different things.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0988_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0988_fig_1.webp",
         "alt": "The nephron recovers water and solutes and secretes other materials along different segments.",
         "caption": "Follow the filtrate through the tubule, then use the arrow key to find reabsorption out of it.",
         "source": {
@@ -2934,7 +2934,7 @@
       "title": "Salt and water balance in bony fishes",
       "foundations": "Freshwater bony fish gain water osmotically and tend to lose dissolved ions. They take up ions at the gills and make abundant dilute urine. Marine bony fish lose water, drink seawater, and excrete much of the resulting sodium and chloride at gills. Their kidneys help eliminate certain divalent ions.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0979_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0979_fig_1.webp",
         "alt": "Arrows compare drinking, ion transport at gills, and urine output in freshwater and marine bony fishes.",
         "caption": "For each fish, first follow passive water movement. The active ion moves help offset it.",
         "source": {
@@ -3367,7 +3367,7 @@
       "title": "Pressure, valves, and Doppler flow",
       "foundations": "The mitral valve opens when left atrial pressure exceeds left ventricular pressure. The aortic valve opens once ventricular pressure exceeds aortic pressure. Both valves are briefly closed during isovolumetric contraction and relaxation. Narrowing speeds flow for a given volume flow rate. A leaky aortic valve permits backward flow during relaxation, when aortic pressure exceeds ventricular pressure.",
       "figure": {
-        "src": "/review/physiology/vander-12-14-cardiac-excitation.png",
+        "src": "/review/physiology/vander-12-14-cardiac-excitation.webp",
         "alt": "Five heart cutaways with corresponding ECG traces show the SA node, atrial depolarization, AV conduction, ventricular depolarization and repolarization.",
         "caption": "Follow P, QRS and T across this beat. Depolarization precedes muscle contraction. Locate valve opening by comparing chamber and vessel pressures after activation.",
         "source": {
@@ -3604,7 +3604,7 @@
       "title": "Capillary exchange and edema",
       "foundations": "Vessel pressure drives fluid out of capillaries. Plasma proteins help oppose filtration through a colloid osmotic effect. Lymphatics return excess filtered fluid. Elevated venous pressure, low plasma albumin, leakage of proteins, or poor lymph drainage can produce edema. Oxygen crosses many membranes by diffusion, while water and polar solutes depend on tissue-specific pathways.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0933_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0933_fig_1.webp",
         "alt": "Blood pressure pushes fluid outward and plasma proteins contribute an opposing osmotic pull.",
         "caption": "Compare the outward and inward arrows, then ask where excess filtered fluid goes through lymphatic vessels.",
         "source": {
@@ -4045,7 +4045,7 @@
       "title": "The liver portal route and the lymphatic lipid route",
       "foundations": "Water-soluble nutrients enter intestinal blood capillaries and travel to liver sinusoids via the hepatic portal vein before systemic return. Long-chain dietary fats are assembled into chylomicrons that enter lacteals, then reach venous blood through the thoracic duct. A portal system links two capillary beds in sequence. Intravenous delivery starts in systemic blood.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0910_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0910_fig_1.webp",
         "alt": "Dietary lipids are repackaged into chylomicrons and enter intestinal lymphatic lacteals.",
         "caption": "Trace the large lipid package out of the villus. Compare this route with water-soluble nutrients entering local blood capillaries.",
         "source": {
@@ -4486,7 +4486,7 @@
       "title": "Reading an oxygen dissociation curve",
       "foundations": "At high oxygen partial pressure hemoglobin is close to saturated. In the steep region small pressure changes alter saturation more. Carbon dioxide and acidity favor oxygen release in active tissue. Heat and 2,3-bisphosphoglycerate also favor release. Fetal hemoglobin binds that regulator less strongly and is relatively left-shifted.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0948_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0948_fig_2.webp",
         "alt": "Hemoglobin saturation changes with oxygen partial pressure and shifts with pH.",
         "caption": "Compare the traces at one fixed oxygen pressure. A lower saturation means more oxygen was released.",
         "source": {
@@ -4710,7 +4710,7 @@
       "title": "Ventilation and the bicarbonate buffer",
       "foundations": "In blood, carbon dioxide combines with water and can yield bicarbonate and hydrogen ions. Faster ventilation clears more carbon dioxide and tends to raise pH. Slower ventilation retains carbon dioxide and tends to lower pH. Respiratory responses change carbon dioxide quickly. Renal changes to bicarbonate and hydrogen excretion act over longer periods.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0947_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0947_fig_1.webp",
         "alt": "Blood gains carbon dioxide in tissue capillaries and loses it in the lungs.",
         "caption": "Compare carbon dioxide partial pressures in the two capillary beds. Connect those changes to the bicarbonate reaction above.",
         "source": {
@@ -4930,7 +4930,7 @@
       "title": "Countercurrent exchange keeps a gradient along the surface",
       "foundations": "Opposite flow keeps the donating stream locally above the receiving stream in oxygen or temperature. In fish gills this preserves diffusion of oxygen along the lamella. In some limbs countercurrent blood flow conserves body heat. Mammalian alveoli exchange gases with a ventilated air pool. Avian gas exchange uses a crosscurrent arrangement.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0941_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0941_fig_1.webp",
         "alt": "Blood and water flow in opposite directions through gill lamellae and maintain an oxygen gradient.",
         "caption": "Check oxygen on the water and blood sides at several positions, including both ends.",
         "source": {
@@ -5150,7 +5150,7 @@
       "title": "Endothermy and the units of metabolic rate",
       "foundations": "Endotherms spend metabolic energy to maintain body temperature. Compare rates at a specified mass and ambient condition. Total rate in kilocalories per day equals mass times a mass-specific rate only when that per-mass rate is specified for the animal. Across many species, total rate rises less than proportionally with mass, so rate per kilogram falls.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0891_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0891_fig_1.webp",
         "alt": "Total metabolic rate increases with body mass in this comparison of mammals.",
         "caption": "The diagonal is less steep than proportional scaling on these logarithmic axes. That means rate per unit mass falls.",
         "source": {
@@ -5366,7 +5366,7 @@
       "title": "Epithelial surfaces and connective-tissue matrix",
       "foundations": "Epithelia line surfaces and protect or exchange across them. Thin simple epithelia shorten diffusion distance, and stratified epithelia protect against wear. Microvilli expand absorptive area without sweeping fluid like motile cilia. Connective tissues are identified by the extracellular matrix they make. In skin, keratin is abundant in the epidermis, while collagen and elastin are major dermal matrix proteins.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0877_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0877_fig_1.webp",
         "alt": "Epithelia vary by the number of layers and the shape of cells at their exposed surface.",
         "caption": "Read from the basal surface to the free surface. Count layers and classify the outermost cells.",
         "source": {
@@ -5586,7 +5586,7 @@
       "title": "Tissue fluid and pressure inside a closed compartment",
       "foundations": "Muscles, nerves, and vessels can share a fibrous compartment with limited room for expansion. Bleeding or swelling raises tissue pressure within it. As surrounding pressure rises, small vessels compress and the pressure difference driving perfusion falls. The tissue can become ischemic even while a larger artery still has a pulse.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0933_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0933_fig_1.webp",
         "alt": "Pressure and plasma proteins influence movement of fluid between a capillary and surrounding tissue.",
         "caption": "Picture the same interstitial space surrounded by a sheath that scarcely stretches.",
         "source": {
@@ -5802,7 +5802,7 @@
       "title": "Where nutrients are digested and absorbed",
       "foundations": "The mouth and pancreas supply amylase for starch digestion. The stomach supplies acid and intrinsic factor from parietal cells. Intrinsic factor binds vitamin B12 and enables uptake in the terminal ileum. Nutrients can be present in a diet and still be unavailable when an enzyme, transport factor, or absorption surface is missing. Iron is needed to make hemoglobin.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0908_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0908_fig_1.webp",
         "alt": "Digestive enzymes act in different compartments from mouth to small intestine.",
         "caption": "Trace starch from the mouth to the small intestine and identify where pancreatic enzymes enter.",
         "source": {
@@ -6018,7 +6018,7 @@
       "title": "Joint structure and movement",
       "foundations": "Synovial joints have a fluid-filled cavity, articular cartilage, and a capsule. Shape constrains motion: a hinge mainly bends, a pivot permits axial rotation, and a ball-and-socket moves in several planes. During forearm supination the radius rotates relative to the ulna. Biceps brachii and the supinator contribute to that movement.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1134_fig_4.png",
+        "src": "/review/textbooks/campbell/page_1134_fig_4.webp",
         "alt": "The radius rotates around the ulna at a pivot joint.",
         "caption": "Compare the rotation arrows with the bending motion of a hinge.",
         "source": {
@@ -6459,7 +6459,7 @@
       "title": "The biological clock and light cues",
       "foundations": "The suprachiasmatic nucleus in the hypothalamus coordinates daily rhythms. Light entrains this clock to local time. In humans, the pineal gland usually secretes melatonin during biological night, when core temperature also tends to fall later in the night. A rapid time-zone change moves the environmental cues before the internal clock has adjusted.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1095_fig_2.png",
+        "src": "/review/textbooks/campbell/page_1095_fig_2.webp",
         "alt": "A transplanted suprachiasmatic nucleus shifts the recipient hamster’s biological period toward the donor period.",
         "caption": "Follow each line before and after the transplant. The pattern identifies a timing role for the transplanted tissue.",
         "source": {
@@ -6902,7 +6902,7 @@
       "title": "Axon conduction and the resting potential",
       "foundations": "The sodium–potassium pump maintains ion gradients. Potassium leak channels strongly influence resting voltage. During an action potential, voltage-gated channels regenerate a brief voltage change. Larger axons conduct faster by lowering axial resistance. Myelin reduces leakage and membrane capacitance, so voltage spreads farther and faster between nodes.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1077_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1077_fig_1.webp",
         "alt": "Current travels under myelin and action potentials regenerate at nodes of Ranvier.",
         "caption": "Compare the passive spread under the sheath with the active regeneration at each gap.",
         "source": {
@@ -7118,7 +7118,7 @@
       "title": "Synaptic signaling, arousal, and drug effects",
       "foundations": "An arriving action potential opens presynaptic calcium channels. Calcium triggers transmitter release. The postsynaptic response depends on the receptor and its circuit. Brain effects such as sedation, analgesia, and respiratory drive can change by different amounts. Noradrenergic signaling contributes to arousal. Dissociative anesthesia can make outward behavior an imperfect measure of awareness.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1078_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1078_fig_1.webp",
         "alt": "An electrical signal releases neurotransmitter, which then binds receptors on the next cell.",
         "caption": "Separate transmitter release, postsynaptic recognition, and return to baseline.",
         "source": {
@@ -7558,7 +7558,7 @@
       "title": "Calcium release and recovery in muscle",
       "foundations": "Acetylcholine activates receptors on skeletal muscle at the neuromuscular junction. The muscle signal travels into T tubules, and ryanodine receptors release calcium from the sarcoplasmic reticulum. Acetylcholinesterase clears the junction and ATP-powered pumps return calcium to storage. Cardiac muscle also releases stored calcium, but incoming calcium helps trigger its release.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1129_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1129_fig_1.webp",
         "alt": "A motor neuron activates a muscle fiber, releasing stored calcium that triggers contraction.",
         "caption": "Trace the signal into the muscle, across the T tubule, and out of the calcium store.",
         "source": {
@@ -7774,7 +7774,7 @@
       "title": "From photons to a retinal signal",
       "foundations": "In darkness, cyclic guanosine monophosphate keeps cation channels open, and a rod releases glutamate. Light activates the photopigment cascade, decreases cyclic guanosine monophosphate, closes channels, and hyperpolarizes the rod. Glutamate release falls. The optic disc is where ganglion cell axons leave the retina, so it lacks rods and cones.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1120_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1120_fig_1.webp",
         "alt": "Light causes rods to close cation channels and reduce glutamate release.",
         "caption": "Follow the light pathway from pigment activation to channel closure and then to the synapse.",
         "source": {
@@ -7990,7 +7990,7 @@
       "title": "Angular and linear acceleration",
       "foundations": "Semicircular canals sense rotation. During changes in rotation, lagging endolymph bends a gelatinous cupula over hair cells in each ampulla. The utricle and saccule contain weighted otolith membranes that shift with linear acceleration or tilt. In an upright head, the utricle mainly samples horizontal acceleration and the saccule mainly samples vertical acceleration.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1113_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1113_fig_1.webp",
         "alt": "The inner ear contains semicircular canals and vestibular organs as well as the cochlea.",
         "caption": "Locate the three canals, then locate the vestibule where the otolith organs sit.",
         "source": {
@@ -8206,7 +8206,7 @@
       "title": "Social behavior, mechanisms, and fitness",
       "foundations": "A proximate explanation describes cues, development, or mechanisms that make a behavior occur. An ultimate explanation asks how the behavior evolved or contributes to fitness. Fish can group through local responses to nearby fish and cues. Schooling can make individual targets harder to track. Territory defense often favors competitors that seek the same limiting resources.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1143_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1143_fig_1.webp",
         "alt": "Fish respond together to a released alarm cue.",
         "caption": "Find the initiating cue. Think about how a shared stimulus and local responses produce a group change.",
         "source": {
@@ -8426,7 +8426,7 @@
       "title": "Cues for orientation and navigation",
       "foundations": "An animal can orient with a compass cue, such as the sun, star patterns, or the magnetic field. A map or familiar landmarks help locate the starting point and destination. Navigation combines cues to reach a destination. Moving one cue while keeping the goal fixed can show which information steers a choice.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1145_fig_3.png",
+        "src": "/review/textbooks/campbell/page_1145_fig_3.webp",
         "alt": "A wasp searches a moved ring of landmarks instead of the actual location of its nest.",
         "caption": "Compare the true nest with the place where the wasp looks after landmarks move.",
         "source": {
@@ -8642,7 +8642,7 @@
       "title": "Sensitive periods, sign stimuli, and learned signals",
       "foundations": "A sign stimulus can release a stereotyped action pattern. Learning changes behavior with experience. Young songbirds in some species learn a tutor song during a sensitive period and later stabilize it. Open-ended learners can modify songs in later seasons. Determine whether the evidence follows a stimulus, past exposure, age, or a change in reward.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1140_fig_2.png",
+        "src": "/review/textbooks/campbell/page_1140_fig_2.webp",
         "alt": "Sticklebacks attack red-bellied models even when the models do not resemble a fish.",
         "caption": "Compare models that share the red underside. Their shape varies while the response follows the cue.",
         "source": {
@@ -8858,7 +8858,7 @@
       "title": "Mating competition and mate choice",
       "foundations": "Competition for mates and mate choice both generate differences in reproductive success. In polygyny a successful male mates with several females, often creating strong competition among males. Other mating systems can reverse these roles. A costly display can spread if its mating advantage outweighs survival costs. Social information can alter which mate an individual chooses.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1153_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1153_fig_1.webp",
         "alt": "Female guppy choices change when they observe another female near a male.",
         "caption": "Compare observed males with the control pairs where no other female is present.",
         "source": {
@@ -9074,7 +9074,7 @@
       "title": "Relatedness and indirect fitness",
       "foundations": "Hamilton’s rule compares a benefit weighted by relatedness with the actor’s cost: assistance is favored if r × B exceeds C. Follow each independent inheritance path when counting relatedness. In diploids, each parent–offspring link contributes one-half along a path. Haplodiploid full sisters with one shared father inherit the same paternal half and share half of the maternal half on average.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1159_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1159_fig_1.webp",
         "alt": "Male ground squirrels typically disperse farther from their birthplaces than females.",
         "caption": "Compare the distances on the two curves. Individuals remaining near their birthplaces are more likely to encounter relatives that could benefit from warning calls.",
         "source": {
@@ -9290,7 +9290,7 @@
       "title": "Net reward, travel time, and when to leave",
       "foundations": "Compare expected net energy gained per unit time, including travel and handling. Repeated outcomes are weighted by probability. A patch usually gives diminishing returns as easy food is taken. Longer travel to the next patch typically makes it worthwhile to remain longer in the current one.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1150_fig_1.png",
+        "src": "/review/textbooks/campbell/page_1150_fig_1.webp",
         "alt": "Prey drop height changes the number of attempts and total distance flown by a crow.",
         "caption": "Compare the per-attempt cost with the total effort to obtain the food.",
         "source": {
@@ -9506,7 +9506,7 @@
       "title": "Protein folding, helices, and membrane-facing residues",
       "foundations": "Protein sequence determines which side chains can pack or interact. In many soluble proteins, nonpolar surfaces are buried, while polar surfaces face water. In membrane helices, nonpolar side chains can face lipid and polar ones can line an aqueous pore. Alpha helices have backbone hydrogen bonds between residues four apart. Disulfides need appropriately placed cysteines and oxidizing conditions.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0080_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0080_fig_2.webp",
         "alt": "Backbone hydrogen bonds stabilize an alpha helix and a beta sheet.",
         "caption": "Locate the backbone hydrogen bonds in the helix. Then consider which side chains point toward the protein core.",
         "source": {
@@ -9943,7 +9943,7 @@
       "title": "Carbohydrate linkages and chemical tests",
       "foundations": "Alpha-1,4 glucose bonds make starch chains that can coil. Cellulose uses beta-1,4 bonds and forms straight fibers. Glycogen has frequent alpha-1,6 branches. A reducing sugar has an available group that can equilibrate with a carbonyl. Sucrose uses both anomeric carbons in its bond and gives a negative reducing test until hydrolyzed. Proteins and nucleic acids are sequence polymers built from templates.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0070_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0070_fig_1.webp",
         "alt": "Starch, glycogen, and cellulose are glucose polymers with different bonds and shapes.",
         "caption": "Compare straight cellulose chains with the helical or branched storage polymers.",
         "source": {
@@ -10159,7 +10159,7 @@
       "title": "Lipids in a membrane bilayer or monolayer",
       "foundations": "Most membrane lipids have one polar head and nonpolar tails. A bilayer shields the tails by placing two opposing leaflets together. Some archaeal membrane lipids have a polar group at each end of a long hydrophobic span. A single molecule can cross the membrane and help form a stable monolayer.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0074_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0074_fig_1.webp",
         "alt": "The polar head and nonpolar tails of a phospholipid have different affinities for water.",
         "caption": "Locate the water-facing part of the molecule and predict how many such surfaces a membrane needs.",
         "source": {
@@ -10375,7 +10375,7 @@
       "title": "Cellular compartments, motion, and microscopy",
       "foundations": "Membranes create compartments such as nuclei, mitochondria, and peroxisomes. The nucleolus is a membrane-free region where ribosomal subunits begin to assemble. Eukaryotic motile flagella bend using microtubules. Bacterial flagella rotate via an entirely different structure. Resolving small structures also depends on optics: immersion oil reduces refraction between glass and a suitable objective.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0100_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0100_fig_1.webp",
         "alt": "A cutaway animal cell locates membrane-bound compartments, the cytoskeleton, and a eukaryotic flagellum.",
         "caption": "Follow a cell boundary, then find which structures have their own lipid boundary.",
         "source": {
@@ -10599,7 +10599,7 @@
       "title": "Direct channels between neighboring cells",
       "foundations": "Animal gap junctions join protein channels across adjacent membranes. Ions and small molecules can pass directly between the two cytoplasms. In plants, membrane-lined plasmodesmata cross cell walls and can also permit regulated transfer of some proteins and RNA. Both routes support coordination without every message taking an extracellular journey.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0119_fig_3.png",
+        "src": "/review/textbooks/campbell/page_0119_fig_3.webp",
         "alt": "Plant plasmodesmata cross the cell wall and provide continuity between cells.",
         "caption": "Follow the narrow channel through the wall and compare cell-to-cell passage with release outside a cell.",
         "source": {
@@ -11032,7 +11032,7 @@
       "title": "Osmosis, cell volume, and survival when water is scarce",
       "foundations": "When a membrane lets water through but retains a solute, water tends to move toward higher effective solute concentration. Aquaporins speed water movement down the gradient. Freshwater protists expel excess water with contractile vacuoles. During severe desiccation, organisms capable of anhydrobiosis may enter a reversible low-metabolism state and protect proteins and membranes.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0133_fig_3.png",
+        "src": "/review/textbooks/campbell/page_0133_fig_3.webp",
         "alt": "Water moves across a membrane toward a compartment with more impermeant solute.",
         "caption": "Follow only water in the figure and predict which side gains volume.",
         "source": {
@@ -11248,7 +11248,7 @@
       "title": "Ion gradients and membrane voltage",
       "foundations": "Bulk body fluids are nearly electrically neutral. Membrane voltage comes from a very small separation of charge near the membrane. Pumps use energy to maintain sodium and potassium concentration differences. When channels open, a charged ion responds to both concentration and voltage. Different ion fluxes can influence one another through that common voltage.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_1070_fig_2.png",
+        "src": "/review/textbooks/campbell/page_1070_fig_2.webp",
         "alt": "Sodium and potassium channels and pumps play separate roles in establishing membrane potential.",
         "caption": "Distinguish the ATP-dependent pump from channels that conduct ions down electrochemical gradients.",
         "source": {
@@ -11685,7 +11685,7 @@
       "title": "Allostery, cooperativity, and feedback inhibition",
       "foundations": "An allosteric regulator changes activity by binding away from the active site. Cooperative substrate binding can make rate versus substrate concentration sigmoidal. In a biosynthetic pathway, a final product often inhibits an early committed step. This conserves resources and limits buildup of intermediates.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0160_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0160_fig_1.webp",
         "alt": "Allosteric regulators bind away from the active site and favor different enzyme conformations.",
         "caption": "Locate the regulatory site and see how binding there changes substrate access or catalysis.",
         "source": {
@@ -11901,7 +11901,7 @@
       "title": "Electron flow, the proton gradient, and ATP",
       "foundations": "NADH supplies electrons to complex I. Electrons entering through complex II also reach ubiquinone, then pass through complex III, cytochrome c, and complex IV to oxygen. Complexes I, III, and IV pump protons. Proton return through ATP synthase rotates its rotor relative to its stator and drives ATP formation. An uncoupler provides a route that bypasses the synthase.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0176_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0176_fig_1.webp",
         "alt": "The respiratory chain builds a proton gradient that drives ATP synthase in the inner mitochondrial membrane.",
         "caption": "Trace the electrons to oxygen first. Then trace protons returning through ATP synthase.",
         "source": {
@@ -12563,7 +12563,7 @@
       "title": "Pigment absorption and photosynthetic output",
       "foundations": "A pigment’s absorption spectrum shows which wavelengths it can capture. An action spectrum measures a response such as oxygen evolution at those wavelengths. Chlorophylls capture much red and blue light. Carotenoids mainly absorb blue to blue-green light, transfer some excitation, and help protect the photosynthetic machinery.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0193_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0193_fig_1.webp",
         "alt": "Chloroplast pigments absorb some colors strongly while green light is relatively less absorbed.",
         "caption": "Compare the colors entering a leaf with the colors reflected or transmitted.",
         "source": {
@@ -12783,7 +12783,7 @@
       "title": "Carbon concentration in C4 and CAM plants",
       "foundations": "Hot, bright conditions can favor photorespiration in C3 leaves because Rubisco also reacts with oxygen. C4 leaves concentrate carbon dioxide by moving four-carbon compounds from mesophyll to bundle sheath. CAM plants separate early carbon capture at night from sugar synthesis by day. Both strategies require extra energy and are most useful under particular conditions.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0204_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0204_fig_1.webp",
         "alt": "In a C4 leaf, mesophyll surrounds bundle-sheath cells next to the vein.",
         "caption": "Find the two rings. The short distance between them helps transfer four-carbon compounds from mesophyll to bundle sheath.",
         "source": {
@@ -12999,7 +12999,7 @@
       "title": "How plants move water and sugars",
       "foundations": "Evaporation from leaves puts cohesion-linked xylem water under tension. Phloem pressure flow works differently: sugar loading lowers water potential at a source, water entry raises pressure, and pressure drives sap toward a sink. Roots can move substances through cell walls or through cytoplasm. The Casparian strip blocks uncontrolled flow through walls at the endodermis.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0801_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0801_fig_1.webp",
         "alt": "Sucrose loading lets water enter source phloem, creating pressure that drives sap toward a sink.",
         "caption": "Follow sugar and water from the source, then identify where sugar is unloaded.",
         "source": {
@@ -13219,7 +13219,7 @@
       "title": "Primary growth, cambium, and growth rings",
       "foundations": "Meristems maintain dividing cells. Apical and intercalary meristems add length. Many grasses regrow from intercalary meristems below a mowing cut. Vascular cambium adds xylem inward and phloem outward. Cambial initials persist while some daughters differentiate. Latewood usually has smaller conducting cells and thicker walls than earlywood.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0772_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0772_fig_1.webp",
         "alt": "Vascular cambium adds secondary xylem inward and secondary phloem outward.",
         "caption": "Locate the cambium between the newest xylem and newest phloem. Read older xylem farther inward.",
         "source": {
@@ -13435,7 +13435,7 @@
       "title": "Plant cell walls and structural support",
       "foundations": "Parenchyma generally has thin primary walls and carries out metabolism or storage. Collenchyma remains alive and has unevenly thickened primary walls for flexible support in growing organs. Sclerenchyma typically has thick lignified secondary walls and often is dead at maturity. Cell wall geometry helps identify each type.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0764_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0764_fig_2.webp",
         "alt": "Collenchyma cells in cross-section show uneven thickening of their walls.",
         "caption": "Look at where adjacent cells meet. Thickened corners distinguish collenchyma from thin-walled parenchyma.",
         "source": {
@@ -13651,7 +13651,7 @@
       "title": "The ABC model of floral organ identity",
       "foundations": "In the simple ABC model, A alone specifies sepals, A with B specifies petals, B with C specifies stamens, and C alone specifies carpels. A and C restrict each other. When C is lost, A can expand inward. Predict each whorl from the activity it actually receives after the change.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0780_fig_3.png",
+        "src": "/review/textbooks/campbell/page_0780_fig_3.webp",
         "alt": "Combinations of A, B, and C activity specify floral organs in four whorls.",
         "caption": "Start at the outer whorl, then follow the overlapping activity in each inner ring.",
         "source": {
@@ -13871,7 +13871,7 @@
       "title": "Land plant traits and the fern life cycle",
       "foundations": "A diploid fern sporophyte makes haploid spores by meiosis in sporangia. Clusters of sporangia are sori, and an indusium can protect them. A spore grows into a haploid gametophyte that makes gametes by mitosis. Cuticles reduce water loss in land plants. Rosette cellulose-synthesizing complexes are shared by land plants and their charophyte relatives.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0630_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0630_fig_1.webp",
         "alt": "The fern life cycle alternates between a leafy sporophyte and a small gametophyte.",
         "caption": "Follow meiosis to spores and fertilization back to the diploid generation.",
         "source": {
@@ -14087,7 +14087,7 @@
       "title": "Mendelian crosses, conditioning, and penetrance",
       "foundations": "Each gamete receives one allele per autosomal locus. Use parental genotypes to list offspring genotypes, then apply the inheritance rule. If a phenotype is already known, restrict the denominator to matching cases. If penetrance is incomplete, weight each genotype’s risk by its probability. ABO alleles Iᴬ and Iᴮ are codominant, and i is recessive.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0273_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0273_fig_2.webp",
         "alt": "Alleles segregate into gametes, then recombine across generations in a Punnett square.",
         "caption": "Read the gametes along the edges. Use the offspring cells as the denominator before applying any known phenotype.",
         "source": {
@@ -14307,7 +14307,7 @@
       "title": "Epistasis, complementation, and missing offspring",
       "foundations": "Epistasis occurs when one locus changes or masks expression at another. For crosses, list genotypes before merging cells into phenotypes. Two recessive mutants can give a normal offspring if each supplies a working copy of the gene missing in the other. A lethal genotype disappears from the surviving count and changes the denominator.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0281_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0281_fig_1.webp",
         "alt": "A Labrador cross shows how one gene can mask the coat-color effect of another gene.",
         "caption": "Group the offspring by what pigment is visible, even when their pigment alleles differ.",
         "source": {
@@ -15403,7 +15403,7 @@
       "title": "Maternal products and early offspring phenotype",
       "foundations": "In a maternal-effect trait, the mother’s genotype changes what products are deposited in the egg. Those products can shape the immediate offspring’s phenotype before its own gene activity determines this trait. The offspring inherits nuclear alleles normally. To predict the next generation, use each egg-producing offspring’s genotype.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0382_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0382_fig_1.webp",
         "alt": "Maternal cytoplasmic determinants affect gene expression in the early embryo.",
         "caption": "Follow products already present in the egg into embryonic cells.",
         "source": {
@@ -15619,7 +15619,7 @@
       "title": "One active X and a mosaic of cell lineages",
       "foundations": "Early in mammalian development, cells with two X chromosomes generally inactivate one. Their descendants usually keep the same inactive X. Two alleles of an X-linked coat-color gene can therefore produce a mosaic. Skewed patterns can arise when one cell lineage survives or grows better. Rare XXY animals or chimeras can also carry different X alleles.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0300_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0300_fig_1.webp",
         "alt": "Different embryonic cells inactivate different X chromosomes and pass their state to descendants.",
         "caption": "Trace two cell lineages to see how patches express different alleles.",
         "source": {
@@ -16052,7 +16052,7 @@
       "title": "Detecting a small missing chromosome region",
       "foundations": "A karyotype displays chromosome number and coarse structure. A small deletion may fall below banding resolution. Fluorescence in situ hybridization (FISH) uses a fluorescent probe to mark a selected sequence in a cell. A locus signal can be missing from one homolog while a control probe still labels both chromosomes.",
       "figure": {
-        "src": "/review/genetics/fish.png",
+        "src": "/review/genetics/fish.webp",
         "alt": "A DNA probe pairs with a matching chromosome sequence, placing a label at the target.",
         "caption": "Follow the probe to its complementary region. In a cell, a separate control signal helps interpret a missing target signal.",
         "source": {
@@ -16269,7 +16269,7 @@
       "title": "Repeated DNA and chromosome rearrangements",
       "foundations": "Repeated DNA can align at several positions. Recombination between two direct repeats on one molecule can excise the intervening segment and leave one repeat. Misaligned exchange between two chromatids can give one duplication and one deletion. Orientation matters: recombination between inverted repeats on one molecule can invert the intervening region.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0455_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0455_fig_2.webp",
         "alt": "Pairing displaced repeated sequences can produce duplication and deletion after exchange.",
         "caption": "Identify the repeated segments. The figure shows exchange between chromatids. Direct repeats on one molecule can instead loop out intervening DNA.",
         "source": {
@@ -16485,7 +16485,7 @@
       "title": "Allele counts and Hardy–Weinberg expectations",
       "foundations": "Allele frequencies count copies, with two copies per diploid individual. If two alleles have frequencies p and q under Hardy–Weinberg conditions, expected genotype frequencies are p², 2pq, and q². A fully recessive phenotype can reveal q² under those conditions. Random mating reshuffles alleles. Selection, drift, migration, and mutation can change their frequencies.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0491_fig_2.png",
+        "src": "/review/textbooks/campbell/page_0491_fig_2.webp",
         "alt": "Alleles sampled from a gene pool pair randomly to form expected offspring genotypes.",
         "caption": "Compare allele frequencies outside the square with genotype frequencies inside it.",
         "source": {
@@ -16701,7 +16701,7 @@
       "title": "Natural selection, genetic drift, and gene flow",
       "foundations": "Natural selection changes allele frequencies when heritable traits affect reproductive success. Directional selection favors one end of a distribution, stabilizing selection favors intermediate values, and disruptive selection favors both extremes. Drift is random sampling and is strongest in small populations. Gene flow moves alleles between populations.",
       "figure": {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0498_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0498_fig_1.webp",
         "alt": "Directional selection shifts the distribution toward a favored trait value.",
         "caption": "Compare the original and later centers of the distributions and identify the disfavored side.",
         "source": {

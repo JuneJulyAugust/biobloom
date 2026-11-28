@@ -237,14 +237,22 @@ const knownLabIds = fs.existsSync(labsDir)
 const errors = []
 const targets = args.length ? args : [path.join(webRoot, 'src/content/review')]
 const catalog = JSON.parse(fs.readFileSync(path.join(webRoot, 'src/content/review/concept-lessons.json'), 'utf8'))
-const textbookPrefix = '/api/content-assets/'
-const textbookFigurePath = /^\/api\/content-assets\/raw\/campbell-12e\/figures\/page_\d{4}_fig_\d+\.png$/
 const cards = []
 
 function validateFigureAsset(src, label) {
-  const file = textbookFigurePath.test(src) ? path.join(webRoot, '..', src.slice(textbookPrefix.length))
-    : src.startsWith('/review/') ? path.join(webRoot, 'public', src.slice(1)) : null
-  if (!file || !fs.existsSync(file)) errors.push(`${label}: missing or unregistered illustration ${src}`)
+  const file = /^\/review\/[\w/-]+\.(png|svg|webp)$/.test(src) && path.join(webRoot, 'public', src.slice(1))
+  if (!file || !fs.existsSync(file)) {
+    errors.push(`${label}: missing or unregistered illustration ${src}`)
+    return
+  }
+
+  const bytes = fs.readFileSync(file)
+  const valid = src.endsWith('.webp')
+    ? bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP'
+    : src.endsWith('.png')
+      ? bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))
+      : /<svg(?:\s|>)/.test(bytes.toString('utf8'))
+  if (!valid) errors.push(`${label}: invalid deployed image bytes for ${src}`)
 }
 
 function collectJson(targetPath) {

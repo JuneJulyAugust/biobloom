@@ -779,7 +779,7 @@
         "scenarioId": "smear"
       },
       {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0771_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0771_fig_1.webp",
         "alt": "Leaf cutaway alongside micrographs of an epidermal surface and a lilac cross section",
         "caption": "Locate guard cells around a pore in the surface view. In the section, follow the air spaces below the palisade cells.",
         "source": {
@@ -788,7 +788,7 @@
         "scenarioId": "leaf"
       },
       {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0877_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0877_fig_1.webp",
         "alt": "Epithelia vary by the number of layers and the shape of cells at their exposed surface.",
         "caption": "Read from the basal surface to the free surface. Count layers and classify the outermost cells.",
         "source": {
