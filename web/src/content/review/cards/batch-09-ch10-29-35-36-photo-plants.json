@@ -1,0 +1,2308 @@
+[
+  {
+    "questionId": "2003-Q26",
+    "chapterNumber": 36,
+    "version": 1,
+    "sourceQuestionHash": "f73a40515a83",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Transpiration from leaves creates tension that pulls a cohesive water column up xylem; phloem, not xylem, carries sucrose.",
+    "diagramSpecId": "plant-water-phloem-transport",
+    "verifySteps": {
+      "askedFor": "Which statement correctly names the main driving force or cargo of long-distance xylem transport?",
+      "entities": ["xylem sap", "transpiration", "cohesion-tension", "root pressure", "phloem sucrose"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Osmotic root pressure", "relation": "is the primary force moving", "object": "water up the xylem", "kind": "causal", "truth": "false", "correction": "Root pressure from osmotic ion accumulation in the stele is minor; transpiration-generated negative pressure is the main force pulling xylem sap upward.", "trap": "wrong_attribution", "source": "ch36/long-distance-transport-xylem"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Osmotic root pressure only pushes sap weakly; transpiration tension is the dominant force lifting xylem water.",
+        "diagramFocus": "xylem"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Xylem vessels and tracheids", "relation": "are the primary conduits for", "object": "sucrose translocation", "kind": "functional", "truth": "false", "correction": "Living sieve-tube elements of phloem translocate sucrose; dead xylem conduits carry water and dissolved minerals.", "trap": "wrong_attribution", "source": "ch36/long-distance-transport-xylem"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Sucrose travels in phloem sieve tubes; xylem carries water and minerals upward.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Evaporation from mesophyll cell walls during transpiration", "relation": "generates negative pressure that pulls", "object": "the cohesive xylem water column upward from roots", "kind": "causal", "truth": "true", "source": "ch36/long-distance-transport-xylem"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Transpiration tension, transmitted by cohesion and adhesion, is the main driver of bulk flow in xylem.",
+        "diagramFocus": "xylem"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Statements A and B", "relation": "are both correct descriptions of", "object": "xylem transport", "kind": "logical", "truth": "false", "correction": "A misnames the driving force and B assigns sucrose to the wrong tissue, so 'all of the above' fails.", "trap": "scope_overreach", "source": "ch36/long-distance-transport-xylem"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "All of the above fails because A and B are false; only C describes xylem correctly."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {"id": "j1", "text": "Water evaporating from leaf cell walls lowers water potential there, and cohesion transmits this tension down the continuous xylem column to the roots.", "kind": "proves"},
+        {"id": "j2", "text": "Stomata close at night, which reduces water loss from leaves.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Water moves from higher to lower water potential.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Xylem cells actively pump water upward using ATP from their mitochondria.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-phloem-water-potential"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2003-Q33",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "f130c4547132",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Rubisco carboxylates RuBP in the stroma; the six-carbon intermediate splits into two 3-PGA during the Calvin cycle.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which pathway both consumes RuBP and forms 3-phosphoglycerate (PGA)?",
+      "entities": ["ribulose bisphosphate (RuBP)", "3-phosphoglycerate (PGA)", "rubisco", "Calvin cycle", "glycolysis"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Glycolysis", "relation": "forms", "object": "3-phosphoglycerate from 1,3-bisphosphoglycerate", "kind": "mechanistic", "truth": "true", "source": "ch10/calvin-cycle"},
+          {"id": "a2", "subject": "Glycolysis", "relation": "consumes", "object": "RuBP", "kind": "mechanistic", "truth": "false", "correction": "Glycolysis starts from glucose and never uses RuBP; RuBP is the CO2 acceptor of the Calvin cycle.", "trap": "partial_truth", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Glycolysis does make 3-phosphoglycerate, but it never uses RuBP, so it fails half the stem."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Citric acid (Krebs) cycle", "relation": "uses RuBP to form", "object": "3-phosphoglycerate", "kind": "mechanistic", "truth": "false", "correction": "The citric acid cycle oxidizes acetyl-CoA after condensation with oxaloacetate; neither RuBP nor 3-PGA is an intermediate.", "trap": "wrong_category", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "The citric acid cycle oxidizes acetyl groups to CO2; it has no RuBP or 3-PGA step."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Thylakoid light reactions", "relation": "carboxylate RuBP to form", "object": "3-PGA", "kind": "spatial", "truth": "false", "correction": "Light reactions in thylakoid membranes make ATP, NADPH, and O2; rubisco carboxylates RuBP in the stroma.", "trap": "wrong_attribution", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Light reactions supply ATP and NADPH; RuBP carboxylation happens in the stroma by rubisco.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Rubisco in the Calvin cycle", "relation": "attaches CO2 to RuBP, and the unstable product splits into", "object": "two molecules of 3-PGA", "kind": "mechanistic", "truth": "true", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Carbon fixation by rubisco consumes RuBP and yields two 3-PGA per CO2 fixed.",
+        "diagramFocus": "calvin"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "In the carbon-fixation phase of the Calvin cycle, rubisco adds CO2 to RuBP and the six-carbon intermediate splits into two 3-PGA.", "kind": "proves"},
+        {"id": "j2", "text": "The Calvin cycle needs ATP and NADPH from the light reactions.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Many metabolic pathways contain phosphorylated three-carbon intermediates.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Photosystem II splits RuBP to release O2 and form PGA in the thylakoid lumen.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2004-Q30",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "a60ee7cc738e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb"],
+    "takeaway": "Calvin reduction (3-PGA to G3P using ATP and NADPH) reverses glycolysis payoff (G3P to 3-phosphoglycerate making NADH and ATP).",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which process, run backward, matches the Calvin cycle reduction phase steps between 3-PGA and G3P?",
+      "entities": ["3-phosphoglycerate", "1,3-bisphosphoglycerate", "glyceraldehyde 3-phosphate (G3P)", "NADPH", "glycolysis payoff phase"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Calvin cycle reduction phase", "relation": "is the reverse of", "object": "the mitochondrial electron transport chain", "kind": "mechanistic", "truth": "false", "correction": "The electron transport chain passes electrons from NADH to O2 through membrane complexes; it shares no carbon intermediates with 3-PGA to G3P reduction.", "trap": "wrong_category", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "The electron transport chain moves electrons to O2 in membranes; it has no 3-PGA or G3P intermediates."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Calvin cycle reduction phase", "relation": "is the reverse of", "object": "the citric acid cycle", "kind": "mechanistic", "truth": "false", "correction": "The citric acid cycle oxidizes acetyl groups through citrate and other dicarboxylic and tricarboxylic acids, not through 3-PGA and G3P.", "trap": "wrong_category", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Citric acid cycle intermediates are organic acids like citrate, not the three-carbon sugar phosphates reduced in Calvin."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Light reactions", "relation": "supply ATP and NADPH consumed by", "object": "the Calvin reduction phase", "kind": "functional", "truth": "true", "source": "ch10/calvin-cycle"},
+          {"id": "c2", "subject": "Calvin reduction phase", "relation": "is the chemical reverse of", "object": "the light reactions", "kind": "mechanistic", "truth": "false", "correction": "Light reactions convert light energy into ATP and NADPH; the reduction phase spends them on carbon, so they are coupled supplier and consumer, not reverses.", "trap": "partial_truth", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Light reactions feed the reduction phase ATP and NADPH; supplying a pathway is not running it in reverse.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Glycolysis energy investment phase", "relation": "run backward matches", "object": "the NADPH reduction of 1,3-bisphosphoglycerate to G3P", "kind": "mechanistic", "truth": "false", "correction": "The investment phase phosphorylates hexoses with ATP and splits fructose 1,6-bisphosphate; it has no redox step, unlike the Calvin reduction phase.", "trap": "wrong_attribution", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Investment phase spends ATP on six-carbon sugars without any redox step, so it cannot mirror G3P reduction."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Glycolysis payoff phase", "relation": "oxidizes G3P to 1,3-bisphosphoglycerate (making NADH) then forms", "object": "3-phosphoglycerate plus ATP", "kind": "mechanistic", "truth": "true", "source": "ch10/calvin-cycle"},
+          {"id": "e2", "subject": "Calvin reduction phase", "relation": "phosphorylates 3-PGA with ATP then reduces 1,3-bisphosphoglycerate with NADPH to", "object": "G3P", "kind": "directional", "truth": "true", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Same three intermediates in opposite directions: payoff oxidizes G3P to make ATP; Calvin spends ATP and NADPH to reduce it.",
+        "diagramFocus": "calvin"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {"id": "j1", "text": "Both pathways pass through 3-phosphoglycerate, 1,3-bisphosphoglycerate, and G3P, with Calvin spending ATP and NADPH where glycolysis payoff makes ATP and NADH.", "kind": "proves"},
+        {"id": "j2", "text": "The Calvin cycle exports G3P that the cell can use to build glucose and sucrose.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Photosynthesis and cellular respiration are broadly opposite overall reactions.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "The Calvin reduction phase releases CO2 the way the citric acid cycle does.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2005-Q08",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "b068b37d5e58",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb"],
+    "takeaway": "Without C, A expands into inner whorls: whorl 3 becomes A+B petals and whorl 4 becomes A-only sepals.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "Which organ identities form in the four floral whorls when gene C is not expressed?",
+      "entities": ["gene A", "gene B", "gene C", "A-C mutual repression", "four floral whorls"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Whorls 3 and 4 of a C-null flower", "relation": "still form", "object": "stamens and carpels", "kind": "conditional", "truth": "false", "correction": "Stamens require B+C and carpels require C alone; without C, A spreads inward, making petals in whorl 3 and sepals in whorl 4.", "trap": "wrong_condition", "source": "ch35/plant-development"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "This is the wild-type pattern; stamens and carpels both need gene C, which the mutant lacks.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Whorls 1 to 3 of a C-null flower", "relation": "form", "object": "sepal, petal, petal", "kind": "conditional", "truth": "true", "source": "ch35/plant-development"},
+          {"id": "b2", "subject": "C-null flower in the ABC model", "relation": "lacks", "object": "a fourth whorl", "kind": "spatial", "truth": "false", "correction": "Loss of C does not delete whorl 4; A expands there and, acting alone, specifies sepals.", "trap": "skipped_step", "source": "ch35/plant-development"}
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "First three whorls are right, but whorl 4 still exists and becomes sepals under A alone.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Gene A, released from C repression", "relation": "is expressed in", "object": "all four whorls", "kind": "causal", "truth": "true", "source": "ch35/plant-development"},
+          {"id": "c2", "subject": "Whorls 3 (A+B) and 4 (A only)", "relation": "develop as", "object": "petals and sepals respectively", "kind": "conditional", "truth": "true", "source": "ch35/plant-development"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "A fills whorls 3 and 4; A+B gives petals and A alone gives sepals, yielding sepal-petal-petal-sepal.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Whorls 1 to 3 of a C-null flower", "relation": "form", "object": "sepal, petal, petal", "kind": "conditional", "truth": "true", "source": "ch35/plant-development"},
+          {"id": "d2", "subject": "Whorl 4 of a C-null flower", "relation": "forms", "object": "carpels", "kind": "conditional", "truth": "false", "correction": "Carpel identity requires C; whorl 4 without C expresses A alone and forms sepals.", "trap": "partial_truth", "source": "ch35/plant-development"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Whorls 1 to 3 are right, but carpels need gene C, so whorl 4 becomes sepals instead.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Whorl 3 of a C-null flower", "relation": "forms", "object": "stamens", "kind": "conditional", "truth": "false", "correction": "Stamens need B+C; whorl 3 without C expresses A+B and forms petals, and whorl 4 forms sepals.", "trap": "wrong_condition", "source": "ch35/plant-development"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Keeps stamens that require gene C and drops whorl 4, so both inner whorls are wrong.",
+        "diagramFocus": "meristems"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {"id": "j1", "text": "Because C normally represses A, losing C lets A spread to whorls 3 and 4; A+B there makes petals and A alone makes sepals.", "kind": "proves"},
+        {"id": "j2", "text": "Gene B is expressed only in whorls 2 and 3 regardless of A or C.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Floral organ identity is controlled by combinations of homeotic transcription factors.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Losing C removes the inner whorls, so the flower has only sepals and petals in three positions.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2006-Q44",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "102a124ea7e3",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb"],
+    "takeaway": "Blocking ATP synthase removes the proton exit while electron transport keeps pumping, so the proton motive force builds up.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "What happens to the thylakoid proton gradient and ATP output when protons cannot exit through ATP synthase?",
+      "entities": ["thylakoid lumen", "ATP synthase", "proton motive force", "cytochrome b6f complex", "stroma"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "NADP+", "relation": "accumulates in", "object": "the thylakoid lumen", "kind": "spatial", "truth": "false", "correction": "Ferredoxin-NADP+ reductase reduces NADP+ on the stromal face of the thylakoid membrane; NADP+ is a stromal pool, not a lumen solute.", "trap": "wrong_attribution", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "NADP+ is reduced on the stromal side; the lumen holds protons, not the NADP+ pool.",
+        "diagramFocus": "ps1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Lumen pH after ATP synthase block", "relation": "increases as", "object": "protons leave the thylakoid", "kind": "directional", "truth": "false", "correction": "With the main proton exit blocked, water oxidation and cytochrome b6f keep adding H+ to the lumen, so lumen pH falls.", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Trapped protons accumulate in the lumen, lowering its pH rather than raising it.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Chloroplast ATP synthase with blocked proton flow", "relation": "increases", "object": "ATP production", "kind": "causal", "truth": "false", "correction": "ATP synthase makes ATP only when H+ flow through it drives rotation; blocking that flow cuts ATP production.", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "ATP synthesis requires proton flow through the enzyme; blocking flow lowers ATP output.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Net photophosphorylation after ATP synthase block", "relation": "remains", "object": "unchanged", "kind": "causal", "truth": "false", "correction": "Chemiosmotic ATP synthesis depends on proton flow through ATP synthase; with flow blocked, ATP production drops.", "trap": "skipped_step", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Ignores the coupling step: no proton flow through ATP synthase means ATP production falls.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Water oxidation at photosystem II and the cytochrome b6f complex", "relation": "continue adding protons to", "object": "the thylakoid lumen", "kind": "mechanistic", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "e2", "subject": "Blocked proton exit through ATP synthase", "relation": "raises", "object": "the transmembrane proton gradient and proton motive force", "kind": "causal", "truth": "true", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Proton input continues while the exit is closed, so the gradient and proton motive force rise.",
+        "diagramFocus": "lumen"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {"id": "j1", "text": "Electron transport keeps moving H+ into the lumen, but the inhibitor stops H+ from returning through ATP synthase, so the gradient grows.", "kind": "proves"},
+        {"id": "j2", "text": "A larger gradient eventually slows electron transport by backpressure.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Chloroplasts and mitochondria both make ATP by chemiosmosis.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "ATP synthase pumps protons into the lumen, so blocking it lets the gradient collapse.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2006-Q46",
+    "chapterNumber": 36,
+    "version": 1,
+    "sourceQuestionHash": "357ebe447ed1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {"storedKey": ["d"], "disposition": "intended_answer_with_caveat", "note": "Official key D is accepted for its source-to-sink direction. Its wording implies diffusion down a concentration gradient; the pressure-flow mechanism is bulk flow driven by a turgor pressure gradient that sugar loading at the source and unloading at the sink create osmotically."},
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Phloem sap flows in bulk from high-sugar, high-pressure sources to low-sugar, low-pressure sinks; water follows sugar osmotically.",
+    "diagramSpecId": "plant-water-phloem-transport",
+    "verifySteps": {
+      "askedFor": "Which statement fits the pressure-flow model of phloem translocation?",
+      "entities": ["source", "sink", "sieve tubes", "turgor pressure", "osmosis"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "High turgor pressure at the source", "relation": "pushes", "object": "phloem sap toward sinks", "kind": "causal", "truth": "true", "source": "ch36/phloem-translocation"},
+          {"id": "a2", "subject": "Transpiration water loss from the sink", "relation": "moves solutes through", "object": "phloem conduits", "kind": "causal", "truth": "false", "correction": "Transpiration drives xylem flow; at the sink, sugar unloading raises sieve-tube water potential so water leaves the phloem by osmosis and returns to xylem.", "trap": "partial_truth", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Source turgor is right, but transpiration powers xylem; sink water exits phloem by osmosis after unloading.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Starch formation from sugar in sink cells", "relation": "increases", "object": "osmotic pressure in the sink", "kind": "directional", "truth": "false", "correction": "Polymerizing many sugar molecules into insoluble starch lowers solute concentration, keeping sink sucrose low so unloading continues.", "trap": "sign_flip", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Starch is one insoluble polymer from many sugars, so it lowers sink solute concentration and osmotic pressure.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Root phloem pressure", "relation": "is normally greater than", "object": "leaf phloem pressure", "kind": "directional", "truth": "false", "correction": "Mature leaves are usually sources with the highest phloem pressure; roots are usually sinks, except storage roots acting as sources in spring.", "trap": "reversed_direction", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Leaves are usual sources with high phloem pressure; roots are usual sinks with lower pressure.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Phloem sugar", "relation": "moves from", "object": "high concentration at the source to low concentration at the sink", "kind": "directional", "truth": "true_with_condition", "condition": "The concentration difference acts by setting an osmotic turgor gradient; bulk pressure flow, not diffusion, carries the sap.", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Source-to-sink direction is correct; the sugar gradient drives flow by creating a pressure gradient, not by diffusion.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Water", "relation": "is actively transported into", "object": "source sieve tubes", "kind": "mechanistic", "truth": "false", "correction": "Sucrose is actively loaded by proton-sucrose cotransport; water then enters passively by osmosis from adjacent xylem.", "trap": "wrong_attribution", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Active transport loads sucrose, not water; water follows passively by osmosis to build turgor.",
+        "diagramFocus": "phloem"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Sugar loaded at the source draws water in osmotically, raising pressure; unloading at the sink lowers pressure, so sap flows source to sink.", "kind": "proves"},
+        {"id": "j2", "text": "Companion cells supply sieve-tube elements with proteins and ATP.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Phloem carries sugars, amino acids, and hormones.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Transpiration from sink tissues pulls phloem sap the same way it pulls xylem sap.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-phloem-water-potential"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2007-Q32",
+    "chapterNumber": 36,
+    "version": 1,
+    "sourceQuestionHash": "690cd0f80af5",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Phloem unloads by apoplastic or symplastic routes; the endodermal Casparian strip blocks only apoplastic flow, not symplastic photosynthate movement.",
+    "diagramSpecId": "plant-water-phloem-transport",
+    "verifySteps": {
+      "askedFor": "Which statement about phloem unloading is NOT acceptable?",
+      "entities": ["sieve elements", "apoplastic unloading", "symplastic unloading", "plasmodesmata", "endodermis"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Cell-wall invertase during apoplastic unloading", "relation": "cleaves sucrose into", "object": "glucose and fructose", "kind": "mechanistic", "truth": "true", "source": "ch36/short-distance-transport"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Acceptable: apoplastic sucrose can be split by invertase, keeping the sucrose gradient that favors unloading.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Sucrose in symplastic unloading", "relation": "moves through plasmodesmata into", "object": "sink cells", "kind": "spatial", "truth": "true", "source": "ch36/short-distance-transport"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Acceptable: symplastic unloading passes sucrose cytoplasm-to-cytoplasm through plasmodesmata.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Unloading route", "relation": "differs between", "object": "root sinks and fruit sinks", "kind": "conditional", "truth": "true_with_condition", "condition": "Route depends on species and developmental stage; storage roots such as sugar beet unload apoplastically, while root tips and many young sinks unload symplastically.", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Acceptable in principle: unloading route varies by sink type and stage, though the specific pairing is not universal.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Endodermis", "relation": "prevents lateral transport of", "object": "photosynthates unloaded from phloem", "kind": "spatial", "truth": "false", "correction": "The Casparian strip blocks only apoplastic movement of soil water and minerals into the stele; photosynthates still cross endodermal cells symplastically through plasmodesmata.", "trap": "wrong_attribution", "source": "ch36/short-distance-transport"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Not acceptable: the Casparian strip filters apoplastic soil solution; symplastic sugar movement past the endodermis continues.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Photosynthates", "relation": "move from sieve elements into", "object": "sink parenchyma cells", "kind": "directional", "truth": "true", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Acceptable: unloading delivers sugar from sieve elements into surrounding storage or growing parenchyma.",
+        "diagramFocus": "phloem"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D is the unacceptable statement?",
+      "choices": [
+        {"id": "j1", "text": "The Casparian strip seals only the apoplast; plasmodesmata let sugars pass symplastically through endodermal cells, so lateral photosynthate transport is not prevented.", "kind": "proves"},
+        {"id": "j2", "text": "The endodermis forces soil water and minerals to cross a plasma membrane before entering the stele.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Phloem sap moves from sources to sinks.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Sieve elements lack plasmodesmata, so all unloading must be apoplastic.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-phloem-water-potential"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2009-Q37",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "3488cd44cf6c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Grass leaves regrow after mowing because basal (intercalary) meristems sit below the cut and keep producing cells.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "Which growth region lets mowed grass leaves elongate again?",
+      "entities": ["basal (intercalary) meristem", "shoot apical meristem", "vascular cambium", "cork cambium", "grass leaf blade"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Cork cambium", "relation": "regenerates", "object": "mowed grass leaf blades", "kind": "functional", "truth": "false", "correction": "Cork cambium is a lateral meristem that makes cork during secondary growth of woody plants; grasses lack it.", "trap": "wrong_category", "source": "ch35/meristems-and-growth"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Cork cambium makes protective periderm in woody stems, not new grass leaf tissue.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Vascular cambium", "relation": "regenerates", "object": "mowed grass leaf blades", "kind": "functional", "truth": "false", "correction": "Vascular cambium adds secondary xylem and phloem to thicken woody stems; monocot grasses lack a vascular cambium.", "trap": "wrong_category", "source": "ch35/meristems-and-growth"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Vascular cambium drives secondary growth in girth; grasses have none and regrow leaves lengthwise.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Basal (intercalary) meristems at grass leaf bases", "relation": "lie below mowing height and keep adding cells to", "object": "the cut leaf blades", "kind": "spatial", "truth": "true", "source": "ch35/primary-growth"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Dividing tissue near the leaf base survives mowing and pushes the blade upward again.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Root apical meristem", "relation": "regenerates", "object": "mowed grass leaf blades", "kind": "spatial", "truth": "false", "correction": "The root apical meristem elongates roots underground; it does not produce shoot leaf tissue.", "trap": "wrong_attribution", "source": "ch35/meristems-and-growth"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Root apical meristems lengthen roots in soil, not aboveground leaves.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Shoot apical meristem", "relation": "drives regrowth of", "object": "the cut leaf blades", "kind": "functional", "truth": "false", "correction": "The vegetative grass shoot apex stays near the soil and initiates new leaves slowly; renewed elongation of cut leaves comes from intercalary meristems at leaf bases.", "trap": "wrong_attribution", "source": "ch35/meristems-and-growth"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "The shoot apex makes new leaves; quick regrowth of existing cut blades comes from basal meristems.",
+        "diagramFocus": "meristems"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {"id": "j1", "text": "Grass leaves grow from meristematic tissue at their bases, which mowing does not remove, so the cut blades elongate again.", "kind": "proves"},
+        {"id": "j2", "text": "Grazing selected for grasses that tolerate leaf loss.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Plants grow throughout life because they retain meristems.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Grass stems thicken by vascular cambium activity after each mowing.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2010-Q28",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "95745225af80",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["a", "d", "e"]],
+    "keyAudit": {"storedKey": ["a", "d", "e"], "disposition": "intended_answer_with_caveat", "note": "A and D are standard: the photosystem II reaction center binds chlorophyll a (P680), pheophytin, and the heme of cytochrome b559, and passes electrons to plastoquinone in the membrane. E is accepted on the official key's authority: the isolated reaction-center core is usually described as D1, D2, and the two cytochrome b559 subunits, but the cyanobacterial heterotrimer clause is not standard textbook content."},
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "The photosystem II reaction center is a thylakoid membrane complex whose excited P680 passes electrons to pheophytin and plastoquinone.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which statements correctly describe the composition, location, and electron transfer of the photosystem II reaction center?",
+      "entities": ["P680 chlorophyll a", "cytochrome b559 heme", "pheophytin", "plastoquinone", "thylakoid membrane"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Photosystem II reaction center", "relation": "binds", "object": "chlorophyll a, including the P680 pair", "kind": "classification", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "a2", "subject": "Photosystem II reaction center", "relation": "includes", "object": "the heme of cytochrome b559", "kind": "classification", "truth": "true", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: chlorophyll a forms P680, and cytochrome b559 contributes a heme cofactor to the complex.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Photosystem II reaction center", "relation": "is a globular protein located in", "object": "the cytoplasm", "kind": "spatial", "truth": "false", "correction": "Photosystem II is a multisubunit integral protein complex embedded in the thylakoid membrane.", "trap": "wrong_attribution", "source": "ch10/photosynthesis-overview-and-chloroplasts"},
+          {"id": "b2", "subject": "Reaction center", "relation": "acts as", "object": "an antenna protein", "kind": "functional", "truth": "false", "correction": "Light-harvesting antenna complexes funnel excitation energy to the reaction center, which performs charge separation.", "trap": "wrong_category", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "False: photosystem II is embedded in the thylakoid membrane and separates charge; antenna complexes only harvest light.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Photosystem II", "relation": "oxidizes CO2 and produces", "object": "H2O", "kind": "directional", "truth": "false", "correction": "The oxygen-evolving complex of photosystem II oxidizes H2O, releasing O2, protons, and electrons; CO2 is fixed later by rubisco.", "trap": "reversed_direction", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "False: photosystem II oxidizes water to O2; CO2 chemistry belongs to the Calvin cycle.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Excited P680", "relation": "transfers high-energy electrons via pheophytin to", "object": "plastoquinone in the thylakoid membrane", "kind": "mechanistic", "truth": "true", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: the reaction center hands excited electrons to nearby membrane acceptors, pheophytin then plastoquinone.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Photosystem II reaction-center core", "relation": "is usually a heterotetramer, sometimes a heterotrimer in", "object": "some cyanobacteria", "kind": "classification", "truth": "true_with_condition", "condition": "Accepted per official key; the core is commonly described as D1, D2, and two cytochrome b559 subunits, and the heterotrimer clause is not textbook-standard.", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed true as a structural detail: a multisubunit core of D1, D2, and cytochrome b559 subunits.",
+        "diagramFocus": "ps2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Light excites P680 in the membrane-embedded reaction center, which immediately donates an electron to pheophytin and then to plastoquinone.", "kind": "proves"},
+        {"id": "j2", "text": "The oxidized P680+ is re-reduced by electrons extracted from water.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Photosystems contain pigments and proteins.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Photosystem II transfers electrons directly to NADP+ in the cytoplasm.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2011-Q12",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "a6a5420fc4e8",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Thin uniform walls mark parenchyma, unevenly thickened corners mark collenchyma, and thick lignified walls mark sclerenchyma.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "Which tissue names match images A (thin walls), B (uneven corner thickening), and C (very thick walls)?",
+      "entities": ["parenchyma", "collenchyma", "sclerenchyma", "primary cell wall", "lignified secondary wall"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Thin-walled tissue A", "relation": "is", "object": "sclerenchyma", "kind": "classification", "truth": "false", "correction": "Thin, uniform primary walls on living cells identify parenchyma; sclerenchyma has thick lignified secondary walls.", "trap": "wrong_category", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Tissue A has thin walls, which rules out thick-walled sclerenchyma; every label is shifted.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Thin-walled tissue A", "relation": "is", "object": "collenchyma", "kind": "classification", "truth": "false", "correction": "Tissue A has uniformly thin walls (parenchyma); collenchyma is tissue B with walls thickened unevenly at the corners.", "trap": "wrong_category", "source": "ch35/plant-organs-tissues-cells"},
+          {"id": "b2", "subject": "Thick-walled tissue C", "relation": "is", "object": "sclerenchyma", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "C is correctly sclerenchyma, but A and B are swapped: uniform thin walls are parenchyma.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Thin-walled tissue A", "relation": "is", "object": "collenchyma", "kind": "classification", "truth": "false", "correction": "Uniformly thin walls identify parenchyma, not collenchyma.", "trap": "wrong_category", "source": "ch35/plant-organs-tissues-cells"},
+          {"id": "c2", "subject": "Thick-walled tissue C", "relation": "is", "object": "parenchyma", "kind": "classification", "truth": "false", "correction": "Very thick lignified walls identify sclerenchyma, not thin-walled parenchyma.", "trap": "wrong_category", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Every label mismatches wall structure: thin walls are parenchyma and very thick walls are sclerenchyma.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Thin-walled tissue A", "relation": "is", "object": "parenchyma", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"},
+          {"id": "d2", "subject": "Corner-thickened tissue B", "relation": "is", "object": "collenchyma", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"},
+          {"id": "d3", "subject": "Thick-walled tissue C", "relation": "is", "object": "sclerenchyma", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Wall thickness rises from parenchyma to collenchyma to sclerenchyma, matching images A, B, C.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Thin-walled tissue A", "relation": "is", "object": "parenchyma", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"},
+          {"id": "e2", "subject": "Corner-thickened tissue B", "relation": "is", "object": "sclerenchyma", "kind": "classification", "truth": "false", "correction": "Uneven primary-wall thickening at cell corners identifies collenchyma; sclerenchyma walls are uniformly thick and lignified.", "trap": "partial_truth", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "A is right, but B and C are swapped: corner thickening is collenchyma and uniform thick walls are sclerenchyma.",
+        "diagramFocus": "cell-types"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Parenchyma has thin uniform primary walls, collenchyma has primary walls thickened at corners, and sclerenchyma has thick lignified secondary walls.", "kind": "proves"},
+        {"id": "j2", "text": "Collenchyma supports young growing stems without restraining elongation.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Plant ground tissue contains several cell types.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Parenchyma cells are dead at maturity and have the thickest walls.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2011-Q18",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "cef387139f71",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Wood dry mass is mostly carbohydrate whose carbon and oxygen came from atmospheric CO2 fixed by photosynthesis.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which source supplies most of the mass of a seasoned log?",
+      "entities": ["atmospheric CO2", "cellulose and lignin", "soil water", "soil mineral nutrients", "Calvin cycle"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Soil water", "relation": "supplies most of", "object": "the log's mass", "kind": "causal", "truth": "false", "correction": "Water contributes only hydrogen (about 6 percent of cellulose mass) to organic matter, and residual moisture is a minority of seasoned wood; carbon and oxygen come from CO2.", "trap": "partial_truth", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Water donates hydrogen and electrons, but most wood mass is carbon and oxygen fixed from CO2.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Soil macronutrients such as nitrogen, phosphorus, and potassium", "relation": "make up most of", "object": "wood dry mass", "kind": "causal", "truth": "false", "correction": "Soil-derived macronutrients total only a few percent of plant dry mass; carbon, oxygen, and hydrogen in carbohydrate dominate.", "trap": "scope_overreach", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Soil macronutrients are essential but contribute only a few percent of dry mass."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Soil micronutrients", "relation": "make up most of", "object": "wood dry mass", "kind": "causal", "truth": "false", "correction": "Micronutrients such as iron, manganese, and zinc are needed in trace amounts, often parts per million of dry mass.", "trap": "scope_overreach", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Micronutrients are required only in trace amounts, a negligible share of wood mass."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Atmospheric CO2 fixed by rubisco", "relation": "supplies the carbon and oxygen of", "object": "cellulose and lignin that dominate wood mass", "kind": "causal", "truth": "true", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Invisible CO2 gas, fixed into sugars and built into cell walls, provides most of the log's mass.",
+        "diagramFocus": "calvin"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Prokaryotes", "relation": "contain", "object": "membrane-bound organelles", "kind": "classification", "truth": "false", "correction": "Prokaryotes lack membrane-bound organelles, and wood mass is plant cell-wall polymer, not microbial cells.", "trap": "wrong_category", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Prokaryotes have no membrane-bound organelles, and wood is plant cell-wall material."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Wood is mostly cellulose and lignin; their carbon and oxygen atoms come from CO2 fixed in the Calvin cycle.", "kind": "proves"},
+        {"id": "j2", "text": "Trees absorb nitrogen and phosphorus from soil to build proteins and nucleic acids.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Photosynthesis converts light energy into chemical energy.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Tree roots absorb organic carbon from soil humus to build wood.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2015-Q14",
+    "chapterNumber": 29,
+    "version": 1,
+    "sourceQuestionHash": "a27139c3c628",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {"storedKey": ["a"], "disposition": "intended_answer_with_caveat", "note": "Official key A is sound: ferns already have a cuticle. Option E is also literally imprecise because conifers have xylem (tracheids); it holds only if read as angiosperm vessel elements, so it is treated as conditionally true rather than as a second answer."},
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "A trait cannot explain dominance over a clade that already has it; ferns, like all land plants, have cuticles.",
+    "diagramSpecId": "plant-alternation-generations",
+    "verifySteps": {
+      "askedFor": "Which trait does NOT distinguish angiosperms from the named comparison clade?",
+      "entities": ["cuticle", "stomata", "lignin", "seeds", "ferns, liverworts, mosses, conifers"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Angiosperm cuticle", "relation": "reduces", "object": "water loss from aerial surfaces", "kind": "functional", "truth": "true", "source": "ch29/plant-derived-traits"},
+          {"id": "a2", "subject": "Ferns", "relation": "lack", "object": "a cuticle", "kind": "classification", "truth": "false", "correction": "Ferns and other land plants also produce a waxy cuticle, so cuticle gives angiosperms no advantage over ferns.", "trap": "wrong_attribution", "source": "ch29/plant-derived-traits"}
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Does not contribute: cuticle is shared with ferns, so it cannot explain angiosperm dominance over them."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Liverworts", "relation": "lack", "object": "true stomata found in angiosperms", "kind": "classification", "truth": "true", "source": "ch29/plant-derived-traits"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Contributes: liverworts have only non-closing pores, while angiosperm stomata regulate gas exchange and water loss."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Mosses", "relation": "lack", "object": "lignified vascular tissue", "kind": "classification", "truth": "true", "source": "ch29/vascular-plant-traits"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Contributes: lignin stiffens angiosperm xylem for tall growth, which mosses lack."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Ferns", "relation": "disperse by spores rather than", "object": "seeds", "kind": "classification", "truth": "true", "source": "ch29/vascular-plant-traits"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Contributes: seeds provision and protect embryos, an advantage over seedless ferns.",
+        "diagramFocus": "spores"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Angiosperm xylem", "relation": "gives an advantage over", "object": "conifers", "kind": "functional", "truth": "true_with_condition", "condition": "Only via vessel elements; conifers also have xylem, built mainly of tracheids.", "source": "ch29/vascular-plant-traits"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Conditionally contributes: conifers have xylem, but angiosperm vessel elements conduct water more efficiently."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {"id": "j1", "text": "Ferns already secrete a waxy cuticle, so cuticle is shared and cannot account for angiosperm dominance over ferns.", "kind": "proves"},
+        {"id": "j2", "text": "Cuticle evolved early as an adaptation to drying on land.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Angiosperms have many derived traits not found in other plants.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Ferns lack cuticles because they live only in wet habitats.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2015-Q18",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "385bc7950dad",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {"storedKey": ["b"], "disposition": "intended_answer_with_caveat", "note": "Official key B follows the hot, bright habitat rule for C4 advantage. Subtropical grassland fits well. The rainforest canopy is hot and bright, but canopy trees are overwhelmingly C3; C4 species are concentrated in grasses and sedges of open habitats."},
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "C4 pathways pay off where heat and bright light make photorespiration costly, not in cool or shaded habitats.",
+    "diagramSpecId": "photo-c3-c4-cam",
+    "verifySteps": {
+      "askedFor": "Which pair of habitats both favor C4 photosynthesis?",
+      "entities": ["C4 photosynthesis", "photorespiration", "temperature", "light intensity", "PEP carboxylase"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Cool temperate grassland", "relation": "favors", "object": "C4 over C3 grasses", "kind": "conditional", "truth": "false", "correction": "At cool temperatures photorespiration is low, so C3 grasses outcompete C4 grasses that pay extra ATP to regenerate PEP.", "trap": "wrong_condition", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Cool climates keep photorespiration low, so C3 plants dominate both habitats listed.",
+        "diagramFocus": "c3"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Subtropical grassland", "relation": "favors", "object": "C4 plants", "kind": "conditional", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "b2", "subject": "Tropical rainforest canopy", "relation": "favors", "object": "C4 physiology", "kind": "conditional", "truth": "true_with_condition", "condition": "Heat and full sun favor C4 in principle, but canopy trees are mostly C3.", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both habitats are hot and brightly lit, where concentrating CO2 around rubisco limits photorespiration.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Subtropical grassland", "relation": "favors", "object": "C4 plants", "kind": "conditional", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "c2", "subject": "Shaded rainforest understory", "relation": "favors", "object": "C4 plants", "kind": "conditional", "truth": "false", "correction": "In dim light, ATP is limiting and the extra ATP cost of the C4 pump outweighs its photorespiration savings, so C3 plants prevail.", "trap": "partial_truth", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Grassland fits, but shaded understory is light-limited, where the C4 ATP cost is a disadvantage.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Temperate forest canopy", "relation": "favors", "object": "C4 plants", "kind": "conditional", "truth": "false", "correction": "Temperate canopies are cool for much of the season and are dominated by C3 trees.", "trap": "wrong_condition", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Cool temperate canopy (listed twice) offers little photorespiration penalty, so C3 trees dominate.",
+        "diagramFocus": "c3"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Shaded rainforest understory", "relation": "favors", "object": "C4 plants", "kind": "conditional", "truth": "false", "correction": "Low light makes ATP limiting, so C3 plants outperform C4 plants in deep shade.", "trap": "partial_truth", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "The canopy is bright, but the shaded understory is light-limited and poor for C4 plants.",
+        "diagramFocus": "c4"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {"id": "j1", "text": "Rubisco oxygenation rises with temperature and high light; C4 plants pump CO2 into bundle-sheath cells, so their advantage appears only in hot, bright habitats.", "kind": "proves"},
+        {"id": "j2", "text": "C4 plants often close stomata partially to save water.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "C4 plants use PEP carboxylase for initial CO2 fixation.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "C4 plants grow best in shade because PEP carboxylase works at low light.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2016-Q11",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "445ec204271f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Concentric bundle-sheath and mesophyll rings around veins (Kranz anatomy) mark C4 plants such as crabgrass.",
+    "diagramSpecId": "photo-c3-c4-cam",
+    "verifySteps": {
+      "askedFor": "Which listed plant most likely shows Kranz anatomy (concentric cell layers around leaf veins)?",
+      "entities": ["Kranz anatomy", "bundle-sheath cells", "mesophyll cells", "C4 grasses", "C3 eudicots"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Chard", "relation": "uses", "object": "C4 photosynthesis with Kranz anatomy", "kind": "classification", "truth": "false", "correction": "Chard is a C3 eudicot with palisade and spongy mesophyll and no photosynthetic bundle-sheath wreath.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Chard is a C3 leafy eudicot with layered mesophyll, not concentric Kranz rings.",
+        "diagramFocus": "c3"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Crabgrass", "relation": "is a C4 grass with", "object": "mesophyll arranged concentrically around bundle-sheath cells", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Crabgrass is a C4 grass; mesophyll fixes CO2 and passes it to the enclosed bundle sheath.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Kale", "relation": "uses", "object": "C4 photosynthesis with Kranz anatomy", "kind": "classification", "truth": "false", "correction": "Kale (Brassica oleracea) is a C3 plant with palisade and spongy mesophyll.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Kale is a C3 brassica, so its veins lack Kranz rings.",
+        "diagramFocus": "c3"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Rutabaga", "relation": "uses", "object": "C4 photosynthesis with Kranz anatomy", "kind": "classification", "truth": "false", "correction": "Rutabaga (Brassica napus) is a C3 plant without Kranz anatomy.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Rutabaga is a C3 brassica crop with ordinary layered mesophyll.",
+        "diagramFocus": "c3"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Squash", "relation": "uses", "object": "C4 photosynthesis with Kranz anatomy", "kind": "classification", "truth": "false", "correction": "Squash (Cucurbita) is a C3 eudicot with palisade and spongy mesophyll.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Squash is a C3 eudicot, so its leaves lack concentric Kranz layers.",
+        "diagramFocus": "c3"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {"id": "j1", "text": "Kranz anatomy, with mesophyll wrapped around a bundle-sheath ring, is the C4 leaf plan, and crabgrass is the only C4 plant listed.", "kind": "proves"},
+        {"id": "j2", "text": "Crabgrass is a common weed of lawns in hot summers.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Leaf veins are surrounded by bundle-sheath cells in many plants.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "All leafy vegetables use C4 photosynthesis to grow quickly.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2016-Q12",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "830dc281b57c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Beta-carotene absorbs blue-green, not red, light; under red light, chlorophyll alone sets the photosynthetic rate.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "How does extra beta-carotene change photosynthetic rate when only red light is available?",
+      "entities": ["beta-carotene", "chlorophyll a", "chlorophyll b", "red light", "accessory pigment"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Beta-carotene", "relation": "absorbs red light better than", "object": "chlorophyll", "kind": "functional", "truth": "false", "correction": "Chlorophylls a and b absorb red strongly; beta-carotene absorbs mainly blue and blue-green light.", "trap": "wrong_attribution", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Chlorophyll is the strong red absorber; beta-carotene absorbs blue-green, so extra carotene adds no red capture.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Beta-carotene", "relation": "interferes with", "object": "chlorophyll absorption of red light", "kind": "mechanistic", "truth": "false", "correction": "Beta-carotene barely absorbs red photons, so it neither competes for nor blocks red light reaching chlorophyll.", "trap": "wrong_attribution", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "A pigment that does not absorb red cannot shade chlorophyll from red light.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Beta-carotene", "relation": "does not significantly absorb", "object": "red light", "kind": "functional", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "c2", "subject": "Engineered kale under red light", "relation": "therefore photosynthesizes significantly slower than", "object": "wild-type kale", "kind": "causal", "truth": "false", "correction": "A pigment absorbing no available light neither adds nor removes captured energy; chlorophyll absorption is unchanged, so the rate stays about the same.", "trap": "partial_truth", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "The premise is true, but a non-absorbing pigment changes nothing, so the rate should not fall.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Beta-carotene", "relation": "does not significantly absorb", "object": "red light", "kind": "functional", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "d2", "subject": "Unchanged chlorophyll red absorption", "relation": "keeps engineered kale photosynthesis approximately equal to", "object": "wild-type kale under red light", "kind": "causal", "truth": "true", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Only chlorophyll captures red light in both plants, so their photosynthetic rates stay about the same.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Engineered kale under red light", "relation": "photosynthesizes at approximately the same rate as", "object": "wild-type kale", "kind": "causal", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "e2", "subject": "Beta-carotene", "relation": "is not", "object": "an accessory pigment", "kind": "classification", "truth": "false", "correction": "Carotenoids such as beta-carotene are accessory pigments that broaden absorption and protect chlorophyll from excess light.", "trap": "partial_truth", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Right outcome, wrong reason: beta-carotene is an accessory pigment; it simply does not absorb red.",
+        "diagramFocus": "ps2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Red light is absorbed by chlorophyll, whose amount is unchanged; beta-carotene absorbs blue-green, so adding it does not change red-light photosynthesis.", "kind": "proves"},
+        {"id": "j2", "text": "Carotenoids protect chlorophyll by dissipating excess light energy.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Different pigments absorb different wavelengths of light.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Beta-carotene absorbs red light and transfers it to photosystem I faster than chlorophyll.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2017-Q12",
+    "chapterNumber": 29,
+    "version": 1,
+    "sourceQuestionHash": "7f3352f32b7b",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["c"], ["e"]],
+    "keyAudit": {"storedKey": ["c", "e"], "disposition": "accepts_either", "note": "Roman-numeral single-choice item whose official key accepts either C or E. C (green alga only) is the textbook-clean answer: land plants and charophytes share rosette cellulose-synthesizing complexes, while noncharophyte green algae have linear complexes. E is accepted only if 'Charophycean' is read broadly as a green alga."},
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "Land plants and charophytes make cellulose with rosette complexes; linear complexes point to noncharophyte green algae.",
+    "diagramSpecId": "plant-alternation-generations",
+    "verifySteps": {
+      "askedFor": "Which organism groups could produce linear cellulose-synthesizing complexes?",
+      "entities": ["linear cellulose-synthesizing complexes", "rosette cellulose-synthesizing complexes", "land plants", "charophytes", "noncharophyte green algae"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Land plants", "relation": "synthesize cellulose with", "object": "linear protein complexes", "kind": "classification", "truth": "false", "correction": "Land plants synthesize cellulose with rosette (ring) complexes, a trait shared with charophytes.", "trap": "wrong_category", "source": "ch29/plant-origins-charophytes"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Land plants use rosette complexes, so a linear-complex sample cannot be a plant."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Charophytes", "relation": "synthesize cellulose with", "object": "linear protein complexes", "kind": "classification", "truth": "false", "correction": "Charophytes share rosette cellulose-synthesizing complexes with land plants, one evidence of their close kinship.", "trap": "wrong_category", "source": "ch29/plant-origins-charophytes"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Charophytes have plant-like rosette complexes and omit the green algae that have linear ones."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Noncharophyte green algae", "relation": "synthesize cellulose with", "object": "linear protein complexes", "kind": "classification", "truth": "true", "source": "ch29/plant-origins-charophytes"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Accepted: linear cellulose-synthesizing complexes are characteristic of green algae outside the charophyte lineage."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Land plants and charophytes", "relation": "synthesize cellulose with", "object": "linear protein complexes", "kind": "classification", "truth": "false", "correction": "Plants and charophytes are the two groups defined by rosette complexes, the opposite of the sample's linear complexes.", "trap": "wrong_category", "source": "ch29/plant-derived-traits"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Picks exactly the rosette-complex pair, the groups the linear complex excludes."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Green algae", "relation": "synthesize cellulose with", "object": "linear protein complexes", "kind": "classification", "truth": "true", "source": "ch29/plant-origins-charophytes"},
+          {"id": "e2", "subject": "Charophyceans", "relation": "could be the source of", "object": "the linear-complex sample", "kind": "classification", "truth": "true_with_condition", "condition": "Only if Charophycean is read broadly as a green alga; the textbook assigns rosette complexes to charophytes.", "source": "ch29/plant-origins-charophytes"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Accepted by the official key: green algae fit, and charophyceans count only if grouped broadly with green algae."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {"id": "j1", "text": "Rosette complexes are shared by land plants and charophytes, while linear complexes occur in noncharophyte green algae.", "kind": "proves"},
+        {"id": "j2", "text": "Charophytes are the closest living algal relatives of land plants.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Plants and green algae both have cellulose cell walls.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Linear cellulose-synthesizing complexes are a derived trait unique to land plants.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2017-Q15",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "650568baf9b1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "verify-every-clause"],
+    "takeaway": "Oxygen-18 from water appears in released gas, not dry tissue; so photosynthetic O2 comes from splitting water.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which conclusion about photosynthesis follows from where oxygen-18 appears when water versus CO2 is labeled?",
+      "entities": ["oxygen-18 labeled water", "oxygen-18 labeled CO2", "collected gas", "dried plant tissue", "photosystem II water splitting"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Oxygen atoms in plant organic compounds", "relation": "derive from", "object": "water", "kind": "causal", "truth": "false", "correction": "Group A (labeled water) dried tissue showed no enrichment, while Group B (labeled CO2) dried tissue was enriched; organic oxygen comes from CO2.", "trap": "reversed_direction", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Labeled water never enriched dry tissue; organic oxygen came from labeled CO2, the opposite source."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "This experiment", "relation": "shows that respiratory CO2 oxygen originates from", "object": "water", "kind": "logical", "truth": "false", "correction": "Collected gas was not separated into O2 and CO2, so the data cannot assign enrichment to respiratory CO2; the supported conclusion concerns O2 from water.", "trap": "scope_overreach", "source": "ch10/photosynthesis-overview-and-chloroplasts"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "The gas assay never separated CO2 from O2, so it cannot support a claim about respiratory CO2."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Oxygen from labeled CO2", "relation": "is incorporated into", "object": "plant organic compounds", "kind": "causal", "truth": "true", "source": "ch10/calvin-cycle"},
+          {"id": "c2", "subject": "Oxygen from labeled CO2", "relation": "is incorporated only into", "object": "organic compounds", "kind": "logical", "truth": "false", "correction": "Overall photosynthesis also returns some CO2 oxygen as newly formed water, and wet-tissue enrichment cannot exclude that fate.", "trap": "scope_overreach", "source": "ch10/calvin-cycle"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "CO2 oxygen does enter organic matter, but 'only' overreaches; some becomes product water."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Oxygen-18 from labeled water (Group A)", "relation": "appears in", "object": "the collected gas but not dry tissue", "kind": "logical", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "d2", "subject": "Splitting of water during photosynthesis", "relation": "releases", "object": "O2 gas", "kind": "causal", "truth": "true", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Water label shows up in released gas while CO2 label does not, so O2 comes from split water.",
+        "diagramFocus": "ps2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Oxygen from labeled CO2", "relation": "is released as", "object": "O2", "kind": "causal", "truth": "false", "correction": "Group B (labeled CO2) collected gas showed no enrichment; CO2 oxygen went into tissue, not released O2.", "trap": "wrong_attribution", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Group B gas was not enriched, so CO2 oxygen was not released as O2."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Only the water label enriched the released gas, and the CO2 label did not, so the O2 released must come from water.", "kind": "proves"},
+        {"id": "j2", "text": "Organic compounds in dried tissue carried oxygen from labeled CO2.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Plants take up both water and CO2 during photosynthesis.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "O2 forms when rubisco splits CO2 into carbon and oxygen.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2017-Q16",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "aecc958e9f9d",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["a", "c"]],
+    "keyAudit": {"storedKey": ["a", "c"], "disposition": "intended_answer_with_caveat", "note": "A is clear: the illuminated thylakoid lumen reaches about pH 5. C is accepted only in relative terms: cytosol is near neutral (about pH 7.2) and is not acidic absolutely, but it is more acidic than the alkaline chloroplast stroma (about pH 8) and mitochondrial matrix (about pH 7.8)."},
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "Proton pumping acidifies the thylakoid lumen and alkalinizes the stroma and matrix; cytosol sits near neutral between them.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "Which two compartments are acidic enough to bind an acid-binding dye?",
+      "entities": ["thylakoid lumen", "chloroplast stroma", "cytosol", "mitochondrial matrix", "proton pumping"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Water oxidation and cytochrome b6f proton pumping", "relation": "acidify", "object": "the thylakoid lumen to about pH 5", "kind": "causal", "truth": "true", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Binds: protons accumulate in the lumen during light reactions, making it the most acidic option.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Chloroplast stroma", "relation": "is acidic during", "object": "light reactions", "kind": "directional", "truth": "false", "correction": "Protons are pumped out of the stroma into the lumen and consumed by NADP+ reduction, so the stroma becomes alkaline (about pH 8).", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Does not bind: proton export to the lumen makes the stroma alkaline.",
+        "diagramFocus": "calvin"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Cytosol", "relation": "is acidic compared with", "object": "chloroplast stroma and mitochondrial matrix", "kind": "conditional", "truth": "true_with_condition", "condition": "Only relative to those alkaline compartments; cytosol is near neutral at about pH 7.2.", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed as binding: cytosol is near neutral but more acidic than the alkaline stroma and matrix."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Mitochondrial matrix", "relation": "is acidic during", "object": "oxidative phosphorylation", "kind": "directional", "truth": "false", "correction": "The electron transport chain pumps protons from the matrix into the intermembrane space, leaving the matrix alkaline (about pH 7.8).", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Does not bind: proton export to the intermembrane space makes the matrix alkaline."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {"id": "j1", "text": "Photosynthetic electron transport moves protons from the stroma into the thylakoid lumen, so the lumen becomes strongly acidic.", "kind": "proves"},
+        {"id": "j2", "text": "The proton gradient across the thylakoid drives ATP synthase.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Cell compartments maintain different pH values.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Protons are pumped from the lumen into the stroma, acidifying the stroma.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2020-Q15",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "c6cf79cac685",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Cambial initials self-renew to widen the cambium and divide to give an initial plus a xylem or phloem derivative.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "What cells does one labeled cambial initial produce, and how do they build secondary growth?",
+      "entities": ["cambial initial", "anticlinal division", "periclinal division", "secondary xylem", "secondary phloem"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Cambial initials", "relation": "proliferate exponentially to form", "object": "plant tumors", "kind": "functional", "truth": "false", "correction": "Cambial initials divide in an organized pattern that adds initials and vascular derivatives; plant tumors such as crown gall arise from Agrobacterium-induced hormone overproduction.", "trap": "wrong_category", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Cambium divides in an orderly way to make vascular tissue; tumors are not its normal output.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Anticlinal division of a cambial initial", "relation": "produces two initials that increase", "object": "cambium circumference", "kind": "mechanistic", "truth": "true", "source": "ch35/meristems-and-growth"},
+          {"id": "b2", "subject": "Cambial initials", "relation": "do not contribute to", "object": "secondary xylem or phloem", "kind": "functional", "truth": "false", "correction": "Periclinal divisions of initials produce derivatives that differentiate into secondary xylem inward and secondary phloem outward.", "trap": "partial_truth", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Widening the cambium is right, but initials are also the source of all secondary xylem and phloem.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Anticlinal division of a cambial initial", "relation": "produces two initials that increase", "object": "cambium circumference", "kind": "mechanistic", "truth": "true", "source": "ch35/meristems-and-growth"},
+          {"id": "c2", "subject": "Cambial initials", "relation": "produce secondary xylem but never", "object": "secondary phloem", "kind": "directional", "truth": "false", "correction": "The same initial yields xylem derivatives toward the inside and phloem derivatives toward the outside.", "trap": "partial_truth", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Too narrow: cambial initials make phloem outward as well as xylem inward.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Anticlinal division of a cambial initial", "relation": "produces two initials that increase", "object": "cambium circumference", "kind": "mechanistic", "truth": "true", "source": "ch35/meristems-and-growth"},
+          {"id": "d2", "subject": "Cambial initials", "relation": "produce secondary phloem but never", "object": "secondary xylem", "kind": "directional", "truth": "false", "correction": "The same initial yields phloem derivatives outward and xylem derivatives inward; xylem is the larger output.", "trap": "partial_truth", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Too narrow: cambial initials make xylem inward, the bulk of wood, as well as phloem outward.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Anticlinal division of a cambial initial", "relation": "produces two initials that increase", "object": "cambium circumference", "kind": "mechanistic", "truth": "true", "source": "ch35/meristems-and-growth"},
+          {"id": "e2", "subject": "Periclinal division of a cambial initial", "relation": "yields one initial plus", "object": "a secondary xylem or secondary phloem derivative", "kind": "mechanistic", "truth": "true", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Captures both roles: self-renewal widens the cambium, and each periclinal division adds a xylem or phloem cell.",
+        "diagramFocus": "meristems"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {"id": "j1", "text": "An initial divides anticlinally to add initials as the stem widens and periclinally to keep one initial while releasing a xylem or phloem derivative.", "kind": "proves"},
+        {"id": "j2", "text": "Secondary xylem accumulates as annual rings of wood.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "The vascular cambium is a lateral meristem.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Cambial initials differentiate directly into xylem, so the cambium is used up each year.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2020-Q19",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "57c0df5cfce5",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {"storedKey": ["d"], "disposition": "intended_answer_with_caveat", "note": "Official key D (II, III, V) is preserved but biologically questionable. Standard C4 anatomy is Kranz anatomy with reduced interveinal distance (V), often with mesophyll not differentiated into palisade and spongy layers (III). Statement II describes succulent water storage typical of CAM plants, not a defining C4 feature. Statement I inverts Kranz anatomy: mesophyll lies outside the bundle sheath. The biologically best set, III and V, is not offered."},
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "C4 leaves wrap mesophyll around a bundle-sheath ring and space veins closely so every mesophyll cell neighbors a bundle sheath.",
+    "diagramSpecId": "photo-c3-c4-cam",
+    "verifySteps": {
+      "askedFor": "Which combination of numbered traits does the key accept as C4 anatomical adaptations?",
+      "entities": ["Kranz anatomy", "bundle-sheath cells", "mesophyll cells", "interveinal distance", "succulent water storage"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "C4 leaf mesophyll", "relation": "forms the inner ring, inside", "object": "the bundle sheath", "kind": "spatial", "truth": "false", "correction": "In Kranz anatomy the bundle sheath encircles the vein and mesophyll forms the outer ring around it.", "trap": "reversed_direction", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Statement I inverts Kranz anatomy; mesophyll surrounds the bundle sheath, not the reverse.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Greatly elevated carotenoid levels", "relation": "are", "object": "a C4 anatomical adaptation", "kind": "classification", "truth": "false", "correction": "Carotenoid content is a pigment trait, not leaf anatomy, and is not a defining feature of C4 plants.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Includes IV, a pigment trait unrelated to C4 anatomy, and omits reduced vein spacing.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Set II, III", "relation": "includes every listed", "object": "C4 anatomical adaptation", "kind": "logical", "truth": "false", "correction": "It omits V; reduced interveinal distance keeps each mesophyll cell close to a bundle sheath for C4 shuttling.", "trap": "partial_truth", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Omits V, reduced interveinal distance, the clearest C4 anatomical feature on the list.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Undifferentiated mesophyll (III)", "relation": "is", "object": "a common C4 leaf feature", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "d2", "subject": "Reduced interveinal distance (V)", "relation": "places mesophyll cells next to", "object": "bundle-sheath cells", "kind": "spatial", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "d3", "subject": "Thick water-storing leaves (II)", "relation": "are", "object": "a C4 anatomical adaptation", "kind": "classification", "truth": "true_with_condition", "condition": "Accepted only per the official key; succulence defines CAM plants, though some C4 plants such as purslane are succulent.", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Official key: III and V are genuine C4 features; II is accepted only with the succulence caveat.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "All five statements, including I and IV", "relation": "describe", "object": "C4 anatomical adaptations", "kind": "logical", "truth": "false", "correction": "Statement I inverts the mesophyll and bundle-sheath rings, and IV is a pigment trait, not C4 anatomy.", "trap": "scope_overreach", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Accepts everything, including the inverted ring description in I and the pigment trait in IV.",
+        "diagramFocus": "c4"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning best supports the keyed option D?",
+      "choices": [
+        {"id": "j1", "text": "Close vein spacing and radially arranged, undifferentiated mesophyll keep every mesophyll cell next to a bundle sheath for rapid C4 acid transfer.", "kind": "proves"},
+        {"id": "j2", "text": "PEP carboxylase does not react with O2, so mesophyll fixation avoids photorespiration.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "C4 plants separate initial CO2 fixation from the Calvin cycle.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "C4 plants store nighttime malate in large vacuoles of fleshy leaves.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2021-Q12",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "75978e8b337a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb"],
+    "takeaway": "Blocking photosystem II stops lumen proton loading while protons drain back to the stroma: lumen pH rises, stroma pH falls.",
+    "diagramSpecId": "photo-light-reactions-calvin",
+    "verifySteps": {
+      "askedFor": "How do stroma and thylakoid-lumen pH change right after electron flow from photosystem II to plastoquinone stops?",
+      "entities": ["photosystem II D1 protein", "plastoquinone", "cytochrome b6f complex", "thylakoid lumen", "stroma"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Thylakoid lumen pH", "relation": "increases after", "object": "photosystem II blockade", "kind": "directional", "truth": "true", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"},
+          {"id": "a2", "subject": "Stromal pH", "relation": "increases after", "object": "photosystem II blockade", "kind": "directional", "truth": "false", "correction": "Protons flowing back from the lumen and the halt of NADP+ reduction, which consumes stromal H+, both acidify the stroma.", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Lumen pH does rise, but returning protons and stopped NADP+ reduction lower stromal pH.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Stromal pH", "relation": "decreases after", "object": "photosystem II blockade", "kind": "directional", "truth": "true", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"},
+          {"id": "b2", "subject": "Thylakoid lumen pH", "relation": "decreases after", "object": "photosystem II blockade", "kind": "directional", "truth": "false", "correction": "With no water oxidation or plastoquinol-driven pumping, protons stop entering the lumen while ATP synthase drains them, so lumen pH rises.", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Stroma does acidify, but the lumen loses proton input and becomes less acidic.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Stromal pH rising and lumen pH falling", "relation": "describes", "object": "the leaf after photosystem II blockade", "kind": "conditional", "truth": "false", "correction": "This is the normal illuminated state with working electron transport; blocking photosystem II reverses both trends.", "trap": "wrong_condition", "source": "ch10/light-reactions-and-photosystems"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Describes normal light-driven proton pumping, the baseline that the herbicide shuts off.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Halted water oxidation and plastoquinol-driven b6f pumping", "relation": "stop proton entry, so pH rises in", "object": "the thylakoid lumen", "kind": "causal", "truth": "true", "source": "ch10/light-reactions-and-photosystems"},
+          {"id": "d2", "subject": "Protons returning through ATP synthase plus halted NADP+ reduction", "relation": "lower pH in", "object": "the stroma", "kind": "causal", "truth": "true", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "The proton gradient dissipates: lumen loses H+ and rises in pH, stroma gains H+ and falls.",
+        "diagramFocus": "lumen"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Stromal pH", "relation": "remains unchanged after", "object": "photosystem II blockade", "kind": "directional", "truth": "false", "correction": "Stromal pH falls as protons return from the lumen and NADP+ reduction stops consuming stromal H+.", "trap": "skipped_step", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"},
+          {"id": "e2", "subject": "Thylakoid lumen pH", "relation": "decreases after", "object": "photosystem II blockade", "kind": "directional", "truth": "false", "correction": "Lumen proton input stops, so lumen pH rises.", "trap": "sign_flip", "source": "ch10/chemiosmosis-chloroplast-vs-mitochondria"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Both parts fail: the lumen alkalinizes, and the stroma acidifies as the gradient collapses.",
+        "diagramFocus": "lumen"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {"id": "j1", "text": "Without electron flow to plastoquinone, neither water splitting nor b6f loads protons into the lumen, while existing lumen protons leak back to the stroma.", "kind": "proves"},
+        {"id": "j2", "text": "The herbicide kills dicot weeds because they can no longer make NADPH and ATP.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Linear electron flow normally builds a proton gradient across the thylakoid membrane.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Blocked electrons pile up in the lumen and attract more protons, acidifying it further.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2021-Q16",
+    "chapterNumber": 10,
+    "version": 1,
+    "sourceQuestionHash": "463a2caa82b9",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {"storedKey": ["b"], "disposition": "intended_answer_with_caveat", "note": "Official key B (I, II, IV) is preserved. The images are not available here, so statement judgments follow the key: Kranz anatomy (I), monocot leaf features (II), and a thick cuticle (IV). Statement III is excluded because structure A is not correctly labeled parenchyma; large thin-walled cells that lose turgor in grass leaves are typically epidermal bulliform cells. Option C text was lost in extraction."},
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "The specimen is a C4 monocot with a thick cuticle; structure A is mislabeled as parenchyma in statement III.",
+    "diagramSpecId": "photo-c3-c4-cam",
+    "verifySteps": {
+      "askedFor": "Which combination of statements about the imaged leaf (C4, monocot, structure A, cuticle) is true?",
+      "entities": ["Kranz anatomy", "monocot leaf", "structure A", "bulliform cells", "cuticle"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Per the key, structure A is misidentified; large thin-walled cells that collapse under water stress in grass leaves are epidermal bulliform cells.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Includes III, whose tissue label for structure A is wrong, and omits the true cuticle statement IV."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "The specimen leaf", "relation": "shows Kranz anatomy of", "object": "a C4 plant", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "b2", "subject": "The specimen", "relation": "is", "object": "a monocot", "kind": "classification", "truth": "true", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "b3", "subject": "The specimen's thick cuticle", "relation": "adapts it to", "object": "arid climates", "kind": "functional", "truth": "true", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed answer: Kranz anatomy, monocot features, and a thick cuticle are all supported by the images.",
+        "diagramFocus": "c4"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "The specimen leaf", "relation": "lacks", "object": "C4 Kranz anatomy", "kind": "classification", "truth": "false", "correction": "The key treats statement I as true: the leaf shows bundle sheaths ringed by mesophyll, marking a C4 plant.", "trap": "partial_truth", "source": "ch10/photorespiration-c4-cam"},
+          {"id": "d2", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Structure A is misidentified in statement III; such cells in grass leaves are epidermal bulliform cells.", "trap": "wrong_category", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Drops true statement I (C4) and adds statement III with the wrong tissue label."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Structure A", "relation": "is", "object": "thin-walled parenchyma", "kind": "classification", "truth": "false", "correction": "Statement III mislabels structure A; the key excludes it, leaving I, II, and IV.", "trap": "scope_overreach", "source": "ch10/photorespiration-c4-cam"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Accepting all four includes statement III, whose identity label for structure A is wrong."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {"id": "j1", "text": "Kranz rings mark C4, the leaf anatomy is monocot, the cuticle is thick, and statement III mislabels structure A, leaving I, II, and IV.", "kind": "proves"},
+        {"id": "j2", "text": "Thin-walled cells lose turgor when external water potential drops.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Many grasses are C4 monocots.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "A thick cuticle means the plant must use CAM rather than C4 photosynthesis.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2021-Q18",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "16c65591a8a6",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "Living, turgid support cells with moderate photosynthesis but little starch or sugar identify collenchyma.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "Which tissue matches profile III: positive pressure potential, moderate sugar, low starch, moderate O2 production?",
+      "entities": ["collenchyma", "parenchyma", "phloem", "xylem", "sclerenchyma"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Collenchyma", "relation": "is living, turgid support tissue that can photosynthesize", "object": "moderately without storing much starch", "kind": "classification", "truth": "true", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Living collenchyma keeps positive turgor and some chloroplasts, but is neither a starch store nor a sugar conduit.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Parenchyma", "relation": "matches", "object": "profile III", "kind": "classification", "truth": "false", "correction": "Parenchyma, including photosynthetic chlorenchyma and storage cells, fits tissue I with high starch and high O2 production.", "trap": "wrong_attribution", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Parenchyma stores starch and photosynthesizes heavily, matching tissue I rather than III.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Phloem", "relation": "matches", "object": "profile III", "kind": "classification", "truth": "false", "correction": "Phloem carries concentrated sugar under positive pressure with minimal photosynthesis, matching tissue II.", "trap": "wrong_attribution", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Phloem has high sugar and minimal O2 output, matching tissue II.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Sclerenchyma", "relation": "maintains", "object": "positive turgor and photosynthesis", "kind": "classification", "truth": "false", "correction": "Sclerenchyma fibers and sclereids are usually dead at maturity, with zero pressure potential and no metabolism, matching tissue V.", "trap": "wrong_category", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Mature sclerenchyma is dead, so it has no turgor or O2 production, matching tissue V.",
+        "diagramFocus": "cell-types"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Xylem", "relation": "has", "object": "positive pressure potential", "kind": "directional", "truth": "false", "correction": "Transpiring xylem is under tension (negative pressure potential) and its conducting cells are dead, matching tissue IV.", "trap": "sign_flip", "source": "ch35/plant-organs-tissues-cells"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Xylem sap is under negative pressure in dead conduits, matching tissue IV.",
+        "diagramFocus": "cell-types"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {"id": "j1", "text": "Assigning the extremes first (xylem negative pressure, sclerenchyma dead, phloem high sugar, parenchyma high starch) leaves living collenchyma for tissue III.", "kind": "proves"},
+        {"id": "j2", "text": "Collenchyma supports young stems and petioles flexibly.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Living plant cells usually have positive pressure potential.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Collenchyma is dead at maturity, so it must be tissue V.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-phloem-water-potential"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2023-Q15",
+    "chapterNumber": 36,
+    "version": 1,
+    "sourceQuestionHash": "c4ee964eff69",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Actively loaded sugar lowers source sieve-tube water potential; water enters osmotically, building the turgor that pushes sap to sinks.",
+    "diagramSpecId": "plant-water-phloem-transport",
+    "verifySteps": {
+      "askedFor": "What creates the turgor pressure that drives phloem bulk flow under the pressure-flow model?",
+      "entities": ["source sieve tube", "sucrose loading", "osmosis", "turgor pressure", "sink unloading"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "High sucrose concentration in source sieve tubes", "relation": "draws water in by osmosis, raising", "object": "turgor pressure", "kind": "causal", "truth": "true", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Loaded sugar lowers solute potential, water follows osmotically, and source turgor rises to push sap.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Water", "relation": "is actively transported into", "object": "source sieve tubes", "kind": "mechanistic", "truth": "false", "correction": "Cells do not pump water; sucrose is actively loaded by proton-sucrose cotransport and water follows passively by osmosis.", "trap": "wrong_attribution", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Active transport moves sucrose, not water; water entry is passive osmosis.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Transpiration water loss from the sink", "relation": "moves solutes through", "object": "phloem conduits", "kind": "causal", "truth": "false", "correction": "Transpiration pulls xylem sap; phloem sap is pushed by positive pressure generated osmotically at the source.", "trap": "wrong_attribution", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Transpiration tension drives xylem; phloem flow is pushed by source pressure.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Starch formation from sugar in the sink", "relation": "increases", "object": "sink solute concentration", "kind": "directional", "truth": "false", "correction": "Polymerizing sugars into insoluble starch lowers solute concentration, keeping sink sugar low so unloading and water exit continue.", "trap": "sign_flip", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Starch is insoluble, so making it lowers sink solute concentration and keeps sink pressure low.",
+        "diagramFocus": "phloem"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Root phloem turgor", "relation": "is normally greater than", "object": "leaf phloem turgor", "kind": "directional", "truth": "false", "correction": "Mature leaves are usually sources with the highest phloem pressure; roots are usually sinks with lower pressure.", "trap": "reversed_direction", "source": "ch36/phloem-translocation"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses the gradient: leaf sources hold higher phloem pressure than root sinks.",
+        "diagramFocus": "phloem"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {"id": "j1", "text": "Sucrose loading lowers sieve-tube solute potential, water moves in from xylem by osmosis, and the resulting turgor drives bulk flow toward sinks.", "kind": "proves"},
+        {"id": "j2", "text": "Companion cells use proton pumps to energize sucrose loading.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Phloem moves sap from sources to sinks.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "Water is pumped into sieve tubes by aquaporins using ATP.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-phloem-water-potential"],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2024-Q13",
+    "chapterNumber": 29,
+    "version": 1,
+    "sourceQuestionHash": "f9ff6c95c91d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "The fern indusium covers sori of sporangia; keeping them moist and protected supports spore-based reproduction.",
+    "diagramSpecId": "plant-alternation-generations",
+    "verifySteps": {
+      "askedFor": "Which plant process does a water-retaining indusium on the fern leaf underside most likely support?",
+      "entities": ["indusium", "sorus", "sporangia", "spores", "fern sporophyte"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Indusium", "relation": "mainly supports", "object": "light-dependent reactions", "kind": "functional", "truth": "false", "correction": "The indusium is a protective flap over sori on the leaf underside; light reactions occur in thylakoids of mesophyll chloroplasts.", "trap": "wrong_attribution", "source": "ch29/seedless-vascular-plants"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Light reactions run in mesophyll thylakoids; the indusium shields sori on the leaf underside.",
+        "diagramFocus": "sporophyte"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Indusium", "relation": "mainly supports", "object": "the Calvin cycle", "kind": "functional", "truth": "false", "correction": "The Calvin cycle runs in mesophyll chloroplast stroma; the indusium's role is covering sporangia.", "trap": "wrong_attribution", "source": "ch29/seedless-vascular-plants"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Carbon fixation occurs in chloroplast stroma, not in a flap covering sporangia.",
+        "diagramFocus": "sporophyte"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Indusium", "relation": "specifically supports", "object": "cellular respiration", "kind": "functional", "truth": "false", "correction": "All living cells respire; a specialized flap over sori points to protecting sporangia, not a general metabolic process.", "trap": "scope_overreach", "source": "ch29/seedless-vascular-plants"}
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Respiration happens in every living cell; it does not explain a structure specialized over sori.",
+        "diagramFocus": "sporophyte"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Indusium", "relation": "mainly supports", "object": "vascular transport", "kind": "functional", "truth": "false", "correction": "Xylem and phloem in leaf veins move water and sugar; the indusium retains moisture locally around sporangia.", "trap": "wrong_attribution", "source": "ch29/seedless-vascular-plants"}
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "The indusium is not vascular tissue; its water retention protects sporangia locally.",
+        "diagramFocus": "sporophyte"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Indusium", "relation": "covers", "object": "sori containing sporangia", "kind": "spatial", "truth": "true", "source": "ch29/seedless-vascular-plants"},
+          {"id": "e2", "subject": "Moisture retained by the indusium", "relation": "protects developing", "object": "sporangia and spores", "kind": "functional", "truth": "true", "source": "ch29/seedless-vascular-plants"}
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "By shielding sporangia from drying, the indusium supports spore production, the fern sporophyte's reproduction.",
+        "diagramFocus": "spores"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {"id": "j1", "text": "The indusium grows over sori, and sori are clusters of sporangia, so water retention there protects spore-producing reproductive tissue.", "kind": "proves"},
+        {"id": "j2", "text": "Fern sperm need water to swim to eggs on the gametophyte.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Ferns are seedless vascular plants.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "The indusium contains xylem that delivers water to the leaf blade.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  },
+  {
+    "questionId": "2024-Q17",
+    "chapterNumber": 35,
+    "version": 1,
+    "sourceQuestionHash": "9f3767dd0fcf",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Dense dark latewood is most durable; the youngest xylem and phloem lie directly beside the vascular cambium.",
+    "diagramSpecId": "plant-anatomy-meristems",
+    "verifySteps": {
+      "askedFor": "Which layer is most durable, and which layers are youngest relative to the vascular cambium?",
+      "entities": ["earlywood", "latewood", "vascular cambium", "secondary xylem", "secondary phloem"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {"id": "a1", "subject": "Light earlywood (layer 1)", "relation": "is", "object": "the most durable layer", "kind": "classification", "truth": "false", "correction": "Earlywood has wide, thin-walled cells and low density; dark latewood (layer 2) is denser and more durable.", "trap": "wrong_attribution", "source": "ch35/secondary-growth"},
+          {"id": "a2", "subject": "Layer 3, farther from the cambium", "relation": "is", "object": "the youngest layer", "kind": "temporal", "truth": "false", "correction": "Cells beside the cambium (layers 4 and 5) are newest; layer 3 is older xylem displaced inward.", "trap": "reversed_direction", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both wrong: light earlywood is less dense, and layer 3 is older xylem away from the cambium.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {"id": "b1", "subject": "Light earlywood (layer 1)", "relation": "is", "object": "the most durable layer", "kind": "classification", "truth": "false", "correction": "Dark latewood (layer 2) has thick-walled, densely packed cells and is more durable than earlywood.", "trap": "partial_truth", "source": "ch35/secondary-growth"},
+          {"id": "b2", "subject": "Layers 4 and 5 beside the cambium", "relation": "are", "object": "the youngest layers", "kind": "temporal", "truth": "true", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Youngest layers are right, but light earlywood is the less dense, less durable band.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {"id": "c1", "subject": "Dark latewood (layer 2)", "relation": "is densest and", "object": "the most durable layer", "kind": "classification", "truth": "true", "source": "ch35/secondary-growth"},
+          {"id": "c2", "subject": "Layers 4 and 5 beside the cambium", "relation": "are newly produced", "object": "secondary xylem and secondary phloem", "kind": "temporal", "truth": "true", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Dense latewood is strongest, and the cambium adds new xylem inward and new phloem outward beside itself.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {"id": "d1", "subject": "Dark latewood (layer 2)", "relation": "is", "object": "the most durable layer", "kind": "classification", "truth": "true", "source": "ch35/secondary-growth"},
+          {"id": "d2", "subject": "Layer 3, farther from the cambium", "relation": "is among", "object": "the youngest layers", "kind": "temporal", "truth": "false", "correction": "The cambium adds xylem on its inner face, pushing earlier xylem such as layer 3 inward, so layer 3 is older than layer 4.", "trap": "partial_truth", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Latewood is right, but layer 3 is older xylem; newest xylem is layer 4 beside the cambium.",
+        "diagramFocus": "meristems"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {"id": "e1", "subject": "Layer 5, young phloem", "relation": "is", "object": "the most durable layer", "kind": "classification", "truth": "false", "correction": "Young secondary phloem is soft living tissue outside the cambium; dense latewood xylem (layer 2) is most durable.", "trap": "wrong_category", "source": "ch35/secondary-growth"},
+          {"id": "e2", "subject": "Layer 3", "relation": "is", "object": "the youngest layer", "kind": "temporal", "truth": "false", "correction": "Layers 4 and 5, directly beside the cambium, are youngest.", "trap": "reversed_direction", "source": "ch35/secondary-growth"}
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Both wrong: layer 5 is soft young phloem, and layer 3 is older xylem.",
+        "diagramFocus": "meristems"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {"id": "j1", "text": "Latewood cells are small and thick-walled, making the dark band densest; the cambium places each new xylem and phloem cell immediately beside itself.", "kind": "proves"},
+        {"id": "j2", "text": "Annual rings form because earlywood and latewood alternate each growing season.", "kind": "related_not_proving"},
+        {"id": "j3", "text": "Secondary growth increases stem girth.", "kind": "true_insufficient"},
+        {"id": "j4", "text": "New xylem is added at the center of the trunk, so the innermost layers are youngest.", "kind": "false"}
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {"generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27"}
+  }
+]

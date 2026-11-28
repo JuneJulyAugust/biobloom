@@ -1,7 +1,9 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 
-const allowedAssetRoots = ['raw/usabo-open-exam/markdown']
+import { CAMPBELL_FIGURE_ROOT, reviewTextbookAssetPaths } from '@/lib/review/textbook-assets'
+
+const examAssetRoot = 'raw/usabo-open-exam/markdown'
 
 export async function GET(
   _request: Request,
@@ -9,7 +11,8 @@ export async function GET(
 ) {
   const params = await context.params
   const requestedPath = params.path.join('/')
-  const allowedRoot = allowedAssetRoots.find((root) => requestedPath.startsWith(`${root}/`))
+  const allowedRoot = reviewTextbookAssetPaths.has(requestedPath) ? CAMPBELL_FIGURE_ROOT
+    : requestedPath.startsWith(`${examAssetRoot}/`) ? examAssetRoot : undefined
 
   if (!allowedRoot) {
     return new Response('Not found', { status: 404 })

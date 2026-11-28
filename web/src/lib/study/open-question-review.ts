@@ -9,7 +9,7 @@ export const decemberReviewAreas = decemberOrder.flatMap((id) => studyParts.filt
 export const otherReviewAreas = [...studyParts.filter((part) => !part.focus), { id: 'other', name: 'Other chapters' } as const]
 export type ReviewArea = StudyPartId | 'other'
 
-const reviewPriority = { incorrect: 0, corrected: 1, unsubmitted: 2 } as const
+const reviewPriority = { incorrect: 0, corrected: 1, unsubmitted: 2, solved: 3 } as const
 
 type ReviewItem = {
   chapter: ChapterDetail
@@ -26,6 +26,8 @@ export function openQuestionsForReview(
   attempts: Record<string, QuestionAttempt>,
   newIncorrectAttempts: Record<string, QuestionAttempt>,
   area: ReviewArea,
+  includePlantUnsubmitted = false,
+  guidedOnly?: ReadonlySet<string>,
 ): ReviewItem[] {
   const areaChapters = chapters.filter((chapter) => (studyPartForChapter(chapter.number)?.id ?? 'other') === area)
   const yearsByConcept = new Map<string, Set<number>>()
@@ -41,18 +43,19 @@ export function openQuestionsForReview(
   }
 
   const items: ReviewItem[] = []
-  // Hold unsubmitted plant questions while Cindy finishes this part.
-  const includeUnsubmitted = area !== 'plant-physiology' && decemberOrder.some((id) => id === area)
+  const includeUnsubmitted = area === 'plant-physiology'
+    ? includePlantUnsubmitted
+    : decemberOrder.some((id) => id === area)
   for (const chapter of areaChapters) {
 
     for (const question of chapter.officialQuestions) {
       const attempt = attempts[question.id]
-      if (!attempt && !includeUnsubmitted) continue
+      if (guidedOnly ? !guidedOnly.has(question.id) : !attempt && !includeUnsubmitted) continue
       const incorrectAttempt = attempt?.isCorrect
         ? newIncorrectAttempts[question.id] ?? question.lastIncorrectAttempt
         : attempt
-      if (attempt && !incorrectAttempt) continue
-      const status = !attempt ? 'unsubmitted' : attempt.isCorrect ? 'corrected' : 'incorrect'
+      if (!guidedOnly && attempt && !incorrectAttempt) continue
+      const status = !attempt ? 'unsubmitted' : !attempt.isCorrect ? 'incorrect' : incorrectAttempt ? 'corrected' : 'solved'
 
       let recurringConceptId: string | undefined
       let yearCount = 0

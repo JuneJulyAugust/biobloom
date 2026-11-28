@@ -1,0 +1,1213 @@
+{
+  "lab": {
+    "id": "lab-hpa-endocrine-feedback",
+    "number": 5,
+    "version": 4,
+    "title": "Hormone feedback and sign changes",
+    "week": 1,
+    "conceptIds": [
+      "ch45/endocrine-regulation",
+      "ch42/gas-exchange"
+    ],
+    "linkedQuestionIds": [
+      "2019-Q26",
+      "2021-Q23",
+      "2008-Q37",
+      "2017-Q22"
+    ],
+    "targetTraps": [
+      "sign_flip",
+      "partial_truth",
+      "wrong_attribution"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "introduction": "A gland increases its terminal hormone output. Predict what happens to the earlier signals and compare that result with a gland that fails to produce the hormone.",
+    "practice": [
+      {
+        "prompt": "A target gland stops producing the final hormone in a negative-feedback axis. Both upstream glands are intact. What happens to the upstream stimulating signal?",
+        "hint": "Less of the final hormone means less negative feedback.",
+        "choices": [
+          {
+            "text": "It tends to rise.",
+            "feedback": "The upstream source is released from inhibition and can increase its signal."
+          },
+          {
+            "text": "It tends to fall.",
+            "feedback": "That would require stronger inhibition or an additional failure.",
+            "followUp": {
+              "prompt": "What happens to a brake when the signal producing it falls?",
+              "choices": [
+                {
+                  "text": "The brake weakens",
+                  "feedback": "Less terminal hormone removes feedback suppression of upstream release."
+                },
+                {
+                  "text": "The brake strengthens"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A cortisol-like signal stays high while the pituitary is otherwise healthy. What happens to ACTH because of feedback?",
+        "hint": "Read the returning inhibitory arrow into the pituitary.",
+        "choices": [
+          {
+            "text": "ACTH rises to match the cortisol signal.",
+            "feedback": "Positive tracking would reverse the sign of negative feedback.",
+            "followUp": {
+              "prompt": "Does elevated cortisol normally drive or inhibit pituitary ACTH secretion?",
+              "choices": [
+                {
+                  "text": "It inhibits it",
+                  "feedback": "Cortisol supplies negative feedback at the pituitary."
+                },
+                {
+                  "text": "It drives it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "ACTH tends to fall.",
+            "feedback": "A high glucocorticoid signal suppresses pituitary ACTH release."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A pituitary fails to release ACTH. How does the adrenal cortisol output respond?",
+        "hint": "Follow the forward action of ACTH first.",
+        "choices": [
+          {
+            "text": "It tends to decrease.",
+            "feedback": "ACTH normally stimulates the adrenal cortex to make cortisol."
+          },
+          {
+            "text": "It rises because feedback is weaker.",
+            "feedback": "Even if upstream feedback releases the hypothalamus from inhibition, the broken pituitary link remains.",
+            "followUp": {
+              "prompt": "Which signal normally stimulates cortisol production within the cortex?",
+              "choices": [
+                {
+                  "text": "Loss of ACTH itself"
+                },
+                {
+                  "text": "ACTH",
+                  "feedback": "Weak feedback alone cannot restore a missing pituitary signal to the adrenal target."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "The final hormone falls while the upstream glands remain responsive. What happens to the inhibitory feedback signal?",
+        "hint": "Check the returning signal before deciding what happens to the upstream gland.",
+        "choices": [
+          {
+            "text": "It strengthens.",
+            "followUp": {
+              "prompt": "Under negative feedback, what does more terminal hormone normally do to the upstream drive?",
+              "choices": [
+                {
+                  "text": "Stimulates it"
+                },
+                {
+                  "text": "Suppresses it",
+                  "feedback": "The return signal opposes the initial drive."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It weakens.",
+            "feedback": "Less terminal hormone normally removes part of the inhibition."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A pituitary output rises and its target hormone later rises. Does the forward stimulation show that the feedback is positive?",
+        "hint": "Trace the return arrow separately.",
+        "choices": [
+          {
+            "text": "Yes. Any matching rise establishes positive feedback.",
+            "followUp": {
+              "prompt": "Which direction identifies the feedback loop here?",
+              "choices": [
+                {
+                  "text": "From the pituitary forward to its target only"
+                },
+                {
+                  "text": "From the final hormone back to its upstream source",
+                  "feedback": "Feedback returns information to an earlier control point."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. The target can stimulate its own effects while inhibiting the upstream drive.",
+            "feedback": "The forward and returning connections can have opposite signs."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Cortisol is low. A normal adrenal gland raises its output after added ACTH, but measured ACTH was low before the test. Where is the stronger clue to the defect?",
+        "hint": "Compare the stimulation test with the baseline upstream signal.",
+        "choices": [
+          {
+            "text": "Upstream of the adrenal cortex",
+            "feedback": "A responsive cortex can make cortisol when stimulated. Low endogenous ACTH points toward insufficient hypothalamic or pituitary drive."
+          },
+          {
+            "text": "In the cortisol-producing cells alone",
+            "feedback": "An isolated primary production defect would usually release feedback inhibition and raise endogenous ACTH.",
+            "followUp": {
+              "prompt": "Can this result alone distinguish low hypothalamic CRH from low pituitary ACTH production?",
+              "choices": [
+                {
+                  "text": "No, either can lower the normal ACTH signal",
+                  "feedback": "Another observation is needed to distinguish the two upstream sites."
+                },
+                {
+                  "text": "Yes, it uniquely identifies the hypothalamus",
+                  "feedback": "Both upstream defects can leave an adrenal response to added ACTH."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Parathyroid hormone acts on kidneys and raises active vitamin D. Which part most directly increases intestinal calcium absorption?",
+        "hint": "Identify the intermediary that reaches the gut.",
+        "choices": [
+          {
+            "text": "The kidney physically moving absorbed calcium from the gut",
+            "followUp": {
+              "prompt": "Where does the intestinal effect occur?",
+              "choices": [
+                {
+                  "text": "In the intestine",
+                  "feedback": "A signal's source and final target are different locations here."
+                },
+                {
+                  "text": "In the parathyroid glands"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Active vitamin D acting on intestinal cells",
+            "feedback": "The renal effect and intestinal effect are connected by a hormone mediator."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Carbon dioxide rises in blood and ventilation increases. Which sign demonstrates compensation?",
+        "hint": "Trace gas exchange at the final step.",
+        "choices": [
+          {
+            "text": "More carbon dioxide leaves and blood carbon dioxide tends to fall.",
+            "feedback": "Ventilation eliminates carbon dioxide and can counter the original increase."
+          },
+          {
+            "text": "More carbon dioxide is retained, pushing blood carbon dioxide higher.",
+            "followUp": {
+              "prompt": "Which molecule is exhaled to help compensate here?",
+              "choices": [
+                {
+                  "text": "Bicarbonate ions"
+                },
+                {
+                  "text": "Carbon dioxide",
+                  "feedback": "Ventilation directly changes exchange of a gas with the air."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "chain",
+        "prompt": "Order the stimulatory hypothalamic-pituitary-adrenal (HPA) cascade from brain signal to target hormone.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "hideLabels": [
+            "hypothalamus",
+            "pituitary",
+            "adrenal",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "items": [
+            "Cortisol (adrenal cortex)",
+            "ACTH (anterior pituitary)",
+            "CRH (hypothalamus)"
+          ],
+          "expectedOrder": [
+            "CRH (hypothalamus)",
+            "ACTH (anterior pituitary)",
+            "Cortisol (adrenal cortex)"
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: hypothalamic CRH stimulates pituitary ACTH, which stimulates adrenal cortex cortisol secretion.",
+          "incorrect": "Causal: start at the hypothalamus (CRH), proceed to the anterior pituitary (ACTH), then adrenal cortex (cortisol)."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "kind": "classify",
+        "prompt": "Classify each HPA axis hormonal arrow as stimulatory (+) or inhibitory (-).",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "hideLabels": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Stimulatory (+)",
+            "Inhibitory (-)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "CRH acting on anterior pituitary",
+              "expectedBin": "Stimulatory (+)"
+            },
+            {
+              "id": "i2",
+              "label": "ACTH acting on adrenal cortex",
+              "expectedBin": "Stimulatory (+)"
+            },
+            {
+              "id": "i3",
+              "label": "Cortisol acting on anterior pituitary",
+              "expectedBin": "Inhibitory (-)"
+            },
+            {
+              "id": "i4",
+              "label": "Cortisol acting on hypothalamus",
+              "expectedBin": "Inhibitory (-)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: forward arrows (CRH, ACTH) are stimulatory (+); cortisol feeds back with inhibitory (-) arrows on both.",
+          "incorrect": "Causal: CRH and ACTH stimulate downstream glands, while cortisol inhibits both hypothalamus and pituitary."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "claim_check",
+        "prompt": "Rising blood cortisol inhibits both CRH release from the hypothalamus and ACTH release from the anterior pituitary.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "hideLabels": [
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Causal: cortisol exerts negative feedback directly on both the hypothalamus and anterior pituitary.",
+          "incorrect": "Causal: high cortisol suppresses upstream CRH and ACTH to stabilize blood glucocorticoid levels.",
+          "unsure": "Check the return arrows from the adrenal cortex: both inhibit upstream tropic hormone release."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3",
+          "unsure": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "perturbation",
+        "prompt": "Primary adrenal insufficiency drops cortisol output. Predict changes in CRH, ACTH, and physiological stress tolerance.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "highlightRegions": [
+            "adrenal"
+          ],
+          "hideLabels": [
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "crh",
+              "label": "Hypothalamic CRH secretion",
+              "expected": "up"
+            },
+            {
+              "id": "acth",
+              "label": "Anterior pituitary ACTH secretion",
+              "expected": "up"
+            },
+            {
+              "id": "stress",
+              "label": "Ability to tolerate physiological stress",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: low cortisol removes inhibition so both CRH and ACTH rise, while low cortisol reduces stress tolerance.",
+          "incorrect": "Causal: remove cortisol's inhibitory arrows—CRH rises, CRH stimulates ACTH upward, and low cortisol lowers stress tolerance."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "clause_debug",
+        "prompt": "In primary adrenal insufficiency, tap the contradictory clause and choose the consistent fix.",
+        "relationship": "logical",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "highlightRegions": [
+            "hypothalamus",
+            "pituitary"
+          ],
+          "hideLabels": [
+            "p1",
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Low cortisol removes negative feedback, so hypothalamic CRH rises."
+            },
+            {
+              "id": "c2",
+              "text": "Elevated CRH causes anterior pituitary ACTH secretion to fall."
+            },
+            {
+              "id": "c3",
+              "text": "Insufficient cortisol reduces the patient's ability to tolerate stress."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Low cortisol directly inhibits the hypothalamus so both CRH and ACTH fall."
+            },
+            {
+              "id": "f2",
+              "text": "Elevated CRH and loss of cortisol inhibition both drive pituitary ACTH upward."
+            },
+            {
+              "id": "f3",
+              "text": "Sympathetic nerves replace ACTH to restore normal cortisol secretion."
+            }
+          ],
+          "correctCorrectionId": "f2"
+        },
+        "feedback": {
+          "correct": "Logical: with an intact pituitary, CRH up and ACTH down contradict the stimulatory CRH -> ACTH arrow.",
+          "incorrect": "Logical: check internal consistency—CRH stimulates the anterior pituitary, so rising CRH cannot lower ACTH."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "When adrenal cortical hormone levels drop, the hypothalamus and anterior pituitary become inhibited.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "hideLabels": [
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Causal: low cortisol removes inhibition, releasing the hypothalamus and anterior pituitary to secrete more CRH and ACTH.",
+          "incorrect": "Causal: high cortisol inhibits the axis; low cortisol lifts inhibition so CRH and ACTH increase.",
+          "unsure": "Negative feedback means high output brakes the axis; low output takes the brake off."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "perturbation",
+        "prompt": "Now the anterior pituitary fails to secrete ACTH, while hypothalamus and adrenals remain intact. Predict CRH, ACTH, and cortisol.",
+        "relationship": "conditional",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "diagramState": {
+          "highlightRegions": [
+            "pituitary"
+          ],
+          "hideLabels": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "crh",
+              "label": "Hypothalamic CRH secretion",
+              "expected": "up"
+            },
+            {
+              "id": "acth",
+              "label": "Anterior pituitary ACTH secretion",
+              "expected": "down"
+            },
+            {
+              "id": "cortisol",
+              "label": "Adrenal cortex cortisol secretion",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: pituitary failure lowers ACTH and cortisol, lifting cortisol inhibition so hypothalamic CRH rises.",
+          "incorrect": "Conditional: secondary pituitary failure drops ACTH and cortisol, which removes cortisol feedback on CRH."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "justification",
+        "prompt": "Why does low adrenal cortex hormone raise pituitary ACTH rather than relying on sympathetic nerves to restore cortisol?",
+        "relationship": "functional",
+        "diagramSpecId": "endocrine-hpa-feedback",
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Both the adrenal cortex and adrenal medulla participate in stress responses.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "The adrenal glands sit atop the kidneys and release steroid and amine hormones.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "Adrenal cortex cortisol is regulated by pituitary ACTH and negative feedback, whereas sympathetic nerves drive adrenal medulla epinephrine.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "Sympathetic neurons directly drive adrenal cortex cortisol production whenever ACTH is low.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Functional: adrenal cortex responds to hormonal ACTH, whereas adrenal medulla responds to sympathetic innervation.",
+          "incorrect": "Functional: distinguish hormonal ACTH control of the cortex from sympathetic neural control of the medulla."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "classify",
+        "prompt": "Assign each calcium-regulating effect to parathyroid hormone (PTH) or calcitonin.",
+        "relationship": "functional",
+        "diagramSpecId": "endocrine-calcium-thyroid",
+        "diagramState": {
+          "hideLabels": [
+            "pth",
+            "calcitonin"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Parathyroid hormone (PTH)",
+            "Calcitonin"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Increases renal Ca2+ reabsorption",
+              "expectedBin": "Parathyroid hormone (PTH)"
+            },
+            {
+              "id": "i2",
+              "label": "Stimulates bone resorption releasing Ca2+ into blood",
+              "expectedBin": "Parathyroid hormone (PTH)"
+            },
+            {
+              "id": "i3",
+              "label": "Activates vitamin D to raise intestinal Ca2+ uptake",
+              "expectedBin": "Parathyroid hormone (PTH)"
+            },
+            {
+              "id": "i4",
+              "label": "Promotes bone Ca2+ deposition and slows resorption",
+              "expectedBin": "Calcitonin"
+            },
+            {
+              "id": "i5",
+              "label": "Reduces renal Ca2+ reabsorption when blood Ca2+ is high",
+              "expectedBin": "Calcitonin"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: PTH raises blood Ca2+ via bone, kidney, and vitamin D; calcitonin opposes bone resorption and conservation.",
+          "incorrect": "Functional: ask whether the action raises blood Ca2+ (PTH) or lowers blood Ca2+ (calcitonin)."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s7b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7b",
+        "kind": "claim_check",
+        "prompt": "Increased plasma parathyroid hormone drives bone cells to pull calcium out of blood and deposit it into bone.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-calcium-thyroid",
+        "diagramState": {
+          "hideLabels": [
+            "pth"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Causal: PTH raises blood Ca2+ by promoting osteoclast bone resorption and renal Ca2+ reabsorption, not bone storage.",
+          "incorrect": "Causal: pulling Ca2+ into bone lowers blood Ca2+; PTH is triggered by low Ca2+ to raise it.",
+          "unsure": "Match the sign: PTH raises blood Ca2+, so it releases Ca2+ from bone rather than locking it away."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8",
+          "unsure": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "kind": "perturbation",
+        "prompt": "An animal stops hyperventilating. With carbon dioxide production and bicarbonate initially steady, compare ventilation, arterial carbon dioxide, and pH with their levels during hyperventilation.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-gas-exchange-bohr",
+        "diagramState": {
+          "hideLabels": [
+            "bicarbonate"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "ventilation",
+              "label": "Alveolar ventilation",
+              "expected": "down"
+            },
+            {
+              "id": "pco2",
+              "label": "Arterial PCO2",
+              "expected": "up"
+            },
+            {
+              "id": "ph",
+              "label": "Arterial blood pH (toward normal)",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "When excess ventilation stops, arterial carbon dioxide rises toward baseline and pH falls. Long-term compensation for sustained respiratory alkalosis occurs mainly through the kidneys.",
+          "incorrect": "Track exhaled carbon dioxide first. Less ventilation at the same carbon dioxide production raises arterial carbon dioxide and lowers pH."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s9b",
+        "kind": "clause_debug",
+        "prompt": "Trace what happens when hyperventilation stops. Find the false clause and choose a repair.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-gas-exchange-bohr",
+        "diagramState": {
+          "hideLabels": [
+            "bicarbonate"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Sustained excessive ventilation can elevate blood pH by lowering arterial carbon dioxide."
+            },
+            {
+              "id": "c2",
+              "text": "Continuing to increase ventilation will raise arterial carbon dioxide and lower blood pH."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Decreasing ventilation retains CO2, raising arterial PCO2 and H+ to bring pH down."
+            },
+            {
+              "id": "f2",
+              "text": "Increasing ventilation blows off more CO2, which adds H+ ions to blood."
+            },
+            {
+              "id": "f3",
+              "text": "Decreasing ventilation lowers arterial PCO2 so carbonic acid dissociates faster."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Causal: ventilation and arterial PCO2 move in opposite directions; slowing breathing retains CO2 and lowers pH.",
+          "incorrect": "Causal: faster breathing blows off CO2 (lowering PCO2 and raising pH), worsening alkalosis."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "justification",
+        "prompt": "Why does pH fall after excessive ventilation stops, before bicarbonate changes appreciably?",
+        "relationship": "causal",
+        "diagramSpecId": "circ-gas-exchange-bohr",
+        "diagramState": {
+          "highlightRegions": [
+            "bicarbonate"
+          ],
+          "hideLabels": [
+            "bicarbonate"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Lower ventilation retains CO2, raising arterial PCO2 and shifting CO2 + H2O toward H2CO3 and H+, which lowers pH.",
+              "kind": "proves"
+            },
+            {
+              "id": "j2",
+              "text": "Medullary chemoreceptors continuously monitor blood chemistry to match ventilation to metabolism.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j3",
+              "text": "Most carbon dioxide travels in blood plasma as dissolved bicarbonate ions.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Lower ventilation blows off extra CO2, raising arterial PCO2 and consuming free H+ ions.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j1"
+        },
+        "feedback": {
+          "correct": "Causal: retained CO2 drives carbonic acid formation and H+ release, directly reducing arterial pH.",
+          "incorrect": "Causal: link reduced ventilation to CO2 retention, carbonic acid equilibrium, and increased [H+]."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-hpa-exogenous-cortisol",
+      "tp-hpa-iodine-goiter",
+      "tp-hpa-pth-kidney"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-hpa-endocrine-feedback-model",
+      "title": "Follow the outgoing signal and returning feedback",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Hypothalamus",
+          "detail": "Releasing hormone stimulates the anterior pituitary."
+        },
+        {
+          "label": "Anterior pituitary",
+          "detail": "A tropic hormone stimulates the target endocrine gland."
+        },
+        {
+          "label": "Target hormone",
+          "detail": "The terminal hormone acts on tissues and can feed back to lower upstream signals."
+        }
+      ],
+      "takeaway": "Locate the change before predicting signs. A signal that stimulates the next gland can coexist with inhibition in the return loop."
+    },
+    "experiment": {
+      "goal": "Locate the change in a hormone system. Trace the stimulating connections forward and the opposing feedback back to its source.",
+      "concepts": [
+        {
+          "title": "Forward order",
+          "explanation": "For the stress axis, hypothalamic corticotropin-releasing hormone stimulates pituitary adrenocorticotropic hormone, which stimulates cortisol production from the adrenal cortex."
+        },
+        {
+          "title": "Feedback and source",
+          "explanation": "Cortisol feeds back on the hypothalamus and pituitary. A healthy target gland following upstream drive gives a different signal pattern from a target gland producing hormone autonomously."
+        },
+        {
+          "title": "Calcium control",
+          "explanation": "Low calcium stimulates parathyroid hormone. It increases renal calcium retention and promotes active vitamin D, which helps intestinal calcium absorption."
+        },
+        {
+          "title": "A separate feedback example",
+          "explanation": "In gas exchange, retained carbon dioxide raises acidity. Faster ventilation can lower carbon dioxide. Identify the controlled quantity and the organ that changes it."
+        },
+        {
+          "title": "Locate the hormone source",
+          "explanation": "Trace a perturbation from its source. A primary increase in adrenal cortisol can lower both hypothalamic CRH and pituitary ACTH. An upstream increase in ACTH initially drives cortisol in the same direction."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "cortisol-high",
+          "label": "Add terminal hormone",
+          "setup": "Cortisol rises independently of the pituitary. The hypothalamus and pituitary can still respond to it.",
+          "frames": [
+            {
+              "title": "Terminal cortisol rises",
+              "explanation": "The initial change is at the end of the pathway, so it does not require more ACTH.",
+              "effect": "rise",
+              "labels": [
+                "Usual adrenal output",
+                "Blood cortisol",
+                "Elevated output"
+              ]
+            },
+            {
+              "title": "The return signal gets stronger",
+              "explanation": "Cortisol feeds back on the hypothalamus and pituitary.",
+              "effect": "signal",
+              "labels": [
+                "Circulating cortisol",
+                "Inhibitory feedback",
+                "Brain and pituitary"
+              ]
+            },
+            {
+              "title": "Upstream drive falls",
+              "explanation": "The responsive pituitary reduces ACTH. Low ACTH can coexist with high terminal cortisol.",
+              "effect": "fall",
+              "labels": [
+                "Usual ACTH",
+                "Pituitary output",
+                "Lower ACTH"
+              ]
+            }
+          ],
+          "takeaway": "Start where the change occurs. A high terminal hormone with low upstream drive is possible under negative feedback.",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s2b",
+            "s3",
+            "s4",
+            "s4b",
+            "s5",
+            "s6"
+          ],
+          "prediction": {
+            "prompt": "What happens to pituitary adrenocorticotropic hormone (ACTH) under negative feedback?",
+            "choices": [
+              {
+                "text": "It rises with cortisol.",
+                "feedback": "A forward stimulating connection does not make the return connection stimulatory."
+              },
+              {
+                "text": "It falls.",
+                "feedback": "Higher terminal cortisol suppresses the upstream drive."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "calcium-low",
+          "label": "Lower blood calcium",
+          "setup": "Calcium falls and the parathyroid glands and kidneys are responsive. Follow the compensatory path.",
+          "frames": [
+            {
+              "title": "Calcium drops",
+              "explanation": "The parathyroid glands detect lower extracellular calcium.",
+              "effect": "fall",
+              "labels": [
+                "Usual calcium",
+                "Extracellular Ca²⁺",
+                "Calcium falls"
+              ]
+            },
+            {
+              "title": "Parathyroid hormone rises",
+              "explanation": "Its actions include increased renal calcium retention and more active vitamin D production.",
+              "effect": "signal",
+              "labels": [
+                "Parathyroid glands",
+                "Parathyroid hormone",
+                "Kidney and bone"
+              ]
+            },
+            {
+              "title": "Actions help raise calcium",
+              "explanation": "Renal conservation and more intestinal absorption can oppose the original change.",
+              "effect": "rise",
+              "labels": [
+                "Low Ca²⁺",
+                "Conservation and uptake",
+                "Ca²⁺ trends up"
+              ]
+            }
+          ],
+          "takeaway": "The forward response can rise while the feedback loop as a whole opposes the original disturbance.",
+          "prediction": {
+            "prompt": "Which change helps oppose the calcium fall?",
+            "choices": [
+              {
+                "text": "Parathyroid hormone rises and the kidney conserves more calcium.",
+                "feedback": "A fall in calcium stimulates parathyroid hormone, which helps restore calcium."
+              },
+              {
+                "text": "Parathyroid hormone falls, reducing renal calcium retention.",
+                "feedback": "Lowering calcium-retaining signals would reinforce the initial fall."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s7",
+            "s7b"
+          ]
+        },
+        {
+          "id": "carbon-dioxide",
+          "label": "Trace a ventilation change",
+          "setup": "A physiology model holds metabolic carbon dioxide production and blood bicarbonate approximately constant over a short interval. Alveolar ventilation rises.",
+          "prediction": {
+            "prompt": "Which change follows initially?",
+            "choices": [
+              {
+                "text": "Arterial carbon dioxide rises, and blood pH falls.",
+                "feedback": "Higher alveolar ventilation washes more carbon dioxide out under the stated conditions."
+              },
+              {
+                "text": "Arterial carbon dioxide falls, and blood pH rises.",
+                "feedback": "The lungs remove more carbon dioxide relative to its production. The hydrogen ion concentration falls as the buffer system adjusts."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "More carbon dioxide leaves through the lungs",
+              "explanation": "With production held fixed, more effective ventilation lowers carbon dioxide in alveolar air and arterial blood.",
+              "effect": "move",
+              "labels": [
+                "Arterial blood",
+                "CO₂ removal",
+                "Alveolar air"
+              ]
+            },
+            {
+              "title": "Hydrogen ion concentration falls",
+              "explanation": "The dissolved carbon dioxide equilibrium shifts toward carbon dioxide. At approximately the same bicarbonate level, the fall in CO₂ raises pH.",
+              "effect": "fall",
+              "labels": [
+                "More dissolved CO₂",
+                "Hydrogen ions",
+                "Less dissolved CO₂"
+              ]
+            },
+            {
+              "title": "The time scale changes the explanation",
+              "explanation": "If the respiratory disturbance persists, renal compensation can lower plasma bicarbonate over time. A later slowing of ventilation would change the original respiratory driver.",
+              "effect": "observe",
+              "labels": [
+                "Acute CO₂ loss",
+                "Longer time",
+                "Lower bicarbonate"
+              ]
+            }
+          ],
+          "takeaway": "First identify the primary change. Ventilation sets CO₂ removal. The kidneys can adjust bicarbonate in response to a sustained respiratory change.",
+          "revisitSteps": [
+            "s8",
+            "s9b",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Use the direction of both hormones",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Primary cortical failure",
+            "If cortisol output falls, weaker feedback permits ACTH to rise. A low pituitary drive instead gives low or inappropriately normal ACTH."
+          ],
+          [
+            "Calcium control",
+            "Parathyroid hormone favors renal calcium retention, increases phosphate excretion and supports calcitriol production. Calcitriol increases intestinal calcium absorption."
+          ],
+          [
+            "Acute hyperventilation",
+            "Removing CO₂ shifts the bicarbonate buffer toward CO₂ production and consumes H⁺. Renal compensation operates over a longer interval."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-11-25.webp",
+        "alt": "The hypothalamic, pituitary and adrenal signals in the cortisol pathway, with return feedback.",
+        "caption": "Read the forward chain from CRH to ACTH to cortisol. Then follow the inhibitory return arrows to predict upstream hormone levels during sustained cortisol excess.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 11.25 · PDF p. 368",
+          "provided": true
+        },
+        "scenarioId": "cortisol-high"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 11.25 · PDF p. 368"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-hpa-exogenous-cortisol",
+      "conceptIds": [
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-hpa-endocrine-feedback",
+      "linkedQuestionIds": [
+        "2019-Q26",
+        "2021-Q23"
+      ],
+      "prompt": "A model supplies a sustained glucocorticoid signal for months while the hypothalamus and pituitary remain responsive. What happens to CRH, ACTH, and the ACTH-dependent cortisol-producing zone?",
+      "relationship": "causal",
+      "diagramSpecId": "endocrine-hpa-feedback",
+      "choices": [
+        {
+          "id": "a",
+          "text": "CRH increases, ACTH increases, and the adrenal cortex enlarges in response to high hormone levels.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Cortisol inhibits rather than stimulates hypothalamic CRH and anterior pituitary ACTH secretion."
+        },
+        {
+          "id": "b",
+          "text": "CRH and ACTH fall, and the zona fasciculata tends to atrophy.",
+          "correct": true,
+          "explanation": "Prolonged negative feedback reduces ACTH’s trophic support to cortisol-producing cells. Aldosterone in the outer zona glomerulosa is chiefly controlled by angiotensin II and potassium."
+        },
+        {
+          "id": "c",
+          "text": "CRH decreases while ACTH increases to clear the excess synthetic cortisol.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "High cortisol inhibits both the hypothalamus and anterior pituitary; ACTH falls alongside CRH."
+        },
+        {
+          "id": "d",
+          "text": "CRH and ACTH stay unchanged because synthetic cortisol acts only on the adrenal medulla.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Glucocorticoids bind negative-feedback receptors in the hypothalamus and anterior pituitary regulating the cortex."
+        }
+      ],
+      "takeaway": "Sustained glucocorticoid feedback suppresses CRH and ACTH. Reduced ACTH particularly affects the cortisol-producing adrenal zone."
+    },
+    {
+      "id": "tp-hpa-iodine-goiter",
+      "conceptIds": [
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-hpa-endocrine-feedback",
+      "linkedQuestionIds": [
+        "2019-Q26",
+        "2021-Q23"
+      ],
+      "prompt": "Severe dietary iodine deficiency blocks adequate T3 and T4 synthesis. Which hormone shift explains why the thyroid gland enlarges into a goiter?",
+      "relationship": "causal",
+      "diagramSpecId": "endocrine-calcium-thyroid",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Low T3/T4 lowers TRH and TSH, causing thyroid follicles to swell from trapped precursor proteins.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Low thyroid hormones remove negative feedback, which elevates rather than lowers TRH and TSH."
+        },
+        {
+          "id": "b",
+          "text": "Low T3/T4 raises TRH but suppresses TSH, causing compensatory thyroid hyperplasia.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Elevated TRH stimulates the intact anterior pituitary to secrete more TSH, not less."
+        },
+        {
+          "id": "c",
+          "text": "Low T3/T4 removes negative feedback, so elevated TRH and persistently high TSH overstimulate thyroid tissue growth.",
+          "correct": true,
+          "explanation": "Causal: without T3/T4 negative feedback, continuous tropic TSH stimulation drives thyroid gland enlargement (goiter)."
+        },
+        {
+          "id": "d",
+          "text": "Low iodine triggers excess calcitonin secretion from the parathyroid glands, enlarging the thyroid.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Calcitonin is secreted by thyroid C cells for calcium balance, not by parathyroids in response to iodine."
+        }
+      ],
+      "takeaway": "Iodine deficiency lowers T3/T4 and removes negative feedback, driving elevated TSH that causes thyroid goiter."
+    },
+    {
+      "id": "tp-hpa-pth-kidney",
+      "conceptIds": [
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-hpa-endocrine-feedback",
+      "linkedQuestionIds": [
+        "2008-Q37"
+      ],
+      "prompt": "A benign parathyroid tumor continuously secretes excess parathyroid hormone (PTH). Which kidney and blood Ca2+ changes result?",
+      "relationship": "functional",
+      "diagramSpecId": "endocrine-calcium-thyroid",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Renal Ca2+ reabsorption increases and active vitamin D synthesis increases, elevating blood Ca2+.",
+          "correct": true,
+          "explanation": "Functional: PTH increases distal tubule Ca2+ reabsorption, boosts renal vitamin D activation, and promotes bone resorption."
+        },
+        {
+          "id": "b",
+          "text": "Renal Ca2+ reabsorption decreases and active vitamin D synthesis decreases, lowering blood Ca2+.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Those directions oppose PTH; excess PTH conserves renal Ca2+ and activates vitamin D to raise blood Ca2+."
+        },
+        {
+          "id": "c",
+          "text": "Renal Ca2+ reabsorption increases, while osteoblasts rapidly store Ca2+ in bone to lower plasma Ca2+.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Sustained excess PTH drives net osteoclast bone resorption, adding Ca2+ to blood rather than lowering it."
+        },
+        {
+          "id": "d",
+          "text": "Collecting-duct aquaporins close and calcitonin mimics PTH in the nephron to elevate blood Ca2+.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Aquaporins are controlled by antidiuretic hormone (ADH), and calcitonin opposes rather than mimics PTH."
+        }
+      ],
+      "takeaway": "Excess PTH increases renal Ca2+ reabsorption, vitamin D activation, and bone resorption, elevating blood Ca2+."
+    }
+  ]
+}

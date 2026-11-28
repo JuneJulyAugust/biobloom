@@ -1,0 +1,1217 @@
+{
+  "lab": {
+    "id": "lab-circulation-routes",
+    "number": 12,
+    "version": 4,
+    "title": "Blood flow, pressure, and lymph",
+    "week": 3,
+    "conceptIds": [
+      "ch42/circulation",
+      "ch41/digestion",
+      "ch44/osmoregulation"
+    ],
+    "linkedQuestionIds": [
+      "2003-Q21",
+      "2007-Q26",
+      "2022-Q20"
+    ],
+    "targetTraps": [
+      "reversed_direction",
+      "wrong_attribution",
+      "sign_flip"
+    ],
+    "estimatedMinutes": 14,
+    "entryStepId": "s1",
+    "introduction": "Follow a marker leaving the right side of the heart. Then explain what happens to flow speed in capillary beds and how lymph returns fluid to blood.",
+    "practice": [
+      {
+        "prompt": "Blood has just left the right ventricle. Which capillary bed will it reach first?",
+        "hint": "Follow the artery leaving the right side.",
+        "choices": [
+          {
+            "text": "A capillary bed in leg muscle.",
+            "feedback": "Leg muscle receives systemic flow from left-ventricle output.",
+            "followUp": {
+              "prompt": "Which vessel directly receives the right ventricle’s output?",
+              "choices": [
+                {
+                  "text": "Aorta"
+                },
+                {
+                  "text": "Pulmonary artery",
+                  "feedback": "The right ventricle sends blood toward lung capillaries."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "A lung capillary bed.",
+            "feedback": "Pulmonary arteries carry right-ventricle output to the lungs."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Oxygen enters blood from an alveolus. Where does that blood go before entering the left ventricle?",
+        "hint": "Follow the returning vessel into its first chamber.",
+        "choices": [
+          {
+            "text": "The left atrium.",
+            "feedback": "Pulmonary veins drain the lungs into the left atrium."
+          },
+          {
+            "text": "The right atrium.",
+            "feedback": "Most systemic venous return enters the right atrium.",
+            "followUp": {
+              "prompt": "Which vessels drain oxygenated blood from the lung capillaries back to the heart?",
+              "choices": [
+                {
+                  "text": "Pulmonary veins",
+                  "feedback": "Pulmonary veins enter the left atrium."
+                },
+                {
+                  "text": "Venae cavae"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An arteriole branches into many capillaries in parallel. Why can blood move more slowly in the capillary bed?",
+        "hint": "Compare the summed area of the vessels carrying the same overall flow.",
+        "choices": [
+          {
+            "text": "Each individual capillary is narrower.",
+            "feedback": "The width of one vessel alone misses the many parallel capillaries.",
+            "followUp": {
+              "prompt": "Blood divides into parallel paths. Which area matters for total flow?",
+              "choices": [
+                {
+                  "text": "The sum of the open paths’ areas",
+                  "feedback": "A capillary network can have a large combined area even though each vessel is narrow."
+                },
+                {
+                  "text": "The area of a single branch"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Their total cross-sectional area is larger.",
+            "feedback": "For the same total flow, greater combined area gives lower average speed."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A blood marker in a pulmonary vein is moving toward which chamber?",
+        "hint": "Veins carry blood toward the heart.",
+        "choices": [
+          {
+            "text": "Right ventricle",
+            "followUp": {
+              "prompt": "Does oxygen-rich blood have to be in an artery?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "Direction defines a vein or artery, while oxygen content depends on the vessel’s place in the circuit."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Left atrium",
+            "feedback": "Pulmonary venous blood returns from the lungs to the left atrium."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A capillary bed has far greater total cross-sectional area than its supply artery. At the same total volume flow per second, where is mean speed lower?",
+        "hint": "Compare the entire bed to the single artery.",
+        "choices": [
+          {
+            "text": "In the supply artery",
+            "followUp": {
+              "prompt": "If flow is fixed and area doubles, what happens to mean speed?",
+              "choices": [
+                {
+                  "text": "It halves",
+                  "feedback": "Mean speed is the flow rate divided by area."
+                },
+                {
+                  "text": "It doubles"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Across the capillary bed",
+            "feedback": "The same flow distributed over more cross-sectional area moves more slowly on average."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A capillary network has ten times the combined cross-sectional area of its feeding artery. For the same total flow, how does mean speed compare?",
+        "hint": "Use total area across all parallel capillaries.",
+        "choices": [
+          {
+            "text": "Ten times as fast in the network",
+            "feedback": "That prediction multiplies by area rather than dividing flow by area.",
+            "followUp": {
+              "prompt": "If two equal branches each carry half the flow, which flow belongs in the speed calculation for one branch?",
+              "choices": [
+                {
+                  "text": "The entire incoming flow",
+                  "feedback": "The total is divided between the two branches."
+                },
+                {
+                  "text": "Half the incoming flow",
+                  "feedback": "Use that branch’s own flow and area."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "One tenth as fast in the network",
+            "feedback": "Volume flow is mean speed times total cross-sectional area. Distributing the same flow over ten times the area cuts speed tenfold."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Long-chain fat and a glucose molecule leave the same intestinal villus. Which path describes much of the newly absorbed long-chain fat?",
+        "hint": "Separate gut absorption from first vessel after absorption.",
+        "choices": [
+          {
+            "text": "Packaged in chylomicrons and carried first into lacteals",
+            "feedback": "Many intact chylomicrons enter lymph before joining blood."
+          },
+          {
+            "text": "Carried mostly as chylomicrons directly into the hepatic portal vein",
+            "followUp": {
+              "prompt": "Where does chylomicron-rich lymph ultimately rejoin blood?",
+              "choices": [
+                {
+                  "text": "The lumen of the intestinal villus"
+                },
+                {
+                  "text": "Venous circulation via lymphatic drainage",
+                  "feedback": "Lymph drains back into venous blood."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "The atrioventricular valves close when ventricular pressure exceeds atrial pressure. Which direction do they prevent?",
+        "hint": "Locate the valve before deciding which flow it blocks.",
+        "choices": [
+          {
+            "text": "Forward into the arteries through semilunar valves",
+            "followUp": {
+              "prompt": "What sits between a ventricle and its outgoing artery?",
+              "choices": [
+                {
+                  "text": "A semilunar valve",
+                  "feedback": "The two valve groups control different boundaries."
+                },
+                {
+                  "text": "An atrioventricular valve"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Back into the atria",
+            "feedback": "Atrioventricular valves sit between atria and ventricles."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "route",
+        "prompt": "Order normal mammalian double circulation starting as deoxygenated blood returns from systemic tissues.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "hideLabels": [
+            "right-heart",
+            "lungs",
+            "left-heart",
+            "systemic",
+            "dc1",
+            "dc2",
+            "dc3",
+            "dc4"
+          ]
+        },
+        "response": {
+          "items": [
+            "Pulmonary vein -> Left atrium",
+            "Right ventricle -> Pulmonary artery",
+            "Left ventricle -> Aorta",
+            "Vena cava -> Right atrium",
+            "Pulmonary capillaries (lungs)"
+          ],
+          "expectedOrder": [
+            "Vena cava -> Right atrium",
+            "Right ventricle -> Pulmonary artery",
+            "Pulmonary capillaries (lungs)",
+            "Pulmonary vein -> Left atrium",
+            "Left ventricle -> Aorta"
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: venous return enters right atrium then right ventricle to lungs, returning via pulmonary vein to left heart and aorta.",
+          "incorrect": "Directional: atria always receive blood from veins and feed ventricles, which pump blood out into arteries."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "claim_check",
+        "prompt": "On each side of the mammalian heart, blood flows from the ventricle into the atrium before leaving through an artery.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "hideLabels": [
+            "right-heart",
+            "left-heart"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Directional: atria always receive venous blood and pass it through AV valves into ventricles, which pump into arteries.",
+          "incorrect": "Directional: never reverse atrium and ventricle—vein -> atrium -> ventricle -> artery holds on both sides of the heart.",
+          "unsure": "Trace which chamber receives venous return and which thicker muscular chamber pumps into arteries."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2",
+          "unsure": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "route",
+        "prompt": "Order the four heart valves a red blood cell crosses from the right atrium to the aorta.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "hideLabels": [
+            "dc1",
+            "dc2",
+            "dc3",
+            "dc4"
+          ]
+        },
+        "response": {
+          "items": [
+            "Mitral (left AV) valve",
+            "Aortic semilunar valve",
+            "Tricuspid (right AV) valve",
+            "Pulmonary semilunar valve"
+          ],
+          "expectedOrder": [
+            "Tricuspid (right AV) valve",
+            "Pulmonary semilunar valve",
+            "Mitral (left AV) valve",
+            "Aortic semilunar valve"
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: blood passes tricuspid, pulmonary semilunar, lungs, mitral (bicuspid), and finally aortic semilunar valve.",
+          "incorrect": "Directional: pair each AV valve before its chamber's semilunar exit—right side (tricuspid, pulmonary), then left side (mitral, aortic)."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "classify",
+        "prompt": "Sort each heart valve closure into the heart sound and cardiac phase it generates.",
+        "relationship": "temporal",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "dimRegions": [
+            "lungs",
+            "systemic"
+          ]
+        },
+        "response": {
+          "bins": [
+            "First sound (S1, start of systole)",
+            "Second sound (S2, start of diastole)"
+          ],
+          "items": [
+            {
+              "id": "tricuspid",
+              "label": "Tricuspid valve snaps shut",
+              "expectedBin": "First sound (S1, start of systole)"
+            },
+            {
+              "id": "mitral",
+              "label": "Mitral (bicuspid) valve snaps shut",
+              "expectedBin": "First sound (S1, start of systole)"
+            },
+            {
+              "id": "pulmonary-sl",
+              "label": "Pulmonary semilunar valve snaps shut",
+              "expectedBin": "Second sound (S2, start of diastole)"
+            },
+            {
+              "id": "aortic-sl",
+              "label": "Aortic semilunar valve snaps shut",
+              "expectedBin": "Second sound (S2, start of diastole)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Temporal: AV valves snap shut to make S1 at ventricular systole; semilunar valves snap shut to make S2 at diastole.",
+          "incorrect": "Temporal: match S1 ('lub') with AV valve closure at systole onset, and S2 ('dub') with semilunar closure at diastole onset."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s3b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about heart sounds, then choose the accurate valve-closure mechanism.",
+        "relationship": "temporal",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "dimRegions": [
+            "lungs",
+            "systemic"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Rising ventricular pressure at systole onset closes the AV valves to create S1,"
+            },
+            {
+              "id": "c2",
+              "text": "and the second heart sound (S2) is produced when the mitral valve snaps shut."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "and S2 is produced when aortic and pulmonary semilunar valves snap shut as ventricles relax."
+            },
+            {
+              "id": "f2",
+              "text": "and S2 is produced when AV valves open to begin ventricular filling."
+            },
+            {
+              "id": "f3",
+              "text": "and S2 is produced when both mitral and aortic valves open simultaneously."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Temporal: semilunar valve closure prevents arterial backflow at diastole onset and generates the second heart sound (S2).",
+          "incorrect": "Temporal: heart sounds come from valve closures—AV valves close for S1, semilunar valves close for S2."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "kind": "claim_check",
+        "prompt": "Blood moves slowest in systemic capillaries because mean blood pressure reaches its lowest value in the capillary bed.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "hideLabels": [
+            "systemic",
+            "dc3",
+            "dc4"
+          ],
+          "dimRegions": [
+            "right-heart",
+            "lungs",
+            "left-heart"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Mechanistic: capillaries have the slowest velocity due to largest total cross-sectional area; lowest pressure occurs later in venae cavae.",
+          "incorrect": "Mechanistic: separate velocity from pressure—velocity tracks total cross-sectional area (Q = A x v), whereas pressure keeps dropping into veins.",
+          "unsure": "Check whether blood speeds up or slows down when capillaries merge into veins while pressure continues falling."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b",
+          "unsure": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "perturbation",
+        "prompt": "Follow blood as it merges from systemic capillaries into venules and finally the venae cavae. Predict each change.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "hideLabels": [
+            "systemic",
+            "dc4"
+          ],
+          "dimRegions": [
+            "right-heart",
+            "lungs",
+            "left-heart"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "area",
+              "label": "Total combined vessel cross-sectional area",
+              "expected": "down"
+            },
+            {
+              "id": "velocity",
+              "label": "Mean blood flow velocity",
+              "expected": "up"
+            },
+            {
+              "id": "pressure",
+              "label": "Mean blood pressure",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: total area narrows into large veins so velocity speeds back up while blood pressure keeps dropping toward zero.",
+          "incorrect": "Causal: since Q = A x v is constant, shrinking total venous cross-sectional area speeds blood up even as pressure falls."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "classify",
+        "prompt": "Sort each Starling pressure across a systemic capillary wall by the fluid-movement direction it favors.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "dimRegions": [
+            "right-heart",
+            "lungs",
+            "left-heart"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Favors filtration out of capillary",
+            "Favors osmotic reabsorption into capillary"
+          ],
+          "items": [
+            {
+              "id": "cap-hydro",
+              "label": "Blood hydrostatic pressure inside capillary",
+              "expectedBin": "Favors filtration out of capillary"
+            },
+            {
+              "id": "cap-oncotic",
+              "label": "Blood colloid osmotic pressure from plasma albumin",
+              "expectedBin": "Favors osmotic reabsorption into capillary"
+            },
+            {
+              "id": "if-oncotic",
+              "label": "Interstitial fluid colloid osmotic pressure",
+              "expectedBin": "Favors filtration out of capillary"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: capillary hydrostatic pressure pushes fluid out at the arterial end; plasma proteins pull water back in at the venous end.",
+          "incorrect": "Causal: hydrostatic pressure pushes fluid across pores, while nondiffusible plasma proteins draw water osmotically back into blood."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "perturbation",
+        "prompt": "Severe liver failure sharply lowers plasma albumin concentration. Predict how systemic capillary fluid balance shifts.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-double-circulation",
+        "diagramState": {
+          "dimRegions": [
+            "right-heart",
+            "lungs",
+            "left-heart"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "oncotic",
+              "label": "Blood colloid osmotic pressure",
+              "expected": "down"
+            },
+            {
+              "id": "reabsorb",
+              "label": "Net fluid reabsorption at venous capillary end",
+              "expected": "down"
+            },
+            {
+              "id": "edema",
+              "label": "Interstitial fluid volume (tissue swelling)",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: less plasma albumin weakens osmotic pull back into capillaries, leaving excess fluid in tissues as edema.",
+          "incorrect": "Causal: follow the sign—fewer plasma proteins lower blood colloid osmotic pressure, reducing venous reabsorption and swelling tissues."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "route",
+        "prompt": "Order how absorbed long-chain dietary lipids travel from intestinal cells into systemic venous blood.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-lymph-lipid-route",
+        "diagramState": {
+          "hideLabels": [
+            "enterocyte",
+            "lacteal",
+            "thoracic",
+            "subclavian",
+            "portal",
+            "ll1",
+            "ll2",
+            "ll3",
+            "ll4"
+          ]
+        },
+        "response": {
+          "items": [
+            "Thoracic duct",
+            "Intestinal enterocyte packages chylomicrons",
+            "Left subclavian vein",
+            "Lymphatic lacteal in villus"
+          ],
+          "expectedOrder": [
+            "Intestinal enterocyte packages chylomicrons",
+            "Lymphatic lacteal in villus",
+            "Thoracic duct",
+            "Left subclavian vein"
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: enterocytes export chylomicrons into lacteals, which drain through the thoracic duct into the left subclavian vein.",
+          "incorrect": "Directional: chylomicrons skip the hepatic portal vein and travel enterocyte -> lacteal -> thoracic duct -> left subclavian vein."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s7b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7b",
+        "kind": "hotspot",
+        "prompt": "Tap the vessel that carries absorbed intestinal glucose and amino acids directly to the liver.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-lymph-lipid-route",
+        "diagramState": {
+          "hideLabels": [
+            "enterocyte",
+            "lacteal",
+            "thoracic",
+            "subclavian",
+            "portal",
+            "ll1",
+            "ll2",
+            "ll3",
+            "ll4"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "lacteal",
+              "label": "Lymphatic lacteal"
+            },
+            {
+              "id": "thoracic",
+              "label": "Thoracic duct"
+            },
+            {
+              "id": "subclavian",
+              "label": "Left subclavian vein"
+            },
+            {
+              "id": "portal",
+              "label": "Hepatic portal vein"
+            }
+          ],
+          "correctRegionId": "portal"
+        },
+        "feedback": {
+          "correct": "Directional: water-soluble glucose and amino acids enter intestinal capillaries and travel via the hepatic portal vein to the liver.",
+          "incorrect": "Directional: lacteals and the thoracic duct carry chylomicrons; the hepatic portal vein delivers sugars and amino acids to the liver."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "kind": "classify",
+        "prompt": "Sort each absorbed dietary nutrient by the vascular route it takes leaving the intestinal villus.",
+        "relationship": "directional",
+        "diagramSpecId": "circ-lymph-lipid-route",
+        "diagramState": {
+          "hideLabels": [
+            "enterocyte",
+            "ll1",
+            "ll4",
+            "portal"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Lymphatic lacteal -> Thoracic duct",
+            "Blood capillaries -> Hepatic portal vein"
+          ],
+          "items": [
+            {
+              "id": "chylomicrons",
+              "label": "Long-chain triglycerides in chylomicrons",
+              "expectedBin": "Lymphatic lacteal -> Thoracic duct"
+            },
+            {
+              "id": "glucose",
+              "label": "Absorbed monosaccharides (glucose)",
+              "expectedBin": "Blood capillaries -> Hepatic portal vein"
+            },
+            {
+              "id": "amino-acids",
+              "label": "Absorbed amino acids",
+              "expectedBin": "Blood capillaries -> Hepatic portal vein"
+            },
+            {
+              "id": "fat-vitamins",
+              "label": "Fat-soluble vitamins (A, D, E, K) in chylomicrons",
+              "expectedBin": "Lymphatic lacteal -> Thoracic duct"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: chylomicrons carrying long-chain lipids and fat-soluble vitamins use lymph; water-soluble sugars and amino acids use portal blood.",
+          "incorrect": "Directional: separate lipid-rich chylomicrons (lymphatic lacteal) from water-soluble sugars and amino acids (hepatic portal vein)."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s9",
+        "kind": "justification",
+        "prompt": "Which reasoning proves why dietary long-chain triglycerides reach venous blood via the thoracic duct instead of the hepatic portal vein?",
+        "relationship": "logical",
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Triglycerides yield more than twice as much metabolic energy per gram as carbohydrates.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "The hepatic portal vein connects intestinal capillary beds directly to hepatic sinusoids.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "The hepatic artery carries newly absorbed dietary lipids away from the liver to the duodenum.",
+              "kind": "false"
+            },
+            {
+              "id": "j4",
+              "text": "Enterocytes package long-chain lipids into large chylomicrons that enter leaky villus lacteals and drain via the thoracic duct into venous blood.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "j4"
+        },
+        "feedback": {
+          "correct": "Logical: chylomicron packaging and lacteal permeability directly explain why long-chain fats take the thoracic duct route.",
+          "incorrect": "Logical: pick the mechanistic transport pathway rather than caloric content or unrelated portal anatomy."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-circ-capillary-velocity",
+      "tp-circ-pulmonary-vein",
+      "tp-circ-portal-glucose"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-circulation-routes-model",
+      "title": "Blood crosses two exchange beds",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Right heart to lungs",
+          "detail": "The pulmonary artery carries blood away from the right ventricle."
+        },
+        {
+          "label": "Lungs to left heart",
+          "detail": "Pulmonary veins carry oxygenated blood back to the left atrium."
+        },
+        {
+          "label": "Systemic exchange",
+          "detail": "The left ventricle supplies systemic beds. Lymphatics return part of the filtered fluid to venous blood."
+        }
+      ],
+      "takeaway": "Vessel names follow direction relative to the heart. Exchange depends on the local bed and its total cross-sectional area."
+    },
+    "experiment": {
+      "goal": "Move a tracer through the heart, compare flow speed across a whole vessel bed, and distinguish routes for fluid and nutrients.",
+      "concepts": [
+        {
+          "title": "Route and valve direction",
+          "explanation": "Each side flows atrium to ventricle to artery. Pressure differences open and close valves. Pulmonary vessels are named for their direction relative to the heart."
+        },
+        {
+          "title": "Speed and pressure are different",
+          "explanation": "For equal volume flow, mean speed falls as total cross-sectional area increases. The aggregate capillary area matters more than the diameter of one capillary."
+        },
+        {
+          "title": "Fluid balance and return",
+          "explanation": "Hydrostatic and oncotic pressures influence filtration. Lymphatics return filtered fluid to venous circulation. Low plasma protein can favor edema."
+        },
+        {
+          "title": "Two routes from the intestine",
+          "explanation": "Many water-soluble nutrients go into capillaries and reach the liver through portal blood. Most long-chain dietary fats enter lymph in chylomicrons before reaching venous blood."
+        },
+        {
+          "title": "Follow the returning blood",
+          "explanation": "A blood parcel meets valves in anatomical order. Pressure differences determine whether each is open. Pulmonary veins bring oxygenated blood into the left atrium. The parcel still must traverse the mitral valve, left ventricle and aortic valve to reach the systemic circuit."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "heart",
+          "label": "Follow a blood tracer",
+          "setup": "A tracer enters the right atrium through a vena cava. Follow it to the first exchange bed.",
+          "frames": [
+            {
+              "title": "Right atrium to right ventricle",
+              "explanation": "When the tricuspid valve opens, blood passes from the right atrium into the right ventricle.",
+              "effect": "move",
+              "labels": [
+                "Right atrium",
+                "Tricuspid valve",
+                "Right ventricle"
+              ]
+            },
+            {
+              "title": "Pulmonary artery carries outflow",
+              "explanation": "Ventricular contraction sends blood away from the heart through the pulmonary trunk and arteries.",
+              "effect": "move",
+              "labels": [
+                "Right ventricle",
+                "Pulmonary valve",
+                "Pulmonary artery"
+              ]
+            },
+            {
+              "title": "The lungs provide the first capillary bed",
+              "explanation": "After gas exchange, pulmonary veins carry blood back to the left atrium.",
+              "effect": "observe",
+              "labels": [
+                "Pulmonary capillaries",
+                "Gas exchange",
+                "Pulmonary veins"
+              ]
+            }
+          ],
+          "takeaway": "An artery carries blood away from the heart. Oxygen content alone cannot identify the vessel type.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Where does the tracer reach the first capillary bed?",
+            "choices": [
+              {
+                "text": "In the lungs, after the right ventricle and pulmonary artery",
+                "feedback": "Right-heart outflow leads to the pulmonary circuit."
+              },
+              {
+                "text": "In systemic tissue, after the right ventricle and aorta",
+                "feedback": "The aorta leaves the left ventricle. The tracer has not yet reached the left side."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "fluid",
+          "label": "Lower plasma protein",
+          "setup": "A simplified capillary bed keeps hydrostatic pressure steady while plasma albumin falls. Other conditions are initially held fixed.",
+          "frames": [
+            {
+              "title": "Plasma albumin falls",
+              "explanation": "The component of oncotic pressure from relatively retained plasma proteins falls.",
+              "effect": "fall",
+              "labels": [
+                "Normal albumin",
+                "Plasma oncotic pressure",
+                "Lower albumin"
+              ]
+            },
+            {
+              "title": "More fluid tends to filter",
+              "explanation": "Less inward oncotic influence can favor movement out under otherwise equal conditions.",
+              "effect": "move",
+              "labels": [
+                "Capillary blood",
+                "Fluid filters",
+                "Interstitial space"
+              ]
+            },
+            {
+              "title": "Lymphatic return may be insufficient",
+              "explanation": "When extra filtration exceeds return capacity, fluid can collect in the tissue.",
+              "effect": "rise",
+              "labels": [
+                "Baseline tissue fluid",
+                "Return capacity exceeded",
+                "Fluid accumulates"
+              ]
+            }
+          ],
+          "takeaway": "Read the force and the direction. Net fluid accumulation depends on both filtration and removal.",
+          "revisitSteps": [
+            "s5",
+            "s6"
+          ],
+          "prediction": {
+            "prompt": "How does the tendency toward outward filtration change?",
+            "choices": [
+              {
+                "text": "It decreases because lower plasma proteins pull more water toward blood.",
+                "feedback": "Lower concentration of the retained protein weakens its osmotic influence."
+              },
+              {
+                "text": "It increases because the inward oncotic influence is weaker.",
+                "feedback": "Lower plasma protein weakens the force opposing filtration."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "lipids",
+          "label": "Send fat and sugar by different routes",
+          "setup": "An intestinal villus absorbs glucose and long-chain fatty acids from the same meal. Intestinal cells package much of the long-chain lipid into chylomicrons.",
+          "prediction": {
+            "prompt": "Where do the newly secreted chylomicrons enter first?",
+            "choices": [
+              {
+                "text": "The villus lacteal, a lymphatic capillary",
+                "feedback": "Particles enter the lacteal and reach venous blood after a lymphatic route."
+              },
+              {
+                "text": "A villus blood capillary connected to the hepatic portal vein",
+                "feedback": "The portal route carries dissolved glucose and amino acids from the gut to the liver. It is a different route from that of chylomicrons."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Intestinal cells package long-chain lipids",
+              "explanation": "These lipids are rebuilt into triglycerides and incorporated into chylomicrons before secretion from the intestinal cell.",
+              "effect": "bind",
+              "labels": [
+                "Intestinal cell",
+                "Packages lipids",
+                "Chylomicron"
+              ]
+            },
+            {
+              "title": "Particles travel in lymph first",
+              "explanation": "From the lacteal, particles pass through lymphatic vessels to the thoracic duct. Its drainage enters systemic venous blood near the left venous angle.",
+              "effect": "move",
+              "labels": [
+                "Villus lacteal",
+                "Thoracic duct",
+                "Systemic veins"
+              ]
+            },
+            {
+              "title": "Glucose takes the other route",
+              "explanation": "Glucose enters villus blood capillaries and goes to the liver through the hepatic portal vein. Shorter-chain fatty acids can also have more direct portal transport.",
+              "effect": "split",
+              "labels": [
+                "Chylomicrons to lymph",
+                "Two routes",
+                "Glucose to portal blood"
+              ]
+            }
+          ],
+          "takeaway": "Start at the villus again for each nutrient. The particle form determines the route more precisely than the word fat alone.",
+          "revisitSteps": [
+            "s7",
+            "s7b",
+            "s8",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Name the compartment before tracing the arrow",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Double circulation",
+            "Venous blood entering the right atrium passes two valves before the lung capillaries. It next returns to the left atrium."
+          ],
+          [
+            "Fluid exchange",
+            "Lower plasma albumin reduces the inward osmotic influence of plasma proteins. Lymph flow can rise until its capacity is exceeded."
+          ],
+          [
+            "Absorption route",
+            "Long-chain dietary lipids travel in chylomicrons via lymph before blood. Most absorbed monosaccharides enter intestinal blood and the hepatic portal vein."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-12-9.webp",
+        "alt": "A heart cutaway labeled with the four chambers, valves, venae cavae, pulmonary vessels and aorta.",
+        "caption": "Trace the contour from pulmonary veins into the left atrium, through the mitral valve and left ventricle, and out of the aortic valve. The pulmonary circuit and systemic circuit are in series.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396",
+          "provided": true
+        },
+        "scenarioId": "heart"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-circ-capillary-velocity",
+      "conceptIds": [
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-circulation-routes",
+      "linkedQuestionIds": [
+        "2003-Q21",
+        "2022-Q20"
+      ],
+      "prompt": "During exercise, precapillary recruitment doubles the open parallel capillary cross-sectional area in a skeletal muscle while total blood flow into the muscle rises by 20%. How does mean capillary blood velocity change?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "circ-double-circulation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mean capillary velocity increases by 20% because total blood flow into the muscle increased.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Velocity depends on Q / A, not Q alone; doubling total cross-sectional area outweighs the 20% rise in flow."
+        },
+        {
+          "id": "b",
+          "text": "Mean capillary velocity decreases to 60% of baseline (1.2 / 2.0), increasing transit time for gas exchange.",
+          "correct": true,
+          "explanation": "Mechanistic: by continuity (v = Q / A), raising Q by 1.2x while doubling A lowers average capillary velocity to 0.6x."
+        },
+        {
+          "id": "c",
+          "text": "Mean capillary velocity stays constant because capillary blood pressure is always lowest in the body.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Venous pressure is lower than capillary pressure, and velocity is governed by cross-sectional area rather than lowest pressure."
+        },
+        {
+          "id": "d",
+          "text": "Mean capillary velocity doubles because narrower individual capillaries force faster flow.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Parallel recruitment increases TOTAL cross-sectional area across the bed, which slows velocity rather than speeding it up."
+        }
+      ],
+      "takeaway": "Continuity (v = Q / A) governs blood velocity: expanding total parallel capillary area slows blood to maximize exchange."
+    },
+    {
+      "id": "tp-circ-pulmonary-vein",
+      "conceptIds": [
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-circulation-routes",
+      "linkedQuestionIds": [
+        "2003-Q21",
+        "2022-Q20"
+      ],
+      "prompt": "An oxygenated red blood cell leaves a pulmonary capillary in the left lung. Which vessel and which heart valve will it pass through FIRST on its way to the body?",
+      "relationship": "directional",
+      "diagramSpecId": "circ-double-circulation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pulmonary artery, then tricuspid (right AV) valve",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "The pulmonary artery carries deoxygenated blood from the right ventricle TO the lungs, not away from the lungs."
+        },
+        {
+          "id": "b",
+          "text": "Pulmonary vein, then aortic semilunar valve",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Blood entering the left atrium from the pulmonary vein must cross the mitral valve into the left ventricle before reaching the aortic valve."
+        },
+        {
+          "id": "c",
+          "text": "Pulmonary vein, then mitral (left AV) valve",
+          "correct": true,
+          "explanation": "Directional: pulmonary veins carry oxygenated blood to the left atrium, which empties across the mitral valve into the left ventricle."
+        },
+        {
+          "id": "d",
+          "text": "Superior vena cava, then mitral (left AV) valve",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "The superior vena cava drains deoxygenated systemic blood into the right atrium, not oxygenated lung blood into the left atrium."
+        }
+      ],
+      "takeaway": "Oxygenated lung blood returns via pulmonary veins to the left atrium, crossing the mitral valve before the left ventricle."
+    },
+    {
+      "id": "tp-circ-portal-glucose",
+      "conceptIds": [
+        "ch41/digestion",
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-circulation-routes",
+      "linkedQuestionIds": [
+        "2007-Q26"
+      ],
+      "prompt": "Shortly after ingesting pure glucose alongside radiolabeled long-chain palmitic acid, blood is sampled from the hepatic portal vein before reaching the liver. What is sharply elevated?",
+      "relationship": "directional",
+      "diagramSpecId": "circ-lymph-lipid-route",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Both glucose and chylomicron-bound palmitic acid in equal proportions",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Long-chain palmitic acid is packaged into chylomicrons that enter lacteals and bypass the hepatic portal vein on first pass."
+        },
+        {
+          "id": "b",
+          "text": "Glucose only, because palmitic acid enters lymphatic lacteals as chylomicrons and drains via the thoracic duct",
+          "correct": true,
+          "explanation": "Directional: water-soluble glucose enters intestinal capillaries to the hepatic portal vein; long-chain fats take the lymphatic thoracic duct."
+        },
+        {
+          "id": "c",
+          "text": "Palmitic acid only, because carbohydrates enter lymphatic lacteals before reaching venous blood",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "This reverses the two intestinal exit routes: glucose uses portal blood capillaries and long-chain fats use lacteals."
+        },
+        {
+          "id": "d",
+          "text": "Neither nutrient, because all absorbed molecules travel through the thoracic duct first",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Monosaccharides and amino acids enter intestinal blood capillaries directly into the hepatic portal vein."
+        }
+      ],
+      "takeaway": "Absorbed glucose enters hepatic portal blood directly, while long-chain dietary fats bypass the liver via lacteals and the thoracic duct."
+    }
+  ]
+}

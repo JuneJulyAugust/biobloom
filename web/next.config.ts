@@ -2,6 +2,8 @@ import type { NextConfig } from 'next'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { reviewTextbookAssetPaths } from './src/lib/review/textbook-assets'
+
 const webRoot = path.dirname(fileURLToPath(import.meta.url))
 
 const nextConfig: NextConfig = {
@@ -23,7 +25,10 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     '/api/content-assets/\\[\\.\\.\\.path\\]': [
       '../raw/usabo-open-exam/markdown/**/images/**/*',
+      ...Array.from(reviewTextbookAssetPaths, (assetPath) => `../${assetPath}`),
     ],
+    '/api/study/review/content': ['src/content/review/**/*.json'],
+    '/api/study/review/tutor': ['src/content/review/**/*.json'],
   },
 }
 

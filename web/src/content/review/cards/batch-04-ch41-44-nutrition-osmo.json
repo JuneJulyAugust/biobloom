@@ -1,0 +1,2988 @@
+[
+  {
+    "questionId": "2004-Q41",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "2d331f45d0cf",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "keyAudit": {
+      "storedKey": ["c"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Keyed C targets impaired renal salt and solute excretion; in human kidney failure urea accumulates primarily, though purine-derived uric acid can also rise modestly."
+    },
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Kidney failure disrupts nephron filtration and ion excretion, retaining electrolytes and urea while glucose remains mainly endocrine-regulated.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which physiological symptom directly follows from loss of renal filtration and solute-water regulation?",
+      "entities": ["nephrons", "blood salt concentration", "urea", "uric acid", "blood glucose", "amino acids"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Proximal convoluted tubules",
+            "relation": "reabsorb nearly all filtered",
+            "object": "blood glucose under normal glycemia",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "a2",
+            "subject": "Loss of kidney function",
+            "relation": "directly causes a collapse of",
+            "object": "blood glucose concentration",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Pancreatic insulin and glucagon together with hepatic glycogenolysis regulate blood glucose; kidney failure impairs solute excretion rather than collapsing glycemia.",
+            "trap": "wrong_attribution",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: pancreatic hormones and liver regulate blood glucose; kidney failure does not cause glycemic collapse.",
+        "diagramFocus": "pct"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Human purine catabolism",
+            "relation": "produces minor quantities of",
+            "object": "uric acid excreted by kidneys",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "b2",
+            "subject": "Uric acid",
+            "relation": "is the primary nitrogenous waste accumulated in",
+            "object": "human kidney failure",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Humans are ureotelic and primarily accumulate urea and salts; uric acid is the primary nitrogenous waste of birds, reptiles, and insects.",
+            "trap": "wrong_category",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong nitrogen-waste class: humans are ureotelic and accumulate urea primarily, though minor purine uric acid can rise.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Renal nephrons",
+            "relation": "regulate extracellular sodium and chloride balance through",
+            "object": "glomerular filtration, tubular reabsorption, and secretion",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "c2",
+            "subject": "Kidney failure",
+            "relation": "impairs renal salt excretion and elevates",
+            "object": "salt burden and solute concentration in blood",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Plasma salt concentration rises when impaired electrolyte excretion outpaces water retention, though concomitant fluid overload can also occur clinically.",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Impaired nephron filtration and ion excretion disrupt osmoregulation, causing blood salt accumulation.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Loss of nephron filtration",
+            "relation": "directly causes primary",
+            "object": "swelling of the liver",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Kidney failure directly causes blood solute retention and renal fluid imbalance rather than primary hepatic swelling.",
+            "trap": "wrong_attribution",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong organ attribution: liver swelling is not a direct primary consequence of nephron failure.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Healthy proximal convoluted tubules",
+            "relation": "actively reabsorb filtered",
+            "object": "vital amino acids back into peritubular blood",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "e2",
+            "subject": "Kidney failure",
+            "relation": "primarily produces selective excessive",
+            "object": "urinary excretion of vital amino acids",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Kidney failure reduces glomerular filtration and solute excretion overall, causing solute retention rather than selective amino-acid wasting.",
+            "trap": "reversed_direction",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed effect: kidney failure impairs filtration and retains solutes rather than driving selective amino-acid excretion.",
+        "diagramFocus": "pct"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning best proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Nephrons maintain extracellular ion homeostasis via filtration and regulated reabsorption, so kidney failure impairs salt excretion and elevates retained blood salts.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The body needs constant blood osmolarity so red blood cells do not swell or crenate.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Kidneys are paired retroperitoneal organs that receive a large fraction of cardiac output.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Failing kidneys pump excess sodium out of the renal medulla directly into hepatic portal veins.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q04",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "2bce4ccea206",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Fructose crosses apical enterocytes via passive GLUT5 facilitated diffusion, whereas glucose and amino acids require Na+-coupled secondary active cotransport.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Which listed nutrient enters small-intestine epithelial cells down its concentration gradient without sodium-coupled active transport?",
+      "entities": ["fructose", "GLUT5", "glucose", "SGLT1", "alanine", "glutamine", "Na+/K+-ATPase"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Alanine",
+            "relation": "crosses the apical intestinal brush border by",
+            "object": "passive diffusion alone",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Neutral amino acids such as alanine enter enterocytes via Na+-coupled secondary active symporters driven by the basolateral Na+/K+-ATPase.",
+            "trap": "wrong_category",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong transport class: alanine uses Na+-coupled secondary active amino-acid cotransport, not passive diffusion.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Fructose",
+            "relation": "enters small-intestine enterocytes down its concentration gradient via",
+            "object": "facilitated diffusion through apical GLUT5 carriers",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "b2",
+            "subject": "Apical fructose uptake",
+            "relation": "proceeds passively without",
+            "object": "direct ATP hydrolysis or Na+ cotransport",
+            "kind": "functional",
+            "truth": "true_with_condition",
+            "condition": "Fructose requires the GLUT5 protein carrier (facilitated passive diffusion) rather than unassisted simple diffusion across the lipid bilayer.",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Fructose moves passively down its gradient across apical enterocytes via GLUT5 facilitated diffusion without Na+ coupling.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Glucose",
+            "relation": "exits the basolateral enterocyte membrane by",
+            "object": "GLUT2 facilitated diffusion into blood",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "c2",
+            "subject": "Glucose",
+            "relation": "enters apical enterocytes from the gut lumen by",
+            "object": "passive diffusion without ion coupling",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Apical glucose uptake uses the SGLT1 Na+/glucose symporter, a secondary active transporter fueled by the basolateral Na+/K+-ATPase.",
+            "trap": "partial_truth",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: basolateral exit uses GLUT2, but apical glucose uptake requires Na+-coupled SGLT1 secondary active transport.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Glutamine",
+            "relation": "crosses the apical intestinal epithelium by",
+            "object": "passive diffusion",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Glutamine is absorbed across the apical brush border via Na+-dependent secondary active amino-acid symporters.",
+            "trap": "wrong_category",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong transport class: glutamine enters enterocytes through Na+-coupled secondary active transport, not passive diffusion.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Glucose, alanine, and glutamine",
+            "relation": "share the same passive uptake mechanism as",
+            "object": "fructose across the apical intestinal membrane",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Only fructose uses passive GLUT5 facilitated diffusion apically; glucose and amino acids depend on Na+-driven secondary active cotransport.",
+            "trap": "scope_overreach",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: only fructose enters apically by passive facilitated diffusion; glucose and amino acids use Na+ cotransport.",
+        "diagramFocus": "active"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The intestine must absorb dietary sugars quickly to fuel cellular respiration after a meal.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "Fructose crosses the apical enterocyte membrane passively down its concentration gradient via GLUT5, whereas glucose (SGLT1) and amino acids require Na+-coupled secondary active transport.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Both glucose and fructose are six-carbon monosaccharides absorbed across small-intestine microvilli.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Fructose is nonpolar enough to diffuse freely through enterocyte phospholipids without any membrane transport protein.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q33",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "d9a6f0cb480c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Bony fishes (Osteichthyes) lack loops of Henle and excrete dilute or isosmotic urine rather than concentrating urine for water conservation.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which vertebrate taxon does NOT rely on concentrating excreted urine to maintain water homeostasis?",
+      "entities": ["Osteichthyes", "Mammalia", "Aves", "Lepidosauria", "Testudines", "Loop of Henle", "cloaca"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Birds (Aves)",
+            "relation": "possess short loops of Henle and cloacal water reabsorption to",
+            "object": "produce hyperosmotic urine and conserve water",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (not the exception): birds have loops of Henle and excrete concentrated uric-acid-rich waste.",
+        "diagramFocus": "descending"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Terrestrial lepidosaurs (lizards and snakes)",
+            "relation": "conserve body water by",
+            "object": "excreting concentrated uric acid waste after cloacal water reabsorption",
+            "kind": "functional",
+            "truth": "true_with_condition",
+            "condition": "Lacking loops of Henle, reptilian kidneys alone do not make hyperosmotic urine; water conservation relies on uric acid precipitation and cloacal water recovery.",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True terrestrial water conservation (not the exception): lepidosaurs concentrate final waste via uric acid and cloacal reabsorption.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mammals (Mammalia)",
+            "relation": "use juxtamedullary nephrons with loops of Henle to",
+            "object": "generate hyperosmotic urine well above blood osmolarity",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (not the exception): mammalian kidneys are the classic hyperosmotic urine-concentrating organs.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Bony fishes (Osteichthyes)",
+            "relation": "concentrate urine above plasma osmolarity as",
+            "object": "their primary water-balance homeostasis mechanism",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Osteichthyes lack loops of Henle: freshwater bony fish excrete copious dilute urine, and marine bony fish excrete scant isosmotic urine while regulating NaCl across gills.",
+            "trap": "wrong_category",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False claim (correct NOT choice): bony fishes lack loops of Henle and excrete dilute or isosmotic urine.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Turtles and tortoises (Testudines)",
+            "relation": "use reptilian urinary-bladder and cloacal reabsorption plus uric acid or urea excretion to",
+            "object": "conserve water across terrestrial and semi-aquatic habitats",
+            "kind": "functional",
+            "truth": "true_with_condition",
+            "condition": "Without loops of Henle, kidneys cannot make hyperosmotic urine alone, so tortoises concentrate uric-acid waste in the cloaca and bladder.",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True reptilian adaptation (not the exception): terrestrial Testudines conserve water via bladder/cloacal reabsorption and uric acid.",
+        "diagramFocus": "collecting"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Freshwater and marine bony fishes both live in water so they never face osmotic gradients.",
+          "kind": "false"
+        },
+        {
+          "id": "j2",
+          "text": "Aquatic animals generally exchange dissolved gases across gills rather than lungs.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Bony fishes (Osteichthyes) lack loops of Henle and cannot concentrate urine above blood osmolarity; freshwater species shed excess water in dilute urine and marine species regulate NaCl at gills with scant isosmotic urine.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Terrestrial amniotes evolved waterproof keratinized skin to survive dehydration on land.",
+          "kind": "related_not_proving"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2007-Q26",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "5fb00a28d51d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "judge-each-statement"],
+    "takeaway": "Chylomicrons travel from intestinal lacteals through lymphatic vessels and the thoracic duct into the left subclavian vein.",
+    "diagramSpecId": "circ-lymph-lipid-route",
+    "verifySteps": {
+      "askedFor": "Which conduit delivers absorbed dietary fat from the digestive tract into the systemic venous bloodstream?",
+      "entities": ["chylomicrons", "intestinal enterocytes", "lacteals", "lymphatic vessels", "thoracic duct", "left subclavian vein", "hepatic portal vein"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Hepatic artery",
+            "relation": "delivers oxygenated arterial blood from the aorta to",
+            "object": "the liver",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "a2",
+            "subject": "Hepatic artery",
+            "relation": "carries newly absorbed dietary fat from the intestine into",
+            "object": "the systemic venous system",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The hepatic artery brings arterial blood to the liver; dietary fat travels as chylomicrons via lacteals, lymphatic vessels, and the thoracic duct into the left subclavian vein.",
+            "trap": "reversed_direction",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Wrong vessel direction: the hepatic artery carries oxygenated blood to the liver, not absorbed fat to veins.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Hepatic vein",
+            "relation": "drains venous blood from the liver into",
+            "object": "the inferior vena cava",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "b2",
+            "subject": "Hepatic vein",
+            "relation": "serves as the direct entry pathway for absorbed dietary fats into",
+            "object": "the systemic venous system",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Chylomicrons bypass the hepatic portal vein and liver initially, entering venous blood via lacteals, lymphatic vessels, and the thoracic duct into the left subclavian vein.",
+            "trap": "wrong_attribution",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong route attribution: hepatic veins drain the liver, whereas chylomicrons bypass the liver via the thoracic duct.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Intestinal enterocytes",
+            "relation": "reassemble triglycerides into chylomicrons and secrete them into",
+            "object": "villus lymphatic lacteals",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "c2",
+            "subject": "Chylomicron-rich lymph",
+            "relation": "flows from lacteals through lymphatic vessels and the thoracic duct into",
+            "object": "the left subclavian vein of systemic venous blood",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Chylomicrons move from lacteals through lymphatic vessels and the thoracic duct directly into the left subclavian vein.",
+        "diagramFocus": "thoracic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Duodenal and jejunal epithelial cells",
+            "relation": "absorb monoglycerides and fatty acids and package them into",
+            "object": "chylomicrons",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "d2",
+            "subject": "Duodenal epithelial cells",
+            "relation": "transfer chylomicrons directly into",
+            "object": "the systemic venous bloodstream",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Enterocytes exocytose chylomicrons into lymphatic lacteals; lymph must travel through lymphatic vessels and the thoracic duct to reach the left subclavian vein.",
+            "trap": "skipped_step",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped steps: enterocytes package chylomicrons into lacteals, not directly into systemic veins.",
+        "diagramFocus": "enterocyte"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Hepatic portal system",
+            "relation": "transports absorbed monosaccharides and amino acids from",
+            "object": "intestinal blood capillaries to the liver",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "e2",
+            "subject": "Hepatic portal system",
+            "relation": "transports chylomicrons carrying most dietary fat from",
+            "object": "the small intestine into systemic venous blood",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Chylomicrons are too large to enter intestinal blood capillaries; they enter lacteals and reach the left subclavian vein via lymphatic vessels and the thoracic duct.",
+            "trap": "wrong_attribution",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong nutrient route: the hepatic portal vein carries sugars and amino acids, not chylomicron fats.",
+        "diagramFocus": "portal"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Absorbed triglycerides are packaged into chylomicrons that enter intestinal lacteals, flow through lymphatic vessels into the thoracic duct, and empty into the left subclavian vein.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Lymphatic vessels return excess interstitial fluid to blood so body tissues do not swell with edema.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The small intestine contains villi and microvilli that increase absorptive surface area.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Lymphatic vessels pump arterial blood from lymph nodes into intestinal villi to dissolve lipids.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-acute-inflammation", "lab-circulation-routes"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2008-Q01",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "39d57c2a07d7",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Iron deficiency impairs hemoglobin oxygen transport and iron-dependent immune defenses, unlike goiter (iodine) or scurvy (vitamin C).",
+    "diagramSpecId": "nutrition-digestion-compartments",
+    "verifySteps": {
+      "askedFor": "Which clinical symptom accompanies iron-deficiency anemia because of iron's physiological roles?",
+      "entities": ["iron", "hemoglobin", "immune function", "iodine", "goiter", "vitamin C", "scurvy", "blood glucose"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Dietary iron deficiency",
+            "relation": "directly causes thyroid enlargement known as",
+            "object": "goiter",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Goiter results from dietary iodine deficiency, which lowers thyroid hormone synthesis and elevates pituitary thyroid-stimulating hormone (TSH).",
+            "trap": "wrong_attribution",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mineral attribution: goiter is caused by iodine deficiency raising TSH, not by iron deficiency.",
+        "diagramFocus": "jejunum-ileum"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Iron",
+            "relation": "serves as an essential cofactor for",
+            "object": "hemoglobin, mitochondrial cytochromes, and leukocyte oxidative enzymes",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch41/essential-nutrients"
+          },
+          {
+            "id": "b2",
+            "subject": "Iron deficiency",
+            "relation": "impairs lymphocyte proliferation and phagocyte killing, producing",
+            "object": "decreased immune function alongside anemia",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Iron supports leukocyte enzymes and proliferation, so iron deficiency impairs immune function alongside anemia.",
+        "diagramFocus": "jejunum-ileum"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Iron deficiency",
+            "relation": "causes wide oscillations in",
+            "object": "blood glucose levels",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Blood glucose levels are regulated primarily by pancreatic insulin and glucagon feedback rather than dietary iron stores.",
+            "trap": "wrong_attribution",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong regulatory axis: insulin and glucagon control blood glucose stability, not dietary iron.",
+        "diagramFocus": "duodenum"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Iron deficiency",
+            "relation": "causes defective collagen synthesis leading to",
+            "object": "scurvy",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Scurvy is caused by vitamin C (ascorbic acid) deficiency, which impairs collagen hydroxylation and weakens connective tissues.",
+            "trap": "wrong_attribution",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong nutrient attribution: scurvy results from vitamin C deficiency impairing collagen, not iron deficiency.",
+        "diagramFocus": "jejunum-ileum"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Iron deficiency",
+            "relation": "directly causes primary",
+            "object": "reproductive failure as its classic hallmark co-symptom",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The classic clinical syndrome of iron deficiency is microcytic anemia, weakness, and impaired immunity rather than primary reproductive failure.",
+            "trap": "wrong_attribution",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong syndrome match: iron deficiency classically causes anemia, weakness, and impaired immunity, not primary reproductive failure.",
+        "diagramFocus": "jejunum-ileum"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Humans require essential minerals from diet because animals cannot synthesize inorganic elements.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Iron is essential for immune-cell proliferation, mitochondrial respiration, and antimicrobial enzymes such as myeloperoxidase, so iron deficiency decreases immune function alongside anemia.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Iron forms the heme group that enables red blood cells to transport oxygen from lungs to tissues.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Iron is a required structural atom inside thyroid hormones and vitamin C molecules.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2008-Q02",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "c969acc2e3ed",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Both pancreas and salivary glands synthesize amylase, so damage to either exocrine gland elevates serum amylase.",
+    "diagramSpecId": "nutrition-digestion-compartments",
+    "verifySteps": {
+      "askedFor": "Which other organ synthesizes amylase so its injury can also leak amylase into blood serum?",
+      "entities": ["pancreas", "serum amylase", "salivary gland", "liver", "colon", "thyroid", "adrenal gland"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Liver",
+            "relation": "produces",
+            "object": "bile salts that emulsify dietary fats in the duodenum",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch41/mammalian-digestion"
+          },
+          {
+            "id": "a2",
+            "subject": "Liver",
+            "relation": "secretes digestive",
+            "object": "amylase whose leakage raises serum amylase during liver injury",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The liver makes bile without digestive enzymes; salivary glands and the pancreas are the organs that secrete amylase.",
+            "trap": "wrong_attribution",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong enzyme attribution: the liver makes bile salts rather than digestive amylase.",
+        "diagramFocus": "duodenum"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Colon",
+            "relation": "synthesizes and secretes",
+            "object": "amylase to digest starch",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The colon recovers water and electrolytes and houses microbiota; starch-digesting amylase is secreted by salivary glands and the pancreas.",
+            "trap": "wrong_attribution",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong compartment function: the colon absorbs water and compacts feces rather than producing amylase.",
+        "diagramFocus": "colon"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Thyroid gland",
+            "relation": "secretes exocrine digestive",
+            "object": "amylase into the gastrointestinal tract",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The thyroid is an endocrine gland secreting thyroid hormones (T3/T4) and calcitonin, not digestive amylase.",
+            "trap": "wrong_category",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong gland category: the thyroid is an endocrine gland secreting T3, T4, and calcitonin, not amylase.",
+        "diagramFocus": "mouth"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Salivary glands",
+            "relation": "synthesize and secrete",
+            "object": "salivary amylase that begins starch hydrolysis in the mouth",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch41/mammalian-digestion"
+          },
+          {
+            "id": "d2",
+            "subject": "Inflammation or injury of salivary glands",
+            "relation": "releases stored salivary amylase into blood, producing",
+            "object": "elevated serum amylase like pancreatic injury",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Salivary glands produce salivary amylase, so salivary injury elevates serum amylase just as pancreatitis does.",
+        "diagramFocus": "mouth"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Adrenal gland",
+            "relation": "produces digestive",
+            "object": "amylase that elevates serum amylase when injured",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The adrenal gland is an endocrine organ secreting catecholamines, cortisol, and aldosterone, not amylase.",
+            "trap": "wrong_category",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong gland category: adrenal glands secrete endocrine hormones, not exocrine amylase.",
+        "diagramFocus": "stomach"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The digestive tract breaks large food polymers into small monomers that can cross intestinal membranes.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Saliva lubricates food into a bolus so swallowing protects the esophagus from mechanical abrasion.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Salivary glands are the other major mammalian source of amylase alongside the pancreas, so salivary tissue injury releases amylase into blood serum.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Salivary glands absorb pancreatic amylase from blood and recycle it into the oral cavity.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q27",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "f029c2b6746d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "judge-each-statement"],
+    "takeaway": "The thick ascending limb is water-impermeable and mitochondria-rich to fuel ATP-dependent active NaCl extrusion into the medulla.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "What cellular transport demand explains the thicker cuboidal epithelium of the ascending Loop of Henle?",
+      "entities": ["thick ascending limb", "descending limb", "Na+/K+/2Cl- cotransporter", "Na+/K+-ATPase", "mitochondria", "aquaporins"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Ascending limb of the Loop of Henle",
+            "relation": "contains abundant",
+            "object": "aquaporin water channels causing its thick wall",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Aquaporins are abundant in the water-permeable descending limb; the ascending limb lacks aquaporins and is impermeable to water.",
+            "trap": "wrong_attribution",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Swapped limb permeability: aquaporins belong to the descending limb; the ascending limb is water-impermeable.",
+        "diagramFocus": "descending"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Greater blood supply",
+            "relation": "is the primary structural reason for",
+            "object": "the thicker epithelial wall of the ascending limb",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Vasa recta capillaries run parallel to both limbs; epithelial thickness comes from tall cuboidal cells packed with mitochondria for active salt transport.",
+            "trap": "wrong_attribution",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong cause: vasa recta serve both limbs; thickness reflects abundant mitochondria and ion pumps, not extra blood flow.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Thick ascending limb epithelial cells",
+            "relation": "actively extrude NaCl out of filtrate via",
+            "object": "apical Na+/K+/2Cl- cotransporters coupled to basolateral Na+/K+-ATPase",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "c2",
+            "subject": "High ATP consumption for Na+/K+/Cl- reabsorption",
+            "relation": "requires dense mitochondria, making the ascending limb epithelium",
+            "object": "thicker than the passive thin descending limb",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "The apical Na+/K+/2Cl- cotransporter (NKCC2) is secondary active and depends on ATP hydrolyzed by abundant basolateral Na+/K+-ATPase pumps.",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Active NaCl transport consumes heavy ATP via Na+/K+-ATPase, requiring mitochondria-packed cuboidal cells in the thick ascending limb.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Thick ascending limb wall",
+            "relation": "results from unexplained",
+            "object": "cell proliferation around the tubule",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The thick ascending limb consists of a single layer of tall, mitochondria-rich cuboidal cells adapted for active NaCl transport, not unexplained proliferation.",
+            "trap": "wrong_attribution",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "False dismissal: epithelial thickness is a well-defined adaptation of mitochondria-rich transport cells, not unexplained proliferation.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Thickness of the ascending limb",
+            "relation": "is a nonfunctional",
+            "object": "vestigial evolutionary remnant",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The thick ascending limb is functionally essential for diluting filtrate and building the medullary osmotic gradient, not vestigial.",
+            "trap": "wrong_category",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong biological category: thick ascending epithelium is actively essential for countercurrent multiplication, not vestigial.",
+        "diagramFocus": "ascending"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The Loop of Henle forms a hairpin bend extending from the renal cortex into the medulla.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Water moves passively out of the descending limb so filtrate concentrates toward the medullary apex.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The ascending limb pumps water out of the tubule using ATP-driven aquaporins packed inside thick cells.",
+          "kind": "false"
+        },
+        {
+          "id": "j4",
+          "text": "The thick ascending limb actively transports NaCl (via apical Na+/K+/2Cl- symport driven by basolateral Na+/K+-ATPase), demanding abundant mitochondria that enlarge its epithelial cells.",
+          "kind": "proves"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-nephron-salt-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q30",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "f296a335d983",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {
+      "storedKey": ["d"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "ADH primarily triggers cAMP-mediated vesicle insertion (and increased expression) of aquaporin-2 channels in principal cells of the collecting duct and late distal tubule; D is the only choice naming this aquaporin mechanism."
+    },
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "baseline-then-perturb"],
+    "takeaway": "Antidiuretic hormone (ADH) increases aquaporin-2 channels in late distal tubules and collecting ducts to recover water; aldosterone regulates Na+/K+.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "What is the primary renal mechanism by which antidiuretic hormone (ADH) increases water reabsorption?",
+      "entities": ["antidiuretic hormone (ADH)", "aquaporin-2", "distal tubule", "collecting duct", "aldosterone", "medullary osmotic gradient"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Antidiuretic hormone (ADH)",
+            "relation": "induces glomerular podocytes to form",
+            "object": "water-impermeable junctions blocking filtration",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Podocytes form permeable filtration slits in Bowman's capsule; ADH acts downstream on late distal tubules and collecting ducts to increase water reabsorption.",
+            "trap": "wrong_attribution",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong nephron site: podocytes permit filtration at the glomerulus; ADH acts on late distal and collecting tubules.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Antidiuretic hormone (ADH)",
+            "relation": "primarily conserves water in the kidney by",
+            "object": "reducing blood flow through afferent arterioles",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "ADH primarily conserves water by increasing aquaporin-2 water permeability in collecting ducts and late distal tubules, not by throttling afferent arteriolar flux.",
+            "trap": "wrong_attribution",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong primary mechanism: ADH conserves water via collecting-duct aquaporins rather than reducing afferent arteriole blood flow.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Renal medullary osmotic gradient",
+            "relation": "drives osmotic water exit from",
+            "object": "the collecting duct when ADH is present",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "c2",
+            "subject": "Antidiuretic hormone (ADH)",
+            "relation": "acts primarily by raising human medullary osmolarity to",
+            "object": "~1500 mosm/L to conserve water",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Loop of Henle countercurrent NaCl transport establishes the medullary gradient (~1200 mosm/L in humans); ADH primarily inserts aquaporin-2 channels to use that gradient.",
+            "trap": "wrong_attribution",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism attribution: the Loop of Henle builds the medullary gradient; ADH opens aquaporin-2 channels to use it.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Antidiuretic hormone (ADH)",
+            "relation": "binds V2 receptors and activates cAMP signaling to",
+            "object": "insert and upregulate aquaporin-2 water channels",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          },
+          {
+            "id": "d2",
+            "subject": "ADH-induced aquaporins",
+            "relation": "increase apical water permeability in",
+            "object": "late distal tubules and collecting ducts",
+            "kind": "spatial",
+            "truth": "true_with_condition",
+            "condition": "Choice D names the distal convoluted tubule; ADH acts primarily on principal cells of the collecting duct and late distal tubule via vesicle insertion and increased aquaporin-2 expression.",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "ADH boosts aquaporin-2 channels in late distal tubules and collecting ducts, increasing passive osmotic water reabsorption.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Antidiuretic hormone (ADH)",
+            "relation": "primarily conserves water by synthesizing",
+            "object": "additional cation pumps in the ascending Loop of Henle",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "ADH primarily inserts aquaporin-2 water channels in late distal tubules and collecting ducts; aldosterone regulates distal Na+ reabsorption and K+ secretion.",
+            "trap": "wrong_attribution",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong hormone/site mechanism: ADH regulates aquaporin water channels, while aldosterone boosts distal Na+ reabsorption and K+ secretion.",
+        "diagramFocus": "ascending"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "ADH binds principal-cell V2 receptors to trigger cAMP-driven insertion and expression of aquaporin-2 channels in late distal tubules and collecting ducts, letting water follow the medullary gradient.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Dehydration raises blood osmolarity so the body needs to excrete smaller volumes of concentrated urine.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "ADH is a peptide hormone synthesized in the hypothalamus and released from the posterior pituitary.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "ADH stimulates active ATP-driven water pumps that push water molecules against their osmotic gradient.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2013-Q29",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "df8580f734d0",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {
+      "storedKey": ["b"],
+      "disposition": "flagged",
+      "note": "Stored key lists B (Brazilian rabbit), but standard renal physiology predicts D (kangaroo rat), a desert specialist with extraordinarily long juxtamedullary loops of Henle relative to body length; verify against original 2013 exam PDF."
+    },
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Longer relative loops of Henle strengthen medullary gradients for desert water conservation (kangaroo rat), though the stored key flags B.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which mammal has the greatest Loop of Henle and collecting duct length relative to overall body length?",
+      "entities": ["Loop of Henle length", "collecting duct", "medullary osmotic gradient", "kangaroo rat", "Brazilian rabbit"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Asian elephant",
+            "relation": "exhibits the highest ratio of",
+            "object": "Loop of Henle and collecting duct length to body length",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Large mesic mammals like Asian elephants have massive body lengths and moderate urine-concentrating ratios, far below small arid-adapted kangaroo rats.",
+            "trap": "wrong_condition",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Large body length and mesic habitat give Asian elephants a much lower nephron-length-to-body-length ratio than desert rodents.",
+        "diagramFocus": "descending"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Brazilian rabbit (mesic forest cottontail)",
+            "relation": "has a higher Loop of Henle to body-length ratio than",
+            "object": "desert-adapted kangaroo rats",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Key conflict: stored key lists B, but biologically desert kangaroo rats possess thicker relative renal medullae and far higher urine-concentrating ability than mesic Brazilian rabbits.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Stored key is B, but biologically a mesic Brazilian rabbit does not beat a desert kangaroo rat's loop ratio.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Harbor seal",
+            "relation": "has the highest ratio of",
+            "object": "Loop of Henle length to overall body length among listed mammals",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Although marine harbor seals conserve water via reniculate kidneys, their large body length and urine concentration fall well below small desert kangaroo rats.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Harbor seals concentrate urine moderately, but their large body length yields a lower ratio than kangaroo rats.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Desert kangaroo rat",
+            "relation": "combines small body length with",
+            "object": "extraordinarily long juxtamedullary loops of Henle and collecting ducts",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "d2",
+            "subject": "Long juxtamedullary loops of Henle",
+            "relation": "multiply the medullary osmotic gradient to produce",
+            "object": "extremely hyperosmotic urine conserving metabolic water",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically expected answer (key flagged): desert kangaroo rats maximize relative Loop of Henle length for extreme urine concentration.",
+        "diagramFocus": "descending"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Flying squirrel",
+            "relation": "possesses the longest relative",
+            "object": "Loop of Henle and collecting duct ratio among listed mammals",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Arboreal forest flying squirrels have routine access to dietary moisture and shorter relative renal medullae than desert-adapted kangaroo rats.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Forest-dwelling flying squirrels lack the extreme arid selection driving kangaroo rats' long relative loops of Henle.",
+        "diagramFocus": "ascending"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the biological principle behind this question (noting the flagged key conflict)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Longer juxtamedullary loops of Henle and collecting ducts build a steeper medullary osmotic gradient, so small desert kangaroo rats maximize this ratio relative to body length (stored key B is flagged).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Desert mammals stay in cool burrows during midday to reduce evaporative cooling losses.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "All mammals use kidneys containing cortical and juxtamedullary nephrons to excrete urea.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Larger body size directly increases the relative length of each Loop of Henle per centimeter of body length.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2013-Q30",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "3b02fa29a0e4",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {
+      "storedKey": ["d"],
+      "disposition": "flagged",
+      "note": "Stored key lists D (lowering pH from 7.0 to 6.5), but osmosis physiology predicts B (freshwater to seawater), where higher external osmolarity eliminates hypotonic water influx and stops contractile vacuole cycling; verify against original 2013 PDF."
+    },
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "judge-each-statement"],
+    "takeaway": "Contractile vacuoles expel water entering by osmosis in hypotonic freshwater, so raising external salinity halts cycling (stored key D flagged).",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Which environmental perturbation eliminates the need for Euglena's contractile vacuole without killing the cell?",
+      "entities": ["Euglena", "contractile vacuole", "hypotonic freshwater", "hypertonic seawater", "osmotic water influx", "medium pH"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Darkening a freshwater medium",
+            "relation": "eliminates osmotic water entry and stops",
+            "object": "Euglena contractile vacuole cycling",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Darkness halts photosynthesis but leaves the freshwater osmotic gradient intact, so water still enters Euglena and requires contractile vacuole expulsion.",
+            "trap": "wrong_attribution",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong variable: removing light halts photosynthesis, not osmotic water influx in hypotonic freshwater.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Transferring Euglena from freshwater to saltier seawater",
+            "relation": "reduces or eliminates",
+            "object": "hypotonic osmotic water influx across the plasma membrane",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "b2",
+            "subject": "Elimination of net osmotic water entry",
+            "relation": "causes",
+            "object": "cessation of contractile vacuole pumping",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Standard osmosis predicts contractile vacuole arrest when external osmolarity equals or exceeds cytoplasm, assuming Euglena tolerates the salinity shift; stored key D is flagged.",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically expected answer (key flagged): higher external salinity stops osmotic water influx, halting contractile vacuole cycling.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Moving Euglena from seawater to freshwater",
+            "relation": "stops",
+            "object": "contractile vacuole contraction",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Moving into hypotonic freshwater sharply increases osmotic water influx and increases, rather than stops, contractile vacuole pumping.",
+            "trap": "reversed_direction",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed osmotic direction: entering hypotonic freshwater increases water influx and accelerates contractile vacuole pumping.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Lowering medium pH from 7.0 to 6.5",
+            "relation": "selectively halts Euglena contractile vacuole cycling while",
+            "object": "leaving the freshwater cell healthy and active",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Key conflict: stored key lists D, but Euglena easily tolerates pH 6.5 and still experiences hypotonic water influx requiring active contractile vacuole expulsion.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Stored key is D (flagged): mild pH 7.0 to 6.5 change does not eliminate hypotonic water influx.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Cooling medium temperature from 20°C to 15°C",
+            "relation": "completely halts contractile vacuole function while",
+            "object": "leaving swimming and metabolism unaffected",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "A modest 5°C drop slows all cellular enzyme rates slightly rather than selectively turning off contractile vacuole osmoregulation.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong perturbation effect: mild 5°C cooling slows metabolism broadly rather than specifically stopping vacuole pumping.",
+        "diagramFocus": "active"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the osmotic mechanism controlling contractile vacuole activity (noting the flagged key)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Freshwater protists live in ponds where sunlight intensity changes throughout the day.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Because contractile vacuoles expel water entering down an osmotic gradient in hypotonic freshwater, raising external salinity stops net water influx and halts vacuole cycling (stored key D is flagged).",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Contractile vacuoles prevent wall-less freshwater protists from bursting by osmotic lysis.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Contractile vacuoles pump salt ions inward so Euglena can survive in pure distilled water.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q30",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "03d37d2823d4",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["d", "e"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Vitamin B12 absorption requires gastric parietal-cell intrinsic factor and terminal-ileum uptake; damaging either causes pernicious/B12-deficiency anemia.",
+    "diagramSpecId": "nutrition-digestion-compartments",
+    "verifySteps": {
+      "askedFor": "Which gastrointestinal cell or compartment defects impair vitamin B12 absorption and cause pernicious/B12-deficiency anemia?",
+      "entities": ["vitamin B12", "intrinsic factor", "parietal cells", "chief cells", "duodenum", "ileum", "iron"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Faulty iron absorption",
+            "relation": "causes",
+            "object": "pernicious anemia",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Faulty iron absorption causes microcytic iron-deficiency anemia; pernicious anemia results from vitamin B12 malabsorption.",
+            "trap": "wrong_category",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong anemia type: faulty iron uptake causes iron-deficiency anemia, not vitamin B12-related pernicious anemia.",
+        "diagramFocus": "duodenum"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Absorptive cells of the duodenum",
+            "relation": "are the primary uptake site for",
+            "object": "vitamin B12-intrinsic factor complexes",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The duodenum primarily absorbs iron and early macronutrients; vitamin B12-intrinsic factor complexes are absorbed specifically in the terminal ileum.",
+            "trap": "wrong_attribution",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong intestinal segment: the duodenum absorbs iron, whereas the terminal ileum absorbs vitamin B12-intrinsic factor.",
+        "diagramFocus": "duodenum"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Gastric chief cells",
+            "relation": "secrete",
+            "object": "intrinsic factor needed for vitamin B12 absorption",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Chief cells secrete pepsinogen (and gastric lipase); gastric parietal cells secrete both HCl and intrinsic factor.",
+            "trap": "wrong_attribution",
+            "source": "ch41/mammalian-digestion"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong gastric cell type: chief cells secrete pepsinogen, while parietal cells secrete intrinsic factor.",
+        "diagramFocus": "stomach"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Gastric parietal cells",
+            "relation": "secrete",
+            "object": "intrinsic factor required to bind and protect vitamin B12",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch41/mammalian-digestion"
+          },
+          {
+            "id": "d2",
+            "subject": "Damage to parietal cells",
+            "relation": "depletes intrinsic factor and blocks vitamin B12 uptake, causing",
+            "object": "pernicious anemia",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch41/essential-nutrients"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Parietal cells secrete intrinsic factor; damaging them prevents vitamin B12 binding and causes classic pernicious anemia.",
+        "diagramFocus": "stomach"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Absorptive enterocytes of the terminal ileum",
+            "relation": "express specific receptors that internalize",
+            "object": "the vitamin B12-intrinsic factor complex",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "e2",
+            "subject": "Damage to ileal absorptive cells",
+            "relation": "prevents vitamin B12 absorption and produces",
+            "object": "vitamin B12-deficiency megaloblastic anemia",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Clinically, pernicious anemia strictly refers to autoimmune parietal-cell/intrinsic-factor loss, while ileal damage produces the same vitamin B12-deficiency megaloblastic anemia; both are keyed here.",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Ileal enterocytes absorb the vitamin B12-intrinsic factor complex, so ileal damage blocks B12 uptake.",
+        "diagramFocus": "jejunum-ileum"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves selecting both D and E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The stomach and small intestine work sequentially to extract essential nutrients from food.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Vitamin B12 absorption requires both intrinsic factor secreted by gastric parietal cells (D) and receptor-mediated uptake of the B12-intrinsic factor complex by ileal enterocytes (E).",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Vitamin B12 is a water-soluble coenzyme needed for red blood cell DNA synthesis in bone marrow.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Gastric chief cells secrete intrinsic factor that binds iron for absorption across the duodenum.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q21",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "dd866b69c212",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating", "read-question-first"],
+    "takeaway": "Fractional Na+ excretion equals excreted over filtered load (150 / 25,200 ≈ 0.6%), showing >99% tubular Na+ reabsorption.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "What percentage of filtered Na+ ions per day leaves in final urine rather than being reabsorbed?",
+      "entities": ["glomerular filtration rate (180 L/day)", "plasma Na+ (140 mM)", "urine volume (1.2 L/day)", "urine Na+ (125 mM)", "inulin"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Daily filtered Na+ load",
+            "relation": "equals GFR × plasma [Na+] =",
+            "object": "180 L/day × 140 mmol/L = 25,200 mmol/day",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "a2",
+            "subject": "Daily excreted Na+ divided by filtered Na+",
+            "relation": "equals (1.2 L × 125 mM) / 25,200 mmol =",
+            "object": "150 / 25,200 ≈ 0.60%, which is less than 1%",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Excreted Na+ (150 mmol/day) divided by filtered Na+ (25,200 mmol/day) equals 0.60%, under 1%.",
+        "diagramFocus": "pct"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Excreted Na+ of 150 mmol/day",
+            "relation": "represents 2% of",
+            "object": "the 25,200 mmol/day filtered Na+ load",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "2% of 25,200 mmol/day is 504 mmol/day; excreting 150 mmol/day corresponds to 0.60%, which is below 1%.",
+            "trap": "skipped_step",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Calculation error: 2% of 25,200 mmol is 504 mmol, over three times the actual 150 mmol excreted.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Healthy human nephrons",
+            "relation": "excrete 15% of",
+            "object": "filtered Na+ ions in steady-state urine",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "15% of 25,200 mmol/day would lose 3,780 mmol/day of Na+; actual excretion is 150 / 25,200 = 0.60%.",
+            "trap": "skipped_step",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Severe underestimate of reabsorption: 15% excretion would lose 3,780 mmol Na+/day instead of 150 mmol.",
+        "diagramFocus": "pct"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Ratio of urine [Na+] to plasma [Na+]",
+            "relation": "directly gives the excreted fraction of filtered Na+ without",
+            "object": "accounting for the 150-fold drop from 180 L filtrate to 1.2 L urine",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "You must multiply each concentration by its daily volume: (125 × 1.2) / (140 × 180) = 0.60%, not ~78%.",
+            "trap": "skipped_step",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Omitted volume step: comparing concentrations ignores that 99.3% of the 180 L filtrate volume is reabsorbed.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Inulin tracer",
+            "relation": "is freely filtered and neither reabsorbed nor secreted, giving",
+            "object": "100% fractional excretion",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/nephron-function"
+          },
+          {
+            "id": "e2",
+            "subject": "Filtered Na+ ions",
+            "relation": "undergo zero tubular reabsorption, resulting in",
+            "object": "100% excretion like inulin",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Unlike inulin (100% excreted), >99.4% of filtered Na+ is reabsorbed across renal tubules, leaving only 0.60% in urine.",
+            "trap": "wrong_attribution",
+            "source": "ch44/nephron-function"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Confused solutes: inulin has 100% fractional excretion, whereas >99.4% of filtered Na+ is reabsorbed.",
+        "diagramFocus": "glomerulus"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Nephrons filter 180 L/day × 140 mM = 25,200 mmol Na+ and excrete 1.2 L/day × 125 mM = 150 mmol Na+, giving 150 / 25,200 = 0.60% (<1%).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Kidneys must reabsorb most filtered water and solutes so the body does not rapidly dehydrate.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Inulin clearance accurately measures glomerular filtration rate because tubules neither reabsorb nor secrete inulin.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Dividing urine [Na+] (125 mM) by dietary intake (150 mmol) gives 0.83%, which is under 1%.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-circulation-routes"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q30",
+    "chapterNumber": 41,
+    "version": 1,
+    "sourceQuestionHash": "bd28aebf33c7",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {
+      "storedKey": ["b"],
+      "disposition": "flagged",
+      "note": "Flagged for imprecision and verification against official 2020 PDF: B is clearly false (intravenous delivery reduces compliance), while A overstates avoiding all hepatic enzyme modification instead of only initial hepatic first-pass metabolism."
+    },
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "verify-every-clause"],
+    "takeaway": "Intravenous delivery bypasses hepatic first-pass metabolism and improves bioavailability, but requires invasive access and lowers patient compliance.",
+    "diagramSpecId": "circ-lymph-lipid-route",
+    "verifySteps": {
+      "askedFor": "Which statement is NOT a genuine advantage of intravenous drug delivery over oral administration?",
+      "entities": ["intravenous delivery", "oral delivery", "hepatic portal vein", "first-pass metabolism", "patient compliance", "bioavailability"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Intravenously delivered drugs",
+            "relation": "enter systemic veins directly and bypass",
+            "object": "initial first-pass metabolism via the hepatic portal vein",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "a2",
+            "subject": "Intravenously delivered drugs",
+            "relation": "completely avoid all subsequent",
+            "object": "chemical modification by liver enzymes",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Imprecision note: intravenous drugs avoid initial hepatic first-pass loss, but liver enzymes still metabolize them during subsequent systemic circulation passes.",
+            "trap": "scope_overreach",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Imprecise wording (reason flagged): IV bypasses first-pass hepatic portal metabolism, not all later liver enzyme metabolism.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Intravenous drug delivery",
+            "relation": "produces higher",
+            "object": "patient compliance than oral pill administration",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Oral pills are noninvasive and easy to self-administer, whereas intravenous infusions require needles or clinical visits and generally produce lower patient compliance.",
+            "trap": "sign_flip",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Clearly false (intended EXCEPT choice): intravenous delivery is invasive and lowers patient compliance compared with oral pills.",
+        "diagramFocus": "subclavian"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Direct intravenous administration",
+            "relation": "achieves 100% systemic bioavailability, allowing",
+            "object": "lower administered doses than oral routes with absorption or first-pass losses",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Applies whenever an oral drug undergoes incomplete intestinal absorption or substantial hepatic first-pass extraction.",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True advantage (not the exception): 100% IV bioavailability avoids gut and first-pass loss, enabling lower doses.",
+        "diagramFocus": "subclavian"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Orally bioavailable drugs",
+            "relation": "directly contact gastric and intestinal mucosa and often cause",
+            "object": "more local gastrointestinal toxicity than intravenous drugs",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Many oral drugs (such as NSAIDs or iron salts) irritate GI mucosa directly, though systemic toxicity can also cause GI symptoms via IV routes.",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Generally true contrast (not the exception): oral drugs directly expose GI mucosa, often increasing local GI irritation.",
+        "diagramFocus": "enterocyte"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Digestive enzymes and epithelial tight junctions",
+            "relation": "restrict most orally bioavailable drugs to",
+            "object": "small molecules rather than large intact proteins",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "True for the vast majority of oral drugs compared with IV biologics/antibodies, though rare specialized oral peptide formulations exist.",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Broadly true contrast (not the exception): gut proteases and epithelial barriers limit most oral drugs to small molecules.",
+        "diagramFocus": "enterocyte"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why B is the intended EXCEPT answer (while noting the imprecision in A)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Intravenous delivery requires needles, sterile access, or clinical supervision, so it decreases rather than increases patient compliance compared with oral pills (note A also overstates avoiding all liver metabolism).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Oral drugs absorbed by intestinal capillaries travel through the hepatic portal vein to the liver before systemic distribution.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Both oral and intravenous administration can deliver therapeutic drug molecules into systemic blood.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Intravenous drugs enter intestinal lacteals first, causing higher patient compliance than swallowing tablets.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-circulation-routes"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q20",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "c4e3c675649c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "baseline-then-perturb"],
+    "takeaway": "Massive hemorrhage lowers blood pressure, triggering sympathetic vasoconstriction, tachycardia, lower GFR, and INCREASED renin-angiotensin-aldosterone secretion.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which physiological response goes in the WRONG direction during acute compensation for massive hemorrhage?",
+      "entities": ["hemorrhage", "mean arterial pressure", "sympathetic nervous system", "renin", "aldosterone", "glomerular filtration rate"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Baroreceptor-driven sympathetic activation during hemorrhage",
+            "relation": "stimulates cardiac pacemaker nodes to produce",
+            "object": "increased heart rate",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Expected response (not the exception): sympathetic reflexes raise heart rate to defend cardiac output.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Sympathetic norepinephrine and angiotensin II",
+            "relation": "drive",
+            "object": "increased systemic arteriolar vasoconstriction to defend arterial pressure",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Expected response (not the exception): systemic arteriolar vasoconstriction raises peripheral resistance to maintain blood pressure.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Massive hemorrhage and dropped renal perfusion",
+            "relation": "cause",
+            "object": "decreased renin secretion from juxtaglomerular cells",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Low renal perfusion pressure and sympathetic beta-1 signaling strongly INCREASE renin secretion, activating angiotensin II and aldosterone to conserve Na+ and water.",
+            "trap": "sign_flip",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Sign flip (correct NOT choice): low blood pressure strongly INCREASES renin secretion to activate RAAS and aldosterone.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sympathetic fight-or-flight activation during hemorrhage",
+            "relation": "inhibits enteric reflexes and causes",
+            "object": "decreased gut motility",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Expected response (not the exception): sympathetic outflow decreases gut motility and splanchnic blood flow.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Dropped arterial pressure and afferent arteriolar vasoconstriction",
+            "relation": "lower glomerular capillary hydrostatic pressure, causing",
+            "object": "decreased glomerular filtration rate (GFR)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Expected response (not the exception): lower renal perfusion pressure and afferent constriction decrease glomerular filtration rate.",
+        "diagramFocus": "glomerulus"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Renin is an enzyme secreted by juxtaglomerular cells in the kidney wall.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Massive hemorrhage lowers renal perfusion pressure and activates sympathetic beta-1 signaling on juxtaglomerular cells, which INCREASES renin release to generate angiotensin II and aldosterone.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Baroreceptors in the carotid sinus and aortic arch detect drops in arterial blood pressure.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Low blood volume triggers atrial natriuretic peptide release, which suppresses renin secretion to save fluid.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-nephron-salt-feedback",
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q26",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "4ae0e694f0e1",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Marine bony fish conserve water, excrete Na+/Cl- across gills, and use kidneys mainly to secrete divalent Mg2+ and Ca2+.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which numbered functions are actually performed by the kidneys of a marine bony fish (barracuda)?",
+      "entities": ["marine bony fish", "hypoosmotic plasma", "gill chloride cells", "Na+ and Cl-", "Mg2+ and Ca2+", "scant isosmotic urine"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Marine bony fish kidneys",
+            "relation": "excrete excess water (Statement I) in",
+            "object": "copious dilute urine",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Marine bony fish are hypoosmotic to seawater and constantly lose water; conserving water is vital, while freshwater fish kidneys excrete excess water.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Freshwater-marine confusion: Statement I is false because marine bony fish conserve water instead of excreting excess water.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Marine bony fish kidneys",
+            "relation": "excrete divalent ions such as Mg2+ and Ca2+ (Statement III) in",
+            "object": "small volumes of isosmotic urine",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          },
+          {
+            "id": "b2",
+            "subject": "Marine bony fish gills (not kidneys)",
+            "relation": "handle active excretion of monovalent Na+ and Cl-, while",
+            "object": "scant urine minimizes osmotic water loss",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Only Statement III holds: marine bony fish kidneys secrete divalent ions (Mg2+, Ca2+) in minimal urine.",
+        "diagramFocus": "pct"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Marine bony fish kidneys",
+            "relation": "excrete excess water (Statement I)",
+            "object": "to prevent osmotic swelling",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Marine bony fish face osmotic dehydration and conserve water; only freshwater fish excrete excess water.",
+            "trap": "wrong_condition",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "c2",
+            "subject": "Marine bony fish kidneys",
+            "relation": "serve as the primary osmoregulatory organ for monovalent",
+            "object": "Na+ and Cl- excretion (Statement II)",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Specialized gill chloride cells actively excrete excess Na+ and Cl- in marine bony fish; kidneys primarily excrete divalent ions.",
+            "trap": "wrong_attribution",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both I and II fail: marine fish conserve water and excrete Na+/Cl- primarily across gill chloride cells.",
+        "diagramFocus": "glomerulus"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Marine bony fish kidneys",
+            "relation": "excrete divalent ions such as Mg2+ and Ca2+ (Statement III)",
+            "object": "in scant isosmotic urine",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          },
+          {
+            "id": "d2",
+            "subject": "Marine bony fish kidneys",
+            "relation": "perform primary osmoregulation of major monovalent ions",
+            "object": "Na+ and Cl- (Statement II)",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Gill chloride cells (not kidneys) actively excrete excess Na+ and Cl- gained from drinking seawater.",
+            "trap": "wrong_attribution",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: III is correct for kidneys, but II belongs to gill chloride cells excreting Na+ and Cl-.",
+        "diagramFocus": "pct"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Marine bony fish kidneys",
+            "relation": "excrete divalent ions Mg2+ and Ca2+ (Statement III)",
+            "object": "via tubular secretion",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/vertebrate-kidney-anatomy"
+          },
+          {
+            "id": "e2",
+            "subject": "Marine bony fish kidneys",
+            "relation": "simultaneously excrete excess water (I) and regulate primary Na+/Cl- balance (II)",
+            "object": "instead of conserving water and using gills",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Statement I applies to freshwater fish and Statement II is carried out by marine gill chloride cells.",
+            "trap": "scope_overreach",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: only III applies to marine fish kidneys; I is freshwater and II is a gill role.",
+        "diagramFocus": "collecting"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B (III only)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Seawater has a higher solute osmolarity (~1,000 mOsm/L) than bony fish blood (~300 mOsm/L).",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Marine bony fishes drink seawater continuously to replace water lost across their body surfaces.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Hypoosmotic marine bony fish conserve water (ruling out I), pump monovalent Na+ and Cl- out across gill chloride cells (ruling out II), and rely on kidneys to secrete divalent ions like Mg2+ and Ca2+ in scant urine (proving III).",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Marine bony fish retain high blood urea like sharks so their kidneys excrete copious dilute urine.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q29",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "b0205f48929f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "verify-every-clause"],
+    "takeaway": "Hypertonic salt raises ADH and collecting-duct water reabsorption (least urine), while coffee's fluid load plus caffeine's diuretic action maximizes output.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which group produces the largest urine volume and which produces the smallest over several hours?",
+      "entities": ["pure water", "coffee (caffeine)", "concentrated salt solution", "plasma osmolarity", "antidiuretic hormone (ADH)", "collecting duct aquaporins"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Drinking 1 L of coffee",
+            "relation": "combines hypotonic fluid load with caffeine's mild acute diuresis to",
+            "object": "produce the greatest urine volume",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Holds in this acute comparison for non-tolerant subjects, as caffeine reduces proximal Na+ reabsorption and mildly boosts urine output.",
+            "source": "ch44/hormonal-control-osmoregulation"
+          },
+          {
+            "id": "a2",
+            "subject": "Drinking 1 L of pure water",
+            "relation": "produces the",
+            "object": "least urine volume among the three groups",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Pure water lowers blood osmolarity and suppresses ADH, generating large dilute urine volume; concentrated salt raises ADH and yields the least urine.",
+            "trap": "sign_flip",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: coffee yields the most urine, but pure water suppresses ADH whereas concentrated salt produces the least.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Coffee group (1 L hypotonic fluid + caffeine)",
+            "relation": "produces the greatest urine volume via",
+            "object": "low ADH plus caffeine's acute natriuretic/diuretic action",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Caffeine acts mainly via adenosine-receptor antagonism (mildly reducing proximal tubular Na+ reabsorption) rather than ADH blockade, boosting acute urine output above plain water.",
+            "source": "ch44/hormonal-control-osmoregulation"
+          },
+          {
+            "id": "b2",
+            "subject": "Concentrated salt solution group",
+            "relation": "elevates blood osmolarity and ADH-driven collecting-duct aquaporins, producing",
+            "object": "the least urine volume",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Coffee yields the most urine (fluid + diuretic caffeine), while hypertonic salt boosts ADH and yields the least.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Concentrated salt solution",
+            "relation": "produces the",
+            "object": "greatest urine volume",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Concentrated salt raises blood osmolarity, stimulating hypothalamic ADH secretion and collecting-duct water reabsorption to minimize urine volume.",
+            "trap": "sign_flip",
+            "source": "ch44/hormonal-control-osmoregulation"
+          },
+          {
+            "id": "c2",
+            "subject": "Pure water",
+            "relation": "produces the",
+            "object": "least urine volume",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Pure water lowers blood osmolarity and suppresses ADH release, causing abundant dilute urine.",
+            "trap": "sign_flip",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "ADH sign flip: hypertonic salt raises ADH to conserve water (least urine), while water suppresses ADH.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Concentrated salt solution versus coffee",
+            "relation": "produces the most urine for salt and",
+            "object": "the least urine for coffee",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "This reverses both extremes: hypertonic salt maximizes ADH-mediated water retention (least urine), while coffee maximizes acute urine output.",
+            "trap": "reversed_direction",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed extremes: hypertonic salt stimulates ADH for minimal urine, whereas coffee yields the largest urine volume.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Equal 1 L drink volumes of water, coffee, and concentrated salt",
+            "relation": "produce",
+            "object": "identical urine volumes regardless of osmolarity or caffeine",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Fluid tonicity alters hypothalamic ADH release and collecting-duct aquaporin insertion, and caffeine adds diuresis, creating distinct urine volumes.",
+            "trap": "wrong_condition",
+            "source": "ch44/hormonal-control-osmoregulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Ignores tonicity and diuresis: equal intake volumes produce different urine outputs because ADH tracks plasma osmolarity.",
+        "diagramFocus": "pct"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The kidney adjusts urine concentration to help maintain extracellular fluid homeostasis.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Hypertonic salt raises plasma osmolarity, stimulating ADH-mediated aquaporin-2 water reabsorption (least urine), whereas 1 L of coffee lowers osmolarity and adds caffeine's acute diuretic effect (most urine).",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Hypothalamic osmoreceptors monitor blood osmolarity and trigger thirst when plasma becomes hypertonic.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Concentrated salt blocks glomerular filtration completely while coffee destroys collecting-duct aquaporin genes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q44",
+    "chapterNumber": 44,
+    "version": 1,
+    "sourceQuestionHash": "d27a290d508f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Anhydrobiosis enters reversible dormancy with arrested cell division, low metabolism, antioxidant defenses, heat-shock chaperones, and membrane protectants like trehalose.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Which cellular response does NOT occur when an organism enters dormant anhydrobiosis?",
+      "entities": ["anhydrobiosis", "cell cycle", "metabolic dormancy", "oxidative stress response", "trehalose", "heat shock proteins"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An organism entering anhydrobiosis",
+            "relation": "undergoes",
+            "object": "acceleration of the cell cycle",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Anhydrobiosis suppresses metabolism and arrests the cell cycle to conserve ATP and protect desiccated DNA rather than accelerating cell division.",
+            "trap": "sign_flip",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Sign flip (correct NOT choice): anhydrobiotic dormancy arrests the cell cycle rather than accelerating cell division.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Desiccating anhydrobiotic cells",
+            "relation": "activate",
+            "object": "oxidative stress responses to neutralize dehydration-induced reactive oxygen species",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True characteristic (not the exception): antioxidant responses limit reactive-oxygen damage during severe dehydration.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Anhydrobiotic organisms",
+            "relation": "enter dormancy characterized by",
+            "object": "drastically reduced metabolic activity",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True characteristic (not the exception): anhydrobiosis lowers metabolism to near-zero cryptobiotic dormancy.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Many anhydrobiotes",
+            "relation": "synthesize abundant disaccharide",
+            "object": "trehalose to replace water hydrogen bonds and stabilize membranes",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Trehalose vitrification is classic in nematodes and brine-shrimp cysts, whereas some bdelloid rotifers and tardigrades rely predominantly on intrinsically disordered proteins.",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True characteristic (not the exception): many anhydrobiotes accumulate trehalose to protect membranes and proteins without water.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Anhydrobiotic cells",
+            "relation": "express",
+            "object": "heat shock protein chaperones to prevent desiccation-induced protein aggregation",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True characteristic (not the exception): heat shock proteins act as chaperones preventing protein misfolding during drying.",
+        "diagramFocus": "osmosis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Tardigrades and rotifers are microscopic aquatic invertebrates found in moss films.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Trehalose and molecular chaperones help preserve membrane bilayer spacing when intracellular water evaporates.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Anhydrobiosis is a dormant ametabolic survival state that halts energy-intensive DNA replication and mitosis rather than accelerating the cell cycle.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Desiccated organisms accelerate mitosis so they can replace dead cells with dry spores.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

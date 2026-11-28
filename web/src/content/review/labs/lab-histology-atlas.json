@@ -1,0 +1,833 @@
+{
+  "lab": {
+    "id": "lab-histology-atlas",
+    "number": 26,
+    "version": 1,
+    "title": "Identify cells in blood, organs and leaves",
+    "week": 3,
+    "supplemental": true,
+    "conceptIds": [
+      "ch01/scientific-inquiry",
+      "ch10/photorespiration-c4-cam",
+      "ch40/animal-tissues"
+    ],
+    "linkedQuestionIds": [
+      "2005-Q38",
+      "2016-Q11",
+      "2007-Q25"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which human blood cell normally has central pallor and no nucleus?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Small lymphocyte",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Erythrocyte",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Look for an actual nucleus.",
+        "feedback": {
+          "correct": "The thinner center of a biconcave disc stains more lightly.",
+          "incorrect": "Look for an actual nucleus."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Which feature favors a neutrophil?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Connected nuclear lobes",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "A large round nucleus occupying most of the cell",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Inspect nuclear shape before judging color.",
+        "feedback": {
+          "correct": "A segmented nucleus is typical of mature neutrophils.",
+          "incorrect": "Inspect nuclear shape before judging color."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Can an ordinary stained smear reliably distinguish B cells from T cells?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Yes",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "No",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Separate a visible cell class from a molecular subtype.",
+        "feedback": {
+          "correct": "Morphology overlaps. Immunophenotyping can distinguish these lineages.",
+          "incorrect": "Separate a visible cell class from a molecular subtype."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which layer determines the shape name of stratified epithelium?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Exposed surface",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Basement membrane side",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Inspect the cells touching the free surface.",
+        "feedback": {
+          "correct": "Surface-cell shape determines the squamous, cuboidal or columnar label.",
+          "incorrect": "Inspect the cells touching the free surface."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "Which evidence identifies cardiac muscle?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Striations alone",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Branches and intercalated discs",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Find a feature distinguishing the two striated tissues.",
+        "feedback": {
+          "correct": "Both cardiac and skeletal muscle have striations.",
+          "incorrect": "Find a feature distinguishing the two striated tissues."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "Which plant conducting cells usually lack a living protoplast at functional maturity?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Xylem vessel elements",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Phloem sieve-tube elements",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Enucleate sieve tubes still contain living cytoplasm.",
+        "feedback": {
+          "correct": "Mature vessel elements form hollow conducting tubes.",
+          "incorrect": "Enucleate sieve tubes still contain living cytoplasm."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "Which leaf tissue commonly has large connected air spaces?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Upper epidermis",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Spongy mesophyll",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Trace a path inward from a stoma.",
+        "feedback": {
+          "correct": "Air spaces allow internal diffusion of gases.",
+          "incorrect": "Trace a path inward from a stoma."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "Which support tissue has uneven primary wall thickening?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Collenchyma",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Mature sclerenchyma fibers",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Distinguish a primary wall from a lignified secondary wall.",
+        "feedback": {
+          "correct": "Collenchyma supports organs that continue growing.",
+          "incorrect": "Distinguish a primary wall from a lignified secondary wall."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Identify the cell from two features in a human blood smear.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Erythrocyte",
+            "Monocyte",
+            "Neutrophil",
+            "Small lymphocyte"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Anucleate disc with central pallor",
+              "expectedBin": "Erythrocyte"
+            },
+            {
+              "id": "item1",
+              "label": "Connected nuclear lobes and fine granules",
+              "expectedBin": "Neutrophil"
+            },
+            {
+              "id": "item2",
+              "label": "Dense round nucleus and little cytoplasm",
+              "expectedBin": "Small lymphocyte"
+            },
+            {
+              "id": "item3",
+              "label": "Indented nucleus and abundant gray-blue cytoplasm",
+              "expectedBin": "Monocyte"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Nuclear shape and cytoplasmic volume distinguish these examples.",
+          "incorrect": "Compare the nucleus and the cytoplasm together."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Match the leaf-section feature to its tissue.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Guard cells",
+            "Palisade mesophyll",
+            "Spongy mesophyll",
+            "Xylem"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Paired cells surrounding a pore",
+              "expectedBin": "Guard cells"
+            },
+            {
+              "id": "item1",
+              "label": "Packed elongated blade cells",
+              "expectedBin": "Palisade mesophyll"
+            },
+            {
+              "id": "item2",
+              "label": "Loose cells bordering large air spaces",
+              "expectedBin": "Spongy mesophyll"
+            },
+            {
+              "id": "item3",
+              "label": "Large lignified conducting elements",
+              "expectedBin": "Xylem"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Location and cell architecture together support each identification.",
+          "incorrect": "Trace the pore, the air spaces and the vein separately."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A section shows ten layers and flat apical cells but round basal cells. Name the epithelium.",
+        "choices": [
+          {
+            "text": "Simple cuboidal",
+            "feedback": "The basal cells alone cannot identify the surface shape.",
+            "followUp": {
+              "prompt": "Which layer determines the shape name of stratified epithelium?",
+              "choices": [
+                {
+                  "text": "Exposed surface",
+                  "feedback": "Surface-cell shape determines the squamous, cuboidal or columnar label."
+                },
+                {
+                  "text": "Basement membrane side",
+                  "feedback": "Inspect the cells touching the free surface."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Stratified squamous",
+            "feedback": "Count the layers and inspect the free surface."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "The basal cells alone cannot identify the surface shape."
+      },
+      {
+        "prompt": "Which evidence best separates a lymphocyte from an erythrocyte in a human smear?",
+        "choices": [
+          {
+            "text": "A dense nucleus",
+            "feedback": "Both look round, but the mature erythrocyte lacks a nucleus."
+          },
+          {
+            "text": "An approximately round outline",
+            "feedback": "Compare internal features.",
+            "followUp": {
+              "prompt": "Which human blood cell normally has central pallor and no nucleus?",
+              "choices": [
+                {
+                  "text": "Erythrocyte",
+                  "feedback": "The thinner center of a biconcave disc stains more lightly."
+                },
+                {
+                  "text": "Small lymphocyte",
+                  "feedback": "Look for an actual nucleus."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Compare internal features."
+      },
+      {
+        "prompt": "Two human tissue sections have flat cells at the exposed surface. Which observation favors an alveolar gas-exchange surface over a protective stratified lining?",
+        "choices": [
+          {
+            "text": "A single thin epithelial layer adjoining capillaries",
+            "feedback": "A short diffusion path supports gas exchange. Look for both the number of layers and the neighboring capillary."
+          },
+          {
+            "text": "Several cell layers between the air space and capillary",
+            "feedback": "Multiple layers increase the diffusion distance and favor protection.",
+            "followUp": {
+              "prompt": "Which feature determines whether an epithelium is stratified?",
+              "choices": [
+                {
+                  "text": "More than one cell layer",
+                  "feedback": "Surface cell shape supplies the second part of the name."
+                },
+                {
+                  "text": "Flat cells at its surface",
+                  "feedback": "Both simple and stratified epithelia can be squamous."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Distinguish cell shape from layer count."
+      },
+      {
+        "prompt": "A plant tube lacks a nucleus but retains living cytoplasm next to a companion cell. Identify it.",
+        "choices": [
+          {
+            "text": "Xylem vessel element",
+            "feedback": "Look beyond nuclear absence.",
+            "followUp": {
+              "prompt": "Which plant conducting cells usually lack a living protoplast at functional maturity?",
+              "choices": [
+                {
+                  "text": "Phloem sieve-tube elements",
+                  "feedback": "Enucleate sieve tubes still contain living cytoplasm."
+                },
+                {
+                  "text": "Xylem vessel elements",
+                  "feedback": "Mature vessel elements form hollow conducting tubes."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Sieve-tube element",
+            "feedback": "Companion cells support living angiosperm sieve tubes."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Look beyond nuclear absence."
+      },
+      {
+        "prompt": "What confirms cardiac muscle more directly than color?",
+        "choices": [
+          {
+            "text": "Intense red staining",
+            "feedback": "Staining intensity depends on preparation.",
+            "followUp": {
+              "prompt": "Which evidence identifies cardiac muscle?",
+              "choices": [
+                {
+                  "text": "Striations alone",
+                  "feedback": "Find a feature distinguishing the two striated tissues."
+                },
+                {
+                  "text": "Branches and intercalated discs",
+                  "feedback": "Both cardiac and skeletal muscle have striations."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Intercalated discs between branching fibers",
+            "feedback": "The junctions and architecture persist as diagnostic evidence across stains."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Staining intensity depends on preparation."
+      },
+      {
+        "answerIndex": 0,
+        "prompt": "In a leaf section, a pore connects outside air to large spaces among loosely packed living cells. Which pair of structures does the section show?",
+        "hint": "Follow the continuous gas-filled space from the epidermis inward.",
+        "choices": [
+          {
+            "text": "A stoma and spongy mesophyll",
+            "feedback": "Intercellular air spaces allow gas diffusion between the pore and moist photosynthetic cell surfaces."
+          },
+          {
+            "text": "A xylem vessel and palisade mesophyll",
+            "feedback": "Xylem conducts water, while densely packed palisade cells usually have smaller intercellular spaces.",
+            "followUp": {
+              "prompt": "During net carbon fixation, in which direction can CO₂ diffuse along this path?",
+              "choices": [
+                {
+                  "text": "From outside air toward cells consuming CO₂",
+                  "feedback": "Consumption can maintain a lower internal CO₂ concentration."
+                },
+                {
+                  "text": "From an air space into the leaf only by ATP-driven pumping",
+                  "feedback": "Diffusion along this gas path is passive."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-histology-atlas-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Identify a tissue from visible evidence and give a second feature that would distinguish its nearest look-alike.",
+      "concepts": [
+        {
+          "title": "Read the preparation",
+          "explanation": "A smear separates cells. A tissue section preserves layers and neighbors. A circular profile can be a transverse cut through a long tube."
+        },
+        {
+          "title": "Choose two independent features",
+          "explanation": "Pair nuclear shape with granules in blood. Pair wall thickness with position in a vascular bundle in plants. Color depends on stain and preparation."
+        },
+        {
+          "title": "Resolution limits identity",
+          "explanation": "An image may support a broad class but leave subtypes unresolved. Use markers for B versus T identity and a scale bar for absolute size."
+        },
+        {
+          "title": "Read one nucleus at a time",
+          "explanation": "Several lobes within one neutrophil belong to one segmented nucleus. A mature human erythrocyte lacks a nucleus and a platelet is a cell fragment. A routine blood smear rarely establishes whether a small lymphocyte is a B cell or a T cell."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "smear",
+          "label": "Read a blood smear",
+          "setup": "Compare a red disc, a dark round nucleus, and a multilobed nucleus at the same magnification.",
+          "prediction": {
+            "prompt": "Which identifies a neutrophil most strongly?",
+            "choices": [
+              {
+                "text": "Connected nuclear lobes",
+                "feedback": "The segmented nucleus distinguishes a mature neutrophil."
+              },
+              {
+                "text": "Central pallor in an anucleate disc",
+                "feedback": "Central pallor describes the erythrocytes around it."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Find the red cells",
+              "explanation": "The numerous pale-centered discs establish size and stain context.",
+              "labels": [
+                "Erythrocyte",
+                "Anucleate",
+                "Central pallor"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Inspect the nucleus",
+              "explanation": "Several connected lobes share one cell boundary.",
+              "labels": [
+                "Neutrophil",
+                "Segmented nucleus",
+                "Fine granules"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Compare another leukocyte",
+              "explanation": "A small lymphocyte has a dense round nucleus with a thin rim of cytoplasm.",
+              "labels": [
+                "Lymphocyte",
+                "Round nucleus",
+                "Narrow rim"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Record shape and internal features before naming the cell.",
+          "visual": "smear",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "id": "leaf",
+          "label": "Read a leaf section",
+          "setup": "A section crosses the upper epidermis, blade interior and a vascular bundle of a typical eudicot leaf.",
+          "prediction": {
+            "prompt": "Where are large air spaces most conspicuous?",
+            "choices": [
+              {
+                "text": "Spongy mesophyll",
+                "feedback": "Loose packing provides an internal surface for gas exchange."
+              },
+              {
+                "text": "Palisade mesophyll",
+                "feedback": "Compare the spaces between cells."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Orient the section",
+              "explanation": "An epidermal sheet borders the leaf. Below the upper surface are closely packed elongated palisade cells.",
+              "labels": [
+                "Epidermis",
+                "Palisade layer",
+                "Light interception"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Trace the air spaces",
+              "explanation": "Interconnected air spaces touch moist cell surfaces and communicate with stomata.",
+              "labels": [
+                "Stoma",
+                "Air spaces",
+                "Spongy mesophyll"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Inspect the vein",
+              "explanation": "In a typical collateral leaf bundle, xylem is oriented toward the upper surface and phloem toward the lower.",
+              "labels": [
+                "Upper side",
+                "Xylem",
+                "Phloem below"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Use tissue arrangement as well as individual cell shape.",
+          "visual": "leaf",
+          "revisitSteps": [
+            "s6",
+            "s7",
+            "s10"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Identification at the microscope",
+        "headers": [
+          "Candidate",
+          "What to look for",
+          "Function or close alternative"
+        ],
+        "rows": [
+          [
+            "Human erythrocyte",
+            "Small anucleate disc with central pallor in a smear",
+            "Biconcavity shortens diffusion distance. Pale center is thinner cytoplasm."
+          ],
+          [
+            "Neutrophil",
+            "One nucleus with several connected lobes, fine granules",
+            "Phagocyte. Eosinophils often have two lobes and conspicuous red-orange granules."
+          ],
+          [
+            "Lymphocyte",
+            "Small resting forms show a dense round nucleus and narrow cytoplasmic rim",
+            "B and T cells can look alike on a routine smear. Surface markers distinguish them."
+          ],
+          [
+            "Monocyte",
+            "Large cell, indented nucleus, abundant pale cytoplasm",
+            "Can differentiate into a tissue macrophage."
+          ],
+          [
+            "Platelet",
+            "Tiny anucleate fragment among larger cells",
+            "Megakaryocyte-derived fragment that contributes to hemostasis."
+          ],
+          [
+            "Simple squamous epithelium",
+            "One thin layer of flattened cells",
+            "Short diffusion path in alveoli and capillaries."
+          ],
+          [
+            "Stratified squamous epithelium",
+            "Several layers, flattened cells at the exposed surface",
+            "Resists abrasion. Classify using the surface layer."
+          ],
+          [
+            "Cardiac muscle",
+            "Branched striated fibers, central nuclei, intercalated discs",
+            "Skeletal muscle typically has long unbranched fibers and peripheral nuclei."
+          ],
+          [
+            "Xylem vessel element",
+            "Thick lignified wall and open lumen at maturity",
+            "Conducts water. Sieve tubes instead have living protoplasts and companion cells."
+          ],
+          [
+            "Palisade and spongy mesophyll",
+            "Elongated packed cells versus loose cells bordering air spaces",
+            "Both can photosynthesize. Air spaces support gas exchange."
+          ],
+          [
+            "Guard cells",
+            "A pair bordering one epidermal pore",
+            "Turgor changes alter aperture."
+          ],
+          [
+            "Collenchyma",
+            "Living elongated cells with uneven primary wall thickening",
+            "Supports growing shoots. Sclerenchyma has thick secondary walls."
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.1 · PDF p. 685"
+      },
+      {
+        "label": "Histology Guide · peripheral blood virtual slide",
+        "url": "https://histologyguide.com/slideview/MH-033hr-blood-smear/07-slide-1.html"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-18-1.webp",
+        "alt": "Blood smear showing erythrocytes, platelets and several white cell types in the same field.",
+        "caption": "Use an erythrocyte as a size reference. A segmented nucleus helps identify a neutrophil. A small lymphocyte has a dense, round nucleus and a narrow rim of cytoplasm.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.1 · PDF p. 685",
+          "provided": true
+        },
+        "scenarioId": "smear"
+      },
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0771_fig_1.png",
+        "alt": "Leaf cutaway alongside micrographs of an epidermal surface and a lilac cross section",
+        "caption": "Locate guard cells around a pore in the surface view. In the section, follow the air spaces below the palisade cells.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · p. 771"
+        },
+        "scenarioId": "leaf"
+      },
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0877_fig_1.png",
+        "alt": "Epithelia vary by the number of layers and the shape of cells at their exposed surface.",
+        "caption": "Read from the basal surface to the free surface. Count layers and classify the outermost cells.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 40.5, p. 877"
+        }
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-histology-atlas-application",
+      "conceptIds": [
+        "ch01/scientific-inquiry",
+        "ch10/photorespiration-c4-cam",
+        "ch40/animal-tissues"
+      ],
+      "linkedLabId": "lab-histology-atlas",
+      "linkedQuestionIds": [
+        "2005-Q38",
+        "2016-Q11",
+        "2007-Q25"
+      ],
+      "prompt": "Which observation supports gas exchange in a leaf section?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "Open internal spaces connected to a pore",
+          "explanation": "The connected air spaces allow gases to diffuse between stomata and wet cell surfaces.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "Thick lignified walls around all spaces",
+          "explanation": "Follow a continuous gas path.",
+          "correct": false
+        }
+      ],
+      "takeaway": "The connected air spaces allow gases to diffuse between stomata and wet cell surfaces."
+    }
+  ]
+}

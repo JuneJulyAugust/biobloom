@@ -1,0 +1,828 @@
+{
+  "lab": {
+    "id": "lab-exam-disease-mechanisms",
+    "number": 30,
+    "version": 1,
+    "title": "Disorders in the Open exam bank",
+    "week": 4,
+    "supplemental": true,
+    "conceptIds": [
+      "ch13/meiosis-stages",
+      "ch14/human-mendelian-inheritance",
+      "ch14/probability-rules",
+      "ch15/chromosome-alterations",
+      "ch15/sex-linked-inheritance",
+      "ch15/sex-determination-systems",
+      "ch15/nonmendelian-inheritance",
+      "ch42/gas-transport",
+      "ch45/adrenal-glands"
+    ],
+    "linkedQuestionIds": [
+      "2018-Q35",
+      "2023-Q41",
+      "2021-Q41",
+      "2021-Q19",
+      "2021-Q30",
+      "2012-Q37",
+      "2012-Q41",
+      "2017-Q43",
+      "2009-Q45"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which missing expression program causes Prader–Willi syndrome?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Maternal UBE3A alone",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Paternal expression in the critical chromosome 15 region",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Compare parental origin for the two syndromes.",
+        "feedback": {
+          "correct": "The paternal expression program is required in this region.",
+          "incorrect": "Compare parental origin for the two syndromes."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Which feature explains why maternal and paternal deletions can differ in effect?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Genomic imprinting",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Independent assortment alone",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Count active copies as well as physical copies.",
+        "feedback": {
+          "correct": "Imprinting makes expression depend on parental origin.",
+          "incorrect": "Count active copies as well as physical copies."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "What process uses HGPRT?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Pyrimidine base excision",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Purine salvage",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Trace a free base into IMP or GMP.",
+        "feedback": {
+          "correct": "HGPRT recycles hypoxanthine and guanine into nucleotides.",
+          "incorrect": "Trace a free base into IMP or GMP."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which change promotes sickle hemoglobin polymerization?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Deoxygenation",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Binding more oxygen",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Distinguish the mutation from the condition promoting polymerization.",
+        "feedback": {
+          "correct": "Deoxygenation favors contacts involving the hydrophobic substitution in HbS.",
+          "incorrect": "Distinguish the mutation from the condition promoting polymerization."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "Which renin pattern fits autonomous aldosterone secretion with volume expansion?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "High",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Low",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Locate the primary source of aldosterone stimulation.",
+        "feedback": {
+          "correct": "Volume expansion feeds back to suppress renin.",
+          "incorrect": "Locate the primary source of aldosterone stimulation."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "What is the usual chromosome complement in Turner syndrome?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "45,X",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "47,XXY",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Count the sex chromosomes separately.",
+        "feedback": {
+          "correct": "Turner syndrome classically involves one X chromosome.",
+          "incorrect": "Count the sex chromosomes separately."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "For autosomal recessive cystic fibrosis, what is the genotype of an unaffected obligate carrier?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Two pathogenic alleles",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "One pathogenic allele",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Separate affected status from carrier status.",
+        "feedback": {
+          "correct": "A carrier has one pathogenic allele and one functional copy in this model.",
+          "incorrect": "Separate affected status from carrier status."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "At a centromere-near marker, two different homologs from one parent suggest which nondisjunction?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Meiosis I",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Meiosis II without crossover",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Sister chromatids generally share the same centromere-near allele.",
+        "feedback": {
+          "correct": "Homologs normally separate at meiosis I.",
+          "incorrect": "Sister chromatids generally share the same centromere-near allele."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Match the measured defect to its underlying mechanism.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Altered protein surface",
+            "Autonomous hormone output",
+            "Impaired purine salvage",
+            "Imprinting disorder"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Low HGPRT activity",
+              "expectedBin": "Impaired purine salvage"
+            },
+            {
+              "id": "item1",
+              "label": "Absent paternal expression at 15q11–q13",
+              "expectedBin": "Imprinting disorder"
+            },
+            {
+              "id": "item2",
+              "label": "Deoxy-HbS polymer formation",
+              "expectedBin": "Altered protein surface"
+            },
+            {
+              "id": "item3",
+              "label": "High aldosterone with suppressed renin",
+              "expectedBin": "Autonomous hormone output"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The biochemical or genetic signature can be more informative than a nonspecific symptom.",
+          "incorrect": "Use the named molecule, parental origin or feedback pair."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Sort these observations by what they establish directly.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Chromosome dosage",
+            "Hormone feedback state",
+            "Parental marker information"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Karyotype 47,XXY",
+              "expectedBin": "Chromosome dosage"
+            },
+            {
+              "id": "item1",
+              "label": "Two distinct maternal centromere-near alleles",
+              "expectedBin": "Parental marker information"
+            },
+            {
+              "id": "item2",
+              "label": "High aldosterone with low renin",
+              "expectedBin": "Hormone feedback state"
+            },
+            {
+              "id": "item3",
+              "label": "Karyotype 45,X",
+              "expectedBin": "Chromosome dosage"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "A chromosome count, a marker result and a hormone pair answer different questions.",
+          "incorrect": "Do not infer parental origin from chromosome count alone."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A child has two maternal copies of chromosome 15 and no paternal copy. Which expression may be missing?",
+        "choices": [
+          {
+            "text": "All maternally expressed genes",
+            "feedback": "Count functional paternal copies.",
+            "followUp": {
+              "prompt": "Which missing expression program causes Prader–Willi syndrome?",
+              "choices": [
+                {
+                  "text": "Maternal UBE3A alone",
+                  "feedback": "Compare parental origin for the two syndromes."
+                },
+                {
+                  "text": "Paternal expression in the critical chromosome 15 region",
+                  "feedback": "The paternal expression program is required in this region."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Paternally expressed genes of the Prader–Willi region",
+            "feedback": "Both chromosomes have maternal origin in this example."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Count functional paternal copies."
+      },
+      {
+        "prompt": "Purine salvage via hypoxanthine–guanine phosphoribosyltransferase (HGPRT) is impaired. Which breakdown product tends to accumulate in humans?",
+        "choices": [
+          {
+            "text": "Guanosine monophosphate produced by the missing salvage reaction",
+            "feedback": "Less HGPRT activity impairs this salvage reaction. Purine bases can instead enter degradation.",
+            "followUp": {
+              "prompt": "What process uses HGPRT?",
+              "choices": [
+                {
+                  "text": "Purine salvage",
+                  "feedback": "HGPRT recycles hypoxanthine and guanine into nucleotides."
+                },
+                {
+                  "text": "Pyrimidine base excision",
+                  "feedback": "Trace a free base into IMP or GMP."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Uric acid",
+            "feedback": "Unsalvaged purines and increased turnover contribute to uric acid production."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Trace the product of purine catabolism."
+      },
+      {
+        "prompt": "At the same oxygen tension, red cells with more fetal hemoglobin sickle less readily. Which molecular event is reduced?",
+        "choices": [
+          {
+            "text": "Synthesis of all adult beta globin stops",
+            "feedback": "Fetal and adult hemoglobin can coexist in the same cell. Protection does not require switching off all beta-chain production.",
+            "followUp": {
+              "prompt": "Which form most readily makes the sickling polymer?",
+              "choices": [
+                {
+                  "text": "Oxygenated fetal hemoglobin",
+                  "feedback": "Fetal hemoglobin does not carry the beta-S substitution."
+                },
+                {
+                  "text": "Deoxygenated hemoglobin S",
+                  "feedback": "Deoxygenation favors intermolecular contacts involving beta-S valine."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Formation of long polymers of deoxygenated hemoglobin S",
+            "feedback": "Fetal hemoglobin contains gamma rather than beta-S chains and interferes with formation of the sickling polymer."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Identify the molecular event that distorts the cell."
+      },
+      {
+        "prompt": "A salt-wasting tubule defect reduces perfusion. Which direction does renin move?",
+        "choices": [
+          {
+            "text": "Up",
+            "feedback": "Renal salt loss stimulates the renin–angiotensin system."
+          },
+          {
+            "text": "Down",
+            "feedback": "Trace volume before interpreting aldosterone.",
+            "followUp": {
+              "prompt": "Salt loss lowers effective circulating volume. At the kidney, which signal favors renin release?",
+              "choices": [
+                {
+                  "text": "Lower stretch of the afferent arteriole",
+                  "feedback": "Juxtaglomerular cells respond to reduced renal perfusion pressure by increasing renin release."
+                },
+                {
+                  "text": "Greater stretch from an expanded volume",
+                  "feedback": "Restored perfusion ordinarily suppresses renin."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Trace volume before interpreting aldosterone."
+      },
+      {
+        "prompt": "Two carrier parents have an unaffected child. Assuming full penetrance, what is that child’s carrier probability?",
+        "choices": [
+          {
+            "text": "2/3",
+            "feedback": "Excluding affected aa leaves AA, Aa and aA as equally likely outcomes."
+          },
+          {
+            "text": "1/2",
+            "feedback": "Restrict the denominator to unaffected offspring.",
+            "followUp": {
+              "prompt": "For autosomal recessive cystic fibrosis, what is the genotype of an unaffected obligate carrier?",
+              "choices": [
+                {
+                  "text": "Two pathogenic alleles",
+                  "feedback": "Separate affected status from carrier status."
+                },
+                {
+                  "text": "One pathogenic allele",
+                  "feedback": "A carrier has one pathogenic allele and one functional copy in this model."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Restrict the denominator to unaffected offspring."
+      },
+      {
+        "answerIndex": 1,
+        "prompt": "Hypoxanthine that would normally be salvaged is instead degraded in a human cell. Which comparison distinguishes salvage from degradation?",
+        "hint": "Ask which path keeps the purine available for another nucleotide.",
+        "choices": [
+          {
+            "text": "Salvage splits hypoxanthine into uric acid to rebuild IMP",
+            "feedback": "Uric acid is an end product of human purine degradation.",
+            "followUp": {
+              "prompt": "If HGPRT activity is lost, which direct reaction is impaired?",
+              "choices": [
+                {
+                  "text": "Guanine plus PRPP forming GMP",
+                  "feedback": "Guanine and hypoxanthine are both HGPRT substrates."
+                },
+                {
+                  "text": "AMP releasing phosphate during energy use",
+                  "feedback": "Using an adenine nucleotide is a different process."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Salvage returns the base to a nucleotide pool, while degradation can end in uric acid",
+            "feedback": "HGPRT uses PRPP to convert hypoxanthine to IMP. Purine degradation follows a different route."
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-exam-disease-mechanisms-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Work backward from an exam observation to the protein, chromosome or feedback loop that accounts for it.",
+      "concepts": [
+        {
+          "title": "Parent of origin is evidence",
+          "explanation": "Imprinting regulates expression by parental origin. Two copies from one parent may leave a required parental expression program absent."
+        },
+        {
+          "title": "Map a metabolic block",
+          "explanation": "A salvage enzyme recycles bases into nucleotides. With deficient HGPRT, recycling falls and purine breakdown contributes to uric acid accumulation."
+        },
+        {
+          "title": "Use the full observation",
+          "explanation": "Low potassium fits more than one renal mechanism. Combine it with renin, aldosterone and blood pressure to distinguish competing options."
+        },
+        {
+          "title": "Identify the expressed copy",
+          "explanation": "Identify which parental copy is expressed in the tissue named in the question. Losing expression in the paternal 15q11–q13 region and losing maternal UBE3A function in neurons have different consequences. Chromosome count alone cannot distinguish the mechanisms."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "imprint",
+          "label": "Compare parental deletions",
+          "setup": "Track a simplified neuronal locus where maternal UBE3A is active and paternal expression is silenced.",
+          "prediction": {
+            "prompt": "Which deletion removes the normally active copy in this neuron?",
+            "choices": [
+              {
+                "text": "Maternal deletion",
+                "feedback": "Neurons depend mainly on the maternal UBE3A allele."
+              },
+              {
+                "text": "Paternal deletion",
+                "feedback": "Check which copy is transcribed in this tissue."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Label parental copies",
+              "explanation": "Homologs can carry different expression marks despite the same DNA sequence.",
+              "labels": [
+                "Maternal",
+                "Parental origin",
+                "Paternal"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Identify active copy",
+              "explanation": "In this neuronal example the maternal UBE3A copy provides most functional expression.",
+              "labels": [
+                "Maternal copy",
+                "Transcription",
+                "UBE3A"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Remove the active copy",
+              "explanation": "A deletion of the active maternal copy causes loss of function despite a paternal copy remaining.",
+              "labels": [
+                "Maternal loss",
+                "Paternal silencing",
+                "Reduced UBE3A"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Expression depends on locus, tissue and parental origin.",
+          "visual": "imprint",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "id": "salvage",
+          "label": "Trace a salvage defect",
+          "setup": "Compare recycling of free purine bases with their breakdown in HGPRT deficiency.",
+          "prediction": {
+            "prompt": "Which reaction is directly reduced?",
+            "choices": [
+              {
+                "text": "Recycling hypoxanthine to IMP",
+                "feedback": "HGPRT uses phosphoribosyl pyrophosphate to salvage hypoxanthine to IMP."
+              },
+              {
+                "text": "Conversion of IMP into hypoxanthine by HGPRT",
+                "feedback": "Follow the substrate into a nucleotide."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Recover a base",
+              "explanation": "Normal HGPRT salvages hypoxanthine or guanine using PRPP.",
+              "labels": [
+                "Free purine",
+                "HGPRT",
+                "IMP or GMP"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Lose salvage",
+              "explanation": "With low activity, fewer of these bases are recycled through this route.",
+              "labels": [
+                "Enzyme defect",
+                "Salvage falls",
+                "More available bases"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Trace the consequence",
+              "explanation": "More purines enter breakdown and increased synthesis contributes to excess uric acid.",
+              "labels": [
+                "Purine turnover",
+                "Catabolism",
+                "Uric acid"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Separate the defective reaction from the downstream metabolite change.",
+          "visual": "salvage",
+          "revisitSteps": [
+            "s3",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Cases from the exported Open bank · mechanism and discriminating clue",
+        "headers": [
+          "Open item",
+          "Condition",
+          "Reasoning cue"
+        ],
+        "rows": [
+          [
+            "2018-Q35, 2023-Q41",
+            "Prader–Willi syndrome",
+            "Loss of paternal expression in chromosome 15q11–q13. Parent of origin can matter even with two chromosomes."
+          ],
+          [
+            "2018-Q35",
+            "Angelman syndrome",
+            "Loss of maternal UBE3A function in neurons. A deletion in the same chromosomal region can have different effects depending on origin."
+          ],
+          [
+            "2021-Q41",
+            "Lesch–Nyhan syndrome",
+            "X-linked HPRT1 deficiency impairs hypoxanthine/guanine salvage. Excess uric acid and neurologic signs are clues."
+          ],
+          [
+            "2021-Q19",
+            "Sickle cell disease",
+            "The beta-globin Glu→Val substitution favors deoxygenated HbS polymerization. Fetal hemoglobin lacks beta-globin and reduces polymerization."
+          ],
+          [
+            "2021-Q30",
+            "Primary hyperaldosteronism versus salt-wasting disorders",
+            "Autonomous aldosterone expands volume and suppresses renin. Bartter and Gitelman syndromes cause renal salt wasting and generally raise renin."
+          ],
+          [
+            "2009-Q45",
+            "Cystic fibrosis",
+            "Autosomal recessive CFTR dysfunction alters epithelial chloride and bicarbonate handling. Update carrier probability using family information."
+          ],
+          [
+            "2012-Q37, 2012-Q41",
+            "Klinefelter and Turner syndromes",
+            "Typical karyotypes are 47,XXY and 45,X. Trace chromosome segregation independently of the X-linked allele in question."
+          ],
+          [
+            "2017-Q43",
+            "Down syndrome",
+            "Trisomy 21 can carry two different parental homologs after meiosis I nondisjunction. A centromere-near marker helps distinguish this from sister-chromatid errors."
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 21.13 · PDF p. 1905"
+      },
+      {
+        "label": "MedlinePlus Genetics · Prader-Willi syndrome",
+        "url": "https://medlineplus.gov/genetics/condition/prader-willi-syndrome/"
+      },
+      {
+        "label": "MedlinePlus Genetics · Lesch-Nyhan syndrome",
+        "url": "https://medlineplus.gov/genetics/condition/lesch-nyhan-syndrome/"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-21-13.webp",
+        "alt": "Two inheritance paths for an imprinted allele with different expression outcomes.",
+        "caption": "Pierce’s mouse example expresses the paternal allele and silences the maternal allele. In the neurons studied in the UBE3A case, the maternal copy is active. Identify the expressed parent for each locus before predicting the effect of a deletion.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 21.13 · PDF p. 1905",
+          "provided": true
+        },
+        "scenarioId": "imprint"
+      },
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0996_fig_1.png",
+        "alt": "Renin release starts a signal that reaches the adrenal gland and returns to the kidney as aldosterone.",
+        "caption": "Trace pressure recovery back to the kidney. The return arrow explains what happens to renin as volume is restored.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 44.21, p. 996"
+        }
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-exam-disease-mechanisms-application",
+      "conceptIds": [
+        "ch13/meiosis-stages",
+        "ch14/human-mendelian-inheritance",
+        "ch14/probability-rules",
+        "ch15/chromosome-alterations",
+        "ch15/sex-linked-inheritance",
+        "ch15/sex-determination-systems",
+        "ch15/nonmendelian-inheritance",
+        "ch42/gas-transport",
+        "ch45/adrenal-glands"
+      ],
+      "linkedLabId": "lab-exam-disease-mechanisms",
+      "linkedQuestionIds": [
+        "2018-Q35",
+        "2023-Q41",
+        "2021-Q41",
+        "2021-Q19",
+        "2021-Q30",
+        "2012-Q37",
+        "2012-Q41",
+        "2017-Q43",
+        "2009-Q45"
+      ],
+      "prompt": "An individual has 47,XXY. Which observation identifies chromosome dosage without assigning parental origin?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "One extra sex chromosome",
+          "explanation": "The karyotype gives dosage. Additional markers are needed to infer parental origin.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "Proof of paternal meiosis I failure",
+          "explanation": "Separate a count from the history of segregation.",
+          "correct": false
+        }
+      ],
+      "takeaway": "The karyotype gives dosage. Additional markers are needed to infer parental origin."
+    }
+  ]
+}

@@ -7,13 +7,14 @@ describe('next dev config', () => {
     expect(nextConfig.allowedDevOrigins).toContain('127.0.0.1')
   })
 
-  it('includes raw USABO markdown assets in the content asset route trace', () => {
+  it('traces exam figures, selected textbook figures, and the review catalog', () => {
     expect(nextConfig.outputFileTracingRoot).toBeTypeOf('string')
-    expect(nextConfig.outputFileTracingIncludes).toEqual({
-      '/api/content-assets/\\[\\.\\.\\.path\\]': [
-        '../raw/usabo-open-exam/markdown/**/images/**/*',
-      ],
-    })
+    const assets = nextConfig.outputFileTracingIncludes?.['/api/content-assets/\\[\\.\\.\\.path\\]']
+    expect(assets).toContain('../raw/usabo-open-exam/markdown/**/images/**/*')
+    expect(assets).toContain('../raw/campbell-12e/figures/page_0996_fig_1.png')
+    expect(assets?.filter((asset) => asset.includes('campbell-12e')).every((asset) => /\/page_\d{4}_fig_\d+\.png$/.test(asset))).toBe(true)
+    expect(nextConfig.outputFileTracingIncludes?.['/api/study/review/content']).toContain('src/content/review/**/*.json')
+    expect(nextConfig.outputFileTracingIncludes?.['/api/study/review/tutor']).toContain('src/content/review/**/*.json')
   })
 
   it('sets a revalidating public cache header for generated static study content', async () => {

@@ -1,0 +1,731 @@
+{
+  "lab": {
+    "id": "lab-behavior-explanations",
+    "number": 18,
+    "version": 2,
+    "title": "Behavior, learning, and evidence",
+    "week": 4,
+    "conceptIds": [
+      "ch51/animal-behavior"
+    ],
+    "linkedQuestionIds": [
+      "2009-Q27",
+      "2018-Q31",
+      "2018-Q32",
+      "2021-Q32",
+      "2022-Q32"
+    ],
+    "targetTraps": [
+      "purpose_for_mechanism",
+      "scope_overreach",
+      "wrong_category"
+    ],
+    "estimatedMinutes": 12,
+    "entryStepId": "s1",
+    "introduction": "A bird changes its song after hearing a tutor, and a herd responds to danger as a group. Decide what the observations show about immediate causes, learning, and possible fitness effects.",
+    "model": {
+      "id": "lab-behavior-explanations-model",
+      "title": "Three levels of a behavior explanation",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Immediate mechanism",
+          "detail": "A sensory cue or internal state can trigger behavior in the moment."
+        },
+        {
+          "label": "Development",
+          "detail": "An animal’s earlier experience can change how the behavior develops."
+        },
+        {
+          "label": "Evolutionary explanation",
+          "detail": "Differences in survival or reproduction can help explain why variants persist across generations."
+        }
+      ],
+      "takeaway": "A single behavior can support several questions. Name the question before choosing what evidence would answer it."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Match each claim to the question it answers.",
+        "relationship": "classification",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Immediate mechanism",
+            "Development",
+            "Evolutionary effect"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "A sound triggers a flock to turn",
+              "expectedBin": "Immediate mechanism"
+            },
+            {
+              "id": "item1",
+              "label": "Early exposure changes the adult song",
+              "expectedBin": "Development"
+            },
+            {
+              "id": "item2",
+              "label": "Individuals that shelter together leave more surviving offspring",
+              "expectedBin": "Evolutionary effect"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "A trigger, an effect of earlier experience, and a fitness consequence are distinct claims.",
+          "incorrect": "Read whether the claim explains the current response, its development, or its effect on reproductive success."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "Young birds randomly assigned to two different tutor songs later sing their assigned song. What does this support?",
+        "relationship": "causal",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Each group inherited a different song that was fixed before exposure.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "The songs heard during development influence the adult song.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "The assigned experience predicts the later result.",
+          "incorrect": "Random assignment makes inherited group differences an unlikely explanation for the consistent match."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "Showing that early song exposure affects adult song establishes that learning is impossible at every later age.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "An early effect does not establish a late cutoff. Compare the response to equivalent exposure at different ages.",
+          "incorrect": "An early effect does not establish a late cutoff. Compare the response to equivalent exposure at different ages."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "A prey animal flees after hearing an alarm call. Which question asks about the immediate mechanism?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "How does hearing the call bring about movement?",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Do animals that flee leave more offspring over their lifetime?",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "A mechanism links perception of the stimulus to the response.",
+          "incorrect": "Lifetime reproduction addresses an evolutionary consequence, not the immediate trigger."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "A school of fish splits when food appears at two locations. What does the observation alone establish?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "One leader intentionally planned the two groups.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "The group redistributed toward the food locations.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "The observed distribution shows coordination. A leader and local interactions remain possible explanations.",
+          "incorrect": "Group-level coordination does not identify how individuals produced it."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "Which comparison directly tests whether an unfamiliar song is easier to learn early in life?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Observe birds only after the early exposure and compare individual song volume.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Expose young and adult birds to the same unfamiliar song under comparable conditions.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Different ages with matched exposure can test whether learning depends on age.",
+          "incorrect": "Age of exposure is the proposed condition. Change that condition while controlling the song stimulus."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "An immediate sensory cause of a behavior can coexist with a fitness benefit of performing it.",
+        "relationship": "mechanistic",
+        "kind": "claim_check",
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "A stimulus can trigger a behavior now while its consequences affect survival or reproduction across generations.",
+          "incorrect": "A stimulus can trigger a behavior now while its consequences affect survival or reproduction across generations."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "A bird approaches the feeding area only after seeing another bird approach. Which follow-up would most directly test copying?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Compare only the amount of food left after any bird visits.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Compare its choices after a demonstrator chooses either of two matched locations.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Changing the demonstrated choice tests whether the observer follows it.",
+          "incorrect": "Food disappearance does not identify which cue influenced the observer’s choice."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A caterpillar curls when it detects a vibration. Which part describes the immediate trigger?",
+        "hint": "Look for what the animal senses just before moving.",
+        "choices": [
+          {
+            "text": "The vibration it detects",
+            "feedback": "The vibration is the cue that precedes the response."
+          },
+          {
+            "text": "The survival advantage of curling in some environments",
+            "followUp": {
+              "prompt": "Would later survival measurements identify the signal detected during curling?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "Survival data address a consequence at a different level."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Animals raised with two different calls later respond mainly to the call they heard as juveniles. Which explanation is supported?",
+        "hint": "Connect earlier exposure to the later response.",
+        "choices": [
+          {
+            "text": "Prior experience affects the response.",
+            "feedback": "A rearing effect supports learning or other developmental influence."
+          },
+          {
+            "text": "The difference proves that the populations are separate species.",
+            "followUp": {
+              "prompt": "Does a learned response require that populations are different species?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "Individuals of the same species can have different learned responses."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Some adults can copy a new melody after a second exposure. What does this show about their ability at that age?",
+        "hint": "Identify when the new learning occurred.",
+        "choices": [
+          {
+            "text": "Song learning is possible at that adult age.",
+            "feedback": "The new response provides direct evidence that some adult learning is possible."
+          },
+          {
+            "text": "The birds can learn only during juvenile life.",
+            "followUp": {
+              "prompt": "Which observation would contradict a strictly juvenile-only learning window?",
+              "choices": [
+                {
+                  "text": "A new imitation after adult exposure",
+                  "feedback": "A strict juvenile-only window rules out new adult imitation."
+                },
+                {
+                  "text": "An adult singing a song learned when young"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A herd stands in a tighter group after an alarm. Has the observation established a fitness benefit?",
+        "hint": "Ask what result measures a benefit directly.",
+        "choices": [
+          {
+            "text": "Yes. Every coordinated response increases fitness.",
+            "followUp": {
+              "prompt": "Which comparison could test a benefit of tighter grouping?",
+              "choices": [
+                {
+                  "text": "The order in which animals heard the alarm"
+                },
+                {
+                  "text": "Survival with comparable threat under tighter and looser grouping",
+                  "feedback": "Survival addresses the proposed fitness-related consequence."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. It shows a behavioral response and motivates a survival test.",
+            "feedback": "A timing observation identifies a response. A fitness claim requires evidence about consequences."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A group changes direction even though each member sees only its nearest neighbors. What mechanism is consistent with this?",
+        "hint": "Separate the observed group outcome from how it was generated.",
+        "choices": [
+          {
+            "text": "A single central controller is required.",
+            "followUp": {
+              "prompt": "Can a group-level pattern arise without shared knowledge of the whole group?",
+              "choices": [
+                {
+                  "text": "No"
+                },
+                {
+                  "text": "Yes",
+                  "feedback": "Local interactions can collectively generate a larger pattern."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Coordination from local responses",
+            "feedback": "Individual rules can produce a coordinated group pattern."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A bird gives an alarm call after seeing a hawk. Which question asks for a proximate mechanism?",
+        "hint": "Decide whether the question asks how it happens or why it could persist.",
+        "choices": [
+          {
+            "text": "Do alarm callers leave more surviving relatives in the long run?",
+            "followUp": {
+              "prompt": "Which observation addresses a fitness consequence?",
+              "choices": [
+                {
+                  "text": "A difference in survival or reproduction under comparable conditions",
+                  "feedback": "Fitness concerns survival or reproduction, while muscle activity helps explain execution."
+                },
+                {
+                  "text": "The timing of muscle activity during the call"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "How does the visual cue trigger the alarm call?",
+            "feedback": "A proximate mechanism connects an immediate cue to the response."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Juveniles raised with song X sing X regardless of their genetic parents’ song. What additional comparison tests whether learning is restricted to juveniles?",
+        "hint": "Separate acquisition from retention.",
+        "choices": [
+          {
+            "text": "First expose previously untrained adults to a different song and test later production",
+            "feedback": "Adults need a genuine opportunity to learn. Retention of a juvenile song alone cannot establish a closed learning window."
+          },
+          {
+            "text": "Record the original juveniles again as adults without new exposure",
+            "feedback": "This tests retention rather than the capacity to acquire a new song.",
+            "followUp": {
+              "prompt": "An adult repeats the juvenile song years later. Which inference follows directly?",
+              "choices": [
+                {
+                  "text": "New adult learning is impossible",
+                  "feedback": "No new learning trial was given."
+                },
+                {
+                  "text": "The earlier song was retained",
+                  "feedback": "Retention across time can be observed without a new learning opportunity."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A herd moves closer together during a warning. What would better test whether grouping helps survival?",
+        "hint": "Ask what outcome measures the consequence directly.",
+        "choices": [
+          {
+            "text": "Measure only how tightly one herd stands after one warning.",
+            "followUp": {
+              "prompt": "Which quantity addresses the proposed benefit?",
+              "choices": [
+                {
+                  "text": "Survival following comparable threats",
+                  "feedback": "The observation must track the animals' outcomes."
+                },
+                {
+                  "text": "How quickly the observer presses a stopwatch button"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Compare outcomes under similar threats with tighter or looser grouping.",
+            "feedback": "A controlled or well-matched comparison helps test the proposed benefit."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-behavior-explanations-1",
+      "tp-behavior-explanations-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "experiment": {
+      "goal": "Match explanations to the evidence. Distinguish an immediate trigger, a change from prior experience, and a consequence for survival or reproduction.",
+      "concepts": [
+        {
+          "title": "Immediate mechanism",
+          "explanation": "A cue and its sensory or neural response explain how a behavior happens now. One trigger can produce coordinated responses without demonstrating how the behavior evolved."
+        },
+        {
+          "title": "Development and learning",
+          "explanation": "Manipulating past experience can test whether learning changes a later response. Test age effects with comparable exposures at different ages."
+        },
+        {
+          "title": "Evolutionary consequences",
+          "explanation": "A claim about adaptive value needs evidence about survival, reproduction, and the conditions in which a behavior helps. A benefit does not name the immediate mechanism."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "tutor",
+          "label": "Change juvenile experience",
+          "setup": "Young birds are split randomly into two groups with different tutor songs and otherwise comparable conditions.",
+          "frames": [
+            {
+              "title": "Groups receive different experience",
+              "explanation": "Random assignment makes systematic pre-existing group differences less likely.",
+              "effect": "split",
+              "labels": [
+                "Tutor A",
+                "Random assignment",
+                "Tutor B"
+              ]
+            },
+            {
+              "title": "Each group hears its own tutor",
+              "explanation": "The exposure varies while other conditions are kept comparable.",
+              "effect": "signal",
+              "labels": [
+                "Tutor song",
+                "Juvenile exposure",
+                "Developing bird"
+              ]
+            },
+            {
+              "title": "Adult song follows the earlier exposure",
+              "explanation": "The result supports learning or an experience-dependent developmental influence. It does not establish the latest age when learning remains possible.",
+              "effect": "observe",
+              "labels": [
+                "Group A song",
+                "Adult recordings",
+                "Group B song"
+              ]
+            }
+          ],
+          "takeaway": "Use comparable exposures across ages before inferring a strict age limit.",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "prediction": {
+            "prompt": "Which adult result supports a developmental effect of experience?",
+            "choices": [
+              {
+                "text": "Each group tends to match its assigned tutor song.",
+                "feedback": "A systematic match to randomized exposure supports a causal influence of prior experience."
+              },
+              {
+                "text": "Both groups match a fixed song independent of assignment.",
+                "feedback": "The match needs to follow the manipulated exposure to support this effect."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "school",
+          "label": "Watch a school choose between food patches",
+          "setup": "A school splits after food appears in two places. Compare what you observed with the claim that one fish made all the decisions.",
+          "frames": [
+            {
+              "title": "Food appears at two locations",
+              "explanation": "The change gives individual fish different cues and opportunities.",
+              "effect": "signal",
+              "labels": [
+                "Food at site A",
+                "Local cues",
+                "Food at site B"
+              ]
+            },
+            {
+              "title": "The school separates into groups",
+              "explanation": "The pattern could arise from many individual interactions. Several mechanisms can generate the observed result.",
+              "effect": "split",
+              "labels": [
+                "Group near A",
+                "School separates",
+                "Group near B"
+              ]
+            },
+            {
+              "title": "Identify the next test",
+              "explanation": "Track fish positions and who follows whom, or compare predictions for central leadership and local responses.",
+              "effect": "observe",
+              "labels": [
+                "Central leader",
+                "Compare predictions",
+                "Local responses"
+              ]
+            }
+          ],
+          "takeaway": "A group pattern and the individual rules that generated it are distinct levels of evidence.",
+          "prediction": {
+            "prompt": "What does the observation establish on its own?",
+            "choices": [
+              {
+                "text": "A single leader coordinated every fish's choice.",
+                "feedback": "Local responses to neighbors can also produce group coordination."
+              },
+              {
+                "text": "The group redistributed toward the food.",
+                "feedback": "The counts and positions describe a group response, while its rules need another test."
+              }
+            ],
+            "answerIndex": 1
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "What evidence would separate the hypotheses?",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Mechanism",
+            "An immediate hormonal or sensory event can explain how a behavior is produced. Measure a response to a defined cue."
+          ],
+          [
+            "Development",
+            "A randomized tutor comparison can support an experience-dependent contribution to song. Shared changes with age require an age-matched comparison."
+          ],
+          [
+            "Function",
+            "A claim that schooling improves fitness needs evidence about outcomes such as survival or reproductive success. A coordinated movement alone cannot establish that benefit."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_1143_fig_1.png",
+        "alt": "Fish respond together to a released alarm cue.",
+        "caption": "Find the initiating cue. Think about how a shared stimulus and local responses produce a group change.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 51.6, p. 1143"
+        },
+        "scenarioId": "school"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-behavior-explanations-1",
+      "conceptIds": [
+        "ch51/animal-behavior"
+      ],
+      "linkedLabId": "lab-behavior-explanations",
+      "linkedQuestionIds": [
+        "2009-Q27",
+        "2018-Q31",
+        "2018-Q32",
+        "2021-Q32",
+        "2022-Q32"
+      ],
+      "prompt": "A moth lands after detecting a particular scent. A separate study finds that landing on the scented plant improves egg survival. Which observation concerns the immediate mechanism?",
+      "relationship": "classification",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Increased egg survival",
+          "correct": false,
+          "explanation": "Survival is a consequence relevant to evolutionary explanation."
+        },
+        {
+          "id": "b",
+          "text": "Detection of the scent before landing",
+          "correct": true,
+          "explanation": "The scent is the cue linked to the current behavior."
+        }
+      ],
+      "takeaway": "Separate a cue that triggers the action from a benefit of performing it."
+    },
+    {
+      "id": "tp-behavior-explanations-2",
+      "conceptIds": [
+        "ch51/animal-behavior"
+      ],
+      "linkedLabId": "lab-behavior-explanations",
+      "linkedQuestionIds": [
+        "2009-Q27",
+        "2018-Q31",
+        "2018-Q32",
+        "2021-Q32",
+        "2022-Q32"
+      ],
+      "prompt": "Young and adult insects receive the same odor-and-food pairing. Only the young group later favors that odor. Which conclusion fits the tested conditions?",
+      "relationship": "conditional",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Age affected learning of that association.",
+          "correct": true,
+          "explanation": "The groups differed only in age under the tested conditions."
+        },
+        {
+          "id": "b",
+          "text": "Adults can never learn anything.",
+          "correct": false,
+          "explanation": "The comparison tested learning of one association."
+        }
+      ],
+      "takeaway": "A result about one task at one age has a limited scope."
+    }
+  ]
+}

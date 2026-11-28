@@ -1,0 +1,1249 @@
+{
+  "lab": {
+    "id": "lab-population-genetics",
+    "number": 17,
+    "version": 4,
+    "title": "Allele frequencies, drift, and selection",
+    "week": 4,
+    "conceptIds": [
+      "ch23/population-genetics"
+    ],
+    "linkedQuestionIds": [
+      "2015-Q38",
+      "2021-Q43"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "skipped_step",
+      "scope_overreach"
+    ],
+    "estimatedMinutes": 16,
+    "entryStepId": "s1",
+    "introduction": "Two populations begin with the same allele frequency and then diverge. Decide whether the data support random sampling, gene flow, selection, or several explanations.",
+    "practice": [
+      {
+        "prompt": "A diploid population contains 10 AA, 40 Aa and 50 aa individuals. What fraction of its A and a gene copies are A?",
+        "hint": "Count two copies in every individual.",
+        "choices": [
+          {
+            "text": "0.30",
+            "feedback": "Ten homozygotes contribute 20 A copies and 40 heterozygotes contribute 40. There are 200 copies altogether."
+          },
+          {
+            "text": "0.50",
+            "feedback": "Half the individuals have at least one A. Counting carriers counts individuals instead of gene copies.",
+            "followUp": {
+              "prompt": "How many A copies do 40 heterozygotes contribute?",
+              "choices": [
+                {
+                  "text": "80",
+                  "feedback": "Each carries two gene copies, only one of which is A."
+                },
+                {
+                  "text": "40",
+                  "feedback": "Each Aa individual carries one A."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A few founders carry an allele that was uncommon in their source population. It becomes common immediately on the island. Which mechanism can explain the initial shift?",
+        "hint": "The shift happened during sampling, before reproduction on the island.",
+        "choices": [
+          {
+            "text": "Positive selection on the island is required.",
+            "feedback": "The initial frequency can differ before any selection acts.",
+            "followUp": {
+              "prompt": "Why can a group of founders carry a different allele fraction even before reproduction on the island?",
+              "choices": [
+                {
+                  "text": "They are a small random sample of the source population",
+                  "feedback": "Sampling alone can shift the frequency in a founding group."
+                },
+                {
+                  "text": "Island selection must already have favored the allele"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Genetic drift through a founder event.",
+            "feedback": "The small founding sample can have different allele frequencies by chance."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Mating among relatives increases in an otherwise idealized population. What is the direct expected change?",
+        "hint": "Related parents are more likely to share copies of the same allele.",
+        "choices": [
+          {
+            "text": "Homozygosity increases.",
+            "feedback": "Inbreeding changes combinations of alleles and can increase homozygosity at unchanged allele frequencies."
+          },
+          {
+            "text": "Every recessive allele increases in frequency.",
+            "feedback": "Inbreeding alone does not require an allele frequency shift.",
+            "followUp": {
+              "prompt": "When relatives mate, can genotype proportions change without directly changing the allele count?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "Inbreeding changes how alleles pair, increasing homozygosity without requiring a specific allele to become more frequent."
+                },
+                {
+                  "text": "No"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A rare neutral allele is lost in one of several small populations. Is a selective disadvantage required?",
+        "hint": "Ask whether a fitness difference was observed.",
+        "choices": [
+          {
+            "text": "No. Random sampling can lose a neutral allele.",
+            "feedback": "Chance loss is possible, especially when few copies exist."
+          },
+          {
+            "text": "Yes. An allele can disappear only if selected against.",
+            "followUp": {
+              "prompt": "What process can change allele frequencies through sampling alone?",
+              "choices": [
+                {
+                  "text": "Genetic drift",
+                  "feedback": "Drift requires stochastic sampling rather than a consistent fitness difference."
+                },
+                {
+                  "text": "Natural selection"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An allele increases after migrants arrive carrying it. Does this alone establish that it improves survival?",
+        "hint": "Identify the source of the new copies.",
+        "choices": [
+          {
+            "text": "No. Gene flow can raise its frequency.",
+            "feedback": "Migration can change frequency without favoring the allele by selection."
+          },
+          {
+            "text": "Yes. Every frequency increase indicates higher fitness.",
+            "followUp": {
+              "prompt": "What evidence directly tests a survival advantage?",
+              "choices": [
+                {
+                  "text": "Count only how many migrants arrived."
+                },
+                {
+                  "text": "Compare survival among otherwise comparable carriers and noncarriers.",
+                  "feedback": "Differential survival, rather than arrival itself, addresses the fitness claim."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A sample contains 18 AA, 12 Aa, and 10 aa individuals. What is the sampled frequency of A?",
+        "hint": "Count copies rather than individuals with a particular genotype.",
+        "choices": [
+          {
+            "text": "0.60, from 48 A copies among 80 total copies",
+            "feedback": "Count two A copies in each AA and one in each Aa. The denominator is 80 allele copies."
+          },
+          {
+            "text": "0.45, from 18 AA individuals among 40 individuals",
+            "followUp": {
+              "prompt": "How many A copies does Aa contribute?",
+              "choices": [
+                {
+                  "text": "Two"
+                },
+                {
+                  "text": "One",
+                  "feedback": "A diploid heterozygote carries one A and one a."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Observed heterozygotes are fewer than the random-pairing expectation. Must that difference be caused by selection against heterozygotes?",
+        "hint": "Check which model assumptions the question has established.",
+        "choices": [
+          {
+            "text": "Yes. Every departure has that one cause.",
+            "followUp": {
+              "prompt": "What can combining samples from groups with different allele frequencies do?",
+              "choices": [
+                {
+                  "text": "Change genotype proportions relative to the pooled random-pairing expectation",
+                  "feedback": "Population substructure can alter pooled expectations independently of viability."
+                },
+                {
+                  "text": "Prove that one particular genotype has low viability"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "No. Nonrandom mating or population mixing can also change genotype proportions.",
+            "feedback": "The departure shows an observation differs from a model, while several assumptions may be involved."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A heritable color variant increases consistently after its carriers leave more offspring under matched conditions. Which process does that result support?",
+        "hint": "Look for direct evidence about relative reproduction, not frequency alone.",
+        "choices": [
+          {
+            "text": "Natural selection",
+            "feedback": "Consistent differential reproductive success supplies evidence for selection."
+          },
+          {
+            "text": "Drift as the sole explanation for systematic fitness differences",
+            "followUp": {
+              "prompt": "What extra fact makes a difference in reproductive success relevant to evolution across generations?",
+              "choices": [
+                {
+                  "text": "The variant appears only after an individual eats a particular meal and is never inherited."
+                },
+                {
+                  "text": "The variant is heritable.",
+                  "feedback": "Selection changes transmitted allele frequencies when trait differences have a heritable basis."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "claim_check",
+        "prompt": "Given counts of 40 AA, 20 Aa, and 40 aa individuals, you should estimate allele frequency q by taking the square root of 0.40.",
+        "relationship": "conditional",
+        "teachNote": "Allele frequencies (p + q = 1) come directly from counting alleles: q = (N_Aa + 2N_aa) / (2N_total). Genotype frequencies equal p^2, 2pq, and q^2 only when Hardy-Weinberg equilibrium holds.",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "highlightRegions": [
+            "alleles"
+          ],
+          "hideLabels": [
+            "genotypes",
+            "hw1"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Conditional: never assume Hardy-Weinberg when genotype counts are given; direct counting gives q = 100/200 = 0.50, not sqrt(0.40).",
+          "incorrect": "Conditional: sqrt(0.40) assumes Hardy-Weinberg equilibrium (q^2 = f(aa)), which fails here because heterozygotes are far below 2pq.",
+          "unsure": "Count total a alleles in 20 Aa and 40 aa individuals, then divide by 200 total allele copies."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b",
+          "unsure": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "quantitative",
+        "prompt": "In a sample of 40 AA, 20 Aa, and 40 aa diploid individuals, what is the actual allele frequency q?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "highlightRegions": [
+            "alleles"
+          ],
+          "dimRegions": [
+            "assumptions",
+            "inbreeding"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "0.50"
+            },
+            {
+              "id": "b",
+              "label": "0.63"
+            },
+            {
+              "id": "c",
+              "label": "0.40"
+            },
+            {
+              "id": "d",
+              "label": "0.20"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Mechanistic: 20 Aa plus 2 x 40 aa gives 100 a alleles out of 200 total alleles, so q = 0.50.",
+          "incorrect": "Count alleles directly without assuming equilibrium: q = (20 + 2 x 40) / (2 x 100) = 100 / 200 = 0.50."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "quantitative",
+        "prompt": "A population in Hardy-Weinberg equilibrium has recessive phenotype frequency q^2 = 0.04. What fraction are heterozygous carriers (2pq)?",
+        "relationship": "mechanistic",
+        "teachNote": "When Hardy-Weinberg equilibrium does hold, random union of gametes sets diploid genotype frequencies to p^2 (AA), 2pq (Aa carriers), and q^2 (aa), with p + q = 1.",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "highlightRegions": [
+            "alleles",
+            "genotypes"
+          ],
+          "dimRegions": [
+            "inbreeding"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "0.08"
+            },
+            {
+              "id": "b",
+              "label": "0.16"
+            },
+            {
+              "id": "c",
+              "label": "0.32"
+            },
+            {
+              "id": "d",
+              "label": "0.64"
+            }
+          ],
+          "correctChoiceId": "c"
+        },
+        "feedback": {
+          "correct": "Mechanistic: q = sqrt(0.04) = 0.20, p = 1 - 0.20 = 0.80, so carrier frequency 2pq = 2 x 0.80 x 0.20 = 0.32.",
+          "incorrect": "Do not skip the square root or the factor of 2: q = 0.20, p = 0.80, then 2pq = 0.32."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "chain",
+        "prompt": "Order the calculation steps to find heterozygous carrier frequency from a recessive phenotype frequency under Hardy-Weinberg equilibrium.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "highlightRegions": [
+            "alleles",
+            "genotypes"
+          ],
+          "hideLabels": [
+            "genotypes"
+          ]
+        },
+        "response": {
+          "items": [
+            "Multiply 2 x p x q for heterozygous carriers",
+            "Take square root of q^2 to find allele frequency q",
+            "Subtract q from 1 to find allele frequency p"
+          ],
+          "expectedOrder": [
+            "Take square root of q^2 to find allele frequency q",
+            "Subtract q from 1 to find allele frequency p",
+            "Multiply 2 x p x q for heterozygous carriers"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: always convert genotype frequency q^2 into allele frequencies q and p before computing 2pq.",
+          "incorrect": "Start by taking sqrt(q^2) to get q, compute p = 1 - q, then multiply 2pq."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "classify",
+        "prompt": "Classify each Hardy-Weinberg assumption violation by whether it directly changes allele frequencies or rearranges genotypes alone.",
+        "relationship": "conditional",
+        "teachNote": "Hardy-Weinberg equilibrium requires five conditions: no natural selection, no mutation, no gene flow, infinite population size (no drift), and random mating. Only the first four directly change allele frequencies.",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "hideLabels": [
+            "assumptions",
+            "inbreeding",
+            "hw2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Changes allele frequencies",
+            "Changes genotypes only"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Genetic drift in a small isolated population",
+              "expectedBin": "Changes allele frequencies"
+            },
+            {
+              "id": "i2",
+              "label": "Gene flow from migrating individuals",
+              "expectedBin": "Changes allele frequencies"
+            },
+            {
+              "id": "i3",
+              "label": "Nonrandom mating (inbreeding) with equal fitness",
+              "expectedBin": "Changes genotypes only"
+            },
+            {
+              "id": "i4",
+              "label": "Natural selection against recessive homozygotes",
+              "expectedBin": "Changes allele frequencies"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: selection, mutation, drift, and gene flow alter allele frequencies; pure nonrandom mating only redistributes alleles among genotypes.",
+          "incorrect": "Check whether the force removes or adds alleles from the gene pool versus only pairing existing alleles nonrandomly."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about pure inbreeding in a large population, then select the accurate correction.",
+        "relationship": "causal",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "highlightRegions": [
+            "genotypes"
+          ],
+          "hideLabels": [
+            "inbreeding",
+            "hw2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Mating among relatives lowers heterozygote frequency (Aa) and raises both homozygote frequencies (AA and aa)."
+            },
+            {
+              "id": "c2",
+              "text": "Therefore, inbreeding by itself directly changes allele frequencies p and q across generations."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Inbreeding alone shifts genotype proportions without changing p or q unless selection acts on exposed homozygotes."
+            },
+            {
+              "id": "f2",
+              "text": "Inbreeding removes recessive alleles each generation even when all genotypes survive and reproduce equally."
+            },
+            {
+              "id": "f3",
+              "text": "Inbreeding raises heterozygote frequency above 2pq while leaving AA and aa unchanged."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Causal: inbreeding converts heterozygotes into equal extra shares of AA and aa, preserving overall allele frequencies p and q.",
+          "incorrect": "Clause 1 is true: heterozygotes drop. Clause 2 overreaches because redistributing alleles into homozygotes does not alter p or q alone."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "perturbation",
+        "prompt": "A large plant population switches from random mating to strict self-fertilization with equal fitness for all genotypes. Predict each quantity.",
+        "relationship": "causal",
+        "diagramSpecId": "evo-hardy-weinberg",
+        "diagramState": {
+          "hideLabels": [
+            "inbreeding",
+            "hw2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Allele frequency p",
+              "expected": "unchanged"
+            },
+            {
+              "id": "v2",
+              "label": "Heterozygote frequency (Aa)",
+              "expected": "down"
+            },
+            {
+              "id": "v3",
+              "label": "Combined homozygote frequency (AA + aa)",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: strict selfing halves Aa each generation and adds equally to AA and aa, keeping p strictly unchanged.",
+          "incorrect": "Trace one Aa self-cross: offspring are 1/4 AA, 1/2 Aa, 1/4 aa, so Aa falls while total A and a copies stay equal."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "quantitative",
+        "prompt": "An elephant seal colony has 10 breeding males and 90 breeding females (census N = 100). What is effective population size Ne?",
+        "relationship": "mechanistic",
+        "teachNote": "Genetic drift strength depends on effective population size Ne, not total census size N. With unequal breeding sexes, Ne = 4 Nm Nf / (Nm + Nf), so the rarer sex limits Ne.",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "highlightRegions": [
+            "drift"
+          ],
+          "dimRegions": [
+            "selection",
+            "flow"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "18"
+            },
+            {
+              "id": "b",
+              "label": "36"
+            },
+            {
+              "id": "c",
+              "label": "50"
+            },
+            {
+              "id": "d",
+              "label": "100"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Mechanistic: Ne = (4 x 10 x 90) / (10 + 90) = 3600 / 100 = 36, far below census size 100.",
+          "incorrect": "Apply Ne = 4 Nm Nf / (Nm + Nf): (4 x 10 x 90) / 100 = 36, not census size or arithmetic mean."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s5b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5b",
+        "kind": "perturbation",
+        "prompt": "Total breeding adults stay at 100, but sex ratio shifts from 50:50 to 10 males and 90 females. Predict each change.",
+        "relationship": "causal",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "hideLabels": [
+            "drift"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Effective population size Ne",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Random allele fluctuation per generation",
+              "expected": "up"
+            },
+            {
+              "id": "v3",
+              "label": "Rate of heterozygosity loss by drift",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: skewing the breeding sex ratio drops Ne from 100 to 36, accelerating random drift and heterozygosity loss.",
+          "incorrect": "Because the 10 males contribute half of all offspring alleles, Ne drops sharply and genetic drift grows stronger."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "kind": "hotspot",
+        "prompt": "Which evolutionary mechanism reduces genetic divergence between neighboring populations and can introduce alleles that oppose local adaptation?",
+        "relationship": "functional",
+        "teachNote": "Only natural selection yields consistent local adaptation. Genetic drift alters allele frequencies randomly (strongest at small Ne), whereas gene flow transfers alleles between populations and homogenizes them.",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "hideLabels": [
+            "selection",
+            "drift",
+            "flow"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "selection",
+              "label": "Natural selection"
+            },
+            {
+              "id": "drift",
+              "label": "Genetic drift"
+            },
+            {
+              "id": "flow",
+              "label": "Gene flow"
+            }
+          ],
+          "correctRegionId": "flow"
+        },
+        "feedback": {
+          "correct": "Functional: gene flow transfers alleles across populations, reducing between-population differences and sometimes swamping locally adapted alleles.",
+          "incorrect": "Drift diverges isolated populations randomly and selection adapts them locally; gene flow homogenizes allele frequencies between populations."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "classify",
+        "prompt": "Match each natural selection scenario to directional, stabilizing, disruptive, or heterozygote advantage selection.",
+        "relationship": "classification",
+        "teachNote": "Selection modes differ by which phenotypes have highest fitness: directional shifts the mean, stabilizing narrows variance, disruptive favors both extremes, and heterozygote advantage favors Aa over both homozygotes.",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "hideLabels": [
+            "selection"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Directional",
+            "Stabilizing",
+            "Disruptive",
+            "Heterozygote advantage"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Intermediate human birth weights survive better than very low or very high birth weights",
+              "expectedBin": "Stabilizing"
+            },
+            {
+              "id": "i2",
+              "label": "Severe drought consistently shifts finch beak depth toward a larger population mean",
+              "expectedBin": "Directional"
+            },
+            {
+              "id": "i3",
+              "label": "Seedcrackers with very small or very large bills outperform intermediate-billed birds",
+              "expectedBin": "Disruptive"
+            },
+            {
+              "id": "i4",
+              "label": "In malaria regions, HbA/HbS carriers outsurvive both HbA/HbA and HbS/HbS homozygotes",
+              "expectedBin": "Heterozygote advantage"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: intermediate advantage is stabilizing, one-extreme shift is directional, two-extreme advantage is disruptive, and Aa superiority is heterozygote advantage.",
+          "incorrect": "Ask which phenotype has highest relative fitness: one extreme (directional), middle (stabilizing), both extremes (disruptive), or heterozygote (heterozygote advantage)."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "perturbation",
+        "prompt": "A storm strands 12 lizards on a remote island with zero subsequent migration from the mainland. Predict genetic trends over generations.",
+        "relationship": "causal",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "highlightRegions": [
+            "drift",
+            "flow"
+          ],
+          "dimRegions": [
+            "selection"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Allelic diversity inside the island colony",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Genetic divergence from the mainland population",
+              "expected": "up"
+            },
+            {
+              "id": "v3",
+              "label": "Chance a neutral allele reaches fixation or loss",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: founder sampling plus zero gene flow lowers within-island diversity while random drift increases divergence and allele fixation.",
+          "incorrect": "With small Ne and no homogenizing gene flow, neutral alleles are randomly lost or fixed, lowering diversity and raising divergence."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s9",
+        "kind": "claim_check",
+        "prompt": "In a small bottlenecked population, genetic drift can fix a mildly deleterious allele even when natural selection opposes it.",
+        "relationship": "causal",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "hideLabels": [
+            "drift",
+            "selection"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Causal: when population size is small, random sampling error can outweigh weak selection and fix harmful alleles.",
+          "incorrect": "Scope overreach: evolution is not always adaptive; in small populations, genetic drift can overpower weak purifying selection.",
+          "unsure": "Compare random sampling fluctuations at tiny Ne against weak selection pressure."
+        },
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10",
+          "unsure": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10",
+        "kind": "justification",
+        "prompt": "Which reasoning proves why heterozygote advantage maintains a harmful recessive allele across many generations?",
+        "relationship": "logical",
+        "diagramSpecId": "evo-selection-drift-flow",
+        "diagramState": {
+          "hideLabels": [
+            "selection"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Because Aa individuals have higher relative fitness than both AA and aa, natural selection retains both alleles at equilibrium.",
+              "kind": "proves"
+            },
+            {
+              "id": "j2",
+              "text": "Populations intentionally preserve genetic diversity so the species can adapt to future environmental changes.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j3",
+              "text": "Recessive alleles remain hidden inside diploid heterozygotes.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Heterozygote advantage converts recessive lethal alleles into dominant beneficial alleles during meiosis.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j1"
+        },
+        "feedback": {
+          "correct": "Logical: higher fitness of Aa over both AA and aa directly proves stable balancing selection of both alleles.",
+          "incorrect": "Hiding in heterozygotes alone only slows loss; proving maintenance requires higher relative fitness of Aa than both homozygotes."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-popgen-inbreeding-p",
+      "tp-popgen-het-advantage",
+      "tp-popgen-founder-drift"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-population-genetics-model",
+      "title": "What changes an allele frequency?",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Genetic drift",
+          "detail": "Random sampling changes frequencies, with larger fluctuations in small populations."
+        },
+        {
+          "label": "Selection",
+          "detail": "Consistent differences in survival or reproduction can favor heritable variants."
+        },
+        {
+          "label": "Gene flow",
+          "detail": "Migrants can contribute alleles to the receiving population."
+        }
+      ],
+      "takeaway": "A frequency change can have several causes. Look for the additional observation that distinguishes them."
+    },
+    "experiment": {
+      "goal": "Compare several causes of allele-frequency change. Use allele counts and conditional model assumptions to decide what the evidence warrants.",
+      "concepts": [
+        {
+          "title": "Count alleles before computing frequencies",
+          "explanation": "In diploids, heterozygotes carry one copy of each allele and each homozygote carries two copies of its allele. Divide by twice the number of individuals."
+        },
+        {
+          "title": "Hardy–Weinberg is conditional",
+          "explanation": "Under random pairing, allele frequencies predict genotype proportions in the next generation. Stability across generations requires additional assumptions about forces such as selection, drift, and migration."
+        },
+        {
+          "title": "Change alone has several causes",
+          "explanation": "Drift is sampling, gene flow introduces or removes copies, and selection requires variation in survival or reproduction that is associated with heritable traits. Evidence must distinguish mechanisms."
+        },
+        {
+          "title": "Sampling and fitness",
+          "explanation": "Pierce’s population-genetics treatment distinguishes changes in allele frequency from the mechanisms that generate them. A small founder sample can differ immediately through sampling. A fitness difference requires evidence about relative reproductive success."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "founders",
+          "label": "Sample a small group",
+          "setup": "A large source population has two neutral alleles. A small random group becomes the founders of a nearby population.",
+          "frames": [
+            {
+              "title": "Start with a large source pool",
+              "explanation": "The source has a particular proportion of each allele.",
+              "effect": "observe",
+              "labels": [
+                "Source population",
+                "Count allele copies",
+                "Starting frequency"
+              ]
+            },
+            {
+              "title": "Draw only a few founders",
+              "explanation": "Chance changes how many copies of each allele are included in the small group.",
+              "effect": "split",
+              "labels": [
+                "Large source pool",
+                "Random sample",
+                "Few founders"
+              ]
+            },
+            {
+              "title": "Count the new proportion",
+              "explanation": "The founder population can differ from the source immediately, before any consistent fitness difference is involved.",
+              "effect": "observe",
+              "labels": [
+                "Source frequency",
+                "Sampling comparison",
+                "Founder frequency"
+              ]
+            }
+          ],
+          "takeaway": "A frequency difference does not by itself identify why counts changed.",
+          "revisitSteps": [
+            "s5",
+            "s5b",
+            "s8"
+          ],
+          "prediction": {
+            "prompt": "Can the founding group have a different allele frequency even with equal allele fitness?",
+            "choices": [
+              {
+                "text": "No. A difference requires different survival or reproduction between alleles.",
+                "feedback": "Selection is one possible cause of frequency change. Random sampling can change neutral frequencies too."
+              },
+              {
+                "text": "Yes. Sampling a small number of copies can change the proportion.",
+                "feedback": "A random sample can differ from its source, especially when small."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "migration",
+          "label": "Add migrants carrying an allele",
+          "setup": "A group of migrants arrives carrying a previously rare allele. It contributes offspring to the recipient population.",
+          "frames": [
+            {
+              "title": "A rare allele starts at low frequency",
+              "explanation": "The receiving population has a small share of the allele.",
+              "effect": "observe",
+              "labels": [
+                "Receiving population",
+                "Rare allele",
+                "Low frequency"
+              ]
+            },
+            {
+              "title": "Migrants bring additional copies",
+              "explanation": "The arriving alleles enter the breeding population through reproduction.",
+              "effect": "move",
+              "labels": [
+                "Source population",
+                "Migrants reproduce",
+                "Receiving population"
+              ]
+            },
+            {
+              "title": "The allele's proportion can increase",
+              "explanation": "The new count can reflect gene flow even if its carriers have no survival or reproduction advantage compared with residents.",
+              "effect": "rise",
+              "labels": [
+                "Initial count",
+                "Gene flow",
+                "Allele more frequent"
+              ]
+            }
+          ],
+          "takeaway": "Trace the source of new copies before assigning the change to selection.",
+          "prediction": {
+            "prompt": "Which mechanism can raise that allele's frequency before a fitness advantage is measured?",
+            "choices": [
+              {
+                "text": "Gene flow",
+                "feedback": "Migrants can introduce additional copies through reproduction."
+              },
+              {
+                "text": "Natural selection as the only possible cause",
+                "feedback": "The scenario describes a source of new copies, without a measured fitness difference."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s6"
+          ]
+        },
+        {
+          "id": "selection",
+          "label": "Track survival across environments",
+          "setup": "Two large populations start with the same allele frequencies. In one environment a genotype consistently leaves more offspring. No migrants enter either population.",
+          "prediction": {
+            "prompt": "Why might the allele carried more often by the higher-fitness genotype rise predictably in this environment?",
+            "choices": [
+              {
+                "text": "All allele changes are caused by drift in both environments.",
+                "feedback": "Drift reflects chance variation in which alleles are passed on. The model supplies a reproducible difference tied to the genotype."
+              },
+              {
+                "text": "Those genotypes contribute more copies to the next generation.",
+                "feedback": "Consistent differences in reproductive contribution connect genotype and environment to selection. Chance can still add variation around the trend."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Begin with comparable populations",
+              "explanation": "Starting frequencies match, so a later difference can be compared from a common baseline.",
+              "effect": "observe",
+              "labels": [
+                "Population A",
+                "Same starting frequencies",
+                "Population B"
+              ]
+            },
+            {
+              "title": "Reproductive contributions diverge",
+              "explanation": "A genotype leaves more offspring in the changed environment. Its advantage is defined by that environment and outcome.",
+              "effect": "split",
+              "labels": [
+                "One environment",
+                "Reproductive success",
+                "Other environment"
+              ]
+            },
+            {
+              "title": "Compare representation in the next generation",
+              "explanation": "Copies from the higher-contribution genotypes become more common in their descendants on average. A single observed increase could also occur by chance.",
+              "effect": "rise",
+              "labels": [
+                "Starting allele share",
+                "Differential contribution",
+                "Later allele share"
+              ]
+            }
+          ],
+          "takeaway": "Evidence for selection links a trait or genotype to reproductive success in a particular environment. Direction alone cannot distinguish selection from drift or gene flow.",
+          "revisitSteps": [
+            "s3",
+            "s7",
+            "s9",
+            "s10"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Use allele counts before assigning a cause",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Count a diploid sample",
+            "In 10 AA, 20 Aa and 20 aa individuals, A frequency is (20 + 20)/100 = 0.40. Counting only AA misses heterozygotes."
+          ],
+          [
+            "Distinguish mechanisms",
+            "Drift reflects finite sampling. Migration contributes alleles across populations. Selection changes expected representation through differential reproductive success."
+          ],
+          [
+            "Use equilibrium carefully",
+            "Random mating predicts p², 2pq and q² from allele frequencies under Hardy–Weinberg assumptions. A departure alone cannot identify its cause."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-25-14.webp",
+        "alt": "Allele frequencies diverge across small populations, including fixation and loss.",
+        "caption": "Follow a single line across generations. The endpoints at zero and one indicate loss and fixation. Separate the size of the initial sample from any claim of a selective advantage.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 25.14 · PDF p. 2226",
+          "provided": true
+        },
+        "scenarioId": "founders"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 25.14 · PDF p. 2226"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-popgen-inbreeding-p",
+      "conceptIds": [
+        "ch23/population-genetics"
+      ],
+      "linkedLabId": "lab-population-genetics",
+      "linkedQuestionIds": [
+        "2021-Q43"
+      ],
+      "prompt": "A large diploid snail population has shell-color allele frequencies p(B) = 0.60 and q(b) = 0.40. Close-relative mating persists for five generations with no selection, mutation, migration, or drift. What happens to q(b) and heterozygote frequency f(Bb)?",
+      "relationship": "causal",
+      "diagramSpecId": "evo-hardy-weinberg",
+      "choices": [
+        {
+          "id": "a",
+          "text": "q(b) stays 0.40, while f(Bb) falls below 0.48 as BB and bb homozygotes increase.",
+          "correct": true,
+          "explanation": "Inbreeding alone shifts diploid genotypes from heterozygotes into homozygotes without altering allele frequencies p or q."
+        },
+        {
+          "id": "b",
+          "text": "Both q(b) and f(Bb) decrease because inbreeding directly removes recessive alleles from the gene pool.",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Without selection against bb homozygotes, inbreeding redistributes b alleles into bb genotypes without reducing q(b)."
+        },
+        {
+          "id": "c",
+          "text": "q(b) rises above 0.40 because homozygous recessive bb snails become more common each generation.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Both BB and bb increase equally as Bb declines, keeping the overall ratio of B to b alleles constant."
+        },
+        {
+          "id": "d",
+          "text": "Both q(b) and f(Bb) remain at 0.40 and 0.48 because no selection or drift occurred.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Allele frequency q(b) stays 0.40, but violating random mating breaks Hardy-Weinberg genotype proportions and lowers f(Bb)."
+        }
+      ],
+      "takeaway": "Inbreeding lowers heterozygotes below 2pq and raises both homozygotes, without changing allele frequencies p or q by itself."
+    },
+    {
+      "id": "tp-popgen-het-advantage",
+      "conceptIds": [
+        "ch23/population-genetics"
+      ],
+      "linkedLabId": "lab-population-genetics",
+      "linkedQuestionIds": [
+        "2015-Q38"
+      ],
+      "prompt": "In a large randomly mating sheep population, horn-locus genotypes have relative fitnesses w(H1H1) = 0.70, w(H1H2) = 1.00, and w(H2H2) = 0.55. What is the long-term evolutionary outcome for alleles H1 and H2?",
+      "relationship": "conditional",
+      "diagramSpecId": "evo-selection-drift-flow",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Both H1 and H2 persist at a stable intermediate equilibrium because H1H2 heterozygotes have the highest relative fitness.",
+          "correct": true,
+          "explanation": "Heterozygote advantage is balancing selection: whenever either allele becomes rare, it appears mainly in high-fitness H1H2 heterozygotes."
+        },
+        {
+          "id": "b",
+          "text": "H1 reaches fixation because H1H1 homozygotes have higher fitness than H2H2 homozygotes.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "H1 reaches a higher equilibrium frequency than H2, but it cannot fix because H1H2 outcompetes H1H1."
+        },
+        {
+          "id": "c",
+          "text": "Only H1H2 sheep remain at equilibrium because Mendelian segregation stops producing homozygotes.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Random mating among H1H2 carriers still segregates H1H1 and H2H2 offspring every generation."
+        },
+        {
+          "id": "d",
+          "text": "H2 is eliminated completely because H2H2 has the lowest relative fitness of the three genotypes.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Because H1H2 outsurvives H1H1, selection protects rare H2 alleles from elimination."
+        }
+      ],
+      "takeaway": "When heterozygotes outcompete both homozygotes, balancing selection maintains both alleles at equilibrium even though homozygotes still segregate each generation."
+    },
+    {
+      "id": "tp-popgen-founder-drift",
+      "conceptIds": [
+        "ch23/population-genetics"
+      ],
+      "linkedLabId": "lab-population-genetics",
+      "linkedQuestionIds": [
+        "2015-Q38",
+        "2021-Q43"
+      ],
+      "prompt": "Eight birds from a large mainland population (neutral crest allele frequency q = 0.05) colonize a remote island, with 2 breeding males and 6 breeding females. Which outcome best reflects effective population size and founder drift? Use the sex-ratio model with random mating and equal expected contributions within each sex.",
+      "relationship": "causal",
+      "diagramSpecId": "evo-selection-drift-flow",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The model gives an effective size of 6. Random founding samples can overrepresent or entirely miss the allele.",
+          "correct": true,
+          "explanation": "The sex-ratio estimate is 4 × 2 × 6 / (2 + 6) = 6. Sampling at founding can shift the initial frequency, and later drift is strong in a small population."
+        },
+        {
+          "id": "b",
+          "text": "Ne equals 8, and natural selection quickly restores q to the mainland frequency of 0.05.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Skewed sex ratio lowers Ne below census size 8, and a neutral allele experiences no directional selection toward 0.05."
+        },
+        {
+          "id": "c",
+          "text": "Because the crest allele is selectively neutral, its frequency must remain locked at 0.05 on the island.",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Neutral alleles still evolve rapidly via genetic drift whenever effective population size is small."
+        },
+        {
+          "id": "d",
+          "text": "Mutation immediately restores all alleles lost during colonization within a single generation.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Per-locus mutation rates are far too slow to offset rapid allele loss during a small founder event."
+        }
+      ],
+      "takeaway": "Skewed founder sex ratios shrink effective population size Ne, magnifying random genetic drift in allele frequencies independent of selection."
+    }
+  ]
+}

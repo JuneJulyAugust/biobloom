@@ -1,0 +1,1313 @@
+{
+  "lab": {
+    "id": "lab-complement-antibodies",
+    "number": 2,
+    "version": 4,
+    "title": "Antibody recognition and complement",
+    "week": 1,
+    "conceptIds": [
+      "ch43/adaptive-immunity",
+      "ch43/innate-immunity"
+    ],
+    "linkedQuestionIds": [
+      "2020-Q29",
+      "2021-Q29",
+      "2023-Q25",
+      "2014-Q27",
+      "2006-Q23"
+    ],
+    "targetTraps": [
+      "wrong_attribution",
+      "wrong_category",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "introduction": "An antibody binds a microbial surface. Separate the end that recognizes it, the signals that recruit other defenses, and the effects of distinct complement proteins.",
+    "practice": [
+      {
+        "prompt": "A phagocyte can bind antibodies on a bacterium, but the antibody cannot activate complement. Can antibody-mediated tagging still aid uptake?",
+        "hint": "Ask whether the cell has another way to recognize the tag.",
+        "choices": [
+          {
+            "text": "Yes, through antibody-binding receptors.",
+            "feedback": "A phagocyte can bind the outward-facing Fc region on a bound antibody."
+          },
+          {
+            "text": "No, all tagging depends on complement.",
+            "feedback": "Complement is one way to tag microbes. Bound antibody can tag them as well.",
+            "followUp": {
+              "prompt": "What can a phagocyte’s Fc receptor bind even without complement activation?",
+              "choices": [
+                {
+                  "text": "The outward-facing stem of an antibody",
+                  "feedback": "An antibody coating can be read directly by an Fc receptor."
+                },
+                {
+                  "text": "Only a C3b fragment"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An antibody Fab fragment binds a target but has no Fc region. Which feature did it retain?",
+        "hint": "Find the part of an antibody that contacts antigen.",
+        "choices": [
+          {
+            "text": "Fc receptor binding by phagocytes.",
+            "feedback": "The Fc region is absent from this fragment.",
+            "followUp": {
+              "prompt": "Which end of an antibody carries the variable region?",
+              "choices": [
+                {
+                  "text": "The Fc stem"
+                },
+                {
+                  "text": "The Fab tip",
+                  "feedback": "Antigen binding is retained by Fab. Fc-receptor recruitment depends on the stem."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Specific antigen binding.",
+            "feedback": "Fab retains the binding site. Fc-dependent effector recruitment requires a different region."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Complement is active, but a target resists pore insertion. What surface change could still make uptake easier?",
+        "hint": "Look for a tag rather than a hole.",
+        "choices": [
+          {
+            "text": "Deposition of C3b.",
+            "feedback": "C3b can promote phagocytosis without pore insertion."
+          },
+          {
+            "text": "Formation of a pore that breaks the target membrane.",
+            "feedback": "A pore cannot explain uptake here because insertion failed.",
+            "followUp": {
+              "prompt": "Which action does surface C3b support without membrane damage?",
+              "choices": [
+                {
+                  "text": "Recognition by phagocytes",
+                  "feedback": "A tag can support uptake independently of pore formation."
+                },
+                {
+                  "text": "Membrane lysis as its sole function"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "What directly helps a phagocyte recognize a surface coated with C3b?",
+        "hint": "Separate a coating from a pore.",
+        "choices": [
+          {
+            "text": "Binding to the deposited tag",
+            "feedback": "The deposited tag can support recognition by a phagocyte."
+          },
+          {
+            "text": "C3b forming a pore through the cell surface",
+            "followUp": {
+              "prompt": "Which complement effect requires a membrane attack complex?",
+              "choices": [
+                {
+                  "text": "Tagging by C3b"
+                },
+                {
+                  "text": "Pore formation",
+                  "feedback": "A terminal complex assembles to form the pore."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two antibodies can bind the same antigen but differ in their constant regions. Which function can change?",
+        "hint": "Locate binding and recruitment on different regions.",
+        "choices": [
+          {
+            "text": "The chemical identity of the antigen they already bind",
+            "followUp": {
+              "prompt": "Which antibody region contains the main variable binding sites?",
+              "choices": [
+                {
+                  "text": "The tips of the arms",
+                  "feedback": "The variable tip regions recognize the antigen."
+                },
+                {
+                  "text": "The constant stem"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Which downstream effector mechanisms they recruit",
+            "feedback": "Constant regions can change recruitment and other effector functions."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A cell surface has normal C3b deposition and C5b–8 assembly. C9 cannot polymerize. Which outcome is most directly reduced?",
+        "hint": "Place the defect before or after surface tagging.",
+        "choices": [
+          {
+            "text": "Recognition of C3b by phagocytes",
+            "feedback": "The perturbation occurs after C3b was deposited. Its receptors can still bind the tag.",
+            "followUp": {
+              "prompt": "Which observation specifically tests pore function in this example?",
+              "choices": [
+                {
+                  "text": "Binding of a phagocyte receptor to surface C3b",
+                  "feedback": "Receptor binding measures recognition of the tag."
+                },
+                {
+                  "text": "Leakage of a normally retained small solute",
+                  "feedback": "Loss of the membrane barrier measures pore function."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Formation of a full-sized membrane attack pore",
+            "feedback": "C9 polymerizes on C5b–8 to complete the transmembrane pore. Earlier C3b deposition can still support uptake."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A plasma cell makes dimeric IgA with a J chain beneath an airway epithelium. How can this antibody reach the mucus with its antigen specificity intact?",
+        "hint": "Follow the dimer from the tissue side to the luminal surface.",
+        "choices": [
+          {
+            "text": "An epithelial polymeric immunoglobulin receptor binds the dimer and carries it across the cell.",
+            "feedback": "The receptor recognizes polymeric IgA. Its released extracellular portion stays with secretory IgA and helps protect it in mucus."
+          },
+          {
+            "text": "A cytotoxic T cell recognizes IgA on MHC class I and releases it into mucus.",
+            "feedback": "Class I displays short peptides to CD8 T cells. The intact IgA dimer takes a transport route across the epithelium.",
+            "followUp": {
+              "prompt": "Which antibody feature helps the epithelial transport receptor recognize dimeric IgA?",
+              "choices": [
+                {
+                  "text": "An antigen bound to each variable tip",
+                  "feedback": "Transport can occur without antigen occupying the binding sites."
+                },
+                {
+                  "text": "The J chain in polymeric IgA",
+                  "feedback": "The J chain helps assemble polymeric IgA and contributes to receptor binding."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A dendritic cell displays a peptide from material it engulfed on class II MHC. Which cell is suited to read the complex?",
+        "hint": "Match the presentation class and coreceptor independently of antibody classes.",
+        "choices": [
+          {
+            "text": "A CD8 T cell responding to class I MHC",
+            "followUp": {
+              "prompt": "Which coreceptor pairs with class I MHC in the usual pathway?",
+              "choices": [
+                {
+                  "text": "CD8",
+                  "feedback": "CD8 assists recognition of class I MHC by the T cell."
+                },
+                {
+                  "text": "CD4"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "A CD4 helper T cell",
+            "feedback": "CD4 T cells recognize peptide displayed on class II MHC."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Match each complement component to its exact direct immunological function.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Opsonization",
+            "Inflammation and chemotaxis",
+            "Lytic pore formation"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "C3b bound covalently to bacterial surface",
+              "expectedBin": "Opsonization"
+            },
+            {
+              "id": "i2",
+              "label": "C3a and C5a soluble fragments",
+              "expectedBin": "Inflammation and chemotaxis"
+            },
+            {
+              "id": "i3",
+              "label": "Membrane Attack Complex (MAC, C5b-C9)",
+              "expectedBin": "Lytic pore formation"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "C3b tags the surface. C3a and C5a promote inflammation, with C5a guiding neutrophils. The membrane attack complex forms pores.",
+          "incorrect": "Follow each actor to its direct job. Which one stays on the surface, which signals through fluid, and which builds a channel?"
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "claim_check",
+        "prompt": "C3b directly punches transmembrane lytic pores through bacterial membranes without assembling the MAC.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: C3b coats microbes as an opsonin; late components C5b-C9 assemble the lytic MAC pore.",
+          "incorrect": "Functional: C3b tags microbes for phagocyte receptors; MAC (C5b-C9) is the pore-forming lytic complex.",
+          "unsure": "C3b is an opsonin tag; C5b through C9 form the transmembrane pore (MAC)."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2",
+          "unsure": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "clause_debug",
+        "prompt": "Antibody-triggered complement forms the Membrane Attack Complex (MAC). Tap the false clause and fix it.",
+        "relationship": "spatial",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "IgM or IgG bound to a pathogen activates the classical complement cascade."
+            },
+            {
+              "id": "c2",
+              "text": "The resulting MAC inserts into macrophage membranes to trigger antibody neutralization."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "The resulting MAC inserts into Gram-negative bacterial outer membranes to lyse them."
+            },
+            {
+              "id": "f2",
+              "text": "The resulting MAC inserts into Gram-positive peptidoglycan walls directly via macrophages."
+            },
+            {
+              "id": "f3",
+              "text": "The resulting MAC blocks B-cell receptor expression on naive lymphocytes."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Spatial: complement activation builds MAC pores in susceptible Gram-negative bacterial membranes, not macrophages.",
+          "incorrect": "Spatial: clause 1 is true, but MAC forms directly in Gram-negative bacterial membranes upon complement activation."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "chain",
+        "prompt": "Order the classical complement sequence leading to Gram-negative bacterial lysis.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "items": [
+            "MAC pores assemble in Gram-negative membrane",
+            "IgM or IgG binds bacterial surface antigen",
+            "C1 complex activates complement cascade",
+            "Water influx lyses the bacterium"
+          ],
+          "expectedOrder": [
+            "IgM or IgG binds bacterial surface antigen",
+            "C1 complex activates complement cascade",
+            "MAC pores assemble in Gram-negative membrane",
+            "Water influx lyses the bacterium"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: antibody binding recruits C1, activating complement to assemble MAC pores and lyse Gram-negative bacteria.",
+          "incorrect": "Mechanistic: start with antibody on bacteria, C1 activation, MAC pore assembly, then osmotic lysis."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "claim_check",
+        "prompt": "Host cells express membrane-bound regulatory proteins that decay complement complexes to prevent self-lysis.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Host regulators help dismantle complement convertases and curb pore assembly, protecting host membranes from unintended damage.",
+          "incorrect": "Functional: self-protection depends on host membrane regulators that dismantle stray complement convertases.",
+          "unsure": "Without host membrane regulators, spontaneous C3 activation would damage normal host cells."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "classify",
+        "prompt": "Assign each hallmark antibody function to the exact immunoglobulin class.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "IgM",
+            "IgG",
+            "IgA",
+            "IgE"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "First class secreted in primary response; pentamer activating classical complement strongly",
+              "expectedBin": "IgM"
+            },
+            {
+              "id": "i2",
+              "label": "Monomer that crosses the placenta and activates classical complement",
+              "expectedBin": "IgG"
+            },
+            {
+              "id": "i3",
+              "label": "Secretory dimer protecting mucosal surfaces (mucus, breast milk, tears)",
+              "expectedBin": "IgA"
+            },
+            {
+              "id": "i4",
+              "label": "Binds mast cells and basophils in allergies and helminth defense",
+              "expectedBin": "IgE"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: IgM (pentamer/first/complement), IgG (placenta/opsonin/complement), IgA (mucosal dimer), IgE (mast cells).",
+          "incorrect": "Functional: match each hallmark—IgG crosses placenta, IgA guards mucosa, IgM leads primary complement, IgE triggers mast cells."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "Secretory IgA in mucus is a monomer that crosses the placenta and binds mast cells.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: secretory IgA is a J-chain-linked dimer for mucosal defense; IgG crosses placenta; IgE binds mast cells.",
+          "incorrect": "Functional: keep classes separate—secretory IgA is a mucosal dimer (4 sites), not monomeric IgG or IgE.",
+          "unsure": "Separate mucosal defense (dimeric IgA), placental transfer (monomeric IgG), and allergy (monomeric IgE)."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "classify",
+        "prompt": "Which antibody forms ordinarily contain the joining (J) chain?",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Uses J chain to form multimer",
+            "Monomer (no J chain required)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Secreted IgM pentamer",
+              "expectedBin": "Uses J chain to form multimer"
+            },
+            {
+              "id": "i2",
+              "label": "Secreted mucosal IgA dimer",
+              "expectedBin": "Uses J chain to form multimer"
+            },
+            {
+              "id": "i3",
+              "label": "Secreted serum IgG",
+              "expectedBin": "Monomer (no J chain required)"
+            },
+            {
+              "id": "i4",
+              "label": "Membrane-bound B-cell receptor (IgM or IgD)",
+              "expectedBin": "Monomer (no J chain required)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: J chain links secreted IgM pentamers and IgA dimers, not monomeric IgG or membrane BCRs.",
+          "incorrect": "Compare assembly forms. The usual IgM pentamer and secretory IgA dimer contain J chain. IgM hexamers can form without it."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s5b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5b",
+        "kind": "quantitative",
+        "prompt": "How many antigen-binding sites do secreted IgA dimer and secreted IgM pentamer each possess?",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "IgA dimer = 4 sites; IgM pentamer = 10 sites"
+            },
+            {
+              "id": "b",
+              "label": "IgA dimer = 2 sites; IgM pentamer = 5 sites"
+            },
+            {
+              "id": "c",
+              "label": "IgA dimer = 2 sites; IgM pentamer = 2 sites"
+            },
+            {
+              "id": "d",
+              "label": "IgA dimer = 8 sites; IgM pentamer = 20 sites"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Classification: each monomer has 2 Fab sites, so dimeric IgA has 4 and pentameric IgM has 10.",
+          "incorrect": "Classification: multiply 2 binding sites per monomer by subunit count—dimer gives 4, pentamer gives 10."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "kind": "perturbation",
+        "prompt": "In a simplified antibody model, remove J chain and keep immunoglobulin synthesis and receptor expression fixed. Predict the direct changes.",
+        "relationship": "conditional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Secretory IgA efficiently transported across mucosal epithelium",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Ability of membrane IgM to serve as a B-cell receptor",
+              "expected": "unchanged"
+            },
+            {
+              "id": "v3",
+              "label": "Ability of IgG to assemble as a monomer",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Epithelial transport of polymeric IgA uses J chain. Formation of monomeric IgG and membrane IgM has no direct J-chain requirement.",
+          "incorrect": "Trace J chain to the mucosal transport step. Monomeric IgG and membrane IgM keep their original functions in this model."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "claim_check",
+        "prompt": "A conventional IgG molecule from polyclonal serum has two binding sites, each with a different epitope specificity.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Classification: both Fab arms of one antibody molecule are identical and bind one single epitope type.",
+          "incorrect": "Classification: polyclonal describes a mixture of distinct clones; each single antibody molecule has one epitope specificity.",
+          "unsure": "Inspect one Y-shaped antibody: its two heavy-light variable regions are identical copies."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s7b",
+          "unsure": "s7b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7b",
+        "kind": "clause_debug",
+        "prompt": "Debug this statement contrasting polyclonal serum with a single antibody molecule.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Polyclonal serum contains antibodies from many B-cell clones recognizing multiple epitopes on an antigen."
+            },
+            {
+              "id": "c2",
+              "text": "Therefore, each single antibody molecule in that serum binds two different epitopes at once."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Each individual antibody molecule has identical Fab sites that bind two copies of the same epitope."
+            },
+            {
+              "id": "f2",
+              "text": "Each individual antibody molecule can bind only one antigen molecule total."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Classification: one antibody molecule has two identical binding sites, cross-linking two copies of the same epitope.",
+          "incorrect": "Classification: do not transfer a mixture's diversity to one molecule; one molecule binds one epitope type twice."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "kind": "justification",
+        "prompt": "Which reasoning explains how one conventional IgG molecule can bind two copies of the same epitope?",
+        "relationship": "logical",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Polyclonal responses provide broader defense against pathogen mutations than a single B-cell clone.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "Each Fab arm on a polyclonal IgG molecule rearranges a different variable region.",
+              "kind": "false"
+            },
+            {
+              "id": "j3",
+              "text": "One IgG molecule has two identical Fab antigen-binding sites, enabling it to cross-link two copies of its target epitope.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "IgG is the most abundant secreted antibody class in human blood serum.",
+              "kind": "true_insufficient"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Logical: two identical Fab sites directly explain cross-linking two molecules carrying the same epitope.",
+          "incorrect": "Logical: prove bivalent binding from one molecule's two identical Fab sites, not serum-level diversity."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-comp-jchain",
+      "tp-comp-polyclonal",
+      "tp-comp-mac-gramneg"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-complement-antibodies-model",
+      "title": "Recognition, tagging, and damage",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Antigen recognition",
+          "detail": "An antibody’s variable region binds a matching antigen region."
+        },
+        {
+          "label": "Tagging",
+          "detail": "Complement fragment C3b can mark a surface for uptake by phagocytes."
+        },
+        {
+          "label": "Pore formation",
+          "detail": "A terminal complement complex can make pores in susceptible membranes."
+        }
+      ],
+      "takeaway": "Identify the specific component that does the stated job before accepting a claim about the whole system."
+    },
+    "experiment": {
+      "goal": "Trace how complement tags, recruits, and makes pores. Then use antibody structure to separate target recognition from effector recruitment.",
+      "concepts": [
+        {
+          "title": "C3b attaches",
+          "explanation": "C3 cleavage produces C3a and C3b. Surface-bound C3b can be read by complement receptors on phagocytes. Coating that promotes uptake is called opsonization."
+        },
+        {
+          "title": "C3a and C5a signal",
+          "explanation": "These soluble fragments promote inflammation. C5a is a particularly important chemoattractant for neutrophils. Their direct job differs from marking a target."
+        },
+        {
+          "title": "C5b starts the pore",
+          "explanation": "C5b initiates assembly with C6, C7, C8 and copies of C9. The membrane attack complex can lyse susceptible targets."
+        },
+        {
+          "title": "Recognition and presentation",
+          "explanation": "Antibody variable regions bind epitopes. Constant regions influence effector recruitment. Peptide on class I MHC is typically read by CD8 T cells, while peptide on class II MHC is read by CD4 T cells."
+        },
+        {
+          "title": "Tagging versus pore formation",
+          "explanation": "C3b attached to a surface can be recognized by a phagocyte. C5b starts a different branch that recruits C6 through C9. Only the latter assembly makes a membrane pore. Predict which endpoint could survive loss of C9."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "tag",
+          "label": "Tag the surface",
+          "setup": "A complement reaction produces C3b near a susceptible surface. Follow the fragment and the phagocyte that can read it.",
+          "frames": [
+            {
+              "title": "C3 yields two fragments",
+              "explanation": "Soluble C3a and surface-binding C3b have different fates after cleavage.",
+              "effect": "split",
+              "labels": [
+                "Soluble C3a",
+                "C3 cleavage",
+                "Surface-binding C3b"
+              ]
+            },
+            {
+              "title": "C3b marks the surface",
+              "explanation": "A freshly produced C3b molecule can attach near where it was generated.",
+              "effect": "bind",
+              "labels": [
+                "C3b",
+                "Tag attaches",
+                "Microbial surface"
+              ]
+            },
+            {
+              "title": "A phagocyte reads the tag",
+              "explanation": "A phagocyte's complement receptor recognizes the coating and can help drive engulfment.",
+              "effect": "move",
+              "labels": [
+                "Phagocyte",
+                "Reads C3b tag",
+                "Engulfment"
+              ]
+            }
+          ],
+          "takeaway": "Name the direct actor at each step. C3b supplies a surface tag, while a phagocyte supplies the machinery for engulfment.",
+          "revisitSteps": [
+            "s1",
+            "s1b"
+          ],
+          "prediction": {
+            "prompt": "What direct effect should follow when C3b attaches?",
+            "choices": [
+              {
+                "text": "The surface is easier for a phagocyte to recognize.",
+                "feedback": "The tag is read by complement receptors. It helps with uptake."
+              },
+              {
+                "text": "A pore opens as soon as C3b touches the membrane.",
+                "feedback": "Pore assembly starts with C5b and uses additional complement components."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "signal",
+          "label": "Send a soluble signal",
+          "setup": "A complement reaction releases C5a. The model follows the fragment that leaves the surface.",
+          "frames": [
+            {
+              "title": "C5 yields C5a and C5b",
+              "explanation": "The fragments come from one protein and have different effects.",
+              "effect": "split",
+              "labels": [
+                "Soluble C5a",
+                "C5 cleavage",
+                "Pore initiator C5b"
+              ]
+            },
+            {
+              "title": "C5a spreads in fluid",
+              "explanation": "The soluble signal can form a local gradient and activate responsive cells.",
+              "effect": "signal",
+              "labels": [
+                "Activation site",
+                "C5a gradient",
+                "Neutrophil"
+              ]
+            },
+            {
+              "title": "Neutrophils follow a cue",
+              "explanation": "C5a receptor signaling can help direct neutrophil migration toward the site.",
+              "effect": "move",
+              "labels": [
+                "Neutrophil",
+                "Chemotaxis",
+                "Higher C5a"
+              ]
+            }
+          ],
+          "takeaway": "A soluble cue guides cells through fluid. A surface coating must stay near the target it marks.",
+          "revisitSteps": [
+            "s1"
+          ],
+          "prediction": {
+            "prompt": "Which effect fits soluble C5a?",
+            "choices": [
+              {
+                "text": "It becomes the structural core of the membrane pore.",
+                "feedback": "C5b starts assembly of the membrane attack complex."
+              },
+              {
+                "text": "It helps attract responsive immune cells.",
+                "feedback": "C5a diffuses and can guide neutrophils toward higher signal."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "pore",
+          "label": "Build the membrane attack complex",
+          "setup": "Complement reaches its terminal steps at a susceptible target membrane. Follow C5b instead of C5a.",
+          "frames": [
+            {
+              "title": "Anchor the terminal complex",
+              "explanation": "Cleavage releases C5a. C5b binds C6, then C7 helps the assembly associate with the target membrane. C8 inserts and prepares the site for C9.",
+              "effect": "bind",
+              "labels": [
+                "C5b–C6 scaffold",
+                "C7 anchors",
+                "C8 inserts"
+              ]
+            },
+            {
+              "title": "C9 completes the channel",
+              "explanation": "Multiple C9 molecules join the membrane-bound C5b–8 complex. Their membrane-spanning segments extend a protein-lined channel through the lipid bilayer.",
+              "effect": "pore",
+              "labels": [
+                "C5b–C8 assembly",
+                "C9 joins",
+                "Open pore"
+              ]
+            },
+            {
+              "title": "Barrier integrity falls",
+              "explanation": "The aqueous pore lets ions and small solutes cross a previously selective barrier. Disrupted gradients and membrane damage can kill a susceptible cell.",
+              "effect": "fall",
+              "labels": [
+                "Intact barrier",
+                "Solutes cross",
+                "Barrier disrupted"
+              ]
+            }
+          ],
+          "takeaway": "C3b tags, C5a recruits and C5b–9 perforates. A pore changes membrane permeability without engulfing the target.",
+          "revisitSteps": [
+            "s1b",
+            "s2",
+            "s2b",
+            "s3"
+          ],
+          "prediction": {
+            "prompt": "What happens when terminal complement assembly succeeds?",
+            "choices": [
+              {
+                "text": "A pore can disrupt the target's membrane.",
+                "feedback": "A C5b-initiated assembly builds a membrane channel."
+              },
+              {
+                "text": "The terminal complex presents a peptide to a CD8 T cell.",
+                "feedback": "Peptide presentation is the job of MHC molecules, a different mechanism."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "class-switch",
+          "label": "Keep the target, change the job",
+          "setup": "One B-cell clone recognizes an epitope on a protein. Follow its antibody before and after changing from IgM to an IgG class, holding the variable regions fixed.",
+          "prediction": {
+            "prompt": "What feature can change in this comparison?",
+            "choices": [
+              {
+                "text": "Which effector partners the antibody recruits",
+                "feedback": "The heavy-chain constant region changes. That can alter which Fc receptors or complement proteins engage the antibody."
+              },
+              {
+                "text": "Which epitope fits the unchanged binding site",
+                "feedback": "The variable regions form the binding surface. Class switching alone leaves that surface unchanged."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Variable regions recognize the target",
+              "explanation": "Heavy- and light-chain variable regions form each binding site. Copies of the same site recognize the same epitope.",
+              "effect": "bind",
+              "labels": [
+                "Antibody binding site",
+                "Recognizes",
+                "Epitope"
+              ]
+            },
+            {
+              "title": "The same specificity can use a different class",
+              "explanation": "A changed heavy-chain constant region changes the tail of the antibody. In this comparison the target-binding regions remain fixed.",
+              "effect": "split",
+              "labels": [
+                "IgM constant region",
+                "Same binding site",
+                "IgG constant region"
+              ]
+            },
+            {
+              "title": "Effector partners can differ",
+              "explanation": "Antigen-bound antibodies can enlist different partners. The class and subclass influence which Fc receptors bind and whether the classical complement pathway is efficiently activated.",
+              "effect": "signal",
+              "labels": [
+                "Antigen-bound antibody",
+                "Constant region",
+                "Effector partner"
+              ]
+            }
+          ],
+          "takeaway": "Follow specificity on the binding end and effector recruitment at the constant end. A polyclonal mixture can contain many different binding sites across molecules.",
+          "revisitSteps": [
+            "s4",
+            "s7",
+            "s7b",
+            "s8"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Read a cleavage product by its destination",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "C3b on a surface",
+            "Phagocyte complement receptors recognize a C3b-coated particle. Engulfment tests opsonization even when terminal pore formation is impaired."
+          ],
+          [
+            "C5a in solution",
+            "A soluble gradient can recruit neutrophils. A surface tag and a diffusible recruitment signal have different locations and effects."
+          ],
+          [
+            "C5b on a membrane",
+            "C5b binds C6. C7 enables membrane association, C8 begins insertion, and repeated C9 adds membrane-spanning segments to the pore."
+          ],
+          [
+            "A host-cell boundary",
+            "CD59 helps protect host membranes by limiting terminal assembly. A pore compromises the permeability barrier of a susceptible target."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-18-6.webp",
+        "alt": "A phagocyte receptor binds C3b on a bacterial surface.",
+        "caption": "C3b stays attached to the target. The phagocyte reads that surface mark through a receptor, which promotes uptake.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.6 · PDF p. 691",
+          "provided": true
+        },
+        "scenarioId": "tag"
+      },
+      {
+        "src": "/review/textbooks/vander-18-7.webp",
+        "alt": "Complement activation branches into membrane damage, opsonization, chemotaxis and changes in vascular permeability.",
+        "caption": "Follow chemotaxis to the responding leukocyte. The soluble fragment C5a helps guide its movement. Separate that effect from C3b coating a surface and terminal components making a pore.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.7 · PDF p. 692",
+          "provided": true
+        },
+        "scenarioId": "signal"
+      },
+      {
+        "src": "/review/textbooks/alberts-24-8.webp",
+        "alt": "Terminal complement components assemble at a target membrane and multiple C9 subunits form a pore.",
+        "caption": "Follow the anchored assembly to the completed pore. C5b initiates the terminal complex and C9 contributes the wall of the membrane-spanning channel.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–8 · PDF p. 1338",
+          "provided": true
+        },
+        "scenarioId": "pore"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–8 · PDF p. 1338"
+      },
+      {
+        "label": "Menny et al. · Cryo-EM structure of the membrane attack complex",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6294249/"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.6 · PDF p. 691"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.7 · PDF p. 692"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-comp-jchain",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2014-Q27",
+        "2023-Q25"
+      ],
+      "prompt": "Two antibody pools contain the same amount of polymeric IgA. One pool lacks J chain. Which difference is expected at a mucosal epithelium?",
+      "relationship": "conditional",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Complete absence of all secreted antibodies and B-cell receptors",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Monomeric antibodies (IgG, IgE, IgD) and membrane-bound B-cell receptors assemble without J chain."
+        },
+        {
+          "id": "b",
+          "text": "The polymeric immunoglobulin receptor transports less IgA from the pool without J chain.",
+          "correct": true,
+          "explanation": "The receptor normally recognizes J-chain-containing polymeric IgA and moves it across the epithelium. Equal antibody abundance does not guarantee equal transport."
+        },
+        {
+          "id": "c",
+          "text": "Selective loss of placental IgG transport with normal pentameric IgM secretion",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Placental IgG transport uses a receptor for the IgG constant region. This comparison instead changes access of polymeric IgA to the mucosal transporter."
+        },
+        {
+          "id": "d",
+          "text": "Normal secretory IgA dimer transport into mucus because J chain acts only in complement lysis",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "J chain links IgA dimers and enables polymeric Ig receptor transcytosis into mucosal secretions; it is not a complement pore subunit."
+        }
+      ],
+      "takeaway": "Secretory immunity depends on both making an antibody and delivering it. J chain supports epithelial transport of polymeric IgA."
+    },
+    {
+      "id": "tp-comp-polyclonal",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2006-Q23"
+      ],
+      "prompt": "Rabbit polyclonal antiserum raised against viral spike protein recognizes six distinct epitopes on the spike. What can ONE individual IgG molecule isolated from this antiserum bind simultaneously?",
+      "relationship": "classification",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Two different epitopes among the six on a single spike molecule",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Polyclonal describes the mixture of many B-cell clones; any single IgG molecule has two identical Fab sites specific for just one epitope."
+        },
+        {
+          "id": "b",
+          "text": "Two identical copies of the same epitope, such as on two separate spike molecules",
+          "correct": true,
+          "explanation": "Classification: a single IgG monomer has two identical antigen-binding arms, allowing it to cross-link two copies of its single matching epitope."
+        },
+        {
+          "id": "c",
+          "text": "Only one single epitope on one spike molecule total",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "A typical IgG molecule is bivalent (two Fab arms), so it can bind two copies of the same epitope simultaneously."
+        },
+        {
+          "id": "d",
+          "text": "All six epitopes at once via its constant Fc tail",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "The Fc tail interacts with phagocyte receptors or complement C1q, whereas epitope binding occurs exclusively at the two identical Fab tips."
+        }
+      ],
+      "takeaway": "Polyclonal serum mixes many clones, yet each single antibody molecule binds only copies of one epitope."
+    },
+    {
+      "id": "tp-comp-mac-gramneg",
+      "conceptIds": [
+        "ch43/innate-immunity",
+        "ch43/adaptive-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2020-Q29",
+        "2021-Q29"
+      ],
+      "prompt": "A patient with terminal complement (C7) deficiency suffers recurrent infections by Gram-negative Neisseria bacteria, yet phagocyte C3b opsonization remains intact. Which explanation accounts for this?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "C7 is required downstream of C3b to assemble the lytic Membrane Attack Complex (MAC) in Gram-negative outer membranes.",
+          "correct": true,
+          "explanation": "Mechanistic: C3 cleavage still produces C3b for opsonization, but missing C7 blocks C5b-C9 MAC pore assembly needed to lyse Gram-negative Neisseria."
+        },
+        {
+          "id": "b",
+          "text": "C7 is required for macrophages to construct MAC pores inside their own plasma membranes.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "MAC pores assemble directly in susceptible Gram-negative bacterial outer membranes, not inside macrophage membranes."
+        },
+        {
+          "id": "c",
+          "text": "Antibody neutralization alone directly forms MAC pores without any complement cascade.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Antibodies can trigger the classical pathway via C1, but complement proteins C5b through C9—not antibodies—build the MAC pore."
+        },
+        {
+          "id": "d",
+          "text": "C7 deficiency prevents all C3b deposition and eliminates all neutrophil chemotaxis.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "C3 cleavage occurs upstream of C7, so C3b opsonization and C3a/C5a generation continue normally despite terminal C7 loss."
+        }
+      ],
+      "takeaway": "Complement activation upstream makes C3b opsonin; terminal proteins C5b-C9 assemble lytic MAC pores in Gram-negative bacteria."
+    }
+  ]
+}
