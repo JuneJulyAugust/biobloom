@@ -1,223 +1,190 @@
-import { useState } from 'react'
+import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 
-import { ClaimChain, JustificationProbe, choiceLabels } from '@/components/december-review/claim-parts'
-import {
-  RELATIONSHIP_METADATA,
-  TRAP_LABELS,
-  type Claim,
-  type JustificationKind,
-  type ReviewCard,
-  type ReviewResponseFormat,
-} from '@/lib/review/content-schema'
-import { gradeSelection } from '@/lib/review/grading'
+import { ClaimChain, choiceLabels } from '@/components/december-review/claim-parts'
+import { ConceptStructure } from '@/components/december-review/concept-structure'
+import { GuidedPractice } from '@/components/december-review/guided-practice'
+import { ReviewFigure } from '@/components/december-review/review-figure'
+import { MarkdownContent } from '@/components/markdown-content'
+import { TRAP_LABELS, type Claim, type ConceptLesson, type GuidedQuestion, type ReviewCard } from '@/lib/review/content-schema'
 import type { StudyQuestion } from '@/lib/study/types'
 
-const STEP_TITLES = [
-  'Understand the exact question',
-  'Identify the biological entities',
-  'Extract the claimed relationships',
-  'Verify every relationship',
-  'Select and justify',
-] as const
+const STEPS = ['Question & concepts', 'Transfer questions', 'Options', 'Conclusion & traps'] as const
 
-const FORMAT_OPTIONS: { id: ReviewResponseFormat; label: string }[] = [
-  { id: 'single', label: 'One best answer' },
-  { id: 'select_all', label: 'Every true statement' },
-  { id: 'combination', label: 'A combination of statements' },
-]
-
-/** The option worth verifying is the first wrong pick; a correct student verifies the key instead. */
 export function verifyTargetChoiceId(card: ReviewCard, pickedChoiceIds: string[]): string {
   const wrongPick = card.options.find((option) => pickedChoiceIds.includes(option.choiceId) && !option.isKeyChoice)
   return (wrongPick ?? card.options.find((option) => option.isKeyChoice) ?? card.options[0]!).choiceId
 }
 
-export function VerifyMode({ card, question, pickedChoiceIds, onVerifyClaim, onJustify }: {
+function startWithMissedRelationship(card: ReviewCard, questions: GuidedQuestion[], missedChoiceIds: string[]): GuidedQuestion[] {
+  if (!missedChoiceIds.length || card.status === 'flagged' || (card.keyAudit && card.keyAudit.disposition !== 'verified')) {
+    return questions
+  }
+  const distractors = card.options.filter((option) => !option.isKeyChoice && missedChoiceIds.includes(option.choiceId))
+  const missed = !distractors.length && card.responseFormat === 'select_all'
+    ? card.options.filter((option) => option.isKeyChoice && !missedChoiceIds.includes(option.choiceId))
+    : distractors
+  const relationshipKinds = new Set(missed.map((option) => option.claims.find((claim) => claim.id === option.decisiveClaimId)?.kind))
+  const specific = questions.findIndex((question) => question.reviewsChoices?.some((choiceId) => missedChoiceIds.includes(choiceId)))
+  const first = specific >= 0 ? specific : questions.findIndex((question) => question.relationship && relationshipKinds.has(question.relationship))
+  return first > 0 ? [questions[first], ...questions.slice(0, first), ...questions.slice(first + 1)] : questions
+}
+
+export function VerifyMode({ card, question, concept, pickedChoiceIds, missedChoiceIds = [], originalChoices, optionRows, onVerifyClaim, focusOnOpen = true }: {
   card: ReviewCard
   question: StudyQuestion
+  concept?: ConceptLesson
   pickedChoiceIds: string[]
+  missedChoiceIds?: string[]
+  originalChoices: (options: { id: string; showChoices: boolean }) => ReactNode
+  optionRows: ReactNode
   onVerifyClaim?: (claim: Claim, correct: boolean) => void
-  onJustify?: (kind: JustificationKind) => void
+  focusOnOpen?: boolean
 }) {
   const [step, setStep] = useState(0)
+  const [judgments, setJudgments] = useState<Record<string, boolean>>({})
+  const tabs = useRef<Array<HTMLButtonElement | null>>([])
+  const id = useId()
   const target = card.options.find((option) => option.choiceId === verifyTargetChoiceId(card, pickedChoiceIds))!
-  const targetLabel = choiceLabels(question, [target.choiceId])
+  const answerLabels = card.acceptedChoiceSets.map((set) => choiceLabels(question, set)).join(' or ')
+  const caveat = card.keyAudit?.disposition === 'intended_answer_with_caveat'
+  const distractors = card.options.filter((option) => !option.isKeyChoice)
+  const trapOption = distractors.find((option) => missedChoiceIds.includes(option.choiceId))
+    ?? distractors.find((option) => option.trap) ?? distractors[0]
+  const trap = trapOption?.claims.find((claim) => claim.id === trapOption.decisiveClaimId)
+  const foundations = card.lesson?.foundations ?? concept?.foundations
+  const figure = card.lesson?.figure ?? concept?.figure
+  const practice = card.lesson?.practice ?? concept?.practice
+  const maps = [...(concept ? [concept.map] : []), ...(card.lesson?.additionalMaps ?? [])]
+  const trapTag = trap?.trap ?? trapOption?.trap
+  const examTrap = card.lesson?.examTrap ?? (caveat ? card.keyAudit?.note : trap?.correction ?? trapOption?.rowSummary)
 
-  return (
-    <section className="decemberVerify" aria-label="Verify Mode">
-      <ol className="decemberVerifySteps">
-        {STEP_TITLES.map((title, index) => (
-          <li key={title} data-state={index < step ? 'done' : index === step ? 'active' : 'todo'}>
-            <span>{index + 1}</span>{title}
-          </li>
-        ))}
-      </ol>
-      {step === 0 && <UnderstandStep card={card} onDone={() => setStep(1)} />}
-      {step === 1 && <EntitiesStep entities={card.verifySteps.entities} optionLabel={targetLabel} onDone={() => setStep(2)} />}
-      {step === 2 && <ExtractStep claims={target.claims} optionLabel={targetLabel} onDone={() => setStep(3)} />}
-      {step === 3 && <VerifyClaimsStep claims={target.claims} optionLabel={targetLabel} onVerifyClaim={onVerifyClaim} onDone={() => setStep(4)} />}
-      {step === 4 && <SelectAndJustifyStep card={card} question={question} onJustify={onJustify} />}
-    </section>
-  )
-}
+  useEffect(() => {
+    if (focusOnOpen) tabs.current[0]?.focus({ preventScroll: true })
+  }, [focusOnOpen])
 
-function UnderstandStep({ card, onDone }: { card: ReviewCard; onDone: () => void }) {
-  const [polarity, setPolarity] = useState<ReviewCard['polarity'] | null>(null)
-  const [format, setFormat] = useState<ReviewResponseFormat | null>(null)
-  const answered = polarity !== null && format !== null
-  const correct = polarity === card.polarity && format === card.responseFormat
-  return (
-    <div className="decemberVerifyBody">
-      <p className="decemberStepPrompt">Before judging options: what kind of answer does the stem want?</p>
-      <div className="decemberSegmented" role="group" aria-label="Stem polarity">
-        <button type="button" aria-pressed={polarity === 'positive'} disabled={answered} onClick={() => setPolarity('positive')}>Find the true statement</button>
-        <button type="button" aria-pressed={polarity === 'negative'} disabled={answered} onClick={() => setPolarity('negative')}>Find the false one (NOT / EXCEPT)</button>
-      </div>
-      <div className="decemberSegmented" role="group" aria-label="Answer format">
-        {FORMAT_OPTIONS.map((option) => (
-          <button key={option.id} type="button" aria-pressed={format === option.id} disabled={answered} onClick={() => setFormat(option.id)}>{option.label}</button>
-        ))}
-      </div>
-      {answered && (
-        <>
-          <p className="decemberStepFeedback" data-outcome={correct ? 'correct' : 'incorrect'}>
-            {correct ? 'Right reading. ' : 'Reread the stem. '}It asks: {card.verifySteps.askedFor}
-          </p>
-          <button className="primaryAction" onClick={onDone} type="button">Next step</button>
-        </>
-      )}
-    </div>
-  )
-}
-
-function EntitiesStep({ entities, optionLabel, onDone }: { entities: string[]; optionLabel: string; onDone: () => void }) {
-  const [tapped, setTapped] = useState<string[]>([])
-  const required = Math.min(2, entities.length)
-  return (
-    <div className="decemberVerifyBody">
-      <p className="decemberStepPrompt">Tap the entities that option {optionLabel} and the stem connect. Name them before judging.</p>
-      <div className="decemberChips">
-        {entities.map((entity) => (
-          <button
-            key={entity}
-            type="button"
-            aria-pressed={tapped.includes(entity)}
-            onClick={() => setTapped((previous) => previous.includes(entity) ? previous.filter((item) => item !== entity) : [...previous, entity])}
-          >
-            {entity}
-          </button>
-        ))}
-      </div>
-      <button className="primaryAction" disabled={tapped.length < required} onClick={onDone} type="button">Next step</button>
-    </div>
-  )
-}
-
-function ExtractStep({ claims, optionLabel, onDone }: { claims: Claim[]; optionLabel: string; onDone: () => void }) {
-  const [revealed, setRevealed] = useState(1)
-  return (
-    <div className="decemberVerifyBody">
-      <p className="decemberStepPrompt">Option {optionLabel} is a chain of claims. Read one link at a time.</p>
-      <ol className="decemberClaimChain">
-        {claims.slice(0, revealed).map((claim) => (
-          <li key={claim.id} data-truth="unknown">
-            <span className="decemberClaimText">{claim.subject} <em>{claim.relation}</em> {claim.object}</span>
-            <span className="decemberClaimKind">{RELATIONSHIP_METADATA[claim.kind].label}</span>
-          </li>
-        ))}
-      </ol>
-      {revealed < claims.length ? (
-        <button className="secondaryAction" onClick={() => setRevealed(revealed + 1)} type="button">Show next link</button>
-      ) : (
-        <button className="primaryAction" onClick={onDone} type="button">Verify these links</button>
-      )}
-    </div>
-  )
-}
-
-function VerifyClaimsStep({ claims, optionLabel, onVerifyClaim, onDone }: {
-  claims: Claim[]
-  optionLabel: string
-  onVerifyClaim?: (claim: Claim, correct: boolean) => void
-  onDone: () => void
-}) {
-  const [answers, setAnswers] = useState<Record<string, boolean>>({})
-  const index = Object.keys(answers).length
-  const current = claims[index]
-
-  function judge(claim: Claim, judgedTrue: boolean) {
-    const actuallyTrue = claim.truth !== 'false'
-    setAnswers((previous) => ({ ...previous, [claim.id]: judgedTrue }))
-    onVerifyClaim?.(claim, judgedTrue === actuallyTrue)
+  function navigateTabs(event: KeyboardEvent<HTMLButtonElement>) {
+    const next = {
+      ArrowLeft: (step + STEPS.length - 1) % STEPS.length,
+      ArrowRight: (step + 1) % STEPS.length,
+      Home: 0,
+      End: STEPS.length - 1,
+    }[event.key]
+    if (next === undefined) return
+    event.preventDefault()
+    setStep(next)
+    tabs.current[next]?.focus()
   }
 
-  return (
-    <div className="decemberVerifyBody">
-      <p className="decemberStepPrompt">Judge each link of option {optionLabel} on its own. One false link sinks the option.</p>
-      {claims.slice(0, index).map((claim) => {
-        const correct = answers[claim.id] === (claim.truth !== 'false')
-        return (
-          <div className="decemberJudged" key={claim.id} data-outcome={correct ? 'correct' : 'incorrect'}>
-            <ClaimChain claims={[claim]} />
-            {claim.trap && <p><strong>{TRAP_LABELS[claim.trap]}</strong>{correct ? '. You caught it.' : '. This is the pattern to watch.'}</p>}
-          </div>
-        )
-      })}
-      {current ? (
-        <div className="decemberJudgeCard">
-          <p className="decemberGuiding">
-            <strong>{RELATIONSHIP_METADATA[current.kind].label}</strong> · {RELATIONSHIP_METADATA[current.kind].guidingQuestion}
-          </p>
-          <p className="decemberClaimText">{current.subject} <em>{current.relation}</em> {current.object}</p>
-          <div className="decemberSegmented" role="group" aria-label="Is this link true?">
-            <button type="button" onClick={() => judge(current, true)}>True</button>
-            <button type="button" onClick={() => judge(current, false)}>False</button>
-          </div>
-        </div>
-      ) : (
-        <button className="primaryAction" onClick={onDone} type="button">Select and justify</button>
+  const panels = [
+    <section key="concept-lesson" className="decemberConceptLesson" aria-label="Concept lesson">
+      <header className="decemberConceptIntro">
+        <h4>{concept?.title ?? 'Question and concepts'}</h4>
+        <p>{card.verifySteps.askedFor}</p>
+      </header>
+      <div className="decemberConceptModels">
+        {maps.map((map) => <ConceptStructure key={map.id} map={map} />)}
+      </div>
+      <div className="decemberConceptReading" data-paired={Boolean(foundations && figure)}>
+        {foundations && (
+          <section className="decemberConceptNotes" aria-label="Concept notes">
+            <h5>Concept notes</h5>
+            <MarkdownContent className="decemberConceptProse" markdown={foundations} />
+            {card.lesson?.textbook && <p className="decemberTextbook">{card.lesson.textbook}</p>}
+          </section>
+        )}
+        {figure && (
+          <section className="decemberConceptReference" aria-label="Lesson figure">
+            <h5>{figure.src.startsWith('/api/content-assets/') ? 'Textbook figure' : 'Reference figure'}</h5>
+            <ReviewFigure figure={figure} className="decemberConceptFigure" />
+          </section>
+        )}
+      </div>
+    </section>,
+    practice && <GuidedPractice questions={startWithMissedRelationship(card, practice, missedChoiceIds)} maps={maps} />,
+    <>
+      <h4 className="decemberOptionsTitle">Why each choice fits or fails</h4>
+      {card.polarity === 'negative' && <p className="decemberQuestionTask">The stem asks for the exception. Check what each choice does before deciding whether it belongs.</p>}
+      {card.responseFormat === 'select_all' && card.polarity !== 'negative' && (
+        <p className="decemberQuestionTask">Judge each choice on its own. A correct statement stays selected even when another one fails.</p>
       )}
-    </div>
-  )
-}
+      {optionRows}
+      {onVerifyClaim && (
+        <details className="decemberClaimDetails">
+          <summary>Check a claim from option {choiceLabels(question, [target.choiceId])}</summary>
+          {target.claims.map((claim) => (
+            <div className="decemberJudgeCard" key={claim.id}>
+              {claim.id in judgments ? <ClaimChain claims={[claim]} /> : (
+                <>
+                  <p className="decemberClaimText">{claim.subject} <em>{claim.relation}</em> {claim.object}</p>
+                  <div className="decemberSegmented" role="group" aria-label="Is this claim true?">
+                    {[true, false].map((answer) => (
+                      <button type="button" key={String(answer)} onClick={() => {
+                        setJudgments((previous) => ({ ...previous, [claim.id]: answer }))
+                        onVerifyClaim(claim, answer === (claim.truth !== 'false'))
+                      }}>{answer ? 'True' : 'False'}</button>
+                    ))}
+                  </div>
+                </>
+              )}
+            </div>
+          ))}
+        </details>
+      )}
+    </>,
+    <section key="conclusion" className="decemberConclusion" aria-label="Conclusion">
+      <div className="decemberAnswerReason" data-flagged={card.status === 'flagged'}>
+        <h4>{card.status === 'flagged' ? 'Stored key under review' : caveat ? 'Intended answer' : 'Answer'} {answerLabels}.</h4>
+        <p>{card.lesson?.conclusion ?? card.takeaway}</p>
+      </div>
+      {card.status === 'flagged' && card.keyAudit && <p className="decemberNotice">{card.keyAudit.note}</p>}
+      {examTrap ? (
+        <div className="decemberExamTrap">
+          <h5>{!card.lesson && !caveat && trapTag ? TRAP_LABELS[trapTag] : 'Exam trap'}</h5>
+          <p>{examTrap}</p>
+        </div>
+      ) : null}
+    </section>,
+  ]
 
-function SelectAndJustifyStep({ card, question, onJustify }: {
-  card: ReviewCard
-  question: StudyQuestion
-  onJustify?: (kind: JustificationKind) => void
-}) {
-  const [selected, setSelected] = useState<string[]>([])
-  const [checked, setChecked] = useState(false)
-  const isMulti = card.responseFormat === 'select_all' || card.acceptedChoiceSets.some((set) => set.length > 1)
-  const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, selected)
   return (
-    <div className="decemberVerifyBody">
-      <p className="decemberStepPrompt">Now choose the answer the verified relationships support.</p>
-      <div className="decemberSegmented" role="group" aria-label="Answer">
-        {question.choices.map((choice) => (
+    <section className="decemberVerify" aria-label="Guided review">
+      <div className="decemberVerifySteps" role="tablist" aria-label="Review steps">
+        {STEPS.map((label, index) => (
           <button
-            key={choice.id}
+            key={label}
             type="button"
-            aria-pressed={selected.includes(choice.id)}
-            disabled={checked}
-            onClick={() => setSelected((previous) => isMulti
-              ? (previous.includes(choice.id) ? previous.filter((id) => id !== choice.id) : [...previous, choice.id])
-              : [choice.id])}
+            role="tab"
+            id={`${id}-tab-${index}`}
+            ref={(element) => { tabs.current[index] = element }}
+            aria-selected={index === step}
+            aria-controls={`${id}-panel-${index}`}
+            tabIndex={index === step ? 0 : -1}
+            onClick={() => setStep(index)}
+            onKeyDown={navigateTabs}
           >
-            {choice.label}
+            <span>{index + 1}</span>{' '}{label}
           </button>
         ))}
       </div>
-      {!checked ? (
-        <button className="primaryAction" disabled={!selected.length} onClick={() => setChecked(true)} type="button">Check</button>
-      ) : (
-        <>
-          <p className="decemberStepFeedback" data-outcome={grade.isCorrect ? 'correct' : 'incorrect'}>
-            {grade.isCorrect ? 'Supported by the verified links.' : `The verified links support ${card.acceptedChoiceSets.map((set) => choiceLabels(question, set)).join(' or ')}.`}
-          </p>
-          <JustificationProbe seed={`${question.id}:verify`} probe={card.justification} onAnswer={onJustify} />
-        </>
-      )}
-    </div>
+      <a className="decemberReferenceJump" href={`#${id}-exam-reference`}>View exam question ↓</a>
+      <div className="decemberVerifyBody">
+        {STEPS.map((label, index) => (
+          <div
+            key={label}
+            className="decemberPanel"
+            id={`${id}-panel-${index}`}
+            role="tabpanel"
+            aria-labelledby={`${id}-tab-${index}`}
+            tabIndex={0}
+            hidden={step !== index}
+          >
+            <div className="decemberLesson">
+              {panels[index]}
+            </div>
+          </div>
+        ))}
+        {originalChoices({ id: `${id}-exam-reference`, showChoices: step !== 2 })}
+      </div>
+    </section>
   )
 }

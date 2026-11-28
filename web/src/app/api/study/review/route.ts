@@ -5,6 +5,7 @@ import {
   type RecordReviewEventInput,
   type SaveReviewSessionInput,
 } from '@/lib/review/postgres-review'
+import { REVIEW_START_DATE } from '@/lib/review/scheduler'
 
 function postgresUrl(): string | null {
   if (process.env.BIOBLOOM_DATA_SOURCE !== 'postgres' || !process.env.DATABASE_URL) {
@@ -21,7 +22,7 @@ export async function GET(request: Request) {
 
   const url = new URL(request.url)
   const studentId = url.searchParams.get('studentId')?.trim()
-  const localDate = url.searchParams.get('date')?.trim() ?? '2026-12-01'
+  const localDate = url.searchParams.get('date')?.trim() ?? REVIEW_START_DATE
 
   if (!studentId) {
     return Response.json({ error: 'studentId query parameter is required.' }, { status: 400 })

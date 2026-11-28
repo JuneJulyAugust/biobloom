@@ -151,6 +151,7 @@ function validCard(): ReviewCard {
 function validLab(): GuidedLab {
   return {
     id: 'lab-acute-inflammation',
+    number: 1,
     version: 1,
     title: 'Acute inflammation and immune trafficking',
     week: 1,

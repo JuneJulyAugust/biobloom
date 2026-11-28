@@ -1,0 +1,480 @@
+{
+  "lab": {
+    "id": "lab-autonomic-organ-responses",
+    "number": 15,
+    "version": 1,
+    "title": "Autonomic signals and organ responses",
+    "week": 3,
+    "conceptIds": [
+      "ch49/nervous-systems",
+      "ch45/endocrine-regulation"
+    ],
+    "linkedQuestionIds": [
+      "2004-Q06",
+      "2005-Q11",
+      "2016-Q29"
+    ],
+    "targetTraps": [
+      "wrong_category",
+      "wrong_attribution",
+      "scope_overreach"
+    ],
+    "estimatedMinutes": 11,
+    "entryStepId": "s1",
+    "introduction": "During a sudden startle, the heart beats faster, sweat increases, and the legs move. Sort which signals reach smooth muscle, cardiac muscle, glands, and skeletal muscle.",
+    "model": {
+      "id": "lab-autonomic-organ-responses-model",
+      "title": "Classify the pathway by its target",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Somatic motor",
+          "detail": "Motor neurons directly activate skeletal muscle to produce movement."
+        },
+        {
+          "label": "Autonomic",
+          "detail": "Sympathetic and parasympathetic pathways regulate organs and glands."
+        },
+        {
+          "label": "Endocrine relay",
+          "detail": "The sympathetic nervous system can stimulate the adrenal medulla to release circulating catecholamines."
+        }
+      ],
+      "takeaway": "One event can recruit several pathways at once. Identify the direct target and the kind of signal before classifying any response."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Group each direct output by the kind of pathway involved.",
+        "relationship": "classification",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Somatic motor",
+            "Autonomic",
+            "Endocrine"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "A motor neuron contracts the quadriceps",
+              "expectedBin": "Somatic motor"
+            },
+            {
+              "id": "item1",
+              "label": "A parasympathetic neuron slows the heart",
+              "expectedBin": "Autonomic"
+            },
+            {
+              "id": "item2",
+              "label": "Adrenal epinephrine travels in blood",
+              "expectedBin": "Endocrine"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The three outputs can occur together while using different routes.",
+          "incorrect": "Identify the immediate signal and target before classifying the whole response."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "During acute stress, which autonomic branch directly promotes a faster heart rate?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Parasympathetic",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Sympathetic",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Sympathetic signaling can raise heart rate during acute stress.",
+          "incorrect": "Vagal parasympathetic activity typically slows the heart."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "If epinephrine release follows a sympathetic signal, the epinephrine itself travels to organs in a motor axon.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "The nerve stimulates adrenal cells. Their epinephrine reaches other organs through circulation.",
+          "incorrect": "The nerve stimulates adrenal cells. Their epinephrine reaches other organs through circulation."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "When rest-related parasympathetic activity increases, which target generally slows while digestive activity is supported?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The quadriceps receive a stronger somatic contraction signal.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "The heart's pacemaker",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Parasympathetic signaling slows the heart and can support digestive activity.",
+          "incorrect": "Skeletal muscle contraction and heart pacing involve different efferent pathways."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "Order the neural and hormonal events in an adrenal stress response.",
+        "relationship": "mechanistic",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Hormone travels in blood",
+            "Sympathetic activity increases",
+            "Adrenal medulla releases epinephrine"
+          ],
+          "expectedOrder": [
+            "Sympathetic activity increases",
+            "Adrenal medulla releases epinephrine",
+            "Hormone travels in blood"
+          ]
+        },
+        "feedback": {
+          "correct": "A neural signal initiates an endocrine output.",
+          "incorrect": "Find where the signal changes from local nerve activity to a circulating hormone."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "Sympathetic input changes pupil diameter. What kind of target tissue directly adjusts the pupil opening?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Smooth muscle in the iris",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Skeletal muscle of the leg",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Iris smooth muscles change pupil diameter under autonomic control.",
+          "incorrect": "Identify the tissue that actually produces the observed movement."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "Parasympathetic activity has the same effect on heart rate and digestive movement.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "The same branch can slow the heart while supporting digestive motility. Check its effects organ by organ.",
+          "incorrect": "The same branch can slow the heart while supporting digestive motility. Check its effects organ by organ."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "A signal begins as a nerve impulse and ends with hormone in circulation. What evidence distinguishes the endocrine step from the preceding neural step?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The hormone leaves a gland and travels in blood.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "The gland responds to a local signal.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Blood-borne delivery is the distinguishing endocrine feature in this pathway.",
+          "incorrect": "A local signal to a gland can be neural. Follow the gland's output to classify the next step."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A nerve ending triggers a skeletal muscle fiber in the arm. What type of direct output is this?",
+        "hint": "Classify by its target tissue.",
+        "choices": [
+          {
+            "text": "Somatic motor",
+            "feedback": "Somatic motor neurons directly innervate skeletal muscle."
+          },
+          {
+            "text": "Autonomic",
+            "followUp": {
+              "prompt": "Which division generally regulates cardiac muscle and glands?",
+              "choices": [
+                {
+                  "text": "Autonomic",
+                  "feedback": "Cardiac muscle and glands are common autonomic targets."
+                },
+                {
+                  "text": "Somatic motor"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A stimulus makes a student both sweat and jerk a leg. Must the same motor pathway produce both effects?",
+        "hint": "Name each target before comparing the outputs.",
+        "choices": [
+          {
+            "text": "No. A gland and a skeletal muscle have different direct outputs.",
+            "feedback": "A common trigger can recruit several pathways at once."
+          },
+          {
+            "text": "Yes. A single stimulus means the pathways must be identical.",
+            "followUp": {
+              "prompt": "Is a sweat gland a skeletal muscle?",
+              "choices": [
+                {
+                  "text": "It is a skeletal muscle"
+                },
+                {
+                  "text": "It is a gland",
+                  "feedback": "The target identity helps predict which pathway controls it."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Which path carries an adrenal hormone to a distant target?",
+        "hint": "Distinguish the signal to the gland from its output.",
+        "choices": [
+          {
+            "text": "Bloodstream",
+            "feedback": "The adrenal medulla releases hormones into circulation."
+          },
+          {
+            "text": "The synapse of the original sympathetic neuron",
+            "followUp": {
+              "prompt": "What action does the sympathetic input directly trigger in the adrenal medulla?",
+              "choices": [
+                {
+                  "text": "Contraction of a distant skeletal muscle"
+                },
+                {
+                  "text": "Release of a hormone",
+                  "feedback": "Adrenal secretion is the gland’s immediate response."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "After a meal, vagal input raises digestive activity. Which branch is acting in this example?",
+        "hint": "Focus on organ function in a rest-and-digest state.",
+        "choices": [
+          {
+            "text": "Parasympathetic",
+            "feedback": "Vagal parasympathetic signals can support digestion."
+          },
+          {
+            "text": "Sympathetic",
+            "followUp": {
+              "prompt": "Which resting-state effect commonly accompanies higher vagal activity?",
+              "choices": [
+                {
+                  "text": "Faster heart rate"
+                },
+                {
+                  "text": "Slower heart rate",
+                  "feedback": "Vagal input can slow the heart."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A reflex makes a leg extend without a voluntary decision. Is the outgoing signal to its skeletal muscle still somatic?",
+        "hint": "Classify by the direct target, even in a reflex.",
+        "choices": [
+          {
+            "text": "No. Any involuntary action is autonomic.",
+            "followUp": {
+              "prompt": "Can a spinal reflex use a somatic motor neuron?",
+              "choices": [
+                {
+                  "text": "Only if consciously initiated"
+                },
+                {
+                  "text": "Yes",
+                  "feedback": "The reflex can activate the same kind of efferent neuron without a conscious command."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Yes. Its direct target is skeletal muscle.",
+            "feedback": "A somatic motor reflex can run without a conscious decision."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-autonomic-organ-responses-1",
+      "tp-autonomic-organ-responses-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-autonomic-organ-responses-1",
+      "conceptIds": [
+        "ch49/nervous-systems",
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-autonomic-organ-responses",
+      "linkedQuestionIds": [
+        "2004-Q06",
+        "2005-Q11",
+        "2016-Q29"
+      ],
+      "prompt": "After touching a cold surface, a person's arm flexes and skin blood vessels constrict. Which pathway directly activates the arm muscle?",
+      "relationship": "classification",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Somatic motor",
+          "correct": true,
+          "explanation": "Skeletal muscle is the direct target, even during a reflex."
+        },
+        {
+          "id": "b",
+          "text": "Sympathetic",
+          "correct": false,
+          "explanation": "Sympathetic output can constrict certain blood vessels, a separate response."
+        }
+      ],
+      "takeaway": "A shared trigger does not put both effects in the same pathway."
+    },
+    {
+      "id": "tp-autonomic-organ-responses-2",
+      "conceptIds": [
+        "ch49/nervous-systems",
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-autonomic-organ-responses",
+      "linkedQuestionIds": [
+        "2004-Q06",
+        "2005-Q11",
+        "2016-Q29"
+      ],
+      "prompt": "Heart rate rises within a neural response, and circulating catecholamines later reach the heart. Which observation demonstrates the endocrine part?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A signal carried to the heart in blood",
+          "correct": true,
+          "explanation": "Delivery through circulation identifies the hormonal route."
+        },
+        {
+          "id": "b",
+          "text": "A local neuron changes heart rate.",
+          "correct": false,
+          "explanation": "That event can use only a neural route."
+        }
+      ],
+      "takeaway": "Track the route from source to target to distinguish nerve and hormone actions."
+    }
+  ]
+}

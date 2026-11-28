@@ -935,7 +935,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-behavior-explanations"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -2061,7 +2063,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-behavior-explanations"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -2269,7 +2273,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-behavior-explanations"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -2679,7 +2685,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-behavior-explanations"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -3074,7 +3082,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-behavior-explanations"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [

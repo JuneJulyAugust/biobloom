@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-chromosome-linkage",
-    "version": 1,
-    "title": "Meiosis nondisjunction, linkage mapping, and conditional probability",
+    "number": 7,
+    "version": 3,
+    "title": "Chromosome separation and linkage",
     "week": 2,
     "conceptIds": [
       "ch13/meiosis",
@@ -22,6 +23,147 @@
     ],
     "estimatedMinutes": 16,
     "entryStepId": "s1",
+    "introduction": "One set of gametes has an extra copy of a chromosome. Another has normal chromosome counts but unexpected allele combinations. Determine which stage can explain each observation.",
+    "practice": [
+      {
+        "prompt": "An AB/ab heterozygote is testcrossed. Which pair of gametes carries the parental allele combinations?",
+        "hint": "Read the alleles on each original homolog together.",
+        "choices": [
+          {
+            "text": "AB and ab",
+            "feedback": "Those combinations were present on the two original homologs."
+          },
+          {
+            "text": "Ab and aB",
+            "feedback": "These combinations can result from recombination between the loci.",
+            "followUp": {
+              "prompt": "Does AB occur already on one homolog in AB/ab?",
+              "choices": [
+                {
+                  "text": "No, only after a crossover"
+                },
+                {
+                  "text": "Yes",
+                  "feedback": "AB and ab are starting combinations, so Ab and aB are recombinant."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a testcross, 10 of 100 offspring are recombinant. What fraction is the recombination frequency?",
+        "hint": "Count both recombinant classes together over all offspring.",
+        "choices": [
+          {
+            "text": "5%",
+            "feedback": "Dividing by two would count only one recombinant class.",
+            "followUp": {
+              "prompt": "The count of ten already includes all recombinant offspring. What total should divide it?",
+              "choices": [
+                {
+                  "text": "All 100 offspring",
+                  "feedback": "Recombinant frequency is the proportion of all scored offspring."
+                },
+                {
+                  "text": "Twice the total offspring"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "10%",
+            "feedback": "Ten recombinant offspring out of one hundred gives ten percent."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two loci have a recombination frequency close to 50%. Which conclusion fits that observation?",
+        "hint": "Chromosomes can be physically linked without a measurable departure from independent assortment.",
+        "choices": [
+          {
+            "text": "The loci may be on different chromosomes or far apart on one chromosome.",
+            "feedback": "Both situations can produce about half recombinant offspring."
+          },
+          {
+            "text": "The two loci must lie next to each other.",
+            "feedback": "Closely spaced loci usually have fewer recombinant products.",
+            "followUp": {
+              "prompt": "Which pattern usually follows tight linkage?",
+              "choices": [
+                {
+                  "text": "Roughly half of offspring are recombinant"
+                },
+                {
+                  "text": "Relatively few recombinants",
+                  "feedback": "A frequency near one-half can fit distant loci or loci on different chromosomes."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A gamete carries the usual chromosome count and a newly combined allele pair. Which process best explains the new pair?",
+        "hint": "Distinguish a change in copy count from a change in arrangement.",
+        "choices": [
+          {
+            "text": "Crossing over between loci",
+            "feedback": "Crossing over can change an allele arrangement while preserving chromosome number."
+          },
+          {
+            "text": "Nondisjunction of the whole chromosome",
+            "followUp": {
+              "prompt": "Does exchange of equal corresponding segments itself add a whole extra chromosome?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "A crossover exchanges portions of chromatids."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "One meiosis II cell fails to separate sister chromatids. What happens to the two gametes from the other meiosis II cell if it divides normally?",
+        "hint": "Follow each of the two cells separately after meiosis I.",
+        "choices": [
+          {
+            "text": "Both have a normal count for that chromosome.",
+            "feedback": "The error is restricted to the abnormal meiosis II division."
+          },
+          {
+            "text": "Both must carry an extra copy.",
+            "followUp": {
+              "prompt": "Did the sister-chromatid failure necessarily occur in both cells?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "The setup specifies one affected division."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -659,6 +801,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-chromosome-linkage-model",
+      "title": "Three outcomes of meiosis",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Meiosis I",
+          "detail": "Homologous chromosomes separate."
+        },
+        {
+          "label": "Meiosis II",
+          "detail": "Sister chromatids separate."
+        },
+        {
+          "label": "Crossing over",
+          "detail": "Homologous chromatids can exchange segments, creating a different allele combination."
+        }
+      ],
+      "takeaway": "Identify the objects being separated or exchanged. Counts and allele arrangements measure different things."
     }
   },
   "transferProbes": [

@@ -19,7 +19,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { MarkdownContent } from '@/components/markdown-content'
 import { OpenMockWorkspace } from '@/components/open-mock-workspace'
 import { DecemberReviewWorkspace } from '@/components/december-review/december-review-workspace'
-import { OpenQuestionReview } from '@/components/open-question-review'
 import { StudentWorkspaceLayout, type StudyArea } from '@/components/student-workspace-layout'
 import { useStudyShortcuts } from '@/components/use-study-shortcuts'
 import {
@@ -685,15 +684,7 @@ export function StudentStudyWorkspace({
           <DecemberReviewWorkspace
             chapters={chapters}
             studentId={studentId}
-            questionBrowser={
-              <OpenQuestionReview
-                chapters={chapters}
-                attempts={attemptsByQuestionId}
-                newIncorrectAttempts={newIncorrectAttempts}
-                guideHref={studyGuideHref}
-                studentId={studentId}
-              />
-            }
+            questionBrowser={{ attempts: attemptsByQuestionId, newIncorrectAttempts, guideHref: studyGuideHref }}
           />
         ) : (
           <OpenMockWorkspace

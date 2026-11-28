@@ -1076,6 +1076,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-gas-transfer-gradients",
       "lab-circulation-routes"
     ],
     "provenance": {
@@ -3045,6 +3046,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-gas-transfer-gradients",
       "lab-circulation-routes"
     ],
     "provenance": {
@@ -3220,6 +3222,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-gas-transfer-gradients",
       "lab-circulation-routes"
     ],
     "provenance": {
@@ -4525,6 +4528,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-gas-transfer-gradients",
       "lab-circulation-routes"
     ],
     "provenance": {

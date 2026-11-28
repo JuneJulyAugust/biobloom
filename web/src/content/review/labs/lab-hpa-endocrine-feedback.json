@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-hpa-endocrine-feedback",
-    "version": 1,
-    "title": "HPA axis negative feedback, calcium hormones, and acid-base signs",
+    "number": 5,
+    "version": 3,
+    "title": "Hormone feedback and sign changes",
     "week": 1,
     "conceptIds": [
       "ch45/endocrine-regulation",
@@ -21,6 +22,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "A gland increases its terminal hormone output. Predict what happens to the earlier signals and compare that result with a gland that fails to produce the hormone.",
+    "practice": [
+      {
+        "prompt": "A gland stops producing the final hormone. The upstream glands are intact. What happens to the upstream stimulating signal?",
+        "hint": "Less of the final hormone means less negative feedback.",
+        "choices": [
+          {
+            "text": "It tends to rise.",
+            "feedback": "The upstream source is released from inhibition and can increase its signal."
+          },
+          {
+            "text": "It tends to fall.",
+            "feedback": "That would require stronger inhibition or an additional failure.",
+            "followUp": {
+              "prompt": "What happens to a brake when the signal producing it falls?",
+              "choices": [
+                {
+                  "text": "The brake weakens",
+                  "feedback": "Less terminal hormone removes feedback suppression of upstream release."
+                },
+                {
+                  "text": "The brake strengthens"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A cortisol-like signal stays high while the pituitary is otherwise healthy. What happens to ACTH because of feedback?",
+        "hint": "Read the returning inhibitory arrow into the pituitary.",
+        "choices": [
+          {
+            "text": "ACTH rises to match the cortisol signal.",
+            "feedback": "Positive tracking would reverse the sign of negative feedback.",
+            "followUp": {
+              "prompt": "Does elevated cortisol normally drive or inhibit pituitary ACTH secretion?",
+              "choices": [
+                {
+                  "text": "It inhibits it",
+                  "feedback": "Cortisol supplies negative feedback at the pituitary."
+                },
+                {
+                  "text": "It drives it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "ACTH tends to fall.",
+            "feedback": "A high glucocorticoid signal suppresses pituitary ACTH release."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A pituitary fails to release ACTH. How does the adrenal cortisol output respond?",
+        "hint": "Follow the forward action of ACTH first.",
+        "choices": [
+          {
+            "text": "It tends to decrease.",
+            "feedback": "ACTH normally stimulates the adrenal cortex to make cortisol."
+          },
+          {
+            "text": "It rises because feedback is weaker.",
+            "feedback": "Even if upstream feedback releases the hypothalamus from inhibition, the broken pituitary link remains.",
+            "followUp": {
+              "prompt": "Which signal normally stimulates cortisol production within the cortex?",
+              "choices": [
+                {
+                  "text": "Loss of ACTH itself"
+                },
+                {
+                  "text": "ACTH",
+                  "feedback": "Weak feedback alone cannot restore a missing pituitary signal to the adrenal target."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "The final hormone falls while the upstream glands remain responsive. What happens to the inhibitory feedback signal?",
+        "hint": "Check the returning signal before deciding what happens to the upstream gland.",
+        "choices": [
+          {
+            "text": "It strengthens.",
+            "followUp": {
+              "prompt": "Under negative feedback, what does more terminal hormone normally do to the upstream drive?",
+              "choices": [
+                {
+                  "text": "Stimulates it"
+                },
+                {
+                  "text": "Suppresses it",
+                  "feedback": "The return signal opposes the initial drive."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It weakens.",
+            "feedback": "Less terminal hormone normally removes part of the inhibition."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A pituitary output rises and its target hormone later rises. Does the forward stimulation show that the feedback is positive?",
+        "hint": "Trace the return arrow separately.",
+        "choices": [
+          {
+            "text": "Yes. Any matching rise establishes positive feedback.",
+            "followUp": {
+              "prompt": "Which direction identifies the feedback loop here?",
+              "choices": [
+                {
+                  "text": "From the pituitary forward to its target only"
+                },
+                {
+                  "text": "From the final hormone back to its upstream source",
+                  "feedback": "Feedback returns information to an earlier control point."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. The target can stimulate its own effects while inhibiting the upstream drive.",
+            "feedback": "The forward and returning connections can have opposite signs."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -588,6 +730,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-hpa-endocrine-feedback-model",
+      "title": "Follow the outgoing signal and returning feedback",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Hypothalamus",
+          "detail": "Releasing hormone stimulates the anterior pituitary."
+        },
+        {
+          "label": "Anterior pituitary",
+          "detail": "A tropic hormone stimulates the target endocrine gland."
+        },
+        {
+          "label": "Target hormone",
+          "detail": "The terminal hormone acts on tissues and can feed back to lower upstream signals."
+        }
+      ],
+      "takeaway": "Locate the change before predicting signs. A signal that stimulates the next gland can coexist with inhibition in the return loop."
     }
   },
   "transferProbes": [

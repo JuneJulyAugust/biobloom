@@ -84,7 +84,12 @@ export type DailyDeck = {
 }
 
 const WEEKDAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const
-const HELD_CHAPTERS = new Set([38, 39])
+export const REVIEW_START_DATE = '2026-11-30'
+export const REVIEW_MOCK_DATE = '2026-12-26'
+export const REVIEW_MOCK_YEARS = [2020, 2016] as const
+export const SPRINGLIGHT_CLASS_START_DATE = '2026-12-27'
+export const SPRINGLIGHT_CLASS_END_DATE = '2026-12-31'
+export const SPRINGLIGHT_SCHEDULE_URL = 'https://springlighteducation.com/biology-new/'
 const ACTIVE_COVERAGE_CHAPTERS = new Set([8, 15, 42])
 const EXPANSION_COVERAGE_CHAPTERS = new Set([23, 53, 54, 55])
 
@@ -110,51 +115,57 @@ export function calendarDaysBetween(earlierDate: string, laterDate: string): num
 }
 
 export function decemberDayPlan(localDate: string): DecemberDayPlan {
-  const match = /^2026-12-(\d{2})$/.exec(localDate)
-  const dayNumber = match ? Math.min(31, Math.max(1, Number(match[1]))) : 1
-  const normalizedDate = `2026-12-${String(dayNumber).padStart(2, '0')}`
-  const date = new Date(Date.UTC(2026, 11, dayNumber))
+  const date = new Date(`${localDate}T00:00:00Z`)
+  const dayNumber = date.getUTCDate()
   const weekdayIndex = date.getUTCDay()
   const dayType: ReviewDayType = weekdayIndex === 0 || weekdayIndex === 6 ? 'weekend' : 'weekday'
+  const dayIndex = calendarDaysBetween(REVIEW_START_DATE, localDate)
   const week: 1 | 2 | 3 | 4 =
-    dayNumber <= 6 ? 1 : dayNumber <= 13 ? 2 : dayNumber <= 20 ? 3 : 4
+    dayIndex < 7 ? 1 : dayIndex < 14 ? 2 : dayIndex < 21 ? 3 : 4
+  // Replace the 30 encounters displaced by the mock day with 1 on each weekday
+  // and 2 on the first four weekend days, then 1 on the last two.
+  const extraWeekendEncounters = week < 3 ? 2 : 1
 
-  if (dayType === 'weekend') {
-    return {
-      localDate: normalizedDate,
-      dayNumber,
-      dayOfWeek: WEEKDAY_NAMES[weekdayIndex]!,
-      dayType,
-      week,
-      targetEncounters: 30,
+  const workload = localDate < REVIEW_START_DATE || localDate >= REVIEW_MOCK_DATE
+    ? {
+      targetEncounters: 0,
+      targetLabs: 0,
+      warmupSlots: 0,
+      repairSlots: 0,
+      coverageSlots: 0,
+      estimatedMinutes: 0,
+    } : dayType === 'weekend' ? {
+      targetEncounters: 30 + extraWeekendEncounters,
       targetLabs: 2,
       warmupSlots: 4,
-      repairSlots: 18,
+      repairSlots: 18 + extraWeekendEncounters,
       coverageSlots: 8,
-      estimatedMinutes: 100,
-      focusTitle: WEEK_FOCUS_TITLES[week],
+      estimatedMinutes: 105,
+    } : {
+      targetEncounters: 16,
+      targetLabs: 1,
+      warmupSlots: 3,
+      repairSlots: 8,
+      coverageSlots: 5,
+      estimatedMinutes: 65,
     }
-  }
 
   return {
-    localDate: normalizedDate,
+    localDate,
     dayNumber,
     dayOfWeek: WEEKDAY_NAMES[weekdayIndex]!,
     dayType,
     week,
-    targetEncounters: 15,
-    targetLabs: 1,
-    warmupSlots: 3,
-    repairSlots: 7,
-    coverageSlots: 5,
-    estimatedMinutes: 60,
-    focusTitle: WEEK_FOCUS_TITLES[week],
+    ...workload,
+    focusTitle: localDate >= SPRINGLIGHT_CLASS_START_DATE
+      ? 'SpringLight USABO Test Prep'
+      : localDate === REVIEW_MOCK_DATE ? 'Timed Open mocks' : WEEK_FOCUS_TITLES[week],
   }
 }
 
 export function decemberCalendarDays(): DecemberDayPlan[] {
-  return Array.from({ length: 31 }, (_, index) =>
-    decemberDayPlan(`2026-12-${String(index + 1).padStart(2, '0')}`),
+  return Array.from({ length: calendarDaysBetween(REVIEW_START_DATE, REVIEW_MOCK_DATE) }, (_, index) =>
+    decemberDayPlan(addCalendarDays(REVIEW_START_DATE, index)),
   )
 }
 
@@ -165,7 +176,7 @@ function primaryConceptKey(candidate: QuestionScheduleCandidate): string {
 function weekAffinityScore(chapterNumber: number, week: 1 | 2 | 3 | 4): number {
   const week1 = new Set([43, 45, 42, 40, 41, 44, 9, 10])
   const week2 = new Set([13, 14, 15, 16, 17, 18, 19, 20, 21, 5, 6, 7, 8, 50, 48, 49])
-  const week3 = new Set([29, 35, 36, 42, 51, 43, 45, 15])
+  const week3 = new Set([29, 35, 36, 37, 38, 39, 42, 51, 43, 45, 15])
   const week4 = new Set([23, 53, 54, 55])
 
   if (week === 1 && week1.has(chapterNumber)) return 0
@@ -215,20 +226,14 @@ export function buildDailyDeck(input: {
   states: Record<string, ReviewState>
   transferProbes: ScheduledTransferProbe[]
   availableLabs: AvailableLabEntry[]
-  unlockedChapters?: number[]
   targetOverride?: number
 }): DailyDeck {
   const dayPlan = decemberDayPlan(input.localDate)
+  if (!dayPlan.targetEncounters) {
+    return { localDate: dayPlan.localDate, dayPlan, items: [], recommendedLabIds: [] }
+  }
   const totalSlots = input.targetOverride ?? dayPlan.targetEncounters
-  const unlocked = new Set(input.unlockedChapters ?? [])
-
-  const eligible = input.candidates.filter((candidate) => {
-    if (candidate.cardStatus !== 'verified') return false
-    if (HELD_CHAPTERS.has(candidate.chapterNumber) && !unlocked.has(candidate.chapterNumber)) {
-      return false
-    }
-    return true
-  })
+  const eligible = input.candidates.filter((candidate) => candidate.cardStatus === 'verified')
 
   const usedIds = new Set<string>()
   const warmupItems: DailyDeckItem[] = []

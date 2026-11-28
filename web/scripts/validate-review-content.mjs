@@ -1,6 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
+import { labCoverSource, validateConceptCatalog, validateGuidedLab, validateReviewCard } from '../src/lib/review/content-schema.ts'
+
 const RELATIONSHIP_KINDS = new Set([
   'classification',
   'spatial',
@@ -234,6 +236,16 @@ const knownLabIds = fs.existsSync(labsDir)
 
 const errors = []
 const targets = args.length ? args : [path.join(webRoot, 'src/content/review')]
+const catalog = JSON.parse(fs.readFileSync(path.join(webRoot, 'src/content/review/concept-lessons.json'), 'utf8'))
+const textbookPrefix = '/api/content-assets/'
+const textbookFigures = new Set(Object.values(catalog.lessons).map((lesson) => lesson.figure.src).filter((src) => src.startsWith(textbookPrefix)))
+const cards = []
+
+function validateFigureAsset(src, label) {
+  const file = textbookFigures.has(src) ? path.join(webRoot, '..', src.slice(textbookPrefix.length))
+    : src.startsWith('/review/') ? path.join(webRoot, 'public', src.slice(1)) : null
+  if (!file || !fs.existsSync(file)) errors.push(`${label}: missing or unregistered illustration ${src}`)
+}
 
 function collectJson(targetPath) {
   if (fs.statSync(targetPath).isDirectory()) {
@@ -249,10 +261,22 @@ for (const target of targets) {
     if (base === 'diagrams.json') continue
     if (file.includes(`${path.sep}cards${path.sep}`)) {
       const list = Array.isArray(raw) ? raw : [raw]
-      for (const card of list) errors.push(...validateCard(card, diagramIds, knownLabIds?.size ? knownLabIds : null))
+      for (const card of list) {
+        cards.push(card)
+        errors.push(...validateCard(card, diagramIds, knownLabIds?.size ? knownLabIds : null))
+        if (card.lesson) {
+          errors.push(...validateReviewCard(card))
+          if (card.lesson.figure) validateFigureAsset(card.lesson.figure.src, `card ${card.questionId}`)
+        }
+        for (const option of card.options) {
+          if (option.illustration) validateFigureAsset(option.illustration.src, `card ${card.questionId} option ${option.choiceId}`)
+        }
+      }
     } else if (file.includes(`${path.sep}labs${path.sep}`)) {
       if (raw.lab && Array.isArray(raw.transferProbes)) {
         errors.push(...validateLab(raw.lab, diagramIds))
+        if (raw.lab.practice) errors.push(...validateGuidedLab(raw.lab))
+        if (args.length === 0) validateFigureAsset(labCoverSource(raw.lab.id), `lab ${raw.lab.id}`)
         for (const p of raw.transferProbes) errors.push(...validateTransferProbe(p, diagramIds))
       } else {
         errors.push(...validateLab(raw, diagramIds))
@@ -263,6 +287,9 @@ for (const target of targets) {
     }
   }
 }
+
+errors.push(...validateConceptCatalog(catalog, args.length === 0 ? cards : undefined))
+for (const [id, lesson] of Object.entries(catalog.lessons)) validateFigureAsset(lesson.figure.src, `concept ${id}`)
 
 if (errors.length) {
   console.error(`Validation FAILED (${errors.length} errors):`)

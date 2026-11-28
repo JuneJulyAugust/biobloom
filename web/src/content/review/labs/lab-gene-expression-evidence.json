@@ -1,0 +1,500 @@
+{
+  "lab": {
+    "id": "lab-gene-expression-evidence",
+    "number": 9,
+    "version": 1,
+    "title": "Gene activity from DNA to protein",
+    "week": 2,
+    "conceptIds": [
+      "ch17/gene-expression",
+      "ch18/gene-regulation",
+      "ch05/protein-structure-levels"
+    ],
+    "linkedQuestionIds": [
+      "2004-Q48",
+      "2010-Q03",
+      "2017-Q34",
+      "2018-Q14",
+      "2013-Q03"
+    ],
+    "targetTraps": [
+      "wrong_attribution",
+      "skipped_step",
+      "scope_overreach"
+    ],
+    "estimatedMinutes": 12,
+    "entryStepId": "s1",
+    "introduction": "Two plant tissues carry the same gene, but one makes more RNA and the other makes more protein. Trace the stages to identify what each result can support.",
+    "model": {
+      "id": "lab-gene-expression-evidence-model",
+      "title": "One gene, several points of control",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "DNA to RNA",
+          "detail": "Transcription creates an RNA copy. RNA stability also affects the amount measured."
+        },
+        {
+          "label": "RNA to protein",
+          "detail": "Ribosomes use messenger RNA. Translation changes the rate of protein synthesis."
+        },
+        {
+          "label": "Protein and function",
+          "detail": "Folding, modification, and degradation can change activity or abundance."
+        }
+      ],
+      "takeaway": "A measurement at one stage constrains that stage. Compare stages before deciding which process changed."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Match the measured quantity to the stage it reports most directly.",
+        "relationship": "functional",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "RNA level",
+            "Protein level",
+            "Activity"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Messenger RNA abundance",
+              "expectedBin": "RNA level"
+            },
+            {
+              "id": "item1",
+              "label": "Amount of folded enzyme",
+              "expectedBin": "Protein level"
+            },
+            {
+              "id": "item2",
+              "label": "Rate of product formation per enzyme",
+              "expectedBin": "Activity"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Each measurement describes a different part of gene expression.",
+          "incorrect": "First name the entity counted or the event observed in each measurement."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "Order these events for a typical protein-coding gene in a eukaryotic cell.",
+        "relationship": "mechanistic",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Ribosome makes a polypeptide",
+            "RNA is transcribed",
+            "Processed messenger RNA reaches the cytoplasm"
+          ],
+          "expectedOrder": [
+            "RNA is transcribed",
+            "Processed messenger RNA reaches the cytoplasm",
+            "Ribosome makes a polypeptide"
+          ]
+        },
+        "feedback": {
+          "correct": "Transcription precedes processing and export, then translation uses the RNA in the cytoplasm.",
+          "incorrect": "Identify the process that produces each intermediate before placing it in the path."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "Two tissues have equal messenger RNA. One contains less of the corresponding protein. Which explanation fits the data?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Its protein is broken down faster.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Its messenger RNA must be absent.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "c",
+              "text": "Its DNA must have been removed.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Protein turnover can lower protein abundance even when RNA abundance matches.",
+          "incorrect": "The RNA measurement is equal. Compare processes downstream of RNA abundance."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "Catalysis establishes that a biological molecule is a protein.",
+        "relationship": "classification",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Some RNA molecules act as catalysts. A catalytic RNA is a ribozyme.",
+          "incorrect": "Some RNA molecules act as catalysts. A catalytic RNA is a ribozyme."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "The same amount of protein is present in both tissues, but only one tissue has enzyme activity. What should you check?",
+        "relationship": "causal",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Whether the enzyme has acquired a required activating modification.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Whether the gene must be missing from the less active tissue.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "The activity per molecule can change with protein state.",
+          "incorrect": "The quantity of enzyme is already measured. Ask what could affect the activity of each molecule."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "In petals, a transcription factor binds near a gene and changes the rate of RNA production. Which stage does that result identify?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Direct decoding of messenger RNA by a ribosome",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Transcriptional regulation",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "The observed quantity is the rate of RNA production.",
+          "incorrect": "Track the product whose synthesis changes immediately."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "A selective change slows degradation of an enzyme while its synthesis rate stays fixed. Predict the enzyme amount once the system settles.",
+        "relationship": "causal",
+        "kind": "perturbation",
+        "response": {
+          "variables": [
+            {
+              "id": "a",
+              "label": "Enzyme abundance",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Slower removal allows more enzyme to accumulate at the same synthesis rate.",
+          "incorrect": "At the old amount, inflow now exceeds removal. The enzyme pool begins to grow."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "A leaf contains twice as much messenger RNA for a gene as a stem. Which additional result directly tests whether the protein also doubled?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Measure the corresponding protein abundance in both tissues.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Count the gene copies in the two tissues again.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Comparing protein abundance tests that downstream outcome directly.",
+          "incorrect": "Messenger RNA has already been measured. A measurement of another upstream quantity cannot establish protein abundance."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A transcript is made at the same rate in two cells. Why can one cell still accumulate more of that transcript?",
+        "hint": "Think of adding and draining water at the same time.",
+        "choices": [
+          {
+            "text": "Its RNA is degraded more slowly.",
+            "feedback": "Abundance reflects production and removal."
+          },
+          {
+            "text": "Every difference in RNA abundance requires a different transcription rate.",
+            "followUp": {
+              "prompt": "If two cells add RNA equally, what happens when one removes it more slowly?",
+              "choices": [
+                {
+                  "text": "More RNA accumulates in that cell",
+                  "feedback": "Lower removal raises abundance when production is held constant."
+                },
+                {
+                  "text": "Less RNA accumulates in that cell"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A protein is abundant only where its messenger RNA is translated efficiently. Which process varies directly?",
+        "hint": "Name which molecule serves as the immediate template.",
+        "choices": [
+          {
+            "text": "Transcription",
+            "followUp": {
+              "prompt": "What reads messenger RNA to assemble a polypeptide?",
+              "choices": [
+                {
+                  "text": "RNA polymerase"
+                },
+                {
+                  "text": "A ribosome",
+                  "feedback": "A ribosome decodes RNA during translation."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Translation",
+            "feedback": "Ribosomes produce protein from the RNA that is already present."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A flower cell gains active enzyme after an existing protein folds. Which measurement could rise while protein amount stays fixed?",
+        "hint": "Separate copies from activity.",
+        "choices": [
+          {
+            "text": "Number of protein molecules",
+            "followUp": {
+              "prompt": "When an existing protein folds, is a new molecule needed for the activity change?",
+              "choices": [
+                {
+                  "text": "Extra protein copies must be made first"
+                },
+                {
+                  "text": "The existing molecule can gain activity",
+                  "feedback": "Protein structure can alter function without increasing copy number."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Product formed per minute",
+            "feedback": "A larger fraction of protein molecules can become functional."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A molecule is isolated and shown to be both RNA and catalytic. What is the correct term?",
+        "hint": "Classify by component and job.",
+        "choices": [
+          {
+            "text": "Transcription factor protein",
+            "followUp": {
+              "prompt": "Which property establishes that the molecule is RNA?",
+              "choices": [
+                {
+                  "text": "Its ability to increase the reaction rate"
+                },
+                {
+                  "text": "Its composition",
+                  "feedback": "Catalysis can be carried out by several kinds of biological molecule."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Ribozyme",
+            "feedback": "Ribozymes are RNA molecules that perform catalysis."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A regulatory protein increases RNA production, and a second process increases RNA breakdown by the same amount. Can observed RNA stay steady?",
+        "hint": "Trace two processes that affect the same pool.",
+        "choices": [
+          {
+            "text": "Yes. The gains and losses can balance.",
+            "feedback": "The net change is the difference between rates of production and loss."
+          },
+          {
+            "text": "No. RNA must rise when transcription rises.",
+            "followUp": {
+              "prompt": "If inflow and outflow both rise by equal amounts, what happens to the net flow?",
+              "choices": [
+                {
+                  "text": "It stays the same",
+                  "feedback": "The two changes cancel in the net balance."
+                },
+                {
+                  "text": "It increases"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-gene-expression-evidence-1",
+      "tp-gene-expression-evidence-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-gene-expression-evidence-1",
+      "conceptIds": [
+        "ch17/gene-expression",
+        "ch18/gene-regulation",
+        "ch05/protein-structure-levels"
+      ],
+      "linkedLabId": "lab-gene-expression-evidence",
+      "linkedQuestionIds": [
+        "2004-Q48",
+        "2010-Q03",
+        "2017-Q34",
+        "2018-Q14",
+        "2013-Q03"
+      ],
+      "prompt": "A root sample and leaf sample have equal amounts of a transcript. A pulse measurement shows that roots synthesize more corresponding polypeptide per minute. Which process is directly different?",
+      "relationship": "causal",
+      "choices": [
+        {
+          "id": "a",
+          "text": "DNA replication",
+          "correct": false,
+          "explanation": "The measurement describes protein synthesis."
+        },
+        {
+          "id": "b",
+          "text": "Translation",
+          "correct": true,
+          "explanation": "The measurement counts new protein made from an existing transcript."
+        }
+      ],
+      "takeaway": "Name the process that generates the measured product."
+    },
+    {
+      "id": "tp-gene-expression-evidence-2",
+      "conceptIds": [
+        "ch17/gene-expression",
+        "ch18/gene-regulation",
+        "ch05/protein-structure-levels"
+      ],
+      "linkedLabId": "lab-gene-expression-evidence",
+      "linkedQuestionIds": [
+        "2004-Q48",
+        "2010-Q03",
+        "2017-Q34",
+        "2018-Q14",
+        "2013-Q03"
+      ],
+      "prompt": "A petal sample contains the same number of enzyme molecules before and after warming, but its product formation speeds up. What changed in this observation?",
+      "relationship": "logical",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The number of active gene copies must have risen.",
+          "correct": false,
+          "explanation": "The result does not establish a change in the DNA or gene-copy count."
+        },
+        {
+          "id": "b",
+          "text": "Enzyme activity in the measured conditions",
+          "correct": true,
+          "explanation": "Catalytic rate can change while molecule count stays fixed."
+        }
+      ],
+      "takeaway": "Protein amount, activity, and gene copy number are separate measurements."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="system-ui, sans-serif">
+  <rect width="640" height="320" rx="20" fill="#f7faf8"/>
+  <rect x="32" y="44" width="273" height="224" rx="16" fill="#e2f2ee" stroke="#5f9a8e" stroke-width="2"/>
+  <rect x="335" y="44" width="273" height="224" rx="16" fill="#f5edfb" stroke="#a383b6" stroke-width="2"/>
+  <g text-anchor="middle" fill="#273a35" font-size="20" font-weight="650">
+    <text x="169" y="83">Complement at the wound</text><text x="472" y="83">New blood cells in marrow</text>
+  </g>
+  <rect x="122" y="120" width="95" height="45" rx="22" fill="#bdd3a2" stroke="#63834f" stroke-width="3"/>
+  <g fill="#397b6b">
+    <path d="M128 121l-11-14 16-1zm36-2-5-18 17 7zm42 6 13-15 7 15zM135 164l-9 14 17 1zm41 2 8 16 8-14z"/>
+  </g>
+  <path d="M431 114c-20-9-36 12-25 26-8 14 5 29 23 22l82-17c19 5 32-12 20-25 4-15-13-26-30-18z" fill="#e4bfd2" stroke="#9e6080" stroke-width="3"/>
+  <g fill="#9b4e78"><circle cx="452" cy="137" r="5"/><circle cx="477" cy="130" r="5"/><circle cx="500" cy="126" r="5"/></g>
+  <g text-anchor="middle" fill="#394e47" font-size="16">
+    <text x="169" y="213">Plasma proteins tag microbes</text><text x="169" y="237">and can form pores</text>
+    <text x="472" y="213">Progenitors divide in response</text><text x="472" y="237">to growth signals</text>
+  </g>
+</svg>

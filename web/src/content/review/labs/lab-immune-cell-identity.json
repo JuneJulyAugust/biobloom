@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-immune-cell-identity",
-    "version": 1,
-    "title": "Immune cell identity, branch, and MHC restriction",
+    "number": 3,
+    "version": 3,
+    "title": "Immune cell families and their jobs",
     "week": 1,
     "conceptIds": [
       "ch43/innate-immunity",
@@ -20,6 +21,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "A lab report lists a total white-cell count and names individual cells. Place each in a family, then connect its identity to its role and what it recognizes.",
+    "practice": [
+      {
+        "prompt": "A blood sample contains only neutrophils and natural killer cells. How many of those two cell types are leukocytes?",
+        "hint": "Use the broad meaning of leukocyte.",
+        "choices": [
+          {
+            "text": "Only natural killer cells.",
+            "feedback": "Neutrophils are granulocytes and granulocytes are leukocytes.",
+            "followUp": {
+              "prompt": "A neutrophil belongs to which umbrella group regardless of whether it is a lymphocyte?",
+              "choices": [
+                {
+                  "text": "White blood cells",
+                  "feedback": "Neutrophils are granulocyte leukocytes. Natural killer cells are lymphocyte leukocytes."
+                },
+                {
+                  "text": "Only the lymphocyte branch"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Both cell types.",
+            "feedback": "Both are white blood cells, although only natural killer cells are lymphocytes."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A stressed cell loses some inhibitory surface signals. Which lymphocyte can respond early without prior antigen-specific priming?",
+        "hint": "Think of a lymphocyte that acts in the innate branch.",
+        "choices": [
+          {
+            "text": "A natural killer cell.",
+            "feedback": "Natural killer cells integrate activating and inhibitory signals."
+          },
+          {
+            "text": "A naive conventional T cell.",
+            "feedback": "A naive T cell requires antigen-specific activation and appropriate additional signals.",
+            "followUp": {
+              "prompt": "Which lymphocyte can react using innate recognition of stressed cells before clonal priming?",
+              "choices": [
+                {
+                  "text": "A natural killer cell",
+                  "feedback": "Natural killer cells are lymphocytes with innate effector roles."
+                },
+                {
+                  "text": "An unprimed conventional T cell"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "After an antigen-specific B-cell clone expands, which descendant directly secretes antibodies?",
+        "hint": "Separate recognition by a B-cell receptor from secretion of a soluble protein.",
+        "choices": [
+          {
+            "text": "A natural killer cell.",
+            "feedback": "Natural killer cells kill target cells. They are not antibody-secreting cells.",
+            "followUp": {
+              "prompt": "Which ancestor gives rise to an antibody-secreting plasma cell?",
+              "choices": [
+                {
+                  "text": "A natural killer cell"
+                },
+                {
+                  "text": "An activated B cell",
+                  "feedback": "Plasma cells are differentiated B-cell effectors."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "A plasma cell.",
+            "feedback": "Plasma cells are differentiated B-lineage cells specialized for antibody secretion."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A natural killer cell appears in the lymphocyte portion of a white-cell count. Which pair of labels describes it?",
+        "hint": "Place the cell in a family before assigning the function.",
+        "choices": [
+          {
+            "text": "Lymphocyte and primarily innate",
+            "feedback": "Family and role can be assigned independently."
+          },
+          {
+            "text": "Granulocyte and adaptive",
+            "followUp": {
+              "prompt": "Is a neutrophil in the same family as a natural killer cell?",
+              "choices": [
+                {
+                  "text": "Yes. Both families are lymphocytes."
+                },
+                {
+                  "text": "No. It is a granulocyte.",
+                  "feedback": "They are both white blood cells, with different branches under that umbrella."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An early soluble signal makes nearby cells activate antiviral genes. Which description fits type I interferon?",
+        "hint": "Decide whether the entity is a cell or a molecule.",
+        "choices": [
+          {
+            "text": "A natural killer cell",
+            "followUp": {
+              "prompt": "Which component actually changes its own gene expression in response to the signal?",
+              "choices": [
+                {
+                  "text": "The receiving cell",
+                  "feedback": "A receptor transmits a signal inside the receiving cell."
+                },
+                {
+                  "text": "The soluble interferon molecule"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "A signaling protein",
+            "feedback": "Type I interferon acts as a cytokine received by cells."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -619,6 +761,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-immune-cell-identity-model",
+      "title": "Cell membership and immune role",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Granulocytes",
+          "detail": "Neutrophils are granulocytes and can engulf microbes."
+        },
+        {
+          "label": "Adaptive lymphocytes",
+          "detail": "Conventional B and T cells use antigen-specific receptors."
+        },
+        {
+          "label": "Innate lymphocytes",
+          "detail": "Natural killer cells can respond to stressed cells without prior clonal priming to that specific target."
+        }
+      ],
+      "takeaway": "A cell can be a lymphocyte and still act in innate defense. Use family and function as separate checks."
     }
   },
   "transferProbes": [

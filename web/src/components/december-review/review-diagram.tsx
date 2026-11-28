@@ -20,7 +20,7 @@ export function ReviewDiagram({ spec, state, focusRegionId, compact = false }: {
   const regionLabel = (id: string) => hidden.has(id) ? '?' : spec.regions.find((region) => region.id === id)?.label ?? id
 
   return (
-    <figure className="reviewDiagram" data-compact={compact} aria-label={spec.altText}>
+    <figure className="reviewDiagram" data-compact={compact} aria-label={hidden.size ? spec.title : spec.altText}>
       <figcaption>
         <strong>{spec.title}</strong>
         {!compact && <span>{spec.caption}</span>}

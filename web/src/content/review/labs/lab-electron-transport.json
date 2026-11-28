@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-electron-transport",
-    "version": 1,
-    "title": "Electron transport chain, chemiosmosis, and terminal acceptors",
+    "number": 6,
+    "version": 3,
+    "title": "Electron flow and ATP synthesis",
     "week": 1,
     "conceptIds": [
       "ch09/cellular-respiration",
@@ -20,6 +21,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "A cell stops making most of its ATP after a membrane loses control of proton movement. Follow electrons and protons separately to identify the broken link.",
+    "practice": [
+      {
+        "prompt": "Electrons still reach oxygen, but protons can no longer return through ATP synthase. What happens directly to ATP made by that enzyme?",
+        "hint": "What flow powers the enzyme?",
+        "choices": [
+          {
+            "text": "It decreases.",
+            "feedback": "ATP synthase needs proton flow down the electrochemical gradient."
+          },
+          {
+            "text": "It increases because oxygen is still present.",
+            "feedback": "Oxygen accepts electrons. It does not replace proton flow through the enzyme.",
+            "followUp": {
+              "prompt": "Which event directly supplies the motion used by ATP synthase?",
+              "choices": [
+                {
+                  "text": "Oxygen accepting electrons at complex IV"
+                },
+                {
+                  "text": "Protons passing through it",
+                  "feedback": "Using oxygen and making ATP are coupled through a gradient. Oxygen alone cannot turn the synthase."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A proton leak grows across the inner mitochondrial membrane. What happens to the proton gradient?",
+        "hint": "Compare pumping out with the added route back.",
+        "choices": [
+          {
+            "text": "It automatically grows.",
+            "feedback": "A leak dissipates the gradient unless pumping compensates.",
+            "followUp": {
+              "prompt": "Why can extra leak lower the gradient?",
+              "choices": [
+                {
+                  "text": "Extra protons are trapped outside the matrix"
+                },
+                {
+                  "text": "More protons bypass the normal return machinery",
+                  "feedback": "Leakage tends to erase the concentration and voltage difference."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It tends to fall.",
+            "feedback": "More protons can return without passing through ATP synthase."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A carrier passes electrons one at a time to complex IV. What receives the electrons at the end of the chain?",
+        "hint": "Name the final acceptor, then distinguish it from the product.",
+        "choices": [
+          {
+            "text": "Oxygen.",
+            "feedback": "Complex IV transfers electrons to oxygen, which is reduced to water with protons."
+          },
+          {
+            "text": "Water.",
+            "feedback": "Water is the product of oxygen reduction.",
+            "followUp": {
+              "prompt": "Is water the original final acceptor or a product after that acceptor is reduced?",
+              "choices": [
+                {
+                  "text": "The initial acceptor"
+                },
+                {
+                  "text": "A product",
+                  "feedback": "Oxygen accepts electrons and combines with protons to form water."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An uncoupler lets protons cross without ATP synthase. Can electron flow continue while ATP output falls?",
+        "hint": "Follow what the leak changes directly.",
+        "choices": [
+          {
+            "text": "Yes. The membrane leak weakens coupling to ATP synthesis.",
+            "feedback": "Electron movement can persist when the proton gradient leaks away."
+          },
+          {
+            "text": "No. Electron flow and ATP output must always fall together.",
+            "followUp": {
+              "prompt": "What is directly lost when protons bypass ATP synthase?",
+              "choices": [
+                {
+                  "text": "The driving gradient for ATP synthesis",
+                  "feedback": "The leak dissipates the proton gradient."
+                },
+                {
+                  "text": "Every electron donor molecule"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a chloroplast, light-driven reactions establish a gradient. Where do protons move through ATP synthase?",
+        "hint": "Identify the compartment initially enriched with protons.",
+        "choices": [
+          {
+            "text": "From lumen to stroma",
+            "feedback": "The lumen accumulates protons, and ATP synthase uses their return to the stroma."
+          },
+          {
+            "text": "From stroma to lumen",
+            "followUp": {
+              "prompt": "Which compartment has the higher proton concentration during active light reactions?",
+              "choices": [
+                {
+                  "text": "The lumen",
+                  "feedback": "The light reactions move and release protons into the thylakoid lumen."
+                },
+                {
+                  "text": "The stroma"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -648,6 +790,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-electron-transport-model",
+      "title": "Energy moves through a gradient",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Electrons",
+          "detail": "Carriers pass electrons to a terminal acceptor."
+        },
+        {
+          "label": "Protons",
+          "detail": "Some carriers couple the electron transfers to outward proton transport."
+        },
+        {
+          "label": "ATP synthesis",
+          "detail": "Protons return down their gradient through ATP synthase."
+        }
+      ],
+      "takeaway": "Electron transport can build a proton gradient. ATP synthase uses the return flow. A leaky membrane uncouples the two rates."
     }
   },
   "transferProbes": [

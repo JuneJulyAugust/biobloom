@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-circulation-routes",
-    "version": 1,
-    "title": "Circulation routes, valves, velocity, Starling forces, and lymph",
+    "number": 12,
+    "version": 3,
+    "title": "Blood flow, pressure, and lymph",
     "week": 3,
     "conceptIds": [
       "ch42/circulation",
@@ -21,6 +22,147 @@
     ],
     "estimatedMinutes": 14,
     "entryStepId": "s1",
+    "introduction": "Follow a marker leaving the right side of the heart. Then explain what happens to flow speed in capillary beds and how lymph returns fluid to blood.",
+    "practice": [
+      {
+        "prompt": "Blood has just left the right ventricle. Which capillary bed will it reach first?",
+        "hint": "Follow the artery leaving the right side.",
+        "choices": [
+          {
+            "text": "A capillary bed in leg muscle.",
+            "feedback": "Leg muscle receives systemic flow from left-ventricle output.",
+            "followUp": {
+              "prompt": "Which vessel directly receives the right ventricle’s output?",
+              "choices": [
+                {
+                  "text": "Aorta"
+                },
+                {
+                  "text": "Pulmonary artery",
+                  "feedback": "The right ventricle sends blood toward lung capillaries."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "A lung capillary bed.",
+            "feedback": "Pulmonary arteries carry right-ventricle output to the lungs."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Oxygen enters blood from an alveolus. Where does that blood go before entering the left ventricle?",
+        "hint": "Follow the returning vessel into its first chamber.",
+        "choices": [
+          {
+            "text": "The left atrium.",
+            "feedback": "Pulmonary veins drain the lungs into the left atrium."
+          },
+          {
+            "text": "The right atrium.",
+            "feedback": "Most systemic venous return enters the right atrium.",
+            "followUp": {
+              "prompt": "Which vessels drain oxygenated blood from the lung capillaries back to the heart?",
+              "choices": [
+                {
+                  "text": "Pulmonary veins",
+                  "feedback": "Pulmonary veins enter the left atrium."
+                },
+                {
+                  "text": "Venae cavae"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An arteriole branches into many capillaries in parallel. Why can blood move more slowly in the capillary bed?",
+        "hint": "Compare the summed area of the vessels carrying the same overall flow.",
+        "choices": [
+          {
+            "text": "Each individual capillary is narrower.",
+            "feedback": "The width of one vessel alone misses the many parallel capillaries.",
+            "followUp": {
+              "prompt": "Blood divides into parallel paths. Which area matters for total flow?",
+              "choices": [
+                {
+                  "text": "The sum of the open paths’ areas",
+                  "feedback": "A capillary network can have a large combined area even though each vessel is narrow."
+                },
+                {
+                  "text": "The area of a single branch"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Their total cross-sectional area is larger.",
+            "feedback": "For the same total flow, greater combined area gives lower average speed."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A blood marker in a pulmonary vein is moving toward which chamber?",
+        "hint": "Veins carry blood toward the heart.",
+        "choices": [
+          {
+            "text": "Right ventricle",
+            "followUp": {
+              "prompt": "Does oxygen-rich blood have to be in an artery?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "Direction defines a vein or artery, while oxygen content depends on the vessel’s place in the circuit."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Left atrium",
+            "feedback": "Pulmonary venous blood returns from the lungs to the left atrium."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A capillary bed has far greater total cross-sectional area than its supply artery. At the same total volume flow per second, where is mean speed lower?",
+        "hint": "Compare the entire bed to the single artery.",
+        "choices": [
+          {
+            "text": "In the supply artery",
+            "followUp": {
+              "prompt": "If flow is fixed and area doubles, what happens to mean speed?",
+              "choices": [
+                {
+                  "text": "It halves",
+                  "feedback": "Mean speed is the flow rate divided by area."
+                },
+                {
+                  "text": "It doubles"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Across the capillary bed",
+            "feedback": "The same flow distributed over more cross-sectional area moves more slowly on average."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -595,6 +737,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-circulation-routes-model",
+      "title": "Blood crosses two exchange beds",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Right heart to lungs",
+          "detail": "The pulmonary artery carries blood away from the right ventricle."
+        },
+        {
+          "label": "Lungs to left heart",
+          "detail": "Pulmonary veins carry oxygenated blood back to the left atrium."
+        },
+        {
+          "label": "Systemic exchange",
+          "detail": "The left ventricle supplies systemic beds. Lymphatics return part of the filtered fluid to venous blood."
+        }
+      ],
+      "takeaway": "Vessel names follow direction relative to the heart. Exchange depends on the local bed and its total cross-sectional area."
     }
   },
   "transferProbes": [

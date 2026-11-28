@@ -3,16 +3,20 @@ import { useState } from 'react'
 import { ReviewDiagram } from '@/components/december-review/review-diagram'
 import { RELATIONSHIP_METADATA, TRAP_LABELS, type DiagramSpec, type TransferProbe } from '@/lib/review/content-schema'
 
-export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, onAnswer, onNext }: {
+export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, savedChoiceId, reviewOnly = false, onAnswer, onNext, nextLabel = 'Next question' }: {
   probe: TransferProbe
   diagram: DiagramSpec | undefined
   labTitle?: string
   positionLabel?: string
+  savedChoiceId?: string
+  reviewOnly?: boolean
   onAnswer?: (correct: boolean, choiceId: string) => void
   onNext?: () => void
+  nextLabel?: string
 }) {
-  const [pickedId, setPickedId] = useState<string | null>(null)
-  const picked = probe.choices.find((choice) => choice.id === pickedId)
+  const [choiceId, setPickedId] = useState<string | null>(null)
+  const pickedId = choiceId ?? savedChoiceId
+  const showFeedback = Boolean(pickedId) || reviewOnly
   return (
     <article className="prepSurface prepQuestion decemberCard">
       <header className="prepQuestionHeader">
@@ -30,25 +34,25 @@ export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, onA
           <button
             key={choice.id}
             type="button"
-            disabled={picked !== undefined}
-            data-outcome={picked ? (choice.correct ? 'correct' : choice.id === pickedId ? 'incorrect' : undefined) : undefined}
+            disabled={showFeedback}
+            data-outcome={showFeedback ? (choice.correct ? 'correct' : choice.id === pickedId ? 'incorrect' : undefined) : undefined}
             onClick={() => {
               setPickedId(choice.id)
               onAnswer?.(choice.correct, choice.id)
             }}
           >
             <span>{choice.text}</span>
-            {picked && (choice.correct || choice.id === pickedId) && (
+            {showFeedback && (choice.correct || choice.id === pickedId) && (
               <small>{choice.trap && !choice.correct ? `${TRAP_LABELS[choice.trap]}: ` : ''}{choice.explanation}</small>
             )}
           </button>
         ))}
       </div>
-      {picked && (
+      {showFeedback && (
         <section className="decemberFeedback">
           <p className="decemberTakeaway"><strong>Takeaway</strong> {probe.takeaway}</p>
           {diagram && <ReviewDiagram spec={diagram} />}
-          {onNext && <div className="reviewActions"><button className="primaryAction" onClick={onNext} type="button">Next</button></div>}
+          {onNext && <div className="reviewActions"><button className="primaryAction" onClick={onNext} type="button">{nextLabel}</button></div>}
         </section>
       )}
     </article>

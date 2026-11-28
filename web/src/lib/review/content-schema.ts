@@ -167,6 +167,57 @@ export type OptionAnalysis = {
   trap?: TrapTag
   rowSummary: string
   diagramFocus?: string
+  illustration?: ReviewIllustration
+}
+
+export type ReviewIllustration = {
+  src: string
+  alt: string
+  caption: string
+  source: { label: string; url?: string }
+}
+
+export type ChoiceQuestion = {
+  prompt: string
+  hint?: string
+  mapId?: string
+  choices: { text: string; feedback?: string }[]
+  answerIndex: number
+}
+
+export type GuidedQuestion = Omit<ChoiceQuestion, 'choices' | 'hint'> & {
+  hint: string
+  relationship?: RelationshipKind
+  reviewsChoices?: string[]
+  choices: (ChoiceQuestion['choices'][number] & { followUp?: ChoiceQuestion })[]
+}
+
+type ConceptNode = {
+  label: string
+  detail: string
+  association?: 'Innate' | 'Adaptive'
+}
+
+export type ConceptMap = { id: string; title: string; takeaway: string } & (
+  | { layout: 'sequence' | 'comparison' | 'signal'; nodes: ConceptNode[] }
+  | { layout: 'hierarchy'; root: ConceptNode; nodes: (ConceptNode & { members?: ConceptNode[] })[] }
+)
+
+export type ConceptLesson = {
+  title: string
+  foundations: string
+  figure: ReviewIllustration
+  map: ConceptMap
+  practice: GuidedQuestion[]
+}
+
+export type ConceptCatalog = {
+  lessons: Record<string, ConceptLesson>
+  assignments: Record<string, string>
+}
+
+export function conceptLessonFor(card: Pick<ReviewCard, 'questionId' | 'diagramSpecId'>, catalog: ConceptCatalog): ConceptLesson | undefined {
+  return catalog.lessons[catalog.assignments[card.questionId] ?? card.diagramSpecId]
 }
 
 export type JustificationKind = 'proves' | 'related_not_proving' | 'true_insufficient' | 'false'
@@ -206,6 +257,15 @@ export type ReviewCard = {
   verifySteps: {
     askedFor: string
     entities: string[]
+  }
+  lesson?: {
+    foundations: string
+    conclusion: string
+    examTrap: string
+    textbook: string
+    figure?: ReviewIllustration
+    additionalMaps?: ConceptMap[]
+    practice: GuidedQuestion[]
   }
   options: OptionAnalysis[]
   justification: JustificationProbe
@@ -329,6 +389,7 @@ export type LabStep =
 
 export type GuidedLab = {
   id: string
+  number: number
   version: number
   title: string
   week: 1 | 2 | 3 | 4
@@ -338,6 +399,9 @@ export type GuidedLab = {
   estimatedMinutes: number
   entryStepId: string
   steps: LabStep[]
+  introduction?: string
+  model?: ConceptMap
+  practice?: GuidedQuestion[]
   heldOutTransferProbeIds: string[]
   provenance: {
     generatedBy: string
@@ -346,11 +410,20 @@ export type GuidedLab = {
   }
 }
 
+export function labTitleWithNumber(lab: Pick<GuidedLab, 'number' | 'title'>): string {
+  return lab.number ? `Lab ${String(lab.number).padStart(2, '0')} · ${lab.title}` : lab.title
+}
+
+export function labCoverSource(labId: string): string {
+  return `/review/labs/${labId}.webp`
+}
+
 export type ReviewCorpus = {
   cards: ReviewCard[]
   labs: GuidedLab[]
   diagrams: DiagramSpec[]
   transferProbes: TransferProbe[]
+  concepts: ConceptCatalog
 }
 
 const RELATIONSHIP_SET = new Set<string>(RELATIONSHIP_KINDS)
@@ -373,6 +446,107 @@ function checkNoPersonalName(value: unknown, label: string, errors: string[]) {
   if (PERSONAL_NAME_PATTERN.test(JSON.stringify(value))) {
     errors.push(`${label}: generic content must not contain personal learner names`)
   }
+}
+
+function validateChoiceQuestion(question: ChoiceQuestion, prefix: string, errors: string[]) {
+  const choices = question.choices
+  if (!question.prompt?.trim() || !Array.isArray(choices) || choices.length < 2 || choices.length > 3 ||
+    !Number.isInteger(question.answerIndex) || !choices[question.answerIndex]?.feedback?.trim() ||
+    choices.some((choice) => !choice.text?.trim()) ||
+    new Set(choices.map((choice) => choice.text.trim())).size !== choices.length) {
+    errors.push(`${prefix}: needs a prompt, 2–3 distinct choices, and an explanation for the correct choice`)
+  }
+}
+
+function validateGuidedPractice(questions: GuidedQuestion[], prefix: string, errors: string[], forReview = false) {
+  if (forReview ? questions.length < 5 || questions.length > 10 : questions.length < 3) {
+    errors.push(`${prefix}: guided practice needs ${forReview ? '5–10' : 'at least three'} questions`)
+  }
+  const prompts = new Set<string>()
+  for (const [index, question] of questions.entries()) {
+    const questionPrefix = `${prefix}, practice question ${index + 1}`
+    const prompt = question.prompt?.trim()
+    validateChoiceQuestion(question, questionPrefix, errors)
+    if (!question.hint?.trim()) errors.push(`${questionPrefix}: missing hint`)
+    if ((forReview || question.relationship) && !RELATIONSHIP_SET.has(question.relationship ?? '')) {
+      errors.push(`${questionPrefix}: needs a valid relationship kind`)
+    }
+    if (prompt && prompts.has(prompt)) errors.push(`${questionPrefix}: duplicate prompt`)
+    if (prompt) prompts.add(prompt)
+    for (const [choiceIndex, choice] of (Array.isArray(question.choices) ? question.choices : []).entries()) {
+      const choicePrefix = `${questionPrefix}, choice ${choiceIndex + 1}`
+      if (choiceIndex === question.answerIndex) {
+        if (choice.followUp) errors.push(`${choicePrefix}: the correct choice cannot start a follow-up`)
+      } else if (choice.followUp) {
+        validateChoiceQuestion(choice.followUp, `${choicePrefix} follow-up`, errors)
+        if (choice.followUp.prompt?.trim() === prompt) errors.push(`${choicePrefix}: follow-up must ask a different question`)
+        if (choice.followUp.choices?.some((option) => 'followUp' in option)) errors.push(`${choicePrefix}: follow-up choices must end the branch`)
+      } else {
+        errors.push(`${choicePrefix}: missing a misconception follow-up`)
+      }
+    }
+  }
+}
+
+function validateConceptMap(map: ConceptMap | undefined, prefix: string, errors: string[]) {
+  if (!map?.id.trim() || !map.title.trim() || !map.takeaway.trim() || map.nodes.length < 2) {
+    errors.push(`${prefix}: needs a concept diagram with at least two labeled nodes`)
+    return
+  }
+  const nodes = map.layout === 'hierarchy'
+    ? [map.root, ...map.nodes.flatMap((node) => [node, ...node.members ?? []])]
+    : map.nodes
+  if (nodes.some((node) => !node?.label.trim() || !node.detail.trim()) ||
+    new Set(map.nodes.map((node) => node.label)).size !== map.nodes.length ||
+    ((map.layout === 'hierarchy' || map.layout === 'signal') && map.nodes.length !== 3)) {
+    errors.push(`${prefix}: invalid concept diagram nodes`)
+  }
+}
+
+function validatePracticeMapReferences(questions: GuidedQuestion[], mapIds: Set<string>, prefix: string, errors: string[]) {
+  for (const question of questions) {
+    for (const entry of [question, ...(question.choices ?? []).flatMap((choice) => choice.followUp ?? [])]) {
+      if (entry.mapId && !mapIds.has(entry.mapId)) errors.push(`${prefix}: unknown practice map ${entry.mapId}`)
+    }
+  }
+}
+
+function validateIllustration(figure: ReviewIllustration, prefix: string, errors: string[]) {
+  const isTextbookFigure = /^\/api\/content-assets\/raw\/campbell-12e\/figures\/page_\d{4}_fig_\d+\.png$/.test(figure.src)
+  const isLocalFigure = /^\/review\/[\w/-]+\.(png|svg|webp)$/.test(figure.src)
+  if ((!isTextbookFigure && !isLocalFigure) || !figure.alt.trim() || !figure.caption.trim() ||
+    !figure.source.label.trim() || ((!isTextbookFigure || figure.source.url) && !figure.source.url?.startsWith('https://'))) {
+    errors.push(`${prefix}: illustration needs a local asset, accessible description, caption, and source`)
+  }
+}
+
+export function validateConceptCatalog(catalog: ConceptCatalog, cards?: ReviewCard[]): string[] {
+  const errors: string[] = []
+  const cardIds = cards && new Set(cards.map((card) => card.questionId))
+  for (const [id, lesson] of Object.entries(catalog.lessons)) {
+    const prefix = `concept ${id}`
+    if (!lesson.title.trim() || !lesson.foundations.trim()) errors.push(`${prefix}: missing title or concepts`)
+    validateConceptMap(lesson.map, prefix, errors)
+    validateIllustration(lesson.figure, prefix, errors)
+    validateGuidedPractice(lesson.practice, prefix, errors, true)
+    if (lesson.map) validatePracticeMapReferences(lesson.practice, new Set([lesson.map.id]), prefix, errors)
+    checkNoPersonalName(lesson, prefix, errors)
+  }
+  for (const [cardId, lessonId] of Object.entries(catalog.assignments)) {
+    if (cardIds && !cardIds.has(cardId)) errors.push(`concept assignment ${cardId}: unknown card`)
+    if (!Object.hasOwn(catalog.lessons, lessonId)) errors.push(`concept assignment ${cardId}: unknown lesson ${lessonId}`)
+  }
+  for (const card of cards ?? []) {
+    const concept = conceptLessonFor(card, catalog)
+    if (!concept) errors.push(`card ${card.questionId}: missing concept lesson`)
+    if (card.lesson) {
+      const maps = [concept?.map, ...card.lesson.additionalMaps ?? []].flatMap((map) => map ? [map.id] : [])
+      const mapIds = new Set(maps)
+      if (mapIds.size !== maps.length) errors.push(`card ${card.questionId}: duplicate concept maps`)
+      validatePracticeMapReferences(card.lesson.practice, mapIds, `card ${card.questionId}`, errors)
+    }
+  }
+  return errors
 }
 
 export function validateDiagramSpec(diagram: DiagramSpec): string[] {
@@ -411,12 +585,26 @@ export function validateReviewCard(card: ReviewCard): string[] {
   if (!card.verifySteps.askedFor.trim()) errors.push(`${prefix}: verifySteps.askedFor required`)
   if (!card.verifySteps.entities.length) errors.push(`${prefix}: verifySteps.entities required`)
   if (!card.options.length) errors.push(`${prefix}: options must not be empty`)
+  if (card.lesson) {
+    validateGuidedPractice(card.lesson.practice, prefix, errors, true)
+    if (card.lesson.figure) validateIllustration(card.lesson.figure, prefix, errors)
+    for (const map of card.lesson.additionalMaps ?? []) validateConceptMap(map, prefix, errors)
+    for (const question of card.lesson.practice) {
+      for (const choiceId of question.reviewsChoices ?? []) {
+        if (!card.options.some((option) => option.choiceId === choiceId && !option.isKeyChoice)) {
+          errors.push(`${prefix}: practice priority must refer to a distractor, got ${choiceId}`)
+        }
+      }
+    }
+  }
 
   const keyUnion = new Set(card.acceptedChoiceSets.flat())
   const isFlagged = card.status === 'flagged' || card.keyAudit?.disposition === 'flagged'
 
   for (const option of card.options) {
     const optPrefix = `${prefix} option ${option.choiceId}`
+    if (card.lesson && !option.illustration) errors.push(`${optPrefix}: illustrated lesson requires a figure`)
+    if (option.illustration) validateIllustration(option.illustration, optPrefix, errors)
     if (!option.claims.length || option.claims.length > 4) {
       errors.push(`${optPrefix}: must have 1-4 claims`)
     }
@@ -485,8 +673,14 @@ export function validateGuidedLab(lab: GuidedLab): string[] {
   const prefix = `lab ${lab.id}`
 
   if (!lab.id.trim()) errors.push('lab: missing id')
+  if (!Number.isSafeInteger(lab.number) || lab.number < 1) errors.push(`${prefix}: needs a positive lab number`)
   if (!lab.title.trim()) errors.push(`${prefix}: missing title`)
   if (!lab.steps.length) errors.push(`${prefix}: must have steps`)
+  if (lab.model) validateConceptMap(lab.model, prefix, errors)
+  if (lab.practice) {
+    validateGuidedPractice(lab.practice, prefix, errors)
+    validatePracticeMapReferences(lab.practice, new Set(lab.model ? [lab.model.id] : []), prefix, errors)
+  }
   if (!lab.targetTraps.every((trap) => TRAP_SET.has(trap))) {
     errors.push(`${prefix}: invalid targetTraps`)
   }
@@ -573,9 +767,10 @@ export function validateTransferProbe(probe: TransferProbe): string[] {
 }
 
 export function validateReviewCorpus(corpus: ReviewCorpus): string[] {
-  const errors: string[] = []
+  const errors = validateConceptCatalog(corpus.concepts, corpus.cards)
   const diagramIds = new Set<string>()
   const labIds = new Set<string>()
+  const labNumbers = new Set<number>()
   const probeIds = new Set<string>()
   const cardIds = new Set<string>()
 
@@ -595,6 +790,8 @@ export function validateReviewCorpus(corpus: ReviewCorpus): string[] {
   for (const lab of corpus.labs) {
     if (labIds.has(lab.id)) errors.push(`duplicate lab id ${lab.id}`)
     labIds.add(lab.id)
+    if (labNumbers.has(lab.number)) errors.push(`duplicate lab number ${lab.number}`)
+    labNumbers.add(lab.number)
     errors.push(...validateGuidedLab(lab))
     for (const step of lab.steps) {
       if (step.diagramSpecId && !diagramIds.has(step.diagramSpecId)) {

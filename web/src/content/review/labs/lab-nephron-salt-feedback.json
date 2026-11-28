@@ -1,0 +1,501 @@
+{
+  "lab": {
+    "id": "lab-nephron-salt-feedback",
+    "number": 14,
+    "version": 1,
+    "title": "Kidney transport and renin feedback",
+    "week": 3,
+    "conceptIds": [
+      "ch44/osmoregulation",
+      "ch45/endocrine-regulation"
+    ],
+    "linkedQuestionIds": [
+      "2021-Q30",
+      "2021-Q20",
+      "2012-Q27"
+    ],
+    "targetTraps": [
+      "sign_flip",
+      "reversed_direction",
+      "wrong_condition"
+    ],
+    "estimatedMinutes": 13,
+    "entryStepId": "s1",
+    "introduction": "Compare a kidney that loses salt with an adrenal gland that keeps releasing aldosterone. Trace the differences in tubular movement, circulating volume, and renin.",
+    "model": {
+      "id": "lab-nephron-salt-feedback-model",
+      "title": "From tubular transport to feedback",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Late distal nephron",
+          "detail": "Aldosterone favors sodium recovery and potassium secretion."
+        },
+        {
+          "label": "Volume and perfusion",
+          "detail": "Sodium retention can expand extracellular volume. Salt wasting tends to lower it."
+        },
+        {
+          "label": "Renin response",
+          "detail": "Reduced kidney perfusion raises renin. Restored perfusion normally suppresses it."
+        }
+      ],
+      "takeaway": "Low potassium can occur in both cases. Compare salt handling and the direction of renin to distinguish the pathways."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Match the nephron segment to the movement it normally supports.",
+        "relationship": "spatial",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Descending limb",
+            "Thick ascending limb",
+            "Collecting duct"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Water can leave in the loop",
+              "expectedBin": "Descending limb"
+            },
+            {
+              "id": "item1",
+              "label": "Salt leaves while water cannot follow",
+              "expectedBin": "Thick ascending limb"
+            },
+            {
+              "id": "item2",
+              "label": "Water permeability can rise under antidiuretic hormone",
+              "expectedBin": "Collecting duct"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "A gradient forms because water and salt have different routes in different segments.",
+          "incorrect": "Start at each segment. Ask which solute or water can cross the wall there."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "Assume renal salt loss reduces effective circulating volume. Predict both changes from before the loss.",
+        "relationship": "causal",
+        "kind": "perturbation",
+        "response": {
+          "variables": [
+            {
+              "id": "a",
+              "label": "Effective circulating volume",
+              "expected": "down"
+            },
+            {
+              "id": "b",
+              "label": "Renin release",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The kidney raises renin when perfusion falls after salt loss.",
+          "incorrect": "Follow the volume change first. Renin normally rises when kidney perfusion drops."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "Order the response to a fall in kidney perfusion.",
+        "relationship": "mechanistic",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Aldosterone release rises",
+            "Renin release rises",
+            "Angiotensin II signal rises"
+          ],
+          "expectedOrder": [
+            "Renin release rises",
+            "Angiotensin II signal rises",
+            "Aldosterone release rises"
+          ]
+        },
+        "feedback": {
+          "correct": "Renin is upstream of angiotensin II and aldosterone.",
+          "incorrect": "Find the first signal released from the kidney, then follow what it activates."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "A kidney retains sodium and renin is low while aldosterone remains high. Which explanation connects all three observations?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The adrenal gland releases aldosterone despite reduced upstream stimulation.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Low kidney perfusion drives sustained high renin.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "c",
+              "text": "Salt loss reduces volume and raises the renin signal.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Autonomous aldosterone release can retain salt even after feedback suppresses renin.",
+          "incorrect": "Any explanation involving high renin must also explain why the measured renin is low."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "Antidiuretic hormone and aldosterone act on the kidney by directly increasing the same transport process.",
+        "relationship": "functional",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Antidiuretic hormone increases water permeability. Aldosterone promotes sodium reabsorption and potassium secretion.",
+          "incorrect": "Antidiuretic hormone increases water permeability. Aldosterone promotes sodium reabsorption and potassium secretion."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "The tubule releases sodium back toward the blood. Is that filtration, reabsorption, or secretion?",
+        "relationship": "directional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Secretion",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Filtration",
+              "kind": "false"
+            },
+            {
+              "id": "c",
+              "text": "Reabsorption",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "c"
+        },
+        "feedback": {
+          "correct": "Reabsorption returns a substance from tubular fluid toward blood.",
+          "incorrect": "Use the lumen as your reference point. Secretion moves material into it. Filtration initially forms the fluid."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "If the thick ascending limb moves less salt into the medulla, which observation could follow when other factors are held constant?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "A weaker osmotic gradient around the descending limb",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "A new water channel must form in the thick ascending limb.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Salt transport helps maintain a high medullary solute concentration.",
+          "incorrect": "A change in solute delivery can weaken the gradient without changing the segment's water permeability."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "Two cases have low potassium. One has low renin and volume expansion; the other has high renin and salt loss. Which finding is decisive for separating them?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The paired directions of renin and volume",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "The shared potassium measurement",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "The two mechanisms make different predictions for renal feedback.",
+          "incorrect": "An observation common to both possibilities cannot distinguish them."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Which compartment receives potassium during tubular secretion?",
+        "hint": "Trace secretion against reabsorption.",
+        "choices": [
+          {
+            "text": "Blood",
+            "followUp": {
+              "prompt": "If sodium is reabsorbed from the lumen, which way does a secreted ion generally travel?",
+              "choices": [
+                {
+                  "text": "Toward the lumen",
+                  "feedback": "Reabsorption and secretion have opposite directions relative to the lumen."
+                },
+                {
+                  "text": "Away from the lumen toward blood"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Tubular fluid",
+            "feedback": "Secretion moves potassium toward the lumen and potential urine loss."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A transporter in the thick ascending limb stops moving salt out. Which nearby feature is harder to maintain?",
+        "hint": "Think about the destination of the salt that normally leaves.",
+        "choices": [
+          {
+            "text": "A concentrated medullary interstitium",
+            "feedback": "Salt movement out of the thick ascending limb helps maintain the gradient."
+          },
+          {
+            "text": "A water-permeable thick ascending limb",
+            "followUp": {
+              "prompt": "Is the thick ascending limb freely permeable to water?",
+              "choices": [
+                {
+                  "text": "Water follows salt freely at that segment"
+                },
+                {
+                  "text": "Its water permeability is low",
+                  "feedback": "Salt and water have different paths here."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A suppressed renin measurement accompanies high aldosterone. Does normal activation by low kidney pressure account for both values?",
+        "hint": "Find the first signal in the normal pathway.",
+        "choices": [
+          {
+            "text": "No. That pathway typically raises renin first.",
+            "feedback": "Low perfusion normally activates renin. The measured signals instead diverge."
+          },
+          {
+            "text": "Yes. Low pressure suppresses renin to raise aldosterone.",
+            "followUp": {
+              "prompt": "How does low kidney perfusion normally affect renin release?",
+              "choices": [
+                {
+                  "text": "It lowers renin release"
+                },
+                {
+                  "text": "It raises renin release",
+                  "feedback": "Renin helps initiate compensation for reduced perfusion."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A collector duct holds its water permeability low. Can a strong medullary gradient by itself draw out as much water as when permeability rises?",
+        "hint": "Separate the driving force and the path.",
+        "choices": [
+          {
+            "text": "Yes. A gradient works independently of permeability.",
+            "followUp": {
+              "prompt": "What does adding a water channel directly change?",
+              "choices": [
+                {
+                  "text": "How easily water crosses the barrier",
+                  "feedback": "A channel provides a route across the membrane."
+                },
+                {
+                  "text": "The concentration gradient on its own"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "No. Water must be able to cross the wall.",
+            "feedback": "An osmotic gradient drives flow through a permeable barrier."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A salt-wasting kidney and an adrenal gland releasing excess aldosterone both yield low blood potassium. Which extra sign better separates them?",
+        "hint": "Compare upstream direction rather than the shared symptom.",
+        "choices": [
+          {
+            "text": "Potassium level by itself",
+            "followUp": {
+              "prompt": "Which case more often stimulates renin through reduced volume?",
+              "choices": [
+                {
+                  "text": "Salt retention with increased perfusion"
+                },
+                {
+                  "text": "Salt wasting",
+                  "feedback": "Reduced volume can produce low perfusion that stimulates renin."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Renin level and the direction of volume change",
+            "feedback": "The same downstream effect can arise from different pathways."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-nephron-salt-feedback-1",
+      "tp-nephron-salt-feedback-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-nephron-salt-feedback-1",
+      "conceptIds": [
+        "ch44/osmoregulation",
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-nephron-salt-feedback",
+      "linkedQuestionIds": [
+        "2021-Q30",
+        "2021-Q20",
+        "2012-Q27"
+      ],
+      "prompt": "A model nephron has a concentrated medulla but few water channels in its collecting duct. What limits water recovery there?",
+      "relationship": "conditional",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lack of an osmotic gradient",
+          "correct": false,
+          "explanation": "The setup already gives a concentrated medulla."
+        },
+        {
+          "id": "b",
+          "text": "Low permeability of the collecting duct",
+          "correct": true,
+          "explanation": "Water needs a route across the epithelium, even with a gradient."
+        }
+      ],
+      "takeaway": "A gradient and a permeable route both matter."
+    },
+    {
+      "id": "tp-nephron-salt-feedback-2",
+      "conceptIds": [
+        "ch44/osmoregulation",
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-nephron-salt-feedback",
+      "linkedQuestionIds": [
+        "2021-Q30",
+        "2021-Q20",
+        "2012-Q27"
+      ],
+      "prompt": "An adrenal signal independently raises sodium retention. Effective arterial volume rises in an otherwise responsive kidney. What happens to renin?",
+      "relationship": "causal",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Renin rises because the adrenal signal rose.",
+          "correct": false,
+          "explanation": "The upstream and downstream signals can move in opposite directions under feedback."
+        },
+        {
+          "id": "b",
+          "text": "Renin tends to fall.",
+          "correct": true,
+          "explanation": "Restored or increased perfusion reduces the renal renin signal."
+        }
+      ],
+      "takeaway": "Identify the organ that changed first and the signal that responds."
+    }
+  ]
+}

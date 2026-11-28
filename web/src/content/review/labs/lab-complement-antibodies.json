@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-complement-antibodies",
-    "version": 1,
-    "title": "Complement effectors, antibody classes, and specificity",
+    "number": 2,
+    "version": 3,
+    "title": "Antibody recognition and complement",
     "week": 1,
     "conceptIds": [
       "ch43/adaptive-immunity",
@@ -22,6 +23,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "An antibody binds a microbial surface. Separate the end that recognizes it, the signals that recruit other defenses, and the effects of distinct complement proteins.",
+    "practice": [
+      {
+        "prompt": "A phagocyte can bind antibodies on a bacterium, but the antibody cannot activate complement. Can antibody-mediated tagging still aid uptake?",
+        "hint": "Ask whether the cell has another way to recognize the tag.",
+        "choices": [
+          {
+            "text": "Yes, through antibody-binding receptors.",
+            "feedback": "A phagocyte can bind the outward-facing Fc region on a bound antibody."
+          },
+          {
+            "text": "No, all tagging depends on complement.",
+            "feedback": "Complement is one way to tag microbes. Bound antibody can tag them as well.",
+            "followUp": {
+              "prompt": "What can a phagocyte’s Fc receptor bind even without complement activation?",
+              "choices": [
+                {
+                  "text": "The outward-facing stem of an antibody",
+                  "feedback": "An antibody coating can be read directly by an Fc receptor."
+                },
+                {
+                  "text": "Only a C3b fragment"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An antibody Fab fragment binds a target but has no Fc region. Which feature did it retain?",
+        "hint": "Find the part of an antibody that contacts antigen.",
+        "choices": [
+          {
+            "text": "Fc receptor binding by phagocytes.",
+            "feedback": "The Fc region is absent from this fragment.",
+            "followUp": {
+              "prompt": "Which end of an antibody carries the variable region?",
+              "choices": [
+                {
+                  "text": "The Fc stem"
+                },
+                {
+                  "text": "The Fab tip",
+                  "feedback": "Antigen binding is retained by Fab. Fc-receptor recruitment depends on the stem."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Specific antigen binding.",
+            "feedback": "Fab retains the binding site. Fc-dependent effector recruitment requires a different region."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Complement is active, but a target resists pore insertion. What surface change could still make uptake easier?",
+        "hint": "Look for a tag rather than a hole.",
+        "choices": [
+          {
+            "text": "Deposition of C3b.",
+            "feedback": "C3b can promote phagocytosis without pore insertion."
+          },
+          {
+            "text": "Formation of a pore that breaks the target membrane.",
+            "feedback": "A pore cannot explain uptake here because insertion failed.",
+            "followUp": {
+              "prompt": "Which action does surface C3b support without membrane damage?",
+              "choices": [
+                {
+                  "text": "Recognition by phagocytes",
+                  "feedback": "A tag can support uptake independently of pore formation."
+                },
+                {
+                  "text": "Membrane lysis as its sole function"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "What directly helps a phagocyte recognize a surface coated with C3b?",
+        "hint": "Separate a coating from a pore.",
+        "choices": [
+          {
+            "text": "Binding to the deposited tag",
+            "feedback": "The deposited tag can support recognition by a phagocyte."
+          },
+          {
+            "text": "C3b forming a pore through the cell surface",
+            "followUp": {
+              "prompt": "Which complement effect requires a membrane attack complex?",
+              "choices": [
+                {
+                  "text": "Tagging by C3b"
+                },
+                {
+                  "text": "Pore formation",
+                  "feedback": "A terminal complex assembles to form the pore."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two antibodies can bind the same antigen but differ in their constant regions. Which function can change?",
+        "hint": "Locate binding and recruitment on different regions.",
+        "choices": [
+          {
+            "text": "The chemical identity of the antigen they already bind",
+            "followUp": {
+              "prompt": "Which antibody region contains the main variable binding sites?",
+              "choices": [
+                {
+                  "text": "The tips of the arms",
+                  "feedback": "The variable tip regions recognize the antigen."
+                },
+                {
+                  "text": "The constant stem"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Which downstream effector mechanisms they recruit",
+            "feedback": "Constant regions can change recruitment and other effector functions."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -597,6 +739,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-complement-antibodies-model",
+      "title": "Recognition, tagging, and damage",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Antigen recognition",
+          "detail": "An antibody’s variable region binds a matching antigen region."
+        },
+        {
+          "label": "Tagging",
+          "detail": "Complement fragment C3b can mark a surface for uptake by phagocytes."
+        },
+        {
+          "label": "Pore formation",
+          "detail": "A terminal complement complex can make pores in susceptible membranes."
+        }
+      ],
+      "takeaway": "Identify the specific component that does the stated job before accepting a claim about the whole system."
     }
   },
   "transferProbes": [

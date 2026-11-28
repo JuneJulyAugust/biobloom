@@ -3098,7 +3098,7 @@
     "takeaway": "Primary hyperaldosteronism drives distal Na+/water retention, hypertension, and K+ loss while volume expansion negatively suppresses plasma renin.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which diagnosis explains severe hypertension (178/114 mmHg), low K+, Na+/water retention, high aldosterone, and LOW plasma renin",
+      "askedFor": "Find the cause that explains the high blood pressure, low potassium, and suppressed renin together.",
       "entities": [
         "primary hyperaldosteronism",
         "distal tubule Na+ reabsorption and K+ secretion",
@@ -3135,8 +3135,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth with sign flip: loop diuretics block loop Na+ uptake, causing volume loss and high—not low—renin.",
-        "diagramFocus": "ascending"
+        "rowSummary": "A loop diuretic blocks salt recovery in the thick ascending limb. Salt and water loss reduce circulating volume and tend to raise renin.",
+        "diagramFocus": "ascending",
+        "illustration": {
+          "src": "/api/content-assets/raw/campbell-12e/figures/page_0990_fig_1.png",
+          "alt": "A nephron shows water leaving the descending limb and sodium chloride leaving the thick ascending limb.",
+          "caption": "Locate salt leaving the thick ascending limb. A loop diuretic weakens this outward movement.",
+          "source": {
+            "label": "Campbell Biology, 12th ed. · Figure 44.14, p. 990"
+          }
+        }
       },
       {
         "choiceId": "b",
@@ -3166,8 +3174,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth with sign flip: thiazides inhibit distal Na+ uptake, causing volume loss, lower pressure, and elevated renin.",
-        "diagramFocus": "collecting"
+        "rowSummary": "Thiazides block sodium chloride reabsorption in the distal convoluted tubule. The resulting salt loss stimulates renin as effective circulating volume falls.",
+        "diagramFocus": "collecting",
+        "illustration": {
+          "src": "/api/content-assets/raw/campbell-12e/figures/page_0988_fig_1.png",
+          "alt": "The distal tubule joins the collecting duct after the fluid passes through the loop of Henle.",
+          "caption": "Locate the distal convoluted tubule, the site of thiazide-sensitive sodium chloride reabsorption.",
+          "source": {
+            "label": "Campbell Biology, 12th ed. · Figure 44.13, p. 988"
+          }
+        }
       },
       {
         "choiceId": "c",
@@ -3197,8 +3213,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth with sign flip: Bartter syndrome causes loop salt wasting with normal/low pressure and high plasma renin.",
-        "diagramFocus": "ascending"
+        "rowSummary": "Bartter syndrome impairs thick ascending limb transport. The kidney wastes salt and increases renin, a pattern similar to taking a loop diuretic.",
+        "diagramFocus": "ascending",
+        "illustration": {
+          "src": "/api/content-assets/raw/campbell-12e/figures/page_0990_fig_1.png",
+          "alt": "A nephron shows water leaving the descending limb and sodium chloride leaving the thick ascending limb.",
+          "caption": "Find the same thick ascending limb as in option A. In Bartter syndrome, defective transport produces salt wasting at this site.",
+          "source": {
+            "label": "Campbell Biology, 12th ed. · Figure 44.14, p. 990"
+          }
+        }
       },
       {
         "choiceId": "d",
@@ -3228,8 +3252,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth with sign flip: Gitelman syndrome wastes distal salt with normal/low pressure and high plasma renin.",
-        "diagramFocus": "collecting"
+        "rowSummary": "Gitelman syndrome reduces salt reabsorption in the distal convoluted tubule. Salt wasting can decrease blood potassium while stimulating renin.",
+        "diagramFocus": "collecting",
+        "illustration": {
+          "src": "/api/content-assets/raw/campbell-12e/figures/page_0988_fig_1.png",
+          "alt": "The distal tubule joins the collecting duct after the fluid passes through the loop of Henle.",
+          "caption": "Find the segment after the loop. Gitelman syndrome impairs the same sodium chloride transport used as the thiazide target.",
+          "source": {
+            "label": "Campbell Biology, 12th ed. · Figure 44.13, p. 988"
+          }
+        }
       },
       {
         "choiceId": "e",
@@ -3256,8 +3288,16 @@
         "decisiveClaimId": "e2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Autonomous adrenal aldosterone drives distal Na+ uptake, K+ wasting, and hypertension, which negatively suppresses plasma renin.",
-        "diagramFocus": "collecting"
+        "rowSummary": "Aldosterone increases sodium reabsorption and potassium secretion. Volume expansion raises pressure and feeds back on the kidney to suppress renin.",
+        "diagramFocus": "collecting",
+        "illustration": {
+          "src": "/api/content-assets/raw/campbell-12e/figures/page_0996_fig_1.png",
+          "alt": "Renin and angiotensin stimulate adrenal aldosterone, then recovered volume and pressure reduce the drive for renin release.",
+          "caption": "Trace aldosterone back to the kidney and then follow feedback to renin. A primary adrenal disturbance can escape the normal upstream signal.",
+          "source": {
+            "label": "Campbell Biology, 12th ed. · Figure 44.21, p. 996"
+          }
+        }
       }
     ],
     "justification": {
@@ -3287,6 +3327,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-nephron-salt-feedback",
       "lab-hpa-endocrine-feedback"
     ],
     "provenance": {
@@ -3295,6 +3336,288 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "lesson": {
+      "foundations": "##### What aldosterone changes\n\nIn the late distal nephron, aldosterone sends more sodium back toward the blood and more potassium into the tubule. Sodium retention helps expand extracellular volume. Potassium can be lost in the urine.\n\n##### What renin tells you\n\nLow kidney perfusion raises renin. Angiotensin II then stimulates aldosterone release. As volume and pressure recover, renin falls. In the figure, follow the loop from the kidney to the adrenal gland and back. Then ask what could keep aldosterone high after renin falls.",
+      "conclusion": "Primary hyperaldosteronism fits all the findings. Continued aldosterone release drives sodium retention and potassium loss. Volume expansion raises pressure and suppresses the kidney’s release of renin.",
+      "examTrap": "Low potassium fits several choices. Start by deciding whether the kidney is losing or retaining salt. Salt loss tends to raise renin. Salt retention with high pressure tends to suppress it. Then compare aldosterone with the signal that normally drives its release.",
+      "textbook": "See also Campbell Biology, 12th ed., Concept 44.5, p. 996 (Conn syndrome concept check).",
+      "practice": [
+        {
+          "prompt": "Which cells respond first when pressure reaching a kidney falls, and what do they release?",
+          "choices": [
+            {
+              "text": "Aldosterone from adrenal cells as the first response to low renal pressure",
+              "followUp": {
+                "prompt": "Which tissue detects the local perfusion change?",
+                "choices": [
+                  {
+                    "text": "The kidney",
+                    "feedback": "The kidney releases renin. The adrenal receives a later angiotensin II signal."
+                  },
+                  {
+                    "text": "The adrenal cortex"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Renin from juxtaglomerular cells in the kidney",
+              "feedback": "Juxtaglomerular cells release renin. This starts a series of reactions that increases angiotensin II."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Look for the pressure sensor next to the glomerulus.",
+          "relationship": "functional"
+        },
+        {
+          "prompt": "Aldosterone increases sodium reabsorption in the late distal nephron. Which side loses sodium directly?",
+          "choices": [
+            {
+              "text": "The tubular lumen loses sodium",
+              "feedback": "The tubular lumen loses sodium. Sodium crosses the tubule epithelium on its way back toward the blood."
+            },
+            {
+              "text": "The returning blood loses sodium",
+              "followUp": {
+                "prompt": "What direction is sodium reabsorption?",
+                "choices": [
+                  {
+                    "text": "From blood into the filtrate"
+                  },
+                  {
+                    "text": "From the filtrate back toward blood",
+                    "feedback": "Recovery of sodium removes it from the tubular fluid and supports sodium retention."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Reabsorb means recover something from the filtrate.",
+          "relationship": "directional"
+        },
+        {
+          "prompt": "As aldosterone increases, where does more potassium end up and what happens to blood potassium if the loss persists?",
+          "choices": [
+            {
+              "text": "More enters tubular fluid and blood potassium tends to fall",
+              "feedback": "More potassium enters the tubular lumen and can be excreted. Persistent loss tends to lower blood potassium."
+            },
+            {
+              "text": "More is taken back into blood and blood potassium tends to rise",
+              "followUp": {
+                "prompt": "What does potassium secretion add to?",
+                "choices": [
+                  {
+                    "text": "Potassium in the future urine",
+                    "feedback": "Persistently increasing secretion into tubular fluid can increase potassium loss."
+                  },
+                  {
+                    "text": "Potassium being recovered into blood"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Follow secretion across the surface facing the lumen.",
+          "relationship": "directional"
+        },
+        {
+          "prompt": "A new transporter defect reduces salt reabsorption. Effective circulating volume falls. Predict the directions of renin and aldosterone.",
+          "choices": [
+            {
+              "text": "Renin and aldosterone tend to rise",
+              "feedback": "Renin rises. Angiotensin II can then drive a secondary rise in aldosterone, even though the initiating problem is salt loss."
+            },
+            {
+              "text": "Renin falls and aldosterone rises",
+              "followUp": {
+                "prompt": "At a fixed salt loss, what does reduced effective volume do to kidney renin release?",
+                "choices": [
+                  {
+                    "text": "Stimulates it",
+                    "feedback": "Salt wasting creates upstream drive. The compensatory aldosterone increase follows that drive."
+                  },
+                  {
+                    "text": "Suppresses it"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Ask how the kidney tries to recover lost volume.",
+          "relationship": "causal",
+          "reviewsChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "prompt": "Pressure has recovered after acute fluid loss. What normally happens to renin and to downstream aldosterone as the response settles?",
+          "choices": [
+            {
+              "text": "Renin falls and the drive for aldosterone eases",
+              "feedback": "Renin falls as the kidneys sense restored perfusion. Reduced angiotensin II then lowers the drive for aldosterone release."
+            },
+            {
+              "text": "Renin and aldosterone climb further after recovery",
+              "followUp": {
+                "prompt": "What does restored perfusion do to the kidney’s pressure-sensing signal?",
+                "choices": [
+                  {
+                    "text": "It increases the renin stimulus"
+                  },
+                  {
+                    "text": "It removes much of the stimulus for renin release",
+                    "feedback": "Negative feedback limits the response once circulation recovers."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Trace the return arrow from recovered pressure.",
+          "relationship": "causal"
+        },
+        {
+          "prompt": "A narrow renal artery lowers perfusion within its kidney even while systemic blood pressure is elevated. What direction does that kidney’s renin response favor?",
+          "choices": [
+            {
+              "text": "Reduced local perfusion favors more renin",
+              "feedback": "Reduced local perfusion favors increased renin. Angiotensin II and aldosterone can rise in response to that upstream signal."
+            },
+            {
+              "text": "High pressure upstream of the narrowing directly suppresses renin",
+              "followUp": {
+                "prompt": "Which pressure is most relevant to renin release at that kidney?",
+                "choices": [
+                  {
+                    "text": "Pressure actually reaching the kidney",
+                    "feedback": "Local hypoperfusion can raise renin even when the systemic reading is high."
+                  },
+                  {
+                    "text": "Systemic pressure measured before the narrowing"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "The kidney senses the pressure arriving at its own vessels.",
+          "relationship": "conditional"
+        },
+        {
+          "prompt": "Another model shows high pressure with both low renin and low aldosterone. A distal sodium channel stays active by itself. How can this fit all three findings?",
+          "choices": [
+            {
+              "text": "The channel can retain sodium only if high aldosterone activates it",
+              "followUp": {
+                "prompt": "If transport is constitutively active downstream, must its upstream hormone be high?",
+                "choices": [
+                  {
+                    "text": "No, the transport effect can persist without hormone drive",
+                    "feedback": "A downstream defect can mimic hormone action while restored volume suppresses upstream signals."
+                  },
+                  {
+                    "text": "Yes, the downstream effect proves elevated hormone"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "The channel retains sodium on its own, and volume expansion suppresses both hormones",
+              "feedback": "The channel retains sodium even with little aldosterone. Expanded volume suppresses renin, and reduced upstream drive lowers aldosterone."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Place the transport defect downstream of both measured hormones.",
+          "relationship": "mechanistic"
+        },
+        {
+          "prompt": "Collecting-duct aquaporins increase after a rise in antidiuretic hormone. Which direct change distinguishes this from aldosterone’s action?",
+          "choices": [
+            {
+              "text": "ADH directly increases potassium secretion as its main action",
+              "followUp": {
+                "prompt": "What goes through aquaporin-2?",
+                "choices": [
+                  {
+                    "text": "Potassium ions"
+                  },
+                  {
+                    "text": "Water",
+                    "feedback": "ADH regulates water channels. Aldosterone chiefly changes distal sodium and potassium transport."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "ADH directly increases water permeability",
+              "feedback": "Antidiuretic hormone increases water permeability. Aldosterone chiefly increases distal sodium reabsorption and promotes potassium secretion."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Compare a water channel with channels and pumps that move ions.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "Two samples show equally low blood potassium. One has high renin and high aldosterone. The other has low renin and high aldosterone. Explain how the two pathways differ.",
+          "choices": [
+            {
+              "text": "High renin suggests upstream drive, while low renin points to aldosterone persisting despite reduced drive",
+              "feedback": "The first pattern fits strong upstream drive such as salt loss or low renal perfusion. In the second, adrenal aldosterone output persists after the kidney has reduced renin."
+            },
+            {
+              "text": "Both patterns necessarily reflect the same upstream salt loss",
+              "followUp": {
+                "prompt": "If salt wasting lowers volume, which renin pattern would you normally expect?",
+                "choices": [
+                  {
+                    "text": "High renin",
+                    "feedback": "Comparing the sign of renin helps distinguish salt wasting from autonomous aldosterone in the exam model."
+                  },
+                  {
+                    "text": "Low renin"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Both patterns prove autonomous aldosterone because potassium is low",
+              "followUp": {
+                "prompt": "Does low potassium uniquely identify the cause of high aldosterone in these samples?",
+                "choices": [
+                  {
+                    "text": "No, both pathways can promote potassium loss",
+                    "feedback": "Potassium can fall in both. Renin distinguishes whether the usual upstream drive is high or suppressed."
+                  },
+                  {
+                    "text": "Yes, low potassium distinguishes the causes by itself"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Ask whether aldosterone is moving with its normal upstream signal.",
+          "relationship": "logical"
+        }
+      ]
     }
   },
   {

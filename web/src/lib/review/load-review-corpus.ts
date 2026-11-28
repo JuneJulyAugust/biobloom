@@ -1,7 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises'
 import path from 'node:path'
 
-import type { DiagramSpec, GuidedLab, ReviewCard, ReviewCorpus, TransferProbe } from './content-schema'
+import type { ConceptCatalog, DiagramSpec, GuidedLab, ReviewCard, ReviewCorpus, TransferProbe } from './content-schema'
 
 async function readJson<T>(filePath: string): Promise<T> {
   return JSON.parse(await readFile(filePath, 'utf8')) as T
@@ -24,8 +24,9 @@ export async function loadReviewCorpus(contentRoot: string): Promise<ReviewCorpu
   )
   return {
     diagrams,
-    labs: labFiles.map((file) => file.lab).sort((left, right) => left.week - right.week || left.id.localeCompare(right.id)),
+    labs: labFiles.map((file) => file.lab).sort((left, right) => left.number - right.number),
     transferProbes: labFiles.flatMap((file) => file.transferProbes),
     cards: cardFiles.flat(),
+    concepts: await readJson<ConceptCatalog>(path.join(contentRoot, 'concept-lessons.json')),
   }
 }

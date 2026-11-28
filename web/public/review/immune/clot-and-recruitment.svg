@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="system-ui, sans-serif">
+  <rect width="640" height="320" rx="20" fill="#f7faf8"/>
+  <path d="M44 109h218l56 64 53-64h225v112H44Z" fill="#f1dbc5" stroke="#bd8d70" stroke-width="2"/>
+  <path d="M265 108l53 65 52-65z" fill="#aa544b" stroke="#894038" stroke-width="2"/>
+  <path d="M274 115l53 42m-35-44 54 19m-57 8 65-25m-57 42 40-41" stroke="#f4bbb1" stroke-width="3"/>
+  <rect x="80" y="237" width="483" height="54" rx="24" fill="#f9dddc" stroke="#b86259" stroke-width="3"/>
+  <g fill="#d3dcf7" stroke="#645b9b" stroke-width="3">
+    <circle cx="444" cy="265" r="11"/><circle cx="459" cy="216" r="11"/><circle cx="416" cy="183" r="11"/>
+  </g>
+  <path d="M465 255c27-30 19-56-34-72m9-5-9 5 6 10" fill="none" stroke="#655d99" stroke-width="4"/>
+  <path d="M193 73l92 32m-12-1 12 1-7-9" stroke="#9f5045" stroke-width="3" fill="none"/>
+  <text x="73" y="67" fill="#6d392f" font-size="19" font-weight="650">Clot seals the breach</text>
+  <text x="55" y="194" fill="#39394e" font-size="17">Cells still enter through</text>
+  <text x="55" y="216" fill="#39394e" font-size="17">nearby venules</text>
+  <text x="115" y="270" fill="#6d392f" font-size="17">Blood venule</text>
+</svg>

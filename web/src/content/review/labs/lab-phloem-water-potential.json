@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-phloem-water-potential",
-    "version": 1,
-    "title": "Water potential, guard cells, and phloem pressure-flow",
+    "number": 16,
+    "version": 3,
+    "title": "Water potential and sugar transport",
     "week": 3,
     "conceptIds": [
       "ch36/plant-transport",
@@ -19,6 +20,147 @@
     ],
     "estimatedMinutes": 14,
     "entryStepId": "s1",
+    "introduction": "A leaf supplies sugar to a growing root. Track water movement, pressure changes, and the tissue that carries each material.",
+    "practice": [
+      {
+        "prompt": "Solute is added to a phloem source compartment while pressure is initially unchanged. What happens to its water potential?",
+        "hint": "Dissolved solute makes solute potential more negative.",
+        "choices": [
+          {
+            "text": "It increases initially.",
+            "feedback": "The immediate solute effect goes in the opposite direction.",
+            "followUp": {
+              "prompt": "At fixed pressure, what effect does adding dissolved sugar have on the solute potential?",
+              "choices": [
+                {
+                  "text": "It becomes more positive"
+                },
+                {
+                  "text": "It becomes more negative",
+                  "feedback": "More solute lowers the water potential at the source initially."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It decreases initially.",
+            "feedback": "Lower solute potential lowers total water potential before pressure responds."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A sink unloads sugar from phloem. What happens to the tendency of water to enter that local phloem?",
+        "hint": "With less solute the phloem no longer draws water as strongly.",
+        "choices": [
+          {
+            "text": "It decreases, all else equal.",
+            "feedback": "Removing solute raises solute potential and favors water leaving relative to the loaded state."
+          },
+          {
+            "text": "It increases because unloading adds solute.",
+            "feedback": "Unloading removes solute from the phloem.",
+            "followUp": {
+              "prompt": "What does unloading do to the local concentration of sugar?",
+              "choices": [
+                {
+                  "text": "It reduces it",
+                  "feedback": "Losing dissolved sugar tends to raise local water potential and reduces osmotic water entry."
+                },
+                {
+                  "text": "It increases it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A growing fruit begins importing sugars from a mature leaf. Which is the source in this exchange?",
+        "hint": "The source exports sugar into the transport pathway.",
+        "choices": [
+          {
+            "text": "The growing fruit.",
+            "feedback": "The fruit is the sink here because it imports sugar.",
+            "followUp": {
+              "prompt": "Which end supplies the sugar being transported?",
+              "choices": [
+                {
+                  "text": "The mature leaf making it",
+                  "feedback": "The tissue that introduces sugar into the transport path is the source."
+                },
+                {
+                  "text": "The fruit importing it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The mature leaf.",
+            "feedback": "A photosynthesizing mature leaf can load sugars for export to a developing fruit."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Loading sugar into phloem initially lowers its solute potential. Which movement can follow if water potential there falls below nearby xylem?",
+        "hint": "Compare total water potential between the compartments.",
+        "choices": [
+          {
+            "text": "Water must leave the phloem for xylem.",
+            "followUp": {
+              "prompt": "Which side does water flow toward across a permeable barrier?",
+              "choices": [
+                {
+                  "text": "The side with lower water potential",
+                  "feedback": "Net water movement is downhill in water potential."
+                },
+                {
+                  "text": "The side with higher water potential"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Water enters the phloem.",
+            "feedback": "Water follows the water-potential difference across a permeable path."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Can two different phloem pathways carry sap in different directions in the same plant?",
+        "hint": "Find the source and sink for each path.",
+        "choices": [
+          {
+            "text": "Yes. Each path follows its own source-to-sink pressure difference.",
+            "feedback": "Different source and sink positions can support different directions in different tubes."
+          },
+          {
+            "text": "No. All phloem must carry sap downward.",
+            "followUp": {
+              "prompt": "Can a young leaf above a mature source leaf be a sink?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "Growing leaves can import sugar for growth."
+                },
+                {
+                  "text": "Only roots are sinks"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -573,6 +715,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-phloem-water-potential-model",
+      "title": "Pressure flow from a source to a sink",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Source leaf",
+          "detail": "Sugar loading makes phloem water potential more negative, other variables held fixed."
+        },
+        {
+          "label": "Water entry",
+          "detail": "Water can enter from xylem, raising phloem pressure near the source."
+        },
+        {
+          "label": "Sink tissue",
+          "detail": "Sugar unloading supports a lower pressure near the sink and continued flow."
+        }
+      ],
+      "takeaway": "Sugar loading changes water potential, water entry changes pressure, and pressure differences drive bulk flow through phloem."
     }
   },
   "transferProbes": [

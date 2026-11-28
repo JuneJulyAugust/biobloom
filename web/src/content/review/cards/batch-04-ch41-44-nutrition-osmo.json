@@ -1237,7 +1237,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-nephron-salt-feedback"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": ["science-check"],
@@ -2435,7 +2437,10 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-circulation-routes"],
+    "labIds": [
+      "lab-nephron-salt-feedback",
+      "lab-circulation-routes"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": ["science-check"],

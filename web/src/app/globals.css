@@ -2837,8 +2837,7 @@ label.prepChoice:has(input:focus-visible) {
   min-width: 0;
 }
 
-.prepSelectLabel select,
-.reviewAreasHeader select {
+.prepSelectLabel select {
   background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
@@ -2847,32 +2846,6 @@ label.prepChoice:has(input:focus-visible) {
   min-width: 0;
   padding: 8px;
   width: 100%;
-}
-
-.reviewAreas {
-  display: grid;
-  gap: 10px;
-  padding: 14px 18px;
-}
-
-.reviewAreasHeader {
-  align-items: center;
-  display: flex;
-  gap: 12px;
-  justify-content: space-between;
-}
-
-.reviewAreasHeader h3 {
-  font-family: var(--display-font);
-  font-size: 21px;
-  line-height: 1.1;
-  margin: 0;
-}
-
-.reviewAreasHeader select {
-  font-size: 13px;
-  min-height: 40px;
-  width: 132px;
 }
 
 .reviewFocusAreas {
@@ -2902,14 +2875,6 @@ label.prepChoice:has(input:focus-visible) {
   background: var(--pine);
   border-color: var(--pine);
   color: var(--surface);
-}
-
-.reviewQueue {
-  align-items: center;
-  display: grid;
-  gap: 14px 22px;
-  grid-template-columns: minmax(0, 1fr) auto;
-  padding: 14px 18px;
 }
 
 .reviewFilters {
@@ -3003,29 +2968,6 @@ label.prepChoice:has(input:focus-visible) {
   border-color: var(--accent-border);
   color: var(--accent-strong);
   font-weight: 700;
-}
-
-.reviewProgress {
-  display: grid;
-  gap: 6px;
-}
-
-.reviewProgress p {
-  color: var(--muted);
-  font-size: 12px;
-  margin: 0;
-}
-
-.reviewProgress p[role="status"] {
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.reviewProgress progress {
-  accent-color: var(--accent-strong);
-  height: 10px;
-  width: 100%;
 }
 
 .reviewShowReviewed {
@@ -3516,23 +3458,6 @@ kbd {
 
   .prepHeroArtwork > div {
     max-width: 76%;
-  }
-
-  .reviewAreas,
-  .reviewQueue {
-    padding: 12px;
-  }
-
-  .reviewQueue {
-    gap: 10px;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .reviewFilters {
-    align-items: center;
-    display: grid;
-    gap: 8px;
-    grid-template-columns: minmax(0, 1fr) auto;
   }
 
   .reviewNavigator {

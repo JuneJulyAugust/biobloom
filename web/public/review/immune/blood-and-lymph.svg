@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" font-family="system-ui, sans-serif">
+  <rect width="640" height="310" rx="20" fill="#f7faf8"/>
+  <rect x="50" y="33" width="540" height="58" rx="29" fill="#f9dddc" stroke="#b86259" stroke-width="3"/>
+  <rect x="50" y="136" width="540" height="58" rx="13" fill="#f7ecdc" stroke="#ae925f" stroke-width="2"/>
+  <rect x="50" y="235" width="540" height="58" rx="29" fill="#ddf2ee" stroke="#4a968b" stroke-width="3"/>
+  <path d="M135 92v40m-8-11 8 11 8-11" stroke="#aa4b41" stroke-width="4" fill="none"/>
+  <path d="M135 195v36m-8-11 8 11 8-11" stroke="#277d70" stroke-width="4" fill="none"/>
+  <g fill="#273a35" font-size="20" font-weight="650">
+    <text x="222" y="68">Blood venule</text><text x="222" y="171">Wounded tissue</text><text x="222" y="271">Lymphatic vessel → lymph node</text>
+  </g>
+  <g fill="#394e47" font-size="15">
+    <text x="158" y="118">Circulating neutrophils enter</text><text x="158" y="220">Fluid and antigens drain</text>
+  </g>
+</svg>

@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-sarcomere-crossbridge",
-    "version": 1,
-    "title": "Sarcomere geometry and myosin cross-bridge cycle",
+    "number": 11,
+    "version": 3,
+    "title": "Muscle filaments and the myosin cycle",
     "week": 2,
     "conceptIds": [
       "ch50/muscle-contraction"
@@ -19,6 +20,147 @@
     ],
     "estimatedMinutes": 14,
     "entryStepId": "s1",
+    "introduction": "A muscle fiber shortens while actin and myosin retain their lengths. Use the filament layout to predict which bands change and the myosin cycle to explain the movement.",
+    "practice": [
+      {
+        "prompt": "Myosin is attached to actin after a power stroke. What must bind for it to detach?",
+        "hint": "Separate release from the force-generating stroke.",
+        "choices": [
+          {
+            "text": "ATP.",
+            "feedback": "ATP binding lowers myosin affinity for actin so the head can detach."
+          },
+          {
+            "text": "Calcium.",
+            "feedback": "Calcium acts on the regulatory complex that exposes actin binding sites.",
+            "followUp": {
+              "prompt": "Which molecule frees a strongly attached myosin head from actin?",
+              "choices": [
+                {
+                  "text": "ATP binding to the head",
+                  "feedback": "Calcium exposes the sites. Binding ATP to myosin allows detachment."
+                },
+                {
+                  "text": "Calcium binding to troponin"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Calcium is pumped out of the cytosol after stimulation ends. What happens to actin binding sites?",
+        "hint": "Follow calcium leaving troponin.",
+        "choices": [
+          {
+            "text": "More sites remain exposed.",
+            "feedback": "Calcium is what helps maintain exposure during contraction.",
+            "followUp": {
+              "prompt": "Lower cytosolic calcium causes what change at troponin?",
+              "choices": [
+                {
+                  "text": "It binds more calcium and exposes more sites"
+                },
+                {
+                  "text": "It loses calcium and allows tropomyosin to cover actin sites",
+                  "feedback": "Restoring low cytosolic calcium helps restore the blocked thin-filament state."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Tropomyosin covers more sites.",
+            "feedback": "With less calcium bound, the regulatory proteins shift toward blocking myosin binding."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A sarcomere shortens while the filament lengths stay the same. Which change explains shortening?",
+        "hint": "Consider the overlap where thin and thick filaments meet.",
+        "choices": [
+          {
+            "text": "Thin and thick filaments overlap more.",
+            "feedback": "Sliding pulls thin filaments toward the center without shortening either filament."
+          },
+          {
+            "text": "Myosin filaments shrink.",
+            "feedback": "The filaments slide; the length of the thick filament is unchanged.",
+            "followUp": {
+              "prompt": "If a real thick filament retains its length, what happens to its A-band span as the sarcomere shortens?",
+              "choices": [
+                {
+                  "text": "It stays about the same",
+                  "feedback": "Sliding increases filament overlap. It does not shorten the thick filament."
+                },
+                {
+                  "text": "It shortens the same amount as the sarcomere"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A sarcomere shortens without shortening its thick filaments. What happens to its A band?",
+        "hint": "Match each band to the filaments it contains.",
+        "choices": [
+          {
+            "text": "It stays roughly the same length.",
+            "feedback": "The A band spans the whole thick filament."
+          },
+          {
+            "text": "It shortens in proportion to the sarcomere.",
+            "followUp": {
+              "prompt": "What does increased actin and myosin overlap change directly?",
+              "choices": [
+                {
+                  "text": "The regions without overlap",
+                  "feedback": "Sliding changes which regions overlap without cutting the filaments."
+                },
+                {
+                  "text": "The physical length of the thick filament"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A myosin head is attached to actin. Which event directly promotes detachment?",
+        "hint": "Find the immediate molecular event on the head.",
+        "choices": [
+          {
+            "text": "ATP binding to myosin",
+            "feedback": "ATP binding reduces myosin’s affinity for actin."
+          },
+          {
+            "text": "Loss of all calcium from the cell",
+            "followUp": {
+              "prompt": "Does high calcium by itself replace ATP for detachment?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "Calcium exposes binding sites. ATP binding enables detachment."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -624,6 +766,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-sarcomere-crossbridge-model",
+      "title": "Filament length, overlap, and movement",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "A band",
+          "detail": "The full thick-filament length stays roughly constant."
+        },
+        {
+          "label": "I band and H zone",
+          "detail": "Regions with one filament type narrow as overlap increases."
+        },
+        {
+          "label": "Myosin cycle",
+          "detail": "ATP binding detaches myosin from actin. Hydrolysis prepares the head for another cycle."
+        }
+      ],
+      "takeaway": "Shortening can come from increased overlap. Trace the motor cycle separately from the resulting band pattern."
     }
   },
   "transferProbes": [

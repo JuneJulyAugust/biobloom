@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-acute-inflammation",
-    "version": 1,
-    "title": "Acute inflammation and immune trafficking",
+    "number": 1,
+    "version": 3,
+    "title": "Inflammation at a wound",
     "week": 1,
     "conceptIds": [
       "ch43/innate-immunity"
@@ -18,6 +19,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "A puncture brings microbes into the skin and damages a small vessel. Trace where recruited cells arrive, where tissue fluid drains, and what a clot changes.",
+    "practice": [
+      {
+        "prompt": "Fluid builds up in a tissue even though nearby venules still carry blood. Which failure most directly explains poor drainage?",
+        "hint": "Start in the space between cells.",
+        "choices": [
+          {
+            "text": "Lymphatic vessels cannot collect fluid.",
+            "feedback": "Lymphatics return excess fluid to the circulation by first collecting it from tissue."
+          },
+          {
+            "text": "Neutrophils cannot engulf bacteria.",
+            "feedback": "Phagocytosis does not provide a route for bulk fluid drainage.",
+            "followUp": {
+              "prompt": "What normally carries surplus interstitial fluid away?",
+              "choices": [
+                {
+                  "text": "Lymphatic vessels",
+                  "feedback": "Lymphatics drain fluid. Neutrophils primarily act in the cellular defense."
+                },
+                {
+                  "text": "Bacteria-engulfing neutrophils"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A skin wound produces signals that make nearby neutrophils adhere to vessel walls. What is the next useful action?",
+        "hint": "The cells are still in the vessel lumen.",
+        "choices": [
+          {
+            "text": "Travel down the vessel to an artery.",
+            "feedback": "Travel within blood does not cross the boundary into the wound.",
+            "followUp": {
+              "prompt": "Is adhesion an end point or preparation for leaving the blood?",
+              "choices": [
+                {
+                  "text": "Preparation for crossing the vessel wall",
+                  "feedback": "Adhesion helps the neutrophil enter the wound through the nearby endothelium."
+                },
+                {
+                  "text": "The end of recruitment to tissue"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Cross the blood-vessel lining.",
+            "feedback": "Adhesion lets the neutrophil leave the bloodstream and reach the damaged tissue."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two wound sites clot at the same time. Only one retains bacteria. Where would you expect inflammatory signals to persist longer?",
+        "hint": "Which site still contains a trigger?",
+        "choices": [
+          {
+            "text": "At the site with remaining bacteria.",
+            "feedback": "Persistent microbial signals can keep recruitment active after bleeding stops."
+          },
+          {
+            "text": "At neither site, because clotting has already occurred.",
+            "feedback": "Clotting limits blood loss. It does not establish that bacteria have been cleared.",
+            "followUp": {
+              "prompt": "What can keep providing an inflammatory stimulus after bleeding stops?",
+              "choices": [
+                {
+                  "text": "The presence of a successful clot alone"
+                },
+                {
+                  "text": "Remaining microbes",
+                  "feedback": "Clotting seals the break while remaining microbes can keep activating local cells."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A wound stops visibly bleeding while nearby venules stay intact. Can new neutrophils still enter the tissue?",
+        "hint": "Identify the vessel that the cell crosses.",
+        "choices": [
+          {
+            "text": "No. A clot seals every route for cell recruitment.",
+            "followUp": {
+              "prompt": "Is a neutrophil required to crawl through the clot itself to enter tissue from a nearby venule?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "It can cross an intact venular wall at a nearby location."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Yes. They can cross nearby venules.",
+            "feedback": "A clot at the injury does not seal all nearby venules."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Which route takes loose antigen from tissue to its draining node?",
+        "hint": "Track the external fluid rather than a signal from a neuron.",
+        "choices": [
+          {
+            "text": "A motor nerve",
+            "followUp": {
+              "prompt": "Where does afferent lymph carry tissue fluid?",
+              "choices": [
+                {
+                  "text": "Into a lymph node",
+                  "feedback": "Afferent means arriving at the node."
+                },
+                {
+                  "text": "Out of a lymph node"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "An afferent lymphatic vessel",
+            "feedback": "Afferent lymphatics drain interstitial fluid to nodes."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -573,6 +715,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-acute-inflammation-model",
+      "title": "Three routes after an injury",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Blood to tissue",
+          "detail": "Neutrophils cross nearby venules into the wound."
+        },
+        {
+          "label": "Tissue to node",
+          "detail": "Lymphatics carry drained fluid and antigens toward a node."
+        },
+        {
+          "label": "At the wound",
+          "detail": "A clot helps seal a damaged vessel and limit bleeding."
+        }
+      ],
+      "takeaway": "Clotting, recruitment, and drainage can proceed during the same response. Check which route each process uses."
     }
   },
   "transferProbes": [

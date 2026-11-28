@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-ecology-foundations",
-    "version": 1,
-    "title": "Ecology Foundations: Growth, Communities, Energy, and Cycles",
+    "number": 19,
+    "version": 3,
+    "title": "Population and community foundations",
     "week": 4,
     "conceptIds": [
       "ch53/population-ecology",
@@ -21,6 +22,147 @@
     ],
     "estimatedMinutes": 16,
     "entryStepId": "s1",
+    "introduction": "During a field survey, population counts change, communities contain different mixtures of species, and energy passes through feeding levels. Choose the right measurement for each observation.",
+    "practice": [
+      {
+        "prompt": "A population nearly fills its habitat. Under logistic growth, what happens to its net gain in individuals as it approaches carrying capacity?",
+        "hint": "Ask what happens to available resources at high density.",
+        "choices": [
+          {
+            "text": "Its net gain keeps rising.",
+            "feedback": "Crowding reduces the gain as the population approaches its limit.",
+            "followUp": {
+              "prompt": "In a logistic model, what happens to the unused fraction of carrying capacity near capacity?",
+              "choices": [
+                {
+                  "text": "It approaches one"
+                },
+                {
+                  "text": "It approaches zero",
+                  "feedback": "With little spare capacity, the predicted net population gain becomes small."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Its net gain approaches zero.",
+            "feedback": "At carrying capacity, births and deaths balance in the model."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Leaves decay on the forest floor. Which part can circulate back into new plant tissue?",
+        "hint": "Follow atoms and usable energy separately.",
+        "choices": [
+          {
+            "text": "Mineral nutrients released during decomposition.",
+            "feedback": "Plants can take up mineral nutrients that decomposers return to the environment."
+          },
+          {
+            "text": "The heat released by decomposers.",
+            "feedback": "Heat is dissipated. Producers need a fresh energy input.",
+            "followUp": {
+              "prompt": "Which can be incorporated again into growing tissue?",
+              "choices": [
+                {
+                  "text": "Chemical elements from soil nutrients",
+                  "feedback": "Matter cycles through ecosystems. Heat generally leaves the usable biological energy flow."
+                },
+                {
+                  "text": "Energy already dispersed as heat"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Removing a rare predator changes the abundance of many species. Which observation supports calling it a keystone species?",
+        "hint": "Compare the effect of removal with how abundant it was.",
+        "choices": [
+          {
+            "text": "It was the most numerous organism.",
+            "feedback": "High abundance is not what defines a keystone species.",
+            "followUp": {
+              "prompt": "What distinguishes a keystone effect from simple numerical dominance?",
+              "choices": [
+                {
+                  "text": "The largest count of individuals"
+                },
+                {
+                  "text": "Large impact relative to abundance",
+                  "feedback": "A species can strongly influence the community despite being uncommon."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Its effect is disproportionately large for its abundance.",
+            "feedback": "A keystone species can have a large ecological effect even when uncommon."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Ten individuals arrive from elsewhere and no births occur. Can local population size still rise?",
+        "hint": "Count movement across the population boundary.",
+        "choices": [
+          {
+            "text": "No. Only births can raise local abundance.",
+            "followUp": {
+              "prompt": "Does counting local abundance require knowing where each organism was born?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "Immigrants count once they are part of the local population."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Yes. Immigration adds individuals.",
+            "feedback": "Population change includes arrivals as well as births."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A study compares two communities with equal richness. Has it established that their species are equally abundant?",
+        "hint": "Ask what property the diversity measure counts.",
+        "choices": [
+          {
+            "text": "Yes. Richness includes the abundance of each species.",
+            "followUp": {
+              "prompt": "If both sites have four species, what extra data describe evenness?",
+              "choices": [
+                {
+                  "text": "A second count of how many species there are"
+                },
+                {
+                  "text": "Counts for each species",
+                  "feedback": "Evenness depends on the distribution of individuals among the species."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. Equal richness permits different abundance distributions.",
+            "feedback": "Richness counts distinct species and leaves relative abundance unspecified."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -645,6 +787,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-ecology-foundations-model",
+      "title": "Three scales of ecological evidence",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Population",
+          "detail": "One species changes in number through births, deaths, and movement."
+        },
+        {
+          "label": "Community",
+          "detail": "Species richness and relative abundance describe different aspects of diversity."
+        },
+        {
+          "label": "Ecosystem",
+          "detail": "Production measures a rate. Energy flows while matter can cycle."
+        }
+      ],
+      "takeaway": "State the unit and scale of an observation before applying a population or ecosystem rule."
     }
   },
   "transferProbes": [

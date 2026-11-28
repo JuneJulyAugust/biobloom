@@ -168,7 +168,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-autonomic-organ-responses"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -588,7 +590,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-autonomic-organ-responses"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [
@@ -1908,7 +1912,9 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": [],
+    "labIds": [
+      "lab-autonomic-organ-responses"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
       "reviewedBy": [

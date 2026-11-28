@@ -1056,7 +1056,10 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-protein-processing"],
+    "labIds": [
+      "lab-gene-expression-evidence",
+      "lab-protein-processing"
+    ],
     "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
   },
   {

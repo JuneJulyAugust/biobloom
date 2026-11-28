@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-glucose-homeostasis",
-    "version": 1,
-    "title": "Glucose homeostasis, insulin, and ketoacidosis",
+    "number": 4,
+    "version": 3,
+    "title": "Blood glucose after a meal or fast",
     "week": 1,
     "conceptIds": [
       "ch45/endocrine-regulation"
@@ -18,6 +19,147 @@
     ],
     "estimatedMinutes": 15,
     "entryStepId": "s1",
+    "introduction": "Compare a normal meal, a short fast, and a state with too little effective insulin. Separate the direction of blood glucose from the direction of fuel mobilization.",
+    "practice": [
+      {
+        "prompt": "After a carbohydrate meal, which liver process helps store some of the absorbed glucose?",
+        "hint": "Storage adds glucose units to a glycogen polymer.",
+        "choices": [
+          {
+            "text": "Glycogen breakdown.",
+            "feedback": "Breaking glycogen can provide glucose during fasting.",
+            "followUp": {
+              "prompt": "When glucose is plentiful after a meal, which direction stores it?",
+              "choices": [
+                {
+                  "text": "Glucose units are added to glycogen",
+                  "feedback": "Insulin favors glycogen synthesis after a meal."
+                },
+                {
+                  "text": "Glycogen releases its glucose units"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Glycogen synthesis.",
+            "feedback": "Insulin favors storing glucose as glycogen in the fed state."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "During a short fast, the liver releases glucose already stored in a polymer. Which process is this?",
+        "hint": "The glucose is already present in glycogen.",
+        "choices": [
+          {
+            "text": "Glycogenolysis.",
+            "feedback": "Glycogenolysis breaks down glycogen. The liver can release the resulting glucose into blood."
+          },
+          {
+            "text": "Gluconeogenesis.",
+            "feedback": "Gluconeogenesis makes glucose from noncarbohydrate precursors.",
+            "followUp": {
+              "prompt": "Which process begins with an existing glycogen chain?",
+              "choices": [
+                {
+                  "text": "Gluconeogenesis"
+                },
+                {
+                  "text": "Glycogenolysis",
+                  "feedback": "Glycogenolysis uses stored glycogen. Gluconeogenesis makes glucose from other substrates."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A muscle cell no longer adds glucose transporter 4 to its surface when insulin rises. Which response falls directly?",
+        "hint": "The transporter must reach the plasma membrane to move glucose into the cell.",
+        "choices": [
+          {
+            "text": "Glucose production from amino acids in the liver.",
+            "feedback": "The change described is in skeletal muscle uptake, not liver glucose production.",
+            "followUp": {
+              "prompt": "Does placing glucose transporter 4 at a muscle surface chiefly affect import or creation of new glucose?",
+              "choices": [
+                {
+                  "text": "Import into the cell",
+                  "feedback": "Loss of transporter recruitment lowers insulin-stimulated muscle uptake."
+                },
+                {
+                  "text": "Synthesis of glucose in another organ"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Insulin-stimulated glucose uptake.",
+            "feedback": "Fewer surface transporters reduce the increase in glucose entry after insulin."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Blood glucose is high, and insulin action in responsive tissue is low. Can fat breakdown still rise?",
+        "hint": "Distinguish fuel concentration from hormonal control.",
+        "choices": [
+          {
+            "text": "No. High blood glucose guarantees fat storage.",
+            "followUp": {
+              "prompt": "Which signal normally restrains fat breakdown after eating?",
+              "choices": [
+                {
+                  "text": "Glucagon"
+                },
+                {
+                  "text": "Insulin",
+                  "feedback": "Insulin normally favors storage and can inhibit breakdown of triglyceride stores."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Yes. Low effective insulin can remove a brake on fat breakdown.",
+            "feedback": "Blood glucose concentration and the signal acting on fat tissue can differ."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "During an ordinary short fast, which organ supplies much of the glucose released into blood?",
+        "hint": "Ask which tissue sends glucose to the blood.",
+        "choices": [
+          {
+            "text": "Liver",
+            "feedback": "The liver can release free glucose. Muscle glycogen largely supports local metabolism."
+          },
+          {
+            "text": "Skeletal muscle using its own glycogen",
+            "followUp": {
+              "prompt": "What does muscle commonly do with the glucose units from its own glycogen?",
+              "choices": [
+                {
+                  "text": "Uses them locally",
+                  "feedback": "Muscle uses glycogen as a fuel reserve for itself."
+                },
+                {
+                  "text": "Exports all of them as free glucose"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -555,6 +697,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-glucose-homeostasis-model",
+      "title": "Blood glucose reflects fuel movement",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "After a meal",
+          "detail": "Insulin favors fuel uptake and storage in responsive tissues."
+        },
+        {
+          "label": "During a fast",
+          "detail": "Glucagon favors glucose output from the liver."
+        },
+        {
+          "label": "Low effective insulin",
+          "detail": "Glucose can remain high in blood while fat breakdown and ketone production rise."
+        }
+      ],
+      "takeaway": "Read the signal, the target tissue, and the direction of fuel movement together."
     }
   },
   "transferProbes": [

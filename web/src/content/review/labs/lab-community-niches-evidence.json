@@ -1,0 +1,500 @@
+{
+  "lab": {
+    "id": "lab-community-niches-evidence",
+    "number": 20,
+    "version": 1,
+    "title": "Niches, interactions, and diversity",
+    "week": 4,
+    "conceptIds": [
+      "ch54/community-ecology",
+      "ch53/population-ecology"
+    ],
+    "linkedQuestionIds": [
+      "2009-Q46",
+      "2010-Q20",
+      "2011-Q43",
+      "2013-Q46"
+    ],
+    "targetTraps": [
+      "wrong_category",
+      "partial_truth",
+      "scope_overreach"
+    ],
+    "estimatedMinutes": 12,
+    "entryStepId": "s1",
+    "introduction": "Compare two rocky-shore sites. Use the conditions a species can tolerate, the effect of a competitor, and the counts of each species to describe the community.",
+    "model": {
+      "id": "lab-community-niches-evidence-model",
+      "title": "Three questions about communities",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Niche",
+          "detail": "A fundamental niche describes conditions that can support a species. Interactions can narrow the realized niche."
+        },
+        {
+          "label": "Interaction",
+          "detail": "Ask whether each participant benefits, is harmed, or is relatively unaffected."
+        },
+        {
+          "label": "Diversity",
+          "detail": "Richness counts species. Evenness describes how their individuals are distributed."
+        }
+      ],
+      "takeaway": "A site can show where organisms occur and how common they are. A controlled comparison helps identify why the pattern occurs."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Classify what each observation reports most directly.",
+        "relationship": "classification",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Richness",
+            "Evenness",
+            "Realized distribution"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Four species occur at a site",
+              "expectedBin": "Richness"
+            },
+            {
+              "id": "item1",
+              "label": "All four species have similar abundance",
+              "expectedBin": "Evenness"
+            },
+            {
+              "id": "item2",
+              "label": "A barnacle occurs only above its competitor",
+              "expectedBin": "Realized distribution"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The count of species, their relative abundances, and their distribution are distinct observations.",
+          "incorrect": "Identify the quantity described before choosing a community term."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "A barnacle survives lower on the shore when a competitor is removed from otherwise matched plots. What inference fits?",
+        "relationship": "causal",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Its tolerance for physical conditions is necessarily narrower in the removal plots.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Competition restricts its realized distribution in the presence of the other species.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Holding conditions comparable isolates a competitor effect under these conditions.",
+          "incorrect": "Movement into a site after competitor removal indicates those physical conditions can support it."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "Two communities have the same species richness, so their diversity must be equal by any diversity index.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Equal richness can occur with different evenness, which many diversity indices also use.",
+          "incorrect": "Equal richness can occur with different evenness, which many diversity indices also use."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "Classify the stated effect on two species.",
+        "relationship": "functional",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Mutualism",
+            "Competition",
+            "Commensalism"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Both gain resources",
+              "expectedBin": "Mutualism"
+            },
+            {
+              "id": "item1",
+              "label": "Both have reduced access to a limiting resource",
+              "expectedBin": "Competition"
+            },
+            {
+              "id": "item2",
+              "label": "One gains shelter and the other is relatively unaffected",
+              "expectedBin": "Commensalism"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Use both effect signs to classify the interaction.",
+          "incorrect": "Finding one beneficiary is insufficient. Ask what happens to the other species."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "Species A is absent from plots where species B is present. Which next check would most directly test a competitive explanation?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Compare matched plots with B present versus carefully removed.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "Count A again only in the plots already containing B.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "A controlled comparison helps isolate the effect of B.",
+          "incorrect": "The existing association could also reflect environmental differences between plots."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "Two species use the same food, and both decline when food is limited. Which comparison most directly checks for competition between them?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Compare one species in rich plots with both species in food-poor plots.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Compare each species alone with its abundance when the other is present at the same food supply.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "The matched food supply makes a competitor effect easier to separate.",
+          "incorrect": "Changing food supply and competitor presence together prevents attribution to a single cause."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "A site can gain species richness even if its total number of individuals stays constant.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Replacing some individuals with individuals of previously absent species can increase richness without increasing total abundance.",
+          "incorrect": "Replacing some individuals with individuals of previously absent species can increase richness without increasing total abundance."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "A crab gains shelter from a shell-dwelling partner. Data show no detectable change in the partner's survival or growth. Which classification fits the measured effects?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Competition",
+              "kind": "false"
+            },
+            {
+              "id": "b",
+              "text": "Commensalism",
+              "kind": "proves"
+            },
+            {
+              "id": "c",
+              "text": "Mutualism",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "One partner benefits and the other has no detectable effect in the measured conditions.",
+          "incorrect": "A benefit for one partner is not evidence that the other also benefits."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A site has 30 individuals of one species and 1 individual of each of two others. What is its species richness?",
+        "hint": "Name the unit being counted.",
+        "choices": [
+          {
+            "text": "32",
+            "followUp": {
+              "prompt": "What does the total of 32 count?",
+              "choices": [
+                {
+                  "text": "Individual organisms",
+                  "feedback": "Abundance counts organisms. Richness counts distinct species."
+                },
+                {
+                  "text": "Different species"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "3",
+            "feedback": "Richness counts species identities."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two sites each contain five species. Which is more even?",
+        "hint": "Hold richness fixed and compare proportions.",
+        "choices": [
+          {
+            "text": "The site where each species has about the same abundance.",
+            "feedback": "Evenness increases when relative abundances are similar."
+          },
+          {
+            "text": "The site where one species accounts for nearly all individuals.",
+            "followUp": {
+              "prompt": "Would 20% in each of five species be more even than 96% in one species?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "Equal shares represent maximum evenness at the given richness."
+                },
+                {
+                  "text": "No"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A species tolerates both warm and cool patches without competitors but occupies only cool patches when competitors are present. Which description fits?",
+        "hint": "Use the result without competitors to assess tolerance.",
+        "choices": [
+          {
+            "text": "The realized distribution is narrower with the competitors present.",
+            "feedback": "Competition can limit occupation within a broader range of tolerated conditions."
+          },
+          {
+            "text": "Cool patches define the full physiological tolerance.",
+            "followUp": {
+              "prompt": "What establishes that the warm patch can support this species?",
+              "choices": [
+                {
+                  "text": "Survival there when competitors are absent",
+                  "feedback": "Survival under matched physical conditions gives direct evidence about tolerance."
+                },
+                {
+                  "text": "Absence there when competitors are present"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Species A gets protection from B, and B also gains food from A. Which interaction is indicated by these measured effects?",
+        "hint": "Write one effect sign for each partner.",
+        "choices": [
+          {
+            "text": "Commensalism",
+            "followUp": {
+              "prompt": "What effect on B would have fit commensalism instead?",
+              "choices": [
+                {
+                  "text": "A benefit of the same sign as A’s"
+                },
+                {
+                  "text": "Little or no measurable effect",
+                  "feedback": "Commensalism involves a benefit for one and approximate neutrality for the other."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Mutualism",
+            "feedback": "Both species benefit in this description."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Plots with less shade have more species. Does that observation alone identify shade as the cause?",
+        "hint": "Ask what comparison varies shade while holding other factors similar.",
+        "choices": [
+          {
+            "text": "No. Another difference between plots could explain the relationship.",
+            "feedback": "Observational associations can fit several causal explanations."
+          },
+          {
+            "text": "Yes. A repeated association identifies the mechanism.",
+            "followUp": {
+              "prompt": "What would help isolate a shade effect?",
+              "choices": [
+                {
+                  "text": "Measure only the already-sunny plots"
+                },
+                {
+                  "text": "Vary shade in comparable plots",
+                  "feedback": "Comparable plots give a reference for factors other than shade."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-community-niches-evidence-1",
+      "tp-community-niches-evidence-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-community-niches-evidence-1",
+      "conceptIds": [
+        "ch54/community-ecology",
+        "ch53/population-ecology"
+      ],
+      "linkedLabId": "lab-community-niches-evidence",
+      "linkedQuestionIds": [
+        "2009-Q46",
+        "2010-Q20",
+        "2011-Q43",
+        "2013-Q46"
+      ],
+      "prompt": "A pond community has 25 fish in each of four species. A second pond has 97 fish in one species and 1 in each of the other three. What is equal?",
+      "relationship": "logical",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Evenness",
+          "correct": false,
+          "explanation": "The first pond has more equal relative abundances."
+        },
+        {
+          "id": "b",
+          "text": "Species richness",
+          "correct": true,
+          "explanation": "Both have four species even though their abundances differ."
+        }
+      ],
+      "takeaway": "Compare species count and proportions separately."
+    },
+    {
+      "id": "tp-community-niches-evidence-2",
+      "conceptIds": [
+        "ch54/community-ecology",
+        "ch53/population-ecology"
+      ],
+      "linkedLabId": "lab-community-niches-evidence",
+      "linkedQuestionIds": [
+        "2009-Q46",
+        "2010-Q20",
+        "2011-Q43",
+        "2013-Q46"
+      ],
+      "prompt": "A plant survives drier soil in a low-density greenhouse than where it is observed outside. Which additional observation would help separate soil tolerance from competition?",
+      "relationship": "conditional",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Its original distribution without extra observations",
+          "correct": false,
+          "explanation": "Distribution alone does not identify which factor limits occupancy."
+        },
+        {
+          "id": "b",
+          "text": "Survival in equally dry plots with neighbors and in comparable plots with neighbors removed",
+          "correct": true,
+          "explanation": "Matched treatments can help isolate the neighbors' effect."
+        }
+      ],
+      "takeaway": "Measure tolerance and test the proposed biotic limit separately."
+    }
+  ]
+}

@@ -56,6 +56,8 @@ describe('Open question review', () => {
 
     const queue = openQuestionsForReview(chapters, attempts, {}, 'plant-physiology')
     expect(queue.map(({ question }) => question.id)).toEqual([missed.id])
+    const unlockedQueue = openQuestionsForReview(chapters, attempts, {}, 'plant-physiology', true)
+    expect(unlockedQueue.map(({ question }) => question.id)).toEqual([missed.id, unsubmitted.id])
   })
 
   it('keeps separate area queues, groups by tag, and saves review completion in the browser', async () => {

@@ -1,10 +1,14 @@
 import { RotateCcw } from 'lucide-react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
+import { ConceptStructure } from '@/components/december-review/concept-structure'
 import { ReviewDiagram } from '@/components/december-review/review-diagram'
+import { LabCover } from '@/components/december-review/review-figure'
+import { GuidedPractice } from '@/components/december-review/guided-practice'
 import {
   RELATIONSHIP_METADATA,
-  TRAP_LABELS,
+  labTitleWithNumber,
+  type ConceptMap,
   type DiagramSpec,
   type GuidedLab,
   type LabStep,
@@ -35,8 +39,11 @@ export function GuidedLabPlayer({ lab, diagramsById, run, onRunChange, onStep, o
 }) {
   const activeRun = run ?? createLabRun(lab)
   const [feedback, setFeedback] = useState<StepFeedback | null>(null)
+  const heading = useRef<HTMLHeadingElement>(null)
   const stepsById = new Map(lab.steps.map((step) => [step.id, step]))
   const shownStep = feedback ? stepsById.get(feedback.stepId) : stepsById.get(activeRun.currentStepId)
+
+  useEffect(() => { heading.current?.focus() }, [])
 
   function respond(step: LabStep, response: LabStepUserResponse) {
     const evaluation = evaluateLabStep(step, response)
@@ -52,32 +59,28 @@ export function GuidedLabPlayer({ lab, diagramsById, run, onRunChange, onStep, o
   }
 
   return (
-    <article className="prepSurface decemberLab" aria-label={lab.title}>
+    <article className="prepSurface decemberLab" aria-label={labTitleWithNumber(lab)}>
       <header className="decemberLabHeader">
         <div>
-          <div className="prepQuestionMeta">Guided lab · week {lab.week} · about {lab.estimatedMinutes} min</div>
-          <h3>{lab.title}</h3>
-          <p className="decemberLabTraps">Targets: {lab.targetTraps.map((trap) => TRAP_LABELS[trap]).join(' · ')}</p>
+          <div className="prepQuestionMeta">Guided lab · Week {lab.week} · {lab.estimatedMinutes} min</div>
+          <h3 ref={heading} tabIndex={-1}>{labTitleWithNumber(lab)}</h3>
         </div>
         <div className="decemberLabHeaderActions">
-          <button className="secondaryAction compact" onClick={() => { setFeedback(null); onRunChange(createLabRun(lab)) }} type="button">
+          {activeRun.history.length > 0 && <button className="secondaryAction compact" onClick={() => { setFeedback(null); onRunChange(createLabRun(lab)) }} type="button">
             <RotateCcw aria-hidden="true" size={15} /> Restart
-          </button>
+          </button>}
           <button className="secondaryAction compact" onClick={onClose} type="button">Close lab</button>
         </div>
       </header>
-      <progress
-        aria-label="Lab progress"
-        className="decemberLabProgress"
-        max={lab.steps.length}
-        value={activeRun.completed ? lab.steps.length : resolvedStepCount(activeRun, stepsById)}
-      />
+      {lab.introduction && <div className="decemberLabBrief"><LabCover labId={lab.id} /><p>{lab.introduction}</p></div>}
       {activeRun.completed && !feedback ? (
         <LabSummary lab={lab} run={activeRun} />
       ) : shownStep ? (
         <LabStepView
           key={`${shownStep.id}:${feedback ? 'feedback' : activeRun.attemptsOnCurrentStep}`}
           step={shownStep}
+          stepNumber={resolvedStepCount(activeRun, stepsById) + (feedback && !feedback.retrying ? 0 : 1)}
+          model={lab.model}
           diagram={shownStep.diagramSpecId ? diagramsById.get(shownStep.diagramSpecId) : undefined}
           feedback={feedback}
           onRespond={(response) => respond(shownStep, response)}
@@ -98,6 +101,7 @@ function resolvedStepCount(run: LabRunState, stepsById: Map<string, LabStep>): n
 function LabSummary({ lab, run }: { lab: GuidedLab; run: LabRunState }) {
   const byRelationship = new Map<RelationshipKind, { correct: number; total: number }>()
   for (const record of run.history) {
+    if (record.attemptsOnStep !== 1) continue
     const entry = byRelationship.get(record.relationship) ?? { correct: 0, total: 0 }
     entry.total += 1
     if (record.outcome === 'correct') entry.correct += 1
@@ -106,55 +110,80 @@ function LabSummary({ lab, run }: { lab: GuidedLab; run: LabRunState }) {
   return (
     <section className="decemberLabSummary">
       <h4>Lab complete</h4>
-      <p>Held-out transfer probes for {lab.title.toLowerCase()} unlock in your deck three days from now.</p>
-      <ul>
+      {lab.heldOutTransferProbeIds.length > 0 && <p>New questions on this topic become eligible for your daily deck after three days.</p>}
+      <ul className="decemberLabResults">
         {[...byRelationship].map(([kind, { correct, total }]) => (
           <li key={kind}><strong>{RELATIONSHIP_METADATA[kind].label}</strong> {correct} of {total} first-pass answers correct</li>
         ))}
       </ul>
-    </section>
-  )
-}
-
-function LabStepView({ step, diagram, feedback, onRespond, onContinue }: {
-  step: LabStep
-  diagram: DiagramSpec | undefined
-  feedback: StepFeedback | null
-  onRespond: (response: LabStepUserResponse) => void
-  onContinue: () => void
-}) {
-  const locked = feedback !== null
-  return (
-    <section className="decemberLabStep">
-      <p className="decemberGuiding">
-        <strong>{RELATIONSHIP_METADATA[step.relationship].label}</strong> · {RELATIONSHIP_METADATA[step.relationship].guidingQuestion}
-      </p>
-      {step.teachNote && <p className="decemberTeachNote">{step.teachNote}</p>}
-      {diagram && <ReviewDiagram spec={diagram} state={step.diagramState} compact />}
-      <h4 className="decemberStepPrompt">{step.prompt}</h4>
-      <StepInput step={step} locked={locked} onRespond={onRespond} />
-      {feedback && (
-        <div className="decemberStepFeedback" data-outcome={feedback.outcome} role="status">
-          <p>{feedback.text}</p>
-          <button className="primaryAction" onClick={onContinue} type="button">{feedback.retrying ? 'Try again' : 'Continue'}</button>
+      {lab.model && <details className="decemberPracticeMap"><summary>Review the lab model</summary><ConceptStructure map={lab.model} /></details>}
+      {lab.practice && (
+        <div className="decemberLabTransfer">
+          <h5>Apply what you learned</h5>
+          <GuidedPractice questions={lab.practice} maps={lab.model ? [lab.model] : undefined} />
         </div>
       )}
     </section>
   )
 }
 
-function StepInput({ step, locked, onRespond }: {
+function LabStepView({ step, stepNumber, model, diagram, feedback, onRespond, onContinue }: {
   step: LabStep
-  locked: boolean
+  stepNumber: number
+  model?: ConceptMap
+  diagram: DiagramSpec | undefined
+  feedback: StepFeedback | null
+  onRespond: (response: LabStepUserResponse) => void
+  onContinue: () => void
+}) {
+  const action = useRef<HTMLButtonElement>(null)
+  const prompt = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    if (feedback) action.current?.focus({ preventScroll: true })
+    else if (stepNumber > 1) prompt.current?.focus({ preventScroll: true })
+  }, [feedback, stepNumber])
+
+  const asksAboutDiagram = Boolean(step.diagramState?.hideLabels?.length)
+  const showStepDiagram = diagram && (feedback ? !feedback.retrying && (asksAboutDiagram || !model) : asksAboutDiagram)
+  const showModel = model && feedback && !feedback.retrying && !showStepDiagram
+  return (
+    <section className="decemberLabStep" data-visual={Boolean(showStepDiagram || showModel)}>
+      <div className="decemberLabExercise">
+        <p className="decemberLabStepLabel">Step {stepNumber} · {RELATIONSHIP_METADATA[step.relationship].label}</p>
+        <h4 ref={prompt} tabIndex={-1} className="decemberStepPrompt">{step.prompt}</h4>
+        {step.teachNote && !feedback && <p className="decemberTeachNote">{step.teachNote}</p>}
+        {showStepDiagram && !feedback && <ReviewDiagram spec={diagram} state={step.diagramState} compact />}
+        {feedback ? (
+          <>
+            <div className="decemberStepFeedback" data-outcome={feedback.outcome} role="status">
+              <strong>{feedback.outcome === 'correct' ? 'Correct' : feedback.retrying ? 'Check your reasoning' : 'Worked answer'}</strong>
+              <p>{feedback.text}</p>
+            </div>
+            <button ref={action} className="primaryAction" onClick={onContinue} type="button">{feedback.retrying ? 'Try again' : 'Continue'}</button>
+          </>
+        ) : <StepInput step={step} onRespond={onRespond} />}
+      </div>
+      {feedback && (showStepDiagram || showModel) && (
+        <aside className="decemberLabVisual" aria-label="Lab model">
+          {showStepDiagram && <ReviewDiagram spec={diagram} compact />}
+          {showModel && <ConceptStructure map={model} />}
+        </aside>
+      )}
+    </section>
+  )
+}
+
+function StepInput({ step, onRespond }: {
+  step: LabStep
   onRespond: (response: LabStepUserResponse) => void
 }) {
   switch (step.kind) {
     case 'claim_check':
       return (
         <div className="decemberSegmented" role="group" aria-label="Is the claim true?">
-          <button type="button" disabled={locked} onClick={() => onRespond({ value: 'true' })}>True</button>
-          <button type="button" disabled={locked} onClick={() => onRespond({ value: 'false' })}>False</button>
-          <button type="button" disabled={locked} onClick={() => onRespond({ value: 'unsure' })}>Not sure</button>
+          <button type="button" onClick={() => onRespond({ value: 'true' })}>True</button>
+          <button type="button" onClick={() => onRespond({ value: 'false' })}>False</button>
+          <button type="button" onClick={() => onRespond({ value: 'unsure' })}>Not sure</button>
         </div>
       )
     case 'justification':
@@ -165,7 +194,7 @@ function StepInput({ step, locked, onRespond }: {
       return (
         <div className="decemberChoiceList">
           {choices.map((choice) => (
-            <button key={choice.id} type="button" disabled={locked} onClick={() => onRespond({ choiceId: choice.id })}>{choice.label}</button>
+            <button key={choice.id} type="button" onClick={() => onRespond({ choiceId: choice.id })}>{choice.label}</button>
           ))}
         </div>
       )
@@ -174,25 +203,24 @@ function StepInput({ step, locked, onRespond }: {
       return (
         <div className="decemberChoiceList">
           {step.response.options.map((option) => (
-            <button key={option.id} type="button" disabled={locked} onClick={() => onRespond({ regionId: option.id })}>{option.label}</button>
+            <button key={option.id} type="button" onClick={() => onRespond({ regionId: option.id })}>{option.label}</button>
           ))}
         </div>
       )
     case 'clause_debug':
-      return <ClauseDebugInput step={step} locked={locked} onRespond={onRespond} />
+      return <ClauseDebugInput step={step} onRespond={onRespond} />
     case 'classify':
-      return <ClassifyInput step={step} locked={locked} onRespond={onRespond} />
+      return <ClassifyInput step={step} onRespond={onRespond} />
     case 'route':
     case 'chain':
-      return <OrderInput items={step.response.items} locked={locked} onRespond={onRespond} />
+      return <OrderInput items={step.response.items} onRespond={onRespond} />
     case 'perturbation':
-      return <PerturbationInput step={step} locked={locked} onRespond={onRespond} />
+      return <PerturbationInput step={step} onRespond={onRespond} />
   }
 }
 
-function ClauseDebugInput({ step, locked, onRespond }: {
+function ClauseDebugInput({ step, onRespond }: {
   step: Extract<LabStep, { kind: 'clause_debug' }>
-  locked: boolean
   onRespond: (response: LabStepUserResponse) => void
 }) {
   const [falseClauseId, setFalseClauseId] = useState<string | null>(null)
@@ -202,23 +230,22 @@ function ClauseDebugInput({ step, locked, onRespond }: {
       <p className="decemberInputLabel">1. Tap the false clause</p>
       <div className="decemberChoiceList">
         {step.response.clauses.map((clause) => (
-          <button key={clause.id} type="button" aria-pressed={falseClauseId === clause.id} disabled={locked} onClick={() => setFalseClauseId(clause.id)}>{clause.text}</button>
+          <button key={clause.id} type="button" aria-pressed={falseClauseId === clause.id} onClick={() => setFalseClauseId(clause.id)}>{clause.text}</button>
         ))}
       </div>
       <p className="decemberInputLabel">2. Choose the correction</p>
       <div className="decemberChoiceList">
         {step.response.corrections.map((correction) => (
-          <button key={correction.id} type="button" aria-pressed={correctionId === correction.id} disabled={locked || !falseClauseId} onClick={() => setCorrectionId(correction.id)}>{correction.text}</button>
+          <button key={correction.id} type="button" aria-pressed={correctionId === correction.id} disabled={!falseClauseId} onClick={() => setCorrectionId(correction.id)}>{correction.text}</button>
         ))}
       </div>
-      <button className="primaryAction" disabled={locked || !falseClauseId || !correctionId} onClick={() => onRespond({ falseClauseId: falseClauseId!, correctionId: correctionId! })} type="button">Check</button>
+      <button className="primaryAction" disabled={!falseClauseId || !correctionId} onClick={() => onRespond({ falseClauseId: falseClauseId!, correctionId: correctionId! })} type="button">Check</button>
     </div>
   )
 }
 
-function ClassifyInput({ step, locked, onRespond }: {
+function ClassifyInput({ step, onRespond }: {
   step: Extract<LabStep, { kind: 'classify' }>
-  locked: boolean
   onRespond: (response: LabStepUserResponse) => void
 }) {
   const [assignments, setAssignments] = useState<Record<string, string>>({})
@@ -230,19 +257,18 @@ function ClassifyInput({ step, locked, onRespond }: {
           <span>{item.label}</span>
           <div className="decemberSegmented" role="group" aria-label={item.label}>
             {step.response.bins.map((bin) => (
-              <button key={bin} type="button" aria-pressed={assignments[item.id] === bin} disabled={locked} onClick={() => setAssignments({ ...assignments, [item.id]: bin })}>{bin}</button>
+              <button key={bin} type="button" aria-pressed={assignments[item.id] === bin} onClick={() => setAssignments({ ...assignments, [item.id]: bin })}>{bin}</button>
             ))}
           </div>
         </div>
       ))}
-      <button className="primaryAction" disabled={locked || !complete} onClick={() => onRespond({ assignments })} type="button">Check</button>
+      <button className="primaryAction" disabled={!complete} onClick={() => onRespond({ assignments })} type="button">Check</button>
     </div>
   )
 }
 
-function OrderInput({ items, locked, onRespond }: {
+function OrderInput({ items, onRespond }: {
   items: string[]
-  locked: boolean
   onRespond: (response: LabStepUserResponse) => void
 }) {
   const [order, setOrder] = useState<string[]>([])
@@ -257,12 +283,12 @@ function OrderInput({ items, locked, onRespond }: {
       </ol>
       <div className="decemberChoiceList">
         {remaining.map((item) => (
-          <button key={item} type="button" disabled={locked} onClick={() => setOrder([...order, item])}>{item}</button>
+          <button key={item} type="button" onClick={() => setOrder([...order, item])}>{item}</button>
         ))}
       </div>
       <div className="reviewActions">
-        <button className="secondaryAction compact" disabled={locked || !order.length} onClick={() => setOrder(order.slice(0, -1))} type="button">Undo</button>
-        <button className="primaryAction" disabled={locked || remaining.length > 0} onClick={() => onRespond({ order })} type="button">Check</button>
+        <button className="secondaryAction compact" disabled={!order.length} onClick={() => setOrder(order.slice(0, -1))} type="button">Undo</button>
+        <button className="primaryAction" disabled={remaining.length > 0} onClick={() => onRespond({ order })} type="button">Check</button>
       </div>
     </div>
   )
@@ -270,9 +296,8 @@ function OrderInput({ items, locked, onRespond }: {
 
 const DIRECTION_LABELS = { up: '↑ Up', down: '↓ Down', unchanged: '— Same' } as const
 
-function PerturbationInput({ step, locked, onRespond }: {
+function PerturbationInput({ step, onRespond }: {
   step: Extract<LabStep, { kind: 'perturbation' }>
-  locked: boolean
   onRespond: (response: LabStepUserResponse) => void
 }) {
   const [predictions, setPredictions] = useState<Record<string, 'up' | 'down' | 'unchanged'>>({})
@@ -284,12 +309,12 @@ function PerturbationInput({ step, locked, onRespond }: {
           <span>{variable.label}</span>
           <div className="decemberSegmented" role="group" aria-label={variable.label}>
             {(['up', 'down', 'unchanged'] as const).map((direction) => (
-              <button key={direction} type="button" aria-pressed={predictions[variable.id] === direction} disabled={locked} onClick={() => setPredictions({ ...predictions, [variable.id]: direction })}>{DIRECTION_LABELS[direction]}</button>
+              <button key={direction} type="button" aria-pressed={predictions[variable.id] === direction} onClick={() => setPredictions({ ...predictions, [variable.id]: direction })}>{DIRECTION_LABELS[direction]}</button>
             ))}
           </div>
         </div>
       ))}
-      <button className="primaryAction" disabled={locked || !complete} onClick={() => onRespond({ predictions })} type="button">Check</button>
+      <button className="primaryAction" disabled={!complete} onClick={() => onRespond({ predictions })} type="button">Check</button>
     </div>
   )
 }

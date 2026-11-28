@@ -1,0 +1,487 @@
+{
+  "lab": {
+    "id": "lab-inheritance-denominators",
+    "number": 8,
+    "version": 1,
+    "title": "Inheritance crosses and probability",
+    "week": 2,
+    "conceptIds": [
+      "ch14/mendelian-genetics",
+      "ch15/chromosomal-inheritance"
+    ],
+    "linkedQuestionIds": [
+      "2023-Q40",
+      "2014-Q39",
+      "2022-Q40",
+      "2024-Q38",
+      "2015-Q39"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth",
+      "scope_overreach"
+    ],
+    "estimatedMinutes": 13,
+    "entryStepId": "s1",
+    "introduction": "A breeding record describes parents, offspring, and a visible trait. Work out which offspring are possible, then decide who belongs in the denominator of each probability.",
+    "model": {
+      "id": "lab-inheritance-denominators-model",
+      "title": "From parental alleles to the counted offspring",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "List the gametes",
+          "detail": "Separate the alleles a parent can pass on."
+        },
+        {
+          "label": "Combine the gametes",
+          "detail": "List offspring genotypes with probabilities."
+        },
+        {
+          "label": "Apply the stated condition",
+          "detail": "Keep only offspring who meet it, then recompute the fraction."
+        }
+      ],
+      "takeaway": "Calculate from the requested group. Survival, sex, and observed phenotype can each change which outcomes stay in that group."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Put the steps of a genetic probability calculation in order.",
+        "relationship": "mechanistic",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Apply the phenotype or survival filter",
+            "List parental gametes",
+            "Combine the gametes"
+          ],
+          "expectedOrder": [
+            "List parental gametes",
+            "Combine the gametes",
+            "Apply the phenotype or survival filter"
+          ]
+        },
+        "feedback": {
+          "correct": "Build the outcome space before applying the filter.",
+          "incorrect": "A condition filters outcomes after the cross has generated them."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "Aa × Aa gives a recessive phenotype only in aa. If an offspring is unaffected, what is its chance of being Aa?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "1/4",
+              "kind": "false"
+            },
+            {
+              "id": "b",
+              "text": "2/3",
+              "kind": "proves"
+            },
+            {
+              "id": "c",
+              "text": "1/2",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "The unaffected outcomes are AA, Aa, and Aa. Two of those three carry a.",
+          "incorrect": "Remove aa from the denominator before counting the two copies of Aa."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "A genotype has incomplete penetrance. Can an organism carry it and lack the visible trait?",
+        "relationship": "classification",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yes. The genotype can be present without the phenotype.",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "No. A dominant genotype always appears in the phenotype.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Penetrance is the fraction with the genotype who show its phenotype.",
+          "incorrect": "Dominance describes the relationship between alleles. Penetrance describes the frequency of the phenotype."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "Two crosses give the same phenotype ratio, so they must involve identical genotypes.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Different genotype distributions can yield the same phenotype ratio when several genotypes map to the same outcome.",
+          "incorrect": "Different genotype distributions can yield the same phenotype ratio when several genotypes map to the same outcome."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "A heterozygote cross yields one lethal homozygote in four offspring. Among survivors, what fraction are heterozygous?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "2/3",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "1/2",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "c",
+              "text": "1/4",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "The lethal class is removed. Two of the three viable outcomes are heterozygotes.",
+          "incorrect": "One half counts embryos before survival. Recompute with three viable outcomes."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "At two independently assorting loci, A_B_ and A_bb produce the same color. How should you calculate the probability of that color?",
+        "relationship": "classification",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Multiply their probabilities as if a single offspring must satisfy both.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Add the probabilities of the two non-overlapping genotype classes.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Mutually exclusive outcomes that share a phenotype contribute by addition.",
+          "incorrect": "An offspring cannot be both B_ and bb. Count the union of the two classes."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "A phenotype only occurs in males with a certain genotype. If you sample males only, when should sex enter your calculation?",
+        "relationship": "conditional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Multiply the male-only result by one half to condition on being male.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Use probabilities conditional on a male offspring.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Sampling only males makes male offspring the reference group.",
+          "incorrect": "Multiplying by half would answer a question about all offspring, including females."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "Observing the expected ratio in a small family establishes that exactly one inheritance model is possible.",
+        "relationship": "logical",
+        "kind": "claim_check",
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Small counts can fit more than one model. Extra crosses or genotype data can separate plausible mechanisms.",
+          "incorrect": "Small counts can fit more than one model. Extra crosses or genotype data can separate plausible mechanisms."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "In Aa × aa, what fraction of offspring are aa before any filtering?",
+        "hint": "Start with the gametes of the aa parent.",
+        "choices": [
+          {
+            "text": "1/4",
+            "followUp": {
+              "prompt": "What allele can an aa parent pass on?",
+              "choices": [
+                {
+                  "text": "A or a equally often"
+                },
+                {
+                  "text": "Only a",
+                  "feedback": "Both of its allele copies are a."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "1/2",
+            "feedback": "The aa parent always contributes a. The Aa parent supplies a half the time."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "In a cross, four outcomes are equally likely. Only two hatch, and one of those is striped. What fraction of hatchlings are striped?",
+        "hint": "Circle the group the wording names.",
+        "choices": [
+          {
+            "text": "1/2",
+            "feedback": "The group named in the question is the two hatchlings."
+          },
+          {
+            "text": "1/4",
+            "followUp": {
+              "prompt": "What is the denominator for a question about hatchlings?",
+              "choices": [
+                {
+                  "text": "The number that hatched",
+                  "feedback": "Conditioning on hatching restricts the outcome space."
+                },
+                {
+                  "text": "The number originally produced"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A genotype appears in 60 individuals. Only 45 show the trait. What is the penetrance in this sample?",
+        "hint": "Count the visible trait within the genotype group.",
+        "choices": [
+          {
+            "text": "75%",
+            "feedback": "Penetrance divides 45 visible cases by the 60 individuals who carry the genotype."
+          },
+          {
+            "text": "100%",
+            "followUp": {
+              "prompt": "Which individuals go in the denominator?",
+              "choices": [
+                {
+                  "text": "All 60 with the genotype",
+                  "feedback": "Penetrance measures expression among genotype carriers."
+                },
+                {
+                  "text": "Only the 45 with the trait"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "One locus prevents pigment from forming. Can the alleles at a second pigment-color locus still segregate normally?",
+        "hint": "Separate inheritance from expression.",
+        "choices": [
+          {
+            "text": "Yes. Their effects can be masked in the phenotype.",
+            "feedback": "Epistasis can hide a phenotype while segregation continues."
+          },
+          {
+            "text": "No. Masking prevents the second locus from being inherited.",
+            "followUp": {
+              "prompt": "What happens to a masked allele during gamete formation?",
+              "choices": [
+                {
+                  "text": "It disappears from the genome"
+                },
+                {
+                  "text": "It can still be passed on",
+                  "feedback": "Masking changes the visible outcome."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A genotype is dominant in males and recessive in females. Does that establish that its locus is on the X chromosome?",
+        "hint": "Compare where an allele sits with the conditions for expression.",
+        "choices": [
+          {
+            "text": "No. Autosomal expression can depend on sex.",
+            "feedback": "A sex-influenced phenotype can involve an autosomal locus."
+          },
+          {
+            "text": "Yes. Sex differences establish X linkage.",
+            "followUp": {
+              "prompt": "Can the same autosomal genotype give different phenotypes in two sexes?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "A change in expression can occur with the locus in the same place."
+                },
+                {
+                  "text": "Only if the locus moves to the X chromosome"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-inheritance-denominators-1",
+      "tp-inheritance-denominators-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-inheritance-denominators-1",
+      "conceptIds": [
+        "ch14/mendelian-genetics",
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-inheritance-denominators",
+      "linkedQuestionIds": [
+        "2023-Q40",
+        "2014-Q39",
+        "2022-Q40",
+        "2024-Q38",
+        "2015-Q39"
+      ],
+      "prompt": "A plant cross gives 1 red, 2 pink, and 1 white offspring in every four outcomes. You sample only offspring with pigment. What fraction are pink?",
+      "relationship": "conditional",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2/3",
+          "correct": true,
+          "explanation": "Red and pink form the three pigmented outcomes, with two pink."
+        },
+        {
+          "id": "b",
+          "text": "1/2",
+          "correct": false,
+          "explanation": "One half uses all four outcomes, including white."
+        }
+      ],
+      "takeaway": "Condition on the offspring you actually sampled."
+    },
+    {
+      "id": "tp-inheritance-denominators-2",
+      "conceptIds": [
+        "ch14/mendelian-genetics",
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-inheritance-denominators",
+      "linkedQuestionIds": [
+        "2023-Q40",
+        "2014-Q39",
+        "2022-Q40",
+        "2024-Q38",
+        "2015-Q39"
+      ],
+      "prompt": "Two beetle crosses have equal numbers of black offspring. Which additional evidence could distinguish inheritance from survival filtering?",
+      "relationship": "logical",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Compare black counts at the final stage a second time.",
+          "correct": false,
+          "explanation": "A repeated endpoint can still fit either mechanism."
+        },
+        {
+          "id": "b",
+          "text": "Count offspring genotypes before and after the stage at which individuals die.",
+          "correct": true,
+          "explanation": "Changes between stages can reveal genotype-dependent survival."
+        }
+      ],
+      "takeaway": "An endpoint ratio can combine inheritance with survival."
+    }
+  ]
+}

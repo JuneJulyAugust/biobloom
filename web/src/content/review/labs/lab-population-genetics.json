@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-population-genetics",
-    "version": 1,
-    "title": "Population Genetics: Hardy-Weinberg, Drift, and Selection",
+    "number": 17,
+    "version": 3,
+    "title": "Allele frequencies, drift, and selection",
     "week": 4,
     "conceptIds": [
       "ch23/population-genetics"
@@ -18,6 +19,147 @@
     ],
     "estimatedMinutes": 16,
     "entryStepId": "s1",
+    "introduction": "Two populations begin with the same allele frequency and then diverge. Decide whether the data support random sampling, gene flow, selection, or several explanations.",
+    "practice": [
+      {
+        "prompt": "In a diploid sample, 20 AA, 60 Aa, and 20 aa individuals are counted. What is the frequency of A?",
+        "hint": "Each AA contributes two copies; each Aa contributes one.",
+        "choices": [
+          {
+            "text": "0.50",
+            "feedback": "There are 100 A copies among 200 total copies."
+          },
+          {
+            "text": "0.20",
+            "feedback": "That is the fraction of AA individuals, not the frequency of allele A.",
+            "followUp": {
+              "prompt": "How many copies of A are present in each Aa individual?",
+              "choices": [
+                {
+                  "text": "One",
+                  "feedback": "The 20 AA animals contribute 40 A copies and the 60 Aa animals contribute 60, out of 200."
+                },
+                {
+                  "text": "Zero"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A few founders carry an allele that was uncommon in their source population. It becomes common immediately on the island. Which mechanism can explain the initial shift?",
+        "hint": "The shift happened during sampling, before reproduction on the island.",
+        "choices": [
+          {
+            "text": "Positive selection on the island is required.",
+            "feedback": "The initial frequency can differ before any selection acts.",
+            "followUp": {
+              "prompt": "Why can a group of founders carry a different allele fraction even before reproduction on the island?",
+              "choices": [
+                {
+                  "text": "They are a small random sample of the source population",
+                  "feedback": "Sampling alone can shift the frequency in a founding group."
+                },
+                {
+                  "text": "Island selection must already have favored the allele"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Genetic drift through a founder event.",
+            "feedback": "The small founding sample can have different allele frequencies by chance."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Mating among relatives increases in an otherwise idealized population. What is the direct expected change?",
+        "hint": "Related parents are more likely to share copies of the same allele.",
+        "choices": [
+          {
+            "text": "Homozygosity increases.",
+            "feedback": "Inbreeding changes combinations of alleles and can increase homozygosity at unchanged allele frequencies."
+          },
+          {
+            "text": "Every recessive allele increases in frequency.",
+            "feedback": "Inbreeding alone does not require an allele frequency shift.",
+            "followUp": {
+              "prompt": "When relatives mate, can genotype proportions change without directly changing the allele count?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "Inbreeding changes how alleles pair, increasing homozygosity without requiring a specific allele to become more frequent."
+                },
+                {
+                  "text": "No"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A rare neutral allele is lost in one of several small populations. Is a selective disadvantage required?",
+        "hint": "Ask whether a fitness difference was observed.",
+        "choices": [
+          {
+            "text": "No. Random sampling can lose a neutral allele.",
+            "feedback": "Chance loss is possible, especially when few copies exist."
+          },
+          {
+            "text": "Yes. An allele can disappear only if selected against.",
+            "followUp": {
+              "prompt": "What process can change allele frequencies through sampling alone?",
+              "choices": [
+                {
+                  "text": "Genetic drift",
+                  "feedback": "Drift requires stochastic sampling rather than a consistent fitness difference."
+                },
+                {
+                  "text": "Natural selection"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "An allele increases after migrants arrive carrying it. Does this alone establish that it improves survival?",
+        "hint": "Identify the source of the new copies.",
+        "choices": [
+          {
+            "text": "No. Gene flow can raise its frequency.",
+            "feedback": "Migration can change frequency without favoring the allele by selection."
+          },
+          {
+            "text": "Yes. Every frequency increase indicates higher fitness.",
+            "followUp": {
+              "prompt": "What evidence directly tests a survival advantage?",
+              "choices": [
+                {
+                  "text": "Count only how many migrants arrived."
+                },
+                {
+                  "text": "Compare survival among otherwise comparable carriers and noncarriers.",
+                  "feedback": "Differential survival, rather than arrival itself, addresses the fitness claim."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -635,6 +777,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-population-genetics-model",
+      "title": "What changes an allele frequency?",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Genetic drift",
+          "detail": "Random sampling changes frequencies, with larger fluctuations in small populations."
+        },
+        {
+          "label": "Selection",
+          "detail": "Consistent differences in survival or reproduction can favor heritable variants."
+        },
+        {
+          "label": "Gene flow",
+          "detail": "Migrants can contribute alleles to the receiving population."
+        }
+      ],
+      "takeaway": "A frequency change can have several causes. Look for the additional observation that distinguishes them."
     }
   },
   "transferProbes": [

@@ -19,6 +19,15 @@ describe('buildDailyTutorPacket', () => {
           selectedChoiceLabels: ['A'],
           answerRevealed: true,
           openTraps: ['partial_truth', 'reversed_direction'],
+          topic: 'Inflammation begins at the wound',
+        }, {
+          questionId: '2023-Q03',
+          stem: 'Which defense is the exception?',
+          choices: [],
+          selectedChoiceLabels: [],
+          answerRevealed: false,
+          openTraps: [],
+          keyNote: 'A note that would spoil the answer.',
         },
       ],
     })
@@ -28,7 +37,11 @@ describe('buildDailyTutorPacket', () => {
     expect(packet).toContain('answerRevealed: true')
     expect(packet).toContain('2022-Q27')
     expect(packet).toContain('partial_truth')
+    expect(packet).toContain('topic: "Inflammation begins at the wound"')
+    expect(packet).not.toContain('A note that would spoil the answer.')
     expect(packet).toContain(RELATIONSHIP_TUTOR_PROMPT)
+    expect(packet).toContain('two or three plausible choices')
+    expect(packet).toContain('smaller multiple-choice question')
     expect(packet.toLowerCase()).not.toContain('cindy')
   })
 })

@@ -6,14 +6,28 @@
     "sourceQuestionHash": "1ec7fa235dc9",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["c"]],
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first", "verify-every-clause"],
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
     "takeaway": "Eosinophils release toxic granule enzymes against multicellular helminths like Schistosoma, not viruses or bacteria.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
       "askedFor": "Which listed pathogen is a multicellular parasite that elevates patient eosinophil counts?",
-      "entities": ["eosinophils", "Schistosoma (helminth)", "HIV", "Salmonella", "Staphylococcus", "Vibrio cholerae"]
+      "entities": [
+        "eosinophils",
+        "Schistosoma (helminth)",
+        "HIV",
+        "Salmonella",
+        "Staphylococcus",
+        "Vibrio cholerae"
+      ]
     },
     "options": [
       {
@@ -195,10 +209,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity"],
+    "labIds": [
+      "lab-immune-cell-identity"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -209,14 +227,27 @@
     "sourceQuestionHash": "11a51c5ec028",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["b"]],
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first", "verify-every-clause"],
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
     "takeaway": "One antibody molecule has two identical antigen-binding sites, cross-linking multiple molecules of the same antigen.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "What can one single antibody molecule from a polyclonal antiserum simultaneously bind?",
-      "entities": ["single antibody molecule", "polyclonal antiserum", "identical Fab binding sites", "antigen molecule", "epitope"]
+      "entities": [
+        "single antibody molecule",
+        "polyclonal antiserum",
+        "identical Fab binding sites",
+        "antigen molecule",
+        "epitope"
+      ]
     },
     "options": [
       {
@@ -371,10 +402,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -385,14 +420,27 @@
     "sourceQuestionHash": "665f70bad1cc",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause"],
+    "tactics": [
+      "verify-every-clause"
+    ],
     "takeaway": "IgG drives opsonization, neutralization, and antigen crosslinking, whereas IgE binds mast cells to mediate allergies.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which pairing accurately contrasts the effector roles of IgG versus the allergy-mediating antibody class?",
-      "entities": ["IgG", "IgE", "IgA", "IgD", "opsonization", "allergic response"]
+      "entities": [
+        "IgG",
+        "IgE",
+        "IgA",
+        "IgD",
+        "opsonization",
+        "allergic response"
+      ]
     },
     "options": [
       {
@@ -578,10 +626,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -592,14 +644,29 @@
     "sourceQuestionHash": "e8f6c93c94a8",
     "status": "verified",
     "responseFormat": "select_all",
-    "acceptedChoiceSets": [["b", "c"]],
+    "acceptedChoiceSets": [
+      [
+        "b",
+        "c"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["judge-each-statement", "baseline-then-perturb"],
+    "tactics": [
+      "judge-each-statement",
+      "baseline-then-perturb"
+    ],
     "takeaway": "J-chain knockout impairs polymeric IgA/IgM avidity while sparing monomeric IgG and membrane-bound B-cell receptors.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which statements are TRUE phenotypes of a homozygous J-chain knockout mouse?",
-      "entities": ["J chain", "dimeric IgA", "pentameric IgM", "avidity", "membrane-bound B-cell receptors", "monomeric IgG"]
+      "entities": [
+        "J chain",
+        "dimeric IgA",
+        "pentameric IgM",
+        "avidity",
+        "membrane-bound B-cell receptors",
+        "monomeric IgG"
+      ]
     },
     "options": [
       {
@@ -729,10 +796,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -743,14 +814,27 @@
     "sourceQuestionHash": "1d03f71064c6",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["c"]],
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first"],
+    "tactics": [
+      "read-question-first"
+    ],
     "takeaway": "Plasma cells—effector cells differentiated from activated B lymphocytes—secrete soluble antigen-specific antibodies.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
       "askedFor": "Which immune cell type synthesizes and secretes soluble antibodies during a humoral immune response?",
-      "entities": ["plasma cells", "B lymphocytes", "macrophages", "eosinophils", "T lymphocytes", "goblet cells"]
+      "entities": [
+        "plasma cells",
+        "B lymphocytes",
+        "macrophages",
+        "eosinophils",
+        "T lymphocytes",
+        "goblet cells"
+      ]
     },
     "options": [
       {
@@ -932,10 +1016,15 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity", "lab-complement-antibodies"],
+    "labIds": [
+      "lab-immune-cell-identity",
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -946,14 +1035,27 @@
     "sourceQuestionHash": "f7d13d28ed3a",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first", "verify-every-clause"],
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
     "takeaway": "Fab variable tips (A) bind pathogen epitopes; macrophage Fc receptors recognize the exposed Fc stem (D).",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which labeled domain on a pathogen-bound antibody is recognized by macrophage Fc receptors during opsonization?",
-      "entities": ["Fab antigen-binding tips (A)", "light-chain constant domain (B)", "hinge region (C)", "heavy-chain Fc stem (D)", "macrophage Fc receptor"]
+      "entities": [
+        "Fab antigen-binding tips (A)",
+        "light-chain constant domain (B)",
+        "hinge region (C)",
+        "heavy-chain Fc stem (D)",
+        "macrophage Fc receptor"
+      ]
     },
     "options": [
       {
@@ -1104,10 +1206,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -1118,14 +1224,29 @@
     "sourceQuestionHash": "d6bac40e2df1",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "negative",
-    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
     "takeaway": "Neutrophils execute innate phagocytosis without MHC class II presentation to CD4+ helper T cells.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
       "askedFor": "Which immune cell type is LEAST disrupted when MHC class II antigen presentation to CD4+ helper T cells is blocked?",
-      "entities": ["CD4+ helper T cells", "MHC class II presentation", "cytotoxic T cells", "memory B cells", "macrophages", "neutrophils", "dendritic cells"]
+      "entities": [
+        "CD4+ helper T cells",
+        "MHC class II presentation",
+        "cytotoxic T cells",
+        "memory B cells",
+        "macrophages",
+        "neutrophils",
+        "dendritic cells"
+      ]
     },
     "options": [
       {
@@ -1301,10 +1422,15 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity", "lab-complement-antibodies"],
+    "labIds": [
+      "lab-immune-cell-identity",
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -1315,14 +1441,26 @@
     "sourceQuestionHash": "577853be2791",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first", "verify-every-clause"],
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
     "takeaway": "VPRNYELAD combines two mutations—including small nonpolar A5 to bulky aromatic Y5—most strongly disrupting antibody binding.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which functional mutant of epitope VPRNAELGD introduces the largest structural and chemical disruption to antibody recognition?",
-      "entities": ["wild-type epitope VPRNAELGD", "antibody variable binding pocket", "side-chain chemistry", "A5Y + G8A double mutant"]
+      "entities": [
+        "wild-type epitope VPRNAELGD",
+        "antibody variable binding pocket",
+        "side-chain chemistry",
+        "A5Y + G8A double mutant"
+      ]
     },
     "options": [
       {
@@ -1504,10 +1642,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -1518,14 +1660,27 @@
     "sourceQuestionHash": "fd20a85f1607",
     "status": "verified",
     "responseFormat": "combination",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
     "takeaway": "Superantigens are exotoxins that externally cross-link the TCR to a non-antigen-binding domain outside the MHC II groove.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which combination of Roman-numeral statements (I-IV) accurately describes superantigen identity and MHC class II binding?",
-      "entities": ["superantigens", "exotoxins", "T-cell receptor (TCR)", "MHC class II peptide-binding groove", "non-antigen-binding MHC II exterior"]
+      "entities": [
+        "superantigens",
+        "exotoxins",
+        "T-cell receptor (TCR)",
+        "MHC class II peptide-binding groove",
+        "non-antigen-binding MHC II exterior"
+      ]
     },
     "options": [
       {
@@ -1738,10 +1893,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -1752,14 +1911,27 @@
     "sourceQuestionHash": "f998ee87de03",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["e"]],
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause", "read-question-first"],
+    "tactics": [
+      "verify-every-clause",
+      "read-question-first"
+    ],
     "takeaway": "Primed CD8+ cytotoxic T cells lyse any nucleated target—including CD4+ T cells—displaying viral antigen on self MHC I.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which experimental procedure matches the MHC class I restriction and antigen specificity of primed smallpox-specific CD8+ T cells?",
-      "entities": ["primed CD8+ cytotoxic T cells", "self MHC class I", "MHC class II", "nucleated target cell (CD4+ T cell)", "smallpox peptide"]
+      "entities": [
+        "primed CD8+ cytotoxic T cells",
+        "self MHC class I",
+        "MHC class II",
+        "nucleated target cell (CD4+ T cell)",
+        "smallpox peptide"
+      ]
     },
     "options": [
       {
@@ -1963,10 +2135,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -1977,14 +2153,26 @@
     "sourceQuestionHash": "0211b7b22886",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["e"]],
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["read-question-first"],
+    "tactics": [
+      "read-question-first"
+    ],
     "takeaway": "Vaccination primes adaptive memory B and T cells so later wild exposure triggers a stronger secondary immune response.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
       "askedFor": "Which immune mechanism does an anti-cancer vaccine enhance to protect reintroduced Tasmanian devils?",
-      "entities": ["anti-cancer vaccine", "adaptive memory lymphocytes", "secondary immune response", "passive immunity", "innate immune system"]
+      "entities": [
+        "anti-cancer vaccine",
+        "adaptive memory lymphocytes",
+        "secondary immune response",
+        "passive immunity",
+        "innate immune system"
+      ]
     },
     "options": [
       {
@@ -2166,10 +2354,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity"],
+    "labIds": [
+      "lab-immune-cell-identity"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -2180,14 +2372,28 @@
     "sourceQuestionHash": "f5659c91f5e0",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["e"]],
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause"],
+    "tactics": [
+      "verify-every-clause"
+    ],
     "takeaway": "Complement protein activation builds the C5b-C9 membrane attack complex in the outer membrane of Gram-negative bacteria.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "In which target cell membrane does the membrane attack complex (MAC) assemble, and what directly triggers its assembly?",
-      "entities": ["membrane attack complex (C5b-C9)", "Gram-negative bacteria", "Gram-positive bacteria", "macrophages", "complement proteins", "neutralization", "opsonization"]
+      "entities": [
+        "membrane attack complex (C5b-C9)",
+        "Gram-negative bacteria",
+        "Gram-positive bacteria",
+        "macrophages",
+        "complement proteins",
+        "neutralization",
+        "opsonization"
+      ]
     },
     "options": [
       {
@@ -2373,10 +2579,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -2387,14 +2597,27 @@
     "sourceQuestionHash": "e2ee2b13cb3c",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause", "read-question-first"],
+    "tactics": [
+      "verify-every-clause",
+      "read-question-first"
+    ],
     "takeaway": "Clonal B-cell CLL retains CD19/CD20/CD22, aberrantly co-expresses CD5, and shows single light-chain restriction (kappa or lambda).",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
       "askedFor": "What surface immunophenotype reflects a clonal malignancy of mature rearranged B lymphocytes in CLL?",
-      "entities": ["Chronic Lymphocytic Leukemia (CLL)", "clonal expansion", "CD19/CD20/CD22", "aberrant CD5", "kappa vs lambda light-chain restriction"]
+      "entities": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "clonal expansion",
+        "CD19/CD20/CD22",
+        "aberrant CD5",
+        "kappa vs lambda light-chain restriction"
+      ]
     },
     "options": [
       {
@@ -2587,10 +2810,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity"],
+    "labIds": [
+      "lab-immune-cell-identity"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -2601,19 +2828,35 @@
     "sourceQuestionHash": "3fc1835052c4",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "keyAudit": {
-      "storedKey": ["d"],
+      "storedKey": [
+        "d"
+      ],
       "disposition": "intended_answer_with_caveat",
       "note": "Official key D identifies resource conservation via multifunctional C3/C4 as not a hypersensitivity safeguard. Note minor imprecision in option A: the membrane attack complex is a non-enzymatic pore complex, though multi-subunit assembly stabilizes pore insertion and gates lysis."
     },
     "polarity": "negative",
-    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
     "takeaway": "Complement safeguards prevent premature activation and host lysis; C3/C4 multifunctionality is not a resource-saving hypersensitivity safeguard.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which statement is NOT an evolved complement safeguard for efficiency and reducing hypersensitivity?",
-      "entities": ["complement cascade", "regulatory proteins", "GPI-anchored host decay regulators", "C3/C4 fragments", "C1qrs complex", "membrane attack complex"]
+      "entities": [
+        "complement cascade",
+        "regulatory proteins",
+        "GPI-anchored host decay regulators",
+        "C3/C4 fragments",
+        "C1qrs complex",
+        "membrane attack complex"
+      ]
     },
     "options": [
       {
@@ -2755,28 +2998,312 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
   {
     "questionId": "2022-Q27",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b2d7a8bfd0e3",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["b"]],
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause", "read-question-first"],
+    "tactics": [
+      "verify-every-clause",
+      "read-question-first"
+    ],
     "takeaway": "Bacteria in a wound activate complement for C3b opsonization and MAC lysis; leukocytes enter from blood, not lymph.",
     "diagramSpecId": "immune-inflammation-route",
     "verifySteps": {
-      "askedFor": "Which early molecular or cellular immune event accurately occurs after bacteria enter a puncture wound?",
-      "entities": ["bacterial pathogens", "complement system", "opsonization (C3b)", "membrane attack complex", "blood venules", "lymphatic vessels", "clotting factors"]
+      "askedFor": "Which molecular event is most likely after bacteria enter tissue through a puncture wound?",
+      "entities": [
+        "bacterial pathogens",
+        "complement system",
+        "opsonization (C3b)",
+        "membrane attack complex",
+        "blood venules",
+        "lymphatic vessels",
+        "clotting factors"
+      ]
+    },
+    "lesson": {
+      "foundations": "After a puncture, **resident cells** detect damage and microbes and release signals. **Circulating neutrophils** cross nearby blood-vessel walls into tissue. **Lymphatic vessels** collect tissue fluid and antigen and carry them toward lymph nodes.\n\n**Complement** is a group of plasma proteins. The fragment **C3b** can mark a microbial surface for phagocytosis. A different set of components assembles the **membrane attack complex**, which can make pores in susceptible microbes. A **clot** limits bleeding at the wound while these defenses act.",
+      "conclusion": "Complement can both mark bacteria for phagocytes and form pores in susceptible bacteria. B describes these two molecular effects, which can begin early in the response to a puncture.",
+      "examTrap": "A uses the correct idea that immune cells reach a wound, then gives the wrong route. E starts with real clotting and then claims it ends recruitment. Check the route or consequence as its own claim. Complement lysis also depends on the target’s susceptibility.",
+      "textbook": "Campbell Biology, 12th edition, Concept 43.1 (inflammatory response and complement) and Figs. 43.5 (local inflammation) and 43.6 (lymphatic drainage).",
+      "practice": [
+        {
+          "prompt": "A circulating neutrophil must reach bacteria in a cut. Which surface does it cross to leave the blood?",
+          "hint": "Start in the bloodstream and trace only the boundary into tissue.",
+          "choices": [
+            {
+              "text": "The wall of an afferent lymphatic vessel",
+              "feedback": "Afferent lymphatics drain tissue toward a lymph node. They are not the usual route out of blood.",
+              "followUp": {
+                "prompt": "Which way does lymph ordinarily go near a fresh wound?",
+                "choices": [
+                  {
+                    "text": "It normally carries most early neutrophils from a node into tissue"
+                  },
+                  {
+                    "text": "It drains away from tissue toward a node",
+                    "feedback": "Local venules let blood neutrophils enter tissue. Lymphatic vessels carry fluid away."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The endothelium of a nearby venule",
+              "feedback": "A neutrophil adheres to the blood-vessel lining, crosses it, and then moves toward local signals."
+            }
+          ],
+          "answerIndex": 1,
+          "relationship": "directional",
+          "reviewsChoices": [
+            "a"
+          ]
+        },
+        {
+          "prompt": "A soluble antigen in fluid outside a blood vessel reaches a nearby lymph node. Which route explains this?",
+          "hint": "This time the starting point is tissue fluid.",
+          "choices": [
+            {
+              "text": "Tissue → afferent lymphatic vessel → lymph node",
+              "feedback": "Initial lymphatic vessels collect tissue fluid. Afferent vessels carry lymph toward the node."
+            },
+            {
+              "text": "Tissue → blood venule → lymph node",
+              "feedback": "This misses the local drainage route for antigen in interstitial fluid.",
+              "followUp": {
+                "prompt": "What type of vessel actually enters a node carrying drained tissue fluid?",
+                "choices": [
+                  {
+                    "text": "An afferent lymphatic",
+                    "feedback": "Venules supply circulating cells to the wound. Tissue fluid and antigen drain along the afferent lymphatic route."
+                  },
+                  {
+                    "text": "A nearby blood venule"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "relationship": "directional"
+        },
+        {
+          "prompt": "A bacterium has plenty of surface C3b, but the membrane attack complex cannot form. What can still happen?",
+          "hint": "Separate the tag on the surface from the pore through the membrane.",
+          "choices": [
+            {
+              "text": "Complement pores still lyse the bacterium.",
+              "feedback": "Pore-mediated lysis requires the membrane attack complex.",
+              "followUp": {
+                "prompt": "Which action depends on assembly of the terminal complement complex?",
+                "choices": [
+                  {
+                    "text": "Opening a pore",
+                    "feedback": "Tagged microbes can still be recognized by phagocytes even when the pore cannot form."
+                  },
+                  {
+                    "text": "Depositing a C3b tag"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Both tagging and phagocytosis must stop.",
+              "feedback": "The C3b tag is already present and phagocytes can recognize it.",
+              "followUp": {
+                "prompt": "A microbe is coated with C3b. Which action can a phagocyte still take directly?",
+                "choices": [
+                  {
+                    "text": "Recognize and engulf the tagged microbe",
+                    "feedback": "Surface tagging improves uptake without requiring a terminal pore."
+                  },
+                  {
+                    "text": "Wait for a pore to supply all recognition"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Phagocytes can still recognize and engulf the tagged bacterium.",
+              "feedback": "C3b-mediated opsonization can work even when the later pore-forming steps fail."
+            }
+          ],
+          "answerIndex": 2,
+          "relationship": "functional",
+          "reviewsChoices": [
+            "d"
+          ]
+        },
+        {
+          "prompt": "A clot has stopped the bleeding, but microbes remain in tissue. Which event can still happen nearby?",
+          "hint": "A clot seals damaged vessels. Ask whether immune cells use that same route.",
+          "choices": [
+            {
+              "text": "Neutrophils leave nearby blood vessels and enter tissue.",
+              "feedback": "Hemostasis and inflammation can overlap. Local recruitment can continue while microbes remain."
+            },
+            {
+              "text": "Neutrophil recruitment ends as soon as the clot forms.",
+              "feedback": "A clot does not tell you that microbes were cleared or that the inflammatory signals have resolved.",
+              "followUp": {
+                "prompt": "Which effect does a fibrin plug directly produce?",
+                "choices": [
+                  {
+                    "text": "It turns off immune-cell recruitment throughout the area"
+                  },
+                  {
+                    "text": "It limits blood loss at the break",
+                    "feedback": "Clotting and nearby inflammatory recruitment can continue in parallel."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "relationship": "functional",
+          "reviewsChoices": [
+            "e"
+          ]
+        },
+        {
+          "prompt": "A small cut becomes red, warm, and swollen before new antibody is made. Give a mechanism for the heat and a different one for the swelling.",
+          "choices": [
+            {
+              "text": "Fluid leakage makes the site warm, while tighter vessels make it swell",
+              "followUp": {
+                "prompt": "Which change explains the extra fluid in swollen tissue?",
+                "choices": [
+                  {
+                    "text": "Increased permeability permits outward filtration",
+                    "feedback": "Vasodilation contributes heat and redness. Permeability and leakage contribute swelling."
+                  },
+                  {
+                    "text": "Increased blood velocity makes fluid inside the vessel disappear"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Wider vessels bring warm blood, while leaky vessels let fluid accumulate",
+              "feedback": "Wider local vessels increase warm blood flow. Increased permeability lets fluid and plasma proteins enter tissue, causing swelling."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Follow blood flow and fluid leakage separately.",
+          "relationship": "causal",
+          "reviewsChoices": [
+            "c"
+          ]
+        },
+        {
+          "prompt": "Neutrophils circulate normally but cannot adhere to the inflamed vessel wall. What part of the response is impaired?",
+          "choices": [
+            {
+              "text": "Formation of all neutrophils in bone marrow",
+              "followUp": {
+                "prompt": "A neutrophil rolls past a damaged site but cannot stop on the endothelium. What step becomes harder?",
+                "choices": [
+                  {
+                    "text": "Crossing the wall into tissue",
+                    "feedback": "Adhesion positions a neutrophil to leave the vessel. Production and circulation are separate."
+                  },
+                  {
+                    "text": "Traveling with the circulation downstream"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Entry of neutrophils from the bloodstream into the wound",
+              "feedback": "Recruitment into the wound is impaired. Adhering to the endothelium helps neutrophils cross the vessel wall."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Circulation still brings the cells past the injury. Think about the step that lets them stop.",
+          "relationship": "mechanistic"
+        },
+        {
+          "prompt": "In a wound, some microbes are tagged and phagocytosed even though the terminal complement pore is ineffective against them. How can both observations be true?",
+          "choices": [
+            {
+              "text": "C3b tagging and terminal pore formation are separate actions",
+              "feedback": "Surface C3b makes microbes easier to engulf. The membrane attack complex is a different branch and may fail to reach a susceptible membrane."
+            },
+            {
+              "text": "Phagocytes can engulf only targets already broken open by a pore",
+              "followUp": {
+                "prompt": "What does the phagocyte recognize when it takes up a tagged microbe?",
+                "choices": [
+                  {
+                    "text": "The finished pore as an absolute prerequisite"
+                  },
+                  {
+                    "text": "A surface-bound tag such as C3b",
+                    "feedback": "Opsonization supports uptake even on microbes resistant to lysis."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate the molecular tag from the pore.",
+          "relationship": "functional"
+        },
+        {
+          "prompt": "A nearby lymph node traps a draining bacterial antigen. How does that event differ from the first neutrophil reaching the wound?",
+          "choices": [
+            {
+              "text": "The antigen drains toward a node, while the neutrophil leaves blood for the wound",
+              "feedback": "The antigen moves from tissue toward a node, where it can help initiate an adaptive response. The neutrophil moves from blood into tissue for early innate defense."
+            },
+            {
+              "text": "Both move to the wound through lymphatics as the same process",
+              "followUp": {
+                "prompt": "Which route moves material away from tissue?",
+                "choices": [
+                  {
+                    "text": "Tissue fluid entering a lymphatic",
+                    "feedback": "The two routes have opposite roles in the local response: drainage and recruitment."
+                  },
+                  {
+                    "text": "A neutrophil leaving a local venule"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Compare direction of travel and the phase of immunity.",
+          "relationship": "directional"
+        }
+      ]
     },
     "options": [
       {
@@ -2807,7 +3334,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Reversed direction: leukocytes enter inflamed tissue from blood venules, while lymphatics drain away to lymph nodes.",
+        "rowSummary": "Circulating neutrophils cross the lining of nearby blood venules into tissue. Local lymphatics carry fluid and antigen away toward a draining node.",
+        "illustration": {
+          "src": "/review/immune/blood-and-lymph.svg",
+          "alt": "Neutrophils enter tissue from a blood venule, while tissue fluid drains through lymphatic vessels toward a node.",
+          "caption": "Read the two directions from their starting compartments.",
+          "source": {
+            "label": "Reference: OpenStax Anatomy and Physiology 2e, §21.1",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+          }
+        },
         "diagramFocus": "blood"
       },
       {
@@ -2845,7 +3381,16 @@
         "decisiveClaimId": "b2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Complement activates immediately on bacterial surfaces, producing C3b for opsonization and C5b-C9 for bacterial lysis.",
+        "rowSummary": "Complement can coat bacterial surfaces with C3b, helping phagocytes recognize them. The membrane attack complex can lyse susceptible bacteria.",
+        "illustration": {
+          "src": "/review/immune/complement.webp",
+          "alt": "A complement cascade progresses to membrane attack complex formation on a microbe.",
+          "caption": "The diagram shows a path to pore formation. Surface C3b also serves as a tag for phagocytes.",
+          "source": {
+            "label": "OpenStax Biology 2e, Fig. 42.7 · adapted from NIH (CC BY-NC-SA 4.0)",
+            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+          }
+        },
         "diagramFocus": "tissue"
       },
       {
@@ -2876,7 +3421,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Reversed order: innate neutrophils arrive first, followed by monocytes/macrophages, and adaptive lymphocytes arrive days later.",
+        "rowSummary": "Resident cells detect injury first. Neutrophils typically arrive early from blood, with monocyte recruitment following and antigen-specific responses developing later.",
+        "illustration": {
+          "src": "/review/immune/inflammation.webp",
+          "alt": "After a skin injury, resident cells signal and blood leukocytes enter the wounded tissue.",
+          "caption": "Local signaling and early innate recruitment precede the antigen-specific response.",
+          "source": {
+            "label": "OpenStax Biology 2e, Fig. 42.5 (CC BY-NC-SA 4.0)",
+            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+          }
+        },
         "diagramFocus": "tissue"
       },
       {
@@ -2907,7 +3461,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: complement activates locally, but it drives opsonization and lysis—not bone-marrow hematopoiesis.",
+        "rowSummary": "Complement activation is plausible. Its immediate effects include microbial tagging and some lysis. Accelerated blood-cell production is a different process.",
+        "illustration": {
+          "src": "/review/immune/complement-and-marrow.svg",
+          "alt": "Complement tags microbes at a wound, while separate growth signals regulate progenitors in bone marrow.",
+          "caption": "Separate an immediate action of plasma proteins from production of new blood cells.",
+          "source": {
+            "label": "Reference: OpenStax Biology 2e, §42.1",
+            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+          }
+        },
         "diagramFocus": "tissue"
       },
       {
@@ -2949,7 +3512,16 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: clotting fluid enters wounded tissue, but it neither blocks leukocyte entry nor starts resolution.",
+        "rowSummary": "Clotting helps stop bleeding. Cells can still enter through nearby venules, and resolution depends on clearing triggers and switching off inflammatory signals.",
+        "illustration": {
+          "src": "/review/immune/clot-and-recruitment.svg",
+          "alt": "A clot seals the wound while leukocytes continue to leave a nearby venule.",
+          "caption": "The clot and the recruited cells act in different places at the same time.",
+          "source": {
+            "label": "Reference: OpenStax Anatomy and Physiology 2e, §18.5",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+          }
+        },
         "diagramFocus": "clot"
       }
     ],
@@ -2979,33 +3551,385 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-acute-inflammation", "lab-complement-antibodies"],
+    "labIds": [
+      "lab-acute-inflammation",
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
   {
     "questionId": "2023-Q03",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d14573877d9d",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["d"]],
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
     "keyAudit": {
-      "storedKey": ["d"],
+      "storedKey": [
+        "d"
+      ],
       "disposition": "intended_answer_with_caveat",
       "note": "Official key D uses 'Lymphocytes' to mean adaptive B and T lymphocytes because natural killer (NK) cells are listed separately in E. Biologically, lymphocytes are a lineage spanning both adaptive (B and T cells) and innate (NK cells and innate lymphoid cells) immunity."
     },
     "polarity": "negative",
-    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
     "takeaway": "B and T lymphocytes drive adaptive immunity, whereas phagocytes, mucus, interferons, and innate NK lymphocytes are innate.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which listed immune defense belongs to adaptive rather than innate immunity (separating lineage from immune branch)?",
-      "entities": ["phagocytes", "mucus", "interferons", "adaptive B and T lymphocytes", "innate natural killer (NK) lymphocytes"]
+      "askedFor": "Which listed defense does the exam treat as outside innate immunity?",
+      "entities": [
+        "phagocytes",
+        "mucus",
+        "interferons",
+        "adaptive B and T lymphocytes",
+        "innate natural killer (NK) lymphocytes"
+      ]
+    },
+    "lesson": {
+      "foundations": "**Name the entity before classifying it.** A leukocyte is a white blood cell. Neutrophils are granulocytes, while B, T, and natural killer (NK) cells belong to the lymphocyte branch. A cell’s branch and its immune role are separate questions. Some circulating monocytes become macrophages in tissue. Many tissue-resident macrophages were established before birth.\n\n**Use function to check an unfamiliar name.** A phagocyte engulfs material. Mucus is a barrier secretion. Type I interferon is a cytokine that signals cells to change gene expression. None of these actions requires a newly expanded antigen-specific clone. Conventional B and T cells use specific receptors and can expand in matching clones.",
+      "conclusion": "The intended exception is conventional B and T lymphocytes. Natural killer cells are lymphocytes too, and their usual role in this question is innate. Type I interferon is an early innate signal.",
+      "examTrap": "The stem is asking for the exception. Interferon is a signaling protein with an early innate antiviral role. “Lymphocytes” is a broad cell group, so the official answer works only if it refers here to conventional B and T cells. NK cells also belong to the lymphocyte branch.",
+      "textbook": "Campbell Biology, 12th edition, Concept 43.1 and Figs. 43.2 (phagocytosis), 43.7 (immune defenses), and 43.16 (B-cell clonal selection).",
+      "practice": [
+        {
+          "prompt": "A lab report gives the total leukocyte count. What does “leukocytes” mean?",
+          "choices": [
+            {
+              "text": "Leukocytes are white blood cells, including lymphocytes and other groups",
+              "feedback": "Leukocytes are white blood cells. Lymphocytes are one branch of that larger group."
+            },
+            {
+              "text": "Leukocytes and lymphocytes are two names for the same group",
+              "followUp": {
+                "prompt": "Which ordinary white blood cell can serve as a counterexample to that claimed equivalence?",
+                "choices": [
+                  {
+                    "text": "A conventional B cell"
+                  },
+                  {
+                    "text": "A neutrophil",
+                    "feedback": "A neutrophil is a leukocyte in the granulocyte branch. A B cell is both a leukocyte and a lymphocyte."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Find the umbrella group at the top of the classification.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "Where does a neutrophil belong in the white-blood-cell hierarchy?",
+          "choices": [
+            {
+              "text": "It is a leukocyte in the lymphocyte branch",
+              "followUp": {
+                "prompt": "Which pair contains two lymphocytes?",
+                "choices": [
+                  {
+                    "text": "A neutrophil and a natural killer cell"
+                  },
+                  {
+                    "text": "A B cell and a natural killer cell",
+                    "feedback": "Lymphocytes include B, T, and NK cells. Neutrophils are granulocytes, a separate leukocyte branch."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "It is a leukocyte in the granulocyte branch",
+              "feedback": "A neutrophil is a granulocyte. Granulocytes and lymphocytes are both leukocyte groups."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Compare the granulocyte and lymphocyte branches.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "Nearby cells receive a signal and switch on antiviral genes. Which signal best explains the change?",
+          "hint": "Look for an early signal that changes how neighboring cells behave.",
+          "choices": [
+            {
+              "text": "An antibody",
+              "feedback": "Antibodies recognize specific antigens. They do not explain this early warning signal.",
+              "followUp": {
+                "prompt": "Which process explains healthy neighbors turning on antiviral genes before antigen-specific clones expand?",
+                "choices": [
+                  {
+                    "text": "Newly secreted antibodies enter the neighbors and activate their genes"
+                  },
+                  {
+                    "text": "A cytokine binds receptors on the neighboring cells",
+                    "feedback": "Type I interferons are cytokine signals. Antibodies chiefly recognize and bind their targets."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "A granzyme",
+              "feedback": "Granzymes act inside target cells and can trigger cell death.",
+              "followUp": {
+                "prompt": "What separates a granzyme’s direct role from a type I interferon signal?",
+                "choices": [
+                  {
+                    "text": "A granzyme helps kill a target, while interferon signals to a receptor",
+                    "feedback": "Type I interferon changes gene expression after receptor binding. A granzyme is an enzyme used in cytotoxic killing."
+                  },
+                  {
+                    "text": "Both are secreted weapons that directly cut neighboring cells"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "A type I interferon",
+              "feedback": "Type I interferons signal through receptors on neighboring cells and encourage an antiviral state."
+            }
+          ],
+          "answerIndex": 2,
+          "mapId": "interferon-signaling",
+          "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A macrophage surrounds a bacterium and draws it into a vesicle. What happens next?",
+          "hint": "Think about where a cell keeps its digestive enzymes.",
+          "choices": [
+            {
+              "text": "The macrophage secretes an antibody against the bacterium.",
+              "feedback": "Antibody secretion is the role of differentiated B cells called plasma cells.",
+              "followUp": {
+                "prompt": "When a macrophage has already enclosed a bacterium, which standard step can follow inside the cell?",
+                "choices": [
+                  {
+                    "text": "Clonal secretion of a specific antibody"
+                  },
+                  {
+                    "text": "Fusion with a digestive compartment",
+                    "feedback": "A phagosome can fuse with a lysosome. Plasma cells, rather than macrophages, secrete antibodies."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The vesicle fuses with a lysosome.",
+              "feedback": "Lysosomal enzymes help digest the bacterium after engulfment."
+            }
+          ],
+          "answerIndex": 1,
+          "relationship": "mechanistic"
+        },
+        {
+          "prompt": "An immune cell is a lymphocyte and can rapidly kill stressed cells without prior antigen-specific priming. Which is it?",
+          "hint": "Lineage tells you its cell family. How it recognizes targets tells you which immune branch it serves.",
+          "choices": [
+            {
+              "text": "A natural killer cell",
+              "feedback": "Natural killer cells are lymphocytes that serve innate immunity. Both observations fit."
+            },
+            {
+              "text": "A conventional cytotoxic T cell",
+              "feedback": "A naive conventional T cell must first be activated through its antigen-specific receptor and appropriate additional signals.",
+              "followUp": {
+                "prompt": "Which clue points to a natural killer cell even though a conventional cytotoxic T cell can also kill?",
+                "choices": [
+                  {
+                    "text": "Recognition by an expanded peptide-specific T-cell clone"
+                  },
+                  {
+                    "text": "Early response without antigen-specific priming",
+                    "feedback": "Killing is a function shared by both. The recognition mechanism and timing distinguish them."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "relationship": "classification"
+        },
+        {
+          "prompt": "After vaccination, one B cell with a matching receptor produces many descendants. What makes this response adaptive?",
+          "hint": "Both branches recognize targets. Look at what happened to the one matching cell.",
+          "choices": [
+            {
+              "text": "Several immune cells were activated.",
+              "feedback": "Innate responses can also activate multiple cells. That fact does not distinguish the branches.",
+              "followUp": {
+                "prompt": "Which event shows specificity rather than simply a response by many cells?",
+                "choices": [
+                  {
+                    "text": "One clone expands after its receptor matches antigen",
+                    "feedback": "The adaptive clue is selection of a matching receptor and expansion of that clone."
+                  },
+                  {
+                    "text": "Many cells of different kinds become activated"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "An antigen-specific clone expanded.",
+              "feedback": "The antigen selected a B-cell clone through its receptor. Its descendants retain that specificity."
+            }
+          ],
+          "answerIndex": 1,
+          "relationship": "mechanistic"
+        },
+        {
+          "prompt": "Airway mucus is thinned in a model, but B-cell receptors still work. Which first encounter is more directly affected?",
+          "choices": [
+            {
+              "text": "The airway’s ability to trap and clear particles",
+              "feedback": "Fewer particles may be trapped and removed at the airway surface. The change primarily affects a first-line innate barrier."
+            },
+            {
+              "text": "The ability of B-cell receptors to bind specific antigens",
+              "followUp": {
+                "prompt": "Which defense meets inhaled material before it crosses the epithelium?",
+                "choices": [
+                  {
+                    "text": "Airway mucus",
+                    "feedback": "Mucus is an early physical barrier, so its loss mainly affects trapping."
+                  },
+                  {
+                    "text": "Activated plasma cells"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Locate the material before it crosses an epithelial barrier.",
+          "relationship": "functional"
+        },
+        {
+          "prompt": "Two cells can both kill a stressed host cell. One requires a specific peptide display recognized by an expanded clone. Which lineage fits that cell?",
+          "choices": [
+            {
+              "text": "A natural killer cell",
+              "followUp": {
+                "prompt": "Which killer recognizes a matching peptide–MHC display through a clonally selected receptor?",
+                "choices": [
+                  {
+                    "text": "A natural killer cell"
+                  },
+                  {
+                    "text": "A conventional cytotoxic T cell",
+                    "feedback": "Both can kill cells. A peptide–MHC-specific T-cell receptor identifies the conventional adaptive pathway here."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "A conventional cytotoxic T cell",
+              "feedback": "The peptide-specific clone fits a cytotoxic T cell. A natural killer cell can kill stressed cells using a different recognition mechanism."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Classify by recognition mechanism, not by its ability to kill.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "A B cell completes activation and differentiates. Which descendants supply secreted antibody now, and which help after another exposure?",
+          "choices": [
+            {
+              "text": "Plasma cells secrete antibody now, and memory B cells aid later recall",
+              "feedback": "Plasma cells secrete antibodies. Memory B cells can respond quickly after re-exposure."
+            },
+            {
+              "text": "Memory B cells secrete most antibody now, and plasma cells chiefly store the memory",
+              "followUp": {
+                "prompt": "Which activated B-cell descendant is specialized for secretion?",
+                "choices": [
+                  {
+                    "text": "A plasma cell",
+                    "feedback": "Plasma cells are the secretory effectors. Memory B cells can respond quickly after re-exposure."
+                  },
+                  {
+                    "text": "A memory B cell"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate immediate work from future recall.",
+          "relationship": "functional"
+        },
+        {
+          "prompt": "A question says every lymphocyte is adaptive. Give the counterexample and repair the statement in one sentence.",
+          "choices": [
+            {
+              "text": "Natural killer cells are lymphocytes associated primarily with innate defense",
+              "feedback": "Natural killer cells are innate lymphocytes. Conventional B cells and T cells are the major lymphocytes of adaptive immunity."
+            },
+            {
+              "text": "Natural killer cells are outside the lymphocyte family because they act innately",
+              "followUp": {
+                "prompt": "Does a cell’s innate function prevent it from being a lymphocyte?",
+                "choices": [
+                  {
+                    "text": "Yes, the word lymphocyte means adaptive"
+                  },
+                  {
+                    "text": "No, lineage and defense role answer different questions",
+                    "feedback": "NK cells are a counterexample to treating all lymphocytes as adaptive."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Test the category boundary using one cell from the hierarchy.",
+          "relationship": "classification"
+        }
+      ],
+      "additionalMaps": [
+        {
+          "id": "interferon-signaling",
+          "layout": "signal",
+          "title": "How type I interferons warn nearby cells",
+          "nodes": [
+            {
+              "label": "Virus-infected cell",
+              "detail": "Senses infection and can release a signal."
+            },
+            {
+              "label": "Type I interferon",
+              "detail": "A soluble cytokine travels to nearby cells."
+            },
+            {
+              "label": "Neighboring cell",
+              "detail": "Receptor binding induces antiviral gene expression."
+            }
+          ],
+          "takeaway": "The interferon is the message. The nearby cell changes its own state. This can happen before antigen-specific clones expand."
+        }
+      ]
     },
     "options": [
       {
@@ -3025,7 +3949,16 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Innate defense: phagocytes engulf pathogens immediately using germline pattern-recognition receptors without antigen priming.",
+        "rowSummary": "Phagocyte names a job. Neutrophils and macrophages can both engulf material. This action contributes to early innate defense.",
+        "illustration": {
+          "src": "/review/immune/phagocytosis.webp",
+          "alt": "A cell membrane surrounds and encloses a large particle.",
+          "caption": "The particle is enclosed first. The resulting compartment can then fuse with a lysosome.",
+          "source": {
+            "label": "OpenStax Biology 2e, Fig. 5.21 · adapted from Mariana Ruiz Villareal (CC BY-NC-SA 4.0)",
+            "url": "https://openstax.org/books/biology-2e/pages/5-4-bulk-transport"
+          }
+        },
         "diagramFocus": "monocytes"
       },
       {
@@ -3045,7 +3978,16 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Innate defense: epithelial mucus acts as a non-specific first-line barrier trapping inhaled or ingested microbes.",
+        "rowSummary": "Mucus is a barrier secretion. It traps particles before they enter tissue, helping the innate defenses act at the surface.",
+        "illustration": {
+          "src": "/review/immune/airway-mucus.svg",
+          "alt": "Mucus above airway epithelial cells traps particles as cilia move it toward the throat.",
+          "caption": "The first defense here is a barrier maintained by the airway lining.",
+          "source": {
+            "label": "Reference: OpenStax Anatomy and Physiology 2e, §22.1",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+          }
+        },
         "diagramFocus": "leukocytes"
       },
       {
@@ -3065,7 +4007,16 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Innate defense: interferons are non-specific antimicrobial proteins secreted by virus-infected cells to warn neighbors.",
+        "rowSummary": "Type I interferon is a cytokine. It binds receptors on neighboring cells, prompting an antiviral state as part of early innate defense.",
+        "illustration": {
+          "src": "/review/immune/interferon.webp",
+          "alt": "An infected cell releases interferon signals to nearby cells.",
+          "caption": "Follow the signal from the infected cell to the responding neighbors.",
+          "source": {
+            "label": "OpenStax Biology 2e, Fig. 42.4 (CC BY-NC-SA 4.0)",
+            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+          }
+        },
         "diagramFocus": "leukocytes"
       },
       {
@@ -3095,7 +4046,16 @@
         "decisiveClaimId": "d2",
         "statementTruth": false,
         "isKeyChoice": true,
-        "rowSummary": "Not innate (intended key): B and T lymphocytes drive adaptive immunity, though NK cells are innate lymphocytes (E).",
+        "rowSummary": "Conventional B and T lymphocytes fit the intended adaptive exception. The broader lymphocyte group also contains innate natural killer cells.",
+        "illustration": {
+          "src": "/review/immune/lymphocyte-branches.svg",
+          "alt": "Conventional B and T cells are adaptive lymphocytes. Natural killer cells are innate lymphocytes.",
+          "caption": "Cell family and immune branch are two separate classifications.",
+          "source": {
+            "label": "Reference: OpenStax Biology 2e, §40.2",
+            "url": "https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood"
+          }
+        },
         "diagramFocus": "bt-cells"
       },
       {
@@ -3124,7 +4084,16 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Innate defense: NK cells are innate lymphocytes that kill stressed or MHC-I-low cells without prior priming.",
+        "rowSummary": "Natural killer cells are lymphocytes by group and innate by function. They can kill stressed cells without prior antigen-specific priming.",
+        "illustration": {
+          "src": "/review/immune/natural-killer.webp",
+          "alt": "A natural killer cell responds differently to healthy and abnormal target cells with different MHC class I signals.",
+          "caption": "Normal major histocompatibility complex (MHC) class I can provide an inhibitory signal. Reduced inhibition can help enable killing.",
+          "source": {
+            "label": "OpenStax Biology 2e, Fig. 42.14 (CC BY-NC-SA 4.0)",
+            "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response"
+          }
+        },
         "diagramFocus": "nk-cells"
       }
     ],
@@ -3154,10 +4123,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-immune-cell-identity"],
+    "labIds": [
+      "lab-immune-cell-identity"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -3168,19 +4141,35 @@
     "sourceQuestionHash": "c513f143e4d6",
     "status": "flagged",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["a"]],
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
     "keyAudit": {
-      "storedKey": ["a"],
+      "storedKey": [
+        "a"
+      ],
       "disposition": "flagged",
       "note": "Official key A conflicts with textbook immunology: the predominant antibody in mucus is dimeric secretory IgA (four antigen-binding sites), which does not strongly activate the classical complement pathway (a trait of IgM and IgG). None of options A-E accurately describes secretory IgA."
     },
     "polarity": "positive",
-    "tactics": ["read-question-first", "verify-every-clause"],
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
     "takeaway": "Mucosal secretions are dominated by dimeric secretory IgA (four binding sites), which does not strongly activate complement.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which property truly belongs to the most abundant antibody class isolated from respiratory mucus (secretory IgA)?",
-      "entities": ["secretory IgA dimer", "IgM pentamer", "IgG monomer", "IgE", "classical complement activation", "antigen-binding site count"]
+      "entities": [
+        "secretory IgA dimer",
+        "IgM pentamer",
+        "IgG monomer",
+        "IgE",
+        "classical complement activation",
+        "antigen-binding site count"
+      ]
     },
     "options": [
       {
@@ -3337,10 +4326,14 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies"],
+    "labIds": [
+      "lab-complement-antibodies"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   },
@@ -3351,14 +4344,27 @@
     "sourceQuestionHash": "fcc04ab98f61",
     "status": "verified",
     "responseFormat": "single",
-    "acceptedChoiceSets": [["c"]],
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
     "polarity": "positive",
-    "tactics": ["verify-every-clause"],
+    "tactics": [
+      "verify-every-clause"
+    ],
     "takeaway": "CD8 is a conserved surface coreceptor glycoprotein marking cytotoxic T cells and binding MHC class I (not MHC II).",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
       "askedFor": "Which structural or functional statement accurately describes the CD8 T-cell coreceptor?",
-      "entities": ["CD8 coreceptor", "cytotoxic T cells", "MHC class I", "CD4 coreceptor", "MHC class II", "HIV screening"]
+      "entities": [
+        "CD8 coreceptor",
+        "cytotoxic T cells",
+        "MHC class I",
+        "CD4 coreceptor",
+        "MHC class II",
+        "HIV screening"
+      ]
     },
     "options": [
       {
@@ -3522,10 +4528,15 @@
       ]
     },
     "transferProbeIds": [],
-    "labIds": ["lab-complement-antibodies", "lab-immune-cell-identity"],
+    "labIds": [
+      "lab-complement-antibodies",
+      "lab-immune-cell-identity"
+    ],
     "provenance": {
       "generatedBy": "biobloom-author",
-      "reviewedBy": ["science-check"],
+      "reviewedBy": [
+        "science-check"
+      ],
       "reviewedAt": "2026-11-27"
     }
   }

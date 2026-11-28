@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="system-ui, sans-serif">
+  <rect width="640" height="320" rx="20" fill="#f7faf8"/>
+  <g fill="none" stroke="#8698a2" stroke-width="4">
+    <path d="M320 82v45M121 153v-26h398v26"/>
+    <path d="M121 204v24h102m97-24v24h-97v18m296-42v42"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="199" y="28" width="242" height="54" rx="14" fill="#eef1f3" stroke="#8796a2"/>
+    <rect x="37" y="153" width="168" height="51" rx="12" fill="#ede9fb" stroke="#7663af"/>
+    <rect x="236" y="153" width="168" height="51" rx="12" fill="#ede9fb" stroke="#7663af"/>
+    <rect x="435" y="153" width="168" height="51" rx="12" fill="#def2ed" stroke="#2b8e7b"/>
+    <rect x="37" y="246" width="367" height="51" rx="12" fill="#ede9fb" stroke="#7663af"/>
+    <rect x="435" y="246" width="168" height="51" rx="12" fill="#def2ed" stroke="#2b8e7b"/>
+  </g>
+  <g text-anchor="middle" dominant-baseline="middle" fill="#20312d" font-size="21" font-weight="650">
+    <text x="320" y="56">Lymphocytes</text>
+    <text x="121" y="180">B cells</text>
+    <text x="320" y="180">T cells</text>
+    <text x="519" y="180">NK cells</text>
+    <text x="220" y="273">Adaptive immunity</text>
+    <text x="519" y="273">Innate immunity</text>
+  </g>
+</svg>

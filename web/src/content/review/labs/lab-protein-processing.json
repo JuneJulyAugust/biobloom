@@ -1,8 +1,9 @@
 {
   "lab": {
     "id": "lab-protein-processing",
-    "version": 1,
-    "title": "Endomembrane protein folding, modification, and vesicle sorting",
+    "number": 10,
+    "version": 3,
+    "title": "Protein folding and cellular sorting",
     "week": 2,
     "conceptIds": [
       "ch06/endomembrane-system",
@@ -19,6 +20,147 @@
     ],
     "estimatedMinutes": 12,
     "entryStepId": "s1",
+    "introduction": "A cell makes a protein destined for secretion and an enzyme destined for a lysosome. Follow the route they share and identify what sends them to different destinations.",
+    "practice": [
+      {
+        "prompt": "A newly made secretory protein fails to fold when it first enters the endomembrane system. Where would quality control most directly detect it?",
+        "hint": "Follow the growing chain through its first membrane.",
+        "choices": [
+          {
+            "text": "In the extracellular space.",
+            "feedback": "The defect can be detected before the protein is secreted.",
+            "followUp": {
+              "prompt": "Which compartment encounters a typical newly made secretory protein first?",
+              "choices": [
+                {
+                  "text": "The extracellular space"
+                },
+                {
+                  "text": "The endoplasmic reticulum lumen",
+                  "feedback": "Early folding and quality control can happen in the endoplasmic reticulum before secretion."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "In the endoplasmic reticulum.",
+            "feedback": "Secretory proteins enter the endoplasmic reticulum, where many fold and undergo quality control."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A folded, membrane-bound cargo leaves the endoplasmic reticulum and must be sorted for its destination. Which organelle provides a major sorting station?",
+        "hint": "Follow the vesicle to the next compartment.",
+        "choices": [
+          {
+            "text": "The Golgi apparatus.",
+            "feedback": "The Golgi receives cargo, modifies many proteins, and sorts them for onward transport."
+          },
+          {
+            "text": "A free cytosolic ribosome.",
+            "feedback": "Ribosomes synthesize polypeptides. They do not sort vesicle cargo.",
+            "followUp": {
+              "prompt": "Which station normally routes already-made cargo toward different destinations?",
+              "choices": [
+                {
+                  "text": "The Golgi apparatus",
+                  "feedback": "Protein synthesis and cargo sorting occur at different stations."
+                },
+                {
+                  "text": "The ribosome that translated it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A secretory vesicle fuses with the plasma membrane. Where does its soluble contents go?",
+        "hint": "Vesicle lumen becomes continuous with which space?",
+        "choices": [
+          {
+            "text": "Into the cytosol.",
+            "feedback": "Fusion changes which compartment the lumen opens into. The cytosol stays outside it.",
+            "followUp": {
+              "prompt": "When a secretory vesicle opens at the surface, what becomes continuous with its lumen?",
+              "choices": [
+                {
+                  "text": "Extracellular fluid",
+                  "feedback": "Fusion releases lumen contents outside while leaving cytosol separated by membrane."
+                },
+                {
+                  "text": "Cytosol"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Outside the cell.",
+            "feedback": "Fusion opens the vesicle lumen to the extracellular space and releases soluble cargo."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A secreted protein reaches the Golgi. Does that establish that it has already left the cell?",
+        "hint": "Trace cargo from the Golgi to the boundary.",
+        "choices": [
+          {
+            "text": "Yes. Golgi entry releases cargo directly outside.",
+            "followUp": {
+              "prompt": "Which action releases soluble cargo from a secretory vesicle into the exterior?",
+              "choices": [
+                {
+                  "text": "Entry into the rough endoplasmic reticulum"
+                },
+                {
+                  "text": "Fusion with the plasma membrane",
+                  "feedback": "Fusion connects the vesicle interior with the cell exterior."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. Vesicle fusion at the cell surface is a later step.",
+            "feedback": "The Golgi sorts cargo before export vesicles fuse with the plasma membrane."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A soluble cytosolic enzyme lacks a signal that targets it to the endoplasmic reticulum. Must it enter the Golgi to function?",
+        "hint": "Name the enzyme’s final location.",
+        "choices": [
+          {
+            "text": "Yes. All proteins must pass through the Golgi.",
+            "followUp": {
+              "prompt": "What identifies a protein that needs the secretory pathway?",
+              "choices": [
+                {
+                  "text": "Its destination or targeting signal",
+                  "feedback": "Only particular targets send proteins into this route."
+                },
+                {
+                  "text": "Being a protein by itself"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "No. Many cytosolic proteins act without using that secretory route.",
+            "feedback": "Cellular location and targeting signals determine the protein’s route."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
     "steps": [
       {
         "id": "s1",
@@ -553,6 +695,26 @@
         "science-check"
       ],
       "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-protein-processing-model",
+      "title": "From translation to a destination",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Rough endoplasmic reticulum",
+          "detail": "Many secreted and membrane proteins enter this route during synthesis."
+        },
+        {
+          "label": "Golgi apparatus",
+          "detail": "Cargo can be modified and sorted as it passes through the Golgi."
+        },
+        {
+          "label": "Destination",
+          "detail": "Transport vesicles deliver selected cargo to a membrane, organelle, or the cell exterior."
+        }
+      ],
+      "takeaway": "The route depends on signals that target the protein. Keep its synthesis, processing, and delivery separate."
     }
   },
   "transferProbes": [

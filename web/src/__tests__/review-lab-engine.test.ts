@@ -110,6 +110,7 @@ describe('Guided lab engine', () => {
   it('branches to alternate probe on miss and completes cleanly with step history', () => {
     const lab: GuidedLab = {
       id: 'lab-demo',
+      number: 1,
       version: 1,
       title: 'Demo lab',
       week: 1,

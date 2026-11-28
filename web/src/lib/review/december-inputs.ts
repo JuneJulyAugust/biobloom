@@ -1,6 +1,12 @@
 import type { GuidedLab, ReviewCard, TransferProbe } from './content-schema'
 import type { HistoricalAttempt } from './postgres-review'
-import { addCalendarDays, type QuestionScheduleCandidate, type ScheduledTransferProbe } from './scheduler'
+import {
+  REVIEW_START_DATE,
+  SPRINGLIGHT_CLASS_START_DATE,
+  addCalendarDays,
+  type QuestionScheduleCandidate,
+  type ScheduledTransferProbe,
+} from './scheduler'
 
 export const TRANSFER_PROBE_DELAY_DAYS = 3
 
@@ -70,7 +76,20 @@ export function scheduledTransferProbes(
   })
 }
 
-/** The first December day is the review start; dates outside December preview December 1. */
 export function defaultDecemberDate(today: string): string {
-  return /^2026-12-\d{2}$/.test(today) ? today : '2026-12-01'
+  if (today < REVIEW_START_DATE) return REVIEW_START_DATE
+  return today > SPRINGLIGHT_CLASS_START_DATE ? SPRINGLIGHT_CLASS_START_DATE : today
+}
+
+export function reviewDateInEasternTime(now: Date): string {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(now)
+  return ['year', 'month', 'day'].map((type) => parts.find((part) => part.type === type)?.value).join('-')
+}
+
+export function reviewDateLabel(localDate: string): string {
+  return new Intl.DateTimeFormat('en-US', {
+    timeZone: 'UTC', month: 'short', day: 'numeric',
+  }).format(new Date(`${localDate}T00:00:00Z`))
 }

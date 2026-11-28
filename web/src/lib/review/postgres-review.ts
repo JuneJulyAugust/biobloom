@@ -62,6 +62,7 @@ export type StudentReviewSnapshot = {
   states: Record<string, ReviewState>
   session: PersistedReviewSession | null
   events: ReviewMetricEvent[]
+  dailyAnswers: Record<string, { correct: boolean; selectedChoiceIds: string[] }>
   attemptHistory: Record<string, HistoricalAttempt[]>
   labCompletionDates: Record<string, string>
 }
@@ -174,6 +175,16 @@ export async function loadStudentReviewSnapshot(
       `,
       [studentId],
     )
+    const dailyAnswersResult = await client.query<Pick<EventRow, 'question_id' | 'selected_choice_ids' | 'correct'>>(
+      `
+        select distinct on (question_id) question_id, selected_choice_ids, correct
+        from review_events
+        where student_id = $1 and local_date = $2 and question_id is not null
+          and event_type in ('card_attempt', 'transfer_probe')
+        order by question_id, created_at desc, id desc
+      `,
+      [studentId, localDate],
+    )
     const attemptsResult = await client.query<AttemptRow>(
       `
         select question_id, selected_choice_ids, is_correct, attempt_number, submitted_at
@@ -249,7 +260,10 @@ export async function loadStudentReviewSnapshot(
       }
     }
 
-    return { states, session, events, attemptHistory, labCompletionDates }
+    const dailyAnswers = Object.fromEntries(dailyAnswersResult.rows.map((row) => [
+      row.question_id!, { correct: row.correct, selectedChoiceIds: row.selected_choice_ids ?? [] },
+    ]))
+    return { states, session, events, dailyAnswers, attemptHistory, labCompletionDates }
   } finally {
     await client.end()
   }

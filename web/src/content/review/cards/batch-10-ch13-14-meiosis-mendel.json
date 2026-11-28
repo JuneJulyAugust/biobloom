@@ -1106,6 +1106,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-inheritance-denominators",
       "lab-chromosome-linkage"
     ],
     "provenance": {
@@ -1690,6 +1691,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-inheritance-denominators",
       "lab-chromosome-linkage"
     ],
     "provenance": {
@@ -2275,6 +2277,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-inheritance-denominators",
       "lab-chromosome-linkage"
     ],
     "provenance": {
@@ -2649,6 +2652,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-inheritance-denominators",
       "lab-chromosome-linkage"
     ],
     "provenance": {
@@ -3273,6 +3277,7 @@
     },
     "transferProbeIds": [],
     "labIds": [
+      "lab-inheritance-denominators",
       "lab-chromosome-linkage"
     ],
     "provenance": {
