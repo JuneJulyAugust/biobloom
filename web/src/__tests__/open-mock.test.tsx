@@ -105,7 +105,7 @@ describe('USABO Open mocks', () => {
 
     await user.click(navigation.getByRole('button', { name: 'Review' }))
     expect(navigation.getByRole('button', { name: 'Review' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('heading', { name: 'Review Open questions' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'December review' })).toBeInTheDocument()
 
     clock.mockReturnValue(start + 60_000)
     unmount()

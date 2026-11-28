@@ -1,0 +1,3117 @@
+[
+  {
+    "questionId": "2005-Q50",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "6cde82f7e72b",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "judge-each-statement"],
+    "takeaway": "Carrier-mediated diffusion rises with substrate concentration until finite membrane carriers saturate at a maximum velocity (Vmax).",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "How does transport velocity behave as substrate concentration increases during carrier-mediated facilitated diffusion?",
+      "entities": ["carrier protein", "facilitated diffusion", "substrate concentration", "carrier saturation", "maximum velocity (Vmax)", "simple diffusion"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Membrane carrier proteins mediating facilitated diffusion",
+            "relation": "exist in",
+            "object": "a finite number of substrate-binding sites per membrane area",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          },
+          {
+            "id": "a2",
+            "subject": "Carrier-mediated diffusion velocity",
+            "relation": "increases with substrate concentration up to",
+            "object": "a saturation plateau (Vmax) when all carrier binding sites are occupied",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Finite carrier binding sites saturate at high substrate concentration, so velocity approaches a maximum plateau (Vmax).",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Carrier-mediated diffusion velocity",
+            "relation": "rises roughly linearly with substrate concentration when",
+            "object": "substrate concentration is far below half-saturation (Km)",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Approximate proportionality holds only in the low-substrate unsaturated regime ([S] << Km).",
+            "source": "ch07/passive-transport-and-diffusion"
+          },
+          {
+            "id": "b2",
+            "subject": "Carrier-mediated diffusion velocity",
+            "relation": "remains always proportional to",
+            "object": "substrate concentration across all concentrations",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Linear proportionality breaks down at high substrate concentration because occupied carriers reach saturation (Vmax).",
+            "trap": "wrong_condition",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: proportionality holds only at low substrate concentration and fails once carriers saturate near Vmax.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Uniporters versus symporters",
+            "relation": "differ in",
+            "object": "whether one solute moves alone or two solutes move in the same direction",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          },
+          {
+            "id": "c2",
+            "subject": "Uniporter transport velocity",
+            "relation": "is universally greater than",
+            "object": "symporter transport velocity across cellular membranes",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Transport velocity depends on carrier expression density, conformational turnover rate, and driving gradients, not uniporter versus symporter class alone.",
+            "trap": "scope_overreach",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: uniporter versus symporter defines solute coupling stoichiometry, not an inherently higher transport velocity.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Carrier-mediated diffusion velocity",
+            "relation": "is independent of",
+            "object": "carrier protein saturation at high substrate concentration",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Carrier saturation directly governs carrier-mediated diffusion kinetics, creating a hyperbolic curve capped at Vmax.",
+            "trap": "sign_flip",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: carrier saturation is the defining kinetic limit that caps carrier-mediated diffusion at Vmax.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Simple diffusion across a lipid bilayer",
+            "relation": "scales linearly with",
+            "object": "the transmembrane concentration gradient without protein-binding saturation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          },
+          {
+            "id": "e2",
+            "subject": "Carrier-mediated diffusion velocity",
+            "relation": "varies with substrate concentration in the same linear way as",
+            "object": "simple diffusion across the phospholipid bilayer",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Simple diffusion increases linearly without saturating, whereas carrier-mediated diffusion follows hyperbolic saturation kinetics reaching Vmax.",
+            "trap": "wrong_category",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: simple diffusion rises linearly without saturating, whereas carrier-mediated diffusion plateaus at Vmax.",
+        "diagramFocus": "passive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that carrier-mediated diffusion velocity approaches a maximum value?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Carrier proteins facilitate transport of polar solutes down their concentration gradient without consuming ATP.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "A membrane contains a finite number of carrier proteins that must bind and undergo conformational cycles per solute, so rate plateaus at Vmax once all carriers are occupied.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Cells use membrane carriers so hydrophilic nutrients like glucose can cross the hydrophobic core faster than by simple diffusion.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Carrier proteins require ATP hydrolysis to reset after each cycle, so depletion of ATP immediately fixes the transport ceiling.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q09",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "dae88db5cc3c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "judge-each-statement"],
+    "takeaway": "Bulk fluids maintain macroscopic electroneutrality, so excess listed anions over listed cations implies unmeasured ions are present.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Why do the listed positive ions (Na+, K+) not equal the listed negative ions (Cl-, HCO3-) in either amoeba cytoplasm or extracellular environment?",
+      "entities": ["Na+", "K+", "Cl-", "HCO3-", "bulk electroneutrality", "unlisted physiological ions"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Listed anions (Cl- plus HCO3- = 122 inside, 160 outside)",
+            "relation": "exceed",
+            "object": "listed cations (Na+ plus K+ = 43 inside, 37 outside)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          },
+          {
+            "id": "a2",
+            "subject": "An excess of listed anions over listed cations in this partial table",
+            "relation": "proves that",
+            "object": "both amoeba cytoplasm and extracellular environment are very acidic (dominated by free H+)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Physiological fluids balance bulk charge primarily with abundant unmeasured cations (such as Ca2+, Mg2+, and positively charged organic molecules), not extreme free H+ concentrations that would kill the amoeba.",
+            "trap": "scope_overreach",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: missing cations in a four-ion table reflect unmeasured physiological ions like Ca2+ or Mg2+, not extreme acidity.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A strongly basic solution (high OH- concentration)",
+            "relation": "would supply",
+            "object": "extra positive charge to balance the excess of listed anions (Cl- and HCO3-)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Hydroxide (OH-) is negatively charged and would widen the anion excess (122 vs 43 inside; 160 vs 37 outside) rather than balance it.",
+            "trap": "sign_flip",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: high OH- in a basic fluid adds negative charge, worsening rather than balancing the listed anion excess.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Aqueous potassium (K+) and sodium (Na+) ions",
+            "relation": "adopt",
+            "object": "variable valences greater than +1 inside biological fluids",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Sodium and potassium are Group 1 alkali metals that always carry an invariant +1 oxidation state and valence in aqueous solution.",
+            "trap": "wrong_category",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: alkali metal ions Na+ and K+ always have a fixed +1 valence in aqueous solution.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Unequal sums among four selected ions (Na+, K+, Cl-, HCO3-)",
+            "relation": "demonstrates that",
+            "object": "the ion measurements must be erroneous",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Because the table reports only four ion species out of many dissolved electrolytes, unequal partial charge sums are expected rather than proof of measurement error.",
+            "trap": "wrong_condition",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: partial sums across only four measured ions need not balance, so inequality does not imply measurement error.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Bulk intracellular cytoplasm and extracellular fluid",
+            "relation": "obey",
+            "object": "macroscopic electroneutrality (total positive charge equals total negative charge)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          },
+          {
+            "id": "e2",
+            "subject": "The charge deficit between listed cations (Na+, K+) and listed anions (Cl-, HCO3-)",
+            "relation": "implies that",
+            "object": "other unmeasured ions (such as Ca2+, Mg2+, phosphates, and charged organic solutes) are also present",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Macroscopic electroneutrality requires unmeasured ions (such as Ca2+, Mg2+, or charged organic solutes) to balance the listed anion excess.",
+        "diagramFocus": "passive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that other unmeasured ions must be present in both compartments?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Bulk aqueous solutions obey macroscopic electroneutrality, so because listed anions (Cl-, HCO3-) outnumber listed cations (Na+, K+) in both compartments, unlisted charged ions must balance the charge.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Living amoebae maintain selective plasma-membrane permeability to separate cytoplasm from freshwater.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Ion gradients across membranes allow cells to drive secondary active transport and membrane voltage.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Cytoplasm carries a massive net bulk negative charge that is never electrically neutralized by dissolved cations.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q10",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "f5da473df3e7",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "baseline-then-perturb"],
+    "takeaway": "Sustaining steep Na+ and K+ concentration gradients over prolonged time requires active transport pumps expending metabolic energy.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "What does maintaining sustained intracellular-versus-extracellular Na+ (1 vs 21) and K+ (42 vs 16) concentration differences over time demonstrate?",
+      "entities": ["intracellular K+", "extracellular Na+", "passive leak diffusion", "active transport pumps", "ATP expenditure"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Persistent intracellular K+ accumulation (42 vs 16) and Na+ exclusion (1 vs 21)",
+            "relation": "indicate that",
+            "object": "the amoebae are dead",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Dead cells cease ATP-driven pumping and lose membrane integrity, allowing Na+ and K+ gradients to dissipate toward electrochemical equilibrium.",
+            "trap": "sign_flip",
+            "source": "ch07/active-transport"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: dead cells lose ATP pumping and equilibrate ion gradients; steep sustained Na+/K+ gradients signify living cells.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Steady concentration differences of Na+ and K+ across the plasma membrane",
+            "relation": "prove that",
+            "object": "passive diffusion of Na+ and K+ across the membrane is not occurring",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Passive leak diffusion of Na+ inward and K+ outward occurs continuously down their gradients; active transport balances this leak to hold steady concentrations.",
+            "trap": "wrong_condition",
+            "source": "ch07/active-transport"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: passive ion leak still occurs continuously, but active pumps counterbalance diffusion to maintain steady gradients.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Maintaining transmembrane Na+ and K+ concentration gradients",
+            "relation": "indicates that",
+            "object": "total energy has been spontaneously increased rather than consumed",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Cells do not create energy; they expend metabolic free energy (such as ATP hydrolysis) to convert chemical energy into electrochemical gradient work.",
+            "trap": "wrong_attribution",
+            "source": "ch07/active-transport"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: maintaining nonequilibrium ion gradients expends metabolic free energy (ATP) rather than creating or increasing total energy.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Passive diffusion over prolonged time",
+            "relation": "tends to dissipate",
+            "object": "transmembrane Na+ and K+ gradients toward equilibrium",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          },
+          {
+            "id": "d2",
+            "subject": "Maintaining high intracellular K+ (42 vs 16) and low intracellular Na+ (1 vs 21) over time",
+            "relation": "requires",
+            "object": "active transport pumps that expend metabolic energy (such as ATP hydrolysis)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch07/active-transport"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Maintaining Na+ and K+ far from equilibrium over prolonged time requires energy-expending active transport opposing passive diffusion.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Osmosis across the amoeba plasma membrane",
+            "relation": "generates",
+            "object": "opposite concentration gradients for K+ (high inside) and Na+ (low inside)",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Osmosis is passive net water movement down its water-potential gradient, which changes total solute dilution uniformly rather than selectively concentrating K+ while excluding Na+.",
+            "trap": "wrong_category",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: osmosis moves water passively and cannot selectively concentrate K+ inside while keeping Na+ outside.",
+        "diagramFocus": "osmosis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that energy has been expended to sustain the Na+ and K+ differences?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The plasma membrane is selectively permeable to polar ions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Amoebae keep high intracellular K+ so cytosolic enzymes and osmotic regulation function smoothly.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Over prolonged time passive leak drives Na+ inward and K+ outward toward equilibrium, so maintaining opposite gradients requires ATP-expending active transport pumps.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Water entering the amoeba by osmosis actively pushes Na+ out of the cell while pulling K+ inward.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2007-Q17",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "7bf35f1b19e3",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "baseline-then-perturb"],
+    "takeaway": "NH4Cl and bare F0 without F1 dissipate the inner-membrane proton gradient without synthesizing ATP, whereas neutral urea does not.",
+    "diagramSpecId": "resp-electron-transport",
+    "verifySteps": {
+      "askedFor": "Which listed chemical or protein complex dissipates the mitochondrial proton gradient so electron transport continues without ATP synthesis?",
+      "entities": ["NH4Cl (NH4+/NH3 shuttle)", "urea", "F0 proton channel without F1 catalytic head", "inner mitochondrial membrane proton motive force", "Complexes I-IV"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Ammonium chloride (NH4Cl)",
+            "relation": "uncouples oxidative phosphorylation by",
+            "object": "importing NH4+ into the negative matrix (releasing H+) and exporting membrane-permeable NH3 to bind intermembrane-space H+, collapsing the proton motive force",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "a2",
+            "subject": "Option A (NH4Cl alone)",
+            "relation": "is",
+            "object": "the only listed uncoupler among choices A-C",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Both NH4Cl (A) and the bare F0 base piece without F1 (C) dissipate the proton motive force, making E (A and C only) the complete answer.",
+            "trap": "partial_truth",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: NH4Cl dissipates the proton gradient, but bare F0 without F1 (C) also uncouples, making E complete.",
+        "diagramFocus": "ims"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Urea (CO(NH2)2)",
+            "relation": "acts as",
+            "object": "a protonophore or proton leak channel that collapses the inner-membrane proton motive force",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Urea is electrically neutral and non-ionizable at physiological pH, so it neither shuttles H+ across the inner membrane nor forms a proton pore.",
+            "trap": "wrong_category",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: urea is neutral and non-ionizable at physiological pH, so it cannot shuttle H+ or collapse the gradient.",
+        "diagramFocus": "ims"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The membrane-embedded F0 base piece without the F1 catalytic subunit",
+            "relation": "acts as",
+            "object": "an uncoupled proton leak channel allowing H+ to flow from intermembrane space to matrix without ADP phosphorylation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "c2",
+            "subject": "Option C (bare F0 alone)",
+            "relation": "is",
+            "object": "the only listed uncoupler among choices A-C",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "NH4Cl (A) also collapses the proton gradient alongside bare F0 (C), so E (A and C only) is required.",
+            "trap": "partial_truth",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: bare F0 leaks protons without making ATP, but NH4Cl (A) also uncouples, so E is complete.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "NH4Cl and bare F0 without F1",
+            "relation": "uncouple",
+            "object": "mitochondrial electron transport from chemiosmotic ATP synthesis",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "d2",
+            "subject": "All three listed items including urea (B)",
+            "relation": "dissipate",
+            "object": "the mitochondrial proton motive force",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Urea does not carry protons or create an H+ leak across the inner mitochondrial membrane, so D overreaches by including B.",
+            "trap": "scope_overreach",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: NH4Cl and bare F0 uncouple chemiosmosis, but neutral urea does not dissipate the proton gradient.",
+        "diagramFocus": "ims"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "NH4Cl (A) and bare F0 without F1 (C)",
+            "relation": "dissipate",
+            "object": "the proton motive force built by Complex I -> Q -> Complex III -> Cyt c -> Complex IV -> O2 + matrix H+ -> H2O without driving F1 ATP catalysis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "e2",
+            "subject": "Neutral urea (B)",
+            "relation": "fails to",
+            "object": "transport protons or collapse the inner mitochondrial membrane proton gradient",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both NH4Cl (NH4+/NH3 proton shuttle) and bare F0 (open H+ channel) collapse the proton gradient without ATP synthesis; urea does not.",
+        "diagramFocus": "atp-synthase"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that both NH4Cl and bare F0 (but not urea) uncouple electron transport from ATP synthesis?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Uncouplers let electron flow through Complexes I -> Q -> III -> Cyt c -> IV -> O2 continue by leaking H+ back into the matrix without ATP catalysis: NH4+/NH3 cycling and open F0 without F1 both drain the proton motive force, while neutral urea cannot.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Brown adipose tissue deliberately uncouples mitochondria via UCP1 to generate metabolic heat in mammals.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Oxidative phosphorylation uses a proton gradient across the inner mitochondrial membrane.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "NH4Cl and bare F0 directly block Complex IV from reducing oxygen to water, stopping electron transport.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q07",
+    "chapterNumber": 8,
+    "version": 1,
+    "sourceQuestionHash": "99edc9ce4965",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Cooperative allosteric enzymes exhibit sigmoidal velocity-versus-substrate kinetics rather than hyperbolic Michaelis-Menten kinetics.",
+    "diagramSpecId": "metabolism-enzyme-kinetics",
+    "verifySteps": {
+      "askedFor": "Which statement is FALSE (NOT true) regarding classic allosterically regulated enzymes?",
+      "entities": ["allosteric enzymes", "effector molecules", "cooperativity (T and R states)", "sigmoidal kinetics", "Michaelis-Menten hyperbolic kinetics"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Allosteric effectors (activators and inhibitors)",
+            "relation": "bind regulatory sites distinct from the active site to",
+            "object": "stabilize either the active (R) or inactive (T) enzyme conformation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of allosteric enzymes: effectors bind non-active regulatory sites to stabilize R (active) or T (inactive) conformations.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Multi-subunit allosteric enzymes",
+            "relation": "demonstrate",
+            "object": "cooperativity as ligand binding at one subunit alters conformation and affinity across other subunits",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Classic hallmark of multi-subunit cooperative allosteric enzymes such as phosphofructokinase-1 (PFK-1) and aspartate transcarbamoylase (ATCase).",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of classic allosteric enzymes: conformational coupling across subunits produces homotropic or heterotropic cooperativity.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Increasing substrate concentration",
+            "relation": "modulates allosteric enzyme activity by",
+            "object": "increasing active-site occupancy and shifting cooperative subunits from the low-affinity T state toward the high-affinity R state",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of allosteric enzymes: rising substrate concentration increases catalysis and promotes cooperative T-to-R transitions.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Classic allosterically regulated enzymes",
+            "relation": "follow",
+            "object": "hyperbolic Michaelis-Menten kinetics (v = Vmax[S]/(Km + [S]))",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Because cooperative subunit interactions alter substrate affinity as [S] rises, classic allosteric enzymes yield sigmoidal curves (characterized by K0.5) and violate simple hyperbolic Michaelis-Menten kinetics.",
+            "trap": "wrong_category",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "NOT true (key): cooperative T-to-R transitions give sigmoidal kinetics, violating the non-cooperative hyperbolic Michaelis-Menten model.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Plots of reaction velocity versus substrate concentration for cooperative allosteric enzymes",
+            "relation": "display",
+            "object": "a sigmoidal (S-shaped) curve reflecting the shift from low-affinity T state to high-affinity R state",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of allosteric enzymes: cooperative switching from T to R state produces a sigmoidal velocity-versus-substrate plot.",
+        "diagramFocus": "noncompetitive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option D is the NOT-true statement for allosteric enzymes?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Michaelis-Menten kinetics describes non-cooperative enzymes with hyperbolic v-vs-[S] plots, whereas cooperative allosteric enzymes switch between T and R states to produce sigmoidal curves.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Allosteric enzymes often catalyze committed regulatory steps in metabolic pathways.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Enzymes lower reaction activation energy without altering overall delta G.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Allosteric enzymes cannot reach a maximum velocity because effectors permanently denature their active sites.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2010-Q07",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "f33552f4ab25",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Osmometry, aquaporins, ADH water recovery, and reverse osmosis are valid; plant membrane proton pumps are active, never passive.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Which combination of numbered membrane-transport and osmosis statements (1-5) contains all and only the true statements?",
+      "entities": ["osmometry (molecular weight)", "aquaporins", "antidiuretic hormone (ADH)", "reverse osmosis", "active plant H+-ATPase pumps"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statements 2, 3, and 4 (aquaporins, ADH renal water reabsorption, reverse osmosis)",
+            "relation": "accurately describe",
+            "object": "facilitated water flux, hormonal aquaporin-2 insertion, and pressure-driven solvent reversal",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "a2",
+            "subject": "Option A ('Only statements 2, 3 & 4')",
+            "relation": "wrongly excludes",
+            "object": "true Statement 1: osmotic pressure (Pi = (m/MW)(RT/V)) measures macromolecular molar mass",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Statement 1 is also true because membrane osmometry calculates macromolecule molecular weight from colligative osmotic pressure, making 1, 2, 3, and 4 all correct.",
+            "trap": "partial_truth",
+            "source": "ch07/osmosis-and-tonicity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: statements 2, 3, and 4 are true, but this choice wrongly omits true statement 1 (osmometry).",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statements 2 and 3",
+            "relation": "accurately describe",
+            "object": "aquaporin-accelerated water transport and ADH control of renal collecting-duct aquaporins",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement 5 ('Passive proton pumps in plant cell membranes establish proton gradients')",
+            "relation": "correctly classifies",
+            "object": "gradient-building plant H+ pumps as passive transport",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Plant H+-ATPases hydrolyze ATP to pump protons uphill against their electrochemical gradient; establishing gradients is active transport, never passive.",
+            "trap": "wrong_category",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: plant proton pumps are ATP-driven active transporters (statement 5 is false), and 1 and 4 are omitted.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statements 1, 2, and 3",
+            "relation": "accurately describe",
+            "object": "osmometric molar-mass measurement, aquaporin water flux, and ADH-regulated renal aquaporins",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "c2",
+            "subject": "Option C ('Only statements 1, 2 & 3')",
+            "relation": "wrongly excludes",
+            "object": "true Statement 4 describing reverse osmosis under hydrostatic pressure exceeding osmotic pressure",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Statement 4 is true: applying pressure greater than osmotic pressure raises water potential on the high-solute side, driving solvent across the membrane to the dilute side.",
+            "trap": "partial_truth",
+            "source": "ch07/osmosis-and-tonicity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: statements 1, 2, and 3 are true, but this choice wrongly omits true statement 4 (reverse osmosis).",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statements 1 and 4",
+            "relation": "accurately apply",
+            "object": "colligative osmotic pressure (Pi = iMRT) to macromolecular weight determination and pressure-driven reverse osmosis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "d2",
+            "subject": "Statements 2 and 3",
+            "relation": "accurately describe",
+            "object": "aquaporins accelerating passive water movement and ADH inserting renal aquaporin-2 channels for water reabsorption",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "d3",
+            "subject": "Statement 5",
+            "relation": "is properly excluded because",
+            "object": "plant membrane H+-ATPases require ATP (active transport) to build proton gradients",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Statements 1, 2, 3, and 4 are true; only statement 5 fails because gradient-building plant proton pumps are active.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statements 1 through 4",
+            "relation": "are",
+            "object": "biophysically and physiologically accurate",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch07/osmosis-and-tonicity"
+          },
+          {
+            "id": "e2",
+            "subject": "Statement 5 ('Passive proton pumps ... establish proton gradients')",
+            "relation": "is",
+            "object": "also correct alongside statements 1-4",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Passive channels only dissipate gradients; establishing proton gradients in plant plasma membranes requires active ATP-hydrolyzing H+ pumps.",
+            "trap": "scope_overreach",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: includes false statement 5, which mislabels ATP-driven active plant proton pumps as passive.",
+        "diagramFocus": "active"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that statements 1, 2, 3, and 4 are true while statement 5 is false?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Water naturally diffuses from hypotonic to hypertonic solutions across semi-permeable membranes.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Osmometry uses Pi = (m/MW)(RT/V), aquaporins speed water flux under ADH renal control, pressure exceeding Pi drives reverse osmosis, and building plant H+ gradients requires active H+-ATPase pumps rather than passive transport.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Plant cells rely on proton gradients across the plasma membrane to drive H+/sucrose cotransport.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Aquaporins actively pump water against osmotic gradients using ATP whenever ADH binds kidney cells.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2010-Q41",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "114d7459f530",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "read-question-first"],
+    "takeaway": "Without active pumps, passive Na+ and K+ fluxes stay coupled because both alter and respond to shared membrane potential.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "When active transport is blocked, what shared physical variable couples passive Na+ influx and passive K+ efflux across the plasma membrane?",
+      "entities": ["membrane potential (Vm)", "passive Na+ flux", "passive K+ flux", "electrochemical driving force (Vm - E_ion)", "inhibited Na+/K+-ATPase"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Passive Na+ influx (depolarizing) and passive K+ efflux (hyperpolarizing)",
+            "relation": "both modify",
+            "object": "the shared transmembrane electrical voltage (membrane potential, Vm)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          },
+          {
+            "id": "a2",
+            "subject": "Shifts in the shared membrane potential (Vm)",
+            "relation": "immediately alter",
+            "object": "the electrochemical driving force (Vm - E_ion) governing the other ion's passive flux",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Na+ entry depolarizes Vm and accelerates K+ exit (and vice versa), coupling both passive currents through shared membrane voltage.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Potassium leak channels",
+            "relation": "provide",
+            "object": "a selective passive pathway for K+ ions across the membrane",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch07/passive-transport-and-diffusion"
+          },
+          {
+            "id": "b2",
+            "subject": "Potassium channels alone",
+            "relation": "physically couple",
+            "object": "passive Na+ flux and passive K+ flux independent of membrane voltage",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Potassium channels are selective for K+ and do not transport Na+; the physical variable linking K+ channel current to Na+ channel current is the shared membrane potential.",
+            "trap": "wrong_attribution",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: K+ channels only set K+ permeability; shared membrane potential is what links K+ flux to Na+ flux.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The 3 Na+ out : 2 K+ in pumping ratio of the Na+/K+-ATPase",
+            "relation": "couples",
+            "object": "passive Na+ and K+ fluxes even while active transport is inhibited",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The Na+/K+-ATPase is a primary active transporter; once active transport is inhibited, its pumping stoichiometry cannot operate or couple ion fluxes.",
+            "trap": "wrong_condition",
+            "source": "ch07/active-transport"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: the stem explicitly inhibits active transport, eliminating the Na+/K+-ATPase pumping ratio as a coupling factor.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The membrane cholesterol-to-phospholipid ratio",
+            "relation": "couples",
+            "object": "passive Na+ influx and passive K+ efflux",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Cholesterol buffers phospholipid-bilayer fluidity across temperatures rather than electrically coupling passive Na+ and K+ ion currents.",
+            "trap": "wrong_attribution",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: cholesterol-to-phospholipid ratio regulates bilayer fluidity, not electrical coupling between passive Na+ and K+ currents.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The ratio of extracellular [Na+] to intracellular [K+]",
+            "relation": "directly couples",
+            "object": "passive Na+ flux to passive K+ flux across the membrane",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Extracellular [Na+] and intracellular [K+] belong to separate chemical gradients (E_Na and E_K); their fluxes depend on each other dynamically only because both change and respond to shared membrane potential (Vm).",
+            "trap": "wrong_attribution",
+            "source": "ch07/passive-transport-and-diffusion"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: separate concentration terms do not cross-couple ion currents; shared membrane voltage (Vm) links their driving forces.",
+        "diagramFocus": "passive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that membrane potential couples passive Na+ and K+ fluxes when active pumps stop?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Na+ and K+ are both positively charged ions whose passive fluxes depend on electrochemical gradients.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Inward Na+ leak depolarizes the membrane potential, increasing the outward electrical driving force on K+, while outward K+ leak hyperpolarizes Vm and increases inward Na+ driving force.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "The Na+/K+-ATPase normally maintains resting ion concentrations across animal plasma membranes.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Inhibiting active transport fuses Na+ and K+ channels into an antiporter that exchanges one Na+ for one K+.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2011-Q09",
+    "chapterNumber": 8,
+    "version": 1,
+    "sourceQuestionHash": "66652f876d36",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "baseline-then-perturb"],
+    "takeaway": "In feedback inhibition, final pathway product F inhibits early committed enzyme E1 to stop wasteful intermediate buildup.",
+    "diagramSpecId": "metabolism-enzyme-kinetics",
+    "verifySteps": {
+      "askedFor": "In the linear pathway A -(E1)-> B -(E2)-> C -(E3)-> D -(E4)-> F, which interaction represents classic metabolic feedback inhibition?",
+      "entities": ["final product F", "early enzyme E1", "intermediates B, C, D", "downstream enzyme E4", "feedback inhibition"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "End product F of the metabolic pathway",
+            "relation": "binds allosterically and inhibits",
+            "object": "early enzyme E1 (the first committed step converting A to B)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          },
+          {
+            "id": "a2",
+            "subject": "Inhibition of E1 by accumulated F",
+            "relation": "halts pathway flux early so",
+            "object": "cells avoid wasting substrate A and piling up unneeded intermediates B, C, and D",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Classic feedback inhibition: accumulating final product F feeds back to inhibit early enzyme E1, preventing wasteful intermediate buildup.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Final product F",
+            "relation": "inhibits",
+            "object": "metabolite intermediate B directly rather than an enzyme",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "B is a chemical substrate/product, not a catalytic enzyme; feedback inhibition targets regulatory sites on upstream enzymes like E1.",
+            "trap": "wrong_attribution",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: B is a metabolite rather than an enzyme; feedback inhibitors bind upstream regulatory enzymes like E1.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Early intermediate B inhibiting final enzyme E4",
+            "relation": "constitutes",
+            "object": "feedback inhibition of the pathway",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "B acting on downstream E4 is a forward (feed-forward) step that would accumulate B, C, and D; feedback inhibition goes backward from end product F to early enzyme E1.",
+            "trap": "reversed_direction",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed direction: early intermediate B acting on late enzyme E4 runs forward instead of end-product F feeding back to E1.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Intermediate C inhibiting downstream enzyme E4",
+            "relation": "constitutes",
+            "object": "classic end-product feedback inhibition",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "C acting on later enzyme E4 runs forward down the pathway rather than feeding back from downstream end-product F to an early enzyme such as E1.",
+            "trap": "reversed_direction",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed direction: mid-pathway C inhibiting downstream E4 acts forward rather than end-product F feeding back to E1.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Pathway enzyme E3 directly binding and inhibiting enzyme E2",
+            "relation": "mediates",
+            "object": "metabolic feedback inhibition sensing end-product abundance",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Metabolic feedback inhibition senses excess pathway output through binding of the downstream metabolite product (F) to an upstream enzyme (E1), not enzyme-to-enzyme inhibition.",
+            "trap": "wrong_attribution",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: feedback inhibition uses a downstream metabolite (F) to inhibit an early enzyme (E1), not E3 inhibiting E2.",
+        "diagramFocus": "noncompetitive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that F inhibiting E1 exemplifies metabolic feedback inhibition?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "When final product F accumulates, F feeds back to inhibit early enzyme E1, shutting off the first committed step so substrate A and intermediates B, C, and D are conserved.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Multi-step metabolic pathways rely on specific enzymes for each chemical conversion.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Cells regulate metabolic enzymes to maintain homeostasis across changing nutrient levels.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "F permanently cleaves E1 peptide bonds so the pathway can never convert A to B again.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2011-Q10",
+    "chapterNumber": 8,
+    "version": 1,
+    "sourceQuestionHash": "8871358915d9",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "judge-each-statement"],
+    "takeaway": "Allosteric inhibitor D binds E2 away from the active site, shifting active-site conformation so substrate B cannot bind.",
+    "diagramSpecId": "metabolism-enzyme-kinetics",
+    "verifySteps": {
+      "askedFor": "If intermediate D acts as an allosteric inhibitor of enzyme E2 (which converts B to C), where does D bind and how does it inhibit E2?",
+      "entities": ["allosteric inhibitor D", "enzyme E2", "substrate B", "active site", "allosteric regulatory site"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An allosteric inhibitor D",
+            "relation": "inhibits E2 by",
+            "object": "competing directly with substrate B for binding inside the E2 active site",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Active-site competition with substrate B defines competitive inhibition (raising apparent Km with unchanged Vmax), whereas allosteric inhibitors bind a distinct regulatory site outside the active site.",
+            "trap": "wrong_category",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: competing with B for the E2 active site is competitive inhibition (higher Km, unchanged Vmax), not allosteric.",
+        "diagramFocus": "competitive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Allosteric inhibitor D",
+            "relation": "competes with",
+            "object": "final product F for binding with enzyme E2",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "E2 catalyzes B -> C (substrate B, not F), and an allosteric inhibitor acts by binding a regulatory site on E2 rather than competing with F.",
+            "trap": "wrong_attribution",
+            "source": "ch08/enzyme-active-site-and-specificity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: F is the product of E4 rather than E2's substrate (B), and D acts allosterically on E2.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Allosteric inhibitor D",
+            "relation": "inhibits catalysis by",
+            "object": "binding directly to free substrate B in solution to sequester it from E2",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "An allosteric inhibitor binds a regulatory site on the enzyme protein (E2), not directly to the substrate molecule (B).",
+            "trap": "wrong_attribution",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: allosteric inhibitor D binds a regulatory site on enzyme E2, not directly to substrate B.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Allosteric inhibitor D",
+            "relation": "binds enzyme E2 at",
+            "object": "an allosteric regulatory site distinct from the catalytic active site",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          },
+          {
+            "id": "d2",
+            "subject": "Allosteric binding of D to E2",
+            "relation": "induces a conformational shift that",
+            "object": "alters the active site geometry so substrate B can no longer bind productively",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Allosteric inhibitor D binds a non-active regulatory site on E2, altering active-site conformation so substrate B cannot bind.",
+        "diagramFocus": "noncompetitive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Allosteric inhibitor D",
+            "relation": "changes the shape of E2's active site and",
+            "object": "prevents substrate B from binding",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch08/enzyme-regulation"
+          },
+          {
+            "id": "e2",
+            "subject": "Allosteric inhibitor D",
+            "relation": "binds E2 directly at",
+            "object": "the catalytic active site",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Allosteric literally means 'other site': D binds a separate regulatory site away from the active site, not the active site itself.",
+            "trap": "partial_truth",
+            "source": "ch08/enzyme-regulation"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: D alters the active site to block B, but an allosteric inhibitor binds a non-active site, not the active site.",
+        "diagramFocus": "noncompetitive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D for allosteric inhibition of E2 by D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Enzyme E2 converts substrate B into intermediate C within the multi-step metabolic pathway.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Cells use allosteric inhibitors to tune pathway speed quickly without synthesizing or degrading enzyme proteins.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Allosteric inhibitor D binds a regulatory site outside E2's active site and shifts E2 into an inactive conformation whose active site can no longer bind substrate B.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Allosteric inhibition works only when excess substrate B is completely outcompeted inside the active site.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q07",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "547f72c35975",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "A membrane lipid monolayer requires bipolar tetraether lipids with hydrophilic heads at both ends spanning a hydrophobic core.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which drawn lipid structure can assemble into a single-layer cell membrane (lipid monolayer) with hydrophilic surfaces facing both aqueous sides?",
+      "entities": ["bipolar archaeal tetraether lipid", "hydrophilic head groups at both ends", "hydrophobic isoprenoid core", "monopolar diether bilayer lipid", "nonpolar hydrocarbon"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Structure A (archaeal diether phospholipid)",
+            "relation": "contains",
+            "object": "two branched isoprenoid chains ether-linked to a single glycerol-phosphate polar head at one end only",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/fluid-mosaic-model"
+          },
+          {
+            "id": "a2",
+            "subject": "A monopolar diether lipid with free hydrophobic tails on one end",
+            "relation": "assembles into",
+            "object": "a stable membrane monolayer exposing hydrophilic heads to both aqueous sides",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Because Structure A has only one polar end, two leaflets must pack tail-to-tail as a lipid bilayer to shield its free hydrophobic ends from water.",
+            "trap": "wrong_category",
+            "source": "ch07/fluid-mosaic-model"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Structure A is a one-headed diether lipid that must pair tail-to-tail into a bilayer, not a monolayer.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Structure B (cyclic unsaturated hydrocarbon macrocycle)",
+            "relation": "possesses",
+            "object": "polar hydrophilic head groups at both ends to interact with cytoplasm and external water",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Structure B consists solely of nonpolar carbon-hydrogen chains and rings with zero polar head groups, so it cannot stably interface with aqueous phases on either membrane face.",
+            "trap": "wrong_category",
+            "source": "ch07/fluid-mosaic-model"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Structure B is purely hydrophobic with no polar head groups at either end to face water.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Structure C (three hydrocarbon chains joined to one polar end)",
+            "relation": "can span",
+            "object": "a membrane monolayer with hydrophilic surfaces on both aqueous faces",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Structure C leaves free hydrophobic methyl chain tips on one side and places polar atoms on only one end, preventing single-layer membrane assembly.",
+            "trap": "wrong_category",
+            "source": "ch07/fluid-mosaic-model"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Structure C has polar groups on only one end and free hydrophobic tails on the other.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Structure D (archaeal bipolar tetraether lipid)",
+            "relation": "links two membrane-spanning branched isoprenoid chains via four ether bonds to",
+            "object": "two opposite hydrophilic head groups (a polar sugar at one end and a charged phosphoglycerol at the other)",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch07/fluid-mosaic-model"
+          },
+          {
+            "id": "d2",
+            "subject": "This bipolar membrane-spanning architecture",
+            "relation": "enables",
+            "object": "a single continuous lipid monolayer with polar heads facing both aqueous sides and hydrophobic chains in the core",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch07/membrane-fluidity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Bipolar archaeal tetraether (Structure D) puts polar heads at both ends of spanning hydrophobic chains, forming a stable monolayer.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Structure E (diether lipid with a large diphosphate polar head at one end)",
+            "relation": "spans",
+            "object": "a cell membrane as a single lipid monolayer",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Even with two phosphate groups, Structure E puts its entire hydrophilic region on one end while leaving two free hydrophobic tails on the other, requiring a bilayer.",
+            "trap": "wrong_category",
+            "source": "ch07/fluid-mosaic-model"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Structure E clusters its diphosphate head on one end only, leaving free hydrophobic tails that require a bilayer.",
+        "diagramFocus": "carbs-lipids"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that Structure D can form a biological lipid monolayer?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Thermophilic archaea often live in boiling acidic habitats where membrane stability matters.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "Cell membranes separate an aqueous cytoplasm from an aqueous external environment via amphipathic lipids.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Structure D is a bipolar tetraether with hydrophilic heads at both ends of two long hydrophobic chains, so one molecule spans the membrane while facing water on both surfaces.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Any lipid containing branched isoprenoid ether chains automatically forms a monolayer even with only one polar head group.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q06",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "f541a7dad5c0",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["a", "c", "d"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Human cells interconvert sugars, non-essential amino acids, and fats except net fatty-acid-to-sugar synthesis across irreversible pyruvate dehydrogenase.",
+    "diagramSpecId": "resp-glycolysis-fermentation",
+    "verifySteps": {
+      "askedFor": "Which interconversions among sugars, fats, and amino acids are TRUE metabolic capabilities of a nucleated human cell?",
+      "entities": ["glycolysis", "irreversible pyruvate dehydrogenase", "acetyl-CoA", "fatty acid synthesis", "gluconeogenesis", "transamination"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Glycolysis and pyruvate dehydrogenase",
+            "relation": "convert glucose carbons into",
+            "object": "acetyl-CoA (exported via citrate) for fatty-acid synthesis and DHAP for glycerol-3-phosphate",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/metabolic-integration-and-regulation"
+          },
+          {
+            "id": "a2",
+            "subject": "Nucleated human cells",
+            "relation": "can convert",
+            "object": "excess dietary sugars into stored triacylglycerol fats",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: glucose forms pyruvate and acetyl-CoA (for fatty acids) plus DHAP (for glycerol), enabling sugar-to-fat conversion.",
+        "diagramFocus": "glycolysis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Beta-oxidation of even-chain fatty acids",
+            "relation": "yields",
+            "object": "two-carbon acetyl-CoA units entering the citric acid cycle",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/metabolic-integration-and-regulation"
+          },
+          {
+            "id": "b2",
+            "subject": "Nucleated human cells",
+            "relation": "can perform net conversion of",
+            "object": "fatty-acid-derived acetyl-CoA back into pyruvate and glucose (sugars)",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Pyruvate dehydrogenase (pyruvate -> acetyl-CoA + CO2) is irreversible and humans lack the glyoxylate cycle, so two carbons entering the citric acid cycle as acetyl-CoA leave as two CO2 with zero net sugar synthesis (only the minor glycerol backbone or rare odd-chain propionyl-CoA feeds gluconeogenesis).",
+            "trap": "reversed_direction",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "False: irreversible pyruvate dehydrogenase and lack of a glyoxylate cycle block net fatty-acid acetyl-CoA conversion into sugar.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Glycolytic and citric acid cycle intermediates (3-phosphoglycerate, pyruvate, oxaloacetate, alpha-ketoglutarate)",
+            "relation": "supply carbon skeletons for transamination into",
+            "object": "non-essential amino acids (such as serine, alanine, aspartate, and glutamate)",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Applies to non-essential amino acids; human cells still require essential amino acids from the diet.",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: glycolytic and citric acid cycle intermediates derived from sugars supply carbon skeletons for non-essential amino acids.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Deaminated carbon skeletons of glucogenic amino acids",
+            "relation": "enter pyruvate or citric acid cycle intermediates (e.g., oxaloacetate, alpha-ketoglutarate) to",
+            "object": "drive net glucose synthesis via gluconeogenesis",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Applies to glucogenic amino acids; strictly ketogenic leucine and lysine yield only acetyl-CoA or acetoacetyl-CoA.",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: glucogenic amino acids yield pyruvate or citric-acid-cycle intermediates that feed gluconeogenesis into sugars.",
+        "diagramFocus": "krebs"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why A, C, and D are true while B is false in human cells?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Glycolysis and the citric acid cycle serve as central hubs linking carbohydrate, lipid, and amino-acid metabolism.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Sugars supply acetyl-CoA for fats and keto-acid skeletons for non-essential amino acids, and glucogenic amino acids enter gluconeogenesis, whereas irreversible pyruvate dehydrogenase and lack of the glyoxylate cycle prevent net fatty-acid-to-sugar conversion.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Fats store more chemical energy per gram than carbohydrates because fatty-acid chains are highly reduced.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Human cells cannot oxidize fatty acids inside mitochondria, so fat carbons never enter the citric acid cycle.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q28",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "06b1daf1b579",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["a", "b", "c", "d"]],
+    "keyAudit": {
+      "storedKey": ["a", "b", "c", "d"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key treats all four statements (A, B, C, D) as true. Note on B: trivalent arsenite inhibits lipoic-acid-dependent pyruvate dehydrogenase and citric-acid-cycle alpha-ketoglutarate dehydrogenase, while pentavalent arsenate also uncouples substrate-level ATP synthesis earlier in glycolysis at GAPDH by substituting for inorganic phosphate."
+    },
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Cyanide blocks Complex IV, arsenic disrupts mitochondrial ATP generation across multiple organs, and strychnine blocks spinal motor-neuron inhibition.",
+    "diagramSpecId": "resp-electron-transport",
+    "verifySteps": {
+      "askedFor": "Which of the four toxicology statements about cyanide, arsenic, and strychnine are TRUE?",
+      "entities": ["cyanide (Complex IV inhibitor)", "cytochrome c oxidase", "arsenic (arsenite/arsenate)", "citric acid cycle dehydrogenases", "strychnine (spinal glycine receptor antagonist)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Cyanide (CN-)",
+            "relation": "binds tightly to the heme-copper center of",
+            "object": "cytochrome c oxidase (Complex IV) in the mitochondrial electron transport chain",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "a2",
+            "subject": "Blocking Complex IV",
+            "relation": "halts electron flow through I -> Q -> III -> Cyt c -> IV -> O2 + matrix H+ -> H2O and",
+            "object": "eliminates proton pumping and aerobic oxidative phosphorylation of ADP to ATP",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: cyanide binds Complex IV (cytochrome c oxidase), halting electron transfer to O2, proton pumping, and aerobic ATP synthesis.",
+        "diagramFocus": "complex4"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Trivalent arsenite",
+            "relation": "binds vicinal dithiols on lipoic acid to inhibit",
+            "object": "alpha-ketoglutarate dehydrogenase in the citric acid cycle (as well as pyruvate dehydrogenase)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/pyruvate-oxidation-and-citric-acid-cycle"
+          },
+          {
+            "id": "b2",
+            "subject": "Arsenic",
+            "relation": "disrupts aerobic mitochondrial ATP production beginning at",
+            "object": "the pyruvate-oxidation / citric acid cycle dehydrogenase stage",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "True under the exam's focus on arsenite inhibiting citric-acid-cycle/PDH dehydrogenases; note that arsenate can also uncouple glycolysis earlier at GAPDH by mimicking inorganic phosphate.",
+            "source": "ch09/pyruvate-oxidation-and-citric-acid-cycle"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True (with caveat): arsenite inhibits citric-acid-cycle alpha-ketoglutarate dehydrogenase and PDH; arsenate can also uncouple glycolysis at GAPDH.",
+        "diagramFocus": "nadh"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Strychnine",
+            "relation": "competitively blocks inhibitory postsynaptic glycine receptors on",
+            "object": "spinal cord motor neurons",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          },
+          {
+            "id": "c2",
+            "subject": "Loss of glycinergic inhibition on spinal motor neurons",
+            "relation": "causes",
+            "object": "uncontrolled motor-neuron firing, severe muscle spasms, and fatal respiratory paralysis",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: strychnine antagonizes inhibitory glycine receptors on spinal cord motor neurons, triggering hyperexcitable tetanic convulsions."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Arsenic disruption of ATP synthesis and sulfhydryl-containing enzymes",
+            "relation": "damages",
+            "object": "multiple organ systems including nervous, cardiovascular, gastrointestinal, renal, and hematologic tissues",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/pyruvate-oxidation-and-citric-acid-cycle"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: by poisoning core cellular energy metabolism and sulfhydryl enzymes, arsenic produces systemic multi-organ toxicity."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that all four statements (A, B, C, and D) accurately describe how these poisons act?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "All three compounds are potent metabolic or neural toxins historically used as poisons.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Cyanide blocks Complex IV electron transfer to O2, arsenic inhibits lipoic-acid citric-acid-cycle dehydrogenases (and broad sulfhydryl enzymes across organ systems), and strychnine blocks inhibitory glycine receptors on spinal motor neurons.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Aerobic respiration yields far more ATP per glucose than anaerobic glycolysis alone.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Strychnine kills by binding Complex IV directly while cyanide blocks spinal glycine channels.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q06",
+    "chapterNumber": 7,
+    "version": 1,
+    "sourceQuestionHash": "61351a70bba0",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "draw-before-calculating"],
+    "takeaway": "Channel alpha helices avoid prolines and alternate nonpolar and polar pairs each 3.6-residue turn, facing lipids and aqueous pore separately.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which amino-acid sequence can form a stable amphipathic alpha helix spanning a lipid bilayer while lining an aqueous channel pore?",
+      "entities": ["alpha helix (3.6 residues per turn)", "amphipathic face periodicity", "hydrophobic lipid-facing residues", "polar pore-lining residues", "helix-breaking proline/glycine"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Sequence ALQQMMDSILDY",
+            "relation": "contains",
+            "object": "zero helix-breaking proline or glycine residues",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/membrane-proteins"
+          },
+          {
+            "id": "a2",
+            "subject": "Alternating nonpolar (AL, MM, IL) and polar/acidic (QQ, DS, DY) pairs every ~3.6-residue alpha-helical turn",
+            "relation": "segregate onto opposite faces to form",
+            "object": "an amphipathic channel helix with a hydrophobic lipid-contact face and a hydrophilic pore-lining face",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch07/membrane-proteins"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Amphipathic helix without prolines: alternating nonpolar (AL, MM, IL) and polar (QQ, DS, DY) pairs face lipids and pore separately.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Sequence ALILALMWWLLF",
+            "relation": "consists entirely of",
+            "object": "hydrophobic/nonpolar side chains capable of embedding in a lipid bilayer",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/membrane-proteins"
+          },
+          {
+            "id": "b2",
+            "subject": "Purely hydrophobic sequence ALILALMWWLLF",
+            "relation": "provides",
+            "object": "a hydrophilic polar face needed to line an aqueous transmembrane channel pore",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Without polar or charged residues along one helical face, ALILALMWWLLF acts as a non-pore transmembrane anchor rather than a hydrophilic channel-lining helix.",
+            "trap": "wrong_condition",
+            "source": "ch07/selective-permeability"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: ALILALMWWLLF is entirely hydrophobic, suiting a simple membrane anchor rather than a polar channel-pore helix.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Sequence FPPALGGLPFAMG (containing three prolines and three glycines)",
+            "relation": "forms",
+            "object": "an uninterrupted amphipathic transmembrane channel alpha helix",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Proline lacks a backbone amide hydrogen and introduces rigid kinks while clustered glycines add entropic flexibility, disrupting alpha-helix hydrogen bonding; it also lacks polar pore residues.",
+            "trap": "wrong_attribution",
+            "source": "ch07/membrane-proteins"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong structure: three prolines and three glycines disrupt alpha-helix H-bonding, and no polar residues exist to line a pore.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sequence LMQKPMDSLPDY",
+            "relation": "contains",
+            "object": "both hydrophobic and polar/charged amino acids",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/membrane-proteins"
+          },
+          {
+            "id": "d2",
+            "subject": "Two internal prolines (positions 5 and 10) in LMQKPMDSLPDY",
+            "relation": "preserve",
+            "object": "an unbroken i-to-i+4 alpha-helical backbone hydrogen-bonding geometry",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Internal proline residues lack an amide hydrogen and constrain backbone phi angles, breaking and kinking transmembrane alpha helices.",
+            "trap": "partial_truth",
+            "source": "ch07/membrane-proteins"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: mixes hydrophobic and polar residues, but two internal prolines (positions 5 and 10) kink and break alpha helices.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Sequence LKMELAKMILLA",
+            "relation": "contains",
+            "object": "no proline or glycine helix breakers",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch07/membrane-proteins"
+          },
+          {
+            "id": "e2",
+            "subject": "Charged residues K2, E4, and K7 followed by purely nonpolar MILLA (positions 8-12)",
+            "relation": "align onto a single continuous hydrophilic stripe",
+            "object": "separated cleanly from the lipid-facing hydrophobic half on a 3.6-residue-per-turn wheel",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "On a 100-degree-per-residue helical wheel, K2 (100 deg) sits nearly opposite K7 (240 deg) and E4 (300 deg), exposing charged side chains toward hydrophobic lipids while positions 8-12 leave no polar pore face.",
+            "trap": "wrong_condition",
+            "source": "ch07/membrane-proteins"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong helical geometry: K2 faces away from E4/K7 across the helix and MILLA lacks polar residues, preventing clean amphipathicity.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that ALQQMMDSILDY is the best transmembrane channel alpha-helix sequence?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Alpha helices are stabilized by i-to-i+4 backbone hydrogen bonds.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "ALQQMMDSILDY avoids helix-breaking prolines/glycines and alternates nonpolar (AL, MM, IL) and polar (QQ, DS, DY) pairs roughly every 3.6-residue turn, placing hydrophobic side chains toward lipids and polar ones toward the pore.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Transmembrane ion channels allow rapid passive diffusion of hydrophilic solutes across biological membranes.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Proline residues are required every fifth position to bend a transmembrane alpha helix into a circular pore.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q08",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "6df21921b5fe",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "judge-each-statement"],
+    "takeaway": "NADH enters at Complex I (I->Q->III->Cyt-c->IV->O2), whereas FADH2 enters at Complex II->Q, never directly at Complex III.",
+    "diagramSpecId": "resp-electron-transport",
+    "verifySteps": {
+      "askedFor": "Is the compound statement 'FADH2 adds its electrons to complex III while NADH adds its electrons in complex I' true or false?",
+      "entities": ["NADH", "Complex I", "FADH2", "Complex II (succinate dehydrogenase)", "ubiquinone (Q)", "Complex III"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mitochondrial NADH",
+            "relation": "donates electrons to",
+            "object": "Complex I (NADH dehydrogenase), initiating I -> Q -> III -> Cyt c -> IV -> O2 + matrix H+ -> H2O",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "a2",
+            "subject": "Mitochondrial FADH2",
+            "relation": "donates its electrons directly to",
+            "object": "Complex III of the electron transport chain",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "FADH2 donates its electrons to Complex II (succinate dehydrogenase), which transfers them to mobile ubiquinone (Q) before Complex III -> cytochrome c -> Complex IV -> O2 + matrix H+ -> H2O.",
+            "trap": "skipped_step",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: NADH enters at Complex I, but FADH2 enters at Complex II and ubiquinone (Q), not directly at Complex III.",
+        "diagramFocus": "nadh"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The statement 'FADH2 adds electrons to Complex III while NADH enters Complex I'",
+            "relation": "is false because",
+            "object": "FADH2 transfers electrons into Complex II (succinate dehydrogenase) -> ubiquinone (Q) -> Complex III -> cytochrome c -> Complex IV -> O2 + matrix H+ -> H2O",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "b2",
+            "subject": "Complex II (succinate dehydrogenase)",
+            "relation": "transfers electrons to ubiquinone without",
+            "object": "pumping protons across the inner mitochondrial membrane, explaining why FADH2 yields fewer ATP than NADH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "False is correct: NADH enters Complex I -> Q -> III, while FADH2 enters non-pumping Complex II -> Q before Complex III.",
+        "diagramFocus": "complex1"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the statement is FALSE (choice B)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Although NADH donates electrons to Complex I, FADH2 donates electrons to Complex II (succinate dehydrogenase), which passes them to ubiquinone (Q) before reaching Complex III -> cytochrome c -> Complex IV -> O2.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Oxidation of one FADH2 produces less ATP than oxidation of one matrix NADH during cellular respiration.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Both NADH and FADH2 are reduced electron carriers produced in the citric acid cycle.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Both clauses are false because NADH enters at Complex II and FADH2 passes electrons directly to oxygen.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q29",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "17a27a58fa26",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {
+      "storedKey": ["d"],
+      "disposition": "flagged",
+      "note": "Official key D (Histidine) conflicts with textbook amino-acid biosynthetic families: alpha-ketoglutarate is the carbon-skeleton precursor of the glutamate family (glutamate, glutamine, proline, and arginine in A), whereas histidine derives its carbon skeleton from ribose-5-phosphate (PRPP) and ATP (borrowing only an amide nitrogen from glutamine). Moreover, in Drosophila animals, arginine, histidine, and phenylalanine are all dietary essential amino acids."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Alpha-ketoglutarate feeds the glutamate/arginine family rather than ribose-5-phosphate-derived histidine; official key D is flagged for review.",
+    "diagramSpecId": "resp-glycolysis-fermentation",
+    "verifySteps": {
+      "askedFor": "Which listed amino acid derives its carbon skeleton from the citric acid cycle intermediate alpha-ketoglutarate (and note the official-key conflict)?",
+      "entities": ["alpha-ketoglutarate", "glutamate family (arginine)", "histidine (PRPP/ribose-5-phosphate)", "glycine (3-phosphoglycerate)", "phenylalanine/tyrosine (shikimate)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Arginine (spelled Argnine in the prompt)",
+            "relation": "belongs in canonical biosynthetic pathway maps to",
+            "object": "the alpha-ketoglutarate / glutamate family (alpha-ketoglutarate -> glutamate -> ornithine -> arginine)",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Standard de novo pathway in microbes, plants, and textbook family charts; note that Drosophila animals still require dietary arginine as an essential amino acid.",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biochemically the alpha-ketoglutarate/glutamate-family amino acid in standard charts (though essential in Drosophila); not the stored key.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Glycine carbon skeleton",
+            "relation": "derives directly from",
+            "object": "citric acid cycle alpha-ketoglutarate",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Glycine derives from the glycolytic intermediate 3-phosphoglycerate via serine (3-phosphoglycerate family), not from alpha-ketoglutarate.",
+            "trap": "wrong_attribution",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong precursor: glycine derives from glycolytic 3-phosphoglycerate via serine rather than citric-acid-cycle alpha-ketoglutarate.",
+        "diagramFocus": "glycolysis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Phenylalanine carbon skeleton",
+            "relation": "derives directly from",
+            "object": "citric acid cycle alpha-ketoglutarate",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Phenylalanine is an aromatic amino acid synthesized via the shikimate pathway from phosphoenolpyruvate and erythrose-4-phosphate (and is essential in animals), not from alpha-ketoglutarate.",
+            "trap": "wrong_attribution",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong precursor: phenylalanine belongs to the aromatic PEP/erythrose-4-phosphate shikimate family (essential in animals), not alpha-ketoglutarate.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Histidine carbon skeleton",
+            "relation": "derives directly from",
+            "object": "citric acid cycle alpha-ketoglutarate as its primary biosynthetic family precursor",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Key conflict: histidine derives its carbon skeleton from pentose-phosphate ribose-5-phosphate (PRPP) and ATP (borrowing only a nitrogen via glutamine), whereas arginine (A) sits directly in the alpha-ketoglutarate/glutamate family.",
+            "trap": "wrong_attribution",
+            "source": "ch09/pyruvate-oxidation-and-citric-acid-cycle"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Flagged official key: histidine derives from ribose-5-phosphate (PRPP) and ATP, whereas arginine (A) is the alpha-ketoglutarate family.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Tyrosine carbon skeleton",
+            "relation": "derives directly from",
+            "object": "citric acid cycle alpha-ketoglutarate",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Tyrosine is synthesized by hydroxylating phenylalanine in animals (or from PEP and erythrose-4-phosphate in microbes/plants), not from alpha-ketoglutarate.",
+            "trap": "wrong_attribution",
+            "source": "ch09/metabolic-integration-and-regulation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong precursor: tyrosine derives from phenylalanine hydroxylation in animals (or the shikimate pathway), not alpha-ketoglutarate.",
+        "diagramFocus": "krebs"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning explains the biochemical precursor rule and why official key D is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The citric acid cycle supplies both reduced coenzymes and biosynthetic carbon skeletons.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Alpha-ketoglutarate transaminates to glutamate, feeding the glutamate family (glutamine, proline, arginine in A), whereas histidine's carbon skeleton comes from ribose-5-phosphate (PRPP) and ATP, flagging stored key D.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Histidine contains a basic imidazole side chain with a pKa near physiological pH.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Alpha-ketoglutarate directly condenses with glycine to form the aromatic rings of phenylalanine and tyrosine.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q09",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "877af663ddfd",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {
+      "storedKey": ["a"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key A targets the direct loss of productive relative rotation: the stator peripheral stalk holds the F1 catalytic knob stationary against the turning Fo c-ring and central rod, and its membrane a-subunit houses two offset proton half-channels driving rotor torque. Without the stator, productive rotation fails first, halting downstream ATP synthesis (B). Note that the stator itself stays stationary, and D is flawed because no single half-channel spans continuously from intermembrane space to matrix without relaying protons across the rotating c-ring."
+    },
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "verify-every-clause"],
+    "takeaway": "The ATP synthase stator braces the F1 knob against rotor torque, directly enabling productive rotation that drives downstream ATP synthesis.",
+    "diagramSpecId": "resp-electron-transport",
+    "verifySteps": {
+      "askedFor": "Which mechanical function of ATP synthase is directly impacted first when the stator subunit gene is functionally removed?",
+      "entities": ["ATP synthase stator", "Fo c-ring rotor", "internal gamma rod", "F1 catalytic knob", "two offset proton half-channels"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The ATP synthase stator (peripheral stalk and membrane subunit a)",
+            "relation": "holds",
+            "object": "the F1 catalytic knob stationary relative to the spinning Fo c-ring and central gamma rod",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "a2",
+            "subject": "Removing the stator gene",
+            "relation": "directly abolishes",
+            "object": "productive relative rotation of ATP synthase (preventing proton-driven c-ring torque against a fixed F1 knob)",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "The stator itself stays stationary; removing it prevents productive relative rotation between the spinning rotor/rod and the catalytic knob (keyed direct impact).",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed direct impact: without the stator brace (and subunit-a torque entry), ATP synthase loses productive relative rotation first.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Loss of the ATP synthase stator",
+            "relation": "ultimately halts",
+            "object": "synthesis of ATP from ADP and inorganic phosphate in the F1 catalytic knob",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "b2",
+            "subject": "Catalyzing ADP + Pi -> ATP",
+            "relation": "is the direct primary role of",
+            "object": "the stator itself rather than a downstream effect of F1 conformational cycling driven by relative rotation",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "The F1 catalytic knob directly catalyzes ADP + Pi -> ATP; the stator directly enables mechanical rotary coupling, so ATP loss is the downstream consequence.",
+            "trap": "skipped_step",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: F1 catalytic sites make ATP downstream; the stator directly secures productive mechanical rotation first.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "ATP synthase",
+            "relation": "generates proton gradients by",
+            "object": "shuttling electrons from NADH and FADH2 across the inner mitochondrial membrane",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Complexes I, III, and IV of the electron transport chain (NADH -> I -> Q -> III -> Cyt c -> IV -> O2 + matrix H+ -> H2O) pump protons; ATP synthase harvests their return flow.",
+            "trap": "wrong_attribution",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: Complexes I, III, and IV shuttle electrons and pump H+; ATP synthase uses returning H+ flow.",
+        "diagramFocus": "complex1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The membrane-embedded stator a-subunit",
+            "relation": "contains",
+            "object": "two separate offset proton half-channels feeding H+ onto and off the rotating Fo c-ring",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "d2",
+            "subject": "The stator",
+            "relation": "serves as",
+            "object": "a single continuous half-channel carrying H+ directly from intermembrane space to mitochondrial matrix without c-ring rotation",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "A single channel spanning from intermembrane space to matrix would uncouple protons without rotation; two offset half-channels must relay H+ around the turning c-ring, so removing the stator directly breaks rotary coupling (key A).",
+            "trap": "skipped_step",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: two offset half-channels relay H+ through the spinning c-ring rather than one direct intermembrane-to-matrix channel.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "ATP synthase",
+            "relation": "transports",
+            "object": "molecular oxygen (O2) from the intermembrane space to the mitochondrial matrix",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Nonpolar O2 diffuses passively across lipid bilayers and is reduced to H2O with matrix H+ at Complex IV, never transported through ATP synthase.",
+            "trap": "wrong_attribution",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: nonpolar O2 diffuses freely across membranes to Complex IV and does not move through ATP synthase.",
+        "diagramFocus": "complex4"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why removing the stator gene directly impacts productive rotation (A) before downstream ATP synthesis?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The stator anchors the F1 catalytic knob against rotor torque (and positions offset H+ half-channels around the c-ring), so losing it directly destroys productive relative rotation, which secondarily halts F1 ATP synthesis.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "ATP synthase is embedded in the inner mitochondrial membrane alongside the electron transport chain.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Chemiosmosis couples proton flow down an electrochemical gradient to most aerobic ATP production.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "The stator is the spinning catalytic subunit that transfers electrons from cytochrome c to ADP.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q09",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "f19141b641d9",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb", "judge-each-statement"],
+    "takeaway": "Downstream blocks (cyanide at Complex IV, oligomycin at ATP synthase) reduce cytochrome c; low NADH plus high O2 oxidizes it.",
+    "diagramSpecId": "resp-electron-transport",
+    "verifySteps": {
+      "askedFor": "Which conditions make cytochrome c (between Complex III and Complex IV) MORE OXIDIZED compared to its normal resting state?",
+      "entities": ["cytochrome c", "Complex IV inhibitor (KCN)", "decreased NADH + increased O2", "ATP synthase inhibitor (oligomycin)", "proton motive force backpressure"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statement II (high O2 and low NADH)",
+            "relation": "leaves cytochrome c",
+            "object": "more oxidized by cutting electron entry at Complex I while draining electrons via Complex IV to O2",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "a2",
+            "subject": "Statement I (potassium cyanide inhibiting Complex IV)",
+            "relation": "causes cytochrome c to become",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Cyanide blocks electron exit from cytochrome c into Complex IV (I -> Q -> III -> Cyt c -|X|- IV -> O2 + matrix H+ -> H2O), backing up electrons so cytochrome c becomes more REDUCED.",
+            "trap": "sign_flip",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip in I: blocking Complex IV with cyanide traps electrons upstream on cytochrome c, making it more reduced.",
+        "diagramFocus": "complex4"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statement I (KCN at Complex IV)",
+            "relation": "makes cytochrome c",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Blocking Complex IV stops electron exit from cytochrome c to O2, making upstream cytochrome c more REDUCED.",
+            "trap": "sign_flip",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement III (oligomycin blocking ATP synthase)",
+            "relation": "makes cytochrome c",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Oligomycin blocks H+ return through ATP synthase, raising proton motive force until pumping Complexes I, III, and IV stall, backing up electrons so cytochrome c becomes more REDUCED.",
+            "trap": "sign_flip",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Double sign flip: both cyanide (Complex IV block) and oligomycin (ATP-synthase proton backpressure) leave cytochrome c more reduced.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statement II (decreased NADH at Complex I plus increased O2 at Complex IV)",
+            "relation": "makes cytochrome c",
+            "object": "more oxidized because electron input falls while electron exit through Complex IV -> O2 + matrix H+ -> H2O stays brisk",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/redox-and-electron-carriers"
+          },
+          {
+            "id": "c2",
+            "subject": "Statements I (KCN at Complex IV) and III (oligomycin raising proton motive force to stall Complexes I, III, and IV)",
+            "relation": "are excluded because both",
+            "object": "impede downstream electron exit and leave cytochrome c more REDUCED",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "II only: low NADH cuts electron supply while high O2 drains electrons at Complex IV, leaving cytochrome c more oxidized.",
+        "diagramFocus": "complex3"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statement II (high O2 and low NADH)",
+            "relation": "makes cytochrome c",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/redox-and-electron-carriers"
+          },
+          {
+            "id": "d2",
+            "subject": "Statement III (oligomycin inhibiting ATP synthase)",
+            "relation": "causes cytochrome c to become",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Blocking proton efflux through ATP synthase raises the proton motive force, which slows H+-pumping Complexes I, III, and IV and backs up electrons on cytochrome c (more REDUCED).",
+            "trap": "sign_flip",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: II oxidizes cytochrome c, but oligomycin (III) builds proton backpressure that slows ETC and reduces cytochrome c.",
+        "diagramFocus": "atp-synthase"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statement III (oligomycin blocking ATP synthase)",
+            "relation": "accelerates electron drainage from cytochrome c to make it",
+            "object": "more oxidized",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Blocking ATP synthase traps H+ in the intermembrane space, raising proton motive force until Complexes I, III, and IV stall, making cytochrome c more REDUCED.",
+            "trap": "sign_flip",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: oligomycin traps H+ in the intermembrane space, slowing electron transport by backpressure and making cytochrome c more reduced.",
+        "diagramFocus": "atp-synthase"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that only condition II makes cytochrome c more oxidized?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Cytochrome c is a mobile peripheral heme protein shuttling electrons between Complex III and Complex IV.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Lowering NADH cuts electron entry at Complex I while high O2 pulls electrons out through Complex IV, oxidizing cytochrome c; cyanide (Complex IV block) and oligomycin (ATP-synthase proton backpressure) stall Complex IV exit and leave cytochrome c reduced.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Each respiratory complex in the chain has a progressively higher reduction potential toward oxygen.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Blocking ATP synthase collapses the proton gradient completely, causing cytochrome c to dump all its electrons into oxygen.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q05",
+    "chapterNumber": 9,
+    "version": 1,
+    "sourceQuestionHash": "3ee76cd222df",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Lactate is an already-reduced fermentation product, whereas O2, sulfate, pyruvate, and acetaldehyde act as final electron acceptors.",
+    "diagramSpecId": "resp-glycolysis-fermentation",
+    "verifySteps": {
+      "askedFor": "Which listed molecule is NOT a final electron acceptor in aerobic respiration, anaerobic respiration, or fermentation?",
+      "entities": ["pyruvate (lactic fermentation acceptor)", "oxygen (Complex IV aerobic acceptor)", "acetaldehyde (alcohol fermentation acceptor)", "lactate (reduced product)", "sulfate (anaerobic respiration acceptor)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Pyruvate",
+            "relation": "functions as the final electron acceptor in",
+            "object": "lactic acid fermentation, accepting electrons from cytosolic NADH (via lactate dehydrogenase) to regenerate NAD+ and form lactate",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch09/fermentation-and-anaerobic"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True acceptor: in lactic acid fermentation, pyruvate accepts electrons from NADH to regenerate NAD+ and form lactate.",
+        "diagramFocus": "ferment-acceptors"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Molecular oxygen (O2)",
+            "relation": "functions as the terminal electron acceptor in aerobic respiration at",
+            "object": "Complex IV after NADH -> Complex I -> Q -> Complex III -> cytochrome c -> Complex IV -> O2 + matrix H+ -> H2O",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch09/oxidative-phosphorylation-chemiosmosis"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True acceptor: O2 accepts electrons at Complex IV (I->Q->III->Cyt-c->IV->O2 + matrix H+ -> H2O) in aerobic respiration.",
+        "diagramFocus": "krebs"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Acetaldehyde (formed after pyruvate loses CO2)",
+            "relation": "functions as the final electron acceptor in",
+            "object": "alcohol fermentation, accepting electrons from NADH to regenerate NAD+ and produce ethanol",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch09/fermentation-and-anaerobic"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True acceptor: in alcohol fermentation, acetaldehyde accepts electrons from NADH to regenerate NAD+ and form ethanol.",
+        "diagramFocus": "ferment-acceptors"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Lactate",
+            "relation": "is generated when",
+            "object": "pyruvate accepts electrons from cytosolic NADH during lactic acid fermentation",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch09/fermentation-and-anaerobic"
+          },
+          {
+            "id": "d2",
+            "subject": "Lactate",
+            "relation": "functions as",
+            "object": "a final electron acceptor in aerobic respiration, anaerobic respiration, or fermentation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Lactate is the already-reduced product of lactic acid fermentation, not an electron acceptor; pyruvate is the final electron acceptor reduced to lactate.",
+            "trap": "wrong_category",
+            "source": "ch09/fermentation-and-anaerobic"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "NOT an acceptor (key): lactate is the already-reduced product formed when pyruvate accepts electrons from NADH.",
+        "diagramFocus": "ferment-products"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Inorganic sulfate (SO4^2-)",
+            "relation": "functions as the terminal electron acceptor in",
+            "object": "anaerobic respiration by sulfate-reducing prokaryotes, accepting electrons from a membrane ETC to form H2S",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch09/fermentation-and-anaerobic"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True acceptor: sulfate-reducing prokaryotes use inorganic sulfate (SO4^2-) as the terminal ETC electron acceptor in anaerobic respiration.",
+        "diagramFocus": "ferment-acceptors"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that lactate is NOT a final electron acceptor?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Fermentation regenerates NAD+ so glycolysis can continue generating 2 net ATP per glucose without oxygen.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "O2 (Complex IV in I -> Q -> III -> Cyt c -> IV -> O2 + matrix H+ -> H2O), sulfate (anaerobic ETC), pyruvate (lactic fermentation), and acetaldehyde (alcohol fermentation) all accept electrons, whereas lactate is the already-reduced product formed from pyruvate.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Both aerobic respiration and fermentation oxidize glucose via glycolysis in the cytosol.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Lactate cannot accept electrons because oxygen directly takes hydrogen atoms off NADH inside glycolysis.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-electron-transport"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

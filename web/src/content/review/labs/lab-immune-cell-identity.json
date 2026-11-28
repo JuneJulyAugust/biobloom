@@ -1,0 +1,760 @@
+{
+  "lab": {
+    "id": "lab-immune-cell-identity",
+    "version": 1,
+    "title": "Immune cell identity, branch, and MHC restriction",
+    "week": 1,
+    "conceptIds": [
+      "ch43/innate-immunity",
+      "ch43/adaptive-immunity"
+    ],
+    "linkedQuestionIds": [
+      "2017-Q02",
+      "2019-Q23",
+      "2024-Q25"
+    ],
+    "targetTraps": [
+      "wrong_category",
+      "scope_overreach",
+      "wrong_attribution"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Which is the broader category and which is the subset: leukocyte or lymphocyte?",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "leukocytes",
+            "granulocytes",
+            "monocytes",
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Broader class (all white blood cells)",
+            "Subset within white blood cells"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Leukocyte",
+              "expectedBin": "Broader class (all white blood cells)"
+            },
+            {
+              "id": "i2",
+              "label": "Lymphocyte",
+              "expectedBin": "Subset within white blood cells"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: every lymphocyte is a leukocyte, but leukocytes also include granulocytes and monocytes.",
+          "incorrect": "Classification: leukocyte means any white blood cell; lymphocyte is one specific lymphoid subset."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "hotspot",
+        "prompt": "Tap the root category that contains granulocytes, monocytes, and all lymphocytes.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "granulocytes",
+            "monocytes",
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "leukocytes",
+              "label": "Leukocytes (white blood cells)"
+            },
+            {
+              "id": "lymphocytes",
+              "label": "Lymphocytes"
+            },
+            {
+              "id": "granulocytes",
+              "label": "Granulocytes"
+            }
+          ],
+          "correctRegionId": "leukocytes"
+        },
+        "feedback": {
+          "correct": "Classification: leukocytes sit at the root above myeloid phagocytes and lymphoid cells.",
+          "incorrect": "Classification: leukocytes are the umbrella group containing granulocytes, monocytes, and lymphocytes."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "classify",
+        "prompt": "Sort each blood cell as a leukocyte (white blood cell) or not a leukocyte.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "granulocytes",
+            "monocytes",
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Leukocyte",
+            "Not a leukocyte"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "B cell",
+              "expectedBin": "Leukocyte"
+            },
+            {
+              "id": "i2",
+              "label": "Natural Killer (NK) cell",
+              "expectedBin": "Leukocyte"
+            },
+            {
+              "id": "i3",
+              "label": "Neutrophil",
+              "expectedBin": "Leukocyte"
+            },
+            {
+              "id": "i4",
+              "label": "Erythrocyte (red blood cell)",
+              "expectedBin": "Not a leukocyte"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: B cells, NK cells, and neutrophils are leukocytes; erythrocytes carry oxygen.",
+          "incorrect": "Classification: immune cells (B, NK, neutrophil) are leukocytes; red blood cells are erythrocytes."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "classify",
+        "prompt": "Classify these four leukocytes by cell identity (lineage), ignoring immune branch.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells",
+            "h3",
+            "h4",
+            "h5"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Lymphocyte (lymphoid lineage)",
+            "Non-lymphocyte leukocyte (myeloid lineage)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "B cell",
+              "expectedBin": "Lymphocyte (lymphoid lineage)"
+            },
+            {
+              "id": "i2",
+              "label": "T cell",
+              "expectedBin": "Lymphocyte (lymphoid lineage)"
+            },
+            {
+              "id": "i3",
+              "label": "Natural Killer (NK) cell",
+              "expectedBin": "Lymphocyte (lymphoid lineage)"
+            },
+            {
+              "id": "i4",
+              "label": "Neutrophil",
+              "expectedBin": "Non-lymphocyte leukocyte (myeloid lineage)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: B cells, T cells, and NK cells are all lymphocytes from lymphoid progenitors.",
+          "incorrect": "Classification: NK cells share lymphoid identity with B and T cells; neutrophils are myeloid granulocytes."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s3b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3b",
+        "kind": "claim_check",
+        "prompt": "A Natural Killer (NK) cell belongs to the lymphocyte cell lineage.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "lymphocytes",
+            "nk-cells",
+            "h5"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Classification: NK cells are lymphoid-lineage cells, so they are lymphocytes by cell identity.",
+          "incorrect": "Classification: acting in innate immunity does not remove NK cells from the lymphocyte lineage.",
+          "unsure": "Ask which progenitor builds NK cells: common lymphoid progenitors give rise to B, T, and NK cells."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "kind": "classify",
+        "prompt": "Now classify the exact same three lymphocytes by immune branch (innate vs adaptive).",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells",
+            "h4",
+            "h5"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Innate immune branch",
+            "Adaptive immune branch"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "B cell",
+              "expectedBin": "Adaptive immune branch"
+            },
+            {
+              "id": "i2",
+              "label": "T cell",
+              "expectedBin": "Adaptive immune branch"
+            },
+            {
+              "id": "i3",
+              "label": "Natural Killer (NK) cell",
+              "expectedBin": "Innate immune branch"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: B and T cells drive adaptive immunity; NK cells are innate lymphocytes.",
+          "incorrect": "Classification: NK cells lack rearranged antigen receptors, placing them in the innate branch."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "NK cells use clonally rearranged antigen receptors like B-cell and T-cell receptors.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "bt-cells",
+            "nk-cells",
+            "h4",
+            "h5"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: NK cells use germline-encoded receptors to detect stressed or MHC-I-low cells in innate immunity.",
+          "incorrect": "Functional: only adaptive B and T lymphocytes rearrange receptors; NK cells are innate lymphocytes.",
+          "unsure": "Compare receptor generation: B and T cells rearrange antigen receptor genes; NK cells do not."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "claim_check",
+        "prompt": "Cell identity (lineage) and immune branch (innate vs adaptive) are the exact same classification.",
+        "relationship": "logical",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "lymphocytes",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Logical: lineage identity and immune branch are two independent axes; NK cells prove it.",
+          "incorrect": "Logical: NK cells are lymphocytes by lineage yet innate by branch—two separate axes.",
+          "unsure": "Test one cell against both axes: NK cell is lymphocyte by lineage and innate by branch."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6",
+          "unsure": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "clause_debug",
+        "prompt": "Find the false part of this overgeneralized statement and choose the accurate correction.",
+        "relationship": "logical",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "lymphocytes",
+            "bt-cells",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "B cells, T cells, and NK cells are lymphocytes,"
+            },
+            {
+              "id": "c2",
+              "text": "so all lymphocytes are adaptive immune cells."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "while B and T cells are adaptive, NK cells are innate lymphocytes."
+            },
+            {
+              "id": "f2",
+              "text": "so NK cells must be reclassified as myeloid granulocytes."
+            },
+            {
+              "id": "f3",
+              "text": "so neutrophils and monocytes must also be adaptive lymphocytes."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Logical: scope overreach fails because NK cells are a lymphocyte counterexample in innate immunity.",
+          "incorrect": "Logical: clause 1 is true, but claiming all lymphocytes are adaptive ignores innate NK cells."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s6b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6b",
+        "kind": "claim_check",
+        "prompt": "A monocyte is a lymphocyte because both are agranular white blood cells.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "monocytes",
+            "lymphocytes",
+            "h2",
+            "h3"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Classification: monocytes are myeloid leukocytes that differentiate into macrophages, not lymphoid lymphocytes.",
+          "incorrect": "Classification: lymphocytes are strictly B, T, and NK cells; monocytes belong to the myeloid lineage.",
+          "unsure": "Check lineage origin: monocytes come from myeloid progenitors; B, T, and NK come from lymphoid."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7",
+          "unsure": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "kind": "classify",
+        "prompt": "Match each immune cell to its direct primary effector function.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "granulocytes",
+            "bt-cells",
+            "nk-cells"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Phagocytosis of bacteria",
+            "Antibody secretion",
+            "Lysis of MHC-I-low host cells"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Neutrophil",
+              "expectedBin": "Phagocytosis of bacteria"
+            },
+            {
+              "id": "i2",
+              "label": "Plasma cell (differentiated B lymphocyte)",
+              "expectedBin": "Antibody secretion"
+            },
+            {
+              "id": "i3",
+              "label": "Natural Killer (NK) cell",
+              "expectedBin": "Lysis of MHC-I-low host cells"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: plasma cells secrete antibodies, neutrophils phagocytose microbes, and NK cells kill MHC-I-low cells.",
+          "incorrect": "Functional: differentiated B cells (plasma cells) secrete antibodies; neutrophils engulf microbes; NK cells induce apoptosis."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "classify",
+        "prompt": "Match each T-cell coreceptor and target feature to Major Histocompatibility Complex (MHC) class I or II.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "mhc1",
+            "mhc2"
+          ],
+          "dimRegions": [
+            "complement",
+            "antibodies"
+          ]
+        },
+        "response": {
+          "bins": [
+            "MHC class I pathway (8 x 1 = 8)",
+            "MHC class II pathway (4 x 2 = 8)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "CD8 coreceptor on cytotoxic T cells",
+              "expectedBin": "MHC class I pathway (8 x 1 = 8)"
+            },
+            {
+              "id": "i2",
+              "label": "CD4 coreceptor on helper T cells",
+              "expectedBin": "MHC class II pathway (4 x 2 = 8)"
+            },
+            {
+              "id": "i3",
+              "label": "Expressed on nearly all nucleated host cells",
+              "expectedBin": "MHC class I pathway (8 x 1 = 8)"
+            },
+            {
+              "id": "i4",
+              "label": "Restricted to professional antigen-presenting cells",
+              "expectedBin": "MHC class II pathway (4 x 2 = 8)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: rule of 8 holds—CD8 binds MHC I on nucleated cells; CD4 binds MHC II on APCs.",
+          "incorrect": "Functional: multiply coreceptor by MHC class to get 8—CD8 pairs with MHC I, CD4 with MHC II."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "claim_check",
+        "prompt": "Virus-primed CD8 T cells can kill an infected CD4 T cell displaying viral peptide on self MHC class I.",
+        "relationship": "conditional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "mhc1",
+            "mhc2"
+          ],
+          "dimRegions": [
+            "complement",
+            "antibodies"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Conditional: CD4 T cells are nucleated host cells expressing self MHC I, so primed CD8 cells kill them.",
+          "incorrect": "Conditional: any nucleated cell—including a CD4 T cell—expresses self MHC I and becomes a CD8 target if infected.",
+          "unsure": "Check both conditions: is a CD4 T cell nucleated (MHC I+) and presenting viral peptide on self MHC I?"
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9",
+          "unsure": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "justification",
+        "prompt": "A lymphoid cell lyses virus-infected host cells lacking MHC class I without prior sensitization. Which reasoning identifies it?",
+        "relationship": "logical",
+        "diagramSpecId": "immune-cell-hierarchy",
+        "diagramState": {
+          "hideLabels": [
+            "bt-cells",
+            "nk-cells",
+            "h4",
+            "h5"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "It is a cytotoxic CD8 T cell because all lymphoid killer cells belong to adaptive immunity.",
+              "kind": "false"
+            },
+            {
+              "id": "j2",
+              "text": "It is a leukocyte involved in antiviral immune defense.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "It is an NK cell: an innate lymphocyte that kills MHC-I-low targets without antigen-specific priming.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "Eliminating virus-infected host cells prevents viral replication from spreading to healthy neighbors.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Logical: rapid killing of MHC-I-low cells without priming uniquely proves an innate NK lymphocyte.",
+          "incorrect": "Logical: choose the explanation matching both lymphoid identity and innate, priming-free MHC-I-low killing."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-immune-nk-lineage",
+      "tp-immune-plasma-cell",
+      "tp-immune-mhc-rule"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-immune-nk-lineage",
+      "conceptIds": [
+        "ch43/innate-immunity",
+        "ch43/adaptive-immunity"
+      ],
+      "linkedLabId": "lab-immune-cell-identity",
+      "linkedQuestionIds": [
+        "2017-Q02",
+        "2024-Q25"
+      ],
+      "prompt": "A tumor downregulates surface MHC class I molecules to evade CD8 T cells, yet a lymphoid cell rapidly induces tumor apoptosis without prior exposure. How is this cell classified?",
+      "relationship": "classification",
+      "diagramSpecId": "immune-cell-hierarchy",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lymphocyte by cell identity and adaptive immune cell by branch",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Being a lymphocyte does not make a cell adaptive; rapid killing without prior sensitization marks innate immunity."
+        },
+        {
+          "id": "b",
+          "text": "Lymphocyte by cell identity and innate immune cell by branch",
+          "correct": true,
+          "explanation": "Classification: NK cells derive from lymphoid progenitors (lymphocytes) yet kill MHC-I-low targets via innate germline receptors."
+        },
+        {
+          "id": "c",
+          "text": "Myeloid granulocyte by cell identity and innate immune cell by branch",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Granulocytes (neutrophils, eosinophils, basophils) are myeloid effectors, whereas NK cells belong to the lymphocyte lineage."
+        },
+        {
+          "id": "d",
+          "text": "Adaptive cytotoxic T cell because only adaptive cells can lyse tumor cells",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Cytotoxic T cells require MHC class I peptide presentation and priming; MHC-I loss blocks CD8 T cells while activating NK killing."
+        }
+      ],
+      "takeaway": "NK cells are lymphocytes by lineage identity and innate immune effectors that kill MHC-I-low targets."
+    },
+    {
+      "id": "tp-immune-plasma-cell",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-immune-cell-identity",
+      "linkedQuestionIds": [
+        "2017-Q02"
+      ],
+      "prompt": "Weeks after a flavivirus infection, high concentrations of cross-reactive circulating antibodies appear in serum. Which differentiated cell type directly secretes these antibodies?",
+      "relationship": "functional",
+      "diagramSpecId": "immune-cell-hierarchy",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Plasma cells derived from activated B lymphocytes",
+          "correct": true,
+          "explanation": "Functional: activated B lymphocytes differentiate into effector plasma cells packed with rough ER to secrete soluble antibodies."
+        },
+        {
+          "id": "b",
+          "text": "CD4 helper T lymphocytes activated by dendritic cells",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Helper T cells secrete cytokines that activate B cells, but T lymphocytes never synthesize or secrete antibodies."
+        },
+        {
+          "id": "c",
+          "text": "Macrophages that phagocytosed the viral envelope proteins",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Macrophages phagocytose microbes and present antigen on MHC class II; they do not secrete immunoglobulins."
+        },
+        {
+          "id": "d",
+          "text": "Natural Killer lymphocytes patrolling infected mucosa",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "NK cells are innate lymphocytes that induce target-cell apoptosis via perforin and granzymes, not antibody secretion."
+        }
+      ],
+      "takeaway": "Antibodies are secreted directly by plasma cells—effector cells differentiated from activated B lymphocytes."
+    },
+    {
+      "id": "tp-immune-mhc-rule",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-immune-cell-identity",
+      "linkedQuestionIds": [
+        "2019-Q23",
+        "2024-Q25"
+      ],
+      "prompt": "Purified virus-specific CD8+ T cells from mouse strain A are mixed with four candidate target populations. Which target can these CD8+ T cells directly lyse?",
+      "relationship": "conditional",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Uninfected dendritic cells from strain A expressing MHC class II",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Uninfected cells lack viral peptides, and CD8 coreceptors do not bind MHC class II."
+        },
+        {
+          "id": "b",
+          "text": "Virus-infected macrophages from unrelated mouse strain B expressing foreign MHC class I",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "T-cell receptors are MHC-restricted to self MHC alleles from strain A, not foreign MHC from strain B."
+        },
+        {
+          "id": "c",
+          "text": "Virus-infected B cells from strain A displaying viral peptides on strain A MHC class I",
+          "correct": true,
+          "explanation": "Conditional: B cells are nucleated and express self MHC class I, satisfying CD8 binding (8 x 1 = 8) and self-MHC restriction."
+        },
+        {
+          "id": "d",
+          "text": "Virus-infected dendritic cells from strain A displaying viral peptides exclusively on MHC class II",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Peptides on MHC class II activate CD4 helper T cells (4 x 2 = 8), not CD8 cytotoxic T cells."
+        }
+      ],
+      "takeaway": "CD8 cytotoxic T cells lyse infected nucleated cells displaying foreign peptide on self MHC class I."
+    }
+  ]
+}

@@ -1,0 +1,5128 @@
+[
+  {
+    "questionId": "2003-Q21",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "f86d3c1de79b",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Blood flows right atrium to right ventricle to lungs, then left atrium to left ventricle to systemic body.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "What is the normal sequence of chambers and circuits for blood flowing through the human heart?",
+      "entities": [
+        "right atrium",
+        "right ventricle",
+        "lungs",
+        "left atrium",
+        "left ventricle",
+        "systemic circulation"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Right heart chambers",
+            "relation": "send blood to",
+            "object": "the lungs before the left heart sends blood to the body",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "a2",
+            "subject": "Blood inside each half of the heart",
+            "relation": "flows from",
+            "object": "ventricle into atrium",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Atria are receiving chambers that pump blood through atrioventricular valves into ventricles, never the reverse.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses chamber order on both sides: atria always receive blood before pumping it into ventricles.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Blood inside the right and left heart",
+            "relation": "moves from",
+            "object": "ventricle to atrium",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "One-way atrioventricular valves enforce flow from atrium into ventricle on both sides of the heart.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "b2",
+            "subject": "The right heart",
+            "relation": "pumps blood directly to",
+            "object": "the systemic body instead of the lungs",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The right ventricle pumps deoxygenated blood to the lungs; the left ventricle pumps oxygenated blood to the body.",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses both atrium-to-ventricle flow and circuit destinations by sending right-heart blood to the body.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Deoxygenated systemic venous blood",
+            "relation": "enters the right atrium, flows to the right ventricle, and is pumped to",
+            "object": "the lungs",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "c2",
+            "subject": "Oxygenated pulmonary venous blood",
+            "relation": "enters the left atrium, flows to the left ventricle, and is pumped to",
+            "object": "the systemic body",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct mammalian double circulation: right atrium, right ventricle, lungs, left atrium, left ventricle, body.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Each side of the heart",
+            "relation": "routes blood from",
+            "object": "atrium to ventricle",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "d2",
+            "subject": "The right ventricle and left ventricle",
+            "relation": "pump blood respectively to",
+            "object": "the body and the lungs",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The right ventricle pumps into the pulmonary circuit (lungs), while the left ventricle pumps into the systemic circuit (body).",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Atrium-to-ventricle order is right, but pulmonary and systemic destinations of right and left ventricles are swapped.",
+        "diagramFocus": "systemic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "One-way valves route venous blood from right atrium to right ventricle to lungs for oxygenation, then left atrium to left ventricle to the body.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Double circulation keeps high-pressure oxygen delivery separate from low-pressure gas exchange.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The human heart has four muscular chambers separated by a septum.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Ventricles receive venous blood first and push it into atria to build pressure for the arteries.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q26",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "f5f7a7b4ba18",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb"
+    ],
+    "takeaway": "Severe loss of liver-synthesized plasma proteins lowers capillary oncotic pull, causing net interstitial fluid accumulation (edema).",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "What physiological outcome follows a severe decrease in blood plasma protein concentration and osmotic pull?",
+      "entities": [
+        "liver",
+        "plasma proteins (albumin)",
+        "capillary oncotic pressure",
+        "interstitial fluid",
+        "edema"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Severe decrease in plasma proteins",
+            "relation": "reduces",
+            "object": "capillary osmotic (oncotic) pull that reabsorbs water at the venous end",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "a2",
+            "subject": "Unopposed capillary hydrostatic filtration",
+            "relation": "leaves excess fluid in tissue spaces causing",
+            "object": "swelling (edema) of body tissues",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Lower plasma protein weakens inward oncotic water pull, so hydrostatic filtration floods interstitial spaces and tissues swell.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Loss of plasma proteins",
+            "relation": "directly blocks",
+            "object": "filtration of blood impurities",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Renal filtration of metabolic wastes is driven by glomerular hydrostatic pressure, not promoted by high plasma protein concentration.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Confuses oncotic fluid balance with waste filtration; plasma proteins actually oppose glomerular filtration pressure.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Systemic capillary walls",
+            "relation": "compensate for low plasma protein by becoming",
+            "object": "more impermeable to blood proteins",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Healthy continuous capillaries are already nearly impermeable to plasma proteins; protein scarcity reflects impaired hepatic synthesis, not capillary leakage.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "purpose_for_mechanism",
+        "rowSummary": "Invents a compensatory permeability change; capillaries already retain proteins and the deficit is reduced liver synthesis.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Reduced plasma protein oncotic pull",
+            "relation": "causes a further downstream drop in",
+            "object": "overall blood solute concentration",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Protein loss is the starting condition given in the stem, and plasma water leaving into tissues does not lower non-protein solute concentration.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Low plasma protein is the premise, not the fluid-shift outcome; water loss into tissue leaves small solutes concentrated.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Thoracic ducts",
+            "relation": "compensate for liver failure by",
+            "object": "synthesizing additional blood proteins",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The thoracic duct is a lymphatic transport vessel that returns interstitial fluid and leaked proteins to venous blood; hepatocytes synthesize albumin.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong organ function: the thoracic duct returns lymph to venous blood rather than synthesizing plasma proteins.",
+        "diagramFocus": "osmosis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Plasma proteins generate capillary oncotic pressure that draws filtered water back from interstitial fluid; losing them causes net fluid retention and tissue edema.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The liver synthesizes albumin and detoxifies alcohol absorbed from the digestive tract.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Water moves across semipermeable membranes down its water potential gradient.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Low plasma proteins pull water out of interstitial tissue into blood, shrinking peripheral organs.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q13",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "a392e8a72c10",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "In a normal cardiac cycle, mitral and aortic valves never open simultaneously because isovolumetric phases separate filling from ejection.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which statement accurately describes valve states, chamber pressures, filling, or heart sounds during the cardiac cycle?",
+      "entities": [
+        "mitral valve",
+        "aortic valve",
+        "left atrial pressure",
+        "left ventricular pressure",
+        "first and second heart sounds"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mitral valve and aortic valve",
+            "relation": "are never simultaneously open during",
+            "object": "a normal cardiac cycle",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "a2",
+            "subject": "Isovolumetric contraction and isovolumetric relaxation",
+            "relation": "separate",
+            "object": "mitral-open ventricular filling from aortic-open ventricular ejection",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: mitral opens when ventricular pressure is below atrial pressure, whereas aortic opens only above aortic pressure.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Left atrial pressure",
+            "relation": "exceeds left ventricular pressure during",
+            "object": "ventricular ejection",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "During ejection, left ventricular pressure (~120 mmHg) greatly exceeds left atrial pressure (~5-10 mmHg), keeping the mitral valve shut.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Pressure gradient is reversed: during ejection, left ventricular pressure is highest and far exceeds left atrial pressure.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Atrial contraction",
+            "relation": "accounts for",
+            "object": "most resting ventricular filling",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "At rest, roughly 70-80% of ventricular filling occurs passively during early diastole; atrial systole contributes only the final 20-30%.",
+            "trap": "scope_overreach",
+            "source": "ch42/heart-rhythm-control"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overstates atrial systole: at rest, most ventricular filling happens passively before the atria contract.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The second heart sound (S2)",
+            "relation": "is produced by",
+            "object": "closure of the mitral valve",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The second heart sound results from closure of the semilunar (aortic and pulmonary) valves; atrioventricular (mitral and tricuspid) closure makes the first sound.",
+            "trap": "wrong_attribution",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong valve attribution: semilunar valve closure produces the second sound, whereas mitral closure contributes to the first.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The first heart sound (S1)",
+            "relation": "is caused by",
+            "object": "blood turbulence during passive ventricular filling",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The first heart sound is caused by recoil and blood deceleration when atrioventricular (mitral and tricuspid) valves snap shut at systole onset.",
+            "trap": "wrong_attribution",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: the first heart sound marks atrioventricular valve closure at systole onset, not filling turbulence.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Because aortic pressure always exceeds left atrial pressure, left ventricular pressure cannot simultaneously be below atrial pressure and above aortic pressure.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Heart valves exist to prevent blood from flowing backward through the four chambers.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The cardiac cycle alternates between systole and diastole under pacemaker control.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Both the mitral and aortic valves open together at the end of diastole to speed ejection.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q18",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "22987a6f59e5",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Left atrial emboli enter the left ventricle, aorta, and systemic arteries first; pulmonary arteries require right-heart return.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which arterial occlusion CANNOT occur on the first pass of a thrombus leaving the left atrium before reaching the right atrium?",
+      "entities": [
+        "left atrium thrombus",
+        "left ventricle",
+        "aorta",
+        "systemic arteries",
+        "right pulmonary artery"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A thrombus leaving the left atrium via the left ventricle and aorta",
+            "relation": "can travel down systemic iliac and femoral branches to occlude",
+            "object": "the profunda femoris artery in the left leg",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Possible on first pass: aorta branches feed systemic leg arteries including profunda femoris, so not the EXCEPT answer.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A thrombus ejected into the ascending aorta",
+            "relation": "can enter the aortic root directly and occlude",
+            "object": "the left coronary artery causing myocardial infarction",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Possible on first pass: coronary arteries branch directly off the ascending aorta right above the aortic valve.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A thrombus in the abdominal aorta",
+            "relation": "can enter",
+            "object": "the right renal artery and cause renal infarction",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Possible on first pass: renal arteries are direct systemic branches of the abdominal aorta.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A thrombus ejected from the left ventricle into the aortic arch",
+            "relation": "can reach the cerebral circulation via vertebral arteries to occlude",
+            "object": "the basilar artery and cause stroke",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Possible on first pass: aortic arch branches feed the subclavian, vertebral, and basilar arteries supplying the brain.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A thrombus dislodged from the left atrium",
+            "relation": "can reach and occlude on its first pass before returning to the right atrium",
+            "object": "the right pulmonary artery",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The pulmonary arteries are supplied exclusively by the right ventricle; a left atrial clot enters the aorta and systemic arteries first.",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Impossible on first pass (EXCEPT key): right pulmonary artery receives blood from the right ventricle, not left heart.",
+        "diagramFocus": "right-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E is the EXCEPT choice?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Blood from the left atrium exits through the left ventricle into the aorta and systemic arteries, so it cannot reach the pulmonary artery until after returning to the right heart.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Pulmonary emboli usually originate from deep venous clots in the lower extremities.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Mammals have completely separated pulmonary and systemic circulatory circuits.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The left atrium drains directly into the pulmonary veins and backward into the right pulmonary artery.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q41",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "d1fe0951a189",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "In a closed pulmonary circuit, total venous return must equal arterial outflow, requiring larger combined low-pressure venous area.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "What hemodynamic principle explains having two primary pulmonary arteries leaving the heart and four pulmonary veins returning?",
+      "entities": [
+        "pulmonary arteries",
+        "pulmonary veins",
+        "volumetric blood flow",
+        "vessel radius",
+        "venous return"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Pulmonary veins",
+            "relation": "serve as the primary anatomical site of",
+            "object": "pulmonary gas exchange",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Gas exchange occurs across thin-walled alveolar capillaries, whereas pulmonary veins are thick-walled transport vessels carrying already oxygenated blood.",
+            "trap": "wrong_attribution",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong site: gas exchange occurs across alveolar capillaries, not across the thicker walls of pulmonary veins.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Rate of blood flow through a vessel",
+            "relation": "is linearly (directly) proportional to",
+            "object": "vessel radius",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "By Poiseuille's law, laminar volumetric flow rate scales with the fourth power of vessel radius (r^4), not linearly with radius.",
+            "trap": "wrong_condition",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "False scaling law: laminar blood flow varies with radius to the fourth power (r^4), not directly with radius.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Pulmonary venous valves",
+            "relation": "inhibit",
+            "object": "venous return to the left atrium",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Pulmonary veins lack valves altogether, and valves in systemic veins prevent backflow rather than inhibiting forward venous return.",
+            "trap": "wrong_attribution",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Doubly false: pulmonary veins lack valves, and venous valves facilitate unidirectional return rather than inhibiting it.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Stenosis (occlusion) of pulmonary veins",
+            "relation": "is a common baseline feature that explains",
+            "object": "normal four-vein human anatomy",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Pulmonary venous stenosis is a rare pathological abnormality, not a routine physiological constraint driving normal vessel number.",
+            "trap": "wrong_condition",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "False premise: pulmonary vein stenosis is a rare disease, not a common condition explaining normal venous anatomy.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Steady-state pulmonary venous return to the left atrium",
+            "relation": "must equal",
+            "object": "pulmonary arterial outflow from the right ventricle",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          },
+          {
+            "id": "e2",
+            "subject": "Four low-pressure pulmonary veins",
+            "relation": "provide enough combined cross-sectional area and low resistance to match",
+            "object": "outflow carried by two higher-pressure pulmonary arteries",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Closed-circuit continuity requires venous return to equal arterial outflow, needing more venous vessels under lower pressure.",
+        "diagramFocus": "lungs"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Closed-circuit conservation requires pulmonary venous return to equal arterial outflow, so lower-pressure slower venous flow uses four vessels to match two arteries.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Each lung has upper and lower lobes that drain oxygenated blood toward the left atrium.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The right and left sides of the mammalian heart pump equal cardiac outputs per minute.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Four pulmonary veins are needed because blood flow increases only linearly with vessel radius.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q10",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "cfac172b2237",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Countercurrent water-blood flow in fish gills maximizes Fick's partial-pressure diffusion gradient along the entire capillary length.",
+    "diagramSpecId": "circ-gas-exchange-bohr",
+    "verifySteps": {
+      "askedFor": "Which variable in Fick's Law of Diffusion is most specifically optimized by fish gill ventilation compared with mammalian lung ventilation?",
+      "entities": [
+        "Fick's Law of Diffusion",
+        "fish gill countercurrent exchange",
+        "mammalian tidal alveoli",
+        "partial-pressure gradient"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Fish gill ventilation",
+            "relation": "optimizes",
+            "object": "oxygen's diffusion coefficient relative to mammalian air-breathing lungs",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "The diffusion coefficient depends on the diffusing molecule and medium; oxygen diffuses far more slowly in water than in air.",
+            "trap": "wrong_attribution",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong Fick variable: oxygen's diffusion coefficient is much lower in water than air and is not optimized by gill flow."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Countercurrent flow of water and blood across fish gill lamellae",
+            "relation": "maintains a favorable oxygen partial-pressure gradient across",
+            "object": "the entire length of the gill capillary",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "b2",
+            "subject": "Unidirectional countercurrent gill ventilation",
+            "relation": "extracts a much higher fraction of medium oxygen than",
+            "object": "mammalian tidal pool-mixing in alveoli",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Countercurrent gill flow keeps water PO2 above blood PO2 everywhere along the capillary, maximizing the diffusion gradient."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Fish gill ventilation relative to mammalian lungs",
+            "relation": "specifically optimizes",
+            "object": "surface area as its defining advantage",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Both gills and mammalian alveoli provide very large exchange areas; gill ventilation specifically outperforms tidal lungs in maintaining the diffusion gradient.",
+            "trap": "wrong_attribution",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both gills and lungs have huge surface areas; ventilation geometry specifically optimizes the partial-pressure gradient."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Ventilation of fish gills compared to mammalian lungs",
+            "relation": "uniquely optimizes",
+            "object": "diffusion path length",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Both gill lamellae and mammalian alveoli already minimize path length to thin epithelial-endothelial barriers; ventilation flow pattern governs the gradient.",
+            "trap": "wrong_attribution",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both organs have microscopic membrane thickness; countercurrent ventilation improves the gradient, not barrier path length."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Fish gill ventilation",
+            "relation": "optimizes gas diffusion by increasing",
+            "object": "body temperature above mammalian lungs",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Most fish are ectotherms living at cooler water temperatures than endothermic mammals, and warmer water actually holds less dissolved oxygen.",
+            "trap": "wrong_category",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Not optimized by gills: fish are typically cooler ectotherms than mammals, and warmer water lowers dissolved O2."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Countercurrent water-blood flow keeps water PO2 higher than adjacent blood PO2 along the entire lamella, sustaining Fick's partial-pressure gradient far better than tidal lung mixing.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Water contains far less dissolved oxygen per liter than air, so fish must spend more energy ventilating.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Fick's law states that diffusion rate increases with surface area and concentration gradient and decreases with distance.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Countercurrent water flow raises oxygen's diffusion coefficient inside gill epithelial membranes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2013-Q27",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "964d7408f77e",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "b"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key is B (dissected lung floats), which reverses standard hydrostatic lung physiology: air-filled lungs from breathing float, whereas airless unbreathed fetal lungs sink (C). Preserving storedKey pending official 2013 exam verification."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Unbreathed airless fetal lungs are denser than water and sink; air-inflated lungs float (stored key B is flagged).",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which autopsy lung finding classically indicates the newborn never breathed air (was born dead), and why is the stored key flagged?",
+      "entities": [
+        "fetal airless lungs",
+        "alveolar air inflation",
+        "lung density vs water",
+        "hydrostatic float test"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Lung discoloration at autopsy",
+            "relation": "proves",
+            "object": "stillbirth versus death after live breathing",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Postmortem congestion, hypoxia, or lividity can discolor lungs regardless of whether the infant breathed after birth.",
+            "trap": "wrong_condition",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Nonspecific finding: lung discoloration occurs after hypoxia or postmortem changes and cannot distinguish stillbirth from live birth.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Dissected newborn lungs floating in water",
+            "relation": "indicates",
+            "object": "trapped alveolar air reducing lung density below water (live breathing, resuscitation, or gas)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "b2",
+            "subject": "Floating dissected lungs",
+            "relation": "prove",
+            "object": "the infant was born dead and never breathed",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Floating indicates gas-inflated alveoli (classically live breathing), the exact opposite of airless stillborn lungs; stored key B is flagged.",
+            "trap": "sign_flip",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "Flagged stored key: lungs float when air lowers density after breathing, contradicting the claim of stillbirth.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Uninflated airless fetal lungs",
+            "relation": "have density greater than water and therefore",
+            "object": "sink in water when dissected",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Sinking is the classic hydrostatic finding for unbreathed stillborn lungs, though forensic proof also must exclude secondary atelectasis or fluid.",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Matches standard physiology: unbreathed fetal lungs contain no air, stay denser than water, and sink.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Collapsed lungs at autopsy",
+            "relation": "definitively prove",
+            "object": "the newborn was born dead",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Lungs can collapse from pneumothorax, airway obstruction, or postmortem resorption even after an infant breathed alive.",
+            "trap": "wrong_condition",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Inconclusive: lungs can collapse after live birth from pneumothorax or postmortem changes, so collapse does not prove stillbirth.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Lungs inflated with fluid",
+            "relation": "uniquely prove",
+            "object": "stillbirth rather than postnatal events",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Although fetal alveoli contain lung liquid before birth, fluid-filled lungs also result from postnatal aspiration, drowning, or pulmonary edema.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Non-diagnostic: fluid can fill alveoli after live birth via aspiration or edema, not solely in stillbirth.",
+        "diagramFocus": "lungs"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates the lung hydrostatic test and the flagged key?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Unbreathed fetal lungs lack air and have density greater than water so they sink (C), whereas breathing introduces residual air that makes lungs float, so stored key B is flagged.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Surfactant secreted by type II alveolar cells reduces surface tension so newborn alveoli inflate more easily.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Gas exchange before birth occurs across the placenta rather than across fetal alveoli.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Stillborn lungs always float because amniotic fluid has lower density than fresh water.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2013-Q28",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "3fee811405af",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "d"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key is D (4 capillary beds), which conflicts with standard hepatic portal anatomy: an erythrocyte from a duodenal artery traverses 2 capillary beds (duodenal capillaries and hepatic sinusoids) before the right ventricle (B). Preserving storedKey pending official 2013 exam verification."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "From a duodenal artery to the right ventricle, blood crosses 2 beds: intestinal capillaries and hepatic sinusoids (key D flagged).",
+    "diagramSpecId": "circ-lymph-lipid-route",
+    "verifySteps": {
+      "askedFor": "How many capillary beds does an erythrocyte cross from an artery supplying the duodenum until reaching the right ventricle?",
+      "entities": [
+        "duodenal artery",
+        "intestinal capillary bed",
+        "hepatic portal vein",
+        "hepatic sinusoids",
+        "inferior vena cava",
+        "right ventricle"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An erythrocyte leaving a duodenal artery to reach the right ventricle",
+            "relation": "passes through only",
+            "object": "1 capillary bed",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Gut venous blood does not drain straight into the inferior vena cava; after duodenal capillaries it enters the hepatic portal vein and crosses hepatic sinusoids (2 beds).",
+            "trap": "skipped_step",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skips the hepatic portal system: duodenal venous blood must traverse liver sinusoids as a second capillary bed.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Blood from a duodenal artery",
+            "relation": "first crosses duodenal capillaries and drains via the hepatic portal vein into",
+            "object": "hepatic sinusoids (the second capillary bed)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          },
+          {
+            "id": "b2",
+            "subject": "Blood exiting hepatic sinusoids",
+            "relation": "returns via hepatic veins and inferior vena cava directly to",
+            "object": "the right atrium and right ventricle without another capillary bed",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Anatomically accurate count: duodenal capillaries plus liver sinusoids equal 2 capillary beds before the right ventricle.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "An erythrocyte traveling from a duodenal artery to the right ventricle",
+            "relation": "passes through",
+            "object": "3 capillary beds before entering the right ventricle",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The third bed (pulmonary capillaries) is reached only after the right ventricle pumps blood into the pulmonary artery, not before.",
+            "trap": "scope_overreach",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overcounts by one: pulmonary capillaries lie downstream of the right ventricle, leaving only 2 beds beforehand.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An erythrocyte from a duodenal artery to the right ventricle",
+            "relation": "passes through",
+            "object": "4 capillary beds",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Human hepatic portal circulation inserts only 2 capillary beds (duodenal capillaries and hepatic sinusoids) before the right ventricle; stored key D is flagged.",
+            "trap": "scope_overreach",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "scope_overreach",
+        "rowSummary": "Flagged stored key: no anatomical path from duodenal artery to right ventricle crosses 4 capillary beds (standard count is 2).",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "An erythrocyte from a duodenal artery to the right ventricle",
+            "relation": "passes through",
+            "object": "5 capillary beds",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Portal drainage from the duodenum traverses only intestinal capillaries and liver sinusoids (2 beds) before reaching the right heart.",
+            "trap": "scope_overreach",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overcounts greatly: normal duodenal-to-right-ventricle flow passes through only 2 capillary beds, not 5.",
+        "diagramFocus": "portal"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately traces the capillary beds and explains why key D is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Duodenal arterial blood crosses duodenal capillaries, enters the hepatic portal vein, crosses liver sinusoids, and drains via the inferior vena cava to the right ventricle—2 beds (B), not 4 (stored key D).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The hepatic portal vein lets the liver process absorbed sugars and detoxify ingested compounds before systemic circulation.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Portal systems connect two capillary beds in series through a portal vein.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Intestinal blood travels through splenic, renal, and pulmonary capillaries before entering the right atrium.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q25",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "cd0f8e51666e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Small nonpolar O2 diffuses across endothelial phospholipid membranes; hydrophilic Na+ and glucose cross capillary walls via aqueous intercellular pores.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "How do oxygen, sodium ions, and glucose cross systemic capillary walls between blood and interstitial fluid?",
+      "entities": [
+        "O2",
+        "Na+",
+        "glucose",
+        "endothelial cell membranes",
+        "intercellular pores (clefts)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Small nonpolar O2 and charged Na+",
+            "relation": "cross capillary walls respectively through",
+            "object": "endothelial cell membranes and intercellular aqueous pores",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "a2",
+            "subject": "Polar glucose molecules",
+            "relation": "freely diffuse across",
+            "object": "hydrophobic endothelial phospholipid bilayers",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Glucose is too large and polar to diffuse directly across lipid bilayers; in peripheral capillaries it moves mainly through water-filled intercellular clefts.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "O2 and Na+ routes are right, but polar glucose cannot freely diffuse across hydrophobic endothelial membranes.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Small nonpolar O2 and polar glucose",
+            "relation": "cross capillary walls respectively via",
+            "object": "endothelial membranes and aqueous intercellular pores",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "b2",
+            "subject": "Charged Na+ ions",
+            "relation": "diffuse directly across",
+            "object": "endothelial phospholipid membranes",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Hydrated Na+ carries a positive charge that is repelled by hydrophobic membrane cores, so it crosses peripheral capillaries via aqueous intercellular pores.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "O2 and glucose routes are right, but charged Na+ cannot diffuse across hydrophobic endothelial lipid bilayers.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Small nonpolar O2",
+            "relation": "dissolves in lipids and diffuses across",
+            "object": "the entire endothelial cell membrane surface",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-exchange-surfaces"
+          },
+          {
+            "id": "c2",
+            "subject": "Water-soluble Na+ ions and polar glucose",
+            "relation": "cross typical systemic capillary walls through",
+            "object": "aqueous pores (intercellular clefts) between endothelial cells",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Applies to standard peripheral capillaries; brain capillaries with tight junctions rely on dedicated endothelial transporters such as GLUT1.",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Matches chemical solubility: nonpolar O2 diffuses through endothelial membranes, while polar glucose and Na+ use aqueous pores.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "O2",
+            "relation": "diffuses across",
+            "object": "endothelial cell membranes",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-exchange-surfaces"
+          },
+          {
+            "id": "d2",
+            "subject": "Na+ and glucose",
+            "relation": "both diffuse directly across",
+            "object": "endothelial cell lipid membranes",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Both charged Na+ and polar glucose are excluded from simple lipid-bilayer diffusion and pass through aqueous intercellular pores.",
+            "trap": "scope_overreach",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overgeneralizes lipid diffusion: neither charged Na+ nor polar glucose crosses hydrophobic endothelial membranes freely.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Na+ and glucose",
+            "relation": "diffuse through",
+            "object": "aqueous pores between endothelial cells",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "e2",
+            "subject": "Nonpolar O2",
+            "relation": "is restricted to crossing capillaries only through",
+            "object": "intercellular pores rather than endothelial membranes",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Because O2 is small and nonpolar, it diffuses rapidly across the entire endothelial membrane area rather than being confined to narrow pores.",
+            "trap": "wrong_attribution",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Misses O2 lipid permeability: nonpolar O2 diffuses directly across endothelial membranes instead of only through narrow pores.",
+        "diagramFocus": "passive"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Small nonpolar O2 readily crosses hydrophobic endothelial bilayers, whereas charged Na+ and polar glucose cross systemic capillary walls via water-filled intercellular pores.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Capillaries have single-cell-thick endothelium and slow blood velocity to maximize nutrient exchange time.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Plasma membranes consist of an amphipathic phospholipid bilayer with embedded proteins.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Endothelial cells actively pump oxygen through intercellular pores while glucose dissolves directly through membrane lipids.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q29",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "df9f931b3968",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Systemic blood returns via venae cavae, right heart, pulmonary artery, lungs, pulmonary veins, left heart, then exits via aorta.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "What exact sequence of vessels and heart chambers carries blood returning from the systemic circulation back to the aorta?",
+      "entities": [
+        "venae cavae (V)",
+        "right atrium (I)",
+        "right ventricle (III)",
+        "pulmonary artery (VII)",
+        "pulmonary veins (VIII)",
+        "left atrium (II)",
+        "left ventricle (IV)",
+        "aorta (VI)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Systemic blood returning to the heart",
+            "relation": "enters directly from the right atrium into",
+            "object": "the left atrium (I -> II) before passing through ventricles",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Blood enters via venae cavae (V) to right atrium (I) and right ventricle (III); the interatrial septum prevents direct flow from right to left atrium in adults.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "a2",
+            "subject": "Venae cavae (V)",
+            "relation": "receive blood directly from",
+            "object": "the aorta (VI) at the end of the cardiac path",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Venae cavae (V) are the entry vessels returning systemic venous blood to the right atrium, whereas the aorta (VI) is the exit vessel leaving the left ventricle.",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Starts after venae cavae, crosses directly from right atrium to left atrium, and places ventricles out of sequence.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Blood in the right atrium (I)",
+            "relation": "exits directly into",
+            "object": "the pulmonary artery (VII) before entering the right ventricle (III)",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Blood flows from venae cavae (V) to right atrium (I) to right ventricle (III), which then pumps into the pulmonary artery (VII); XIII is also invalid.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Routes right atrium straight into the pulmonary artery before the right ventricle and contains an invalid Roman numeral XIII.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Deoxygenated systemic venous blood",
+            "relation": "travels sequentially through",
+            "object": "venae cavae (V) -> right atrium (I) -> right ventricle (III) -> pulmonary artery (VII)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "c2",
+            "subject": "Oxygenated blood returning from the lungs",
+            "relation": "travels sequentially through",
+            "object": "pulmonary veins (VIII) -> left atrium (II) -> left ventricle (IV) -> aorta (VI)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Exact double-circulation sequence: venae cavae, right heart, pulmonary artery, pulmonary veins, left heart, and aorta.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The sequence V, I, III and II, IV, VI",
+            "relation": "correctly orders",
+            "object": "the right heart entry and left heart exit chambers",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "d2",
+            "subject": "Blood leaving the right ventricle (III)",
+            "relation": "enters",
+            "object": "pulmonary veins (VIII) before reaching the pulmonary artery (VII)",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Arteries always carry blood away from the heart: the right ventricle pumps into the pulmonary artery (VII), and pulmonary veins (VIII) return blood to the left atrium.",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Heart chambers are ordered properly, but pulmonary veins (VIII) and pulmonary artery (VII) are swapped in the middle.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Pulmonary circulation vessels",
+            "relation": "are ordered correctly from",
+            "object": "pulmonary artery (VII) to pulmonary veins (VIII)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          },
+          {
+            "id": "e2",
+            "subject": "Blood entering each side of the heart",
+            "relation": "flows from",
+            "object": "ventricle into atrium (III -> I and IV -> II)",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Atria receive venous return and fill ventricles through one-way atrioventricular valves: I -> III on the right and II -> IV on the left.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Pulmonary vessels are right, but ventricle-before-atrium order is reversed on both the right and left sides.",
+        "diagramFocus": "right-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Arteries leave ventricles and veins enter atria, so systemic blood moves venae cavae -> right atrium -> right ventricle -> pulmonary artery -> pulmonary veins -> left atrium -> left ventricle -> aorta.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Pulmonary arteries carry deoxygenated blood while pulmonary veins carry oxygenated blood.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The left ventricle has thicker myocardium than the right ventricle because systemic pressure is higher.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Blood flows directly from the venae cavae into the right ventricle and exits through the pulmonary veins.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q22",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "495298b031fa",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "To lower elevated pH in respiratory alkalosis, ventilation decreases so arterial PCO2 rises and shifts bicarbonate equilibrium toward H+.",
+    "diagramSpecId": "circ-gas-exchange-bohr",
+    "verifySteps": {
+      "askedFor": "How must ventilation rate and arterial PCO2 change to lower arterial blood pH back toward normal during respiratory alkalosis?",
+      "entities": [
+        "respiratory alkalosis (high pH)",
+        "ventilation rate",
+        "arterial PCO2",
+        "carbonic acid / H+ equilibrium"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Increasing alveolar ventilation rate",
+            "relation": "causes",
+            "object": "arterial PCO2 to increase",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Faster ventilation expels more CO2 per minute and therefore decreases arterial PCO2; lowering ventilation is required to raise arterial PCO2.",
+            "trap": "sign_flip",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Self-contradictory sign flip: faster ventilation blows off CO2 and decreases arterial PCO2 rather than increasing it.",
+        "diagramFocus": "bicarbonate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Increasing ventilation rate",
+            "relation": "expels more CO2 and causes",
+            "object": "arterial PCO2 to decrease",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "b2",
+            "subject": "Decreasing arterial PCO2",
+            "relation": "decreases blood pH to correct",
+            "object": "respiratory alkalosis",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Lowering arterial PCO2 pulls H+ + HCO3- -> CO2 + H2O, which reduces [H+] and raises blood pH further, worsening alkalosis.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Ventilation-PCO2 pairing is physically consistent, but blowing off more CO2 raises pH further and worsens respiratory alkalosis.",
+        "diagramFocus": "bicarbonate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Decreasing ventilation rate (hypoventilation)",
+            "relation": "retains metabolically produced CO2 and causes",
+            "object": "arterial PCO2 to increase",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "c2",
+            "subject": "Increased arterial PCO2",
+            "relation": "drives CO2 + H2O -> H2CO3 -> H+ + HCO3- to",
+            "object": "raise [H+] and lower arterial pH toward normal",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Decreased ventilation retains CO2, raising arterial PCO2 and shifting carbonic acid equilibrium rightward to lower pH.",
+        "diagramFocus": "bicarbonate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Decreasing ventilation rate",
+            "relation": "is the correct ventilatory direction to restore",
+            "object": "normal blood pH during respiratory alkalosis",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "d2",
+            "subject": "Decreasing ventilation rate",
+            "relation": "causes",
+            "object": "arterial PCO2 to decrease",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Ventilation and arterial PCO2 are inversely related: slowing ventilation reduces CO2 exhalation and increases arterial PCO2.",
+            "trap": "sign_flip",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Correctly slows ventilation, but flips the CO2 sign: hypoventilation retains CO2 and increases arterial PCO2.",
+        "diagramFocus": "bicarbonate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "None of options A through D",
+            "relation": "matches",
+            "object": "ventilatory compensation that lowers pH in respiratory alkalosis",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Option C accurately gives both signs: decreased ventilation increases arterial PCO2, generating H+ and lowering pH.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Incorrect because option C gives the exact inverse ventilation-to-PCO2 response that lowers blood pH.",
+        "diagramFocus": "bicarbonate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Respiratory alkalosis means pH is too high from low CO2; decreasing ventilation retains CO2, raising arterial PCO2 and driving CO2 + H2O -> H+ + HCO3- to lower pH.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Medullary chemoreceptors monitor cerebrospinal fluid pH to adjust breathing rhythm during exercise.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Blood pH is tightly buffered near 7.4 by the bicarbonate buffer system.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Increasing ventilation retains CO2 in arterial blood, which raises carbonic acid and lowers pH.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes",
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q27",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "a5eec772c844",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "c",
+        "d",
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "baseline-then-perturb",
+      "judge-each-statement"
+    ],
+    "takeaway": "Interstitial volume increases when capillary oncotic pressure drops, capillary permeability rises, or downstream venous blockage raises capillary hydrostatic pressure.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which physiological perturbations increase outward capillary fluid flux Jv = Kf[(Pc - Pi) - (pi_c - pi_i)] and expand interstitial fluid volume?",
+      "entities": [
+        "albumin / capillary oncotic pressure (pi_c)",
+        "precapillary sphincter",
+        "histamine / hydraulic conductance (Kf)",
+        "downstream thrombus / capillary hydrostatic pressure (Pc)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Decreased hepatic albumin synthesis from liver cirrhosis",
+            "relation": "lowers capillary oncotic pressure (pi_c) and thereby",
+            "object": "increases net outward fluid flux Jv into the interstitial space",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Lower plasma albumin decreases capillary oncotic pull (pi_c), increasing net Starling filtration into interstitial tissue.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Constriction of an upstream precapillary sphincter",
+            "relation": "increases capillary hydrostatic pressure (Pc) to",
+            "object": "expand interstitial fluid volume",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Constriction upstream of a capillary bed restricts inflow and drops downstream capillary hydrostatic pressure (Pc), decreasing filtration Jv.",
+            "trap": "sign_flip",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Wrong sign: upstream precapillary constriction lowers capillary hydrostatic pressure (Pc), reducing fluid filtration into tissue.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Histamine and inflammatory cytokines",
+            "relation": "increase endothelial permeability (Kf) and protein leak (raising pi_i), which",
+            "object": "increases outward fluid flux Jv and interstitial swelling",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Histamine raises capillary permeability (Kf) and leaks plasma proteins into tissue, strongly increasing interstitial fluid volume.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A venous thrombus downstream of the capillary bed",
+            "relation": "impedes venous outflow and raises",
+            "object": "capillary hydrostatic pressure (Pc), increasing outward flux Jv",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Downstream blockage backs up blood and raises capillary hydrostatic pressure (Pc), driving more fluid into tissue.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Severe protein malnourishment (kwashiorkor)",
+            "relation": "reduces plasma albumin and capillary oncotic pressure (pi_c), which",
+            "object": "reduces osmotic reabsorption and increases interstitial fluid volume",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Protein deficiency lowers serum albumin and capillary oncotic pressure (pi_c), producing net outward flux and tissue edema.",
+        "diagramFocus": "systemic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that A, C, D, and E (but not B) increase interstitial fluid volume?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "In Jv = Kf[(Pc - Pi) - (pi_c - pi_i)], low albumin (A, E) lowers pi_c, histamine (C) raises Kf and pi_i, and a downstream clot (D) raises Pc, whereas upstream constriction (B) lowers Pc.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Lymphatic vessels normally return excess filtered interstitial fluid back into systemic venous blood.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Capillaries exchange fluids and solutes between blood plasma and surrounding interstitial spaces.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Constricting a precapillary sphincter raises blood pressure inside the downstream capillary bed just like a venous thrombus.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes",
+      "lab-acute-inflammation"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q25",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "8c1422e21cac",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Elastin fibers in arterial tunica media buffer pulsatile systolic pressure and recoil in diastole; veins have little elastin.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which statement accurately describes vertebrate blood vessel wall structure, valves, or angiogenesis signaling?",
+      "entities": [
+        "arterial tunica media",
+        "elastin fibers",
+        "venous valves",
+        "smooth muscle",
+        "vascular endothelial growth factor (VEGF)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Thin walls of veins",
+            "relation": "evolved primarily to let vein-wall tissues diffuse",
+            "object": "oxygen from oxygen-poor venous blood so thick-walled vessels carrying deoxygenated blood would otherwise die",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Veins have thin walls because venous pressure is low; thick-walled vessels including the pulmonary artery nourish their outer walls via vasa vasorum microvessels.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "purpose_for_mechanism",
+        "rowSummary": "False adaptive story: venous walls are thin due to low pressure, and large vessel walls receive O2 via vasa vasorum.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Many systemic veins (especially in limbs)",
+            "relation": "contain",
+            "object": "one-way valves that prevent backflow under low pressure",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          },
+          {
+            "id": "b2",
+            "subject": "Systemic arteries",
+            "relation": "contain internal luminal valves along their length to",
+            "object": "prevent backflow of blood",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Except for the semilunar valves at the heart exits, arteries lack internal valves because high forward pressure maintains unidirectional flow.",
+            "trap": "scope_overreach",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "True for many veins, false for arteries: arteries lack internal valves outside the cardiac semilunar exits.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Elastin fibers in arterial tunica media",
+            "relation": "stretch during systole and recoil during diastole to",
+            "object": "accommodate fluctuating arterial blood pressures",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "c2",
+            "subject": "Tunica media of low-pressure veins",
+            "relation": "contains",
+            "object": "minimal elastic lamina compared with arteries",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Accurate vessel anatomy: abundant arterial elastin buffers pulsatile pressure waves, whereas low-pressure venous tunica media has scant elastin.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Smooth muscle contractions in the walls of large arteries",
+            "relation": "act as a primary peristaltic pump that",
+            "object": "propels blood forward through the arterial tree",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Ventricular pumping and passive elastic recoil of elastin-rich large arteries propel blood; arteriolar smooth muscle regulates diameter and vascular resistance.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: passive elastic recoil—not active peristaltic smooth-muscle motion—sustains forward flow in large arteries.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Vascular endothelial growth factor (VEGF)",
+            "relation": "signals endothelial cells to stimulate",
+            "object": "capillary branching and angiogenesis",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          },
+          {
+            "id": "e2",
+            "subject": "Solid tissue tumors",
+            "relation": "commonly lose or inhibit",
+            "object": "the gene encoding VEGF",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Hypoxic solid tumors typically overexpress VEGF to stimulate angiogenesis and recruit oxygen and nutrients for continued tumor growth.",
+            "trap": "sign_flip",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "VEGF definition is right, but cancer direction is flipped: solid tumors upregulate VEGF to induce angiogenesis.",
+        "diagramFocus": "systemic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Arteries receive pulsatile ventricular ejection and rely on elastin-rich tunica media to expand and recoil passively, whereas low-pressure non-pulsatile veins contain very little elastin.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Arteries carry blood away from the heart and generally have thicker walls than veins of the same diameter.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Vertebrate blood vessels are built from tunica intima, tunica media, and tunica externa layers.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Both arteries and veins have dense elastin layers and internal valves to actively pump blood forward.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q25",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "5a3e47eed4b9",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Water never moves by active transport across capillaries; pressure drops from arterioles to capillaries and massive capillary area slows velocity.",
+    "diagramSpecId": "membrane-transport-osmosis",
+    "verifySteps": {
+      "askedFor": "Which statement about capillary water movement, blood velocity, or vascular blood pressure is FALSE?",
+      "entities": [
+        "active transport of water",
+        "arteriole vs capillary velocity",
+        "total cross-sectional area",
+        "blood pressure gradient",
+        "osmotic reabsorption",
+        "plasma proteins"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Capillary endothelial walls",
+            "relation": "perform direct active transport of water to",
+            "object": "regulate blood osmotic pressure",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Biological membranes do not actively pump water; capillary water flux is strictly passive, driven by hydrostatic pressure and plasma-protein osmotic gradients.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "FALSE (key): water is never actively pumped; capillary exchange is driven passively by hydrostatic and oncotic pressures.",
+        "diagramFocus": "active"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Linear blood velocity",
+            "relation": "is higher in arterioles than in the capillary bed because",
+            "object": "total parallel capillary cross-sectional area is vastly larger (v = Q / A)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate): huge total capillary cross-sectional area slows linear blood velocity below arteriole velocity.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Hydrostatic blood pressure",
+            "relation": "is higher in arterioles than in capillaries because",
+            "object": "arteriolar resistance dissipates pressure energy along the direction of flow",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate): fluid flows down a pressure gradient, so arteriole pressure exceeds capillary pressure.",
+        "diagramFocus": "passive"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Venous-end capillary water reabsorption",
+            "relation": "occurs passively via",
+            "object": "osmosis down the plasma-protein oncotic gradient",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate): when capillary hydrostatic pressure falls below oncotic pull, water re-enters passively by osmosis.",
+        "diagramFocus": "osmosis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Impermeant plasma proteins (such as albumin)",
+            "relation": "establish blood oncotic pressure that",
+            "object": "regulates water retention inside blood plasma",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate): plasma protein concentration sets blood oncotic pressure and controls intravascular water balance.",
+        "diagramFocus": "osmosis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A is the FALSE statement?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Cells and capillaries have no ATP-driven water pumps; water moves passively across capillary walls by hydrostatic filtration and protein-driven osmosis.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Blood slows down in capillary beds so gases and nutrients have more time to diffuse.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Active transport uses metabolic energy to move substances up electrochemical gradients.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Option B is false because individual capillaries are narrower than arterioles, making capillary blood move faster.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q26",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "753866505466",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Steady-state blood counts equal production times lifespan: 120-day erythrocytes outnumber hour-lived neutrophils 1000:1 despite 3:1 marrow precursors.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Why do erythrocytes outnumber white blood cells ~1000:1 in peripheral blood when neutrophil precursors outnumber erythrocyte precursors 3:1 in bone marrow?",
+      "entities": [
+        "neutrophil precursors",
+        "red blood cell precursors",
+        "circulating erythrocyte lifespan (~120 days)",
+        "circulating neutrophil lifespan (hours)",
+        "steady-state pool size"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Healthy adult human erythropoiesis",
+            "relation": "takes place predominantly in",
+            "object": "the liver and spleen rather than bone marrow",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Liver and spleen make blood cells during fetal development; in healthy adults, red bone marrow is the primary site of erythropoiesis.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Confuses fetal with adult hematopoiesis: red bone marrow, not liver or spleen, produces adult erythrocytes.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Metastatic lymphoma in bone marrow",
+            "relation": "explains the 3:1 neutrophil-to-red precursor ratio by",
+            "object": "selectively replacing red blood cell precursors first",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "A 3:1 myeloid-to-erythroid precursor ratio with normal peripheral RBC and WBC counts is healthy baseline marrow physiology, not lymphoma invasion.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Misattributes normal marrow biology to cancer: both blood counts and the 3:1 precursor ratio are normal.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mature human red blood cells",
+            "relation": "circulate in blood for",
+            "object": "more than three months (~120 days), whereas circulating neutrophils survive only hours",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "c2",
+            "subject": "Steady-state circulating cell concentration",
+            "relation": "scales with production rate multiplied by circulating lifespan, so",
+            "object": "long-lived erythrocytes accumulate to ~1000 times neutrophil blood levels",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Explains steady-state abundance: ~120-day RBC lifespan vs hour-scale neutrophil circulation lets RBCs accumulate 1000-fold higher.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A fingerstick lancet incision",
+            "relation": "physically filters out",
+            "object": "white blood cells while allowing only red blood cells through skin",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A lancet puncture is hundreds of micrometers wide, vastly larger than both ~7.5 um RBCs and ~12 um WBCs; capillary samples validly contain both.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Physically impossible: lancet punctures vastly exceed leukocyte diameter and pass both RBCs and WBCs freely.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Lymphoma",
+            "relation": "is a malignancy arising from",
+            "object": "white blood cells (specifically lymphocytes)",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Lymphoma originates from lymphoid-lineage white blood cells (B, T, or NK cells), not myeloid neutrophil precursors.",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "e2",
+            "subject": "A 3:1 marrow ratio of neutrophil precursors to erythroid precursors",
+            "relation": "proves",
+            "object": "bone marrow infiltration by lymphoma",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Neutrophils are myeloid granulocytes, not lymphoma lymphocytes, and a 3:1 myeloid:erythroid ratio is normal healthy bone marrow.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Conflates lymphocytes with neutrophils: lymphoma is lymphoid, and a 3:1 myeloid:erythroid marrow ratio is completely normal.",
+        "diagramFocus": "systemic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Standing blood abundance equals production rate times circulating lifespan; because RBCs circulate ~120 days while neutrophils circulate only hours, RBCs outnumber WBCs ~1000:1 despite fewer marrow precursors.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Red blood cells lose their nuclei during maturation to maximize room for oxygen-carrying hemoglobin.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "All blood cells develop from multipotent hematopoietic stem cells in adult red bone marrow.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Most adult red blood cells are made in the liver and spleen rather than in bone marrow.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q19",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "f91f9aaf2da0",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Persistent fetal hemoglobin (HbF) binds 2,3-BPG weakly, left-shifting O2 dissociation and diluting HbS polymerization to reduce sickling symptoms.",
+    "diagramSpecId": "circ-gas-exchange-bohr",
+    "verifySteps": {
+      "askedFor": "How does persistent fetal hemoglobin (HbF) alter the oxygen-hemoglobin dissociation curve and clinical symptoms in a homozygous sickle cell patient?",
+      "entities": [
+        "sickle cell hemoglobin (HbS, Glu->Val)",
+        "fetal hemoglobin (HbF, alpha2gamma2)",
+        "2,3-BPG binding",
+        "oxygen-hemoglobin dissociation curve",
+        "HbS polymerization"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Fetal hemoglobin (HbF)",
+            "relation": "binds 2,3-BPG more weakly than adult hemoglobin, causing higher O2 affinity and",
+            "object": "a left-shifted oxygen-hemoglobin dissociation curve",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-transport"
+          },
+          {
+            "id": "a2",
+            "subject": "Persistent HbF in erythrocytes with HbS",
+            "relation": "inhibits deoxy-HbS polymerization and red-cell sickling, producing",
+            "object": "reduced clinical sickle cell symptoms",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both effects hold: HbF has higher O2 affinity (left shift) and disrupts HbS polymerization, reducing sickling symptoms.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Fetal hemoglobin persistence",
+            "relation": "causes",
+            "object": "a left-shifted oxygen-hemoglobin dissociation curve",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-transport"
+          },
+          {
+            "id": "b2",
+            "subject": "Fetal hemoglobin persistence in sickle cell disease",
+            "relation": "causes",
+            "object": "increased clinical symptoms",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "HbF lacks the mutant beta-globin Val substitution and blocks deoxy-HbS fiber assembly, markedly reducing vaso-occlusive symptoms.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Curve shift is right (left shift), but symptom direction is flipped: HbF prevents HbS polymerization and eases symptoms.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Fetal hemoglobin persistence",
+            "relation": "reduces HbS polymerization and produces",
+            "object": "reduced clinical symptoms",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/gas-transport"
+          },
+          {
+            "id": "c2",
+            "subject": "Fetal hemoglobin (HbF)",
+            "relation": "causes",
+            "object": "a right-shifted oxygen-hemoglobin dissociation curve",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "HbF has higher oxygen affinity (lower P50) than adult hemoglobin, which shifts the dissociation curve to the left, not right.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Symptom reduction is right, but HbF raises O2 affinity and shifts the dissociation curve left, not right.",
+        "diagramFocus": "bohr-right"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Persistent fetal hemoglobin",
+            "relation": "produces",
+            "object": "a right-shifted oxygen dissociation curve",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "HbF has higher O2 affinity than adult hemoglobin and shifts the dissociation curve left.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          },
+          {
+            "id": "d2",
+            "subject": "Persistent fetal hemoglobin",
+            "relation": "produces",
+            "object": "increased sickle cell symptoms",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "HbF inhibits deoxy-HbS polymerization and reduces sickling crises.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Flips both directions: HbF left-shifts the O2 curve (higher affinity) and reduces rather than worsens sickling symptoms.",
+        "diagramFocus": "bohr-right"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Persistent fetal hemoglobin",
+            "relation": "results in",
+            "object": "a right-shifted curve and unchanged typical sickle cell symptoms",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "HbF increases O2 affinity (left shift) and disrupts HbS polymer formation, ameliorating typical sickle cell symptoms.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Misses both HbF effects: HbF left-shifts the dissociation curve and strongly reduces typical sickle cell severity.",
+        "diagramFocus": "bohr-right"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "HbF gamma chains bind 2,3-BPG weakly—raising O2 affinity (left shift)—and dilute mutant beta-S chains to block deoxy-HbS polymerization and reduce clinical symptoms.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Sickle cell disease is caused by a single glutamate-to-valine substitution in the beta-globin polypeptide.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Hemoglobin is a tetrameric oxygen-transport protein showing cooperative binding.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Fetal hemoglobin has lower O2 affinity than adult hemoglobin so it unloads oxygen across the placenta.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q26",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "9051ef656ada",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "On the sigmoidal O2-hemoglobin curve, 70-90 mmHg sits on the >90% plateau; 82% saturation aligns near the 60 mmHg shoulder.",
+    "diagramSpecId": "circ-gas-exchange-bohr",
+    "verifySteps": {
+      "askedFor": "What arterial PO2 corresponds to 82% hemoglobin oxygen saturation on the exam's oxygen-hemoglobin dissociation curve?",
+      "entities": [
+        "oxygen saturation (82%)",
+        "arterial partial pressure of oxygen (PO2)",
+        "sigmoidal dissociation curve",
+        "upper saturation plateau"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An arterial PO2 of 90 mmHg",
+            "relation": "corresponds to",
+            "object": "82% hemoglobin oxygen saturation",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "At 90 mmHg hemoglobin lies high on the flat loading plateau (~96-98% saturated), far above 82%.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Too high: 90 mmHg sits on the flat upper plateau (~96-98% saturation), well above 82%.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An arterial PO2 of 80 mmHg",
+            "relation": "corresponds to",
+            "object": "82% hemoglobin oxygen saturation",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "At 80 mmHg hemoglobin remains on the upper plateau (~94-96% saturated), substantially above 82%.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Still on the upper loading plateau (~94-96% saturated), exceeding the 82% monitor reading.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "An arterial PO2 of 70 mmHg",
+            "relation": "intersects the plotted dissociation curve at",
+            "object": "82% oxygen saturation",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "At 70 mmHg hemoglobin still sits near the upper plateau (~91-94% on a standard curve), above the 82% intersection at 60 mmHg.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Above the 82% intersection: 70 mmHg remains near the high-saturation plateau above 60 mmHg.",
+        "diagramFocus": "bohr-right"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An oxygen saturation reading of 82%",
+            "relation": "maps down from the y-axis of the plotted oxygen-hemoglobin curve to",
+            "object": "an arterial PO2 of approximately 60 mmHg",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Matches the 82% intersection on the exam's plotted dissociation curve at the upper shoulder (on a strictly normal pH 7.4 curve 60 mmHg is ~89-90%, and a Bohr right shift lowers saturation at 60 mmHg to ~82%).",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Matches the plotted dissociation curve: 82% saturation aligns near the 60 mmHg shoulder where steep unloading begins.",
+        "diagramFocus": "bohr-right"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "An arterial PO2 of 50 mmHg",
+            "relation": "matches",
+            "object": "82% saturation on the exam's plotted dissociation curve",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "On the exam's plotted dissociation curve, 50 mmHg lies further down the steep slope below the 82% intersection at 60 mmHg.",
+            "trap": "wrong_condition",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Too low for the plotted curve: 50 mmHg falls further down the steep unloading slope below the 82% intersection.",
+        "diagramFocus": "bohr-right"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Reading across from 82% on the saturation y-axis to the plotted oxygen-hemoglobin dissociation curve and down to the PO2 x-axis lands near the 60 mmHg shoulder below the 70-90 mmHg plateau.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Pulse oximeters estimate hemoglobin oxygen saturation noninvasively using red and infrared light absorption.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Cooperative oxygen binding produces a sigmoidal curve rather than a straight line.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Hemoglobin saturation equals arterial PO2 linearly, so 82% saturation corresponds directly to 80 mmHg.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q20",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "8f9a50692c2d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Normal blood flow moves from body to right atrium, right ventricle, lungs, left atrium, and left ventricle.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "What is the exact sequence of chambers and lungs for blood returning from the systemic body?",
+      "entities": [
+        "body",
+        "right atrium",
+        "right ventricle",
+        "lungs",
+        "left atrium",
+        "left ventricle"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Blood returning from the body",
+            "relation": "enters",
+            "object": "the right ventricle before the right atrium and passes straight to the left heart before lungs",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Systemic veins drain into the right atrium -> right ventricle -> lungs -> left atrium -> left ventricle; ventricles never fill atria and lungs lie between right and left heart.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses ventricle-before-atrium order on both sides and moves the lungs after the left heart.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Blood entering the right atrium from the body",
+            "relation": "flows directly into",
+            "object": "the left atrium and then loops from left ventricle back to left atrium",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The interatrial septum separates right and left atria; blood goes right atrium -> right ventricle -> lungs -> left atrium -> left ventricle -> aorta.",
+            "trap": "skipped_step",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skips the right ventricle by jumping right atrium to left atrium and reverses blood back into the left atrium.",
+        "diagramFocus": "right-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Deoxygenated systemic venous blood",
+            "relation": "enters the right atrium, passes to the right ventricle, and travels to",
+            "object": "the lungs for gas exchange",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "c2",
+            "subject": "Oxygenated blood from the lungs",
+            "relation": "enters the left atrium and flows into",
+            "object": "the left ventricle for systemic ejection",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct human double circulation: body -> right atrium -> right ventricle -> lungs -> left atrium -> left ventricle.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The pulmonary circuit (lungs)",
+            "relation": "connects",
+            "object": "the right side of the heart to the left side of the heart",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "d2",
+            "subject": "Blood inside both the right and left heart",
+            "relation": "flows from",
+            "object": "ventricle into atrium",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "One-way tricuspid and mitral valves direct blood from atrium into ventricle on both sides of the heart.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Places lungs between right and left heart properly, but reverses ventricle-to-atrium flow on both sides.",
+        "diagramFocus": "lungs"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Systemic blood returning from the body",
+            "relation": "flows right ventricle -> right atrium -> left ventricle before reaching",
+            "object": "the lungs and left atrium",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Blood enters the right atrium first, goes to the right ventricle, then the lungs, and finally left atrium -> left ventricle.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses right-heart chambers and routes blood into the left ventricle before oxygenation in the lungs.",
+        "diagramFocus": "right-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "One-way atrioventricular and semilunar valves enforce atrium-to-ventricle flow on each side, with the right ventricle pumping to the lungs and pulmonary veins feeding the left atrium then left ventricle.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Separating right and left chambers prevents oxygenated and deoxygenated blood from mixing.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Mammals have a four-chambered heart with double circulation.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Ventricles receive incoming venous blood from the body and lungs before passing it to the atria.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q20",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "2faec9829790",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Forward blood ejection through the aortic valve occurs during ventricular systole when left ventricular pressure exceeds aortic pressure.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "During which phase of the cardiac cycle does blood flow forward through the aortic valve in Patients A and B?",
+      "entities": [
+        "left ventricle",
+        "aortic valve",
+        "ventricular systole",
+        "ventricular diastole",
+        "Doppler systolic flow profile"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Left ventricular contraction during systole",
+            "relation": "raises ventricular pressure above aortic pressure to",
+            "object": "open the aortic valve and eject blood forward",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: forward aortic valve flow occurs during systole when contracting left ventricular pressure exceeds aortic pressure.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Forward blood flow through the aortic valve in Patients A and B",
+            "relation": "occurs during",
+            "object": "diastole",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "During diastole, left ventricular pressure drops below aortic pressure so the aortic semilunar valve closes to prevent backflow while the ventricle fills.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Wrong cardiac phase: during diastole the ventricle relaxes, aortic pressure exceeds ventricular pressure, and the aortic valve closes.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Forward aortic valve ejection",
+            "relation": "occurs during",
+            "object": "ventricular relaxation",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Relaxation corresponds to diastole, when the aortic valve shuts; ejection requires ventricular contraction (systole).",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Relaxation is diastole, when left ventricular pressure falls and the aortic semilunar valve stays shut.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Blood flow across the aortic valve",
+            "relation": "continues",
+            "object": "uninterruptedly throughout both systole and diastole",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Cardiac ejection is pulsatile: the aortic valve opens only during systolic ejection and closes during diastole, returning Doppler velocity to zero.",
+            "trap": "scope_overreach",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Ignores pulsatile pumping: the aortic valve opens only in systole and closes during diastole, pausing transvalvular flow.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Patients A and B in normal sinus rhythm",
+            "relation": "exhibit",
+            "object": "zero blood flow through the aortic valve",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Both Doppler profiles show distinct non-zero velocity spikes synchronized with each systolic heartbeat on the electrocardiogram.",
+            "trap": "wrong_condition",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Contradicts the Doppler traces: distinct non-zero systolic velocity peaks occur after each QRS complex.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Left ventricular contraction (systole) raises ventricular pressure above aortic pressure, opening the aortic semilunar valve and producing the discrete systolic Doppler velocity spikes.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Both patients are in normal sinus rhythm as shown by their electrocardiogram tracings.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Doppler ultrasound converts frequency shifts of reflected sound waves into red blood cell velocity.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Elastic recoil of the aorta pulls the aortic valve open during diastole so blood streams continuously out of the ventricle.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "passageGroupId": "2023-cardiac-doppler",
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q21",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "203b8ee20285",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "By continuity (v = Q / A), Patient A's normal wide aortic valve yields peak systolic velocity below 2.6 m/s.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Using the passage's Doppler velocity thresholds, how is Patient A's aortic valve classified?",
+      "entities": [
+        "Patient A peak systolic velocity (< 2.6 m/s)",
+        "orifice area vs velocity (v = Q / A)",
+        "aortic stenosis grading scale"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Patient A's maximum systolic aortic Doppler velocity",
+            "relation": "remains below 2.6 m/s, matching",
+            "object": "the passage's criterion for a normal aortic valve",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          },
+          {
+            "id": "a2",
+            "subject": "An unobstructed normal aortic orifice area",
+            "relation": "allows full stroke volume ejection without accelerating velocity above",
+            "object": "2.6 m/s (v = Q / A)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Patient A's peak systolic velocity is under 2.6 m/s, placing the aortic valve in the normal category.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Patient A's peak systolic velocity",
+            "relation": "falls inside the mildly stenotic interval of",
+            "object": "2.6 to 2.9 m/s",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Patient A's spectral velocity peak stays below 2.6 m/s, which is classified as normal rather than mildly stenotic.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Threshold mismatch: mild stenosis requires 2.6-2.9 m/s, whereas Patient A stays below 2.6 m/s.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Patient A's peak systolic velocity",
+            "relation": "reaches the moderately stenotic range of",
+            "object": "3.0 to 3.9 m/s",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Moderate stenosis requires 3-3.9 m/s; Patient A's peak systolic velocity is below 2.6 m/s (normal).",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Threshold mismatch: moderate stenosis requires 3-3.9 m/s, far above Patient A's < 2.6 m/s peak.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Patient A's peak systolic velocity",
+            "relation": "exceeds",
+            "object": "4 m/s (severe aortic stenosis)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Velocities above 4 m/s describe Patient B's severely stenotic valve; Patient A's peak is below 2.6 m/s.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Swaps Patient A with Patient B: > 4 m/s severe stenosis applies to Patient B, not Patient A.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Patient A's aortic valve",
+            "relation": "belongs to an",
+            "object": "extremely stenotic category defined in the passage",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The passage defines only normal (< 2.6 m/s), mild (2.6-2.9), moderate (3-3.9), and severe (> 4 m/s), and Patient A is normal.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Invented category: not defined in the passage, and Patient A's < 2.6 m/s peak is normal.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The passage defines a normal aortic valve as maximum systolic velocity under 2.6 m/s, and Patient A's Doppler peak lies below 2.6 m/s.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Narrowing a heart valve orifice increases linear flow velocity through the opening by conservation of mass.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Patient A is in normal sinus rhythm according to the electrocardiogram below the Doppler plot.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "A narrower aortic orifice slows blood velocity below 2.6 m/s because friction stops red blood cells.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "passageGroupId": "2023-cardiac-doppler",
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q22",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "ca99ab596fe4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Severe aortic valve narrowing accelerates systolic blood above 4 m/s by continuity, classifying Patient B as severely stenotic.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Using the passage's Doppler velocity thresholds, how is Patient B's aortic valve classified?",
+      "entities": [
+        "Patient B peak systolic velocity (> 4 m/s)",
+        "narrowed orifice area",
+        "continuity equation (v = Q / A)",
+        "severe aortic stenosis"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Patient B's peak systolic aortic velocity",
+            "relation": "is below 2.6 m/s and matches",
+            "object": "a normal aortic valve",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Patient B's systolic Doppler peak exceeds 4 m/s, indicating severe stenosis; < 2.6 m/s describes Patient A.",
+            "trap": "wrong_attribution",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Confuses Patient B with Patient A: normal (< 2.6 m/s) fits Patient A, whereas Patient B exceeds 4 m/s.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Patient B's peak systolic velocity",
+            "relation": "falls inside the mild stenosis range of",
+            "object": "2.6 to 2.9 m/s",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Patient B's peak velocity exceeds 4 m/s, well above the 2.6-2.9 m/s mild threshold.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Underestimates severity: mild stenosis is 2.6-2.9 m/s, while Patient B's peak velocity exceeds 4 m/s.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Patient B's peak systolic velocity",
+            "relation": "falls inside the moderate stenosis range of",
+            "object": "3.0 to 3.9 m/s",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Patient B's Doppler peak rises above 4 m/s, crossing into the severe stenosis tier.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Underestimates severity: moderate stenosis caps at 3.9 m/s, whereas Patient B's velocity exceeds 4 m/s.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Patient B's severely narrowed aortic orifice",
+            "relation": "accelerates systolic blood velocity above 4 m/s (v = Q / A), matching",
+            "object": "the passage's criterion for severe aortic stenosis",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: Patient B's peak systolic velocity exceeds 4 m/s, matching severe aortic stenosis from tight orifice narrowing.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Patient B's aortic valve",
+            "relation": "falls into a",
+            "object": "minimally stenotic tier defined in the passage",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Minimally stenotic is not a defined passage category, and Patient B's > 4 m/s peak represents severe stenosis.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Undefined category and wrong direction: Patient B's > 4 m/s systolic peak is severely stenotic.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The passage defines severe aortic stenosis as maximum systolic velocity > 4 m/s, and Patient B's Doppler peak exceeds 4 m/s due to severe valve narrowing.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Severe aortic stenosis forces the left ventricle to generate higher systolic pressure over time.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Aortic stenosis is an abnormal narrowing of the aortic valve opening.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Higher blood velocity means the aortic valve opening is abnormally wide, indicating minimal stenosis.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "passageGroupId": "2023-cardiac-doppler",
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q23",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "cc9e7fbb4c24",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "a"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key is A (flow away from probe), which directly contradicts both the passage's explicit y-axis convention ('flow towards the ultrasound probe plotted above') and standard Doppler physics (C: flow towards the probe, matching backward diastolic aortic regurgitation in Q24). Preserving storedKey pending official 2023 PDF verification."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "The passage plots flow towards the ultrasound probe above baseline (C); stored key A reverses this and is flagged.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "What blood flow direction relative to the ultrasound probe is represented by velocities plotted above the zero baseline in Patient C?",
+      "entities": [
+        "Doppler y-axis baseline",
+        "flow towards ultrasound probe (above)",
+        "flow away from ultrasound probe (below)",
+        "Patient C regurgitant jet"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Velocities plotted above the zero baseline on the Doppler spectrum",
+            "relation": "represent",
+            "object": "blood flow away from the ultrasound probe",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "The passage explicitly specifies flow away from the probe is plotted BELOW the baseline and flow towards the probe is plotted ABOVE (C); stored key A is flagged.",
+            "trap": "reversed_direction",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "reversed_direction",
+        "rowSummary": "Flagged stored key: contradicts the passage's own convention that plots flow away from the probe below baseline.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Blood flow perpendicular to the ultrasound beam",
+            "relation": "produces",
+            "object": "positive velocities plotted above the baseline",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Doppler frequency shift scales with cos(theta); at 90 degrees (perpendicular), cos(90) = 0 so no velocity is detected above or below baseline.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Zero axial component: perpendicular flow yields zero Doppler frequency shift and cannot plot above baseline.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Velocities plotted above the zero baseline",
+            "relation": "represent",
+            "object": "blood flow moving towards the ultrasound probe (positive Doppler shift)",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Matches passage and physics: positive velocities above baseline signify flow towards the probe (regurgitation in Q24).",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Velocities plotted above the zero baseline",
+            "relation": "represent",
+            "object": "absence of blood flow",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Absence of flow corresponds to zero velocity on the baseline itself, not positive values above it.",
+            "trap": "wrong_condition",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Zero flow lies directly on the baseline; signals plotted above baseline indicate non-zero moving blood.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Positive Doppler velocities above the baseline",
+            "relation": "encode",
+            "object": "flow adjacent to the ultrasound probe",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Spectral Doppler sign encodes direction along the ultrasound beam (towards vs away), not spatial adjacency.",
+            "trap": "wrong_category",
+            "source": "ch42/blood-vessel-pressure"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong physical quantity: Doppler sign reports movement towards or away from the probe, not spatial adjacency.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates the Doppler convention and explains why key A is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The passage explicitly states flow towards the probe is plotted above the y-axis baseline and away below it, making C scientifically and textually accurate while stored key A is flagged.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Moving red blood cells reflect ultrasound waves back to the transducer with shifted frequencies.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Spectral Doppler displays velocity on the vertical axis against time on the horizontal axis.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Flow away from the probe increases returning sound frequency and therefore plots above the baseline.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "passageGroupId": "2023-cardiac-doppler",
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q24",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "2fbbac33fbc4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Backward aortic regurgitation occurs during ventricular diastole when relaxing left ventricular pressure falls below aortic pressure.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "During which cardiac cycle phase does Patient C's abnormal above-baseline flow (aortic regurgitation) occur?",
+      "entities": [
+        "aortic regurgitation (above-baseline flow)",
+        "left ventricle",
+        "aorta",
+        "ventricular diastole (relaxation)",
+        "pressure gradient reversal"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Above-baseline regurgitant flow across Patient C's aortic valve",
+            "relation": "occurs during",
+            "object": "ventricular systole",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "During systole, left ventricular pressure exceeds aortic pressure, driving normal forward ejection away from the probe (plotted below baseline).",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Wrong phase and direction: systole drives forward ejection into the aorta (below baseline), not backward leakage.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Left ventricular relaxation during diastole",
+            "relation": "drops ventricular pressure below aortic pressure, driving",
+            "object": "backward blood leakage (aortic regurgitation) through a defective aortic valve",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          },
+          {
+            "id": "b2",
+            "subject": "Diastolic aortic regurgitation",
+            "relation": "moves opposite to systolic ejection and plots",
+            "object": "above the Doppler baseline between systolic spikes",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: during diastole ventricular pressure falls below aortic pressure, driving backward aortic regurgitation above baseline.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Patient C's above-baseline aortic valve flow",
+            "relation": "occurs during",
+            "object": "ventricular contraction",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Ventricular contraction is systole, which pushes blood forward into the aorta rather than backward into the ventricle.",
+            "trap": "reversed_direction",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Ventricular contraction is systole, when left ventricular pressure drives forward flow into the aorta.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Above-baseline regurgitant flow through the aortic valve",
+            "relation": "persists",
+            "object": "continuously throughout systole and diastole",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Regurgitation reverses when the ventricle contracts: during systole blood moves forward (below baseline), and backflow occurs only during diastole.",
+            "trap": "scope_overreach",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Not continuous: systolic pressure reverses the gradient to push blood forward, confining backflow to diastole.",
+        "diagramFocus": "left-heart"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The above-baseline spectral signal in Patient C",
+            "relation": "indicates",
+            "object": "that no blood flow is occurring",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Any Doppler trace displaced from the zero line shows active blood velocity; above-baseline flow represents diastolic regurgitation.",
+            "trap": "wrong_condition",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Non-zero velocities plotted above the baseline explicitly demonstrate active regurgitant blood flow, not zero flow.",
+        "diagramFocus": "left-heart"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Flow above the baseline runs opposite to normal systolic ejection; aortic pressure exceeds left ventricular pressure only during diastole (ventricular relaxation), driving backward regurgitation then.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Leaky heart valves produce turbulent backflow that can be heard as a cardiac murmur.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Fluid always flows from regions of higher pressure to regions of lower pressure.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Left ventricular contraction lowers ventricular pressure below aortic pressure, sucking blood backward during systole.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "passageGroupId": "2023-cardiac-doppler",
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q26",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "6a926987bda4",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Fish gills and penguin feet use countercurrent exchange; mammalian alveoli (tidal pool) and avian parabronchi (crosscurrent) do NOT.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which combination lists ALL and ONLY the processes among I-IV that do NOT rely on countercurrent exchange?",
+      "entities": [
+        "mammalian alveoli (I)",
+        "fish gills (II)",
+        "avian parabronchi (III)",
+        "penguin feet vasculature (IV)",
+        "countercurrent vs crosscurrent vs tidal exchange"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Gas exchange in mammalian alveoli (I)",
+            "relation": "does not use countercurrent exchange because it relies on",
+            "object": "tidal uniform-pool mixing in blind-ended sacs",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "a2",
+            "subject": "Gas exchange in avian parabronchi (III)",
+            "relation": "relies on",
+            "object": "countercurrent exchange and is therefore excluded from 'I only'",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Avian parabronchi use crosscurrent exchange—capillaries cross unidirectional airflow roughly perpendicularly—not countercurrent exchange, so III must also be included.",
+            "trap": "wrong_category",
+            "source": "ch42/breathing-ventilation"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Correctly identifies alveoli (I) as non-countercurrent, but misses avian parabronchi (III), which use crosscurrent exchange.",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Mammalian alveoli (I)",
+            "relation": "do not rely on",
+            "object": "countercurrent exchange",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "b2",
+            "subject": "Gas exchange in fish gills (II)",
+            "relation": "does not rely on",
+            "object": "countercurrent exchange",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Fish gills are the classic textbook countercurrent gas exchanger, with water and lamellar blood flowing in opposite directions; also omits parabronchi (III).",
+            "trap": "wrong_category",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrongly puts countercurrent fish gills (II) in the NOT-countercurrent set and omits crosscurrent parabronchi (III).",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mammalian alveoli (I) and avian parabronchi (III)",
+            "relation": "do NOT use countercurrent exchange, instead using",
+            "object": "tidal pool exchange and crosscurrent exchange respectively",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "c2",
+            "subject": "Fish gills (II) and penguin feet (IV)",
+            "relation": "DO rely on",
+            "object": "antiparallel countercurrent gas and heat exchange respectively",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Exact set: alveoli (tidal) and parabronchi (crosscurrent) are non-countercurrent, whereas fish gills and penguin feet are countercurrent.",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Alveoli (I) and parabronchi (III)",
+            "relation": "do not rely on",
+            "object": "countercurrent exchange",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch42/breathing-ventilation"
+          },
+          {
+            "id": "d2",
+            "subject": "Fish gills (II)",
+            "relation": "also do not rely on",
+            "object": "countercurrent exchange",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Fish gills depend on antiparallel countercurrent flow between water and blood to maximize O2 extraction.",
+            "trap": "scope_overreach",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Includes I and III properly, but falsely claims countercurrent fish gills (II) do not use countercurrent exchange.",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "All four processes (I, II, III, and IV)",
+            "relation": "lack",
+            "object": "countercurrent exchange mechanisms",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Both fish gills (II, O2 exchange) and penguin feet (IV, arterial-to-venous heat retention) rely directly on countercurrent exchange.",
+            "trap": "scope_overreach",
+            "source": "ch42/gas-exchange-surfaces"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreaches by excluding fish gills (II) and penguin feet (IV), both canonical countercurrent exchangers.",
+        "diagramFocus": "thermo"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C (I and III)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Mammalian alveoli use tidal pool mixing (I) and bird parabronchi use perpendicular crosscurrent exchange (III), whereas fish gills (II) and penguin feet (IV) use antiparallel countercurrent exchange.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Birds use anterior and posterior air sacs to maintain unidirectional air flow through parabronchi.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Countercurrent exchange maintains a diffusion gradient by flowing two fluids in opposite directions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Avian parabronchi use true countercurrent exchange because air flows strictly opposite to every lung capillary.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q21",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "488454d602ce",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Small intestine to liver is shortest because the hepatic portal vein connects them directly without returning through heart and lungs.",
+    "diagramSpecId": "circ-lymph-lipid-route",
+    "verifySteps": {
+      "askedFor": "Following normal directional blood flow from first location to second location, which pair requires the shortest vascular path?",
+      "entities": [
+        "hepatic portal vein",
+        "coronary sinus",
+        "right and left heart",
+        "pulmonary circuit",
+        "systemic arterial tree"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Blood in left atrial cardiac muscle capillaries",
+            "relation": "flows directly across the wall into",
+            "object": "the left atrial lumen",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Coronary veins drain myocardium into the coronary sinus -> right atrium -> right ventricle -> lungs -> pulmonary veins -> left atrium (a full pulmonary circuit).",
+            "trap": "skipped_step",
+            "source": "ch42/mammalian-heart"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Proximity trap: coronary blood drains to the right atrium and traverses the entire pulmonary circuit before the left atrium.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A red blood cell leaving the left lung",
+            "relation": "reaches the right lung directly without traversing",
+            "object": "the left heart, systemic circuit, and right heart",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Left lung blood returns to the left atrium -> left ventricle -> systemic body -> right atrium -> right ventricle before entering the right pulmonary artery.",
+            "trap": "skipped_step",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Requires a full systemic loop: left lung -> left heart -> body -> right heart -> right lung.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Blood exiting the liver",
+            "relation": "flows directly to the adrenal gland without crossing",
+            "object": "the right heart, lungs, left heart, and aorta",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Hepatic veins empty into the inferior vena cava -> right heart -> lungs -> left heart -> abdominal aorta -> adrenal arteries.",
+            "trap": "skipped_step",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "No direct portal link: liver venous blood must loop through vena cava, right heart, lungs, left heart, and aorta.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Venous blood leaving small-intestine capillaries",
+            "relation": "flows directly through the hepatic portal vein into",
+            "object": "liver sinusoids without returning to the heart or lungs",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Shortest route: the hepatic portal vein carries blood directly from intestinal capillaries to liver sinusoids.",
+        "diagramFocus": "portal"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Venous blood leaving the stomach",
+            "relation": "flows directly into",
+            "object": "the spleen without returning through the heart and lungs",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Stomach veins drain to the hepatic portal vein -> liver -> right heart -> lungs -> left heart -> aorta -> splenic artery -> spleen (splenic vein flows away from the spleen).",
+            "trap": "reversed_direction",
+            "source": "ch42/circulatory-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Adjacent organs lack a stomach-to-spleen portal link; blood must traverse liver, heart, lungs, and splenic artery.",
+        "diagramFocus": "portal"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The hepatic portal vein links small-intestine capillaries directly to liver sinusoids in series, whereas every other pair requires returning through the heart and lungs first.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The liver regulates blood glucose and detoxifies absorbed nutrients entering from the digestive tract.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The small intestine and liver are both located inside the abdominal cavity.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Left atrial cardiac muscle drains directly across the endocardium into the left atrium, making option A shortest.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q23",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "5e8e96d6d586",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "baseline-then-perturb"
+    ],
+    "takeaway": "Hematocrit (RBC volume / total blood volume) rises from blood doping or dehydration, but falls in hemolytic sickle cell anemia.",
+    "diagramSpecId": "circ-double-circulation",
+    "verifySteps": {
+      "askedFor": "Which conditions increase hematocrit (the bottom packed red-blood-cell fraction after centrifuging whole blood)?",
+      "entities": [
+        "packed erythrocyte layer (hematocrit)",
+        "blood doping (I)",
+        "dehydration (II)",
+        "sickle cell anemia (III)",
+        "plasma volume vs RBC volume"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Blood doping (I)",
+            "relation": "increases erythrocyte mass and raises",
+            "object": "hematocrit (packed red-cell fraction)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "a2",
+            "subject": "Dehydration (II)",
+            "relation": "fails to raise",
+            "object": "the proportion of centrifuged blood occupied by red blood cells",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Dehydration decreases plasma water volume while RBC volume stays constant, directly increasing the RBC proportion (relative polycythemia).",
+            "trap": "skipped_step",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Correctly includes blood doping (I), but overlooks that dehydration (II) shrinks plasma volume and raises RBC proportion.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Dehydration (II)",
+            "relation": "reduces plasma volume and increases",
+            "object": "hematocrit",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "b2",
+            "subject": "Blood doping (I)",
+            "relation": "does not increase",
+            "object": "the packed red-blood-cell fraction",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Blood doping (erythropoietin or autologous RBC transfusion) directly increases circulating red cell volume and raises hematocrit.",
+            "trap": "skipped_step",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Captures dehydration's plasma-loss effect (II), but misses blood doping's direct rise in red blood cell volume (I).",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Blood doping (I) and dehydration (II)",
+            "relation": "both increase hematocrit by respectively",
+            "object": "increasing red-cell volume (numerator) or decreasing plasma volume (denominator)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "c2",
+            "subject": "Sickle cell anemia (III)",
+            "relation": "accelerates erythrocyte hemolysis and therefore",
+            "object": "lowers rather than raises hematocrit",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both blood doping (higher RBC volume) and dehydration (lower plasma volume) raise hematocrit; sickle cell anemia lowers it.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Blood doping (I)",
+            "relation": "increases",
+            "object": "hematocrit",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "d2",
+            "subject": "Sickle cell anemia (III)",
+            "relation": "increases",
+            "object": "the packed red-blood-cell fraction of centrifuged blood",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Sickled erythrocytes lyse prematurely (~10-20 day lifespan), causing anemia and a smaller packed RBC layer; also omits dehydration (II).",
+            "trap": "sign_flip",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Sign flip on III: sickle cell anemia reduces hematocrit through hemolysis, and dehydration (II) is wrongly omitted.",
+        "diagramFocus": "systemic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Blood doping (I) and dehydration (II)",
+            "relation": "both raise",
+            "object": "the bottom erythrocyte fraction",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch42/blood-components"
+          },
+          {
+            "id": "e2",
+            "subject": "Sickle cell anemia (III)",
+            "relation": "also expands",
+            "object": "the packed red-blood-cell fraction",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Anemia by definition lowers circulating hemoglobin/RBC volume, shrinking the bottom packed-cell layer rather than expanding it.",
+            "trap": "sign_flip",
+            "source": "ch42/blood-components"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Includes I and II correctly, but falsely adds sickle cell anemia (III), which shrinks the packed RBC layer.",
+        "diagramFocus": "systemic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C (I and II)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Hematocrit equals RBC volume divided by total blood volume: blood doping raises RBC volume and dehydration lowers plasma volume, whereas sickle cell anemia destroys RBCs and lowers hematocrit.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Excessively high hematocrit raises blood viscosity and forces the heart to pump harder.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Centrifuging anticoagulated blood separates denser erythrocytes below the buffy coat and liquid plasma.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Sickled red blood cells are rigid and therefore pack into a much thicker bottom layer during anemia.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q27",
+    "chapterNumber": 42,
+    "version": 1,
+    "sourceQuestionHash": "42c1b6d859cb",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "c"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key is C, but choice text prints 'blood CO' (carbon monoxide) instead of 'CO2'. Carbon monoxide left-shifts remaining hemoglobin O2 affinity by locking R-state heme, whereas increased CO2 produces the Bohr right shift; likely missing subscript '2' in transcription/exam text. Preserving storedKey pending official 2024 PDF verification."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "High CO2, low pH, high 2,3-BPG, and heat right-shift hemoglobin; literal CO left-shifts it (key C flagged for CO/CO2 typo).",
+    "diagramSpecId": "circ-gas-exchange-bohr",
+    "verifySteps": {
+      "askedFor": "Which physiological change causes a Bohr right shift (lower O2 affinity, easier unloading) of the oxygen-hemoglobin dissociation curve, and why is choice C flagged?",
+      "entities": [
+        "fetal hemoglobin (HbF)",
+        "blood pH",
+        "blood CO vs CO2",
+        "2,3-bisphosphoglycerate (2,3-BPG)",
+        "body temperature"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Fetal hemoglobin (HbF)",
+            "relation": "shifts the oxygen-hemoglobin dissociation curve to the",
+            "object": "right",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "HbF binds 2,3-BPG weakly, giving it higher O2 affinity than adult HbA and shifting the dissociation curve LEFT.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Wrong shift direction: fetal hemoglobin has higher O2 affinity than adult hemoglobin and shifts the curve left.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Increased blood pH (alkalosis)",
+            "relation": "produces",
+            "object": "a right shift of the hemoglobin oxygen dissociation curve",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "By the Bohr effect, DECREASED pH (more H+) stabilizes the low-affinity T state (right shift); increased pH shifts the curve LEFT.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Opposite Bohr sign: increased pH raises hemoglobin O2 affinity (left shift); decreased pH causes a right shift.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Increased blood carbon monoxide (CO, literal text)",
+            "relation": "produces",
+            "object": "a right shift of the hemoglobin oxygen dissociation curve",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Carbon monoxide (CO) binds heme tightly and locks remaining subunits in the high-affinity R state, causing a LEFT shift; only CO2 causes a Bohr right shift.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          },
+          {
+            "id": "c2",
+            "subject": "Increased blood carbon dioxide (CO2, likely intended text)",
+            "relation": "lowers blood pH and forms carbaminohemoglobin to produce",
+            "object": "a Bohr right shift enhancing tissue O2 unloading",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "True only if 'CO' in choice C is a transcription typo for 'CO2' (missing subscript 2).",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "Flagged CO vs CO2 typo: literal CO left-shifts hemoglobin (locks R state); intended CO2 causes the Bohr right shift.",
+        "diagramFocus": "bohr-right"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Decreased 2,3-bisphosphoglycerate (2,3-BPG)",
+            "relation": "produces",
+            "object": "a right shift of the oxygen dissociation curve",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "2,3-BPG stabilizes the low-affinity T state; therefore INCREASED 2,3-BPG shifts the curve right, while decreased 2,3-BPG shifts it LEFT.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Wrong direction: 2,3-BPG lowers O2 affinity, so decreasing 2,3-BPG raises affinity and left-shifts the curve.",
+        "diagramFocus": "bohr-left"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Decreased body temperature",
+            "relation": "produces",
+            "object": "a right shift of the oxygen dissociation curve",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Oxygen binding to heme is exothermic: warmer active tissues right-shift the curve to unload O2, whereas decreased temperature shifts it LEFT.",
+            "trap": "sign_flip",
+            "source": "ch42/gas-transport"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Wrong direction: cooler temperature stabilizes O2 binding (left shift); elevated temperature causes a right shift.",
+        "diagramFocus": "bohr-left"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates the Bohr right shift and why option C is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Active-tissue signals—higher CO2, lower pH, higher 2,3-BPG, and higher temperature—right-shift hemoglobin; A, B, D, and E all left-shift it, and literal CO also left-shifts it unless 'CO' is a typo for 'CO2'.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "A right shift lowers hemoglobin's oxygen affinity so more oxygen is unloaded to metabolically active skeletal muscle.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Hemoglobin alternates between a low-affinity T state and a high-affinity R state.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Carbon monoxide binding to one heme lowers oxygen affinity at the remaining three hemes, producing a classic right shift.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-circulation-routes"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

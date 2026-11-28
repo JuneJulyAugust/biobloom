@@ -1,0 +1,4083 @@
+[
+  {
+    "questionId": "2004-Q06",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "f628703caf05",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Parasympathetic acetylcholine promotes rest-and-digest organ responses, whereas preganglionic sympathetic fibers stimulate adrenal medulla catecholamine release.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which autonomic physiological effect is NOT mediated by the parasympathetic division?",
+      "entities": [
+        "parasympathetic division",
+        "sympathetic division",
+        "bronchial smooth muscle",
+        "iris sphincter muscle",
+        "sinoatrial node",
+        "adrenal medulla chromaffin cells",
+        "gastrointestinal tract"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Parasympathetic vagal acetylcholine signaling",
+            "relation": "binds muscarinic receptors on airway smooth muscle to cause",
+            "object": "constriction of the bronchi in the lungs",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True parasympathetic function: vagal acetylcholine constricts bronchioles at rest, whereas sympathetic epinephrine dilates airways.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Parasympathetic oculomotor fibers releasing acetylcholine",
+            "relation": "contract the circular iris sphincter muscle to cause",
+            "object": "constriction of the pupil (miosis)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True parasympathetic function: acetylcholine contracts the iris sphincter to constrict the pupil; sympathetic signaling dilates it.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Parasympathetic vagus nerve acetylcholine",
+            "relation": "activates muscarinic receptors on sinoatrial node pacemaker cells to",
+            "object": "open potassium channels and slow the heart rate",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True parasympathetic function: vagal acetylcholine hyperpolarizes sinoatrial pacemaker cells to slow heart rate.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Preganglionic sympathetic cholinergic neurons",
+            "relation": "directly innervate adrenal medulla chromaffin cells to trigger",
+            "object": "epinephrine and norepinephrine secretion into the bloodstream",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "d2",
+            "subject": "The parasympathetic division of the autonomic nervous system",
+            "relation": "stimulates",
+            "object": "hormone secretion by the adrenal medulla",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The adrenal medulla receives sympathetic preganglionic innervation as a modified sympathetic ganglion and lacks parasympathetic stimulation.",
+            "trap": "wrong_attribution",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Not parasympathetic: sympathetic preganglionic fibers directly stimulate adrenal medulla chromaffin cells to release catecholamines.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Parasympathetic fibers via the vagus and pelvic nerves",
+            "relation": "stimulate enteric plexuses and smooth muscle to increase",
+            "object": "motility and digestive secretions of the stomach and intestines",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True parasympathetic function: rest-and-digest signaling stimulates stomach and intestinal motility and secretions.",
+        "diagramFocus": "autonomic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option D is NOT a parasympathetic function?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Adrenal medulla chromaffin cells act as modified postganglionic sympathetic neurons directly innervated by sympathetic preganglionic fibers to secrete epinephrine during fight-or-flight, whereas options A, B, C, and E are all parasympathetic rest-and-digest effects.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The adrenal gland sits atop each kidney and secretes both medullary catecholamines and cortical steroid hormones.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The autonomic nervous system regulates involuntary visceral organs without conscious control.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Parasympathetic postganglionic fibers release norepinephrine onto bronchi and the heart to dilate airways and raise heart rate.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q05",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "62e62e7a2e44",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause",
+      "judge-each-statement"
+    ],
+    "takeaway": "Brainstem respiratory control pairs the medulla oblongata rhythm generator and pH sensors with modulatory centers in the pons.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which pair of mammalian brainstem centers generates and modulates the breathing rhythm?",
+      "entities": [
+        "medulla oblongata",
+        "pons",
+        "substantia nigra",
+        "red nucleus",
+        "respiratory rhythm"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The medulla oblongata",
+            "relation": "contains primary respiratory centers that",
+            "object": "generate rhythmic breathing impulses and monitor cerebrospinal fluid pH",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "a2",
+            "subject": "The substantia nigra in the midbrain",
+            "relation": "acts as the second primary center that",
+            "object": "regulates mammalian respiratory rhythm",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The substantia nigra supplies dopamine to the basal ganglia for voluntary motor initiation; the pons is the second respiratory control center.",
+            "trap": "wrong_attribution",
+            "source": "ch49/vertebrate-brain-regions"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: the medulla drives breathing rhythm, but the midbrain substantia nigra regulates basal-ganglia motor control, not respiration.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Medulla oblongata respiratory centers",
+            "relation": "establish the basic breathing rhythm and adjust rate via",
+            "object": "central chemoreceptors detecting CO2-driven drops in cerebrospinal fluid pH",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "b2",
+            "subject": "Pontine respiratory centers in the pons",
+            "relation": "modulate medullary respiratory neurons to",
+            "object": "regulate breathing depth and smooth transitions between inhalation and exhalation",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both are hindbrain respiratory centers: the medulla sets breathing rhythm and senses pH while the pons regulates breathing tempo.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The medulla oblongata",
+            "relation": "generates",
+            "object": "autonomic motor output to the diaphragm and intercostal muscles",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "c2",
+            "subject": "The red nucleus in the midbrain",
+            "relation": "serves as a primary brain center controlling",
+            "object": "mammalian respiration",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The red nucleus relays cerebellar and cortical signals for limb motor coordination via the rubrospinal tract; the pons partners with the medulla in respiration.",
+            "trap": "wrong_attribution",
+            "source": "ch49/vertebrate-brain-regions"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: the medulla controls breathing rhythm, but the midbrain red nucleus coordinates limb motor tone, not respiration.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The substantia nigra",
+            "relation": "controls",
+            "object": "mammalian respiratory rhythm",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The substantia nigra is a midbrain dopaminergic motor nucleus, not a respiratory center.",
+            "trap": "wrong_attribution",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "d2",
+            "subject": "The red nucleus",
+            "relation": "controls",
+            "object": "mammalian respiratory rhythm",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The red nucleus coordinates limb movement and flexor tone rather than breathing rhythm.",
+            "trap": "wrong_attribution",
+            "source": "ch49/vertebrate-brain-regions"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both regions are midbrain somatic motor nuclei; neither the substantia nigra nor the red nucleus controls respiration.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The pons",
+            "relation": "helps regulate",
+            "object": "the tempo and smoothness of mammalian respiration",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "e2",
+            "subject": "The red nucleus",
+            "relation": "pairs with the pons as the primary controller of",
+            "object": "mammalian respiration",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The medulla oblongata—not the midbrain red nucleus—generates the basic breathing rhythm modulated by the pons.",
+            "trap": "wrong_attribution",
+            "source": "ch49/vertebrate-brain-regions"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: the pons modulates breathing, but the red nucleus is a midbrain motor relay rather than the medullary pacemaker.",
+        "diagramFocus": "subcortical"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option B names the two mammalian respiratory centers?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Neuronal networks in the medulla oblongata generate the baseline breathing rhythm and respond to cerebrospinal fluid pH, while pontine nuclei modulate breathing tempo; the substantia nigra and red nucleus are midbrain motor nuclei.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Mammals breathe using negative-pressure ventilation driven by contraction of the diaphragm and external intercostal muscles.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The hindbrain and midbrain together form the vertebrate brainstem connecting the forebrain to the spinal cord.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The substantia nigra detects arterial CO2 levels directly and fires phrenic nerve impulses to contract the diaphragm.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q11",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "531f0271fc4f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Within the autonomic nervous system, sympathetic signaling drives fight-or-flight mobilization; somatic motor control is non-autonomic.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which subdivision of the AUTONOMIC nervous system is most critical during acute predator escape?",
+      "entities": [
+        "autonomic nervous system",
+        "sympathetic nervous system",
+        "parasympathetic nervous system",
+        "enteric nervous system",
+        "somatic nervous system"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The sympathetic nervous system",
+            "relation": "is classified as",
+            "object": "a core subdivision of the autonomic nervous system",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "a2",
+            "subject": "Sympathetic norepinephrine and adrenal epinephrine",
+            "relation": "mobilize fleeing physiology by",
+            "object": "raising heart rate, dilating bronchioles, shunting blood to skeletal muscle, and mobilizing liver glycogen",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Sympathetic is the autonomic fight-or-flight subdivision that boosts heart rate, airflow, muscle blood flow, and glucose mobilization.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The enteric nervous system",
+            "relation": "is classified as",
+            "object": "an autonomic subdivision embedded in the digestive tract wall",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "b2",
+            "subject": "Enteric nervous system signaling",
+            "relation": "primarily orchestrates",
+            "object": "acute cardiovascular and respiratory escape responses during predator flight",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The enteric nervous system regulates local gut peristalsis and digestive secretions, which are suppressed rather than prioritized during acute escape.",
+            "trap": "wrong_attribution",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: the enteric subdivision controls digestive tract motility and secretion, not acute fight-or-flight cardiovascular mobilization.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The parasympathetic nervous system",
+            "relation": "drives",
+            "object": "energy mobilization and rapid escape physiology when fleeing a predator",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The parasympathetic division promotes rest-and-digest energy conservation by slowing heart rate and stimulating digestion, opposing acute escape arousal.",
+            "trap": "reversed_direction",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Opposite autonomic branch: parasympathetic signaling slows heart rate and favors digestion rather than acute predator escape.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The somatic nervous system",
+            "relation": "voluntarily innervates",
+            "object": "skeletal muscles used by a fleeing zebra to gallop",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "d2",
+            "subject": "The somatic nervous system",
+            "relation": "is classified as",
+            "object": "a subdivision of the autonomic nervous system",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The peripheral efferent motor system splits into two separate branches: the somatic (voluntary skeletal muscle) and autonomic (involuntary visceral) divisions.",
+            "trap": "wrong_category",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: somatic motor neurons run skeletal muscles, but the stem asks specifically for an AUTONOMIC subdivision.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The parasympathetic and enteric nervous systems combined",
+            "relation": "are the primary autonomic drivers of",
+            "object": "acute fight-or-flight predator escape",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Both parasympathetic and enteric divisions emphasize resting visceral digestion and energy storage rather than acute sympathetic flight mobilization.",
+            "trap": "wrong_attribution",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong branches: parasympathetic and enteric divisions coordinate digestion and recovery, whereas fleeing requires sympathetic activation.",
+        "diagramFocus": "autonomic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option A is the required autonomic subdivision?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The stem specifically asks for an autonomic subdivision (excluding somatic control), and the sympathetic branch accelerates heart rate, dilates airways, and mobilizes glucose for immediate predator escape.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Running from a lion requires rapid voluntary contraction of leg skeletal muscles controlled by alpha motor neurons.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The autonomic nervous system consists of sympathetic, parasympathetic, and enteric subdivisions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The somatic nervous system is the fight-or-flight subdivision of the autonomic nervous system.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q29",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "addbb26800c0",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Synovial joints feature a fluid-filled cavity, articular cartilage, and a two-layered capsule; bones united by cartilage are cartilaginous joints.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which structural or functional feature does NOT describe a synovial joint?",
+      "entities": [
+        "synovial joint",
+        "cartilaginous joint",
+        "joint cavity",
+        "articular hyaline cartilage",
+        "two-layered joint capsule"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Bones directly united and held together by solid cartilage",
+            "relation": "defines the structure of",
+            "object": "synovial joints",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Bones held together directly by cartilage define cartilaginous joints (such as intervertebral discs and pubic symphysis); synovial joints separate bone ends by a fluid-filled cavity and stabilize them with a fibrous capsule and ligaments.",
+            "trap": "wrong_category",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Not a synovial joint: solid cartilage uniting bone ends defines cartilaginous joints rather than cavity-bearing synovial joints.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Synovial joints",
+            "relation": "contain",
+            "object": "a fluid-filled joint cavity separating the articulating bone ends",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True synovial feature: a synovial fluid-filled joint cavity distinguishes synovial joints from fibrous and cartilaginous joints.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Articulating bone surfaces inside a synovial joint",
+            "relation": "are capped with",
+            "object": "smooth hyaline articular cartilage that absorbs compression and minimizes friction",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True synovial feature: articular cartilage covers opposing bone surfaces rather than fusing the bones together.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Synovial joints (diarthroses)",
+            "relation": "are classified functionally as",
+            "object": "the most freely movable joints in the vertebrate skeleton",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True synovial feature: knees, elbows, and ball-and-socket hips are freely movable diarthroses.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A synovial joint cavity",
+            "relation": "is enclosed by",
+            "object": "a two-layered articular capsule (outer dense fibrous layer and inner synovial membrane)",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True synovial feature: the joint capsule pairs a tough outer fibrous layer with an inner synovial-fluid-secreting membrane.",
+        "diagramFocus": "tissues"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option A does NOT describe synovial joints?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Synovial joints separate bone ends with a fluid-filled cavity lined by articular cartilage and enclosed by a two-layered capsule, allowing free movement; bones directly joined by cartilage define cartilaginous joints instead.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Articular cartilage is avascular connective tissue containing chondrocytes embedded in a collagen and proteoglycan matrix.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Vertebrate endoskeletons use joints to articulate rigid bones for support and leverage.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Synovial joints lack articular cartilage and instead fuse bone ends directly with dense collagen sutures.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q30",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "3f66f033fc6a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "judge-each-statement"
+    ],
+    "takeaway": "Skeletal muscle relaxation requires acetylcholinesterase to end end-plate excitation so SERCA pumps return Ca2+ to the sarcoplasmic reticulum.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which molecular event terminates contraction signaling and aids skeletal muscle relaxation?",
+      "entities": [
+        "acetylcholinesterase",
+        "acetylcholine",
+        "sarcoplasmic reticulum Ca2+",
+        "troponin and tropomyosin",
+        "motor neuron action potential"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Acetylcholinesterase in the neuromuscular synaptic cleft",
+            "relation": "hydrolyzes",
+            "object": "acetylcholine into choline and acetate to stop sarcolemmal depolarization",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          },
+          {
+            "id": "a2",
+            "subject": "Ending motor end-plate depolarization",
+            "relation": "allows sarcoplasmic reticulum Ca2+ pumps (SERCA) to",
+            "object": "lower cytosolic Ca2+ so tropomyosin re-blocks actin myosin-binding sites",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Acetylcholinesterase breaks down cleft acetylcholine, terminating excitation so Ca2+ pumping back into the SR restores relaxation.",
+        "diagramFocus": "bind"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Release of Ca2+ from sarcoplasmic reticulum storage sites",
+            "relation": "aids",
+            "object": "skeletal muscle relaxation after contraction",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "SR Ca2+ release into the cytosol triggers contraction; relaxation requires active Ca2+ pumping back INTO the sarcoplasmic reticulum.",
+            "trap": "reversed_direction",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed direction: Ca2+ release from the sarcoplasmic reticulum initiates contraction, whereas Ca2+ reuptake produces relaxation.",
+        "diagramFocus": "bind"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Motor neurons firing electrical action potentials to skeletal muscle",
+            "relation": "promote",
+            "object": "skeletal muscle relaxation",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Motor neuron action potentials trigger acetylcholine release and muscle fiber excitation-contraction coupling; relaxation begins only when firing stops.",
+            "trap": "reversed_direction",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed effect: motor neuron action potentials release acetylcholine to initiate contraction, not muscle relaxation.",
+        "diagramFocus": "bind"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sodium ions (Na+)",
+            "relation": "are released from intracellular storage organelles to",
+            "object": "cause skeletal muscle relaxation",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Na+ enters from extracellular fluid across the sarcolemma to depolarize the muscle fiber during excitation; Ca2+ (not Na+) is stored in the sarcoplasmic reticulum.",
+            "trap": "wrong_attribution",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong ion and compartment: Ca2+ is stored in the SR, whereas extracellular Na+ influx drives depolarizing excitation.",
+        "diagramFocus": "bind"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Troponin binding cytosolic Ca2+",
+            "relation": "drives",
+            "object": "skeletal muscle relaxation",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Ca2+ binding to troponin shifts tropomyosin away from actin's myosin-binding sites to enable contraction; Ca2+ dissociation from troponin allows relaxation.",
+            "trap": "reversed_direction",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed state: Ca2+ binding troponin uncovers actin binding sites for contraction; Ca2+ unbinding restores tropomyosin blockade.",
+        "diagramFocus": "bind"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option A aids skeletal muscle relaxation?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Degrading acetylcholine with acetylcholinesterase ends motor end-plate depolarization, stopping sarcoplasmic reticulum Ca2+ release so SERCA pumps lower cytosolic Ca2+ and tropomyosin re-covers actin binding sites.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Fresh ATP binding to myosin heads is required to detach cross-bridges from actin filaments at the end of a power stroke.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Skeletal muscle fibers are controlled at specialized chemical synapses called neuromuscular junctions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Acetylcholinesterase pumps calcium out of the sarcoplasmic reticulum so troponin binds Ca2+ and ends contraction.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-sarcomere-crossbridge"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q14",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "942a0189850d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause",
+      "judge-each-statement"
+    ],
+    "takeaway": "During forearm supination, the biceps brachii (aided by the supinator) pulls the radial tuberosity to rotate the radius laterally.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which forearm bone rotates and which muscle powers that rotation during anatomical supination?",
+      "entities": [
+        "supination",
+        "radius",
+        "ulna",
+        "biceps brachii",
+        "triceps brachii",
+        "brachialis",
+        "deltoid",
+        "coracobrachialis"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Forearm supination",
+            "relation": "consists of lateral flexion of the humerus powered by",
+            "object": "the triceps brachii",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The triceps brachii inserts on the ulnar olecranon to extend the elbow (and assists shoulder extension), whereas supination is forearm rotation of the radius.",
+            "trap": "wrong_attribution",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong joint and muscle: triceps brachii extends the elbow via the ulna; supination rotates the forearm radius.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Forearm supination",
+            "relation": "consists of humeral adduction powered by",
+            "object": "the deltoid muscle",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The deltoid primarily abducts the humerus at the shoulder joint; forearm supination rotates the radius laterally around the ulna.",
+            "trap": "wrong_attribution",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong joint and action: the deltoid abducts the shoulder humerus rather than rotating the forearm in supination.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The biceps brachii tendon",
+            "relation": "inserts on the radial tuberosity so contraction",
+            "object": "rotates the radius laterally into parallel alignment with the ulna (supination)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Inserting on the radial tuberosity, the biceps brachii rotates the radius laterally to supinate the forearm.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The brachialis muscle",
+            "relation": "rotates",
+            "object": "the ulna during forearm supination",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The brachialis inserts on the ulna purely to flex the elbow; in supination, the ulna remains relatively fixed while the radius rotates.",
+            "trap": "wrong_attribution",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong bone and muscle: brachialis only flexes the elbow, and the radius—not the stationary ulna—rotates in supination.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The supinator muscle",
+            "relation": "assists in",
+            "object": "rotating the radius laterally during forearm supination",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/locomotion-skeletal-systems"
+          },
+          {
+            "id": "e2",
+            "subject": "The coracobrachialis muscle",
+            "relation": "partners with the supinator to rotate",
+            "object": "the ulna and radius around each other",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The coracobrachialis inserts on the humerus to flex and adduct the shoulder, and the radius rotates around a relatively fixed ulna.",
+            "trap": "wrong_attribution",
+            "source": "ch50/locomotion-skeletal-systems"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: the supinator aids radial rotation, but coracobrachialis acts only at the shoulder humerus, not the forearm.",
+        "diagramFocus": "sarcomere"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option C describes forearm supination?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Supination turns the palm anteriorly by rotating the radius laterally over the relatively stationary ulna, and the biceps brachii inserts on the radial tuberosity to powerfully pull the radius into supination.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The biceps brachii and triceps brachii form an antagonistic flexor-extensor pair across the human elbow joint.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Skeletal muscles can only pull bones via contraction and never actively push.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The coracobrachialis and brachialis insert on the ulna to twist both forearm bones around the humerus.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q22",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "331a48ab9e5d",
+    "status": "flagged",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "a",
+        "b",
+        "c"
+      ],
+      "disposition": "flagged",
+      "note": "Stored official key selects A, B, and C, but statement C is biologically false: light-driven closure of cGMP-gated Na+ channels hyperpolarizes vertebrate rods, closing presynaptic voltage-gated Ca2+ channels and DECREASING (inhibiting) tonic glutamate release rather than stimulating it. Biologically true statements are A and B only; flagged so learners are not taught a reversed phototransduction sign."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Light closes rod cGMP-gated Na+ channels, hyperpolarizing rods and DECREASING glutamate release onto bipolar cells (stored key C flagged).",
+    "diagramSpecId": "sensory-transduction",
+    "verifySteps": {
+      "askedFor": "Which vertebrate retina statements about rods, cones, phototransduction channels, glutamate release, and retinal circuitry are TRUE?",
+      "entities": [
+        "rod photoreceptors",
+        "cone photoreceptors",
+        "cGMP-gated Na+ channels",
+        "rod hyperpolarization",
+        "glutamate neurotransmitter release",
+        "bipolar cells",
+        "retinal ganglion cells"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Vertebrate rod photoreceptors",
+            "relation": "mediate high-sensitivity",
+            "object": "achromatic (black-and-white) vision in dim light",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/vision"
+          },
+          {
+            "id": "a2",
+            "subject": "Vertebrate cone photoreceptors (expressing distinct photopsins)",
+            "relation": "mediate",
+            "object": "high-acuity color vision in bright daylight",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: rods detect dim light in black-and-white while cones detect distinct wavelengths for bright-light color vision.",
+        "diagramFocus": "light"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Light-activated rhodopsin in a rod cell",
+            "relation": "activates transducin and phosphodiesterase (PDE) to",
+            "object": "hydrolyze cGMP into GMP",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/vision"
+          },
+          {
+            "id": "b2",
+            "subject": "Falling intracellular cGMP concentration",
+            "relation": "causes",
+            "object": "rod outer-segment cGMP-gated Na+ channels to close",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: light triggers rhodopsin-transducin-PDE hydrolysis of cGMP, closing rod cGMP-gated sodium channels.",
+        "diagramFocus": "cascade"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Light-induced closure of rod cGMP-gated Na+ channels",
+            "relation": "causes",
+            "object": "membrane hyperpolarization of the rod photoreceptor",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch50/vision"
+          },
+          {
+            "id": "c2",
+            "subject": "Hyperpolarization of vertebrate rod cells",
+            "relation": "stimulates",
+            "object": "neurotransmitter (glutamate) release from rod synaptic terminals",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Key conflict: hyperpolarization closes presynaptic voltage-gated Ca2+ channels and DECREASES (inhibits) glutamate release; rods release glutamate maximally while depolarized in darkness.",
+            "trap": "sign_flip",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "Flagged stored key: rod hyperpolarization closes Ca2+ channels and DECREASES glutamate release, rather than stimulating neurotransmitter release.",
+        "diagramFocus": "hyperpol"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Rod and cone photoreceptor terminals",
+            "relation": "form direct synaptic connections onto",
+            "object": "retinal ganglion cells of the optic nerve",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Rods and cones synapse onto retinal bipolar cells (and horizontal cells); bipolar cells then synapse onto ganglion cells whose axons form the optic nerve.",
+            "trap": "skipped_step",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped synapse: rods and cones synapse onto bipolar cells, which relay signals to optic-nerve ganglion cells.",
+        "diagramFocus": "hyperpol"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates all four retinal statements and explains why key C is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Rods handle dim achromatic vision and cones handle bright color vision (A), light lowers cGMP to close rod Na+ channels (B), bipolar cells intervene before ganglion cells (D false), and hyperpolarization DECREASES rod glutamate release (C biologically false despite stored key).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Retinal horizontal and amacrine cells provide lateral inhibition that sharpens visual edge contrast.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Vertebrate photoreceptors are located at the back of the inverted retina beneath the ganglion and bipolar cell layers.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Light opens cGMP-gated Na+ channels to depolarize rods, which then synapse directly onto optic-nerve ganglion cells.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q32",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "b29bfa85e5cd",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Rapid transmeridian flights desynchronize the suprachiasmatic circadian clock from local zeitgebers, worsening west-to-east adjustment and raising piloting errors.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which statements accurately describe circadian desynchronization (jet lag) when flying rapidly across time zones?",
+      "entities": [
+        "suprachiasmatic nucleus circadian clock",
+        "local zeitgebers (light-dark cues)",
+        "west-to-east phase advance",
+        "east-to-west phase delay",
+        "piloting error frequency and severity"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Rapid air travel across multiple time zones",
+            "relation": "creates an immediate mismatch between",
+            "object": "the endogenous suprachiasmatic circadian clock and the destination's external light-dark cycle",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: crossing time zones rapidly outpaces circadian entrainment, misaligning the internal hypothalamic clock with external time.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Local zeitgebers such as daylight cycles",
+            "relation": "gradually entrain",
+            "object": "biological rhythms to Earth's 24-hour light-dark cycle",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "b2",
+            "subject": "Crossing time zones by airplane",
+            "relation": "synchronizes",
+            "object": "local zeitgebers with the traveler's internal clock",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Crossing time zones DESYNCHRONIZES the internal clock from local zeitgebers; subsequent multi-day exposure to local light gradually re-entrains the clock.",
+            "trap": "reversed_direction",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed effect: flying across time zones desynchronizes internal rhythms from local zeitgebers rather than synchronizing them.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Flying west to east (requiring a circadian phase advance)",
+            "relation": "disrupts human biological rhythms less than",
+            "object": "flying east to west (requiring a circadian phase delay)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Because the human free-running circadian period slightly exceeds 24 hours, phase advances during west-to-east flights cause MORE severe and longer-lasting jet lag than east-to-west phase delays.",
+            "trap": "reversed_direction",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed direction: west-to-east phase advances disrupt the slightly-over-24-hour human clock more severely than east-to-west delays.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Transmeridian circadian misalignment and sleep debt",
+            "relation": "impair vigilance and cognitive processing, leading to",
+            "object": "increased frequency and severity of piloting errors during aircraft operations",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: circadian desynchronization and fatigue degrade reaction time and decision-making, increasing piloting error frequency and severity.",
+        "diagramFocus": "cortex"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that statements A and D are true while B and C are false?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Rapid time-zone crossings create acute mismatch between the suprachiasmatic clock and local light cues (A true, B false), impair flight-crew vigilance (D true), and hit harder flying west-to-east because phase advances oppose the >24-hour endogenous period (C false).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Pineal gland melatonin secretion normally rises during biological night in response to darkness signals from the retina.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Circadian rhythms regulate daily oscillations in body temperature, hormone release, and sleep-wake cycles.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Crossing time zones immediately resets the suprachiasmatic nucleus to match local zeitgebers, especially when flying west to east.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2015-Q20",
+    "chapterNumber": 48,
+    "version": 1,
+    "sourceQuestionHash": "4cc71b7286a6",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Unmyelinated squid giant axons gain speed via wide diameter reducing axial resistance; myelinated vertebrate axons use nodal saltatory conduction.",
+    "diagramSpecId": "neuro-action-potential-synapse",
+    "verifySteps": {
+      "askedFor": "Which combination of statements (I-IV) accurately explains the 25 m/s squid giant axon and 145 m/s mouse CNS axon speeds?",
+      "entities": [
+        "squid giant axon (unmyelinated, wide diameter)",
+        "internal axial resistance",
+        "mouse CNS axon (oligodendrocyte myelin)",
+        "Nodes of Ranvier voltage-gated ion channels",
+        "saltatory conduction"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statement I (squid giant axon is myelinated)",
+            "relation": "is biologically",
+            "object": "true for invertebrate squid giant axons",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The squid giant axon is unmyelinated; it achieves rapid ~25 m/s conduction through an enormous diameter (~0.5-1 mm), not myelin.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "a2",
+            "subject": "Statement II (voltage-gated ion channels throughout the myelination)",
+            "relation": "explains faster speed in",
+            "object": "a myelinated mouse CNS axon",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "In myelinated axons, voltage-gated Na+ channels are restricted to unmyelinated Nodes of Ranvier, not distributed throughout myelinated internodes.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both false: squid giant axons lack myelin, and myelinated axons restrict voltage-gated Na+ channels to Nodes of Ranvier.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statement III (large squid giant axon diameter)",
+            "relation": "reduces internal cytoplasmic resistance and",
+            "object": "increases action potential propagation speed",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement I (squid giant axon is myelinated)",
+            "relation": "explains its high speed as",
+            "object": "a myelinated invertebrate axon",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Squid giant axons are unmyelinated; their conduction velocity comes from large cross-sectional diameter lowering internal resistance.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: statement III is right about wide diameter, but statement I wrongly claims squid giant axons are myelinated.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statement III (wide squid giant axon diameter)",
+            "relation": "lowers internal longitudinal resistance to",
+            "object": "accelerate depolarizing current spread",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "c2",
+            "subject": "Statement II (voltage-gated ion channels throughout myelinated segments)",
+            "relation": "accounts for",
+            "object": "the 145 m/s speed of the myelinated mouse axon",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Myelin insulates internodes where voltage-gated channels are scarce; action potentials regenerate only at exposed Nodes of Ranvier.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: statement III is valid, but statement II misplaces voltage-gated ion channels inside myelinated internodes.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statement IV (myelination of the mouse CNS axon)",
+            "relation": "enables",
+            "object": "rapid saltatory action potential propagation between Nodes of Ranvier",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "d2",
+            "subject": "Statement II (voltage-gated ion channels located throughout the myelin sheath)",
+            "relation": "increases conduction velocity in",
+            "object": "myelinated mouse neurons",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Saltatory conduction depends on confining voltage-gated Na+ channels to unmyelinated Nodes of Ranvier, not placing them throughout myelinated regions.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: statement IV is true, but statement II falsely places voltage-gated ion channels throughout myelinated internodes.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statement III (large diameter of the unmyelinated squid giant axon)",
+            "relation": "reduces internal axial resistance to",
+            "object": "speed longitudinal current flow along the axon (~25 m/s)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "e2",
+            "subject": "Statement IV (myelin insulating the mouse CNS axon)",
+            "relation": "produces rapid (~145 m/s)",
+            "object": "saltatory propagation jumping between voltage-gated channels at Nodes of Ranvier",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both statements hold: wide diameter lowers squid axial resistance (III) and myelin enables saltatory conduction in mouse axons (IV).",
+        "diagramFocus": "depol"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option E (III and IV) is the only valid combination?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Unmyelinated squid giant axons increase conduction speed by wide diameter reducing internal resistance (III true, I false), whereas myelinated mouse axons achieve higher speed via saltatory conduction with voltage-gated channels clustered at Nodes of Ranvier (IV true, II false).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Oligodendrocytes myelinate axons in the vertebrate central nervous system while Schwann cells myelinate axons in the peripheral nervous system.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Action potentials are rapid all-or-none reversals in membrane potential driven by voltage-gated sodium and potassium channels.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Invertebrates rely on Schwann-cell myelin with voltage-gated sodium channels packed evenly beneath every myelin wrap.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2016-Q29",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "0b85a8e96014",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Sympathetic fight-or-flight activation dilates pupils, relaxes bladder smooth muscle, inhibits digestion, and accelerates sinoatrial heart rate.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which combination of listed visceral organ responses (I-IV) are produced by sympathetic fight-or-flight stimulation?",
+      "entities": [
+        "sympathetic stimulation",
+        "pupil dilation (radial iris muscle)",
+        "bladder relaxation (detrusor muscle)",
+        "digestive inhibition",
+        "heart rate acceleration (sinoatrial node)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Sympathetic adrenergic signaling on the iris and heart",
+            "relation": "triggers",
+            "object": "pupil dilation (I) and increased sinoatrial heart rate (IV)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "a2",
+            "subject": "Sympathetic adrenergic signaling on the urinary bladder and gut",
+            "relation": "produces",
+            "object": "relaxation of the bladder detrusor to inhibit urination (II) and inhibition of digestive activity (III)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "All four responses are classic sympathetic fight-or-flight effects: pupil dilation, bladder relaxation, digestive inhibition, and higher heart rate.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Pupil dilation (I) and digestive inhibition (III)",
+            "relation": "are",
+            "object": "sympathetic fight-or-flight responses",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "b2",
+            "subject": "Sympathetic stimulation",
+            "relation": "excludes",
+            "object": "bladder relaxation (II) and increased heart rate (IV)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Sympathetic stimulation also relaxes the urinary bladder wall (preventing urination) and increases heart rate via beta-1 adrenergic signaling.",
+            "trap": "partial_truth",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Incomplete set: I and III are sympathetic, but this choice wrongly excludes bladder relaxation (II) and heart-rate acceleration (IV).",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Pupil dilation (I), digestive inhibition (III), and heart-rate increase (IV)",
+            "relation": "are",
+            "object": "sympathetic responses",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "c2",
+            "subject": "Relaxation of the urinary bladder (II)",
+            "relation": "is excluded from",
+            "object": "sympathetic fight-or-flight responses",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Sympathetic stimulation relaxes the bladder detrusor muscle and contracts the internal urethral sphincter to suppress urination during stress; parasympathetic signaling promotes bladder contraction and emptying.",
+            "trap": "reversed_direction",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Misses II: sympathetic signaling relaxes the bladder wall to inhibit urination, whereas parasympathetic signaling contracts the bladder to empty it.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Bladder relaxation (II), digestive inhibition (III), and heart-rate increase (IV)",
+            "relation": "are",
+            "object": "sympathetic responses",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "d2",
+            "subject": "Pupil dilation (I)",
+            "relation": "is excluded from",
+            "object": "sympathetic fight-or-flight responses",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Sympathetic norepinephrine contracts the radial iris dilator muscle to dilate pupils and increase light intake during fight-or-flight.",
+            "trap": "reversed_direction",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Misses I: sympathetic stimulation dilates pupils via the radial iris muscle while parasympathetic signaling constricts them.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Pupil dilation (I) and heart-rate increase (IV)",
+            "relation": "are",
+            "object": "sympathetic responses",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch49/nervous-system-organization"
+          },
+          {
+            "id": "e2",
+            "subject": "Bladder relaxation (II) and digestive inhibition (III)",
+            "relation": "are excluded from",
+            "object": "sympathetic fight-or-flight responses",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Sympathetic arousal simultaneously suppresses non-urgent excretion and digestion by relaxing the bladder wall and inhibiting gastrointestinal activity.",
+            "trap": "partial_truth",
+            "source": "ch49/nervous-system-organization"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Incomplete set: sympathetic stimulation also relaxes the bladder (II) and inhibits digestive activity (III) during fight-or-flight.",
+        "diagramFocus": "autonomic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that all four responses (option A) are sympathetic?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Sympathetic adrenergic output enhances sensory intake and oxygen delivery (pupil dilation, faster heart rate) while deferring non-urgent visceral functions by inhibiting digestion and relaxing the bladder wall to prevent emptying.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Postganglionic sympathetic neurons typically release norepinephrine onto target effectors whereas preganglionic neurons release acetylcholine.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Most visceral organs receive dual antagonistic innervation from both sympathetic and parasympathetic nerves.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Sympathetic stimulation contracts the bladder wall and stimulates peristalsis to empty waste before fleeing.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q26",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "e29dd3a5af33",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "In sliding-filament sarcomeres, A-band length stays constant while I-bands narrow; actin and myosin do NOT overlap at every myofibril point.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which experimental observation would CONTRADICT the sliding-filament model of striated muscle contraction?",
+      "entities": [
+        "sliding-filament model",
+        "sarcomere A-band (constant thick-filament length)",
+        "I-band (thin actin only)",
+        "H-zone (thick myosin only)",
+        "actin-myosin ATP gliding",
+        "hexagonal filament lattice"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A contracting skeletal sarcomere",
+            "relation": "shortens longitudinally while expanding slightly in diameter because",
+            "object": "filament sliding conserves roughly constant myofibril volume",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Consistent with sliding filaments: as Z-discs pull closer, near-constant myofibril volume slightly widens filament spacing.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Immobilized myosin filaments and purified actin filaments supplied with ATP",
+            "relation": "glide past one another in vitro, directly demonstrating",
+            "object": "ATP-powered cross-bridge sliding without filament shortening",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Consistent with sliding filaments: in vitro motility assays prove myosin heads slide intact actin filaments using ATP.",
+        "diagramFocus": "power"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "During sarcomere contraction",
+            "relation": "thin actin filaments slide deeper over thick myosin filaments so",
+            "object": "the thin-only I-bands shorten while the thick-filament A-band remains constant in length",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Classic sliding-filament proof: I-bands shorten as overlap grows, whereas A-band width equals constant myosin length.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Cross-sectional sarcomere overlap zones in relaxed muscle",
+            "relation": "arrange thick myosin and thin actin filaments in",
+            "object": "a regular hexagonal lattice with two distinct filament diameters",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Consistent with sliding filaments: X-ray diffraction confirms thick and thin filaments form an interdigitated hexagonal array.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Actin thin filaments and myosin thick filaments",
+            "relation": "coexist as overlapping long filaments at",
+            "object": "every point throughout the entire length of a myofibril",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Sarcomeres alternate between actin-only I-bands, overlap regions, and myosin-only H-zones; both filaments do not span every point along the myofibril.",
+            "trap": "scope_overreach",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Contradicts sliding-filament geometry: I-bands lack myosin and relaxed H-zones lack actin, creating sarcomere striations.",
+        "diagramFocus": "sarcomere"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option E contradicts the sliding-filament model?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The sliding-filament model requires segmented sarcomeres with actin-only I-bands and myosin-only H-zones that narrow as filaments slide past each other while A-band length stays constant; continuous actin and myosin everywhere along the myofibril contradicts that architecture.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Calcium ions released from the sarcoplasmic reticulum bind troponin to shift tropomyosin away from actin.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Skeletal muscle fibers appear striated under light microscopy because they contain repeating sarcomere units.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "During contraction, myosin thick filaments physically fold up to shorten the A-band while I-band width stays unchanged.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-sarcomere-crossbridge"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q19",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "dcccb79e33ae",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Both cardiac and skeletal muscle use sarcoplasmic reticulum ryanodine receptors for Ca2+ release; intercalated discs and central nuclei distinguish cardiac.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which listed feature is SHARED by both cardiac and skeletal muscle, and therefore does NOT distinguish them?",
+      "entities": [
+        "cardiac muscle",
+        "skeletal muscle",
+        "intercalated discs",
+        "ryanodine receptors (SR Ca2+ channels)",
+        "central vs peripheral nuclei",
+        "length-tension stiffness"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Intercalated discs containing desmosomes and gap junctions",
+            "relation": "mechanically and electrically couple",
+            "object": "cardiac myocytes but are absent from skeletal muscle fibers",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Distinguishes cardiac muscle: intercalated discs with gap junctions synchronize cardiomyocytes and do not occur in skeletal muscle.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Cardiac muscle sarcoplasmic reticulum",
+            "relation": "contains",
+            "object": "ryanodine receptor (RyR2) Ca2+ release channels",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          },
+          {
+            "id": "b2",
+            "subject": "Presence of sarcoplasmic reticulum ryanodine receptors",
+            "relation": "distinguishes cardiac muscle from",
+            "object": "skeletal muscle",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Skeletal muscle sarcoplasmic reticulum also relies on ryanodine receptors (RyR1) to release Ca2+ during excitation-contraction coupling, so ryanodine receptors are shared rather than distinguishing.",
+            "trap": "partial_truth",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Does NOT distinguish them: both cardiac (RyR2) and skeletal (RyR1) muscle use SR ryanodine receptors to release Ca2+.",
+        "diagramFocus": "bind"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Centrally located nuclei",
+            "relation": "distinguish cardiac myocytes from",
+            "object": "skeletal muscle fibers whose nuclei sit peripherally beneath the sarcolemma",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Distinguishes cardiac muscle: cardiomyocytes house central nuclei, whereas skeletal muscle nuclei lie flattened at the cell periphery.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Cardiac muscle passive extracellular collagen and stiff titin isoforms",
+            "relation": "produce a steeper, stiffer passive length-tension curve than",
+            "object": "skeletal muscle, preventing ventricular overstretching",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Distinguishes cardiac muscle: stiff cardiac titin and collagen create a steeper passive length-tension curve preventing overstretch.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Mononucleated cellular architecture",
+            "relation": "distinguishes cardiac myocytes from",
+            "object": "multinucleated syncytial skeletal muscle fibers",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Most mammalian cardiomyocytes are mononucleated (some are binucleated), contrasting clearly with multinucleated skeletal muscle fibers containing hundreds of nuclei.",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Distinguishes cardiac muscle: cardiomyocytes are typically mononucleated (occasionally binucleated), unlike multinucleated skeletal fibers.",
+        "diagramFocus": "sarcomere"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option B fails to distinguish cardiac from skeletal muscle?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Both cardiac muscle (via Ca2+-induced Ca2+ release at RyR2) and skeletal muscle (via mechanical T-tubule coupling to RyR1) use sarcoplasmic reticulum ryanodine receptors, whereas intercalated discs, central single nuclei, and stiffer passive tension are cardiac-specific.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Cardiac muscle action potentials exhibit a prolonged Ca2+ plateau phase that prevents tetanic summation of heartbeats.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Both cardiac and skeletal muscle are striated tissues containing repeating actin-myosin sarcomeres.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Skeletal muscle lacks sarcoplasmic reticulum Ca2+ channels and imports all contraction Ca2+ directly from extracellular fluid.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-sarcomere-crossbridge"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q27",
+    "chapterNumber": 48,
+    "version": 1,
+    "sourceQuestionHash": "55f95952dac3",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "baseline-then-perturb"
+    ],
+    "takeaway": "Tranquilizers reduce arousal noradrenalin signaling; enhancing neuronal sensitivity to noradrenalin amplifies excitation instead of calming.",
+    "diagramSpecId": "neuro-action-potential-synapse",
+    "verifySteps": {
+      "askedFor": "Which synaptic mechanism would be LEAST effective (counterproductive) for a tranquilizer aiming to suppress noradrenalin arousal?",
+      "entities": [
+        "noradrenalin (norepinephrine)",
+        "postsynaptic adrenergic receptors",
+        "presynaptic synthesis",
+        "vesicular uptake (VMAT)",
+        "vesicle exocytosis"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Blocking postsynaptic noradrenalin receptor binding sites",
+            "relation": "antagonizes excitatory arousal transmission and",
+            "object": "reduces postsynaptic noradrenergic signaling, supporting tranquilization",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Effective tranquilizer mechanism: competitive postsynaptic receptor blockade prevents noradrenalin from triggering arousal.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Enhancing neuronal sensitivity to noradrenalin",
+            "relation": "decreases central arousal to act as",
+            "object": "an effective tranquilizer",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Noradrenalin drives alertness and sympathetic arousal; increasing postsynaptic sensitivity amplifies excitatory responses, acting as a stimulant rather than a tranquilizer.",
+            "trap": "sign_flip",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Sign flip (least effective): sensitizing neurons to arousal-promoting noradrenalin amplifies excitation instead of calming.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Inhibiting presynaptic noradrenalin synthesis enzymes",
+            "relation": "depletes neurotransmitter stores and",
+            "object": "diminishes arousal signaling across noradrenergic synapses",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Effective tranquilizer mechanism: blocking noradrenalin biosynthesis depletes available transmitter and lowers arousal signaling.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Inhibiting uptake of cytosolic noradrenalin into synaptic vesicles",
+            "relation": "leaves transmitter exposed to monoamine oxidase degradation and",
+            "object": "depletes releasable noradrenalin pools (as with reserpine)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Effective tranquilizer mechanism: blocking vesicular uptake prevents packaging of noradrenalin for exocytosis.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Preventing synaptic vesicle exocytosis of noradrenalin",
+            "relation": "stops neurotransmitter from entering the synaptic cleft and",
+            "object": "suppresses downstream noradrenergic arousal",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Effective tranquilizer mechanism: blocking vesicle release halts noradrenalin delivery to postsynaptic receptors.",
+        "diagramFocus": "synapse"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option B would be least effective for a tranquilizer?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Options A, C, D, and E all reduce noradrenergic transmission (by cutting synthesis, vesicular loading, release, or receptor binding), whereas enhancing neuronal sensitivity to noradrenalin intensifies excitatory arousal.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Many clinical sedatives like benzodiazepines act by allosterically enhancing inhibitory GABAA receptor chloride currents.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Chemical synapses transmit signals through synthesis, vesicular storage, exocytosis, receptor binding, and clearance.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Preventing noradrenalin release from synaptic vesicles amplifies postsynaptic adrenergic excitation.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q20",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "fd90ff31b567",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Alpha-actinin anchors actin strictly at the Z-disc outside the A-band; tropomyosin, myomesin, titin, and nebulin all enter the A-band.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which sarcomeric protein is located strictly OUTSIDE the A-band in a relaxed striated muscle cell?",
+      "entities": [
+        "sarcomere A-band",
+        "Z-disc",
+        "tropomyosin",
+        "myomesin",
+        "titin",
+        "alpha-actinin",
+        "nebulin"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Tropomyosin",
+            "relation": "wraps along thin actin filaments that extend into",
+            "object": "the outer overlap regions of the A-band even in relaxed sarcomeres",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Found in the A-band: tropomyosin coats actin filaments throughout their overlap zone inside the A-band.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Myomesin",
+            "relation": "cross-links thick myosin filaments at the M-line located in",
+            "object": "the central midline of the A-band",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Found in the A-band: myomesin stabilizes thick myosin filaments at the M-line right in the A-band center.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Titin",
+            "relation": "spans continuously from the Z-disc across the I-band and through",
+            "object": "the entire A-band to anchor thick filaments at the M-line",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Found in the A-band: giant elastic titin runs from the Z-disc all the way through the A-band to the M-line.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Alpha-actinin",
+            "relation": "cross-links actin thin filaments exclusively at",
+            "object": "the Z-disc in the center of the I-band",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          },
+          {
+            "id": "d2",
+            "subject": "Alpha-actinin",
+            "relation": "is located within",
+            "object": "the A-band of a relaxed striated sarcomere",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Alpha-actinin is restricted to the Z-disc anchoring thin-filament barbed ends inside the I-band and does not enter the A-band.",
+            "trap": "wrong_attribution",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Not in the A-band: alpha-actinin is restricted to the Z-disc (middle of the I-band), outside the thick-filament A-band.",
+        "diagramFocus": "sarcomere"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Nebulin (actin-length ruler protein)",
+            "relation": "runs along thin actin filaments from the Z-disc into",
+            "object": "the thin-thick overlap zone inside the A-band",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Found in the A-band: nebulin tracks nearly the full length of thin actin filaments into the A-band overlap zone.",
+        "diagramFocus": "sarcomere"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that alpha-actinin (option D) is NOT in the A-band?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The A-band spans the thick myosin filaments (including the M-line and actin-myosin overlap zones containing myomesin, titin, tropomyosin, and nebulin), whereas alpha-actinin resides strictly at the Z-disc in the center of the I-band.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "During muscle contraction, the Z-discs move closer together while the A-band width remains constant.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Sarcomeres are the repeating structural and contractile units bounded by adjacent Z-discs.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Myomesin and titin are restricted strictly to the I-band while alpha-actinin forms the central M-line of the A-band.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-sarcomere-crossbridge"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q22",
+    "chapterNumber": 48,
+    "version": 1,
+    "sourceQuestionHash": "7861b3fb9c88",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause",
+      "baseline-then-perturb"
+    ],
+    "takeaway": "Myelin increases internodal membrane resistance and prevents depolarizing Na+ current dissipation between Nodes of Ranvier, speeding saltatory conduction.",
+    "diagramSpecId": "neuro-action-potential-synapse",
+    "verifySteps": {
+      "askedFor": "Which biophysical mechanism explains why oligodendrocyte myelination accelerates CNS action potential propagation?",
+      "entities": [
+        "myelin sheath",
+        "Nodes of Ranvier",
+        "internodal membrane resistance",
+        "depolarizing Na+ current spread",
+        "action potential amplitude vs speed"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Preventing potassium ion diffusion across the plasma membrane",
+            "relation": "is the primary mechanism by which myelin",
+            "object": "accelerates action potential propagation",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Myelin insulates internodes against general transmembrane current leak while leaving repolarizing K+ efflux functional at nodal/juxtaparanodal zones; blocking K+ diffusion does not explain saltatory speed.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: myelin curbs general internodal current leak, whereas K+ channels remain essential for repolarization near nodes.",
+        "diagramFocus": "repol"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "High-resistance, low-capacitance myelin wraps along internodes",
+            "relation": "prevent outward leak and dissipation of",
+            "object": "the depolarizing Na+-driven electrical signal between Nodes of Ranvier",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Electrophysiologically, myelin prevents passive leak of the depolarizing Na+ current (preserving threshold depolarization to the next node) rather than changing resting bulk Na+ gradients directly.",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "b2",
+            "subject": "Preserving longitudinal depolarizing current across internodes",
+            "relation": "enables rapid",
+            "object": "saltatory action potential regeneration from node to node",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Myelin prevents internodal dissipation of the depolarizing Na+ signal between Nodes of Ranvier, enabling rapid saltatory conduction.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Shielding exposed axons from autoimmune attack",
+            "relation": "explains how myelination",
+            "object": "accelerates action potential propagation velocity",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "In multiple sclerosis, the myelin sheath itself is attacked by autoreactive immune cells; myelin accelerates conduction by electrical insulation, not immune shielding.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: autoimmune cells target myelin itself in multiple sclerosis; myelin speeds conduction through electrical insulation.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The lipid-rich myelin sheath",
+            "relation": "decreases",
+            "object": "the electrical resistance of the axonal plasma membrane",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Multiple lipid bilayer wraps INCREASE transmembrane resistance (and decrease capacitance), minimizing radial current leakage across internodes.",
+            "trap": "sign_flip",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: lipid myelin INCREASES membrane resistance to stop radial current leakage; lower resistance would dissipate signals.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The myelin sheath",
+            "relation": "electrically insulates",
+            "object": "internodal axonal membrane segments",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch48/action-potential-propagation"
+          },
+          {
+            "id": "e2",
+            "subject": "Myelin insulation",
+            "relation": "increases",
+            "object": "the peak voltage magnitude of individual action potentials",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Action potentials are all-or-none events capped by the Na+ equilibrium potential; myelin increases propagation SPEED, not action potential amplitude.",
+            "trap": "wrong_attribution",
+            "source": "ch48/action-potential-propagation"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: myelin does insulate the axon, but it increases conduction velocity rather than all-or-none action potential magnitude.",
+        "diagramFocus": "depol"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option B best explains why myelin speeds conduction?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Myelin raises internodal membrane resistance and lowers capacitance, preventing radial leak and dissipation of depolarizing Na+ current between Nodes of Ranvier so saltatory conduction travels faster without changing all-or-none spike amplitude.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Multiple sclerosis causes focal CNS demyelination plaques detectable by magnetic resonance imaging.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Myelin sheaths are concentric lipid membranes wrapped around axons by glial cells.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Myelin lowers membrane resistance so sodium ions flood continuously along the entire axon and double spike amplitude.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q19",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "2750e82f7803",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "In humans, gelatinous cupulae sit atop hair cells inside semicircular canal ampullae to transduce rotational head movement.",
+    "diagramSpecId": "sensory-transduction",
+    "verifySteps": {
+      "askedFor": "In which human anatomical structure is a gelatinous hair-cell cupula homologous to the fish lateral-line cupula located?",
+      "entities": [
+        "gelatinous cupula",
+        "mechanosensory hair cells",
+        "semicircular canal ampulla",
+        "dorsal root ganglion",
+        "Islet of Langerhans",
+        "central sulcus",
+        "lingual papilla"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Each human semicircular canal ampulla (crista ampullaris)",
+            "relation": "contains mechanosensory hair cells embedded in",
+            "object": "a gelatinous cupula displaced by endolymph flow during head rotation",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/mechanoreception-hearing"
+          },
+          {
+            "id": "a2",
+            "subject": "Cupula deflection bending hair-cell stereocilia",
+            "relation": "opens or closes mechanosensitive K+ channels to",
+            "object": "transduce angular head acceleration into vestibular nerve firing changes",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Human semicircular canal ampullae house hair-cell cupulae that deflect with endolymph inertia to detect rotational head movement.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The dorsal root ganglion",
+            "relation": "contains",
+            "object": "a gelatinous cupula for fluid-flow mechanoreception",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Dorsal root ganglia house clusters of pseudounipolar sensory neuron cell bodies entering the spinal cord, not inner-ear hair-cell cupulae.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong structure: dorsal root ganglia hold spinal sensory neuron cell bodies rather than vestibular hair-cell cupulae.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "An Islet of Langerhans in the pancreas",
+            "relation": "houses",
+            "object": "a mechanosensory cupula",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Islets of Langerhans are pancreatic endocrine clusters secreting insulin and glucagon, unrelated to vestibular mechanoreception.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong organ system: Islets of Langerhans are pancreatic endocrine cell clusters, not vestibular mechanoreceptors.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The central sulcus of the cerebral cortex",
+            "relation": "contains",
+            "object": "a gelatinous cupula",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The central sulcus is a cortical groove separating the frontal primary motor cortex from the parietal primary somatosensory cortex.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong region: the central sulcus is a cerebral cortical groove dividing motor and somatosensory lobes, not a vestibular organ.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Lingual papillae on the tongue",
+            "relation": "contain",
+            "object": "mechanosensory cupulae homologous to fish lateral-line neuromasts",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Lingual papillae are mucosal projections housing gustatory taste buds (chemoreceptors) or tactile structures, not inner-ear cupulae.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong sensory organ: lingual papillae house tongue taste buds and tactile epithelium, not gelatinous vestibular cupulae.",
+        "diagramFocus": "cochlea"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option A is where humans possess a cupula?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Both fish lateral-line neuromasts and human semicircular canal ampullae embed hair-cell stereocilia in a gelatinous cupula that bends under fluid motion to open mechanosensitive ion channels.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Humans maintain three mutually perpendicular semicircular canals in each inner ear to cover pitch, roll, and yaw.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Vertebrate inner ears share evolutionary origins with aquatic mechanosensory systems.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Human dorsal root ganglia contain gelatinous cupulae that bend when cerebrospinal fluid shifts in the spine.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q25",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "271775c9c924",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Within the vestibular otolith organs, the vertically oriented saccule detects vertical linear acceleration such as climbing and jumping.",
+    "diagramSpecId": "sensory-transduction",
+    "verifySteps": {
+      "askedFor": "Which inner-ear vestibular structure detects vertical linear acceleration during ladder climbing and jumping?",
+      "entities": [
+        "saccule (vertical linear acceleration)",
+        "utricle (horizontal linear acceleration)",
+        "semicircular canals (angular rotation)",
+        "cochlea (hearing)",
+        "tectorial membrane (cochlear organ of Corti)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The utricle",
+            "relation": "is an otolith organ whose sensory macula lies primarily in the horizontal plane to detect",
+            "object": "horizontal linear acceleration and static head tilt",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/mechanoreception-hearing"
+          },
+          {
+            "id": "a2",
+            "subject": "The utricle",
+            "relation": "is the primary inner-ear sensor for",
+            "object": "vertical linear acceleration during ladder climbing and jumping",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The saccule's vertically oriented macula—not the horizontal utricle—primarily senses vertical up-and-down linear acceleration.",
+            "trap": "wrong_attribution",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong plane: the horizontal utricle senses forward/sideways linear acceleration, whereas climbing and jumping act vertically on the saccule.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The saccule macula",
+            "relation": "is oriented vertically with calcium carbonate otoliths that shear hair-cell stereocilia during",
+            "object": "vertical linear acceleration such as climbing a ladder or jumping",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "The saccule is the vertically oriented otolith organ whose otoliths deflect hair cells during vertical climbing and jumping.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The semicircular canals",
+            "relation": "sense",
+            "object": "vertical linear acceleration during jumping and ladder climbing",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Semicircular canals detect angular (rotational) head acceleration via endolymph flow deflecting the cupula, not linear vertical translation.",
+            "trap": "wrong_attribution",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong motion type: semicircular canals detect head rotation (angular acceleration), not vertical linear movement.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The cochlea",
+            "relation": "detects",
+            "object": "vertical linear acceleration and balance during climbing or jumping",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The cochlea transduces airborne sound vibrations for hearing via basilar-membrane traveling waves; equilibrium belongs to the vestibular labyrinth.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong modality: the cochlea mediates auditory sound transduction, whereas vertical balance belongs to the vestibular saccule.",
+        "diagramFocus": "cochlea"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The tectorial membrane",
+            "relation": "transduces",
+            "object": "vertical linear acceleration in the vestibular equilibrium system",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The tectorial membrane overhangs cochlear organ-of-Corti hair cells to bend stereocilia during sound waves, not vestibular vertical acceleration.",
+            "trap": "wrong_category",
+            "source": "ch50/mechanoreception-hearing"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong compartment: the tectorial membrane participates in cochlear hearing rather than vestibular vertical acceleration sensing.",
+        "diagramFocus": "cochlea"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the saccule (option B) explains dizziness during climbing and jumping?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Climbing a ladder and jumping generate vertical linear accelerations, which shift otoliths across the vertically oriented sensory epithelium of the saccule (rather than the horizontal utricle, rotational semicircular canals, or auditory cochlea).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Both the utricle and saccule contain calcium carbonate crystals called otoliths embedded in a gelatinous matrix.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The vertebrate inner ear performs both auditory and equilibrium functions using mechanosensory hair cells.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The tectorial membrane in the cochlea slides vertically during jumping to report upward acceleration to the brainstem.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q27",
+    "chapterNumber": 48,
+    "version": 1,
+    "sourceQuestionHash": "330ae7be25d3",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "d"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key lists D (maintenance of spontaneous respiration), which conflicts directly with ketamine pharmacology and the 2018 Thailand cave rescue rationale: ketamine is an NMDA-receptor antagonist chosen specifically BECAUSE it preserves spontaneous breathing and airway reflexes without ventilators (unlike benzodiazepines or chloral hydrate). Biologically, C (determining a reliable anesthetic endpoint) is the true exception because dissociative anesthesia leaves eyes open and reflexes intact. Flagged until verified against official 2023 PDF."
+    },
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Ketamine preserves spontaneous respiration (making stored key D conflict with pharmacology), whereas dissociative anesthesia complicates endpoint assessment (C).",
+    "diagramSpecId": "neuro-action-potential-synapse",
+    "verifySteps": {
+      "askedFor": "Which listed property was NOT a valid pharmacological reason rescuers selected ketamine hydrochloride for the 2018 cave rescue?",
+      "entities": [
+        "ketamine hydrochloride (NMDA glutamate antagonist)",
+        "spontaneous medullary respiration",
+        "dissociative anesthesia endpoints",
+        "austere-environment safety margin",
+        "sympathetic thermoregulation"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Ketamine hydrochloride",
+            "relation": "maintains cardiovascular stability and reliable efficacy in",
+            "object": "austere field environments lacking hospital monitoring or ventilators",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True reason for choosing ketamine: hemodynamic stability and wide safety margin suit austere, unmonitored field rescues.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Intramuscular ketamine hydrochloride",
+            "relation": "offers a wide therapeutic margin enabling",
+            "object": "re-dosing by trained non-anesthetist rescue divers during transit",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Compared with intravenous sedatives requiring tight airway titration, intramuscular ketamine could be safely re-administered by rescue divers inside the cave.",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rescue rationale: intramuscular ketamine's broad safety margin allowed trained divers to give top-up doses in the cave.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Ketamine NMDA-receptor antagonism producing dissociative anesthesia",
+            "relation": "provides a clear, standard clinical sign for",
+            "object": "determining the exact end point of successful anesthesia",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Unlike GABAergic general anesthetics, dissociative ketamine leaves eyes open with nystagmus and intact reflexes/muscle tone, making anesthetic depth endpoints notoriously difficult to judge.",
+            "trap": "wrong_attribution",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Biologically the true EXCEPT (conflicts with flagged key D): dissociative ketamine leaves eyes open and obscures anesthetic endpoints.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Ketamine hydrochloride at appropriate anesthetic dosages",
+            "relation": "spares brainstem respiratory centers and airway tone, thereby",
+            "object": "maintaining spontaneous respiration during underwater mask breathing",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Flagged stored key: ketamine DOES preserve spontaneous respiration (crucial without ventilators), contradicting the stem's EXCEPT.",
+        "diagramFocus": "synapse"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Ketamine's sympathetic-preserving pharmacology",
+            "relation": "causes less peripheral vasodilation and heat loss than GABAergic anesthetics, offering",
+            "object": "potential protection against hypothermia in cold cave water",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Explicitly cited in the rescue clinical report because preserved sympathetic vasoconstriction reduces core cooling compared with vasodilating anesthetics.",
+            "source": "ch48/synaptic-transmission"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rescue consideration: preserving sympathetic vasoconstriction reduces heat loss relative to vasodilating general anesthetics.",
+        "diagramFocus": "synapse"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning explains ketamine's synaptic pharmacology and why stored key D is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Ketamine blocks NMDA glutamate receptors to produce dissociative anesthesia while sparing medullary respiratory drive—making spontaneous respiration (D) a prime reason FOR choosing ketamine and making elusive anesthetic endpoints (C) the true exception.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Benzodiazepines bind allosteric sites on GABAA receptors to increase chloride channel opening frequency and hyperpolarize neurons.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "General anesthetics alter synaptic transmission across the central nervous system to suppress conscious awareness.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Ketamine suppresses brainstem respiratory neurons far more strongly than benzodiazepines, requiring mechanical ventilation.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q29",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "e53c46892a7d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "The optic disk lacks rods and cones where ganglion-cell axons exit as the optic nerve, creating the visual blind spot.",
+    "diagramSpecId": "sensory-transduction",
+    "verifySteps": {
+      "askedFor": "Which ocular anatomical structure lacks photoreceptors and directly creates the human visual blind spot?",
+      "entities": [
+        "optic disk (optic nerve exit)",
+        "rod and cone photoreceptors",
+        "fovea",
+        "macula lutea",
+        "iris",
+        "lens"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The fovea",
+            "relation": "is densely packed with cone photoreceptors to provide",
+            "object": "the highest visual acuity in the human retina",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch50/vision"
+          },
+          {
+            "id": "a2",
+            "subject": "The fovea",
+            "relation": "lacks photoreceptors and creates",
+            "object": "the blind spot in human vision",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The fovea maximizes sharp central vision via tightly packed cones; the photoreceptor-free optic disk creates the blind spot.",
+            "trap": "reversed_direction",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Opposite retinal landmark: the cone-packed fovea produces sharpest visual acuity rather than the photoreceptor-free blind spot.",
+        "diagramFocus": "light"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The macula lutea",
+            "relation": "causes",
+            "object": "the photoreceptor-free blind spot in human vision",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The macula lutea is the cone-rich central retinal zone surrounding the fovea responsible for detailed central vision, not the blind spot.",
+            "trap": "wrong_attribution",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong retinal zone: the macula lutea surrounds the fovea for high-acuity central sight; the optic disk forms the blind spot.",
+        "diagramFocus": "light"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The optic disk",
+            "relation": "marks where retinal ganglion-cell axons converge to exit as the optic nerve and therefore",
+            "object": "contains no rods or cones, directly producing the visual blind spot",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Axons leaving via the optic disk displace all rods and cones, so light focused there cannot be detected (blind spot).",
+        "diagramFocus": "light"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The iris",
+            "relation": "directly creates",
+            "object": "the retinal blind spot in human vision",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The iris adjusts pupil diameter to regulate light intensity entering the eye; it does not create a photoreceptor gap on the retina.",
+            "trap": "wrong_attribution",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong eye structure: the iris regulates pupil aperture for light intake rather than forming a retinal blind spot.",
+        "diagramFocus": "light"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The crystalline lens",
+            "relation": "directly creates",
+            "object": "the visual blind spot on the retina",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The lens changes curvature (accommodation) to refract and focus light onto the retina; the blind spot is a photoreceptor-free exit site at the optic disk.",
+            "trap": "wrong_attribution",
+            "source": "ch50/vision"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong eye structure: the lens focuses incoming light onto the retina; the photoreceptor-free optic disk creates the blind spot.",
+        "diagramFocus": "light"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the optic disk (option C) creates the blind spot?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Because the vertebrate retina is inverted, ganglion-cell axons must pierce the retinal sheet at the optic disk to form the optic nerve, leaving a patch completely devoid of rods and cones.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The visual cortex fills in the missing blind-spot region using surrounding visual patterns and input from the opposite eye.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Human eyes focus inverted images onto the light-sensitive retina at the back of the eyeball.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The fovea lacks all rods and cones because retinal blood vessels exit directly through its center.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q19",
+    "chapterNumber": 50,
+    "version": 1,
+    "sourceQuestionHash": "e56292f7eac1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "ATP binding detaches myosin, ATP hydrolysis cocks the head, Ca2+ binds troponin, and Pi release drives the power stroke.",
+    "diagramSpecId": "muscle-sarcomere-crossbridge",
+    "verifySteps": {
+      "askedFor": "Which statement matches the exact nucleotide or calcium event to its step in the myosin cross-bridge cycle?",
+      "entities": [
+        "ATP binding (detachment)",
+        "ATP hydrolysis to ADP + Pi (cocking)",
+        "Ca2+ binding troponin -> tropomyosin shift",
+        "Pi release (power stroke)",
+        "myosin head and actin filament"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Binding of a fresh ATP molecule to an actin-bound myosin head",
+            "relation": "lowers myosin's affinity for actin and",
+            "object": "releases the myosin head from the thin actin filament",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "ATP binding triggers cross-bridge detachment from actin; without fresh ATP binding, myosin stays locked onto actin in rigor.",
+        "diagramFocus": "detach"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Myosin bound to intact, unhydrolyzed ATP",
+            "relation": "occupies",
+            "object": "its cocked high-energy conformation",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Intact ATP binding only detaches myosin in its low-energy state; ATP HYDROLYSIS into bound ADP + Pi cocks the myosin head into its high-energy state.",
+            "trap": "skipped_step",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: ATP binding detaches myosin, whereas subsequent ATP hydrolysis into ADP + Pi cocks myosin into its high-energy state.",
+        "diagramFocus": "cock"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Hydrolysis of ATP on myosin",
+            "relation": "directly drives",
+            "object": "the mechanical myosin power stroke sliding actin",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "ATP hydrolysis occurs while myosin is detached to cock the head; after actin binding, release of Pi (followed by ADP) drives the mechanical power stroke.",
+            "trap": "skipped_step",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Wrong step: ATP hydrolysis cocks the detached myosin head, while inorganic phosphate (Pi) release drives the actin-bound power stroke.",
+        "diagramFocus": "power"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Release of inorganic phosphate (Pi) from myosin",
+            "relation": "puts myosin into",
+            "object": "its high-energy cocked state",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "ATP hydrolysis loads myosin into its high-energy state; Pi release discharges that stored energy to drive the power stroke back to the low-energy state.",
+            "trap": "reversed_direction",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed energy transition: Pi release spends stored energy during the power stroke; ATP hydrolysis earlier cocked myosin to high energy.",
+        "diagramFocus": "power"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Cytosolic Ca2+",
+            "relation": "binds directly to",
+            "object": "tropomyosin to uncover myosin-binding sites on actin",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Ca2+ binds directly to troponin (troponin C), causing a conformational change in the troponin complex that shifts tropomyosin off actin's myosin-binding sites.",
+            "trap": "wrong_attribution",
+            "source": "ch50/muscle-contraction"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong protein target: Ca2+ binds troponin, which then shifts tropomyosin off actin; Ca2+ does not bind tropomyosin directly.",
+        "diagramFocus": "bind"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option A correctly maps one step of the cross-bridge cycle?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Fresh ATP binding lowers myosin's actin affinity to detach the cross-bridge (A), whereas ATP hydrolysis cocks myosin (ruling out B and C), Pi release spends that energy in the power stroke (ruling out D), and Ca2+ binds troponin rather than tropomyosin (ruling out E).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Without fresh ATP production after death, skeletal muscles stiffen in rigor mortis.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Muscle contraction converts chemical energy from ATP into mechanical work pulling thin filaments inward.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Hydrolysis of ATP immediately breaks the actin-myosin bond while Ca2+ binds tropomyosin to trigger the power stroke.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-sarcomere-crossbridge"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q26",
+    "chapterNumber": 49,
+    "version": 1,
+    "sourceQuestionHash": "551640fa1e08",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "c"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key lists C (Occipital Lobe) for trouble hearing, which directly contradicts cortical localization: the occipital lobe houses the primary VISUAL cortex, whereas primary AUDITORY cortex lies in the temporal lobe (absent from the choices). Among the listed structures, only the thalamus (E, via the medial geniculate nucleus) relays ascending auditory signals. Flagged so learners are not taught occipital = hearing."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Hearing maps to the omitted temporal lobe via thalamic medial geniculate relay; occipital lobe processes vision (key C flagged).",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which brain region's damage causes hearing impairment (and verify whether the primary auditory lobe is even listed)?",
+      "entities": [
+        "temporal lobe (primary auditory cortex, omitted)",
+        "occipital lobe (primary visual cortex)",
+        "frontal lobe",
+        "parietal lobe",
+        "hypothalamus",
+        "thalamus (medial geniculate auditory relay)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The frontal lobe",
+            "relation": "houses",
+            "object": "primary auditory cortex responsible for hearing perception",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The frontal lobe executes voluntary motor commands, executive planning, and speech production (Broca's area); primary auditory cortex lies in the temporal lobe.",
+            "trap": "wrong_attribution",
+            "source": "ch49/cerebral-cortex-lobes"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong lobe: the frontal lobe governs voluntary motor output and executive planning, not primary auditory processing.",
+        "diagramFocus": "cortex"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The parietal lobe",
+            "relation": "houses",
+            "object": "primary auditory cortex responsible for hearing",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The parietal lobe processes somatosensory touch, proprioception, and spatial integration; hearing is processed in the temporal lobe.",
+            "trap": "wrong_attribution",
+            "source": "ch49/cerebral-cortex-lobes"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong lobe: the parietal lobe handles somatosensory touch and spatial awareness rather than primary hearing.",
+        "diagramFocus": "cortex"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The occipital lobe",
+            "relation": "processes",
+            "object": "auditory input so damage causes trouble hearing",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Key conflict: the occipital lobe contains the primary VISUAL cortex (damage causes cortical blindness); primary auditory cortex lies in the temporal lobe, which is omitted from the options.",
+            "trap": "wrong_attribution",
+            "source": "ch49/cerebral-cortex-lobes"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Flagged stored key: the occipital lobe houses primary visual cortex; auditory cortex lies in the missing temporal lobe.",
+        "diagramFocus": "cortex"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The hypothalamus",
+            "relation": "serves as the primary brain center whose damage causes",
+            "object": "loss of auditory hearing perception",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The hypothalamus regulates homeostasis (thermoregulation, pituitary hormones, circadian rhythms, hunger, thirst), not auditory sensory decoding.",
+            "trap": "wrong_attribution",
+            "source": "ch49/cerebral-cortex-lobes"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong structure: the hypothalamus controls homeostatic and endocrine drives rather than auditory processing.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The thalamus (specifically its medial geniculate nucleus)",
+            "relation": "relays ascending auditory signals from the midbrain to",
+            "object": "the primary auditory cortex in the temporal lobe",
+            "kind": "directional",
+            "truth": "true_with_condition",
+            "condition": "While the classic cortical hearing site (temporal lobe) is missing from the choices, the thalamus is the sole listed structure directly on the ascending auditory pathway.",
+            "source": "ch49/cerebral-cortex-lobes"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Only listed auditory pathway relay (key flagged): the thalamic medial geniculate nucleus routes sound to the omitted temporal lobe.",
+        "diagramFocus": "subcortical"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning explains brain auditory localization and why stored key C is flagged?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Primary auditory cortex resides in the temporal lobe (missing from the choices) and receives ascending input via the thalamic medial geniculate nucleus (E), whereas the occipital lobe (stored key C) houses primary visual cortex.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Wernicke's area in the left temporal lobe integrates spoken language comprehension.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The vertebrate cerebral cortex is divided into frontal, parietal, temporal, and occipital lobes with specialized functions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Auditory nerve fibers project directly from the cochlea to the occipital lobe to decode pitch and volume.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q29",
+    "chapterNumber": 48,
+    "version": 1,
+    "sourceQuestionHash": "6382dcc9742a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "The Na+/K+ ATPase builds the Na+ and K+ gradients forming resting potential; K+ leak channels express that gradient.",
+    "diagramSpecId": "neuro-action-potential-synapse",
+    "verifySteps": {
+      "askedFor": "Inhibiting which neuronal ion transporter most fundamentally abolishes formation of the resting membrane potential?",
+      "entities": [
+        "Na+/K+ ATPase (3 Na+ out, 2 K+ in)",
+        "transmembrane K+ and Na+ concentration gradients",
+        "K+ leak channels",
+        "Na+ leak channels",
+        "voltage-gated Na+ channels",
+        "cAMP-activated Na+ channels"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Inhibiting voltage-gated Na+ channels",
+            "relation": "most severely disrupts",
+            "object": "formation of the neuronal resting membrane potential",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Voltage-gated Na+ channels remain closed at -70 mV resting potential and open only above threshold during action potentials, so inhibiting them does not abolish resting-potential formation.",
+            "trap": "wrong_attribution",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong phase: voltage-gated Na+ channels stay closed at rest and drive action potentials, not resting-potential formation.",
+        "diagramFocus": "depol"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The Na+/K+ ATPase",
+            "relation": "uses ATP hydrolysis to actively pump 3 Na+ out and 2 K+ in, thereby",
+            "object": "forming and sustaining the steep Na+ and K+ concentration gradients required for resting potential",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          },
+          {
+            "id": "b2",
+            "subject": "Inhibiting the Na+/K+ ATPase",
+            "relation": "collapses both the electrogenic pump current and the K+/Na+ ion gradients so",
+            "object": "no resting membrane potential can be formed or maintained over time",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Primary active Na+/K+ ATPase builds the 3 Na+-out / 2 K+-in gradients that make resting membrane potential possible.",
+        "diagramFocus": "resting"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "cAMP-activated Na+ channels",
+            "relation": "form",
+            "object": "the baseline resting membrane potential across general neurons",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "cAMP-gated cation channels mediate specialized sensory (e.g., olfactory) or pacemaker modulation rather than establishing the general neuronal resting potential.",
+            "trap": "wrong_attribution",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong role: cAMP-gated Na+ channels serve specialized sensory transduction, not core resting-potential formation.",
+        "diagramFocus": "resting"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Potassium leak channels",
+            "relation": "allow passive K+ efflux down its gradient to",
+            "object": "pull the resting membrane voltage close to the K+ equilibrium potential",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          },
+          {
+            "id": "d2",
+            "subject": "Passive K+ leak channels",
+            "relation": "actively transport ions to establish",
+            "object": "the transmembrane K+ concentration gradient forming the resting potential",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "K+ leak channels are passive pores that cannot generate ion gradients; the Na+/K+ ATPase transporter establishes the K+ gradient that K+ leak channels depend on.",
+            "trap": "skipped_step",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Depends on the pump: K+ leak channels translate the K+ gradient into voltage, but the Na+/K+ ATPase builds that gradient.",
+        "diagramFocus": "resting"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Inhibiting passive Na+ leak channels",
+            "relation": "most severely destroys",
+            "object": "formation of the negative resting membrane potential",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Resting membrane permeability to Na+ is tiny relative to K+; blocking Na+ leak channels slightly hyperpolarizes the resting potential toward E_K rather than destroying it.",
+            "trap": "sign_flip",
+            "source": "ch48/resting-potential-and-ion-pumps"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Opposite direction: small resting Na+ leak slightly depolarizes Vm, so blocking it hyperpolarizes rather than abolishing resting potential.",
+        "diagramFocus": "resting"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that inhibiting the Na+/K+ ATPase (option B) most severely disrupts resting-potential formation?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The Na+/K+ ATPase actively pumps 3 Na+ out and 2 K+ in to create the concentration gradients (plus a small electrogenic current) that K+ leak channels rely on; without the pump, ion gradients dissipate and resting potential collapses.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "At -70 mV, the resting membrane potential sits much closer to the K+ Nernst equilibrium potential than to the Na+ equilibrium potential.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Neuronal plasma membranes are selectively permeable lipid bilayers containing diverse pumps and ion channels.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The Na+/K+ ATPase opens transiently at threshold to flood the neuron with Na+ during an action potential.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

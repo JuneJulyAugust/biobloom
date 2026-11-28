@@ -1,0 +1,3480 @@
+[
+  {
+    "questionId": "2004-Q01",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "973c603b4412",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "d"
+      ],
+      "disposition": "flagged",
+      "note": "Official 2004 USABO key is D (ACTH decreases, CRF increases), which conflicts with standard HPA-axis negative feedback: exogenous cortisol suppresses both hypothalamic CRH/CRF and anterior pituitary ACTH (choice C). Flagged so learners are not taught a reversed feedback sign."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "Exogenous cortisol exerts long-loop negative feedback on both hypothalamus and anterior pituitary, decreasing both CRH/CRF and ACTH.",
+    "diagramSpecId": "endocrine-hpa-feedback",
+    "verifySteps": {
+      "askedFor": "How exogenous cortisol medication alters upstream anterior pituitary ACTH and hypothalamic CRF/CRH production rates",
+      "entities": [
+        "exogenous cortisol",
+        "hypothalamic CRF/CRH",
+        "anterior pituitary ACTH",
+        "HPA negative feedback"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes anterior pituitary ACTH production to",
+            "object": "increase",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Exogenous cortisol binds pituitary glucocorticoid receptors and inhibits ACTH synthesis and secretion.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "a2",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes hypothalamic CRF/CRH production to",
+            "object": "increase",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Exogenous cortisol inhibits hypothalamic CRH/CRF neurons via long-loop negative feedback, decreasing CRF production.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Feedback sign flip: high exogenous cortisol inhibits, rather than stimulates, both hypothalamic CRF and pituitary ACTH.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes anterior pituitary ACTH production to",
+            "object": "increase",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Both reduced CRF stimulation and direct cortisol negative feedback on corticotrophs decrease ACTH production.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "b2",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes hypothalamic CRF/CRH production to",
+            "object": "decrease via negative feedback",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: CRF rightly decreases, but reduced CRF plus cortisol inhibition must also decrease ACTH.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Exogenous cortisol medication",
+            "relation": "decreases anterior pituitary ACTH production through",
+            "object": "direct glucocorticoid negative feedback and lower CRF drive",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "c2",
+            "subject": "Exogenous cortisol medication",
+            "relation": "decreases hypothalamic CRF/CRH production through",
+            "object": "long-loop glucocorticoid negative feedback",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically accurate HPA negative feedback: exogenous cortisol suppresses both hypothalamic CRF and anterior pituitary ACTH (conflicts with stored key D).",
+        "diagramFocus": "hypothalamus"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes anterior pituitary ACTH production to",
+            "object": "decrease",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "d2",
+            "subject": "Exogenous cortisol medication",
+            "relation": "causes hypothalamic CRF/CRH production to",
+            "object": "increase",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Exogenous cortisol directly inhibits hypothalamic paraventricular neurons, decreasing CRF/CRH production alongside ACTH.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "Stored 2004 key D conflicts with physiology: ACTH falls, but cortisol also suppresses hypothalamic CRF rather than raising it.",
+        "diagramFocus": "hypothalamus"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Exogenous cortisol medication",
+            "relation": "leaves hypothalamic CRF and pituitary ACTH production",
+            "object": "unchanged",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Glucocorticoid receptors in the hypothalamus and anterior pituitary sense exogenous cortisol and suppress both CRF and ACTH.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Ignores HPA feedback: exogenous cortisol actively binds hypothalamic and pituitary receptors to suppress CRF and ACTH.",
+        "diagramFocus": "adrenal"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the biologically accurate HPA-axis response to exogenous cortisol (explaining why key D is flagged)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The adrenal cortex synthesizes cortisol from cholesterol in response to stress.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Cortisol binds glucocorticoid receptors in both hypothalamus and anterior pituitary, exerting negative feedback that suppresses both CRF/CRH and ACTH.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Negative feedback prevents excess adrenal cortical hypertrophy during chronic corticosteroid therapy.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Lower ACTH eliminates short-loop inhibition so hypothalamic CRF rises despite high circulating cortisol medication.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q34",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "4d67859624ba",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "At equal body mass, an endothermic bird expends far more energy per kilogram than an ectothermic reptile.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "How daily mass-specific energy expenditure (kcal/kg/day) compares between an equal-sized penguin and python",
+      "entities": [
+        "penguin (endothermic bird)",
+        "python (ectothermic reptile)",
+        "mass-specific energy expenditure",
+        "metabolic thermoregulation"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An endothermic penguin",
+            "relation": "sustains high internal body temperature through",
+            "object": "continuous cellular respiration and metabolic heat generation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch40/thermoregulation"
+          },
+          {
+            "id": "a2",
+            "subject": "A penguin's mass-specific energy expenditure (kcal/kg/day)",
+            "relation": "exceeds that of",
+            "object": "an equal-sized ectothermic python",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Endothermic thermoregulation demands high continuous cellular respiration, so the penguin uses far more kcal/kg/day than the equal-sized python.",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An endothermic penguin",
+            "relation": "expends less metabolic energy per kilogram than",
+            "object": "an equal-sized ectothermic python",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Ectotherms rely primarily on external heat sources and have much lower metabolic rates than equal-sized endotherms.",
+            "trap": "reversed_direction",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses endotherm versus ectotherm energetics: pythons use far less energy per kilogram than endothermic penguins.",
+        "diagramFocus": "thermo"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Equal body mass alone",
+            "relation": "makes daily mass-specific energy expenditure equal between",
+            "object": "an endothermic penguin and an ectothermic python",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Thermoregulatory strategy drastically separates endotherm and ectotherm basal metabolic rates even when body mass is held constant.",
+            "trap": "wrong_category",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Treats endotherm and ectotherm budgets identically; matching body mass does not remove endothermic heat-production costs.",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Comparing mass-specific energy expenditure (kcal/kg/day)",
+            "relation": "is invalid across",
+            "object": "different vertebrate classes such as birds and reptiles",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Normalizing energy expenditure per unit mass and time specifically enables quantitative metabolic comparisons across taxa.",
+            "trap": "wrong_condition",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Standardizing energy use to kcal/kg/day specifically permits meaningful physiological comparisons across different animal classes.",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Animal energy expenditure",
+            "relation": "cannot be quantified or calculated in",
+            "object": "penguins and pythons",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Metabolic energy expenditure is routinely measured via direct calorimetry or indirect respirometry (oxygen consumption and carbon dioxide production).",
+            "trap": "wrong_condition",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Metabolic energy expenditure is directly measurable via calorimetry or oxygen-consumption respirometry in both birds and reptiles.",
+        "diagramFocus": "scaling"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the penguin has higher mass-specific energy expenditure than an equal-sized python?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Penguins are endothermic birds that generate metabolic heat continuously to hold high core temperature, whereas ectothermic pythons rely mostly on external heat.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Penguins live in cold polar waters and must insulate themselves with dense feathers and subcutaneous blubber.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Both penguins and pythons oxidize organic macromolecules in mitochondria to synthesize ATP.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Reptiles have higher mass-specific basal metabolic rates because their body temperature fluctuates with ambient air.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q38",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "3c5923e9eeee",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Stratified columnar epithelium lines the main urethral shaft, providing multilayer protection and mucus secretion along the urinary duct.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which epithelial tissue type characteristically lines the inner surface of the urethra",
+      "entities": [
+        "urethral lumen",
+        "stratified columnar epithelium",
+        "simple vs stratified layers",
+        "epithelial cell shape"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Cuboidal epithelium",
+            "relation": "forms the primary lining of",
+            "object": "the inner urethra",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Simple cuboidal epithelium lines kidney tubules and exocrine gland ducts for secretion and absorption, not the urethral shaft.",
+            "trap": "wrong_category",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong tissue match: cuboidal epithelium lines kidney tubules and secretory glands, not the multilayered urethral lumen.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Simple squamous epithelium",
+            "relation": "lines the inner surface of",
+            "object": "the urethra",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Simple squamous epithelium is a single flat diffusion layer lining capillaries and alveoli, not the protective urethral conduit.",
+            "trap": "wrong_category",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Simple squamous epithelium is a thin diffusion barrier in alveoli and capillaries, lacking multilayered urethral protection.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Simple columnar epithelium",
+            "relation": "lines the inner surface of",
+            "object": "the urethra",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Simple columnar epithelium is a single absorptive/secretory layer lining the stomach and intestines, whereas the urethra uses stratified layers.",
+            "trap": "wrong_category",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Simple columnar epithelium lines absorptive gut surfaces in one layer rather than forming the multilayered urethral lining.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Stratified columnar epithelium",
+            "relation": "lines the inner surface of",
+            "object": "the main urethral lumen to provide multilayer protection and secretion",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Characteristic of the main membranous and spongy urethral segments; transitional epithelium lines the proximal bladder neck and stratified squamous lines the distal orifice.",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Stratified columnar epithelium is the classic multilayered protective and mucus-secreting lining of the main urethral conduit.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Stratified squamous epithelium",
+            "relation": "forms the primary lining along",
+            "object": "the main inner shaft of the urethra",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Stratified squamous epithelium protects high-abrasion surfaces like epidermis and esophagus and appears only at the very distal urethral orifice; stratified columnar lines the main shaft.",
+            "trap": "scope_overreach",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: stratified squamous lines skin, esophagus, and only the distal orifice, not the main inner urethra.",
+        "diagramFocus": "tissues"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that stratified columnar epithelium is the keyed epithelial lining of the urethra?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The urethra transports urine out of the urinary bladder to the external environment.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "Epithelial tissues form polarized cell sheets anchored to a basal lamina.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "The main membranous and spongy urethral lumen is lined by multilayered columnar cells (stratified columnar epithelium) combining protection with mucus secretion.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "The urethra relies on single-layered squamous cells to allow rapid passive urine diffusion across its wall.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2008-Q07",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "eb7a087d331b",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "baseline-then-perturb"
+    ],
+    "takeaway": "Glucose oscillates around 1.0 mg/mL; hyperglycemic peaks B and E trigger insulin, while hypoglycemic trough D triggers glucagon.",
+    "diagramSpecId": "endocrine-glucose-homeostasis",
+    "verifySteps": {
+      "askedFor": "Which subset of statements I–IV accurately interprets the 5-hour blood glucose oscillation graph",
+      "entities": [
+        "1.0 mg/mL glucose setpoint",
+        "pancreatic beta-cell insulin",
+        "pancreatic alpha-cell glucagon",
+        "peaks B and E vs trough D"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Homeostatic negative feedback in the graph",
+            "relation": "maintains blood glucose near",
+            "object": "a 1.0 mg/mL setpoint (statement I)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "a2",
+            "subject": "Selecting I only",
+            "relation": "falsely excludes true statement IV that",
+            "object": "insulin is released at above-setpoint peaks B (1.6 mg/mL) and E (1.2 mg/mL)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Points B and E are both peaks above 1.0 mg/mL that stimulate pancreatic beta cells to secrete insulin, so statement IV is also true.",
+            "trap": "partial_truth",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Incomplete match: statement I is true, but hyperglycemic peaks B and E also make statement IV true.",
+        "diagramFocus": "high-glucose"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Homeostatic regulation in the graph",
+            "relation": "centers blood glucose around",
+            "object": "1.0 mg/mL (statement I)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "b2",
+            "subject": "Pancreatic alpha cells",
+            "relation": "release glucagon at",
+            "object": "1.0 mg/mL baseline points A and C (statement II)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Glucagon release is triggered by hypoglycemia below setpoint at trough D (~0.75 mg/mL), not at 1.0 mg/mL baseline points A and C.",
+            "trap": "wrong_condition",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition on II: A and C sit at 1.0 mg/mL baseline, whereas glucagon rises at trough D (~0.75 mg/mL).",
+        "diagramFocus": "low-glucose"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Antagonistic insulin-glucagon feedback",
+            "relation": "maintains blood glucose oscillating around",
+            "object": "approximately 1.0 mg/mL (statement I)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "c2",
+            "subject": "Above-setpoint peaks B (1.6 mg/mL) and E (1.2 mg/mL)",
+            "relation": "stimulate pancreatic beta cells to release",
+            "object": "insulin to drive glucose back down (statement IV)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both I and IV hold: glucose centers at 1.0 mg/mL, and above-setpoint peaks B and E trigger beta-cell insulin release.",
+        "diagramFocus": "beta-insulin"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Homeostatic negative feedback in the graph",
+            "relation": "maintains blood glucose near",
+            "object": "1.0 mg/mL (statement I)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "d2",
+            "subject": "Pancreatic alpha cells",
+            "relation": "release glucagon at",
+            "object": "1.0 mg/mL points A and C (statement II)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Glucagon responds to sub-baseline glucose at trough D (~0.75 mg/mL), not baseline points A and C.",
+            "trap": "wrong_condition",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "d3",
+            "subject": "The glucose rebound starting at trough D (~0.75 mg/mL)",
+            "relation": "is caused by",
+            "object": "eating a meal at point D (statement III)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The initial meal spike begins at point A; the damped rebound from trough D reflects glucagon-driven hepatic glycogenolysis restoring homeostasis.",
+            "trap": "wrong_attribution",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Includes false II and III: trough D triggers glucagon-driven hepatic rebound, not a meal, and A/C are baseline points.",
+        "diagramFocus": "glucagon-target"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Peaks B and E",
+            "relation": "trigger insulin release",
+            "object": "from pancreatic beta cells (statement IV)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "e2",
+            "subject": "Pancreatic alpha cells",
+            "relation": "release glucagon at",
+            "object": "1.0 mg/mL baseline points A and C (statement II)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Glucagon is released at hypoglycemic trough D (~0.75 mg/mL), not at 1.0 mg/mL baseline points A and C.",
+            "trap": "wrong_condition",
+            "source": "ch45/pancreatic-hormones"
+          },
+          {
+            "id": "e3",
+            "subject": "The glucose rise after trough D (~0.75 mg/mL)",
+            "relation": "is driven by",
+            "object": "eating a meal at point D (statement III)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The rebound from trough D reflects glucagon-stimulated hepatic glucose release restoring baseline, not a second meal.",
+            "trap": "wrong_attribution",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Omits true statement I and accepts false II (glucagon at A/C) and III (meal instead of glucagon rebound at D).",
+        "diagramFocus": "alpha-glucagon"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that only statements I and IV are appropriate?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Insulin and glucagon are both peptide hormones secreted by pancreatic islets of Langerhans.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Keeping blood glucose stable prevents brain cells from starving during fasting.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Glucagon is secreted at peak B to lower glucose while insulin raises glucose from trough D back to baseline.",
+          "kind": "false"
+        },
+        {
+          "id": "j4",
+          "text": "The curve oscillates around 1.0 mg/mL (I); hyperglycemic peaks B and E trigger beta-cell insulin (IV), while hypoglycemic trough D triggers glucagon rebound (falsifying II and III).",
+          "kind": "proves"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-glucose-homeostasis"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2008-Q37",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "a69c26c38129",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "Parathyroid hormone raises blood Ca2+ via bone resorption, renal Ca2+ reabsorption, and active vitamin D intestinal uptake.",
+    "diagramSpecId": "endocrine-calcium-thyroid",
+    "verifySteps": {
+      "askedFor": "Which physiological response results directly from an increase in plasma parathyroid hormone (PTH)",
+      "entities": [
+        "parathyroid hormone (PTH)",
+        "renal Ca2+ reabsorption",
+        "osteoclast bone resorption vs calcitonin",
+        "active vitamin D (calcitriol)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Elevated plasma parathyroid hormone (PTH)",
+            "relation": "drives net calcium storage by increasing",
+            "object": "bone-depositing osteoblast activity",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Elevated plasma PTH stimulates osteoclast-mediated bone resorption (releasing Ca2+ into blood) rather than net bone deposition by osteoblasts.",
+            "trap": "sign_flip",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip on bone remodeling: elevated PTH drives osteoclast bone resorption to release Ca2+, not net osteoblast bone deposition.",
+        "diagramFocus": "pth"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Parathyroid hormone (PTH)",
+            "relation": "increases",
+            "object": "uptake of Ca2+ from blood into bone matrix",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "PTH promotes Ca2+ release from bone into blood via resorption; calcitonin opposes resorption and favors Ca2+ deposition into bone.",
+            "trap": "reversed_direction",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reverses bone Ca2+ flux: PTH mobilizes Ca2+ out of bone into blood, whereas calcitonin promotes bone deposition.",
+        "diagramFocus": "calcitonin"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Parathyroid hormone (PTH)",
+            "relation": "decreases",
+            "object": "renal synthesis of active vitamin D (calcitriol)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "PTH stimulates renal 1-alpha-hydroxylase to increase activation of vitamin D into calcitriol.",
+            "trap": "sign_flip",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Feedback sign flip: PTH activates renal conversion of vitamin D to calcitriol, increasing active vitamin D levels.",
+        "diagramFocus": "pth"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Parathyroid hormone (PTH)",
+            "relation": "acts on distal renal tubules to increase",
+            "object": "reabsorption of Ca2+ back into the blood",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "PTH directly increases renal tubular Ca2+ reabsorption, conserving calcium in blood and reducing urinary Ca2+ loss.",
+        "diagramFocus": "pth"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Parathyroid hormone (PTH)",
+            "relation": "decreases",
+            "object": "intestinal absorption of dietary Ca2+",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "By boosting active vitamin D (calcitriol) synthesis in the kidney, PTH indirectly increases intestinal Ca2+ absorption.",
+            "trap": "sign_flip",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: PTH raises calcitriol levels, which increases rather than decreases intestinal Ca2+ absorption.",
+        "diagramFocus": "pth"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that increased plasma PTH leads to increased renal Ca2+ reabsorption?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Extracellular Ca2+ concentration must stay tightly regulated for normal skeletal muscle contraction and neuronal excitability.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "PTH acts directly on renal tubules to increase Ca2+ reabsorption into blood while also stimulating bone resorption and renal vitamin D activation.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "The four parathyroid glands lie on the posterior surface of the thyroid gland.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "PTH lowers high blood Ca2+ by shifting Ca2+ into bone matrix and blocking vitamin D synthesis.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q12",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "a640c44584b4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "baseline-then-perturb"
+    ],
+    "takeaway": "In diabetic ketoacidosis, insulin suppresses lipolysis and ketogenesis so blood pH rises rather than decreases.",
+    "diagramSpecId": "endocrine-glucose-homeostasis",
+    "verifySteps": {
+      "askedFor": "Which listed physiological change does NOT occur after an emergency insulin injection in untreated type I diabetes",
+      "entities": [
+        "emergency insulin injection",
+        "diabetic ketoacidosis (DKA)",
+        "ketogenesis and blood pH",
+        "glucose clearance, plasma K+, lipolysis, respiratory rate"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Insulin-stimulated GLUT4 uptake and hepatic glycogenesis",
+            "relation": "lower plasma glucose below the renal threshold, causing",
+            "object": "a decrease in renal clearance of glucose (less glycosuria)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True effect (not the EXCEPT): insulin drops blood glucose below the renal spilling threshold, reducing glucose clearance.",
+        "diagramFocus": "insulin-targets"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Insulin",
+            "relation": "stimulates cell-membrane Na+/K+-ATPase pumps, causing",
+            "object": "K+ influx into cells and a decrease in plasma K+",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True effect (not the EXCEPT): insulin stimulates Na+/K+-ATPase to drive K+ into cells, lowering plasma K+.",
+        "diagramFocus": "insulin-targets"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Emergency insulin administration in diabetic ketoacidosis",
+            "relation": "causes",
+            "object": "a further decrease in blood pH (worsening acidosis)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Insulin inhibits adipose lipolysis and hepatic ketogenesis, clearing acidic ketone bodies so blood pH increases toward 7.4.",
+            "trap": "sign_flip",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False claim (EXCEPT key): insulin suppresses ketogenesis and corrects ketoacidosis, so blood pH rises instead of falling.",
+        "diagramFocus": "insulin-targets"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Insulin",
+            "relation": "inhibits adipocyte hormone-sensitive lipase, causing",
+            "object": "a decrease in the rate of lipolysis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True effect (not the EXCEPT): insulin inhibits hormone-sensitive lipase in adipose tissue, decreasing lipolysis.",
+        "diagramFocus": "insulin-targets"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Insulin-driven resolution of ketoacidosis",
+            "relation": "raises blood pH and lowers chemoreceptor drive, causing",
+            "object": "a decrease in compensatory respiratory rate (Kussmaul breathing)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/pancreatic-hormones"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True effect (not the EXCEPT): as blood pH rises toward normal, compensatory hyperventilation subsides and respiratory rate falls.",
+        "diagramFocus": "insulin-targets"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that 'decrease in blood pH' (C) is the EXCEPT answer?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Insulin is a peptide hormone produced by pancreatic beta cells in response to hyperglycemia.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Insulin restores cellular glucose uptake so tissues stop starving during untreated type I diabetes.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Insulin shuts off adipose lipolysis and hepatic ketogenesis, clearing acidic ketoacids so blood pH rises rather than decreases.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Insulin increases hepatic fatty-acid beta-oxidation and ketone body release, lowering blood pH further.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-glucose-homeostasis"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q44",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "bb35b8a3191f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Bleeding and edema inside inelastic lower-leg fascial sheaths build pressure over hours, causing ischemic compartment syndrome.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which condition explains overnight worsening severe pain, swelling, and discoloration localized to the lateral lower leg after a fall",
+      "entities": [
+        "dense connective-tissue fascia",
+        "lateral lower-leg muscle compartment",
+        "progressive interstitial pressure and ischemia",
+        "delayed onset overnight"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A torn sciatic nerve",
+            "relation": "produces delayed isolated swelling and ischemic discoloration confined to",
+            "object": "the lateral lower leg",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Sciatic nerve transection causes immediate motor weakness and sensory loss along posterior thigh/leg/foot, not delayed localized swelling and tissue discoloration.",
+            "trap": "wrong_attribution",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: sciatic nerve injury causes immediate neurologic deficits rather than delayed localized lateral-leg swelling and discoloration.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A dislocated hip",
+            "relation": "allows driving home and then presents overnight with isolated",
+            "object": "swelling and discoloration of the lateral lower leg",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Hip dislocation produces immediate hip-joint deformity, severe groin/hip pain, and inability to bear weight or drive, not isolated lower-leg swelling.",
+            "trap": "wrong_attribution",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong anatomical site and timeline: hip dislocation immediately disables hip motion rather than swelling the lateral lower leg overnight.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A lumbar hernia",
+            "relation": "causes acute swelling and discoloration in",
+            "object": "the lateral lower leg after a leg fall",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A lumbar hernia is a protrusion of abdominal contents through the posterior flank wall, unrelated to lower-leg vascular compression.",
+            "trap": "wrong_category",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong anatomical region: a lumbar hernia protrudes in the lower back/flank, not the lateral lower leg.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Post-traumatic bleeding and edema inside inelastic lower-leg fascia",
+            "relation": "progressively raise intracompartmental pressure overnight, compressing",
+            "object": "capillaries and nerves in the lateral lower-leg compartment",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          },
+          {
+            "id": "d2",
+            "subject": "Vascular and nerve compression in compartment syndrome",
+            "relation": "produces delayed severe pain, tense swelling, and ischemic discoloration in",
+            "object": "the affected lateral lower leg",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Fluid buildup inside rigid fascial connective tissue builds pressure overnight, compressing vessels and causing compartment syndrome.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A fractured femur",
+            "relation": "lets a patient drive home and later localizes swelling and discoloration to",
+            "object": "the lateral lower leg",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A femur fracture involves the thigh bone and causes immediate severe thigh pain and inability to walk or drive.",
+            "trap": "wrong_attribution",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong bone and timeline: a fractured femur causes immediate thigh immobilization rather than delayed lateral lower-leg swelling.",
+        "diagramFocus": "tissues"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves compartment syndrome (D) best explains the patient's presentation?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Skeletal muscles are wrapped in dense fibrous connective-tissue fascia.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Hemorrhage and edema inside an unyielding lower-leg fascial compartment build pressure over hours, impairing capillary perfusion and causing severe overnight pain, swelling, and discoloration.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Emergency fasciotomy is used to relieve dangerous tissue pressure and save the limb.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Fascial compartments stretch rapidly after blunt trauma to drain venous blood out of the lower leg.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2011-Q25",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "42d9c66ed6e5",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "All three 'because' clauses fail: cartilage is avascular, intestines use villi/microvilli (not cilia), and connective tissue classification rests on ECM/lineage.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which combination correctly identifies ALL incorrect causal 'because' statements among #1, #2, and #3",
+      "entities": [
+        "avascular cartilage vs skin",
+        "intestinal villi and microvilli vs cilia",
+        "adipose connective-tissue classification (ECM/origin vs fat storage)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statements #1 and #2",
+            "relation": "are incorrect because cartilage heals slowly due to",
+            "object": "avascularity (not depth) and intestines use villi/microvilli (not cilia)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          },
+          {
+            "id": "a2",
+            "subject": "Statement #3 ('adipose is connective tissue because fat is stored there')",
+            "relation": "gives a valid causal criterion for",
+            "object": "classifying adipose as connective tissue",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Adipose is classified as connective tissue by mesodermal lineage and sparse cells in extracellular matrix, not merely because it stores fat.",
+            "trap": "partial_truth",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial-truth trap on #3: adipose is connective tissue and stores fat, but fat storage is not the classification criterion.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statements #2 and #3",
+            "relation": "contain false causal clauses regarding",
+            "object": "intestinal cilia and adipose tissue classification",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement #1 ('cartilage heals slower than skin because it is deeper')",
+            "relation": "is biologically correct about",
+            "object": "why cartilage heals slowly",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Cartilage heals slower than skin because cartilage is avascular (lacks blood vessels), not because it is located deeper.",
+            "trap": "partial_truth",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial-truth trap on #1: cartilage does heal slower than skin, but due to avascularity rather than anatomical depth.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statements #1 and #3",
+            "relation": "fail because their 'because' clauses misstate",
+            "object": "cartilage vascularity and connective-tissue classification criteria",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          },
+          {
+            "id": "c2",
+            "subject": "Statement #2 ('intestine has large surface area because of cilia')",
+            "relation": "correctly identifies",
+            "object": "the structures expanding intestinal absorptive surface area",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Intestinal surface area is expanded by circular folds, villi, and actin-core microvilli, not microtubule-based motile cilia.",
+            "trap": "wrong_attribution",
+            "source": "ch41/small-intestine-absorption"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Fails to reject #2: intestinal absorptive area comes from folds, villi, and microvilli, not motile cilia.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statements #1, #2, and #3",
+            "relation": "all provide valid biological explanations for",
+            "object": "cartilage healing, intestinal surface area, and adipose classification",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Every 'because' clause is wrong: cartilage is avascular, intestine uses villi/microvilli, and adipose is connective tissue by ECM/lineage.",
+            "trap": "polarity_slip",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Accepts three true opening facts while overlooking that every 'because' explanation is biologically wrong.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statement #1",
+            "relation": "is incorrect because cartilage heals slowly due to",
+            "object": "lack of blood vessels (avascularity), not tissue depth",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          },
+          {
+            "id": "e2",
+            "subject": "Statement #2",
+            "relation": "is incorrect because intestinal absorptive area comes from",
+            "object": "folds, villi, and microvilli rather than cilia",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch41/small-intestine-absorption"
+          },
+          {
+            "id": "e3",
+            "subject": "Statement #3",
+            "relation": "is incorrect because tissue classification depends on",
+            "object": "cell lineage and extracellular matrix organization, not fat storage alone",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "e3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "All three statements fail in their 'because' clauses: avascular cartilage, microvilli (not cilia), and ECM/lineage classification.",
+        "diagramFocus": "tissues"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that all three statements (#1, #2, and #3) are incorrect?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Cartilage, adipose tissue, and intestinal epithelium are all found in vertebrate animals.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Each statement starts with a true fact but attaches a false 'because' cause: cartilage is avascular, intestines use villi/microvilli (not cilia), and adipose is connective tissue by ECM/lineage rather than fat storage.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Adipose tissue insulates organs and stores triglycerides for long-term metabolic energy.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Adipose is an epithelial tissue rather than connective tissue, and cartilage heals faster than skin.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q19",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "cbd14eaf969e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "ACTH stimulates the adrenal cortex to secrete cortisol; sympathetic neurons—not ACTH—stimulate the adrenal medulla.",
+    "diagramSpecId": "endocrine-hpa-feedback",
+    "verifySteps": {
+      "askedFor": "Which stress-hormone pairing is NOT correctly matched between hormone and target/effect",
+      "entities": [
+        "ACTH",
+        "adrenal cortex vs adrenal medulla",
+        "epinephrine and norepinephrine",
+        "mineralocorticoids and glucocorticoids"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Epinephrine from the adrenal medulla",
+            "relation": "activates glycogen phosphorylase to stimulate",
+            "object": "glucose production from glycogen (glycogenolysis)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not the NOT key): epinephrine drives hepatic and muscle glycogen breakdown into glucose.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Mineralocorticoids (aldosterone) from the adrenal cortex",
+            "relation": "increase renal Na+ and water retention, raising",
+            "object": "blood volume and blood pressure",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not the NOT key): aldosterone promotes distal renal Na+/water reabsorption, increasing blood volume and pressure.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Glucocorticoids (cortisol) from the adrenal cortex",
+            "relation": "suppress inflammatory signaling and lymphocyte activity, reducing",
+            "object": "immune system activity during prolonged stress",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not the NOT key): prolonged glucocorticoid signaling suppresses inflammatory and immune cell activity.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Norepinephrine in the acute sympathetic stress response",
+            "relation": "promotes bronchodilation and increased ventilation, raising",
+            "object": "breathing rate and oxygen delivery",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not the NOT key): sympathetic catecholamines elevate breathing rate during acute fight-or-flight stress.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Anterior pituitary ACTH",
+            "relation": "stimulates",
+            "object": "the adrenal medulla to secrete stress hormones",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "ACTH stimulates the adrenal cortex to secrete glucocorticoids; sympathetic preganglionic neurons directly stimulate the adrenal medulla to secrete epinephrine and norepinephrine.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False match (NOT key): ACTH targets the adrenal cortex, whereas sympathetic nerves directly control the adrenal medulla.",
+        "diagramFocus": "pituitary"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option E is the mismatched stress-hormone statement?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The adrenal gland sits atop each kidney and participates in both short-term and long-term stress responses.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Fast neural control allows the body to react to immediate danger within seconds.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Anterior pituitary ACTH targets the adrenal cortex for corticosteroid release; the adrenal medulla is controlled directly by sympathetic preganglionic neurons, not ACTH.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Glucocorticoids stimulate immune proliferation while ACTH stimulates both medulla and cortex equally.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2016-Q02",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "8162f6eb87b4",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "e"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Beta-endorphin inhibits pain (ACTH drives adrenal glucocorticoids), and leptin comes from adipose tissue rather than anterior pituitary.",
+    "diagramSpecId": "endocrine-hpa-feedback",
+    "verifySteps": {
+      "askedFor": "ALL hormone-target-effect rows that are FALSE regarding anterior pituitary hormone secretion",
+      "entities": [
+        "anterior pituitary hormones",
+        "beta-endorphin vs corticotropin (ACTH)",
+        "prolactin and growth hormone",
+        "adipose-derived leptin"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Beta-endorphin",
+            "relation": "is cleaved from POMC and secreted by",
+            "object": "the anterior pituitary gland",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "a2",
+            "subject": "Beta-endorphin",
+            "relation": "targets the adrenal gland to stimulate",
+            "object": "secretion of glucocorticoids",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Beta-endorphin acts on central nervous system opioid receptors to inhibit pain perception; ACTH (corticotropin) stimulates adrenal cortical glucocorticoid secretion.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False row (key): beta-endorphin inhibits pain in the brain; ACTH—not beta-endorphin—drives adrenal glucocorticoid secretion.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Corticotropin (ACTH)",
+            "relation": "is secreted by the anterior pituitary and targets",
+            "object": "the adrenal cortex",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "b2",
+            "subject": "Corticotropin (ACTH)",
+            "relation": "stimulates the adrenal cortex (zona reticularis) to secrete",
+            "object": "adrenal androgens alongside glucocorticoids",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Cortisol from zona fasciculata is ACTH's primary output, while ACTH also stimulates zona reticularis androgen (DHEA) secretion.",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True row (do not select): anterior pituitary ACTH targets the adrenal cortex and stimulates both glucocorticoids and adrenal androgens.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Anterior pituitary prolactin",
+            "relation": "acts on mammary glands to",
+            "object": "promote milk synthesis (lactation)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True row (do not select): anterior pituitary prolactin directly targets mammary glands to stimulate milk production.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Anterior pituitary growth hormone",
+            "relation": "stimulates the liver to secrete insulin-like growth factors (IGFs) that",
+            "object": "promote skeletal and somatic growth",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True row (do not select): growth hormone acts on the liver to release IGFs that drive body growth.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Leptin",
+            "relation": "is secreted by",
+            "object": "the anterior pituitary gland",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Leptin is secreted by adipocytes in white adipose tissue proportional to body fat stores, not by the anterior pituitary.",
+            "trap": "wrong_category",
+            "source": "ch45/endocrine-signaling-overview"
+          },
+          {
+            "id": "e2",
+            "subject": "Leptin",
+            "relation": "targets pituitary corticotrophs to drive",
+            "object": "ACTH secretion",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Leptin acts on hypothalamic appetite centers to suppress feeding; hypothalamic CRH stimulates pituitary corticotrophs to secrete ACTH.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False row (key): leptin is secreted by adipose tissue to regulate hypothalamic satiety, not anterior pituitary ACTH.",
+        "diagramFocus": "hypothalamus"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that A and E are the exact FALSE rows to select?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Beta-endorphin targets brain pain pathways (not adrenal glucocorticoids), and leptin is an adipose satiety hormone rather than an anterior pituitary hormone.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The anterior pituitary secretes both tropic hormones and nontropic hormones under hypothalamic releasing-hormone control.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Prolactin and growth hormone belong to structurally related anterior pituitary peptide families.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Corticotropin only regulates the adrenal medulla, whereas leptin is an anterior pituitary hormone driving ACTH release.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q24",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "def2664ab669",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "The nocturnal hormone peaking near 4 AM as core body temperature troughs is melatonin, secreted by the pineal gland.",
+    "diagramSpecId": "neuro-brain-autonomic",
+    "verifySteps": {
+      "askedFor": "Which endocrine gland secretes the circadian blood hormone peaking during darkness (~4 AM) opposite core body temperature",
+      "entities": [
+        "melatonin nocturnal peak",
+        "pineal gland",
+        "hypothalamic suprachiasmatic nucleus (controller vs source)",
+        "core body temperature circadian rhythm"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The adrenal medulla",
+            "relation": "releases",
+            "object": "the nocturnal circadian hormone melatonin",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The adrenal medulla secretes epinephrine and norepinephrine in acute sympathetic stress; the pineal gland secretes melatonin.",
+            "trap": "wrong_attribution",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong gland: the adrenal medulla secretes acute stress catecholamines, not the nocturnal circadian hormone melatonin.",
+        "diagramFocus": "autonomic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The anterior pituitary gland",
+            "relation": "secretes",
+            "object": "melatonin in darkness opposite the core temperature cycle",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The anterior pituitary secretes tropic hormones, growth hormone, and prolactin; the pineal gland secretes melatonin.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong gland: the anterior pituitary releases tropic and growth hormones, not the darkness-induced melatonin surge.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The hypothalamic suprachiasmatic nucleus (SCN)",
+            "relation": "serves as the master circadian pacemaker regulating",
+            "object": "nighttime pineal melatonin synthesis",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch49/vertebrate-brain-regions"
+          },
+          {
+            "id": "c2",
+            "subject": "The hypothalamus",
+            "relation": "directly releases into blood",
+            "object": "the plotted nocturnal melatonin hormone",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The hypothalamus paces the circadian clock and signals the pineal gland via sympathetic nerves, but the pineal gland secretes melatonin.",
+            "trap": "wrong_attribution",
+            "source": "ch45/endocrine-signaling-overview"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Confuses pacemaker with secreting gland: hypothalamic SCN directs timing, while the pineal gland secretes melatonin.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The plotted hormone peaking near 4 AM (~65 pg/mL) during the body-temperature trough",
+            "relation": "is identified as",
+            "object": "melatonin, the darkness-regulated circadian hormone",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch45/endocrine-signaling-overview"
+          },
+          {
+            "id": "d2",
+            "subject": "The pineal gland",
+            "relation": "synthesizes and releases",
+            "object": "melatonin into the bloodstream at night",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/endocrine-signaling-overview"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "The nighttime surge antiphasic to core body temperature is melatonin, synthesized and released by the pineal gland.",
+        "diagramFocus": "subcortical"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The posterior pituitary gland",
+            "relation": "releases",
+            "object": "melatonin to coordinate circadian temperature rhythms",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The posterior pituitary releases hypothalamic ADH (vasopressin) and oxytocin; the pineal gland releases melatonin.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong gland: the posterior pituitary releases ADH and oxytocin, not nocturnal melatonin.",
+        "diagramFocus": "subcortical"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the plotted hormone comes from the pineal gland (D)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Light signals travel from retinal ganglion cells to brain circadian centers.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j2",
+          "text": "Endocrine glands secrete hormones directly into the circulatory system rather than through ducts.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "A blood hormone remaining flat all afternoon and peaking around 4 AM during the core-temperature minimum matches melatonin, which is secreted by the pineal gland.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "The hypothalamic suprachiasmatic nucleus secretes melatonin directly into capillaries during afternoon temperature peaks.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q25",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "82b93853a697",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "b",
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "judge-each-statement"
+    ],
+    "takeaway": "TSH-receptor autoantibodies cause thyroid enlargement, high thyroxine, and hypermetabolism, which negatively suppress both TRH and TSH.",
+    "diagramSpecId": "endocrine-calcium-thyroid",
+    "verifySteps": {
+      "askedFor": "ALL symptoms and hormone levels expected in advanced Graves' disease caused by TSH-receptor-activating autoantibodies",
+      "entities": [
+        "TSH-receptor-activating antibodies",
+        "thyroid follicular hypertrophy",
+        "thyroxine (T4) and metabolic rate",
+        "negative feedback on TRH and TSH"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Excess circulating thyroid hormone (T4/T3) in Graves' disease",
+            "relation": "elevates basal cellular respiration and heat production, causing",
+            "object": "high body temperature and substantial weight loss",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True (select): excess thyroid hormone accelerates basal metabolic rate and heat generation, causing elevated temperature and weight loss.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Chronic autoantibody activation of follicular TSH receptors",
+            "relation": "continuously stimulates thyroid follicular cell growth, causing",
+            "object": "an enlarged thyroid gland (goiter)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True (select): constant antibody stimulation of TSH receptors drives follicular growth and an enlarged thyroid gland.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Advanced Graves' disease",
+            "relation": "produces",
+            "object": "high hypothalamic thyrotropin-releasing hormone (TRH) levels",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "High circulating T4/T3 exerts strong negative feedback on the hypothalamus, suppressing TRH levels below normal.",
+            "trap": "sign_flip",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Feedback sign flip: high thyroid hormone strongly inhibits the hypothalamus, resulting in low—not high—TRH.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Advanced Graves' disease",
+            "relation": "produces",
+            "object": "high anterior pituitary TSH levels",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Autoantibodies activate the TSH receptor while high T4/T3 inhibits anterior pituitary thyrotrophs, suppressing actual plasma TSH levels.",
+            "trap": "sign_flip",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Receptor activation is not high TSH: excess T4/T3 negatively inhibits the anterior pituitary, suppressing plasma TSH.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Constitutive autoantibody stimulation of TSH receptors",
+            "relation": "drives thyroid follicular cells to overproduce",
+            "object": "thyroxine (T4)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True (select): antibody-activated TSH receptors constitutively drive thyroid follicular cells to secrete high thyroxine.",
+        "diagramFocus": "hpt"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves A, B, and E occur while C and D are false in Graves' disease?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Plasma cells are terminally differentiated B lymphocytes that secrete antigen-specific antibodies.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Graves' disease is an autoimmune disorder requiring antithyroid medication or radioiodine therapy.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Autoantibodies directly stimulate thyroid follicular growth (B) and thyroxine output (E), raising metabolism and weight loss (A), while high thyroxine suppresses hypothalamic TRH (C) and pituitary TSH (D).",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Because TSH receptors are continuously activated, the anterior pituitary secretes extra TSH and TRH to match thyroid growth.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q26",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "53c7387b1ed4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "Low adrenal cortical hormones remove HPA negative feedback, disinhibiting hypothalamus and pituitary so CRH and ACTH rise.",
+    "diagramSpecId": "endocrine-hpa-feedback",
+    "verifySteps": {
+      "askedFor": "What happens along the HPA negative-feedback axis when adrenal cortical hormone levels are low",
+      "entities": [
+        "low adrenal cortical hormones (cortisol)",
+        "hypothalamic CRH",
+        "anterior pituitary ACTH",
+        "adrenal cortex vs sympathetic adrenal medulla"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Low adrenal cortical hormones",
+            "relation": "trigger compensatory restoration via increased",
+            "object": "sympathetic nervous stimulation to the adrenal gland",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Sympathetic nerves control catecholamine release from the adrenal medulla; the adrenal cortex is regulated hormonally by CRH and ACTH.",
+            "trap": "wrong_attribution",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong control pathway: sympathetic neurons drive the adrenal medulla, whereas pituitary ACTH regulates the adrenal cortex.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Low adrenal cortical hormone levels",
+            "relation": "inhibit",
+            "object": "the hypothalamus and anterior pituitary",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "High cortisol inhibits the hypothalamus and anterior pituitary; low cortical hormones remove inhibition, stimulating CRH and ACTH release.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Feedback sign flip: high cortisol inhibits hypothalamus and pituitary, whereas low cortical hormones remove inhibition.",
+        "diagramFocus": "hypothalamus"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Low adrenal cortical hormones",
+            "relation": "remove negative feedback inhibition on hypothalamus and pituitary, causing",
+            "object": "anterior pituitary ACTH secretion to increase",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Loss of cortisol negative feedback raises CRH and directly disinhibits anterior pituitary corticotrophs, increasing ACTH secretion.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Low adrenal cortical hormones",
+            "relation": "cause hypothalamic CRH secretion to",
+            "object": "decrease",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Removing cortisol's inhibitory arrow on the hypothalamus causes hypothalamic CRH secretion to increase, not decrease.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Feedback sign flip: removing negative feedback from low cortisol causes hypothalamic CRH secretion to rise, not fall.",
+        "diagramFocus": "hypothalamus"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Low adrenal cortical hormones",
+            "relation": "increase",
+            "object": "carbohydrate synthesis from protein and fat (gluconeogenesis)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "High glucocorticoids stimulate hepatic gluconeogenesis from amino acids and glycerol; low cortical hormones decrease gluconeogenesis.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip on glucocorticoid action: gluconeogenesis increases when glucocorticoids are high, not when they are low.",
+        "diagramFocus": "adrenal"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves anterior pituitary ACTH secretion increases (C) when adrenal cortical hormones are low?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Removing cortisol's negative-feedback inhibition on the hypothalamus and anterior pituitary raises CRH and increases pituitary ACTH secretion.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The HPA axis helps restore homeostasis whenever hormone levels drift away from their setpoint.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "ACTH is a tropic peptide hormone secreted into the bloodstream by the anterior pituitary.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Low adrenal cortical hormones directly inhibit hypothalamic CRH while stimulating pituitary ACTH independently.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q23",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "e9f2289c7715",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Excess parathyroid hormone drives bone resorption (fragility hip fracture) and hypercalcemia (fatigue, nausea, thirst, headaches, muscle pain).",
+    "diagramSpecId": "endocrine-calcium-thyroid",
+    "verifySteps": {
+      "askedFor": "Which endocrine organ is malfunctioning given a young adult's hip fracture plus fatigue, nausea, thirst, headaches, and muscle pain",
+      "entities": [
+        "parathyroid gland (excess PTH)",
+        "osteoclast bone resorption and fragility fracture",
+        "hypercalcemia symptoms",
+        "pituitary-independent Ca2+ sensing"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Hypothyroidism",
+            "relation": "can produce",
+            "object": "fatigue and feeling slowed down",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          },
+          {
+            "id": "a2",
+            "subject": "Thyroid gland dysfunction",
+            "relation": "best explains the combined syndrome of",
+            "object": "a young adult's fragility hip fracture plus hypercalcemic thirst, nausea, and muscle pain",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Hypothyroidism does not cause severe bone-resorption fractures and hypercalcemic polydipsia; excess parathyroid hormone explains all findings together.",
+            "trap": "partial_truth",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial-truth trap: hypothyroidism matches feeling slowed down, but fails to explain fragility fracture with hypercalcemic thirst and nausea.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Primary kidney failure",
+            "relation": "is the direct endocrine source causing",
+            "object": "hypercalcemia with osteoclast-driven hip fracture in a 19-year-old",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Renal failure typically lowers active vitamin D and blood Ca2+; hyperparathyroidism directly causes hypercalcemia, thirst, nausea, and bone demineralization.",
+            "trap": "wrong_attribution",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong organ: kidney failure usually lowers active vitamin D and Ca2+, whereas excess PTH directly causes hypercalcemic bone loss.",
+        "diagramFocus": "pth"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The hypothalamus",
+            "relation": "directly regulates",
+            "object": "parathyroid hormone secretion and bone calcium mobilization",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Parathyroid glands sense blood Ca2+ directly without hypothalamic releasing hormones, so hypothalamic dysfunction is not the cause.",
+            "trap": "wrong_attribution",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong axis: blood Ca2+ is regulated directly by parathyroid Ca2+-sensing receptors, not by a hypothalamic releasing hormone.",
+        "diagramFocus": "pth"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The anterior pituitary gland",
+            "relation": "secretes a tropic hormone controlling",
+            "object": "parathyroid hormone release and serum Ca2+",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "No anterior pituitary tropic hormone controls parathyroid secretion; hyperparathyroidism arises directly from parathyroid gland malfunction.",
+            "trap": "wrong_attribution",
+            "source": "ch45/hypothalamus-pituitary"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "No pituitary tropic hormone controls PTH; parathyroid glands respond directly to blood Ca2+ levels.",
+        "diagramFocus": "hpt"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "An overactive parathyroid gland (hyperparathyroidism)",
+            "relation": "secretes excess PTH that drives bone resorption, causing",
+            "object": "bone weakening and a fragility hip fracture in a 19-year-old",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          },
+          {
+            "id": "e2",
+            "subject": "PTH-induced hypercalcemia",
+            "relation": "depresses neuromuscular and renal concentrating function, producing",
+            "object": "fatigue ('slowed down'), nausea, thirst, headaches, and muscle pain",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/thyroid-parathyroid"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Excess PTH explains both severe bone demineralization (hip fracture at 19) and hypercalcemic fatigue, nausea, thirst, and muscle pain.",
+        "diagramFocus": "pth"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the parathyroid gland (E) is most likely malfunctioning?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Parathyroid hormone raises blood Ca2+ through bone resorption, renal reabsorption, and vitamin D activation.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Excess PTH causes both osteoclast bone demineralization (fragility hip fracture at age 19) and hypercalcemia (fatigue, nausea, thirst, headaches, and muscle pain).",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Bones serve as the body's main structural scaffold and mineral reservoir.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Excess anterior pituitary tropic hormone overstimulates the parathyroid glands to cause hypocalcemic fractures.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q28",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "77b966ae3153",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Elastin is a dermal connective-tissue extracellular matrix protein, whereas the epithelial epidermis is rich in keratin.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Which protein-to-tissue/cell pairing is INCORRECTLY matched",
+      "entities": [
+        "spectrin in erythrocytes",
+        "MHC II on dendritic cells",
+        "elastin in dermis vs keratin in epidermis",
+        "tyrosine hydroxylase in adrenal medulla and catecholaminergic neurons"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Spectrin",
+            "relation": "forms the submembrane cytoskeletal scaffold in",
+            "object": "red blood cells to maintain biconcave deformability",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not key): spectrin forms the membrane-associated cytoskeleton of red blood cells.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "MHC class II molecules",
+            "relation": "are expressed by professional antigen-presenting",
+            "object": "dendritic cells to display exogenous peptides to CD4+ T cells",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not key): dendritic cells express MHC class II to present antigen to helper T cells.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Elastin",
+            "relation": "is an extracellular matrix protein located in",
+            "object": "the epidermis",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The epidermis is keratin-rich stratified squamous epithelium; elastin is secreted by fibroblasts into connective tissues such as the underlying dermis.",
+            "trap": "wrong_category",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Incorrect match (key): elastin resides in connective-tissue dermis, not the epithelial keratin-rich epidermis.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Tyrosine hydroxylase",
+            "relation": "catalyzes the rate-limiting step of catecholamine synthesis in",
+            "object": "adrenal medulla chromaffin cells",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not key): adrenal medulla chromaffin cells express tyrosine hydroxylase to make epinephrine and norepinephrine.",
+        "diagramFocus": "tissues"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Tyrosine hydroxylase",
+            "relation": "converts tyrosine to L-DOPA inside",
+            "object": "catecholaminergic (dopaminergic and noradrenergic) neurons",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch40/animal-tissues"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Correct match (not key): dopaminergic and sympathetic noradrenergic neurons express tyrosine hydroxylase for neurotransmitter synthesis.",
+        "diagramFocus": "tissues"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves 'Elastin - epidermis' (C) is the incorrect match?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Skin contains both an outer epidermal layer and a deeper dermal layer.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Skin elasticity allows joints and limbs to bend smoothly without tearing.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Tyrosine hydroxylase is restricted exclusively to endocrine glands and never appears in neurons.",
+          "kind": "false"
+        },
+        {
+          "id": "j4",
+          "text": "Elastin is a connective-tissue extracellular matrix fiber made by dermal fibroblasts, whereas the epidermis is stratified epithelium dominated by intracellular keratin.",
+          "kind": "proves"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q23",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "2c065009952c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "Primary cortisol failure removes HPA negative feedback so BOTH CRH and ACTH rise while physiological stress tolerance falls.",
+    "diagramSpecId": "endocrine-hpa-feedback",
+    "verifySteps": {
+      "askedFor": "Expected ACTH level, CRH level, and stress tolerance in primary adrenal insufficiency (adrenal cortisol failure)",
+      "entities": [
+        "primary adrenal cortisol deficiency",
+        "hypothalamic CRH",
+        "anterior pituitary ACTH",
+        "physiological stress tolerance"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Primary adrenal cortisol deficiency",
+            "relation": "removes pituitary negative feedback, producing",
+            "object": "elevated ACTH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "a2",
+            "subject": "Primary adrenal cortisol deficiency",
+            "relation": "produces",
+            "object": "reduced hypothalamic CRH",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Low cortisol removes negative feedback on the hypothalamus as well as the pituitary, elevating CRH alongside ACTH.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "a3",
+            "subject": "Inadequate cortisol secretion",
+            "relation": "causes the patient to tolerate",
+            "object": "lower amounts of stress than normal",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: ACTH and stress tolerance match, but lost negative feedback elevates—not reduces—CRH.",
+        "diagramFocus": "hypothalamus"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Primary cortisol deficiency",
+            "relation": "removes pituitary negative feedback, elevating",
+            "object": "ACTH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "b2",
+            "subject": "Primary cortisol deficiency",
+            "relation": "removes hypothalamic negative feedback, elevating",
+            "object": "CRH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "b3",
+            "subject": "Cortisol deficiency in primary adrenal insufficiency",
+            "relation": "allows the patient to tolerate",
+            "object": "higher amounts of stress than normal",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Cortisol mobilizes fuel and maintains vascular tone under stress; cortisol failure lowers stress tolerance and risks adrenal crisis.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "b3",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CRH and ACTH signs are right, but lacking cortisol lowers—not raises—stress tolerance.",
+        "diagramFocus": "adrenal"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Low cortisol from primary adrenal failure",
+            "relation": "removes negative feedback on the hypothalamus, causing",
+            "object": "elevated CRH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "c2",
+            "subject": "Elevated CRH plus absent cortisol inhibition on the intact pituitary",
+            "relation": "drives",
+            "object": "elevated ACTH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "c3",
+            "subject": "Inadequate cortisol for glucose mobilization and vascular tone",
+            "relation": "results in",
+            "object": "lower stress tolerance than normal",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "All three clauses hold: low cortisol disinhibits both CRH and ACTH upward while lowering physiological stress tolerance.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Elevated CRH and low cortisol with an intact pituitary",
+            "relation": "produce",
+            "object": "reduced ACTH",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "CRH stimulates anterior pituitary corticotrophs and low cortisol removes pituitary inhibition, so ACTH rises; CRH up contradicts ACTH down.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "d2",
+            "subject": "Low cortisol from primary adrenal failure",
+            "relation": "removes hypothalamic negative feedback, producing",
+            "object": "elevated CRH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "d3",
+            "subject": "Cortisol deficiency",
+            "relation": "leaves the patient able to tolerate",
+            "object": "lower amounts of stress than normal",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth plus sign flip: CRH up and lower stress tolerance hold, but CRH up contradicts ACTH down.",
+        "diagramFocus": "pituitary"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Primary adrenal insufficiency with elevated CRH",
+            "relation": "produces",
+            "object": "reduced ACTH",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "With a healthy pituitary, elevated CRH and absent cortisol negative feedback elevate ACTH rather than reducing it.",
+            "trap": "sign_flip",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "e2",
+            "subject": "Low cortisol",
+            "relation": "removes hypothalamic inhibition, causing",
+            "object": "elevated CRH",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/hypothalamus-pituitary"
+          },
+          {
+            "id": "e3",
+            "subject": "Cortisol deficiency",
+            "relation": "causes the patient to tolerate",
+            "object": "higher amounts of stress than normal",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Without adequate cortisol, the patient tolerates lower—not higher—stress than normal.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Double sign flip: only elevated CRH holds; intact pituitary raises ACTH, and cortisol lack reduces stress tolerance.",
+        "diagramFocus": "pituitary"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C and rules out partial-truth distractor D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The hypothalamus secretes CRH into the hypophyseal portal vessels feeding the anterior pituitary.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Because the defect is in the adrenal gland, low cortisol removes negative feedback on both hypothalamus and pituitary (so CRH up drives ACTH up) while reducing stress tolerance.",
+          "kind": "proves"
+        },
+        {
+          "id": "j3",
+          "text": "Primary adrenal insufficiency is also called Addison's disease and requires glucocorticoid replacement.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Elevated hypothalamic CRH inhibits anterior pituitary corticotrophs so ACTH falls while cortisol remains low.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q30",
+    "chapterNumber": 45,
+    "version": 1,
+    "sourceQuestionHash": "24c74e03d71c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "baseline-then-perturb",
+      "verify-every-clause"
+    ],
+    "takeaway": "Primary hyperaldosteronism drives distal Na+/water retention, hypertension, and K+ loss while volume expansion negatively suppresses plasma renin.",
+    "diagramSpecId": "osmo-nephron-countercurrent",
+    "verifySteps": {
+      "askedFor": "Which diagnosis explains severe hypertension (178/114 mmHg), low K+, Na+/water retention, high aldosterone, and LOW plasma renin",
+      "entities": [
+        "primary hyperaldosteronism",
+        "distal tubule Na+ reabsorption and K+ secretion",
+        "suppressed plasma renin (negative feedback)",
+        "salt-wasting diuretics and Bartter/Gitelman syndromes"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Loop diuretics",
+            "relation": "inhibit Na+-K+-2Cl- reabsorption in",
+            "object": "the thick ascending loop of Henle",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "a2",
+            "subject": "Loop diuretic ingestion",
+            "relation": "produces",
+            "object": "Na+/water retention, 178/114 mmHg hypertension, and decreased plasma renin",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Loop diuretics cause salt and water excretion (volume depletion), which lowers blood pressure and stimulates high plasma renin.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: loop diuretics block loop Na+ uptake, causing volume loss and high—not low—renin.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Thiazide diuretics",
+            "relation": "inhibit Na+-Cl- reabsorption in",
+            "object": "the distal convoluted tubule",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "b2",
+            "subject": "Thiazide diuretic ingestion",
+            "relation": "causes",
+            "object": "Na+/water retention, severe hypertension, and suppressed plasma renin",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Thiazides promote NaCl and water excretion to lower blood pressure, which raises plasma renin via volume contraction.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: thiazides inhibit distal Na+ uptake, causing volume loss, lower pressure, and elevated renin.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Bartter syndrome",
+            "relation": "impairs NaCl reabsorption in",
+            "object": "the thick ascending loop of Henle",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "c2",
+            "subject": "Bartter syndrome",
+            "relation": "produces",
+            "object": "Na+/water retention, severe hypertension, and low plasma renin",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Bartter syndrome mimics loop diuretics, causing renal salt wasting, normal or low blood pressure, and high plasma renin.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: Bartter syndrome causes loop salt wasting with normal/low pressure and high plasma renin.",
+        "diagramFocus": "ascending"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Gitelman syndrome",
+            "relation": "impairs NaCl cotransport in",
+            "object": "the distal convoluted tubule",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch44/osmoregulation-basics"
+          },
+          {
+            "id": "d2",
+            "subject": "Gitelman syndrome",
+            "relation": "explains",
+            "object": "Na+/water retention, severe hypertension, and suppressed plasma renin",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Gitelman syndrome mimics thiazide diuretics, producing distal salt wasting, normal or low blood pressure, and elevated plasma renin.",
+            "trap": "sign_flip",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with sign flip: Gitelman syndrome wastes distal salt with normal/low pressure and high plasma renin.",
+        "diagramFocus": "collecting"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Autonomous adrenal aldosterone excess (primary hyperaldosteronism)",
+            "relation": "increases active Na+ reabsorption and K+ secretion in",
+            "object": "the distal tubule and collecting duct",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          },
+          {
+            "id": "e2",
+            "subject": "Aldosterone-driven Na+ and water retention with severe hypertension",
+            "relation": "negatively feeds back on juxtaglomerular cells to",
+            "object": "suppress plasma renin levels",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch45/adrenal-glands"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Autonomous adrenal aldosterone drives distal Na+ uptake, K+ wasting, and hypertension, which negatively suppresses plasma renin.",
+        "diagramFocus": "collecting"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves primary hyperaldosteronism (E) over the four salt-wasting distractors (A–D)?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "All five choices can lower plasma K+ levels through increased distal renal K+ excretion.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "The distal tubule and collecting duct adjust final urine sodium and potassium composition.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Diuretics and Bartter/Gitelman cause volume contraction and high renin, whereas only primary hyperaldosteronism drives distal Na+/water retention and hypertension that suppresses plasma renin.",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Loop and thiazide diuretics inhibit renin directly while activating distal Na+ reabsorption to raise blood pressure.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-hpa-endocrine-feedback"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q24",
+    "chapterNumber": 40,
+    "version": 1,
+    "sourceQuestionHash": "cc66baa0b49e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "e"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Stored key E (162 kcal/day) assumes constant mass-specific rate (linear scaling: 20 kcal/kg/day x 8.16 kg = 163.2 kcal/day, or 36 x 4.5 = 162). Biological Kleiber allometric scaling (BMR proportional to M^0.75) lowers per-kg BMR with growth and yields ~111.8 kcal/day, which is not among the choices."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Key E scales linearly (20 kcal/kg/day x 8.16 kg ~ 162 kcal/day), whereas biological allometric scaling (M^0.75) yields ~111.8 kcal/day.",
+    "diagramSpecId": "animal-form-thermoregulation",
+    "verifySteps": {
+      "askedFor": "Theoretical total basal metabolic rate (kcal/day) at 8.16 kg given 20 kcal/kg/day at 1.8 kg (and the scaling assumption used)",
+      "entities": [
+        "initial mass 1.8 kg and rate 20 kcal/kg/day",
+        "target mass 8.16 kg",
+        "linear scaling (M^1.0 -> ~163 kcal/day)",
+        "Kleiber allometric scaling (M^0.75 -> ~111.8 kcal/day)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Dividing 20 kcal/kg/day by 1.8 kg (11.11)",
+            "relation": "computes",
+            "object": "the total basal metabolic rate at 8.16 kg",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Dividing kcal/kg/day by kg yields nonsensical units (kcal/kg^2/day) and drops below the 1.8 kg newborn's 36 kcal/day total.",
+            "trap": "reversed_direction",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Unit-inversion error: 20 / 1.8 = 11.11 divides instead of multiplying and falls below the 1.8 kg baseline (36 kcal/day).",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "36.00 kcal/day (20 kcal/kg/day x 1.8 kg)",
+            "relation": "equals the total basal metabolic rate at",
+            "object": "the grown mass of 8.16 kg",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "36.00 kcal/day is the newborn's starting total BMR at 1.8 kg; growing to 8.16 kg raises total BMR substantially.",
+            "trap": "wrong_condition",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Uses the wrong mass: 36.00 kcal/day is the starting BMR at 1.8 kg, not after growth to 8.16 kg.",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "95.00 kcal/day",
+            "relation": "matches either linear scaling (M^1.0) or Kleiber allometric scaling (M^0.75) from",
+            "object": "36 kcal/day at 1.8 kg to 8.16 kg",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Linear scaling gives 163.2 kcal/day (~162, key E) and Kleiber M^0.75 scaling gives 36 x (8.16/1.8)^0.75 = 111.8 kcal/day; 95.00 underestimates both (closer to M^2/3 ~ 98.6).",
+            "trap": "wrong_condition",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Matches neither intended linear scaling (163.2 kcal/day) nor Kleiber M^0.75 allometric scaling (111.8 kcal/day).",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "154.8 kcal/day",
+            "relation": "equals the product of",
+            "object": "20 kcal/kg/day and 8.16 kg (or Kleiber M^0.75 scaling)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Multiplying 20 kcal/kg/day by 8.16 kg gives 163.2 kcal/day (closest to 162, E), whereas M^0.75 scaling gives 111.8 kcal/day.",
+            "trap": "wrong_condition",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Off from both models: linear conversion yields 163.2 kcal/day (closest to 162), and M^0.75 scaling yields 111.8 kcal/day.",
+        "diagramFocus": "scaling"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Multiplying the constant mass-specific rate (20 kcal/kg/day) by 8.16 kg",
+            "relation": "gives a linearly scaled total BMR closest to",
+            "object": "162 kcal/day (exact product 163.2; 36 x 4.5 = 162)",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Holds only under linear mass scaling (constant 20 kcal/kg/day); biologically, Kleiber allometric scaling (BMR ~ M^0.75) lowers per-kg rate with mass and predicts ~111.8 kcal/day.",
+            "source": "ch40/bioenergetics"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Intended key under linear scaling (20 x 8.16 = 163.2 ~ 162 kcal/day); caveat: true M^0.75 allometry yields ~111.8 kcal/day.",
+        "diagramFocus": "scaling"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves key E AND accurately states its biological scaling caveat?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Endotherms generate metabolic heat internally to maintain a constant core body temperature.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j2",
+          "text": "Smaller endotherms lose heat faster per unit mass because of their higher surface-area-to-volume ratio.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Under the item's linear unit-conversion assumption, 20 kcal/kg/day x 8.16 kg = 163.2 kcal/day (closest to 162, E), whereas Kleiber M^0.75 allometry gives ~111.8 kcal/day (not listed).",
+          "kind": "proves"
+        },
+        {
+          "id": "j4",
+          "text": "Mass-specific metabolic rate remains strictly constant across all body sizes in mammals because BMR scales linearly with mass (M^1.0).",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

@@ -1,0 +1,1201 @@
+.decemberWorkspace {
+  --tone-blood: #b23a2e;
+  --tone-blood-soft: #fbe9e6;
+  --tone-lymph: #1f7f7a;
+  --tone-lymph-soft: #e2f3f1;
+  --tone-cell: #3a5f9e;
+  --tone-cell-soft: #e7edf8;
+  --tone-membrane: #9a6a1c;
+  --tone-membrane-soft: #f8efdd;
+  --tone-energy: #b8730f;
+  --tone-energy-soft: #fdf1da;
+  --tone-hormone: #7a4a9e;
+  --tone-hormone-soft: #f2eaf8;
+  --tone-plant: #3d7a2f;
+  --tone-plant-soft: #e8f3e2;
+  --tone-gene: #4b4fa8;
+  --tone-gene-soft: #ebebf9;
+  --tone-ecology: #66702a;
+  --tone-ecology-soft: #f1f3dd;
+  --tone-neutral: #56635a;
+  --tone-neutral-soft: #f1f2ec;
+  --tone-alert: #ad432a;
+  --tone-alert-soft: #fcece7;
+  --tone-positive: #276048;
+  --tone-positive-soft: #e5efe7;
+}
+
+.decemberWorkspace [data-tone="blood"] { --tone: var(--tone-blood); --tone-soft: var(--tone-blood-soft); }
+.decemberWorkspace [data-tone="lymph"] { --tone: var(--tone-lymph); --tone-soft: var(--tone-lymph-soft); }
+.decemberWorkspace [data-tone="cell"] { --tone: var(--tone-cell); --tone-soft: var(--tone-cell-soft); }
+.decemberWorkspace [data-tone="membrane"] { --tone: var(--tone-membrane); --tone-soft: var(--tone-membrane-soft); }
+.decemberWorkspace [data-tone="energy"] { --tone: var(--tone-energy); --tone-soft: var(--tone-energy-soft); }
+.decemberWorkspace [data-tone="hormone"] { --tone: var(--tone-hormone); --tone-soft: var(--tone-hormone-soft); }
+.decemberWorkspace [data-tone="plant"] { --tone: var(--tone-plant); --tone-soft: var(--tone-plant-soft); }
+.decemberWorkspace [data-tone="gene"] { --tone: var(--tone-gene); --tone-soft: var(--tone-gene-soft); }
+.decemberWorkspace [data-tone="ecology"] { --tone: var(--tone-ecology); --tone-soft: var(--tone-ecology-soft); }
+.decemberWorkspace [data-tone="neutral"] { --tone: var(--tone-neutral); --tone-soft: var(--tone-neutral-soft); }
+.decemberWorkspace [data-tone="alert"] { --tone: var(--tone-alert); --tone-soft: var(--tone-alert-soft); }
+.decemberWorkspace [data-tone="positive"] { --tone: var(--tone-positive); --tone-soft: var(--tone-positive-soft); }
+
+/* Tabs */
+
+.decemberTabs {
+  background: var(--surface-muted);
+  border-radius: var(--radius);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 3px;
+}
+
+.decemberTabs button {
+  align-items: center;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 14px;
+  gap: 7px;
+  padding: 8px 14px;
+}
+
+.decemberTabs button[aria-current="page"] {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+/* Today header */
+
+.decemberToday {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px;
+}
+
+.decemberDayStrip {
+  display: grid;
+  gap: 3px;
+  grid-template-columns: repeat(31, minmax(0, 1fr));
+}
+
+.decemberDayStrip button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: grid;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.1;
+  padding: 4px 0;
+}
+
+.decemberDayStrip button small {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.decemberDayStrip button[data-day-type="weekend"],
+.decemberPlanDay[data-day-type="weekend"] {
+  background: var(--review-soft);
+  border-color: var(--review-border);
+}
+
+.decemberDayStrip button[aria-pressed="true"],
+.decemberPlanDay[aria-pressed="true"] {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: var(--surface);
+}
+
+.decemberDayStrip button[aria-pressed="true"] small {
+  color: var(--lime);
+}
+
+.decemberTodaySummary {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.decemberTodaySummary h3 {
+  font-family: var(--display-font);
+  font-size: 22px;
+  margin: 0;
+}
+
+.decemberTodaySummary p {
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+.decemberTodaySummary dl,
+.decemberStatusCounts {
+  display: flex;
+  gap: 18px;
+  margin: 0;
+}
+
+.decemberTodaySummary dt,
+.decemberStatusCounts dt {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.decemberTodaySummary dd,
+.decemberStatusCounts dd {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.decemberToday progress,
+.decemberLabProgress {
+  accent-color: var(--accent);
+  height: 8px;
+  width: 100%;
+}
+
+.decemberSegments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.decemberSegments li {
+  background: var(--surface-muted);
+  border-radius: 999px;
+  font-size: 12px;
+  padding: 3px 10px;
+}
+
+.decemberSegments li[data-segment="repair"] { background: var(--amber-soft); }
+.decemberSegments li[data-segment="retention"] { background: var(--accent-soft); }
+.decemberSegments li[data-segment="warmup"] { background: var(--lime); }
+
+/* Notices */
+
+.decemberNotice {
+  align-items: center;
+  background: var(--surface-muted);
+  border-left: 3px solid var(--border-strong);
+  border-radius: var(--radius);
+  display: flex;
+  font-size: 14px;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 12px;
+}
+
+.decemberNotice[data-tone="alert"] {
+  background: var(--danger-soft);
+  border-left-color: var(--rust);
+}
+
+/* Card feedback */
+
+.decemberFeedback {
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 14px;
+  padding-top: 16px;
+}
+
+.decemberVerdict {
+  font-size: 18px;
+  margin: 0;
+}
+
+.decemberVerdict:focus {
+  outline: none;
+}
+
+.decemberVerdict[data-correct="true"] { color: var(--accent); }
+.decemberVerdict[data-correct="false"] { color: var(--rust); }
+
+.decemberAskedFor {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+
+.decemberAskedFor div {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 80px 1fr;
+}
+
+.decemberAskedFor dt {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  padding-top: 2px;
+  text-transform: uppercase;
+}
+
+.decemberAskedFor dd {
+  margin: 0;
+}
+
+.decemberPolarity {
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 650;
+  padding: 2px 8px;
+}
+
+.decemberPolarity[data-polarity="positive"] { background: var(--accent-soft); color: var(--accent-strong); }
+.decemberPolarity[data-polarity="negative"] { background: var(--danger-soft); color: var(--rust); }
+
+.decemberTakeaway {
+  background: var(--pine);
+  border-left: 4px solid var(--lime);
+  border-radius: var(--radius);
+  color: var(--surface);
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0;
+  padding: 12px 14px;
+}
+
+.decemberTakeaway strong {
+  color: var(--lime);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  margin-right: 8px;
+  text-transform: uppercase;
+}
+
+.decemberTactics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.decemberTactics li {
+  background: var(--review-soft);
+  border: 1px solid var(--review-border);
+  border-radius: 999px;
+  color: var(--review-text);
+  font-size: 12px;
+  padding: 3px 10px;
+}
+
+/* Diagram */
+
+.reviewDiagram {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 14px;
+}
+
+.reviewDiagram figcaption {
+  display: grid;
+  gap: 3px;
+}
+
+.reviewDiagram figcaption span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.reviewDiagramCanvas {
+  overflow-x: auto;
+}
+
+.reviewDiagramCanvas svg {
+  display: block;
+  height: auto;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.reviewRegion {
+  background: var(--tone-soft);
+  border: 1.5px solid var(--tone);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  gap: 2px;
+  height: 100%;
+  justify-content: center;
+  line-height: 1.25;
+  padding: 7px 10px;
+  transition: opacity 120ms ease, box-shadow 120ms ease;
+}
+
+.reviewRegion strong {
+  color: var(--tone);
+  font-size: 14px;
+}
+
+.reviewRegion ul {
+  margin: 4px 0 0;
+  padding-left: 16px;
+}
+
+.reviewRegion li {
+  font-size: 12px;
+}
+
+.reviewRegion[data-state="dim"] {
+  opacity: 0.38;
+}
+
+.reviewRegion[data-state="focus"] {
+  box-shadow: 0 0 0 3px var(--tone);
+}
+
+.reviewRegionBadge {
+  align-self: flex-start;
+  background: var(--tone);
+  border-radius: 3px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 1px 5px;
+  text-transform: uppercase;
+}
+
+.reviewRegionSublabel {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.reviewEdge path {
+  stroke: var(--tone);
+  stroke-width: 2.2;
+}
+
+.reviewEdge[data-style="dashed"] path,
+.reviewEdge[data-style="broken"] path {
+  stroke-dasharray: 7 5;
+}
+
+.reviewEdge circle {
+  fill: var(--surface);
+  stroke: var(--tone);
+  stroke-width: 1.5;
+}
+
+.reviewEdge text {
+  fill: var(--tone);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.reviewEdge .reviewEdgeCross {
+  fill: var(--rust);
+  font-size: 15px;
+}
+
+.reviewEdgeHead {
+  fill: var(--tone);
+}
+
+.reviewEdgeBar {
+  stroke: var(--tone-alert);
+  stroke-width: 2.5;
+}
+
+.reviewCompareGrid {
+  display: grid;
+  gap: 10px;
+}
+
+.reviewDiagramLegend,
+.reviewDiagramNotes {
+  display: grid;
+  font-size: 13px;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+
+.reviewDiagramLegend li {
+  align-items: baseline;
+  display: flex;
+  gap: 8px;
+  list-style: none;
+}
+
+.reviewDiagramEdgeNumber {
+  border: 1.5px solid var(--tone);
+  border-radius: 999px;
+  color: var(--tone);
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 700;
+  height: 20px;
+  line-height: 17px;
+  text-align: center;
+  width: 20px;
+}
+
+.reviewDiagramEdgeGlyph {
+  color: var(--tone);
+  font-weight: 700;
+}
+
+.reviewDiagramLegend li[data-style="broken"] > span:last-child {
+  text-decoration: line-through;
+  text-decoration-color: var(--rust);
+}
+
+.reviewDiagramNotes li {
+  background: var(--tone-soft);
+  border-left: 3px solid var(--tone);
+  border-radius: var(--radius);
+  list-style: none;
+  padding: 5px 9px;
+}
+
+.reviewDiagram[data-compact="true"] {
+  padding: 10px;
+}
+
+/* Option rows */
+
+.decemberOptions {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.decemberOption {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--border-strong);
+  border-radius: 8px;
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+.decemberOption[data-key="true"] {
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+}
+
+.decemberOption:focus-visible {
+  outline: 2px solid var(--rust);
+}
+
+.decemberOptionHead {
+  align-items: flex-start;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: auto 1fr auto;
+}
+
+.decemberOptionText p {
+  margin: 0;
+}
+
+.decemberOptionBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.decemberClaimChain {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.decemberClaimChain li {
+  align-items: baseline;
+  background: var(--surface);
+  border-radius: var(--radius);
+  display: grid;
+  font-size: 13px;
+  gap: 2px 10px;
+  grid-template-columns: 1fr auto auto;
+  padding: 5px 8px;
+}
+
+.decemberClaimChain li[data-decisive="true"] {
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+}
+
+.decemberClaimText em {
+  color: var(--accent-strong);
+  font-style: normal;
+  font-weight: 650;
+}
+
+.decemberClaimVerdict {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.decemberClaimChain li[data-truth="true"] .decemberClaimVerdict { color: var(--accent); }
+.decemberClaimChain li[data-truth="false"] .decemberClaimVerdict { color: var(--rust); }
+.decemberClaimChain li[data-truth="true_with_condition"] .decemberClaimVerdict { color: #b8730f; }
+
+.decemberClaimKind {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.decemberClaimCorrection {
+  color: var(--rust);
+  font-size: 12px;
+  grid-column: 1 / -1;
+}
+
+.decemberClaimChain li[data-truth="true_with_condition"] .decemberClaimCorrection {
+  color: #8a5a0f;
+}
+
+.decemberRowSummary {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.decemberRowSummary strong {
+  color: var(--rust);
+}
+
+/* Justification probe and shared step controls */
+
+.decemberProbe,
+.decemberVerify,
+.decemberLabStep {
+  display: grid;
+  gap: 12px;
+}
+
+.decemberProbe {
+  background: var(--surface-muted);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.decemberProbe h5 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.decemberProbeChoices,
+.decemberChoiceList {
+  display: grid;
+  gap: 6px;
+}
+
+.decemberProbeChoice,
+.decemberChoiceList button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.decemberProbeChoice:not(:disabled):hover,
+.decemberChoiceList button:not(:disabled):hover {
+  border-color: var(--accent-border);
+}
+
+.decemberProbeChoice:disabled,
+.decemberChoiceList button:disabled {
+  cursor: default;
+}
+
+.decemberProbeChoice small,
+.decemberChoiceList button small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.decemberProbeChoice[data-kind="proves"],
+.decemberChoiceList button[data-outcome="correct"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.decemberProbeChoice[data-picked="true"]:not([data-kind="proves"]),
+.decemberChoiceList button[data-outcome="incorrect"] {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+}
+
+.decemberChoiceList button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.decemberStepPrompt {
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.decemberStepFeedback {
+  border-left: 4px solid var(--border-strong);
+  border-radius: var(--radius);
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  margin: 0;
+  padding: 10px 12px;
+}
+
+.decemberStepFeedback p {
+  margin: 0;
+}
+
+.decemberStepFeedback[data-outcome="correct"] {
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+}
+
+.decemberStepFeedback[data-outcome="incorrect"] {
+  background: var(--danger-soft);
+  border-left-color: var(--rust);
+}
+
+.decemberStepFeedback[data-outcome="unsure"] {
+  background: var(--amber-soft);
+  border-left-color: var(--amber-border);
+}
+
+.decemberSegmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.decemberSegmented button,
+.decemberChips button {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 7px 14px;
+}
+
+.decemberSegmented button[aria-pressed="true"],
+.decemberChips button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fffef9;
+}
+
+.decemberSegmented button:disabled:not([aria-pressed="true"]) {
+  opacity: 0.5;
+}
+
+.decemberChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.decemberGuiding {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.decemberGuiding strong {
+  color: var(--accent-strong);
+  text-transform: uppercase;
+}
+
+/* Verify Mode */
+
+.decemberVerify {
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.decemberVerifySteps {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.decemberVerifySteps li {
+  border-top: 3px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  padding-top: 6px;
+}
+
+.decemberVerifySteps li span {
+  font-weight: 800;
+  margin-right: 5px;
+}
+
+.decemberVerifySteps li[data-state="active"] {
+  border-top-color: var(--accent);
+  color: var(--text);
+  font-weight: 650;
+}
+
+.decemberVerifySteps li[data-state="done"] {
+  border-top-color: var(--accent-border);
+}
+
+.decemberVerifyBody {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.decemberVerifyBody > .decemberClaimChain,
+.decemberVerifyBody > .decemberJudged,
+.decemberVerifyBody > .decemberJudgeCard {
+  justify-self: stretch;
+}
+
+.decemberJudgeCard {
+  background: var(--surface-muted);
+  border-radius: 8px;
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.decemberJudgeCard .decemberClaimText {
+  font-size: 16px;
+  margin: 0;
+}
+
+.decemberJudged p {
+  font-size: 13px;
+  margin: 4px 0 0;
+}
+
+.decemberJudged[data-outcome="incorrect"] p strong {
+  color: var(--rust);
+}
+
+/* Guided lab */
+
+.decemberLab {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+}
+
+.decemberLabHeader {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.decemberLabHeader h3 {
+  font-family: var(--display-font);
+  font-size: 22px;
+  margin: 0;
+}
+
+.decemberLabHeaderActions {
+  display: flex;
+  gap: 6px;
+}
+
+.decemberLabTraps {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.decemberTeachNote {
+  background: var(--review-soft);
+  border-left: 3px solid var(--review-border);
+  border-radius: var(--radius);
+  color: var(--review-text);
+  margin: 0;
+  padding: 8px 12px;
+}
+
+.decemberInputLabel {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.decemberClauseDebug,
+.decemberClassify,
+.decemberOrder {
+  display: grid;
+  gap: 10px;
+}
+
+.decemberClassify > .primaryAction,
+.decemberClauseDebug > .primaryAction {
+  justify-self: start;
+}
+
+.decemberClassifyRow {
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(160px, 1fr) auto;
+  padding-bottom: 8px;
+}
+
+.decemberClassifyRow .decemberSegmented button {
+  font-size: 13px;
+  padding: 5px 11px;
+}
+
+.decemberOrderTrack {
+  background: var(--surface-muted);
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  list-style: none;
+  margin: 0;
+  min-height: 46px;
+  padding: 8px;
+}
+
+.decemberOrderTrack li {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  display: flex;
+  gap: 8px;
+  padding: 6px 10px;
+}
+
+.decemberOrderTrack li span {
+  background: var(--accent);
+  border-radius: 999px;
+  color: #fffef9;
+  font-size: 11px;
+  font-weight: 700;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  width: 20px;
+}
+
+.decemberOrderTrack .decemberOrderEmpty {
+  background: transparent;
+  border-style: dashed;
+  color: var(--muted);
+}
+
+.decemberLabSummary h4 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.decemberLabSummary ul {
+  display: grid;
+  gap: 4px;
+  padding-left: 18px;
+}
+
+.decemberLabsGrid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  width: 100%;
+}
+
+.decemberLabTile {
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  text-align: left;
+}
+
+.decemberLabTile:hover {
+  border-color: var(--accent-border);
+}
+
+.decemberLabTile strong {
+  font-family: var(--display-font);
+  font-size: 17px;
+}
+
+.decemberLabTileBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.decemberRecommendedLabs,
+.decemberClose,
+.decemberTutor {
+  display: grid;
+  gap: 10px;
+  padding: 16px 18px;
+}
+
+.decemberRecommendedLabs h3,
+.decemberClose h3 {
+  margin: 0;
+}
+
+.decemberLabButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.decemberClose ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.decemberClose p {
+  margin: 0;
+}
+
+.decemberTutor summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.decemberTutor p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.decemberTutor .secondaryAction {
+  justify-self: start;
+}
+
+.decemberTutor pre {
+  background: var(--surface-muted);
+  border-radius: var(--radius);
+  font-size: 12px;
+  max-height: 260px;
+  overflow: auto;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+
+.decemberProbePrompt {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Cards browser */
+
+.decemberBrowser {
+  align-items: start;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 280px minmax(0, 1fr);
+  width: 100%;
+}
+
+.decemberBrowserFilters {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  position: sticky;
+  top: 12px;
+}
+
+.decemberBrowserFilters .reviewTypeFilters {
+  flex-wrap: wrap;
+}
+
+.decemberCardList {
+  display: grid;
+  gap: 3px;
+  max-height: 62vh;
+  overflow-y: auto;
+}
+
+.decemberCardList button {
+  align-items: baseline;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: flex;
+  font-size: 13px;
+  justify-content: space-between;
+  padding: 5px 8px;
+  text-align: left;
+}
+
+.decemberCardList button span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.decemberCardList button[data-status="incorrect"] { border-left-color: var(--rust); }
+.decemberCardList button[data-status="corrected"] { border-left-color: var(--accent); }
+.decemberCardList button[data-status="flagged"] { border-left-color: var(--amber-border); }
+
+.decemberCardList button[aria-current="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.decemberBrowserReader {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* Plan */
+
+.decemberPlan {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+}
+
+.decemberPlanSection {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+}
+
+.decemberPlanSection h3 {
+  font-family: var(--display-font);
+  font-size: 22px;
+  margin: 0;
+}
+
+.decemberPlanTotals {
+  color: var(--muted);
+  margin: 0;
+}
+
+.decemberPlanWeek h4 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.decemberPlanWeek h4 span {
+  color: var(--muted);
+  font-weight: 500;
+  margin-left: 8px;
+}
+
+.decemberPlanDays {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+}
+
+.decemberPlanDay {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: grid;
+  font-size: 12px;
+  gap: 1px;
+  padding: 7px 9px;
+  text-align: left;
+}
+
+.decemberPlanDay strong {
+  font-size: 14px;
+}
+
+.decemberStatusCounts dt {
+  text-transform: capitalize;
+}
+
+.decemberTrapTable {
+  border-collapse: collapse;
+  font-size: 14px;
+  width: 100%;
+}
+
+.decemberTrapTable th,
+.decemberTrapTable td {
+  border-bottom: 1px solid var(--border);
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.decemberTrapTable th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 800px) {
+  .decemberBrowser {
+    grid-template-columns: 1fr;
+  }
+
+  .decemberBrowserFilters {
+    position: static;
+  }
+
+  .decemberDayStrip {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+  }
+
+  .decemberVerifySteps {
+    grid-template-columns: 1fr;
+  }
+
+  .decemberOptionHead {
+    grid-template-columns: auto 1fr;
+  }
+
+  .decemberOptionBadges {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .decemberClassifyRow {
+    grid-template-columns: 1fr;
+  }
+}

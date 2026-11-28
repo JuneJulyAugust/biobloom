@@ -1,0 +1,3464 @@
+[
+  {
+    "questionId": "2003-Q31",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "ba96851f1081",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Migratory birds orient using multiple reference frameworks: a sun compass, nocturnal star patterns, and Earth's magnetic field.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which combination of environmental reference frameworks (sun, constellations, Earth's magnetic field) can migrating birds use for orientation?",
+      "entities": [
+        "migratory birds",
+        "sun compass with circadian clock",
+        "nocturnal constellations",
+        "Earth's magnetic field (magnetoreception)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statement I: Diurnal migratory birds",
+            "relation": "use as an orientation reference framework",
+            "object": "the sun's position calibrated by an internal circadian clock",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "a2",
+            "subject": "Migratory bird orientation frameworks",
+            "relation": "exclude",
+            "object": "constellations (Statement II) and Earth's magnetic field (Statement III)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Nocturnal migrants orient by constellations around the celestial pole, and many migratory birds sense Earth's magnetic field inclination and polarity.",
+            "trap": "partial_truth",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: diurnal birds use a sun compass (I), but nocturnal star patterns (II) and magnetoreception (III) also work.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statements I and II: Migratory birds",
+            "relation": "orient using",
+            "object": "solar cues by day and circumpolar constellations by night",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "b2",
+            "subject": "Migratory bird orientation frameworks",
+            "relation": "exclude",
+            "object": "Earth's magnetic field (Statement III)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Many birds (such as European robins and homing pigeons) detect Earth's magnetic field via magnetite particles or retinal cryptochrome photoreceptors.",
+            "trap": "partial_truth",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: birds use the sun (I) and constellations (II), but this wrongly excludes magnetoreception of Earth's magnetic field (III).",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statements I and III: Migratory birds",
+            "relation": "orient using",
+            "object": "the sun compass and Earth's magnetic field",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "c2",
+            "subject": "Migratory bird orientation frameworks",
+            "relation": "exclude",
+            "object": "constellations (Statement II)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Nocturnal migrants such as indigo buntings learn the center of stellar rotation around the North Star to orient at night.",
+            "trap": "partial_truth",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: sun (I) and magnetic cues (III) are real, but nocturnal migrants also orient using constellations (II).",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statement I: Diurnal migratory birds",
+            "relation": "determine compass heading from",
+            "object": "the sun compensated by an internal circadian clock",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "d2",
+            "subject": "Statement II: Nocturnal migratory birds (such as indigo buntings)",
+            "relation": "determine compass heading from",
+            "object": "constellation rotation around the celestial pole",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "d3",
+            "subject": "Statement III: Magnetoreceptive migratory birds",
+            "relation": "sense directional cues from",
+            "object": "Earth's magnetic field even under overcast skies",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "All three hold: migratory birds use sun-clock compasses, nocturnal constellations, and Earth's magnetic field as orientation reference frameworks.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that I, II, and III are all valid avian migration reference frameworks?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Empirical orientation experiments confirm diurnal birds use a circadian-compensated sun compass, nocturnal migrants orient by circumpolar constellations, and many species sense Earth's magnetic field.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Seasonal migration increases reproductive fitness by tracking abundant summer breeding resources and avoiding harsh winter food shortages.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Migratory birds integrate sensory information from multiple nervous-system pathways during long-distance travel.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Because birds migrate primarily at night, they rely exclusively on constellations and cannot use solar or magnetic compasses.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2004-Q24",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "06a23d82acaa",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Territory owners defend primarily against conspecifics sharing the same niche and typically retain territories through ritualized displays.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which statement accurately describes general principles of animal territorial defense and agonistic contests?",
+      "entities": [
+        "territory owners (residents)",
+        "intruders",
+        "conspecifics",
+        "ritualized agonistic displays",
+        "resource-holding asymmetry"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Intruders entering an occupied territory",
+            "relation": "win the majority of",
+            "object": "territorial confrontations against resident owners",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Resident owners win the vast majority of territorial disputes because familiarity increases territory value and fighting asymmetry favors residents.",
+            "trap": "reversed_direction",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed outcome: resident territory owners, not intruders, win most confrontations due to higher resource valuation and familiarity.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Territorial intruders",
+            "relation": "are more likely than resident owners to",
+            "object": "escalate a territorial dispute into costly combat",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Resident owners invest more in defense and escalate more readily when challenged, whereas intruders usually retreat to avoid injury costs.",
+            "trap": "wrong_attribution",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: resident owners value the familiar territory more and defend aggressively, while intruders typically withdraw.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Territory owners",
+            "relation": "defend their territories mainly against",
+            "object": "male intruders specifically rather than conspecifics of either competing sex",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Defense targets conspecifics competing for the defended resource—often both sexes on feeding territories, or females defending against females.",
+            "trap": "scope_overreach",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Too narrow by sex: feeding and nesting territories are defended against competing conspecifics regardless of sex, not only males.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Conspecifics (members of the same species)",
+            "relation": "overlap maximally with territory owners in",
+            "object": "food, shelter, nesting sites, and mate requirements",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "d2",
+            "subject": "Territory owners",
+            "relation": "direct territorial defense primarily against",
+            "object": "conspecific competitors to maximize defense benefit per energy cost",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Conspecifics share identical ecological and mating needs, making them the main competitors excluded by territorial defense.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Territorial agonistic contests",
+            "relation": "are seldom resolved through",
+            "object": "ritualized displays and threat signals",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Territorial contests are frequently ritualized (songs, postures, threat displays) so rivals assess strength without risking severe physical injury.",
+            "trap": "sign_flip",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: territorial contests are commonly ritualized through songs and displays to settle disputes without costly injury.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that territory owners defend mainly against conspecifics?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Conspecifics share the exact same food, nesting, and mating requirements, so excluding same-species rivals delivers the highest fitness benefit per unit of defense cost.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Male songbirds use testosterone-driven territorial songs during spring to advertise territory boundaries across long distances.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Territoriality evolves whenever the fitness benefits of exclusive access exceed the energetic and injury costs of defense.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Intruders usually escalate fights and displace owners unless owners exclude unrelated predator species from the territory.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2005-Q37",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "eda0a9137be6",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "In polygyny, males compete in displays or territories and females choose; female lek competition with male choice reverses sex roles.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which statement does NOT characterize a polygynous mating system (one male mating with multiple females)?",
+      "entities": [
+        "polygyny",
+        "communal displays (leks)",
+        "polygyny threshold model (patchy territories)",
+        "non-territorial resource abundance",
+        "good-genes female choice"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Lek-based polygynous mating systems",
+            "relation": "involve",
+            "object": "females competing for status in communal displays while males choose among females",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "In polygynous leks, males gather and compete in communal displays while females evaluate and choose mates; reversed roles characterize sex-role-reversed polyandry.",
+            "trap": "reversed_direction",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False (NOT key): reverses lek sex roles; in polygyny, males compete in leks and females choose mates.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Patchy habitats with large variance in territory quality",
+            "relation": "favor the evolution of",
+            "object": "resource-defense polygyny under the polygyny threshold model",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "b2",
+            "subject": "A female joining an already-mated male on a superior territory",
+            "relation": "can achieve higher reproductive success than",
+            "object": "mating monogamously with an unmated male on a poor territory",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of polygyny (not key): large territory-quality variation lets females gain more fitness sharing a rich territory.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Environments with superabundant, non-defensible resources",
+            "relation": "permit females to rear offspring without paternal resource defense, enabling",
+            "object": "non-territorial polygyny (such as harem defense or lek systems)",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of polygyny (not key): superabundant food removes the need for male resource territories, allowing lek or harem polygyny.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Females mating with dominant or vigorously displaying males in polygynous systems",
+            "relation": "may gain indirect genetic benefits by",
+            "object": "transmitting alleles for superior vigor or attractiveness to their offspring",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True of polygyny (not key): indirect 'good genes' benefits explain female preference for dominant males.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Choice A (female competition in leks with male choice)",
+            "relation": "disqualifies 'None of the above' because it",
+            "object": "already describes reversed sex roles rather than polygyny",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Eliminated logically: choice A reverses polygyny sex roles, so at least one listed statement is NOT characteristic.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that choice A is NOT characteristic of polygyny?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Polygyny means one male mates with multiple females, so males compete for mates (including on leks) and females are the choosy sex—the exact opposite of choice A.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "In resource-defense polygyny, males patrol high-quality patches to exclude competing males from food and nesting sites.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Animal mating systems vary with spatial resource distribution and the degree of required parental care.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Polygyny occurs only when males provide exclusive biparental care and females compete in communal leks.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2008-Q09",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "d72559545195",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Tight spherical fish schools reduce individual predation via the confusion effect, preventing predators from isolating one moving target.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "What anti-predator advantage do small fish gain by packing into a tight spherical school upon encountering a predator?",
+      "entities": [
+        "schooling small fish",
+        "predator encounter",
+        "predator confusion effect",
+        "single-target selection"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Forming a tight ball-shaped school after encountering a predator",
+            "relation": "acts as",
+            "object": "pre-encounter avoidance that prevents the predator from finding the fish",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "The fish form the ball after already encountering the predator; it is a post-encounter defense rather than predator avoidance.",
+            "trap": "wrong_condition",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong stage: the fish already encountered the predator, so balling up is an active defense, not avoiding encounter.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Packing hundreds of fish into a swirling spherical bait ball",
+            "relation": "reduces visibility by",
+            "object": "attracting less visual and hydrodynamic attention from predators",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "A dense, flashing ball of fish is highly conspicuous and often attracts additional predators rather than conferring crypsis.",
+            "trap": "sign_flip",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: a dense swirling school is highly conspicuous, not cryptic, so it does not attract less attention.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Ball-shaped defensive fish schooling",
+            "relation": "protects fish primarily through",
+            "object": "mimicry that makes the school look like another large predator",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Predators readily attack bait balls; the primary protective mechanism is sensory confusion and dilution across many identical moving targets, not predator mimicry.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong mechanism: balling up does not mimic a predator; it impairs predator targeting through sensory confusion.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Forming a stationary or circling spherical school",
+            "relation": "increases survival by",
+            "object": "enabling individual fish to flee at higher straight-line escape speeds",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Circling tightly in a defensive ball prioritizes group cohesion and target confusion over maximum straight-line flight speed.",
+            "trap": "wrong_attribution",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: packing into a swirling ball constrains straight-line fleeing rather than increasing rapid escape speed.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Coordinated rapid motion of many uniform fish in a tight ball",
+            "relation": "induces the predator confusion effect by",
+            "object": "overloading visual tracking so the predator struggles to single out one individual",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/animal-communication"
+          },
+          {
+            "id": "e2",
+            "subject": "Difficulty locking onto a single prey fish",
+            "relation": "lowers",
+            "object": "predator strike accuracy and per-capita predation risk",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Coordinated motion of many look-alike fish causes predator confusion, making it difficult to isolate and strike one individual.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why ball-shaped schooling lowers predation risk?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Rapid, synchronized movement of many visually identical fish overloads predator sensory tracking (the confusion effect), reducing attack accuracy on any single individual.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Fish maintain uniform spacing within schools by sensing water pressure changes through their lateral line organs.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Living in social groups can provide anti-predator benefits that increase individual survival.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "A dense bait ball makes small fish invisible to visual predators and doubles each fish's straight-line swimming speed.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q27",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "e58c18395655",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "A critical period for bird song learning is demonstrated when adult songs match those heard during juvenile exposure.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which empirical observation provides direct evidence for a developmental critical (sensitive) period for song learning in certain birds?",
+      "entities": [
+        "critical (sensitive) period",
+        "juvenile song exposure",
+        "open-ended learners (mynahs, mockingbirds)",
+        "innate song",
+        "auditory feedback (deafening)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mynahs and mockingbirds",
+            "relation": "continue acquiring",
+            "object": "new vocalizations throughout adulthood as open-ended learners",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "a2",
+            "subject": "Lifelong song acquisition in mynahs and mockingbirds",
+            "relation": "provides evidence for",
+            "object": "a closed early critical period for song learning",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Continuing to learn new songs throughout life demonstrates open-ended plasticity rather than a bounded early critical period.",
+            "trap": "sign_flip",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Opposite pattern: lifelong learning in mynahs and mockingbirds illustrates open-ended learning, not a closed critical period.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Juvenile songbirds in closed-ended species",
+            "relation": "memorize and later reproduce as adults",
+            "object": "the conspecific songs they heard during an early juvenile exposure window",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "b2",
+            "subject": "Singing songs acquired specifically during juvenile exposure",
+            "relation": "supports the existence of",
+            "object": "a developmental critical (sensitive) period for song learning",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Confirmed when tutor exposure after the juvenile window closes fails to alter the crystallized adult song.",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Direct evidence: adults reproducing songs heard specifically as juveniles demonstrates early sensitive-period acquisition.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Birds developing normal species-specific song without ever hearing it",
+            "relation": "demonstrate",
+            "object": "a critical period for auditory song learning",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Normal adult song in total acoustic isolation indicates genetically hardwired (innate) vocalization, not song learning during a critical period.",
+            "trap": "wrong_category",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: singing normally without ever hearing the song indicates innate vocalization, not learned critical-period song.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Deafening a songbird before sensorimotor song crystallization",
+            "relation": "prevents auditory self-feedback and disrupts",
+            "object": "matching subsong output to the stored song template",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "d2",
+            "subject": "Contrasting post-hatch versus several-month deafening",
+            "relation": "directly establishes",
+            "object": "the early juvenile critical period for memorizing external tutor songs",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Deafening tests when auditory self-feedback is needed during motor crystallization (and deafening several months after hatching before crystallization still disrupts song in species like white-crowned sparrows).",
+            "trap": "wrong_attribution",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: deafening tests sensorimotor auditory-feedback crystallization rather than directly showing juvenile tutor-song acquisition.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Cross-fostering eggs into another species' nest",
+            "relation": "can reveal learned vocalization only in",
+            "object": "species that lack a strict innate conspecific song filter",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Classic critical-period birds such as white-crowned sparrows have innate genetic templates and do not adopt another species' song.",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "e2",
+            "subject": "Adopting a foster species' song",
+            "relation": "by itself proves",
+            "object": "song learning is limited to an early critical period rather than open-ended",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Cross-fostering tests whether song is learned versus innate, not whether learning is restricted to a finite juvenile critical period; moreover, many songbirds reject heterospecific songs.",
+            "trap": "wrong_condition",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong test: cross-fostering checks learned versus innate song (and fails in template-filtered sparrows), not a bounded critical window.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that choice B best supports a critical period for song learning?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Adults singing the specific songs heard during juvenile exposure directly ties adult song acquisition to a restricted early developmental window, unlike innate song (C) or lifelong learning (A).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Adult male songbirds use territorial songs during spring breeding to attract conspecific females and deter rivals.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Many bird behaviors arise from an interaction between genetic predispositions and early environmental experience.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Because all songbirds can learn any species' song throughout adulthood, deafening immediately after hatching never disrupts song.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2012-Q47",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "43b4a83d94be",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Conspicuous, risky male courtship displays evolve via intersexual selection when female mate choice rewards vigorous performance with more matings.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "What evolutionary explanation accounts for males performing conspicuous, predator-attracting courtship displays when males contribute only sperm?",
+      "entities": [
+        "conspicuous male courtship displays",
+        "female mate choice (intersexual selection)",
+        "phenotypic quality indicator vs direct genetic proof",
+        "predation survival cost"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Females choosing among displaying males that contribute only sperm",
+            "relation": "use display speed and frequency as",
+            "object": "phenotypic indicators of male vigor and quality during mate choice",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "a2",
+            "subject": "Higher mating success gained by faster, more frequent displayers",
+            "relation": "offsets predation risk through",
+            "object": "intersexual selection favoring conspicuous courtship traits",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Sexual selection: females use display vigor as a quality indicator, so extra matings outweigh the predation cost.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Females in this species",
+            "relation": "prefer",
+            "object": "minimal, slow-displaying males so fast displayers obtain fewer matings",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "If females preferred inconspicuous slow displays while predators also killed conspicuous males, both sexual and natural selection would eliminate rapid displays.",
+            "trap": "reversed_direction",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed selection: if females penalized vigorous displays while predators killed displayers, fast displays could never persist.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Males performing faster, more frequent courtship displays",
+            "relation": "obtain",
+            "object": "more matings from choosy females",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "c2",
+            "subject": "High courtship display frequency and speed",
+            "relation": "constitutes",
+            "object": "direct evidence of superior male genetic quality",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Display vigor is an indirect phenotypic indicator influenced by nutrition, age, environment, and genes—not direct evidence of genetic quality.",
+            "trap": "scope_overreach",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Overclaims genetic proof: fast displays win matings as an indirect quality indicator, not direct evidence of genetic quality.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Tropical forest ecosystems",
+            "relation": "contain",
+            "object": "very few predators, making conspicuous displays safe",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Tropical forests harbor high predator diversity and intense predation; the stem itself notes the displays make males easy prey.",
+            "trap": "sign_flip",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Factually false: tropical forests have intense predation, and the stem explicitly states the display makes males easy prey.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Conspicuous high-speed floor displays",
+            "relation": "are favored by selection because they",
+            "object": "improve male survival against predators",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Conspicuous displays decrease survival by attracting predators; they persist because sexual selection for mating success outweighs viability costs.",
+            "trap": "wrong_attribution",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong selection component: conspicuous displays lower survival and are maintained by mating success (sexual selection), not survival advantage.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why choice A explains the evolution of these costly male displays better than C or E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "When males provide only sperm, intersexual selection favors costly displays that act as phenotypic quality indicators boosting mating success enough to outweigh predation risk, without claiming direct proof of genetics.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Bright yellow plumage pigmentation can require dietary carotenoids absorbed by the bird's digestive tract.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Natural selection acts on heritable phenotypic variation affecting lifetime reproductive output.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Conspicuous jumping displays evolve primarily because they deter tropical predators and increase male longevity.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2013-Q45",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "1bf62886165e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Under Hamilton's rule (rB > C), maternal sacrifice with r=0.5, C=0.25, and B=p-0.25 requires baby escape probability p>75%.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "What minimum escape probability p for the baby antelope makes maternal self-sacrifice match or exceed baseline inclusive fitness under Hamilton's rule?",
+      "entities": [
+        "mother-offspring relatedness (r = 0.5)",
+        "baseline escape probability (0.25 for both)",
+        "maternal cost C = 0.25",
+        "offspring benefit B = p - 0.25",
+        "Hamilton's rule (rB > C)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A 25% baby escape probability after maternal sacrifice",
+            "relation": "gives offspring survival benefit B = 0.25 - 0.25 = 0, so",
+            "object": "rB = 0 < C = 0.25 (inclusive fitness drops from 0.375 to 0.125)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Because the baby already had a 25% chance to escape without sacrifice, p = 25% yields zero benefit while sacrificing the mother's 0.25 survival chance; break-even requires p = 75%.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Zero net benefit: p = 25% matches baseline baby survival while forfeiting the mother's 25% survival chance.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A 33% baby escape probability after maternal sacrifice",
+            "relation": "yields rB = 0.5(0.33 - 0.25) = 0.04, which satisfies",
+            "object": "Hamilton's rule against maternal cost C = 0.25",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "At p = 33%, sacrifice inclusive fitness is 0.5(0.33) = 0.165, far below the no-sacrifice baseline of 0.25 + 0.5(0.25) = 0.375; threshold is 75%.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Below threshold: p = 33% gives inclusive fitness 0.165 (rB = 0.04), well below baseline 0.375 (C = 0.25).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A 50% baby escape probability after maternal sacrifice",
+            "relation": "yields rB = 0.5(0.50 - 0.25) = 0.125, which equals or exceeds",
+            "object": "maternal survival cost C = 0.25",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Setting p = 50% either drops relatedness r = 0.5 or ignores the baby's 25% baseline survival; 0.5(0.50) = 0.25 is still below baseline 0.375.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Forgets r = 0.5 or baseline baby survival: p = 50% gives inclusive fitness 0.25 versus baseline 0.375.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A 66% baby escape probability after maternal sacrifice",
+            "relation": "yields inclusive fitness 0.5(0.66) = 0.33, which meets",
+            "object": "the no-sacrifice inclusive fitness of 0.375",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "At p = 66%, rB = 0.5(0.66 - 0.25) = 0.205 < C = 0.25; overcoming baseline 0.375 requires p = 0.375 / 0.5 = 75%.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Still short: p = 66% gives rB = 0.205 (inclusive fitness 0.33), less than cost C = 0.25 (baseline 0.375).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Escaping together without sacrifice",
+            "relation": "yields expected maternal inclusive fitness of",
+            "object": "0.25(1) + 0.25(0.5) = 0.375 with mother-offspring relatedness r = 0.5",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "e2",
+            "subject": "Maternal self-sacrifice (cost C = 0.25, benefit B = p - 0.25)",
+            "relation": "reaches the Hamilton's rule threshold rB = C at",
+            "object": "p = 75% (since 0.5(p - 0.25) = 0.25 gives p = 0.75)",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Strict positive selection (rB > C) requires p strictly greater than 75%, making 75% the exact threshold boundary.",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Exact threshold: 0.5(p - 0.25) = 0.25 (or 0.5p = 0.375) solves to p = 75%.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which calculation proves that 75% is the inclusive-fitness threshold for maternal sacrifice?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Mother-offspring relatedness is r = 0.5, sacrifice costs C = 0.25, and baby benefit is B = p - 0.25; solving 0.5(p - 0.25) > 0.25 yields p > 0.75.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Maternal care evolves readily in mammals because mothers invest heavily in gestation and lactation.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "In diploid organisms, a parent shares half of its autosomal alleles by descent with each biological offspring.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Because the mother loses a 25% survival chance and the baby gains p - 25%, sacrifice is favored whenever p exceeds 50%.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2015-Q40",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "91055ca11f0d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Haplodiploid full sisters share 100% of their paternal half (1/2) plus half of their maternal half (1/4), totaling 3/4.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "What average fraction of DNA is shared by descent between two diploid female worker bees with the same haploid drone father and diploid queen mother?",
+      "entities": [
+        "haplodiploid sex determination",
+        "haploid drone father (mitotic sperm)",
+        "diploid queen mother (meiotic eggs)",
+        "full-sister worker relatedness (r = 3/4)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Two full-sister worker bees from the same queen and drone",
+            "relation": "share",
+            "object": "100% (1) of their DNA on average like identical clones",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Although both workers inherit identical haploid paternal chromosomes (1/2 of DNA), the diploid queen undergoes meiosis so they share only half of their maternal alleles (1/4), totaling 3/4.",
+            "trap": "scope_overreach",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overcounts maternal sharing: only clones share 100% DNA; the diploid queen's meiosis cuts maternal sharing to half of 1/2.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Two full-sister honeybee workers sharing a haploid drone father",
+            "relation": "share on average",
+            "object": "1/2 of their DNA like diploid-diploid full siblings",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Diploid-diploid full siblings share 1/4 paternal + 1/4 maternal = 1/2; in haplodiploid bees, identical drone sperm raises the paternal contribution to 1/2, giving 1/2 + 1/4 = 3/4.",
+            "trap": "wrong_category",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Diploid-species trap: 1/2 is diploid full-sibling relatedness (or paternal half alone), missing the haplodiploid extra 1/4.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The haploid drone father",
+            "relation": "produces genetically identical sperm by mitosis, contributing",
+            "object": "100% shared alleles across the paternal half (1/2 x 1 = 1/2) of each daughter's genome",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "c2",
+            "subject": "The diploid queen mother",
+            "relation": "produces eggs by meiosis, contributing",
+            "object": "50% shared alleles across the maternal half (1/2 x 1/2 = 1/4), giving total relatedness 3/4",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Haplodiploid full sisters share all paternal DNA (1/2) plus half of maternal DNA (1/4), totaling 3/4.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Two haplodiploid full-sister worker bees",
+            "relation": "share on average",
+            "object": "1/3 of their DNA by descent",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Summing paternal (1/2 x 1 = 1/2) and maternal (1/2 x 1/2 = 1/4) relatedness paths yields 3/4, not 1/3.",
+            "trap": "wrong_condition",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong fraction: combining paternal (1/2) and maternal (1/4) descent paths yields 3/4, not 1/3.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Two worker bees sharing the same queen mother",
+            "relation": "share through their mother alone",
+            "object": "1/4 of their genome by descent",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "e2",
+            "subject": "Two full-sister workers sharing the same haploid drone father",
+            "relation": "have total average DNA relatedness of",
+            "object": "only 1/4",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "1/4 applies to half-sisters fathered by different unrelated drones; sharing the same haploid drone adds 1/2, totaling 3/4.",
+            "trap": "partial_truth",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Maternal half only: 1/4 is half-sister relatedness; sharing the same haploid drone adds 1/2 to reach 3/4.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which calculation proves that two full-sister honeybee workers share 3/4 of their DNA on average?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Each daughter gets half her genome identically from the haploid drone (1/2 x 1 = 1/2) and half via meiosis from the diploid queen (1/2 x 1/2 = 1/4), summing to 3/4.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Female honeybee workers are sterile helpers that forage, defend the hive, and feed larvae reared by the queen.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "In haplodiploid Hymenoptera, fertilized eggs develop into diploid females and unfertilized eggs develop into haploid males.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Because the queen is haploid and the drone is diploid, sisters share 100% of maternal alleles and 50% of paternal alleles.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2016-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "a82df2ec8947",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "First cousins share r=0.125; expected indirect benefit rB=0.125(3.6)=0.45 is below cost C=1, so Hamilton's rule opposes rescue.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "What is the coefficient of relatedness r between first cousins A and B, and does Hamilton's rule (rB > C) favor A attempting a fatal rescue with 40% success?",
+      "entities": [
+        "first cousins (r = 0.125)",
+        "40% rescue probability",
+        "expected benefit B = 0.40 x 9 = 3.6",
+        "certain death cost C = 1",
+        "Hamilton's rule (rB > C)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "First cousins whose fathers are full brothers",
+            "relation": "have a coefficient of relatedness of",
+            "object": "r = 0.25",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "First cousins are separated by three relatedness steps (0.5 to father x 0.5 between brothers x 0.5 to cousin = 0.125), whereas 0.25 is for half-siblings or uncle-nephew.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "a2",
+            "subject": "Hamilton's rule applied to this rescue",
+            "relation": "predicts",
+            "object": "Person A should try to save Person B",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "With r = 0.125, B = 0.40 x 9 = 3.6, and C = 1, rB = 0.45 < C = 1, so Hamilton's rule predicts A should NOT enter the river.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Doubly wrong: first-cousin relatedness is 0.125 (not 0.25), and rB = 0.45 < C = 1 disfavors rescue.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "First cousins A and B (fathers are full brothers, mothers unrelated)",
+            "relation": "share coefficient of relatedness",
+            "object": "r = 0.5 x 0.5 x 0.5 = 0.125 (equivalently 2 x 0.5^4)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "b2",
+            "subject": "Expected indirect benefit rB = 0.125 x (0.40 x 9) = 0.45",
+            "relation": "is less than direct fitness cost C = 1, so under Hamilton's rule",
+            "object": "Person A should NOT try to save Person B",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "First cousins share r=0.125, and expected benefit rB=0.45 falls below cost C=1, so Hamilton's rule rejects rescue.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "First cousins A and B (duplicate distractor in original exam)",
+            "relation": "have coefficient of relatedness",
+            "object": "r = 0.25",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "First cousins share r = 1/8 = 0.125 (not 1/4 = 0.25), because alleles cross two parent-offspring links plus one full-sibling link.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "c2",
+            "subject": "Hamilton's rule with 40% rescue success",
+            "relation": "favors",
+            "object": "Person A sacrificing himself to save Person B",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Expected rB = 0.125 x 0.40 x 9 = 0.45 is less than C = 1, so self-sacrifice is not evolutionarily favored.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Duplicate wrong choice: first-cousin r is 0.125 (not 0.25), and rB = 0.45 < 1 does not favor rescue.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Hamilton's rule applied to this river rescue",
+            "relation": "predicts",
+            "object": "Person A should NOT attempt the rescue",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "d2",
+            "subject": "First cousins whose fathers are full brothers",
+            "relation": "have coefficient of relatedness",
+            "object": "r = 0.0625 (1/16)",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "0.0625 counts only one shared grandparent (0.5^4); full brothers share two parents, so first cousins have 2 x 0.5^4 = 0.125.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: decision is right, but r = 0.0625 counts only one shared grandparent instead of two (r = 0.125).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "First cousins A and B",
+            "relation": "have coefficient of relatedness",
+            "object": "r = 0.125",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "e2",
+            "subject": "With r = 0.125 and 40% rescue success",
+            "relation": "Hamilton's rule predicts",
+            "object": "Person A should try to save Person B",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Multiplying 9 children by the 40% chance of success gives B = 3.6 and rB = 0.45 < C = 1; forgetting the 40% factor wrongly gives 1.125 > 1.",
+            "trap": "skipped_step",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: r = 0.125 is right, but omitting the 40% success probability wrongly makes rB look like 1.125 instead of 0.45.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which calculation proves that r = 0.125 and Person A should NOT enter the river under Hamilton's rule?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "First cousins share two paternal grandparents giving r = 2 x (1/2)^4 = 0.125, and expected benefit rB = 0.125 x (0.40 x 9) = 0.45 is less than cost C = 1.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Altruistic acts toward close relatives can evolve by kin selection when indirect fitness gains exceed direct reproductive costs.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j3",
+          "text": "Two full brothers share r = 0.5 because each inherits half of his alleles from the same diploid mother and father.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j4",
+          "text": "Because 0.125 x 9 = 1.125 exceeds Person A's cost of 1 child, Hamilton's rule ignores rescue probability and favors entering the river.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "9654e6bbe874",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "c",
+        "d",
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Optimal foraging lengthens patch time with greater travel distance and balances encounter rates against handling profitability, sometimes ignoring poor prey.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which statements accurately describe optimal foraging predictions when food densities, patch distances, and prey handling costs vary?",
+      "entities": [
+        "optimal foraging rate maximization",
+        "marginal value theorem (patch residence vs travel distance)",
+        "prey profitability (energy / handling time)",
+        "encounter rate (prey prevalence)",
+        "ignoring unprofitable prey"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Greater travel distance between clustered food patches",
+            "relation": "increases",
+            "object": "the time cost of moving to a fresh patch and lowers habitat-average intake rate",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "a2",
+            "subject": "Charnov's marginal value theorem",
+            "relation": "predicts that longer inter-patch travel distance leads to",
+            "object": "longer optimal foraging time spent depleting each food cluster",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True (marginal value theorem): greater travel cost between clusters favors staying longer to extract more food per cluster.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Greater distance between clustered food patches",
+            "relation": "translates to",
+            "object": "less optimal time spent foraging at each cluster",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Higher travel costs between patches favor staying longer—not shorter—in each patch before paying the travel cost again.",
+            "trap": "reversed_direction",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed prediction: longer inter-cluster travel increases optimal patch residence time rather than reducing it.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A less prevalent prey species with low handling time (high energy per handling time)",
+            "relation": "can be preferred over a more prevalent harder-to-eat prey because",
+            "object": "its higher handling profitability increases net energy intake rate whenever encountered",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: lower handling time can give a rarer prey higher profitability (energy per handling time), making it preferred.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A more prevalent prey species that is harder to eat",
+            "relation": "can still be preferred when",
+            "object": "its higher energy yield or much shorter search time produces a greater overall acquisition rate",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: high encounter rate (low search time) or greater energy payoff can make a harder, abundant prey optimal.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Ignoring encountered low-profitability prey items",
+            "relation": "maximizes net energy intake rate whenever",
+            "object": "handling the poor prey yields less energy per minute than continuing to search for high-profit prey",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: optimal diet theory predicts ignoring prey whose handling profitability falls below the habitat's expected gain rate.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that A, C, D, and E (and not B) follow from optimal foraging theory?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Rate maximization balances travel/search time against handling profitability: farther patches favor longer residence (A, ruling out B), either rare-easy or abundant-hard prey can win depending on net rate (C, D), and low-profit prey should be ignored (E).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Predation risk can cause foragers to sacrifice energy intake rate in favor of safer sheltered microhabitats.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Optimal foraging models treat natural selection as favoring feeding behaviors that improve energetic efficiency.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Optimal foragers should always eat every food item encountered and leave distant food clusters faster to minimize time per patch.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q31",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "d6969680e9e3",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Increased herd survival and reproduction is an ultimate (evolutionary fitness) cause, whereas memory, recognition, and social bonds are proximate mechanisms.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which listed explanation for matriarchal herd leadership is an ultimate evolutionary fitness cause rather than a proximate mechanism?",
+      "entities": [
+        "proximate causation (HOW: cognition, learning, development)",
+        "ultimate causation (WHY: survival and reproductive fitness)",
+        "matriarchal herd leadership"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Enhanced ability of older females to distinguish friendly from hostile family groups",
+            "relation": "acts as a proximate cause because it describes",
+            "object": "an immediate cognitive and sensory recognition mechanism acquired through experience",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Valid proximate cause (not key): cognitive discrimination between friendly and hostile groups is an immediate mechanistic capability.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Older females conferring increased chances of herd survival and reproduction",
+            "relation": "constitutes",
+            "object": "a proximate physiological or developmental mechanism producing leadership",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Increased survival and reproductive success is an ultimate (evolutionary adaptive-value) explanation for why selection favors matriarchal leadership, not a proximate cause.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Ultimate, NOT proximate (key): conferring higher survival and reproduction explains evolutionary fitness value, not immediate mechanism.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Accumulating longer time to form social ties with herd members",
+            "relation": "acts as a proximate cause because it operates through",
+            "object": "ontogenetic (developmental) social bonding within the individual's lifetime",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Valid proximate cause (not key): developing social ties over years is a developmental (ontogenetic) mechanism.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Holding accumulated memory of safe watering grounds and territorial boundaries",
+            "relation": "acts as a proximate cause because it represents",
+            "object": "learned spatial information stored in the older female's nervous system",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Valid proximate cause (not key): stored spatial knowledge of water and boundaries is a learned cognitive mechanism.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Enhanced social and emotional intelligence in older females",
+            "relation": "acts as a proximate cause because it reflects",
+            "object": "neural and cognitive processing capacity within the individual",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Valid proximate cause (not key): enhanced social and emotional intelligence is an individual neural-cognitive mechanism.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that choice B cannot be a proximate cause of matriarchal leadership?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Proximate causes explain HOW a behavior occurs via stimuli, cognition, and development (A, C, D, E), whereas increased survival and reproduction (B) is an ultimate evolutionary fitness benefit.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "In African elephants, older matriarchs recognize vocalizations from unfamiliar social groups better than younger females do.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Tinbergen's framework divides animal behavior questions into immediate mechanistic levels and evolutionary levels.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Learned ecological memory and social bonding are ultimate causes because they occur gradually over an animal's lifespan.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "6e4fe3fde479",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Watching another female court a dull male guppy triggers social mate-choice copying, overriding innate preference for brighter unpaired males.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which of the three male guppies will the focal female prefer and what behavioral mechanism explains that preference?",
+      "entities": [
+        "female guppy (Poecilia reticulata)",
+        "innate bright-coloration preference",
+        "mate-choice copying (social learning)",
+        "paired dull male (Mate 3)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Dull coloration in male guppies",
+            "relation": "reduces conspicuousness and can confer",
+            "object": "a survival advantage against visual predators",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "a2",
+            "subject": "Female guppies choosing among unpaired males",
+            "relation": "prefer",
+            "object": "an unpaired dull male (Mate 1) over bright or courting males",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Unpaired female guppies innately prefer brighter orange coloration over dull males, and when social cues are present they copy courtship toward paired Mate 3.",
+            "trap": "wrong_attribution",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: dull color aids camouflage, but female guppies do not prefer unpaired dull males over bright or paired ones.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Bright orange carotenoid coloration in male guppies",
+            "relation": "serves as a baseline indicator of",
+            "object": "foraging success, nutrition, and health when males are unpaired",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "b2",
+            "subject": "A focal female observing another female courting Mate 3",
+            "relation": "ignores the social cue and still prefers",
+            "object": "unpaired bright Mate 2 in Dugatkin's mate-choice copying paradigm",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "In Dugatkin's guppy experiments, social mate-choice copying induced by a paired model female overrides baseline preference for an unpaired brighter male.",
+            "trap": "wrong_condition",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Misses social override: bright color attracts females among unpaired males, but mate-choice copying shifts preference to paired Mate 3.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Bright orange coloration in an individual male guppy",
+            "relation": "directly reflects",
+            "object": "increased genetic variation and determines female choice over Mate 3",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Carotenoid coloration reflects diet and condition rather than genetic variation per se, and paired status on Mate 3 triggers mate-choice copying.",
+            "trap": "wrong_category",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong link: individual orange brightness reflects carotenoid condition rather than genetic variation, and social copying favors Mate 3.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The focal female guppy",
+            "relation": "prefers",
+            "object": "paired dull Mate 3",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "d2",
+            "subject": "Preference for paired Mate 3",
+            "relation": "occurs because",
+            "object": "female guppies inherently seek polygynous mating arrangements for their own sake",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The female chooses Mate 3 because observing another female's courtship provides social information about male quality (mate-choice copying), not a preference for polygyny itself.",
+            "trap": "wrong_attribution",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Right mate, wrong reason: Mate 3 wins via social mate-choice copying, not an intrinsic female preference for polygyny.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Observing a model female courting dull Mate 3",
+            "relation": "provides social information that triggers",
+            "object": "mate-choice copying in the focal female guppy",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          },
+          {
+            "id": "e2",
+            "subject": "Mate-choice copying in guppies",
+            "relation": "can override innate preference for brighter unpaired males, leading to",
+            "object": "preference for paired dull Mate 3",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/mating-systems"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Mate-choice copying: seeing another female court Mate 3 induces social learning that overrides baseline preference for bright Mate 2.",
+        "diagramFocus": "learning"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the female guppy prefers Mate 3 for the reason stated in E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "In guppies, watching another female court a dull male induces mate-choice copying—social learning that overrides the baseline preference for an unpaired brighter male.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Male guppies in high-predation streams evolve duller coloration than males in predator-free upstream pools.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Female mate choice in fishes can be shaped by both genetic biases and environmental cues.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Female guppies always ignore social cues and select whichever male has the dullest coloration to reduce predation.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q33",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "9d3fe3991515",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Cooperative-breeding non-breeding males gain indirect fitness by helping kin and disperse when external breeding territories open, dissolving the family.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which conclusions (I-IV) follow from evolutionary theory of animal families and cooperative breeding when some mature males stay at the natal nest without breeding?",
+      "entities": [
+        "non-breeding helpers at the nest",
+        "kin selection (indirect fitness)",
+        "ecological constraints and family dissolution",
+        "natal food supplementation effect",
+        "stepparent relatedness drop"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statement I: Non-breeding philopatric males",
+            "relation": "gain indirect fitness by providing",
+            "object": "protection and care to related breeders and nestlings",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "a2",
+            "subject": "Choice A ('I only')",
+            "relation": "wrongly excludes",
+            "object": "Statement II (family dissolution when helpers later disperse to breed)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Evolutionary family theory also predicts Statement II: helpers remain while dispersal is constrained and leave to mate once external breeding vacancies arise, dissolving the original family.",
+            "trap": "partial_truth",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Incomplete: Statement I is true, but Statement II also follows because families break up once helpers disperse to breed.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statement I: Non-breeding males remaining at the natal nest",
+            "relation": "increase inclusive fitness via kin selection by",
+            "object": "protecting and provisioning the related breeding family",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement II: The original family group",
+            "relation": "eventually dissolves when",
+            "object": "formerly non-breeding helpers disperse into surrounding territories to gain direct fitness by mating",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both I and II hold: helpers provide kin-selected care while staying, and families dissolve once helpers disperse to breed.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statement II: Cooperative family groups",
+            "relation": "break up when",
+            "object": "helpers disperse into surrounding areas to mate",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "c2",
+            "subject": "Statement III: Adding extra food to natal territories",
+            "relation": "encourages philopatric males to",
+            "object": "vacate the natal nest",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Enriching the natal territory with more food increases the benefit of staying home, delaying dispersal rather than prompting males to leave.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "c3",
+            "subject": "Statement IV: Replacing original parents with unrelated stepparents",
+            "relation": "increases",
+            "object": "the proportion of breeding males remaining in the existing nest",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Unrelated stepparents lower relatedness r to future nestlings, eroding kin-selected cooperation and destabilizing the nest rather than expanding co-breeding males.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Includes false III and IV (and omits I): natal food encourages staying, and unrelated stepparents erode kin-selected family stability.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statements I and II: Cooperative bird families",
+            "relation": "feature",
+            "object": "kin-selected helping followed by family collapse upon dispersal to breed",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "d2",
+            "subject": "Statement IV: Replacing original parents with stepparents",
+            "relation": "increases",
+            "object": "the proportion of breeding males in the existing monogamous nest",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Replacing genetic parents with unrelated stepparents drops helper relatedness r toward future broods, raising conflict and dispersal instead of fostering more breeders in the nest.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: I and II hold, but IV fails because unrelated stepparents reduce relatedness and destabilize nest cooperation.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statements I and II",
+            "relation": "match",
+            "object": "evolutionary predictions for kin-selected helpers and eventual dispersal",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch51/inclusive-fitness"
+          },
+          {
+            "id": "e2",
+            "subject": "Statements III and IV (natal food prompting departure; stepparents increasing nest breeders)",
+            "relation": "follow from",
+            "object": "evolutionary theory of animal families",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Extra natal food favors staying (not leaving), and replacing parents with unrelated stepparents lowers relatedness and destabilizes cooperative families.",
+            "trap": "sign_flip",
+            "source": "ch51/inclusive-fitness"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: includes both false predictions—natal food favors staying (III) and unrelated stepparents erode cooperation (IV).",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that only I and II follow from evolutionary family theory?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Helpers stay when dispersal is constrained to earn indirect fitness caring for kin (I) and disperse when mating vacancies open, dissolving the family (II); extra natal food favors staying (not III) and stepparents erode relatedness (not IV).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Monogamous birds often exhibit biparental care when chicks require intensive feeding from both parents to fledge.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Inclusive fitness equals direct reproductive output plus relatedness-weighted indirect reproduction by kin.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Adding abundant food at a natal territory drives non-breeding offspring away immediately while unrelated stepparents increase kin selection.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "f5d7b4d0749c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Coordinated schooling redistribution toward two newly released food patches demonstrates collective cognition emerging from local social interactions.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which behavioral category describes a fish school reorganizing collectively to exploit two newly introduced food locations?",
+      "entities": [
+        "Pagrus major fish school",
+        "two time-released food locations",
+        "collective cognition",
+        "habituation vs operant conditioning vs plasticity vs redirected behavior"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Rapid school aggregation toward newly released food patches",
+            "relation": "exemplifies",
+            "object": "short-term habituation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Habituation is a waning response to a repeated harmless stimulus with no reward; here the school actively responds to and targets food.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: habituation reduces response to repeated harmless stimuli, whereas the school actively gathers at new food.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Individual schooling Pagrus major fish",
+            "relation": "integrate local food cues and neighbor movements to produce",
+            "object": "coordinated group-level redistribution across two food locations",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-communication"
+          },
+          {
+            "id": "b2",
+            "subject": "Emergent group-level spatial decision-making from local social interactions",
+            "relation": "is defined as",
+            "object": "collective cognition",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Collective cognition: fish combine local food sensing and neighbor alignment to execute a coordinated group foraging response.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Immediate group redistribution after food is released at two sites",
+            "relation": "demonstrates",
+            "object": "operant conditioning",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Operant conditioning requires individual trial-and-error learning shaped by prior rewards or punishments, not an immediate collective spatial response to food release.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: operant conditioning shapes individual behavior via trial-and-error reinforcement, not instant school coordination.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Real-time group swimming reorganization toward food patches",
+            "relation": "represents",
+            "object": "phenotypic plasticity",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Phenotypic plasticity describes one genotype expressing alternative morphological or physiological phenotypes across environments, not rapid collective schooling movement.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: phenotypic plasticity alters phenotype across developmental environments, not instantaneous collective schooling patterns.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Fish swimming directly toward newly introduced food locations",
+            "relation": "illustrates",
+            "object": "redirected behavior",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Redirected behavior aims an instinctive action (typically aggression) at an unrelated substitute target; here fish target actual food.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-communication"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: redirected behavior shifts action onto an inappropriate substitute object, whereas the fish target real food.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that the Pagrus major schooling data demonstrate collective cognition?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The school rapidly processes and allocates group movement toward two newly released food patches via neighbor interactions, matching collective cognition rather than habituation, reinforcement training, plasticity, or redirected aggression.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Schooling behavior can also reduce individual predation risk through the dilution and confusion effects.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Social animals use sensory information from their environment to locate patchy resources.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Time-lapse movement toward a newly added food reward illustrates habituation because the fish stop reacting to water.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q33",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "087b62e2976b",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Leave FOOD1 (3.33 cal/min): FOOD2's expected rate is 1000/274 = 3.65 cal/min, even though worst-case is 3.03 cal/min.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Should an Alces alces individual encountering FOOD1 eat it or leave to search for FOOD2 to maximize overall energy gain rate?",
+      "entities": [
+        "FOOD1 rate (100 cal / 30 min = 3.33 cal/min)",
+        "FOOD2 expected search time (0.8 x 80 + 0.2 x 150 = 94 min)",
+        "FOOD2 expected rate (1000 / 274 = 3.65 cal/min)",
+        "FOOD2 worst-case rate (1000 / 330 = 3.03 cal/min)",
+        "FOOD2 best-case rate (1000 / 260 = 3.85 cal/min)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An optimal forager encountering FOOD1",
+            "relation": "should",
+            "object": "leave FOOD1 to search for FOOD2",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "a2",
+            "subject": "FOOD2 profitability in the worst-case search time (1000 / (150 + 180) = 3.03 cal/min)",
+            "relation": "is greater than",
+            "object": "FOOD1 profitability (100 / 30 = 3.33 cal/min)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "In the worst-case 150-minute search, FOOD2 yields 1000 / 330 = 3.03 cal/min, which is less than FOOD1's 3.33 cal/min.",
+            "trap": "sign_flip",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: leaving is right, but worst-case FOOD2 (1000/330 = 3.03 cal/min) is lower than FOOD1 (3.33 cal/min).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Expected search time for FOOD2 (0.80 x 80 + 0.20 x 150 = 94 min) plus 180 min handling",
+            "relation": "gives FOOD2 expected rate of",
+            "object": "1000 / 274 = 3.65 cal/min, exceeding FOOD1's 100 / 30 = 3.33 cal/min",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "b2",
+            "subject": "Worst-case FOOD2 rate (1000 / 330 = 3.03 cal/min)",
+            "relation": "is lower than FOOD1 (3.33 cal/min), yet maximizing overall rate requires",
+            "object": "leaving FOOD1 based on FOOD2's higher expected profitability",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Leave: expected FOOD2 rate (1000/274 = 3.65 cal/min) beats FOOD1 (3.33), despite worst-case FOOD2 dropping to 3.03 cal/min.",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "FOOD2 profitability in the worst-case 150-minute search (3.03 cal/min)",
+            "relation": "is less than",
+            "object": "FOOD1 profitability (3.33 cal/min)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "c2",
+            "subject": "Maximizing overall rate of energy gain",
+            "relation": "requires eating FOOD1 based solely on",
+            "object": "FOOD2's lower worst-case profitability",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Overall long-run rate maximization compares expected profitability (3.65 cal/min for FOOD2 vs 3.33 cal/min for FOOD1), not worst-case rate alone.",
+            "trap": "wrong_condition",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Wrong criterion: worst-case FOOD2 is indeed lower (3.03), but maximizing overall intake rate follows expected rate (3.65 > 3.33).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "FOOD2 profitability in the best-case 80-minute search (1000 / 260 = 3.85 cal/min)",
+            "relation": "exceeds",
+            "object": "FOOD1 profitability (3.33 cal/min)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/optimal-foraging"
+          },
+          {
+            "id": "d2",
+            "subject": "FOOD2 profitability at the expected search time (94 min)",
+            "relation": "is less than",
+            "object": "FOOD1 profitability, so the animal should eat FOOD1",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "At expected search time 94 min, FOOD2 yields 1000 / (94 + 180) = 3.65 cal/min, which is greater—not less—than FOOD1's 3.33 cal/min.",
+            "trap": "sign_flip",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Arithmetic sign flip: best-case FOOD2 beats FOOD1, and expected FOOD2 (3.65 cal/min) ALSO beats FOOD1 (3.33 cal/min).",
+        "diagramFocus": "ultimate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "FOOD2 profitability even in the best-case 80-minute search",
+            "relation": "is less than",
+            "object": "FOOD1 profitability (3.33 cal/min)",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Best-case FOOD2 yields 1000 / (80 + 180) = 3.85 cal/min, exceeding FOOD1's 3.33 cal/min.",
+            "trap": "sign_flip",
+            "source": "ch51/optimal-foraging"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Calculation error: best-case FOOD2 yields 1000/260 = 3.85 cal/min, which exceeds FOOD1's 3.33 cal/min.",
+        "diagramFocus": "ultimate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which calculation proves that the moose should leave FOOD1 for the exact reason in B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "FOOD1 gives 100/30 = 3.33 cal/min; FOOD2's expected search time is 0.8(80) + 0.2(150) = 94 min, giving 1000/274 = 3.65 cal/min > 3.33 even though worst-case 1000/330 = 3.03 < 3.33.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Because FOOD2 contains ten times more calories per item than FOOD1, it delivers more total energy per feeding bout.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Optimal foraging evaluates both search time and handling time to compute net energy gained per unit time.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Including handling time gives FOOD2 an expected profitability of 1000 / 330 = 3.03 cal/min, so eating FOOD1 maximizes energy rate.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "975b35210a98",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "Canaries remain open-ended seasonal song learners across life stages, whereas white-crowned sparrows permanently crystallize song after one juvenile period.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which statement about song learning in white-crowned sparrows versus canaries is FALSE?",
+      "entities": [
+        "white-crowned sparrow (closed-ended learner)",
+        "canary (open-ended seasonal learner)",
+        "early sensitive period",
+        "innate genetic song template",
+        "song crystallization vs seasonal plasticity"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Canaries",
+            "relation": "engage in open-ended song learning",
+            "object": "across multiple breeding seasons over their adult lives",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "a2",
+            "subject": "White-crowned sparrows",
+            "relation": "engage in song learning",
+            "object": "over multiple stages of their lives like canaries",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "White-crowned sparrows are closed-ended learners restricted to a single early juvenile sensitive period (~10-50 days), after which adult song permanently crystallizes.",
+            "trap": "scope_overreach",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "False (key): canaries learn seasonally across life stages, but white-crowned sparrows learn only during one juvenile window.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A juvenile white-crowned sparrow deprived of conspecific song early in life",
+            "relation": "fails to acquire",
+            "object": "a normal species-specific adult song once its sensitive period closes",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True (not key): white-crowned sparrows deprived of early song cannot learn normal adult song after the critical window.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "White-crowned sparrow song development",
+            "relation": "depends jointly on",
+            "object": "an innate genetic conspecific template and learned local dialect exposure",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True (not key): white-crowned sparrows combine an innate genetic preference for conspecific song with learned dialect details.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Juvenile white-crowned sparrows during song acquisition",
+            "relation": "show preferential behavioral and neural responsiveness to",
+            "object": "unfamiliar conspecific song variants over already-familiar songs while refining their own song",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Applies to conspecific songs matching the innate species template during the juvenile sensitive period.",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True (not key): young white-crowned sparrows attend selectively to unfamiliar conspecific songs while sharpening their song.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Canary song-control circuits",
+            "relation": "retain seasonal plasticity between breeding seasons, allowing",
+            "object": "adult canaries to modify their song repertoire",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "e2",
+            "subject": "White-crowned sparrow song",
+            "relation": "permanently crystallizes after",
+            "object": "the juvenile sensitive and sensorimotor practice period ends",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True (not key): canaries stay seasonally plastic while white-crowned sparrows permanently crystallize their adult song.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that choice A is the FALSE statement about bird song learning?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Canaries are open-ended learners that remodel song between breeding seasons, whereas white-crowned sparrows are closed-ended learners restricted to one juvenile critical period before permanent crystallization (contradicting A and confirming E).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Male white-crowned sparrows reared with song-sparrow recordings refuse to learn heterospecific song.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Bird song learning involves specialized forebrain nuclei that coordinate auditory memory and vocal motor output.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "White-crowned sparrows never require early auditory exposure because their adult dialects are 100% genetically fixed.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q31",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "9e38d0acc547",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "c"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key C (operant conditioning) conflicts with behavioral biology: horizontally polarized reflected light from dry asphalt mimics water and acts as an external sign stimulus triggering an innate fixed action pattern (oviposition, E) even though eggs perish, with no trial-and-error reinforcement. Verify official 2023 PDF."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Polarized asphalt light acts as a sign stimulus triggering a fixed action pattern (E); stored key C is flagged.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Under Dr. Judy's polarotaxis hypothesis, what category of behavior causes mayflies to lay eggs on dry asphalt reflecting horizontally polarized light?",
+      "entities": [
+        "horizontally polarized reflected light (sign stimulus)",
+        "mayfly polarotaxis and oviposition",
+        "fixed action pattern",
+        "operant vs classical conditioning vs habituation"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mayflies repeatedly breeding and laying eggs on polarized asphalt surfaces",
+            "relation": "exemplifies",
+            "object": "habituation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Habituation is a decrease in response to a repeated harmless stimulus; here mayflies vigorously execute mating and egg-laying upon sensing polarized light.",
+            "trap": "wrong_category",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: habituation reduces responses to repeated irrelevant cues, whereas mayflies actively execute egg-laying.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Innate polarotactic attraction to asphalt's horizontally polarized light",
+            "relation": "is produced by",
+            "object": "classical conditioning pairing a neutral stimulus with an unconditioned stimulus",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Adult mayflies are short-lived and respond innately to polarized light without prior associative pairing of asphalt with water.",
+            "trap": "wrong_category",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: classical conditioning requires learned stimulus pairing, whereas mayfly polarotaxis is an unlearned innate response.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mayflies laying eggs that perish on dry asphalt reflecting polarized light",
+            "relation": "represents",
+            "object": "operant conditioning shaped by trial-and-error reinforcement",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Operant conditioning modifies voluntary behavior through reward or punishment; adult mayflies neither learn asphalt oviposition via reinforcement nor benefit from it (stored key C is flagged).",
+            "trap": "wrong_category",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_category",
+        "rowSummary": "Flagged stored key: operant conditioning requires trial-and-error reinforcement, absent in innate polarized-light egg-laying on lethal asphalt.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Dr. Judy's polarotaxis hypothesis",
+            "relation": "attributes asphalt egg-laying to",
+            "object": "learning from social cues provided by conspecifics",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Dr. Judy's hypothesis explains the behavior via an abiotic optical cue (horizontally polarized light reflection), not social observation or imitation.",
+            "trap": "wrong_category",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: the hypothesis invokes an abiotic light-polarization cue, not social learning from other mayflies.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Horizontally polarized light reflected by shiny dry asphalt",
+            "relation": "mimics water reflections and acts as",
+            "object": "an external sign stimulus (releaser) for mayfly polarotaxis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch51/fixed-action-patterns"
+          },
+          {
+            "id": "e2",
+            "subject": "The unlearned, stereotyped mating and oviposition sequence triggered by polarized light",
+            "relation": "runs to completion even when maladaptive, defining",
+            "object": "a fixed action pattern",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/fixed-action-patterns"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically accurate (conflicts with flagged key C): polarized asphalt light acts as a sign stimulus triggering a fixed action pattern.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates Dr. Judy's hypothesis in this flagged question?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Horizontally polarized light from asphalt acts as a sign stimulus triggering an unlearned, maladaptive egg-laying fixed action pattern (E), exposing a clear biological conflict with stored key C (operant conditioning).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Because eggs laid on dry asphalt desiccate and die, asphalt roads act as an evolutionary ecological trap lowering mayfly fitness.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Insects possess specialized dorsal ommatidia capable of detecting the angle of polarized light.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Adult mayflies acquire asphalt oviposition through operant conditioning after receiving positive food rewards on dry roads.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q32",
+    "chapterNumber": 51,
+    "version": 1,
+    "sourceQuestionHash": "251235537039",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Using a map establishes spatial orientation relative to a reference frame, while following directions guides route-level navigation to a destination.",
+    "diagramSpecId": "behavior-proximate-ultimate",
+    "verifySteps": {
+      "askedFor": "Which ordered pair of spatial behavior terms matches (1) consulting a map and (2) following a local gentleman's directions, respectively?",
+      "entities": [
+        "using a map (spatial orientation)",
+        "following route directions (navigation)",
+        "migration (seasonal long-distance travel)",
+        "ordered mapping ('respectively')"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Pairing map with navigation and local directions with orientation",
+            "relation": "reverses",
+            "object": "the intended 'respectively' order distinguishing orientation from navigation",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "In this spatial-behavior contrast, establishing position and bearings on a map corresponds to orientation, whereas actively following turn-by-turn route directions to a destination corresponds to navigation.",
+            "trap": "reversed_direction",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed order: flips the 'respectively' mapping between orientation (map reference) and navigation (route directions).",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Asking a local gentleman for directions to a nearby farm",
+            "relation": "illustrates",
+            "object": "migration",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Migration is regular, long-distance seasonal population movement between habitats, not following local route directions to a single destination.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: migration is regular seasonal long-distance movement, not obtaining local directions to a farm.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Consulting a map",
+            "relation": "corresponds to",
+            "object": "orientation (establishing spatial position and heading relative to a reference framework)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "c2",
+            "subject": "Following turn-by-turn directions from a local resident",
+            "relation": "corresponds to",
+            "object": "navigation (plotting and following a directed route to a specific destination)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Matches in order: a map provides spatial orientation relative to surroundings, whereas step-by-step directions guide navigation to the farm.",
+        "diagramFocus": "proximate"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Consulting a map",
+            "relation": "establishes",
+            "object": "spatial orientation",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch51/animal-learning"
+          },
+          {
+            "id": "d2",
+            "subject": "Following route directions",
+            "relation": "is specifically distinguished from orientation as",
+            "object": "general 'learning' rather than navigation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Learning is an umbrella term covering experience-based behavioral modification (including reading maps), whereas the specific spatial-movement contrast paired with orientation is navigation.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Too broad on second term: 'learning' encompasses map reading too; route-following to a target specifically contrasts navigation.",
+        "diagramFocus": "learning"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Using a map to locate a local farm",
+            "relation": "represents",
+            "object": "migration",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Migration refers to regular long-distance seasonal relocation of populations, not reading a map to orient locally.",
+            "trap": "wrong_category",
+            "source": "ch51/animal-learning"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: reading a map is spatial orientation, not regular long-distance seasonal migration.",
+        "diagramFocus": "proximate"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that choice C matches the map-versus-directions analogy in the intended order?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Using a map establishes spatial orientation relative to a reference framework, while following local turn-by-turn directions executes route navigation to the destination, excluding migration and reversed pairings.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Migratory birds combine innate compass orientation with learned visual landmarks during seasonal journeys.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Spatial behaviors allow animals to move non-randomly through complex habitats.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Consulting a local map is called migration because it involves comparing distances between two properties.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

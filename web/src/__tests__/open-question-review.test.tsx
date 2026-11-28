@@ -105,6 +105,7 @@ describe('Open question review', () => {
 
     const { unmount } = render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
     await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Question browser' }))
     const focusAreas = within(screen.getByRole('group', { name: 'Focus areas' })).getAllByRole('button')
     expect(focusAreas.map((button) => button.textContent)).toEqual([
       'Animal anatomy and physiology', 'Genetics', 'Cell biology', 'Plant anatomy and physiology',
@@ -146,6 +147,7 @@ describe('Open question review', () => {
 
     render(<StudentStudyWorkspace chapters={data.chapters} studentId="student-demo" />)
     await user.click(screen.getByRole('button', { name: 'Review', exact: true }))
+    await user.click(screen.getByRole('button', { name: 'Question browser' }))
     expect(screen.getByRole('status')).toHaveTextContent('4 to review · 1 reviewed')
 
     const otherAreas = screen.getByRole('combobox', { name: 'Other review areas' })

@@ -1,0 +1,781 @@
+{
+  "lab": {
+    "id": "lab-ecology-foundations",
+    "version": 1,
+    "title": "Ecology Foundations: Growth, Communities, Energy, and Cycles",
+    "week": 4,
+    "conceptIds": [
+      "ch53/population-ecology",
+      "ch54/community-ecology",
+      "ch55/ecosystems"
+    ],
+    "linkedQuestionIds": [
+      "2017-Q48",
+      "2010-Q20",
+      "2014-Q46"
+    ],
+    "targetTraps": [
+      "wrong_attribution",
+      "sign_flip",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 16,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about logistic population growth, then choose the accurate correction.",
+        "relationship": "conditional",
+        "teachNote": "In exponential growth (dN/dt = rN), per-capita growth rate r stays constant. In logistic growth (dN/dt = rN(K - N)/K), crowding reduces per-capita rate r(1 - N/K) linearly as N approaches carrying capacity K.",
+        "diagramSpecId": "eco-population-growth",
+        "diagramState": {
+          "hideLabels": [
+            "growth"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Total population growth rate dN/dt reaches its maximum when population size N equals K/2."
+            },
+            {
+              "id": "c2",
+              "text": "Per-capita growth rate (1/N)(dN/dt) also peaks at N = K/2 before declining toward zero."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Per-capita growth rate is highest near N = 0 and declines linearly to zero as N approaches K."
+            },
+            {
+              "id": "f2",
+              "text": "Per-capita growth rate stays constant at r until N exceeds carrying capacity K."
+            },
+            {
+              "id": "f3",
+              "text": "Per-capita growth rate rises linearly with N until total growth stops at carrying capacity K."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Conditional: total growth dN/dt peaks at K/2, whereas per-capita rate r(1 - N/K) falls linearly as N increases.",
+          "incorrect": "Clause 1 is true for total dN/dt, but clause 2 confuses total growth with per-capita growth r(1 - N/K)."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "perturbation",
+        "prompt": "A logistically growing deer herd increases from N = 0.1K to N = 0.5K with constant K. Predict both growth rates.",
+        "relationship": "directional",
+        "diagramSpecId": "eco-population-growth",
+        "diagramState": {
+          "hideLabels": [
+            "growth"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Per-capita growth rate r(1 - N/K)",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Total population growth rate dN/dt",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: from 0.1K to 0.5K, per-capita rate drops from 0.9r to 0.5r while total dN/dt rises from 0.09rK to 0.25rK.",
+          "incorrect": "Plug in 0.1K and 0.5K: (1 - N/K) falls linearly, while the product N(1 - N/K) rises to its peak at 0.5K."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "quantitative",
+        "prompt": "Biologists tag 60 pond turtles, release them, then later capture 80 turtles of which 15 are tagged. Estimate total population N.",
+        "relationship": "mechanistic",
+        "teachNote": "Mark-recapture estimates population size N by equating marked proportions: M / N = R / C, giving N = (M x C) / R when mixing is complete and capture probability is equal.",
+        "diagramSpecId": "eco-population-growth",
+        "diagramState": {
+          "highlightRegions": [
+            "growth"
+          ],
+          "dimRegions": [
+            "life",
+            "reg"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "125"
+            },
+            {
+              "id": "b",
+              "label": "260"
+            },
+            {
+              "id": "c",
+              "label": "320"
+            },
+            {
+              "id": "d",
+              "label": "480"
+            }
+          ],
+          "correctChoiceId": "c"
+        },
+        "feedback": {
+          "correct": "Mechanistic: N = (marked x total recaptured) / marked recaptured = (60 x 80) / 15 = 320 turtles.",
+          "incorrect": "Use total second-sample count C = 80 in N = (M x C) / R = (60 x 80) / 15 = 320."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "perturbation",
+        "prompt": "Previously tagged turtles become trap-shy, lowering marked recaptures (R) in the second sample. Predict each effect on the estimate.",
+        "relationship": "causal",
+        "diagramSpecId": "eco-population-growth",
+        "diagramState": {
+          "highlightRegions": [
+            "growth"
+          ],
+          "dimRegions": [
+            "life",
+            "reg"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Marked recaptures (R)",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Estimated population size N = (M x C) / R",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: trap-shyness lowers denominator R, causing N = (M x C) / R to overestimate true population size.",
+          "incorrect": "Watch the denominator sign: dividing by a smaller R makes estimated N artificially larger."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "classify",
+        "prompt": "Classify each ecological pattern as Type I survivorship, Type III survivorship, density-dependent regulation, or density-independent regulation.",
+        "relationship": "classification",
+        "teachNote": "Type I curves show high juvenile survival and late mortality, Type II shows constant mortality rate across age, and Type III shows heavy juvenile loss. Density-dependent factors intensify per capita as N increases.",
+        "diagramSpecId": "eco-population-growth",
+        "diagramState": {
+          "hideLabels": [
+            "life",
+            "reg"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Type I survivorship",
+            "Type III survivorship",
+            "Density-dependent",
+            "Density-independent"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Oysters release millions of larvae with massive early mortality and high adult survival",
+              "expectedBin": "Type III survivorship"
+            },
+            {
+              "id": "i2",
+              "label": "Elephants invest extensive parental care and experience highest mortality in old age",
+              "expectedBin": "Type I survivorship"
+            },
+            {
+              "id": "i3",
+              "label": "Pathogen spread increases per-capita death rate as seedling crowding intensifies",
+              "expectedBin": "Density-dependent"
+            },
+            {
+              "id": "i4",
+              "label": "A sudden spring freeze kills 60% of beetles regardless of local population density",
+              "expectedBin": "Density-independent"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: high early loss is Type III, late mortality is Type I, crowding-sensitive disease is density-dependent, and weather freeze is density-independent.",
+          "incorrect": "Distinguish age-specific mortality shape (Type I vs III) from whether mortality rate scales with crowding (density-dependent vs independent)."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "claim_check",
+        "prompt": "Removing a competing intertidal barnacle allows the remaining species to expand from its realized niche toward its broader fundamental niche.",
+        "relationship": "conditional",
+        "teachNote": "Competitive exclusion prevents two species from stably occupying the exact same limiting niche. Competition compresses a species from its physiologically tolerated fundamental niche into a narrower realized niche.",
+        "diagramSpecId": "eco-community-interactions",
+        "diagramState": {
+          "hideLabels": [
+            "interactions"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Conditional: without its competitor, the species can occupy zones it physiologically tolerates (fundamental niche) rather than only its realized niche.",
+          "incorrect": "Fundamental niche is the full range tolerated abiotically; biotic competition narrows it to the realized niche.",
+          "unsure": "Compare the habitat a species can tolerate alone versus where it persists alongside a stronger competitor."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "kind": "classify",
+        "prompt": "Classify each community example as keystone species, dominant species, primary succession, or secondary succession.",
+        "relationship": "classification",
+        "teachNote": "Dominant species have the highest biomass or abundance, whereas keystone species exert disproportionate community control despite low biomass. Primary succession begins without soil; secondary succession begins with intact soil.",
+        "diagramSpecId": "eco-community-interactions",
+        "diagramState": {
+          "hideLabels": [
+            "structure",
+            "dynamics"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Keystone species",
+            "Dominant species",
+            "Primary succession",
+            "Secondary succession"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Low-biomass sea star Pisaster preys on mussels, preventing exclusion of intertidal species",
+              "expectedBin": "Keystone species"
+            },
+            {
+              "id": "i2",
+              "label": "Sugar maple trees account for the greatest canopy biomass in a temperate forest",
+              "expectedBin": "Dominant species"
+            },
+            {
+              "id": "i3",
+              "label": "Lichens colonize newly cooled volcanic basalt where no soil yet exists",
+              "expectedBin": "Primary succession"
+            },
+            {
+              "id": "i4",
+              "label": "Grasses and shrubs regrow across intact topsoil after a forest wildfire",
+              "expectedBin": "Secondary succession"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: high impact at low biomass is keystone, highest biomass is dominant, bare rock is primary succession, and intact soil is secondary.",
+          "incorrect": "Check biomass share for keystone versus dominant, and check whether intact soil remains for primary versus secondary succession."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s5b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause comparing keystone and dominant species, then pick the accurate correction.",
+        "relationship": "functional",
+        "diagramSpecId": "eco-community-interactions",
+        "diagramState": {
+          "hideLabels": [
+            "structure"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Removing a keystone predator can trigger a trophic cascade that reduces community species richness."
+            },
+            {
+              "id": "c2",
+              "text": "Keystone species exert this strong control because they make up the largest total biomass in the community."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Keystone species have disproportionate ecological impact despite low biomass; dominant species hold the largest biomass."
+            },
+            {
+              "id": "f2",
+              "text": "Keystone species are always primary producers that capture most of the community sunlight."
+            },
+            {
+              "id": "f3",
+              "text": "Dominant species have negligible biomass and minimal effect on physical habitat structure."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Functional: do not attribute highest biomass to keystone species; disproportionate impact per unit biomass defines them.",
+          "incorrect": "Clause 1 holds because keystone removal collapses diversity; clause 2 confuses keystone species with dominant species."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "kind": "quantitative",
+        "prompt": "A prairie fixes GPP = 10,000 J/m^2/yr and respires Ra = 6,000 J/m^2/yr. At 10% trophic transfer, how much reaches primary consumers?",
+        "relationship": "mechanistic",
+        "teachNote": "Gross Primary Production (GPP) is total photosynthetic energy fixed. Subtracting autotrophic respiration (Ra) leaves Net Primary Production (NPP = GPP - Ra) for consumers, with ~10% transferring per trophic level.",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "highlightRegions": [
+            "primary",
+            "trophic"
+          ],
+          "hideLabels": [
+            "ec1"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "40 J/m^2/yr"
+            },
+            {
+              "id": "b",
+              "label": "400 J/m^2/yr"
+            },
+            {
+              "id": "c",
+              "label": "1,000 J/m^2/yr"
+            },
+            {
+              "id": "d",
+              "label": "4,000 J/m^2/yr"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Mechanistic: NPP = 10,000 - 6,000 = 4,000 J/m^2/yr, and 10% trophic transfer delivers 400 J/m^2/yr to primary consumers.",
+          "incorrect": "Subtract plant respiration first (NPP = GPP - Ra = 4,000), then apply 10% trophic efficiency to obtain 400 J/m^2/yr."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "hotspot",
+        "prompt": "Which diagram sink represents the irreversible one-way exit that prevents ecosystem energy from cycling back to primary producers?",
+        "relationship": "directional",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "hideLabels": [
+            "heat",
+            "decomposers",
+            "ec2",
+            "ec4"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "primary",
+              "label": "Primary production"
+            },
+            {
+              "id": "heat",
+              "label": "Respiratory heat loss"
+            },
+            {
+              "id": "decomposers",
+              "label": "Decomposers"
+            },
+            {
+              "id": "nitrogen",
+              "label": "Nitrogen cycle"
+            }
+          ],
+          "correctRegionId": "heat"
+        },
+        "feedback": {
+          "correct": "Directional: cellular respiration across producers, consumers, and decomposers dissipates chemical energy one-way as heat, while mineral matter cycles.",
+          "incorrect": "Decomposers recycle inorganic nutrients like N and P back to producers, but respiratory heat leaves the ecosystem irreversibly."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "chain",
+        "prompt": "Order the microbial nitrogen-cycle steps that convert atmospheric N2 into soil nitrate and finally return N2 gas to air.",
+        "relationship": "mechanistic",
+        "teachNote": "Microbes drive nitrogen transformations: nitrogen-fixing bacteria reduce N2 to NH3/NH4+, nitrifying bacteria oxidize NH4+ to NO2- and NO3-, and anaerobic denitrifying bacteria reduce NO3- back to N2 gas.",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "hideLabels": [
+            "nitrogen",
+            "ec5"
+          ]
+        },
+        "response": {
+          "items": [
+            "Denitrification (NO3- to N2)",
+            "Nitrogen fixation (N2 to NH3/NH4+)",
+            "Nitrification (NH4+ to NO2- to NO3-)"
+          ],
+          "expectedOrder": [
+            "Nitrogen fixation (N2 to NH3/NH4+)",
+            "Nitrification (NH4+ to NO2- to NO3-)",
+            "Denitrification (NO3- to N2)"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: fixation captures N2 into NH3/NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification returns NO3- to atmospheric N2.",
+          "incorrect": "Follow nitrogen oxidation states: start with N2 fixation to NH3/NH4+, then nitrification to NO3-, ending with denitrification to N2."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "classify",
+        "prompt": "Match each microbial nitrogen-cycle process to its exact chemical transformation.",
+        "relationship": "functional",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "hideLabels": [
+            "nitrogen",
+            "decomposers"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Nitrogen fixation",
+            "Nitrification",
+            "Denitrification",
+            "Ammonification"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Rhizobium bacteria reduce atmospheric N2 gas into ammonia (NH3)",
+              "expectedBin": "Nitrogen fixation"
+            },
+            {
+              "id": "i2",
+              "label": "Chemoautotrophic soil bacteria oxidize NH4+ to NO2- and NO3-",
+              "expectedBin": "Nitrification"
+            },
+            {
+              "id": "i3",
+              "label": "Anaerobic bacteria reduce NO3- back into atmospheric N2 gas",
+              "expectedBin": "Denitrification"
+            },
+            {
+              "id": "i4",
+              "label": "Decomposers break down organic nitrogen in detritus into NH4+",
+              "expectedBin": "Ammonification"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: fixation reduces N2, ammonification mineralizes organic N to NH4+, nitrification oxidizes NH4+ to NO3-, and denitrification reduces NO3- to N2.",
+          "incorrect": "Match exact starting and ending molecules: N2 -> NH3 is fixation, NH4+ -> NO3- is nitrification, and NO3- -> N2 is denitrification."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "claim_check",
+        "prompt": "An open-ocean ecosystem can stably show an inverted biomass pyramid because phytoplankton turn over rapidly while annual energy production remains upright.",
+        "relationship": "conditional",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "highlightRegions": [
+            "primary",
+            "trophic"
+          ],
+          "dimRegions": [
+            "nitrogen"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Conditional: small standing phytoplankton biomass can support larger zooplankton biomass when rapid reproduction keeps annual producer energy production highest.",
+          "incorrect": "Standing biomass snapshot can invert when producer turnover is fast, even though cumulative energy production is always largest at the base.",
+          "unsure": "Separate instantaneous standing mass from annual rate of new biomass production."
+        },
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10",
+          "unsure": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10",
+        "kind": "justification",
+        "prompt": "Which reasoning proves why terrestrial food chains rarely support more than four or five trophic levels?",
+        "relationship": "logical",
+        "diagramSpecId": "eco-energy-nutrient-cycles",
+        "diagramState": {
+          "hideLabels": [
+            "trophic",
+            "heat",
+            "ec1",
+            "ec2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Because only ~10% of production transfers per trophic step while the rest leaves as respiratory heat or detritus, usable energy runs out.",
+              "kind": "proves"
+            },
+            {
+              "id": "j2",
+              "text": "Ecosystems limit apex predator tiers to protect primary producers from overgrazing.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j3",
+              "text": "Primary producers capture sunlight energy in organic carbon bonds during photosynthesis.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Decomposers permanently destroy nitrogen and phosphorus before top consumers can recycle energy to plants.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j1"
+        },
+        "feedback": {
+          "correct": "Logical: repeated ~90% energy loss between trophic levels directly limits the biomass energy available to sustain higher predators.",
+          "incorrect": "Distinguish energetic proof (~10% trophic transfer and heat loss) from purpose statements, background facts, or false nutrient claims."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-eco-logistic-peak",
+      "tp-eco-keystone-vs-dominant",
+      "tp-eco-energy-vs-matter"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-eco-logistic-peak",
+      "conceptIds": [
+        "ch53/population-ecology"
+      ],
+      "linkedLabId": "lab-ecology-foundations",
+      "linkedQuestionIds": [
+        "2017-Q48"
+      ],
+      "prompt": "A trout lake follows logistic growth with carrying capacity K = 2,000 fish and maximum per-capita rate r = 0.4/yr. Comparing N = 200 trout against N = 1,000 trout, which statement is accurate?",
+      "relationship": "conditional",
+      "diagramSpecId": "eco-population-growth",
+      "choices": [
+        {
+          "id": "a",
+          "text": "N = 200 has the higher per-capita growth rate (0.36/yr), while N = 1,000 has the higher total growth rate (200 fish/yr).",
+          "correct": true,
+          "explanation": "Per-capita rate r(1 - N/K) falls linearly from 0.36/yr to 0.20/yr, while total dN/dt rises from 72 to its peak 200 fish/yr at K/2."
+        },
+        {
+          "id": "b",
+          "text": "N = 1,000 maximizes both per-capita growth rate and total population growth rate dN/dt.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "N = K/2 maximizes total dN/dt, but per-capita growth rate has already dropped to half of r."
+        },
+        {
+          "id": "c",
+          "text": "N = 200 produces a higher total dN/dt because crowding is lowest at small N.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Low crowding gives high per-capita rate, but multiplying by small N yields only 72 fish/yr versus 200 fish/yr at K/2."
+        },
+        {
+          "id": "d",
+          "text": "Both N = 200 and N = 1,000 share a constant per-capita rate of 0.4/yr until N hits 2,000.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Constant per-capita rate r describes exponential growth; logistic crowding reduces per-capita rate continuously as N rises."
+        }
+      ],
+      "takeaway": "Under logistic growth, per-capita rate declines linearly with N, whereas total population growth dN/dt peaks at N = K/2."
+    },
+    {
+      "id": "tp-eco-keystone-vs-dominant",
+      "conceptIds": [
+        "ch54/community-ecology"
+      ],
+      "linkedLabId": "lab-ecology-foundations",
+      "linkedQuestionIds": [
+        "2010-Q20"
+      ],
+      "prompt": "In North Pacific kelp forests, sea otters make up less than 1% of community biomass, yet removing them allows sea urchins to destroy giant kelp beds and collapse species richness. How are sea otters and giant kelp classified?",
+      "relationship": "functional",
+      "diagramSpecId": "eco-community-interactions",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sea otters are a keystone species (high impact despite low biomass); giant kelp is a dominant species (highest biomass and habitat structure).",
+          "correct": true,
+          "explanation": "Keystone species exert disproportionate trophic control relative to low biomass, while dominant species shape communities through largest biomass."
+        },
+        {
+          "id": "b",
+          "text": "Sea otters are the dominant species because removing them triggers the largest decline in community diversity.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Dominant species are defined by highest abundance or biomass, not by high per-capita impact at tiny biomass."
+        },
+        {
+          "id": "c",
+          "text": "Giant kelp is the keystone species because it contributes most of the reef's primary producer biomass.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Highest total biomass identifies a dominant species rather than a low-biomass keystone species."
+        },
+        {
+          "id": "d",
+          "text": "Neither qualifies as a keystone species because keystone roles belong exclusively to decomposers and nitrogen-fixing bacteria.",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Keystone species can occupy any trophic level, most famously predators like sea otters and sea stars."
+        }
+      ],
+      "takeaway": "Keystone species exert disproportionate community control despite low biomass, whereas dominant species exert influence through highest abundance or biomass."
+    },
+    {
+      "id": "tp-eco-energy-vs-matter",
+      "conceptIds": [
+        "ch55/ecosystems"
+      ],
+      "linkedLabId": "lab-ecology-foundations",
+      "linkedQuestionIds": [
+        "2014-Q46"
+      ],
+      "prompt": "A sealed glass terrarium containing plants, snails, and soil microbes sits under a continuous lamp. Which statement accurately describes energy and nitrogen inside this closed-matter ecosystem over months?",
+      "relationship": "directional",
+      "diagramSpecId": "eco-energy-nutrient-cycles",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Light energy must enter continuously because respiratory heat leaves one-way, while decomposers and microbes cycle nitrogen repeatedly among organisms and soil.",
+          "correct": true,
+          "explanation": "Energy flows one-way through ecosystems and dissipates as heat, whereas chemical elements like nitrogen cycle indefinitely via microbial transformations."
+        },
+        {
+          "id": "b",
+          "text": "Decomposers recycle both respiratory heat energy and soil nitrogen back to plants so the lamp can eventually be turned off.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Decomposers recycle mineral nitrogen, but heat energy dissipated during respiration cannot be reused to drive photosynthesis."
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen atoms exit the sealed terrarium irreversibly at each trophic step just like the ~90% energy lost as heat.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Matter is conserved and recycled inside the sealed glass; only low-grade heat energy radiates irreversibly out."
+        },
+        {
+          "id": "d",
+          "text": "Plant photosynthesis creates new nitrogen atoms while snail respiration destroys energy inside the glass.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Photosynthesis assimilates existing nitrogen rather than creating atoms, and respiration converts chemical energy into heat rather than destroying energy."
+        }
+      ],
+      "takeaway": "Ecosystems require continuous external energy because respiratory heat leaves one-way, while biogeochemical cycling reuses finite mineral nutrients like nitrogen."
+    }
+  ]
+}

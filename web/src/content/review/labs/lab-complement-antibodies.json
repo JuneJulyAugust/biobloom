@@ -1,0 +1,738 @@
+{
+  "lab": {
+    "id": "lab-complement-antibodies",
+    "version": 1,
+    "title": "Complement effectors, antibody classes, and specificity",
+    "week": 1,
+    "conceptIds": [
+      "ch43/adaptive-immunity",
+      "ch43/innate-immunity"
+    ],
+    "linkedQuestionIds": [
+      "2020-Q29",
+      "2021-Q29",
+      "2023-Q25",
+      "2014-Q27",
+      "2006-Q23"
+    ],
+    "targetTraps": [
+      "wrong_attribution",
+      "wrong_category",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Match each complement component to its exact direct immunological function.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Opsonization",
+            "Inflammation and chemotaxis",
+            "Lytic pore formation"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "C3b bound covalently to bacterial surface",
+              "expectedBin": "Opsonization"
+            },
+            {
+              "id": "i2",
+              "label": "C3a and C5a soluble fragments",
+              "expectedBin": "Inflammation and chemotaxis"
+            },
+            {
+              "id": "i3",
+              "label": "Membrane Attack Complex (MAC, C5b-C9)",
+              "expectedBin": "Lytic pore formation"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: C3b opsonizes for phagocytosis, C3a/C5a recruit phagocytes, and MAC forms lytic pores.",
+          "incorrect": "Functional: separate soluble recruiters (C3a/C5a) from surface tag (C3b) and pore complex (MAC)."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "claim_check",
+        "prompt": "C3b directly punches transmembrane lytic pores through bacterial membranes without assembling the MAC.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: C3b coats microbes as an opsonin; late components C5b-C9 assemble the lytic MAC pore.",
+          "incorrect": "Functional: C3b tags microbes for phagocyte receptors; MAC (C5b-C9) is the pore-forming lytic complex.",
+          "unsure": "C3b is an opsonin tag; C5b through C9 form the transmembrane pore (MAC)."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2",
+          "unsure": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "clause_debug",
+        "prompt": "Antibody-triggered complement forms the Membrane Attack Complex (MAC). Tap the false clause and fix it.",
+        "relationship": "spatial",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "IgM or IgG bound to a pathogen activates the classical complement cascade."
+            },
+            {
+              "id": "c2",
+              "text": "The resulting MAC inserts into macrophage membranes to trigger antibody neutralization."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "The resulting MAC inserts into Gram-negative bacterial outer membranes to lyse them."
+            },
+            {
+              "id": "f2",
+              "text": "The resulting MAC inserts into Gram-positive peptidoglycan walls directly via macrophages."
+            },
+            {
+              "id": "f3",
+              "text": "The resulting MAC blocks B-cell receptor expression on naive lymphocytes."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Spatial: complement activation builds MAC pores in susceptible Gram-negative bacterial membranes, not macrophages.",
+          "incorrect": "Spatial: clause 1 is true, but MAC forms directly in Gram-negative bacterial membranes upon complement activation."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "chain",
+        "prompt": "Order the classical complement sequence leading to Gram-negative bacterial lysis.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "items": [
+            "MAC pores assemble in Gram-negative membrane",
+            "IgM or IgG binds bacterial surface antigen",
+            "C1 complex activates complement cascade",
+            "Water influx lyses the bacterium"
+          ],
+          "expectedOrder": [
+            "IgM or IgG binds bacterial surface antigen",
+            "C1 complex activates complement cascade",
+            "MAC pores assemble in Gram-negative membrane",
+            "Water influx lyses the bacterium"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: antibody binding recruits C1, activating complement to assemble MAC pores and lyse Gram-negative bacteria.",
+          "incorrect": "Mechanistic: start with antibody on bacteria, C1 activation, MAC pore assembly, then osmotic lysis."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "claim_check",
+        "prompt": "Host cells express membrane-bound regulatory proteins that decay complement complexes to prevent self-lysis.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Functional: host decay-accelerating proteins and soluble regulators restrict complement lysis to foreign microbes.",
+          "incorrect": "Functional: self-protection depends on host membrane regulators that dismantle stray complement convertases.",
+          "unsure": "Without host membrane regulators, spontaneous C3 activation would damage normal host cells."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "classify",
+        "prompt": "Assign each hallmark antibody function to the exact immunoglobulin class.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "IgM",
+            "IgG",
+            "IgA",
+            "IgE"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "First class secreted in primary response; pentamer activating classical complement strongly",
+              "expectedBin": "IgM"
+            },
+            {
+              "id": "i2",
+              "label": "Monomer that crosses the placenta and activates classical complement",
+              "expectedBin": "IgG"
+            },
+            {
+              "id": "i3",
+              "label": "Secretory dimer protecting mucosal surfaces (mucus, breast milk, tears)",
+              "expectedBin": "IgA"
+            },
+            {
+              "id": "i4",
+              "label": "Binds mast cells and basophils in allergies and helminth defense",
+              "expectedBin": "IgE"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: IgM (pentamer/first/complement), IgG (placenta/opsonin/complement), IgA (mucosal dimer), IgE (mast cells).",
+          "incorrect": "Functional: match each hallmark—IgG crosses placenta, IgA guards mucosa, IgM leads primary complement, IgE triggers mast cells."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "Secretory IgA in mucus is a monomer that crosses the placenta and binds mast cells.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies",
+            "c1"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: secretory IgA is a J-chain-linked dimer for mucosal defense; IgG crosses placenta; IgE binds mast cells.",
+          "incorrect": "Functional: keep classes separate—secretory IgA is a mucosal dimer (4 sites), not monomeric IgG or IgE.",
+          "unsure": "Separate mucosal defense (dimeric IgA), placental transfer (monomeric IgG), and allergy (monomeric IgE)."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "classify",
+        "prompt": "Which secreted antibody classes require the joining (J) chain to assemble multimers?",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Uses J chain to form multimer",
+            "Monomer (no J chain required)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Secreted IgM pentamer",
+              "expectedBin": "Uses J chain to form multimer"
+            },
+            {
+              "id": "i2",
+              "label": "Secreted mucosal IgA dimer",
+              "expectedBin": "Uses J chain to form multimer"
+            },
+            {
+              "id": "i3",
+              "label": "Secreted serum IgG",
+              "expectedBin": "Monomer (no J chain required)"
+            },
+            {
+              "id": "i4",
+              "label": "Membrane-bound B-cell receptor (IgM/IgD)",
+              "expectedBin": "Monomer (no J chain required)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: J chain links secreted IgM pentamers and IgA dimers, not monomeric IgG or membrane BCRs.",
+          "incorrect": "Classification: only polymeric secreted IgM and IgA need J chain; IgG and membrane BCRs are monomers."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s5b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5b",
+        "kind": "quantitative",
+        "prompt": "How many antigen-binding sites do secreted IgA dimer and secreted IgM pentamer each possess?",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "IgA dimer = 4 sites; IgM pentamer = 10 sites"
+            },
+            {
+              "id": "b",
+              "label": "IgA dimer = 2 sites; IgM pentamer = 5 sites"
+            },
+            {
+              "id": "c",
+              "label": "IgA dimer = 2 sites; IgM pentamer = 2 sites"
+            },
+            {
+              "id": "d",
+              "label": "IgA dimer = 8 sites; IgM pentamer = 20 sites"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Classification: each monomer has 2 Fab sites, so dimeric IgA has 4 and pentameric IgM has 10.",
+          "incorrect": "Classification: multiply 2 binding sites per monomer by subunit count—dimer gives 4, pentamer gives 10."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "kind": "perturbation",
+        "prompt": "A knockout mouse completely lacks the J-chain gene. Predict each immunological measurement.",
+        "relationship": "conditional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Avidity of secreted IgA and IgM",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Membrane-bound B-cell receptor abundance",
+              "expected": "unchanged"
+            },
+            {
+              "id": "v3",
+              "label": "Secreted monomeric IgG levels",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: J-chain loss impairs polymeric IgA/IgM assembly and avidity without abolishing monomeric IgG or membrane BCRs.",
+          "incorrect": "Conditional: J chain only links secreted IgA/IgM polymers; monomeric IgG and membrane BCRs do not require it."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "claim_check",
+        "prompt": "One single antibody molecule from polyclonal serum can simultaneously bind two different epitopes.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Classification: both Fab arms of one antibody molecule are identical and bind one single epitope type.",
+          "incorrect": "Classification: polyclonal describes a mixture of distinct clones; each single antibody molecule has one epitope specificity.",
+          "unsure": "Inspect one Y-shaped antibody: its two heavy-light variable regions are identical copies."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s7b",
+          "unsure": "s7b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7b",
+        "kind": "clause_debug",
+        "prompt": "Debug this statement contrasting polyclonal serum with a single antibody molecule.",
+        "relationship": "classification",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Polyclonal serum contains antibodies from many B-cell clones recognizing multiple epitopes on an antigen."
+            },
+            {
+              "id": "c2",
+              "text": "Therefore, each single antibody molecule in that serum binds two different epitopes at once."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Each individual antibody molecule has identical Fab sites that bind two copies of the same epitope."
+            },
+            {
+              "id": "f2",
+              "text": "Each individual antibody molecule can bind only one antigen molecule total."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Classification: one antibody molecule has two identical binding sites, cross-linking two copies of the same epitope.",
+          "incorrect": "Classification: do not transfer a mixture's diversity to one molecule; one molecule binds one epitope type twice."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "kind": "justification",
+        "prompt": "Which reasoning proves one IgG molecule from polyclonal serum can bind two identical antigen molecules?",
+        "relationship": "logical",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "antibodies"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Polyclonal responses provide broader defense against pathogen mutations than a single B-cell clone.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "Each Fab arm on a polyclonal IgG molecule rearranges a different variable region.",
+              "kind": "false"
+            },
+            {
+              "id": "j3",
+              "text": "One IgG molecule has two identical Fab antigen-binding sites, enabling it to cross-link two copies of its target epitope.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "IgG is the most abundant secreted antibody class in human blood serum.",
+              "kind": "true_insufficient"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Logical: two identical Fab sites directly explain cross-linking two molecules carrying the same epitope.",
+          "incorrect": "Logical: prove bivalent binding from one molecule's two identical Fab sites, not serum-level diversity."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-comp-jchain",
+      "tp-comp-polyclonal",
+      "tp-comp-mac-gramneg"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-comp-jchain",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2014-Q27",
+        "2023-Q25"
+      ],
+      "prompt": "A genetic defect deletes the joining (J) chain protein in a mouse. Which phenotype accurately results?",
+      "relationship": "conditional",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Complete absence of all secreted antibodies and B-cell receptors",
+          "correct": false,
+          "trap": "scope_overreach",
+          "explanation": "Monomeric antibodies (IgG, IgE, IgD) and membrane-bound B-cell receptors assemble without J chain."
+        },
+        {
+          "id": "b",
+          "text": "Reduced avidity of secreted IgM and IgA, while monomeric IgG and membrane B-cell receptors remain normal",
+          "correct": true,
+          "explanation": "Conditional: J chain stabilizes polymeric secreted IgM pentamers and IgA dimers, so its loss reduces their avidity without affecting monomers or membrane BCRs."
+        },
+        {
+          "id": "c",
+          "text": "Selective loss of placental IgG transport with normal pentameric IgM secretion",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "IgG is a monomer requiring no J chain; J-chain loss disrupts polymeric IgM and IgA instead."
+        },
+        {
+          "id": "d",
+          "text": "Normal secretory IgA dimer transport into mucus because J chain acts only in complement lysis",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "J chain links IgA dimers and enables polymeric Ig receptor transcytosis into mucosal secretions; it is not a complement pore subunit."
+        }
+      ],
+      "takeaway": "J-chain loss impairs polymeric IgM and IgA avidity while sparing monomeric IgG and membrane B-cell receptors."
+    },
+    {
+      "id": "tp-comp-polyclonal",
+      "conceptIds": [
+        "ch43/adaptive-immunity",
+        "ch43/humoral-and-cell-mediated-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2006-Q23"
+      ],
+      "prompt": "Rabbit polyclonal antiserum raised against viral spike protein recognizes six distinct epitopes on the spike. What can ONE individual IgG molecule isolated from this antiserum bind simultaneously?",
+      "relationship": "classification",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Two different epitopes among the six on a single spike molecule",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Polyclonal describes the mixture of many B-cell clones; any single IgG molecule has two identical Fab sites specific for just one epitope."
+        },
+        {
+          "id": "b",
+          "text": "Two identical copies of the same epitope, such as on two separate spike molecules",
+          "correct": true,
+          "explanation": "Classification: a single IgG monomer has two identical antigen-binding arms, allowing it to cross-link two copies of its single matching epitope."
+        },
+        {
+          "id": "c",
+          "text": "Only one single epitope on one spike molecule total",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "A typical IgG molecule is bivalent (two Fab arms), so it can bind two copies of the same epitope simultaneously."
+        },
+        {
+          "id": "d",
+          "text": "All six epitopes at once via its constant Fc tail",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "The Fc tail interacts with phagocyte receptors or complement C1q, whereas epitope binding occurs exclusively at the two identical Fab tips."
+        }
+      ],
+      "takeaway": "Polyclonal serum mixes many clones, yet each single antibody molecule binds only copies of one epitope."
+    },
+    {
+      "id": "tp-comp-mac-gramneg",
+      "conceptIds": [
+        "ch43/innate-immunity",
+        "ch43/adaptive-immunity"
+      ],
+      "linkedLabId": "lab-complement-antibodies",
+      "linkedQuestionIds": [
+        "2020-Q29",
+        "2021-Q29"
+      ],
+      "prompt": "A patient with terminal complement (C7) deficiency suffers recurrent infections by Gram-negative Neisseria bacteria, yet phagocyte C3b opsonization remains intact. Which explanation accounts for this?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "immune-complement-antibodies",
+      "choices": [
+        {
+          "id": "a",
+          "text": "C7 is required downstream of C3b to assemble the lytic Membrane Attack Complex (MAC) in Gram-negative outer membranes.",
+          "correct": true,
+          "explanation": "Mechanistic: C3 cleavage still produces C3b for opsonization, but missing C7 blocks C5b-C9 MAC pore assembly needed to lyse Gram-negative Neisseria."
+        },
+        {
+          "id": "b",
+          "text": "C7 is required for macrophages to construct MAC pores inside their own plasma membranes.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "MAC pores assemble directly in susceptible Gram-negative bacterial outer membranes, not inside macrophage membranes."
+        },
+        {
+          "id": "c",
+          "text": "Antibody neutralization alone directly forms MAC pores without any complement cascade.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Antibodies can trigger the classical pathway via C1, but complement proteins C5b through C9—not antibodies—build the MAC pore."
+        },
+        {
+          "id": "d",
+          "text": "C7 deficiency prevents all C3b deposition and eliminates all neutrophil chemotaxis.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "C3 cleavage occurs upstream of C7, so C3b opsonization and C3a/C5a generation continue normally despite terminal C7 loss."
+        }
+      ],
+      "takeaway": "Complement activation upstream makes C3b opsonin; terminal proteins C5b-C9 assemble lytic MAC pores in Gram-negative bacteria."
+    }
+  ]
+}

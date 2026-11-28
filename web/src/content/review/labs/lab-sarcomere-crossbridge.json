@@ -1,0 +1,761 @@
+{
+  "lab": {
+    "id": "lab-sarcomere-crossbridge",
+    "version": 1,
+    "title": "Sarcomere geometry and myosin cross-bridge cycle",
+    "week": 2,
+    "conceptIds": [
+      "ch50/muscle-contraction"
+    ],
+    "linkedQuestionIds": [
+      "2017-Q26",
+      "2020-Q20",
+      "2024-Q19"
+    ],
+    "targetTraps": [
+      "skipped_step",
+      "wrong_attribution",
+      "sign_flip"
+    ],
+    "estimatedMinutes": 14,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "perturbation",
+        "prompt": "As a skeletal sarcomere contracts via filament sliding, predict how each band or spacing changes.",
+        "relationship": "spatial",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "sarcomere"
+          ],
+          "dimRegions": [
+            "detach",
+            "cock",
+            "bind",
+            "power"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "a-band",
+              "label": "A-band width (thick filament length)",
+              "expected": "unchanged"
+            },
+            {
+              "id": "i-band",
+              "label": "I-band width (thin filaments only)",
+              "expected": "down"
+            },
+            {
+              "id": "h-zone",
+              "label": "H-zone width (thick filaments only)",
+              "expected": "down"
+            },
+            {
+              "id": "z-disc",
+              "label": "Distance between adjacent Z-discs",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Spatial: thin filaments slide inward so Z-discs, I-bands, and H-zones narrow while the A-band stays constant.",
+          "incorrect": "Spatial: filaments do not shorten; the A-band equals constant myosin length while I-band and H-zone narrow."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "claim_check",
+        "prompt": "During skeletal muscle contraction, thick myosin filaments physically shorten while thin actin filaments keep constant length.",
+        "relationship": "spatial",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "sarcomere"
+          ],
+          "dimRegions": [
+            "detach",
+            "cock",
+            "bind",
+            "power"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Spatial: neither filament shortens; thin actin slides past thick myosin, keeping the A-band width constant.",
+          "incorrect": "Spatial: sliding-filament contraction preserves both filament lengths; increased overlap shrinks only the I-band and H-zone.",
+          "unsure": "Check whether the sarcomere shortens by filament compression or by thin filaments sliding deeper over thick filaments."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2",
+          "unsure": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "claim_check",
+        "prompt": "In a relaxed myofibril, both actin and myosin filaments overlap at every point along the entire sarcomere.",
+        "relationship": "spatial",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "sarcomere"
+          ],
+          "dimRegions": [
+            "detach",
+            "cock",
+            "bind",
+            "power"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Spatial: the I-band contains only thin actin filaments and the central H-zone contains only thick myosin filaments.",
+          "incorrect": "Spatial: alternating dark and light striations exist because actin-only I-bands and myosin-only H-zones do not overlap.",
+          "unsure": "Compare the I-band, overlap zone, and central H-zone across one relaxed sarcomere from Z-disc to Z-disc."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3",
+          "unsure": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "classify",
+        "prompt": "Sort each striated-muscle protein by whether it resides inside the A-band of a relaxed sarcomere.",
+        "relationship": "spatial",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "sarcomere"
+          ],
+          "dimRegions": [
+            "detach",
+            "cock",
+            "bind",
+            "power"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Present in A-band",
+            "Outside A-band (Z-disc only)"
+          ],
+          "items": [
+            {
+              "id": "myomesin",
+              "label": "Myomesin (cross-links thick filaments at M-line)",
+              "expectedBin": "Present in A-band"
+            },
+            {
+              "id": "titin",
+              "label": "Titin (elastic spring from Z-disc to M-line)",
+              "expectedBin": "Present in A-band"
+            },
+            {
+              "id": "tropomyosin",
+              "label": "Tropomyosin (wraps actin into overlap zone)",
+              "expectedBin": "Present in A-band"
+            },
+            {
+              "id": "alpha-actinin",
+              "label": "Alpha-actinin (anchors actin at Z-disc)",
+              "expectedBin": "Outside A-band (Z-disc only)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Spatial: alpha-actinin stays at the Z-disc inside the I-band, whereas myomesin, titin, and overlapping tropomyosin enter the A-band.",
+          "incorrect": "Spatial: trace each anchor point; only alpha-actinin is restricted to the Z-disc outside the A-band."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "chain",
+        "prompt": "Starting with myosin tightly bound to actin, order the exact myosin cross-bridge ATP cycle.",
+        "relationship": "temporal",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "detach",
+            "cock",
+            "bind",
+            "power",
+            "mc1",
+            "mc2",
+            "mc3",
+            "mc4"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "items": [
+            "ATP hydrolysis cocks myosin head",
+            "Pi release drives power stroke",
+            "ATP binds myosin head",
+            "Myosin binds exposed actin site",
+            "Myosin detaches from actin"
+          ],
+          "expectedOrder": [
+            "ATP binds myosin head",
+            "Myosin detaches from actin",
+            "ATP hydrolysis cocks myosin head",
+            "Myosin binds exposed actin site",
+            "Pi release drives power stroke"
+          ]
+        },
+        "feedback": {
+          "correct": "Temporal: ATP binding detaches myosin, hydrolysis cocks the head, actin binding follows, and Pi release drives the power stroke.",
+          "incorrect": "Temporal: separate detachment (ATP binding), cocking (ATP hydrolysis), attachment (actin binding), and power stroke (Pi release)."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "hotspot",
+        "prompt": "Tap the cross-bridge cycle step that converts the myosin head into its cocked, high-energy conformation.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "detach",
+            "cock",
+            "bind",
+            "power",
+            "mc1",
+            "mc2",
+            "mc3",
+            "mc4"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "detach",
+              "label": "Step 1: ATP binding"
+            },
+            {
+              "id": "cock",
+              "label": "Step 2: ATP hydrolysis to ADP + Pi"
+            },
+            {
+              "id": "bind",
+              "label": "Step 3: Cross-bridge actin attachment"
+            },
+            {
+              "id": "power",
+              "label": "Step 4: Pi and ADP release"
+            }
+          ],
+          "correctRegionId": "cock"
+        },
+        "feedback": {
+          "correct": "Mechanistic: cleaving ATP to ADP + Pi supplies energy to cock the detached myosin head.",
+          "incorrect": "Mechanistic: ATP binding only detaches myosin, and Pi release spends stored energy during the power stroke."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about myosin energetics, then choose the accurate mechanistic correction.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "cock",
+            "power",
+            "mc1",
+            "mc3"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "After ATP hydrolysis cocks the myosin head, it binds an exposed actin site,"
+            },
+            {
+              "id": "c2",
+              "text": "and inorganic phosphate (Pi) release then puts myosin into its high-energy cocked state."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "and Pi release triggers the power stroke, pulling actin inward as myosin returns to low energy."
+            },
+            {
+              "id": "f2",
+              "text": "and ATP binding directly drives the power stroke while myosin remains locked on actin."
+            },
+            {
+              "id": "f3",
+              "text": "and ADP binding immediately detaches myosin before any thin filament movement occurs."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Mechanistic: ATP hydrolysis cocks myosin beforehand; Pi release expends that stored energy to drive the power stroke.",
+          "incorrect": "Mechanistic: Pi release cannot cock myosin; hydrolysis already cocked the head, and Pi release drives the power stroke."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about calcium regulation, then pick the correct protein attribution.",
+        "relationship": "functional",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "bind",
+            "mc2"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Muscle depolarization releases Ca2+ from the sarcoplasmic reticulum into the cytosol,"
+            },
+            {
+              "id": "c2",
+              "text": "where Ca2+ binds directly to tropomyosin to uncover actin's myosin-binding sites."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "where Ca2+ binds troponin, causing a conformational shift that moves tropomyosin off actin's binding sites."
+            },
+            {
+              "id": "f2",
+              "text": "where Ca2+ binds myosin's ATP pocket to detach rigor cross-bridges."
+            },
+            {
+              "id": "f3",
+              "text": "where Ca2+ cleaves tropomyosin filaments so thin filaments can shorten."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Functional: Ca2+ binds troponin, not tropomyosin; troponin then shifts tropomyosin to expose myosin-binding sites on actin.",
+          "incorrect": "Functional: attribute Ca2+ binding to troponin, and steric site blocking to tropomyosin."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s6b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6b",
+        "kind": "classify",
+        "prompt": "Match each skeletal muscle protein to its exact direct molecular function.",
+        "relationship": "functional",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "detach",
+            "cock",
+            "bind",
+            "power"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Binds cytosolic Ca2+ directly",
+            "Physically covers actin binding sites at rest",
+            "Hydrolyzes ATP and pulls actin"
+          ],
+          "items": [
+            {
+              "id": "troponin",
+              "label": "Troponin complex",
+              "expectedBin": "Binds cytosolic Ca2+ directly"
+            },
+            {
+              "id": "tropomyosin",
+              "label": "Tropomyosin filament",
+              "expectedBin": "Physically covers actin binding sites at rest"
+            },
+            {
+              "id": "myosin",
+              "label": "Myosin head",
+              "expectedBin": "Hydrolyzes ATP and pulls actin"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: troponin senses Ca2+, tropomyosin blocks actin at rest, and myosin acts as the ATPase motor.",
+          "incorrect": "Functional: keep sensor (troponin), steric blocker (tropomyosin), and ATP-hydrolyzing motor (myosin) strictly separate."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "kind": "perturbation",
+        "prompt": "Cellular ATP is completely depleted (rigor mortis) while cytosolic Ca2+ remains present. Predict each outcome.",
+        "relationship": "causal",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "detach",
+            "mc4"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "detach-rate",
+              "label": "Myosin detachment from actin",
+              "expected": "down"
+            },
+            {
+              "id": "locked-bridges",
+              "label": "Locked actin-myosin cross-bridges",
+              "expected": "up"
+            },
+            {
+              "id": "cycling",
+              "label": "New power-stroke cycles per second",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: without fresh ATP binding, myosin cannot release actin, locking cross-bridges stiffly in rigor.",
+          "incorrect": "Causal: ATP binding is what detaches myosin; zero ATP increases locked cross-bridges and halts cycling."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "perturbation",
+        "prompt": "A blocker stops Ca2+ release from the sarcoplasmic reticulum while ATP stays abundant. Predict each variable.",
+        "relationship": "causal",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "bind",
+            "mc2",
+            "sarcomere"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "troponin-ca",
+              "label": "Troponin-Ca2+ complex formation",
+              "expected": "down"
+            },
+            {
+              "id": "exposed-sites",
+              "label": "Exposed myosin-binding sites on actin",
+              "expected": "down"
+            },
+            {
+              "id": "crossbridge-attach",
+              "label": "Actin-myosin cross-bridge attachment",
+              "expected": "down"
+            },
+            {
+              "id": "aband-width",
+              "label": "A-band width",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: without Ca2+ on troponin, tropomyosin covers actin sites, blocking cross-bridge attachment while A-band stays constant.",
+          "incorrect": "Causal: follow the chain from blocked Ca2+ to troponin, covered actin sites, reduced attachment, and constant A-band."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "claim_check",
+        "prompt": "When ATP is abundant but cytosolic Ca2+ is absent, cocked skeletal myosin heads still attach and pull actin.",
+        "relationship": "conditional",
+        "diagramSpecId": "muscle-sarcomere-crossbridge",
+        "diagramState": {
+          "hideLabels": [
+            "bind",
+            "mc2"
+          ],
+          "dimRegions": [
+            "sarcomere"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Conditional: myosin can hydrolyze ATP to cock, but without Ca2+ troponin keeps tropomyosin blocking actin binding.",
+          "incorrect": "Conditional: ATP hydrolysis alone cannot initiate cross-bridge attachment unless Ca2+-bound troponin shifts tropomyosin away.",
+          "unsure": "Ask what physically sits over actin's myosin-binding sites when cytosolic Ca2+ is low."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9",
+          "unsure": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "justification",
+        "prompt": "Which reasoning proves that fresh ATP binding is required to end each myosin cross-bridge attachment?",
+        "relationship": "logical",
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Active skeletal muscles consume large quantities of ATP to sustain force during exercise.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "After ADP leaves, myosin stays tightly bound to actin until a new ATP binds and weakens actin affinity, detaching the head.",
+              "kind": "proves"
+            },
+            {
+              "id": "j3",
+              "text": "ATP is the universal energy currency synthesized by oxidative phosphorylation and glycolysis.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Fresh ATP binding directly drives the power stroke forward before myosin releases actin.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j2"
+        },
+        "feedback": {
+          "correct": "Logical: weakening myosin's affinity for actin upon ATP binding directly proves why detachment needs fresh ATP.",
+          "incorrect": "Logical: distinguish general energy demand from the exact conformational effect of ATP binding on actin affinity."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-muscle-rigor",
+      "tp-muscle-aband",
+      "tp-muscle-ca-pump"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-muscle-rigor",
+      "conceptIds": [
+        "ch50/muscle-contraction"
+      ],
+      "linkedLabId": "lab-sarcomere-crossbridge",
+      "linkedQuestionIds": [
+        "2024-Q19"
+      ],
+      "prompt": "An ATP-depleted skeletal muscle fiber is stiff in rigor. Washing out all Ca2+ with a chelator fails to relax it, whereas adding ATP without Ca2+ relaxes it immediately. Why?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "muscle-sarcomere-crossbridge",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Removing Ca2+ fails because Ca2+ binds covalently to tropomyosin until ATP cleaves it.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Ca2+ binds reversibly to troponin, not covalently to tropomyosin, and rigor locks myosin independent of Ca2+."
+        },
+        {
+          "id": "b",
+          "text": "ATP binding detaches locked myosin heads from actin, and without Ca2+, tropomyosin then blocks reattachment.",
+          "correct": true,
+          "explanation": "Mechanistic: ATP binding breaks rigor cross-bridges, and the absence of Ca2+ keeps actin sites covered so the fiber relaxes."
+        },
+        {
+          "id": "c",
+          "text": "ATP hydrolysis pushes thin actin filaments back toward the Z-discs in reverse power strokes.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Myosin never executes reverse power strokes; relaxation occurs passively once cross-bridges detach."
+        },
+        {
+          "id": "d",
+          "text": "Pi release from ATP puts detached myosin heads into a low-energy state that dissolves thick filaments.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Thick filaments do not depolymerize during relaxation, and Pi release drives the power stroke after actin binding."
+        }
+      ],
+      "takeaway": "ATP binding detaches locked rigor cross-bridges; removing Ca2+ prevents reattachment only after ATP releases myosin."
+    },
+    {
+      "id": "tp-muscle-aband",
+      "conceptIds": [
+        "ch50/muscle-contraction"
+      ],
+      "linkedLabId": "lab-sarcomere-crossbridge",
+      "linkedQuestionIds": [
+        "2017-Q26",
+        "2020-Q20"
+      ],
+      "prompt": "A relaxed skeletal sarcomere is passively stretched until thin and thick filaments barely overlap. Compared with normal resting length, how do sarcomere zones change?",
+      "relationship": "spatial",
+      "diagramSpecId": "muscle-sarcomere-crossbridge",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The A-band widens along with the I-band because thick filaments stretch elastically.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Thick myosin filament length stays constant during passive stretch, so the A-band width does not change."
+        },
+        {
+          "id": "b",
+          "text": "The A-band stays unchanged while the I-band, H-zone, and Z-disc spacing all widen.",
+          "correct": true,
+          "explanation": "Spatial: pulling thin filaments outward reduces overlap, widening the I-band and H-zone while the A-band stays constant."
+        },
+        {
+          "id": "c",
+          "text": "The H-zone narrows while the I-band widens because alpha-actinin shifts into the A-band.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Alpha-actinin stays anchored at the Z-disc, and reducing overlap exposes MORE thick-only center, widening the H-zone."
+        },
+        {
+          "id": "d",
+          "text": "The I-band stays constant while both the A-band and H-zone widen proportionally.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "The A-band is the constant thick-filament zone, whereas the thin-only I-band widens as overlap decreases."
+        }
+      ],
+      "takeaway": "Sliding-filament geometry works both ways: passive stretch widens I-bands and H-zones while keeping A-band width constant."
+    },
+    {
+      "id": "tp-muscle-ca-pump",
+      "conceptIds": [
+        "ch50/muscle-contraction"
+      ],
+      "linkedLabId": "lab-sarcomere-crossbridge",
+      "linkedQuestionIds": [
+        "2024-Q19"
+      ],
+      "prompt": "A skeletal muscle fiber with abundant ATP is treated with a specific inhibitor of the sarcoplasmic reticulum Ca2+-ATPase (SERCA) pump, then receives one action potential. What happens after peak contraction?",
+      "relationship": "causal",
+      "diagramSpecId": "muscle-sarcomere-crossbridge",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Myosin immediately freezes in rigor because ATP can no longer bind myosin heads.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "ATP remains abundant so myosin still detaches and cycles; blocking SERCA prevents Ca2+ reuptake, not myosin-ATP binding."
+        },
+        {
+          "id": "b",
+          "text": "The fiber fails to initiate contraction because Ca2+ cannot leave the sarcoplasmic reticulum.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Ca2+ release occurs through ryanodine receptor channels; SERCA actively pumps cytosolic Ca2+ back in for relaxation."
+        },
+        {
+          "id": "c",
+          "text": "Cytosolic Ca2+ remains elevated, troponin keeps tropomyosin shifted off actin, and relaxation is severely delayed.",
+          "correct": true,
+          "explanation": "Causal: without SERCA clearing cytosolic Ca2+, actin binding sites stay exposed and cross-bridge cycling continues."
+        },
+        {
+          "id": "d",
+          "text": "Relaxation speeds up because extra ATP is saved for rapid myosin detachment.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Relaxation requires clearing cytosolic Ca2+ so tropomyosin re-blocks actin; trapping Ca2+ in cytosol prolongs contraction."
+        }
+      ],
+      "takeaway": "Muscle relaxation requires active SERCA Ca2+ reuptake so troponin releases Ca2+ and tropomyosin re-covers actin."
+    }
+  ]
+}

@@ -1,0 +1,3532 @@
+[
+  {
+    "questionId": "2005-Q21",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "1ec7fa235dc9",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Eosinophils release toxic granule enzymes against multicellular helminths like Schistosoma, not viruses or bacteria.",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "Which listed pathogen is a multicellular parasite that elevates patient eosinophil counts?",
+      "entities": ["eosinophils", "Schistosoma (helminth)", "HIV", "Salmonella", "Staphylococcus", "Vibrio cholerae"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Human immunodeficiency virus (HIV)",
+            "relation": "is classified as",
+            "object": "a retrovirus that infects CD4+ helper T cells",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "HIV infection",
+            "relation": "characteristically drives",
+            "object": "eosinophil proliferation for anti-helminth degranulation",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Viruses like HIV elicit interferon, natural killer cell, cytotoxic T-cell, and antibody responses rather than eosinophilia.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: HIV is a retrovirus targeted by antiviral lymphocytes and interferons, not anti-helminth eosinophils.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Salmonella",
+            "relation": "is classified as",
+            "object": "a Gram-negative bacterial pathogen",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Salmonella infection",
+            "relation": "primarily elevates",
+            "object": "eosinophil counts for extracellular worm killing",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Bacterial infections recruit phagocytic neutrophils and macrophages rather than inducing eosinophilia.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Salmonella is a bacterium cleared by phagocytes and antibodies, not eosinophil degranulation.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Schistosoma (spelled Schistoma in the prompt)",
+            "relation": "is classified as",
+            "object": "a parasitic flatworm (trematode helminth)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Multicellular Schistosoma worms",
+            "relation": "trigger",
+            "object": "eosinophil elevation and extracellular release of destructive granule proteins",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Schistosoma is a parasitic flatworm too large to phagocytose, directly triggering eosinophil elevation and degranulation.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Staphylococcus",
+            "relation": "is classified as",
+            "object": "a Gram-positive bacterial pathogen",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Staphylococcus infection",
+            "relation": "characteristically triggers",
+            "object": "eosinophil-mediated parasite defense",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Extracellular pyogenic bacteria such as Staphylococcus trigger rapid neutrophil recruitment and phagocytosis, not eosinophilia.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Staphylococcus is a Gram-positive bacterium countered by neutrophils and complement, not eosinophils.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Vibrio cholerae (spelled Vibro cholerae in the prompt)",
+            "relation": "is classified as",
+            "object": "a Gram-negative intestinal bacterium",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Vibrio cholerae colonization",
+            "relation": "elevates",
+            "object": "blood eosinophils as an anti-helminth response",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Vibrio cholerae is a mucosal bacterium countered primarily by secretory IgA and epithelial barriers, not eosinophilia.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: Vibrio cholerae is an intestinal bacterium countered by mucosal IgA, not eosinophils.",
+        "diagramFocus": "granulocytes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option C explains an elevated eosinophil count?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Eosinophils release destructive granule enzymes onto multicellular helminths too large for phagocytosis, and Schistosoma is the only parasitic worm listed.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Eosinophils also release inflammatory mediators during IgE-driven allergic reactions.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Eosinophils are myeloid granulocytes that circulate in the blood as part of innate immunity.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Eosinophils phagocytose viruses and intracellular bacteria faster than neutrophils do.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2006-Q23",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "11a51c5ec028",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "One antibody molecule has two identical antigen-binding sites, cross-linking multiple molecules of the same antigen.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "What can one single antibody molecule from a polyclonal antiserum simultaneously bind?",
+      "entities": ["single antibody molecule", "polyclonal antiserum", "identical Fab binding sites", "antigen molecule", "epitope"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A single antibody molecule",
+            "relation": "binds at most",
+            "object": "one molecule of antigen at a time",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Each Y-shaped antibody monomer carries two identical Fab antigen-binding sites (and dimers/pentamers carry more), allowing it to bind two antigen molecules simultaneously.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Ignores bivalent structure: each monomer has two identical Fab arms capable of binding two antigen molecules.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Each individual antibody molecule from a polyclonal serum",
+            "relation": "possesses",
+            "object": "at least two identical antigen-binding (Fab) sites",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Those identical antigen-binding sites",
+            "relation": "simultaneously cross-link",
+            "object": "more than one molecule of the same antigen displaying that matching epitope",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Two identical Fab sites on one antibody molecule can simultaneously cross-link two copies of the same antigen.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "One individual antibody molecule",
+            "relation": "carries distinct variable regions that bind",
+            "object": "two different antigens simultaneously",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "A polyclonal antiserum mixes many clones, but any single antibody molecule has identical Fab variable regions recognizing only one epitope specificity.",
+            "trap": "scope_overreach",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Conflates a polyclonal mixture with one molecule: one antibody has identical binding sites for one epitope.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A polyclonal antibody preparation as a mixture",
+            "relation": "recognizes",
+            "object": "multiple distinct epitopes across an antigen molecule",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "One single antibody molecule",
+            "relation": "binds",
+            "object": "more than one distinct epitope on the same antigen molecule",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Both heavy-light variable pairs on a single antibody molecule are identical, restricting that molecule to one epitope structure.",
+            "trap": "scope_overreach",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: a polyclonal serum recognizes multiple epitopes, but one single antibody molecule recognizes only one.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The two Fab arms of a single antibody molecule",
+            "relation": "bind",
+            "object": "two different epitopes at once",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "A single plasma cell produces identical heavy and light chains, so both Fab arms on one antibody molecule recognize the same epitope.",
+            "trap": "wrong_attribution",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both Fab sites on one antibody molecule have identical variable domains and cannot bind two different epitopes.",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that one antibody molecule from a polyclonal serum matches option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Although polyclonal serum contains many B-cell clones, each single antibody molecule has two identical Fab sites that can cross-link two copies of the same antigen.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Polyclonal antisera are produced by multiple distinct plasma cell clones responding to different regions of a pathogen.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Antibodies are Y-shaped immunoglobulins composed of two heavy chains and two light chains.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Each arm of a polyclonal antibody carries a different variable region so one molecule can bind two distinct epitopes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q23",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "665f70bad1cc",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "IgG drives opsonization, neutralization, and antigen crosslinking, whereas IgE binds mast cells to mediate allergies.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which pairing accurately contrasts the effector roles of IgG versus the allergy-mediating antibody class?",
+      "entities": ["IgG", "IgE", "IgA", "IgD", "opsonization", "allergic response"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "IgG antibodies",
+            "relation": "specialize in",
+            "object": "localized defense of mucous membranes",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Secretory IgA provides localized mucosal defense, whereas IgG mediates systemic opsonization, neutralization, and antigen crosslinking.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "IgE antibodies",
+            "relation": "mediate",
+            "object": "immediate allergic responses via mast cells and basophils",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: IgE correctly matches allergies, but secretory IgA—not IgG—mediates localized mucosal defense.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "IgG antibodies",
+            "relation": "mediate",
+            "object": "opsonization, neutralization, and antigen crosslinking",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "IgA antibodies",
+            "relation": "mediate",
+            "object": "immediate allergic responses",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "IgE triggers mast-cell degranulation in allergies; IgA guards mucosal secretions.",
+            "trap": "wrong_attribution",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: IgG roles are accurate, but IgE—not mucosal IgA—drives allergic responses.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Secreted IgG antibodies",
+            "relation": "serve as the naive receptor driving",
+            "object": "initial B-cell clonal selection",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Membrane-bound IgM and IgD serve as naive B-cell receptors during clonal selection; IgG is secreted after class switching.",
+            "trap": "wrong_attribution",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "IgD antibodies",
+            "relation": "mediate",
+            "object": "allergic responses",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "IgE binds mast cells and basophils to mediate allergies, whereas IgD functions mainly as a surface B-cell receptor.",
+            "trap": "wrong_attribution",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution in both clauses: IgG mediates systemic clearance after switching, and IgE—not IgD—mediates allergies.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "IgG antibodies",
+            "relation": "mediate",
+            "object": "opsonization, neutralization, and antigen crosslinking",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "IgE antibodies",
+            "relation": "trigger",
+            "object": "allergic responses by sensitizing mast cells and basophils",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both clauses match biology: IgG handles opsonization, neutralization, and crosslinking, while IgE drives allergic reactions.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "IgG antibodies",
+            "relation": "specialize in",
+            "object": "localized defense of mucous membranes",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Secretory IgA provides localized mucosal defense, whereas IgG dominates systemic blood and tissue-fluid defense.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "IgA antibodies",
+            "relation": "mediate",
+            "object": "allergic responses",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "IgE—not IgA—cross-links on mast cells and basophils to release histamine in allergies.",
+            "trap": "wrong_attribution",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both antibody classes are misattributed: IgA defends mucosa, IgG mediates systemic clearance, and IgE mediates allergy.",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves why an IgG blood test cannot diagnose allergies and selects option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "IgG mediates opsonization, neutralization, and crosslinking after normal antigen exposure, whereas allergen-specific IgE bound to mast cells drives allergic reactions.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "IgG is the only human antibody class transported across the placenta to confer fetal passive immunity.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Immunoglobulin classes differ in their heavy-chain constant regions, which determine their specialized immune roles.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "IgG circulates only in mucous secretions, so blood tests cannot detect allergic antibodies.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q27",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "e8f6c93c94a8",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["b", "c"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "baseline-then-perturb"],
+    "takeaway": "J-chain knockout impairs polymeric IgA/IgM avidity while sparing monomeric IgG and membrane-bound B-cell receptors.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which statements are TRUE phenotypes of a homozygous J-chain knockout mouse?",
+      "entities": ["J chain", "dimeric IgA", "pentameric IgM", "avidity", "membrane-bound B-cell receptors", "monomeric IgG"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Homozygous J-chain gene knockout",
+            "relation": "eliminates",
+            "object": "production of all antibody classes in the mouse",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The J chain links only polymeric IgA dimers and IgM pentamers; monomeric IgG, IgE, IgD, and monomeric IgA/IgM subunits still assemble without it.",
+            "trap": "scope_overreach",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: J-chain loss impairs polymeric IgA and IgM assembly, not synthesis of all antibodies.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Absence of the J chain",
+            "relation": "disrupts assembly of",
+            "object": "dimeric secretory IgA and pentameric secreted IgM",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Fewer linked antigen-binding sites per IgA and IgM complex",
+            "relation": "reduces",
+            "object": "overall multivalent binding strength (avidity)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: losing J-chain polymerization reduces binding valency on IgA and IgM, lowering their overall avidity.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Membrane-bound B-cell receptors (surface IgM and IgD)",
+            "relation": "anchor in the B-cell plasma membrane as",
+            "object": "monomers independent of the J chain",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "J-chain knockout B lymphocytes",
+            "relation": "maintain",
+            "object": "normal levels of membrane-bound B-cell receptors",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: membrane-bound B-cell receptors are monomers that do not require the J chain for assembly.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Secreted IgG",
+            "relation": "depends on",
+            "object": "the J chain for polymerization and normal serum secretion",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "IgG is always secreted as a monomer without a J chain, so J-chain knockout leaves secreted IgG levels intact.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: secreted IgG is monomeric and independent of J chain, so its levels remain normal.",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that B and C (and not A or D) are true in a J-chain knockout?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "J chain joins only secreted IgA dimers and IgM pentamers, so knocking it out lowers IgA/IgM multivalent avidity while leaving monomeric IgG and monomeric B-cell receptors intact.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Pentameric IgM is the first immunoglobulin class secreted during a primary humoral response.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Heavy and light immunoglobulin chains are held together by interchain disulfide bonds.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "The J chain encodes the joining (J) gene segment required for V(D)J recombination of every B-cell receptor.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q02",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "1d03f71064c6",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Plasma cells—effector cells differentiated from activated B lymphocytes—secrete soluble antigen-specific antibodies.",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "Which immune cell type synthesizes and secretes soluble antibodies during a humoral immune response?",
+      "entities": ["plasma cells", "B lymphocytes", "macrophages", "eosinophils", "T lymphocytes", "goblet cells"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Macrophages",
+            "relation": "phagocytose pathogens and present",
+            "object": "antigen fragments on MHC class II molecules",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Macrophages",
+            "relation": "synthesize and secrete",
+            "object": "soluble antigen-specific antibodies",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Macrophages are myeloid phagocytes and antigen-presenting cells; differentiated B lymphocytes (plasma cells) secrete antibodies.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: macrophages engulf pathogens and present antigens, whereas plasma cells secrete antibodies.",
+        "diagramFocus": "monocytes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Eosinophils",
+            "relation": "discharge",
+            "object": "toxic granule proteins onto multicellular parasites",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Eosinophils",
+            "relation": "produce",
+            "object": "antiviral antibodies in humoral immunity",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Eosinophils are innate granulocytes that lack rearranged immunoglobulin genes and do not secrete antibodies.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: eosinophils are innate granulocytes targeting helminths, not antibody-secreting effectors.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Antigen-activated B lymphocytes",
+            "relation": "differentiate into",
+            "object": "effector plasma cells with expanded rough endoplasmic reticulum",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "c2",
+            "subject": "Plasma cells",
+            "relation": "produce and secrete",
+            "object": "large amounts of soluble antigen-specific antibodies",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Plasma cells are terminally differentiated effector B lymphocytes specialized to secrete soluble antibodies.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "T lymphocytes",
+            "relation": "coordinate",
+            "object": "helper cytokine signaling (CD4+) and infected-cell lysis (CD8+)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "T lymphocytes",
+            "relation": "secrete",
+            "object": "soluble immunoglobulins into blood plasma",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "T-cell receptors remain membrane-bound; helper T cells stimulate B cells to become antibody-secreting plasma cells but never secrete antibodies themselves.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: helper T cells stimulate B-cell activation, but T cells never secrete antibodies.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Goblet cells",
+            "relation": "secrete",
+            "object": "mucin glycoproteins that form protective epithelial mucus",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Goblet cells",
+            "relation": "synthesize",
+            "object": "adaptive antiviral antibodies",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Goblet cells are epithelial barrier cells that produce mucus, not lymphoid plasma cells that produce antibodies.",
+            "trap": "wrong_category",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: goblet cells are mucus-secreting epithelial cells, not adaptive antibody-secreting cells.",
+        "diagramFocus": "leukocytes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that plasma cells (option C) produce the cross-reactive antibodies?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "When B lymphocytes encounter viral antigens and helper T signals, they differentiate into plasma cells that secrete soluble antibodies into serum.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Flaviviruses such as Zika, yellow fever, and West Nile share structurally similar surface epitopes that bind the same antibody variable regions.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Humoral immunity provides long-lasting protection after prior viral exposure.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Helper T lymphocytes directly secrete soluble antibodies after recognizing viral peptides on macrophages.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity", "lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q20",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "f7d13d28ed3a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Fab variable tips (A) bind pathogen epitopes; macrophage Fc receptors recognize the exposed Fc stem (D).",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which labeled domain on a pathogen-bound antibody is recognized by macrophage Fc receptors during opsonization?",
+      "entities": ["Fab antigen-binding tips (A)", "light-chain constant domain (B)", "hinge region (C)", "heavy-chain Fc stem (D)", "macrophage Fc receptor"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Region A at the Fab variable tips",
+            "relation": "binds",
+            "object": "specific epitopes on the pathogen surface",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Region A at the Fab variable tips",
+            "relation": "is bound by",
+            "object": "macrophage Fc receptors during opsonization",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The variable tips (A) face inward toward the pathogen epitope; macrophages bind the outward-facing heavy-chain constant Fc stem (D).",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: Fab tips (A) attach to the pathogen epitope, leaving the Fc stem (D) for macrophages.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Region B at the base of the light chain",
+            "relation": "forms part of",
+            "object": "the constant light-chain segment of the Fab arm",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Region B on the light chain",
+            "relation": "serves as",
+            "object": "the macrophage Fc-receptor binding site",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Phagocyte Fc receptors bind the paired heavy-chain constant stem (Fc region, D), not the light-chain domain (B).",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong region: label B marks the light-chain constant arm, not the heavy-chain Fc stem recognized by macrophages.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Region C at the central hinge",
+            "relation": "links",
+            "object": "the two Fab arms to the heavy-chain stem for flexibility",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Region C at the central hinge",
+            "relation": "serves as",
+            "object": "the distal Fc stem recognized by hunting macrophages",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The hinge (C) enables Fab arm flexibility, whereas macrophage Fc receptors engage the terminal heavy-chain Fc stem (D).",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong region: label C marks the central hinge, whereas phagocyte Fc receptors bind the Fc stem at D.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Region D at the constant heavy-chain stem (Fc region)",
+            "relation": "projects outward when",
+            "object": "Fab tips (A) coat a pathogen in the bloodstream",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Macrophage Fc receptors",
+            "relation": "recognize and bind",
+            "object": "region D (the Fc stem) to trigger opsonized phagocytosis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Macrophage Fc receptors bind the outward-facing heavy-chain constant Fc stem labeled D, triggering phagocytosis.",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that a macrophage recognizes label D on the pathogen-bound antibody?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Fab variable tips (A) attach to pathogen epitopes while the constant heavy-chain Fc stem (D) faces outward so macrophage Fc receptors can bind it.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The heavy-chain constant region determines whether an antibody belongs to class IgG, IgA, IgM, IgE, or IgD.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Antibody coating improves pathogen engulfment by macrophages through opsonization.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Macrophages bind directly to the variable antigen-binding notch (A) after the antibody dissociates from the pathogen.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q24",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "d6bac40e2df1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Neutrophils execute innate phagocytosis without MHC class II presentation to CD4+ helper T cells.",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "Which immune cell type is LEAST disrupted when MHC class II antigen presentation to CD4+ helper T cells is blocked?",
+      "entities": ["CD4+ helper T cells", "MHC class II presentation", "cytotoxic T cells", "memory B cells", "macrophages", "neutrophils", "dendritic cells"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Activated CD4+ helper T cells",
+            "relation": "secrete",
+            "object": "interleukin-2 and helper cytokines after MHC class II activation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Naive CD8+ cytotoxic T cells",
+            "relation": "depend on",
+            "object": "CD4+ helper T-cell cytokine signaling for full clonal expansion and memory formation",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Disrupted: although CD8+ T cells bind MHC I, optimal activation and memory rely on CD4+ helper cytokines.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "T-dependent B-cell differentiation into memory B cells",
+            "relation": "requires",
+            "object": "B-cell MHC class II antigen presentation to cognate CD4+ helper T cells",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Blocking antigen presentation to CD4+ helper T cells",
+            "relation": "severely impairs",
+            "object": "memory B-cell generation, class switching, and secondary humoral help",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Disrupted: memory B-cell formation and T-dependent reactivation rely directly on MHC II presentation to CD4+ T cells.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Macrophages",
+            "relation": "act as",
+            "object": "professional MHC class II antigen-presenting cells for CD4+ helper T cells",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Classical macrophage microbicidal activation",
+            "relation": "requires",
+            "object": "reciprocal interferon-gamma signaling from activated CD4+ helper T cells",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Disrupted: macrophages both present antigens via MHC II and receive CD4+ helper cytokines for full activation.",
+        "diagramFocus": "monocytes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Neutrophils",
+            "relation": "execute",
+            "object": "innate chemotaxis, phagocytosis, and oxidative killing via pattern-recognition and complement receptors",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Core neutrophil antimicrobial function",
+            "relation": "depends directly on",
+            "object": "MHC class II antigen presentation to CD4+ helper T cells",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Neutrophils are not professional MHC class II antigen-presenting cells and perform rapid innate phagocytosis independently of CD4+ helper T-cell activation.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Least disrupted: neutrophils are innate granulocytes that neither present via MHC II nor require CD4+ priming.",
+        "diagramFocus": "granulocytes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Dendritic cells",
+            "relation": "serve as",
+            "object": "the primary professional antigen-presenting cells priming naive CD4+ helper T cells via MHC class II",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Rossazole blockade of CD4+ antigen presentation",
+            "relation": "directly abolishes",
+            "object": "the central adaptive priming function of dendritic cells",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Directly disrupted: priming naive CD4+ helper T cells via MHC class II is a dendritic cell's core function.",
+        "diagramFocus": "monocytes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that neutrophils (option D) are least disrupted by Rossazole?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Unlike dendritic cells, macrophages, memory B cells, and helper-supported cytotoxic T cells, neutrophils perform rapid innate phagocytosis without presenting on MHC II or needing CD4+ T-cell activation.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Macrophages and dendritic cells can also engulf bacteria during innate immune responses.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Neutrophils are the most abundant circulating white blood cells in human blood.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Cytotoxic T cells operate completely independently of CD4+ helper T-cell cytokines and need no adaptive help.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity", "lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2018-Q41",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "577853be2791",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "VPRNYELAD combines two mutations—including small nonpolar A5 to bulky aromatic Y5—most strongly disrupting antibody binding.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which functional mutant of epitope VPRNAELGD introduces the largest structural and chemical disruption to antibody recognition?",
+      "entities": ["wild-type epitope VPRNAELGD", "antibody variable binding pocket", "side-chain chemistry", "A5Y + G8A double mutant"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "APRNAELGD",
+            "relation": "introduces",
+            "object": "one conservative nonpolar substitution (V1A: valine to alanine)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "A single conservative V1A substitution",
+            "relation": "disrupts antibody binding more strongly than",
+            "object": "a double mutation adding a bulky aromatic tyrosine (A5Y) plus G8A",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Valine and alanine are both small nonpolar aliphatic residues, causing much less epitope distortion than replacing alanine with bulky polar tyrosine (A5Y) plus G8A.",
+            "trap": "scope_overreach",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Only one conservative nonpolar change (V1A), far less disruptive than the double mutant VPRNYELAD.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "VPRQAELGD",
+            "relation": "introduces",
+            "object": "one conservative polar amide substitution (N4Q: asparagine to glutamine)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "The single conservative N4Q change",
+            "relation": "is most likely to cause",
+            "object": "antibody escape among the five functional mutants",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Asparagine and glutamine share the same uncharged polar amide group, disrupting binding far less than the non-conservative A5Y plus G8A double mutant.",
+            "trap": "scope_overreach",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Only one conservative polar amide change (N4Q), preserving similar hydrogen-bonding chemistry.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "VPRNAELAD",
+            "relation": "introduces",
+            "object": "one small nonpolar substitution at position 8 (G8A: glycine to alanine)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "G8A alone",
+            "relation": "disrupts epitope recognition more strongly than",
+            "object": "G8A combined with the bulky aromatic A5Y substitution in option D",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Option D contains the exact same G8A mutation plus the drastic small-nonpolar-to-bulky-aromatic A5Y substitution.",
+            "trap": "partial_truth",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Strictly dominated by D: VPRNAELAD has only G8A, whereas D adds bulky aromatic A5Y on top of G8A.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "VPRNYELAD",
+            "relation": "combines",
+            "object": "two epitope mutations: A5Y (small nonpolar alanine to bulky aromatic tyrosine) and G8A",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Simultaneous bulky steric and chemical disruption at positions 5 and 8",
+            "relation": "most strongly breaks",
+            "object": "complementarity with existing anti-Chikungunya antibody binding sites",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Two mutations including small nonpolar alanine to bulky aromatic tyrosine (A5Y) plus G8A best evade existing antibodies.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "VPRNAEIGD",
+            "relation": "introduces",
+            "object": "one conservative structural-isomer substitution (L7I: leucine to isoleucine)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "The conservative L7I hydrophobic isomer swap",
+            "relation": "most strongly abolishes",
+            "object": "antibody-epitope recognition among the choices",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Leucine and isoleucine have identical formula weight and similar hydrophobic volume, perturbing binding far less than A5Y plus G8A.",
+            "trap": "scope_overreach",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Only one ultra-conservative hydrophobic isomer swap (L7I), minimal distortion compared to A5Y plus G8A.",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that VPRNYELAD (option D) is most likely to achieve immune evasion?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "VPRNYELAD is the only double mutant and replaces small nonpolar alanine with bulky polar aromatic tyrosine (A5Y) alongside G8A, maximally disrupting antibody shape complementarity.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "RNA viruses such as Chikungunya accumulate frequent point mutations because RNA-dependent RNA polymerases lack proofreading.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Antibodies recognize specific amino acid shapes and noncovalent interactions on viral peptide epitopes.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Swapping leucine for isoleucine (L7I) reverses charge polarity and prevents any immunoglobulin from binding.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q07",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "fd20a85f1607",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Superantigens are exotoxins that externally cross-link the TCR to a non-antigen-binding domain outside the MHC II groove.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which combination of Roman-numeral statements (I-IV) accurately describes superantigen identity and MHC class II binding?",
+      "entities": ["superantigens", "exotoxins", "T-cell receptor (TCR)", "MHC class II peptide-binding groove", "non-antigen-binding MHC II exterior"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statement I: Superantigens",
+            "relation": "are classified as",
+            "object": "microbial exotoxins (such as staphylococcal TSST-1)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Statement II: Superantigens",
+            "relation": "physically link the T-cell receptor to",
+            "object": "the peptide/antigen-binding domain groove of MHC class II",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Superantigens bypass the peptide-binding groove and clamp externally onto a non-antigen-binding region of MHC class II and the TCR V-beta domain.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: I is true, but II wrongly places superantigens inside the MHC II antigen-binding domain.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statement I: Superantigens",
+            "relation": "are classified as",
+            "object": "secreted exotoxins",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Statement II: Superantigens",
+            "relation": "link TCR to",
+            "object": "the antigen-binding domain of MHC class II (contradicting statement IV)",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Superantigens bind exclusively outside the peptide-binding groove on a non-antigen-binding domain of MHC class II, so II is false while IV is true.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "b3",
+            "subject": "Statement IV: Superantigens",
+            "relation": "physically link the T-cell receptor to",
+            "object": "an external non-antigen-binding domain of MHC class II",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth with internal contradiction: I and IV are true, but II falsely contradicts IV.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statement I: Superantigens",
+            "relation": "are classified as",
+            "object": "bacterial exotoxins",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Statement II: Superantigens",
+            "relation": "link TCR to",
+            "object": "the antigen-binding domain of MHC class II",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Superantigens bind outside the MHC class II peptide-binding groove on an external non-antigen-binding surface.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "c3",
+            "subject": "Statement III: Superantigens",
+            "relation": "are processed and presented inside",
+            "object": "the MHC class II antigen-binding groove with longer peptides",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Superantigens are not proteolytically processed into groove-bound peptides; they act as intact external cross-linkers.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "c4",
+            "subject": "Statement IV: Superantigens",
+            "relation": "physically link TCR to",
+            "object": "a non-antigen-binding domain of MHC class II",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c3",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: includes both false groove-binding statements (II and III) alongside true statements I and IV.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statement I: Superantigens",
+            "relation": "are classified as",
+            "object": "secreted bacterial exotoxins that trigger polyclonal T-cell cytokine storms",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Statement IV: Intact superantigens",
+            "relation": "physically cross-link the TCR V-beta region to",
+            "object": "an external non-antigen-binding domain of MHC class II",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both I and IV are true: superantigens are exotoxins that cross-link TCR outside the MHC II peptide groove.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statement II: Superantigens",
+            "relation": "bind inside",
+            "object": "the antigen-binding domain of MHC class II",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Superantigens bind externally to a non-antigen-binding MHC class II surface rather than inside the peptide groove.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Statement III: Superantigens",
+            "relation": "are presented in",
+            "object": "the MHC class II groove alongside longer processed peptides",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Superantigens bypass endosomal peptide processing and clamp intact outside the MHC class II groove.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both II and III are false: conventional antigens occupy the MHC II groove, whereas superantigens bind externally.",
+        "diagramFocus": "mhc2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that I and IV (option D) explain superantigen polyclonal T-cell activation?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Superantigens are intact exotoxins that clamp outside the MHC class II peptide groove to TCR V-beta domains, activating many T-cell clones regardless of peptide specificity.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "MHC class II molecules have an open-ended groove that binds longer exogenous peptides than MHC class I.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Helper T cells normally require antigen presentation on MHC class II by professional antigen-presenting cells.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Superantigens must be digested into longer peptides and loaded inside the MHC class II groove to activate T cells.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q23",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "f998ee87de03",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "read-question-first"],
+    "takeaway": "Primed CD8+ cytotoxic T cells lyse any nucleated target—including CD4+ T cells—displaying viral antigen on self MHC I.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which experimental procedure matches the MHC class I restriction and antigen specificity of primed smallpox-specific CD8+ T cells?",
+      "entities": ["primed CD8+ cytotoxic T cells", "self MHC class I", "MHC class II", "nucleated target cell (CD4+ T cell)", "smallpox peptide"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Smallpox and cowpox",
+            "relation": "belong to",
+            "object": "the same orthopoxvirus family with some shared antigens",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "CD8+ T-cell receptors",
+            "relation": "bind directly to",
+            "object": "intact cowpox virus particles to purify smallpox-specific T cells",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "CD8+ T-cell receptors cannot bind free virions; they require processed smallpox peptides loaded onto self MHC class I complexes (such as peptide-MHC I tetramers).",
+            "trap": "skipped_step",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: CD8+ TCRs bind processed smallpox peptides on self MHC I, not free cowpox virions.",
+        "diagramFocus": "mhc1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Anti-smallpox antibodies",
+            "relation": "recognize",
+            "object": "smallpox viral epitopes rather than T-cell receptors",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Incubating CD8+ T cells with anti-smallpox reagents",
+            "relation": "positively selects",
+            "object": "smallpox-specific CD8+ T-cell clones",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Isolating antigen-specific CD8+ T cells requires smallpox peptide-MHC class I multimers that engage the TCR, not anti-virus antibodies.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: anti-virus antibodies target viral proteins, whereas isolating CD8+ clones requires peptide-MHC I complexes.",
+        "diagramFocus": "mhc1"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Uninfected B cells from genetically unrelated mice",
+            "relation": "display",
+            "object": "smallpox peptides on self MHC class I",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "CD8+ cytotoxic T cells kill only infected target cells presenting viral peptide on the same mouse's self MHC class I.",
+            "trap": "wrong_condition",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Purified CD8+ cytotoxic T cells",
+            "relation": "recognize MHC class II to lyse",
+            "object": "absent CD4+ T cells",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "CD8+ T cells are restricted to MHC class I (never MHC class II) and kill only engaged infected target cells.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails three conditions: target is uninfected, displays MHC II from other mice, and CD4+ cells are absent.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Smallpox-infected dendritic cells",
+            "relation": "contain",
+            "object": "intracellular smallpox viral proteins",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Primed CD8+ cytotoxic T cells",
+            "relation": "recognize viral peptides presented on",
+            "object": "MHC class II molecules from genetically unrelated mice",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "CD8+ cytotoxic T cells require self MHC class I from the same genetic background (MHC restriction), not allogeneic MHC class II.",
+            "trap": "wrong_condition",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "d3",
+            "subject": "Incubating CD8+ T cells with infected dendritic cells",
+            "relation": "results in lysis of",
+            "object": "CD4+ T cells rather than engaged target cells",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Cytotoxic T cells release perforin and granzymes directly onto the infected MHC-I-matched target cell they contact.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: dendritic cells are infected, but CD8+ T cells need self MHC I, not unrelated MHC II.",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "CD4+ T cells",
+            "relation": "are nucleated host cells that express",
+            "object": "surface MHC class I molecules",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Smallpox-infected CD4+ T cells from the same mouse",
+            "relation": "present",
+            "object": "endogenous smallpox peptides on self MHC class I",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "e3",
+            "subject": "Primed smallpox-specific CD8+ cytotoxic T cells",
+            "relation": "bind self MHC class I-peptide complexes and lyse",
+            "object": "those infected CD4+ T cells via perforin and granzymes",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "e3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Infected CD4+ T cells from the same mouse display smallpox peptide on self MHC I, triggering CD8+ lysis.",
+        "diagramFocus": "mhc1"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option E satisfies MHC restriction for primed CD8+ cytotoxic T cells?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Every nucleated cell—including a CD4+ T cell—expresses MHC class I, so smallpox-infected CD4+ T cells from the same mouse present cognate peptide on self MHC I for CD8+ killing.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Positive selection using anti-CD8 antibodies isolates CD8+ T cells from spleen and lymph node suspensions.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Cytotoxic T cells are adaptive lymphocytes that destroy virus-infected host cells.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "CD8+ cytotoxic T cells kill target cells displaying viral peptides on MHC class II from any mouse strain.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2019-Q45",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "0211b7b22886",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Vaccination primes adaptive memory B and T cells so later wild exposure triggers a stronger secondary immune response.",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "Which immune mechanism does an anti-cancer vaccine enhance to protect reintroduced Tasmanian devils?",
+      "entities": ["anti-cancer vaccine", "adaptive memory lymphocytes", "secondary immune response", "passive immunity", "innate immune system"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Immunosuppression",
+            "relation": "dampens",
+            "object": "immune recognition and elimination of abnormal cells",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "An anti-cancer vaccine",
+            "relation": "protects Tasmanian devils by enhancing",
+            "object": "immunosuppression",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Vaccines stimulate active adaptive immune attack against tumor antigens; immunosuppression would worsen cancer progression.",
+            "trap": "sign_flip",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: vaccines activate adaptive immunity against tumor cells rather than suppressing immune responses.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Passive immunity",
+            "relation": "transfers",
+            "object": "pre-formed antibodies without generating host memory lymphocytes",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Vaccination",
+            "relation": "confers long-term protection via",
+            "object": "passive immunity",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Vaccination induces active adaptive immunity by presenting antigens so the devil builds its own long-lived memory cells.",
+            "trap": "wrong_category",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: passive immunity transfers pre-made antibodies transiently; vaccines induce active host memory.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Activated T-cell transfer",
+            "relation": "is classified as",
+            "object": "adoptive cell therapy infusing externally activated T cells",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "An anti-cancer vaccine",
+            "relation": "protects wild devils through",
+            "object": "infusion of externally activated donor T cells",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Vaccines present tumor antigens to prime the host's own naive lymphocytes into memory cells rather than transferring activated T cells.",
+            "trap": "wrong_category",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: vaccines prime the host's own lymphocytes with antigen instead of infusing activated T cells.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Innate immune defenses",
+            "relation": "provide",
+            "object": "rapid non-specific responses without antigen-specific memory",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Vaccination",
+            "relation": "protects released devils long-term primarily by enhancing",
+            "object": "non-specific innate immunity",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Long-term vaccine efficacy relies on adaptive memory B and T lymphocytes mounting a faster, stronger secondary immune response upon re-exposure.",
+            "trap": "wrong_category",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: innate defenses lack antigen-specific memory, whereas vaccines prime adaptive secondary responses.",
+        "diagramFocus": "leukocytes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Anti-cancer vaccination",
+            "relation": "primes",
+            "object": "tumor-specific memory B and T lymphocytes during an initial primary response",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Subsequent contact with contagious facial tumor cells in the wild",
+            "relation": "triggers",
+            "object": "a faster, larger, higher-affinity secondary adaptive immune response",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch43/adaptive-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Vaccines prime adaptive memory cells so later tumor exposure triggers a rapid, stronger secondary immune response.",
+        "diagramFocus": "bt-cells"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that vaccination protects Tasmanian devils via option E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Exposing the devil to tumor antigens in the vaccine generates memory B and T cells so later wild exposure triggers a faster, stronger secondary immune response.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Vaccine adjuvants initially stimulate local innate antigen-presenting cells at the injection site.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Adaptive immunity uses antigen-specific B and T lymphocytes found in jawed vertebrates.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Vaccines inject pre-made donor antibodies that permanently circulate for the animal's lifetime.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2020-Q29",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "f5659c91f5e0",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Complement protein activation builds the C5b-C9 membrane attack complex in the outer membrane of Gram-negative bacteria.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "In which target cell membrane does the membrane attack complex (MAC) assemble, and what directly triggers its assembly?",
+      "entities": ["membrane attack complex (C5b-C9)", "Gram-negative bacteria", "Gram-positive bacteria", "macrophages", "complement proteins", "neutralization", "opsonization"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The membrane attack complex (C5b-C9)",
+            "relation": "inserts effectively into",
+            "object": "Gram-positive bacterial membranes",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A thick outer peptidoglycan wall blocks MAC insertion in Gram-positive bacteria; MAC pores form in the exposed outer lipid membrane of Gram-negative bacteria.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Macrophages",
+            "relation": "directly trigger",
+            "object": "membrane attack complex assembly",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Classical activation of soluble complement proteins (C1 through C5b-C9) directly builds the MAC, not macrophages.",
+            "trap": "wrong_attribution",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both blanks fail: thick peptidoglycan resists MAC in Gram-positive bacteria, and complement—not macrophages—builds MAC.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The membrane attack complex",
+            "relation": "forms lytic pores in",
+            "object": "host macrophages",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Host macrophages carry membrane complement regulators (such as CD59); MAC targets susceptible microbial membranes like Gram-negative bacteria.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Antibody opsonization",
+            "relation": "directly triggers",
+            "object": "C5b-C9 membrane attack complex assembly",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Opsonization promotes Fc-receptor phagocytosis, whereas activation of complement proteins directly assembles the MAC.",
+            "trap": "wrong_attribution",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Both blanks fail: MAC lyses Gram-negative bacteria via complement activation, not host macrophages via opsonization.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The membrane attack complex",
+            "relation": "assembles inside",
+            "object": "host macrophages",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "MAC inserts into the outer lipid membrane of Gram-negative bacteria, not into host macrophages.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Activation of complement proteins",
+            "relation": "directly triggers",
+            "object": "sequential C5b-C9 membrane attack complex formation",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: complement activation correctly triggers MAC, but MAC forms in Gram-negative bacteria, not macrophages.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The membrane attack complex",
+            "relation": "assembles in",
+            "object": "the exposed outer lipid membrane of Gram-negative bacteria",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Antibody neutralization",
+            "relation": "directly triggers",
+            "object": "membrane attack complex pore formation",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Neutralization sterically blocks pathogen attachment or toxins, whereas classical activation of complement proteins directly builds the MAC.",
+            "trap": "wrong_attribution",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: Gram-negative bacteria are the right target, but complement activation—not neutralization—triggers MAC.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The membrane attack complex (C5b-C9)",
+            "relation": "inserts pores into",
+            "object": "the outer lipid bilayer of Gram-negative bacteria",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Antibody-initiated activation of complement proteins",
+            "relation": "directly triggers",
+            "object": "C5b-C9 MAC assembly and osmotic bacterial lysis",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Both blanks match: bound IgM or IgG activates complement proteins, building lytic MAC pores in Gram-negative bacteria.",
+        "diagramFocus": "complement"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves both blanks of option E for antibody-mediated MAC formation?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Bound IgM or IgG activates the classical complement cascade, which assembles C5b-C9 pores into the exposed outer lipid membrane of Gram-negative bacteria.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Antibodies also coat pathogens so macrophage Fc receptors can engulf them via opsonization.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Gram-negative and Gram-positive bacteria differ in the structure of their cell envelopes.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Macrophages assemble the membrane attack complex inside their own membranes after neutralizing antibodies.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q24",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "e2ee2b13cb3c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "read-question-first"],
+    "takeaway": "Clonal B-cell CLL retains CD19/CD20/CD22, aberrantly co-expresses CD5, and shows single light-chain restriction (kappa or lambda).",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "What surface immunophenotype reflects a clonal malignancy of mature rearranged B lymphocytes in CLL?",
+      "entities": ["Chronic Lymphocytic Leukemia (CLL)", "clonal expansion", "CD19/CD20/CD22", "aberrant CD5", "kappa vs lambda light-chain restriction"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Chronic Lymphocytic Leukemia",
+            "relation": "arises as",
+            "object": "a clonal malignancy of mature B lymphocytes",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "a2",
+            "subject": "Clonal CLL cells",
+            "relation": "lack all",
+            "object": "normal lymphocyte antigens and both kappa and lambda light chains",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Malignant mature B cells in CLL retain B-cell surface markers (CD19, CD20, CD22) and express one rearranged surface light chain (either kappa or lambda).",
+            "trap": "scope_overreach",
+            "source": "ch43/lymphocyte-development"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CLL is clonal, but it retains B-cell markers and expresses one light chain—not zero markers.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Chronic Lymphocytic Leukemia",
+            "relation": "derives from",
+            "object": "mature B lymphocytes",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "b2",
+            "subject": "A monoclonal CLL population",
+            "relation": "exhibits",
+            "object": "a polyclonal mixture of both kappa and lambda light chains",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Because all cells descend from one rearranged B cell after light-chain allelic exclusion, the clone expresses exclusively kappa or exclusively lambda.",
+            "trap": "wrong_category",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "b3",
+            "subject": "Malignant CLL B cells",
+            "relation": "cannot co-express",
+            "object": "the T-cell-associated surface marker CD5",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Neoplastic dysregulation allows CLL B cells to characteristically co-express CD5 alongside CD19, CD20, and CD22.",
+            "trap": "scope_overreach",
+            "source": "ch43/lymphocyte-development"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CLL comes from B cells, but clonality gives one light chain and allows aberrant CD5.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "CLL cells",
+            "relation": "produce",
+            "object": "endogenous B-cell surface immunoglobulins",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "c2",
+            "subject": "Endogenous surface immunoglobulins on CLL cells",
+            "relation": "prevent",
+            "object": "fluorescently conjugated reagent antibodies from accurately assaying surface proteins",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Flow cytometry routinely uses fluorochrome-labeled monoclonal antibodies against CD19, CD20, CD22, CD5, kappa, and lambda to diagnose CLL without invalidating the assay.",
+            "trap": "wrong_attribution",
+            "source": "ch43/lymphocyte-development"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CLL cells have surface immunoglobulins, but fluorescent antibody flow cytometry still accurately diagnoses them.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Clonal mature B-cell CLL populations",
+            "relation": "co-express",
+            "object": "normal B-cell markers (CD19, CD20, CD22) plus aberrant CD5",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "d2",
+            "subject": "Descent from one rearranged mature B lymphocyte",
+            "relation": "restricts the entire CLL clone to",
+            "object": "either kappa or lambda light-chain expression exclusively",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Clonality restricts a mature B-cell leukemia to one light chain while keeping CD19/CD20/CD22 and aberrant CD5.",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Chronic Lymphocytic Leukemia",
+            "relation": "is classified as",
+            "object": "a clonal B-cell malignancy",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/lymphocyte-development"
+          },
+          {
+            "id": "e2",
+            "subject": "Surface-protein flow cytometry alone",
+            "relation": "cannot diagnose CLL without",
+            "object": "DNA sequencing of normal B-cell function genes",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Demonstrating CD19+/CD20+/CD22+/CD5+ co-expression with kappa or lambda light-chain restriction by flow cytometry is sufficient to diagnose CLL.",
+            "trap": "wrong_condition",
+            "source": "ch43/lymphocyte-development"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CLL is clonal, but immunophenotyping for light-chain restriction and CD5 diagnoses it without DNA sequencing.",
+        "diagramFocus": "bt-cells"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option D follows from B-cell development and cancer clonality?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Each mature B cell undergoes allelic exclusion to express only kappa or lambda light chain, so a single-cell neoplasm keeps B-cell markers, aberrantly expresses CD5, and shows one light chain.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Normal polyclonal B-cell populations in healthy blood contain roughly a 2:1 ratio of kappa-positive to lambda-positive cells.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Flow cytometry uses fluorescently tagged antibodies to quantify proteins on single cells.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Every mature B lymphocyte simultaneously expresses both kappa and lambda light chains until malignancy deletes both.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q29",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "3fc1835052c4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {
+      "storedKey": ["d"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key D identifies resource conservation via multifunctional C3/C4 as not a hypersensitivity safeguard. Note minor imprecision in option A: the membrane attack complex is a non-enzymatic pore complex, though multi-subunit assembly stabilizes pore insertion and gates lysis."
+    },
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Complement safeguards prevent premature activation and host lysis; C3/C4 multifunctionality is not a resource-saving hypersensitivity safeguard.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which statement is NOT an evolved complement safeguard for efficiency and reducing hypersensitivity?",
+      "entities": ["complement cascade", "regulatory proteins", "GPI-anchored host decay regulators", "C3/C4 fragments", "C1qrs complex", "membrane attack complex"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Multi-subunit assembly of the membrane attack complex (C5b-C9)",
+            "relation": "gates and stabilizes",
+            "object": "transmembrane pore formation on target pathogen membranes",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Strictly, C5b-C9 is a structural pore rather than an enzyme, but multi-component assembly stabilizes membrane insertion and limits accidental lysis.",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Treated as a complement assembly adaptation: multi-subunit C5b-C9 docking stabilizes lytic pores (though non-enzymatic).",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Soluble regulatory proteins (such as C1 inhibitor and Factor H)",
+            "relation": "bind",
+            "object": "unbound complement proteins in plasma to prevent premature activation",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True safeguard: fluid-phase regulators bind circulating complement proteins to block spontaneous premature activation.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "GPI-anchored (glycolipid-linked) host membrane regulators such as DAF (CD55)",
+            "relation": "accelerate decay of",
+            "object": "complement convertases on host cells to enforce self/non-self discrimination",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "DAF accelerates convertase dissociation non-enzymatically while acting alongside the cofactor-dependent protease Factor I on host membranes.",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True safeguard: glycolipid-anchored host regulators accelerate complement decay to protect self cells from lysis.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Proteolytic cleavage of complement C3 and C4",
+            "relation": "generates",
+            "object": "distinct fragments (anaphylatoxins and convertase/opsonin subunits)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Having multiple functions in C3 and C4",
+            "relation": "constitutes",
+            "object": "a resource-conserving safeguard against complement hypersensitivity",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Splitting C3 and C4 amplifies and localizes opsonization and inflammation rather than serving as a resource-saving safeguard that reduces hypersensitivity.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Not a safeguard: C3 and C4 cleavage amplifies cascade effectors rather than conserving resources to prevent hypersensitivity.",
+        "diagramFocus": "complement"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "C1q of the C1qrs complex",
+            "relation": "remains anchored to",
+            "object": "antibody-antigen immune complexes to localize classical activation and promote phagocytic clearance",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True localization feature: C1q stays bound to immune complexes, concentrating downstream complement activation and clearance.",
+        "diagramFocus": "complement"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option D is NOT a hypersensitivity safeguard of the complement cascade?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Regulatory binding in serum, host-membrane decay regulators, C1q localization, and multi-subunit MAC assembly gate activation, whereas C3/C4 multifunctionality does not safeguard against hypersensitivity.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "C3 is the most abundant complement protein in blood plasma and sits at the convergence of classical and alternative pathways.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The complement cascade consists of plasma zymogens cleaved sequentially during innate defense.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Host cells lack any membrane regulators and survive complement only because C3 cannot bind mammalian lipids.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q27",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "b2d7a8bfd0e3",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause", "read-question-first"],
+    "takeaway": "Bacteria in a wound activate complement for C3b opsonization and MAC lysis; leukocytes enter from blood, not lymph.",
+    "diagramSpecId": "immune-inflammation-route",
+    "verifySteps": {
+      "askedFor": "Which early molecular or cellular immune event accurately occurs after bacteria enter a puncture wound?",
+      "entities": ["bacterial pathogens", "complement system", "opsonization (C3b)", "membrane attack complex", "blood venules", "lymphatic vessels", "clotting factors"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Bacterial contamination of a puncture wound",
+            "relation": "triggers",
+            "object": "local acute inflammation and leukocyte recruitment",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Circulating immune cells",
+            "relation": "traffic into sites of inflammation via",
+            "object": "lymphatic vessels",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Circulating leukocytes exit post-capillary blood venules into inflamed tissue; lymphatic vessels drain fluid and antigen-presenting cells away from tissue to lymph nodes.",
+            "trap": "reversed_direction",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed direction: leukocytes enter inflamed tissue from blood venules, while lymphatics drain away to lymph nodes.",
+        "diagramFocus": "blood"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Bacterial surface molecules in wounded tissue",
+            "relation": "activate",
+            "object": "plasma complement proteins via alternative and lectin pathways",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "b2",
+            "subject": "Complement fragment C3b",
+            "relation": "coats bacterial surfaces to drive",
+            "object": "opsonization and enhanced phagocytosis",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "b3",
+            "subject": "Terminal complement subunits C5b-C9",
+            "relation": "assemble the membrane attack complex to",
+            "object": "lyse susceptible bacteria",
+            "kind": "mechanistic",
+            "truth": "true_with_condition",
+            "condition": "Direct membrane attack complex lysis occurs primarily on Gram-negative bacteria with an exposed outer lipid membrane.",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Complement activates immediately on bacterial surfaces, producing C3b for opsonization and C5b-C9 for bacterial lysis.",
+        "diagramFocus": "tissue"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Neutrophils, monocytes/macrophages, and adaptive lymphocytes",
+            "relation": "enter inflamed wounds in",
+            "object": "a timed innate-before-adaptive sequence",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "Adaptive lymphocytes",
+            "relation": "arrive first at the wound, ahead of",
+            "object": "monocytes/macrophages and then neutrophils",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Innate neutrophils arrive first within hours, followed by monocytes maturing into macrophages, while adaptive B and T lymphocytes arrive days later.",
+            "trap": "reversed_direction",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed order: innate neutrophils arrive first, followed by monocytes/macrophages, and adaptive lymphocytes arrive days later.",
+        "diagramFocus": "tissue"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Bacterial pathogens in the wound",
+            "relation": "activate",
+            "object": "the complement protein cascade locally",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Activated complement proteins",
+            "relation": "directly expedite",
+            "object": "generation of new immune cells within the bone marrow",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Complement mediates local inflammation (C3a/C5a), opsonization (C3b), and lysis (MAC); cytokines and colony-stimulating factors drive bone-marrow hematopoiesis.",
+            "trap": "wrong_attribution",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: complement activates locally, but it drives opsonization and lysis—not bone-marrow hematopoiesis.",
+        "diagramFocus": "tissue"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Increased vascular permeability during acute injury",
+            "relation": "delivers",
+            "object": "plasma fluid and clotting elements into wounded tissue to form a fibrin clot",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Clotting fluid entering wounded tissue",
+            "relation": "blocks",
+            "object": "entry of circulating immune cells",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Leaky post-capillary venules simultaneously admit clotting factors and facilitate neutrophil extravasation into tissue; clotting runs in parallel rather than blocking leukocytes.",
+            "trap": "wrong_attribution",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e3",
+            "subject": "Initial exudation of clotting fluid into the wound",
+            "relation": "initiates",
+            "object": "the resolution phase of inflammation",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Fluid exudation and clotting mark the onset of acute inflammation; resolution begins only after phagocytes clear microbes and debris.",
+            "trap": "reversed_direction",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: clotting fluid enters wounded tissue, but it neither blocks leukocyte entry nor starts resolution.",
+        "diagramFocus": "clot"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option B is the most likely early molecular event?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Bacterial surfaces activate the complement cascade immediately, generating C3b to opsonize microbes for phagocytes and C5b-C9 complexes to lyse susceptible bacteria.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Inflammation traps the bacteria in one spot so they do not spread",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Complement proteins circulate in blood plasma as soluble components of innate immunity.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Lymphatic vessels carry neutrophils into the puncture site while complement accelerates bone-marrow cell division.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-acute-inflammation", "lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q03",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "d14573877d9d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "keyAudit": {
+      "storedKey": ["d"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key D uses 'Lymphocytes' to mean adaptive B and T lymphocytes because natural killer (NK) cells are listed separately in E. Biologically, lymphocytes are a lineage spanning both adaptive (B and T cells) and innate (NK cells and innate lymphoid cells) immunity."
+    },
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "B and T lymphocytes drive adaptive immunity, whereas phagocytes, mucus, interferons, and innate NK lymphocytes are innate.",
+    "diagramSpecId": "immune-cell-hierarchy",
+    "verifySteps": {
+      "askedFor": "Which listed immune defense belongs to adaptive rather than innate immunity (separating lineage from immune branch)?",
+      "entities": ["phagocytes", "mucus", "interferons", "adaptive B and T lymphocytes", "innate natural killer (NK) lymphocytes"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Phagocytes (neutrophils, macrophages, and dendritic cells)",
+            "relation": "operate as",
+            "object": "cellular innate immune defenses engulfing microbes via pattern-recognition receptors",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Innate defense: phagocytes engulf pathogens immediately using germline pattern-recognition receptors without antigen priming.",
+        "diagramFocus": "monocytes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Mucus (spelled Mucous in the prompt)",
+            "relation": "functions as",
+            "object": "an innate physical and chemical barrier trapping microbes along mucosal epithelia",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Innate defense: epithelial mucus acts as a non-specific first-line barrier trapping inhaled or ingested microbes.",
+        "diagramFocus": "leukocytes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Type I interferons",
+            "relation": "act as",
+            "object": "innate antiviral cytokines inducing neighboring cells to inhibit viral replication",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Innate defense: interferons are non-specific antimicrobial proteins secreted by virus-infected cells to warn neighbors.",
+        "diagramFocus": "leukocytes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The lymphoid (lymphocyte) lineage as a whole",
+            "relation": "includes",
+            "object": "innate natural killer (NK) cells alongside adaptive B and T lymphocytes",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "d2",
+            "subject": "Adaptive B and T lymphocytes (intended by option D, since NK cells appear in E)",
+            "relation": "belong to",
+            "object": "innate immunity rather than antigen-specific adaptive immunity",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "B and T lymphocytes use rearranged antigen-specific receptors to mediate adaptive immunity; NK cells are innate lymphocytes listed separately in option E.",
+            "trap": "wrong_category",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Not innate (intended key): B and T lymphocytes drive adaptive immunity, though NK cells are innate lymphocytes (E).",
+        "diagramFocus": "bt-cells"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Natural killer (NK) cells",
+            "relation": "belong by cell lineage to",
+            "object": "lymphocytes (lymphoid lineage)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Natural killer (NK) cells",
+            "relation": "function within",
+            "object": "innate immunity by inducing apoptosis in MHC-I-low or virus-infected cells without antigen-specific priming",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch43/innate-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Innate defense: NK cells are innate lymphocytes that kill stressed or MHC-I-low cells without prior priming.",
+        "diagramFocus": "nk-cells"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately proves why option D is keyed without misclassifying NK cells?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Phagocytes, mucus, interferons, and innate NK lymphocytes all act without rearranged antigen receptors, leaving adaptive B and T lymphocytes (intended by D) outside innate immunity.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Both B lymphocytes and T lymphocytes mature to recognize specific peptide or surface epitopes.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Innate immunity responds rapidly while adaptive immunity takes days to expand clones on first exposure.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Every cell of the lymphocyte lineage belongs exclusively to adaptive immunity, whereas NK cells are myeloid phagocytes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-immune-cell-identity"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q25",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "c513f143e4d6",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {
+      "storedKey": ["a"],
+      "disposition": "flagged",
+      "note": "Official key A conflicts with textbook immunology: the predominant antibody in mucus is dimeric secretory IgA (four antigen-binding sites), which does not strongly activate the classical complement pathway (a trait of IgM and IgG). None of options A-E accurately describes secretory IgA."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Mucosal secretions are dominated by dimeric secretory IgA (four binding sites), which does not strongly activate complement.",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which property truly belongs to the most abundant antibody class isolated from respiratory mucus (secretory IgA)?",
+      "entities": ["secretory IgA dimer", "IgM pentamer", "IgG monomer", "IgE", "classical complement activation", "antigen-binding site count"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The most common antibody class in respiratory mucus",
+            "relation": "is",
+            "object": "dimeric secretory IgA",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "Secretory IgA isolated from mucus",
+            "relation": "strongly activates",
+            "object": "the classical complement system",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Pentameric IgM and IgG strongly activate classical complement; secretory IgA neutralizes mucosal pathogens without strongly fixing complement (official key conflict).",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "Flagged official key: strong complement activation characterizes IgM and IgG, not mucosal secretory IgA.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Secretory IgA from mucus",
+            "relation": "is",
+            "object": "the first antibody class produced during a primary immune response",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "IgM (not IgA) is the first immunoglobulin class secreted in a primary immune response before B-cell class switching.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong class: IgM is the first antibody secreted in a primary response, whereas IgA requires class switching.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Secretory IgA from mucus",
+            "relation": "binds",
+            "object": "high-affinity Fc receptors on mast cells and basophils",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "IgE (not IgA) binds Fc-epsilon receptors on mast cells and basophils to trigger allergic histamine release.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong class: IgE binds mast cells and basophils to mediate allergies, not mucosal IgA.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Secretory IgA from mucus",
+            "relation": "crosses",
+            "object": "the placental barrier into fetal blood",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "IgG is the only antibody class that crosses the human placenta; maternal IgA is transferred postnatally in breast milk.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong class: IgG crosses the placenta, while maternal IgA protects infants via breast milk.",
+        "diagramFocus": "antibodies"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Monomeric serum antibodies (IgG, IgD, IgE, and serum IgA)",
+            "relation": "contain",
+            "object": "two identical antigen-binding locations per molecule",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "e2",
+            "subject": "Secretory IgA isolated from respiratory mucus",
+            "relation": "possesses only",
+            "object": "two antigen-binding locations",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Mucosal secretory IgA is exported across epithelia as a J-chain-linked dimer containing four antigen-binding sites.",
+            "trap": "wrong_condition",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong form: serum IgA is monomeric (two sites), but secretory IgA in mucus is a dimer (four sites).",
+        "diagramFocus": "antibodies"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates the mucosal antibody in this flagged question?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Respiratory mucus is dominated by dimeric secretory IgA (four antigen-binding sites), which does not strongly fix complement, exposing a biological conflict with official key A.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "During a brand-new primary SARS-CoV-2 infection, serum IgM is the first class produced before class switching.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Humans produce five major immunoglobulin classes (IgM, IgD, IgG, IgA, and IgE) with distinct constant regions.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Secretory IgA strongly activates the classical complement cascade in respiratory mucus to lyse enveloped viruses.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q25",
+    "chapterNumber": 43,
+    "version": 1,
+    "sourceQuestionHash": "fcc04ab98f61",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "CD8 is a conserved surface coreceptor glycoprotein marking cytotoxic T cells and binding MHC class I (not MHC II).",
+    "diagramSpecId": "immune-complement-antibodies",
+    "verifySteps": {
+      "askedFor": "Which structural or functional statement accurately describes the CD8 T-cell coreceptor?",
+      "entities": ["CD8 coreceptor", "cytotoxic T cells", "MHC class I", "CD4 coreceptor", "MHC class II", "HIV screening"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "CD8",
+            "relation": "is structurally classified as",
+            "object": "a transmembrane glycoprotein dimer (alpha-beta or alpha-alpha)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "a2",
+            "subject": "CD8",
+            "relation": "localizes most commonly as",
+            "object": "an intracellular protein inside the cytoplasm",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "CD8 is a cell-surface transmembrane coreceptor whose extracellular domain binds MHC class I on target cells, not an intracellular glycoprotein.",
+            "trap": "wrong_category",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: CD8 is a glycoprotein, but it sits on the plasma membrane surface—not intracellularly.",
+        "diagramFocus": "mhc1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The CD8 extracellular domain",
+            "relation": "binds",
+            "object": "MHC class II molecules on antigen-presenting cells",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "The D1 domain of CD4 binds MHC class II on antigen-presenting cells; CD8 binds the conserved alpha-3 domain of MHC class I.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong pairing: CD4 D1 binds MHC class II, whereas CD8 binds MHC class I (8 x 1 = 8).",
+        "diagramFocus": "mhc2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "CD8",
+            "relation": "serves as",
+            "object": "the defining surface marker of MHC class I-restricted cytotoxic T cells",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          },
+          {
+            "id": "c2",
+            "subject": "CD8 binding to MHC class I on target cells",
+            "relation": "stabilizes",
+            "object": "T-cell receptor recognition and cytotoxic killing signaling",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "CD8 is the canonical cell-surface coreceptor marker of cytotoxic T cells that pairs with MHC class I.",
+        "diagramFocus": "mhc1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "CD8",
+            "relation": "exhibits",
+            "object": "extensive allelic polymorphism across individuals",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "MHC class I and class II loci are highly polymorphic across populations; the CD8 coreceptor itself is non-polymorphic and conserved.",
+            "trap": "wrong_attribution",
+            "source": "ch43/humoral-and-cell-mediated-immunity"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: MHC proteins are highly polymorphic, whereas the CD8 coreceptor is largely conserved.",
+        "diagramFocus": "mhc1"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Human immunodeficiency virus (HIV)",
+            "relation": "primarily infects and depletes",
+            "object": "CD4+ helper T cells using CD4 and chemokine coreceptors",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch43/immune-disruptions"
+          },
+          {
+            "id": "e2",
+            "subject": "Measuring CD8 surface markers",
+            "relation": "provides",
+            "object": "an effective diagnostic screening tool for HIV infection",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "HIV diagnosis screens for viral RNA, p24 antigen, and anti-HIV antibodies (and monitors CD4+ T-cell counts), not CD8 markers.",
+            "trap": "wrong_attribution",
+            "source": "ch43/immune-disruptions"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: HIV targets CD4+ T cells and is screened via viral antigen/RNA or anti-HIV antibodies, not CD8.",
+        "diagramFocus": "mhc2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that option C accurately describes CD8?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Cytotoxic T cells express the non-polymorphic transmembrane glycoprotein CD8 on their plasma membrane to bind MHC class I on nucleated target cells.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "HIV binds CD4 on helper T cells, causing progressive loss of CD4+ T-cell counts during untreated AIDS.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Cluster of differentiation (CD) numbers designate cell-surface proteins used to classify leukocyte subsets.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "CD8 is an intracellular polymorphic protein whose D1 domain binds MHC class II on dendritic cells.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-complement-antibodies", "lab-immune-cell-identity"],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": ["science-check"],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

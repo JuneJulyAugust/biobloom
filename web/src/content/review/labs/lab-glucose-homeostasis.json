@@ -1,0 +1,694 @@
+{
+  "lab": {
+    "id": "lab-glucose-homeostasis",
+    "version": 1,
+    "title": "Glucose homeostasis, insulin, and ketoacidosis",
+    "week": 1,
+    "conceptIds": [
+      "ch45/endocrine-regulation"
+    ],
+    "linkedQuestionIds": [
+      "2009-Q12",
+      "2008-Q07"
+    ],
+    "targetTraps": [
+      "sign_flip",
+      "partial_truth",
+      "wrong_attribution"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Match each pancreatic islet cell and hormone to the blood-glucose state that triggers its release.",
+        "relationship": "conditional",
+        "teachNote": "Pancreatic islets sense blood glucose (~1 mg/mL setpoint): beta cells secrete insulin when glucose rises after a meal, while alpha cells secrete glucagon when glucose falls during fasting.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "beta-insulin",
+            "alpha-glucagon",
+            "g1",
+            "g3"
+          ]
+        },
+        "response": {
+          "bins": [
+            "High blood glucose (fed state)",
+            "Low blood glucose (fasting state)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Pancreatic beta cells secreting insulin",
+              "expectedBin": "High blood glucose (fed state)"
+            },
+            {
+              "id": "i2",
+              "label": "Pancreatic alpha cells secreting glucagon",
+              "expectedBin": "Low blood glucose (fasting state)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: high glucose triggers beta-cell insulin; low glucose triggers alpha-cell glucagon.",
+          "incorrect": "Conditional: link fed/high glucose to beta-cell insulin and fasting/low glucose to alpha-cell glucagon."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "hotspot",
+        "prompt": "A person just ate a meal and blood glucose spiked. Which endocrine node responds first?",
+        "relationship": "causal",
+        "teachNote": "After a carbohydrate-rich meal, blood glucose rises above the 1 mg/mL setpoint and stimulates pancreatic beta cells to release insulin.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "highlightRegions": [
+            "high-glucose"
+          ],
+          "hideLabels": [
+            "beta-insulin",
+            "alpha-glucagon",
+            "insulin-targets",
+            "glucagon-target"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "beta-insulin",
+              "label": "Pancreatic beta cells -> Insulin"
+            },
+            {
+              "id": "alpha-glucagon",
+              "label": "Pancreatic alpha cells -> Glucagon"
+            }
+          ],
+          "correctRegionId": "beta-insulin"
+        },
+        "feedback": {
+          "correct": "Causal: post-meal hyperglycemia stimulates pancreatic beta cells to secrete insulin.",
+          "incorrect": "Causal: rising post-meal glucose stimulates beta cells to release insulin, not alpha cells."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "classify",
+        "prompt": "Sort each metabolic process as stimulated by insulin or stimulated by glucagon.",
+        "relationship": "functional",
+        "teachNote": "Insulin inserts Glucose Transporter Type 4 (GLUT4) into muscle and adipose membranes, promotes glycogen synthesis, and suppresses lipolysis and ketogenesis; glucagon stimulates hepatic glycogenolysis and gluconeogenesis.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "glucagon-target",
+            "g2",
+            "g4"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Stimulated by insulin",
+            "Stimulated by glucagon"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "GLUT4 translocation and glucose uptake into skeletal muscle",
+              "expectedBin": "Stimulated by insulin"
+            },
+            {
+              "id": "i2",
+              "label": "Glycogen synthesis (storage) in liver and muscle",
+              "expectedBin": "Stimulated by insulin"
+            },
+            {
+              "id": "i3",
+              "label": "Hepatic glycogenolysis (glycogen breakdown to glucose)",
+              "expectedBin": "Stimulated by glucagon"
+            },
+            {
+              "id": "i4",
+              "label": "Hepatic gluconeogenesis (new glucose synthesis)",
+              "expectedBin": "Stimulated by glucagon"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: insulin drives cellular uptake and glycogen storage; glucagon drives hepatic glycogenolysis and gluconeogenesis.",
+          "incorrect": "Functional: insulin removes glucose from blood into storage; glucagon releases glucose from the liver."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "claim_check",
+        "prompt": "Glucagon primarily stimulates the liver to release stored glucose into the bloodstream.",
+        "relationship": "functional",
+        "teachNote": "Glucagon acts primarily on liver hepatocytes, which express glucose-6-phosphatase to export free glucose into blood; skeletal muscle keeps its glycogen for local contraction.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "glucagon-target",
+            "g4"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Functional: liver hepatocytes break down glycogen and export free glucose in response to glucagon.",
+          "incorrect": "Functional: during fasting, glucagon signals the liver to raise blood glucose via glycogenolysis and gluconeogenesis.",
+          "unsure": "Ask which organ exports free glucose to restore low blood sugar: the liver."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3",
+          "unsure": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "clause_debug",
+        "prompt": "Inspect this statement about insulin action. Tap the false clause and select the accurate fix.",
+        "relationship": "causal",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "glucagon-target"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "After a meal, pancreatic beta cells secrete insulin into the bloodstream."
+            },
+            {
+              "id": "c2",
+              "text": "Insulin then breaks down glycogen to lower blood glucose concentration."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Insulin stimulates glycogen synthesis and GLUT4 glucose uptake to lower blood glucose."
+            },
+            {
+              "id": "f2",
+              "text": "Insulin accelerates hepatic gluconeogenesis to lower blood glucose."
+            },
+            {
+              "id": "f3",
+              "text": "Insulin blocks adipose glucose entry so glucose stays in blood."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Causal: breaking down glycogen would raise blood glucose; insulin builds glycogen to lower it.",
+          "incorrect": "Causal: clause 1 is true, but glycogen breakdown raises glucose; insulin stimulates glycogen synthesis instead."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "perturbation",
+        "prompt": "A drug blocks insulin-driven GLUT4 translocation in muscle and adipose after a meal. Predict changes.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Glucose uptake into skeletal muscle and adipose cells",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Post-meal blood glucose concentration",
+              "expected": "up"
+            },
+            {
+              "id": "v3",
+              "label": "Pancreatic beta-cell insulin secretion (normal pancreas)",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: without membrane GLUT4, tissue uptake drops, keeping blood glucose and beta-cell stimulation elevated.",
+          "incorrect": "Mechanistic: blocking GLUT4 traps glucose in blood; persistent hyperglycemia keeps stimulating beta-cell insulin release."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "chain",
+        "prompt": "Order the normal insulin signaling steps that lower blood glucose in skeletal muscle.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "items": [
+            "Blood glucose concentration falls",
+            "GLUT4 vesicles fuse with plasma membrane",
+            "Insulin binds receptor tyrosine kinase",
+            "Glucose enters muscle by facilitated diffusion"
+          ],
+          "expectedOrder": [
+            "Insulin binds receptor tyrosine kinase",
+            "GLUT4 vesicles fuse with plasma membrane",
+            "Glucose enters muscle by facilitated diffusion",
+            "Blood glucose concentration falls"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: insulin binding triggers GLUT4 insertion, allowing facilitated glucose entry that lowers blood glucose.",
+          "incorrect": "Mechanistic: trace one arrow at a time—receptor binding, GLUT4 insertion, glucose entry, glucose drop."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "claim_check",
+        "prompt": "In untreated type 1 diabetes, insulin deficiency causes adipose lipolysis and hepatic ketoacid production to surge.",
+        "relationship": "functional",
+        "teachNote": "Insulin inhibits adipose lipolysis and hepatic ketogenesis. Without insulin in type 1 diabetes, cells mobilize fatty acids rapidly and the liver converts excess acetyl-CoA into acidic ketone bodies.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Functional: lacking insulin removes inhibition on lipolysis, sending fatty acids to liver for ketogenesis.",
+          "incorrect": "Functional: insulin normally restrains lipolysis and ketogenesis; without insulin, acidic ketone bodies accumulate.",
+          "unsure": "Check insulin's lipid role: insulin inhibits fat breakdown, so absence of insulin unleashes fatty acids and ketones."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6",
+          "unsure": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "chain",
+        "prompt": "Order what happens after an emergency insulin injection in untreated Diabetic Ketoacidosis (DKA).",
+        "relationship": "causal",
+        "teachNote": "Acids lower pH; clearing acids raises pH. In Diabetic Ketoacidosis (DKA), patients breathe rapidly to blow off CO2 and compensate for low blood pH.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "items": [
+            "Compensatory rapid breathing slows down",
+            "Blood pH rises toward normal",
+            "Adipose lipolysis and hepatic ketogenesis drop",
+            "Insulin enters bloodstream"
+          ],
+          "expectedOrder": [
+            "Insulin enters bloodstream",
+            "Adipose lipolysis and hepatic ketogenesis drop",
+            "Blood pH rises toward normal",
+            "Compensatory rapid breathing slows down"
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: insulin cuts ketoacid production, so blood H+ falls, blood pH rises, and hyperventilation eases.",
+          "incorrect": "Causal: trace the sign carefully—less ketoacid means less H+, higher blood pH, then slower breathing."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s6b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6b",
+        "kind": "claim_check",
+        "prompt": "When acidic ketone bodies are cleared from blood, blood pH decreases.",
+        "relationship": "causal",
+        "diagramSpecId": "circ-gas-exchange-bohr",
+        "diagramState": {
+          "hideLabels": [
+            "bicarbonate"
+          ],
+          "dimRegions": [
+            "bohr-right",
+            "bohr-left"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Causal: fewer acidic H+ ions means blood becomes less acidic, so blood pH increases.",
+          "incorrect": "Causal: sign flip—acidic solutions have low pH, so removing acid raises pH toward 7.4.",
+          "unsure": "Remember the pH scale: lower pH is more acidic, higher pH is less acidic."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7",
+          "unsure": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "kind": "perturbation",
+        "prompt": "Emergency insulin is injected during untreated type 1 diabetes (DKA). Predict every physiological shift.",
+        "relationship": "causal",
+        "teachNote": "Insulin also activates Na+/K+-ATPase pumps, shifting potassium (K+) from blood plasma into cells, and lowers blood glucose below the renal spilling threshold.",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Blood pH",
+              "expected": "up"
+            },
+            {
+              "id": "v2",
+              "label": "Rate of adipose lipolysis",
+              "expected": "down"
+            },
+            {
+              "id": "v3",
+              "label": "Plasma K+ concentration",
+              "expected": "down"
+            },
+            {
+              "id": "v4",
+              "label": "Compensatory respiratory rate",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: insulin lowers lipolysis, plasma K+, and breathing rate while raising blood pH toward normal.",
+          "incorrect": "Causal: fewer ketones raises blood pH (up), while lipolysis, plasma K+, and compensatory breathing drop."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "justification",
+        "prompt": "Which reasoning proves why 'decrease in blood pH' is FALSE after insulin treatment for DKA?",
+        "relationship": "logical",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "insulin-targets",
+            "g2"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Insulin is a peptide hormone secreted by pancreatic beta cells.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j2",
+              "text": "Insulin treatment restores whole-body homeostasis so the patient stabilizes in the emergency room.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j3",
+              "text": "Insulin stimulates hepatic ketogenesis, which buffers blood hydrogen ions directly.",
+              "kind": "false"
+            },
+            {
+              "id": "j4",
+              "text": "Insulin suppresses lipolysis and hepatic ketogenesis, lowering acidic ketone bodies so blood pH rises.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "j4"
+        },
+        "feedback": {
+          "correct": "Logical: linking suppressed ketogenesis to falling H+ directly proves blood pH rises instead of dropping.",
+          "incorrect": "Logical: pick the mechanistic chain from insulin to reduced ketoacids to rising blood pH."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s9",
+        "kind": "quantitative",
+        "prompt": "Over five hours, blood glucose oscillates near 1.0 mg/mL, peaking at 1.4 and dipping to 0.7. Which matches?",
+        "relationship": "conditional",
+        "diagramSpecId": "endocrine-glucose-homeostasis",
+        "diagramState": {
+          "hideLabels": [
+            "beta-insulin",
+            "alpha-glucagon"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "Insulin peaks at 1.4 mg/mL; glucagon peaks at 0.7 mg/mL."
+            },
+            {
+              "id": "b",
+              "label": "Glucagon peaks at 1.4 mg/mL; insulin peaks at 0.7 mg/mL."
+            },
+            {
+              "id": "c",
+              "label": "Both insulin and glucagon peak together at 1.4 mg/mL."
+            },
+            {
+              "id": "d",
+              "label": "Neither hormone changes between 0.7 and 1.4 mg/mL."
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Conditional: negative feedback releases insulin at glucose peaks (1.4 mg/mL) and glucagon at troughs (0.7 mg/mL).",
+          "incorrect": "Conditional: check feedback sign—high glucose triggers insulin to lower it; low glucose triggers glucagon."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-glucose-dka-ph",
+      "tp-glucose-fasting-liver",
+      "tp-glucose-glut4-block"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-glucose-dka-ph",
+      "conceptIds": [
+        "ch45/endocrine-regulation",
+        "ch45/pancreatic-hormones"
+      ],
+      "linkedLabId": "lab-glucose-homeostasis",
+      "linkedQuestionIds": [
+        "2009-Q12"
+      ],
+      "prompt": "A patient with untreated type 1 diabetes enters with severe ketoacidosis (blood pH 7.15) and rapid deep breathing. After intravenous insulin begins taking effect, which change will NOT occur?",
+      "relationship": "causal",
+      "diagramSpecId": "endocrine-glucose-homeostasis",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Further decrease in arterial blood pH",
+          "correct": true,
+          "explanation": "Causal: insulin suppresses lipolysis and ketogenesis, clearing acidic ketone bodies so arterial blood pH rises back toward 7.4 rather than falling."
+        },
+        {
+          "id": "b",
+          "text": "Decrease in urinary glucose spillage (renal glucose clearance)",
+          "correct": false,
+          "trap": "polarity_slip",
+          "explanation": "This DOES occur: as insulin lowers blood glucose below the renal transport maximum, less glucose spills into urine."
+        },
+        {
+          "id": "c",
+          "text": "Decrease in plasma potassium (K+) concentration",
+          "correct": false,
+          "trap": "polarity_slip",
+          "explanation": "This DOES occur: insulin stimulates Na+/K+-ATPase pumps, driving potassium from plasma into cells."
+        },
+        {
+          "id": "d",
+          "text": "Decrease in compensatory respiratory rate",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "This DOES occur: as blood pH rises toward normal, chemoreceptor drive decreases and hyperventilation slows."
+        }
+      ],
+      "takeaway": "In diabetic ketoacidosis, insulin stops ketogenesis so blood pH rises and compensatory hyperventilation slows."
+    },
+    {
+      "id": "tp-glucose-fasting-liver",
+      "conceptIds": [
+        "ch45/endocrine-regulation",
+        "ch45/pancreatic-hormones"
+      ],
+      "linkedLabId": "lab-glucose-homeostasis",
+      "linkedQuestionIds": [
+        "2008-Q07"
+      ],
+      "prompt": "After an 18-hour overnight fast, blood glucose dips below setpoint. Which pancreatic hormone dominates, and what direct hepatic pathways maintain blood glucose for the brain?",
+      "relationship": "functional",
+      "diagramSpecId": "endocrine-glucose-homeostasis",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Glucagon from alpha cells stimulates hepatic glycogenolysis and gluconeogenesis to export glucose.",
+          "correct": true,
+          "explanation": "Functional: fasting lowers blood glucose, stimulating pancreatic alpha cells to secrete glucagon, which drives liver glycogen breakdown and new glucose synthesis."
+        },
+        {
+          "id": "b",
+          "text": "Insulin from beta cells breaks down hepatic glycogen to supply glucose to blood.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Insulin is secreted when glucose is high and stimulates glycogen synthesis, not glycogen breakdown."
+        },
+        {
+          "id": "c",
+          "text": "Glucagon from beta cells inserts GLUT4 channels into liver membranes to pull glucose out of blood.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Alpha cells secrete glucagon (not beta cells), and pulling glucose into cells would worsen hypoglycemia rather than restore blood glucose."
+        },
+        {
+          "id": "d",
+          "text": "Glucagon from alpha cells drives skeletal muscle to export free glucose directly into plasma.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Skeletal muscle lacks glucagon receptors and glucose-6-phosphatase; only liver (and minor kidney) exports free glucose to blood."
+        }
+      ],
+      "takeaway": "During fasting, alpha-cell glucagon stimulates hepatic glycogenolysis and gluconeogenesis to export glucose into blood."
+    },
+    {
+      "id": "tp-glucose-glut4-block",
+      "conceptIds": [
+        "ch45/endocrine-regulation"
+      ],
+      "linkedLabId": "lab-glucose-homeostasis",
+      "linkedQuestionIds": [
+        "2008-Q07",
+        "2009-Q12"
+      ],
+      "prompt": "A mutation impairs insulin-receptor signaling in skeletal muscle and adipose tissue while pancreatic beta cells remain fully intact. Immediately after a high-carbohydrate meal, what pattern is expected?",
+      "relationship": "conditional",
+      "diagramSpecId": "endocrine-glucose-homeostasis",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Prolonged high blood glucose accompanied by elevated plasma insulin levels",
+          "correct": true,
+          "explanation": "Conditional: impaired GLUT4 translocation slows tissue glucose clearance, so persistent hyperglycemia continues stimulating intact beta cells to secrete extra insulin."
+        },
+        {
+          "id": "b",
+          "text": "Rapid hypoglycemia because intact beta cells secrete extra insulin",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Without functional downstream signaling and GLUT4 insertion in target tissues, high insulin cannot rapidly clear blood glucose."
+        },
+        {
+          "id": "c",
+          "text": "Normal blood glucose with near-zero plasma insulin levels",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Near-zero insulin describes beta-cell destruction (type 1 diabetes), not target-tissue receptor resistance with intact beta cells."
+        },
+        {
+          "id": "d",
+          "text": "High blood glucagon driving immediate hepatic glycogen storage",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "High post-meal blood glucose inhibits glucagon, and glucagon triggers glycogen breakdown rather than glycogen storage."
+        }
+      ],
+      "takeaway": "Impaired target-cell insulin signaling blocks GLUT4 uptake, leaving both blood glucose and compensatory insulin high."
+    }
+  ]
+}

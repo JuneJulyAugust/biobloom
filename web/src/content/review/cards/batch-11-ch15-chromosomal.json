@@ -1,0 +1,3675 @@
+[
+  {
+    "questionId": "2005-Q26",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "16437bbfe34e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Affected son proves parents Ii and carrier mother; daughter type O normal-vision = 1/2 × 1/4 × 1 = 1/8.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Probability that the next child is simultaneously a daughter, blood type O, and normal-sighted.",
+      "entities": ["I^A i type A parents", "X^B X^b carrier mother", "X^B Y normal father", "ii X^b Y son"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Probability of a type O, normal-vision daughter",
+            "relation": "equals",
+            "object": "the 1/2 chance of a daughter alone",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The independent 1/4 chance of ii from two I^A i parents must be multiplied in: 1/2 × 1/4 × 1 = 1/8.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: 1/2 is only the chance of a daughter; the independent 1/4 chance of type O is omitted.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The 1/4 value",
+            "relation": "combines",
+            "object": "P(ii child) with P(daughter)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "1/4 is P(ii) alone; the independent 1/2 chance of a daughter must also be multiplied in to give 1/8.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: 1/4 is the type O probability alone; the 1/2 chance that the child is a daughter is missing.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Type O son (ii)",
+            "relation": "proves both type A parents are",
+            "object": "I^A i heterozygotes, so P(ii child) = 1/4",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c2",
+            "subject": "Colorblind son's X^b",
+            "relation": "came from",
+            "object": "the normal-vision mother, an X^B X^b carrier",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c3",
+            "subject": "Every daughter",
+            "relation": "receives",
+            "object": "the father's normal X^B, so P(normal vision | daughter) = 1",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 1/2 daughter × 1/4 type O × 1 normal vision, since every daughter receives the father's X^B.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Daughters of an X^B Y father and X^B X^b mother",
+            "relation": "have normal vision with probability",
+            "object": "1/2",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Every daughter receives the father's X^B, so she is normal-sighted with probability 1 (half are carriers).",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: 1/2 is a son's risk; every daughter gets the father's X^B, so her normal-vision probability is 1.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A type O, normal-vision daughter",
+            "relation": "is impossible for",
+            "object": "these type A, normal-vision parents",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Both parents carry recessive i and the father always passes X^B, so an ii daughter with normal vision occurs with probability 1/8.",
+            "trap": "scope_overreach",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: both parents carry recessive i and the father passes X^B, so an ii normal-vision daughter occurs at 1/8.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "The ii son makes both parents I^A i (1/4 ii); a daughter (1/2) always receives the father's X^B, so the product is 1/8.", "kind": "proves" },
+        { "id": "j2", "text": "Color blindness is more common in males because they are hemizygous for X-linked genes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Probabilities of independent events are combined by multiplication.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Daughters of a carrier mother have a 1/2 chance of color blindness regardless of the father.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2006-Q19",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "7d4638981ba7",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "draw-before-calculating"],
+    "takeaway": "Carrier mother × unaffected father: daughters get father's normal X (0% affected); sons get mother's X (50%).",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Disease risk for the child of individuals 1 and 2, conditioned separately on the child being a girl or a boy.",
+      "entities": ["carrier mother X^A X^a", "unaffected father X^A Y", "daughter", "son"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Each son",
+            "relation": "receives the mother's X^a with probability",
+            "object": "1/2",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "a2",
+            "subject": "Each daughter",
+            "relation": "has a 50% risk of",
+            "object": "the X-linked recessive disease",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Daughters receive the unaffected father's X^A, which masks the maternal X^a; risk is 0% (half are carriers).",
+            "trap": "partial_truth",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: the sons' 50% risk is right, but daughters inherit the father's dominant normal X and cannot be affected.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Every daughter",
+            "relation": "receives",
+            "object": "the unaffected father's X^A, so 0% are affected",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "b2",
+            "subject": "Every son",
+            "relation": "receives the father's Y and one of",
+            "object": "the carrier mother's X chromosomes, so 50% are affected",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: the father's normal X protects every daughter; each son has a 1/2 chance of the mother's disease X.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Sons",
+            "relation": "are protected by",
+            "object": "the unaffected father's X chromosome",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Sons receive the father's Y, not his X; their single X comes from the carrier mother, giving a 50% risk.",
+            "trap": "reversed_direction",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed: the father's X protects daughters, while sons take their only X from the carrier mother.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sons of a carrier mother",
+            "relation": "have zero risk of",
+            "object": "the X-linked recessive disease",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Each son has a 1/2 chance of receiving the mother's X^a and, being hemizygous, expressing the disease.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: the mother is a carrier, so each hemizygous son has a 1/2 chance of inheriting her disease X.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Risk for a child known to be a boy",
+            "relation": "equals",
+            "object": "25%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "25% is the unconditional risk over all children (1/2 son × 1/2 X^a); given a boy, the risk is 50%.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: 25% is the risk among all children; conditioning on a boy removes the 1/2 sex factor, giving 50%.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "The unaffected father gives X^A to every daughter and Y to every son; the carrier mother gives X^a to half of each.", "kind": "proves" },
+        { "id": "j2", "text": "Rare X-linked recessive diseases appear far more often in males than in females.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Males are hemizygous for genes on the X chromosome.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "A carrier mother passes the disease allele only to her daughters.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2008-Q12",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "76e9297c3f59",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "An affected girl needs a mutant X from her father, but affected boys die before reproducing.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Why homozygous affected females almost never occur for a recessive X-linked allele that kills boys before puberty.",
+      "entities": ["X-linked recessive allele", "hemizygous affected boys", "carrier mothers", "X^d X^d daughters"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mothers",
+            "relation": "cannot transmit X-linked alleles to",
+            "object": "daughters",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Each daughter receives one of her mother's two X chromosomes; only father-to-son X transmission is impossible.",
+            "trap": "wrong_attribution",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: fathers cannot pass an X to sons, but mothers pass an X to every daughter, carriers half the time.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Nondisjunction",
+            "relation": "occurs only in",
+            "object": "male meiosis",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Nondisjunction occurs in both sexes and neither creates nor prevents homozygous X^d X^d daughters.",
+            "trap": "wrong_attribution",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Irrelevant mechanism: nondisjunction happens in both sexes and does not decide whether X^d X^d daughters arise.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Sex-linked recessive traits",
+            "relation": "are never expressed in",
+            "object": "females",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Homozygous females express X-linked recessive traits, such as color-blind daughters of a color-blind father and carrier mother.",
+            "trap": "scope_overreach",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: homozygous females do express X-linked recessive traits; this disorder is rare in girls only because affected fathers die.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An affected X^d X^d daughter",
+            "relation": "requires a mutant X from",
+            "object": "her father, who must himself be an affected male",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "d2",
+            "subject": "Affected males",
+            "relation": "usually die before puberty and so rarely",
+            "object": "father children",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: the father's X must carry the allele, yet affected males die before reproducing, so X^d X^d daughters almost never arise.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The muscular dystrophy allele",
+            "relation": "is located on",
+            "object": "the Y chromosome",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The allele is X-linked and carried by mothers; a Y-linked allele lethal before puberty could never be transmitted, since Y passes only through males.",
+            "trap": "wrong_attribution",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong location: the recessive allele is on the X, carried by mothers; a Y-linked prepubertal lethal could never be passed on.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Homozygous daughters need a mutant paternal X, but hemizygous affected males die before puberty and almost never have children.", "kind": "proves" },
+        { "id": "j2", "text": "Duchenne muscular dystrophy causes progressive muscle weakness from loss of the protein dystrophin.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Males are hemizygous, so one recessive X-linked allele produces the phenotype in boys.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "X-linked alleles cannot pass from a mother to her daughter.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2009-Q50",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "d6e9751265e5",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {
+      "storedKey": ["b"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "The pedigree figure for this item was extracted from the preceding page block. This card assumes the summarized context: individual 2 is a carrier mother and individual 1 an unaffected father for a rare X-linked recessive disease."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "draw-before-calculating"],
+    "takeaway": "With an X^A Y father, daughters cannot be affected; sons inherit the carrier mother's X^a half the time.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Risk that the child of individuals 1 and 2 is affected, given separately that it is a girl or a boy.",
+      "entities": ["carrier mother X^A X^a", "unaffected father X^A Y", "daughter X^A X^-", "son X^- Y"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A daughter of an unaffected father",
+            "relation": "is affected with probability",
+            "object": "1/2",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Her paternal X^A is dominant over any maternal X^a, so affected daughters are 0%; 50% fits only an affected father.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: 50% affected daughters requires an affected father; here the father's normal X masks the maternal allele.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Unaffected father X^A Y",
+            "relation": "gives every daughter",
+            "object": "a dominant normal X^A, so 0% of daughters are affected",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "b2",
+            "subject": "Carrier mother X^A X^a",
+            "relation": "gives each hemizygous son",
+            "object": "X^a with probability 1/2, so 50% of sons are affected",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: daughters always get the father's X^A; each son's only X is maternal, carrying X^a half the time.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Daughters rather than sons",
+            "relation": "carry the 50% risk from",
+            "object": "a carrier mother and unaffected father",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Sons, who lack a second X, carry the 50% risk; daughters are shielded by the father's X^A.",
+            "trap": "reversed_direction",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed sexes: hemizygous sons bear the 50% risk, while daughters receive the father's protective X^A.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sons of this couple",
+            "relation": "are never affected by",
+            "object": "the X-linked recessive disease",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The mother is a carrier, so each son receives her X^a with probability 1/2 and expresses it.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: ignoring the mother's carrier status erases the 1/2 chance that each son inherits her X^a.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Risk given that the child is a boy",
+            "relation": "equals",
+            "object": "25%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "25% multiplies in P(son) = 1/2; once the child is specified as a boy, the risk is 1/2.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: 25% is the all-children risk; the stem already conditions on a boy, so the risk is 50%.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "Daughters always receive the unaffected father's X^A; each son receives one maternal X, which is X^a with probability 1/2.", "kind": "proves" },
+        { "id": "j2", "text": "Carrier females of X-linked recessive diseases are usually unaffected.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Fathers transmit their X chromosome only to daughters.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Sons inherit X-linked alleles from both parents equally.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q12",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "c0270099be4d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "draw-before-calculating"],
+    "takeaway": "Score only the eye/coat pair: recombinant brown-eye white-coat plus black-eye brown-coat = 150/1000 = 15%.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Recombination frequency between the eye-color and coat-color genes only, ignoring hair length.",
+      "entities": ["parental black-eye white-coat", "parental brown-eye brown-coat", "recombinant brown-eye white-coat (49 + 36)", "recombinant black-eye brown-coat (42 + 23)", "1000 total progeny"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Eye/coat recombination frequency",
+            "relation": "is computed from",
+            "object": "a single small recombinant class",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "All four nonparental eye/coat classes count: 49 + 36 + 42 + 23 = 150 of 1000.",
+            "trap": "skipped_step",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped classes: every brown-eye white-coat and black-eye brown-coat offspring counts, giving 150 of 1000.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Brown-eye white-coat (49 + 36) and black-eye brown-coat (42 + 23) offspring",
+            "relation": "carry",
+            "object": "nonparental eye/coat combinations",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "b2",
+            "subject": "150 recombinants / 1000 total progeny",
+            "relation": "equals",
+            "object": "15% recombination frequency",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 85 + 65 = 150 eye/coat recombinants among 1000 testcross progeny gives 15%.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Eye/coat recombinant count",
+            "relation": "equals",
+            "object": "about 250 of 1000 progeny",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Only 150 offspring carry nonparental eye/coat combinations; the other classes keep parental eye/coat pairs.",
+            "trap": "wrong_category",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Overcount: only 150 progeny have new eye/coat pairings; adding parental eye/coat classes inflates the frequency.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The 200 brown-eye brown-coat short-hair and 187 black-eye white-coat long-hair classes",
+            "relation": "are recombinant for",
+            "object": "eye and coat color",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Those classes keep parental eye/coat pairs and are recombinant only for hair length, which assorts nearly independently.",
+            "trap": "wrong_category",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong gene pair: the 200 and 187 classes are recombinant for hair length, not for eye and coat color.",
+        "diagramFocus": "parental"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Recombination frequency between two genes",
+            "relation": "can exceed",
+            "object": "50%",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Independently assorting genes give the 50% maximum; 75% is impossible and counts parental classes as recombinant.",
+            "trap": "scope_overreach",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Impossible value: recombination frequency cannot exceed the 50% independent-assortment ceiling; 75% counts parental classes.",
+        "diagramFocus": "sco"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "Parental eye/coat pairs are black/white and brown/brown; the 85 brown/white and 65 black/brown offspring are recombinant, 150/1000 = 15%.", "kind": "proves" },
+        { "id": "j2", "text": "Linked genes are inherited together more often than unlinked genes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "A testcross to a homozygous recessive parent reveals the F1 gamete genotypes in offspring phenotypes.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The two largest classes are recombinants because crossing over occurs in every meiosis.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2011-Q33",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "85a48d5415c1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Symptom-free parents can still have a hemophilic son, because an asymptomatic carrier mother passes her mutant X.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which statement about X-linked recessive hemophilia is INCORRECT?",
+      "entities": ["X^h Y affected father", "X^H X^H noncarrier mother", "X^H X^h carrier daughter", "hemizygous males"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Son of an X^H X^H mother and X^h Y father",
+            "relation": "receives",
+            "object": "the father's Y and the mother's X^H, so he is unaffected",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: sons inherit the father's Y, never his X, so a noncarrier mother guarantees an unaffected son.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Daughter of an X^H X^H mother and X^h Y father",
+            "relation": "is",
+            "object": "an obligate X^H X^h heterozygous carrier",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: every daughter receives the father's only X, X^h, plus a normal maternal X^H, making her a carrier.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Males",
+            "relation": "are hemizygous for",
+            "object": "X-linked genes such as the hemophilia locus",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: males carry one X, so they have a single copy of each X-linked gene.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A female heterozygous for the hemophilia allele",
+            "relation": "usually shows no",
+            "object": "clinical bleeding disorder",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Holds with typical random X inactivation; heavily skewed inactivation can cause mild bleeding in some carriers.",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True with caveat: the normal allele usually supplies enough clotting factor, though skewed X inactivation occasionally causes mild symptoms.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Son of two symptom-free parents",
+            "relation": "is protected from",
+            "object": "hemophilia",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "A symptom-free mother can be an X^H X^h carrier; each son has a 1/2 chance of inheriting her X^h.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "skipped_step",
+        "rowSummary": "Incorrect statement: the asymptomatic mother may be a carrier, giving each son a 1/2 chance of receiving X^h.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E is the incorrect statement?",
+      "choices": [
+        { "id": "j1", "text": "A son's only X comes from his mother, and a symptom-free mother may be a heterozygous carrier.", "kind": "proves" },
+        { "id": "j2", "text": "Hemophilia impairs blood clotting because clotting factor VIII or IX is missing.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Recessive alleles are masked in heterozygotes.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Sons inherit their X-linked alleles from their fathers.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2012-Q37",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "65f59413ebda",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating", "verify-every-clause"],
+    "takeaway": "X^c X^c Y son from normal parents: carrier mother's sister X^c chromatids failed to separate in meiosis II.",
+    "diagramSpecId": "genetics-meiosis-nondisjunction",
+    "verifySteps": {
+      "askedFor": "Which meiotic error yields a color-blind XXY son when both parents have normal vision?",
+      "entities": ["X^C Y normal father", "X^C X^c carrier mother", "X^c X^c Y Klinefelter son", "meiosis I homolog separation", "meiosis II sister-chromatid separation"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Maternal meiosis I nondisjunction",
+            "relation": "produces an egg containing",
+            "object": "both homologs, X^C and X^c",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "a2",
+            "subject": "An X^C X^c egg fertilized by a Y sperm",
+            "relation": "yields",
+            "object": "a color-blind son",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "That son is X^C X^c Y; the dominant normal allele gives him normal vision.",
+            "trap": "partial_truth",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: a meiosis I error makes an X^C X^c egg, but the son then carries a dominant normal allele.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Normal-vision father X^C Y",
+            "relation": "can contribute only",
+            "object": "Y to a color-blind son, since his X carries the normal allele",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "b2",
+            "subject": "Maternal meiosis II nondisjunction",
+            "relation": "places",
+            "object": "both sister X^c chromatids in one egg",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "b3",
+            "subject": "X^c X^c egg plus Y sperm",
+            "relation": "produces",
+            "object": "a color-blind X^c X^c Y Klinefelter son",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: sister X^c chromatids stay together in meiosis II, and a Y sperm completes a color-blind X^c X^c Y son.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Paternal meiosis I nondisjunction",
+            "relation": "produces",
+            "object": "X^C Y sperm",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "c2",
+            "subject": "X^C Y sperm plus a maternal X^c egg",
+            "relation": "gives",
+            "object": "a color-blind son",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "That son is X^C X^c Y and sees normally because the father's X^C is dominant.",
+            "trap": "partial_truth",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: a paternal meiosis I error yields X^C Y sperm, but the father's X^C gives the son normal vision.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Paternal meiosis II nondisjunction",
+            "relation": "produces",
+            "object": "X^C X^C or YY sperm, never XY sperm",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "d2",
+            "subject": "X^C X^C or YY sperm",
+            "relation": "can produce",
+            "object": "a color-blind XXY son",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "X^C X^C sperm make XXX daughters and YY sperm make XYY sons; neither gives X^c X^c Y.",
+            "trap": "wrong_condition",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails: paternal meiosis II errors yield X^C X^C or YY sperm, producing XXX or XYY, never X^c X^c Y.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Failure of X inactivation in the child",
+            "relation": "creates",
+            "object": "the extra X chromosome and the two recessive alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "X inactivation silences existing X chromosomes after fertilization; it cannot add an X or remove a normal allele.",
+            "trap": "wrong_category",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: X inactivation silences existing X chromosomes; it cannot create XXY or supply two recessive alleles."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "The son's two X^c copies cannot come from the X^C father, so they are maternal sister chromatids kept together in meiosis II.", "kind": "proves" },
+        { "id": "j2", "text": "Klinefelter syndrome results from an extra X chromosome in a male.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Nondisjunction produces gametes with an abnormal chromosome number.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Meiosis I nondisjunction in a carrier mother puts two identical X^c chromatids into one egg.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2012-Q41",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "b0ee536e581d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Turner syndrome is 45,XO monosomy X: one X, no second sex chromosome, female development without SRY.",
+    "diagramSpecId": "genetics-meiosis-nondisjunction",
+    "verifySteps": {
+      "askedFor": "Which sex-chromosome karyotype defines Turner syndrome?",
+      "entities": ["XO monosomy X", "XXYY and XXXXY male variants", "YO", "XXX trisomy X", "SRY on the Y chromosome"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Turner syndrome",
+            "relation": "is defined by",
+            "object": "XO monosomy X (45,X)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: Turner individuals have one X and no second sex chromosome (45,X), developing as sterile females.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "XXYY",
+            "relation": "is the karyotype of",
+            "object": "Turner syndrome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "XXYY carries SRY on the Y plus extra sex chromosomes, producing a male Klinefelter variant.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: XXYY carries SRY plus extra X and Y chromosomes, a male Klinefelter variant, not a monosomy.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "XXXXY",
+            "relation": "is the karyotype of",
+            "object": "Turner syndrome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "XXXXY has a Y (male development) and three extra X chromosomes, a severe Klinefelter variant.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: XXXXY is a male with three extra X chromosomes, the opposite of a missing sex chromosome.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "YO",
+            "relation": "is a viable karyotype causing",
+            "object": "Turner syndrome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "YO embryos lack the X chromosome's essential genes and die early; Turner syndrome retains one X.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Not viable: without any X chromosome, essential X-linked genes are missing, so YO embryos do not survive.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "XXX",
+            "relation": "is the karyotype of",
+            "object": "Turner syndrome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "XXX is trisomy X, a usually fertile female with an extra X; Turner syndrome has a missing X.",
+            "trap": "sign_flip",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: XXX is trisomy X with an extra chromosome, whereas Turner syndrome lacks one sex chromosome.",
+        "diagramFocus": "nd1"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "Turner syndrome is monosomy X: a single X and no Y, so development is female in the absence of SRY.", "kind": "proves" },
+        { "id": "j2", "text": "Sex-chromosome aneuploidies often arise from meiotic nondisjunction.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Human somatic cells normally contain 22 autosome pairs plus XX or XY.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Turner syndrome results from an extra X chromosome in a female.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q34",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "3afeceafa4c5",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Morgan chose Drosophila for fast, prolific, cheap breeding and few visible chromosomes, not genetic engineering.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which listed trait was NOT a reason Morgan originally adopted Drosophila melanogaster?",
+      "entities": ["two-week generation time", "hundreds of offspring per mating", "four chromosome pairs", "spontaneous white-eye mutant", "later transgenic tools"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Drosophila",
+            "relation": "completes a generation in",
+            "object": "about two weeks",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch15/chromosome-theory-of-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True reason: a two-week generation time let Morgan follow many generations quickly."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Drosophila",
+            "relation": "has",
+            "object": "four chromosome types visible by light microscopy",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Four refers to chromosome pairs (haploid n = 4); diploid cells contain eight chromosomes.",
+            "source": "ch15/chromosome-theory-of-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True reason with wording caveat: flies have four easily distinguished chromosome pairs, eight chromosomes per diploid cell."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A single Drosophila mating",
+            "relation": "produces",
+            "object": "hundreds of offspring",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch15/chromosome-theory-of-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True reason: hundreds of offspring per cross gave counts large enough to detect inheritance ratios."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Directed genetic manipulation of Drosophila",
+            "relation": "was available to",
+            "object": "Morgan around 1907-1910",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Morgan relied on spontaneous mutants such as white eye; transgenic tools like P-element transformation arrived in 1982.",
+            "trap": "wrong_condition",
+            "source": "ch15/chromosome-theory-of-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_condition",
+        "rowSummary": "Not a reason: Morgan's era had no genetic engineering; he relied on spontaneous mutants like white eye found by breeding."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Drosophila",
+            "relation": "is cheaply bred in",
+            "object": "laboratory bottles on simple food",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch15/chromosome-theory-of-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True reason: flies breed easily and cheaply in small laboratory containers."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D is NOT an original reason?",
+      "choices": [
+        { "id": "j1", "text": "Morgan screened spontaneous mutations in bred flies; deliberate genetic manipulation of Drosophila was developed decades later.", "kind": "proves" },
+        { "id": "j2", "text": "Drosophila later became a major model for transgenic and developmental genetics.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Model organisms are chosen for practical laboratory advantages.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Morgan engineered the white-eye mutation into flies to test sex linkage.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q40",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "2ae3e29f5d43",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Place genes by distance from E (H 12, G 17, F 22); intervals H-G 5, G-F 5 confirm EHGF.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which linear gene order makes all six pairwise crossover frequencies additive?",
+      "entities": ["E-H 12", "E-G 17", "E-F 22", "H-G 5", "G-F 5", "H-F 10"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "E-G 17 + G-F 5",
+            "relation": "equals",
+            "object": "E-F 22",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "a2",
+            "subject": "H placed beyond F",
+            "relation": "fits",
+            "object": "E-H = 12",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "H beyond F would sit 22 + 10 = 32 units from E, but E-H is 12, the shortest distance from E.",
+            "trap": "partial_truth",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial fit: E-G-F adds correctly, but H beyond F would be 32 units from E, not 12.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "H placed after G",
+            "relation": "fits",
+            "object": "E-H = 12 being smaller than E-G = 17",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A gene after G must be farther from E than G; E-H (12) < E-G (17) puts H between E and G.",
+            "trap": "reversed_direction",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed: H is closer to E (12) than G is (17), so H must lie between E and G.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "E-H 12 + H-G 5",
+            "relation": "equals",
+            "object": "E-G 17",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "c2",
+            "subject": "H-G 5 + G-F 5",
+            "relation": "equals",
+            "object": "H-F 10, and E-H 12 + H-F 10 equals E-F 22",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: intervals E-H 12, H-G 5, G-F 5 reproduce every listed distance, including E-F 22 and H-F 10.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "F",
+            "relation": "lies adjacent to",
+            "object": "E",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "E-F (22) is the largest distance from E, so F is the far endpoint opposite E.",
+            "trap": "reversed_direction",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed: F is farthest from E (22 units), so it belongs at the opposite end, not next to E.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "F-H 10 + H-G 5 under order EFHG",
+            "relation": "equals",
+            "object": "the measured F-G distance of 5",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "EFHG predicts F-G = 15, contradicting 5; it also places F, the gene farthest from E, next to E.",
+            "trap": "reversed_direction",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Fails: F beside E contradicts E-F being largest, and F-H + H-G = 15 contradicts F-G = 5.",
+        "diagramFocus": "sco"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Ranking distances from E (H 12 < G 17 < F 22) and checking H-G 5, G-F 5, H-F 10 yields EHGF uniquely.", "kind": "proves" },
+        { "id": "j2", "text": "Genes farther apart on a chromosome recombine more often.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "One map unit equals 1% recombination frequency.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The largest recombination frequency marks the two genes that are adjacent.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2015-Q35",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "e4a2c982ab44",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating", "baseline-then-perturb"],
+    "takeaway": "Two independent loci give 1/4; the partially linked pair gives 1/4 to 1/2; product lies between 1/16 and 1/8.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Range of probability that a selfed F1 seed is heterozygous at all four loci when two loci are partially linked.",
+      "entities": ["two unlinked Aa loci (1/2 each)", "linked pair with recombination frequency r", "P(double heterozygote) = [(1 − r)^2 + r^2]/2", "F2 seed"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "An F2 seed heterozygous at all four loci",
+            "relation": "has probability of",
+            "object": "at least 1/2",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Even complete linkage gives 1/2 for the linked pair times 1/4 for the two unlinked loci, a maximum of 1/8.",
+            "trap": "skipped_step",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Far too high: even complete linkage caps the four-locus probability at 1/2 × 1/4 = 1/8."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The 1/4 to 1/2 range",
+            "relation": "gives the probability for",
+            "object": "all four loci together",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "That range covers the linked pair alone; multiplying by 1/4 for the two independent loci gives 1/16 to 1/8.",
+            "trap": "skipped_step",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: 1/4 to 1/2 is the linked pair alone; the two unlinked loci contribute another factor of 1/4."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The four-locus heterozygote probability",
+            "relation": "can exceed",
+            "object": "1/8",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The maximum, at complete linkage (r = 0), is 1/2 × 1/4 = 1/8, so the range cannot rise above 1/8.",
+            "trap": "skipped_step",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Too high: complete linkage gives the ceiling 1/2 × 1/4 = 1/8, so values above 1/8 are impossible."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Each unlinked Aa × Aa locus",
+            "relation": "yields heterozygotes with probability",
+            "object": "1/2, so the two unlinked loci give 1/4",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "d2",
+            "subject": "The partially linked pair (0 < r < 0.5)",
+            "relation": "yields double heterozygotes with probability",
+            "object": "[(1 − r)^2 + r^2]/2, between 1/4 and 1/2",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "d3",
+            "subject": "The product of the two terms",
+            "relation": "falls between",
+            "object": "1/16 and 1/8",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 1/4 from the unlinked loci times 1/4 to 1/2 from the linked pair gives 1/16 to 1/8."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Partial linkage",
+            "relation": "lowers the four-locus probability below",
+            "object": "1/16",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Unlinked loci (r = 0.5) give exactly 1/16; partial linkage raises the linked-pair term above 1/4, so the total exceeds 1/16.",
+            "trap": "reversed_direction",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed effect: partial linkage raises the linked pair's heterozygote probability above 1/4, so the total exceeds 1/16."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Unlinked loci contribute 1/2 × 1/2 = 1/4; the linked pair's double-heterozygote probability [(1 − r)^2 + r^2]/2 lies between 1/4 and 1/2.", "kind": "proves" },
+        { "id": "j2", "text": "Hybrid vigor declines in the F2 because segregation produces homozygotes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Selfing an Aa plant gives 1 AA : 2 Aa : 1 aa offspring.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Linkage lowers the chance of keeping two linked loci heterozygous below the independent 1/4.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2018-Q35",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "77586c55474a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Prader-Willi/Angelman and mouse Igf2 show genomic imprinting: allele expression depends on which parent transmitted it.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which inheritance example shares the parent-of-origin (genomic imprinting) pattern of Prader-Willi and Angelman syndromes?",
+      "entities": ["imprinted 15q11-q13 region", "paternally expressed Igf2", "maternal Igf2 silenced by methylation", "complete and incomplete dominance", "X-linked transmission"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Pea flower color",
+            "relation": "depends on",
+            "object": "the parent of origin of each allele",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Purple (P) is completely dominant over white; reciprocal crosses give identical progeny.",
+            "trap": "wrong_category",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: pea flower color is complete Mendelian dominance; reciprocal crosses give identical results.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Snapdragon flower color",
+            "relation": "depends on",
+            "object": "the parent of origin of each allele",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Red × white snapdragons give pink by incomplete dominance, regardless of which parent supplied which allele.",
+            "trap": "wrong_category",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: snapdragon pink flowers reflect incomplete dominance, identical in reciprocal crosses.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mouse Igf2",
+            "relation": "is expressed only from",
+            "object": "the paternally inherited allele; the maternal allele is imprinted and silent",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: only the paternal Igf2 allele is expressed, so a mutant allele's effect depends on parent of origin.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "X-linked color blindness",
+            "relation": "results from",
+            "object": "parent-specific silencing of one allele",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Sons get the allele from mothers because of X chromosome transmission; a heterozygous daughter's phenotype is the same whichever parent gave it.",
+            "trap": "wrong_attribution",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: X-linked patterns reflect which chromosome a child receives, not parent-specific silencing of an allele.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Human height",
+            "relation": "is inherited through",
+            "object": "parent-of-origin imprinting at one locus",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Height is polygenic and environmentally influenced, producing continuous variation rather than parent-of-origin silencing.",
+            "trap": "wrong_category",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: height is a polygenic, environment-influenced trait with continuous variation, not imprinting.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "In both cases a germline imprint silences one parent's allele, so phenotype depends on whether a defect came from father or mother.", "kind": "proves" },
+        { "id": "j2", "text": "Prader-Willi and Angelman deletions remove part of chromosome 15q.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Some inheritance patterns deviate from simple Mendelian ratios.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Imprinting changes the DNA sequence of the silenced allele in each generation.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2018-Q43",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "cb192dadf34a",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Rarest classes (3, 5) flip only ct versus parentals, so ct is middle: v–ct 13.2, ct–cv 6.4 cM.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Gene order and map distances in centimorgans for v, cv, and ct from the trihybrid testcross counts.",
+      "entities": ["parentals v cv+ ct+ (580) and v+ cv ct (592)", "double crossovers v cv+ ct (3) and v+ cv ct+ (5)", "v–ct single crossovers 89 + 94", "ct–cv single crossovers 45 + 40", "1448 total progeny"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Double-crossover classes v cv+ ct and v+ cv ct+",
+            "relation": "differ from the parentals only at",
+            "object": "ct, placing ct in the middle",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "a2",
+            "subject": "v–ct recombinants (89 + 94 + 3 + 5 = 191) / 1448",
+            "relation": "equals",
+            "object": "13.2 cM",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "a3",
+            "subject": "ct–cv recombinants (45 + 40 + 3 + 5 = 93) / 1448",
+            "relation": "equals",
+            "object": "6.4 cM",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: ct is middle; counting double crossovers in both intervals gives v–ct 191/1448 = 13.2 and ct–cv 93/1448 = 6.4.",
+        "diagramFocus": "dco"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "ct",
+            "relation": "is",
+            "object": "the middle gene",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "b2",
+            "subject": "The cv–ct interval",
+            "relation": "measures",
+            "object": "13.2 cM",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "cv–ct recombinants are 93/1448 = 6.4 cM; the 13.2 cM interval lies between v and ct.",
+            "trap": "reversed_direction",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Swapped intervals: ct is middle, but 13.2 cM belongs to v–ct and 6.4 cM to ct–cv.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "v",
+            "relation": "is",
+            "object": "the middle gene",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Double crossovers differ from parentals only at ct, so ct, not v, lies between the other two genes.",
+            "trap": "wrong_attribution",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong middle gene: rare classes 3 and 5 differ from parentals only at ct, so ct sits between v and cv.",
+        "diagramFocus": "dco"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "v",
+            "relation": "is",
+            "object": "the middle gene, flanked by ct (6.4) and cv (13.2)",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Swapping only ct converts parentals into the double-crossover classes, so ct is the middle gene.",
+            "trap": "wrong_attribution",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong middle gene: flipping v alone does not turn parentals into the rarest classes; flipping ct does.",
+        "diagramFocus": "dco"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "cv",
+            "relation": "is",
+            "object": "the middle gene",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Flipping cv in parental v cv+ ct+ gives v cv ct+ (45), a single-crossover class; only flipping ct gives the rarest classes.",
+            "trap": "wrong_attribution",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong middle gene: flipping cv produces a 45-count single-crossover class, not the 3- and 5-count doubles.",
+        "diagramFocus": "dco"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "The rarest classes differ from parentals v cv+ ct+ and v+ cv ct only at ct; counting doubles in both intervals gives 13.2 and 6.4 cM.", "kind": "proves" },
+        { "id": "j2", "text": "Crossing over between homologous chromatids in prophase I creates recombinant gametes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "One map unit equals 1% recombinant progeny.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The rarest progeny classes are parental types, and the most frequent are double crossovers.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2020-Q42",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "6b622ba85b67",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Maternal effect: offspring coiling follows the mother's genotype, so a Dd mother gives all dextral offspring.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which statement about maternal-effect shell coiling in Lymnaea peregra is FALSE?",
+      "entities": ["dd sinistral mother", "DD dextral father", "Dd F1", "maternal gene products in the egg", "F2 1 DD : 2 Dd : 1 dd"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Shell coiling direction",
+            "relation": "is determined by",
+            "object": "the mother's genotype via gene products deposited in the egg",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: all-sinistral F1 from a dd mother and all-dextral F2 from Dd mothers show the maternal genotype controls coiling.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The maternal D allele",
+            "relation": "is dominant to d, so Dd mothers produce",
+            "object": "dextral offspring",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: Dd F1 mothers produce an all-dextral F2, so the dextral allele is dominant in the maternal genotype.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Offspring of a Dd F1 female × dd male",
+            "relation": "segregate genotypes",
+            "object": "1 Dd : 1 dd",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          },
+          {
+            "id": "c2",
+            "subject": "These offspring",
+            "relation": "show phenotypes",
+            "object": "1 sinistral : 1 dextral",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Their Dd mother's genotype sets coiling, so all offspring are dextral despite the 1:1 genotype ratio.",
+            "trap": "wrong_attribution",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "False statement: genotypes split 1 Dd : 1 dd, but the Dd mother makes every offspring dextral.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The father's genotype and phenotype",
+            "relation": "do not affect",
+            "object": "coiling of his immediate offspring",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: sperm contribute no coiling determinants; the F1 is sinistral despite a DD dextral father.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The one quarter of F2 snails that are dd",
+            "relation": "self-fertilize to produce",
+            "object": "all-sinistral offspring",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: the F2 is 1 DD : 2 Dd : 1 dd; only dd mothers, one quarter, give all-sinistral broods.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C is FALSE?",
+      "choices": [
+        { "id": "j1", "text": "Each brood's coiling is set by the mother's genotype, so a Dd mother yields all dextral offspring regardless of their own genotypes.", "kind": "proves" },
+        { "id": "j2", "text": "Shell coiling direction is established by the orientation of early spiral cleavage.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Maternal-effect genes produce non-Mendelian phenotype ratios in the immediate generation.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Each offspring's coiling is set by its own genotype, so dd offspring are sinistral.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2021-Q36",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "c90f6038a06c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "keyAudit": {
+      "storedKey": ["e"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key E. The stem's claim that every spore in a tetrad shares one phenotype conflicts with 2:2 segregation from a heterozygous diploid. The equal 25:27:26:28 classes directly show independent assortment; the centromere-linkage conclusion requires reading the classes as parental- and nonparental-ditype tetrads with no tetratypes."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Equal parental and nonparental ditypes mean independent assortment; no tetratypes means both genes sit beside their centromeres.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "What the tetrad counts imply about linkage between the leucine and amphotericin genes and between each gene and its centromere.",
+      "entities": ["leucine-independent amphotericin-resistant haploid", "leucine-requiring amphotericin-sensitive haploid", "parental and nonparental ditype tetrads", "tetratype tetrads", "centromeres"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Near-equal 25:27:26:28 tetrad classes",
+            "relation": "indicate",
+            "object": "25 cM linkage on one chromosome",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Linked genes would over-represent the two parental combinations; equal classes signal independent assortment.",
+            "trap": "wrong_condition",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails: linkage would make parental combinations dominate; equal frequencies of all four classes show independent assortment."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Near-equal 25:27:26:28 tetrad classes",
+            "relation": "indicate",
+            "object": "12.5 cM linkage on one chromosome",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "12.5 cM linkage would make parental ditypes far outnumber nonparental ditypes; here they are equal (53 vs 53).",
+            "trap": "wrong_condition",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails: tight linkage would make parental ditypes greatly outnumber nonparental ditypes, but both total 53."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The leucine and amphotericin genes",
+            "relation": "lie on",
+            "object": "different chromosomes",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "c2",
+            "subject": "Genes far from their centromeres",
+            "relation": "would produce",
+            "object": "only ditype tetrads like these",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Gene–centromere crossovers would generate tetratype tetrads; their absence implies tight centromere linkage.",
+            "trap": "partial_truth",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: separate chromosomes fit, but genes far from centromeres would create tetratypes, which the data lack."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The leucine gene",
+            "relation": "is tightly linked to",
+            "object": "its centromere on a different chromosome from the amphotericin gene",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "d2",
+            "subject": "Centromere linkage of the leucine gene alone",
+            "relation": "accounts for",
+            "object": "the absence of tetratype tetrads",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "An amphotericin gene far from its centromere would still create tetratypes; both genes must be centromere-linked.",
+            "trap": "partial_truth",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Incomplete: one centromere-linked gene still leaves the other free to form tetratypes; both must be centromere-linked."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The two genes",
+            "relation": "lie on separate chromosomes, shown by",
+            "object": "equal parental-ditype (27 + 26) and nonparental-ditype (25 + 28) counts",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "e2",
+            "subject": "Both genes",
+            "relation": "are tightly linked to",
+            "object": "their centromeres, shown by the absence of tetratype tetrads",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed answer: equal ditype classes show separate chromosomes, and no tetratypes show both genes lie near centromeres."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning supports the keyed option E?",
+      "choices": [
+        { "id": "j1", "text": "Parental ditypes equal nonparental ditypes, so the genes assort independently; no tetratypes means no gene–centromere crossovers for either gene.", "kind": "proves" },
+        { "id": "j2", "text": "Yeast tetrads keep all four meiotic products of one diploid together for analysis.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Recombination frequency between two loci cannot exceed 50%.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Equal tetrad classes prove the genes are linked 25 cM apart on one chromosome.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2021-Q39",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "e96a6e1556c1",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Place B 5 and D 11 from A on one side, C 17 from B opposite: CABD sums C-D to 23.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which order makes A-B 5, A-D 11, B-C 17, and C-D 23 additive along one line?",
+      "entities": ["A-B 5%", "A-D 11%", "B-C 17%", "C-D 23%"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Order ABCD",
+            "relation": "predicts an A-D distance of",
+            "object": "11 map units",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "ABCD forces A-D = 5 + 17 + 23 = 45, far above the measured 11.",
+            "trap": "partial_truth",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Fails: treating every given pair as adjacent makes A-D = 45, contradicting the measured 11.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "C placed between A and B",
+            "relation": "fits",
+            "object": "A-B = 5 with B-C = 17",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "A gene between A and B must be less than 5 units from B, yet B-C is 17.",
+            "trap": "wrong_condition",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails: C cannot sit inside a 5-unit A-B interval while lying 17 units from B.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Order BCAD",
+            "relation": "predicts an A-B distance of",
+            "object": "5 map units",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "BCAD puts C between B and A, so A-B must exceed B-C (17), not equal 5.",
+            "trap": "wrong_condition",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Fails: with C between B and A, A-B would exceed 17, contradicting the measured 5.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "C-A 12 + A-B 5",
+            "relation": "equals",
+            "object": "C-B 17",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "d2",
+            "subject": "A-B 5 + B-D 6",
+            "relation": "equals",
+            "object": "A-D 11",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          },
+          {
+            "id": "d3",
+            "subject": "C-A 12 + A-D 11",
+            "relation": "equals",
+            "object": "C-D 23",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: intervals C-A 12, A-B 5, B-D 6 reproduce all four measured distances, including C-D 23.",
+        "diagramFocus": "sco"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Order CBAD",
+            "relation": "predicts a C-D distance of",
+            "object": "23 map units",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "CBAD gives C-D = 17 + 5 + 11 = 33, not 23.",
+            "trap": "partial_truth",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Fails: CBAD stacks 17 + 5 + 11 = 33 for C-D, contradicting the measured 23.",
+        "diagramFocus": "sco"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "B (5) and D (11) lie on the same side of A, so B-D is 6; C 17 from B on the opposite side gives C-D = 12 + 11 = 23.", "kind": "proves" },
+        { "id": "j2", "text": "Recombination frequency rises with physical distance between linked genes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Map distances between nearby linked genes are approximately additive.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The largest recombination frequency identifies the two adjacent genes.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2021-Q41",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "fff0d4be3f97",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Affected brother makes her mother a carrier; risk = 1/2 carrier × 1/2 son × 1/2 mutant X = 1/8.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Probability that the first child, sex unknown, of a possible carrier woman and a normal man has Lesch-Nyhan syndrome.",
+      "entities": ["affected brother X^a Y", "obligate carrier mother X^A X^a", "woman with 1/2 carrier probability", "normal husband X^A Y"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The woman",
+            "relation": "cannot transmit",
+            "object": "the Lesch-Nyhan allele",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Healthy parents with an affected son make her mother an obligate carrier, so the woman is a carrier with probability 1/2.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: her brother's disease makes her mother a carrier, so the woman herself is a carrier with probability 1/2.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The woman's mother",
+            "relation": "is a carrier with probability",
+            "object": "1/2",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Healthy parents with an affected son make the mother an obligate carrier (probability 1), so only three 1/2 factors apply.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Extra factor: the grandmother is an obligate carrier, so multiplying by another 1/2 halves the true 12.5% risk.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The woman's mother",
+            "relation": "is an obligate carrier, giving the woman",
+            "object": "a 1/2 carrier probability",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c2",
+            "subject": "An affected child of a normal father",
+            "relation": "must be",
+            "object": "a son (1/2) receiving the mother's X^a (1/2)",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c3",
+            "subject": "1/2 × 1/2 × 1/2",
+            "relation": "equals",
+            "object": "1/8 = 12.5%",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 1/2 carrier × 1/2 son × 1/2 mutant X = 1/8; daughters are protected by the father's X^A.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The woman",
+            "relation": "is",
+            "object": "a confirmed carrier",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "She is a carrier with probability 1/2; 25% applies only to a confirmed carrier's child of unspecified sex.",
+            "trap": "skipped_step",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Skipped step: 25% assumes she is a known carrier; her carrier probability of 1/2 must also be multiplied in.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Risk for her first child",
+            "relation": "equals",
+            "object": "50%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "50% is a confirmed carrier's risk per son; multiplying by 1/2 carrier and 1/2 son gives 12.5%.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: 50% is a known carrier's risk per son, not the risk for any child of a possible carrier.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Healthy parents with an affected son make the grandmother a carrier; the woman is a carrier with probability 1/2, and only a son (1/2) receiving X^a (1/2) is affected.", "kind": "proves" },
+        { "id": "j2", "text": "Lesch-Nyhan syndrome results from deficiency of the purine-salvage enzyme HGPRT, raising uric acid.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "X-linked recessive disorders affect males more often than females.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The husband's X chromosome can transmit the disease allele to his sons.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2022-Q39",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "6dab701ba429",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Tortoiseshell needs two different X alleles plus X inactivation; rare XXY or chimeric males can show it.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Whether phenotypically male cats can be tortoiseshell or calico, and how common such males are.",
+      "entities": ["X-linked orange allele", "X-linked black allele", "random X inactivation", "XY males", "XXY, chimeric, and XX sex-reversed males"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Male tortoiseshell cats",
+            "relation": "exist as",
+            "object": "rare exceptions",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/x-inactivation"
+          },
+          {
+            "id": "a2",
+            "subject": "Females",
+            "relation": "make up",
+            "object": "about 3/4 of tortoiseshell cats",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Females are the overwhelming majority, well over 99%; male tortoiseshells occur roughly once per several thousand.",
+            "trap": "partial_truth",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: male tortoiseshells exist, but they are so rare that females far exceed three-quarters of tortoiseshells.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Typical XY male cats",
+            "relation": "carry one X and therefore cannot be",
+            "object": "tortoiseshell",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/x-inactivation"
+          },
+          {
+            "id": "b2",
+            "subject": "All phenotypically male cats",
+            "relation": "have",
+            "object": "only one X chromosome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "XXY, XX/XY chimeric, and SRY-bearing XX males carry two X chromosomes and can be mottled.",
+            "trap": "scope_overreach",
+            "source": "ch15/sex-determination-systems"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: typical XY males cannot be tortoiseshell, but XXY or chimeric males with two X alleles can.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "XXY, chimeric, or XX sex-reversed male cats",
+            "relation": "can carry",
+            "object": "two X chromosomes with different color alleles",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/sex-determination-systems"
+          },
+          {
+            "id": "c2",
+            "subject": "Random X inactivation in these males",
+            "relation": "produces",
+            "object": "orange and black coat patches",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/x-inactivation"
+          },
+          {
+            "id": "c3",
+            "subject": "Such males",
+            "relation": "are",
+            "object": "a small proportion of cats",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/sex-determination-systems"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: rare males with two different X color alleles undergo random X inactivation and show mottled coat patches.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Two-X male conditions",
+            "relation": "explain",
+            "object": "male tortoiseshell cats",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/sex-determination-systems"
+          },
+          {
+            "id": "d2",
+            "subject": "XXY, chimerism, and XX sex reversal",
+            "relation": "occur in",
+            "object": "a large proportion of male cats",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "These conditions are rare, which is why tortoiseshell males are uncommon.",
+            "trap": "scope_overreach",
+            "source": "ch15/sex-determination-systems"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: the right mechanisms, but XXY, chimerism, and XX sex reversal are rare, not common, in male cats.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Orange versus black coat color",
+            "relation": "is determined by",
+            "object": "the fetal environment before birth",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The X-linked orange locus plus random X inactivation in each embryonic cell lineage sets the patches.",
+            "trap": "wrong_attribution",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong cause: patch color comes from X-linked alleles and random X inactivation, not from the fetal environment.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Patches require two different X-linked color alleles with random inactivation; only rare two-X males (XXY, chimeras, XX males) satisfy this.", "kind": "proves" },
+        { "id": "j2", "text": "Calico cats also carry an autosomal white-spotting allele.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Female mammals inactivate one X per somatic cell, forming a Barr body.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Typical XY males inactivate their single X, producing orange and black patches.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q34",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "5af28ebfc89c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Microdeletions fall below karyotype banding resolution; fluorescence in situ hybridization reveals the missing locus by an absent probe signal.",
+    "diagramSpecId": "biotech-methods-comparison",
+    "verifySteps": {
+      "askedFor": "Which chromosomal abnormality is too small for a standard karyotype and needs fluorescence in situ hybridization (FISH) to diagnose?",
+      "entities": ["G-banded karyotype resolution of several megabases", "locus-specific FISH probe", "microdeletion", "monosomy and trisomy", "Robertsonian translocation", "pericentric inversion"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A Robertsonian translocation",
+            "relation": "is invisible on",
+            "object": "a standard karyotype",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Fusion of two acrocentric long arms gives 45 chromosomes and a visible derivative chromosome on standard karyotype.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Karyotype-visible: a Robertsonian fusion of two acrocentric chromosomes changes the count to 45 and forms an obvious derivative."
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "A monosomy",
+            "relation": "is invisible on",
+            "object": "a standard karyotype",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "A missing whole chromosome, such as 45,X, is readily counted on a standard karyotype.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Karyotype-visible: a missing whole chromosome, as in 45,X, is easily counted without molecular probes."
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A trisomy",
+            "relation": "is invisible on",
+            "object": "a standard karyotype",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "An extra whole chromosome, such as trisomy 21, is readily counted on a standard karyotype.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Karyotype-visible: an extra whole chromosome, as in trisomy 21, is counted directly on a standard karyotype."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A pericentric inversion",
+            "relation": "is usually invisible on",
+            "object": "a G-banded karyotype",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Because it includes the centromere, it shifts arm ratio and banding pattern, usually seen on G-banded karyotype.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Usually visible: a pericentric inversion moves the centromere position and reverses bands, detectable by G-banding."
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A microdeletion",
+            "relation": "is smaller than",
+            "object": "the several-megabase resolution of karyotype banding",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "e2",
+            "subject": "A FISH probe for the deleted region",
+            "relation": "shows",
+            "object": "one signal instead of two in the patient's cells",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: a microdeletion is too small to see by banding, but a locus-specific FISH probe shows only one signal."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "A microdeletion is below several-megabase banding resolution, but a locus-specific FISH probe shows one signal instead of two.", "kind": "proves" },
+        { "id": "j2", "text": "FISH uses fluorescent nucleic-acid probes that hybridize to complementary chromosomal DNA.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Karyotypes display condensed metaphase chromosomes arranged by size and banding.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Trisomies and monosomies are invisible on karyotypes and require FISH.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q35",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "d570ea301073",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {
+      "storedKey": ["a"],
+      "disposition": "flagged",
+      "note": "Official key A tests the textbook rule that X inactivation is chosen randomly in each early embryonic cell. In females carrying an unbalanced structural X abnormality such as an Xq duplication, clinical cytogenetics typically observes skewed inactivation of the abnormal X (choice C), because cells keeping the duplicated X active are selected against. Flagged pending verification against the official 2023 PDF."
+    },
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "X inactivation starts random, but selection usually leaves the unbalanced abnormal X inactive in carriers.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which X inactivation pattern is expected in a female carrying an unbalanced duplication of part of one Xq arm?",
+      "entities": ["normal X", "X with Xq duplication", "random initial X inactivation", "XIST-mediated whole-chromosome silencing", "cell selection against dosage imbalance"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Initial X inactivation choice",
+            "relation": "is",
+            "object": "random in each early embryonic cell",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/x-inactivation"
+          },
+          {
+            "id": "a2",
+            "subject": "The observed inactivation pattern in an unbalanced Xq duplication carrier",
+            "relation": "remains",
+            "object": "random",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Cells keeping the duplicated X active are selected against, so the abnormal X is usually inactive in most cells.",
+            "trap": "skipped_step",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "skipped_step",
+        "rowSummary": "Stored key, partial truth: the initial choice is random, but selection usually skews carriers toward an inactive abnormal X.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The normal X",
+            "relation": "is preferentially inactivated in",
+            "object": "unbalanced Xq duplication carriers",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Cells silencing the normal X overexpress the duplicated genes and are selected against; the abnormal X is preferentially inactive.",
+            "trap": "reversed_direction",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed: silencing the normal X would leave duplicated genes overexpressed, so such cells are selected against.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Initial X inactivation choice",
+            "relation": "is",
+            "object": "random in each early embryonic cell",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/x-inactivation"
+          },
+          {
+            "id": "c2",
+            "subject": "Cells with the duplicated X left active",
+            "relation": "are selected against, leaving",
+            "object": "the abnormal X inactive in most cells",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Typical for unbalanced X rearrangements; the degree of skewing varies with the duplicated genes.",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically expected: random initial choice followed by selection leaves the duplicated X inactive in most cells.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "X inactivation",
+            "relation": "silences only",
+            "object": "the duplicated segment of the abnormal X",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "XIST RNA coats and silences nearly the whole chromosome in cis, not an isolated segment.",
+            "trap": "wrong_attribution",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong scale: X inactivation silences nearly an entire X chromosome in cis, not only a duplicated segment.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The X inactivation pattern",
+            "relation": "is set separately by",
+            "object": "each adult tissue",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "The choice is made once in early embryonic cells and clonally inherited; tissue ratios vary somewhat, but no tissue-specific rule sets it.",
+            "trap": "wrong_condition",
+            "source": "ch15/x-inactivation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong timing: inactivation is chosen in the early embryo and clonally inherited, not decided anew by each tissue.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning best predicts the observed inactivation pattern?",
+      "choices": [
+        { "id": "j1", "text": "Inactivation begins randomly, but cells keeping the duplicated X active suffer gene-dosage imbalance and are outcompeted, skewing toward an inactive abnormal X.", "kind": "proves" },
+        { "id": "j2", "text": "XIST RNA coats the future inactive X in cis.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Female mammals form one Barr body per somatic cell.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Cells preferentially silence the normal X to keep the extra duplicated genes expressed.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q37",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "5f458ec2813d",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["mark-polarity-first", "draw-before-calculating"],
+    "takeaway": "An X^H X^H Y son needs two maternal X^H, or one maternal X^H plus paternal X^H Y; cross I has neither.",
+    "diagramSpecId": "genetics-meiosis-nondisjunction",
+    "verifySteps": {
+      "askedFor": "Which parental crosses could NOT produce both a hemophilic X^H X^H Y son and an unaffected XY son? Each option names the set of impossible crosses (X^H = hemophilia allele).",
+      "entities": ["X^H X^H Y hemophilic Klinefelter son", "XY unaffected son", "cross I: XX × X^H Y", "cross II: X^H X × X^H Y", "cross III: X^H X × XY"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Cross I (XX mother × X^H Y father)",
+            "relation": "cannot produce",
+            "object": "an X^H X^H Y son, since the mother has no X^H and the father adds at most one",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "a2",
+            "subject": "Crosses II and III",
+            "relation": "can each produce",
+            "object": "both the hemophilic XXY son and an unaffected XY son",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: only cross I lacks any route to two X^H copies in one son; crosses II and III both have one.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Cross II (X^H X mother × X^H Y father)",
+            "relation": "cannot produce",
+            "object": "both sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Maternal meiosis II error (X^H X^H egg + Y) or paternal meiosis I error (X^H Y sperm + X^H egg) gives X^H X^H Y; X egg + Y gives the normal son.",
+            "trap": "polarity_slip",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Polarity slip: cross II is possible by maternal meiosis II or paternal meiosis I nondisjunction; cross I is the impossible one.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Cross III (X^H X mother × XY father)",
+            "relation": "cannot produce",
+            "object": "both sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Maternal meiosis II nondisjunction yields an X^H X^H egg; with Y sperm it forms X^H X^H Y, and an X egg + Y gives the normal son.",
+            "trap": "polarity_slip",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Polarity slip: a maternal meiosis II error gives an X^H X^H egg, so cross III can produce the hemophilic XXY son.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Cross I (XX mother × X^H Y father)",
+            "relation": "cannot produce",
+            "object": "an X^H X^H Y son",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "d2",
+            "subject": "Cross III (X^H X mother × XY father)",
+            "relation": "cannot produce",
+            "object": "both sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Maternal meiosis II nondisjunction gives an X^H X^H egg that a Y sperm turns into X^H X^H Y.",
+            "trap": "partial_truth",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: cross I is impossible, but cross III works through maternal meiosis II nondisjunction.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Cross II (X^H X mother × X^H Y father)",
+            "relation": "cannot produce",
+            "object": "both sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Either maternal meiosis II or paternal meiosis I nondisjunction gives X^H X^H Y from cross II.",
+            "trap": "polarity_slip",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "e2",
+            "subject": "Cross III (X^H X mother × XY father)",
+            "relation": "cannot produce",
+            "object": "both sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Maternal meiosis II nondisjunction gives an X^H X^H egg that a Y sperm turns into X^H X^H Y.",
+            "trap": "polarity_slip",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Polarity slip: crosses II and III are the possible ones; the question asks for the impossible cross I.",
+        "diagramFocus": "nd2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "Two X^H copies must come from the mother's sister chromatids or from her X^H plus the father's X^H Y sperm; cross I's XX mother offers neither.", "kind": "proves" },
+        { "id": "j2", "text": "Klinefelter syndrome (XXY) can result from nondisjunction in either parent.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Sons inherit their Y chromosome from their father.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "A paternal X^H plus a maternal normal X makes an XXY son hemophilic.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q39",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "2e582670fd62",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Homologous recombination between two direct repeats on one DNA molecule loops out and deletes the intervening segment.",
+    "diagramSpecId": "genomes-evolution-elements",
+    "verifySteps": {
+      "askedFor": "Which rearrangement is promoted by flanking an E. coli region with two direct copies of GTGGTGTAA?",
+      "entities": ["direct repeats", "intramolecular homologous recombination", "excised circular segment", "inverted repeats", "unequal exchange between sister chromosomes"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Two direct repeats on one DNA molecule",
+            "relation": "pair and recombine to excise",
+            "object": "the intervening region as a circle",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "a2",
+            "subject": "The chromosome",
+            "relation": "retains one repeat copy and loses",
+            "object": "the flanked segment, a deletion",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: aligned direct repeats recombine within one molecule, looping out the intervening DNA and leaving a deletion.",
+        "diagramFocus": "duplication"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Recombination between direct repeats on a single molecule",
+            "relation": "produces",
+            "object": "a duplication",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Duplication requires unequal exchange between two copies, such as sister chromosomes; intramolecular looping between direct repeats deletes the segment.",
+            "trap": "wrong_condition",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: duplication needs unequal exchange between two molecules; looping within one molecule produces a deletion.",
+        "diagramFocus": "duplication"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Repeat-mediated recombination of the flanked region",
+            "relation": "causes",
+            "object": "a frameshift mutation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Frameshifts are small insertions or deletions not divisible by three within coding sequence, not loss of a whole flanked segment.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: frameshifts are small indels within a reading frame, not repeat-mediated loss of a whole region."
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Direct repeats",
+            "relation": "recombine to cause",
+            "object": "an inversion",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Inversions arise from recombination between inverted repeats; direct repeats produce deletions.",
+            "trap": "wrong_attribution",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: inverted repeats flip the segment between them; identical direct repeats excise it instead.",
+        "diagramFocus": "duplication"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Repeat-mediated recombination of the flanked region",
+            "relation": "causes",
+            "object": "a missense mutation",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "A missense mutation is a single-base substitution changing one amino acid; recombination here removes the entire region.",
+            "trap": "wrong_category",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: a missense change is a point substitution, whereas repeat recombination removes a whole segment."
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "One molecule loops so the direct repeats align; a crossover between them releases the intervening DNA, leaving a deletion.", "kind": "proves" },
+        { "id": "j2", "text": "Repeated sequences such as transposable elements promote chromosomal rearrangements.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Homologous recombination requires stretches of identical sequence.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Recombination between direct repeats on one molecule flips the intervening segment.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q41",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "56b4d7a1076e",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "keyAudit": {
+      "storedKey": ["c"],
+      "disposition": "flagged",
+      "note": "Stored key C (Angelman syndrome/microdeletion) conflicts with the stem phenotype: hyperphagia, obesity, food hoarding, and small hands, feet, and genitals define Prader-Willi syndrome (loss of paternal 15q11-q13 expression), whereas Angelman syndrome presents with severe intellectual disability, absent speech, ataxia, and seizures. The PCR figure is unavailable here, so deletion (A) versus maternal uniparental disomy (B) cannot be distinguished; two maternal chromosome 15 alleles with no paternal allele, while chromosome 1 confirms biparental inheritance, would indicate B. Verify against the official 2023 PDF."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Hyperphagia, obesity, and small hands and genitals signal Prader-Willi: lost paternal 15q11-q13 expression via deletion or maternal disomy.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which disorder fits the son's phenotype, and which mechanism do the chromosome 15 versus chromosome 1 microsatellite results indicate?",
+      "entities": ["Prader-Willi syndrome", "Angelman syndrome", "paternal 15q11-q13 microdeletion", "maternal uniparental disomy 15", "chromosome 1 control marker"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The son's hyperphagia, obesity, and small hands, feet, and genitals",
+            "relation": "indicate",
+            "object": "Prader-Willi syndrome",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          },
+          {
+            "id": "a2",
+            "subject": "A paternal 15q11-q13 microdeletion",
+            "relation": "causes",
+            "object": "the son's disorder",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Holds if the chromosome 15 marker shows a maternal allele but no paternal allele from a deleted region; the figure is unavailable.",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Phenotype fits Prader-Willi; microdeletion is correct only if the chromosome 15 marker lacks a paternal band.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The son's hyperphagia, obesity, and small hands, feet, and genitals",
+            "relation": "indicate",
+            "object": "Prader-Willi syndrome",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch15/nonmendelian-inheritance"
+          },
+          {
+            "id": "b2",
+            "subject": "Maternal uniparental disomy of chromosome 15",
+            "relation": "causes",
+            "object": "the son's disorder",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Holds if the son shows two maternal chromosome 15 alleles and no paternal allele while chromosome 1 shows one allele from each parent.",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Phenotype fits Prader-Willi; maternal disomy fits if chromosome 15 shows two maternal alleles while chromosome 1 confirms paternity.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The son's phenotype",
+            "relation": "indicates",
+            "object": "Angelman syndrome",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Angelman syndrome (loss of maternal UBE3A expression) causes severe intellectual disability, absent speech, ataxia, and seizures, not hyperphagic obesity.",
+            "trap": "wrong_attribution",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Stored key, but phenotype mismatch: hyperphagic obesity with small hands and genitals is Prader-Willi, not Angelman.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The son's phenotype",
+            "relation": "indicates",
+            "object": "Angelman syndrome from paternal uniparental disomy",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Hyperphagia, obesity, and hypogonadism reflect lost paternal 15q11-q13 expression (Prader-Willi), not lost maternal expression.",
+            "trap": "reversed_direction",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed parent: Angelman reflects lost maternal expression, but this phenotype reflects lost paternal 15q11-q13 expression.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The son's phenotype and chromosome 15 testing",
+            "relation": "show",
+            "object": "no genetic disorder",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Classic Prader-Willi features tested with a chromosome 15 parent-of-origin marker indicate an imprinting disorder.",
+            "trap": "wrong_condition",
+            "source": "ch15/nonmendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Unsupported: the classic Prader-Willi phenotype points to a chromosome 15 imprinting disorder, not a normal result.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning identifies the disorder from the phenotype?",
+      "choices": [
+        { "id": "j1", "text": "Hyperphagia, obesity, and hypogonadism reflect loss of paternally expressed 15q11-q13 genes, defining Prader-Willi rather than Angelman syndrome.", "kind": "proves" },
+        { "id": "j2", "text": "Microsatellite markers are highly polymorphic, so each parent's alleles can be traced in the child.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Chromosome 15q11-q13 contains imprinted genes.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Loss of maternal 15q11-q13 expression causes hyperphagia and obesity.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2024-Q35",
+    "chapterNumber": 15,
+    "version": 1,
+    "sourceQuestionHash": "60337100457f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "draw-before-calculating"],
+    "takeaway": "The mother got X^c from her color-blind father; a known son receives her normal X with probability 1/2.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Probability that the known male fetus will NOT be color blind.",
+      "entities": ["mother X^C X^c (color-blind father)", "color-blind husband X^c Y", "normal-vision daughter X^C X^c", "son receives Y from father"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Probability for a fetus already known to be male",
+            "relation": "must include",
+            "object": "a 1/2 factor for sex",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The fetus is known to be a son; P(not color blind) = P(receives maternal X^C) = 1/2.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: the fetus is already a son, so multiplying by 1/2 for sex wrongly halves the 1/2 risk.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The mother",
+            "relation": "is a carrier with probability",
+            "object": "2/3",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Her color-blind father gave her X^c, so she is an obligate carrier (probability 1).",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "No uncertainty to condition on: a color-blind father makes the mother an obligate carrier, so no thirds arise.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The mother",
+            "relation": "is an obligate X^C X^c carrier because",
+            "object": "her color-blind father gave her X^c and she sees normally",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c2",
+            "subject": "The son",
+            "relation": "receives the father's Y and one maternal X, so P(X^C) is",
+            "object": "1/2",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "c3",
+            "subject": "The father's color blindness",
+            "relation": "does not affect",
+            "object": "the son's X-linked phenotype",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: the obligate-carrier mother passes her normal X^C to each son with probability 1/2; the father gives Y.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Autosomal 2/3 carrier logic",
+            "relation": "applies to",
+            "object": "the son's X-linked risk",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "2/3 conditions unaffected Aa × Aa offspring for autosomal traits; this son's X comes from an obligate-carrier mother, giving 1/2.",
+            "trap": "wrong_category",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: 2/3 is autosomal carrier-among-unaffected logic; a son's X-linked outcome depends only on his mother's X.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The daughter's normal vision",
+            "relation": "proves",
+            "object": "the mother passes only X^C",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The daughter received X^C from her mother by chance; the mother still carries X^c and passes it to each son with probability 1/2.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong inference: one normal daughter shows a single X^C transmission, not that the carrier mother lacks X^c.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Her color-blind father made the mother an obligate carrier, and a son's only X comes from her, so P(normal vision) = 1/2.", "kind": "proves" },
+        { "id": "j2", "text": "Color blindness is more common in males because they are hemizygous.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Fathers pass their Y chromosome to every son.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The father's color-blind X makes every son color blind.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-chromosome-linkage"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  }
+]

@@ -1,0 +1,797 @@
+{
+  "lab": {
+    "id": "lab-chromosome-linkage",
+    "version": 1,
+    "title": "Meiosis nondisjunction, linkage mapping, and conditional probability",
+    "week": 2,
+    "conceptIds": [
+      "ch13/meiosis",
+      "ch14/mendelian-genetics",
+      "ch15/chromosomal-inheritance"
+    ],
+    "linkedQuestionIds": [
+      "2012-Q37",
+      "2013-Q40",
+      "2022-Q40",
+      "2015-Q35"
+    ],
+    "targetTraps": [
+      "reversed_direction",
+      "skipped_step",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 16,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Sort each nondisjunction outcome by whether separation fails during Meiosis I or Meiosis II.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "meiosis1",
+            "meiosis2",
+            "nd1",
+            "nd2",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Meiosis I nondisjunction",
+            "Meiosis II nondisjunction"
+          ],
+          "items": [
+            {
+              "id": "homologs",
+              "label": "Homologous chromosomes fail to separate",
+              "expectedBin": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "sisters",
+              "label": "Sister chromatids fail to separate",
+              "expectedBin": "Meiosis II nondisjunction"
+            },
+            {
+              "id": "all-aneuploid",
+              "label": "100% of resulting gametes are aneuploid",
+              "expectedBin": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "half-normal",
+              "label": "50% of gametes remain normal haploid (n)",
+              "expectedBin": "Meiosis II nondisjunction"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: Meiosis I failure traps homologs (100% aneuploid); Meiosis II failure traps sisters (50% normal, 50% aneuploid).",
+          "incorrect": "Mechanistic: track what splits at each division—homologs in Meiosis I (affecting all four gametes) vs sisters in Meiosis II."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "hotspot",
+        "prompt": "Tap the normal meiotic division in which homologous chromosomes separate into daughter cells.",
+        "relationship": "temporal",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "meiosis1",
+            "nd1",
+            "meiosis2",
+            "nd2",
+            "mn1",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "meiosis1",
+              "label": "Normal Meiosis I"
+            },
+            {
+              "id": "nd1",
+              "label": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "meiosis2",
+              "label": "Normal Meiosis II"
+            },
+            {
+              "id": "nd2",
+              "label": "Meiosis II nondisjunction"
+            }
+          ],
+          "correctRegionId": "meiosis1"
+        },
+        "feedback": {
+          "correct": "Temporal: Meiosis I is reductional and separates homologous chromosomes; Meiosis II later separates sister chromatids.",
+          "incorrect": "Temporal: homologous chromosomes separate in Anaphase I of normal Meiosis I, before sister chromatids split in Meiosis II."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "justification",
+        "prompt": "Normal-vision parents have a color-blind XXY son. Absent crossover, which reasoning proves maternal Meiosis II nondisjunction?",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "nd1",
+            "nd2",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "The father's Y chromosome carried a recessive color-blindness allele after paternal Meiosis I nondisjunction.",
+              "kind": "false"
+            },
+            {
+              "id": "j2",
+              "text": "Red-green color blindness is an X-linked recessive trait seen more frequently in XY males.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "The normal father has no X^c allele, so the carrier mother contributed two identical X^c sister chromatids in Meiosis II.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "Maternal nondisjunction risk rises with age because primary oocytes remain arrested in Prophase I for decades.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Logical: normal father rules out paternal X^c; two identical X^c alleles from an X+X^c mother prove sister-chromatid failure.",
+          "incorrect": "Logical: trace allele origin first (mother X+X^c, father X+Y), then ask which division keeps identical X^c chromatids together."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "chain",
+        "prompt": "Order the four steps for mapping three linked genes from a 3-point testcross.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "parental",
+            "dco",
+            "sco",
+            "lm1",
+            "lm2"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "items": [
+            "Sum interval single crossovers plus double crossovers",
+            "Identify rarest reciprocal pair as double crossovers",
+            "Compare parental vs double crossover to place middle gene",
+            "Identify most frequent reciprocal pair as parental"
+          ],
+          "expectedOrder": [
+            "Identify most frequent reciprocal pair as parental",
+            "Identify rarest reciprocal pair as double crossovers",
+            "Compare parental vs double crossover to place middle gene",
+            "Sum interval single crossovers plus double crossovers"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: fix parental phase, spot rarest double crossovers, find the single flipped middle allele, then compute interval distances.",
+          "incorrect": "Mechanistic: establish parental and double-crossover classes first so you know the middle locus before calculating interval distances."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s3b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3b",
+        "kind": "claim_check",
+        "prompt": "In a 3-point testcross, the two rarest phenotypic classes represent non-recombinant parental chromosomes.",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "parental",
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Logical: linked alleles stay together most often, so parental classes are most frequent and double crossovers are rarest.",
+          "incorrect": "Logical: two simultaneous crossovers are far rarer than zero crossovers, so rarest classes are double crossovers, not parentals.",
+          "unsure": "Compare the probability of zero crossovers versus two simultaneous crossovers between linked loci."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "kind": "quantitative",
+        "prompt": "A 3-point testcross gives most frequent classes ABC/abc and rarest double crossovers AbC/aBc. Which gene sits in the middle?",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "Gene A"
+            },
+            {
+              "id": "b",
+              "label": "Gene B"
+            },
+            {
+              "id": "c",
+              "label": "Gene C"
+            },
+            {
+              "id": "d",
+              "label": "Order cannot be found without progeny counts"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Spatial: comparing ABC to AbC, alleles A and C stay together while only B flips, placing gene B in the middle.",
+          "incorrect": "Spatial: a double crossover swaps only the middle locus relative to the flanking parental alleles."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about locating the middle gene, then select the right correction.",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Between parental ABC and double crossover AbC, alleles A and C remain linked together,"
+            },
+            {
+              "id": "c2",
+              "text": "which proves that gene A lies in the middle between B and C."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "which proves that gene B, the lone allele that flipped, lies in the middle between A and C."
+            },
+            {
+              "id": "f2",
+              "text": "which proves that gene C is unlinked on a different chromosome."
+            },
+            {
+              "id": "f3",
+              "text": "which proves that no single crossovers occurred between A and B."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Spatial: two crossovers flanking the middle locus leave outer alleles paired and flip only the middle allele.",
+          "incorrect": "Spatial: the middle gene is always the single allele that switches partner relative to the two outer loci."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "quantitative",
+        "prompt": "Among 1,000 testcross progeny (order A-B-C): 120 A-B single crossovers, 70 B-C single crossovers, 10 double crossovers. What is A-B distance?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "sco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "12.0 cM"
+            },
+            {
+              "id": "b",
+              "label": "13.0 cM"
+            },
+            {
+              "id": "c",
+              "label": "14.0 cM"
+            },
+            {
+              "id": "d",
+              "label": "20.0 cM"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Mechanistic: each double crossover includes one A-B exchange, so RF(A-B) = (120 + 10) / 1,000 = 13.0 cM.",
+          "incorrect": "Mechanistic: do not skip double crossovers; add 10 double crossovers to the 120 A-B single crossovers before dividing by 1,000."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "route",
+        "prompt": "Pairwise recombination frequencies: E-F 22%, E-G 17%, E-H 12%, F-H 10%, F-G 5%, G-H 5%. Order genes from E to F.",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "items": [
+            "G",
+            "F",
+            "E",
+            "H"
+          ],
+          "expectedOrder": [
+            "E",
+            "H",
+            "G",
+            "F"
+          ]
+        },
+        "feedback": {
+          "correct": "Spatial: largest distance E-F (22) sets endpoints, and adjacent segments E-H (12) + H-G (5) + G-F (5) sum to 22.",
+          "incorrect": "Spatial: place the largest pair (E-F = 22) at the ends, then fit E-H (12) + H-G (5) + G-F (5) = 22."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "perturbation",
+        "prompt": "In a self-crossed tetrahybrid F1, two linked loci tighten from 50% toward 0% recombination. Predict each F2 probability.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "both-het",
+              "label": "Chance an F2 seed is heterozygous at both linked loci",
+              "expected": "up"
+            },
+            {
+              "id": "recomb-gametes",
+              "label": "Fraction of recombinant gametes from F1",
+              "expected": "down"
+            },
+            {
+              "id": "unlinked-het",
+              "label": "Chance of heterozygosity at a third unlinked locus",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: tighter linkage raises dual heterozygosity from 1/4 toward 1/2 while leaving independent unlinked loci at 1/2.",
+          "incorrect": "Conditional: when linked alleles co-segregate, parental gametes dominate, lifting dual F2 heterozygosity above 1/4 toward 1/2."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "quantitative",
+        "prompt": "In a recessive lethal cross (Aa x Aa, where aa dies prenatally), what is the probability a living offspring is Aa?",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "epistasis"
+          ],
+          "dimRegions": [
+            "pedigrees",
+            "prob"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "1/4"
+            },
+            {
+              "id": "b",
+              "label": "1/2"
+            },
+            {
+              "id": "c",
+              "label": "2/3"
+            },
+            {
+              "id": "d",
+              "label": "3/4"
+            }
+          ],
+          "correctChoiceId": "c"
+        },
+        "feedback": {
+          "correct": "Conditional: excluding lethal aa shrinks the surviving sample space to 1 AA : 2 Aa, giving 2/3.",
+          "incorrect": "Conditional: update the denominator to surviving offspring only (3 total: 1 AA and 2 Aa), not all 4 zygotes."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause in this conditional epistasis calculation, then choose the corrected denominator.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "epistasis"
+          ],
+          "dimRegions": [
+            "pedigrees",
+            "prob"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "A dihybrid cross with 9:7 complementary epistasis yields 9 blue (A_B_) and 7 white flowers,"
+            },
+            {
+              "id": "c2",
+              "text": "so a randomly chosen white flower has a 1/16 probability of being double recessive aabb."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "so conditioning on the 7 white progeny gives a 1/7 probability of being aabb."
+            },
+            {
+              "id": "f2",
+              "text": "so conditioning on the 9 blue progeny gives a 1/9 probability of being aabb."
+            },
+            {
+              "id": "f3",
+              "text": "so every white flower must be aabb, giving probability 1."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Conditional: knowing the flower is white restricts the denominator from 16 total progeny to the 7 white progeny.",
+          "incorrect": "Conditional: 1/16 is unconditional; once restricted to white flowers (7 parts), aabb accounts for 1 of 7."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "classify",
+        "prompt": "Assuming full penetrance at one locus, match each pedigree observation to the inheritance mode it strictly rules out.",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "pedigrees"
+          ],
+          "dimRegions": [
+            "epistasis",
+            "prob"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Rules out dominant",
+            "Rules out recessive",
+            "Rules out X-linked dominant",
+            "Rules out X-linked recessive"
+          ],
+          "items": [
+            {
+              "id": "unaff-aff",
+              "label": "Two unaffected parents have an affected child",
+              "expectedBin": "Rules out dominant"
+            },
+            {
+              "id": "aff-unaff",
+              "label": "Two affected parents have an unaffected child",
+              "expectedBin": "Rules out recessive"
+            },
+            {
+              "id": "dad-dau-dom",
+              "label": "Affected father has an unaffected daughter",
+              "expectedBin": "Rules out X-linked dominant"
+            },
+            {
+              "id": "dad-dau-rec",
+              "label": "Unaffected father has an affected daughter",
+              "expectedBin": "Rules out X-linked recessive"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Logical: test each mode by searching for an impossible parent-offspring transmission before accepting a fit.",
+          "incorrect": "Logical: trace obligate alleles—fathers pass their sole X to every daughter, and recessive homozygotes cannot mask dominant alleles."
+        },
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10",
+        "kind": "claim_check",
+        "prompt": "If an affected father and an unaffected mother have an affected son, X-linked recessive inheritance is strictly impossible.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "pedigrees"
+          ],
+          "dimRegions": [
+            "epistasis",
+            "prob"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Conditional: an unaffected mother can be a heterozygous carrier (X+X^c) and transmit X^c to her son while father gives Y.",
+          "incorrect": "Conditional: father-to-son transmission rules out X-linked dominant, but a carrier mother still allows an X-linked recessive son.",
+          "unsure": "Check which parent gives the son his X chromosome and whether an unaffected mother can carry a recessive allele."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete",
+          "unsure": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-gen-nd-meiosis1",
+      "tp-gen-middle-gene",
+      "tp-gen-conditional-lethal"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-gen-nd-meiosis1",
+      "conceptIds": [
+        "ch13/meiosis",
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2012-Q37"
+      ],
+      "prompt": "A Klinefelter male (X^A X^a Y) has normal vision. His father is color-blind (X^a Y), and his mother is homozygous normal (X^A X^A). Where did nondisjunction occur?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "genetics-meiosis-nondisjunction",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Paternal Meiosis I, producing an X^a Y sperm that fertilized a normal X^A egg",
+          "correct": true,
+          "explanation": "Mechanistic: mother contributes X^A, so father contributed both homologous sex chromosomes (X^a and Y), which fail to split in Meiosis I."
+        },
+        {
+          "id": "b",
+          "text": "Paternal Meiosis II, producing an X^a Y sperm from unseparated sister chromatids",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Meiosis II separates identical sister chromatids (producing X^a X^a or YY sperm), never an X^a Y homolog pair."
+        },
+        {
+          "id": "c",
+          "text": "Maternal Meiosis I, producing an X^A X^a egg fertilized by a Y sperm",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "The mother is homozygous X^A X^A and carries no X^a allele to pass into an egg."
+        },
+        {
+          "id": "d",
+          "text": "Maternal Meiosis II, producing an X^A X^A egg fertilized by an X^a sperm",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "An X^A X^A egg plus an X^a sperm yields an XXX female, lacking the Y chromosome."
+        }
+      ],
+      "takeaway": "An X^a Y sperm carries non-identical homologous sex chromosomes, proving paternal Meiosis I nondisjunction."
+    },
+    {
+      "id": "tp-gen-middle-gene",
+      "conceptIds": [
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2013-Q40"
+      ],
+      "prompt": "A tomato 3-point testcross (1,000 progeny) gives parentals d p+ o (390) and d+ p o+ (380), double crossovers d p o (8) and d+ p+ o+ (7), and single crossovers d p+ o+ (65), d+ p o (60), d p o+ (47), d+ p+ o (43). Which gene is in the middle, and what is the d-to-middle map distance?",
+      "relationship": "spatial",
+      "diagramSpecId": "genetics-linkage-mapping",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gene p in the middle; d-p distance is 9.0 cM",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Gene p is correctly placed in the middle, but 90/1,000 omits the 15 double crossovers that also recombined between d and p."
+        },
+        {
+          "id": "b",
+          "text": "Gene p in the middle; d-p distance is 10.5 cM",
+          "correct": true,
+          "explanation": "Spatial: only p flips between d p+ o and d p o; d-p recombinants = 47 + 43 + 8 + 7 = 105 / 1,000 = 10.5 cM."
+        },
+        {
+          "id": "c",
+          "text": "Gene p in the middle; d-p distance is 14.0 cM",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "140/1,000 = 14.0 cM is the p-o interval (65 + 60 + 15), not the d-p interval."
+        },
+        {
+          "id": "d",
+          "text": "Gene o in the middle; d-o distance is 14.0 cM",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Alleles d and o stay paired in the double crossovers (d p o), so p—not o—sits in the middle."
+        }
+      ],
+      "takeaway": "Double crossovers reveal the middle gene by the single flipped allele and must be added into each flanking map interval."
+    },
+    {
+      "id": "tp-gen-conditional-lethal",
+      "conceptIds": [
+        "ch14/mendelian-genetics"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2022-Q40",
+        "2015-Q35"
+      ],
+      "prompt": "In mice, A^Y a gives yellow fur, aa gives agouti fur, and A^Y A^Y dies before birth. Two yellow mice (A^Y a) produce two surviving pups. What is the probability BOTH surviving pups are yellow?",
+      "relationship": "conditional",
+      "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1/4",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Using (1/2) x (1/2) keeps dead A^Y A^Y zygotes in the denominator instead of conditioning on living pups."
+        },
+        {
+          "id": "b",
+          "text": "9/16",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Using (3/4) x (3/4) wrongly treats embryonic lethal A^Y A^Y homozygotes as surviving yellow mice."
+        },
+        {
+          "id": "c",
+          "text": "4/9",
+          "correct": true,
+          "explanation": "Conditional: surviving offspring occur in a 2 yellow (A^Y a) : 1 agouti (aa) ratio, so two independent yellow pups have probability (2/3)^2 = 4/9."
+        },
+        {
+          "id": "d",
+          "text": "2/3",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "2/3 is the probability that ONE surviving pup is yellow; multiply (2/3) x (2/3) for two independent pups."
+        }
+      ],
+      "takeaway": "Remove lethal genotypes from the denominator first (2/3 per surviving yellow pup), then multiply independent births."
+    }
+  ]
+}

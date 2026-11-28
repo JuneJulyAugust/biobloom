@@ -1,0 +1,786 @@
+{
+  "lab": {
+    "id": "lab-electron-transport",
+    "version": 1,
+    "title": "Electron transport chain, chemiosmosis, and terminal acceptors",
+    "week": 1,
+    "conceptIds": [
+      "ch09/cellular-respiration",
+      "ch10/photosynthesis"
+    ],
+    "linkedQuestionIds": [
+      "2023-Q05",
+      "2006-Q44",
+      "2021-Q12"
+    ],
+    "targetTraps": [
+      "skipped_step",
+      "wrong_condition",
+      "sign_flip"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "claim_check",
+        "prompt": "In aerobic respiration, oxygen directly takes electrons from NADH to form water.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "complex1",
+            "complex3",
+            "complex4",
+            "et1",
+            "et2",
+            "et3"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Mechanistic: NADH passes electrons to Complex I, never directly to oxygen.",
+          "incorrect": "Mechanistic: oxygen never meets NADH; electrons cross multiple membrane carriers first.",
+          "unsure": "Trace NADH entry: Complex I receives electrons first, while oxygen waits at Complex IV."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b",
+          "unsure": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "justification",
+        "prompt": "Which statement accurately describes how NADH enters the mitochondrial electron transport chain?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "complex1",
+            "complex3",
+            "complex4",
+            "et1"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Cells require oxygen so oxidative phosphorylation produces far more ATP than glycolysis alone.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "NADH donates two electrons to Complex I, starting a multi-carrier relay ending at Complex IV and oxygen.",
+              "kind": "proves"
+            },
+            {
+              "id": "j3",
+              "text": "NADH is an electron carrier generated during glycolysis and the citric acid cycle.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "NADH diffuses into the intermembrane space and directly hands hydrogen atoms to oxygen.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j2"
+        },
+        "feedback": {
+          "correct": "Mechanistic: Complex I oxidizes NADH and initiates the stepwise carrier relay to oxygen.",
+          "incorrect": "Mechanistic: name the intermediate entry complex rather than skipping straight to oxygen."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "chain",
+        "prompt": "Order the mitochondrial electron relay from NADH to the terminal electron acceptor.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "nadh",
+            "complex1",
+            "complex3",
+            "complex4",
+            "et1",
+            "et2",
+            "et3"
+          ]
+        },
+        "response": {
+          "items": [
+            "Complex IV",
+            "Ubiquinone (Q)",
+            "NADH",
+            "Cytochrome c",
+            "Complex I",
+            "O2",
+            "Complex III"
+          ],
+          "expectedOrder": [
+            "NADH",
+            "Complex I",
+            "Ubiquinone (Q)",
+            "Complex III",
+            "Cytochrome c",
+            "Complex IV",
+            "O2"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: electrons flow NADH -> Complex I -> Q -> Complex III -> cytochrome c -> Complex IV -> O2.",
+          "incorrect": "Mechanistic: follow NADH to Complex I, mobile Q, Complex III, cytochrome c, Complex IV, then O2."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "justification",
+        "prompt": "Which statement explains what NADH directly transfers to Complex I?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "highlightRegions": [
+            "nadh",
+            "complex1"
+          ],
+          "hideLabels": [
+            "et1"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Complex I pumps protons across the inner membrane to fuel ATP synthase.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "NADH is oxidized back to NAD+ inside the mitochondrial matrix.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "NADH transfers a pair of electrons (as hydride) to Complex I, releasing NAD+ and a proton.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "NADH directly donates a phosphate group to ADP inside Complex I.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Mechanistic: NADH transfers two electrons to Complex I, regenerating NAD+ in the matrix.",
+          "incorrect": "Mechanistic: focus on the exact electron pair handed from NADH to Complex I."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "hotspot",
+        "prompt": "Select the mitochondrial compartment that receives protons pumped by Complexes I, III, and IV.",
+        "relationship": "spatial",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "complex1",
+            "complex3",
+            "complex4",
+            "ims",
+            "atp-synthase",
+            "et4",
+            "et5",
+            "et6"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "nadh",
+              "label": "Mitochondrial matrix"
+            },
+            {
+              "id": "ims",
+              "label": "Intermembrane space"
+            },
+            {
+              "id": "complex4",
+              "label": "Complex IV active site"
+            },
+            {
+              "id": "atp-synthase",
+              "label": "ATP synthase rotor"
+            }
+          ],
+          "correctRegionId": "ims"
+        },
+        "feedback": {
+          "correct": "Spatial: Complexes I, III, and IV pump protons from the matrix into the intermembrane space.",
+          "incorrect": "Spatial: protons leave the matrix and accumulate in the intermembrane space."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "During active oxidative phosphorylation, the intermembrane space has a lower pH than the mitochondrial matrix.",
+        "relationship": "directional",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "ims",
+            "et4",
+            "et5"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Directional: higher proton concentration in the intermembrane space creates a lower pH than the matrix.",
+          "incorrect": "Directional: pumping H+ into the intermembrane space increases its [H+], which lowers its pH.",
+          "unsure": "Recall that higher [H+] means lower pH; protons accumulate in the intermembrane space."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "claim_check",
+        "prompt": "The hydrogen ions that join oxygen to form water at Complex IV come straight from NADH.",
+        "relationship": "spatial",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "hideLabels": [
+            "complex4"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Spatial: Complex IV draws free protons from the matrix solution to reduce O2 into H2O.",
+          "incorrect": "Spatial: NADH releases its proton at Complex I; Complex IV consumes matrix-solution protons.",
+          "unsure": "Check Complex IV: O2 + 4 e- + 4 H+ -> 2 H2O pulls H+ from the matrix pool."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6",
+          "unsure": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "perturbation",
+        "prompt": "A toxin blocks Complex IV. Predict each immediate change in the mitochondrial electron transport chain.",
+        "relationship": "causal",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "highlightRegions": [
+            "complex4"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "upstream",
+              "label": "Reduced state of upstream carriers (Q, Complex III, cytochrome c)",
+              "expected": "up"
+            },
+            {
+              "id": "pumping",
+              "label": "Proton pumping into the intermembrane space",
+              "expected": "down"
+            },
+            {
+              "id": "water",
+              "label": "Rate of O2 reduction to H2O",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: blocking Complex IV backs up electrons on upstream carriers, halting proton pumping and O2 reduction.",
+          "incorrect": "Causal: electrons cannot exit Complex IV, so upstream carriers stay reduced while pumping and water formation drop."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "perturbation",
+        "prompt": "A chemical blocks proton diffusion through ATP synthase. Predict immediate changes in proton motive force, intermembrane space pH, and ATP synthesis.",
+        "relationship": "conditional",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "highlightRegions": [
+            "atp-synthase"
+          ],
+          "hideLabels": [
+            "ims",
+            "atp-synthase"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "pmf",
+              "label": "Proton motive force across the inner membrane",
+              "expected": "up"
+            },
+            {
+              "id": "ims_ph",
+              "label": "Intermembrane space pH",
+              "expected": "down"
+            },
+            {
+              "id": "atp",
+              "label": "ATP synthesis through ATP synthase",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: trapped protons build a larger proton motive force and lower pH while ATP synthesis drops.",
+          "incorrect": "Conditional: blocking proton exit keeps pumped H+ trapped, so proton motive force rises and pH falls."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s7b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7b",
+        "kind": "clause_debug",
+        "prompt": "ATP synthase is blocked. Tap the false clause and choose the accurate physical outcome.",
+        "relationship": "causal",
+        "diagramSpecId": "resp-electron-transport",
+        "diagramState": {
+          "highlightRegions": [
+            "atp-synthase"
+          ],
+          "hideLabels": [
+            "ims"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Protons cannot return to the matrix through ATP synthase."
+            },
+            {
+              "id": "c2",
+              "text": "Trapped protons decrease the proton motive force and raise intermembrane space pH."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Protons diffuse backward through Complex IV to make ATP directly."
+            },
+            {
+              "id": "f2",
+              "text": "Trapped protons increase the proton motive force and lower intermembrane space pH."
+            },
+            {
+              "id": "f3",
+              "text": "Proton concentration stays unchanged because ATP synthase pumps protons outward."
+            }
+          ],
+          "correctCorrectionId": "f2"
+        },
+        "feedback": {
+          "correct": "Causal: accumulating protons steepen the gradient (higher proton motive force) and acidify the compartment (lower pH).",
+          "incorrect": "Causal: more trapped H+ means lower pH and a stronger, not weaker, proton motive force."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "kind": "classify",
+        "prompt": "Sort each molecule as a terminal electron acceptor or an already-reduced product.",
+        "relationship": "classification",
+        "diagramSpecId": "resp-glycolysis-fermentation",
+        "diagramState": {
+          "hideLabels": [
+            "ferment-acceptors",
+            "ferment-products"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Terminal electron acceptor",
+            "Reduced product"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "O2 (aerobic respiration)",
+              "expectedBin": "Terminal electron acceptor"
+            },
+            {
+              "id": "i2",
+              "label": "H2O (aerobic respiration)",
+              "expectedBin": "Reduced product"
+            },
+            {
+              "id": "i3",
+              "label": "Pyruvate (lactic acid fermentation)",
+              "expectedBin": "Terminal electron acceptor"
+            },
+            {
+              "id": "i4",
+              "label": "Lactate (lactic acid fermentation)",
+              "expectedBin": "Reduced product"
+            },
+            {
+              "id": "i5",
+              "label": "Acetaldehyde (alcohol fermentation)",
+              "expectedBin": "Terminal electron acceptor"
+            },
+            {
+              "id": "i6",
+              "label": "Ethanol (alcohol fermentation)",
+              "expectedBin": "Reduced product"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Classification: O2, pyruvate, and acetaldehyde accept electrons; H2O, lactate, and ethanol are their reduced products.",
+          "incorrect": "Classification: pair each oxidized electron catcher with its already-reduced product (e.g., pyruvate -> lactate)."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s9",
+        "kind": "hotspot",
+        "prompt": "Bridge to chloroplasts: select the compartment acidified by light-driven proton pumping.",
+        "relationship": "spatial",
+        "diagramSpecId": "photo-light-reactions-calvin",
+        "diagramState": {
+          "hideLabels": [
+            "lumen",
+            "b6f",
+            "ph3",
+            "ph4"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "lumen",
+              "label": "Thylakoid lumen"
+            },
+            {
+              "id": "calvin",
+              "label": "Chloroplast stroma"
+            },
+            {
+              "id": "ps1",
+              "label": "Photosystem I"
+            },
+            {
+              "id": "ps2",
+              "label": "Photosystem II"
+            }
+          ],
+          "correctRegionId": "lumen"
+        },
+        "feedback": {
+          "correct": "Spatial: water splitting and cytochrome b6f accumulate protons inside the acidic thylakoid lumen.",
+          "incorrect": "Spatial: protons are pumped from the stroma into the thylakoid lumen, like the mitochondrial intermembrane space."
+        },
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10",
+        "kind": "perturbation",
+        "prompt": "An herbicide blocks electron exit from photosystem II in light. Predict immediate lumen and stroma pH changes.",
+        "relationship": "conditional",
+        "diagramSpecId": "photo-light-reactions-calvin",
+        "diagramState": {
+          "highlightRegions": [
+            "ps2"
+          ],
+          "hideLabels": [
+            "lumen",
+            "b6f",
+            "ps1",
+            "ph3"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "lumen_ph",
+              "label": "Thylakoid lumen pH",
+              "expected": "up"
+            },
+            {
+              "id": "stroma_ph",
+              "label": "Chloroplast stroma pH",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: halting PSII stops lumen proton pumping and stromal H+ uptake, so lumen pH rises and stroma pH falls.",
+          "incorrect": "Conditional: baseline light makes lumen acidic and stroma alkaline; blocking PSII reverses both toward neutral."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "s10b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10b",
+        "kind": "clause_debug",
+        "prompt": "Compare baseline illumination with photosystem II inhibition. Tap the false clause and select the fix.",
+        "relationship": "conditional",
+        "diagramSpecId": "photo-light-reactions-calvin",
+        "diagramState": {
+          "highlightRegions": [
+            "ps2"
+          ],
+          "hideLabels": [
+            "lumen",
+            "ph3"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Normal light reactions pump protons from the stroma into the thylakoid lumen."
+            },
+            {
+              "id": "c2",
+              "text": "Therefore, blocking photosystem II causes lumen pH to decrease and stromal pH to increase."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Therefore, blocking photosystem II stops pumping, so lumen pH increases and stromal pH decreases."
+            },
+            {
+              "id": "f2",
+              "text": "Therefore, blocking photosystem II causes both lumen pH and stromal pH to decrease."
+            },
+            {
+              "id": "f3",
+              "text": "Therefore, blocking photosystem II leaves stromal pH unchanged while lumen acidity deepens."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Conditional: removing proton pumping lets the lumen lose acidity (pH up) while the stroma gains H+ (pH down).",
+          "incorrect": "Conditional: lumen pH down / stroma pH up is the uninhibited light baseline, not the blocked state."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-etc-fadh2-entry",
+      "tp-etc-uncoupler-dnp",
+      "tp-etc-ps2-dark"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-etc-fadh2-entry",
+      "conceptIds": [
+        "ch09/cellular-respiration"
+      ],
+      "linkedLabId": "lab-electron-transport",
+      "linkedQuestionIds": [
+        "2006-Q44"
+      ],
+      "prompt": "Why does oxidation of one mitochondrial FADH2 yield less ATP than oxidation of one matrix NADH?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "resp-electron-transport",
+      "choices": [
+        {
+          "id": "a",
+          "text": "FADH2 transfers electrons directly to oxygen without entering any membrane complex.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "FADH2 still passes electrons through Complex II, ubiquinone, Complex III, cytochrome c, and Complex IV."
+        },
+        {
+          "id": "b",
+          "text": "FADH2 donates electrons to Complex II, bypassing proton-pumping Complex I so fewer protons reach the intermembrane space.",
+          "correct": true,
+          "explanation": "Mechanistic: Complex II transfers electrons to ubiquinone without pumping protons, producing a smaller proton gradient per electron pair."
+        },
+        {
+          "id": "c",
+          "text": "Complex II pumps protons backward into the matrix, partially canceling the gradient built by Complex III.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Complex II does not pump protons in either direction; it transfers electrons from succinate/FADH2 to ubiquinone."
+        },
+        {
+          "id": "d",
+          "text": "FADH2 operates only during anaerobic fermentation when oxygen is absent.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "FADH2 is generated in the citric acid cycle and oxidized by Complex II during aerobic respiration."
+        }
+      ],
+      "takeaway": "FADH2 enters at non-pumping Complex II, bypassing Complex I so fewer protons are pumped per electron pair."
+    },
+    {
+      "id": "tp-etc-uncoupler-dnp",
+      "conceptIds": [
+        "ch09/cellular-respiration"
+      ],
+      "linkedLabId": "lab-electron-transport",
+      "linkedQuestionIds": [
+        "2006-Q44",
+        "2023-Q05"
+      ],
+      "prompt": "2,4-dinitrophenol (DNP) makes the inner mitochondrial membrane leaky to protons. How do proton motive force, ATP synthesis, and oxygen consumption immediately change?",
+      "relationship": "conditional",
+      "diagramSpecId": "resp-electron-transport",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Proton motive force increases, ATP synthesis decreases, and oxygen consumption decreases.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "That pattern describes blocking ATP synthase (such as oligomycin), not a proton leak that collapses the gradient."
+        },
+        {
+          "id": "b",
+          "text": "Proton motive force decreases, ATP synthesis increases, and oxygen consumption decreases.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "ATP synthase depends on the proton motive force; collapsing the gradient halts chemiosmotic ATP synthesis."
+        },
+        {
+          "id": "c",
+          "text": "Proton motive force decreases, ATP synthesis decreases, and oxygen consumption increases as redox energy dissipates as heat.",
+          "correct": true,
+          "explanation": "Conditional: proton leakage removes backpressure on Complexes I, III, and IV, accelerating electron flow to O2 without making ATP."
+        },
+        {
+          "id": "d",
+          "text": "Proton motive force stays unchanged because oxygen phosphorylates ADP directly at Complex IV.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Complex IV reduces oxygen to water; ATP phosphorylation occurs strictly at ATP synthase via chemiosmosis."
+        }
+      ],
+      "takeaway": "Uncouplers dissipate the proton gradient, halting ATP synthesis while accelerating electron transport and oxygen consumption as heat."
+    },
+    {
+      "id": "tp-etc-ps2-dark",
+      "conceptIds": [
+        "ch10/photosynthesis"
+      ],
+      "linkedLabId": "lab-electron-transport",
+      "linkedQuestionIds": [
+        "2021-Q12",
+        "2006-Q44"
+      ],
+      "prompt": "Actively photosynthesizing chloroplasts are abruptly shifted into complete darkness. How do thylakoid lumen pH and stromal pH immediately change?",
+      "relationship": "conditional",
+      "diagramSpecId": "photo-light-reactions-calvin",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Thylakoid lumen pH increases and stromal pH decreases as proton pumping stops while protons exit into the stroma.",
+          "correct": true,
+          "explanation": "Conditional: darkness halts water splitting, b6f proton pumping, and stromal NADP+ reduction, dissipating the acidic lumen gradient."
+        },
+        {
+          "id": "b",
+          "text": "Thylakoid lumen pH decreases and stromal pH increases as protons continue accumulating in the lumen.",
+          "correct": false,
+          "trap": "sign_flip",
+          "explanation": "Lumen acidification and stromal alkalinization occur during illumination, not after light-driven electron flow stops."
+        },
+        {
+          "id": "c",
+          "text": "Both thylakoid lumen pH and stromal pH increase equally when photosystems shut down.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Protons leaving the lumen enter the stroma while stromal H+ consumption stops, so stromal pH falls as lumen pH rises."
+        },
+        {
+          "id": "d",
+          "text": "Thylakoid lumen pH stays unchanged because the Calvin cycle actively pumps protons into the lumen.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "The Calvin cycle consumes stromal ATP and NADPH for carbon fixation; it does not pump protons across thylakoids."
+        }
+      ],
+      "takeaway": "Darkness halts light-driven proton pumping into the thylakoid lumen, so lumen pH rises while stromal pH falls."
+    }
+  ]
+}

@@ -1,0 +1,3464 @@
+[
+  {
+    "questionId": "2005-Q13",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "162bf8affbad",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first",
+      "verify-every-clause"
+    ],
+    "takeaway": "Two affected recessive parents have unaffected children only if their mutations lie in different genes and complement.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What sequencing result guarantees that two parents affected by the same recessive phenotype have only unaffected children?",
+      "entities": [
+        "father's mutant gene",
+        "mother's mutant gene",
+        "recessive loss-of-function alleles",
+        "complementation in offspring"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Father's and mother's recessive mutations",
+            "relation": "lie in different genes, so every child inherits",
+            "object": "one functional allele at each disease gene",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "a2",
+            "subject": "Children heterozygous at both loci (AaBb)",
+            "relation": "express",
+            "object": "the unaffected phenotype because each recessive allele is masked",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Different-gene mutations complement: aaBB × AAbb gives AaBb children, each carrying a functional allele at both genes.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Autosomal recessive inheritance alone",
+            "relation": "guarantees for two affected parents",
+            "object": "unaffected children",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "If both parents are homozygous for mutations in the same autosomal gene (aa × aa), every child is aa and affected.",
+            "trap": "partial_truth",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Autosomal recessive is insufficient: same-gene aa × aa parents transmit only mutant alleles, so every child is affected.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Genetic relatedness of the parents",
+            "relation": "makes their children",
+            "object": "free of the recessive disease",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Relatedness raises the chance both parents carry the same ancestral mutant allele, which increases rather than removes the risk of affected children.",
+            "trap": "sign_flip",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Relatedness raises shared-allele risk: consanguineous parents more likely carry the same mutant gene, producing affected children.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sex linkage of the recessive disease",
+            "relation": "guarantees",
+            "object": "unaffected children of two affected parents",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "With X-linked recessive inheritance, an affected mother (XaXa) and affected father (XaY) give every child an Xa allele, so all children are affected.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Sex linkage fails: XaXa mother × XaY father passes a mutant X to every child, so all are affected.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Two parents with the same recessive phenotype",
+            "relation": "cannot produce",
+            "object": "unaffected children",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Genetic heterogeneity lets mutations in different genes complement, so children heterozygous at both loci are unaffected.",
+            "trap": "scope_overreach",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: identical phenotypes can come from different genes, and complementation then yields unaffected children.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Mutations in different genes mean each child receives a wild-type allele at both loci, so recessive loss of function is masked in every child.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Genome sequencing can identify the exact mutant alleles each parent carries.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Recessive disorders are expressed only when both alleles at the relevant locus are nonfunctional.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Two affected parents always carry the same mutant gene, so dominance of the wild-type allele protects their children.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q17",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "91e514ca563f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "Dominant epistasis: B_ masks A, so AaBb self yields white 12/16 + aabb 1/16 = 13 white : 3 black.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What F2 white-to-black ratio results from selfing AaBb when dominant B masks gene A?",
+      "entities": [
+        "gene A (black A, white a)",
+        "gene B (dominant white B)",
+        "F1 AaBb",
+        "F2 genotype classes"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A 3 white : 1 black ratio",
+            "relation": "describes",
+            "object": "the F2 of AaBb × AaBb with dominant B epistasis",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "3:1 is a single-gene monohybrid ratio; with two independently assorting genes the 16-part F2 gives 13 white : 3 black.",
+            "trap": "skipped_step",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "3:1 ignores gene B; two independently assorting genes split the F2 into 16 parts, giving 13:3.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "White F2 classes B_ (12/16) plus aabb (1/16)",
+            "relation": "sum to",
+            "object": "13/16 of offspring",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          },
+          {
+            "id": "b2",
+            "subject": "Black F2 class A_bb",
+            "relation": "comprises",
+            "object": "3/4 × 1/4 = 3/16 of offspring",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "B_ is white regardless of A (12/16), aabb is white (1/16), only A_bb is black (3/16).",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A 5 white : 3 black ratio",
+            "relation": "results from",
+            "object": "selfing AaBb with dominant B epistasis",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "5:3 does not match the dihybrid class sums; white = B_ + aabb = 13/16 and black = A_bb = 3/16.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "5:3 does not partition the 16 F2 genotype units; the B_ masking rule gives 13 white : 3 black.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A 9 white : 7 black ratio",
+            "relation": "fits",
+            "object": "dominant epistasis by allele B",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "9:7 arises when dominant alleles of both genes are required for one phenotype (complementary genes); dominant B masking A gives 13:3.",
+            "trap": "wrong_category",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "9:7 is complementary gene action requiring both dominants; dominant masking by B produces 13:3 instead.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A 1 white : 1 black ratio",
+            "relation": "results from",
+            "object": "selfing F1 AaBb",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "1:1 ratios come from testcrossing a heterozygote to a homozygous recessive, not from F1 × F1 selfing.",
+            "trap": "wrong_condition",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "1:1 is a testcross ratio; selfing AaBb produces a 16-part F2 that yields 13 white : 3 black.",
+        "diagramFocus": "epistasis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Only A_bb mice are black (3/4 × 1/4 = 3/16); every B_ mouse and every aabb mouse is white (13/16).",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The homozygous dominant parent AABB is white because it carries the dominant B allele.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Genes on different chromosomes assort independently during meiosis.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Dominant B is required for black pigment, so only A_B_ mice are black (9/16).",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2009-Q45",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "073e91316586",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "b"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Stored key B (1/4) is preserved. Standard counseling: Claude is an obligate carrier (Aa) and Joan, an unaffected sister of an affected brother, is a carrier with probability 2/3. P(AA child) = 1/3 × 1/2 + 2/3 × 1/4 = 1/3; times 1/2 for a son gives 1/6 (choice D). 1/4 matches only if Joan is assumed a certain carrier and the child's sex is treated as already given."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Use Joan's 2/3 carrier risk and obligate-carrier Claude: P(AA son) = 1/3 × 1/2 = 1/6.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What is the probability that Joan and Claude have a son who is homozygous non-carrier (AA) for cystic fibrosis?",
+      "entities": [
+        "Claude (obligate carrier Aa)",
+        "Joan (2/3 carrier risk)",
+        "probability of an AA child",
+        "probability of a son (1/2)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Probability of an AA son",
+            "relation": "equals",
+            "object": "1/2",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "1/2 is only the probability of a son; it must be multiplied by P(AA child) = 1/3, giving 1/6.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "1/2 counts only the son; multiplying by the 1/3 chance of an AA child gives 1/6.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Probability of an AA son under standard counseling",
+            "relation": "equals",
+            "object": "1/4",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Standard calculation gives 1/6: P(AA child) = 1/3 × 1/2 + 2/3 × 1/4 = 1/3, times 1/2 for a son.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "b2",
+            "subject": "The value 1/4",
+            "relation": "equals P(AA child) from",
+            "object": "a known Aa × Aa cross",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Only if Joan is assumed a certain carrier and the son condition is treated as already given.",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "skipped_step",
+        "rowSummary": "Stored key: 1/4 assumes Joan is a certain carrier and drops the son factor; standard calculation gives 1/6.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Probability of an AA son",
+            "relation": "equals",
+            "object": "1/12",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "1/12 keeps only the Joan-carrier branch (2/3 × 1/4 × 1/2) and omits the Joan-AA branch (1/3 × 1/2 × 1/2 = 1/12); the sum is 1/6.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "1/12 counts only the Joan-carrier branch; adding the Joan-non-carrier branch doubles it to 1/6.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Claude, who fathered a child with cystic fibrosis",
+            "relation": "must have genotype",
+            "object": "Aa (obligate carrier)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          },
+          {
+            "id": "d2",
+            "subject": "Joan, an unaffected sister of an affected brother",
+            "relation": "carries the CF allele with probability",
+            "object": "2/3",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "d3",
+            "subject": "Probability of an AA son",
+            "relation": "equals",
+            "object": "(1/3 × 1/2 + 2/3 × 1/4) × 1/2 = 1/6",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "d3",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Standard answer: P(AA child) = 1/3, times 1/2 for a son, gives 1/6; differs from the stored key.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Probability of an AA son",
+            "relation": "equals",
+            "object": "1/8",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "1/8 = 1/4 × 1/2 treats Joan as a certain carrier; her carrier probability is 2/3, giving 1/6.",
+            "trap": "wrong_condition",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "1/8 treats Joan as a certain carrier; her unaffected-sibling carrier risk is 2/3, raising the answer to 1/6.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning gives the standard counseling answer?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Claude is Aa; Joan is AA with probability 1/3 and Aa with 2/3, so P(AA child) = 1/3 and P(AA son) = 1/6.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Cystic fibrosis is caused by loss-of-function alleles of the CFTR chloride channel gene.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Each child of two known carriers has a 1/4 chance of being a homozygous non-carrier.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Joan's unaffected status leaves her carrier probability at 1/2, like any child of one carrier parent.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2010-Q32",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "b2e63ae0d618",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "verify-every-clause"
+    ],
+    "takeaway": "Affected fathers passing the trait to every daughter and no son mark X-linked dominant inheritance.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which inheritance mode best explains this rare-disease pedigree?",
+      "entities": [
+        "affected fathers",
+        "daughters versus sons of affected fathers",
+        "affected mothers",
+        "X chromosome transmission"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Autosomal recessive inheritance of a rare disease",
+            "relation": "explains",
+            "object": "affected individuals in every generation through unaffected outside spouses",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "A rare recessive would require each unrelated unaffected spouse of an affected parent to be a carrier, which is improbable; the pedigree shows vertical transmission.",
+            "trap": "wrong_condition",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "A rare recessive would require many carrier outside spouses; the trait instead passes vertically each generation.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Autosomal dominant inheritance",
+            "relation": "can produce",
+            "object": "vertical transmission from affected parents",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          },
+          {
+            "id": "b2",
+            "subject": "Autosomal dominant inheritance",
+            "relation": "best explains",
+            "object": "two affected fathers passing the trait to all four daughters and none of three sons",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Autosomal dominance predicts sons and daughters of an affected father affected equally (1/2 each); father-to-daughter-only transmission indicates X linkage.",
+            "trap": "partial_truth",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Autosomal dominant allows vertical spread, but not the affected fathers' all-daughters, no-sons pattern seen twice.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "X-linked recessive inheritance",
+            "relation": "explains",
+            "object": "affected daughters of affected fathers and unaffected mothers",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "An XaY father and a non-carrier XAXA mother produce carrier, unaffected daughters; affected daughters would require carrier mothers repeatedly.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "X-linked recessive fathers give daughters one mutant X; with non-carrier mothers those daughters are unaffected carriers.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An affected father's single X chromosome",
+            "relation": "is transmitted to",
+            "object": "every daughter and no son",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "d2",
+            "subject": "One dominant X-linked allele",
+            "relation": "is sufficient to affect",
+            "object": "heterozygous daughters",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "X-linked dominant fits: affected fathers pass their X to all daughters (affected) and Y to sons (unaffected).",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Y-linked inheritance",
+            "relation": "can affect",
+            "object": "females in the pedigree",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Females lack a Y chromosome, so affected females exclude Y-linked inheritance.",
+            "trap": "wrong_category",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Y-linked traits pass father-to-son only; affected females and unaffected sons of affected fathers exclude it.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Both affected fathers have only affected daughters and only unaffected sons, matching a dominant allele on the X they give daughters but not sons.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Affected heterozygous mothers pass an X-linked dominant allele to half of their sons and half of their daughters.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "The trait appears in every generation, consistent with dominant inheritance.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Affected fathers pass X-linked alleles to their sons, so unaffected sons rule out X linkage.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q37",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "3d2b089eab11",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "Sum relatedness over every independent path: each meiosis halves sharing, so 1/4 + 1/8 = 3/8.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What is the coefficient of relatedness between A and B when B's mother is both A's daughter and A's son's daughter?",
+      "entities": [
+        "A",
+        "A's son",
+        "B's mother (child of A and A's son)",
+        "B"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Relatedness of A and B",
+            "relation": "equals",
+            "object": "1/4",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "1/4 counts only the path A → B's mother → B; the path A → A's son → B's mother → B adds 1/8, giving 3/8.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "1/4 counts only A as B's grandmother; the loop through A's son adds another 1/8.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Path A → B's mother → B (two meioses)",
+            "relation": "contributes",
+            "object": "(1/2)^2 = 1/4",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "b2",
+            "subject": "Path A → A's son → B's mother → B (three meioses)",
+            "relation": "contributes",
+            "object": "(1/2)^3 = 1/8",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "b3",
+            "subject": "The two independent descent paths",
+            "relation": "sum to",
+            "object": "r = 3/8",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "b3",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "A is B's grandmother (1/4) and great-grandmother through her son (1/8); summed paths give 3/8.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Relatedness of 1/2",
+            "relation": "applies to",
+            "object": "A and B",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "1/2 is the parent-offspring or full-sibling value; A is two and three meioses from B, giving 1/4 + 1/8 = 3/8.",
+            "trap": "wrong_category",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "1/2 is parent-child relatedness; A is not B's parent but is linked by two- and three-meiosis paths.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Relatedness of A and B",
+            "relation": "equals",
+            "object": "5/8",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The paths contribute only 1/4 and 1/8; 5/8 would need an extra 1/4 path that the pedigree lacks.",
+            "trap": "scope_overreach",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "5/8 adds a nonexistent extra 1/4 path; only the two-meiosis and three-meiosis paths connect A to B.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Relatedness of A and B",
+            "relation": "equals",
+            "object": "3/4",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "3/4 exceeds even parent-offspring relatedness (1/2); A and B share 3/8 through two descent paths.",
+            "trap": "scope_overreach",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "3/4 exceeds parent-offspring relatedness; A's two descent paths to B give only 3/8.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "B's mother is A's daughter (a 1/4 path to B) and A's son's daughter (a 1/8 path), so r = 1/4 + 1/8 = 3/8.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Mating between close relatives increases homozygosity in their offspring.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Each meiosis transmits half of a parent's alleles to a child.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Relatedness along separate paths is multiplied, so A and B share 1/4 × 1/8 = 1/32.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q39",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "cd382336b753",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "verify-every-clause"
+    ],
+    "takeaway": "Two recessive-thick parents producing all short puppies means different loci: aaBB × AAbb gives complementing AaBb.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Judge each statement: what follows when two thick-coated (recessive) dogs produce only short-haired puppies?",
+      "entities": [
+        "thick-coated parents (homozygous recessive)",
+        "short-haired puppies",
+        "thick-coat locus A",
+        "thick-coat locus B"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Two copies of the thick-coat allele",
+            "relation": "are",
+            "object": "lethal",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Both parents are thick-coated, so they are living homozygous recessives; two thick-coat alleles are not lethal.",
+            "trap": "wrong_attribution",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "False: both thick-coated parents are living homozygous recessives, so two thick-coat alleles cannot be lethal.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An epistatic modifier gene acting on a single thick-coat locus",
+            "relation": "converts all puppies of two thick parents to",
+            "object": "short hair",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Thick-coated parents lack any masking modifier genotype, so they cannot give every puppy one; two complementing thick-coat loci explain the result.",
+            "trap": "wrong_attribution",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "False: thick parents lack any masking modifier genotype, so a modifier on one thick locus cannot make every puppy short.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Thick-coated dogs of this breed",
+            "relation": "never breed true for",
+            "object": "thick coat",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Each parent is homozygous recessive at its own locus; mating two dogs mutant at the same locus (aaBB × aaBB) yields only thick-coated puppies.",
+            "trap": "scope_overreach",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "False: thick dogs mutant at the same locus breed true; only this cross paired dogs mutant at different loci.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Each thick-coated parent",
+            "relation": "is homozygous recessive at a different thick-coat locus",
+            "object": "(aaBB and AAbb)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          },
+          {
+            "id": "d2",
+            "subject": "Every puppy (AaBb)",
+            "relation": "inherits a dominant functional allele at both loci and expresses",
+            "object": "short hair by complementation",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: aaBB × AAbb puppies are AaBb, carrying a functional allele at each locus, so the mutations complement.",
+        "diagramFocus": "epistasis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves that only statement D is true?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "aaBB × AAbb produces only AaBb puppies, which carry a dominant short-coat allele at both loci.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Complementation tests determine whether two recessive mutations affect the same gene.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "A recessive thick coat is expressed only when the dog is homozygous recessive.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Thick coats in both parents prove they are homozygous at the same locus, so all puppies should be thick.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2014-Q42",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "f956c736a434",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "Yellow × yellow giving 2 yellow : 1 gray means yellow heterozygotes and lethal yellow homozygotes.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which genetic model explains about 66.5% yellow and 33.5% gray offspring from yellow × yellow mouse crosses?",
+      "entities": [
+        "yellow allele Y",
+        "gray homozygotes yy",
+        "yellow homozygotes YY",
+        "2:1 survivor ratio"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Two epistatic genes with gray from either homozygous recessive",
+            "relation": "predict",
+            "object": "a 2:1 yellow-to-gray ratio",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "If gray required aa or bb, AaBb × AaBb would give 9 yellow : 7 gray (56% yellow), not the observed two-thirds yellow.",
+            "trap": "wrong_category",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Gray from either homozygous recessive gives 9 yellow : 7 gray (56%), not the observed two-thirds yellow.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Gray mice",
+            "relation": "are",
+            "object": "homozygous recessive (yy)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "b2",
+            "subject": "Yellow mice",
+            "relation": "are viable as",
+            "object": "either homozygotes (YY) or heterozygotes (Yy)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Viable YY would make Yy × Yy give 3:1 (75% yellow); the observed 66.5% matches loss of the YY class.",
+            "trap": "partial_truth",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Gray is recessive, but viable YY would predict 75% yellow; observed 66.5% shows the YY class is missing.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Yellow mice",
+            "relation": "are",
+            "object": "heterozygous Yy, while gray mice are yy",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "c2",
+            "subject": "Yellow homozygotes (YY)",
+            "relation": "die before birth, removing",
+            "object": "1/4 of Yy × Yy zygotes",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "c3",
+            "subject": "Surviving Yy × Yy offspring",
+            "relation": "segregate",
+            "object": "2 yellow : 1 gray (66.7% yellow)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Yy × Yy loses YY embryos; survivors are 2 Yy yellow : 1 yy gray, matching 66.5% yellow.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A recessive X-linked yellow allele",
+            "relation": "produces gray offspring from",
+            "object": "yellow × yellow crosses",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "A yellow female (XyXy) × yellow male (XyY) transmits only Xy, giving all yellow offspring and never gray.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "X-linked recessive yellow parents (XyXy × XyY) give only yellow offspring, so gray progeny exclude it.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Double crossovers",
+            "relation": "reduce the number of",
+            "object": "gray offspring at a single coat-color locus",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Gray is overrepresented (33.5% versus the 25% 3:1 expectation), and crossing over recombines linked loci rather than altering one-locus segregation.",
+            "trap": "wrong_attribution",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Gray is actually overrepresented (33.5% vs 25%); crossing over recombines linked loci and cannot alter one-locus ratios.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Removing the YY quarter from Yy × Yy leaves 2/3 yellow and 1/3 gray, matching 1063:535 ≈ 2:1.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "An allele can be dominant for a visible phenotype while recessive for lethality.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Yellow × yellow crosses that produce gray show that both yellow parents carry a gray allele.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Yellow homozygotes survive but are scored as gray, inflating the gray fraction.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2015-Q02",
+    "chapterNumber": 13,
+    "version": 1,
+    "sourceQuestionHash": "1565b48831c7",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ],
+      [
+        "b"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "a",
+        "b"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key accepts A or B, and the source reports the official key as ambiguous (one transcription lists Metaphase II). Biologically, blocking homolog separation lets cells finish prophase I and align bivalents at metaphase I, then arrests them before anaphase I; metaphase I (B) is the defensible stage, while prophase I (A) precedes the blocked event. Verify official PDF."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first"
+    ],
+    "takeaway": "Homologs separate at anaphase I, so blocking their separation arrests cells at metaphase I with bivalents aligned.",
+    "diagramSpecId": "genetics-meiosis-nondisjunction",
+    "verifySteps": {
+      "askedFor": "At which meiotic stage do cells arrest when separation of homologous chromosomes is blocked?",
+      "entities": [
+        "homologous chromosome pairs (bivalents)",
+        "metaphase I plate",
+        "anaphase I",
+        "sister chromatids in meiosis II"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Homologous chromosomes",
+            "relation": "pair and cross over during",
+            "object": "prophase I",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch13/meiosis-stages"
+          },
+          {
+            "id": "a2",
+            "subject": "Cells blocked in homolog separation",
+            "relation": "arrest during",
+            "object": "prophase I",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Prophase I does not require homolog separation; cells proceed to align bivalents at metaphase I and stall before anaphase I.",
+            "trap": "partial_truth",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "partial_truth",
+        "rowSummary": "Stored-key option: prophase I pairing proceeds normally; arrest occurs later, before anaphase I separates homologs.",
+        "diagramFocus": "meiosis1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Bivalents",
+            "relation": "align at the metaphase plate during",
+            "object": "metaphase I, before homolog separation",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch13/meiosis-stages"
+          },
+          {
+            "id": "b2",
+            "subject": "Blocked homolog separation",
+            "relation": "halts cells at",
+            "object": "metaphase I, preventing entry into anaphase I",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Defensible stage: bivalents align at metaphase I, and blocked homolog separation keeps cells from entering anaphase I.",
+        "diagramFocus": "meiosis1"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Cells blocked in homolog separation",
+            "relation": "arrest within",
+            "object": "anaphase I",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Anaphase I is defined by homologs moving apart; when separation is blocked, cells never enter anaphase I and remain at metaphase I.",
+            "trap": "wrong_condition",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Anaphase I is the blocked event itself; without homolog separation cells cannot enter it and stall at metaphase I.",
+        "diagramFocus": "meiosis1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Cells blocked in homolog separation",
+            "relation": "reach",
+            "object": "telophase I",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Telophase I follows the arrival of separated homologs at opposite poles; cells blocked before anaphase I cannot reach it.",
+            "trap": "skipped_step",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Telophase I requires homologs already at opposite poles, which the drug prevents.",
+        "diagramFocus": "meiosis1"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Cells blocked in homolog separation",
+            "relation": "arrest in",
+            "object": "prophase II or a later meiosis II stage",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Meiosis II begins only after meiosis I divides homologs, and it separates sister chromatids, not parental homologs.",
+            "trap": "wrong_attribution",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Meiosis II stages follow completed homolog separation and divide sister chromatids, so blocked cells never reach them.",
+        "diagramFocus": "meiosis2"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning identifies the biologically defensible arrest stage?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Homologs separate at anaphase I; blocking that event leaves aligned bivalents stalled at metaphase I.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Crossing over between homologs occurs during prophase I.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Meiosis consists of two successive divisions after one round of DNA replication.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Parental homologs separate in anaphase II, so blocked cells arrest at metaphase II.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2015-Q39",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "babb727a5410",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "A 1:1 dominant-to-recessive offspring ratio comes from a heterozygote crossed with a homozygous recessive (Tt × tt).",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which parental genotypes produce 50% tall and 50% short offspring when T is completely dominant?",
+      "entities": [
+        "T (tall, dominant)",
+        "t (short, recessive)",
+        "parental genotypes",
+        "1:1 offspring ratio"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "TT × Tt",
+            "relation": "produces",
+            "object": "50% short offspring",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Every offspring receives T from the TT parent, so all are tall (TT or Tt).",
+            "trap": "wrong_condition",
+            "source": "ch14/mendel-and-law-of-segregation"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "The TT parent gives T to every child, so TT × Tt yields 100% tall and no short offspring.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Tt × tT (both heterozygous)",
+            "relation": "produces",
+            "object": "1 tall : 1 short",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Two heterozygotes give 1 TT : 2 Tt : 1 tt, which is 3 tall : 1 short (25% short).",
+            "trap": "wrong_condition",
+            "source": "ch14/mendel-and-law-of-segregation"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "tT is just Tt; Tt × Tt gives 3 tall : 1 short, not 1:1.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Tt × TT",
+            "relation": "produces",
+            "object": "50% short offspring",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The TT parent transmits T to every offspring, so all are tall.",
+            "trap": "wrong_condition",
+            "source": "ch14/mendel-and-law-of-segregation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "The TT parent transmits T to all offspring, so Tt × TT yields only tall plants.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Tt parent",
+            "relation": "transmits T or t with equal probability, while tt transmits",
+            "object": "only t",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch14/mendel-and-law-of-segregation"
+          },
+          {
+            "id": "d2",
+            "subject": "Tt × tt",
+            "relation": "produces",
+            "object": "1 Tt tall : 1 tt short",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Tt gives T or t equally; tt gives only t, so offspring are 1 Tt tall : 1 tt short.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "TT × TT",
+            "relation": "produces",
+            "object": "50% short offspring",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Both parents transmit only T, so all offspring are TT and tall.",
+            "trap": "wrong_condition",
+            "source": "ch14/mendel-and-law-of-segregation"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "TT × TT parents transmit only T, so every offspring is TT and tall.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The heterozygote contributes T or t with probability 1/2 each and tt contributes only t, so half the offspring are tt.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "A testcross to a homozygous recessive reveals the genotype of a dominant-phenotype individual.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Short plants must be tt, receiving t from each parent.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Any cross involving a heterozygote gives a 1:1 ratio because the heterozygote's alleles segregate equally.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2017-Q43",
+    "chapterNumber": 13,
+    "version": 1,
+    "sourceQuestionHash": "6e25f08a7ec0",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [
+      [
+        "a",
+        "b",
+        "d"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "a",
+        "b",
+        "d"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Stored key A+B+D is preserved. Father meiosis I (AC sperm + maternal C) and mother meiosis II (CC egg + paternal A) both yield ACC. Father meiosis II is hard to justify: without crossover it gives AA or CC sperm, yielding AAB, AAC, BCC, or CCC; only a crossover between centromere and locus, unlikely in this low-crossover region, would allow an AC sperm."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement",
+      "draw-before-calculating"
+    ],
+    "takeaway": "Trace each allele: ACC needs AC from father meiosis I or CC from mother meiosis II.",
+    "diagramSpecId": "genetics-meiosis-nondisjunction",
+    "verifySteps": {
+      "askedFor": "Which parental meiotic division, by nondisjunction, can produce a trisomy-21 child with genotype ACC from an AC father and BC mother?",
+      "entities": [
+        "father AC",
+        "mother BC",
+        "meiosis I (homologs separate)",
+        "meiosis II (sister chromatids separate)",
+        "child ACC"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Father meiosis I nondisjunction",
+            "relation": "produces",
+            "object": "disomic AC sperm carrying both paternal homologs",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "a2",
+            "subject": "AC sperm plus a maternal C egg",
+            "relation": "yields",
+            "object": "an ACC zygote",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Father meiosis I keeps both homologs together: AC sperm plus a maternal C egg gives ACC.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Father meiosis II nondisjunction without crossover",
+            "relation": "produces",
+            "object": "AC sperm",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Without crossover, sister chromatids carry the same allele, so meiosis II nondisjunction gives AA or CC sperm, yielding AAB, AAC, BCC, or CCC.",
+            "trap": "wrong_attribution",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "b2",
+            "subject": "A crossover between centromere and locus",
+            "relation": "would place A and C on sister chromatids, allowing",
+            "object": "AC sperm from meiosis II nondisjunction",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Requires recombination in a region the stem describes as low-crossover.",
+            "source": "ch15/linkage-and-recombination"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Stored key includes this, but without crossover father meiosis II gives AA or CC sperm, never the needed AC.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mother meiosis I nondisjunction",
+            "relation": "produces a BC egg that, with paternal A, yields",
+            "object": "ACC",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "A BC egg plus A sperm gives ABC, not ACC; John carries no B allele.",
+            "trap": "wrong_attribution",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Mother meiosis I gives a BC egg; with paternal A that makes ABC, but John lacks B.",
+        "diagramFocus": "nd1"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Mother meiosis II nondisjunction",
+            "relation": "produces",
+            "object": "a CC egg from the C-bearing sister chromatids",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch15/chromosome-alterations"
+          },
+          {
+            "id": "d2",
+            "subject": "CC egg plus paternal A sperm",
+            "relation": "yields",
+            "object": "an ACC zygote",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch13/meiosis-stages"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Mother meiosis II keeps C sister chromatids together: a CC egg plus paternal A sperm gives ACC.",
+        "diagramFocus": "nd2"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "No parental meiotic division",
+            "relation": "can produce",
+            "object": "genotype ACC by nondisjunction",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Father meiosis I (AC sperm) and mother meiosis II (CC egg) each produce ACC.",
+            "trap": "scope_overreach",
+            "source": "ch15/chromosome-alterations"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "At least father meiosis I and mother meiosis II produce ACC, so 'none' is false.",
+        "diagramFocus": "nd1"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the well-supported choices?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "ACC needs both paternal homologs (A and C) plus maternal C, or two identical maternal C chromatids plus paternal A.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Advanced maternal age raises the frequency of meiotic nondisjunction.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Trisomy 21 results from a gamete carrying two copies of chromosome 21.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Meiosis II nondisjunction always transmits two different homologs, producing heterozygous disomic gametes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2021-Q34",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "11d24821a844",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "b"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "1300:300 ≈ 13:3; a recessive suppressor (ss) restoring attentiveness in ww animals produces exactly that F2 ratio.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which mechanism explains 1300 attentive : 300 non-attentive F2 bison from a true-breeding attentive × non-attentive cross?",
+      "entities": [
+        "W/w whistle-attentive gene",
+        "second modifier gene",
+        "all-attentive F1",
+        "F2 13:3 ratio"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A dominant activator A reversing ww (male WW AA × female ww aa)",
+            "relation": "produces",
+            "object": "a 13:3 F2 ratio",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Only ww aa (1/16) would be non-attentive, giving 15:1 (1500:100), not 13:3.",
+            "trap": "wrong_condition",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "A dominant activator leaves only ww aa non-attentive: the F2 is 15:1 (1500:100), not 1300:300.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Male WW ss × female ww SS",
+            "relation": "produces",
+            "object": "all-attentive F1 Ww Ss",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          },
+          {
+            "id": "b2",
+            "subject": "Non-attentive F2 class ww S_",
+            "relation": "equals",
+            "object": "1/4 × 3/4 = 3/16 (300 of 1600)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "b3",
+            "subject": "Attentive F2 classes W_ (12/16) plus suppressed ww ss (1/16)",
+            "relation": "total",
+            "object": "13/16 (1300 of 1600)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Only ww S_ is non-attentive (3/16 = 300); W_ and suppressed wwss are attentive (13/16 = 1300).",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A single enhancer locus inherited in a simple Mendelian manner",
+            "relation": "produces",
+            "object": "a 13:3 F2 ratio",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "One segregating locus gives 3:1 (1200:400) in the F2, not 1300:300.",
+            "trap": "wrong_condition",
+            "source": "ch14/mendel-and-law-of-segregation"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "One Mendelian enhancer locus gives a 3:1 F2 (1200:400), not 13:3.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A dominant-negative D allele from the female (male dd × female DD)",
+            "relation": "allows",
+            "object": "an all-attentive F1 (Dd)",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Every F1 would be Dd, and a dominant-negative D would block attentiveness, contradicting the all-attentive F1.",
+            "trap": "polarity_slip",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "A dominant-negative D would make every Dd F1 non-attentive, contradicting the all-attentive F1.",
+        "diagramFocus": "epistasis"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A w allele with 15% penetrance",
+            "relation": "produces",
+            "object": "300 non-attentive bison among 1600 F2",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "F2 ww is 1/4 (400 bison); 15% penetrance gives about 60 non-attentive. Matching 300 would require 75% penetrance.",
+            "trap": "wrong_condition",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "400 ww F2 at 15% penetrance gives about 60 non-attentive, not 300; the counts fit a 13:3 suppressor model.",
+        "diagramFocus": "epistasis"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "With recessive suppressor s, only ww S_ is non-attentive: 1/4 × 3/4 = 3/16, so 13:3 matches 1300:300.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "The all-attentive F1 shows attentiveness (W) is dominant to non-attentiveness (w).",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Two independently assorting genes give F2 ratios in sixteenths.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "A dominant suppressor inherited from the attentive male (WW SS × ww ss) would also give a 13:3 F2.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2022-Q40",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "2ee20d781246",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "Condition on white: aabb is 1 of 7 white sixteenths in a 9 blue : 7 white F2, so 1/7.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Among white offspring of AaBb × AaBb, where blue requires A_B_, what fraction is aabb?",
+      "entities": [
+        "blue A_B_ (9/16)",
+        "white A_bb, aaB_, aabb (7/16)",
+        "aabb (1/16)",
+        "conditional probability"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "1/16",
+            "relation": "is the probability of aabb among",
+            "object": "white offspring",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "1/16 is P(aabb) among all offspring; restricting to white (7/16) gives (1/16)/(7/16) = 1/7.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "1/16 is aabb among all offspring; conditioning on white divides by 7/16, giving 1/7.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The denominator for white offspring",
+            "relation": "equals",
+            "object": "9 sixteenths",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "9/16 is the blue A_B_ class; white offspring total 7/16, so P(aabb | white) = 1/7.",
+            "trap": "wrong_condition",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "1/9 uses the blue class (9/16) as denominator; white offspring total 7/16.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "White genotype classes",
+            "relation": "total",
+            "object": "8 sixteenths",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "White classes are 3 A_bb + 3 aaB_ + 1 aabb = 7 sixteenths, not 8.",
+            "trap": "skipped_step",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "White classes sum to 3 + 3 + 1 = 7 sixteenths, not 8, so aabb is 1/7 of whites.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "White offspring (A_bb + aaB_ + aabb)",
+            "relation": "total",
+            "object": "3/16 + 3/16 + 1/16 = 7/16",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-multiple-genes-and-environment"
+          },
+          {
+            "id": "d2",
+            "subject": "P(aabb | white)",
+            "relation": "equals",
+            "object": "(1/16)/(7/16) = 1/7",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Whites are 3 A_bb + 3 aaB_ + 1 aabb sixteenths; aabb is 1 of 7.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The three white genotype classes",
+            "relation": "occur",
+            "object": "equally often",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "A_bb, aaB_, and aabb occur 3:3:1, so aabb is 1/7 of whites, not 1/3.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "1/3 weights the three white classes equally, but they occur 3:3:1, so aabb is 1/7.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Blue requires A_B_ (9/16); whites are 7/16, of which aabb is 1/16, so P = 1/7.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Complementary gene action, where dominant alleles of both genes are required, yields a 9:7 F2 ratio.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Each gene segregates 3 dominant : 1 recessive in an F1 × F1 cross.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Picking a white flower does not change the denominator, so P(aabb) stays 1/16.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q36",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "1e31bb7621f2",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "c"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "read-question-first"
+    ],
+    "takeaway": "A rare dominant-trait father is heterozygous (confirmed by an unaffected son), so each child has 50% risk.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What is the probability that the affected man's daughter is susceptible to autosomal dominant malignant hyperthermia?",
+      "entities": [
+        "affected father (Mm)",
+        "unaffected mother (mm)",
+        "unaffected son (mm)",
+        "daughter"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Daughter of an affected Mm father",
+            "relation": "has susceptibility probability",
+            "object": "0%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The father transmits M to each child with probability 1/2; the son's outcome does not change the daughter's independent 50%.",
+            "trap": "wrong_condition",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "The father still carries M; each child independently receives it with probability 1/2, regardless of the son.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Susceptibility risk for the daughter",
+            "relation": "equals",
+            "object": "25%",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "25% is the affected fraction of an Aa × Aa cross for a recessive trait; dominant Mm × mm gives 50%.",
+            "trap": "wrong_category",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "25% fits an Aa × Aa recessive cross; dominant Mm × mm gives each child a 50% chance.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Affected man with a rare dominant allele (1 in 100,000)",
+            "relation": "is",
+            "object": "heterozygous Mm, as his unaffected son confirms",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          },
+          {
+            "id": "c2",
+            "subject": "Each child of Mm × mm",
+            "relation": "inherits M with probability",
+            "object": "1/2, independent of siblings",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Father is Mm and mother mm; each child independently receives M with probability 1/2, so 50%.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Susceptibility risk for the daughter",
+            "relation": "equals",
+            "object": "75%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "75% requires both parents to be Mm; the mother is unaffected (mm), so the risk is 50%.",
+            "trap": "wrong_condition",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "75% needs two heterozygous parents; with an unaffected mm mother the risk is 50%.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The affected father",
+            "relation": "is homozygous",
+            "object": "MM, transmitting M to every child",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The allele's rarity and his unaffected son show he carries m, so he is Mm and transmits M to half his children.",
+            "trap": "wrong_condition",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "100% needs an MM father; rarity and an unaffected son show he is Mm.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "The father is Mm and the mother mm, so each child independently inherits M with probability 1/2.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Malignant hyperthermia is triggered by certain anesthetics in susceptible individuals.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Autosomal dominant traits affect males and females equally.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Because the son escaped the allele, the daughter is more likely to inherit it.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2023-Q40",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "7ee741db22b8",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating"
+    ],
+    "takeaway": "Weight each genotype's cancer risk: 3/4 × 70% + 1/4 × 4% = 53.5% lifetime risk.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What is the lifetime colorectal cancer probability for a child of two heterozygous AFAP (Attenuated Familial Adenomatous Polyposis) parents?",
+      "entities": [
+        "Aa × Aa cross",
+        "AFAP carriers A_ (3/4, 70% risk)",
+        "non-carriers aa (1/4, 4% risk)",
+        "law of total probability"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Child's lifetime colorectal cancer risk",
+            "relation": "equals",
+            "object": "the 4% background risk",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "4% applies only to aa children; 3/4 of children carry AFAP with 70% risk.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "4% applies only to aa children; 3/4 of children inherit AFAP with 70% risk.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Probability the child inherits AFAP",
+            "relation": "equals",
+            "object": "1/2, giving 1/2 × 70% + 1/2 × 4% = 37%",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "1/2 fits an Aa × aa cross; two heterozygous parents make 3/4 of children carriers.",
+            "trap": "wrong_condition",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "37% uses a 1/2 carrier chance (Aa × aa); Aa × Aa makes 3/4 of children carriers.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Child's lifetime risk",
+            "relation": "equals only",
+            "object": "3/4 × 70% = 52.5%",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "52.5% omits the aa children's contribution of 1/4 × 4% = 1%; the total is 53.5%.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "52.5% counts only carriers (3/4 × 70%), omitting the 1% from aa children's 4% background risk.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Child of Aa × Aa",
+            "relation": "carries at least one AFAP allele with probability",
+            "object": "3/4",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          },
+          {
+            "id": "d2",
+            "subject": "Lifetime cancer probability",
+            "relation": "equals",
+            "object": "3/4 × 0.70 + 1/4 × 0.04 = 0.535",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "d3",
+            "subject": "AA homozygotes",
+            "relation": "share the 70% lifetime risk of",
+            "object": "heterozygous carriers",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "The stem gives one AFAP risk, so the calculation assumes AA and Aa children have the same risk.",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Carriers (3/4) contribute 52.5% and non-carriers (1/4) contribute 1%, totaling 53.5%.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Child of two AFAP heterozygotes",
+            "relation": "inherits AFAP with certainty, so risk equals",
+            "object": "70%",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "1/4 of children are aa with only 4% risk, lowering the total to 53.5%.",
+            "trap": "scope_overreach",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "70% assumes inheritance is certain; 1/4 of children are aa at 4% risk, lowering the total.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "P(cancer) = P(A_) × 0.70 + P(aa) × 0.04 = 0.75 × 0.70 + 0.25 × 0.04 = 0.535.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "AFAP raises colorectal cancer risk by increasing polyp formation in the colon.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Two heterozygous parents produce AA, Aa, and aa children in a 1:2:1 ratio.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Non-carrier children have zero colorectal cancer risk, so only carriers count.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q34",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "159669d14160",
+    "status": "flagged",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "keyAudit": {
+      "storedKey": [
+        "e"
+      ],
+      "disposition": "flagged",
+      "note": "Stored key E (novel phenotype) conflicts with balancer complementation logic. In lentilsoup/CyO × beanstew/CyO, CyO/CyO dies; if the mutations are alleles of one gene, lentilsoup/beanstew trans-heterozygotes also die, so all surviving progeny carry CyO and have curly wings (B). Non-complementation of recessive lethals appears as a missing class, not a novel phenotype. Verify official PDF."
+    },
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "read-question-first"
+    ],
+    "takeaway": "With balanced recessive lethals, non-complementation kills ls/bs trans-heterozygotes, so every survivor carries CyO and is curly.",
+    "diagramSpecId": "genetics-linkage-mapping",
+    "verifySteps": {
+      "askedFor": "Which offspring pattern from lentilsoup/CyO × beanstew/CyO shows the two lethal mutations are in the same gene?",
+      "entities": [
+        "lentilsoup/CyO parent",
+        "beanstew/CyO parent",
+        "CyO/CyO (lethal)",
+        "lentilsoup/beanstew trans-heterozygote",
+        "curly-wing CyO carriers"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Surviving offspring",
+            "relation": "are all",
+            "object": "wild-type (straight wings)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "lentilsoup/CyO and beanstew/CyO survivors carry dominant Curly, and the only straight-winged class (lentilsoup/beanstew) dies when the mutations fail to complement.",
+            "trap": "wrong_condition",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Survivors ls/CyO and bs/CyO show dominant Curly; straight-winged ls/bs dies if the mutations share a gene.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "CyO/CyO zygotes",
+            "relation": "die from",
+            "object": "recessive balancer lethality",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          },
+          {
+            "id": "b2",
+            "subject": "Same-gene lentilsoup/beanstew trans-heterozygotes",
+            "relation": "lack a functional allele and die by",
+            "object": "non-complementation",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          },
+          {
+            "id": "b3",
+            "subject": "All surviving progeny (lentilsoup/CyO, beanstew/CyO)",
+            "relation": "carry one CyO and show",
+            "object": "curly wings",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Correct biology: CyO/CyO and same-gene ls/bs both die, leaving only curly ls/CyO and bs/CyO survivors.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Surviving offspring",
+            "relation": "include",
+            "object": "no curly-winged flies",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Every survivor in the same-gene case carries one CyO and shows dominant curly wings.",
+            "trap": "polarity_slip",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Reverses the outcome: in the same-gene case every survivor carries one CyO and is curly.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The lentilsoup/CyO × beanstew/CyO cross",
+            "relation": "yields",
+            "object": "no surviving offspring",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Only CyO/CyO and lentilsoup/beanstew die (half of zygotes); lentilsoup/CyO and beanstew/CyO survive because each lethal is recessive.",
+            "trap": "scope_overreach",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Only half of zygotes die; heterozygous ls/CyO and bs/CyO survive because both lethals are recessive.",
+        "diagramFocus": "special"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Same-gene recessive lethal mutations",
+            "relation": "produce",
+            "object": "offspring with a novel phenotype",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Non-complementing recessive lethals remove the lentilsoup/beanstew class entirely; survivors show only the familiar Curly phenotype.",
+            "trap": "wrong_attribution",
+            "source": "ch14/genetic-vocabulary-and-testcross"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Stored key, but non-complementation of lethals deletes the ls/bs class; it does not create a novel phenotype.",
+        "diagramFocus": "special"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning identifies the biologically correct offspring pattern?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "Same-gene lentilsoup/beanstew flies lack a functional allele and die, and CyO/CyO dies, so only curly CyO heterozygotes survive.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Balancer chromosomes suppress recombination and carry dominant markers to maintain lethal stocks.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Two recessive mutations in the same gene fail to complement in a trans-heterozygote.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Two alleles of one gene combine to produce a new intermediate phenotype in trans-heterozygotes.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q37",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "490b52d36e4e",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [
+      [
+        "a"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "judge-each-statement"
+    ],
+    "takeaway": "A type A mother's type B child needs paternal I^B; only a type O (ii) man cannot supply it.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which candidate fathers certainly cannot father a type B child with a type A mother?",
+      "entities": [
+        "mother type A (I^A I^A or I^A i)",
+        "child type B (I^B i)",
+        "type O man (ii)",
+        "type AB man (I^A I^B)",
+        "type B man (I^B I^B or I^B i)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Type O man (ii)",
+            "relation": "cannot transmit",
+            "object": "the I^B allele the child needs",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "a2",
+            "subject": "Type AB and type B men",
+            "relation": "can each transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Only the type O man (ii) lacks I^B; AB and B men can each pass I^B to the child.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Type AB man (I^A I^B)",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "An I^A I^B father transmits I^B to half his children, so he can father a type B child.",
+            "trap": "wrong_category",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "b2",
+            "subject": "Type O man (ii)",
+            "relation": "remains",
+            "object": "a possible father",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "ii transmits only i, but the child's I^B must come from the father, so the type O man is excluded.",
+            "trap": "skipped_step",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrongly excludes AB, who passes I^B half the time, and omits the type O man, who cannot.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Type B man",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "A type B man (I^B I^B or I^B i) always carries I^B and can transmit it.",
+            "trap": "wrong_category",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "c2",
+            "subject": "Type O man (ii)",
+            "relation": "remains",
+            "object": "a possible father",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "ii cannot supply the paternal I^B the child needs, so the type O man is excluded.",
+            "trap": "skipped_step",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "The type B man carries I^B and can be the father; the excluded man is type O.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Type O man (ii)",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "d2",
+            "subject": "Type AB man (I^A I^B)",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "An I^A I^B father transmits I^B to half his children, so he cannot be excluded.",
+            "trap": "partial_truth",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Correctly excludes type O but wrongly excludes AB, whose I^A I^B genotype can pass I^B.",
+        "diagramFocus": "prob"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Type O man (ii)",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "e2",
+            "subject": "Type B man",
+            "relation": "cannot transmit",
+            "object": "I^B",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "A type B man carries at least one I^B allele, so he cannot be excluded.",
+            "trap": "partial_truth",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "e2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Correctly excludes type O but wrongly excludes the type B man, who carries I^B.",
+        "diagramFocus": "prob"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "A type A mother cannot supply I^B, so the father must carry I^B, which only the ii man lacks.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "I^A and I^B are codominant, so I^A I^B individuals are type AB.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "ABO blood type is controlled by one gene with three alleles.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "A type AB father always gives a child both I^A and I^B, so he cannot have a type B child.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q38",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "33f428de680e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "e"
+      ]
+    ],
+    "polarity": "positive",
+    "tactics": [
+      "draw-before-calculating",
+      "verify-every-clause"
+    ],
+    "takeaway": "Sex-influenced: condition II-3 as 1/3 AA, 2/3 Aa; with aa II-4, P(unaffected child) = 2/3.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "What is the probability that II-3 (affected male) and II-4 (aa, no family history) have a child who does not express SABOU?",
+      "entities": [
+        "I-1 Aa and I-2 Aa",
+        "II-3 affected male (1/3 AA, 2/3 Aa)",
+        "II-4 aa",
+        "Aa daughters unaffected, Aa sons affected"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "P(unaffected child of II-3 × II-4)",
+            "relation": "falls",
+            "object": "below 0.2",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Daughters of an aa mother are never AA, so all daughters are unaffected; P = 1/3 × 1/2 + 2/3 × 3/4 = 2/3.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Below 0.2 counts only unaffected aa sons (2/3 × 1/4 = 1/6), forgetting every daughter is unaffected.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "P(unaffected child of II-3 × II-4)",
+            "relation": "falls",
+            "object": "between 0.2 and 0.3",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Counting only aa sons from an Aa father gives 1/4; adding all unaffected daughters and the AA branch gives 2/3.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "0.25 counts only aa sons from an Aa father; all daughters are also unaffected, raising the total to 2/3.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Aa daughters",
+            "relation": "express",
+            "object": "SABOU like Aa sons",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The trait is recessive in females, so Aa daughters are unaffected; treating it as ordinary dominance gives 1/3 instead of 2/3.",
+            "trap": "wrong_condition",
+            "source": "ch14/extending-mendelism-single-gene"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "1/3 treats Aa daughters as affected like ordinary dominance; females need AA, so the answer is 2/3.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "II-3",
+            "relation": "is certainly",
+            "object": "AA, giving P(unaffected child) = 1/2",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "II-3 is Aa with probability 2/3, and that branch gives 3/4 unaffected; the total is 2/3.",
+            "trap": "skipped_step",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Assuming II-3 is AA gives 1/2; his 2/3 chance of being Aa adds unaffected aa sons, giving 2/3.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "II-3, an affected male from Aa × Aa",
+            "relation": "is",
+            "object": "AA with probability 1/3 and Aa with probability 2/3",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          },
+          {
+            "id": "e2",
+            "subject": "Children of AA × aa",
+            "relation": "are unaffected with probability",
+            "object": "1/2 (all Aa daughters)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "e3",
+            "subject": "Children of Aa × aa",
+            "relation": "are unaffected with probability",
+            "object": "3/4 (all daughters plus aa sons)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/extending-mendelism-single-gene"
+          },
+          {
+            "id": "e4",
+            "subject": "Total P(unaffected child)",
+            "relation": "equals",
+            "object": "1/3 × 1/2 + 2/3 × 3/4 = 2/3, above 0.5",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/probability-rules"
+          }
+        ],
+        "decisiveClaimId": "e4",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "1/3 × 1/2 + 2/3 × 3/4 = 2/3: every daughter is unaffected, and aa sons are too.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "II-3 is AA (1/3) or Aa (2/3); with aa II-4, unaffected children are 1/2 or 3/4, totaling 2/3.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Sex-influenced traits are autosomal, unlike sex-linked traits carried on the X chromosome.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "Unaffected male II-2 must be aa, so both I-1 and I-2 carry a.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Aa individuals express SABOU in both sexes, so only aa children are unaffected.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  {
+    "questionId": "2024-Q40",
+    "chapterNumber": 14,
+    "version": 1,
+    "sourceQuestionHash": "2d8d1aeb86e6",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [
+      [
+        "d"
+      ]
+    ],
+    "polarity": "negative",
+    "tactics": [
+      "mark-polarity-first",
+      "judge-each-statement"
+    ],
+    "takeaway": "X-linked recessive fails here: an affected daughter with an unaffected husband would have carrier, not affected, daughters.",
+    "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+    "verifySteps": {
+      "askedFor": "Which listed disease's inheritance pattern cannot produce this pedigree: affected father, two affected daughters, and an affected daughter whose unaffected husband fathers two affected daughters?",
+      "entities": [
+        "affected father (generation I)",
+        "unaffected mother (generation I)",
+        "affected daughters and unaffected son (generation II)",
+        "unaffected husband (generation II)",
+        "affected granddaughters (generation III)"
+      ]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Huntington's disease (autosomal dominant)",
+            "relation": "is consistent with",
+            "object": "affected Aa parents transmitting to affected children in two generations",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Autosomal dominant fits: heterozygous affected parents pass the allele to about half their children in each generation.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Tay-Sachs disease (autosomal recessive)",
+            "relation": "is consistent with",
+            "object": "this pedigree",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Requires the unaffected mother in generation I and the unaffected husband in generation II to be carriers (Aa).",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Autosomal recessive fits only if both unaffected spouses are carriers; unlikely, but not impossible.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Achondroplasia (autosomal dominant)",
+            "relation": "is consistent with",
+            "object": "affected heterozygotes transmitting to affected children in two generations",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch14/human-mendelian-inheritance"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Autosomal dominant achondroplasia fits like Huntington's: each heterozygous affected parent transmits the allele with probability 1/2.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Affected generation II daughters under X-linked recessive inheritance",
+            "relation": "could arise from",
+            "object": "the affected father plus a carrier mother",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Requires the unaffected generation I mother to be a carrier.",
+            "source": "ch15/sex-linked-inheritance"
+          },
+          {
+            "id": "d2",
+            "subject": "Duchenne muscular dystrophy (X-linked recessive)",
+            "relation": "is consistent with",
+            "object": "affected daughters of an affected mother and an unaffected father in generation III",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "An unaffected father (X^D Y) gives every daughter a normal X, so his daughters are at most carriers, never affected.",
+            "trap": "wrong_condition",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "d2",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_condition",
+        "rowSummary": "Generation III breaks it: an unaffected father's normal X makes every daughter at most a carrier, never affected.",
+        "diagramFocus": "pedigrees"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Fragile X syndrome (modeled as X-linked dominant)",
+            "relation": "is consistent with",
+            "object": "father-to-all-daughters transmission and affected daughters of an affected mother",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Treats fragile X as simple X-linked dominant; real FMR1 repeat expansion shows parent-of-origin effects.",
+            "source": "ch15/sex-linked-inheritance"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Modeled as X-linked dominant, it fits: the father passes X to both affected daughters and Y to the unaffected son.",
+        "diagramFocus": "pedigrees"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D is the inconsistent pattern?",
+      "choices": [
+        {
+          "id": "j1",
+          "text": "An X-linked recessive daughter needs a mutant X from each parent, but the unaffected generation II father supplies a normal X.",
+          "kind": "proves"
+        },
+        {
+          "id": "j2",
+          "text": "Males with Duchenne muscular dystrophy rarely survive to reproduce.",
+          "kind": "related_not_proving"
+        },
+        {
+          "id": "j3",
+          "text": "X-linked recessive disorders affect males more often than females.",
+          "kind": "true_insufficient"
+        },
+        {
+          "id": "j4",
+          "text": "Affected fathers cannot have affected daughters under any autosomal inheritance pattern.",
+          "kind": "false"
+        }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-chromosome-linkage"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  }
+]

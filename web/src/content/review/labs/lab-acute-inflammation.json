@@ -1,0 +1,712 @@
+{
+  "lab": {
+    "id": "lab-acute-inflammation",
+    "version": 1,
+    "title": "Acute inflammation and immune trafficking",
+    "week": 1,
+    "conceptIds": [
+      "ch43/innate-immunity"
+    ],
+    "linkedQuestionIds": [
+      "2022-Q27",
+      "2007-Q26"
+    ],
+    "targetTraps": [
+      "partial_truth",
+      "purpose_for_mechanism",
+      "reversed_direction"
+    ],
+    "estimatedMinutes": 15,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "claim_check",
+        "prompt": "Circulating neutrophils enter a bacterially infected puncture wound through lymphatic vessels.",
+        "relationship": "directional",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "highlightRegions": [
+            "tissue"
+          ],
+          "hideLabels": [
+            "blood",
+            "lymph",
+            "a1",
+            "a3"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Directional: circulating neutrophils cross post-capillary venule walls from blood into tissue.",
+          "incorrect": "Directional: blood vessels deliver circulating leukocytes; lymphatics drain fluid away from tissue.",
+          "unsure": "Trace vessel direction: arteries feed capillaries and post-capillary venules at the wound."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b",
+          "unsure": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "route",
+        "prompt": "Order how a circulating neutrophil travels from the bloodstream to bacteria inside a skin wound.",
+        "relationship": "directional",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "blood",
+            "lymph",
+            "a1",
+            "a3"
+          ],
+          "dimRegions": [
+            "clot",
+            "node"
+          ]
+        },
+        "response": {
+          "items": [
+            "Infected skin tissue",
+            "Post-capillary venule endothelium",
+            "Circulating bloodstream"
+          ],
+          "expectedOrder": [
+            "Circulating bloodstream",
+            "Post-capillary venule endothelium",
+            "Infected skin tissue"
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: leukocytes move from blood across post-capillary venule endothelium into infected tissue.",
+          "incorrect": "Directional: entry starts in circulating blood, crosses venule endothelium, then reaches infected tissue."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "classify",
+        "prompt": "Sort each event into blood-to-tissue entry versus tissue-to-node lymphatic drainage.",
+        "relationship": "directional",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "blood",
+            "lymph",
+            "a1",
+            "a3",
+            "a4"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Blood to tissue (entry)",
+            "Tissue to node (drainage)"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Neutrophils crossing post-capillary venules",
+              "expectedBin": "Blood to tissue (entry)"
+            },
+            {
+              "id": "i2",
+              "label": "Excess interstitial fluid leaving the wound",
+              "expectedBin": "Tissue to node (drainage)"
+            },
+            {
+              "id": "i3",
+              "label": "Antigen-loaded dendritic cells migrating to prime T cells",
+              "expectedBin": "Tissue to node (drainage)"
+            },
+            {
+              "id": "i4",
+              "label": "Monocytes entering inflamed tissue to become macrophages",
+              "expectedBin": "Blood to tissue (entry)"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: blood delivers leukocytes inward; lymphatics drain fluid and dendritic cells outward.",
+          "incorrect": "Directional: separate inward blood delivery of leukocytes from outward lymphatic drainage to nodes."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "hotspot",
+        "prompt": "Which structure receives excess wound fluid and migrating dendritic cells drained via lymphatics?",
+        "relationship": "spatial",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "lymph",
+            "node",
+            "a3",
+            "a4"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "blood",
+              "label": "Blood vessel (post-capillary venule)"
+            },
+            {
+              "id": "clot",
+              "label": "Fibrin clot"
+            },
+            {
+              "id": "node",
+              "label": "Draining lymph node"
+            }
+          ],
+          "correctRegionId": "node"
+        },
+        "feedback": {
+          "correct": "Spatial: lymphatic vessels carry interstitial fluid and dendritic cells to the draining lymph node.",
+          "incorrect": "Spatial: lymphatics drain outward from infected tissue to the draining lymph node for priming."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "clause_debug",
+        "prompt": "A rusty nail punctures skin. Select the false clause and the biologically accurate replacement.",
+        "relationship": "causal",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "clot",
+            "a2",
+            "n1"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Fluid containing platelets and clotting factors enters the punctured tissue."
+            },
+            {
+              "id": "c2",
+              "text": "This fibrin clot blocks immune cell entry and starts inflammation resolution."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Clotting seals damaged vessels in parallel while leukocyte recruitment continues."
+            },
+            {
+              "id": "f2",
+              "text": "Clotting converts neutrophils into plasma cells to clear bacteria first."
+            },
+            {
+              "id": "f3",
+              "text": "Clotting reverses lymphatic flow so blood cells enter via lymph nodes."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Causal: hemostasis runs in parallel with inflammation; clotting does not block leukocyte entry.",
+          "incorrect": "Causal: clause 1 is true, but clotting runs alongside recruitment rather than ending inflammation."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s3b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3b",
+        "kind": "claim_check",
+        "prompt": "A single true opening clause makes an entire multi-clause biology statement trustworthy.",
+        "relationship": "logical",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "clot",
+            "n1"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Logical: every causal link must be verified; one false consequence invalidates the whole option.",
+          "incorrect": "Logical: partial-truth distractors pair a true premise with a false downstream consequence.",
+          "unsure": "Verify each clause separately; a true start never guarantees a true ending."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "kind": "chain",
+        "prompt": "Order the cellular arrival sequence at an acute bacterial wound from earliest to latest.",
+        "relationship": "temporal",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "a1",
+            "tissue",
+            "node"
+          ]
+        },
+        "response": {
+          "items": [
+            "Adaptive effector T and B lymphocytes",
+            "Blood monocytes differentiating into macrophages",
+            "Circulating neutrophils"
+          ],
+          "expectedOrder": [
+            "Circulating neutrophils",
+            "Blood monocytes differentiating into macrophages",
+            "Adaptive effector T and B lymphocytes"
+          ]
+        },
+        "feedback": {
+          "correct": "Temporal: neutrophils arrive within hours, monocytes follow, and adaptive lymphocytes peak days later.",
+          "incorrect": "Temporal: fast innate neutrophils arrive first, then monocytes/macrophages, and adaptive effectors days later."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "Adaptive T and B lymphocytes are the first circulating leukocytes to enter a fresh puncture wound.",
+        "relationship": "temporal",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "a1",
+            "node"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Temporal: clonal expansion takes days, so innate neutrophils arrive far ahead of adaptive effectors.",
+          "incorrect": "Temporal: adaptive priming takes days; neutrophils are always the first cellular responders.",
+          "unsure": "Adaptive clonal expansion requires antigen presentation in lymph nodes, taking several days."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "classify",
+        "prompt": "Classify each action as a direct complement effect or not a direct complement function.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Direct complement effect",
+            "Not a direct complement function"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "C3b coats bacterial surfaces for opsonization",
+              "expectedBin": "Direct complement effect"
+            },
+            {
+              "id": "i2",
+              "label": "Membrane Attack Complex (MAC) forms lytic pores in susceptible bacteria",
+              "expectedBin": "Direct complement effect"
+            },
+            {
+              "id": "i3",
+              "label": "Directly accelerates stem-cell hematopoiesis in bone marrow",
+              "expectedBin": "Not a direct complement function"
+            },
+            {
+              "id": "i4",
+              "label": "C3a and C5a amplify local inflammation and neutrophil chemotaxis",
+              "expectedBin": "Direct complement effect"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: complement drives C3b opsonization, C3a/C5a chemotaxis, and MAC lysis, not marrow hematopoiesis.",
+          "incorrect": "Functional: cytokines stimulate marrow leukocyte production; complement acts locally via C3b, C3a/C5a, and MAC."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s5b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5b",
+        "kind": "clause_debug",
+        "prompt": "Debug this statement about complement activation in a bacterial puncture wound.",
+        "relationship": "functional",
+        "diagramSpecId": "immune-complement-antibodies",
+        "diagramState": {
+          "hideLabels": [
+            "complement"
+          ],
+          "dimRegions": [
+            "mhc1",
+            "mhc2"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Bacterial surfaces activate circulating plasma complement proteins at the wound."
+            },
+            {
+              "id": "c2",
+              "text": "Activated complement directly expedites new leukocyte generation inside bone marrow."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Activated complement generates C3b for opsonization and MAC pores for bacterial lysis."
+            },
+            {
+              "id": "f2",
+              "text": "Activated complement converts lymphatic vessels into arterial capillaries."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Functional: complement acts locally via opsonization, chemotaxis, and lysis, not bone marrow output.",
+          "incorrect": "Functional: clause 1 holds, but marrow hematopoiesis is driven by cytokines, not direct complement action."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "kind": "hotspot",
+        "prompt": "Where do complement C3b opsonization, MAC pore assembly, and neutrophil phagocytosis occur?",
+        "relationship": "spatial",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "tissue",
+            "clot",
+            "a1"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "tissue",
+              "label": "Infected tissue at the wound"
+            },
+            {
+              "id": "node",
+              "label": "Draining lymph node"
+            },
+            {
+              "id": "clot",
+              "label": "Fibrin clot only"
+            },
+            {
+              "id": "lymph",
+              "label": "Lymphatic vessel lumen"
+            }
+          ],
+          "correctRegionId": "tissue"
+        },
+        "feedback": {
+          "correct": "Spatial: plasma complement and recruited neutrophils act directly on bacteria in infected tissue.",
+          "incorrect": "Spatial: complement activation and neutrophil phagocytosis happen at the infected tissue site."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "justification",
+        "prompt": "Which reasoning directly proves why complement activation clears bacteria in a puncture wound?",
+        "relationship": "logical",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "tissue",
+            "a1",
+            "a3"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Inflammation traps bacteria at one spot so the infection cannot spread systemically.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "Bacterial surfaces activate complement; C3b opsonizes microbes for phagocytes and MAC lyses susceptible bacteria.",
+              "kind": "proves"
+            },
+            {
+              "id": "j3",
+              "text": "Complement proteins belong to the innate immune defense system.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Complement fragments guide circulating leukocytes into wounds through lymphatic vessels.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j2"
+        },
+        "feedback": {
+          "correct": "Logical: naming C3b opsonization and MAC lysis proves the exact molecular clearance mechanism.",
+          "incorrect": "Logical: trapping bacteria states a general purpose of inflammation, not the complement clearance mechanism."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "perturbation",
+        "prompt": "Local histamine release and venule vasodilation are blocked immediately after a puncture wound. Predict changes.",
+        "relationship": "causal",
+        "diagramSpecId": "immune-inflammation-route",
+        "diagramState": {
+          "hideLabels": [
+            "a1",
+            "a3",
+            "a4"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "v1",
+              "label": "Local blood flow and plasma protein leakage into wound",
+              "expected": "down"
+            },
+            {
+              "id": "v2",
+              "label": "Early neutrophil diapedesis from venules into tissue",
+              "expected": "down"
+            },
+            {
+              "id": "v3",
+              "label": "Reverse leukocyte delivery from lymph nodes into tissue",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: blocking vasodilation lowers plasma leakage and neutrophil entry without creating reverse lymphatic entry.",
+          "incorrect": "Causal: histamine increases venule permeability for blood-borne recruitment; lymphatics never deliver circulating neutrophils."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-inflam-lipids",
+      "tp-inflam-swollen-node",
+      "tp-inflam-clot-parallel"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    }
+  },
+  "transferProbes": [
+    {
+      "id": "tp-inflam-lipids",
+      "conceptIds": [
+        "ch41/small-intestine-absorption",
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-acute-inflammation",
+      "linkedQuestionIds": [
+        "2007-Q26",
+        "2022-Q27"
+      ],
+      "prompt": "Long-chain dietary triglycerides are packaged into chylomicrons inside intestinal enterocytes. By which route do they enter systemic venous blood?",
+      "relationship": "directional",
+      "diagramSpecId": "circ-lymph-lipid-route",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Intestinal lacteals -> lymphatic vessels -> thoracic duct -> left subclavian vein",
+          "correct": true,
+          "explanation": "Directional: chylomicrons are too large for intestinal capillaries, so they enter lacteals and drain via the thoracic duct into the left subclavian vein."
+        },
+        {
+          "id": "b",
+          "text": "Intestinal capillaries -> hepatic portal vein -> liver sinusoids",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Water-soluble sugars and amino acids enter the hepatic portal vein; long-chain triglycerides as chylomicrons enter lymphatic lacteals."
+        },
+        {
+          "id": "c",
+          "text": "Hepatic artery -> mesenteric lymph nodes -> intestinal villi",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Lymph drains outward from intestinal lacteals toward central veins, never backward from arteries into villi."
+        },
+        {
+          "id": "d",
+          "text": "Bile duct -> hepatic vein -> inferior vena cava",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Bile salts emulsify lipids inside the gut lumen; they do not transport absorbed chylomicrons to venous blood."
+        }
+      ],
+      "takeaway": "Lymphatic vessels drain chylomicrons from intestinal lacteals through the thoracic duct into the left subclavian vein."
+    },
+    {
+      "id": "tp-inflam-swollen-node",
+      "conceptIds": [
+        "ch43/innate-immunity",
+        "ch43/adaptive-immunity"
+      ],
+      "linkedLabId": "lab-acute-inflammation",
+      "linkedQuestionIds": [
+        "2022-Q27"
+      ],
+      "prompt": "Three days after a bacterial finger cut, an axillary lymph node swells. Which relationship accurately explains why?",
+      "relationship": "directional",
+      "diagramSpecId": "immune-inflammation-route",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lymphatics drained bacterial antigens and dendritic cells from tissue to the node, triggering adaptive lymphocyte proliferation.",
+          "correct": true,
+          "explanation": "Directional and causal: lymphatics carry antigen and dendritic cells from tissue to the draining node, where naive B and T cells proliferate."
+        },
+        {
+          "id": "b",
+          "text": "Circulating neutrophils left the lymph node via lymphatic vessels to travel backward into the finger wound.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Lymph drains unidirectionally from tissue toward lymph nodes; neutrophils enter the wound from blood venules."
+        },
+        {
+          "id": "c",
+          "text": "Inflammation traps bacteria inside the finger so pathogens cannot spread through the body.",
+          "correct": false,
+          "trap": "purpose_for_mechanism",
+          "explanation": "Containing local bacteria describes a protective purpose of inflammation, not the cellular mechanism swelling the draining lymph node."
+        },
+        {
+          "id": "d",
+          "text": "Complement proteins synthesized inside the finger directly stimulated bone marrow hematopoiesis inside the lymph node.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Complement proteins are mainly liver-derived plasma proteins and do not drive bone marrow hematopoiesis inside lymph nodes."
+        }
+      ],
+      "takeaway": "Lymphatics drain antigen and dendritic cells from infected tissue to lymph nodes, driving adaptive lymphocyte proliferation."
+    },
+    {
+      "id": "tp-inflam-clot-parallel",
+      "conceptIds": [
+        "ch43/innate-immunity"
+      ],
+      "linkedLabId": "lab-acute-inflammation",
+      "linkedQuestionIds": [
+        "2022-Q27"
+      ],
+      "prompt": "A claim states: 'Because platelets and fibrin seal a skin cut within minutes, neutrophil recruitment immediately stops and resolution begins.' Which evaluation is right?",
+      "relationship": "causal",
+      "diagramSpecId": "immune-inflammation-route",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False: rapid clotting occurs, but hemostasis runs in parallel while cytokines and complement continue recruiting neutrophils from venules.",
+          "correct": true,
+          "explanation": "Causal: the opening clotting premise is true, but fibrin formation does not block venular diapedesis or initiate early resolution."
+        },
+        {
+          "id": "b",
+          "text": "True: once fibrin plugs the cut, leukocytes can no longer exit intact post-capillary venules nearby.",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "Fibrin plugs torn vessels, whereas neutrophils actively migrate across intact inflamed post-capillary venule endothelium."
+        },
+        {
+          "id": "c",
+          "text": "True: hemostasis resolves acute inflammation before innate phagocytes arrive at the tissue.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Resolution occurs after neutrophils and macrophages clear microbes and debris, not before innate cells arrive."
+        },
+        {
+          "id": "d",
+          "text": "False: clotting factors never enter wounded tissue until adaptive antibodies clear all bacteria.",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Platelets and plasma clotting factors activate within seconds to minutes of vascular injury, long before adaptive antibodies."
+        }
+      ],
+      "takeaway": "Hemostasis and acute inflammation run in parallel; early fibrin clotting does not halt venular leukocyte recruitment."
+    }
+  ]
+}
