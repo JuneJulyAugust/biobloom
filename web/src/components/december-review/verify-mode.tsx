@@ -6,7 +6,7 @@ import { GuidedPractice } from '@/components/december-review/guided-practice'
 import { MechanismPlayer, Prediction } from '@/components/december-review/lab-experiment'
 import { ReviewFigure } from '@/components/december-review/review-figure'
 import { MarkdownContent } from '@/components/markdown-content'
-import { TRAP_LABELS, type Claim, type ConceptLesson, type GuidedQuestion, type LabScenario, type ReviewCard } from '@/lib/review/content-schema'
+import { TRAP_LABELS, isCampbellTextbookFigure, type Claim, type ConceptLesson, type GuidedQuestion, type LabScenario, type ReviewCard } from '@/lib/review/content-schema'
 import type { StudyQuestion } from '@/lib/study/types'
 
 const STEPS = ['Question & concepts', 'Transfer questions', 'Options', 'Conclusion & traps'] as const
@@ -96,7 +96,7 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
         )}
         {figure && (
           <section className="decemberConceptReference" aria-label="Lesson figure">
-            <h5>{figure.source.provided || figure.src.startsWith('/api/content-assets/') ? 'Textbook figure' : 'Reference figure'}</h5>
+            <h5>{figure.source.provided || isCampbellTextbookFigure(figure.src) ? 'Textbook figure' : 'Reference figure'}</h5>
             <div className="decemberFigureExercise">
               <ReviewFigure figure={figure} className="decemberConceptFigure" />
               {concept?.figureCheck && figure.src === concept.figure.src && <Prediction question={concept.figureCheck} />}

@@ -539,10 +539,14 @@ function validatePracticeMapReferences(questions: GuidedQuestion[], mapIds: Set<
   }
 }
 
+export function isCampbellTextbookFigure(src: string) {
+  return /^\/review\/textbooks\/campbell\/page_\d{4}_fig_\d+\.webp$/.test(src)
+}
+
 function validateIllustration(figure: ReviewIllustration, prefix: string, errors: string[]) {
-  const isTextbookFigure = /^\/api\/content-assets\/raw\/campbell-12e\/figures\/page_\d{4}_fig_\d+\.png$/.test(figure.src)
+  const isTextbookFigure = isCampbellTextbookFigure(figure.src)
   const isLocalFigure = /^\/review\/[\w/-]+\.(png|svg|webp)$/.test(figure.src)
-  if ((!isTextbookFigure && !isLocalFigure) || !figure.alt.trim() || !figure.caption.trim() ||
+  if (!isLocalFigure || !figure.alt.trim() || !figure.caption.trim() ||
     !figure.source.label.trim() || (((!isTextbookFigure && !figure.source.provided) || figure.source.url) && !figure.source.url?.startsWith('https://'))) {
     errors.push(`${prefix}: illustration needs a local asset, accessible description, caption, and source`)
   }

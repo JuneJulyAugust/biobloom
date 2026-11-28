@@ -1,8 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 
-import { CAMPBELL_FIGURE_ROOT, reviewTextbookAssetPaths } from '@/lib/review/textbook-assets'
-
 const examAssetRoot = 'raw/usabo-open-exam/markdown'
 
 export async function GET(
@@ -11,16 +9,13 @@ export async function GET(
 ) {
   const params = await context.params
   const requestedPath = params.path.join('/')
-  const allowedRoot = reviewTextbookAssetPaths.has(requestedPath) ? CAMPBELL_FIGURE_ROOT
-    : requestedPath.startsWith(`${examAssetRoot}/`) ? examAssetRoot : undefined
-
-  if (!allowedRoot) {
+  if (!requestedPath.startsWith(`${examAssetRoot}/`)) {
     return new Response('Not found', { status: 404 })
   }
 
-  const relativeAssetPath = requestedPath.slice(allowedRoot.length + 1)
+  const relativeAssetPath = requestedPath.slice(examAssetRoot.length + 1)
 
-  for (const assetRoot of assetRootCandidates(allowedRoot)) {
+  for (const assetRoot of assetRootCandidates(examAssetRoot)) {
     const assetPath = path.resolve(/* turbopackIgnore: true */ assetRoot, relativeAssetPath)
 
     if (!isInsidePath(assetPath, assetRoot)) {

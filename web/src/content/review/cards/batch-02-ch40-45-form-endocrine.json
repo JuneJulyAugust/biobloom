@@ -3138,7 +3138,7 @@
         "rowSummary": "A loop diuretic blocks salt recovery in the thick ascending limb. Salt and water loss reduce circulating volume and tend to raise renin.",
         "diagramFocus": "ascending",
         "illustration": {
-          "src": "/api/content-assets/raw/campbell-12e/figures/page_0990_fig_1.png",
+          "src": "/review/textbooks/campbell/page_0990_fig_1.webp",
           "alt": "A nephron shows water leaving the descending limb and sodium chloride leaving the thick ascending limb.",
           "caption": "Locate salt leaving the thick ascending limb. A loop diuretic weakens this outward movement.",
           "source": {
@@ -3177,7 +3177,7 @@
         "rowSummary": "Thiazides block sodium chloride reabsorption in the distal convoluted tubule. The resulting salt loss stimulates renin as effective circulating volume falls.",
         "diagramFocus": "collecting",
         "illustration": {
-          "src": "/api/content-assets/raw/campbell-12e/figures/page_0988_fig_1.png",
+          "src": "/review/textbooks/campbell/page_0988_fig_1.webp",
           "alt": "The distal tubule joins the collecting duct after the fluid passes through the loop of Henle.",
           "caption": "Locate the distal convoluted tubule, the site of thiazide-sensitive sodium chloride reabsorption.",
           "source": {
@@ -3216,7 +3216,7 @@
         "rowSummary": "Bartter syndrome impairs thick ascending limb transport. The kidney wastes salt and increases renin, a pattern similar to taking a loop diuretic.",
         "diagramFocus": "ascending",
         "illustration": {
-          "src": "/api/content-assets/raw/campbell-12e/figures/page_0990_fig_1.png",
+          "src": "/review/textbooks/campbell/page_0990_fig_1.webp",
           "alt": "A nephron shows water leaving the descending limb and sodium chloride leaving the thick ascending limb.",
           "caption": "Find the same thick ascending limb as in option A. In Bartter syndrome, defective transport produces salt wasting at this site.",
           "source": {
@@ -3255,7 +3255,7 @@
         "rowSummary": "Gitelman syndrome reduces salt reabsorption in the distal convoluted tubule. Salt wasting can decrease blood potassium while stimulating renin.",
         "diagramFocus": "collecting",
         "illustration": {
-          "src": "/api/content-assets/raw/campbell-12e/figures/page_0988_fig_1.png",
+          "src": "/review/textbooks/campbell/page_0988_fig_1.webp",
           "alt": "The distal tubule joins the collecting duct after the fluid passes through the loop of Henle.",
           "caption": "Find the segment after the loop. Gitelman syndrome impairs the same sodium chloride transport used as the thiazide target.",
           "source": {
@@ -3291,7 +3291,7 @@
         "rowSummary": "Aldosterone increases sodium reabsorption and potassium secretion. Volume expansion raises pressure and feeds back on the kidney to suppress renin.",
         "diagramFocus": "collecting",
         "illustration": {
-          "src": "/api/content-assets/raw/campbell-12e/figures/page_0996_fig_1.png",
+          "src": "/review/textbooks/campbell/page_0996_fig_1.webp",
           "alt": "Renin and angiotensin stimulate adrenal aldosterone, then recovered volume and pressure reduce the drive for renin release.",
           "caption": "Trace aldosterone back to the kidney and then follow feedback to renin. A primary adrenal disturbance can escape the normal upstream signal.",
           "source": {

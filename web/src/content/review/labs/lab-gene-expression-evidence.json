@@ -667,7 +667,7 @@
     ],
     "figures": [
       {
-        "src": "/api/content-assets/raw/campbell-12e/figures/page_0370_fig_1.png",
+        "src": "/review/textbooks/campbell/page_0370_fig_1.webp",
         "alt": "Gene regulation in a eukaryotic cell from transcription through RNA processing and breakdown to protein activity and degradation.",
         "caption": "Trace one transcript to its protein. Slower RNA breakdown can raise the RNA pool at a constant transcription rate. Protein processing can change enzyme activity even when the RNA pool stays constant.",
         "source": {

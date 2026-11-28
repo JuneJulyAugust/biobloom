@@ -63,7 +63,7 @@ const plates: Record<string, Plate> = {
     ],
   },
   leaf: {
-    src: '/api/content-assets/raw/campbell-12e/figures/page_0771_fig_1.png',
+    src: '/review/textbooks/campbell/page_0771_fig_1.webp',
     width: 2246,
     height: 1295,
     credit: 'Campbell · Fig. 35.18',
@@ -74,7 +74,7 @@ const plates: Record<string, Plate> = {
     ],
   },
   unload: {
-    src: '/api/content-assets/raw/campbell-12e/figures/page_0948_fig_2.png',
+    src: '/review/textbooks/campbell/page_0948_fig_2.webp',
     width: 1055,
     height: 754,
     credit: 'Campbell · Fig. 42.31b',
@@ -150,7 +150,7 @@ const plates: Record<string, Plate> = {
   },
   photosystem: {
     movement: true,
-    src: '/api/content-assets/raw/campbell-12e/figures/page_0196_fig_1.png',
+    src: '/review/textbooks/campbell/page_0196_fig_1.webp',
     width: 1074,
     height: 1365,
     credit: 'Campbell · Fig. 10.12',
@@ -261,7 +261,7 @@ const plates: Record<string, Plate> = {
   },
   'source-load': {
     movement: true,
-    src: '/api/content-assets/raw/campbell-12e/figures/page_0801_fig_1.png',
+    src: '/review/textbooks/campbell/page_0801_fig_1.webp',
     width: 602,
     height: 1214,
     credit: 'Campbell · Fig. 36.17',
