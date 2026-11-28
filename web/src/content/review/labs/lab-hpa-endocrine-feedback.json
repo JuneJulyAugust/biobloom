@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-hpa-endocrine-feedback",
     "number": 5,
-    "version": 3,
+    "version": 4,
     "title": "Hormone feedback and sign changes",
     "week": 1,
     "conceptIds": [
@@ -25,7 +25,7 @@
     "introduction": "A gland increases its terminal hormone output. Predict what happens to the earlier signals and compare that result with a gland that fails to produce the hormone.",
     "practice": [
       {
-        "prompt": "A gland stops producing the final hormone. The upstream glands are intact. What happens to the upstream stimulating signal?",
+        "prompt": "A target gland stops producing the final hormone in a negative-feedback axis. Both upstream glands are intact. What happens to the upstream stimulating signal?",
         "hint": "Less of the final hormone means less negative feedback.",
         "choices": [
           {
@@ -161,6 +161,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "Cortisol is low. A normal adrenal gland raises its output after added ACTH, but measured ACTH was low before the test. Where is the stronger clue to the defect?",
+        "hint": "Compare the stimulation test with the baseline upstream signal.",
+        "choices": [
+          {
+            "text": "Upstream of the adrenal cortex",
+            "feedback": "A responsive cortex can make cortisol when stimulated. Low endogenous ACTH points toward insufficient hypothalamic or pituitary drive."
+          },
+          {
+            "text": "In the cortisol-producing cells alone",
+            "feedback": "An isolated primary production defect would usually release feedback inhibition and raise endogenous ACTH.",
+            "followUp": {
+              "prompt": "Can this result alone distinguish low hypothalamic CRH from low pituitary ACTH production?",
+              "choices": [
+                {
+                  "text": "No, either can lower the normal ACTH signal",
+                  "feedback": "Another observation is needed to distinguish the two upstream sites."
+                },
+                {
+                  "text": "Yes, it uniquely identifies the hypothalamus",
+                  "feedback": "Both upstream defects can leave an adrenal response to added ACTH."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Parathyroid hormone acts on kidneys and raises active vitamin D. Which part most directly increases intestinal calcium absorption?",
+        "hint": "Identify the intermediary that reaches the gut.",
+        "choices": [
+          {
+            "text": "The kidney physically moving absorbed calcium from the gut",
+            "followUp": {
+              "prompt": "Where does the intestinal effect occur?",
+              "choices": [
+                {
+                  "text": "In the intestine",
+                  "feedback": "A signal's source and final target are different locations here."
+                },
+                {
+                  "text": "In the parathyroid glands"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Active vitamin D acting on intestinal cells",
+            "feedback": "The renal effect and intestinal effect are connected by a hormone mediator."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Carbon dioxide rises in blood and ventilation increases. Which sign demonstrates compensation?",
+        "hint": "Trace gas exchange at the final step.",
+        "choices": [
+          {
+            "text": "More carbon dioxide leaves and blood carbon dioxide tends to fall.",
+            "feedback": "Ventilation eliminates carbon dioxide and can counter the original increase."
+          },
+          {
+            "text": "More carbon dioxide is retained, pushing blood carbon dioxide higher.",
+            "followUp": {
+              "prompt": "Which molecule is exhaled to help compensate here?",
+              "choices": [
+                {
+                  "text": "Bicarbonate ions"
+                },
+                {
+                  "text": "Carbon dioxide",
+                  "feedback": "Ventilation directly changes exchange of a gas with the air."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "steps": [
@@ -583,7 +666,7 @@
       {
         "id": "s8",
         "kind": "perturbation",
-        "prompt": "An animal develops respiratory alkalosis (high arterial pH, low PCO2). Predict compensating ventilation, arterial PCO2, and pH shifts.",
+        "prompt": "An animal stops hyperventilating. With carbon dioxide production and bicarbonate initially steady, compare ventilation, arterial carbon dioxide, and pH with their levels during hyperventilation.",
         "relationship": "causal",
         "diagramSpecId": "circ-gas-exchange-bohr",
         "diagramState": {
@@ -595,7 +678,7 @@
           "variables": [
             {
               "id": "ventilation",
-              "label": "Ventilation rate",
+              "label": "Alveolar ventilation",
               "expected": "down"
             },
             {
@@ -611,8 +694,8 @@
           ]
         },
         "feedback": {
-          "correct": "Causal: slowing ventilation retains CO2, raising arterial PCO2 and carbonic acid to lower blood pH toward normal.",
-          "incorrect": "Causal: alkalosis means too little CO2; breathing slower retains CO2, raises PCO2, and brings pH down."
+          "correct": "When excess ventilation stops, arterial carbon dioxide rises toward baseline and pH falls. Long-term compensation for sustained respiratory alkalosis occurs mainly through the kidneys.",
+          "incorrect": "Track exhaled carbon dioxide first. Less ventilation at the same carbon dioxide production raises arterial carbon dioxide and lowers pH."
         },
         "next": {
           "correct": "s9",
@@ -623,7 +706,7 @@
       {
         "id": "s9b",
         "kind": "clause_debug",
-        "prompt": "Trace CO2 and blood pH in respiratory alkalosis. Tap the false clause and pick the accurate fix.",
+        "prompt": "Trace what happens when hyperventilation stops. Find the false clause and choose a repair.",
         "relationship": "causal",
         "diagramSpecId": "circ-gas-exchange-bohr",
         "diagramState": {
@@ -635,11 +718,11 @@
           "clauses": [
             {
               "id": "c1",
-              "text": "Respiratory alkalosis means blood pH is too high because arterial CO2 is too low."
+              "text": "Sustained excessive ventilation can elevate blood pH by lowering arterial carbon dioxide."
             },
             {
               "id": "c2",
-              "text": "Increasing ventilation rate raises arterial PCO2 to bring blood pH back down."
+              "text": "Continuing to increase ventilation will raise arterial carbon dioxide and lower blood pH."
             }
           ],
           "falseClauseId": "c2",
@@ -672,7 +755,7 @@
       {
         "id": "s9",
         "kind": "justification",
-        "prompt": "Which reasoning proves how reduced ventilation lowers arterial blood pH during respiratory alkalosis?",
+        "prompt": "Why does pH fall after excessive ventilation stops, before bicarbonate changes appreciably?",
         "relationship": "causal",
         "diagramSpecId": "circ-gas-exchange-bohr",
         "diagramState": {
@@ -750,7 +833,249 @@
         }
       ],
       "takeaway": "Locate the change before predicting signs. A signal that stimulates the next gland can coexist with inhibition in the return loop."
-    }
+    },
+    "experiment": {
+      "goal": "Locate the change in a hormone system. Trace the stimulating connections forward and the opposing feedback back to its source.",
+      "concepts": [
+        {
+          "title": "Forward order",
+          "explanation": "For the stress axis, hypothalamic corticotropin-releasing hormone stimulates pituitary adrenocorticotropic hormone, which stimulates cortisol production from the adrenal cortex."
+        },
+        {
+          "title": "Feedback and source",
+          "explanation": "Cortisol feeds back on the hypothalamus and pituitary. A healthy target gland following upstream drive gives a different signal pattern from a target gland producing hormone autonomously."
+        },
+        {
+          "title": "Calcium control",
+          "explanation": "Low calcium stimulates parathyroid hormone. It increases renal calcium retention and promotes active vitamin D, which helps intestinal calcium absorption."
+        },
+        {
+          "title": "A separate feedback example",
+          "explanation": "In gas exchange, retained carbon dioxide raises acidity. Faster ventilation can lower carbon dioxide. Identify the controlled quantity and the organ that changes it."
+        },
+        {
+          "title": "Locate the hormone source",
+          "explanation": "Trace a perturbation from its source. A primary increase in adrenal cortisol can lower both hypothalamic CRH and pituitary ACTH. An upstream increase in ACTH initially drives cortisol in the same direction."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "cortisol-high",
+          "label": "Add terminal hormone",
+          "setup": "Cortisol rises independently of the pituitary. The hypothalamus and pituitary can still respond to it.",
+          "frames": [
+            {
+              "title": "Terminal cortisol rises",
+              "explanation": "The initial change is at the end of the pathway, so it does not require more ACTH.",
+              "effect": "rise",
+              "labels": [
+                "Usual adrenal output",
+                "Blood cortisol",
+                "Elevated output"
+              ]
+            },
+            {
+              "title": "The return signal gets stronger",
+              "explanation": "Cortisol feeds back on the hypothalamus and pituitary.",
+              "effect": "signal",
+              "labels": [
+                "Circulating cortisol",
+                "Inhibitory feedback",
+                "Brain and pituitary"
+              ]
+            },
+            {
+              "title": "Upstream drive falls",
+              "explanation": "The responsive pituitary reduces ACTH. Low ACTH can coexist with high terminal cortisol.",
+              "effect": "fall",
+              "labels": [
+                "Usual ACTH",
+                "Pituitary output",
+                "Lower ACTH"
+              ]
+            }
+          ],
+          "takeaway": "Start where the change occurs. A high terminal hormone with low upstream drive is possible under negative feedback.",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s2b",
+            "s3",
+            "s4",
+            "s4b",
+            "s5",
+            "s6"
+          ],
+          "prediction": {
+            "prompt": "What happens to pituitary adrenocorticotropic hormone (ACTH) under negative feedback?",
+            "choices": [
+              {
+                "text": "It rises with cortisol.",
+                "feedback": "A forward stimulating connection does not make the return connection stimulatory."
+              },
+              {
+                "text": "It falls.",
+                "feedback": "Higher terminal cortisol suppresses the upstream drive."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "calcium-low",
+          "label": "Lower blood calcium",
+          "setup": "Calcium falls and the parathyroid glands and kidneys are responsive. Follow the compensatory path.",
+          "frames": [
+            {
+              "title": "Calcium drops",
+              "explanation": "The parathyroid glands detect lower extracellular calcium.",
+              "effect": "fall",
+              "labels": [
+                "Usual calcium",
+                "Extracellular Ca²⁺",
+                "Calcium falls"
+              ]
+            },
+            {
+              "title": "Parathyroid hormone rises",
+              "explanation": "Its actions include increased renal calcium retention and more active vitamin D production.",
+              "effect": "signal",
+              "labels": [
+                "Parathyroid glands",
+                "Parathyroid hormone",
+                "Kidney and bone"
+              ]
+            },
+            {
+              "title": "Actions help raise calcium",
+              "explanation": "Renal conservation and more intestinal absorption can oppose the original change.",
+              "effect": "rise",
+              "labels": [
+                "Low Ca²⁺",
+                "Conservation and uptake",
+                "Ca²⁺ trends up"
+              ]
+            }
+          ],
+          "takeaway": "The forward response can rise while the feedback loop as a whole opposes the original disturbance.",
+          "prediction": {
+            "prompt": "Which change helps oppose the calcium fall?",
+            "choices": [
+              {
+                "text": "Parathyroid hormone rises and the kidney conserves more calcium.",
+                "feedback": "A fall in calcium stimulates parathyroid hormone, which helps restore calcium."
+              },
+              {
+                "text": "Parathyroid hormone falls, reducing renal calcium retention.",
+                "feedback": "Lowering calcium-retaining signals would reinforce the initial fall."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s7",
+            "s7b"
+          ]
+        },
+        {
+          "id": "carbon-dioxide",
+          "label": "Trace a ventilation change",
+          "setup": "A physiology model holds metabolic carbon dioxide production and blood bicarbonate approximately constant over a short interval. Alveolar ventilation rises.",
+          "prediction": {
+            "prompt": "Which change follows initially?",
+            "choices": [
+              {
+                "text": "Arterial carbon dioxide rises, and blood pH falls.",
+                "feedback": "Higher alveolar ventilation washes more carbon dioxide out under the stated conditions."
+              },
+              {
+                "text": "Arterial carbon dioxide falls, and blood pH rises.",
+                "feedback": "The lungs remove more carbon dioxide relative to its production. The hydrogen ion concentration falls as the buffer system adjusts."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "More carbon dioxide leaves through the lungs",
+              "explanation": "With production held fixed, more effective ventilation lowers carbon dioxide in alveolar air and arterial blood.",
+              "effect": "move",
+              "labels": [
+                "Arterial blood",
+                "CO₂ removal",
+                "Alveolar air"
+              ]
+            },
+            {
+              "title": "Hydrogen ion concentration falls",
+              "explanation": "The dissolved carbon dioxide equilibrium shifts toward carbon dioxide. At approximately the same bicarbonate level, the fall in CO₂ raises pH.",
+              "effect": "fall",
+              "labels": [
+                "More dissolved CO₂",
+                "Hydrogen ions",
+                "Less dissolved CO₂"
+              ]
+            },
+            {
+              "title": "The time scale changes the explanation",
+              "explanation": "If the respiratory disturbance persists, renal compensation can lower plasma bicarbonate over time. A later slowing of ventilation would change the original respiratory driver.",
+              "effect": "observe",
+              "labels": [
+                "Acute CO₂ loss",
+                "Longer time",
+                "Lower bicarbonate"
+              ]
+            }
+          ],
+          "takeaway": "First identify the primary change. Ventilation sets CO₂ removal. The kidneys can adjust bicarbonate in response to a sustained respiratory change.",
+          "revisitSteps": [
+            "s8",
+            "s9b",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Use the direction of both hormones",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Primary cortical failure",
+            "If cortisol output falls, weaker feedback permits ACTH to rise. A low pituitary drive instead gives low or inappropriately normal ACTH."
+          ],
+          [
+            "Calcium control",
+            "Parathyroid hormone favors renal calcium retention, increases phosphate excretion and supports calcitriol production. Calcitriol increases intestinal calcium absorption."
+          ],
+          [
+            "Acute hyperventilation",
+            "Removing CO₂ shifts the bicarbonate buffer toward CO₂ production and consumes H⁺. Renal compensation operates over a longer interval."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-11-25.webp",
+        "alt": "The hypothalamic, pituitary and adrenal signals in the cortisol pathway, with return feedback.",
+        "caption": "Read the forward chain from CRH to ACTH to cortisol. Then follow the inhibitory return arrows to predict upstream hormone levels during sustained cortisol excess.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 11.25 · PDF p. 368",
+          "provided": true
+        },
+        "scenarioId": "cortisol-high"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 11.25 · PDF p. 368"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -763,7 +1088,7 @@
         "2019-Q26",
         "2021-Q23"
       ],
-      "prompt": "A patient takes high-dose synthetic cortisol daily for several months. How do endogenous CRH, pituitary ACTH, and adrenal cortex size change?",
+      "prompt": "A model supplies a sustained glucocorticoid signal for months while the hypothalamus and pituitary remain responsive. What happens to CRH, ACTH, and the ACTH-dependent cortisol-producing zone?",
       "relationship": "causal",
       "diagramSpecId": "endocrine-hpa-feedback",
       "choices": [
@@ -776,9 +1101,9 @@
         },
         {
           "id": "b",
-          "text": "CRH decreases, ACTH decreases, and the adrenal cortex atrophies from lost tropic stimulation.",
+          "text": "CRH and ACTH fall, and the zona fasciculata tends to atrophy.",
           "correct": true,
-          "explanation": "Causal: exogenous glucocorticoid reinforces negative feedback on hypothalamus and pituitary, suppressing CRH and ACTH."
+          "explanation": "Prolonged negative feedback reduces ACTH’s trophic support to cortisol-producing cells. Aldosterone in the outer zona glomerulosa is chiefly controlled by angiotensin II and potassium."
         },
         {
           "id": "c",
@@ -795,7 +1120,7 @@
           "explanation": "Glucocorticoids bind negative-feedback receptors in the hypothalamus and anterior pituitary regulating the cortex."
         }
       ],
-      "takeaway": "Exogenous cortisol strengthens HPA negative feedback, suppressing CRH and ACTH and causing adrenal cortex atrophy."
+      "takeaway": "Sustained glucocorticoid feedback suppresses CRH and ACTH. Reduced ACTH particularly affects the cortisol-producing adrenal zone."
     },
     {
       "id": "tp-hpa-iodine-goiter",

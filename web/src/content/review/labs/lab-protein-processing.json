@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-protein-processing",
     "number": 10,
-    "version": 3,
+    "version": 4,
     "title": "Protein folding and cellular sorting",
     "week": 2,
     "conceptIds": [
@@ -79,7 +79,7 @@
         "answerIndex": 0
       },
       {
-        "prompt": "A secretory vesicle fuses with the plasma membrane. Where does its soluble contents go?",
+        "prompt": "A secretory vesicle fuses with the plasma membrane. Where do its soluble contents go?",
         "hint": "Vesicle lumen becomes continuous with which space?",
         "choices": [
           {
@@ -107,28 +107,30 @@
         "answerIndex": 1
       },
       {
-        "prompt": "A secreted protein reaches the Golgi. Does that establish that it has already left the cell?",
-        "hint": "Trace cargo from the Golgi to the boundary.",
+        "prompt": "A vesicle membrane protein has a glycosylated domain facing the vesicle lumen. Where is that domain just after exocytosis?",
+        "hint": "Trace which two fluid spaces become continuous.",
         "choices": [
           {
-            "text": "Yes. Golgi entry releases cargo directly outside.",
+            "text": "Facing the cytosol",
+            "feedback": "The cytosolic leaflet stays cytosolic through fusion.",
             "followUp": {
-              "prompt": "Which action releases soluble cargo from a secretory vesicle into the exterior?",
+              "prompt": "What happens to a soluble molecule in the same vesicle lumen?",
               "choices": [
                 {
-                  "text": "Entry into the rough endoplasmic reticulum"
+                  "text": "It can be released outside",
+                  "feedback": "A soluble cargo can diffuse out through the fusion opening."
                 },
                 {
-                  "text": "Fusion with the plasma membrane",
-                  "feedback": "Fusion connects the vesicle interior with the cell exterior."
+                  "text": "It becomes part of the cytosolic leaflet",
+                  "feedback": "Exocytosis neither makes the cargo a lipid nor flips it across the bilayer."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
-            "text": "No. Vesicle fusion at the cell surface is a later step.",
-            "feedback": "The Golgi sorts cargo before export vesicles fuse with the plasma membrane."
+            "text": "Facing the extracellular fluid",
+            "feedback": "Fusion connects the vesicle lumen to the outside while conserving membrane orientation."
           }
         ],
         "answerIndex": 1
@@ -156,6 +158,87 @@
           {
             "text": "No. Many cytosolic proteins act without using that secretory route.",
             "feedback": "Cellular location and targeting signals determine the protein’s route."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A solute in a vesicle lumen reaches the cell exterior after fusion. What changed at the final step?",
+        "hint": "Picture the inside of the carrier and the outside of the cell.",
+        "choices": [
+          {
+            "text": "The solute passed directly through the lipid membrane without a route.",
+            "followUp": {
+              "prompt": "What happens to the vesicle's membrane upon exocytosis?",
+              "choices": [
+                {
+                  "text": "It joins the plasma membrane.",
+                  "feedback": "Fusion merges membrane boundaries and exposes the lumen."
+                },
+                {
+                  "text": "It remains a sealed internal ball while cargo leaves."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The lumen became continuous with extracellular space.",
+            "feedback": "Exocytosis creates continuity by membrane fusion."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A protein is synthesized normally and exported from the ER, but it accumulates in the Golgi. Which explanation fits first?",
+        "hint": "Ask what reaches the observed pool and what fails to leave it.",
+        "choices": [
+          {
+            "text": "A block in Golgi exit or downstream transport",
+            "feedback": "Accumulation at an intermediate step can result from continued arrival and reduced exit."
+          },
+          {
+            "text": "A complete block in all translation of that protein",
+            "followUp": {
+              "prompt": "What would direct evidence of absent translation look like?",
+              "choices": [
+                {
+                  "text": "Accumulation of that polypeptide downstream"
+                },
+                {
+                  "text": "Little or no new polypeptide production",
+                  "feedback": "A pool can accumulate because transport out slows."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A cytosolic enzyme folds into an active shape, but it has no ER targeting signal. Which route fits its job?",
+        "hint": "Distinguish structure from location.",
+        "choices": [
+          {
+            "text": "It must enter the Golgi whenever a protein folds.",
+            "followUp": {
+              "prompt": "What would make the secretory route plausible for a protein?",
+              "choices": [
+                {
+                  "text": "A targeting signal and an appropriate destination",
+                  "feedback": "Targeting and folding answer different questions."
+                },
+                {
+                  "text": "A folded shape by itself"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It can act in the cytosol without passing through the Golgi.",
+            "feedback": "Protein folding does not imply a secretory destination."
           }
         ],
         "answerIndex": 1
@@ -715,7 +798,311 @@
         }
       ],
       "takeaway": "The route depends on signals that target the protein. Keep its synthesis, processing, and delivery separate."
-    }
+    },
+    "experiment": {
+      "goal": "Follow two proteins with the same starting building blocks and different destinations. Find where targeting, folding, sorting, and release make their routes diverge.",
+      "concepts": [
+        {
+          "title": "Entry to the secretory pathway",
+          "explanation": "Many proteins destined for secretion, membranes, or endomembrane organelles enter or insert into the rough endoplasmic reticulum with targeting signals."
+        },
+        {
+          "title": "Sorting uses signals",
+          "explanation": "Cargo can be modified in the Golgi and sorted into different transport carriers. Many lysosomal hydrolases depend on a mannose-6-phosphate marker for efficient targeting."
+        },
+        {
+          "title": "Shape and destination differ",
+          "explanation": "Folding changes a protein's structure. A targeting signal and selective trafficking determine where it can arrive. They solve different steps of the same process."
+        },
+        {
+          "title": "Track the membrane boundary",
+          "explanation": "The large ribosomal subunit faces the ER channel during cotranslational import. A soluble secretory protein can enter as it is made. Release into the ER lumen still leaves it inside the cell. Extracellular release requires subsequent membrane fusion."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "rough-er",
+          "label": "Zoom inside the rough ER",
+          "setup": "Start at the nuclear envelope of a secretory cell. Follow its outer membrane to a bound ribosome and watch a soluble secretory protein enter the endoplasmic reticulum (ER).",
+          "prediction": {
+            "prompt": "On which side of the ER does a bound ribosome read its messenger RNA?",
+            "choices": [
+              {
+                "text": "The ER lumen",
+                "feedback": "The new secretory protein enters the lumen through a channel. The ribosome reads the message on the opposite face."
+              },
+              {
+                "text": "The cytosolic face",
+                "feedback": "The ribosome and messenger RNA stay on the cytosolic side as the growing protein crosses the channel."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Find the continuous membrane",
+              "explanation": "The outer nuclear membrane extends into the rough ER. The space between the two nuclear membranes is continuous with the ER lumen.",
+              "labels": [
+                "Nucleus",
+                "Outer nuclear membrane",
+                "ER sheets"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Find the source of the rough texture",
+              "explanation": "The gold particles are ribosomes attached to the cytosolic surface. A ribosome translating an ER signal sequence can be brought to this membrane by a signal recognition particle and its receptor.",
+              "labels": [
+                "Cytosol",
+                "Signal sequence",
+                "Bound ribosome"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Move through the protein channel",
+              "explanation": "The ribosome docks at a Sec61 protein channel. It reads the messenger RNA in the cytosol. For this soluble secretory cargo, the growing polypeptide passes through the channel into the lumen.",
+              "labels": [
+                "Ribosome",
+                "Sec61 channel",
+                "Growing chain"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Release the cargo into the lumen",
+              "explanation": "At a stop codon, a release factor frees the completed chain from the ribosome. The soluble cargo finishes entering the lumen, where folding and quality control precede export to the Golgi.",
+              "labels": [
+                "Stop codon",
+                "Protein in ER lumen",
+                "Folding"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Ribosomes make the rough surface. A channel lets a growing chain cross the membrane while the ribosome and its messenger RNA stay in the cytosol.",
+          "visual": "rough-er",
+          "revisitSteps": []
+        },
+        {
+          "id": "secretion",
+          "label": "Deliver a secreted protein",
+          "setup": "A soluble protein enters the endoplasmic reticulum (ER) and is destined for release into extracellular fluid.",
+          "frames": [
+            {
+              "title": "The protein enters the ER",
+              "explanation": "A targeting signal can direct the translating complex to the rough ER and the cargo enters the secretory route.",
+              "effect": "move",
+              "labels": [
+                "Growing protein",
+                "Targeting signal",
+                "ER lumen"
+              ]
+            },
+            {
+              "title": "The Golgi sorts cargo",
+              "explanation": "Cargo moves through the Golgi and is routed to a carrier suited for secretion.",
+              "effect": "split",
+              "labels": [
+                "Secretory cargo",
+                "Golgi sorting",
+                "Outbound carrier"
+              ]
+            },
+            {
+              "title": "A carrier fuses at the surface",
+              "explanation": "The carrier membrane merges with the plasma membrane and its contents enter the extracellular space.",
+              "effect": "bind",
+              "labels": [
+                "Carrier membrane",
+                "Fusion",
+                "Plasma membrane"
+              ]
+            }
+          ],
+          "takeaway": "Trace the intermediate compartments. Presence in the Golgi alone does not establish release from the cell.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Which event actually releases the cargo from the cell?",
+            "choices": [
+              {
+                "text": "A secretory carrier fuses with the plasma membrane.",
+                "feedback": "Fusion connects the carrier lumen to the exterior so soluble cargo can leave."
+              },
+              {
+                "text": "RNA translation ends near the rough ER.",
+                "feedback": "Translation creates the protein. Delivery and release occur later."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "sorting",
+          "label": "Change a lysosome address",
+          "setup": "A soluble lysosomal hydrolase enters the ER normally, but its enzyme-specific lysosomal sorting tag is missing.",
+          "frames": [
+            {
+              "title": "ER entry succeeds",
+              "explanation": "The protein is made and reaches the early secretory compartment.",
+              "effect": "observe",
+              "labels": [
+                "New hydrolase",
+                "ER entry succeeds",
+                "Early secretory route"
+              ]
+            },
+            {
+              "title": "Selective capture fails",
+              "explanation": "Without the sorting marker, a receptor may fail to capture the hydrolase efficiently for the lysosomal route.",
+              "effect": "block",
+              "labels": [
+                "Untagged hydrolase",
+                "Capture reduced",
+                "Lysosomal route"
+              ]
+            },
+            {
+              "title": "The cargo can be misrouted",
+              "explanation": "Lysosomal concentration can fall while some cargo goes elsewhere, including secretion.",
+              "effect": "split",
+              "labels": [
+                "Less lysosomal cargo",
+                "Altered routing",
+                "More cargo elsewhere"
+              ]
+            }
+          ],
+          "takeaway": "A targeting defect can change a protein's location even when the amount synthesized stays the same.",
+          "prediction": {
+            "prompt": "Which step is most directly at risk?",
+            "choices": [
+              {
+                "text": "Translation of the polypeptide is automatically impossible.",
+                "feedback": "The setup already allows synthesis and ER entry. The missing tag affects a later step."
+              },
+              {
+                "text": "Recognition and sorting of that cargo in the Golgi",
+                "feedback": "Cargo can be synthesized normally and still fail to reach its designated compartment."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "quality-control",
+          "label": "Follow a misfolded secretory protein",
+          "setup": "A soluble enzyme enters the rough endoplasmic reticulum normally. Its exposed regions indicate incomplete folding. Follow what typically happens before the Golgi could modify the enzyme.",
+          "prediction": {
+            "prompt": "Where is failure most directly caught in the usual secretory route?",
+            "choices": [
+              {
+                "text": "In the endoplasmic reticulum during folding and quality control",
+                "feedback": "Endoplasmic reticulum chaperones can help folding. Quality control limits the forward traffic of proteins that repeatedly fail to fold."
+              },
+              {
+                "text": "In a secretory vesicle after normal passage through the Golgi",
+                "feedback": "Secretory vesicles carry downstream cargo. A checked, misfolded protein slows or fails before it reaches this stage."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Targeting brings the enzyme into the lumen",
+              "explanation": "Entry can work even when folding fails. Use the evidence that the enzyme has reached the rough endoplasmic reticulum.",
+              "effect": "move",
+              "labels": [
+                "Translating ribosome",
+                "Signal directs entry",
+                "ER lumen"
+              ]
+            },
+            {
+              "title": "Chaperones recognize folding intermediates",
+              "explanation": "The lumen supplies folding assistance. Some enzymes acquire disulfide bonds there before leaving for the Golgi.",
+              "effect": "bind",
+              "labels": [
+                "Immature protein",
+                "Folding help",
+                "ER chaperones"
+              ]
+            },
+            {
+              "title": "Quality control limits forward export",
+              "explanation": "A persistently misfolded protein can be retained and sent for degradation. Reduced arrival at the Golgi is a downstream consequence.",
+              "effect": "block",
+              "labels": [
+                "Misfolded cargo",
+                "Quality control",
+                "Golgi arrival falls"
+              ]
+            }
+          ],
+          "takeaway": "Locate the first failed event. Entry, folding, and destination sorting happen at different points on the route.",
+          "revisitSteps": [
+            "s3",
+            "s4",
+            "s4b",
+            "s5",
+            "s6",
+            "s6b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Follow the same face of a membrane",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Targeting",
+            "An ER signal on a growing protein can recruit signal recognition particle and direct a translating ribosome to the ER."
+          ],
+          [
+            "Topology",
+            "A soluble ER-lumen protein stays inside transport vesicles. On exocytosis that space becomes continuous with extracellular fluid."
+          ],
+          [
+            "Folding and sorting",
+            "ER quality control can retain misfolded protein. A folded protein can still miss its final destination if its sorting signal or receptor is defective."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/alberts-12-32.webp",
+        "alt": "Side-by-side drawings of protein translocation into the ER during translation and after translation.",
+        "caption": "In the cotranslational example, the ribosome remains on the cytosolic side and the growing chain enters the lumen through a channel. Compare the timing in the adjacent example.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 12–32 · PDF p. 705",
+          "provided": true
+        },
+        "scenarioId": "rough-er"
+      },
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0109_fig_1.png",
+        "alt": "Cargo moves through the endoplasmic reticulum, Golgi, and vesicles toward its final location.",
+        "caption": "Follow the cargo from synthesis on the rough endoplasmic reticulum to a vesicle fusing with its target.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 6.15, p. 109"
+        },
+        "scenarioId": "secretion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 12–32 · PDF p. 705"
+      }
+    ]
   },
   "transferProbes": [
     {

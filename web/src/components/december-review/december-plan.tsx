@@ -21,6 +21,14 @@ const EVIDENCE_LABELS = {
 
 const STATUS_ORDER = ['repair', 'reopened', 'learning', 'mastered', 'flagged'] as const satisfies readonly ReviewStateStatus[]
 
+const januaryWeeks = [
+  ['Jan 1–3', 'Read the two mock exams', 'Use two 25-minute sessions to review the December 26 attempts on the 2020 and 2016 Opens. Mark misses, correct answers you marked as guesses, and blanks separately. Compare with the December class notes and choose two concepts that recur.'],
+  ['Jan 4–10', 'Repair the two recurring concepts', 'On Monday, Wednesday and Saturday, spend 25 minutes on four missed items and two fresh transfer questions. For a vocabulary mix-up, draw the family tree. For a mechanism, predict what changes when one step stops. Record the specific choice that changed your mind.'],
+  ['Jan 11–17', 'Test what lasted', 'On Monday and Thursday, retry four items from the previous week without hints. Wait at least seven days after each miss. On Saturday, try six previously unsubmitted questions, then use a matching lab for the two hardest. Record a new baseline for each blank.'],
+  ['Jan 18–24', 'Mix topics under time pressure', 'On Tuesday and Saturday, answer 20 mixed questions in 20 minutes. Mark uncertain choices before checking. After each sitting, explain one tempting distractor from each of your two weakest topics and solve a new example.'],
+  ['Jan 25–31', 'Rehearse a full Open', 'Choose an unused 50-question Open and reserve 50 uninterrupted minutes. The next day, review every miss, guess and blank. Retry the oldest unresolved concepts on Sunday and keep the ones you can explain unaided on a fresh question.'],
+] as const
+
 export function DecemberPlan({ selectedDate, states, events, cardsById, onSelectDate }: {
   selectedDate: string
   states: Record<string, ReviewState>
@@ -29,10 +37,10 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
   onSelectDate: (date: string) => void
 }) {
   const days = decemberCalendarDays()
-  const [week, setWeek] = useState(() => days.find((day) => day.localDate === selectedDate)?.week ?? 1)
+  const [week, setWeek] = useState<number | 'january'>(() => days.find((day) => day.localDate === selectedDate)?.week ?? 1)
   const weekDays = days.filter((day) => day.week === week)
-  const first = weekDays[0]!
-  const last = weekDays.at(-1)!
+  const first = weekDays[0]
+  const last = weekDays.at(-1)
   const weekday = days.find((day) => day.dayType === 'weekday')!
   const weekendTargets = [...new Set(days.filter((day) => day.dayType === 'weekend').map((day) => day.targetEncounters))]
     .sort((left, right) => left - right)
@@ -51,38 +59,52 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
       <section className="prepSurface decemberPlanSection">
         <header className="decemberPlanHeader">
           <h3>Review calendar</h3>
-          <p className="decemberPlanTotals">{reviewDateLabel(REVIEW_START_DATE)}–{reviewDateLabel(days.at(-1)!.localDate)}, 2026</p>
+          <p className="decemberPlanTotals">{week === 'january' ? 'January 2027' : `${reviewDateLabel(REVIEW_START_DATE)}–${reviewDateLabel(days.at(-1)!.localDate)}, 2026`}</p>
         </header>
         <div className="decemberPlanWeeks" role="group" aria-label="Plan week">
           {([1, 2, 3, 4] as const).map((number) => (
             <button key={number} type="button" aria-pressed={week === number} onClick={() => setWeek(number)}>Week {number}</button>
           ))}
+          <button type="button" aria-pressed={week === 'january'} onClick={() => setWeek('january')}>January follow-up</button>
         </div>
-        <div className="decemberPlanWeek">
-          <header>
-            <p>{reviewDateLabel(first.localDate)}–{reviewDateLabel(last.localDate)}</p>
-            <h4>{first.focusTitle}</h4>
-          </header>
-          <div className="decemberPlanDays">
-            {weekDays.map((day) => (
-              <button
-                key={day.localDate}
-                type="button"
-                className="decemberPlanDay"
-                data-day-type={day.dayType}
-                aria-pressed={day.localDate === selectedDate}
-                onClick={() => onSelectDate(day.localDate)}
-              >
-                <strong>{day.dayOfWeek} {reviewDateLabel(day.localDate)}</strong>
-                <span>{day.targetEncounters} questions · {day.estimatedMinutes} min</span>
-              </button>
+        {week === 'january' ? (
+          <ol className="januaryReviewWeeks" aria-label="January study plan">
+            {januaryWeeks.map(([date, title, task]) => (
+              <li key={date}>
+                <span>{date}</span>
+                <div><h4>{title}</h4><p>{task}</p></div>
+              </li>
             ))}
-          </div>
-        </div>
-        <details className="decemberPlanDetails">
-          <summary>Workload for the full plan</summary>
-          <p>{totals.encounters} question encounters over about {Math.round(totals.minutes / 60)} hours. The plan targets {weekday.targetEncounters} questions on weekdays and {weekendTargets.join('–')} per weekend day, split into two sittings. Assigned labs appear in Today for the selected date.</p>
-        </details>
+          </ol>
+        ) : first && last && (
+          <>
+            <div className="decemberPlanWeek">
+              <header>
+                <p>{reviewDateLabel(first.localDate)}–{reviewDateLabel(last.localDate)}</p>
+                <h4>{first.focusTitle}</h4>
+              </header>
+              <div className="decemberPlanDays">
+                {weekDays.map((day) => (
+                  <button
+                    key={day.localDate}
+                    type="button"
+                    className="decemberPlanDay"
+                    data-day-type={day.dayType}
+                    aria-pressed={day.localDate === selectedDate}
+                    onClick={() => onSelectDate(day.localDate)}
+                  >
+                    <strong>{day.dayOfWeek} {reviewDateLabel(day.localDate)}</strong>
+                    <span>{day.targetEncounters} questions · {day.estimatedMinutes} min</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+            <details className="decemberPlanDetails">
+              <summary>Workload for the full plan</summary>
+              <p>{totals.encounters} question encounters over about {Math.round(totals.minutes / 60)} hours. The plan targets {weekday.targetEncounters} questions on weekdays and {weekendTargets.join('–')} per weekend day, split into two sittings. Assigned labs appear in Today for the selected date.</p>
+            </details>
+          </>
+        )}
       </section>
       <div className="decemberPlanOverview">
         <section className="prepSurface decemberPlanSection">

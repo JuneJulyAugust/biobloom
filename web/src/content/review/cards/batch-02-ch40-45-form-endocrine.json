@@ -3344,7 +3344,7 @@
       "textbook": "See also Campbell Biology, 12th ed., Concept 44.5, p. 996 (Conn syndrome concept check).",
       "practice": [
         {
-          "prompt": "Which cells respond first when pressure reaching a kidney falls, and what do they release?",
+          "prompt": "When pressure falls in a kidney’s afferent arteriole, which cells initiate the renin–angiotensin response, and what do they release?",
           "choices": [
             {
               "text": "Aldosterone from adrenal cells as the first response to low renal pressure",
@@ -3574,7 +3574,7 @@
           "relationship": "classification"
         },
         {
-          "prompt": "Two samples show equally low blood potassium. One has high renin and high aldosterone. The other has low renin and high aldosterone. Explain how the two pathways differ.",
+          "prompt": "Two samples show equally low blood potassium and high aldosterone. Only the first has high renin. Which explanation accounts for the different renin readings?",
           "choices": [
             {
               "text": "High renin suggests upstream drive, while low renin points to aldosterone persisting despite reduced drive",

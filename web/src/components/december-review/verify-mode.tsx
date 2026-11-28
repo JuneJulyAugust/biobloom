@@ -3,9 +3,10 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode 
 import { ClaimChain, choiceLabels } from '@/components/december-review/claim-parts'
 import { ConceptStructure } from '@/components/december-review/concept-structure'
 import { GuidedPractice } from '@/components/december-review/guided-practice'
+import { MechanismPlayer, Prediction } from '@/components/december-review/lab-experiment'
 import { ReviewFigure } from '@/components/december-review/review-figure'
 import { MarkdownContent } from '@/components/markdown-content'
-import { TRAP_LABELS, type Claim, type ConceptLesson, type GuidedQuestion, type ReviewCard } from '@/lib/review/content-schema'
+import { TRAP_LABELS, type Claim, type ConceptLesson, type GuidedQuestion, type LabScenario, type ReviewCard } from '@/lib/review/content-schema'
 import type { StudyQuestion } from '@/lib/study/types'
 
 const STEPS = ['Question & concepts', 'Transfer questions', 'Options', 'Conclusion & traps'] as const
@@ -29,10 +30,11 @@ function startWithMissedRelationship(card: ReviewCard, questions: GuidedQuestion
   return first > 0 ? [questions[first], ...questions.slice(0, first), ...questions.slice(first + 1)] : questions
 }
 
-export function VerifyMode({ card, question, concept, pickedChoiceIds, missedChoiceIds = [], originalChoices, optionRows, onVerifyClaim, focusOnOpen = true }: {
+export function VerifyMode({ card, question, concept, workedCase, pickedChoiceIds, missedChoiceIds = [], originalChoices, optionRows, onVerifyClaim, focusOnOpen = true }: {
   card: ReviewCard
   question: StudyQuestion
   concept?: ConceptLesson
+  workedCase?: LabScenario
   pickedChoiceIds: string[]
   missedChoiceIds?: string[]
   originalChoices: (options: { id: string; showChoices: boolean }) => ReactNode
@@ -84,7 +86,7 @@ export function VerifyMode({ card, question, concept, pickedChoiceIds, missedCho
       <div className="decemberConceptModels">
         {maps.map((map) => <ConceptStructure key={map.id} map={map} />)}
       </div>
-      <div className="decemberConceptReading" data-paired={Boolean(foundations && figure)}>
+      <div className="decemberConceptReading">
         {foundations && (
           <section className="decemberConceptNotes" aria-label="Concept notes">
             <h5>Concept notes</h5>
@@ -94,13 +96,17 @@ export function VerifyMode({ card, question, concept, pickedChoiceIds, missedCho
         )}
         {figure && (
           <section className="decemberConceptReference" aria-label="Lesson figure">
-            <h5>{figure.src.startsWith('/api/content-assets/') ? 'Textbook figure' : 'Reference figure'}</h5>
-            <ReviewFigure figure={figure} className="decemberConceptFigure" />
+            <h5>{figure.source.provided || figure.src.startsWith('/api/content-assets/') ? 'Textbook figure' : 'Reference figure'}</h5>
+            <div className="decemberFigureExercise">
+              <ReviewFigure figure={figure} className="decemberConceptFigure" />
+              {concept?.figureCheck && figure.src === concept.figure.src && <Prediction question={concept.figureCheck} />}
+            </div>
           </section>
         )}
       </div>
+      {workedCase && <WorkedConceptCase scenario={workedCase} active={step === 0} />}
     </section>,
-    practice && <GuidedPractice questions={startWithMissedRelationship(card, practice, missedChoiceIds)} maps={maps} />,
+    practice && <GuidedPractice setId={`review/${card.questionId}`} canonicalQuestions={practice} questions={startWithMissedRelationship(card, practice, missedChoiceIds)} maps={maps} />,
     <>
       <h4 className="decemberOptionsTitle">Why each choice fits or fails</h4>
       {card.polarity === 'negative' && <p className="decemberQuestionTask">The stem asks for the exception. Check what each choice does before deciding whether it belongs.</p>}
@@ -185,6 +191,24 @@ export function VerifyMode({ card, question, concept, pickedChoiceIds, missedCho
         ))}
         {originalChoices({ id: `${id}-exam-reference`, showChoices: step !== 2 })}
       </div>
+    </section>
+  )
+}
+
+function WorkedConceptCase({ scenario, active }: { scenario: LabScenario; active: boolean }) {
+  const section = useRef<HTMLElement>(null)
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    if (!section.current || !globalThis.IntersectionObserver) return
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting))
+    observer.observe(section.current)
+    return () => observer.disconnect()
+  }, [])
+  return (
+    <section ref={section} className="decemberWorkedCase" aria-label="Worked mechanism">
+      <h5>{scenario.label}</h5>
+      <p>{scenario.setup}</p>
+      <MechanismPlayer showExplanation scenario={scenario} active={active && (visible || !globalThis.IntersectionObserver)} onActivate={() => setVisible(true)} />
     </section>
   )
 }

@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-ecosystem-energy-budgets",
     "number": 21,
-    "version": 1,
+    "version": 2,
     "title": "Energy flow and ecosystem budgets",
     "week": 4,
     "conceptIds": [
@@ -416,6 +416,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "A producer fixes 300 units, respires 120, and grazers eat 50 units from producer production during the interval. What is producer net production?",
+        "hint": "Distinguish calculating production from allocating it.",
+        "choices": [
+          {
+            "text": "180 units",
+            "feedback": "Subtract producer respiration to calculate net production. Grazing affects where the production goes."
+          },
+          {
+            "text": "130 units",
+            "followUp": {
+              "prompt": "Which value belongs in the subtraction for net primary production?",
+              "choices": [
+                {
+                  "text": "All consumer intake as an extra respiration term"
+                },
+                {
+                  "text": "Producer respiration",
+                  "feedback": "Consumer intake is a later transfer out of the producer stock."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A consumer eats 100 energy units, assimilates 60, and adds 15 to new tissue. What fraction of assimilated energy became production?",
+        "hint": "Use the denominator the question names.",
+        "choices": [
+          {
+            "text": "15 percent",
+            "followUp": {
+              "prompt": "Which quantity used 100 as its denominator?",
+              "choices": [
+                {
+                  "text": "Fraction of ingested energy converted to production",
+                  "feedback": "Ingested and assimilated refer to different points in the budget."
+                },
+                {
+                  "text": "Fraction of assimilated energy converted to production"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "25 percent",
+            "feedback": "Divide production by the 60 assimilated units. Dividing by 100 instead gives the fraction of intake."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Plants fix 800 kJ per square meter per day and respire 300. Herbivores turn 50 into new biomass. What fraction of net primary production appears as new herbivore biomass?",
+        "hint": "Calculate net production before the trophic ratio.",
+        "choices": [
+          {
+            "text": "10%",
+            "feedback": "Net plant production is 500. Herbivore production divided by plant production is 50/500."
+          },
+          {
+            "text": "6.25%",
+            "feedback": "That divides herbivore production by gross fixation. The requested denominator is net production.",
+            "followUp": {
+              "prompt": "Which quantity is the correct denominator for production transfer from plants to herbivores?",
+              "choices": [
+                {
+                  "text": "The herbivores’ ingested energy alone",
+                  "feedback": "That denominator answers a feeding-efficiency question."
+                },
+                {
+                  "text": "New plant production after plant respiration",
+                  "feedback": "That is the production at the preceding trophic level."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -428,7 +511,168 @@
         "codex"
       ],
       "reviewedAt": "2026-11-27"
-    }
+    },
+    "experiment": {
+      "goal": "Calculate net production, trace energy loss to consumers, and explain how a biomass pyramid can differ from a production pyramid.",
+      "concepts": [
+        {
+          "title": "Gross and net production",
+          "explanation": "Net primary production subtracts producer respiration from gross primary production over the same interval. Consumer removal affects how much biomass remains in the stock."
+        },
+        {
+          "title": "Transfer has several losses",
+          "explanation": "Some material is uneaten, some fails to be assimilated, and some assimilated energy is spent in respiration. Only a fraction becomes new consumer biomass."
+        },
+        {
+          "title": "Stock and rate can differ",
+          "explanation": "Rapidly replaced phytoplankton can support larger standing grazer biomass while producer production per unit time still exceeds grazer production. Compare the same units and interval."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "budget",
+          "label": "Subtract producer respiration",
+          "setup": "A pond's producers fix 600 energy units in a week. Producers respire 240. Grazers consume a portion of the remaining production.",
+          "frames": [
+            {
+              "title": "Gross fixation captures energy",
+              "explanation": "The 600 units describe what producers captured during one week before their own respiration.",
+              "effect": "rise",
+              "labels": [
+                "Light captured",
+                "Gross production",
+                "600 units"
+              ]
+            },
+            {
+              "title": "Producer respiration uses part of the input",
+              "explanation": "Subtract 240 over the same interval.",
+              "effect": "fall",
+              "labels": [
+                "600 units fixed",
+                "240 units respired",
+                "360 units remain"
+              ]
+            },
+            {
+              "title": "Net production can support growth and consumption",
+              "explanation": "The remainder is 360 units. Some may be eaten and some can accumulate or support other pathways.",
+              "effect": "observe",
+              "labels": [
+                "Producer growth",
+                "360 units net",
+                "Available to consumers"
+              ]
+            }
+          ],
+          "takeaway": "State what enters the budget, what is subtracted, and the time period for both measurements.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "What is the net primary production for that week?",
+            "choices": [
+              {
+                "text": "840 energy units",
+                "feedback": "Respiration uses some of the captured energy. It does not add to the producer budget."
+              },
+              {
+                "text": "360 energy units",
+                "feedback": "Subtract 240 units of producer respiration from 600 units of gross fixation."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "inverted",
+          "label": "Sample a fast-turnover pond",
+          "setup": "One census finds more grazer biomass than phytoplankton biomass. The producers are replaced rapidly after being eaten.",
+          "frames": [
+            {
+              "title": "A census measures the stock",
+              "explanation": "A snapshot weighs producers and grazers present at that moment.",
+              "effect": "observe",
+              "labels": [
+                "Producer mass",
+                "Census snapshot",
+                "Grazer mass"
+              ]
+            },
+            {
+              "title": "Producers turn over quickly",
+              "explanation": "Growth replaces recently consumed producers. A small pool can supply substantial production over time.",
+              "effect": "move",
+              "labels": [
+                "Producers grow",
+                "Rapid turnover",
+                "Grazers feed"
+              ]
+            },
+            {
+              "title": "Only part reaches new grazer biomass",
+              "explanation": "Feeding and energy use can reduce the fraction transferred even though grazer stock was larger on that day.",
+              "effect": "fall",
+              "labels": [
+                "Food consumed",
+                "Energy used",
+                "New grazer tissue"
+              ]
+            }
+          ],
+          "takeaway": "Read the unit. Biomass per area and production per area per time can give differently shaped pyramids.",
+          "prediction": {
+            "prompt": "Does the census establish that energy production increases from producers to grazers?",
+            "choices": [
+              {
+                "text": "No. A standing stock and production through time are different quantities.",
+                "feedback": "Rapid producer turnover can support a larger standing grazer biomass while energy is still lost across the transfer."
+              },
+              {
+                "text": "Yes. A higher grazer mass is sufficient evidence of higher energy production per time.",
+                "feedback": "The census measures how much is present on that date."
+              }
+            ],
+            "answerIndex": 0
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Stocks, flows and budgets have different units",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Production",
+            "Gross primary production minus producer respiration equals net primary production over the same area and time."
+          ],
+          [
+            "Consumption",
+            "Ingested energy minus egested energy gives assimilation. Respiration consumes part of assimilation before consumer production is counted."
+          ],
+          [
+            "Turnover",
+            "Standing biomass is mass per area. Production is mass per area per time. Rapid phytoplankton turnover can support greater grazer standing biomass."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_1247_fig_2.png",
+        "alt": "Energy available at successive trophic levels",
+        "caption": "Each level shows energy over an interval. A single weighing of each level would measure standing biomass.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · p. 1247"
+        },
+        "scenarioId": "inverted"
+      }
+    ]
   },
   "transferProbes": [
     {

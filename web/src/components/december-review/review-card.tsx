@@ -8,6 +8,7 @@ import { MarkdownContent } from '@/components/markdown-content'
 import {
   type Claim,
   type ConceptLesson,
+  type GuidedLab,
   type JustificationKind,
   type ReviewCard as ReviewCardSpec,
 } from '@/lib/review/content-schema'
@@ -40,6 +41,7 @@ export function ReviewQuestionCard({
   question,
   card,
   concept,
+  labsById,
   history,
   labTitles,
   scheduledLabIds = [],
@@ -59,6 +61,7 @@ export function ReviewQuestionCard({
   question: StudyQuestion
   card: ReviewCardSpec
   concept?: ConceptLesson
+  labsById?: ReadonlyMap<string, GuidedLab>
   history: HistoricalAttempt[]
   labTitles: Record<string, string>
   scheduledLabIds?: string[]
@@ -171,6 +174,7 @@ export function ReviewQuestionCard({
               card={card}
               question={question}
               concept={concept}
+              workedCase={concept?.workedCase && labsById?.get(concept.workedCase.labId)?.experiment?.scenarios.find((scenario) => scenario.id === concept.workedCase?.scenarioId)}
               pickedChoiceIds={pickedIds}
               missedChoiceIds={answer && !answer.correct ? pickedIds : misses.at(-1)?.selectedChoiceIds}
               onVerifyClaim={handlers.onVerifyClaim}

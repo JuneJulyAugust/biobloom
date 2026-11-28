@@ -6,6 +6,7 @@ import { DecemberPlan } from '@/components/december-review/december-plan'
 import { GuidedLabPlayer } from '@/components/december-review/guided-lab-player'
 import { ReviewQuestionCard, type ReviewCardHandlers } from '@/components/december-review/review-card'
 import { LabCover } from '@/components/december-review/review-figure'
+import { TransferNotebook, useTransferNotes } from './transfer-reason'
 import { TransferProbeCard } from '@/components/december-review/transfer-probe-card'
 import { OpenQuestionReview, type QuestionBrowserProps } from '@/components/open-question-review'
 import {
@@ -95,6 +96,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const questionNavigator = useRef<HTMLElement>(null)
   const focusPosition = useRef(false)
   const labTrigger = useRef<HTMLElement | null>(null)
+  const initialLabLink = useRef(true)
 
   useEffect(() => {
     fetchReviewCorpus().then(setCorpus, (error: Error) => setLoadError(error.message))
@@ -111,7 +113,10 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         : null)
       setResults(value?.dailyAnswers ?? {})
       setReviewingIndex(null)
-      setOpenLabId(null)
+      const linkedLab = initialLabLink.current ? new URLSearchParams(window.location.search).get('lab') : null
+      initialLabLink.current = false
+      if (linkedLab?.startsWith('lab-')) setTab('labs')
+      setOpenLabId(linkedLab)
     }, (error: Error) => !cancelled && setLoadError(error.message))
     return () => { cancelled = true }
   }, [studentId, date])
@@ -145,7 +150,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
       candidates: scheduleCandidates(corpus.cards, questionsById, attemptHistory),
       states,
       transferProbes: scheduledTransferProbes(corpus.labs, corpus.transferProbes, labCompletionDates, answeredProbeIds),
-      availableLabs: corpus.labs.map((lab) => ({
+      availableLabs: corpus.labs.filter(lab => !lab.supplemental).map((lab) => ({
         id: lab.id,
         week: lab.week,
         conceptIds: lab.conceptIds,
@@ -278,22 +283,26 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
     <GuidedLabPlayer
       key={openLab.id}
       lab={openLab}
+      membraneAttack={lookups.labsById.get('lab-complement-antibodies')?.experiment?.scenarios.find(s => s.id === 'pore')}
       diagramsById={lookups.diagramsById}
       run={labRuns[openLab.id]}
       onRunChange={updateLabRun}
-      onStep={(step, outcome) => record({
+      onStep={(step, outcome, evidence) => record({
         eventType: 'lab_step',
         labId: openLab.id,
         stepId: step.id,
         relationshipKind: step.relationship,
         correct: outcome === 'correct',
-        independent: true,
+        independent: evidence.independent,
+        hintUsed: evidence.hintUsed,
+        contentVersion: openLab.version,
       })}
       onClose={() => setOpenLabId(null)}
     />
   ) : null
 
   return (
+    <TransferNotebook key={studentId + date} studentId={studentId} date={date} corpus={corpus}>
     <section className="prepWorkspace decemberWorkspace" aria-labelledby="december-workspace-title">
       <header className="decemberWorkspaceHeader">
         <h2 id="december-workspace-title">December review</h2>
@@ -412,6 +421,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         </>
       )}
     </section>
+    </TransferNotebook>
   )
 }
 
@@ -570,6 +580,7 @@ function DeckItem({ deck, index, date, questionsById, lookups, attemptHistory, s
       question={question}
       card={card}
       concept={conceptLessonFor(card, lookups.concepts)}
+      labsById={lookups.labsById}
       history={attemptHistory[item.id] ?? []}
       labTitles={lookups.labTitles}
       scheduledLabIds={deck.recommendedLabIds}
@@ -682,8 +693,8 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
   recommended: string[]
   onOpen: (labId: string) => void
 }) {
-  const [week, setWeek] = useState(activeWeek)
-  const weeklyLabs = labs.filter((lab) => lab.week === week)
+  const [week, setWeek] = useState<GuidedLab['week'] | 'topics'>(activeWeek)
+  const weeklyLabs = labs.filter((lab) => week === 'topics' ? lab.supplemental : !lab.supplemental && lab.week === week)
   return (
     <section className="decemberLabLibrary" aria-label="Lab library">
       <header className="decemberPlanHeader">
@@ -692,9 +703,12 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
       <div className="decemberPlanWeeks" role="group" aria-label="Lab week">
         {([1, 2, 3, 4] as const).map((number) => (
           <button key={number} type="button" aria-pressed={week === number} onClick={() => setWeek(number)}>
-            Week {number} <span>{labs.filter((lab) => lab.week === number).length}</span>
+            Week {number} <span>{labs.filter((lab) => !lab.supplemental && lab.week === number).length}</span>
           </button>
         ))}
+        <button type="button" aria-pressed={week === 'topics'} onClick={() => setWeek('topics')}>
+          Topic labs <span>{labs.filter(lab => lab.supplemental).length}</span>
+        </button>
       </div>
       <div className="decemberLabsGrid">
         {weeklyLabs.map((lab) => {
@@ -706,7 +720,7 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
               <span className="decemberLabTileBody">
                 <strong>{labTitleWithNumber(lab)}</strong>
                 <span className="decemberLabTileBadges">
-                  <span>{lab.estimatedMinutes} min</span>
+                  <span>{lab.supplemental ? 'Additional practice · ' : ''}~{lab.estimatedMinutes} min</span>
                   {recommended.includes(lab.id) && <span className="prepBadge" data-tone="amber">Today&apos;s lab</span>}
                   {done && <span className="prepBadge" data-tone="green">Completed</span>}
                   {!done && run && <span className="prepBadge" data-tone="amber">In progress</span>}
@@ -727,6 +741,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
   questionsById: Map<string, StudyQuestion>
   lookups: CorpusLookups
 }) {
+  const { notes } = useTransferNotes()
   const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'error'>('idle')
   const missedIds = deck.items.filter(({ id, kind }) => kind === 'question' && results[id]?.correct === false).map(({ id }) => id)
   const itemIds = missedIds.length
@@ -735,6 +750,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
   if (!deck.items.length && !deck.recommendedLabIds.length) return null
   const packet = buildDailyTutorPacket({
     localDate: date,
+    transferNotes: Object.values(notes),
     concepts: [...new Set(deck.items.map((item) => item.conceptKey))].slice(0, 6),
     labTitle: lookups.labTitles[deck.recommendedLabIds[0]],
     items: itemIds.flatMap((questionId) => {
@@ -742,6 +758,8 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
       if (!question) return []
       const selected = results[questionId]?.selectedChoiceIds ?? []
       const card = lookups.cardsById[questionId]
+      const concept = card && conceptLessonFor(card, lookups.concepts)
+      const figure = card?.lesson?.figure ?? concept?.figure
       return [{
         questionId,
         stem: question.prompt,
@@ -749,7 +767,8 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
         selectedChoiceLabels: question.choices.filter((choice) => selected.includes(choice.id)).map((choice) => choice.label),
         answerRevealed: questionId in results,
         openTraps: pickedTraps(card, selected),
-        topic: card && conceptLessonFor(card, lookups.concepts)?.title,
+        topic: concept?.title,
+        figure: figure && { source: figure.source.label, caption: figure.caption },
         keyNote: card?.keyAudit?.disposition !== 'verified' ? card?.keyAudit?.note : undefined,
       }]
     }),

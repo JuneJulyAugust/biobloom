@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { ReviewQuestionCard } from '@/components/december-review/review-card'
 import { MarkdownContent } from '@/components/markdown-content'
-import { conceptLessonFor, type ConceptCatalog, type ReviewCard } from '@/lib/review/content-schema'
+import { conceptLessonFor, type ConceptCatalog, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
 import { reviewDateInEasternTime } from '@/lib/review/december-inputs'
 import type { HistoricalAttempt } from '@/lib/review/postgres-review'
 import { REVIEW_START_DATE } from '@/lib/review/scheduler'
@@ -61,6 +61,7 @@ export function OpenQuestionReview({
   guided?: {
     cardsById: Record<string, ReviewCard>
     concepts: ConceptCatalog
+    labsById?: ReadonlyMap<string, GuidedLab>
     attemptHistory: Record<string, HistoricalAttempt[]>
     labTitles: Record<string, string>
     onOpenLab?: (id: string) => void
@@ -265,6 +266,7 @@ export function OpenQuestionReview({
               question={item.question}
               card={card}
               concept={conceptLessonFor(card, guided.concepts)}
+              labsById={guided.labsById}
               history={guided.attemptHistory[card.questionId] ?? (item.incorrectAttempt ? [item.incorrectAttempt] : [])}
               labTitles={guided.labTitles}
               needsJustification={false}

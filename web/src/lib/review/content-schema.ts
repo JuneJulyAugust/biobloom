@@ -174,7 +174,7 @@ export type ReviewIllustration = {
   src: string
   alt: string
   caption: string
-  source: { label: string; url?: string }
+  source: { label: string; url?: string; provided?: true }
 }
 
 export type ChoiceQuestion = {
@@ -207,6 +207,8 @@ export type ConceptLesson = {
   title: string
   foundations: string
   figure: ReviewIllustration
+  figureCheck: ChoiceQuestion
+  workedCase?: { labId: string; scenarioId: string }
   map: ConceptMap
   practice: GuidedQuestion[]
 }
@@ -387,6 +389,27 @@ export type LabStep =
   | (LabStepBase & { kind: 'hotspot'; response: HotspotResponseSpec })
   | (LabStepBase & { kind: 'quantitative'; response: QuantitativeResponseSpec })
 
+const LAB_MODEL_EFFECTS = ['observe', 'move', 'signal', 'bind', 'split', 'rise', 'fall', 'block', 'pore'] as const
+
+export type LabModelEffect = (typeof LAB_MODEL_EFFECTS)[number]
+
+export type LabScenario = {
+  id: string
+  label: string
+  setup: string
+  prediction: ChoiceQuestion
+  frames: { title: string; explanation: string; effect: LabModelEffect; labels: [string, string, string] }[]
+  takeaway: string
+  visual?: string
+  revisitSteps?: string[]
+}
+
+export type LabExperiment = {
+  goal: string
+  concepts: { title: string; explanation: string }[]
+  scenarios: LabScenario[]
+}
+
 export type GuidedLab = {
   id: string
   number: number
@@ -400,6 +423,11 @@ export type GuidedLab = {
   entryStepId: string
   steps: LabStep[]
   introduction?: string
+  supplemental?: boolean
+  figures?: (ReviewIllustration & { scenarioId?: string })[]
+  referenceTables?: { title: string; headers: string[]; rows: string[][] }[]
+  sources?: { label: string; url?: string }[]
+  experiment?: LabExperiment
   model?: ConceptMap
   practice?: GuidedQuestion[]
   heldOutTransferProbeIds: string[]
@@ -453,7 +481,7 @@ function validateChoiceQuestion(question: ChoiceQuestion, prefix: string, errors
   if (!question.prompt?.trim() || !Array.isArray(choices) || choices.length < 2 || choices.length > 3 ||
     !Number.isInteger(question.answerIndex) || !choices[question.answerIndex]?.feedback?.trim() ||
     choices.some((choice) => !choice.text?.trim()) ||
-    new Set(choices.map((choice) => choice.text.trim())).size !== choices.length) {
+    new Set(choices.map((choice) => choice.text?.trim().replace(/\s+/g, ' '))).size !== choices.length) {
     errors.push(`${prefix}: needs a prompt, 2–3 distinct choices, and an explanation for the correct choice`)
   }
 }
@@ -515,7 +543,7 @@ function validateIllustration(figure: ReviewIllustration, prefix: string, errors
   const isTextbookFigure = /^\/api\/content-assets\/raw\/campbell-12e\/figures\/page_\d{4}_fig_\d+\.png$/.test(figure.src)
   const isLocalFigure = /^\/review\/[\w/-]+\.(png|svg|webp)$/.test(figure.src)
   if ((!isTextbookFigure && !isLocalFigure) || !figure.alt.trim() || !figure.caption.trim() ||
-    !figure.source.label.trim() || ((!isTextbookFigure || figure.source.url) && !figure.source.url?.startsWith('https://'))) {
+    !figure.source.label.trim() || (((!isTextbookFigure && !figure.source.provided) || figure.source.url) && !figure.source.url?.startsWith('https://'))) {
     errors.push(`${prefix}: illustration needs a local asset, accessible description, caption, and source`)
   }
 }
@@ -528,6 +556,10 @@ export function validateConceptCatalog(catalog: ConceptCatalog, cards?: ReviewCa
     if (!lesson.title.trim() || !lesson.foundations.trim()) errors.push(`${prefix}: missing title or concepts`)
     validateConceptMap(lesson.map, prefix, errors)
     validateIllustration(lesson.figure, prefix, errors)
+    if (lesson.figureCheck) {
+      validateChoiceQuestion(lesson.figureCheck, prefix + ' figure check', errors)
+      if (lesson.figureCheck.choices.some((choice) => !choice.feedback?.trim())) errors.push(prefix + ': missing figure choice feedback')
+    } else errors.push(prefix + ': missing figure check')
     validateGuidedPractice(lesson.practice, prefix, errors, true)
     if (lesson.map) validatePracticeMapReferences(lesson.practice, new Set([lesson.map.id]), prefix, errors)
     checkNoPersonalName(lesson, prefix, errors)
@@ -677,6 +709,21 @@ export function validateGuidedLab(lab: GuidedLab): string[] {
   if (!lab.title.trim()) errors.push(`${prefix}: missing title`)
   if (!lab.steps.length) errors.push(`${prefix}: must have steps`)
   if (lab.model) validateConceptMap(lab.model, prefix, errors)
+  for (const figure of lab.figures ?? []) {
+    validateIllustration(figure, prefix, errors)
+    if (figure.scenarioId && !lab.experiment?.scenarios.some((scenario) => scenario.id === figure.scenarioId)) {
+      errors.push(`${prefix}: unknown figure scenario ${figure.scenarioId}`)
+    }
+  }
+  for (const table of lab.referenceTables ?? []) {
+    if (!table.title.trim() || table.headers.length < 2 || table.headers.some(header => !header.trim()) ||
+      !table.rows.length || table.rows.some(row => row.length !== table.headers.length || row.some(cell => !cell.trim()))) {
+      errors.push(`${prefix}: each reference table needs a title, column headings and complete rows`)
+    }
+  }
+  for (const source of lab.sources ?? []) {
+    if (!source.label.trim() || (source.url !== undefined && !source.url.startsWith('https://'))) errors.push(`${prefix}: invalid source citation`)
+  }
   if (lab.practice) {
     validateGuidedPractice(lab.practice, prefix, errors)
     validatePracticeMapReferences(lab.practice, new Set(lab.model ? [lab.model.id] : []), prefix, errors)
@@ -688,6 +735,34 @@ export function validateGuidedLab(lab: GuidedLab): string[] {
   const stepsById = new Map(lab.steps.map((step) => [step.id, step]))
   if (!stepsById.has(lab.entryStepId)) {
     errors.push(`${prefix}: entryStepId ${lab.entryStepId} not found in steps`)
+  }
+
+  if (lab.experiment) {
+    const { goal, concepts, scenarios } = lab.experiment
+    if (!goal?.trim() || !Array.isArray(scenarios) || scenarios.length < 2) {
+      errors.push(`${prefix}: an experiment needs a goal and at least two scenarios to compare`)
+    }
+    if (!Array.isArray(concepts) || !concepts.length || concepts.some((concept) => !concept.title?.trim() || !concept.explanation?.trim())) {
+      errors.push(`${prefix}: missing explained concepts`)
+    }
+    const scenarioIds = new Set<string>()
+    for (const scenario of Array.isArray(scenarios) ? scenarios : []) {
+      const scenarioPrefix = `${prefix} scenario ${scenario.id}`
+      if (!scenario.id?.trim() || scenarioIds.has(scenario.id) || !scenario.label?.trim() || !scenario.setup?.trim() || !scenario.takeaway?.trim()) {
+        errors.push(`${scenarioPrefix}: needs a unique id, label, setup, and takeaway`)
+      }
+      scenarioIds.add(scenario.id)
+      if (!scenario.prediction) errors.push(`${scenarioPrefix}: missing prediction`)
+      else validateChoiceQuestion(scenario.prediction, scenarioPrefix, errors)
+      if (!Array.isArray(scenario.frames) || scenario.frames.length < 3 || scenario.frames.some((frame) =>
+        !frame.title?.trim() || !frame.explanation?.trim() || !LAB_MODEL_EFFECTS.includes(frame.effect) ||
+        !Array.isArray(frame.labels) || frame.labels.length !== 3 || frame.labels.some((label) => typeof label !== 'string' || !label.trim()))) {
+        errors.push(`${scenarioPrefix}: needs at least three explained model frames with named parts and valid effects`)
+      }
+      for (const stepId of scenario.revisitSteps ?? []) {
+        if (!stepsById.has(stepId)) errors.push(`${scenarioPrefix}: unknown challenge ${stepId}`)
+      }
+    }
   }
 
   for (const step of lab.steps) {
@@ -802,6 +877,11 @@ export function validateReviewCorpus(corpus: ReviewCorpus): string[] {
       if (!probeIds.has(probeId)) {
         errors.push(`lab ${lab.id}: unknown heldOutTransferProbeId ${probeId}`)
       }
+    }
+  }
+  for (const [id, { workedCase }] of Object.entries(corpus.concepts.lessons)) {
+    if (workedCase && !corpus.labs.find((lab) => lab.id === workedCase.labId)?.experiment?.scenarios.some((s) => s.id === workedCase.scenarioId)) {
+      errors.push('concept ' + id + ': unknown worked lab case')
     }
   }
   for (const card of corpus.cards) {

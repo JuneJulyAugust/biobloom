@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-glucose-homeostasis",
     "number": 4,
-    "version": 3,
+    "version": 4,
     "title": "Blood glucose after a meal or fast",
     "week": 1,
     "conceptIds": [
@@ -133,24 +133,26 @@
         "answerIndex": 1
       },
       {
-        "prompt": "During an ordinary short fast, which organ supplies much of the glucose released into blood?",
-        "hint": "Ask which tissue sends glucose to the blood.",
+        "prompt": "Insulin rises after a meal. Which observation distinguishes skeletal muscle glucose uptake from the liver response?",
+        "hint": "Identify the transporter in each tissue.",
         "choices": [
           {
-            "text": "Liver",
-            "feedback": "The liver can release free glucose. Muscle glycogen largely supports local metabolism."
+            "text": "More GLUT4 reaches the muscle cell surface",
+            "feedback": "Insulin recruits GLUT4 in muscle. In liver, insulin promotes storage and suppresses glucose production, while glucose movement uses GLUT2."
           },
           {
-            "text": "Skeletal muscle using its own glycogen",
+            "text": "More GLUT4 reaches the hepatocyte surface",
+            "feedback": "Hepatocytes chiefly use GLUT2. Liver and muscle respond to insulin through different effectors.",
             "followUp": {
-              "prompt": "What does muscle commonly do with the glucose units from its own glycogen?",
+              "prompt": "Which liver change can lower blood glucose even without recruiting GLUT4?",
               "choices": [
                 {
-                  "text": "Uses them locally",
-                  "feedback": "Muscle uses glycogen as a fuel reserve for itself."
+                  "text": "Less hepatic glucose output",
+                  "feedback": "Reducing production and export helps lower blood glucose."
                 },
                 {
-                  "text": "Exports all of them as free glucose"
+                  "text": "More breakdown of stored glycogen for export",
+                  "feedback": "Greater glucose export would raise the supply to blood."
                 }
               ],
               "answerIndex": 0
@@ -158,6 +160,87 @@
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "Insulin increases muscle glucose uptake through GLUT4. How can it also lower liver glucose output?",
+        "hint": "Check which result is direct transport and which is control of liver metabolism.",
+        "choices": [
+          {
+            "text": "It works only by placing the same GLUT4 transporters in hepatocyte membranes.",
+            "followUp": {
+              "prompt": "Which tissues are classic targets for insulin-stimulated GLUT4 recruitment?",
+              "choices": [
+                {
+                  "text": "Skeletal muscle and adipose tissue",
+                  "feedback": "GLUT4 recruitment is a major insulin response in muscle and fat."
+                },
+                {
+                  "text": "Liver only"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It changes liver metabolic pathways, including suppression of glucose production.",
+            "feedback": "Insulin can affect multiple targets by different mechanisms. The liver uses a different glucose transporter system."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A person has been fasting long enough to draw down liver glycogen. Which process can continue supplying new glucose?",
+        "hint": "Distinguish making glucose from releasing it from a polymer.",
+        "choices": [
+          {
+            "text": "Gluconeogenesis",
+            "feedback": "New glucose can be made from suitable substrates when stored glycogen is limited."
+          },
+          {
+            "text": "Glycogen breakdown at the same rate regardless of remaining glycogen",
+            "followUp": {
+              "prompt": "Which source is depleted by glycogen breakdown?",
+              "choices": [
+                {
+                  "text": "Every source for gluconeogenesis"
+                },
+                {
+                  "text": "Stored glycogen",
+                  "feedback": "Glycogenolysis uses a particular stock. Gluconeogenesis uses other carbon substrates."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Which finding directly supports adipose mobilization in low effective insulin?",
+        "hint": "Name the tissue and molecule in the proposed route.",
+        "choices": [
+          {
+            "text": "Insulin-dependent uptake increases in muscle.",
+            "followUp": {
+              "prompt": "Where do the fatty acids released from fat cells go initially?",
+              "choices": [
+                {
+                  "text": "Into the blood",
+                  "feedback": "Released fatty acids can circulate to other tissues, including the liver."
+                },
+                {
+                  "text": "Into a muscle GLUT4 transporter"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "More fatty acids are released into the circulation.",
+            "feedback": "Fatty acid release follows lipolysis in adipose tissue. Glucose entry to muscle is a different process."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "steps": [
@@ -409,7 +492,7 @@
         },
         "feedback": {
           "correct": "Mechanistic: without membrane GLUT4, tissue uptake drops, keeping blood glucose and beta-cell stimulation elevated.",
-          "incorrect": "Mechanistic: blocking GLUT4 traps glucose in blood; persistent hyperglycemia keeps stimulating beta-cell insulin release."
+          "incorrect": "Reduced glucose uptake by muscle and fat means slower clearance. If beta cells still respond, the elevated glucose continues to stimulate insulin release."
         },
         "next": {
           "correct": "s5",
@@ -717,7 +800,249 @@
         }
       ],
       "takeaway": "Read the signal, the target tissue, and the direction of fuel movement together."
-    }
+    },
+    "experiment": {
+      "goal": "Run fed, fasting, and low-insulin conditions. Predict what changes in liver, muscle, and fat before reading the resulting blood fuel pattern.",
+      "concepts": [
+        {
+          "title": "Fed-state uptake and storage",
+          "explanation": "Rising glucose stimulates beta cells to release insulin. Insulin increases GLUT4 at the surface of skeletal muscle and fat cells, favors glycogen storage and suppresses hepatic glucose production."
+        },
+        {
+          "title": "Fasting mobilization",
+          "explanation": "Lower insulin and greater glucagon action shift the liver toward glucose output. Early fasting largely uses stored glycogen, while gluconeogenesis contributes and becomes more important as fasting continues."
+        },
+        {
+          "title": "Different transport in liver",
+          "explanation": "Hepatocytes can transport glucose through GLUT2. Insulin still changes liver metabolism, including the balance of glucose storage and production."
+        },
+        {
+          "title": "Fuel pools can diverge",
+          "explanation": "Too little effective insulin can leave blood glucose high while increasing fat breakdown and liver ketone production. Glucose concentration and hormone action report different things."
+        },
+        {
+          "title": "Close the glucose feedback loop",
+          "explanation": "Separate the sensor, messenger and effector. A rise in glucose can activate beta cells. Insulin coordinates uptake and storage across tissues. As glucose comes down, the original drive for secretion falls. A single hormone concentration cannot identify every flux."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "meal",
+          "label": "After a meal",
+          "setup": "Glucose entering the blood rises during a normal response to a carbohydrate-rich meal.",
+          "frames": [
+            {
+              "title": "Blood glucose rises",
+              "explanation": "As glucose enters after the meal, beta cells sense increased fuel availability.",
+              "effect": "rise",
+              "labels": [
+                "Before meal",
+                "Blood glucose",
+                "After meal"
+              ]
+            },
+            {
+              "title": "Beta cells signal with insulin",
+              "explanation": "Circulating insulin increases glucose uptake by muscle and adipose tissue and acts on the liver to favor storage and reduce output.",
+              "effect": "signal",
+              "labels": [
+                "Beta cells",
+                "Insulin signaling",
+                "Muscle, fat and liver"
+              ]
+            },
+            {
+              "title": "Glucose returns toward baseline",
+              "explanation": "Uptake and storage, together with reduced hepatic production, help reverse the original rise.",
+              "effect": "fall",
+              "labels": [
+                "Glucose peaks",
+                "Storage and uptake",
+                "Toward baseline"
+              ]
+            }
+          ],
+          "takeaway": "Explain the feedback using four pieces. Name what changed, the cell sensing it, the hormone released, and the target's response.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s2",
+            "s3",
+            "s4",
+            "s4b"
+          ],
+          "prediction": {
+            "prompt": "Which pancreatic signal rises in response to the higher glucose?",
+            "choices": [
+              {
+                "text": "Insulin from beta cells",
+                "feedback": "Insulin helps shift the body toward uptake and storage after the meal."
+              },
+              {
+                "text": "Glucagon from alpha cells as the primary high-glucose response",
+                "feedback": "Glucagon supports hepatic glucose output, especially when glucose falls."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "fast",
+          "label": "Between meals",
+          "setup": "Blood glucose starts falling while no dietary glucose is arriving. Follow the liver's response.",
+          "frames": [
+            {
+              "title": "Less glucose enters blood",
+              "explanation": "As blood glucose trends down, beta-cell insulin output falls relative to the fed state.",
+              "effect": "fall",
+              "labels": [
+                "Fed state",
+                "Glucose entering blood",
+                "Fasting state"
+              ]
+            },
+            {
+              "title": "Glucagon acts on the liver",
+              "explanation": "Alpha-cell glucagon supports hepatic breakdown of glycogen and production of new glucose.",
+              "effect": "signal",
+              "labels": [
+                "Alpha cells",
+                "Glucagon",
+                "Liver"
+              ]
+            },
+            {
+              "title": "Hepatic output buffers the fall",
+              "explanation": "The liver releases glucose, which helps preserve supply to tissues that use it.",
+              "effect": "rise",
+              "labels": [
+                "Liver glycogen or substrate",
+                "Hepatic output",
+                "Glucose in blood"
+              ]
+            }
+          ],
+          "takeaway": "Recognize who is supplying the blood. Skeletal muscle generally uses its own glycogen locally.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "How should the liver respond during an ordinary short fast?",
+            "choices": [
+              {
+                "text": "Store more of the remaining blood glucose as its main response.",
+                "feedback": "In this condition the useful response is fuel mobilization, not added storage."
+              },
+              {
+                "text": "Release glucose to support blood levels.",
+                "feedback": "Hepatic glucose output helps defend blood glucose during a fast."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "low-insulin",
+          "label": "Too little effective insulin",
+          "setup": "Blood glucose is high, but insulin action on responsive tissues is low. Track the fat-to-liver route.",
+          "frames": [
+            {
+              "title": "Glucose is high in blood",
+              "explanation": "Glucose can remain high when uptake and control of liver output are impaired.",
+              "effect": "observe",
+              "labels": [
+                "Glucose in blood",
+                "Reduced uptake",
+                "High blood glucose"
+              ]
+            },
+            {
+              "title": "Fatty acids reach the liver",
+              "explanation": "Less effective insulin removes part of the normal brake on adipose lipolysis.",
+              "effect": "move",
+              "labels": [
+                "Adipose tissue",
+                "Fatty acids travel",
+                "Liver"
+              ]
+            },
+            {
+              "title": "The liver makes more ketones",
+              "explanation": "Greater fatty acid delivery and the metabolic state of the liver favor ketone production.",
+              "effect": "rise",
+              "labels": [
+                "Before lipolysis rises",
+                "Ketone production",
+                "After fatty acid delivery rises"
+              ]
+            }
+          ],
+          "takeaway": "Follow glucose and lipid fuel separately. A high value in one pool does not specify flux through another.",
+          "prediction": {
+            "prompt": "Can liver ketone production rise in this condition?",
+            "choices": [
+              {
+                "text": "Yes. Fat breakdown can send more fuel to the liver.",
+                "feedback": "Loss of effective insulin permits fat mobilization and rising ketone production."
+              },
+              {
+                "text": "No. High glucose always suppresses fat breakdown by itself.",
+                "feedback": "The concentration in blood alone cannot replace the hormonal signal to tissues."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s5",
+            "s6",
+            "s6b",
+            "s7",
+            "s8"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "One circulating measurement can conceal different tissue states",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Fed muscle and adipose tissue",
+            "Insulin promotes GLUT4 recruitment to the cell surface. This provides more routes for glucose uptake."
+          ],
+          [
+            "Fed liver",
+            "Hepatocytes use GLUT2 rather than insulin-regulated GLUT4. Insulin favors storage and suppresses hepatic glucose production."
+          ],
+          [
+            "Fasting and insulin deficiency",
+            "Glucagon supports liver glucose release. With severe insulin deficiency, adipose lipolysis supplies fatty acids and hepatic ketogenesis can increase despite high blood glucose."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-16-9.webp",
+        "alt": "Pancreatic beta-cell secretion in response to plasma glucose and its negative feedback loop.",
+        "caption": "Follow rising glucose through beta-cell secretion and tissue uptake. A falling glucose concentration weakens the original stimulus.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 16.9 · PDF p. 609",
+          "provided": true
+        },
+        "scenarioId": "meal"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 16.9 · PDF p. 609"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -730,39 +1055,39 @@
       "linkedQuestionIds": [
         "2009-Q12"
       ],
-      "prompt": "A patient with untreated type 1 diabetes enters with severe ketoacidosis (blood pH 7.15) and rapid deep breathing. After intravenous insulin begins taking effect, which change will NOT occur?",
+      "prompt": "In a model of insulin deficiency, liver ketone production raises blood acidity and ventilation compensates. If insulin action is restored, excess ketoacids are cleared, and no new acid load occurs, which direction conflicts with recovery?",
       "relationship": "causal",
       "diagramSpecId": "endocrine-glucose-homeostasis",
       "choices": [
         {
           "id": "a",
-          "text": "Further decrease in arterial blood pH",
+          "text": "Arterial pH falls further as the excess ketoacid load clears.",
           "correct": true,
-          "explanation": "Causal: insulin suppresses lipolysis and ketogenesis, clearing acidic ketone bodies so arterial blood pH rises back toward 7.4 rather than falling."
+          "explanation": "Clearing the extra acid tends to raise pH toward its starting value. This question isolates that acid–base effect."
         },
         {
           "id": "b",
-          "text": "Decrease in urinary glucose spillage (renal glucose clearance)",
+          "text": "Glucose loss in urine falls as the filtered load drops below tubular reabsorptive capacity.",
           "correct": false,
           "trap": "polarity_slip",
-          "explanation": "This DOES occur: as insulin lowers blood glucose below the renal transport maximum, less glucose spills into urine."
+          "explanation": "With a lower filtered glucose load the tubules can recover a larger fraction, reducing glucose excretion."
         },
         {
           "id": "c",
           "text": "Decrease in plasma potassium (K+) concentration",
           "correct": false,
           "trap": "polarity_slip",
-          "explanation": "This DOES occur: insulin stimulates Na+/K+-ATPase pumps, driving potassium from plasma into cells."
+          "explanation": "Restored insulin signaling favors uptake of potassium by cells."
         },
         {
           "id": "d",
           "text": "Decrease in compensatory respiratory rate",
           "correct": false,
           "trap": "sign_flip",
-          "explanation": "This DOES occur: as blood pH rises toward normal, chemoreceptor drive decreases and hyperventilation slows."
+          "explanation": "As the metabolic acid stimulus resolves, the drive for compensatory hyperventilation can decline."
         }
       ],
-      "takeaway": "In diabetic ketoacidosis, insulin stops ketogenesis so blood pH rises and compensatory hyperventilation slows."
+      "takeaway": "When excess ketoacids clear, pH tends to recover and the stimulus for respiratory compensation decreases."
     },
     {
       "id": "tp-glucose-fasting-liver",
@@ -793,7 +1118,7 @@
         },
         {
           "id": "c",
-          "text": "Glucagon from beta cells inserts GLUT4 channels into liver membranes to pull glucose out of blood.",
+          "text": "Glucagon from beta cells inserts GLUT4 transporters into liver membranes to pull glucose out of blood.",
           "correct": false,
           "trap": "sign_flip",
           "explanation": "Alpha cells secrete glucagon (not beta cells), and pulling glucose into cells would worsen hypoglycemia rather than restore blood glucose."

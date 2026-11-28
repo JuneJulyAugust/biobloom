@@ -19,6 +19,7 @@ export type LabStepRecord = {
   relationship: LabStep['relationship']
   outcome: 'correct' | 'incorrect' | 'unsure'
   attemptsOnStep: number
+  response?: LabStepUserResponse
 }
 
 export type LabRunState = {
@@ -136,6 +137,7 @@ export function advanceLabRun(
     relationship: step.relationship,
     outcome: evaluation.outcome,
     attemptsOnStep,
+    response,
   }
 
   // Allow retry on the same step if incorrect and retries remain, otherwise branch

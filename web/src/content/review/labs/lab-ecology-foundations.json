@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-ecology-foundations",
     "number": 19,
-    "version": 3,
+    "version": 4,
     "title": "Population and community foundations",
     "week": 4,
     "conceptIds": [
@@ -81,29 +81,30 @@
         "answerIndex": 0
       },
       {
-        "prompt": "Removing a rare predator changes the abundance of many species. Which observation supports calling it a keystone species?",
-        "hint": "Compare the effect of removal with how abundant it was.",
+        "prompt": "Two predators are removed separately from comparable plots. Which result most strongly supports a keystone role?",
+        "hint": "Compare impact with the organism’s abundance.",
         "choices": [
           {
-            "text": "It was the most numerous organism.",
-            "feedback": "High abundance is not what defines a keystone species.",
+            "text": "The predator with the most biomass consumes the most prey in total",
+            "feedback": "A large total effect from a very abundant species alone does not establish a disproportionate effect.",
             "followUp": {
-              "prompt": "What distinguishes a keystone effect from simple numerical dominance?",
+              "prompt": "What control helps connect the community change to the removal?",
               "choices": [
                 {
-                  "text": "The largest count of individuals"
+                  "text": "Only the pre-removal census in the treatment plot",
+                  "feedback": "A before-only comparison can confound removal with seasonal change."
                 },
                 {
-                  "text": "Large impact relative to abundance",
-                  "feedback": "A species can strongly influence the community despite being uncommon."
+                  "text": "Comparable plots where the predator remains",
+                  "feedback": "They track changes that would also have occurred without removal."
                 }
               ],
               "answerIndex": 1
             }
           },
           {
-            "text": "Its effect is disproportionately large for its abundance.",
-            "feedback": "A keystone species can have a large ecological effect even when uncommon."
+            "text": "Removing a low-biomass predator greatly changes community composition",
+            "feedback": "A keystone effect is large relative to abundance. The comparison needs both abundance and community response."
           }
         ],
         "answerIndex": 1
@@ -161,6 +162,87 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "A small patch supports 50 plants before and after a month. Can births and immigration still have occurred?",
+        "hint": "Think in gains minus losses.",
+        "choices": [
+          {
+            "text": "Yes, if the gains were offset by losses.",
+            "feedback": "A stock can stay constant with positive flows in and out."
+          },
+          {
+            "text": "No, because equal totals require every process to be zero.",
+            "followUp": {
+              "prompt": "What can a census of unchanged abundance tell you about net change?",
+              "choices": [
+                {
+                  "text": "Births must equal zero."
+                },
+                {
+                  "text": "The net change is zero.",
+                  "feedback": "An unchanged total permits many combinations of input and output."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A plot has high annual plant production but low standing biomass. What explanation can connect both?",
+        "hint": "Read the time dimension of each measurement.",
+        "choices": [
+          {
+            "text": "A small stock makes all production rates small by definition.",
+            "followUp": {
+              "prompt": "Which is a rate?",
+              "choices": [
+                {
+                  "text": "Grams produced per year",
+                  "feedback": "A rate specifies an interval."
+                },
+                {
+                  "text": "Grams present at noon"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Biomass is removed and replaced quickly.",
+            "feedback": "Annual production measures flow. High turnover can maintain a small stock."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A plant community doubles its individuals while retaining the same four species in the same proportions. Which quantity definitely increased?",
+        "hint": "Identify the unit for each quantity.",
+        "choices": [
+          {
+            "text": "Total abundance",
+            "feedback": "The number of individuals increased. The number of species remained four."
+          },
+          {
+            "text": "Species richness",
+            "followUp": {
+              "prompt": "Which property concerns how proportionally balanced the counts are?",
+              "choices": [
+                {
+                  "text": "Total abundance"
+                },
+                {
+                  "text": "Evenness",
+                  "feedback": "Evenness is about relative counts, not their sum."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "steps": [
@@ -567,7 +649,7 @@
       {
         "id": "s7",
         "kind": "hotspot",
-        "prompt": "Which diagram sink represents the irreversible one-way exit that prevents ecosystem energy from cycling back to primary producers?",
+        "prompt": "Which outcome transfers usable energy out of the food web in a form producers cannot recapture for photosynthesis?",
         "relationship": "directional",
         "diagramSpecId": "eco-energy-nutrient-cycles",
         "diagramState": {
@@ -807,7 +889,230 @@
         }
       ],
       "takeaway": "State the unit and scale of an observation before applying a population or ecosystem rule."
-    }
+    },
+    "experiment": {
+      "goal": "Move between the population, community, and ecosystem scales. Choose the units that match what changed and connect census evidence to a biological process.",
+      "concepts": [
+        {
+          "title": "Population accounting",
+          "explanation": "Local abundance changes through births, deaths, immigration, and emigration. A census difference alone cannot separate their contributions."
+        },
+        {
+          "title": "Community comparison",
+          "explanation": "Species richness is a count of taxa. Evenness concerns how individuals are distributed among species. Measuring one does not give the other."
+        },
+        {
+          "title": "Ecosystem balance",
+          "explanation": "Biomass is a stock. Production is a rate. Carbon and nutrients cycle while useful energy flows and some is dissipated as heat at each transfer."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "population-gain",
+          "label": "Count a growing local population",
+          "setup": "A pond has 40 fish. During one week 8 are born, 3 die, 6 immigrate, and 2 emigrate.",
+          "frames": [
+            {
+              "title": "Start at 40 local fish",
+              "explanation": "The place sampled defines who counts in the population.",
+              "effect": "observe",
+              "labels": [
+                "Study pond",
+                "Starting census",
+                "40 fish"
+              ]
+            },
+            {
+              "title": "Apply additions and losses",
+              "explanation": "Births and arrivals add 14. Deaths and departures remove 5.",
+              "effect": "move",
+              "labels": [
+                "14 added",
+                "Net change +9",
+                "5 lost"
+              ]
+            },
+            {
+              "title": "Count the resulting population",
+              "explanation": "The net increase is 9 fish. A census of 49 by itself would not identify the contribution of each process.",
+              "effect": "rise",
+              "labels": [
+                "40 fish",
+                "Over the interval",
+                "49 fish"
+              ]
+            }
+          ],
+          "takeaway": "Track crossings of the boundary and local gains or losses separately.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s3"
+          ],
+          "prediction": {
+            "prompt": "What is the population at the end of the week under these counts?",
+            "choices": [
+              {
+                "text": "45 fish",
+                "feedback": "45 uses births and deaths alone, omitting net movement of four fish."
+              },
+              {
+                "text": "49 fish",
+                "feedback": "Add births and immigration. Subtract deaths and emigration."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "diversity",
+          "label": "Compare two surveys",
+          "setup": "Two communities each have four species. One has ten individuals per species. The other has 37 in one species and one in each of the rest.",
+          "frames": [
+            {
+              "title": "Count species in each site",
+              "explanation": "Four distinct species appear in both samples.",
+              "effect": "observe",
+              "labels": [
+                "Site A",
+                "Four species each",
+                "Site B"
+              ]
+            },
+            {
+              "title": "Compare the distribution of individuals",
+              "explanation": "In one site the counts are equal. In the second one species dominates.",
+              "effect": "split",
+              "labels": [
+                "Even counts",
+                "Individuals by species",
+                "One species dominates"
+              ]
+            },
+            {
+              "title": "Name the differing property",
+              "explanation": "Evenness differs even when total abundance and richness agree.",
+              "effect": "observe",
+              "labels": [
+                "Same richness",
+                "Compare evenness",
+                "Different evenness"
+              ]
+            }
+          ],
+          "takeaway": "Compare ecological measurements at the appropriate scale and state their units.",
+          "prediction": {
+            "prompt": "Which part of diversity clearly differs?",
+            "choices": [
+              {
+                "text": "Evenness",
+                "feedback": "Relative abundances are more similar in the first site. Richness is four in both."
+              },
+              {
+                "text": "Richness",
+                "feedback": "Count species identities rather than comparing the largest species counts."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s4",
+            "s5",
+            "s5b"
+          ]
+        },
+        {
+          "id": "capture",
+          "label": "Find a biased population estimate",
+          "setup": "Biologists mark 50 fish. They later sample 40 fish. A fair sample would contain 10 marked fish, but trap avoidance gives only five recaptures in this example.",
+          "prediction": {
+            "prompt": "How will the simple mark–recapture estimate change?",
+            "choices": [
+              {
+                "text": "It will halve because fewer marked fish were caught.",
+                "feedback": "Under-capturing marked fish makes their observed fraction look small. The estimator interprets that as a larger population under its usual assumptions."
+              },
+              {
+                "text": "It will double because the recapture count in the denominator halves.",
+                "feedback": "The estimate is marked fish times the sample size divided by marked recaptures. Reducing only that denominator from ten to five doubles the result."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "First estimate with equal catchability",
+              "explanation": "Fifty times forty divided by ten gives an estimate of 200 fish.",
+              "effect": "observe",
+              "labels": [
+                "50 marked",
+                "10 of 40 recaptured",
+                "200 estimated"
+              ]
+            },
+            {
+              "title": "Trap avoidance reduces recaptures",
+              "explanation": "The second sample size stays at forty. The fraction with marks falls from one-quarter to one-eighth.",
+              "effect": "fall",
+              "labels": [
+                "10 marked recaptures",
+                "Same sample size",
+                "5 marked recaptures"
+              ]
+            },
+            {
+              "title": "The estimated abundance increases",
+              "explanation": "Fifty times forty divided by five gives 400 fish. The catch process changed in the example, so the higher estimate can be a sampling bias.",
+              "effect": "rise",
+              "labels": [
+                "200 estimated",
+                "Denominator halves",
+                "400 estimated"
+              ]
+            }
+          ],
+          "takeaway": "State the sampling assumption before using a formula. A smaller fraction of marked animals can mean poor recapture as well as a larger real population.",
+          "revisitSteps": [
+            "s2",
+            "s2b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Reconstruct the sample that produced the estimate",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Census boundary",
+            "Count births and immigration as additions, deaths and emigration as losses, over the same site and interval."
+          ],
+          [
+            "Richness and evenness",
+            "Four species with counts 10,10,10,10 and four with counts 37,1,1,1 have equal richness and total abundance but different evenness."
+          ],
+          [
+            "Capture probability",
+            "The estimate M × C / R assumes a closed, mixed population with retained marks and comparable recapture probabilities. Avoidance reduces R and inflates the estimate."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_1222_fig_1.png",
+        "alt": "Two forest communities with different proportions of the same species",
+        "caption": "Compare counts within each species. Sites can have the same richness and different evenness.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · p. 1222"
+        },
+        "scenarioId": "diversity"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -862,13 +1167,13 @@
       "linkedQuestionIds": [
         "2010-Q20"
       ],
-      "prompt": "In North Pacific kelp forests, sea otters make up less than 1% of community biomass, yet removing them allows sea urchins to destroy giant kelp beds and collapse species richness. How are sea otters and giant kelp classified?",
+      "prompt": "A kelp-forest census finds that giant kelp has the largest standing biomass and sea otters contribute less than 1%. Removing otters releases grazing urchins, and kelp beds decline sharply. Which interpretation fits both observations?",
       "relationship": "functional",
       "diagramSpecId": "eco-community-interactions",
       "choices": [
         {
           "id": "a",
-          "text": "Sea otters are a keystone species (high impact despite low biomass); giant kelp is a dominant species (highest biomass and habitat structure).",
+          "text": "Otters have a keystone effect and giant kelp is dominant by biomass.",
           "correct": true,
           "explanation": "Keystone species exert disproportionate trophic control relative to low biomass, while dominant species shape communities through largest biomass."
         },
@@ -884,14 +1189,14 @@
           "text": "Giant kelp is the keystone species because it contributes most of the reef's primary producer biomass.",
           "correct": false,
           "trap": "wrong_attribution",
-          "explanation": "Highest total biomass identifies a dominant species rather than a low-biomass keystone species."
+          "explanation": "Large biomass establishes dominance by biomass. A keystone role requires evidence of unusually large impact relative to abundance."
         },
         {
           "id": "d",
-          "text": "Neither qualifies as a keystone species because keystone roles belong exclusively to decomposers and nitrogen-fixing bacteria.",
+          "text": "Otters can only qualify as keystone if they also have the most biomass.",
           "correct": false,
           "trap": "wrong_category",
-          "explanation": "Keystone species can occupy any trophic level, most famously predators like sea otters and sea stars."
+          "explanation": "A removal comparison can reveal a disproportionate effect even in a species with low biomass."
         }
       ],
       "takeaway": "Keystone species exert disproportionate community control despite low biomass, whereas dominant species exert influence through highest abundance or biomass."

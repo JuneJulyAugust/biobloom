@@ -1,0 +1,779 @@
+{
+  "lab": {
+    "id": "lab-cell-chemistry-calculations",
+    "number": 29,
+    "version": 1,
+    "title": "Cell chemistry with units and controls",
+    "week": 2,
+    "supplemental": true,
+    "conceptIds": [
+      "ch01/scientific-inquiry",
+      "ch03/water-the-solvent-of-life",
+      "ch03/acids-bases-and-ph",
+      "ch42/gas-exchange-surfaces",
+      "ch42/breathing-ventilation"
+    ],
+    "linkedQuestionIds": [
+      "2006-Q15",
+      "2007-Q25",
+      "2012-Q10",
+      "2024-Q03"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Convert 200 mL to liters.",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "0.002 L",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "0.200 L",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Divide milliliters by one thousand.",
+        "feedback": {
+          "correct": "One liter contains one thousand milliliters.",
+          "incorrect": "Divide milliliters by one thousand."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "What mass is 0.020 mol of a solute with a supplied formula mass of 160 g/mol?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "3.2 g",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "8 g",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Cancel the mole unit.",
+        "feedback": {
+          "correct": "Multiply moles by grams per mole.",
+          "incorrect": "Cancel the mole unit."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Which quantity stays fixed during dilution with pure water?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Moles per liter",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Moles of solute",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Identify what the water contains.",
+        "feedback": {
+          "correct": "Added water increases the denominator of concentration.",
+          "incorrect": "Identify what the water contains."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "What is ideal osmolarity of 0.10 M CaCl₂ after complete dissociation?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "0.30 Osm/L",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "0.20 Osm/L",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Count particles per formula unit.",
+        "feedback": {
+          "correct": "Each formula unit yields one calcium and two chloride ions.",
+          "incorrect": "Count particles per formula unit."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "A cubic cell triples its edge length. What happens to surface per volume?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Rises threefold",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Falls to one third",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Divide surface area by volume explicitly.",
+        "feedback": {
+          "correct": "The cube ratio equals six divided by edge length.",
+          "incorrect": "Divide surface area by volume explicitly."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "At substrate concentration equal to Km, what is the initial rate?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Half Vmax",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Vmax",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Use v/Vmax = S/(Km + S).",
+        "feedback": {
+          "correct": "The denominator Km plus substrate is then twice the substrate concentration.",
+          "incorrect": "Use v/Vmax = S/(Km + S)."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "What is a 0.25 mm field diameter in micrometers?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "25 μm",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "250 μm",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Write the conversion factor with units.",
+        "feedback": {
+          "correct": "Each millimeter contains one thousand micrometers.",
+          "incorrect": "Write the conversion factor with units."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "If thickness doubles with concentration difference fixed, how does simple diffusion rate change?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Halves",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Doubles",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Place distance in the denominator.",
+        "feedback": {
+          "correct": "The gradient across the barrier is half as steep.",
+          "incorrect": "Place distance in the denominator."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Choose the unit expected after each calculation.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Concentration per time",
+            "Inverse length",
+            "mol"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Concentration × solution volume",
+              "expectedBin": "mol"
+            },
+            {
+              "id": "item1",
+              "label": "Mass divided by molar mass",
+              "expectedBin": "mol"
+            },
+            {
+              "id": "item2",
+              "label": "Exchange area divided by cell volume",
+              "expectedBin": "Inverse length"
+            },
+            {
+              "id": "item3",
+              "label": "Product concentration change divided by elapsed time",
+              "expectedBin": "Concentration per time"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Units reveal whether a result is an amount, a geometric ratio or a rate.",
+          "incorrect": "Write and cancel units before substituting numerical values."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Arrange the dilution calculation and preparation of 100 mL of 20 mM solution from 200 mM stock.",
+        "relationship": "temporal",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Transfer 10 mL stock",
+            "Add water to 100 mL total",
+            "Identify final solute amount (2 mmol)",
+            "Compute stock volume (10 mL)"
+          ],
+          "expectedOrder": [
+            "Identify final solute amount (2 mmol)",
+            "Compute stock volume (10 mL)",
+            "Transfer 10 mL stock",
+            "Add water to 100 mL total"
+          ]
+        },
+        "feedback": {
+          "correct": "Ten milliliters of stock contains the required two millimoles.",
+          "incorrect": "The requested 100 mL is the final volume including stock."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "How much 1.0 M stock makes 100 mL of 50 mM solution?",
+        "choices": [
+          {
+            "text": "50 mL",
+            "feedback": "Match concentration units before using the volume ratio.",
+            "followUp": {
+              "prompt": "Which quantity stays fixed during dilution with pure water?",
+              "choices": [
+                {
+                  "text": "Moles of solute",
+                  "feedback": "Added water increases the denominator of concentration."
+                },
+                {
+                  "text": "Moles per liter",
+                  "feedback": "Identify what the water contains."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "5 mL",
+            "feedback": "The final concentration is one twentieth the stock concentration."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Match concentration units before using the volume ratio."
+      },
+      {
+        "prompt": "A 0.4 mm field spans eight cell widths. Estimate one width.",
+        "choices": [
+          {
+            "text": "50 μm",
+            "feedback": "400 μm divided by eight equals 50 μm."
+          },
+          {
+            "text": "5 μm",
+            "feedback": "Convert field diameter before dividing.",
+            "followUp": {
+              "prompt": "What is a 0.25 mm field diameter in micrometers?",
+              "choices": [
+                {
+                  "text": "25 μm",
+                  "feedback": "Write the conversion factor with units."
+                },
+                {
+                  "text": "250 μm",
+                  "feedback": "Each millimeter contains one thousand micrometers."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Convert field diameter before dividing."
+      },
+      {
+        "prompt": "Compare ideal solutions of glucose (0.10 M) and completely dissociated NaCl (0.05 M). How do their osmolarities compare?",
+        "choices": [
+          {
+            "text": "Equal molarity",
+            "feedback": "Count dissolved particles.",
+            "followUp": {
+              "prompt": "What is ideal osmolarity of 0.10 M CaCl₂ after complete dissociation?",
+              "choices": [
+                {
+                  "text": "0.20 Osm/L",
+                  "feedback": "Count particles per formula unit."
+                },
+                {
+                  "text": "0.30 Osm/L",
+                  "feedback": "Each formula unit yields one calcium and two chloride ions."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Similar osmolarity",
+            "feedback": "Glucose remains one particle, while NaCl supplies approximately two."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Count dissolved particles."
+      },
+      {
+        "prompt": "For an enzyme obeying Michaelis–Menten kinetics at an initial substrate concentration of 9 Kₘ, what fraction of Vmax is the initial rate?",
+        "choices": [
+          {
+            "text": "0.9",
+            "feedback": "Nine divided by ten gives 0.9."
+          },
+          {
+            "text": "0.1",
+            "feedback": "Use the full denominator Km + S.",
+            "followUp": {
+              "prompt": "At substrate concentration equal to Km, what is the initial rate?",
+              "choices": [
+                {
+                  "text": "Vmax",
+                  "feedback": "Use v/Vmax = S/(Km + S)."
+                },
+                {
+                  "text": "Half Vmax",
+                  "feedback": "The denominator Km plus substrate is then twice the substrate concentration."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Use the full denominator Km + S."
+      },
+      {
+        "prompt": "A planar membrane’s area doubles and the concentration difference across it doubles. Thickness and diffusivity stay fixed. What happens to the total amount diffusing per second?",
+        "choices": [
+          {
+            "text": "It doubles",
+            "feedback": "That describes the flux per unit area here. Total rate also includes the doubled area.",
+            "followUp": {
+              "prompt": "Under those same changes, how does flux per unit area change?",
+              "choices": [
+                {
+                  "text": "It doubles",
+                  "feedback": "Area has already been divided out. The concentration gradient doubles."
+                },
+                {
+                  "text": "It quadruples",
+                  "feedback": "The fourfold increase applies to the total across the entire membrane."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It quadruples",
+            "feedback": "Fick’s law gives total rate proportional to area times concentration difference divided by thickness."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Keep track of whether the units include area in the denominator."
+      },
+      {
+        "answerIndex": 1,
+        "prompt": "A cube-shaped cell doubles its edge length without folding its membrane. How does the surface area available per unit cytoplasmic volume change?",
+        "hint": "Write the separate factors for area and volume.",
+        "choices": [
+          {
+            "text": "It doubles",
+            "feedback": "Absolute area rises, but it does not keep pace with the volume.",
+            "followUp": {
+              "prompt": "If each cell edge triples, by what factor does total surface area change?",
+              "choices": [
+                {
+                  "text": "Twenty-sevenfold",
+                  "feedback": "That is the volume factor."
+                },
+                {
+                  "text": "Ninefold",
+                  "feedback": "Each face has two length dimensions and the number of faces is unchanged."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It halves",
+            "feedback": "Area increases fourfold and volume eightfold, giving four eighths of the original area per unit volume."
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-cell-chemistry-calculations-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Write the physical quantity first, convert its units, and predict the direction of the answer before calculating.",
+      "concepts": [
+        {
+          "title": "Keep the denominator",
+          "explanation": "A concentration is amount divided by volume. A rate requires a time interval. Compare a whole-cell exchange rate with whole-cell demand only after accounting for size."
+        },
+        {
+          "title": "Separate amount from concentration",
+          "explanation": "Adding solvent leaves the amount of solute fixed. Adding more solute or moving solute through a membrane changes that assumption."
+        },
+        {
+          "title": "Name the model",
+          "explanation": "An ideal dissociation estimate ignores ionic interactions. A simple Michaelis–Menten curve assumes substrate greatly exceeds enzyme and product is initially negligible."
+        },
+        {
+          "title": "Subtract the opposing fluxes",
+          "explanation": "Molecules can cross in both directions even at diffusion equilibrium. Calculate net flux by subtracting the opposing one-way fluxes. Multiply net flux per unit area by area to obtain total transport per unit time. Keep the units beside each intermediate result."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "dilute",
+          "label": "Dilute a stock",
+          "setup": "Pipette 5 mL of 200 mM stock and bring the total volume to 50 mL with water.",
+          "prediction": {
+            "prompt": "Which quantity is conserved?",
+            "choices": [
+              {
+                "text": "Solute concentration",
+                "feedback": "Separate numerator from denominator."
+              },
+              {
+                "text": "Moles of solute",
+                "feedback": "Water changes volume while the transferred solute amount stays fixed."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Measure stock",
+              "explanation": "0.005 L × 0.200 mol/L gives 0.001 mol of solute.",
+              "labels": [
+                "5 mL",
+                "200 mM",
+                "1 mmol"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Add solvent",
+              "explanation": "The flask now contains the same 1 mmol in a total of 50 mL.",
+              "labels": [
+                "1 mmol",
+                "Final volume",
+                "50 mL"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Compute concentration",
+              "explanation": "1 mmol divided by 0.050 L equals 20 mmol/L.",
+              "labels": [
+                "1 mmol",
+                "÷ 0.050 L",
+                "20 mM"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "A tenfold dilution uses one part stock in ten parts final volume.",
+          "visual": "dilution",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "id": "scale",
+          "label": "Double a cell edge",
+          "setup": "Compare two cubic cells with edge lengths 1 μm and 2 μm. Assume the same exchange per unit area.",
+          "prediction": {
+            "prompt": "How does area per unit volume change?",
+            "choices": [
+              {
+                "text": "It doubles",
+                "feedback": "Compute the ratio for both cubes."
+              },
+              {
+                "text": "It halves",
+                "feedback": "Area scales with length squared and volume with length cubed."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Scale the surface",
+              "explanation": "Six unit-square faces give 6 μm² for the small cell and 24 μm² for the larger.",
+              "labels": [
+                "1 μm edge",
+                "Area × 4",
+                "2 μm edge"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Scale the interior",
+              "explanation": "Volume rises from 1 μm³ to 8 μm³.",
+              "labels": [
+                "1 μm³",
+                "Volume × 8",
+                "8 μm³"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Divide like quantities",
+              "explanation": "Surface per volume falls from 6 to 3 inverse micrometers.",
+              "labels": [
+                "6 μm⁻¹",
+                "Area / volume",
+                "3 μm⁻¹"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "A larger cell can exchange more in total while exchanging less per unit volume.",
+          "visual": "cell-size",
+          "revisitSteps": [
+            "s5",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Worked quantities · assumptions belong with the numbers",
+        "headers": [
+          "Quantity",
+          "Worked example",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Amount and mass",
+            "0.10 mol/L × 0.200 L × 160 g/mol = 3.2 g",
+            "Use the formula mass provided by the problem for that solute form."
+          ],
+          [
+            "Dilution",
+            "To make 50 mL at 20 mM from 200 mM, use (20 × 50)/200 = 5 mL stock",
+            "Bring to a final volume of 50 mL."
+          ],
+          [
+            "Osmolarity",
+            "Ideal 0.15 M NaCl → approximately 0.30 Osm/L after dissociation",
+            "Tonicity also depends on which solutes cross the membrane."
+          ],
+          [
+            "Surface area / volume",
+            "A cube of edge 2 μm has 24 μm²/8 μm³ = 3 μm⁻¹",
+            "Doubling edge length halves area per unit volume."
+          ],
+          [
+            "Microscopy",
+            "A 0.30 mm field fits six equal cells across. Each is 300/6 = 50 μm wide.",
+            "Field diameter varies inversely with magnification for the same optical setup."
+          ],
+          [
+            "Initial enzyme rate",
+            "At [S] = 3 Km, v/Vmax = 3/(1+3) = 0.75",
+            "Michaelis–Menten model assumes initial-rate conditions."
+          ],
+          [
+            "pH",
+            "A change from pH 7 to pH 5 increases hydrogen-ion activity about 100-fold",
+            "Each pH unit is a power of ten."
+          ],
+          [
+            "Diffusion",
+            "At fixed permeability, doubling area and halving thickness makes total diffusion rate fourfold",
+            "Flux per unit area and total rate have different units."
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 4.3 · PDF p. 123"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-4-3.webp",
+        "alt": "Two opposing solute fluxes cross a membrane with a concentration difference.",
+        "caption": "Count crossings in both directions. Net diffusion is their difference, and changes sign when the concentration difference reverses.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 4.3 · PDF p. 123",
+          "provided": true
+        }
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-cell-chemistry-calculations-application",
+      "conceptIds": [
+        "ch01/scientific-inquiry",
+        "ch03/water-the-solvent-of-life",
+        "ch03/acids-bases-and-ph",
+        "ch42/gas-exchange-surfaces",
+        "ch42/breathing-ventilation"
+      ],
+      "linkedLabId": "lab-cell-chemistry-calculations",
+      "linkedQuestionIds": [
+        "2006-Q15",
+        "2007-Q25",
+        "2012-Q10",
+        "2024-Q03"
+      ],
+      "prompt": "A 3 μm cube becomes a 6 μm cube. What happens to total surface area and volume?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "Area ×4 and volume ×8",
+          "explanation": "Area scales as length squared and volume as length cubed.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "Area ×2 and volume ×4",
+          "explanation": "Compare proportional changes before calculating absolute values.",
+          "correct": false
+        }
+      ],
+      "takeaway": "Area scales as length squared and volume as length cubed."
+    }
+  ]
+}

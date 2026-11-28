@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-chromosome-linkage",
     "number": 7,
-    "version": 3,
+    "version": 4,
     "title": "Chromosome separation and linkage",
     "week": 2,
     "conceptIds": [
@@ -110,7 +110,7 @@
         "answerIndex": 0
       },
       {
-        "prompt": "A gamete carries the usual chromosome count and a newly combined allele pair. Which process best explains the new pair?",
+        "prompt": "Two linked markers start in coupling (AB/ab). A gamete has the usual chromosome number but carries Ab. Which meiotic process best explains it?",
         "hint": "Distinguish a change in copy count from a change in arrangement.",
         "choices": [
           {
@@ -158,6 +158,89 @@
                 }
               ],
               "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A double crossover occurs between the same two chromatids, once in A–B and once in B–C. Which markers can look parental when only two loci are scored?",
+        "hint": "Follow both exchanges in order.",
+        "choices": [
+          {
+            "text": "The outside markers A and C",
+            "feedback": "Two exchanges restore the outside-marker arrangement on these chromatids while switching the middle marker relative to the ends."
+          },
+          {
+            "text": "The adjacent markers A and B on the participating recombinant chromatids",
+            "feedback": "One exchange separates the adjacent markers on these chromatids.",
+            "followUp": {
+              "prompt": "Why can a two-point map underestimate a long separation?",
+              "choices": [
+                {
+                  "text": "Each crossover always produces four recombinant chromatids",
+                  "feedback": "A single exchange involves two nonsister chromatids."
+                },
+                {
+                  "text": "Even numbers of exchanges can hide recombination of the outside markers",
+                  "feedback": "Two-point scoring detects the final combination of the two markers."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a three-point testcross, one offspring reveals an exchange in A–B and another exchange in B–C during the same meiosis. How does that offspring contribute to the two interval estimates?",
+        "hint": "Ask separately whether each adjacent pair changed.",
+        "choices": [
+          {
+            "text": "Only once across the whole map and in neither interval",
+            "followUp": {
+              "prompt": "Does a double crossover affect both intervals in a three-locus map?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "One exchange occurs in each interval in this scenario."
+                },
+                {
+                  "text": "Only one interval"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Once in each interval",
+            "feedback": "The offspring is recombinant in both separate intervals."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Compare AB/ab and Ab/aB when crossing over is rare. Which arrangement commonly produces ab gametes?",
+        "hint": "Write both parental gamete classes before looking for recombinants.",
+        "choices": [
+          {
+            "text": "AB/ab, because ab is already parental",
+            "feedback": "Tight linkage favors the allele pairs already together on a homolog."
+          },
+          {
+            "text": "Ab/aB, because ab is already parental",
+            "followUp": {
+              "prompt": "Which pair is parental for Ab/aB?",
+              "choices": [
+                {
+                  "text": "AB and ab"
+                },
+                {
+                  "text": "Ab and aB",
+                  "feedback": "Read each homolog's starting combination directly."
+                }
+              ],
+              "answerIndex": 1
             }
           }
         ],
@@ -568,7 +651,7 @@
       {
         "id": "s7",
         "kind": "perturbation",
-        "prompt": "In a self-crossed tetrahybrid F1, two linked loci tighten from 50% toward 0% recombination. Predict each F2 probability.",
+        "prompt": "A self-cross uses an AB/ab double heterozygote with a third, unlinked heterozygous locus. Recombination between A and B falls toward zero from 50%. Predict.",
         "relationship": "conditional",
         "diagramSpecId": "genetics-linkage-mapping",
         "diagramState": {
@@ -596,8 +679,8 @@
           ]
         },
         "feedback": {
-          "correct": "Conditional: tighter linkage raises dual heterozygosity from 1/4 toward 1/2 while leaving independent unlinked loci at 1/2.",
-          "incorrect": "Conditional: when linked alleles co-segregate, parental gametes dominate, lifting dual F2 heterozygosity above 1/4 toward 1/2."
+          "correct": "Both heterozygous loci are restored by complementary gametes such as AB and ab. Tighter linkage makes this parental pairing more common.",
+          "incorrect": "Compare AB × ab with Ab × aB. Both make AaBb. Tighter linkage enlarges the two parental classes and shrinks the recombinant classes."
         },
         "next": {
           "correct": "s8",
@@ -821,7 +904,256 @@
         }
       ],
       "takeaway": "Identify the objects being separated or exchanged. Counts and allele arrangements measure different things."
-    }
+    },
+    "experiment": {
+      "goal": "Read chromosome number and allele combinations as different evidence. Trace which objects separate before interpreting a gamete or a linkage map.",
+      "concepts": [
+        {
+          "title": "Division I versus division II",
+          "explanation": "Homologs separate in meiosis I. Sister chromatids separate in meiosis II. A failure in one meiosis II cell can leave the other cell's two products normal for that chromosome."
+        },
+        {
+          "title": "Copy number versus arrangement",
+          "explanation": "Nondisjunction changes the number of copies in some products. A typical crossover swaps corresponding segments and can create a new allele arrangement while preserving chromosome count."
+        },
+        {
+          "title": "Recombination and map order",
+          "explanation": "In a classic three-point testcross, compare double crossovers with the parental classes to find the middle locus. Count double crossovers once toward each affected interval."
+        },
+        {
+          "title": "Linkage phase matters",
+          "explanation": "The same two heterozygous loci can be in coupling or repulsion. Reducing recombination increases parental gametes in either case, with different effects on any specific offspring genotype."
+        },
+        {
+          "title": "Count all four gametes",
+          "explanation": "For one marked chromosome, draw four empty gametes before placing chromatids. Homologs failing to separate together in meiosis I produce two disomic and two nullisomic gametes. A single sister-separation error in meiosis II also leaves two normal gametes."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "meiosis-one",
+          "label": "Homologs fail to separate",
+          "setup": "One homolog pair travels to the same pole in meiosis I. Both meiosis II divisions then proceed normally.",
+          "frames": [
+            {
+              "title": "A homolog pair starts together",
+              "explanation": "The homologs are distinct chromosome copies. Their sisters still remain attached in meiosis I.",
+              "effect": "observe",
+              "labels": [
+                "Maternal homolog",
+                "Homolog pair",
+                "Paternal homolog"
+              ]
+            },
+            {
+              "title": "Homologs fail to part",
+              "explanation": "One daughter cell gets both homologs. The other gets neither.",
+              "effect": "block",
+              "labels": [
+                "Both homologs",
+                "Failed separation",
+                "Neither homolog"
+              ]
+            },
+            {
+              "title": "Sisters then separate normally",
+              "explanation": "Two products carry an extra chromosome and two lack it. The meiosis II separation cannot repair the earlier imbalance.",
+              "effect": "split",
+              "labels": [
+                "Two n + 1 products",
+                "Meiosis II",
+                "Two n − 1 products"
+              ]
+            }
+          ],
+          "takeaway": "The stage determines how many lineages carry the error. Trace the two daughter cells separately.",
+          "revisitSteps": [
+            "s1",
+            "s1b"
+          ],
+          "prediction": {
+            "prompt": "Will any of the four final products have the normal count for this chromosome?",
+            "choices": [
+              {
+                "text": "Yes. The two products of the correctly dividing meiosis II cell will both be normal.",
+                "feedback": "Both meiosis II divisions can work normally while starting from the wrong count."
+              },
+              {
+                "text": "No. Both cells entering meiosis II have an abnormal count for it.",
+                "feedback": "Both daughter cells were affected by the meiosis I error. All their products have an abnormal count for this chromosome."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "map",
+          "label": "Find the middle locus",
+          "setup": "A three-point testcross has parental classes ABC and abc. The double-crossover classes are AbC and aBc.",
+          "frames": [
+            {
+              "title": "Identify the parental arrangement",
+              "explanation": "Use the given parental classes as the baseline for comparison.",
+              "effect": "observe",
+              "labels": [
+                "ABC",
+                "Parental classes",
+                "abc"
+              ]
+            },
+            {
+              "title": "Track the effect of both exchanges",
+              "explanation": "One exchange occurs on each side of the middle locus. Together they switch the middle allele relative to the outer markers.",
+              "effect": "split",
+              "labels": [
+                "AbC",
+                "Double crossovers",
+                "aBc"
+              ]
+            },
+            {
+              "title": "Count intervals separately",
+              "explanation": "A double recombinant contributes to each interval's count. Considering only the outer markers can hide the two exchanges.",
+              "effect": "bind",
+              "labels": [
+                "A–B interval",
+                "Count in both",
+                "B–C interval"
+              ]
+            }
+          ],
+          "takeaway": "Allele patterns reveal which segment changed. They answer a different question from how many chromosomes are present.",
+          "revisitSteps": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "prediction": {
+            "prompt": "Which locus is in the middle?",
+            "choices": [
+              {
+                "text": "B",
+                "feedback": "B differs between each double-crossover class and its corresponding parental class."
+              },
+              {
+                "text": "A",
+                "feedback": "Compare AbC with ABC and aBc with abc. The outside alleles stay paired as in the parental classes."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "meiosis-two",
+          "label": "Only one division II cell fails",
+          "setup": "Meiosis I gave one homolog to each daughter cell. Sister chromatids fail to separate in just one of the two meiosis II divisions.",
+          "prediction": {
+            "prompt": "How many products have the normal count for that chromosome?",
+            "choices": [
+              {
+                "text": "Zero",
+                "feedback": "When the error is in meiosis I, both daughter cells can carry the earlier imbalance. Here one second division works normally."
+              },
+              {
+                "text": "Two",
+                "feedback": "The unaffected meiosis II cell yields two products with the normal count."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Homologs separate successfully",
+              "explanation": "Each daughter cell gets one homolog with both of its sister chromatids still together.",
+              "effect": "split",
+              "labels": [
+                "One homolog per cell",
+                "Meiosis I",
+                "One homolog per cell"
+              ]
+            },
+            {
+              "title": "An error affects one daughter cell",
+              "explanation": "Both sister chromatids go to one pole in that cell. Its two products carry one extra copy and one missing copy, respectively.",
+              "effect": "block",
+              "labels": [
+                "Product n + 1",
+                "Meiosis II error",
+                "Product n − 1"
+              ]
+            },
+            {
+              "title": "The other cell yields two normal products",
+              "explanation": "Its sister chromatids separate normally. Include its products when counting all four products of the original meiosis.",
+              "effect": "split",
+              "labels": [
+                "Product n",
+                "Normal division II",
+                "Product n"
+              ]
+            }
+          ],
+          "takeaway": "Draw both daughters before counting the final products. The number of affected cell lines distinguishes failure in meiosis I from failure in one meiosis II cell.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Locate the division and count exchanges",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Meiosis I error",
+            "A homolog pair that travels to one pole yields two n+1 and two n−1 gametes after normal meiosis II."
+          ],
+          [
+            "Meiosis II error",
+            "Failure in one sister pair yields two normal gametes, one n+1 and one n−1."
+          ],
+          [
+            "Three-point mapping",
+            "A double crossover contributes one exchange to each adjacent interval. Counting only recombinant outer-marker combinations misses some exchanges."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-8-18.webp",
+        "alt": "Products of meiosis I, meiosis II and mitotic nondisjunction shown side by side.",
+        "caption": "Count copies per product. An error in meiosis I affects all four meiotic products. A single meiosis II error leaves the other daughter cell’s two products normal.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 8.18 · PDF p. 730",
+          "provided": true
+        },
+        "scenarioId": "meiosis-one"
+      },
+      {
+        "src": "/review/textbooks/pierce-7-16.webp",
+        "alt": "Two-, three- and four-strand double crossovers and the resulting chromatids.",
+        "caption": "Trace an individual chromatid through both exchange sites. Two exchanges can restore the parental outer-marker combination while changing the relation to the middle marker.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 7.16 · PDF p. 620",
+          "provided": true
+        },
+        "scenarioId": "map"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 8.18 · PDF p. 730"
+      },
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 7.16 · PDF p. 620"
+      }
+    ]
   },
   "transferProbes": [
     {

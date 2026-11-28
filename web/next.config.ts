@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
       ...Array.from(reviewTextbookAssetPaths, (assetPath) => `../${assetPath}`),
     ],
     '/api/study/review/content': ['src/content/review/**/*.json'],
+    '/api/study/review/tutor': ['src/content/review/**/*.json'],
   },
 }
 

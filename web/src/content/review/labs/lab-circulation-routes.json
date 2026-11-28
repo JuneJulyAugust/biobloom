@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-circulation-routes",
     "number": 12,
-    "version": 3,
+    "version": 4,
     "title": "Blood flow, pressure, and lymph",
     "week": 3,
     "conceptIds": [
@@ -158,6 +158,89 @@
           {
             "text": "Across the capillary bed",
             "feedback": "The same flow distributed over more cross-sectional area moves more slowly on average."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A capillary network has ten times the combined cross-sectional area of its feeding artery. For the same total flow, how does mean speed compare?",
+        "hint": "Use total area across all parallel capillaries.",
+        "choices": [
+          {
+            "text": "Ten times as fast in the network",
+            "feedback": "That prediction multiplies by area rather than dividing flow by area.",
+            "followUp": {
+              "prompt": "If two equal branches each carry half the flow, which flow belongs in the speed calculation for one branch?",
+              "choices": [
+                {
+                  "text": "The entire incoming flow",
+                  "feedback": "The total is divided between the two branches."
+                },
+                {
+                  "text": "Half the incoming flow",
+                  "feedback": "Use that branch’s own flow and area."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "One tenth as fast in the network",
+            "feedback": "Volume flow is mean speed times total cross-sectional area. Distributing the same flow over ten times the area cuts speed tenfold."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Long-chain fat and a glucose molecule leave the same intestinal villus. Which path describes much of the newly absorbed long-chain fat?",
+        "hint": "Separate gut absorption from first vessel after absorption.",
+        "choices": [
+          {
+            "text": "Packaged in chylomicrons and carried first into lacteals",
+            "feedback": "Many intact chylomicrons enter lymph before joining blood."
+          },
+          {
+            "text": "Carried mostly as chylomicrons directly into the hepatic portal vein",
+            "followUp": {
+              "prompt": "Where does chylomicron-rich lymph ultimately rejoin blood?",
+              "choices": [
+                {
+                  "text": "The lumen of the intestinal villus"
+                },
+                {
+                  "text": "Venous circulation via lymphatic drainage",
+                  "feedback": "Lymph drains back into venous blood."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "The atrioventricular valves close when ventricular pressure exceeds atrial pressure. Which direction do they prevent?",
+        "hint": "Locate the valve before deciding which flow it blocks.",
+        "choices": [
+          {
+            "text": "Forward into the arteries through semilunar valves",
+            "followUp": {
+              "prompt": "What sits between a ventricle and its outgoing artery?",
+              "choices": [
+                {
+                  "text": "A semilunar valve",
+                  "feedback": "The two valve groups control different boundaries."
+                },
+                {
+                  "text": "An atrioventricular valve"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Back into the atria",
+            "feedback": "Atrioventricular valves sit between atria and ventricles."
           }
         ],
         "answerIndex": 1
@@ -757,7 +840,245 @@
         }
       ],
       "takeaway": "Vessel names follow direction relative to the heart. Exchange depends on the local bed and its total cross-sectional area."
-    }
+    },
+    "experiment": {
+      "goal": "Move a tracer through the heart, compare flow speed across a whole vessel bed, and distinguish routes for fluid and nutrients.",
+      "concepts": [
+        {
+          "title": "Route and valve direction",
+          "explanation": "Each side flows atrium to ventricle to artery. Pressure differences open and close valves. Pulmonary vessels are named for their direction relative to the heart."
+        },
+        {
+          "title": "Speed and pressure are different",
+          "explanation": "For equal volume flow, mean speed falls as total cross-sectional area increases. The aggregate capillary area matters more than the diameter of one capillary."
+        },
+        {
+          "title": "Fluid balance and return",
+          "explanation": "Hydrostatic and oncotic pressures influence filtration. Lymphatics return filtered fluid to venous circulation. Low plasma protein can favor edema."
+        },
+        {
+          "title": "Two routes from the intestine",
+          "explanation": "Many water-soluble nutrients go into capillaries and reach the liver through portal blood. Most long-chain dietary fats enter lymph in chylomicrons before reaching venous blood."
+        },
+        {
+          "title": "Follow the returning blood",
+          "explanation": "A blood parcel meets valves in anatomical order. Pressure differences determine whether each is open. Pulmonary veins bring oxygenated blood into the left atrium. The parcel still must traverse the mitral valve, left ventricle and aortic valve to reach the systemic circuit."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "heart",
+          "label": "Follow a blood tracer",
+          "setup": "A tracer enters the right atrium through a vena cava. Follow it to the first exchange bed.",
+          "frames": [
+            {
+              "title": "Right atrium to right ventricle",
+              "explanation": "When the tricuspid valve opens, blood passes from the right atrium into the right ventricle.",
+              "effect": "move",
+              "labels": [
+                "Right atrium",
+                "Tricuspid valve",
+                "Right ventricle"
+              ]
+            },
+            {
+              "title": "Pulmonary artery carries outflow",
+              "explanation": "Ventricular contraction sends blood away from the heart through the pulmonary trunk and arteries.",
+              "effect": "move",
+              "labels": [
+                "Right ventricle",
+                "Pulmonary valve",
+                "Pulmonary artery"
+              ]
+            },
+            {
+              "title": "The lungs provide the first capillary bed",
+              "explanation": "After gas exchange, pulmonary veins carry blood back to the left atrium.",
+              "effect": "observe",
+              "labels": [
+                "Pulmonary capillaries",
+                "Gas exchange",
+                "Pulmonary veins"
+              ]
+            }
+          ],
+          "takeaway": "An artery carries blood away from the heart. Oxygen content alone cannot identify the vessel type.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Where does the tracer reach the first capillary bed?",
+            "choices": [
+              {
+                "text": "In the lungs, after the right ventricle and pulmonary artery",
+                "feedback": "Right-heart outflow leads to the pulmonary circuit."
+              },
+              {
+                "text": "In systemic tissue, after the right ventricle and aorta",
+                "feedback": "The aorta leaves the left ventricle. The tracer has not yet reached the left side."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "fluid",
+          "label": "Lower plasma protein",
+          "setup": "A simplified capillary bed keeps hydrostatic pressure steady while plasma albumin falls. Other conditions are initially held fixed.",
+          "frames": [
+            {
+              "title": "Plasma albumin falls",
+              "explanation": "The component of oncotic pressure from relatively retained plasma proteins falls.",
+              "effect": "fall",
+              "labels": [
+                "Normal albumin",
+                "Plasma oncotic pressure",
+                "Lower albumin"
+              ]
+            },
+            {
+              "title": "More fluid tends to filter",
+              "explanation": "Less inward oncotic influence can favor movement out under otherwise equal conditions.",
+              "effect": "move",
+              "labels": [
+                "Capillary blood",
+                "Fluid filters",
+                "Interstitial space"
+              ]
+            },
+            {
+              "title": "Lymphatic return may be insufficient",
+              "explanation": "When extra filtration exceeds return capacity, fluid can collect in the tissue.",
+              "effect": "rise",
+              "labels": [
+                "Baseline tissue fluid",
+                "Return capacity exceeded",
+                "Fluid accumulates"
+              ]
+            }
+          ],
+          "takeaway": "Read the force and the direction. Net fluid accumulation depends on both filtration and removal.",
+          "revisitSteps": [
+            "s5",
+            "s6"
+          ],
+          "prediction": {
+            "prompt": "How does the tendency toward outward filtration change?",
+            "choices": [
+              {
+                "text": "It decreases because lower plasma proteins pull more water toward blood.",
+                "feedback": "Lower concentration of the retained protein weakens its osmotic influence."
+              },
+              {
+                "text": "It increases because the inward oncotic influence is weaker.",
+                "feedback": "Lower plasma protein weakens the force opposing filtration."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "lipids",
+          "label": "Send fat and sugar by different routes",
+          "setup": "An intestinal villus absorbs glucose and long-chain fatty acids from the same meal. Intestinal cells package much of the long-chain lipid into chylomicrons.",
+          "prediction": {
+            "prompt": "Where do the newly secreted chylomicrons enter first?",
+            "choices": [
+              {
+                "text": "The villus lacteal, a lymphatic capillary",
+                "feedback": "Particles enter the lacteal and reach venous blood after a lymphatic route."
+              },
+              {
+                "text": "A villus blood capillary connected to the hepatic portal vein",
+                "feedback": "The portal route carries dissolved glucose and amino acids from the gut to the liver. It is a different route from that of chylomicrons."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Intestinal cells package long-chain lipids",
+              "explanation": "These lipids are rebuilt into triglycerides and incorporated into chylomicrons before secretion from the intestinal cell.",
+              "effect": "bind",
+              "labels": [
+                "Intestinal cell",
+                "Packages lipids",
+                "Chylomicron"
+              ]
+            },
+            {
+              "title": "Particles travel in lymph first",
+              "explanation": "From the lacteal, particles pass through lymphatic vessels to the thoracic duct. Its drainage enters systemic venous blood near the left venous angle.",
+              "effect": "move",
+              "labels": [
+                "Villus lacteal",
+                "Thoracic duct",
+                "Systemic veins"
+              ]
+            },
+            {
+              "title": "Glucose takes the other route",
+              "explanation": "Glucose enters villus blood capillaries and goes to the liver through the hepatic portal vein. Shorter-chain fatty acids can also have more direct portal transport.",
+              "effect": "split",
+              "labels": [
+                "Chylomicrons to lymph",
+                "Two routes",
+                "Glucose to portal blood"
+              ]
+            }
+          ],
+          "takeaway": "Start at the villus again for each nutrient. The particle form determines the route more precisely than the word fat alone.",
+          "revisitSteps": [
+            "s7",
+            "s7b",
+            "s8",
+            "s9"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Name the compartment before tracing the arrow",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Double circulation",
+            "Venous blood entering the right atrium passes two valves before the lung capillaries. It next returns to the left atrium."
+          ],
+          [
+            "Fluid exchange",
+            "Lower plasma albumin reduces the inward osmotic influence of plasma proteins. Lymph flow can rise until its capacity is exceeded."
+          ],
+          [
+            "Absorption route",
+            "Long-chain dietary lipids travel in chylomicrons via lymph before blood. Most absorbed monosaccharides enter intestinal blood and the hepatic portal vein."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-12-9.webp",
+        "alt": "A heart cutaway labeled with the four chambers, valves, venae cavae, pulmonary vessels and aorta.",
+        "caption": "Trace the contour from pulmonary veins into the left atrium, through the mitral valve and left ventricle, and out of the aortic valve. The pulmonary circuit and systemic circuit are in series.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396",
+          "provided": true
+        },
+        "scenarioId": "heart"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396"
+      }
+    ]
   },
   "transferProbes": [
     {

@@ -537,8 +537,7 @@
 /* Justification probe and shared step controls */
 
 .decemberProbe,
-.decemberVerify,
-.decemberLabStep {
+.decemberVerify {
   display: grid;
   gap: 12px;
 }
@@ -603,13 +602,6 @@
 .decemberChoiceList button[aria-pressed="true"] {
   border-color: var(--accent);
   box-shadow: inset 0 0 0 1px var(--accent);
-}
-
-.decemberStepPrompt {
-  font-size: 16px;
-  font-weight: 650;
-  line-height: 1.4;
-  margin: 0;
 }
 
 .decemberStepFeedback {
@@ -855,7 +847,7 @@
 .decemberConceptNotes > .decemberTextbook { margin: 0; }
 
 @container (min-width: 570px) {
-  .decemberConceptReading[data-paired="true"] { grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 20px; }
+  .decemberFigureExercise { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
 }
 
 .decemberLesson,
@@ -1239,53 +1231,258 @@
   gap: 6px;
 }
 
-.decemberLabBrief {
+.labTitleGroup { align-items: center; display: flex; gap: 11px; min-width: 0; }
+.labTitleGroup .decemberLabCover { border-radius: 8px; flex: none; height: 49px; width: clamp(46px, 11vw, 77px); }
+
+.labPlayerGuide {
   align-items: center;
   border-bottom: 1px solid var(--border);
-  display: grid;
-  font-size: 15px;
-  gap: 12px;
-  grid-template-columns: clamp(90px, 20%, 185px) minmax(0, 1fr);
-  line-height: 1.55;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  justify-content: space-between;
+  padding-bottom: 10px;
+}
+
+.labPhasePicker,
+.labProgressActions,
+.labScenarioPicker,
+.labModelControls,
+.labClaimPicks {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.labPhasePicker { background: var(--surface-muted); border-radius: 9px; padding: 4px; }
+.labPhasePicker button,
+.labScenarioPicker button {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  padding: 7px 11px;
+}
+
+.labPhasePicker button[aria-pressed="true"],
+.labScenarioPicker button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.labPhasePicker button:disabled { color: var(--muted); cursor: default; }
+.labScenarioPicker button:not([aria-pressed="true"]) { background: var(--surface); border-color: var(--border); }
+.labScenarioPicker button:hover { border-color: var(--accent); }
+.labProgressActions { color: var(--muted); font-size: 13px; gap: 12px; }
+.labProgressActions button,
+.labHint button { align-items: center; display: inline-flex; gap: 6px; }
+.labSoundButton[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); }
+.labPlayerContent,
+.labPlayerContent > div { min-width: 0; }
+
+.labExperiment,
+.labConceptIndex { display: grid; gap: 14px; }
+.labExperimentHeader { align-items: flex-start; display: flex; flex-wrap: wrap; gap: 10px 16px; justify-content: space-between; }
+.labExperimentHeader > div { flex: 1 1 360px; }
+.labExperimentHeader h4,
+.labCompleteHeading h4 {
+  font-family: var(--display-font);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.15;
   margin: 0;
-  padding-bottom: 14px;
 }
 
-.decemberLabBrief p { margin: 0; }
-.decemberLabBrief .decemberLabCover { border-radius: 8px; }
-
-@container (max-width: 430px) {
-  .decemberLabBrief { grid-template-columns: 1fr; }
-  .decemberLabBrief .decemberLabCover { max-height: 125px; }
-}
-
-.decemberLabExercise {
-  background: color-mix(in srgb, var(--surface) 96%, var(--accent));
+.labExperimentHeader p,
+.labCompleteHeading p { color: var(--muted); font-size: 15px; line-height: 1.5; margin: 5px 0 0; }
+.labExperimentStage { align-items: start; display: grid; gap: 12px; min-width: 0; }
+.labScenarioTask,
+.labChallengeBoard,
+.labChallengeResult {
+  background: color-mix(in srgb, var(--surface) 95%, var(--accent));
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 12px;
   display: grid;
   gap: 12px;
   min-width: 0;
   padding: clamp(12px, 2vw, 18px);
 }
 
-.decemberLabExercise > .primaryAction { justify-self: start; }
-.decemberLabStep:not(:has(.decemberLabVisual)) .decemberLabExercise { max-width: 760px; width: 100%; }
-.decemberLabExercise .decemberStepPrompt { font-size: 19px; }
-.decemberLabVisual { min-width: 0; }
-
-.decemberLabStepLabel {
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 650;
-  margin: 0;
+.labScenarioSetup { color: var(--muted); font-size: 15px; line-height: 1.52; margin: 0; }
+.labScenarioTask h5,
+.labBoard h5,
+.labModel h5 { font-size: clamp(17px, 2.3vw, 20px); line-height: 1.3; margin: 0; }
+.labScenarioTask > button,
+.labBoard > .primaryAction { justify-self: start; }
+.labAnswerPicks { display: grid; gap: 7px; }
+.labAnswerPicks button {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  display: grid;
+  font-size: 15px;
+  gap: 9px;
+  grid-template-columns: 26px minmax(0, 1fr);
+  line-height: 1.43;
+  min-height: 44px;
+  padding: 7px 10px;
+  text-align: left;
 }
 
-@container (min-width: 660px) {
-  .decemberLabStep[data-visual="true"]:has(.decemberLabVisual) {
-    align-items: start;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  }
+.labAnswerPicks button span { background: var(--surface-muted); border-radius: 6px; color: var(--accent-strong); font-size: 12px; font-weight: 750; padding: 4px; text-align: center; }
+.labAnswerPicks button:not(:disabled):hover,
+.labMatchTargets button:hover,
+.labPieceStrip button:hover { border-color: var(--accent); }
+.labAnswerPicks button[aria-pressed="true"],
+.labMatchTargets button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.labAnswerPicks button[data-model-answer="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); grid-template-columns: 26px minmax(0, 1fr) auto; }
+.labAnswerPicks button[aria-pressed="true"][data-model-answer="false"]:disabled { background: var(--review-soft); border-color: var(--review-border); color: var(--review-text); }
+.labAnswerPicks button:disabled { cursor: default; }
+.labPredictionResult,
+.labResultMessage { background: var(--review-soft); border-left: 3px solid var(--review-border); border-radius: 7px; color: var(--review-text); padding: 10px 12px; }
+.labPredictionResult[data-correct="true"],
+.labResultMessage[data-outcome="correct"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+.labPredictionResult p,
+.labResultMessage p { font-size: 15px; line-height: 1.5; margin: 4px 0 0; }
+
+.labModel {
+  --model-line: #496a5e;
+  --model-mint: #9fe4c0;
+  --model-sun: #f2c278;
+  background: #163329;
+  border: 1px solid #2f5647;
+  border-radius: 12px;
+  color: #f1f9f1;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px;
+}
+
+.labModelScene {
+  background: #19372c;
+  border: 1px solid #406050;
+  border-radius: 9px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.labModelLabels {
+  align-items: start;
+  border-top: 1px solid #406050;
+  display: grid;
+  font-size: 13px;
+  font-weight: 650;
+  gap: 5px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  line-height: 1.35;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.labModelLabels span { overflow-wrap: anywhere; }
+.labModelLabels span:nth-child(2) { color: var(--model-sun); }
+
+.labModelNarration p { color: #d5e5dc; font-size: 14px; line-height: 1.52; margin: 5px 0 0; }
+.labModelNarration .labModelCounter { color: #a9cbbb; font-size: 12px; font-weight: 700; margin: 0 0 4px; }
+.labModelControls .secondaryAction { background: #294c3d; border-color: #759483; color: #f1f9f1; }
+.labModelControls .secondaryAction:not(:disabled):hover { background: #395e4d; }
+.labModelTakeaway { border-top: 1px solid var(--model-line); color: #e4f2e9; font-size: 14px; line-height: 1.5; margin: 0; padding-top: 9px; }
+.labConceptIndex { border-top: 1px solid var(--border); padding-top: 13px; }
+.labConceptIndex h5 { color: var(--accent-strong); font-size: 16px; margin: 0; }
+.labConceptTiles { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); }
+.labConceptTiles section { background: var(--surface-muted); border-radius: 8px; padding: 11px; }
+.labConceptTiles h6 { color: var(--accent-strong); font-size: 14px; margin: 0 0 4px; }
+.labConceptTiles p { color: var(--muted); font-size: 14px; line-height: 1.48; margin: 0; }
+
+.labChallengeStage { display: grid; gap: 14px; max-width: 850px; }
+.labChallengeHeading h4 { font-family: var(--display-font); font-size: clamp(20px, 2.7vw, 27px); line-height: 1.22; margin: 7px 0 0; }
+.labChallengeHeading > div { align-items: center; display: flex; flex-wrap: wrap; gap: 7px; }
+.labChallengeHeading span { color: var(--muted); font-size: 13px; font-weight: 700; }
+.labChallengeHeading span + span { background: var(--accent-soft); border-radius: 6px; color: var(--accent-strong); padding: 3px 7px; }
+.labBoard { display: grid; gap: 9px; min-width: 0; }
+.labBoardStatus { align-items: center; display: flex; flex-wrap: wrap; gap: 5px 12px; justify-content: space-between; }
+.labBoardInstruction,
+.labBoardStatus > span { color: var(--muted); font-size: 14px; margin: 0; }
+.labBoardStatus > span { font-size: 13px; }
+.labMatchTargets { display: grid; gap: 7px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.labPieceStrip { display: flex; flex-wrap: wrap; gap: 6px; }
+.labPieceStrip button,
+.labMatchTargets button {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.4;
+  min-height: 43px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 7px 9px;
+}
+
+.labPieceStrip button { align-items: center; color: var(--accent-strong); display: inline-flex; font-weight: 700; gap: 4px; justify-content: center; min-width: 43px; }
+.labPieceStrip button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.labActivePiece { align-items: center; background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 8px; color: var(--accent-strong); display: flex; gap: 7px; padding: 9px; }
+.labActivePiece svg,
+.labSequenceBank svg { flex-shrink: 0; }
+.labActivePiece[draggable="true"] { cursor: grab; }
+.labMatchTargets button { border-style: dashed; }
+.labMatchTargets button[aria-pressed="true"] { border-style: solid; }
+.labSelectedClause { align-items: center; display: flex; flex-wrap: wrap; gap: 7px 10px; justify-content: space-between; }
+.labSelectedClause p,
+.labContextNote,
+.labHint p { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0; }
+.labHint { border-top: 1px solid var(--border); padding-top: 9px; }
+.labHint p { margin-top: 5px; max-width: 75ch; }
+.labSequence { display: grid; gap: 5px; list-style: none; margin: 0; padding: 0; }
+.labSequence li {
+  align-items: center;
+  border: 1px dashed var(--border);
+  border-radius: 7px;
+  color: var(--muted);
+  display: flex;
+  font-size: 14px;
+  gap: 8px;
+  min-width: 0;
+  padding: 6px 9px;
+}
+.labSequence li[data-filled="true"] { background: var(--accent-soft); border-color: var(--accent-border); border-style: solid; color: var(--accent-strong); }
+.labSequence li span { background: var(--surface); border-radius: 5px; font-weight: 750; min-width: 21px; text-align: center; }
+.labSequenceBank { display: flex; flex-wrap: wrap; gap: 6px; }
+.labSequenceBank button { max-width: 100%; text-align: left; }
+.labResponseReview { display: grid; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.labResponseReview li { border: 1px solid var(--border); border-radius: 7px; display: grid; font-size: 14px; gap: 4px; padding: 8px 10px; }
+.labResponseReview li[data-match="false"] { border-color: var(--review-border); }
+.labResponseReview li span { color: var(--muted); }
+.labResponseReview li .labMatched { align-items: center; color: var(--accent-strong); display: inline-flex; gap: 5px; }
+.labReference { border: 1px solid var(--border); border-radius: 8px; margin-top: 10px; padding: 8px 11px; }
+.labReference summary { color: var(--accent-strong); cursor: pointer; font-size: 14px; font-weight: 650; }
+.labReference[open] > :not(summary) { margin-top: 8px; }
+.labMissedNotes ul { padding-left: 20px; }
+.labMissedNotes p { color: var(--muted); font-size: 14px; margin: 4px 0 9px; }
+
+@container (min-width: 600px) {
+  .labExperimentStage { grid-template-columns: minmax(0, 1fr) minmax(0, .98fr); }
+  .labResponseReview li { grid-template-columns: minmax(120px, 1fr) minmax(115px, 1fr) minmax(0, 1fr); }
+  .labResponseReview li[data-match="true"] .labMatched { grid-column: span 2; }
+}
+
+@container (max-width: 400px) {
+  .labMatchTargets { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (pointer: coarse) {
+  .labDragHint,
+  .labActivePiece > svg { display: none; }
 }
 
 .decemberTeachNote {
@@ -1295,79 +1492,6 @@
   color: var(--review-text);
   margin: 0;
   padding: 8px 12px;
-}
-
-.decemberInputLabel {
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  margin: 0;
-  text-transform: uppercase;
-}
-
-.decemberClauseDebug,
-.decemberClassify,
-.decemberOrder {
-  display: grid;
-  gap: 10px;
-}
-
-.decemberClassify > .primaryAction,
-.decemberClauseDebug > .primaryAction {
-  justify-self: start;
-}
-
-.decemberClassifyRow {
-  align-items: center;
-  border-bottom: 1px solid var(--border);
-  display: grid;
-  gap: 10px;
-  grid-template-columns: minmax(160px, 1fr) auto;
-  padding-bottom: 8px;
-}
-
-.decemberClassifyRow .decemberSegmented button {
-  font-size: 13px;
-  padding: 5px 11px;
-}
-
-.decemberOrderTrack {
-  background: var(--surface-muted);
-  border-radius: 8px;
-  display: grid;
-  gap: 5px;
-  list-style: none;
-  margin: 0;
-  min-height: 46px;
-  padding: 8px;
-}
-
-.decemberOrderTrack li {
-  align-items: center;
-  background: var(--surface);
-  border: 1px solid var(--accent-border);
-  border-radius: var(--radius);
-  display: flex;
-  gap: 8px;
-  padding: 6px 10px;
-}
-
-.decemberOrderTrack li span {
-  background: var(--accent);
-  border-radius: 999px;
-  color: #fffef9;
-  font-size: 11px;
-  font-weight: 700;
-  height: 20px;
-  line-height: 20px;
-  text-align: center;
-  width: 20px;
-}
-
-.decemberOrderTrack .decemberOrderEmpty {
-  background: transparent;
-  border-style: dashed;
-  color: var(--muted);
 }
 
 .decemberLabSummary { display: grid; gap: 12px; }
@@ -1609,9 +1733,6 @@
     justify-content: flex-start;
   }
 
-  .decemberClassifyRow {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 520px) {
@@ -1623,3 +1744,74 @@
 
   .decemberLabHeader { flex-wrap: wrap; }
 }
+
+.labExploreCase { border-top: 1px solid var(--border); padding-top: 20px; scroll-margin-top: 24px; }
+.labExploreCase > header { margin-bottom: 12px; }
+.labExploreCase > header h5, .labReferenceTable h5 { color: var(--accent-strong); font-size: 1.15rem; margin: 0 0 .4rem; }
+.labExploreCase > header p, .labCaseTakeaway, .labMechanismHelp > p { font-size: .95rem; line-height: 1.5; margin: .4rem 0; }
+.labMechanismScene { background: #faf9f0; display: block; height: auto; width: 100%; }
+.labModelNarration h6 { font-size: 1.06rem; line-height: 1.4; margin: 0; }
+.labFrameGuide { display: grid; gap: 15px; grid-template-columns: repeat(auto-fit,minmax(min(185px,100%),1fr)); list-style-position: inside; margin: 16px 0; padding: 0; }
+.labFrameGuide li { border-top: 2px solid var(--accent-border); font-size: .9rem; line-height: 1.48; padding-top: 8px; }
+.labFrameGuide li::marker { color: var(--accent); font-weight: 700; }
+.labFrameGuide p { margin: .35rem 0 0; }
+.labHistoryNav, .labSources { align-items: center; display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+.labReferenceTable { margin: 12px 0; min-width: 0; }
+.labReferenceTable > div { overflow: auto; }
+.labReferenceTable table { border-collapse: collapse; font-size: .9rem; line-height: 1.5; width: 100%; }
+.labReferenceTable :is(th,td) { border-bottom: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+.labReferenceTable thead { background: var(--accent-soft); }
+.labTextbookPlate { margin: 8px auto; width: min(100%,720px); }
+.labTextbookPlate img { max-height: 540px; max-width: 100%; object-fit: contain; }
+.labTextbookPlate figcaption { color: var(--muted); font-size: .88rem; line-height: 1.4; }
+.labMechanismHelp { display: grid; gap: 8px; justify-items: start; }
+.labMechanismHelp > .labModel { width: min(100%,700px); }
+.labAnswerPicks button[data-model-answer="false"] { border-color: var(--review-border); background: var(--review-soft); }
+@media (max-width: 560px) { .labModel { padding: 8px; } .labFrameGuide { grid-template-columns: 1fr; } .labReferenceTable :is(th,td) { padding: 7px; } }
+.labExploreCase .labTextbookPlate { margin: 16px 0 0; }
+.labTextbookPlate .decemberFigureTrigger { background: #fff; }
+.labExamReferences { color: var(--muted); font-size: .88rem; margin: 0; }
+
+.januaryReviewWeeks { list-style: none; margin: 1rem 0 0; padding: 0; }
+.januaryReviewWeeks li { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--border); }
+.januaryReviewWeeks li > span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.januaryReviewWeeks h4, .januaryReviewWeeks p { margin: 0; }
+.januaryReviewWeeks p { margin-top: .25rem; max-width: 78ch; line-height: 1.5; }
+
+.decemberConceptReference .labScenarioTask,
+.decemberWorkedCase,
+.decemberTransferReason {
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line, #ced8d1);
+  border-radius: 0.65rem;
+  background: var(--surface, #fafbf7);
+}
+.decemberWorkedCase > h5,
+.decemberTransferReason h5 { margin: 0 0 .4rem; }
+.decemberWorkedCase > p,
+.decemberTransferReason > p { margin: .4rem 0 .8rem; }
+.decemberTransferReason label { display: block; font-weight: 600; }
+.decemberTransferReason label span { font-weight: 400; }
+.decemberTransferReason input,
+.decemberTransferChat textarea {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: .65rem;
+  margin-block: .4rem .75rem;
+  border: 1px solid #9cab9f;
+  border-radius: .35rem;
+  color: inherit;
+  background: white;
+  font: inherit;
+}
+.decemberTransferChat { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin-block: .75rem; }
+.decemberTransferChat textarea { min-height: 8rem; }
+.decemberLadderMode { display: inline-flex; align-items: center; gap: .45rem; font-size: .9rem; }
+.decemberLadderMode select { font: inherit; padding: .3rem .45rem; border-radius: .35rem; }
+
+.decemberFigureExercise { display: grid; align-items: start; gap: 1rem; }
+.decemberFigureExercise .labScenarioTask { margin: 0; }
+.decemberTransferReason { justify-self: stretch; }
+.decemberPracticeProgress { flex-wrap: wrap; }

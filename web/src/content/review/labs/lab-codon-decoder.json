@@ -1,0 +1,870 @@
+{
+  "lab": {
+    "id": "lab-codon-decoder",
+    "number": 25,
+    "version": 1,
+    "title": "Read the genetic code in both directions",
+    "week": 2,
+    "supplemental": true,
+    "conceptIds": [
+      "ch20/restriction-enzymes-and-recombinant-plasmids",
+      "ch20/gene-expression-and-function-tools",
+      "ch21/gene-duplication-and-genome-evolution",
+      "ch21/comparative-genomics-and-evo-devo"
+    ],
+    "linkedQuestionIds": [
+      "2018-Q38",
+      "2016-Q03"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which RNA base replaces coding DNA thymine?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Cytosine",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Uracil",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "The coding strand already has the sense orientation.",
+        "feedback": {
+          "correct": "Coding-strand sequence matches the mRNA after T becomes U.",
+          "incorrect": "The coding strand already has the sense orientation."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Read coding DNA 5′-ATG GAA-3′. What is the peptide?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Met–Glu",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Tyr–Leu",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Use the coding strand directly.",
+        "feedback": {
+          "correct": "The RNA AUG GAA specifies methionine and glutamate.",
+          "incorrect": "Use the coding strand directly."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Which anticodon pairs with 5′-AUG-3′?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "5′-UAC-3′",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "3′-UAC-5′",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Mark both strand ends before pairing.",
+        "feedback": {
+          "correct": "Codon and anticodon pair antiparallel.",
+          "incorrect": "Mark both strand ends before pairing."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which standard codon encodes tryptophan?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "UGG",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "UGA",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Check the third base in the UG family.",
+        "feedback": {
+          "correct": "UGG specifies tryptophan. UGA normally signals termination.",
+          "incorrect": "Check the third base in the UG family."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "What recognizes UAA at normal termination?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "A special stop amino acid",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "A release factor",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Check whether the final triplet contributes a residue.",
+        "feedback": {
+          "correct": "Release factors trigger hydrolysis of the peptide from tRNA.",
+          "incorrect": "Check whether the final triplet contributes a residue."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "What changes when UAU becomes UAA?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "A tyrosine codon becomes a stop",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "One tyrosine codon becomes another",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Compare the UA row across third bases.",
+        "feedback": {
+          "correct": "Changing the third base can create a premature stop.",
+          "incorrect": "Compare the UA row across third bases."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "Which edit generally shifts the downstream reading frame?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Insertion of one whole codon",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Insertion of one base",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Count inserted bases modulo three.",
+        "feedback": {
+          "correct": "An insertion whose length is not divisible by three changes downstream triplet grouping.",
+          "incorrect": "Count inserted bases modulo three."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "Which enzyme determines the amino acid attached to a tRNA?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Aminoacyl-tRNA synthetase",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "RNA polymerase",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Separate charging from codon recognition.",
+        "feedback": {
+          "correct": "The synthetase selects the amino acid and its corresponding tRNA.",
+          "incorrect": "Separate charging from codon recognition."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Translate these standard-code triplets without changing their direction.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Methionine",
+            "Stop",
+            "Tryptophan"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "5′-AUG-3′",
+              "expectedBin": "Methionine"
+            },
+            {
+              "id": "item1",
+              "label": "5′-UGG-3′",
+              "expectedBin": "Tryptophan"
+            },
+            {
+              "id": "item2",
+              "label": "5′-UAG-3′",
+              "expectedBin": "Stop"
+            },
+            {
+              "id": "item3",
+              "label": "5′-UGA-3′",
+              "expectedBin": "Stop"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "AUG and UGG each specify one amino acid. UAG and UGA are standard termination signals.",
+          "incorrect": "Check the whole triplet, including the third base."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Classify the consequence of each coding edit inside an open reading frame.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Frameshift",
+            "Missense",
+            "Nonsense",
+            "Synonymous"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "GAA → GAG",
+              "expectedBin": "Synonymous"
+            },
+            {
+              "id": "item1",
+              "label": "UAU → UAA",
+              "expectedBin": "Nonsense"
+            },
+            {
+              "id": "item2",
+              "label": "UUU → UUA",
+              "expectedBin": "Missense"
+            },
+            {
+              "id": "item3",
+              "label": "One base deleted",
+              "expectedBin": "Frameshift"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "A single-base substitution preserves the grouping. Its translated product determines whether it changes the residue or introduces a stop.",
+          "incorrect": "First ask whether triplet grouping changes, then translate both codons."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Translation starts at the first complete codon transcribed from template DNA 3′-TAC CTT-5′. What are the first two residues in the standard code?",
+        "choices": [
+          {
+            "text": "Met–Leu",
+            "feedback": "Reading CTT as a coding-strand codon skips the transcription step.",
+            "followUp": {
+              "prompt": "A coding strand is given instead as 5′-ATG GAA-3′. What is the mRNA?",
+              "choices": [
+                {
+                  "text": "5′-UAC CUU-3′",
+                  "feedback": "This is a complement. The template strand is the one copied into RNA."
+                },
+                {
+                  "text": "5′-AUG GAA-3′",
+                  "feedback": "The coding strand matches the mRNA apart from T/U."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Met–Glu",
+            "feedback": "The complementary mRNA is 5′-AUG GAA-3′. AUG encodes methionine and GAA encodes glutamate."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Write the RNA 5′ to 3′ before decoding."
+      },
+      {
+        "prompt": "An anticodon is printed 5′-CAU-3′. What codon pairs with it?",
+        "choices": [
+          {
+            "text": "5′-GUA-3′",
+            "feedback": "Reverse the anticodon before complementing.",
+            "followUp": {
+              "prompt": "Which anticodon pairs with 5′-AUG-3′?",
+              "choices": [
+                {
+                  "text": "3′-UAC-5′",
+                  "feedback": "Codon and anticodon pair antiparallel."
+                },
+                {
+                  "text": "5′-UAC-3′",
+                  "feedback": "Mark both strand ends before pairing."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "5′-AUG-3′",
+            "feedback": "Pair antiparallel and report the codon in the requested direction."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Reverse the anticodon before complementing."
+      },
+      {
+        "prompt": "Which mutation is synonymous in the standard code?",
+        "choices": [
+          {
+            "text": "GGA to GGG",
+            "feedback": "Both GG codons encode glycine."
+          },
+          {
+            "text": "UGG to UGA",
+            "feedback": "Use all three letters.",
+            "followUp": {
+              "prompt": "The coding-strand change gives mRNA UUU → UUC. Both codons specify phenylalanine. How is this substitution classified?",
+              "choices": [
+                {
+                  "text": "Missense, because an RNA base changed",
+                  "feedback": "A missense substitution changes the encoded amino acid."
+                },
+                {
+                  "text": "Synonymous, because the encoded amino acid is preserved",
+                  "feedback": "Compare the amino acid specified before and after, even when the RNA sequence differs."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Use all three letters."
+      },
+      {
+        "prompt": "An uninterrupted, translated reading frame contains 90 nucleotides from its start codon through one terminal stop codon, inclusive. How many residues does it encode?",
+        "choices": [
+          {
+            "text": "30",
+            "feedback": "Check whether the stop is included in the length.",
+            "followUp": {
+              "prompt": "What recognizes UAA at normal termination?",
+              "choices": [
+                {
+                  "text": "A release factor",
+                  "feedback": "Release factors trigger hydrolysis of the peptide from tRNA."
+                },
+                {
+                  "text": "A special stop amino acid",
+                  "feedback": "Check whether the final triplet contributes a residue."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "29",
+            "feedback": "Thirty triplets include one stop, leaving 29 sense codons."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Check whether the stop is included in the length."
+      },
+      {
+        "prompt": "A tRNA reads an alanine codon but was mischarged with glycine. What enters the peptide?",
+        "choices": [
+          {
+            "text": "Glycine",
+            "feedback": "The ribosome accepts the amino acid already attached to that tRNA."
+          },
+          {
+            "text": "Alanine",
+            "feedback": "Separate recognition of the codon from loading the tRNA.",
+            "followUp": {
+              "prompt": "At the ribosome, which part of a charged tRNA pairs with the mRNA codon?",
+              "choices": [
+                {
+                  "text": "The anticodon",
+                  "feedback": "Base pairing selects the tRNA. The amino acid attached at its other end enters the peptide."
+                },
+                {
+                  "text": "The attached amino acid",
+                  "feedback": "The amino acid lacks the three bases needed to pair with the codon."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Separate recognition of the codon from loading the tRNA."
+      },
+      {
+        "answerIndex": 0,
+        "prompt": "One nucleotide is inserted immediately after the start codon of an uninterrupted coding sequence. What generally changes in translation?",
+        "hint": "Count bases in groups of three starting at AUG.",
+        "choices": [
+          {
+            "text": "The grouping into downstream codons, possibly including the first stop",
+            "feedback": "The ribosome reads consecutive triplets from the same start. A one-base insertion shifts their boundaries."
+          },
+          {
+            "text": "Only one amino acid, because each inserted base belongs to one codon",
+            "feedback": "One extra base changes how the remaining bases are grouped.",
+            "followUp": {
+              "prompt": "A complete codon is instead inserted exactly between two existing codons. What happens downstream?",
+              "choices": [
+                {
+                  "text": "The original reading frame is preserved",
+                  "feedback": "Three inserted bases add one codon without changing the grouping of later bases."
+                },
+                {
+                  "text": "All downstream codons shift by one base",
+                  "feedback": "The length change is a multiple of three."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-codon-decoder-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Read a standard nuclear mRNA 5′ to 3′, align an antiparallel anticodon, and predict the effect of a sequence change.",
+      "concepts": [
+        {
+          "title": "Choose the strand",
+          "explanation": "A coding DNA strand written 5′ to 3′ matches mRNA after T becomes U. A template written 5′ to 3′ needs a reverse complement."
+        },
+        {
+          "title": "What the code specifies",
+          "explanation": "Sixty-one sense codons specify twenty amino acids. UAA, UAG and UGA usually recruit release factors in the standard code. AUG specifies methionine and can serve as the start in an initiation context."
+        },
+        {
+          "title": "Where accuracy comes from",
+          "explanation": "An aminoacyl-tRNA synthetase attaches the amino acid to its tRNA. Antiparallel base pairing then places the charged tRNA on its matching codon. Third-position wobble can let one tRNA read several codons."
+        },
+        {
+          "title": "Read the codon in context",
+          "explanation": "A codon table is indexed by messenger RNA written 5′ to 3′. Its position in a reading frame matters: an AUG inside a coding region specifies methionine; initiation also requires the appropriate context. No standard amino acid is assigned to the three stop codons."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "read",
+          "label": "Translate a short message",
+          "setup": "Read 5′-AUG GCU UGA-3′ after initiation at the first AUG.",
+          "prediction": {
+            "prompt": "Which peptide is released?",
+            "choices": [
+              {
+                "text": "Met–Ala–Trp",
+                "feedback": "Check the table used by this ribosome."
+              },
+              {
+                "text": "Met–Ala",
+                "feedback": "In the standard code UGA terminates translation."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Initiate",
+              "explanation": "The reading frame begins at AUG and the initiator brings methionine.",
+              "labels": [
+                "AUG",
+                "Initiator tRNA",
+                "Met"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Elongate",
+              "explanation": "GCU specifies alanine. Peptidyl transfer links the residues.",
+              "labels": [
+                "GCU",
+                "Alanyl-tRNA",
+                "Met–Ala"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Terminate",
+              "explanation": "A release factor recognizes UGA and the peptide is hydrolyzed from the last tRNA.",
+              "labels": [
+                "UGA",
+                "Release factor",
+                "Free peptide"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "A stop codon occupies a triplet but adds no residue.",
+          "visual": "codon",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "id": "wobble",
+          "label": "Change the third letter",
+          "setup": "Compare three coding messages differing in the last base of one codon.",
+          "prediction": {
+            "prompt": "Which change keeps the amino acid the same?",
+            "choices": [
+              {
+                "text": "UUU to UUA",
+                "feedback": "Read the entire UU row including its split between two amino acids."
+              },
+              {
+                "text": "UUU to UUC",
+                "feedback": "UUU and UUC both encode phenylalanine."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Choose the first pair",
+              "explanation": "With UU fixed, the third base distinguishes two sets.",
+              "labels": [
+                "UU",
+                "Third position",
+                "Four codons"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Keep the residue",
+              "explanation": "Changing UUU to UUC preserves phenylalanine in the peptide.",
+              "labels": [
+                "UUU",
+                "UUC",
+                "Phe"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Change the residue",
+              "explanation": "Changing UUU to UUA gives leucine instead.",
+              "labels": [
+                "UUU",
+                "UUA",
+                "Leu"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Third-base changes can be synonymous or nonsynonymous.",
+          "visual": "code-change",
+          "revisitSteps": [
+            "s4",
+            "s6",
+            "s10"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Standard RNA code · first two bases down the side, third base across",
+        "headers": [
+          "First pair",
+          "U",
+          "C",
+          "A",
+          "G"
+        ],
+        "rows": [
+          [
+            "UU",
+            "UUU · Phenylalanine",
+            "UUC · Phenylalanine",
+            "UUA · Leucine",
+            "UUG · Leucine"
+          ],
+          [
+            "UC",
+            "UCU · Serine",
+            "UCC · Serine",
+            "UCA · Serine",
+            "UCG · Serine"
+          ],
+          [
+            "UA",
+            "UAU · Tyrosine",
+            "UAC · Tyrosine",
+            "UAA · Stop",
+            "UAG · Stop"
+          ],
+          [
+            "UG",
+            "UGU · Cysteine",
+            "UGC · Cysteine",
+            "UGA · Stop",
+            "UGG · Tryptophan"
+          ],
+          [
+            "CU",
+            "CUU · Leucine",
+            "CUC · Leucine",
+            "CUA · Leucine",
+            "CUG · Leucine"
+          ],
+          [
+            "CC",
+            "CCU · Proline",
+            "CCC · Proline",
+            "CCA · Proline",
+            "CCG · Proline"
+          ],
+          [
+            "CA",
+            "CAU · Histidine",
+            "CAC · Histidine",
+            "CAA · Glutamine",
+            "CAG · Glutamine"
+          ],
+          [
+            "CG",
+            "CGU · Arginine",
+            "CGC · Arginine",
+            "CGA · Arginine",
+            "CGG · Arginine"
+          ],
+          [
+            "AU",
+            "AUU · Isoleucine",
+            "AUC · Isoleucine",
+            "AUA · Isoleucine",
+            "AUG · Methionine"
+          ],
+          [
+            "AC",
+            "ACU · Threonine",
+            "ACC · Threonine",
+            "ACA · Threonine",
+            "ACG · Threonine"
+          ],
+          [
+            "AA",
+            "AAU · Asparagine",
+            "AAC · Asparagine",
+            "AAA · Lysine",
+            "AAG · Lysine"
+          ],
+          [
+            "AG",
+            "AGU · Serine",
+            "AGC · Serine",
+            "AGA · Arginine",
+            "AGG · Arginine"
+          ],
+          [
+            "GU",
+            "GUU · Valine",
+            "GUC · Valine",
+            "GUA · Valine",
+            "GUG · Valine"
+          ],
+          [
+            "GC",
+            "GCU · Alanine",
+            "GCC · Alanine",
+            "GCA · Alanine",
+            "GCG · Alanine"
+          ],
+          [
+            "GA",
+            "GAU · Aspartate",
+            "GAC · Aspartate",
+            "GAA · Glutamate",
+            "GAG · Glutamate"
+          ],
+          [
+            "GG",
+            "GGU · Glycine",
+            "GGC · Glycine",
+            "GGA · Glycine",
+            "GGG · Glycine"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 15.10 · PDF p. 1305"
+      },
+      {
+        "label": "NCBI · Standard genetic code, table 1",
+        "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi#SG1"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-15-10.webp",
+        "alt": "The standard RNA genetic code table with first, second and third base axes and stop codons.",
+        "caption": "Read the mRNA from its 5′ end. Select the first base on the left, the second across the top and the third on the right. A stop codon recruits a release factor.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 15.10 · PDF p. 1305",
+          "provided": true
+        },
+        "scenarioId": "read"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-codon-decoder-application",
+      "conceptIds": [
+        "ch20/restriction-enzymes-and-recombinant-plasmids",
+        "ch20/gene-expression-and-function-tools",
+        "ch21/gene-duplication-and-genome-evolution",
+        "ch21/comparative-genomics-and-evo-devo"
+      ],
+      "linkedLabId": "lab-codon-decoder",
+      "linkedQuestionIds": [
+        "2018-Q38",
+        "2016-Q03"
+      ],
+      "prompt": "Template DNA 5′-TTC CAT-3′ is read from its opposite end. Which mRNA is made?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v0",
+          "text": "5′-AAG GUA-3′",
+          "explanation": "The two strands run antiparallel.",
+          "correct": false
+        },
+        {
+          "id": "v1",
+          "text": "5′-AUG GAA-3′",
+          "explanation": "Reverse the template and complement each base to obtain the transcript.",
+          "correct": true
+        }
+      ],
+      "takeaway": "Reverse the template and complement each base to obtain the transcript."
+    }
+  ]
+}

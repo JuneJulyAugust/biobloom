@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-electron-transport",
     "number": 6,
-    "version": 3,
+    "version": 4,
     "title": "Electron flow and ATP synthesis",
     "week": 1,
     "conceptIds": [
@@ -160,6 +160,89 @@
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "A treatment stops flow through ATP synthase while the membrane remains otherwise tight. What initially tends to happen to the gradient?",
+        "hint": "Identify which route was closed.",
+        "choices": [
+          {
+            "text": "It collapses immediately as if the membrane opened a leak.",
+            "followUp": {
+              "prompt": "What tends to happen when a container keeps receiving protons but loses its main route out?",
+              "choices": [
+                {
+                  "text": "Protons accumulate on that side.",
+                  "feedback": "Reducing outflow while inflow persists raises the amount stored."
+                },
+                {
+                  "text": "Protons immediately leave faster."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It builds, which can make further pumping harder.",
+            "feedback": "Blocking a route of proton return can strengthen the gradient. A leak has the opposite direct effect."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Oxygen runs out during aerobic respiration. What is the direct impact on the chain?",
+        "hint": "Track the molecule that oxygen receives.",
+        "choices": [
+          {
+            "text": "The terminal step lacks its electron acceptor.",
+            "feedback": "The electron chain needs a final acceptor for sustained throughput. Oxygen is used at the terminal complex."
+          },
+          {
+            "text": "Oxygen stops carrying protons through ATP synthase.",
+            "followUp": {
+              "prompt": "What does oxygen receive at the terminal complex?",
+              "choices": [
+                {
+                  "text": "ATP molecules as its main substrate"
+                },
+                {
+                  "text": "Electrons",
+                  "feedback": "The terminal reaction reduces oxygen using electrons and protons."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Succinate is oxidized at complex II instead of NADH donating to complex I. Both routes then reach oxygen. Why is less proton pumping coupled to each electron pair from succinate?",
+        "hint": "Follow the carriers before their paths merge.",
+        "choices": [
+          {
+            "text": "Oxygen accepts fewer electrons when they came from succinate",
+            "feedback": "Reduction of oxygen has the same stoichiometry for either route.",
+            "followUp": {
+              "prompt": "Which complex both oxidizes succinate and feeds ubiquinone?",
+              "choices": [
+                {
+                  "text": "Complex III",
+                  "feedback": "Complex III accepts electrons from reduced ubiquinone farther downstream."
+                },
+                {
+                  "text": "Complex II",
+                  "feedback": "Succinate dehydrogenase is complex II and does not pump protons."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Electrons reach ubiquinone without the pumping step at complex I",
+            "feedback": "Complex II passes electrons from enzyme-bound FAD through iron–sulfur centers to ubiquinone. Complexes III and IV still contribute to the gradient."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "steps": [
@@ -687,7 +770,7 @@
       {
         "id": "s10",
         "kind": "perturbation",
-        "prompt": "An herbicide blocks electron exit from photosystem II in light. Predict immediate lumen and stroma pH changes.",
+        "prompt": "Linear electron transfer from photosystem II stops in light. Proton return continues and other pumping is negligible. Predict early lumen and stroma pH changes.",
         "relationship": "conditional",
         "diagramSpecId": "photo-light-reactions-calvin",
         "diagramState": {
@@ -810,7 +893,254 @@
         }
       ],
       "takeaway": "Electron transport can build a proton gradient. ATP synthase uses the return flow. A leaky membrane uncouples the two rates."
-    }
+    },
+    "experiment": {
+      "goal": "Run an intact membrane and a leaky membrane. Follow electrons, protons, and ATP as three linked but separable processes.",
+      "concepts": [
+        {
+          "title": "Electron transport",
+          "explanation": "Electrons move from donors such as NADH through carriers to a terminal acceptor. In aerobic respiration oxygen accepts electrons and is reduced to water."
+        },
+        {
+          "title": "Gradient building",
+          "explanation": "Energy from some electron transfers moves protons across the inner mitochondrial membrane. The gradient stores both a concentration difference and an electrical difference."
+        },
+        {
+          "title": "Gradient use",
+          "explanation": "Protons flowing back through ATP synthase can drive ATP production. A leak can drain the gradient without driving ATP synthase."
+        },
+        {
+          "title": "Compare with chloroplasts",
+          "explanation": "Light reactions build a gradient across the thylakoid membrane. Protons flow back from lumen to stroma through chloroplast ATP synthase."
+        },
+        {
+          "title": "Where the energy changes form",
+          "explanation": "Trace the conversion twice. Electron transfer drives proton pumping. The return of protons through ATP synthase drives phosphorylation of ADP. A leak diverts that return flow."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "coupled",
+          "label": "Intact membrane",
+          "setup": "NADH and oxygen are available. The inner mitochondrial membrane retains the gradient except through its transport routes.",
+          "frames": [
+            {
+              "title": "Electrons reach an acceptor",
+              "explanation": "Donors feed electrons into the chain. Oxygen accepts electrons at the terminal step under aerobic conditions.",
+              "effect": "move",
+              "labels": [
+                "Electron donors",
+                "Electron transport",
+                "Oxygen"
+              ]
+            },
+            {
+              "title": "A proton gradient builds",
+              "explanation": "Energy released in the chain helps move protons from the matrix toward the intermembrane space.",
+              "effect": "rise",
+              "labels": [
+                "Matrix",
+                "Proton pumping",
+                "Intermembrane space"
+              ]
+            },
+            {
+              "title": "Protons return through ATP synthase",
+              "explanation": "Proton movement back to the matrix allows the enzyme to make ATP from ADP and inorganic phosphate.",
+              "effect": "move",
+              "labels": [
+                "Intermembrane space",
+                "ATP synthase",
+                "Matrix"
+              ]
+            }
+          ],
+          "takeaway": "Separate the path of electrons from the path of protons. The gradient connects them to ATP synthesis.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "What directly drives ATP synthase in this system?",
+            "choices": [
+              {
+                "text": "Protons flowing down their electrochemical gradient",
+                "feedback": "ATP synthase couples downhill proton movement to ATP production."
+              },
+              {
+                "text": "Oxygen binding directly to ATP synthase to power it",
+                "feedback": "Oxygen acts at the electron transport chain. Protons couple that chain to the synthase."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "leak",
+          "label": "Leaky membrane",
+          "setup": "The chain still has fuel and oxygen. A new route allows protons to cross the membrane without passing through ATP synthase.",
+          "frames": [
+            {
+              "title": "The chain still moves electrons",
+              "explanation": "The terminal acceptor and electron donors are still available.",
+              "effect": "move",
+              "labels": [
+                "Electron donors",
+                "Electron flow continues",
+                "Oxygen"
+              ]
+            },
+            {
+              "title": "A bypass dissipates the gradient",
+              "explanation": "Some protons return through the leak. The steepness of the gradient falls.",
+              "effect": "fall",
+              "labels": [
+                "Steep gradient",
+                "Proton leak",
+                "Weaker gradient"
+              ]
+            },
+            {
+              "title": "Less energy reaches ATP synthase",
+              "explanation": "Less proton flow is coupled to ATP making. Electron transfer and ATP production can now change by different amounts.",
+              "effect": "fall",
+              "labels": [
+                "Coupled return",
+                "Some protons bypass",
+                "Less ATP per electron"
+              ]
+            }
+          ],
+          "takeaway": "An intact membrane gives the gradient usable value. Faster return by a bypass can lower the yield instead of improving it.",
+          "prediction": {
+            "prompt": "What happens to ATP made per electron transferred through the chain?",
+            "choices": [
+              {
+                "text": "It rises because all proton flow now goes through ATP synthase.",
+                "feedback": "A leak gives protons a bypass, even if electron flow continues."
+              },
+              {
+                "text": "It falls as some proton flow is diverted.",
+                "feedback": "Protons using the leak dissipate the gradient without producing ATP through the synthase."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "revisitSteps": [
+            "s6",
+            "s7",
+            "s7b"
+          ]
+        },
+        {
+          "id": "light-block",
+          "label": "Block light-driven electron flow",
+          "setup": "An illuminated chloroplast starts with an acidic thylakoid lumen. A block stops linear electron transfer out of photosystem II. Track the early gradient change while assuming other pumping is negligible and protons can still return.",
+          "prediction": {
+            "prompt": "How does the lumen pH initially change compared with just before the block?",
+            "choices": [
+              {
+                "text": "It rises as the lumen loses protons.",
+                "feedback": "When proton delivery slows and return continues, the concentration of free protons in the lumen tends to fall."
+              },
+              {
+                "text": "It falls as the lumen gains more protons.",
+                "feedback": "A falling lumen pH describes the direction of the buildup under active illumination before the block."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Active light reactions build a gradient",
+              "explanation": "Water oxidation adds protons in the lumen. Electron transfer supports additional proton movement from the stroma into the lumen.",
+              "effect": "move",
+              "labels": [
+                "Stroma",
+                "H⁺ delivered",
+                "Thylakoid lumen"
+              ]
+            },
+            {
+              "title": "The block reduces proton delivery",
+              "explanation": "Interrupting linear electron transfer slows its contributions to the gradient. The existing gradient can still drive outward proton movement for a time.",
+              "effect": "block",
+              "labels": [
+                "Photosystem II",
+                "Electron flow interrupted",
+                "Downstream carriers"
+              ]
+            },
+            {
+              "title": "The pH difference narrows",
+              "explanation": "As protons return, the lumen tends to become less acidic and the stroma more acidic compared with their pre-block states under the model assumptions.",
+              "effect": "fall",
+              "labels": [
+                "Acidic lumen",
+                "Lumen loses H⁺",
+                "Lumen pH rises"
+              ]
+            }
+          ],
+          "takeaway": "Mark the instant before a perturbation as the baseline. Trace remaining inflow and outflow separately, then translate proton concentration into pH.",
+          "revisitSteps": [
+            "s9",
+            "s10",
+            "s10b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Distinguish interrupted electron flow from a proton leak",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Electron entry",
+            "Complex I takes electrons from NADH. Complex II transfers electrons via bound FAD to ubiquinone and does not pump protons."
+          ],
+          [
+            "Coupling",
+            "Complexes I, III and IV pump protons from matrix to intermembrane space. ATP synthase allows return to the matrix."
+          ],
+          [
+            "Uncoupling",
+            "A proton leak can lower ATP per oxygen consumed. With substrate and oxygen available, electron flow may accelerate as the opposing gradient falls."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/alberts-14-18.webp",
+        "alt": "Inner mitochondrial membrane with electron carriers and separate paths for protons and electrons.",
+        "caption": "Start at NADH on the matrix side. Follow the blue electron path through ubiquinone and cytochrome c to oxygen. The red arrows show protons pumped toward the crista space, which connects to the intermembrane space.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Figure 14–18, p. 767",
+          "provided": true
+        },
+        "scenarioId": "coupled"
+      },
+      {
+        "src": "/review/textbooks/alberts-14-3.webp",
+        "alt": "Protons pass through membrane-bound ATP synthase, with ADP and inorganic phosphate at its catalytic head.",
+        "caption": "In mitochondria the head faces the matrix. Returning protons can power ATP synthesis. In the leak experiment, compare this channel with a separate path that also returns protons to the matrix.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Figure 14–3, p. 754",
+          "provided": true
+        },
+        "scenarioId": "leak"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Chapter 14, Figures 14–3 and 14–18"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -822,7 +1152,7 @@
       "linkedQuestionIds": [
         "2006-Q44"
       ],
-      "prompt": "Why does oxidation of one mitochondrial FADH2 yield less ATP than oxidation of one matrix NADH?",
+      "prompt": "In an intact mitochondrion, why does a pair of electrons from succinate generally support less ATP production than a pair from matrix NADH?",
       "relationship": "mechanistic",
       "diagramSpecId": "resp-electron-transport",
       "choices": [
@@ -831,13 +1161,13 @@
           "text": "FADH2 transfers electrons directly to oxygen without entering any membrane complex.",
           "correct": false,
           "trap": "skipped_step",
-          "explanation": "FADH2 still passes electrons through Complex II, ubiquinone, Complex III, cytochrome c, and Complex IV."
+          "explanation": "Electrons from succinate pass through complex II, ubiquinone, complex III, cytochrome c and complex IV before they reach oxygen."
         },
         {
           "id": "b",
-          "text": "FADH2 donates electrons to Complex II, bypassing proton-pumping Complex I so fewer protons reach the intermembrane space.",
+          "text": "Succinate reduces FAD bound to complex II. Its electrons reach ubiquinone without passing through proton-pumping complex I.",
           "correct": true,
-          "explanation": "Mechanistic: Complex II transfers electrons to ubiquinone without pumping protons, producing a smaller proton gradient per electron pair."
+          "explanation": "Complex II transfers electrons to ubiquinone without pumping protons. Both electron routes use complexes III and IV downstream."
         },
         {
           "id": "c",
@@ -851,10 +1181,10 @@
           "text": "FADH2 operates only during anaerobic fermentation when oxygen is absent.",
           "correct": false,
           "trap": "wrong_condition",
-          "explanation": "FADH2 is generated in the citric acid cycle and oxidized by Complex II during aerobic respiration."
+          "explanation": "Enzyme-bound FAD participates in succinate oxidation during aerobic respiration."
         }
       ],
-      "takeaway": "FADH2 enters at non-pumping Complex II, bypassing Complex I so fewer protons are pumped per electron pair."
+      "takeaway": "Electron entry through complex II bypasses proton pumping at complex I, lowering ATP yield per electron pair."
     },
     {
       "id": "tp-etc-uncoupler-dnp",

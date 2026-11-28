@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-acute-inflammation",
     "number": 1,
-    "version": 3,
+    "version": 4,
     "title": "Inflammation at a wound",
     "week": 1,
     "conceptIds": [
@@ -158,6 +158,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "A substance reduces neutrophil adhesion to endothelium. What is the most direct consequence in this model?",
+        "hint": "Locate the interrupted step.",
+        "choices": [
+          {
+            "text": "Fewer neutrophils cross nearby venules even if tissue still makes attracting signals.",
+            "feedback": "Adhesion is a step in blood-to-tissue entry. Lymphatic drainage is a separate process."
+          },
+          {
+            "text": "Tissue can no longer drain antigen into any lymph node.",
+            "followUp": {
+              "prompt": "Which surface must most recruited neutrophils cross?",
+              "choices": [
+                {
+                  "text": "The node's outgoing lymphatic lining"
+                },
+                {
+                  "text": "A nearby venular lining",
+                  "feedback": "A recruited neutrophil begins inside a blood vessel near the wound."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A labeled dendritic cell leaves wounded skin and appears in its draining lymph node. Which vessel did it enter just before arriving?",
+        "hint": "Trace the cell relative to the node.",
+        "choices": [
+          {
+            "text": "An efferent lymphatic",
+            "feedback": "An efferent vessel carries lymph away from this node.",
+            "followUp": {
+              "prompt": "A tracer is injected into the efferent vessel with flow. Does it next enter or leave that node?",
+              "choices": [
+                {
+                  "text": "Leave",
+                  "feedback": "Efferent flow is directed away from the node."
+                },
+                {
+                  "text": "Enter",
+                  "feedback": "Afferent flow brings lymph into the node."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "An afferent lymphatic",
+            "feedback": "Afferent vessels deliver tissue lymph and migrating cells to the node. Efferent lymph leaves at the hilum."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Early wound drainage carries antigen to a node. Does that by itself establish that newly expanded CD8 T cells are already acting in the wound?",
+        "hint": "Trace what the node has received versus what has already developed.",
+        "choices": [
+          {
+            "text": "No. Antigen arrival and clonal expansion are distinct steps.",
+            "feedback": "Encounter can precede activation and expansion of the matching cells."
+          },
+          {
+            "text": "Yes. Transporting antigen immediately creates an expanded antigen-specific population.",
+            "followUp": {
+              "prompt": "What observation would support clonal expansion?",
+              "choices": [
+                {
+                  "text": "Antigen present in drainage alone"
+                },
+                {
+                  "text": "An increase in cells with the relevant antigen specificity",
+                  "feedback": "Arrival of material and proliferation of responding cells are different observations."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "steps": [
@@ -505,13 +588,13 @@
             },
             {
               "id": "i4",
-              "label": "C3a and C5a amplify local inflammation and neutrophil chemotaxis",
+              "label": "C3a and C5a promote local inflammation, and C5a attracts neutrophils",
               "expectedBin": "Direct complement effect"
             }
           ]
         },
         "feedback": {
-          "correct": "Functional: complement drives C3b opsonization, C3a/C5a chemotaxis, and MAC lysis, not marrow hematopoiesis.",
+          "correct": "C3b coats surfaces, C3a and C5a amplify inflammation, C5a attracts neutrophils, and the terminal complex forms pores.",
           "incorrect": "Functional: cytokines stimulate marrow leukocyte production; complement acts locally via C3b, C3a/C5a, and MAC."
         },
         "next": {
@@ -735,7 +818,257 @@
         }
       ],
       "takeaway": "Clotting, recruitment, and drainage can proceed during the same response. Check which route each process uses."
-    }
+    },
+    "experiment": {
+      "goal": "Trace the routes into and out of a wound. Separate how a clot limits bleeding from how immune cells arrive and how antigen reaches a lymph node.",
+      "concepts": [
+        {
+          "title": "Early detection",
+          "explanation": "Tissue-resident cells sense damage and release mediators. Circulating neutrophils can arrive quickly through nearby postcapillary venules, followed by recruited monocytes in many acute responses."
+        },
+        {
+          "title": "Three separate routes",
+          "explanation": "Blood brings circulating cells. Afferent lymphatic vessels drain fluid and antigen toward a node. Clotting takes place at a damaged vessel and reduces bleeding."
+        },
+        {
+          "title": "Soluble and cellular defenses",
+          "explanation": "Complement can tag a surface, generate inflammatory signals, or form a pore. A phagocyte is the cell that engulfs tagged material."
+        },
+        {
+          "title": "Timing and overlap",
+          "explanation": "Early events overlap. Antigen delivery can begin during innate inflammation, while expanding an antigen-specific adaptive response generally takes longer."
+        },
+        {
+          "title": "Recruitment at a venule",
+          "explanation": "Vander describes recruitment as a change in location. Local mediators act on a venule. A neutrophil attaches to the lining, crosses it and moves through tissue. A platelet plug at the wound and leukocyte recruitment can therefore coexist."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "recruit",
+          "label": "Recruit a neutrophil",
+          "setup": "A wound has started to clot. An intact nearby venule can still respond to signals from the tissue.",
+          "frames": [
+            {
+              "title": "Tissue releases signals",
+              "explanation": "Resident cells release mediators and establish local signals that recruit circulating cells.",
+              "effect": "signal",
+              "labels": [
+                "Resident cells",
+                "Inflammatory signals",
+                "Venular lining"
+              ]
+            },
+            {
+              "title": "Neutrophil adheres",
+              "explanation": "Adhesion to the venular lining slows and anchors the neutrophil before it crosses.",
+              "effect": "bind",
+              "labels": [
+                "Neutrophil",
+                "Adhesion",
+                "Endothelium"
+              ]
+            },
+            {
+              "title": "Cell enters the wound",
+              "explanation": "The neutrophil squeezes across the lining and follows local chemical cues through tissue.",
+              "effect": "move",
+              "labels": [
+                "Blood",
+                "Neutrophil crosses",
+                "Wound tissue"
+              ]
+            }
+          ],
+          "takeaway": "Clotting limits bleeding at the damaged vessel. Recruitment uses the nearby venular lining.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s8"
+          ],
+          "prediction": {
+            "prompt": "Where does a circulating neutrophil cross into the tissue?",
+            "choices": [
+              {
+                "text": "Through a lymphatic vessel entering the skin from the node",
+                "feedback": "Lymph drains from the wound. The recruited cell starts in blood."
+              },
+              {
+                "text": "Through the wall of the nearby venule",
+                "feedback": "Local venules bring cells out of blood even after bleeding slows."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "drain",
+          "label": "Drain fluid to a node",
+          "setup": "Antigen is present in fluid between cells. Follow what can happen to the fluid after it leaves the wound.",
+          "frames": [
+            {
+              "title": "Antigen is in the tissue",
+              "explanation": "Antigen may be free in interstitial fluid or carried by a migrating antigen-presenting cell.",
+              "effect": "observe",
+              "labels": [
+                "Interstitial fluid",
+                "Antigen",
+                "Migrating cell"
+              ]
+            },
+            {
+              "title": "Lymph flows toward a node",
+              "explanation": "Local lymphatic vessels carry fluid and cells away from the wound.",
+              "effect": "move",
+              "labels": [
+                "Wound fluid",
+                "Afferent lymphatic",
+                "Draining node"
+              ]
+            },
+            {
+              "title": "A node samples the drainage",
+              "explanation": "Cells in the draining node can encounter antigen. An antigen-specific response develops on a different timescale from immediate recruitment.",
+              "effect": "signal",
+              "labels": [
+                "Arriving antigen",
+                "Presentation",
+                "Matching lymphocytes"
+              ]
+            }
+          ],
+          "takeaway": "A route question has an origin and destination. Identify both before choosing the vessel.",
+          "revisitSteps": [
+            "s2",
+            "s2b",
+            "s4b"
+          ],
+          "prediction": {
+            "prompt": "Which structure receives drained fluid before it reaches a lymph node?",
+            "choices": [
+              {
+                "text": "An afferent lymphatic vessel",
+                "feedback": "Afferent lymphatics collect tissue fluid and carry it toward a node."
+              },
+              {
+                "text": "A nearby arterial branch",
+                "feedback": "An artery supplies blood to tissue. The fluid in this case is already outside the blood vessels."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "clot",
+          "label": "Does a clot end inflammation?",
+          "setup": "A puncture tears a small vessel. Bleeding slows as a platelet and fibrin plug forms. Nearby venules still respond to inflammatory signals.",
+          "prediction": {
+            "prompt": "Can new neutrophils still enter the surrounding tissue?",
+            "choices": [
+              {
+                "text": "No. Closing the hole closes every route from blood into tissue.",
+                "feedback": "The clot blocks escape at one injury site. Other vessels and their endothelium are still present."
+              },
+              {
+                "text": "Yes. Intact nearby venules can still recruit them.",
+                "feedback": "A plug seals the damaged vessel. Recruiting an immune cell uses adhesion and crossing at a venule nearby."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "The damaged opening is sealed",
+              "explanation": "Platelets collect at the tear and fibrin helps stabilize the plug. That limits the escape of blood through the hole.",
+              "effect": "bind",
+              "labels": [
+                "Platelets",
+                "Fibrin stabilizes plug",
+                "Vessel tear"
+              ]
+            },
+            {
+              "title": "Local recruitment signals continue",
+              "explanation": "Nearby endothelial cells can respond to mediators by displaying adhesion molecules for circulating leukocytes.",
+              "effect": "signal",
+              "labels": [
+                "Damaged tissue",
+                "Inflammatory signals",
+                "Nearby venule"
+              ]
+            },
+            {
+              "title": "Cells enter by a separate path",
+              "explanation": "A neutrophil can adhere to a nearby venule and squeeze between endothelial cells. Both pathways can operate during the same early response.",
+              "effect": "move",
+              "labels": [
+                "Blood neutrophil",
+                "Crosses endothelium",
+                "Wound tissue"
+              ]
+            }
+          ],
+          "takeaway": "When a statement chains two true facts to a conclusion, test the link that joins them. Sealing a tear and recruiting cells use different routes.",
+          "revisitSteps": [
+            "s3",
+            "s3b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Distinguish local vascular responses",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Rolling → arrest",
+            "Selectin interactions support rolling. Activated integrins support firm adhesion before a leukocyte crosses the endothelium."
+          ],
+          [
+            "Edema → drainage",
+            "Permeability allows protein-rich fluid to enter tissue. Lymphatics return excess fluid and transport material to lymph nodes."
+          ],
+          [
+            "Hemostasis → repair",
+            "Platelets form a plug. Thrombin converts fibrinogen to fibrin, which stabilizes it. The clot and leukocyte recruitment can occur at neighboring sites."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-18-2.webp",
+        "alt": "Four skin cross-sections show a wound, resident cells, a venule and recruited leukocytes.",
+        "caption": "Follow the neutrophil from the vessel into the wound. A cell arriving through blood and fluid leaving through lymph travel along different routes.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.2 · PDF p. 689",
+          "provided": true
+        },
+        "scenarioId": "recruit"
+      },
+      {
+        "src": "/review/textbooks/vander-12-70.webp",
+        "alt": "Platelet adhesion, activation and recruitment after damage to a small vessel.",
+        "caption": "A developing plug restricts blood loss. Nearby venular endothelium can still recruit white cells into the tissue. The two processes have different immediate outcomes.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.70 · PDF p. 456",
+          "provided": true
+        },
+        "scenarioId": "clot"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.2 · PDF p. 689"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.70 · PDF p. 456"
+      }
+    ]
   },
   "transferProbes": [
     {

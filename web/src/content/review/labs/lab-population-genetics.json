@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-population-genetics",
     "number": 17,
-    "version": 3,
+    "version": 4,
     "title": "Allele frequencies, drift, and selection",
     "week": 4,
     "conceptIds": [
@@ -22,28 +22,29 @@
     "introduction": "Two populations begin with the same allele frequency and then diverge. Decide whether the data support random sampling, gene flow, selection, or several explanations.",
     "practice": [
       {
-        "prompt": "In a diploid sample, 20 AA, 60 Aa, and 20 aa individuals are counted. What is the frequency of A?",
-        "hint": "Each AA contributes two copies; each Aa contributes one.",
+        "prompt": "A diploid population contains 10 AA, 40 Aa and 50 aa individuals. What fraction of its A and a gene copies are A?",
+        "hint": "Count two copies in every individual.",
         "choices": [
           {
-            "text": "0.50",
-            "feedback": "There are 100 A copies among 200 total copies."
+            "text": "0.30",
+            "feedback": "Ten homozygotes contribute 20 A copies and 40 heterozygotes contribute 40. There are 200 copies altogether."
           },
           {
-            "text": "0.20",
-            "feedback": "That is the fraction of AA individuals, not the frequency of allele A.",
+            "text": "0.50",
+            "feedback": "Half the individuals have at least one A. Counting carriers counts individuals instead of gene copies.",
             "followUp": {
-              "prompt": "How many copies of A are present in each Aa individual?",
+              "prompt": "How many A copies do 40 heterozygotes contribute?",
               "choices": [
                 {
-                  "text": "One",
-                  "feedback": "The 20 AA animals contribute 40 A copies and the 60 Aa animals contribute 60, out of 200."
+                  "text": "80",
+                  "feedback": "Each carries two gene copies, only one of which is A."
                 },
                 {
-                  "text": "Zero"
+                  "text": "40",
+                  "feedback": "Each Aa individual carries one A."
                 }
               ],
-              "answerIndex": 0
+              "answerIndex": 1
             }
           }
         ],
@@ -151,6 +152,87 @@
                 {
                   "text": "Compare survival among otherwise comparable carriers and noncarriers.",
                   "feedback": "Differential survival, rather than arrival itself, addresses the fitness claim."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A sample contains 18 AA, 12 Aa, and 10 aa individuals. What is the sampled frequency of A?",
+        "hint": "Count copies rather than individuals with a particular genotype.",
+        "choices": [
+          {
+            "text": "0.60, from 48 A copies among 80 total copies",
+            "feedback": "Count two A copies in each AA and one in each Aa. The denominator is 80 allele copies."
+          },
+          {
+            "text": "0.45, from 18 AA individuals among 40 individuals",
+            "followUp": {
+              "prompt": "How many A copies does Aa contribute?",
+              "choices": [
+                {
+                  "text": "Two"
+                },
+                {
+                  "text": "One",
+                  "feedback": "A diploid heterozygote carries one A and one a."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Observed heterozygotes are fewer than the random-pairing expectation. Must that difference be caused by selection against heterozygotes?",
+        "hint": "Check which model assumptions the question has established.",
+        "choices": [
+          {
+            "text": "Yes. Every departure has that one cause.",
+            "followUp": {
+              "prompt": "What can combining samples from groups with different allele frequencies do?",
+              "choices": [
+                {
+                  "text": "Change genotype proportions relative to the pooled random-pairing expectation",
+                  "feedback": "Population substructure can alter pooled expectations independently of viability."
+                },
+                {
+                  "text": "Prove that one particular genotype has low viability"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "No. Nonrandom mating or population mixing can also change genotype proportions.",
+            "feedback": "The departure shows an observation differs from a model, while several assumptions may be involved."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A heritable color variant increases consistently after its carriers leave more offspring under matched conditions. Which process does that result support?",
+        "hint": "Look for direct evidence about relative reproduction, not frequency alone.",
+        "choices": [
+          {
+            "text": "Natural selection",
+            "feedback": "Consistent differential reproductive success supplies evidence for selection."
+          },
+          {
+            "text": "Drift as the sole explanation for systematic fitness differences",
+            "followUp": {
+              "prompt": "What extra fact makes a difference in reproductive success relevant to evolution across generations?",
+              "choices": [
+                {
+                  "text": "The variant appears only after an individual eats a particular meal and is never inherited."
+                },
+                {
+                  "text": "The variant is heritable.",
+                  "feedback": "Selection changes transmitted allele frequencies when trait differences have a heritable basis."
                 }
               ],
               "answerIndex": 1
@@ -797,7 +879,240 @@
         }
       ],
       "takeaway": "A frequency change can have several causes. Look for the additional observation that distinguishes them."
-    }
+    },
+    "experiment": {
+      "goal": "Compare several causes of allele-frequency change. Use allele counts and conditional model assumptions to decide what the evidence warrants.",
+      "concepts": [
+        {
+          "title": "Count alleles before computing frequencies",
+          "explanation": "In diploids, heterozygotes carry one copy of each allele and each homozygote carries two copies of its allele. Divide by twice the number of individuals."
+        },
+        {
+          "title": "Hardy–Weinberg is conditional",
+          "explanation": "Under random pairing, allele frequencies predict genotype proportions in the next generation. Stability across generations requires additional assumptions about forces such as selection, drift, and migration."
+        },
+        {
+          "title": "Change alone has several causes",
+          "explanation": "Drift is sampling, gene flow introduces or removes copies, and selection requires variation in survival or reproduction that is associated with heritable traits. Evidence must distinguish mechanisms."
+        },
+        {
+          "title": "Sampling and fitness",
+          "explanation": "Pierce’s population-genetics treatment distinguishes changes in allele frequency from the mechanisms that generate them. A small founder sample can differ immediately through sampling. A fitness difference requires evidence about relative reproductive success."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "founders",
+          "label": "Sample a small group",
+          "setup": "A large source population has two neutral alleles. A small random group becomes the founders of a nearby population.",
+          "frames": [
+            {
+              "title": "Start with a large source pool",
+              "explanation": "The source has a particular proportion of each allele.",
+              "effect": "observe",
+              "labels": [
+                "Source population",
+                "Count allele copies",
+                "Starting frequency"
+              ]
+            },
+            {
+              "title": "Draw only a few founders",
+              "explanation": "Chance changes how many copies of each allele are included in the small group.",
+              "effect": "split",
+              "labels": [
+                "Large source pool",
+                "Random sample",
+                "Few founders"
+              ]
+            },
+            {
+              "title": "Count the new proportion",
+              "explanation": "The founder population can differ from the source immediately, before any consistent fitness difference is involved.",
+              "effect": "observe",
+              "labels": [
+                "Source frequency",
+                "Sampling comparison",
+                "Founder frequency"
+              ]
+            }
+          ],
+          "takeaway": "A frequency difference does not by itself identify why counts changed.",
+          "revisitSteps": [
+            "s5",
+            "s5b",
+            "s8"
+          ],
+          "prediction": {
+            "prompt": "Can the founding group have a different allele frequency even with equal allele fitness?",
+            "choices": [
+              {
+                "text": "No. A difference requires different survival or reproduction between alleles.",
+                "feedback": "Selection is one possible cause of frequency change. Random sampling can change neutral frequencies too."
+              },
+              {
+                "text": "Yes. Sampling a small number of copies can change the proportion.",
+                "feedback": "A random sample can differ from its source, especially when small."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "migration",
+          "label": "Add migrants carrying an allele",
+          "setup": "A group of migrants arrives carrying a previously rare allele. It contributes offspring to the recipient population.",
+          "frames": [
+            {
+              "title": "A rare allele starts at low frequency",
+              "explanation": "The receiving population has a small share of the allele.",
+              "effect": "observe",
+              "labels": [
+                "Receiving population",
+                "Rare allele",
+                "Low frequency"
+              ]
+            },
+            {
+              "title": "Migrants bring additional copies",
+              "explanation": "The arriving alleles enter the breeding population through reproduction.",
+              "effect": "move",
+              "labels": [
+                "Source population",
+                "Migrants reproduce",
+                "Receiving population"
+              ]
+            },
+            {
+              "title": "The allele's proportion can increase",
+              "explanation": "The new count can reflect gene flow even if its carriers have no survival or reproduction advantage compared with residents.",
+              "effect": "rise",
+              "labels": [
+                "Initial count",
+                "Gene flow",
+                "Allele more frequent"
+              ]
+            }
+          ],
+          "takeaway": "Trace the source of new copies before assigning the change to selection.",
+          "prediction": {
+            "prompt": "Which mechanism can raise that allele's frequency before a fitness advantage is measured?",
+            "choices": [
+              {
+                "text": "Gene flow",
+                "feedback": "Migrants can introduce additional copies through reproduction."
+              },
+              {
+                "text": "Natural selection as the only possible cause",
+                "feedback": "The scenario describes a source of new copies, without a measured fitness difference."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "revisitSteps": [
+            "s6"
+          ]
+        },
+        {
+          "id": "selection",
+          "label": "Track survival across environments",
+          "setup": "Two large populations start with the same allele frequencies. In one environment a genotype consistently leaves more offspring. No migrants enter either population.",
+          "prediction": {
+            "prompt": "Why might the allele carried more often by the higher-fitness genotype rise predictably in this environment?",
+            "choices": [
+              {
+                "text": "All allele changes are caused by drift in both environments.",
+                "feedback": "Drift reflects chance variation in which alleles are passed on. The model supplies a reproducible difference tied to the genotype."
+              },
+              {
+                "text": "Those genotypes contribute more copies to the next generation.",
+                "feedback": "Consistent differences in reproductive contribution connect genotype and environment to selection. Chance can still add variation around the trend."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Begin with comparable populations",
+              "explanation": "Starting frequencies match, so a later difference can be compared from a common baseline.",
+              "effect": "observe",
+              "labels": [
+                "Population A",
+                "Same starting frequencies",
+                "Population B"
+              ]
+            },
+            {
+              "title": "Reproductive contributions diverge",
+              "explanation": "A genotype leaves more offspring in the changed environment. Its advantage is defined by that environment and outcome.",
+              "effect": "split",
+              "labels": [
+                "One environment",
+                "Reproductive success",
+                "Other environment"
+              ]
+            },
+            {
+              "title": "Compare representation in the next generation",
+              "explanation": "Copies from the higher-contribution genotypes become more common in their descendants on average. A single observed increase could also occur by chance.",
+              "effect": "rise",
+              "labels": [
+                "Starting allele share",
+                "Differential contribution",
+                "Later allele share"
+              ]
+            }
+          ],
+          "takeaway": "Evidence for selection links a trait or genotype to reproductive success in a particular environment. Direction alone cannot distinguish selection from drift or gene flow.",
+          "revisitSteps": [
+            "s3",
+            "s7",
+            "s9",
+            "s10"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Use allele counts before assigning a cause",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Count a diploid sample",
+            "In 10 AA, 20 Aa and 20 aa individuals, A frequency is (20 + 20)/100 = 0.40. Counting only AA misses heterozygotes."
+          ],
+          [
+            "Distinguish mechanisms",
+            "Drift reflects finite sampling. Migration contributes alleles across populations. Selection changes expected representation through differential reproductive success."
+          ],
+          [
+            "Use equilibrium carefully",
+            "Random mating predicts p², 2pq and q² from allele frequencies under Hardy–Weinberg assumptions. A departure alone cannot identify its cause."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-25-14.webp",
+        "alt": "Allele frequencies diverge across small populations, including fixation and loss.",
+        "caption": "Follow a single line across generations. The endpoints at zero and one indicate loss and fixation. Separate the size of the initial sample from any claim of a selective advantage.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 25.14 · PDF p. 2226",
+          "provided": true
+        },
+        "scenarioId": "founders"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 25.14 · PDF p. 2226"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -896,15 +1211,15 @@
         "2015-Q38",
         "2021-Q43"
       ],
-      "prompt": "Eight birds from a large mainland population (neutral crest allele frequency q = 0.05) colonize a remote island, with 2 breeding males and 6 breeding females. Which outcome best reflects effective population size and founder drift?",
+      "prompt": "Eight birds from a large mainland population (neutral crest allele frequency q = 0.05) colonize a remote island, with 2 breeding males and 6 breeding females. Which outcome best reflects effective population size and founder drift? Use the sex-ratio model with random mating and equal expected contributions within each sex.",
       "relationship": "causal",
       "diagramSpecId": "evo-selection-drift-flow",
       "choices": [
         {
           "id": "a",
-          "text": "Ne is only 6, so random sampling can sharply raise or eliminate the crest allele independent of fitness.",
+          "text": "The model gives an effective size of 6. Random founding samples can overrepresent or entirely miss the allele.",
           "correct": true,
-          "explanation": "Using Ne = 4 Nm Nf / (Nm + Nf) gives (4 x 2 x 6) / 8 = 6, causing strong random genetic drift."
+          "explanation": "The sex-ratio estimate is 4 × 2 × 6 / (2 + 6) = 6. Sampling at founding can shift the initial frequency, and later drift is strong in a small population."
         },
         {
           "id": "b",

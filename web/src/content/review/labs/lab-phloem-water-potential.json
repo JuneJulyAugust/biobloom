@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-phloem-water-potential",
     "number": 16,
-    "version": 3,
+    "version": 4,
     "title": "Water potential and sugar transport",
     "week": 3,
     "conceptIds": [
@@ -159,6 +159,89 @@
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "At a sink, sucrose is unloaded and nearby total water potential favors water movement out of phloem. What can happen to phloem pressure there?",
+        "hint": "Track solute unloading, water movement, and pressure in separate steps.",
+        "choices": [
+          {
+            "text": "It rises solely because sugar concentration fell.",
+            "followUp": {
+              "prompt": "What directly drives axial bulk flow of phloem sap?",
+              "choices": [
+                {
+                  "text": "A hydrostatic pressure difference",
+                  "feedback": "The pressure difference depends on the positions and activities of source and sink."
+                },
+                {
+                  "text": "A rule that all sugar must move downward"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It can fall, supporting a source-to-sink pressure difference.",
+            "feedback": "Water exit can help maintain lower hydrostatic pressure at the sink."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A source sieve tube is at +0.9 MPa pressure and a connected fruit sink is at +0.4 MPa at the same height. Which way will bulk sap flow?",
+        "hint": "Compare pressure along the tube separately from water potential across its wall.",
+        "choices": [
+          {
+            "text": "From source to fruit",
+            "feedback": "A pressure difference drives bulk flow along the sieve tube. Solute loading helps establish the pressure difference by drawing in water."
+          },
+          {
+            "text": "From fruit to source",
+            "feedback": "This reverses the measured hydrostatic pressure difference.",
+            "followUp": {
+              "prompt": "Which quantity predicts net water entry across a water-permeable wall between xylem and phloem?",
+              "choices": [
+                {
+                  "text": "The difference in total water potential",
+                  "feedback": "Both pressure and solutes contribute to water potential."
+                },
+                {
+                  "text": "The sucrose concentration alone in all conditions",
+                  "feedback": "Different pressures can offset a solute difference."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Phloem water potential contains both solute and pressure terms. Which statement follows when positive pressure rises after water enters?",
+        "hint": "Change one term at a time before combining the effects.",
+        "choices": [
+          {
+            "text": "Increasing positive pressure always makes total water potential lower.",
+            "followUp": {
+              "prompt": "Which change initially lowers solute potential?",
+              "choices": [
+                {
+                  "text": "Adding solute",
+                  "feedback": "Solute potential depends on dissolved solute, and pressure is a separate contribution."
+                },
+                {
+                  "text": "Increasing hydrostatic pressure at fixed solute concentration"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The pressure term can offset some of the initial drop in total water potential.",
+            "feedback": "Positive pressure contributes positively to total water potential. Solute contributes in the other direction."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "steps": [
@@ -735,7 +818,168 @@
         }
       ],
       "takeaway": "Sugar loading changes water potential, water entry changes pressure, and pressure differences drive bulk flow through phloem."
-    }
+    },
+    "experiment": {
+      "goal": "Move water and sugar through two vascular tissues. Explain how changes in water potential create pressure and how pressure drives phloem sap.",
+      "concepts": [
+        {
+          "title": "Water follows a potential difference",
+          "explanation": "Water moves toward lower water potential across a permissive path. Adding solute lowers solute potential, while positive pressure can raise total water potential."
+        },
+        {
+          "title": "Pressure flow",
+          "explanation": "Source loading can draw water from xylem into phloem, producing higher pressure. Sink unloading can help maintain lower pressure, supporting bulk flow from source to sink."
+        },
+        {
+          "title": "Xylem and stomata",
+          "explanation": "During transpiration, loss of water from leaves can generate tension in xylem. Changing stomatal opening can affect evaporation and therefore xylem tension under comparable conditions."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "source-load",
+          "label": "Load sugar at a leaf",
+          "setup": "A leaf exports sucrose into phloem beside xylem. Before pressure builds, loading lowers phloem water potential relative to nearby xylem.",
+          "frames": [
+            {
+              "title": "Sucrose loading lowers phloem water potential",
+              "explanation": "Solute accumulation contributes a more negative solute potential when the other terms are unchanged.",
+              "effect": "fall",
+              "labels": [
+                "Unloaded phloem",
+                "Solute potential",
+                "Sucrose loaded"
+              ]
+            },
+            {
+              "title": "Water enters from xylem",
+              "explanation": "Water crosses into the phloem pathway along its initial potential difference.",
+              "effect": "move",
+              "labels": [
+                "Xylem water",
+                "Osmosis",
+                "Phloem"
+              ]
+            },
+            {
+              "title": "Pressure at the source builds",
+              "explanation": "An increase in hydrostatic pressure can help drive sap toward a lower-pressure sink.",
+              "effect": "rise",
+              "labels": [
+                "Initial source pressure",
+                "Water enters",
+                "Pressure rises"
+              ]
+            }
+          ],
+          "takeaway": "The water-potential difference explains local water entry. The longer-distance movement of phloem sap follows a pressure gradient.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Which way does water move initially across the local pathway?",
+            "choices": [
+              {
+                "text": "From xylem into phloem",
+                "feedback": "Water initially follows the lower total water potential in phloem."
+              },
+              {
+                "text": "From phloem into xylem",
+                "feedback": "The initial gradient is from xylem toward phloem, even though sugar is the solute being loaded."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "close-stomata",
+          "label": "Reduce evaporation",
+          "setup": "Many stomata close on an otherwise similar leaf. Compare the initial change in water loss with open stomata.",
+          "frames": [
+            {
+              "title": "Stomatal conductance falls",
+              "explanation": "The narrower openings restrict exit of water vapor under the same air conditions.",
+              "effect": "block",
+              "labels": [
+                "Water vapor inside leaf",
+                "Narrower opening",
+                "Outside air"
+              ]
+            },
+            {
+              "title": "Less water evaporates",
+              "explanation": "Lower transpiration reduces the demand to replace evaporated water along the xylem path.",
+              "effect": "fall",
+              "labels": [
+                "Open stomata",
+                "Transpiration",
+                "Narrow stomata"
+              ]
+            },
+            {
+              "title": "The evaporative pull weakens",
+              "explanation": "The leaf can exert less tension on the water column, other influences held fixed.",
+              "effect": "fall",
+              "labels": [
+                "More evaporation",
+                "Xylem tension",
+                "Weaker pull"
+              ]
+            }
+          ],
+          "takeaway": "Changes at the leaf can alter xylem pull. Phloem source-to-sink flow has its own pressure driver.",
+          "prediction": {
+            "prompt": "What change in xylem tension is plausible as evaporation falls?",
+            "choices": [
+              {
+                "text": "Stronger evaporative pull even though less water exits",
+                "feedback": "Check the driving process. The setup reduces the loss that creates tension."
+              },
+              {
+                "text": "Less evaporative pull and weaker tension",
+                "feedback": "Less transpiration generally reduces the pull created by water loss at the leaf."
+              }
+            ],
+            "answerIndex": 1
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Distinguish driving pressure from local solute movement",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Source loading",
+            "Sucrose accumulation makes solute potential more negative. Water enters the sieve tube from nearby xylem and raises turgor pressure."
+          ],
+          [
+            "Bulk flow",
+            "Phloem sap flows down a pressure gradient from source to sink. Two sieve tubes can transport in opposite directions in the same plant."
+          ],
+          [
+            "Stomatal closure",
+            "Loss of guard-cell turgor reduces aperture, water loss and often CO₂ uptake. Reduced evaporation weakens tension pulling water through xylem."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0801_fig_1.png",
+        "alt": "Sucrose loading lets water enter source phloem, creating pressure that drives sap toward a sink.",
+        "caption": "Follow sugar and water from the source, then identify where sugar is unloaded.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 36.17, p. 801"
+        },
+        "scenarioId": "source-load"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -836,7 +1080,7 @@
       "linkedQuestionIds": [
         "2006-Q46"
       ],
-      "prompt": "A loss-of-function mutation prevents root endodermal cells from depositing a waxy suberin Casparian strip. What is the immediate transport consequence?",
+      "prompt": "In a young Arabidopsis root, the lignified Casparian strip fails to form before other barriers compensate. Which route for a dissolved tracer becomes easier?",
       "relationship": "functional",
       "diagramSpecId": "plant-water-phloem-transport",
       "choices": [
@@ -849,9 +1093,9 @@
         },
         {
           "id": "b",
-          "text": "Soil water and dissolved ions bypass endodermal plasma membranes apoplastically and enter the vascular stele unchecked.",
+          "text": "Movement along cell walls across the endodermis toward the stele.",
           "correct": true,
-          "explanation": "Functional: the Casparian strip blocks apoplastic cell-wall flow, forcing solutes through selective endodermal membranes before reaching xylem."
+          "explanation": "The continuous lignin band normally interrupts the wall pathway. Gaps permit apoplastic bypass without crossing an endodermal plasma membrane."
         },
         {
           "id": "c",
@@ -868,7 +1112,7 @@
           "explanation": "Phloem turgor depends on living plasma membranes and cell walls, not on the root endodermal Casparian strip."
         }
       ],
-      "takeaway": "The endodermal Casparian strip blocks apoplastic bypass, forcing water and ions through selective plasma membranes before xylem entry."
+      "takeaway": "The lignified Casparian strip interrupts the cell-wall pathway. Endodermal suberin lamellae form a distinct barrier."
     }
   ]
 }

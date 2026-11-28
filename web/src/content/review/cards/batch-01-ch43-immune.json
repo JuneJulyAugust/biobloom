@@ -3189,7 +3189,7 @@
           ]
         },
         {
-          "prompt": "A small cut becomes red, warm, and swollen before new antibody is made. Give a mechanism for the heat and a different one for the swelling.",
+          "prompt": "A small cut becomes warm and swollen before new antibody is made. Which pair of local changes explains the warmth and the swelling, respectively?",
           "choices": [
             {
               "text": "Fluid leakage makes the site warm, while tighter vessels make it swell",
@@ -3334,14 +3334,14 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Circulating neutrophils cross the lining of nearby blood venules into tissue. Local lymphatics carry fluid and antigen away toward a draining node.",
+        "rowSummary": "Circulating neutrophils adhere to venular endothelium and enter tissue. Lymphatic drainage carries interstitial fluid toward a node.",
         "illustration": {
-          "src": "/review/immune/blood-and-lymph.svg",
-          "alt": "Neutrophils enter tissue from a blood venule, while tissue fluid drains through lymphatic vessels toward a node.",
-          "caption": "Read the two directions from their starting compartments.",
+          "src": "/review/textbooks/vander-18-2.webp",
+          "alt": "Four skin cross-sections show a wound, resident cells, a venule and recruited leukocytes.",
+          "caption": "Follow the neutrophil from the vessel into the wound. A cell arriving through blood and fluid leaving through lymph travel along different routes.",
           "source": {
-            "label": "Reference: OpenStax Anatomy and Physiology 2e, §21.1",
-            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+            "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.2 · PDF p. 689",
+            "provided": true
           }
         },
         "diagramFocus": "blood"
@@ -3381,14 +3381,14 @@
         "decisiveClaimId": "b2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Complement can coat bacterial surfaces with C3b, helping phagocytes recognize them. The membrane attack complex can lyse susceptible bacteria.",
+        "rowSummary": "Terminal complement can assemble a pore in a susceptible membrane. Another complement fragment, C3b, tags a surface for a phagocyte.",
         "illustration": {
-          "src": "/review/immune/complement.webp",
-          "alt": "A complement cascade progresses to membrane attack complex formation on a microbe.",
-          "caption": "The diagram shows a path to pore formation. Surface C3b also serves as a tag for phagocytes.",
+          "src": "/review/textbooks/alberts-24-8.webp",
+          "alt": "Terminal complement components assemble at a target membrane and multiple C9 subunits form a pore.",
+          "caption": "Follow the anchored assembly to the completed pore. C5b initiates the terminal complex and C9 contributes the wall of the membrane-spanning channel.",
           "source": {
-            "label": "OpenStax Biology 2e, Fig. 42.7 · adapted from NIH (CC BY-NC-SA 4.0)",
-            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+            "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–8 · PDF p. 1338",
+            "provided": true
           }
         },
         "diagramFocus": "tissue"
@@ -3421,14 +3421,14 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Resident cells detect injury first. Neutrophils typically arrive early from blood, with monocyte recruitment following and antigen-specific responses developing later.",
+        "rowSummary": "Inflammatory mediators alter nearby vessels. Plasma components and recruited leukocytes can reach the injury.",
         "illustration": {
-          "src": "/review/immune/inflammation.webp",
-          "alt": "After a skin injury, resident cells signal and blood leukocytes enter the wounded tissue.",
-          "caption": "Local signaling and early innate recruitment precede the antigen-specific response.",
+          "src": "/review/textbooks/vander-18-2.webp",
+          "alt": "Four skin cross-sections show a wound, resident cells, a venule and recruited leukocytes.",
+          "caption": "Follow the neutrophil from the vessel into the wound. A cell arriving through blood and fluid leaving through lymph travel along different routes.",
           "source": {
-            "label": "OpenStax Biology 2e, Fig. 42.5 (CC BY-NC-SA 4.0)",
-            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+            "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.2 · PDF p. 689",
+            "provided": true
           }
         },
         "diagramFocus": "tissue"
@@ -3461,14 +3461,14 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Complement activation is plausible. Its immediate effects include microbial tagging and some lysis. Accelerated blood-cell production is a different process.",
+        "rowSummary": "Blood-cell precursors need signals in their marrow niche. The complement functions at the wound include tagging, recruitment and pore formation.",
         "illustration": {
-          "src": "/review/immune/complement-and-marrow.svg",
-          "alt": "Complement tags microbes at a wound, while separate growth signals regulate progenitors in bone marrow.",
-          "caption": "Separate an immediate action of plasma proteins from production of new blood cells.",
+          "src": "/review/textbooks/alberts-22-32.webp",
+          "alt": "A blood-cell precursor and a stromal cell in the hematopoietic niche.",
+          "caption": "A precursor receives growth or survival signals in its marrow environment. Compare that interaction with complement acting at an injured or infected surface.",
           "source": {
-            "label": "Reference: OpenStax Biology 2e, §42.1",
-            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+            "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 22–32 · PDF p. 1279",
+            "provided": true
           }
         },
         "diagramFocus": "tissue"
@@ -3512,14 +3512,14 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Clotting helps stop bleeding. Cells can still enter through nearby venules, and resolution depends on clearing triggers and switching off inflammatory signals.",
+        "rowSummary": "Platelets and fibrin can seal a break while leukocytes enter the surrounding injured tissue. Repair and recruitment overlap in time.",
         "illustration": {
-          "src": "/review/immune/clot-and-recruitment.svg",
-          "alt": "A clot seals the wound while leukocytes continue to leave a nearby venule.",
-          "caption": "The clot and the recruited cells act in different places at the same time.",
+          "src": "/review/textbooks/vander-12-70.webp",
+          "alt": "Platelet adhesion, activation and recruitment after damage to a small vessel.",
+          "caption": "A developing plug restricts blood loss. Nearby venular endothelium can still recruit white cells into the tissue. The two processes have different immediate outcomes.",
           "source": {
-            "label": "Reference: OpenStax Anatomy and Physiology 2e, §18.5",
-            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+            "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.70 · PDF p. 456",
+            "provided": true
           }
         },
         "diagramFocus": "clot"
@@ -3796,7 +3796,7 @@
           "relationship": "mechanistic"
         },
         {
-          "prompt": "Airway mucus is thinned in a model, but B-cell receptors still work. Which first encounter is more directly affected?",
+          "prompt": "Airway mucus loses its ability to hold inhaled particles. B-cell receptors still function normally. Which defense is directly impaired?",
           "choices": [
             {
               "text": "The airway’s ability to trap and clear particles",
@@ -3880,7 +3880,7 @@
           "relationship": "functional"
         },
         {
-          "prompt": "A question says every lymphocyte is adaptive. Give the counterexample and repair the statement in one sentence.",
+          "prompt": "Which example shows why membership in the lymphocyte family alone cannot tell you whether a cell acts in innate or adaptive defense?",
           "choices": [
             {
               "text": "Natural killer cells are lymphocytes associated primarily with innate defense",
@@ -3949,14 +3949,14 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Phagocyte names a job. Neutrophils and macrophages can both engulf material. This action contributes to early innate defense.",
+        "rowSummary": "Neutrophils and macrophages recognize and engulf material. Fusion with lysosomes helps digest it as part of innate defense.",
         "illustration": {
-          "src": "/review/immune/phagocytosis.webp",
-          "alt": "A cell membrane surrounds and encloses a large particle.",
-          "caption": "The particle is enclosed first. The resulting compartment can then fuse with a lysosome.",
+          "src": "/review/textbooks/vander-18-4.webp",
+          "alt": "A phagocyte takes up a microbe, encloses it and brings it into contact with lysosomal contents.",
+          "caption": "Phagocytosis changes a particle’s location from outside the cell to a membrane-bound compartment. Fusion with a lysosome delivers digestive components.",
           "source": {
-            "label": "OpenStax Biology 2e, Fig. 5.21 · adapted from Mariana Ruiz Villareal (CC BY-NC-SA 4.0)",
-            "url": "https://openstax.org/books/biology-2e/pages/5-4-bulk-transport"
+            "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.4 · PDF p. 690",
+            "provided": true
           }
         },
         "diagramFocus": "monocytes"
@@ -3978,14 +3978,14 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Mucus is a barrier secretion. It traps particles before they enter tissue, helping the innate defenses act at the surface.",
+        "rowSummary": "Mucus intercepts inhaled material before it enters tissue. Cilia move the mucus and its cargo along the epithelium.",
         "illustration": {
           "src": "/review/immune/airway-mucus.svg",
-          "alt": "Mucus above airway epithelial cells traps particles as cilia move it toward the throat.",
-          "caption": "The first defense here is a barrier maintained by the airway lining.",
+          "alt": "A mucus layer catches inhaled particles above the airway epithelium as cilia beat toward the pharynx.",
+          "caption": "Mucus retains inhaled particles. Coordinated ciliary beating carries the trapped material toward the pharynx.",
           "source": {
-            "label": "Reference: OpenStax Anatomy and Physiology 2e, §22.1",
-            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+            "label": "Original teaching diagram · Vander’s Human Physiology, 16th ed. · Ch. 13, PDF p. 472",
+            "provided": true
           }
         },
         "diagramFocus": "leukocytes"
@@ -4007,14 +4007,14 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Type I interferon is a cytokine. It binds receptors on neighboring cells, prompting an antiviral state as part of early innate defense.",
+        "rowSummary": "Type I interferons bind receptors on surrounding cells. The resulting antiviral gene expression is an early innate response.",
         "illustration": {
-          "src": "/review/immune/interferon.webp",
-          "alt": "An infected cell releases interferon signals to nearby cells.",
-          "caption": "Follow the signal from the infected cell to the responding neighbors.",
+          "src": "/review/textbooks/vander-18-8.webp",
+          "alt": "One cell releases type I interferon and a neighboring cell changes its response.",
+          "caption": "Follow the messenger to the responding cell. Binding induces antiviral proteins and can limit subsequent replication there.",
           "source": {
-            "label": "OpenStax Biology 2e, Fig. 42.4 (CC BY-NC-SA 4.0)",
-            "url": "https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response"
+            "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.8 · PDF p. 692",
+            "provided": true
           }
         },
         "diagramFocus": "leukocytes"
@@ -4046,14 +4046,14 @@
         "decisiveClaimId": "d2",
         "statementTruth": false,
         "isKeyChoice": true,
-        "rowSummary": "Conventional B and T lymphocytes fit the intended adaptive exception. The broader lymphocyte group also contains innate natural killer cells.",
+        "rowSummary": "Conventional B and T lymphocytes recognize particular antigens and support adaptive responses. The broader leukocyte category also includes neutrophils and monocytes.",
         "illustration": {
-          "src": "/review/immune/lymphocyte-branches.svg",
-          "alt": "Conventional B and T cells are adaptive lymphocytes. Natural killer cells are innate lymphocytes.",
-          "caption": "Cell family and immune branch are two separate classifications.",
+          "src": "/review/textbooks/alberts-24-13.webp",
+          "alt": "Lymphoid progenitors give rise to B and T lymphocytes via different developmental sites.",
+          "caption": "The displayed B- and T-cell branches belong to adaptive immunity. Natural killer cells are another lymphocyte population and use innate recognition.",
           "source": {
-            "label": "Reference: OpenStax Biology 2e, §40.2",
-            "url": "https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood"
+            "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–13 · PDF p. 1343",
+            "provided": true
           }
         },
         "diagramFocus": "bt-cells"
@@ -4084,14 +4084,14 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Natural killer cells are lymphocytes by group and innate by function. They can kill stressed cells without prior antigen-specific priming.",
+        "rowSummary": "Natural killer cells integrate signals from a target and can kill stressed cells. Their lymphocyte identity coexists with innate recognition.",
         "illustration": {
-          "src": "/review/immune/natural-killer.webp",
-          "alt": "A natural killer cell responds differently to healthy and abnormal target cells with different MHC class I signals.",
-          "caption": "Normal major histocompatibility complex (MHC) class I can provide an inhibitory signal. Reduced inhibition can help enable killing.",
+          "src": "/review/textbooks/alberts-24-9.webp",
+          "alt": "Scanning electron micrograph of a natural killer cell contacting a target cell.",
+          "caption": "The micrograph shows contact. To explain the response, distinguish the natural killer cell’s activating and inhibitory signals from the antigen receptors of adaptive lymphocytes.",
           "source": {
-            "label": "OpenStax Biology 2e, Fig. 42.14 (CC BY-NC-SA 4.0)",
-            "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response"
+            "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–9 · PDF p. 1339",
+            "provided": true
           }
         },
         "diagramFocus": "nk-cells"

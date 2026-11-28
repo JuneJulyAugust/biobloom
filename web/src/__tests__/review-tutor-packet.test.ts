@@ -20,6 +20,7 @@ describe('buildDailyTutorPacket', () => {
           answerRevealed: true,
           openTraps: ['partial_truth', 'reversed_direction'],
           topic: 'Inflammation begins at the wound',
+          figure: { source: 'Vander, Figure 18.2', caption: 'Follow a neutrophil across the vessel wall.' },
         }, {
           questionId: '2023-Q03',
           stem: 'Which defense is the exception?',
@@ -28,6 +29,7 @@ describe('buildDailyTutorPacket', () => {
           answerRevealed: false,
           openTraps: [],
           keyNote: 'A note that would spoil the answer.',
+          figure: { source: 'Hidden reference', caption: 'Answer-bearing caption' },
         },
       ],
     })
@@ -39,6 +41,10 @@ describe('buildDailyTutorPacket', () => {
     expect(packet).toContain('partial_truth')
     expect(packet).toContain('topic: "Inflammation begins at the wound"')
     expect(packet).not.toContain('A note that would spoil the answer.')
+    expect(packet).toContain('Vander, Figure 18.2')
+    expect(packet).toContain('Follow a neutrophil across the vessel wall.')
+    expect(packet).not.toContain('Answer-bearing caption')
+    expect(packet).not.toContain('Hidden reference')
     expect(packet).toContain(RELATIONSHIP_TUTOR_PROMPT)
     expect(packet).toContain('two or three plausible choices')
     expect(packet).toContain('smaller multiple-choice question')

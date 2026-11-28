@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-sarcomere-crossbridge",
     "number": 11,
-    "version": 3,
+    "version": 4,
     "title": "Muscle filaments and the myosin cycle",
     "week": 2,
     "conceptIds": [
@@ -152,6 +152,91 @@
                 {
                   "text": "No",
                   "feedback": "Calcium exposes binding sites. ATP binding enables detachment."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "ATP is available, but calcium is returned rapidly to the sarcoplasmic reticulum of skeletal muscle. What immediately limits formation of new cross-bridges?",
+        "hint": "Separate exposure of actin from detachment of a bound head.",
+        "choices": [
+          {
+            "text": "Tropomyosin covers the myosin-binding sites on actin again",
+            "feedback": "When calcium leaves troponin C, tropomyosin favors a position that blocks strong binding."
+          },
+          {
+            "text": "Existing myosin heads can no longer bind ATP",
+            "feedback": "Calcium removal changes thin-filament accessibility. The stem keeps ATP available.",
+            "followUp": {
+              "prompt": "Which event normally detaches a strongly bound head from actin?",
+              "choices": [
+                {
+                  "text": "ATP binds myosin",
+                  "feedback": "ATP binding lowers myosin’s affinity for actin."
+                },
+                {
+                  "text": "Calcium binds troponin",
+                  "feedback": "That exposes sites for cross-bridge formation."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A myosin head bound to actin can bind ATP but cannot hydrolyze it. Which part of its cycle can still occur?",
+        "hint": "ATP binding and ATP hydrolysis do different jobs.",
+        "choices": [
+          {
+            "text": "The head detaches from actin when ATP binds.",
+            "feedback": "Binding lowers affinity for actin. ATP hydrolysis normally primes the detached head for another stroke."
+          },
+          {
+            "text": "The detached head completes its usual recovery stroke.",
+            "feedback": "The recovery stroke requires the transition associated with ATP hydrolysis.",
+            "followUp": {
+              "prompt": "In a rigor complex, which event ordinarily breaks the strong actin–myosin attachment?",
+              "choices": [
+                {
+                  "text": "ATP binds to myosin",
+                  "feedback": "ATP binding releases actin before the next hydrolysis and recovery stroke."
+                },
+                {
+                  "text": "Phosphate leaves the myosin head",
+                  "feedback": "Phosphate release accompanies strong binding and force production later in the cycle."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two pictures show equal A-band widths but different distances between Z lines. Which observation distinguishes the positions?",
+        "hint": "Track geometry across the images, not protein synthesis.",
+        "choices": [
+          {
+            "text": "The amount of thin-thick filament overlap",
+            "feedback": "A-band equality is compatible with sliding and different overlap."
+          },
+          {
+            "text": "The number of amino acids in one myosin filament",
+            "followUp": {
+              "prompt": "Which measurement changes as the sarcomere as a whole shortens?",
+              "choices": [
+                {
+                  "text": "Length of every thick filament"
+                },
+                {
+                  "text": "Distance between Z lines",
+                  "feedback": "The Z lines bound the sarcomere and move closer as overlap increases."
                 }
               ],
               "answerIndex": 1
@@ -786,7 +871,235 @@
         }
       ],
       "takeaway": "Shortening can come from increased overlap. Trace the motor cycle separately from the resulting band pattern."
-    }
+    },
+    "experiment": {
+      "goal": "Shorten a sarcomere, then stop it at a specific point of the myosin cycle. Explain the resulting band geometry and attachment state.",
+      "concepts": [
+        {
+          "title": "Filament geometry",
+          "explanation": "The A band spans the full thick-filament length. As overlap increases, the I band and H zone narrow while the A band stays about the same."
+        },
+        {
+          "title": "Calcium exposes binding sites",
+          "explanation": "In skeletal muscle, calcium binds troponin and helps shift tropomyosin, exposing sites where myosin can bind actin."
+        },
+        {
+          "title": "ATP has multiple cycle roles",
+          "explanation": "ATP binding favors detachment. Hydrolysis primes the head for a later stroke. Phosphate release is coupled to force generation in the working cycle."
+        },
+        {
+          "title": "Distinguish binding from hydrolysis",
+          "explanation": "Separate ATP binding from hydrolysis. Binding releases actin, while hydrolysis helps prime the detached myosin head. When ATP is unavailable, an attached head can remain attached even though another power stroke cannot proceed."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "sliding",
+          "label": "Increase filament overlap",
+          "setup": "Skeletal muscle contracts while the lengths of individual thick and thin filaments stay nearly fixed.",
+          "frames": [
+            {
+              "title": "Calcium exposes sites",
+              "explanation": "Calcium-dependent regulation gives myosin greater access to actin.",
+              "effect": "signal",
+              "labels": [
+                "Calcium rises",
+                "Troponin",
+                "Actin sites exposed"
+              ]
+            },
+            {
+              "title": "Thin filaments slide inward",
+              "explanation": "Cycling myosin heads generate relative movement between filaments rather than shrinking the proteins.",
+              "effect": "move",
+              "labels": [
+                "Thin filament",
+                "Myosin cycles",
+                "Toward the middle"
+              ]
+            },
+            {
+              "title": "Non-overlap regions narrow",
+              "explanation": "The I band and H zone decrease as overlap grows. The A band still spans the thick-filament length.",
+              "effect": "fall",
+              "labels": [
+                "Relaxed sarcomere",
+                "I band and H zone",
+                "Contracted sarcomere"
+              ]
+            }
+          ],
+          "takeaway": "Separate overlap, distance between Z lines, and the length of each filament type.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Which band can stay the same width while the whole sarcomere shortens?",
+            "choices": [
+              {
+                "text": "I band",
+                "feedback": "The I band corresponds to part of the thin filaments without thick-filament overlap, which narrows."
+              },
+              {
+                "text": "A band",
+                "feedback": "The A band spans the full length of the thick filaments."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "detachment",
+          "label": "Withhold ATP at an attached head",
+          "setup": "Myosin is bound to actin. The model follows one head at the point where it normally detaches.",
+          "frames": [
+            {
+              "title": "The head is attached to actin",
+              "explanation": "The cycle has ended a force-generating event with the head still associated with actin.",
+              "effect": "bind",
+              "labels": [
+                "Actin",
+                "Bound cross-bridge",
+                "Myosin head"
+              ]
+            },
+            {
+              "title": "Without ATP, the head can stay attached",
+              "explanation": "The usual nucleotide-dependent route to detach is unavailable under this simplified condition.",
+              "effect": "block",
+              "labels": [
+                "Attached myosin",
+                "ATP unavailable",
+                "Release stalls"
+              ]
+            },
+            {
+              "title": "With ATP, the head can detach and reset",
+              "explanation": "ATP binding enables detachment. Hydrolysis can then prepare the head for another cycle.",
+              "effect": "move",
+              "labels": [
+                "ATP binds",
+                "Myosin detaches",
+                "Hydrolysis helps reset"
+              ]
+            }
+          ],
+          "takeaway": "Name the event asked for. Binding ATP and hydrolyzing it serve different roles in the cycle.",
+          "prediction": {
+            "prompt": "Which event is needed for the usual detachment step?",
+            "choices": [
+              {
+                "text": "Binding of a new ATP molecule to myosin",
+                "feedback": "New ATP binding weakens myosin's attachment to actin."
+              },
+              {
+                "text": "A rise in calcium by itself",
+                "feedback": "Calcium chiefly exposes binding sites in skeletal muscle. It does not substitute for ATP binding to detach a head."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "z-disc",
+          "label": "Locate the thin-filament anchor",
+          "setup": "An image marks the thick-filament span in a relaxed sarcomere. An antibody stain separately marks alpha-actinin where thin filaments anchor. Compare the two locations.",
+          "prediction": {
+            "prompt": "Where should the alpha-actinin signal appear?",
+            "choices": [
+              {
+                "text": "At the center of the A band where thick filaments are aligned",
+                "feedback": "The center of the A band lies near the M line, where thick filaments are organized."
+              },
+              {
+                "text": "At the Z discs at each sarcomere boundary",
+                "feedback": "Alpha-actinin cross-links thin filament ends at the Z discs. These are outside the thick-filament span in a normal relaxed sarcomere."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Find the A band by thick filament length",
+              "explanation": "The A band spans the whole thick filament, including areas of overlap with thin filaments and the central non-overlap zone.",
+              "effect": "observe",
+              "labels": [
+                "Start of thick filament",
+                "A band",
+                "End of thick filament"
+              ]
+            },
+            {
+              "title": "Alpha-actinin anchors thin filaments",
+              "explanation": "Alpha-actinin is concentrated at the Z disc. Thin filaments extend from each Z disc toward the M line.",
+              "effect": "bind",
+              "labels": [
+                "Z disc",
+                "Alpha-actinin",
+                "Thin filament"
+              ]
+            },
+            {
+              "title": "Sliding changes overlap",
+              "explanation": "Z discs move closer during shortening. The A band keeps the same width because the thick filaments keep their length.",
+              "effect": "move",
+              "labels": [
+                "Z disc",
+                "Thin filament slides",
+                "Thick-filament span stays"
+              ]
+            }
+          ],
+          "takeaway": "Name the structure and the landmark that defines its position. A protein can bind a thin filament at one end while other parts overlap the A band.",
+          "revisitSteps": [
+            "s2",
+            "s3",
+            "s6b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Read filament overlap and the nucleotide state separately",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Two stable endpoints",
+            "Z discs approach during shortening. The A band spans the thick filament and maintains its length. The I band and H zone narrow."
+          ],
+          [
+            "Two roles for ATP",
+            "ATP binding lowers myosin affinity for actin. Hydrolysis primes the head; phosphate release is associated with the force-generating transition."
+          ],
+          [
+            "Two calcium effects",
+            "Calcium binds troponin C and moves tropomyosin away from actin sites. ATP-driven calcium transport helps restore low cytosolic calcium during relaxation."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-9-15.webp",
+        "alt": "Actin, myosin and nucleotide occupancy at successive stages of the cross-bridge cycle.",
+        "caption": "Locate ATP binding where the myosin head detaches. After hydrolysis, the energized head can bind again and release phosphate during force generation.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 9.15 · PDF p. 293",
+          "provided": true
+        },
+        "scenarioId": "detachment"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 9.15 · PDF p. 293"
+      }
+    ]
   },
   "transferProbes": [
     {

@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-community-niches-evidence",
     "number": 20,
-    "version": 1,
+    "version": 2,
     "title": "Niches, interactions, and diversity",
     "week": 4,
     "conceptIds": [
@@ -313,24 +313,26 @@
         "answerIndex": 1
       },
       {
-        "prompt": "Two sites each contain five species. Which is more even?",
-        "hint": "Hold richness fixed and compare proportions.",
+        "prompt": "Two communities each have four species and 100 individuals. A has counts 25,25,25,25 and B has 70,10,10,10. Which has greater evenness?",
+        "hint": "Compare proportions within each community.",
         "choices": [
           {
-            "text": "The site where each species has about the same abundance.",
-            "feedback": "Evenness increases when relative abundances are similar."
+            "text": "A",
+            "feedback": "All four species have equal abundance in A. Species richness is four in both."
           },
           {
-            "text": "The site where one species accounts for nearly all individuals.",
+            "text": "B",
+            "feedback": "A large total for one species makes relative abundances less even.",
             "followUp": {
-              "prompt": "Would 20% in each of five species be more even than 96% in one species?",
+              "prompt": "If every count in B doubled, would its evenness change?",
               "choices": [
                 {
-                  "text": "Yes",
-                  "feedback": "Equal shares represent maximum evenness at the given richness."
+                  "text": "No, its relative abundances would be identical",
+                  "feedback": "Evenness depends on how the total is divided among species."
                 },
                 {
-                  "text": "No"
+                  "text": "Yes, because it would have more individuals",
+                  "feedback": "Total abundance and evenness measure different properties."
                 }
               ],
               "answerIndex": 0
@@ -419,6 +421,87 @@
           }
         ],
         "answerIndex": 0
+      },
+      {
+        "prompt": "A plant is absent where a neighbor grows. Which comparison best tests whether that neighbor limits it?",
+        "hint": "Change one proposed cause in the comparison.",
+        "choices": [
+          {
+            "text": "Dry plots containing both species versus wet plots containing only one",
+            "followUp": {
+              "prompt": "Why is it harder to infer competition when you also changed moisture?",
+              "choices": [
+                {
+                  "text": "Moisture could explain the result independently.",
+                  "feedback": "A combined change can leave more than one plausible explanation."
+                },
+                {
+                  "text": "Changing any number of variables always makes evidence stronger."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Matched plots with and without the neighbor at similar soil moisture",
+            "feedback": "Varying neighbor presence while holding moisture comparable helps discriminate competition from moisture."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A fungus gains sugars from a plant and its partner gains mineral uptake under the tested conditions. Which sign pair matches that outcome?",
+        "hint": "Write one outcome for the fungus and one for the plant.",
+        "choices": [
+          {
+            "text": "Both gain, consistent with mutualism.",
+            "feedback": "The data supply a benefit for each partner under these conditions."
+          },
+          {
+            "text": "One gains and the other has no effect, establishing commensalism.",
+            "followUp": {
+              "prompt": "Which claim requires new evidence?",
+              "choices": [
+                {
+                  "text": "Both partners benefited in the measured conditions."
+                },
+                {
+                  "text": "The interaction has the same effects under every soil condition.",
+                  "feedback": "Evidence at one condition need not generalize to others."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A new survey finds equal species counts but a greatly dominant species in one community. What should you conclude first?",
+        "hint": "Read the variable you actually compared.",
+        "choices": [
+          {
+            "text": "Total abundance and all diversity properties must match.",
+            "followUp": {
+              "prompt": "Which data permit evaluating evenness?",
+              "choices": [
+                {
+                  "text": "Relative abundances for each species",
+                  "feedback": "Evenness depends on relative abundances."
+                },
+                {
+                  "text": "Only the list of species names"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The surveys have equal richness and different evenness.",
+            "feedback": "Richness counts identities. Dominance changes the distribution of individuals."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -431,7 +514,167 @@
         "codex"
       ],
       "reviewedAt": "2026-11-27"
-    }
+    },
+    "experiment": {
+      "goal": "Read observations about where species occur. Test whether physical conditions or other organisms explain where a species is found.",
+      "concepts": [
+        {
+          "title": "Potential versus observed range",
+          "explanation": "A fundamental niche describes conditions and resources that could support the species. Its realized niche reflects interactions and access as well as physical tolerance."
+        },
+        {
+          "title": "Two partners, two effects",
+          "explanation": "Use both partners' outcomes to tell mutualism, competition, predation, and commensalism apart. A benefit to one alone leaves the other's effect unknown."
+        },
+        {
+          "title": "Controls strengthen causal claims",
+          "explanation": "Neighbor removal compared with matched controls can test a proposed competition effect. Changes in more than one variable at once can make the cause ambiguous."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "rock-shore",
+          "label": "Remove a competitor",
+          "setup": "A barnacle occurs high on a shore. In otherwise matched lower plots, it survives only after another barnacle species is removed.",
+          "frames": [
+            {
+              "title": "Map the initial distribution",
+              "explanation": "The observed high-shore distribution alone mixes physical conditions with the presence of the competitor.",
+              "effect": "observe",
+              "labels": [
+                "High shore",
+                "Starting distribution",
+                "Low shore"
+              ]
+            },
+            {
+              "title": "Remove one factor in matched plots",
+              "explanation": "With comparable physical conditions, reducing the competitor tests one proposed limit.",
+              "effect": "block",
+              "labels": [
+                "Matched low plots",
+                "Competitor removed",
+                "Survival measured"
+              ]
+            },
+            {
+              "title": "Survival extends into the lower area",
+              "explanation": "The species can occupy some lower plots when competition is reduced.",
+              "effect": "move",
+              "labels": [
+                "High shore",
+                "Occupancy extends",
+                "Lower shore"
+              ]
+            }
+          ],
+          "takeaway": "To explain a realized distribution, compare the physical conditions and the interaction separately.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "What does the removal comparison support?",
+            "choices": [
+              {
+                "text": "Competition helps limit the realized distribution in those conditions.",
+                "feedback": "Survival in the removal plots shows the lower conditions can support the focal species in that comparison."
+              },
+              {
+                "text": "The lower shore is physically intolerable even without the other species.",
+                "feedback": "The reported survival after removal provides direct evidence against that absolute claim."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "two-effects",
+          "label": "Classify an interaction",
+          "setup": "A small animal gains shelter from another organism. In the measured conditions the shelter provider has no detectable change in growth or survival.",
+          "frames": [
+            {
+              "title": "Measure the shelter user's outcome",
+              "explanation": "The first partner gains a benefit.",
+              "effect": "observe",
+              "labels": [
+                "Shelter user",
+                "Benefit measured",
+                "Better survival"
+              ]
+            },
+            {
+              "title": "Measure the second partner separately",
+              "explanation": "The shelter provider shows no detectable effect in the measured traits.",
+              "effect": "split",
+              "labels": [
+                "Shelter user +",
+                "Measure both",
+                "Shelter provider 0"
+              ]
+            },
+            {
+              "title": "Use both signs in classification",
+              "explanation": "A benefit paired with no detected effect supports commensalism for these conditions and outcomes.",
+              "effect": "bind",
+              "labels": [
+                "Positive effect",
+                "Commensalism",
+                "No detected effect"
+              ]
+            }
+          ],
+          "takeaway": "An interaction label depends on two effects and can change when the conditions change.",
+          "prediction": {
+            "prompt": "Which description fits the measured effects?",
+            "choices": [
+              {
+                "text": "Mutualism established by the shelter benefit alone",
+                "feedback": "Mutualism requires support for a benefit to both partners."
+              },
+              {
+                "text": "Commensalism in the measured conditions",
+                "feedback": "One benefits and the other has no detected effect in these measurements."
+              }
+            ],
+            "answerIndex": 1
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Use a comparison that changes one interaction",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Realized versus fundamental niche",
+            "Removal of a competitor can reveal usable conditions outside the observed distribution. It demonstrates a limit under the conditions tested."
+          ],
+          [
+            "Control for disturbance",
+            "Include a sham-removal plot if removal itself can alter the substrate. Compare survival or recruitment in similarly placed plots."
+          ],
+          [
+            "Measure both partners",
+            "Mutualism, commensalism and parasitism depend on signs of effects on both partners. A failure to detect harm is limited by the sensitivity of the measurement."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_1216_fig_1.png",
+        "alt": "Different Anolis species use different parts of the same habitat",
+        "caption": "Compare where species are observed. Removal experiments can test whether competition restricts that distribution.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · p. 1216"
+        }
+      }
+    ]
   },
   "transferProbes": [
     {

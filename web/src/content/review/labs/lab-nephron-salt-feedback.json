@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-nephron-salt-feedback",
     "number": 14,
-    "version": 1,
+    "version": 2,
     "title": "Kidney transport and renin feedback",
     "week": 3,
     "conceptIds": [
@@ -422,6 +422,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "The thick ascending limb becomes worse at moving salt out. At the same collecting-duct water permeability, what becomes harder to maintain?",
+        "hint": "Ask which substance can cross that segment normally.",
+        "choices": [
+          {
+            "text": "The low water permeability of the ascending limb itself",
+            "followUp": {
+              "prompt": "Which segment is especially poor at passing water while moving salt out?",
+              "choices": [
+                {
+                  "text": "Thick ascending limb",
+                  "feedback": "The limb properties distinguish salt removal from water loss."
+                },
+                {
+                  "text": "Water-permeable descending limb"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "A strong medullary solute gradient",
+            "feedback": "The transport change directly reduces salt delivery to the interstitium. Water permeability is a separate property."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "The medulla is concentrated and the collecting duct has few water channels. What limits water recovery across it?",
+        "hint": "Separate force from path.",
+        "choices": [
+          {
+            "text": "Low duct permeability even though the driving gradient exists",
+            "feedback": "Osmosis needs both a driving difference and a permeable route."
+          },
+          {
+            "text": "A guaranteed absence of an osmotic gradient",
+            "followUp": {
+              "prompt": "What does antidiuretic hormone increase in the collecting duct?",
+              "choices": [
+                {
+                  "text": "Aldosterone-dependent potassium secretion as its main direct effect"
+                },
+                {
+                  "text": "Water permeability",
+                  "feedback": "Antidiuretic hormone promotes water channel insertion in responsive cells."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two kidneys face the same concentrated medulla. One inserts fewer collecting-duct aquaporins. With equal filtered loads and solute handling, which urine tends to be more dilute?",
+        "hint": "Ask whether water can cross the duct.",
+        "choices": [
+          {
+            "text": "Urine from the kidney with more aquaporins",
+            "feedback": "Greater permeability permits more water to leave for the concentrated medulla.",
+            "followUp": {
+              "prompt": "If fluid and interstitium become iso-osmotic, will adding water channels alone create net osmotic flow?",
+              "choices": [
+                {
+                  "text": "Yes, a water channel pumps water outward",
+                  "feedback": "Aquaporins permit passive movement."
+                },
+                {
+                  "text": "No, a driving difference is also needed",
+                  "feedback": "Channels change permeability and do not create an osmotic gradient."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Urine from the kidney with fewer aquaporins",
+            "feedback": "Lower water permeability leaves more water in the tubule at a given osmotic driving force."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -434,7 +517,248 @@
         "codex"
       ],
       "reviewedAt": "2026-11-27"
-    }
+    },
+    "experiment": {
+      "goal": "Distinguish renal salt loss from autonomous aldosterone release. Follow the segment, the direction of transport, and the sign of renin.",
+      "concepts": [
+        {
+          "title": "Build a medullary gradient",
+          "explanation": "The descending limb can lose water. The thick ascending limb moves salt out and has very low water permeability. Their different properties help build the gradient."
+        },
+        {
+          "title": "Two distal hormone effects",
+          "explanation": "Antidiuretic hormone can increase collecting-duct water permeability. Aldosterone favors sodium reabsorption and potassium secretion in the late distal nephron."
+        },
+        {
+          "title": "Follow volume to renin",
+          "explanation": "Reduced perfusion can raise renin and angiotensin II, which supports aldosterone release. Volume expansion can suppress renin even when adrenal aldosterone stays high."
+        },
+        {
+          "title": "Permeability and driving force",
+          "explanation": "Vasopressin changes apical water permeability by recruiting aquaporin-2. It can increase water recovery only when there is an osmotic driving force. Aldosterone instead changes sodium and potassium transport in the late distal nephron."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "salt-loss",
+          "label": "Waste salt in the kidney",
+          "setup": "Renal salt loss reduces effective circulating volume. The feedback pathway is otherwise intact.",
+          "frames": [
+            {
+              "title": "Salt escapes in tubular fluid",
+              "explanation": "Impaired sodium recovery can increase the amount that leaves in urine.",
+              "effect": "move",
+              "labels": [
+                "Tubular sodium",
+                "Recovery falls",
+                "Urinary sodium"
+              ]
+            },
+            {
+              "title": "Effective circulating volume falls",
+              "explanation": "Reduced sodium retention can lower extracellular volume and kidney perfusion.",
+              "effect": "fall",
+              "labels": [
+                "Usual volume",
+                "Circulating volume",
+                "Lower volume"
+              ]
+            },
+            {
+              "title": "The kidney raises renin",
+              "explanation": "Renin starts a response through angiotensin II toward compensation, including aldosterone signaling.",
+              "effect": "rise",
+              "labels": [
+                "Lower perfusion",
+                "Kidney responds",
+                "Higher renin"
+              ]
+            }
+          ],
+          "takeaway": "Primary renal salt loss can activate upstream compensation. Read the volume change before assigning the sign of renin.",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "prediction": {
+            "prompt": "Which early feedback response fits the reduced perfusion?",
+            "choices": [
+              {
+                "text": "Renin tends to rise.",
+                "feedback": "Low renal perfusion favors renin release."
+              },
+              {
+                "text": "Renin tends to fall.",
+                "feedback": "Reduced perfusion strengthens the signal seeking to restore volume."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "adrenal-source",
+          "label": "Retain salt under adrenal drive",
+          "setup": "The adrenal gland continues releasing aldosterone despite an intact feedback response in the kidney.",
+          "frames": [
+            {
+              "title": "Aldosterone stays high",
+              "explanation": "Its source need not wait for a large renin–angiotensin drive in this condition.",
+              "effect": "signal",
+              "labels": [
+                "Adrenal source",
+                "Aldosterone signal",
+                "Distal nephron"
+              ]
+            },
+            {
+              "title": "The late distal nephron retains sodium",
+              "explanation": "Sodium reabsorption increases and potassium secretion can also rise.",
+              "effect": "move",
+              "labels": [
+                "Tubular sodium",
+                "Reabsorption rises",
+                "Blood"
+              ]
+            },
+            {
+              "title": "Renin falls in response to higher volume",
+              "explanation": "Renal perfusion improves and removes part of the stimulus to release renin.",
+              "effect": "fall",
+              "labels": [
+                "Volume expands",
+                "Feedback to kidney",
+                "Renin falls"
+              ]
+            }
+          ],
+          "takeaway": "Low potassium can accompany either condition. Volume and renin distinguish the upstream mechanisms.",
+          "revisitSteps": [
+            "s4",
+            "s8"
+          ],
+          "prediction": {
+            "prompt": "Which hormone pattern can develop after sodium retention expands volume?",
+            "choices": [
+              {
+                "text": "Low aldosterone with high renin as a direct effect of greater volume",
+                "feedback": "Higher perfusion usually reduces the kidney's renin response."
+              },
+              {
+                "text": "High aldosterone with low renin",
+                "feedback": "Aldosterone can remain high from the adrenal source. Expanding volume suppresses renin."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "water-channel",
+          "label": "Open the water route",
+          "setup": "The medulla already has a strong osmotic gradient. Antidiuretic hormone rises with aldosterone held constant. Track collecting duct water permeability and final urine concentration.",
+          "prediction": {
+            "prompt": "Which change follows directly?",
+            "choices": [
+              {
+                "text": "Collecting duct water permeability increases.",
+                "feedback": "Antidiuretic hormone recruits aquaporin water channels to the tubular side of collecting duct principal cells."
+              },
+              {
+                "text": "Sodium uptake increases through the same direct pathway as aldosterone.",
+                "feedback": "Aldosterone primarily supports distal sodium recovery and potassium secretion. The immediate target in this case is water permeability."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Antidiuretic hormone reaches the collecting duct",
+              "explanation": "Its signal promotes insertion of aquaporin-2 into the apical membrane of principal cells.",
+              "effect": "signal",
+              "labels": [
+                "Antidiuretic hormone",
+                "Signal to principal cell",
+                "Apical aquaporin-2"
+              ]
+            },
+            {
+              "title": "Water moves down its osmotic gradient",
+              "explanation": "The duct becomes more permeable. Where the medullary interstitium is concentrated, water can leave the tubular fluid.",
+              "effect": "move",
+              "labels": [
+                "Tubular water",
+                "Aquaporin-2",
+                "Medullary interstitium"
+              ]
+            },
+            {
+              "title": "Remaining tubular fluid can concentrate",
+              "explanation": "More water reabsorption generally lowers urine volume and raises concentration when other influences stay fixed.",
+              "effect": "rise",
+              "labels": [
+                "Initial fluid",
+                "Water removed",
+                "Concentrated urine"
+              ]
+            }
+          ],
+          "takeaway": "Distinguish the route from the driving force. Aquaporins give water a route. The medullary gradient favors movement out of the tubule.",
+          "revisitSteps": [
+            "s5",
+            "s7"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Localize the transport change before interpreting renin",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Thick ascending limb",
+            "Na⁺–K⁺–2Cl⁻ cotransport removes salt from tubular fluid while water permeability stays low. Disrupted transport can cause salt loss."
+          ],
+          [
+            "Distal convoluted tubule",
+            "The thiazide-sensitive Na⁺–Cl⁻ cotransporter reabsorbs salt. Impaired function can lower circulating volume and increase renin."
+          ],
+          [
+            "Collecting system",
+            "Aldosterone favors sodium reabsorption and potassium secretion. Antidiuretic hormone increases apical aquaporin-2 availability, permitting water recovery if an osmotic gradient exists."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/api/content-assets/raw/campbell-12e/figures/page_0996_fig_1.png",
+        "alt": "Renin release starts a signal that reaches the adrenal gland and returns to the kidney as aldosterone.",
+        "caption": "Trace pressure recovery back to the kidney. The return arrow explains what happens to renin as volume is restored.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 44.21, p. 996"
+        },
+        "scenarioId": "adrenal-source"
+      },
+      {
+        "src": "/review/textbooks/vander-14-16.webp",
+        "alt": "Vasopressin signaling and aquaporin insertion on the lumen-facing side of a collecting duct cell.",
+        "caption": "Track water from tubular fluid across the apical and basolateral membranes. Greater permeability permits water recovery when the interstitium has a lower water potential.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 14.16 · PDF p. 533",
+          "provided": true
+        },
+        "scenarioId": "water-channel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 14.16 · PDF p. 533"
+      }
+    ]
   },
   "transferProbes": [
     {

@@ -1,17 +1,20 @@
-import { RotateCcw } from 'lucide-react'
+import { ArrowRight, Headphones, Lightbulb, RotateCcw, Volume2, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
 import { ConceptStructure } from '@/components/december-review/concept-structure'
+import { GuidedPractice } from '@/components/december-review/guided-practice'
+import { CHALLENGE_ACTIONS, LabChallenge, LabResponseReview } from '@/components/december-review/lab-challenge'
+import { LabExperimentPlayer, MechanismPlayer } from '@/components/december-review/lab-experiment'
+import { useLabSound, type LabSound } from '@/components/december-review/lab-sound'
 import { ReviewDiagram } from '@/components/december-review/review-diagram'
 import { LabCover } from '@/components/december-review/review-figure'
-import { GuidedPractice } from '@/components/december-review/guided-practice'
 import {
   RELATIONSHIP_METADATA,
   labTitleWithNumber,
-  type ConceptMap,
   type DiagramSpec,
   type GuidedLab,
   type LabStep,
+  type LabScenario,
   type RelationshipKind,
 } from '@/lib/review/content-schema'
 import {
@@ -22,76 +25,164 @@ import {
   type LabStepUserResponse,
 } from '@/lib/review/lab-engine'
 
+type LabPhase = 'explore' | 'challenges' | 'transfer'
+
 type StepFeedback = {
   stepId: string
   outcome: 'correct' | 'incorrect' | 'unsure'
   text: string
   retrying: boolean
+  response: LabStepUserResponse
 }
 
-export function GuidedLabPlayer({ lab, diagramsById, run, onRunChange, onStep, onClose }: {
+export function GuidedLabPlayer({ lab, diagramsById, membraneAttack, run, onRunChange, onStep, onClose }: {
   lab: GuidedLab
+  membraneAttack?: LabScenario
   diagramsById: Map<string, DiagramSpec>
   run: LabRunState | undefined
   onRunChange: (run: LabRunState) => void
-  onStep?: (step: LabStep, outcome: StepFeedback['outcome']) => void
+  onStep?: (step: LabStep, outcome: StepFeedback['outcome'], evidence: { hintUsed: boolean; independent: boolean }) => void
   onClose: () => void
 }) {
   const activeRun = run ?? createLabRun(lab)
+  const experiment = lab.experiment
+  const [phase, setPhase] = useState<LabPhase>(() => activeRun.completed ? 'transfer' : experiment && !activeRun.history.length ? 'explore' : 'challenges')
+  const [scenarioId, setScenarioId] = useState(experiment?.scenarios[0]?.id ?? '')
   const [feedback, setFeedback] = useState<StepFeedback | null>(null)
+  const [reviewId, setReviewId] = useState<string | null>(null)
+  const sound = useLabSound()
   const heading = useRef<HTMLHeadingElement>(null)
+  const content = useRef<HTMLDivElement>(null)
+  const focusOnPhaseChange = useRef(false)
   const stepsById = new Map(lab.steps.map((step) => [step.id, step]))
-  const shownStep = feedback ? stepsById.get(feedback.stepId) : stepsById.get(activeRun.currentStepId)
+  const shownStep = stepsById.get(feedback?.stepId ?? activeRun.currentStepId)
+  const completedChallenges = resolvedStepCount(activeRun, stepsById)
+  const readyForTransfer = activeRun.completed && !feedback
+  const visited = [...new Set(activeRun.history.map(record => record.stepId))].filter(id => stepsById.has(id))
+  const currentId = shownStep?.id
+  const trail = currentId && !visited.includes(currentId) ? [...visited, currentId] : visited
+  const viewedId = reviewId ?? currentId ?? trail.at(-1)
+  const index = trail.indexOf(viewedId ?? '')
+  const reviewing = viewedId && viewedId !== currentId ? stepsById.get(viewedId) : undefined
+  const reviewedRecord = reviewing ? activeRun.history.filter(record => record.stepId === reviewing.id).at(-1) : undefined
+  const reviewedDiagram = reviewing?.diagramSpecId ? diagramsById.get(reviewing.diagramSpecId) : undefined
+  const recap = feedback && experiment?.scenarios.find((scenario) => scenario.revisitSteps?.includes(feedback.stepId))
 
   useEffect(() => { heading.current?.focus() }, [])
+  useEffect(() => {
+    if (!focusOnPhaseChange.current) return
+    focusOnPhaseChange.current = false
+    content.current?.querySelector<HTMLElement>(':scope > div:not([hidden]) [data-lab-heading]')?.focus()
+  }, [phase])
 
-  function respond(step: LabStep, response: LabStepUserResponse) {
+  function selectPhase(next: LabPhase, focus?: boolean) {
+    if (next === phase) return
+    focusOnPhaseChange.current = Boolean(focus)
+    setPhase(next)
+  }
+
+  function respond(step: LabStep, response: LabStepUserResponse, hintUsed: boolean) {
+    if (feedback || activeRun.completed || activeRun.currentStepId !== step.id) return
     const evaluation = evaluateLabStep(step, response)
     const next = advanceLabRun(lab, activeRun, response)
-    setFeedback({
-      stepId: step.id,
-      outcome: evaluation.outcome,
-      text: evaluation.feedback,
-      retrying: next.currentStepId === step.id,
-    })
+    setFeedback({ stepId: step.id, outcome: evaluation.outcome, text: evaluation.feedback, retrying: next.currentStepId === step.id, response })
+    sound.play(next.completed ? 'complete' : evaluation.outcome === 'correct' ? 'correct' : 'retry')
     onRunChange(next)
-    onStep?.(step, evaluation.outcome)
+    onStep?.(step, evaluation.outcome, { hintUsed, independent: !hintUsed && activeRun.attemptsOnCurrentStep === 0 && evaluation.outcome !== 'unsure' })
+  }
+
+  function continueLab() {
+    if (activeRun.completed) selectPhase('transfer', true)
+    setFeedback(null)
+  }
+
+  function restart() {
+    setFeedback(null)
+    setReviewId(null)
+    setScenarioId(experiment?.scenarios[0]?.id ?? '')
+    selectPhase(experiment ? 'explore' : 'challenges', true)
+    onRunChange(createLabRun(lab))
   }
 
   return (
     <article className="prepSurface decemberLab" aria-label={labTitleWithNumber(lab)}>
       <header className="decemberLabHeader">
-        <div>
-          <div className="prepQuestionMeta">Guided lab · Week {lab.week} · {lab.estimatedMinutes} min</div>
-          <h3 ref={heading} tabIndex={-1}>{labTitleWithNumber(lab)}</h3>
+        <div className="labTitleGroup">
+          {experiment && <LabCover labId={lab.id} />}
+          <div>
+            <p className="prepQuestionMeta">{lab.supplemental ? 'Topic lab' : `Week ${lab.week}`} · ~{lab.estimatedMinutes} min core</p>
+            <h3 ref={heading} tabIndex={-1}>{labTitleWithNumber(lab)}</h3>
+          </div>
         </div>
         <div className="decemberLabHeaderActions">
-          {activeRun.history.length > 0 && <button className="secondaryAction compact" onClick={() => { setFeedback(null); onRunChange(createLabRun(lab)) }} type="button">
-            <RotateCcw aria-hidden="true" size={15} /> Restart
-          </button>}
-          <button className="secondaryAction compact" onClick={onClose} type="button">Close lab</button>
+          <button className="secondaryAction compact labSoundButton" type="button" aria-pressed={sound.enabled} onClick={sound.toggle}>
+            {sound.enabled ? <Volume2 size={16} aria-hidden="true" /> : <Headphones size={16} aria-hidden="true" />} Sound {sound.enabled ? 'on' : 'off'}
+          </button>
+          <button className="secondaryAction compact" onClick={onClose} type="button"><X size={16} aria-hidden="true" /> Close lab</button>
         </div>
       </header>
-      {lab.introduction && <div className="decemberLabBrief"><LabCover labId={lab.id} /><p>{lab.introduction}</p></div>}
-      {activeRun.completed && !feedback ? (
-        <LabSummary lab={lab} run={activeRun} />
-      ) : shownStep ? (
-        <LabStepView
-          key={`${shownStep.id}:${feedback ? 'feedback' : activeRun.attemptsOnCurrentStep}`}
-          step={shownStep}
-          stepNumber={resolvedStepCount(activeRun, stepsById) + (feedback && !feedback.retrying ? 0 : 1)}
-          model={lab.model}
-          diagram={shownStep.diagramSpecId ? diagramsById.get(shownStep.diagramSpecId) : undefined}
-          feedback={feedback}
-          onRespond={(response) => respond(shownStep, response)}
-          onContinue={() => setFeedback(null)}
-        />
-      ) : null}
+      <div className="labPlayerGuide">
+        <div className="labPhasePicker" role="group" aria-label="Lab activity">
+          {experiment && <button type="button" aria-pressed={phase === 'explore'} onClick={() => selectPhase('explore')}>Explore</button>}
+          <button type="button" aria-pressed={phase === 'challenges'} onClick={() => selectPhase('challenges')}>Challenges</button>
+          {readyForTransfer && <button type="button" aria-pressed={phase === 'transfer'} onClick={() => selectPhase('transfer')}>Transfer practice</button>}
+        </div>
+        {completedChallenges > 0 && (
+          <div className="labProgressActions">
+            <span>{completedChallenges} {completedChallenges === 1 ? 'challenge' : 'challenges'} completed</span>
+            <button className="prepTextButton" onClick={restart} type="button"><RotateCcw size={14} aria-hidden="true" /> Restart</button>
+          </div>
+        )}
+      </div>
+      <div ref={content} className="labPlayerContent">
+        {experiment && (
+          <div hidden={phase !== 'explore'}>
+            <LabExperimentPlayer lab={lab} experiment={experiment} scenarioId={scenarioId} active={phase === 'explore'} onSelect={setScenarioId}
+              nextLabel={readyForTransfer ? 'Go to transfer practice' : 'Go to challenges'}
+              onStartChallenges={() => selectPhase(readyForTransfer ? 'transfer' : 'challenges', true)} playSound={sound.play} />
+            {lab.model && <ConceptStructure map={lab.model} />}
+          </div>
+        )}
+        {phase === 'challenges' && trail.length > 1 && <nav className="labHistoryNav" aria-label="Challenge history">
+          <button type="button" className="secondaryAction compact" disabled={index <= 0} onClick={() => setReviewId(trail[index-1]!)}>Previous challenge</button>
+          <span>Challenge {index + 1} of {trail.length} visited</span>
+          {reviewing && index < trail.length-1 && <button type="button" className="secondaryAction compact" onClick={() => setReviewId(trail[index+1] === currentId ? null : trail[index+1]!)}>Next visited challenge</button>}
+          {reviewing && currentId && <button type="button" className="prepTextButton" onClick={() => setReviewId(null)}>Resume current challenge</button>}
+        </nav>}
+        {phase === 'challenges' && reviewing && reviewedRecord && <section className="labChallengeStage" aria-label="Previous challenge review">
+          <header className="labChallengeHeading"><h4>{reviewing.prompt}</h4></header>
+          <strong>{reviewedRecord.outcome === 'correct' ? 'Correct' : reviewedRecord.outcome === 'unsure' ? 'Marked unsure' : 'Incorrect'}</strong>
+          {reviewedRecord.response && <LabResponseReview step={reviewing} response={reviewedRecord.response} retrying={false} />}
+          <p>{reviewing.feedback.correct}</p>
+          {reviewedDiagram && <ReviewDiagram spec={reviewedDiagram} compact />}
+        </section>}
+        {shownStep && !readyForTransfer && (
+          <div hidden={phase !== 'challenges' || Boolean(reviewing)}>
+            <LabStepView
+              key={`${shownStep.id}:${feedback ? 'feedback' : activeRun.attemptsOnCurrentStep}`}
+              step={shownStep}
+              active={phase === 'challenges' && !reviewing}
+              mechanism={/membrane.attack|\bMAC\b|C5b|complement/i.test(JSON.stringify(shownStep)) ? membraneAttack ?? experiment?.scenarios.find(s => s.id === 'pore') : undefined}
+              stepNumber={completedChallenges + (feedback && !feedback.retrying ? 0 : 1)}
+              diagram={shownStep.diagramSpecId ? diagramsById.get(shownStep.diagramSpecId) : undefined}
+              feedback={feedback}
+              showTransfer={activeRun.completed}
+              workedCase={recap || undefined}
+              recapLabel={recap ? recap.label : undefined}
+              onRecap={recap ? () => { setScenarioId(recap.id); selectPhase('explore', true) } : undefined}
+              onRespond={(response, hintUsed) => respond(shownStep, response, hintUsed)}
+              onContinue={continueLab}
+              playSound={sound.play}
+            />
+          </div>
+        )}
+        {readyForTransfer && <div hidden={phase !== 'transfer'}><LabSummary lab={lab} run={activeRun} /></div>}
+      </div>
     </article>
   )
 }
 
-/** A history record resolves its step unless it was a miss that still had retries left. */
+/** A history record resolves its step unless an incorrect response still has a retry left. */
 function resolvedStepCount(run: LabRunState, stepsById: Map<string, LabStep>): number {
   return run.history.filter((record) =>
     record.outcome !== 'incorrect' || record.attemptsOnStep >= (stepsById.get(record.stepId)?.maxRetries ?? 1),
@@ -100,221 +191,108 @@ function resolvedStepCount(run: LabRunState, stepsById: Map<string, LabStep>): n
 
 function LabSummary({ lab, run }: { lab: GuidedLab; run: LabRunState }) {
   const byRelationship = new Map<RelationshipKind, { correct: number; total: number }>()
+  const firstMisses = new Set<string>()
   for (const record of run.history) {
     if (record.attemptsOnStep !== 1) continue
     const entry = byRelationship.get(record.relationship) ?? { correct: 0, total: 0 }
     entry.total += 1
     if (record.outcome === 'correct') entry.correct += 1
+    else firstMisses.add(record.stepId)
     byRelationship.set(record.relationship, entry)
   }
+  const toRevisit = lab.steps.filter((step) => firstMisses.has(step.id))
   return (
     <section className="decemberLabSummary">
-      <h4>Lab complete</h4>
-      {lab.heldOutTransferProbeIds.length > 0 && <p>New questions on this topic become eligible for your daily deck after three days.</p>}
+      <div className="labCompleteHeading">
+        <h4 tabIndex={-1} data-lab-heading>Challenges complete</h4>
+        {lab.heldOutTransferProbeIds.length > 0 && <p>New questions on this topic become eligible for your daily deck after three days.</p>}
+      </div>
       <ul className="decemberLabResults">
         {[...byRelationship].map(([kind, { correct, total }]) => (
           <li key={kind}><strong>{RELATIONSHIP_METADATA[kind].label}</strong> {correct} of {total} first-pass answers correct</li>
         ))}
       </ul>
-      {lab.model && <details className="decemberPracticeMap"><summary>Review the lab model</summary><ConceptStructure map={lab.model} /></details>}
+      {toRevisit.length > 0 && (
+        <section className="labReference labMissedNotes">
+          <h5>Challenges to revisit</h5>
+          <ul>{toRevisit.map((step) => <li key={step.id}><strong>{step.prompt}</strong><p>{step.feedback.correct}</p></li>)}</ul>
+        </section>
+      )}
       {lab.practice && (
         <div className="decemberLabTransfer">
           <h5>Apply what you learned</h5>
-          <GuidedPractice questions={lab.practice} maps={lab.model ? [lab.model] : undefined} />
+          <GuidedPractice setId={`lab/${lab.id}`} questions={lab.practice} maps={lab.model ? [lab.model] : undefined} />
         </div>
       )}
     </section>
   )
 }
 
-function LabStepView({ step, stepNumber, model, diagram, feedback, onRespond, onContinue }: {
+function LabStepView({ step, active, mechanism, workedCase, stepNumber, diagram, feedback, showTransfer, recapLabel, onRecap, onRespond, onContinue, playSound }: {
   step: LabStep
+  workedCase?: LabScenario
+  mechanism?: LabScenario
+  active: boolean
   stepNumber: number
-  model?: ConceptMap
   diagram: DiagramSpec | undefined
   feedback: StepFeedback | null
-  onRespond: (response: LabStepUserResponse) => void
+  showTransfer: boolean
+  recapLabel?: string
+  onRecap?: () => void
+  onRespond: (response: LabStepUserResponse, hintUsed: boolean) => void
   onContinue: () => void
+  playSound: (cue: LabSound) => void
 }) {
+  const [watching, setWatching] = useState(false)
+  const [hintUsed, setHintUsed] = useState(false)
+  const [hintOpen, setHintOpen] = useState(false)
   const action = useRef<HTMLButtonElement>(null)
   const prompt = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
-    if (feedback) action.current?.focus({ preventScroll: true })
-    else if (stepNumber > 1) prompt.current?.focus({ preventScroll: true })
+    if (feedback) action.current?.focus()
+    else if (stepNumber > 1) prompt.current?.focus()
   }, [feedback, stepNumber])
 
-  const asksAboutDiagram = Boolean(step.diagramState?.hideLabels?.length)
-  const showStepDiagram = diagram && (feedback ? !feedback.retrying && (asksAboutDiagram || !model) : asksAboutDiagram)
-  const showModel = model && feedback && !feedback.retrying && !showStepDiagram
   return (
-    <section className="decemberLabStep" data-visual={Boolean(showStepDiagram || showModel)}>
-      <div className="decemberLabExercise">
-        <p className="decemberLabStepLabel">Step {stepNumber} · {RELATIONSHIP_METADATA[step.relationship].label}</p>
-        <h4 ref={prompt} tabIndex={-1} className="decemberStepPrompt">{step.prompt}</h4>
-        {step.teachNote && !feedback && <p className="decemberTeachNote">{step.teachNote}</p>}
-        {showStepDiagram && !feedback && <ReviewDiagram spec={diagram} state={step.diagramState} compact />}
-        {feedback ? (
-          <>
-            <div className="decemberStepFeedback" data-outcome={feedback.outcome} role="status">
-              <strong>{feedback.outcome === 'correct' ? 'Correct' : feedback.retrying ? 'Check your reasoning' : 'Worked answer'}</strong>
-              <p>{feedback.text}</p>
+    <section className="labChallengeStage" aria-label="Current challenge">
+      <header className="labChallengeHeading">
+        <div><span>Challenge {stepNumber}</span><span>{CHALLENGE_ACTIONS[step.kind]}</span></div>
+        <h4 ref={prompt} tabIndex={-1} data-lab-heading>{step.prompt}</h4>
+      </header>
+      {mechanism && <div className="labMechanismHelp">
+        <button type="button" className="secondaryAction compact" aria-expanded={watching} onClick={()=>{setWatching(!watching); setHintUsed(true)}}>{watching ? 'Return to this challenge' : 'Watch membrane attack complex assembly'}</button>
+        {watching && <><MechanismPlayer showExplanation scenario={mechanism} active={active} onActivate={()=>{}} /><p>{mechanism.takeaway}</p></>}
+      </div>}
+      {feedback ? (
+        <div className="labChallengeResult">
+          <div className="labResultMessage" data-outcome={feedback.outcome} role="status">
+            <strong>{feedback.outcome === 'correct' ? 'Correct' : feedback.retrying ? 'Take another look' : 'Worked answer'}</strong>
+            <p>{feedback.text}</p>
+          </div>
+          <LabResponseReview step={step} response={feedback.response} retrying={feedback.retrying} />
+          {step.teachNote && !feedback.retrying && <p className="labContextNote">{step.teachNote}</p>}
+          <div className="reviewActions">
+            <button ref={action} className="primaryAction" onClick={onContinue} type="button">
+              {feedback.retrying ? 'Try this challenge again' : showTransfer ? 'Go to transfer practice' : 'Next challenge'} <ArrowRight size={16} aria-hidden="true" />
+            </button>
+            {onRecap && <button className="secondaryAction compact" type="button" onClick={onRecap}>Explore {recapLabel}</button>}
+          </div>
+          {workedCase && !diagram && !feedback.retrying && <MechanismPlayer showExplanation scenario={workedCase} active={active} onActivate={()=>{}} />}
+          {diagram && !feedback.retrying && <section className="labReference" aria-label="Worked diagram"><ReviewDiagram spec={diagram} compact /></section>}
+        </div>
+      ) : (
+        <div className="labChallengeBoard">
+          <LabChallenge step={step} onRespond={(response) => onRespond(response, hintUsed)} playSound={playSound} />
+          {step.teachNote && (
+            <div className="labHint">
+              <button className="prepTextButton" aria-expanded={hintOpen} type="button" onClick={() => { setHintUsed(true); setHintOpen(!hintOpen) }}>
+                <Lightbulb size={16} aria-hidden="true" />{hintOpen ? 'Hide hint' : 'Show a hint'}
+              </button>
+              {hintOpen && <p>{step.teachNote}</p>}
             </div>
-            <button ref={action} className="primaryAction" onClick={onContinue} type="button">{feedback.retrying ? 'Try again' : 'Continue'}</button>
-          </>
-        ) : <StepInput step={step} onRespond={onRespond} />}
-      </div>
-      {feedback && (showStepDiagram || showModel) && (
-        <aside className="decemberLabVisual" aria-label="Lab model">
-          {showStepDiagram && <ReviewDiagram spec={diagram} compact />}
-          {showModel && <ConceptStructure map={model} />}
-        </aside>
+          )}
+        </div>
       )}
     </section>
-  )
-}
-
-function StepInput({ step, onRespond }: {
-  step: LabStep
-  onRespond: (response: LabStepUserResponse) => void
-}) {
-  switch (step.kind) {
-    case 'claim_check':
-      return (
-        <div className="decemberSegmented" role="group" aria-label="Is the claim true?">
-          <button type="button" onClick={() => onRespond({ value: 'true' })}>True</button>
-          <button type="button" onClick={() => onRespond({ value: 'false' })}>False</button>
-          <button type="button" onClick={() => onRespond({ value: 'unsure' })}>Not sure</button>
-        </div>
-      )
-    case 'justification':
-    case 'quantitative': {
-      const choices = step.kind === 'justification'
-        ? step.response.choices.map((choice) => ({ id: choice.id, label: choice.text }))
-        : step.response.choices
-      return (
-        <div className="decemberChoiceList">
-          {choices.map((choice) => (
-            <button key={choice.id} type="button" onClick={() => onRespond({ choiceId: choice.id })}>{choice.label}</button>
-          ))}
-        </div>
-      )
-    }
-    case 'hotspot':
-      return (
-        <div className="decemberChoiceList">
-          {step.response.options.map((option) => (
-            <button key={option.id} type="button" onClick={() => onRespond({ regionId: option.id })}>{option.label}</button>
-          ))}
-        </div>
-      )
-    case 'clause_debug':
-      return <ClauseDebugInput step={step} onRespond={onRespond} />
-    case 'classify':
-      return <ClassifyInput step={step} onRespond={onRespond} />
-    case 'route':
-    case 'chain':
-      return <OrderInput items={step.response.items} onRespond={onRespond} />
-    case 'perturbation':
-      return <PerturbationInput step={step} onRespond={onRespond} />
-  }
-}
-
-function ClauseDebugInput({ step, onRespond }: {
-  step: Extract<LabStep, { kind: 'clause_debug' }>
-  onRespond: (response: LabStepUserResponse) => void
-}) {
-  const [falseClauseId, setFalseClauseId] = useState<string | null>(null)
-  const [correctionId, setCorrectionId] = useState<string | null>(null)
-  return (
-    <div className="decemberClauseDebug">
-      <p className="decemberInputLabel">1. Tap the false clause</p>
-      <div className="decemberChoiceList">
-        {step.response.clauses.map((clause) => (
-          <button key={clause.id} type="button" aria-pressed={falseClauseId === clause.id} onClick={() => setFalseClauseId(clause.id)}>{clause.text}</button>
-        ))}
-      </div>
-      <p className="decemberInputLabel">2. Choose the correction</p>
-      <div className="decemberChoiceList">
-        {step.response.corrections.map((correction) => (
-          <button key={correction.id} type="button" aria-pressed={correctionId === correction.id} disabled={!falseClauseId} onClick={() => setCorrectionId(correction.id)}>{correction.text}</button>
-        ))}
-      </div>
-      <button className="primaryAction" disabled={!falseClauseId || !correctionId} onClick={() => onRespond({ falseClauseId: falseClauseId!, correctionId: correctionId! })} type="button">Check</button>
-    </div>
-  )
-}
-
-function ClassifyInput({ step, onRespond }: {
-  step: Extract<LabStep, { kind: 'classify' }>
-  onRespond: (response: LabStepUserResponse) => void
-}) {
-  const [assignments, setAssignments] = useState<Record<string, string>>({})
-  const complete = step.response.items.every((item) => assignments[item.id])
-  return (
-    <div className="decemberClassify">
-      {step.response.items.map((item) => (
-        <div className="decemberClassifyRow" key={item.id}>
-          <span>{item.label}</span>
-          <div className="decemberSegmented" role="group" aria-label={item.label}>
-            {step.response.bins.map((bin) => (
-              <button key={bin} type="button" aria-pressed={assignments[item.id] === bin} onClick={() => setAssignments({ ...assignments, [item.id]: bin })}>{bin}</button>
-            ))}
-          </div>
-        </div>
-      ))}
-      <button className="primaryAction" disabled={!complete} onClick={() => onRespond({ assignments })} type="button">Check</button>
-    </div>
-  )
-}
-
-function OrderInput({ items, onRespond }: {
-  items: string[]
-  onRespond: (response: LabStepUserResponse) => void
-}) {
-  const [order, setOrder] = useState<string[]>([])
-  const remaining = items.filter((item) => !order.includes(item))
-  return (
-    <div className="decemberOrder">
-      <ol className="decemberOrderTrack" aria-label="Your order">
-        {order.map((item, index) => (
-          <li key={item}><span>{index + 1}</span>{item}</li>
-        ))}
-        {order.length === 0 && <li className="decemberOrderEmpty">Tap the items below in order.</li>}
-      </ol>
-      <div className="decemberChoiceList">
-        {remaining.map((item) => (
-          <button key={item} type="button" onClick={() => setOrder([...order, item])}>{item}</button>
-        ))}
-      </div>
-      <div className="reviewActions">
-        <button className="secondaryAction compact" disabled={!order.length} onClick={() => setOrder(order.slice(0, -1))} type="button">Undo</button>
-        <button className="primaryAction" disabled={remaining.length > 0} onClick={() => onRespond({ order })} type="button">Check</button>
-      </div>
-    </div>
-  )
-}
-
-const DIRECTION_LABELS = { up: '↑ Up', down: '↓ Down', unchanged: '— Same' } as const
-
-function PerturbationInput({ step, onRespond }: {
-  step: Extract<LabStep, { kind: 'perturbation' }>
-  onRespond: (response: LabStepUserResponse) => void
-}) {
-  const [predictions, setPredictions] = useState<Record<string, 'up' | 'down' | 'unchanged'>>({})
-  const complete = step.response.variables.every((variable) => predictions[variable.id])
-  return (
-    <div className="decemberClassify">
-      {step.response.variables.map((variable) => (
-        <div className="decemberClassifyRow" key={variable.id}>
-          <span>{variable.label}</span>
-          <div className="decemberSegmented" role="group" aria-label={variable.label}>
-            {(['up', 'down', 'unchanged'] as const).map((direction) => (
-              <button key={direction} type="button" aria-pressed={predictions[variable.id] === direction} onClick={() => setPredictions({ ...predictions, [variable.id]: direction })}>{DIRECTION_LABELS[direction]}</button>
-            ))}
-          </div>
-        </div>
-      ))}
-      <button className="primaryAction" disabled={!complete} onClick={() => onRespond({ predictions })} type="button">Check</button>
-    </div>
   )
 }

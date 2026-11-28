@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-immune-cell-identity",
     "number": 3,
-    "version": 3,
+    "version": 4,
     "title": "Immune cell families and their jobs",
     "week": 1,
     "conceptIds": [
@@ -160,6 +160,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "A lab report shows increased neutrophils while lymphocyte count is unchanged. Can total leukocytes still rise?",
+        "hint": "Treat the total as a sum of categories.",
+        "choices": [
+          {
+            "text": "Yes. Neutrophils count toward the total.",
+            "feedback": "The total includes several white-blood-cell branches."
+          },
+          {
+            "text": "No. Only lymphocytes are counted as leukocytes.",
+            "followUp": {
+              "prompt": "Which is the umbrella count?",
+              "choices": [
+                {
+                  "text": "Lymphocytes"
+                },
+                {
+                  "text": "Leukocytes",
+                  "feedback": "A total leukocyte count includes lymphocytes and other white-blood-cell types."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a mixed blood sample, interferon protein is abundant but lymphocyte numbers are unchanged. Which comparison actually tests an interferon response?",
+        "hint": "Separate the messenger, its recipient, and a census.",
+        "choices": [
+          {
+            "text": "The percentage of leukocytes classified as lymphocytes after exposure",
+            "feedback": "The percentage counts a cell group. It does not show whether recipient cells responded to the signal.",
+            "followUp": {
+              "prompt": "Which could be the responding cell in an interferon assay?",
+              "choices": [
+                {
+                  "text": "Only a newly expanded B-cell clone",
+                  "feedback": "Innate interferon signaling can occur before clonal expansion."
+                },
+                {
+                  "text": "A receptor-bearing epithelial cell",
+                  "feedback": "Many nucleated cells can respond to type I interferons."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Antiviral gene expression in recipient cells before and after exposure",
+            "feedback": "A recipient responds to type I interferon by changing transcription. A leukocyte count measures abundance."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A dendritic cell carries both class I and class II MHC. Does finding class II establish that it lacks class I?",
+        "hint": "Distinguish membership in two categories from mutually exclusive labels.",
+        "choices": [
+          {
+            "text": "No. Both classes can occur on that cell.",
+            "feedback": "Professional antigen-presenting cells can show both classes. Read the specific complex in the question."
+          },
+          {
+            "text": "Yes. Each presenting cell expresses only one class.",
+            "followUp": {
+              "prompt": "Which cell type is normally associated with class II presentation?",
+              "choices": [
+                {
+                  "text": "All red blood cells"
+                },
+                {
+                  "text": "Dendritic cells",
+                  "feedback": "Dendritic cells are professional antigen-presenting cells. Mature mammalian red blood cells lack the usual class II display."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "steps": [
@@ -558,7 +641,7 @@
         },
         "feedback": {
           "correct": "Classification: monocytes are myeloid leukocytes that differentiate into macrophages, not lymphoid lymphocytes.",
-          "incorrect": "Classification: lymphocytes are strictly B, T, and NK cells; monocytes belong to the myeloid lineage.",
+          "incorrect": "Monocytes and lymphocytes can both look agranular. Their cell families differ. B cells, T cells, and natural killer cells are familiar lymphocytes.",
           "unsure": "Check lineage origin: monocytes come from myeloid progenitors; B, T, and NK come from lymphoid."
         },
         "next": {
@@ -633,35 +716,35 @@
         },
         "response": {
           "bins": [
-            "MHC class I pathway (8 x 1 = 8)",
-            "MHC class II pathway (4 x 2 = 8)"
+            "MHC class I pathway",
+            "MHC class II pathway"
           ],
           "items": [
             {
               "id": "i1",
               "label": "CD8 coreceptor on cytotoxic T cells",
-              "expectedBin": "MHC class I pathway (8 x 1 = 8)"
+              "expectedBin": "MHC class I pathway"
             },
             {
               "id": "i2",
               "label": "CD4 coreceptor on helper T cells",
-              "expectedBin": "MHC class II pathway (4 x 2 = 8)"
+              "expectedBin": "MHC class II pathway"
             },
             {
               "id": "i3",
               "label": "Expressed on nearly all nucleated host cells",
-              "expectedBin": "MHC class I pathway (8 x 1 = 8)"
+              "expectedBin": "MHC class I pathway"
             },
             {
               "id": "i4",
-              "label": "Restricted to professional antigen-presenting cells",
-              "expectedBin": "MHC class II pathway (4 x 2 = 8)"
+              "label": "Commonly expressed by dendritic cells, macrophages, and B cells",
+              "expectedBin": "MHC class II pathway"
             }
           ]
         },
         "feedback": {
-          "correct": "Functional: rule of 8 holds—CD8 binds MHC I on nucleated cells; CD4 binds MHC II on APCs.",
-          "incorrect": "Functional: multiply coreceptor by MHC class to get 8—CD8 pairs with MHC I, CD4 with MHC II."
+          "correct": "CD8 T cells recognize peptides on class I MHC. CD4 T cells recognize peptides on class II MHC, typical of professional presenting cells.",
+          "incorrect": "Trace the source and reader. Most nucleated cells display class I. Professional presenting cells commonly display class II for CD4 T cells."
         },
         "next": {
           "correct": "s9",
@@ -764,24 +847,380 @@
     },
     "model": {
       "id": "lab-immune-cell-identity-model",
-      "title": "Cell membership and immune role",
-      "layout": "comparison",
+      "title": "White blood cell family tree",
+      "layout": "hierarchy",
+      "root": {
+        "label": "Leukocytes",
+        "detail": "All white blood cells"
+      },
       "nodes": [
         {
           "label": "Granulocytes",
-          "detail": "Neutrophils are granulocytes and can engulf microbes."
+          "detail": "Include neutrophils, eosinophils, and basophils.",
+          "association": "Innate",
+          "members": [
+            {
+              "label": "Neutrophils",
+              "detail": "Recruit rapidly and engulf microbes.",
+              "association": "Innate"
+            }
+          ]
         },
         {
-          "label": "Adaptive lymphocytes",
-          "detail": "Conventional B and T cells use antigen-specific receptors."
+          "label": "Monocytes",
+          "detail": "Circulating cells that can give rise to macrophages in tissue.",
+          "association": "Innate"
         },
         {
-          "label": "Innate lymphocytes",
-          "detail": "Natural killer cells can respond to stressed cells without prior clonal priming to that specific target."
+          "label": "Lymphocytes",
+          "detail": "One of the major groups of white blood cells.",
+          "members": [
+            {
+              "label": "B cells",
+              "detail": "Some activated B cells become antibody-secreting plasma cells.",
+              "association": "Adaptive"
+            },
+            {
+              "label": "T cells",
+              "detail": "Conventional T cells use receptors that recognize peptide–MHC displays.",
+              "association": "Adaptive"
+            },
+            {
+              "label": "Natural killer cells",
+              "detail": "Respond to activation and inhibition signals on stressed cells.",
+              "association": "Innate"
+            }
+          ]
         }
       ],
-      "takeaway": "A cell can be a lymphocyte and still act in innate defense. Use family and function as separate checks."
-    }
+      "takeaway": "Read the family first and the immune role second. Natural killer cells sit inside the lymphocyte group and act mainly in innate defense."
+    },
+    "experiment": {
+      "goal": "Place cells in the white blood cell family tree, then classify their roles. Compare those cells with a soluble interferon signal.",
+      "concepts": [
+        {
+          "title": "Group versus example",
+          "explanation": "Leukocyte means white blood cell. Lymphocytes are one family within leukocytes. Neutrophils and monocytes provide examples outside that family."
+        },
+        {
+          "title": "Group versus role",
+          "explanation": "Conventional B and T cells use antigen-specific receptors. Natural killer cells are lymphocytes with a primarily innate role."
+        },
+        {
+          "title": "Recognition, signal, and response",
+          "explanation": "A cytokine is a messenger. Type I interferons can induce antiviral gene expression in responding cells. Natural killer cells act as cells and can kill stressed targets."
+        },
+        {
+          "title": "Two common presentation routes",
+          "explanation": "Most nucleated cells express class I MHC, which pairs with CD8 T-cell recognition. Class II MHC is typically expressed by professional antigen-presenting cells and pairs with CD4 T cells."
+        },
+        {
+          "title": "Family and immune response",
+          "explanation": "Classify the cell twice. Its developmental family places it among lymphocytes. Its receptors and response put conventional B and T cells in adaptive immunity and natural killer cells in innate immunity. A cell family can span both branches."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "neutrophil",
+          "label": "Place a neutrophil",
+          "setup": "The counting instrument identifies a white blood cell with a segmented nucleus. Use the cell's identity to test the family tree.",
+          "frames": [
+            {
+              "title": "Find the umbrella group",
+              "explanation": "The cell is a leukocyte, the broad white-blood-cell category.",
+              "effect": "observe",
+              "labels": [
+                "White blood cells",
+                "Leukocyte group",
+                "Neutrophil belongs here"
+              ]
+            },
+            {
+              "title": "Choose the granulocyte branch",
+              "explanation": "A neutrophil is a member of the granulocyte branch. B, T and natural killer cells are in the lymphocyte branch.",
+              "effect": "split",
+              "labels": [
+                "Granulocytes",
+                "Leukocyte families",
+                "Lymphocytes"
+              ]
+            },
+            {
+              "title": "Follow the cell's job",
+              "explanation": "A neutrophil can migrate into tissue and engulf microbes as part of the innate response.",
+              "effect": "move",
+              "labels": [
+                "Neutrophil",
+                "Engulfs microbes",
+                "Innate defense"
+              ]
+            }
+          ],
+          "takeaway": "Classify from broad group to cell family first. Name the cell's direct job separately.",
+          "revisitSteps": [
+            "s1",
+            "s1b",
+            "s2",
+            "s6b"
+          ],
+          "prediction": {
+            "prompt": "Which family contains a neutrophil?",
+            "choices": [
+              {
+                "text": "Lymphocytes",
+                "feedback": "A leukocyte can be a granulocyte, monocyte, or lymphocyte."
+              },
+              {
+                "text": "Granulocytes",
+                "feedback": "Neutrophils are granulocytes within the leukocyte umbrella."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "natural-killer",
+          "label": "Place a natural killer cell",
+          "setup": "A natural killer cell appears in the lymphocyte count. A stressed cell is nearby.",
+          "frames": [
+            {
+              "title": "Start with identity",
+              "explanation": "The natural killer cell belongs under leukocytes and then lymphocytes.",
+              "effect": "observe",
+              "labels": [
+                "Leukocytes",
+                "Lymphocytes",
+                "Natural killer cell"
+              ]
+            },
+            {
+              "title": "Separate family from immune role",
+              "explanation": "B and T cells use antigen-specific receptors generated during development. Natural killer cells use a different balance of activating and inhibitory signals.",
+              "effect": "split",
+              "labels": [
+                "B and T cells",
+                "Different immune roles",
+                "Natural killer cells"
+              ]
+            },
+            {
+              "title": "Signals influence killing",
+              "explanation": "Features of a stressed target can shift that balance toward killing. This differs from antibody release and peptide-specific T-cell recognition.",
+              "effect": "signal",
+              "labels": [
+                "Stressed target",
+                "Activation and inhibition",
+                "Killing response"
+              ]
+            }
+          ],
+          "takeaway": "Natural killer cells provide a counterexample to the claim that every lymphocyte performs adaptive immunity.",
+          "revisitSteps": [
+            "s3",
+            "s3b",
+            "s4",
+            "s4b",
+            "s5",
+            "s6",
+            "s9"
+          ],
+          "prediction": {
+            "prompt": "Which pair of labels fits this cell?",
+            "choices": [
+              {
+                "text": "Lymphocyte and primarily innate",
+                "feedback": "Natural killer cells belong to the lymphocyte family and act mainly in innate defense."
+              },
+              {
+                "text": "Lymphocyte and conventional adaptive",
+                "feedback": "Conventional B and T cells are the adaptive members here. The whole family has more than one immune role."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "presentation",
+          "label": "Read an antigen display",
+          "setup": "A professional antigen-presenting cell can carry both classes of major histocompatibility complex (MHC). Follow the display to the responding cell.",
+          "frames": [
+            {
+              "title": "Look at the display",
+              "explanation": "Antigen-presenting cells can display peptide fragments on class II MHC and also carry class I MHC.",
+              "effect": "observe",
+              "labels": [
+                "Presenting cell",
+                "Peptide display",
+                "Class II MHC"
+              ]
+            },
+            {
+              "title": "Read the peptide–MHC pair",
+              "explanation": "A CD4 T cell's receptor can recognize the right peptide in the context of class II MHC. CD4 supports that interaction.",
+              "effect": "bind",
+              "labels": [
+                "Peptide on class II",
+                "Recognition",
+                "CD4 T cell receptor"
+              ]
+            },
+            {
+              "title": "Activate the appropriate response",
+              "explanation": "With the needed signals, the activated helper cell coordinates other immune cells. The presenting molecule supplies the display.",
+              "effect": "signal",
+              "labels": [
+                "Activated helper cell",
+                "Signals to partners",
+                "Coordinated response"
+              ]
+            }
+          ],
+          "takeaway": "Separate the cell carrying the display, the MHC class, and the cell reading it.",
+          "prediction": {
+            "prompt": "Which T cell usually reads peptide displayed on class II MHC?",
+            "choices": [
+              {
+                "text": "CD8 cytotoxic T cell",
+                "feedback": "The rule depends on which class displays the peptide, even when both classes sit on the same cell."
+              },
+              {
+                "text": "CD4 helper T cell",
+                "feedback": "Class II MHC pairs with CD4. Class I MHC pairs with CD8."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "revisitSteps": [
+            "s8",
+            "s8b"
+          ]
+        },
+        {
+          "id": "interferon",
+          "label": "Send an innate signal",
+          "setup": "During an early response to a viral infection, a tissue cell releases type I interferons. A nearby cell has receptors for this signal.",
+          "prediction": {
+            "prompt": "Which observation directly follows interferon signaling in this model?",
+            "choices": [
+              {
+                "text": "The interferon molecule joins the white blood cell count as a lymphocyte.",
+                "feedback": "A leukocyte is a cell. A soluble signal can act on a cell while remaining a protein molecule."
+              },
+              {
+                "text": "The responding cell changes expression of antiviral genes.",
+                "feedback": "Type I interferons are signals. The responding cell carries out the changes in gene expression."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "A tissue cell releases a messenger",
+              "explanation": "Type I interferons can act on nearby cells during an innate response. They are signaling proteins.",
+              "effect": "signal",
+              "labels": [
+                "Tissue cell",
+                "Type I interferon",
+                "Neighboring cell"
+              ]
+            },
+            {
+              "title": "A responding cell receives the message",
+              "explanation": "The signal binds to a receptor on the responding cell and changes gene activity inside it.",
+              "effect": "bind",
+              "labels": [
+                "Interferon",
+                "Receptor binding",
+                "Responding cell"
+              ]
+            },
+            {
+              "title": "A new state changes the cell's response",
+              "explanation": "The responding cell expresses antiviral genes. Compare that role with a B cell making antibodies or an innate natural killer cell responding to a stressed target.",
+              "effect": "observe",
+              "labels": [
+                "Neighboring cell",
+                "Antiviral genes expressed",
+                "Antiviral state"
+              ]
+            }
+          ],
+          "takeaway": "Classify the actor before classifying its job. Interferon is a signal. Leukocyte is a cell category. Lymphocyte is a family within that category.",
+          "revisitSteps": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Separate lineage, recognition and effector action",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "All leukocytes",
+            "Neutrophils and lymphocytes are both white blood cells. A neutrophil provides a counterexample to the claim that every leukocyte is a lymphocyte."
+          ],
+          [
+            "Inside the lymphocyte family",
+            "B and T cells have rearranged antigen receptors. Natural killer cells are lymphocytes that can respond through germline-encoded activating and inhibitory receptors."
+          ],
+          [
+            "A soluble signal",
+            "Type I interferons induce antiviral gene expression in responding cells. The responding cell need not be the cell that first released the signal."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-18-1.webp",
+        "alt": "Blood smear showing erythrocytes, platelets and several white cell types in the same field.",
+        "caption": "Use an erythrocyte as a size reference. A segmented nucleus helps identify a neutrophil. A small lymphocyte has a dense, round nucleus and a narrow rim of cytoplasm.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.1 · PDF p. 685",
+          "provided": true
+        },
+        "scenarioId": "neutrophil"
+      },
+      {
+        "src": "/review/textbooks/alberts-24-9.webp",
+        "alt": "Scanning electron micrograph of a natural killer cell contacting a target cell.",
+        "caption": "The micrograph shows contact. To explain the response, distinguish the natural killer cell’s activating and inhibitory signals from the antigen receptors of adaptive lymphocytes.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–9 · PDF p. 1339",
+          "provided": true
+        },
+        "scenarioId": "natural-killer"
+      },
+      {
+        "src": "/review/textbooks/vander-18-8.webp",
+        "alt": "One cell releases type I interferon and a neighboring cell changes its response.",
+        "caption": "Follow the messenger to the responding cell. Binding induces antiviral proteins and can limit subsequent replication there.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.8 · PDF p. 692",
+          "provided": true
+        },
+        "scenarioId": "interferon"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–13 · PDF p. 1343"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.1 · PDF p. 685"
+      },
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 24–9 · PDF p. 1339"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 18.8 · PDF p. 692"
+      }
+    ]
   },
   "transferProbes": [
     {
@@ -906,14 +1345,14 @@
           "id": "c",
           "text": "Virus-infected B cells from strain A displaying viral peptides on strain A MHC class I",
           "correct": true,
-          "explanation": "Conditional: B cells are nucleated and express self MHC class I, satisfying CD8 binding (8 x 1 = 8) and self-MHC restriction."
+          "explanation": "Conditional: B cells are nucleated and express self MHC class I, satisfying CD8 binding and self-MHC restriction."
         },
         {
           "id": "d",
           "text": "Virus-infected dendritic cells from strain A displaying viral peptides exclusively on MHC class II",
           "correct": false,
           "trap": "wrong_attribution",
-          "explanation": "Peptides on MHC class II activate CD4 helper T cells (4 x 2 = 8), not CD8 cytotoxic T cells."
+          "explanation": "Peptides on MHC class II activate CD4 helper T cells, not CD8 cytotoxic T cells."
         }
       ],
       "takeaway": "CD8 cytotoxic T cells lyse infected nucleated cells displaying foreign peptide on self MHC class I."

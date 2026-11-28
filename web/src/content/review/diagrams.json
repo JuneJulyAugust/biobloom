@@ -29,9 +29,9 @@
     "caption": "Cell identity and immune branch are two separate classifications: NK cells are lymphocytes by identity and innate by branch.",
     "altText": "Hierarchy showing leukocytes splitting into granulocytes, monocytes, and lymphocytes (B cells, T cells, NK cells), with innate and adaptive branch badges.",
     "regions": [
-      { "id": "leukocytes", "label": "Leukocytes (white blood cells)", "sublabel": "All nucleated immune cells", "tone": "cell", "group": "root" },
+      { "id": "leukocytes", "label": "Leukocytes (white blood cells)", "sublabel": "Three major circulating groups shown", "tone": "cell", "group": "root" },
       { "id": "granulocytes", "label": "Granulocytes", "sublabel": "Neutrophil, eosinophil, basophil", "tone": "alert", "badge": "Innate", "group": "child" },
-      { "id": "monocytes", "label": "Monocytes & Macrophages", "sublabel": "Phagocytes + dendritic cells", "tone": "membrane", "badge": "Innate / APC", "group": "child" },
+      { "id": "monocytes", "label": "Monocytes", "sublabel": "Circulating cells that can give rise to macrophages", "tone": "membrane", "badge": "Innate", "group": "child" },
       { "id": "lymphocytes", "label": "Lymphocytes", "sublabel": "B cells, T cells, NK cells", "tone": "lymph", "badge": "Both branches", "group": "child" },
       { "id": "bt-cells", "label": "B & T lymphocytes", "sublabel": "Plasma cells, Th, Tc", "tone": "positive", "badge": "Adaptive", "group": "leaf" },
       { "id": "nk-cells", "label": "Natural Killer (NK) cells", "sublabel": "Kill MHC-I-low / virus-infected cells", "tone": "hormone", "badge": "Innate lymphocyte", "group": "leaf" }
@@ -53,8 +53,8 @@
     "regions": [
       { "id": "complement", "label": "Complement cascade", "sublabel": "C3a/C5a inflammation · C3b opsonin · MAC lysis", "tone": "alert", "items": ["Activated by microbe or IgM/IgG", "Does not accelerate marrow hematopoiesis"] },
       { "id": "antibodies", "label": "Antibody classes", "sublabel": "Each molecule has one epitope specificity", "tone": "lymph", "items": ["IgM: pentamer + J chain, strong complement", "IgG: monomer, crosses placenta, opsonin", "IgA: dimer + J chain, mucosal secretions", "IgE: mast cells & allergies"] },
-      { "id": "mhc1", "label": "MHC class I -> CD8+ Tc", "sublabel": "All nucleated cells (8 x 1 = 8)", "tone": "blood", "items": ["Displays endogenous peptides", "Kills infected host cell"] },
-      { "id": "mhc2", "label": "MHC class II -> CD4+ Th", "sublabel": "Professional APCs only (4 x 2 = 8)", "tone": "positive", "items": ["Displays phagocytosed peptides", "Activates B cells & macrophages"] }
+      { "id": "mhc1", "label": "MHC class I → CD8 T cells", "sublabel": "Most nucleated cells", "tone": "blood", "items": ["Typically presents peptides from inside the cell", "Activated cytotoxic T cells can kill recognized targets"] },
+      { "id": "mhc2", "label": "MHC class II → CD4 T cells", "sublabel": "Typical of professional antigen-presenting cells", "tone": "positive", "items": ["Typically presents peptides from internalized material", "Activated helper T cells can coordinate B cells and macrophages"] }
     ],
     "arrows": [
       { "id": "c1", "from": "antibodies", "to": "complement", "label": "Classical pathway (IgM/IgG)", "style": "solid", "tone": "lymph" }
@@ -64,12 +64,12 @@
     "id": "endocrine-glucose-homeostasis",
     "kind": "feedback",
     "title": "Blood glucose homeostasis: insulin vs glucagon",
-    "caption": "Insulin lowers blood glucose via GLUT4 uptake and glycogen storage while suppressing ketogenesis; glucagon raises blood glucose via hepatic glycogenolysis and gluconeogenesis.",
+    "caption": "Insulin increases glucose uptake in muscle and fat and reduces glucose output from the liver. Glucagon increases liver glucose output through glycogen breakdown and gluconeogenesis.",
     "altText": "Feedback diagram contrasting pancreatic beta-cell insulin release during high glucose with alpha-cell glucagon release during low glucose.",
     "regions": [
       { "id": "high-glucose", "label": "High blood glucose", "sublabel": "Fed state", "tone": "alert" },
       { "id": "beta-insulin", "label": "Pancreatic beta cells -> Insulin", "sublabel": "Anabolic signal", "tone": "positive" },
-      { "id": "insulin-targets", "label": "Muscle, adipose, liver", "sublabel": "GLUT4 uptake up · glycogen synthesis up · ketones down", "tone": "cell" },
+      { "id": "insulin-targets", "label": "Muscle, adipose, liver", "sublabel": "Muscle and fat increase GLUT4 uptake. Liver favors storage and lowers glucose output.", "tone": "cell" },
       { "id": "low-glucose", "label": "Low blood glucose", "sublabel": "Fasting state", "tone": "energy" },
       { "id": "alpha-glucagon", "label": "Pancreatic alpha cells -> Glucagon", "sublabel": "Catabolic signal", "tone": "hormone" },
       { "id": "glucagon-target", "label": "Liver", "sublabel": "Glycogen breakdown + gluconeogenesis up", "tone": "membrane" }

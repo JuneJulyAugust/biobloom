@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-autonomic-organ-responses",
     "number": 15,
-    "version": 1,
+    "version": 2,
     "title": "Autonomic signals and organ responses",
     "week": 3,
     "conceptIds": [
@@ -401,6 +401,89 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "A motor neuron releases acetylcholine directly onto a skeletal muscle fiber. A neuron serving a sweat gland also releases acetylcholine. Which feature distinguishes the pathways?",
+        "hint": "Follow the number of peripheral neurons from the central nervous system.",
+        "choices": [
+          {
+            "text": "The target and the presence of an autonomic ganglion",
+            "feedback": "A somatic motor neuron reaches skeletal muscle directly. A sympathetic path to a sweat gland has a preganglionic and a postganglionic neuron."
+          },
+          {
+            "text": "The transmitter at the final synapse alone",
+            "feedback": "Both examples use acetylcholine at the effector.",
+            "followUp": {
+              "prompt": "Where does a sympathetic preganglionic fiber normally synapse on the way to a sweat gland?",
+              "choices": [
+                {
+                  "text": "On the skeletal muscle end plate",
+                  "feedback": "That junction is part of the somatic motor pathway."
+                },
+                {
+                  "text": "On a neuron in an autonomic ganglion",
+                  "feedback": "The postganglionic neuron then reaches the gland."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Vagal signaling increases after a meal. What combination is plausible?",
+        "hint": "Name the response at each target separately.",
+        "choices": [
+          {
+            "text": "It must slow or speed every organ in the same direction.",
+            "followUp": {
+              "prompt": "Does the same receptor or division guarantee the same output at every target?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "The local tissue and response pathways also matter."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It can slow the heart while supporting digestive activity.",
+            "feedback": "Autonomic effects depend on the organ and its response to the signal."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Sweating rises during acute stress. Which classification of the immediate target is correct?",
+        "hint": "Identify what makes sweat.",
+        "choices": [
+          {
+            "text": "Autonomic output to a gland",
+            "feedback": "Sweating comes from glands. The efferent classification follows the gland's innervation."
+          },
+          {
+            "text": "Somatic motor output to a skeletal muscle",
+            "followUp": {
+              "prompt": "Is an eccrine sweat gland a direct skeletal-muscle target of a somatic motor neuron?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "Sweat glands are regulated by autonomic pathways."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -413,7 +496,178 @@
         "codex"
       ],
       "reviewedAt": "2026-11-27"
-    }
+    },
+    "experiment": {
+      "goal": "Predict what happens to an organ, starting with the direct target. Compare somatic motor control, autonomic control, and a hormone carried in blood.",
+      "concepts": [
+        {
+          "title": "Start with the tissue",
+          "explanation": "Somatic motor neurons innervate skeletal muscle, including during reflexes. Autonomic outputs regulate cardiac muscle, smooth muscle, and glands."
+        },
+        {
+          "title": "Check the target response",
+          "explanation": "Sympathetic and parasympathetic effects differ by target. A division that speeds one organ's response can slow another process or leave it largely unchanged."
+        },
+        {
+          "title": "Follow a relay across signals",
+          "explanation": "The sympathetic nervous system can stimulate adrenal medulla cells. The catecholamines released by those cells travel in blood to distant targets."
+        },
+        {
+          "title": "Neural and circulating signals",
+          "explanation": "Identify what crosses the final gap. A sympathetic postganglionic neuron delivers a transmitter close to its target. Adrenal chromaffin cells instead receive neural input and release catecholamines into blood, reaching multiple receptor-bearing organs."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "startle",
+          "label": "Track a startle",
+          "setup": "A startled person pulls the arm back while skin blood vessels constrict. Both events began with the same stimulus.",
+          "frames": [
+            {
+              "title": "A cue triggers more than one pathway",
+              "explanation": "Incoming sensory information can drive movement and an autonomic response in parallel.",
+              "effect": "signal",
+              "labels": [
+                "Sensory cue",
+                "Central processing",
+                "Motor outputs"
+              ]
+            },
+            {
+              "title": "Outputs reach different tissues",
+              "explanation": "Somatic motor neurons activate arm muscle. Autonomic output can constrict smooth muscle in some blood vessels.",
+              "effect": "split",
+              "labels": [
+                "Somatic route",
+                "Two outputs",
+                "Autonomic route"
+              ]
+            },
+            {
+              "title": "One stimulus gives two effects",
+              "explanation": "The classification follows each efferent route and target, even though the trigger is shared.",
+              "effect": "observe",
+              "labels": [
+                "Arm muscle",
+                "Shared trigger",
+                "Vascular smooth muscle"
+              ]
+            }
+          ],
+          "takeaway": "Label the immediate target and route before assigning a motor division.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "What directly activates the arm's skeletal muscle?",
+            "choices": [
+              {
+                "text": "A hormone released directly into the muscle's motor synapse",
+                "feedback": "The immediate output to skeletal muscle at this junction is neural."
+              },
+              {
+                "text": "A somatic motor neuron",
+                "feedback": "A reflex can use a somatic efferent even when the movement is involuntary."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "adrenal",
+          "label": "Trace the adrenal relay",
+          "setup": "A stress response includes increased sympathetic input to the adrenal medulla.",
+          "frames": [
+            {
+              "title": "Sympathetic input reaches the medulla",
+              "explanation": "The signal arriving at the gland is neural.",
+              "effect": "signal",
+              "labels": [
+                "Sympathetic neuron",
+                "Neural signal",
+                "Adrenal medulla"
+              ]
+            },
+            {
+              "title": "Adrenal secretory cells release catecholamines",
+              "explanation": "Epinephrine and related signals can enter the circulation.",
+              "effect": "rise",
+              "labels": [
+                "Baseline output",
+                "Catecholamines",
+                "Increased secretion"
+              ]
+            },
+            {
+              "title": "Hormones reach distant tissues",
+              "explanation": "Blood distributes the signals. Target cells respond according to the receptors they express.",
+              "effect": "move",
+              "labels": [
+                "Adrenal medulla",
+                "Blood",
+                "Target tissue"
+              ]
+            }
+          ],
+          "takeaway": "One mechanism can use a neural input and an endocrine output in sequence.",
+          "prediction": {
+            "prompt": "What carries the adrenal gland's output to the heart and other distant targets?",
+            "choices": [
+              {
+                "text": "Blood-borne catecholamines",
+                "feedback": "The nerve acts on the gland, and the gland releases hormone into blood."
+              },
+              {
+                "text": "The original sympathetic axon from the gland to every affected organ",
+                "feedback": "Follow the gland's output, rather than continuing along the input pathway after it ends."
+              }
+            ],
+            "answerIndex": 0
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Trace the synapses to the effector",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Somatic motor pathway",
+            "One lower motor neuron reaches skeletal muscle and releases acetylcholine onto nicotinic receptors at the neuromuscular junction."
+          ],
+          [
+            "Autonomic motor pathway",
+            "A preganglionic neuron releases acetylcholine at a ganglion. A second neuron reaches smooth muscle, cardiac muscle or glands. Effector response depends on receptor subtype."
+          ],
+          [
+            "Adrenal medulla",
+            "Preganglionic sympathetic fibers directly stimulate chromaffin cells. These release catecholamines into the bloodstream and act as modified postganglionic cells."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-6-44.webp",
+        "alt": "Sympathetic and parasympathetic outflows from the central nervous system to multiple organs.",
+        "caption": "Trace one signal from the spinal cord through a ganglion to its target. The adrenal medulla receives a preganglionic sympathetic fiber and releases its response into blood.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.44 · PDF p. 205",
+          "provided": true
+        },
+        "scenarioId": "startle"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.44 · PDF p. 205"
+      }
+    ]
   },
   "transferProbes": [
     {
