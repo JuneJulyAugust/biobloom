@@ -1,0 +1,2703 @@
+[
+  {
+    "questionId": "2003-Q18",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "b9d21f3339ef",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Gap junctions form cytoplasmic protein channels allowing direct passive calcium flow between adjacent cardiac muscle cells.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "Which structure lets calcium ions pass freely between adjacent cardiac muscle cells?",
+      "entities": ["cardiac muscle cells", "calcium ions", "gap junctions", "tight junctions", "plasmodesmata"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Tight junctions",
+            "relation": "permit free intercellular passage of",
+            "object": "calcium ions between cardiac cells",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Tight junctions seal paracellular spaces to block leakage rather than opening cytoplasmic ion channels.",
+            "trap": "wrong_attribution",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Functional error: tight junctions seal spaces between membranes instead of passing ions between cytoplasms.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Gap junctions",
+            "relation": "form connexon pores allowing passive diffusion of",
+            "object": "ions between adjacent animal cells",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Gap junctions directly connect cardiac myocyte cytoplasms so ions spread electrical excitation rapidly.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Calcium pumps",
+            "relation": "allow passive free movement of calcium",
+            "object": "directly between adjacent cardiac cytoplasms",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Calcium pumps use ATP to actively transport Ca2+ across one membrane against its gradient.",
+            "trap": "wrong_attribution",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Mechanistic error: calcium pumps actively move Ca2+ across one membrane using ATP, not freely cell-to-cell.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Plasmodesmata",
+            "relation": "connect adjacent",
+            "object": "animal cardiac muscle cells",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Plasmodesmata perforate plant cell walls; animal tissues use gap junctions for cytoplasmic coupling.",
+            "trap": "wrong_category",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Classification error: plasmodesmata are plant cell-wall channels, absent from animal cardiac tissue.",
+        "diagramFocus": "junctions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "Gap junctions are animal communicating channels formed by connexins that allow passive ion flow directly between adjacent cardiac cells.", "kind": "proves" },
+        { "id": "j2", "text": "The heart must beat as a coordinated unit so blood is pumped efficiently.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Animal epithelial and muscle cells contain specialized intercellular junctions.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Plasmodesmata and tight junctions both open gated calcium pores between vertebrate muscle cells.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q01",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "76e2ede31959",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["c", "e"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Both polypeptides and nucleic acids contain nitrogen and are synthesized from preexisting sequence templates.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which statements accurately apply to BOTH amino-acid chains and nucleotide chains?",
+      "entities": ["amino acids", "nucleotides", "peptide bonds", "phosphate groups", "trypsin", "templates"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Nucleotide chains",
+            "relation": "contain a backbone of",
+            "object": "polar phosphate groups",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch05/nucleic-acids"
+          },
+          {
+            "id": "a2",
+            "subject": "Polypeptide chains",
+            "relation": "contain a backbone of",
+            "object": "polar phosphate groups",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Polypeptides have a repeating N-C-C peptide backbone, not a sugar-phosphate backbone.",
+            "trap": "partial_truth",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: nucleic acids have phosphate backbones, but polypeptide backbones lack phosphate groups.",
+        "diagramFocus": "nucleic"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Nucleic acid chains",
+            "relation": "are linked by",
+            "object": "peptide bonds",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Nucleotides are linked by phosphodiester bonds; only amino acids are joined by peptide bonds.",
+            "trap": "wrong_attribution",
+            "source": "ch05/nucleic-acids"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: peptide bonds join amino acids, whereas phosphodiester bonds join nucleotides.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Both amino acids and nucleotides",
+            "relation": "contain elemental",
+            "object": "nitrogen (in amino groups and nitrogenous bases)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True for both: amino acids have amino groups and nucleotides have nitrogenous bases.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Trypsin",
+            "relation": "hydrolyzes",
+            "object": "nucleic acid chains as well as proteins",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Trypsin is a serine protease that cleaves peptide bonds after Lys/Arg, not phosphodiester bonds.",
+            "trap": "partial_truth",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: trypsin digests proteins at basic residues, but nucleases — not trypsin — cleave nucleic acids.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Polypeptides and nucleic acids",
+            "relation": "derive their monomer sequence from",
+            "object": "preexisting nucleic-acid templates (mRNA or DNA/RNA)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch05/nucleic-acids"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True for both: DNA/RNA use complementary nucleic-acid templates and proteins translate mRNA templates.",
+        "diagramFocus": "nucleic"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves selecting both C and E?",
+      "choices": [
+        { "id": "j1", "text": "Both monomers contain nitrogen, and both polymers are assembled in sequence order from preexisting nucleic-acid templates.", "kind": "proves" },
+        { "id": "j2", "text": "Cells must store genetic information and build enzymes to survive.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Proteins and nucleic acids are both condensation polymers built from monomers.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Proteins and nucleic acids share a sugar-phosphate backbone cleaved by trypsin.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-protein-processing"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q05",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "06fdb816b688",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Complementary pairing between vesicle v-SNAREs and target t-SNAREs specifies vesicle docking and membrane fusion.",
+    "diagramSpecId": "cell-secretory-er-golgi",
+    "verifySteps": {
+      "askedFor": "Which molecules specify the target destination and fusion of transport vesicles?",
+      "entities": ["transport vesicles", "v-SNAREs", "t-SNAREs", "clathrin", "flippase"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Clathrin coat proteins",
+            "relation": "determine final target-membrane docking specificity of",
+            "object": "transport vesicles",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Clathrin drives vesicle budding and is shed before docking; SNAREs and Rabs specify target fusion.",
+            "trap": "wrong_attribution",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: clathrin bends membranes during budding and uncoats before target fusion.",
+        "diagramFocus": "vesicle"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Matching v-SNAREs and t-SNAREs",
+            "relation": "intertwine to confer docking specificity and drive",
+            "object": "vesicle-target membrane fusion",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Cognate v-SNARE and t-SNARE pairing ensures vesicles fuse only with the right target membrane.",
+        "diagramFocus": "vesicle"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Flippase",
+            "relation": "directs directional targeting of",
+            "object": "secretory vesicles",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Flippase translocates phospholipids between bilayer leaflets to maintain membrane asymmetry.",
+            "trap": "wrong_attribution",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: flippase flips phospholipids across leaflets, not vesicles between organelles.",
+        "diagramFocus": "rough-er"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Myristoylation",
+            "relation": "specifies directional vesicle fusion with",
+            "object": "target organelle membranes",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Myristoylation adds a fatty acyl anchor to tether proteins to membranes, not to pair vesicles with targets.",
+            "trap": "wrong_attribution",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: myristoylation lipid-anchors proteins to membranes rather than targeting vesicles.",
+        "diagramFocus": "vesicle"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Hydrophobic domains",
+            "relation": "encode compartment-specific address recognition for",
+            "object": "vesicle fusion",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Hydrophobic domains embed proteins in lipid bilayers without distinguishing specific target membranes.",
+            "trap": "wrong_attribution",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: hydrophobic domains anchor transmembrane segments indiscriminately across bilayers.",
+        "diagramFocus": "vesicle"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "Each transport vesicle displays specific v-SNAREs that zip exclusively with complementary t-SNAREs on the target membrane to drive fusion.", "kind": "proves" },
+        { "id": "j2", "text": "Cells need secretory proteins to reach the plasma membrane without leaking into the cytosol.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Vesicles bud from the endoplasmic reticulum and travel to the Golgi apparatus.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Clathrin remains bound to vesicles to lock onto target membrane lipids during fusion.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-protein-processing"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q16",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "ba18f03a7203",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Amylose is a starch polysaccharide joined by alpha-1,4 glycosidic linkages; cellulose uses beta-1,4 linkages.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which listed carbohydrate is a polymer joined by alpha-1,4 glycosidic linkages?",
+      "entities": ["amylose", "cellulose", "glucose", "hexose", "alpha-1,4 glycosidic linkage"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Amylose",
+            "relation": "is an unbranched glucose polymer joined by",
+            "object": "alpha-1,4 glycosidic linkages",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Amylose is unbranched plant starch made of alpha-glucose linked by alpha-1,4 bonds.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Cellulose",
+            "relation": "is joined by",
+            "object": "alpha-1,4 glycosidic linkages",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Cellulose is joined by beta-1,4 glycosidic linkages, alternating inverted glucose rings.",
+            "trap": "wrong_category",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Classification error: cellulose uses beta-1,4 linkages, not alpha-1,4 linkages.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Deoxyarabinose",
+            "relation": "is a polysaccharide containing",
+            "object": "alpha-1,4 glycosidic linkages",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Deoxyarabinose is a monosaccharide derivative, not an alpha-1,4 linked polymer.",
+            "trap": "wrong_category",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Classification error: deoxyarabinose is a single sugar, lacking polymer glycosidic linkages.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Glucose",
+            "relation": "contains internal",
+            "object": "alpha-1,4 glycosidic linkages",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Glucose is a monosaccharide monomer; glycosidic linkages join two or more sugar units.",
+            "trap": "wrong_category",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Classification error: glucose is a monomer, so it has no glycosidic linkages by itself.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Hexose",
+            "relation": "defines a polymer containing",
+            "object": "alpha-1,4 glycosidic linkages",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Hexose denotes any six-carbon monosaccharide, not a linked polysaccharide.",
+            "trap": "wrong_category",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Classification error: hexose refers to six-carbon monosaccharides, not polymers.",
+        "diagramFocus": "carbs-lipids"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "Amylose is a starch polysaccharide whose alpha-glucose monomers are joined linearly by alpha-1,4 glycosidic bonds.", "kind": "proves" },
+        { "id": "j2", "text": "Plants store carbohydrates so they have energy available during dark periods.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Amylose and cellulose are both composed entirely of glucose monomers.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Glucose monomers contain internal alpha-1,4 bonds before polymerization.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q25",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "197d92a28f85",
+    "status": "verified",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["a", "b", "c", "d", "e"]],
+    "keyAudit": {
+      "storedKey": ["a", "b", "c", "d", "e"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key accepts all five associations; hydrophobicity rankings vary by scale, though isoleucine is consistently near the top (Kyte-Doolittle +4.5)."
+    },
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "Evaluate each amino acid independently from its side-chain chemistry: aromatic rings, hydrophobicity, imidazole pKa, amphipathic lysine, and rigid proline.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which amino-acid side-chain property associations are accurate?",
+      "entities": ["Trp/Tyr/Phe", "isoleucine", "histidine", "lysine", "proline"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Tryptophan, tyrosine, and phenylalanine",
+            "relation": "possess aromatic rings that absorb",
+            "object": "ultraviolet light near 280 nm",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: conjugated aromatic side chains of Trp, Tyr, and Phe absorb UV light.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "L-Isoleucine",
+            "relation": "ranks at the top of the Kyte-Doolittle scale as",
+            "object": "most hydrophobic amino acid (+4.5)",
+            "kind": "classification",
+            "truth": "true_with_condition",
+            "condition": "Exact rank depends on the hydrophobicity scale; Kyte-Doolittle places isoleucine highest.",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True on standard Kyte-Doolittle hydropathy (+4.5) due to its branched hydrocarbon side chain.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "L-Histidine imidazole side chain (pKa ~6.0)",
+            "relation": "shifts in protein microenvironments to act as",
+            "object": "both proton donor and acceptor near pH 7",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: histidine's imidazole pKa near neutrality makes it ideal for general acid-base catalysis.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "L-Lysine side chain",
+            "relation": "combines four nonpolar methylene carbons with",
+            "object": "a terminal positively charged amino group (amphipathic)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: lysine has a hydrophobic four-carbon chain capped by a hydrophilic charged amino group.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "L-Proline cyclic side chain",
+            "relation": "locks phi angles and lacks an amide H-bond donor, acting as",
+            "object": "an alpha-helix breaker common in tight turns",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "True: proline's rigid ring introduces kinks and cannot donate a backbone alpha-helix H-bond.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves selecting all five choices (A-E)?",
+      "choices": [
+        { "id": "j1", "text": "Each statement matches its side chain's chemistry: aromatic UV absorbance, branched hydrocarbon hydropathy, neutral-range imidazole pKa, amphipathic butylamine, and cyclic imino ring.", "kind": "proves" },
+        { "id": "j2", "text": "Proteins fold into diverse three-dimensional shapes so they can catalyze cellular reactions.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "All twenty standard amino acids share an alpha-carbon, amino group, and carboxyl group.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Proline stabilizes right-handed alpha helices by forming extra backbone hydrogen bonds.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2011-Q17",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "5f47cd05579d",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Shared bacterial and animal glycogen storage indicates ancestral glycogen synthesis, with amylopectin derived later in plants.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "What evolutionary scenario best explains why bacteria and animals store glycogen while plants store amylopectin?",
+      "entities": ["bacteria", "common ancestor of plants and animals", "glycogen", "amylopectin"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The plant-animal common ancestor",
+            "relation": "already synthesized",
+            "object": "both amylopectin and glycogen, with plants losing glycogen",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Amylopectin is absent in bacteria and animals, so assuming both ancestrally requires extra unparsimonious events.",
+            "trap": "scope_overreach",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Less parsimonious: assuming ancestral amylopectin requires an unsupported gain before plant-animal divergence.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Animals",
+            "relation": "lost ancestral",
+            "object": "amylopectin synthesis",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Neither bacteria nor animals make amylopectin; it is a derived plant starch specialization.",
+            "trap": "reversed_direction",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Temporal error: bacteria lack amylopectin, so animals did not lose an ancestral amylopectin trait.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The plant-animal common ancestor",
+            "relation": "synthesized",
+            "object": "amylopectin rather than glycogen",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Bacterial glycogen-like storage as an outgroup shows glycogen is ancestral, not newly evolved in animals.",
+            "trap": "reversed_direction",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed polarity: bacterial outgroups have glycogen-like polymers, contradicting ancestral amylopectin.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Bacterial and animal glycogen storage",
+            "relation": "supports ancestral glycogen synthesis and",
+            "object": "derived amylopectin synthesis in plants",
+            "kind": "temporal",
+            "truth": "true",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Parsimonious polarity: outgroup bacteria and animals share glycogen, so plants derived amylopectin later.",
+        "diagramFocus": "carbs-lipids"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Using bacteria as an outgroup, glycogen-like storage is ancestral while amylopectin arose later in the plant lineage.", "kind": "proves" },
+        { "id": "j2", "text": "Animals need highly branched glycogen because they move quickly and burn glucose rapidly.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Both glycogen and amylopectin are branched alpha-glucose storage polysaccharides.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Cyanobacteria store amylopectin and transferred starch genes to early animals.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2012-Q06",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "c975ea852894",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Match each unique positive reagent test: Ninhydrin->amino acid, Sudan->lipid, Biuret->protein, Benedict's->reducing sugar, all negative->sucrose.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which beaker-to-biomolecule assignment matches all five reagent test rows?",
+      "entities": ["Biuret (protein)", "Benedict's (reducing sugar)", "Ninhydrin (free amino acid)", "Sudan (lipid)", "sucrose (nonreducing)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Beaker 1 (Biuret blue, Ninhydrin blue)",
+            "relation": "contains",
+            "object": "gelatin (protein) instead of free asparagine",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Gelatin contains peptide bonds so it turns Biuret purple (Beaker 3); free amino acids react with Ninhydrin (Beaker 1).",
+            "trap": "wrong_attribution",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Swaps Beakers 1 and 3: Biuret-purple Beaker 3 is gelatin, while Ninhydrin-blue Beaker 1 is asparagine.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Beaker 4 (Benedict's red precipitate)",
+            "relation": "contains",
+            "object": "sucrose rather than glucose",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Sucrose is a nonreducing sugar (negative Benedict's, Beaker 5); glucose reduces Benedict's reagent (Beaker 4).",
+            "trap": "wrong_attribution",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: Benedict's-positive Beaker 4 is reducing glucose, not nonreducing sucrose.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Beakers 1-5",
+            "relation": "match uniquely to",
+            "object": "1: asparagine, 2: triglycerides, 3: gelatin, 4: glucose, 5: sucrose",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Every positive assay aligns: Ninhydrin (1), Sudan (2), Biuret (3), Benedict's (4), and nonreducing sucrose (5).",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Beaker 3 (Biuret purple)",
+            "relation": "contains",
+            "object": "glucose",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Biuret detects peptide bonds (gelatin), not monosaccharides like glucose.",
+            "trap": "wrong_attribution",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: Biuret-purple Beaker 3 must contain peptide bonds (gelatin), not glucose.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Beaker 5 (all tests negative)",
+            "relation": "contains",
+            "object": "gelatin (protein)",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Gelatin gives purple Biuret (Beaker 3); Beaker 5 is negative in all five tests, matching nonreducing sucrose.",
+            "trap": "wrong_attribution",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: all-negative Beaker 5 is nonreducing sucrose, not Biuret-positive gelatin.",
+        "diagramFocus": "carbs-lipids"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Ninhydrin identifies free asparagine (1), Sudan identifies triglycerides (2), Biuret identifies peptide bonds in gelatin (3), Benedict's identifies reducing glucose (4), leaving nonreducing sucrose (5).", "kind": "proves" },
+        { "id": "j2", "text": "Chemists use colorimetric assays to avoid mixing up laboratory solutions.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "None of the five beakers turned dark blue-black with iodine, so starch is absent.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Sucrose forms a red precipitate with Benedict's reagent because it contains glucose.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q03",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "be25cda1abaf",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Ubiquitin is a small covalent protein tag that directs marked proteins to proteasomes for proteolysis.",
+    "diagramSpecId": "molgen-eukaryotic-regulation",
+    "verifySteps": {
+      "askedFor": "How are targeted cytosolic proteins marked and degraded to regulate protein lifespan?",
+      "entities": ["ubiquitin", "proteasome", "UTR", "methylation"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Untranslated regions (UTRs)",
+            "relation": "encode an amino-acid sequence that tags",
+            "object": "proteins for degradation",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "UTRs are untranslated mRNA segments that regulate mRNA stability/translation; they are not translated into protein.",
+            "trap": "wrong_category",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: UTRs are untranslated mRNA regions and do not code for any polypeptide sequence.",
+        "diagramFocus": "post-tx"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Ubiquitins",
+            "relation": "are giant proteolytic complexes that",
+            "object": "directly degrade old proteins",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Ubiquitin is a small 76-residue tag; the proteasome is the giant multisubunit protease complex.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Swaps tag and machine: ubiquitin is the small covalent tag, whereas proteasomes destroy the protein.",
+        "diagramFocus": "post-tl"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Heavy methylation",
+            "relation": "is the standard proteasome recognition signal for",
+            "object": "protein degradation",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Polyubiquitination — not methylation — marks cytosolic proteins for proteasomal degradation.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: proteasomes recognize polyubiquitin chains, not methylation marks.",
+        "diagramFocus": "post-tl"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Ubiquitin chains",
+            "relation": "tag target proteins for recognition and proteolysis by",
+            "object": "proteasomes",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Accurate mechanism: ubiquitin ligases attach ubiquitin tags, and proteasomes unfold and digest tagged proteins.",
+        "diagramFocus": "post-tl"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Methylated proteins",
+            "relation": "are degraded by",
+            "object": "ubiquitins",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Ubiquitin tags proteins for proteasomes; neither methyl tags nor ubiquitin proteases drive this pathway.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Double attribution error: uses methylation instead of ubiquitin and treats ubiquitin as the protease.",
+        "diagramFocus": "post-tl"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Enzymes covalently attach ubiquitin tags to targeted proteins, which are then recognized and cleaved into peptides by proteasomes.", "kind": "proves" },
+        { "id": "j2", "text": "Cells must clear damaged or outdated proteins so metabolic pathways remain responsive.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Protein abundance depends on both synthesis rate and degradation rate.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Proteasomes add methyl groups to UTR-encoded tails to digest aging proteins.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [
+      "lab-gene-expression-evidence",
+      "lab-protein-processing"
+    ],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q08",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "ac8723146ed0",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {
+      "storedKey": ["a"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Official key selects A (aromatic hydrophobic core packing). Note that cysteine (D) forms strong covalent disulfide bridges when paired under oxidizing conditions such as the ER lumen."
+    },
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Hydrophobic core packing by nonpolar aromatic side chains drives general globular tertiary stability; cysteine disulfides require oxidizing pairing.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which pictured amino-acid side chain does the question key as the strongest general contributor to tertiary stability?",
+      "entities": ["aromatic hydrophobic side chain (Phe)", "charged side chains", "cysteine disulfide bridge", "tertiary structure"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The nonpolar aromatic side chain (A)",
+            "relation": "drives hydrophobic core packing that stabilizes",
+            "object": "globular protein tertiary structure",
+            "kind": "functional",
+            "truth": "true_with_condition",
+            "condition": "Keyed answer emphasizes hydrophobic effect across soluble proteins; paired oxidized cysteines also stabilize secretory proteins covalently.",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed answer: large nonpolar aromatic side chain maximizes hydrophobic-core packing in soluble proteins.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The acidic charged side chain (B)",
+            "relation": "is the dominant general driver of",
+            "object": "hydrophobic core tertiary stability",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Charged side chains prefer aqueous solvent at the surface rather than stabilizing the buried hydrophobic core.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Charged acidic side chains favor surface hydration rather than core hydrophobic stabilization.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The polar/ionizable imidazole ring (C)",
+            "relation": "provides stronger hydrophobic core packing than",
+            "object": "a purely nonpolar aromatic ring",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Polar ring nitrogens make histidine more water-compatible than nonpolar aromatic phenylalanine.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Polar ring nitrogens reduce hydrophobic-core drive relative to a purely nonpolar aromatic ring.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A lone cysteine thiol (D)",
+            "relation": "unconditionally forms covalent disulfide bridges in",
+            "object": "all cellular compartments",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Disulfide bonds require a second juxtaposed cysteine in an oxidizing compartment (like the ER lumen, not reducing cytosol).",
+            "trap": "wrong_condition",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Caveat: cysteine forms covalent disulfides only when paired in oxidizing compartments; not keyed here.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The flexible thioether side chain (E)",
+            "relation": "stabilizes tertiary structure more strongly than",
+            "object": "a bulky nonpolar aromatic ring",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Methionine is nonpolar but smaller and more flexible than bulky aromatic packing; thioethers cannot form disulfides.",
+            "trap": "wrong_attribution",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Flexible thioether side chain cannot form disulfides and packs less rigidly than A.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves the keyed option A (with the cysteine caveat)?",
+      "choices": [
+        { "id": "j1", "text": "Hydrophobic exclusion of bulky nonpolar aromatic side chains into the core is the primary general driver of soluble tertiary folding.", "kind": "proves" },
+        { "id": "j2", "text": "Properly folded enzymes catalyze biochemical reactions much faster than unfolded chains.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Tertiary structure depends on interactions among amino-acid side chains.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Aromatic rings form covalent disulfide bridges inside the reducing cytosol.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-protein-processing"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q09",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "9b7ca9a71c98",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "verify-every-clause"],
+    "takeaway": "Bacterial flagella are rotary flagellin filaments, NOT eukaryotic 9+2 microtubule axonemes.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "Which statement about microtubule ultrastructure in cilia, flagella, centrioles, or basal bodies is FALSE?",
+      "entities": ["bacterial flagella", "eukaryotic cilia", "9+2 axoneme", "9+0 primary cilia", "centrioles", "basal bodies"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Nonmotile eukaryotic primary cilia",
+            "relation": "possess a",
+            "object": "9+0 ring of microtubule doublets",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/cytoskeleton"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (not the FALSE key): sensory primary cilia have a 9+0 microtubule ring.",
+        "diagramFocus": "cytoskeleton"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Bacterial flagella",
+            "relation": "are built from a",
+            "object": "9+2 microtubule doublet axoneme",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Bacterial flagella are proton-driven rotary filaments made of flagellin protein, with no tubulin microtubules.",
+            "trap": "wrong_category",
+            "source": "ch06/cytoskeleton"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "FALSE statement (correct key): bacterial flagella are flagellin rotors, not eukaryotic 9+2 microtubules.",
+        "diagramFocus": "cytoskeleton"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Motile eukaryotic cilia",
+            "relation": "possess a",
+            "object": "9+2 arrangement of microtubule doublets plus central pair",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/cytoskeleton"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): motile eukaryotic cilia use 9+2 dynein-driven microtubules.",
+        "diagramFocus": "cytoskeleton"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Centrioles",
+            "relation": "consist of",
+            "object": "nine microtubule triplets arranged in a ring",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/cytoskeleton"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): centrioles have nine peripheral microtubule triplets.",
+        "diagramFocus": "cytoskeleton"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Eukaryotic flagellar basal bodies",
+            "relation": "consist of",
+            "object": "nine microtubule triplets in a ring",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/cytoskeleton"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): basal bodies share the 9x3 centriole triplet ring.",
+        "diagramFocus": "cytoskeleton"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B is the FALSE statement?",
+      "choices": [
+        { "id": "j1", "text": "Bacterial flagella are extracellular flagellin rotors powered by proton gradients and lack eukaryotic 9+2 tubulin microtubules.", "kind": "proves" },
+        { "id": "j2", "text": "Flagella enable motile bacteria to swim toward nutrients by chemotaxis.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Prokaryotes and eukaryotes evolved distinct cellular structures.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Centrioles and basal bodies are made of actin microfilaments rather than microtubules.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2015-Q09",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "59d6a1c1e5ff",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "verify-every-clause"],
+    "takeaway": "Immersion oil matches glass refractive index to prevent light loss, increasing numerical aperture and resolution — not to cushion the lens.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "Which statement does NOT support using oil immersion in light microscopy?",
+      "entities": ["immersion oil", "refractive index", "numerical aperture", "resolution", "objective lens"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Immersion oil (higher n than air)",
+            "relation": "increases",
+            "object": "objective numerical aperture (NA = n sin theta)",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch06/microscopy-and-cell-study"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rationale (eliminate on NOT stem): raising refractive index n directly raises numerical aperture.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Immersion oil",
+            "relation": "is used primarily to",
+            "object": "physically protect the objective lens from hitting the slide",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Oil immersion is an optical index-matching method to boost resolution, not a mechanical bumper against slide contact.",
+            "trap": "wrong_attribution",
+            "source": "ch06/microscopy-and-cell-study"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "FALSE rationale (correct NOT key): oil matches refractive index optically; it is not a collision cushion.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Higher numerical aperture from immersion oil",
+            "relation": "improves",
+            "object": "resolving power to distinguish single bacteria",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch06/microscopy-and-cell-study"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rationale (eliminate on NOT stem): higher NA lowers minimum resolvable distance d = 0.61 lambda / NA.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Immersion oil",
+            "relation": "matches glass refractive index to",
+            "object": "prevent light loss by refraction away from the objective",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch06/microscopy-and-cell-study"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rationale (eliminate on NOT stem): matching oil and glass refractive indices captures wide-angle rays.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "An air gap above the coverslip",
+            "relation": "refracts steep rays so they",
+            "object": "miss the high-power objective lens",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch06/microscopy-and-cell-study"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True rationale (eliminate on NOT stem): glass-air refraction bends steep rays away from the objective.",
+        "diagramFocus": "organelles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B does NOT support oil immersion?",
+      "choices": [
+        { "id": "j1", "text": "Immersion oil eliminates glass-air refraction to increase numerical aperture and resolution, whereas mechanical lens protection is not its optical purpose.", "kind": "proves" },
+        { "id": "j2", "text": "Bacteria are much smaller than eukaryotic cells and require high magnification.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Light microscopes use glass lenses to bend visible light.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Oil immersion lowers the numerical aperture so light passes straighter through the slide.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2016-Q07",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "ee0052d37454",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Sucrose is a nonreducing disaccharide (negative Tollens' initially) whose hydrolysis releases reducing glucose and fructose.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which plant biomolecule is negative for peptide, starch, and Tollens' tests until hydrolyzed into a reducing sugar?",
+      "entities": ["sucrose", "glucose", "Tollens' reagent (reducing sugar)", "Lugol's (starch)", "hydrolysis"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Serine (single amino acid)",
+            "relation": "hydrolyzes into",
+            "object": "a Tollens'-positive reducing sugar",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Serine is a monomeric amino acid; it cannot be hydrolyzed to produce reducing sugars.",
+            "trap": "wrong_category",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: serine is a monomer amino acid and cannot hydrolyze into a reducing sugar.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Glucose",
+            "relation": "remains clear (negative) with",
+            "object": "Tollens' reagent before hydrolysis",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Glucose already has a free anomeric carbon, so it gives a silver mirror immediately before hydrolysis.",
+            "trap": "wrong_condition",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: glucose is already a reducing sugar and would form a silver mirror immediately.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Glutathione (tripeptide)",
+            "relation": "hydrolyzes into",
+            "object": "Tollens'-positive reducing sugars",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Hydrolyzing a peptide releases amino acids, not reducing sugars.",
+            "trap": "wrong_category",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: peptide hydrolysis yields amino acids, not reducing sugars.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Sucrose (glucose-alpha-1,2-beta-fructose)",
+            "relation": "locks both anomeric carbons so it is",
+            "object": "Tollens'-negative until hydrolyzed into reducing glucose and fructose",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Sucrose is nonreducing (clear Tollens') and starch-negative (brown Lugol's), then yields reducing sugars upon hydrolysis.",
+        "diagramFocus": "carbs-lipids"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Amylose (starch)",
+            "relation": "leaves Lugol's iodine solution",
+            "object": "brown (negative)",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Amylose helices trap iodine to turn Lugol's solution dark blue-black.",
+            "trap": "wrong_attribution",
+            "source": "ch05/carbohydrates"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: amylose turns Lugol's iodine dark blue-black, contradicting the brown negative result.",
+        "diagramFocus": "carbs-lipids"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Sucrose ties up both anomeric carbons so it is Tollens'-negative and Lugol's-negative initially, but hydrolysis frees reducing glucose and fructose.", "kind": "proves" },
+        { "id": "j2", "text": "Plants transport sucrose in phloem because it is chemically less reactive than glucose.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Compound C does not react with Biuret reagent, so it is not a polypeptide.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Amylose cannot react with iodine until a hydrolytic enzyme breaks it down.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2016-Q09",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "61a61800d159",
+    "status": "flagged",
+    "responseFormat": "select_all",
+    "acceptedChoiceSets": [["e"]],
+    "keyAudit": {
+      "storedKey": ["e"],
+      "disposition": "flagged",
+      "note": "Stored key lists E (lysine, side-chain pKa 10.0), which is +1 at pH 7.0. By standard Henderson-Hasselbalch chemistry, histidine (pKa 6.0 -> neutral), cysteine (pKa 8.3 -> neutral), and isoleucine (>14 -> neutral) have net charge 0 at pH 7.0. Verify official PDF."
+    },
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "verify-every-clause"],
+    "takeaway": "At pH 7.0, backbone charges cancel; net charge equals side-chain charge (His, Cys, Ile = 0; Glu = -1; Lys = +1).",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "At pH 7.0, which amino acids have a neutral major species (net charge 0)?",
+      "entities": ["pH 7.0", "side-chain pKa", "zwitterion backbone", "histidine", "glutamic acid", "cysteine", "isoleucine", "lysine"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Histidine side chain (pKa 6.0) at pH 7.0",
+            "relation": "is ~91% deprotonated (neutral), giving",
+            "object": "a major species with net charge 0",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically true (net 0 at pH 7.0 since pH > pKa 6.0); omitted from flagged stored key.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Glutamic acid side chain (pKa 4.2) at pH 7.0",
+            "relation": "is deprotonated (-COO-), giving",
+            "object": "a net charge of -1 (not 0)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "At pH 7.0 > pKa 4.2, glutamate's side chain carries a -1 charge.",
+            "trap": "sign_flip",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "False: pH 7.0 is well above pKa 4.2, so glutamate carries a net -1 charge.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Cysteine thiol side chain (pKa 8.3) at pH 7.0",
+            "relation": "remains ~95% protonated (-SH, neutral), giving",
+            "object": "a major species with net charge 0",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically true (net 0 at pH 7.0 since pH < pKa 8.3); omitted from flagged stored key.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Isoleucine nonpolar side chain",
+            "relation": "does not ionize at pH 7.0, leaving",
+            "object": "a neutral zwitterion (net charge 0)",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "Biologically true (net 0 zwitterion at pH 7.0); omitted from flagged stored key.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Lysine amino side chain (pKa 10.0) at pH 7.0",
+            "relation": "is 99.9% protonated (-NH3+), giving",
+            "object": "net charge +1 rather than 0",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "At pH 7.0 < pKa 10.0, lysine's side chain is protonated (+1); stored key E conflicts with standard chemistry.",
+            "trap": "sign_flip",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "Flagged stored key: at pH 7.0 (below pKa 10.0), lysine is protonated with net +1 charge.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning accurately evaluates amino-acid net charge at pH 7.0?",
+      "choices": [
+        { "id": "j1", "text": "At pH 7.0, backbone NH3+ and COO- cancel, so only neutral side chains (His, Cys, Ile) give net 0 while Glu is -1 and Lys is +1.", "kind": "proves" },
+        { "id": "j2", "text": "Cells buffer cytosolic pH near 7.0 so enzymes keep their native shape.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Every free amino acid has an ionizable alpha-amino and alpha-carboxyl group.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "A basic side chain with pKa 10.0 is uncharged at pH 7.0 because pH is below its pKa.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2019-Q11",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "1f2cdd2d62cf",
+    "status": "verified",
+    "responseFormat": "combination",
+    "acceptedChoiceSets": [["a"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement", "read-question-first"],
+    "takeaway": "Plasmodesmata are membrane-lined plant channels that transport proteins/RNA; gap junctions are protein pores, and transmembrane domains are hydrophobic.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "Which combination contains ONLY true statements about desmosomes, plasmodesmata, gap junctions, and tight-junction transmembrane helices?",
+      "entities": ["desmosomes", "plasmodesmata", "gap junctions", "transmembrane domains", "hydrophobic residues"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Statements I, II, and IV",
+            "relation": "accurately describe keratin-anchored desmosomes and",
+            "object": "plasmodesmata transporting proteins and RNA/viruses",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct set: I (desmosomes/keratin), II (protein traffic), and IV (RNA/virus traffic) are all true.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Statements III and V",
+            "relation": "falsely claim membrane-lined gap junctions and",
+            "object": "polar transmembrane core segments",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Plasmodesmata — not gap junctions — are membrane-lined (III false), and transmembrane helices are nonpolar/hydrophobic (V false).",
+            "trap": "reversed_direction",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Includes two false statements: III swaps plasmodesmata for gap junctions; V makes transmembrane segments polar.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Statement III",
+            "relation": "attributes membrane-lined channels to",
+            "object": "gap junctions instead of plasmodesmata",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Plant plasmodesmata are lined with plasma membrane; animal gap junctions are connexon protein pores.",
+            "trap": "wrong_attribution",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Partial truth: I and IV are true, but III wrongly assigns membrane-lined channels to gap junctions.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Statements III and V",
+            "relation": "misstate",
+            "object": "gap-junction lining and transmembrane hydrophobicity",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Gap junctions are protein pores (not membrane-lined), and bilayer-spanning helices require nonpolar amino acids.",
+            "trap": "wrong_attribution",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Eliminated by both false statements III and V.",
+        "diagramFocus": "junctions"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Statement V",
+            "relation": "predicts polar amino acids inside",
+            "object": "four membrane-spanning protein segments",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The hydrophobic fatty-acyl bilayer core favors nonpolar amino acids in transmembrane helices.",
+            "trap": "wrong_attribution",
+            "source": "ch06/extracellular-structures-and-junctions"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Partial truth: II and IV are true, but V wrongly places polar residues in transmembrane regions.",
+        "diagramFocus": "junctions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A (I, II, IV)?",
+      "choices": [
+        { "id": "j1", "text": "Desmosomes anchor keratin (I) and plasmodesmata traffic proteins and RNA (II, IV), whereas plasmodesmata — not gap junctions — are membrane-lined (III false) and transmembrane segments are hydrophobic (V false).", "kind": "proves" },
+        { "id": "j2", "text": "Plant and animal cells both need ways to communicate with neighboring cells.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Tight junctions weave across the plasma membrane multiple times.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Gap junctions are wider than plasmodesmata because they are lined by plasma membrane.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2020-Q08",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "ebece146d55f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "A cytosolic peptide binding strongly negative proteins needs positive Lys/Arg residues without acidic Asp/Glu countercharges.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which peptide carries the strongest reliable positive charge at cytosolic pH (~7.2) to bind negatively charged partners?",
+      "entities": ["cytosolic pH (~7.2)", "Lys (K, pKa3 10.5)", "Arg (R, pKa3 12.5)", "His (H, pKa3 6.0)", "Asp/Glu (D/E, negative)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "VLCGDCEAHLHH",
+            "relation": "contains acidic D and E plus mostly neutral histidines at pH 7.2, producing",
+            "object": "a net negative rather than strongly positive charge",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "D and E are -1 each at pH 7.2 while H (pKa 6.0) is mostly uncharged, so this peptide is net negative.",
+            "trap": "sign_flip",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign error: acidic D and E make this peptide net negative at cytosolic pH (~7.2).",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "GAVDREFLKEDA",
+            "relation": "contains four acidic residues (2 D, 2 E) vs two basic (R, K), producing",
+            "object": "a net negative charge (-2)",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Four negative charges outweigh two positive charges, repelling negatively charged binding partners.",
+            "trap": "sign_flip",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign error: four acidic D/E residues outweigh two K/R residues, yielding net -2 charge.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Histidine side chains (pKa 6.0) in HYHTCHHWHILH",
+            "relation": "are predominantly",
+            "object": "protonated (+1) at cytosolic pH 7.2",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Because pH 7.2 > pKa 6.0, over 90% of histidine side chains are neutral, not strongly positive.",
+            "trap": "wrong_condition",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Wrong condition: histidine (pKa 6.0) is mostly uncharged at cytosolic pH 7.2, unlike K or R.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "GPFMILKCRYTK",
+            "relation": "contains three basic K/R residues and zero acidic D/E residues, giving",
+            "object": "a reliable +3 net charge at pH 7.2",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Strongest positive charge (+3): two lysines and one arginine with zero negative D/E residues.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "TEYSRKRGAVIDF",
+            "relation": "has higher net positive charge than D despite",
+            "object": "containing acidic E and D residues",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "E and D subtract 2 from the 3 basic residues (R, K, R), leaving only +1 vs +3 for D.",
+            "trap": "partial_truth",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: has R/K/R, but acidic E and D reduce net charge to only +1 (below D's +3).",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "At cytosolic pH ~7.2, K (pKa 10.5) and R (pKa 12.5) are fully +1 while H (pKa 6.0) is mostly neutral; D has +3 with no D/E countercharges.", "kind": "proves" },
+        { "id": "j2", "text": "Opposite charges attract each other so brain peptides can form stable signaling complexes.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Lysine, arginine, and histidine are all classified as basic amino acids.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Five histidines give option C a +5 charge at cytosolic pH 7.2.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2020-Q10",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "4039d5c2aab8",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "baseline-then-perturb"],
+    "takeaway": "In cation exchange, lowering buffer pH protonates the protein further (more positive), strengthening binding rather than eluting it.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which statement about ion-exchange chromatography charge binding and elution is FALSE?",
+      "entities": ["cation-exchange resin (-)", "positively charged protein", "buffer pH", "salt gradient", "isoelectric point (pI)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Cation-exchange stationary phase (negatively charged)",
+            "relation": "electrostatically binds",
+            "object": "positively charged proteins (cations)",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): cation exchangers carry negative groups that bind cations.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Lowering mobile-phase pH in cation exchange",
+            "relation": "reduces protein positive charge and",
+            "object": "elutes the bound protein from the negative resin",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Lowering pH adds protons, making the protein MORE positive and tighter-bound; RAISING pH toward pI elutes it.",
+            "trap": "sign_flip",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "sign_flip",
+        "rowSummary": "FALSE statement (correct key): lower pH increases positive charge, tightening binding instead of eluting.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "An aspartic-acid-rich protein (net negative above pI)",
+            "relation": "binds a positively charged",
+            "object": "anion-exchange column",
+            "kind": "functional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): acidic net-negative proteins bind anion-exchange resins.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An increasing salt gradient",
+            "relation": "competes with bound proteins so",
+            "object": "lower-net-charge proteins elute first",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): salt counterions displace weakly charged proteins earliest.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Starting buffer pH between protein pI and resin pKa",
+            "relation": "keeps both protein and stationary phase",
+            "object": "oppositely charged for binding",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch05/amino-acids-and-peptide-bonds"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "True statement (eliminate on FALSE stem): operating between pI and resin pKa keeps opposite charges active.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B is FALSE?",
+      "choices": [
+        { "id": "j1", "text": "Lowering pH increases protonation and net positive charge on the protein, strengthening attraction to the negative cation-exchange resin instead of eluting it.", "kind": "proves" },
+        { "id": "j2", "text": "Biochemists vary buffer pH to separate mixtures of proteins on columns.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Protein net charge depends on the pH of the surrounding buffer.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Cation-exchange resins carry positively charged beads that repel positively charged proteins.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2021-Q06",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "3e5d15fa0c5f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Soluble globular proteins bury large purely nonpolar side chains like phenylalanine inside their hydrophobic core.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which pictured amino-acid side chain is most strongly buried inside the hydrophobic core of a soluble protein?",
+      "entities": ["serine (polar -OH)", "alanine (small nonpolar)", "tryptophan (indole N-H)", "phenylalanine (nonpolar benzyl)", "tyrosine (phenolic -OH)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Serine's polar hydroxyl side chain (A)",
+            "relation": "strongly partitions into",
+            "object": "the anhydrous protein interior",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Serine's -OH group forms hydrogen bonds with water and prefers the aqueous surface.",
+            "trap": "wrong_category",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Polar side chain: serine's hydroxyl group favors H-bonding with water on the protein surface.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Alanine's tiny methyl group (B)",
+            "relation": "is excluded from water more strongly than",
+            "object": "phenylalanine's large benzyl ring",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "Alanine is small and tolerated at surfaces too; large nonpolar phenylalanine is much more strictly buried.",
+            "trap": "scope_overreach",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Weaker hydrophobic drive: alanine's small methyl group frequently appears on surfaces as well as cores.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Tryptophan's indole ring (C)",
+            "relation": "lacks any polar H-bond group unlike",
+            "object": "phenylalanine",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Tryptophan's indole N-H donates hydrogen bonds, making it less purely hydrophobic than phenylalanine.",
+            "trap": "partial_truth",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: bulky aromatic ring, but its indole N-H group can H-bond near interfaces.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Phenylalanine's nonpolar benzyl side chain (D)",
+            "relation": "has zero polar groups and strongly partitions into",
+            "object": "the hydrophobic core of soluble proteins",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Best core residue: large, purely hydrocarbon aromatic ring with no polar H-bonding atoms.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Tyrosine's phenolic ring (E)",
+            "relation": "is purely nonpolar and avoids",
+            "object": "aqueous protein surfaces",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Tyrosine carries a polar -OH group capable of hydrogen bonding with water.",
+            "trap": "partial_truth",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: aromatic ring, but its phenolic -OH group increases water compatibility.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D (phenylalanine)?",
+      "choices": [
+        { "id": "j1", "text": "Phenylalanine has a large purely hydrocarbon benzyl side chain with no polar N-H or O-H groups, maximizing hydrophobic burial inside soluble proteins.", "kind": "proves" },
+        { "id": "j2", "text": "Soluble proteins need to dissolve in the watery cytoplasm to do their jobs.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Hydrophobic interactions help stabilize globular protein folding.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Serine and tyrosine lack polar hydroxyl groups and therefore bury inside protein cores.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q07",
+    "chapterNumber": 5,
+    "version": 1,
+    "sourceQuestionHash": "6bbf094b33d7",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "In a right-handed alpha-helix, residue i's backbone N-H hydrogen bonds with residue i-4's backbone carbonyl oxygen.",
+    "diagramSpecId": "macro-polymers-folding",
+    "verifySteps": {
+      "askedFor": "Which structural claim about alpha-helices, disulfide bridges, or dihedral angles is TRUE?",
+      "entities": ["phi/psi angles", "disulfide bridges", "right-handed alpha-helix", "i to i-4 H-bond", "collagen helix"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Regular secondary-structure residues",
+            "relation": "always have",
+            "object": "phi equal to psi",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "In alpha-helices phi ~ -57° and psi ~ -47°; in beta-sheets phi ~ -130° and psi ~ +130° — they are not equal.",
+            "trap": "scope_overreach",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope error: phi and psi take characteristic distinct ranges (e.g., beta-sheet -130° vs +130°), not equal values.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Disulfide bridges",
+            "relation": "decrease",
+            "object": "the effective local concentration of nearby residues",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Disulfide cross-links tether chain segments close together, INCREASING effective local concentration.",
+            "trap": "sign_flip",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: covalent disulfide cross-links constrain segments together, increasing local concentration.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Backbone amide N-H of residue i in a right-handed alpha-helix",
+            "relation": "forms a hydrogen bond with",
+            "object": "the backbone carbonyl C=O of residue i-4",
+            "kind": "spatial",
+            "truth": "true",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Exact alpha-helix geometry: each internal amide N-H hydrogen bonds to the C=O four residues earlier.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Every amino acid in a right-handed alpha-helix (including ends)",
+            "relation": "hydrogen bonds to partners both",
+            "object": "above and below it inside the helix",
+            "kind": "spatial",
+            "truth": "false",
+            "correction": "The first four N-terminal N-H groups and last four C-terminal C=O groups lack internal helix partners.",
+            "trap": "scope_overreach",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Scope overreach: residues at both helix ends have unsatisfied backbone donors or acceptors.",
+        "diagramFocus": "protein-levels"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Standard alpha-helices",
+            "relation": "contain proline or hydroxyproline at",
+            "object": "every third residue",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Gly-X-Y with Pro/Hyp characterizes the left-handed collagen triple helix, not alpha-helices (where Pro breaks helices).",
+            "trap": "wrong_category",
+            "source": "ch05/protein-structure-levels"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: proline-rich Gly-X-Y repeats belong to collagen helices, not standard alpha-helices.",
+        "diagramFocus": "protein-levels"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "With 3.6 residues per turn, residue i's backbone N-H aligns directly with the carbonyl oxygen of residue i-4 to form the stabilizing alpha-helix H-bond.", "kind": "proves" },
+        { "id": "j2", "text": "Hydrogen bonds allow alpha-helices to form rigid rods inside membrane proteins.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Secondary structure is stabilized by backbone hydrogen bonding rather than side chains.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Every residue in an alpha-helix, including both termini, has two internal helix hydrogen bonds.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2023-Q16",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "3f58e8bdf819",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Elysia chlorotica photosynthesizes via kleptoplasty: sequestering functional algal chloroplasts into its own gut cells.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "By what mechanism does the sea slug Elysia chlorotica acquire photosynthetic capability?",
+      "entities": ["Elysia chlorotica", "kleptoplasty", "algal chloroplasts", "microbiome", "endogenous chlorophyll"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Elysia chlorotica",
+            "relation": "houses intact living algal cells as a",
+            "object": "photosynthetic gut microbiome",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "The slug digests the algal cells and retains only isolated chloroplasts inside its digestive epithelial cells.",
+            "trap": "wrong_category",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong category: it retains stolen chloroplasts alone, not intact living algal symbionts.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Elysia chlorotica",
+            "relation": "passes chloroplasts vertically to offspring as",
+            "object": "inherited organelles",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Juveniles hatch without plastids and must feed on Vaucheria algae to acquire chloroplasts anew.",
+            "trap": "wrong_attribution",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: plastids are not inherited in eggs; each generation steals them by feeding.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Elysia chlorotica",
+            "relation": "performs photosynthesis through",
+            "object": "kleptoplasty (sequestered algal chloroplasts)",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Kleptoplasty: the slug retains functional chloroplasts stolen from ingested algal food.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Mitochondria",
+            "relation": "carry out",
+            "object": "photosynthesis in the sea slug",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Mitochondria perform oxidative cellular respiration, not photosynthesis.",
+            "trap": "wrong_attribution",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: mitochondria drive respiration, whereas chloroplasts perform photosynthesis.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Animal cells of Elysia chlorotica",
+            "relation": "synthesize",
+            "object": "endogenous chlorophyll de novo",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Animals lack the endogenous chlorophyll biosynthesis pathway and rely on stolen algal plastids.",
+            "trap": "wrong_attribution",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong attribution: the slug does not synthesize chlorophyll endogenously without algal plastids.",
+        "diagramFocus": "organelles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Elysia chlorotica digests algal cells while retaining intact, functional chloroplasts in its gut cells — a process called kleptoplasty.", "kind": "proves" },
+        { "id": "j2", "text": "Photosynthesis provides extra solar energy when algal prey is scarce.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Chloroplasts contain chlorophyll and carry out the light reactions and Calvin cycle.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Sea slug eggs inherit photosynthetic mitochondria directly from the mother.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2024-Q01",
+    "chapterNumber": 6,
+    "version": 1,
+    "sourceQuestionHash": "6a2328464a8e",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "verify-every-clause"],
+    "takeaway": "The nucleolus is a non-membrane-bound ribonucleoprotein region inside the nucleus; the other four organelles have phospholipid bilayers.",
+    "diagramSpecId": "cell-organelles-cytoskeleton",
+    "verifySteps": {
+      "askedFor": "Which listed organelle is NOT bounded by its own phospholipid bilayer membrane?",
+      "entities": ["mitochondria", "nucleus", "nucleolus", "peroxisome", "vacuole", "phospholipid bilayer"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Mitochondria",
+            "relation": "are directly bounded by",
+            "object": "a double phospholipid bilayer membrane",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/mitochondria-and-chloroplasts"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Membrane-bound (eliminate on NOT stem): mitochondria have outer and inner phospholipid bilayers.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The nucleus",
+            "relation": "is bounded by",
+            "object": "a double-membrane nuclear envelope",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/nucleus-and-ribosomes"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Membrane-bound (eliminate on NOT stem): the nuclear envelope consists of two lipid bilayers.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The nucleolus",
+            "relation": "is directly enclosed by",
+            "object": "its own phospholipid bilayer membrane",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "The nucleolus is a membrane-less nuclear subdomain where rRNA is transcribed and ribosomal subunits assemble.",
+            "trap": "wrong_category",
+            "source": "ch06/nucleus-and-ribosomes"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "rowSummary": "NOT membrane-bound (correct key): the nucleolus is a dense RNA-protein region without a lipid bilayer.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Peroxisomes",
+            "relation": "are enclosed by",
+            "object": "a single phospholipid bilayer",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Membrane-bound (eliminate on NOT stem): peroxisomes are single-membrane organelles.",
+        "diagramFocus": "organelles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Vacuoles",
+            "relation": "are enclosed by",
+            "object": "a single phospholipid bilayer (tonoplast)",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch06/endomembrane-system"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Membrane-bound (eliminate on NOT stem): vacuoles are bounded by a single bilayer membrane.",
+        "diagramFocus": "organelles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "The nucleolus is a phase-separated rRNA and protein assembly zone inside the nucleus with no enclosing lipid bilayer, unlike mitochondria, nuclei, peroxisomes, and vacuoles.", "kind": "proves" },
+        { "id": "j2", "text": "Cells need abundant ribosomes to keep up with protein translation.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Eukaryotic cells compartmentalize metabolic reactions inside specialized structures.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Peroxisomes and vacuoles lack membranes because they are not part of the nuclear envelope.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-protein-processing"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  }
+]

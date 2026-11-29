@@ -1,0 +1,807 @@
+{
+  "lab": {
+    "id": "lab-brain-function-atlas",
+    "number": 28,
+    "version": 1,
+    "title": "Locate a function in the brain",
+    "week": 3,
+    "supplemental": true,
+    "conceptIds": [
+      "ch45/endocrine-signaling-overview",
+      "ch45/adrenal-glands",
+      "ch45/hypothalamus-pituitary",
+      "ch49/cerebral-cortex-lobes"
+    ],
+    "linkedQuestionIds": [
+      "2024-Q26",
+      "2017-Q24",
+      "2019-Q26"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which lobe contains primary auditory cortex?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Occipital",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Temporal",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Identify the modality of the stimulus.",
+        "feedback": {
+          "correct": "The primary auditory cortex lies in the temporal lobe.",
+          "incorrect": "Identify the modality of the stimulus."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Which lobe contains primary visual cortex?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Occipital",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Parietal",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Distinguish vision from body sensation.",
+        "feedback": {
+          "correct": "Occipital cortex receives visual input through thalamic relays.",
+          "incorrect": "Distinguish vision from body sensation."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Which structure is especially important for forming new episodic memories?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Cerebellum",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Hippocampus",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Separate learning an event from learning a motor skill.",
+        "feedback": {
+          "correct": "The hippocampus supports encoding of new declarative memories.",
+          "incorrect": "Separate learning an event from learning a motor skill."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which structure sets circadian phase in response to retinal input?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Hypothalamic suprachiasmatic nucleus",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Medullary respiratory network",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Identify the kind of timing involved.",
+        "feedback": {
+          "correct": "The suprachiasmatic nucleus entrains circadian rhythms.",
+          "incorrect": "Identify the kind of timing involved."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "Which structure is a major relay for most modalities before cortex?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Corpus callosum",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Thalamus",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Distinguish a sensory relay from interhemispheric fibers.",
+        "feedback": {
+          "correct": "Most sensory pathways relay through thalamic nuclei.",
+          "incorrect": "Distinguish a sensory relay from interhemispheric fibers."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "Which movement deficit points most strongly to cerebellar dysfunction?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Poorly coordinated reaching",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Loss of auditory detection",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Compare motor precision with sensory modality.",
+        "feedback": {
+          "correct": "Cerebellar circuits help refine timing and accuracy.",
+          "incorrect": "Compare motor precision with sensory modality."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "Which brainstem region contributes to breathing and cardiovascular reflexes?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Hippocampus",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Medulla",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Consider autonomic function.",
+        "feedback": {
+          "correct": "Medullary networks regulate respiratory and cardiovascular activity.",
+          "incorrect": "Consider autonomic function."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "Which fibers connect the cerebral hemispheres?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Corpus callosum",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Optic nerve",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Trace the endpoints of the fiber bundle.",
+        "feedback": {
+          "correct": "The corpus callosum links regions across the hemispheres.",
+          "incorrect": "Trace the endpoints of the fiber bundle."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Match each selective deficit to the circuit most directly implicated here.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Cerebellum",
+            "Hippocampus",
+            "Occipital cortex",
+            "Suprachiasmatic nucleus"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Poor reach adaptation despite preserved strength",
+              "expectedBin": "Cerebellum"
+            },
+            {
+              "id": "item1",
+              "label": "Poor new episodic learning",
+              "expectedBin": "Hippocampus"
+            },
+            {
+              "id": "item2",
+              "label": "Disrupted circadian entrainment",
+              "expectedBin": "Suprachiasmatic nucleus"
+            },
+            {
+              "id": "item3",
+              "label": "Poor cortical visual processing",
+              "expectedBin": "Occipital cortex"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "A preserved ability narrows the interpretation of a deficit.",
+          "incorrect": "Separate sensory modality, motor correction, timing and episodic memory."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Trace a simplified primary visual pathway after signals leave the eye.",
+        "relationship": "temporal",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Optic tract",
+            "Lateral geniculate nucleus",
+            "Optic radiations",
+            "Primary visual cortex",
+            "Optic nerve",
+            "Optic chiasm"
+          ],
+          "expectedOrder": [
+            "Optic nerve",
+            "Optic chiasm",
+            "Optic tract",
+            "Lateral geniculate nucleus",
+            "Optic radiations",
+            "Primary visual cortex"
+          ]
+        },
+        "feedback": {
+          "correct": "Retinal output reaches a thalamic relay before the occipital cortex.",
+          "incorrect": "The chiasm precedes the optic tract; the radiations follow the thalamus."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "A learner improves at mirror tracing across days but cannot recall yesterday’s training session. Which structure’s dysfunction best explains the impaired recall?",
+        "choices": [
+          {
+            "text": "Hippocampal formation",
+            "feedback": "The missing ability is forming new episodic memories. Improved performance shows that some skill learning survives."
+          },
+          {
+            "text": "Cerebellum",
+            "feedback": "Cerebellar circuits support motor adaptation. The question asks about the lost memory of the event.",
+            "followUp": {
+              "prompt": "Which observation demonstrates retained skill learning?",
+              "choices": [
+                {
+                  "text": "Tracing errors decline across sessions",
+                  "feedback": "Performance improves even without conscious recollection."
+                },
+                {
+                  "text": "The learner recognizes the examiner’s name",
+                  "feedback": "Recognizing a name probes a different kind of memory."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Name the impaired ability separately from the spared ability."
+      },
+      {
+        "prompt": "A lesion just behind the central sulcus most directly affects what?",
+        "choices": [
+          {
+            "text": "Primary visual input",
+            "feedback": "Locate the boundary between frontal and parietal lobes.",
+            "followUp": {
+              "prompt": "A probe is just posterior to the central sulcus. Which cortical strip lies beneath it?",
+              "choices": [
+                {
+                  "text": "Precentral gyrus, which sends motor output",
+                  "feedback": "Precentral means anterior to the sulcus."
+                },
+                {
+                  "text": "Postcentral gyrus, which receives somatic sensory input",
+                  "feedback": "Postcentral cortex maps touch and body position from the opposite side."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Somatic sensation",
+            "feedback": "The postcentral gyrus contains primary somatosensory cortex."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Locate the boundary between frontal and parietal lobes."
+      },
+      {
+        "prompt": "A daily rhythm persists in darkness but shifts with timed light. Which process explains the shift?",
+        "choices": [
+          {
+            "text": "Entrainment of an endogenous clock",
+            "feedback": "Light can reset an internally generated circadian rhythm."
+          },
+          {
+            "text": "Loss of the clock",
+            "feedback": "Identify the phase-setting pathway.",
+            "followUp": {
+              "prompt": "Which structure sets circadian phase in response to retinal input?",
+              "choices": [
+                {
+                  "text": "Medullary respiratory network",
+                  "feedback": "Identify the kind of timing involved."
+                },
+                {
+                  "text": "Hypothalamic suprachiasmatic nucleus",
+                  "feedback": "The suprachiasmatic nucleus entrains circadian rhythms."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Identify the phase-setting pathway."
+      },
+      {
+        "prompt": "Strength and sensation are intact, but the hand repeatedly overshoots a visible target during a reach. Which structure best explains the coordination deficit?",
+        "choices": [
+          {
+            "text": "Occipital cortex",
+            "feedback": "Distinguish initiation, strength and precision.",
+            "followUp": {
+              "prompt": "Which movement deficit points most strongly to cerebellar dysfunction?",
+              "choices": [
+                {
+                  "text": "Loss of auditory detection",
+                  "feedback": "Compare motor precision with sensory modality."
+                },
+                {
+                  "text": "Poorly coordinated reaching",
+                  "feedback": "Cerebellar circuits help refine timing and accuracy."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Cerebellum",
+            "feedback": "Coordination can fail despite preserved force generation."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Distinguish initiation, strength and precision."
+      },
+      {
+        "prompt": "Which modality has a route to primary cortex without a first obligatory thalamic relay?",
+        "choices": [
+          {
+            "text": "Smell",
+            "feedback": "Olfactory input reaches primary olfactory cortex before later thalamic relays."
+          },
+          {
+            "text": "Hearing",
+            "feedback": "Recall the exception to most sensory relays.",
+            "followUp": {
+              "prompt": "Which structure is a major relay for most modalities before cortex?",
+              "choices": [
+                {
+                  "text": "Corpus callosum",
+                  "feedback": "Distinguish a sensory relay from interhemispheric fibers."
+                },
+                {
+                  "text": "Thalamus",
+                  "feedback": "Most sensory pathways relay through thalamic nuclei."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Recall the exception to most sensory relays."
+      },
+      {
+        "answerIndex": 0,
+        "prompt": "Cooling of the body triggers heat conservation and changes in endocrine output. Which brain region integrates temperature information with these responses?",
+        "hint": "Identify the controlled variable rather than the fact that muscles can be involved.",
+        "choices": [
+          {
+            "text": "Hypothalamus",
+            "feedback": "Hypothalamic circuits coordinate autonomic and endocrine responses to internal conditions."
+          },
+          {
+            "text": "Cerebellum",
+            "feedback": "Cerebellar circuits chiefly adjust the accuracy and timing of movement.",
+            "followUp": {
+              "prompt": "Which observation tests a corrective homeostatic response to cooling?",
+              "choices": [
+                {
+                  "text": "Skin blood vessels dilate and increase heat loss",
+                  "feedback": "This change would favor further cooling."
+                },
+                {
+                  "text": "Cutaneous blood vessels constrict, reducing heat loss",
+                  "feedback": "The response opposes a fall in body temperature."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-brain-function-atlas-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Use a preserved function alongside a disrupted function to localize a circuit.",
+      "concepts": [
+        {
+          "title": "Distinguish detection from interpretation",
+          "explanation": "A working ear can convert sound into nerve impulses even if a central auditory pathway is damaged. A symptom alone rarely identifies one unique structure."
+        },
+        {
+          "title": "Separate output from correction",
+          "explanation": "The motor cortex contributes descending commands. The cerebellum uses feedback and predicted consequences to fine-tune those commands."
+        },
+        {
+          "title": "Follow a homeostatic loop",
+          "explanation": "The hypothalamus integrates inputs and regulates endocrine or autonomic outputs. The pituitary relays selected endocrine signals to peripheral glands."
+        },
+        {
+          "title": "Locate the circuit",
+          "explanation": "Compare a sagittal section with the function under investigation. The cerebellum sits behind the brainstem and helps correct movement errors. The hypothalamus belongs to the diencephalon and coordinates autonomic and endocrine responses. A single movement draws on several regions."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "reach",
+          "label": "Correct an overshoot",
+          "setup": "A person generates normal force but repeatedly overshoots a target during a reach.",
+          "prediction": {
+            "prompt": "Which process is particularly relevant?",
+            "choices": [
+              {
+                "text": "Cerebellar error correction",
+                "feedback": "The cerebellum helps compare intended with actual movement."
+              },
+              {
+                "text": "Detection of light by retinal rods",
+                "feedback": "The observed error is in movement coordination."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Generate a command",
+              "explanation": "Motor cortical networks issue commands for a reach.",
+              "labels": [
+                "Motor cortex",
+                "Descending pathways",
+                "Muscle"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Compare the result",
+              "explanation": "Sensory feedback and copies of motor commands reach cerebellar circuits.",
+              "labels": [
+                "Proprioception",
+                "Cerebellum",
+                "Mismatch"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Adjust the next reach",
+              "explanation": "Error signals help tune timing and amplitude in subsequent reaches.",
+              "labels": [
+                "Error",
+                "Modified output",
+                "Better aim"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Motor strength and motor coordination provide different localization clues.",
+          "visual": "cerebellum",
+          "revisitSteps": [
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "id": "clock",
+          "label": "Set biological time",
+          "setup": "The light cycle shifts while a body-temperature rhythm gradually shifts with it.",
+          "prediction": {
+            "prompt": "Which structure receives retinal timing information?",
+            "choices": [
+              {
+                "text": "Suprachiasmatic nucleus of the hypothalamus",
+                "feedback": "The suprachiasmatic nucleus synchronizes internal rhythms with environmental light."
+              },
+              {
+                "text": "Primary motor cortex",
+                "feedback": "Trace the timing route from the retina."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Detect environmental light",
+              "explanation": "Specialized retinal ganglion cells convey irradiance information.",
+              "labels": [
+                "Retina",
+                "Light timing",
+                "Ganglion cells"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Entraining signal",
+              "explanation": "Retinal input reaches the suprachiasmatic nucleus and adjusts circadian phase.",
+              "labels": [
+                "Optic input",
+                "Hypothalamus",
+                "SCN clock"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Coordinate outputs",
+              "explanation": "Neural and hormonal signals help align physiological rhythms with the light cycle.",
+              "labels": [
+                "Clock output",
+                "Body systems",
+                "Daily rhythm"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Circadian entrainment can be assessed separately from image-forming vision.",
+          "visual": "clock",
+          "revisitSteps": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Localizing clues · many tasks use distributed networks",
+        "headers": [
+          "Structure",
+          "Principal contribution",
+          "Useful distinction"
+        ],
+        "rows": [
+          [
+            "Frontal lobe",
+            "Planning, voluntary movement and aspects of speech production",
+            "Primary motor cortex lies anterior to the central sulcus."
+          ],
+          [
+            "Parietal lobe",
+            "Body sensation and spatial integration",
+            "Primary somatosensory cortex lies posterior to the central sulcus."
+          ],
+          [
+            "Temporal lobe",
+            "Auditory processing and aspects of language comprehension",
+            "Distinguish cortical processing from cochlear detection."
+          ],
+          [
+            "Occipital lobe",
+            "Cortical visual processing",
+            "Visual loss can also arise earlier in the retina or optic pathway."
+          ],
+          [
+            "Thalamus",
+            "Relays most sensory signals to cortex",
+            "Olfaction initially reaches cortex without an obligatory thalamic relay."
+          ],
+          [
+            "Hypothalamus",
+            "Temperature, feeding, circadian timing, autonomic and pituitary control",
+            "Suprachiasmatic nucleus receives light-related retinal input."
+          ],
+          [
+            "Hippocampus",
+            "Formation of new episodic memories",
+            "Motor skills can improve even when new episodic memories are impaired."
+          ],
+          [
+            "Amygdala",
+            "Assigns emotional significance and participates in threat learning",
+            "Works with sensory cortex and memory systems."
+          ],
+          [
+            "Basal ganglia",
+            "Action selection and regulation of movement initiation",
+            "Dopaminergic input from substantia nigra modulates circuits."
+          ],
+          [
+            "Cerebellum",
+            "Timing, error correction and motor learning",
+            "Coordination can suffer even when muscles generate force."
+          ],
+          [
+            "Midbrain, pons and medulla",
+            "Orienting responses, relay and autonomic control",
+            "Medullary and pontine networks help regulate breathing. Medulla also regulates cardiovascular reflexes."
+          ],
+          [
+            "Corpus callosum",
+            "Connects the cerebral hemispheres",
+            "White-matter fibers relay information between cortical regions."
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.38 · PDF p. 198"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-6-38.webp",
+        "alt": "The embryonic brain and a sagittal adult brain with labeled regions.",
+        "caption": "Find the cerebrum, cerebellum and brainstem in the same section. A movement can require a cortical command, cerebellar correction and a descending pathway.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.38 · PDF p. 198",
+          "provided": true
+        },
+        "scenarioId": "reach"
+      },
+      {
+        "src": "/review/textbooks/campbell/page_1095_fig_2.webp",
+        "alt": "A transplanted suprachiasmatic nucleus shifts the recipient hamster’s biological period toward the donor period.",
+        "caption": "Follow each line before and after the transplant. The pattern identifies a timing role for the transplanted tissue.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · ch. 49, p. 1095"
+        },
+        "scenarioId": "clock"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-brain-function-atlas-application",
+      "conceptIds": [
+        "ch45/endocrine-signaling-overview",
+        "ch45/adrenal-glands",
+        "ch45/hypothalamus-pituitary",
+        "ch49/cerebral-cortex-lobes"
+      ],
+      "linkedLabId": "lab-brain-function-atlas",
+      "linkedQuestionIds": [
+        "2024-Q26",
+        "2017-Q24",
+        "2019-Q26"
+      ],
+      "prompt": "Which combination best links a structure and a homeostatic output?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "Hypothalamus and pituitary regulation",
+          "explanation": "Hypothalamic signals regulate pituitary output.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "Corpus callosum and pituitary secretion",
+          "explanation": "Separate endocrine control from cortical communication.",
+          "correct": false
+        }
+      ],
+      "takeaway": "Hypothalamic signals regulate pituitary output."
+    }
+  ]
+}

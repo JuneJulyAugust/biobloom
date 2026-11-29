@@ -1,0 +1,1291 @@
+{
+  "lab": {
+    "id": "lab-chromosome-linkage",
+    "number": 7,
+    "version": 4,
+    "title": "Chromosome separation and linkage",
+    "week": 2,
+    "conceptIds": [
+      "ch13/meiosis",
+      "ch14/mendelian-genetics",
+      "ch15/chromosomal-inheritance"
+    ],
+    "linkedQuestionIds": [
+      "2012-Q37",
+      "2013-Q40",
+      "2022-Q40",
+      "2015-Q35"
+    ],
+    "targetTraps": [
+      "reversed_direction",
+      "skipped_step",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 16,
+    "entryStepId": "s1",
+    "introduction": "One set of gametes has an extra copy of a chromosome. Another has normal chromosome counts but unexpected allele combinations. Determine which stage can explain each observation.",
+    "practice": [
+      {
+        "prompt": "An AB/ab heterozygote is testcrossed. Which pair of gametes carries the parental allele combinations?",
+        "hint": "Read the alleles on each original homolog together.",
+        "choices": [
+          {
+            "text": "AB and ab",
+            "feedback": "Those combinations were present on the two original homologs."
+          },
+          {
+            "text": "Ab and aB",
+            "feedback": "These combinations can result from recombination between the loci.",
+            "followUp": {
+              "prompt": "Does AB occur already on one homolog in AB/ab?",
+              "choices": [
+                {
+                  "text": "No, only after a crossover"
+                },
+                {
+                  "text": "Yes",
+                  "feedback": "AB and ab are starting combinations, so Ab and aB are recombinant."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a testcross, 10 of 100 offspring are recombinant. What fraction is the recombination frequency?",
+        "hint": "Count both recombinant classes together over all offspring.",
+        "choices": [
+          {
+            "text": "5%",
+            "feedback": "Dividing by two would count only one recombinant class.",
+            "followUp": {
+              "prompt": "The count of ten already includes all recombinant offspring. What total should divide it?",
+              "choices": [
+                {
+                  "text": "All 100 offspring",
+                  "feedback": "Recombinant frequency is the proportion of all scored offspring."
+                },
+                {
+                  "text": "Twice the total offspring"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "10%",
+            "feedback": "Ten recombinant offspring out of one hundred gives ten percent."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two loci have a recombination frequency close to 50%. Which conclusion fits that observation?",
+        "hint": "Chromosomes can be physically linked without a measurable departure from independent assortment.",
+        "choices": [
+          {
+            "text": "The loci may be on different chromosomes or far apart on one chromosome.",
+            "feedback": "Both situations can produce about half recombinant offspring."
+          },
+          {
+            "text": "The two loci must lie next to each other.",
+            "feedback": "Closely spaced loci usually have fewer recombinant products.",
+            "followUp": {
+              "prompt": "Which pattern usually follows tight linkage?",
+              "choices": [
+                {
+                  "text": "Roughly half of offspring are recombinant"
+                },
+                {
+                  "text": "Relatively few recombinants",
+                  "feedback": "A frequency near one-half can fit distant loci or loci on different chromosomes."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Two linked markers start in coupling (AB/ab). A gamete has the usual chromosome number but carries Ab. Which meiotic process best explains it?",
+        "hint": "Distinguish a change in copy count from a change in arrangement.",
+        "choices": [
+          {
+            "text": "Crossing over between loci",
+            "feedback": "Crossing over can change an allele arrangement while preserving chromosome number."
+          },
+          {
+            "text": "Nondisjunction of the whole chromosome",
+            "followUp": {
+              "prompt": "Does exchange of equal corresponding segments itself add a whole extra chromosome?",
+              "choices": [
+                {
+                  "text": "Yes"
+                },
+                {
+                  "text": "No",
+                  "feedback": "A crossover exchanges portions of chromatids."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "One meiosis II cell fails to separate sister chromatids. What happens to the two gametes from the other meiosis II cell if it divides normally?",
+        "hint": "Follow each of the two cells separately after meiosis I.",
+        "choices": [
+          {
+            "text": "Both have a normal count for that chromosome.",
+            "feedback": "The error is restricted to the abnormal meiosis II division."
+          },
+          {
+            "text": "Both must carry an extra copy.",
+            "followUp": {
+              "prompt": "Did the sister-chromatid failure necessarily occur in both cells?",
+              "choices": [
+                {
+                  "text": "No",
+                  "feedback": "The setup specifies one affected division."
+                },
+                {
+                  "text": "Yes"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A double crossover occurs between the same two chromatids, once in A–B and once in B–C. Which markers can look parental when only two loci are scored?",
+        "hint": "Follow both exchanges in order.",
+        "choices": [
+          {
+            "text": "The outside markers A and C",
+            "feedback": "Two exchanges restore the outside-marker arrangement on these chromatids while switching the middle marker relative to the ends."
+          },
+          {
+            "text": "The adjacent markers A and B on the participating recombinant chromatids",
+            "feedback": "One exchange separates the adjacent markers on these chromatids.",
+            "followUp": {
+              "prompt": "Why can a two-point map underestimate a long separation?",
+              "choices": [
+                {
+                  "text": "Each crossover always produces four recombinant chromatids",
+                  "feedback": "A single exchange involves two nonsister chromatids."
+                },
+                {
+                  "text": "Even numbers of exchanges can hide recombination of the outside markers",
+                  "feedback": "Two-point scoring detects the final combination of the two markers."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "In a three-point testcross, one offspring reveals an exchange in A–B and another exchange in B–C during the same meiosis. How does that offspring contribute to the two interval estimates?",
+        "hint": "Ask separately whether each adjacent pair changed.",
+        "choices": [
+          {
+            "text": "Only once across the whole map and in neither interval",
+            "followUp": {
+              "prompt": "Does a double crossover affect both intervals in a three-locus map?",
+              "choices": [
+                {
+                  "text": "Yes",
+                  "feedback": "One exchange occurs in each interval in this scenario."
+                },
+                {
+                  "text": "Only one interval"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Once in each interval",
+            "feedback": "The offspring is recombinant in both separate intervals."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Compare AB/ab and Ab/aB when crossing over is rare. Which arrangement commonly produces ab gametes?",
+        "hint": "Write both parental gamete classes before looking for recombinants.",
+        "choices": [
+          {
+            "text": "AB/ab, because ab is already parental",
+            "feedback": "Tight linkage favors the allele pairs already together on a homolog."
+          },
+          {
+            "text": "Ab/aB, because ab is already parental",
+            "followUp": {
+              "prompt": "Which pair is parental for Ab/aB?",
+              "choices": [
+                {
+                  "text": "AB and ab"
+                },
+                {
+                  "text": "Ab and aB",
+                  "feedback": "Read each homolog's starting combination directly."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "classify",
+        "prompt": "Sort each nondisjunction outcome by whether separation fails during Meiosis I or Meiosis II.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "meiosis1",
+            "meiosis2",
+            "nd1",
+            "nd2",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Meiosis I nondisjunction",
+            "Meiosis II nondisjunction"
+          ],
+          "items": [
+            {
+              "id": "homologs",
+              "label": "Homologous chromosomes fail to separate",
+              "expectedBin": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "sisters",
+              "label": "Sister chromatids fail to separate",
+              "expectedBin": "Meiosis II nondisjunction"
+            },
+            {
+              "id": "all-aneuploid",
+              "label": "100% of resulting gametes are aneuploid",
+              "expectedBin": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "half-normal",
+              "label": "50% of gametes remain normal haploid (n)",
+              "expectedBin": "Meiosis II nondisjunction"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: Meiosis I failure traps homologs (100% aneuploid); Meiosis II failure traps sisters (50% normal, 50% aneuploid).",
+          "incorrect": "Mechanistic: track what splits at each division—homologs in Meiosis I (affecting all four gametes) vs sisters in Meiosis II."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s1b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s1b",
+        "kind": "hotspot",
+        "prompt": "Tap the normal meiotic division in which homologous chromosomes separate into daughter cells.",
+        "relationship": "temporal",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "meiosis1",
+            "nd1",
+            "meiosis2",
+            "nd2",
+            "mn1",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "meiosis1",
+              "label": "Normal Meiosis I"
+            },
+            {
+              "id": "nd1",
+              "label": "Meiosis I nondisjunction"
+            },
+            {
+              "id": "meiosis2",
+              "label": "Normal Meiosis II"
+            },
+            {
+              "id": "nd2",
+              "label": "Meiosis II nondisjunction"
+            }
+          ],
+          "correctRegionId": "meiosis1"
+        },
+        "feedback": {
+          "correct": "Temporal: Meiosis I is reductional and separates homologous chromosomes; Meiosis II later separates sister chromatids.",
+          "incorrect": "Temporal: homologous chromosomes separate in Anaphase I of normal Meiosis I, before sister chromatids split in Meiosis II."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "kind": "justification",
+        "prompt": "Normal-vision parents have a color-blind XXY son. Absent crossover, which reasoning proves maternal Meiosis II nondisjunction?",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-meiosis-nondisjunction",
+        "diagramState": {
+          "hideLabels": [
+            "nd1",
+            "nd2",
+            "mn2",
+            "mn3"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "The father's Y chromosome carried a recessive color-blindness allele after paternal Meiosis I nondisjunction.",
+              "kind": "false"
+            },
+            {
+              "id": "j2",
+              "text": "Red-green color blindness is an X-linked recessive trait seen more frequently in XY males.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "The normal father has no X^c allele, so the carrier mother contributed two identical X^c sister chromatids in Meiosis II.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "Maternal nondisjunction risk rises with age because primary oocytes remain arrested in Prophase I for decades.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Logical: normal father rules out paternal X^c; two identical X^c alleles from an X+X^c mother prove sister-chromatid failure.",
+          "incorrect": "Logical: trace allele origin first (mother X+X^c, father X+Y), then ask which division keeps identical X^c chromatids together."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "kind": "chain",
+        "prompt": "Order the four steps for mapping three linked genes from a 3-point testcross.",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "parental",
+            "dco",
+            "sco",
+            "lm1",
+            "lm2"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "items": [
+            "Sum interval single crossovers plus double crossovers",
+            "Identify rarest reciprocal pair as double crossovers",
+            "Compare parental vs double crossover to place middle gene",
+            "Identify most frequent reciprocal pair as parental"
+          ],
+          "expectedOrder": [
+            "Identify most frequent reciprocal pair as parental",
+            "Identify rarest reciprocal pair as double crossovers",
+            "Compare parental vs double crossover to place middle gene",
+            "Sum interval single crossovers plus double crossovers"
+          ]
+        },
+        "feedback": {
+          "correct": "Mechanistic: fix parental phase, spot rarest double crossovers, find the single flipped middle allele, then compute interval distances.",
+          "incorrect": "Mechanistic: establish parental and double-crossover classes first so you know the middle locus before calculating interval distances."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s3b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3b",
+        "kind": "claim_check",
+        "prompt": "In a 3-point testcross, the two rarest phenotypic classes represent non-recombinant parental chromosomes.",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "parental",
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Logical: linked alleles stay together most often, so parental classes are most frequent and double crossovers are rarest.",
+          "incorrect": "Logical: two simultaneous crossovers are far rarer than zero crossovers, so rarest classes are double crossovers, not parentals.",
+          "unsure": "Compare the probability of zero crossovers versus two simultaneous crossovers between linked loci."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4",
+          "unsure": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "kind": "quantitative",
+        "prompt": "A 3-point testcross gives most frequent classes ABC/abc and rarest double crossovers AbC/aBc. Which gene sits in the middle?",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "Gene A"
+            },
+            {
+              "id": "b",
+              "label": "Gene B"
+            },
+            {
+              "id": "c",
+              "label": "Gene C"
+            },
+            {
+              "id": "d",
+              "label": "Order cannot be found without progeny counts"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Spatial: comparing ABC to AbC, alleles A and C stay together while only B flips, placing gene B in the middle.",
+          "incorrect": "Spatial: a double crossover swaps only the middle locus relative to the flanking parental alleles."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause about locating the middle gene, then select the right correction.",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "dco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Between parental ABC and double crossover AbC, alleles A and C remain linked together,"
+            },
+            {
+              "id": "c2",
+              "text": "which proves that gene A lies in the middle between B and C."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "which proves that gene B, the lone allele that flipped, lies in the middle between A and C."
+            },
+            {
+              "id": "f2",
+              "text": "which proves that gene C is unlinked on a different chromosome."
+            },
+            {
+              "id": "f3",
+              "text": "which proves that no single crossovers occurred between A and B."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Spatial: two crossovers flanking the middle locus leave outer alleles paired and flip only the middle allele.",
+          "incorrect": "Spatial: the middle gene is always the single allele that switches partner relative to the two outer loci."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "quantitative",
+        "prompt": "Among 1,000 testcross progeny (order A-B-C): 120 A-B single crossovers, 70 B-C single crossovers, 10 double crossovers. What is A-B distance?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "hideLabels": [
+            "sco"
+          ],
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "12.0 cM"
+            },
+            {
+              "id": "b",
+              "label": "13.0 cM"
+            },
+            {
+              "id": "c",
+              "label": "14.0 cM"
+            },
+            {
+              "id": "d",
+              "label": "20.0 cM"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Mechanistic: each double crossover includes one A-B exchange, so RF(A-B) = (120 + 10) / 1,000 = 13.0 cM.",
+          "incorrect": "Mechanistic: do not skip double crossovers; add 10 double crossovers to the 120 A-B single crossovers before dividing by 1,000."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "route",
+        "prompt": "Pairwise recombination frequencies: E-F 22%, E-G 17%, E-H 12%, F-H 10%, F-G 5%, G-H 5%. Order genes from E to F.",
+        "relationship": "spatial",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "items": [
+            "G",
+            "F",
+            "E",
+            "H"
+          ],
+          "expectedOrder": [
+            "E",
+            "H",
+            "G",
+            "F"
+          ]
+        },
+        "feedback": {
+          "correct": "Spatial: largest distance E-F (22) sets endpoints, and adjacent segments E-H (12) + H-G (5) + G-F (5) sum to 22.",
+          "incorrect": "Spatial: place the largest pair (E-F = 22) at the ends, then fit E-H (12) + H-G (5) + G-F (5) = 22."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "kind": "perturbation",
+        "prompt": "A self-cross uses an AB/ab double heterozygote with a third, unlinked heterozygous locus. Recombination between A and B falls toward zero from 50%. Predict.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-linkage-mapping",
+        "diagramState": {
+          "dimRegions": [
+            "special"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "both-het",
+              "label": "Chance an F2 seed is heterozygous at both linked loci",
+              "expected": "up"
+            },
+            {
+              "id": "recomb-gametes",
+              "label": "Fraction of recombinant gametes from F1",
+              "expected": "down"
+            },
+            {
+              "id": "unlinked-het",
+              "label": "Chance of heterozygosity at a third unlinked locus",
+              "expected": "unchanged"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Both heterozygous loci are restored by complementary gametes such as AB and ab. Tighter linkage makes this parental pairing more common.",
+          "incorrect": "Compare AB × ab with Ab × aB. Both make AaBb. Tighter linkage enlarges the two parental classes and shrinks the recombinant classes."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "quantitative",
+        "prompt": "In a recessive lethal cross (Aa x Aa, where aa dies prenatally), what is the probability a living offspring is Aa?",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "epistasis"
+          ],
+          "dimRegions": [
+            "pedigrees",
+            "prob"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "label": "1/4"
+            },
+            {
+              "id": "b",
+              "label": "1/2"
+            },
+            {
+              "id": "c",
+              "label": "2/3"
+            },
+            {
+              "id": "d",
+              "label": "3/4"
+            }
+          ],
+          "correctChoiceId": "c"
+        },
+        "feedback": {
+          "correct": "Conditional: excluding lethal aa shrinks the surviving sample space to 1 AA : 2 Aa, giving 2/3.",
+          "incorrect": "Conditional: update the denominator to surviving offspring only (3 total: 1 AA and 2 Aa), not all 4 zygotes."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "clause_debug",
+        "prompt": "Tap the false clause in this conditional epistasis calculation, then choose the corrected denominator.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "epistasis"
+          ],
+          "dimRegions": [
+            "pedigrees",
+            "prob"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "A dihybrid cross with 9:7 complementary epistasis yields 9 blue (A_B_) and 7 white flowers,"
+            },
+            {
+              "id": "c2",
+              "text": "so a randomly chosen white flower has a 1/16 probability of being double recessive aabb."
+            }
+          ],
+          "falseClauseId": "c2",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "so conditioning on the 7 white progeny gives a 1/7 probability of being aabb."
+            },
+            {
+              "id": "f2",
+              "text": "so conditioning on the 9 blue progeny gives a 1/9 probability of being aabb."
+            },
+            {
+              "id": "f3",
+              "text": "so every white flower must be aabb, giving probability 1."
+            }
+          ],
+          "correctCorrectionId": "f1"
+        },
+        "feedback": {
+          "correct": "Conditional: knowing the flower is white restricts the denominator from 16 total progeny to the 7 white progeny.",
+          "incorrect": "Conditional: 1/16 is unconditional; once restricted to white flowers (7 parts), aabb accounts for 1 of 7."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s9",
+        "kind": "classify",
+        "prompt": "Assuming full penetrance at one locus, match each pedigree observation to the inheritance mode it strictly rules out.",
+        "relationship": "logical",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "pedigrees"
+          ],
+          "dimRegions": [
+            "epistasis",
+            "prob"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Rules out dominant",
+            "Rules out recessive",
+            "Rules out X-linked dominant",
+            "Rules out X-linked recessive"
+          ],
+          "items": [
+            {
+              "id": "unaff-aff",
+              "label": "Two unaffected parents have an affected child",
+              "expectedBin": "Rules out dominant"
+            },
+            {
+              "id": "aff-unaff",
+              "label": "Two affected parents have an unaffected child",
+              "expectedBin": "Rules out recessive"
+            },
+            {
+              "id": "dad-dau-dom",
+              "label": "Affected father has an unaffected daughter",
+              "expectedBin": "Rules out X-linked dominant"
+            },
+            {
+              "id": "dad-dau-rec",
+              "label": "Unaffected father has an affected daughter",
+              "expectedBin": "Rules out X-linked recessive"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Logical: test each mode by searching for an impossible parent-offspring transmission before accepting a fit.",
+          "incorrect": "Logical: trace obligate alleles—fathers pass their sole X to every daughter, and recessive homozygotes cannot mask dominant alleles."
+        },
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s10",
+        "kind": "claim_check",
+        "prompt": "If an affected father and an unaffected mother have an affected son, X-linked recessive inheritance is strictly impossible.",
+        "relationship": "conditional",
+        "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+        "diagramState": {
+          "hideLabels": [
+            "pedigrees"
+          ],
+          "dimRegions": [
+            "epistasis",
+            "prob"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Conditional: an unaffected mother can be a heterozygous carrier (X+X^c) and transmit X^c to her son while father gives Y.",
+          "incorrect": "Conditional: father-to-son transmission rules out X-linked dominant, but a carrier mother still allows an X-linked recessive son.",
+          "unsure": "Check which parent gives the son his X chromosome and whether an unaffected mother can carry a recessive allele."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete",
+          "unsure": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-gen-nd-meiosis1",
+      "tp-gen-middle-gene",
+      "tp-gen-conditional-lethal"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-chromosome-linkage-model",
+      "title": "Three outcomes of meiosis",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Meiosis I",
+          "detail": "Homologous chromosomes separate."
+        },
+        {
+          "label": "Meiosis II",
+          "detail": "Sister chromatids separate."
+        },
+        {
+          "label": "Crossing over",
+          "detail": "Homologous chromatids can exchange segments, creating a different allele combination."
+        }
+      ],
+      "takeaway": "Identify the objects being separated or exchanged. Counts and allele arrangements measure different things."
+    },
+    "experiment": {
+      "goal": "Read chromosome number and allele combinations as different evidence. Trace which objects separate before interpreting a gamete or a linkage map.",
+      "concepts": [
+        {
+          "title": "Division I versus division II",
+          "explanation": "Homologs separate in meiosis I. Sister chromatids separate in meiosis II. A failure in one meiosis II cell can leave the other cell's two products normal for that chromosome."
+        },
+        {
+          "title": "Copy number versus arrangement",
+          "explanation": "Nondisjunction changes the number of copies in some products. A typical crossover swaps corresponding segments and can create a new allele arrangement while preserving chromosome count."
+        },
+        {
+          "title": "Recombination and map order",
+          "explanation": "In a classic three-point testcross, compare double crossovers with the parental classes to find the middle locus. Count double crossovers once toward each affected interval."
+        },
+        {
+          "title": "Linkage phase matters",
+          "explanation": "The same two heterozygous loci can be in coupling or repulsion. Reducing recombination increases parental gametes in either case, with different effects on any specific offspring genotype."
+        },
+        {
+          "title": "Count all four gametes",
+          "explanation": "For one marked chromosome, draw four empty gametes before placing chromatids. Homologs failing to separate together in meiosis I produce two disomic and two nullisomic gametes. A single sister-separation error in meiosis II also leaves two normal gametes."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "meiosis-one",
+          "label": "Homologs fail to separate",
+          "setup": "One homolog pair travels to the same pole in meiosis I. Both meiosis II divisions then proceed normally.",
+          "frames": [
+            {
+              "title": "A homolog pair starts together",
+              "explanation": "The homologs are distinct chromosome copies. Their sisters still remain attached in meiosis I.",
+              "effect": "observe",
+              "labels": [
+                "Maternal homolog",
+                "Homolog pair",
+                "Paternal homolog"
+              ]
+            },
+            {
+              "title": "Homologs fail to part",
+              "explanation": "One daughter cell gets both homologs. The other gets neither.",
+              "effect": "block",
+              "labels": [
+                "Both homologs",
+                "Failed separation",
+                "Neither homolog"
+              ]
+            },
+            {
+              "title": "Sisters then separate normally",
+              "explanation": "Two products carry an extra chromosome and two lack it. The meiosis II separation cannot repair the earlier imbalance.",
+              "effect": "split",
+              "labels": [
+                "Two n + 1 products",
+                "Meiosis II",
+                "Two n − 1 products"
+              ]
+            }
+          ],
+          "takeaway": "The stage determines how many lineages carry the error. Trace the two daughter cells separately.",
+          "revisitSteps": [
+            "s1",
+            "s1b"
+          ],
+          "prediction": {
+            "prompt": "Will any of the four final products have the normal count for this chromosome?",
+            "choices": [
+              {
+                "text": "Yes. The two products of the correctly dividing meiosis II cell will both be normal.",
+                "feedback": "Both meiosis II divisions can work normally while starting from the wrong count."
+              },
+              {
+                "text": "No. Both cells entering meiosis II have an abnormal count for it.",
+                "feedback": "Both daughter cells were affected by the meiosis I error. All their products have an abnormal count for this chromosome."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "map",
+          "label": "Find the middle locus",
+          "setup": "A three-point testcross has parental classes ABC and abc. The double-crossover classes are AbC and aBc.",
+          "frames": [
+            {
+              "title": "Identify the parental arrangement",
+              "explanation": "Use the given parental classes as the baseline for comparison.",
+              "effect": "observe",
+              "labels": [
+                "ABC",
+                "Parental classes",
+                "abc"
+              ]
+            },
+            {
+              "title": "Track the effect of both exchanges",
+              "explanation": "One exchange occurs on each side of the middle locus. Together they switch the middle allele relative to the outer markers.",
+              "effect": "split",
+              "labels": [
+                "AbC",
+                "Double crossovers",
+                "aBc"
+              ]
+            },
+            {
+              "title": "Count intervals separately",
+              "explanation": "A double recombinant contributes to each interval's count. Considering only the outer markers can hide the two exchanges.",
+              "effect": "bind",
+              "labels": [
+                "A–B interval",
+                "Count in both",
+                "B–C interval"
+              ]
+            }
+          ],
+          "takeaway": "Allele patterns reveal which segment changed. They answer a different question from how many chromosomes are present.",
+          "revisitSteps": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "prediction": {
+            "prompt": "Which locus is in the middle?",
+            "choices": [
+              {
+                "text": "B",
+                "feedback": "B differs between each double-crossover class and its corresponding parental class."
+              },
+              {
+                "text": "A",
+                "feedback": "Compare AbC with ABC and aBc with abc. The outside alleles stay paired as in the parental classes."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "meiosis-two",
+          "label": "Only one division II cell fails",
+          "setup": "Meiosis I gave one homolog to each daughter cell. Sister chromatids fail to separate in just one of the two meiosis II divisions.",
+          "prediction": {
+            "prompt": "How many products have the normal count for that chromosome?",
+            "choices": [
+              {
+                "text": "Zero",
+                "feedback": "When the error is in meiosis I, both daughter cells can carry the earlier imbalance. Here one second division works normally."
+              },
+              {
+                "text": "Two",
+                "feedback": "The unaffected meiosis II cell yields two products with the normal count."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Homologs separate successfully",
+              "explanation": "Each daughter cell gets one homolog with both of its sister chromatids still together.",
+              "effect": "split",
+              "labels": [
+                "One homolog per cell",
+                "Meiosis I",
+                "One homolog per cell"
+              ]
+            },
+            {
+              "title": "An error affects one daughter cell",
+              "explanation": "Both sister chromatids go to one pole in that cell. Its two products carry one extra copy and one missing copy, respectively.",
+              "effect": "block",
+              "labels": [
+                "Product n + 1",
+                "Meiosis II error",
+                "Product n − 1"
+              ]
+            },
+            {
+              "title": "The other cell yields two normal products",
+              "explanation": "Its sister chromatids separate normally. Include its products when counting all four products of the original meiosis.",
+              "effect": "split",
+              "labels": [
+                "Product n",
+                "Normal division II",
+                "Product n"
+              ]
+            }
+          ],
+          "takeaway": "Draw both daughters before counting the final products. The number of affected cell lines distinguishes failure in meiosis I from failure in one meiosis II cell.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Locate the division and count exchanges",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Meiosis I error",
+            "A homolog pair that travels to one pole yields two n+1 and two n−1 gametes after normal meiosis II."
+          ],
+          [
+            "Meiosis II error",
+            "Failure in one sister pair yields two normal gametes, one n+1 and one n−1."
+          ],
+          [
+            "Three-point mapping",
+            "A double crossover contributes one exchange to each adjacent interval. Counting only recombinant outer-marker combinations misses some exchanges."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/pierce-8-18.webp",
+        "alt": "Products of meiosis I, meiosis II and mitotic nondisjunction shown side by side.",
+        "caption": "Count copies per product. An error in meiosis I affects all four meiotic products. A single meiosis II error leaves the other daughter cell’s two products normal.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 8.18 · PDF p. 730",
+          "provided": true
+        },
+        "scenarioId": "meiosis-one"
+      },
+      {
+        "src": "/review/textbooks/pierce-7-16.webp",
+        "alt": "Two-, three- and four-strand double crossovers and the resulting chromatids.",
+        "caption": "Trace an individual chromatid through both exchange sites. Two exchanges can restore the parental outer-marker combination while changing the relation to the middle marker.",
+        "source": {
+          "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 7.16 · PDF p. 620",
+          "provided": true
+        },
+        "scenarioId": "map"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 8.18 · PDF p. 730"
+      },
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Fig. 7.16 · PDF p. 620"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-gen-nd-meiosis1",
+      "conceptIds": [
+        "ch13/meiosis",
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2012-Q37"
+      ],
+      "prompt": "A Klinefelter male (X^A X^a Y) has normal vision. His father is color-blind (X^a Y), and his mother is homozygous normal (X^A X^A). Where did nondisjunction occur?",
+      "relationship": "mechanistic",
+      "diagramSpecId": "genetics-meiosis-nondisjunction",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Paternal Meiosis I, producing an X^a Y sperm that fertilized a normal X^A egg",
+          "correct": true,
+          "explanation": "Mechanistic: mother contributes X^A, so father contributed both homologous sex chromosomes (X^a and Y), which fail to split in Meiosis I."
+        },
+        {
+          "id": "b",
+          "text": "Paternal Meiosis II, producing an X^a Y sperm from unseparated sister chromatids",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Meiosis II separates identical sister chromatids (producing X^a X^a or YY sperm), never an X^a Y homolog pair."
+        },
+        {
+          "id": "c",
+          "text": "Maternal Meiosis I, producing an X^A X^a egg fertilized by a Y sperm",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "The mother is homozygous X^A X^A and carries no X^a allele to pass into an egg."
+        },
+        {
+          "id": "d",
+          "text": "Maternal Meiosis II, producing an X^A X^A egg fertilized by an X^a sperm",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "An X^A X^A egg plus an X^a sperm yields an XXX female, lacking the Y chromosome."
+        }
+      ],
+      "takeaway": "An X^a Y sperm carries non-identical homologous sex chromosomes, proving paternal Meiosis I nondisjunction."
+    },
+    {
+      "id": "tp-gen-middle-gene",
+      "conceptIds": [
+        "ch15/chromosomal-inheritance"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2013-Q40"
+      ],
+      "prompt": "A tomato 3-point testcross (1,000 progeny) gives parentals d p+ o (390) and d+ p o+ (380), double crossovers d p o (8) and d+ p+ o+ (7), and single crossovers d p+ o+ (65), d+ p o (60), d p o+ (47), d+ p+ o (43). Which gene is in the middle, and what is the d-to-middle map distance?",
+      "relationship": "spatial",
+      "diagramSpecId": "genetics-linkage-mapping",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gene p in the middle; d-p distance is 9.0 cM",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Gene p is correctly placed in the middle, but 90/1,000 omits the 15 double crossovers that also recombined between d and p."
+        },
+        {
+          "id": "b",
+          "text": "Gene p in the middle; d-p distance is 10.5 cM",
+          "correct": true,
+          "explanation": "Spatial: only p flips between d p+ o and d p o; d-p recombinants = 47 + 43 + 8 + 7 = 105 / 1,000 = 10.5 cM."
+        },
+        {
+          "id": "c",
+          "text": "Gene p in the middle; d-p distance is 14.0 cM",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "140/1,000 = 14.0 cM is the p-o interval (65 + 60 + 15), not the d-p interval."
+        },
+        {
+          "id": "d",
+          "text": "Gene o in the middle; d-o distance is 14.0 cM",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Alleles d and o stay paired in the double crossovers (d p o), so p—not o—sits in the middle."
+        }
+      ],
+      "takeaway": "Double crossovers reveal the middle gene by the single flipped allele and must be added into each flanking map interval."
+    },
+    {
+      "id": "tp-gen-conditional-lethal",
+      "conceptIds": [
+        "ch14/mendelian-genetics"
+      ],
+      "linkedLabId": "lab-chromosome-linkage",
+      "linkedQuestionIds": [
+        "2022-Q40",
+        "2015-Q35"
+      ],
+      "prompt": "In mice, A^Y a gives yellow fur, aa gives agouti fur, and A^Y A^Y dies before birth. Two yellow mice (A^Y a) produce two surviving pups. What is the probability BOTH surviving pups are yellow?",
+      "relationship": "conditional",
+      "diagramSpecId": "genetics-mendel-pedigree-epistasis",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1/4",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Using (1/2) x (1/2) keeps dead A^Y A^Y zygotes in the denominator instead of conditioning on living pups."
+        },
+        {
+          "id": "b",
+          "text": "9/16",
+          "correct": false,
+          "trap": "wrong_condition",
+          "explanation": "Using (3/4) x (3/4) wrongly treats embryonic lethal A^Y A^Y homozygotes as surviving yellow mice."
+        },
+        {
+          "id": "c",
+          "text": "4/9",
+          "correct": true,
+          "explanation": "Conditional: surviving offspring occur in a 2 yellow (A^Y a) : 1 agouti (aa) ratio, so two independent yellow pups have probability (2/3)^2 = 4/9."
+        },
+        {
+          "id": "d",
+          "text": "2/3",
+          "correct": false,
+          "trap": "partial_truth",
+          "explanation": "2/3 is the probability that ONE surviving pup is yellow; multiply (2/3) x (2/3) for two independent pups."
+        }
+      ],
+      "takeaway": "Remove lethal genotypes from the denominator first (2/3 per surviving yellow pup), then multiply independent births."
+    }
+  ]
+}

@@ -1,0 +1,1240 @@
+{
+  "lab": {
+    "id": "lab-protein-processing",
+    "number": 10,
+    "version": 4,
+    "title": "Protein folding and cellular sorting",
+    "week": 2,
+    "conceptIds": [
+      "ch06/endomembrane-system",
+      "ch05/protein-structure-levels"
+    ],
+    "linkedQuestionIds": [
+      "2007-Q06",
+      "2014-Q04"
+    ],
+    "targetTraps": [
+      "wrong_attribution",
+      "reversed_direction",
+      "skipped_step"
+    ],
+    "estimatedMinutes": 12,
+    "entryStepId": "s1",
+    "introduction": "A cell makes a protein destined for secretion and an enzyme destined for a lysosome. Follow the route they share and identify what sends them to different destinations.",
+    "practice": [
+      {
+        "prompt": "A newly made secretory protein fails to fold when it first enters the endomembrane system. Where would quality control most directly detect it?",
+        "hint": "Follow the growing chain through its first membrane.",
+        "choices": [
+          {
+            "text": "In the extracellular space.",
+            "feedback": "The defect can be detected before the protein is secreted.",
+            "followUp": {
+              "prompt": "Which compartment encounters a typical newly made secretory protein first?",
+              "choices": [
+                {
+                  "text": "The extracellular space"
+                },
+                {
+                  "text": "The endoplasmic reticulum lumen",
+                  "feedback": "Early folding and quality control can happen in the endoplasmic reticulum before secretion."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "In the endoplasmic reticulum.",
+            "feedback": "Secretory proteins enter the endoplasmic reticulum, where many fold and undergo quality control."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A folded, membrane-bound cargo leaves the endoplasmic reticulum and must be sorted for its destination. Which organelle provides a major sorting station?",
+        "hint": "Follow the vesicle to the next compartment.",
+        "choices": [
+          {
+            "text": "The Golgi apparatus.",
+            "feedback": "The Golgi receives cargo, modifies many proteins, and sorts them for onward transport."
+          },
+          {
+            "text": "A free cytosolic ribosome.",
+            "feedback": "Ribosomes synthesize polypeptides. They do not sort vesicle cargo.",
+            "followUp": {
+              "prompt": "Which station normally routes already-made cargo toward different destinations?",
+              "choices": [
+                {
+                  "text": "The Golgi apparatus",
+                  "feedback": "Protein synthesis and cargo sorting occur at different stations."
+                },
+                {
+                  "text": "The ribosome that translated it"
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A secretory vesicle fuses with the plasma membrane. Where do its soluble contents go?",
+        "hint": "Vesicle lumen becomes continuous with which space?",
+        "choices": [
+          {
+            "text": "Into the cytosol.",
+            "feedback": "Fusion changes which compartment the lumen opens into. The cytosol stays outside it.",
+            "followUp": {
+              "prompt": "When a secretory vesicle opens at the surface, what becomes continuous with its lumen?",
+              "choices": [
+                {
+                  "text": "Extracellular fluid",
+                  "feedback": "Fusion releases lumen contents outside while leaving cytosol separated by membrane."
+                },
+                {
+                  "text": "Cytosol"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Outside the cell.",
+            "feedback": "Fusion opens the vesicle lumen to the extracellular space and releases soluble cargo."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A vesicle membrane protein has a glycosylated domain facing the vesicle lumen. Where is that domain just after exocytosis?",
+        "hint": "Trace which two fluid spaces become continuous.",
+        "choices": [
+          {
+            "text": "Facing the cytosol",
+            "feedback": "The cytosolic leaflet stays cytosolic through fusion.",
+            "followUp": {
+              "prompt": "What happens to a soluble molecule in the same vesicle lumen?",
+              "choices": [
+                {
+                  "text": "It can be released outside",
+                  "feedback": "A soluble cargo can diffuse out through the fusion opening."
+                },
+                {
+                  "text": "It becomes part of the cytosolic leaflet",
+                  "feedback": "Exocytosis neither makes the cargo a lipid nor flips it across the bilayer."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Facing the extracellular fluid",
+            "feedback": "Fusion connects the vesicle lumen to the outside while conserving membrane orientation."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A soluble cytosolic enzyme lacks a signal that targets it to the endoplasmic reticulum. Must it enter the Golgi to function?",
+        "hint": "Name the enzyme’s final location.",
+        "choices": [
+          {
+            "text": "Yes. All proteins must pass through the Golgi.",
+            "followUp": {
+              "prompt": "What identifies a protein that needs the secretory pathway?",
+              "choices": [
+                {
+                  "text": "Its destination or targeting signal",
+                  "feedback": "Only particular targets send proteins into this route."
+                },
+                {
+                  "text": "Being a protein by itself"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "No. Many cytosolic proteins act without using that secretory route.",
+            "feedback": "Cellular location and targeting signals determine the protein’s route."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A solute in a vesicle lumen reaches the cell exterior after fusion. What changed at the final step?",
+        "hint": "Picture the inside of the carrier and the outside of the cell.",
+        "choices": [
+          {
+            "text": "The solute passed directly through the lipid membrane without a route.",
+            "followUp": {
+              "prompt": "What happens to the vesicle's membrane upon exocytosis?",
+              "choices": [
+                {
+                  "text": "It joins the plasma membrane.",
+                  "feedback": "Fusion merges membrane boundaries and exposes the lumen."
+                },
+                {
+                  "text": "It remains a sealed internal ball while cargo leaves."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The lumen became continuous with extracellular space.",
+            "feedback": "Exocytosis creates continuity by membrane fusion."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A protein is synthesized normally and exported from the ER, but it accumulates in the Golgi. Which explanation fits first?",
+        "hint": "Ask what reaches the observed pool and what fails to leave it.",
+        "choices": [
+          {
+            "text": "A block in Golgi exit or downstream transport",
+            "feedback": "Accumulation at an intermediate step can result from continued arrival and reduced exit."
+          },
+          {
+            "text": "A complete block in all translation of that protein",
+            "followUp": {
+              "prompt": "What would direct evidence of absent translation look like?",
+              "choices": [
+                {
+                  "text": "Accumulation of that polypeptide downstream"
+                },
+                {
+                  "text": "Little or no new polypeptide production",
+                  "feedback": "A pool can accumulate because transport out slows."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A cytosolic enzyme folds into an active shape, but it has no ER targeting signal. Which route fits its job?",
+        "hint": "Distinguish structure from location.",
+        "choices": [
+          {
+            "text": "It must enter the Golgi whenever a protein folds.",
+            "followUp": {
+              "prompt": "What would make the secretory route plausible for a protein?",
+              "choices": [
+                {
+                  "text": "A targeting signal and an appropriate destination",
+                  "feedback": "Targeting and folding answer different questions."
+                },
+                {
+                  "text": "A folded shape by itself"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It can act in the cytosol without passing through the Golgi.",
+            "feedback": "Protein folding does not imply a secretory destination."
+          }
+        ],
+        "answerIndex": 1
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "kind": "route",
+        "prompt": "Order the anterograde secretory pathway for a secreted enzyme leaving the cell.",
+        "relationship": "directional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "ribosome",
+            "rough-er",
+            "golgi",
+            "vesicle",
+            "er1",
+            "er2",
+            "er3",
+            "ern1"
+          ]
+        },
+        "response": {
+          "items": [
+            "Golgi apparatus",
+            "Secretory vesicle",
+            "Rough ER",
+            "Plasma membrane",
+            "COPII transport vesicle"
+          ],
+          "expectedOrder": [
+            "Rough ER",
+            "COPII transport vesicle",
+            "Golgi apparatus",
+            "Secretory vesicle",
+            "Plasma membrane"
+          ]
+        },
+        "feedback": {
+          "correct": "Directional: secreted proteins move Rough ER -> COPII vesicle -> Golgi -> secretory vesicle -> plasma membrane.",
+          "incorrect": "Directional: begin in the rough ER, travel via COPII vesicles to the Golgi, then secretory vesicles to plasma membrane."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "kind": "hotspot",
+        "prompt": "Select the compartment a nascent secretory polypeptide enters during co-translational translocation.",
+        "relationship": "spatial",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "ribosome",
+            "rough-er",
+            "golgi",
+            "vesicle",
+            "er1",
+            "er2",
+            "ern1"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "ribosome",
+              "label": "Cytosolic ribosome exit tunnel"
+            },
+            {
+              "id": "rough-er",
+              "label": "Rough ER lumen"
+            },
+            {
+              "id": "golgi",
+              "label": "Golgi apparatus lumen"
+            },
+            {
+              "id": "vesicle",
+              "label": "Secretory vesicle lumen"
+            }
+          ],
+          "correctRegionId": "rough-er"
+        },
+        "feedback": {
+          "correct": "Spatial: signal recognition particle docks the ribosome so the growing chain threads into the rough ER lumen.",
+          "incorrect": "Spatial: nascent secretory proteins enter the rough ER lumen first, not the Golgi or vesicles."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s2b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2b",
+        "kind": "chain",
+        "prompt": "Order how a growing secretory polypeptide enters the rough ER lumen during translation.",
+        "relationship": "temporal",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "highlightRegions": [
+            "ribosome",
+            "rough-er"
+          ],
+          "hideLabels": [
+            "er1"
+          ]
+        },
+        "response": {
+          "items": [
+            "Polypeptide threads through ER translocon into lumen",
+            "SRP binds emerging signal peptide on ribosome",
+            "SRP docks ribosome at ER membrane receptor"
+          ],
+          "expectedOrder": [
+            "SRP binds emerging signal peptide on ribosome",
+            "SRP docks ribosome at ER membrane receptor",
+            "Polypeptide threads through ER translocon into lumen"
+          ]
+        },
+        "feedback": {
+          "correct": "Temporal: SRP recognizes the signal peptide, docks at the ER receptor, and feeds the chain into the lumen.",
+          "incorrect": "Temporal: SRP must bind the signal peptide and dock at the ER receptor before translocation into the lumen."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "kind": "hotspot",
+        "prompt": "Select the organelle where chaperones fold secretory proteins and catalyze disulfide bonds.",
+        "relationship": "functional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "rough-er",
+            "golgi",
+            "er2",
+            "ern1"
+          ]
+        },
+        "response": {
+          "options": [
+            {
+              "id": "ribosome",
+              "label": "Bound ribosome"
+            },
+            {
+              "id": "rough-er",
+              "label": "Rough ER lumen"
+            },
+            {
+              "id": "golgi",
+              "label": "Golgi apparatus"
+            },
+            {
+              "id": "vesicle",
+              "label": "Secretory vesicle"
+            }
+          ],
+          "correctRegionId": "rough-er"
+        },
+        "feedback": {
+          "correct": "Functional: chaperone-assisted folding and disulfide bond oxidation happen inside the rough ER lumen.",
+          "incorrect": "Functional: primary polypeptide folding and disulfide bonding occur in the rough ER, not the Golgi."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "kind": "classify",
+        "prompt": "Assign each protein-processing task to the Rough ER or the Golgi apparatus.",
+        "relationship": "functional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "rough-er",
+            "golgi",
+            "ern1"
+          ]
+        },
+        "response": {
+          "bins": [
+            "Rough ER",
+            "Golgi apparatus"
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Chaperone-assisted polypeptide folding",
+              "expectedBin": "Rough ER"
+            },
+            {
+              "id": "i2",
+              "label": "Disulfide bond formation",
+              "expectedBin": "Rough ER"
+            },
+            {
+              "id": "i3",
+              "label": "Initial N-linked core glycosylation",
+              "expectedBin": "Rough ER"
+            },
+            {
+              "id": "i4",
+              "label": "Quality control retaining misfolded proteins",
+              "expectedBin": "Rough ER"
+            },
+            {
+              "id": "i5",
+              "label": "Glycan modification and O-linked glycosylation",
+              "expectedBin": "Golgi apparatus"
+            },
+            {
+              "id": "i6",
+              "label": "Sorting and packaging into targeted vesicles",
+              "expectedBin": "Golgi apparatus"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Functional: Rough ER folds, forms disulfide bonds, adds N-glycans, and runs quality control; Golgi modifies, sorts, and packages.",
+          "incorrect": "Functional: keep folding, disulfide bonds, initial N-glycosylation, and quality control in Rough ER; sorting and glycan remodeling in Golgi."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s4b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4b",
+        "kind": "claim_check",
+        "prompt": "Misfolded secretory polypeptides leave the rough ER freely and are mainly caught by quality control in the Golgi.",
+        "relationship": "functional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "rough-er",
+            "golgi",
+            "er2",
+            "ern1"
+          ]
+        },
+        "response": {
+          "expected": "false"
+        },
+        "feedback": {
+          "correct": "Functional: rough ER quality control retains misfolded proteins and routes persistent failures to degradation.",
+          "incorrect": "Functional: ER chaperones block COPII export of misfolded proteins before they ever reach the Golgi.",
+          "unsure": "Check COPII export gating: only properly folded proteins pass rough ER quality control."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5",
+          "unsure": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "kind": "clause_debug",
+        "prompt": "Debug this statement: tap the false clause and pick the accurate organelle attribution.",
+        "relationship": "functional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "rough-er",
+            "golgi",
+            "ern1"
+          ]
+        },
+        "response": {
+          "clauses": [
+            {
+              "id": "c1",
+              "text": "Proteins fold in the Golgi"
+            },
+            {
+              "id": "c2",
+              "text": "and are then packaged into vesicles."
+            }
+          ],
+          "falseClauseId": "c1",
+          "corrections": [
+            {
+              "id": "f1",
+              "text": "Proteins fold inside secretory vesicles after leaving the Golgi"
+            },
+            {
+              "id": "f2",
+              "text": "Proteins fold in the smooth ER before attaching to ribosomes"
+            },
+            {
+              "id": "f3",
+              "text": "Proteins fold in the rough ER before moving to the Golgi"
+            }
+          ],
+          "correctCorrectionId": "f3"
+        },
+        "feedback": {
+          "correct": "Functional: folding belongs to the rough ER; the Golgi modifies folded proteins and packages them into vesicles.",
+          "incorrect": "Functional: packaging into targeted vesicles belongs to the Golgi, while polypeptide folding belongs to the rough ER."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "kind": "perturbation",
+        "prompt": "An essential rough ER folding chaperone fails. Predict changes in ER retention, Golgi arrival, and secretion.",
+        "relationship": "causal",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "highlightRegions": [
+            "rough-er"
+          ],
+          "hideLabels": [
+            "er2"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "retention",
+              "label": "Misfolded protein retained in ER or targeted for degradation",
+              "expected": "up"
+            },
+            {
+              "id": "golgi_arrival",
+              "label": "Folded cargo reaching the Golgi apparatus",
+              "expected": "down"
+            },
+            {
+              "id": "secretion",
+              "label": "Functional protein secreted at the plasma membrane",
+              "expected": "down"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Causal: chaperone loss traps misfolded proteins in the ER for degradation, dropping Golgi delivery and secretion.",
+          "incorrect": "Causal: without ER folding, quality control blocks COPII exit, so ER retention rises while Golgi arrival and secretion drop."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s6b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6b",
+        "kind": "justification",
+        "prompt": "Why does a Golgi-modified glycoprotein require the rough ER before the Golgi can process it?",
+        "relationship": "causal",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "rough-er",
+            "golgi",
+            "er2",
+            "ern1"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Both the rough ER and Golgi belong to the eukaryotic endomembrane network.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j2",
+              "text": "The rough ER membrane is physically continuous with the outer nuclear envelope.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j3",
+              "text": "Chaperone folding, disulfide bonding, initial N-glycosylation, and quality control occur in the rough ER before COPII export.",
+              "kind": "proves"
+            },
+            {
+              "id": "j4",
+              "text": "The rough ER completes final vesicle sorting so the Golgi only fuses vesicles with the plasma membrane.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j3"
+        },
+        "feedback": {
+          "correct": "Causal: Golgi enzymes modify glycans on proteins already folded and core-glycosylated in the rough ER.",
+          "incorrect": "Causal: name the specific ER prerequisites—folding, disulfide bonds, initial N-glycosylation, and quality control."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "kind": "justification",
+        "prompt": "Which sorting mechanism routes newly made acid hydrolases from the Golgi to lysosomes instead of secretion?",
+        "relationship": "mechanistic",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "highlightRegions": [
+            "golgi",
+            "vesicle"
+          ],
+          "hideLabels": [
+            "vesicle"
+          ]
+        },
+        "response": {
+          "choices": [
+            {
+              "id": "j1",
+              "text": "Golgi enzymes add mannose-6-phosphate (M6P) tags recognized by trans-Golgi receptors that package hydrolases for lysosomes.",
+              "kind": "proves"
+            },
+            {
+              "id": "j2",
+              "text": "Lysosomes maintain an acidic lumen near pH 5 to activate hydrolytic enzymes.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "j3",
+              "text": "Lysosomal hydrolases are translated on rough ER-bound ribosomes like secreted proteins.",
+              "kind": "true_insufficient"
+            },
+            {
+              "id": "j4",
+              "text": "Acid hydrolases bypass the rough ER and diffuse directly into lysosomes from free cytosolic ribosomes.",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "j1"
+        },
+        "feedback": {
+          "correct": "Mechanistic: mannose-6-phosphate tags bind trans-Golgi receptors to divert acid hydrolases into lysosome-bound vesicles.",
+          "incorrect": "Mechanistic: specify the Golgi mannose-6-phosphate tag and receptor that direct hydrolases to lysosomes."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "kind": "perturbation",
+        "prompt": "A mutant cell cannot add mannose-6-phosphate tags in the Golgi. Predict lysosomal hydrolase delivery and extracellular secretion.",
+        "relationship": "conditional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "highlightRegions": [
+            "golgi"
+          ],
+          "hideLabels": [
+            "vesicle"
+          ]
+        },
+        "response": {
+          "variables": [
+            {
+              "id": "lysosome",
+              "label": "Acid hydrolases delivered to lysosomes",
+              "expected": "down"
+            },
+            {
+              "id": "secreted",
+              "label": "Acid hydrolases secreted outside the cell by default",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Conditional: without M6P tags, hydrolases miss lysosomal receptors and exit the cell via default secretion.",
+          "incorrect": "Conditional: soluble Golgi cargo lacking a sorting tag enters default secretory vesicles instead of lysosomes."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "s8b"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8b",
+        "kind": "claim_check",
+        "prompt": "Without a mannose-6-phosphate sorting tag, soluble lysosomal hydrolases follow the default secretory pathway out of the cell.",
+        "relationship": "directional",
+        "diagramSpecId": "cell-secretory-er-golgi",
+        "diagramState": {
+          "hideLabels": [
+            "vesicle"
+          ]
+        },
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "Directional: constitutive secretion is the default route for untagged soluble proteins leaving the trans-Golgi.",
+          "incorrect": "Directional: without M6P receptor capture, soluble proteins leave the trans-Golgi in secretory vesicles to the plasma membrane.",
+          "unsure": "Remember that lysosomal targeting requires an active M6P signal; untagged soluble cargo is secreted by default."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete",
+          "unsure": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-er-disulfide",
+      "tp-er-m6p-lysosome",
+      "tp-er-smooth-lipids"
+    ],
+    "provenance": {
+      "generatedBy": "biobloom-author",
+      "reviewedBy": [
+        "science-check"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "model": {
+      "id": "lab-protein-processing-model",
+      "title": "From translation to a destination",
+      "layout": "sequence",
+      "nodes": [
+        {
+          "label": "Rough endoplasmic reticulum",
+          "detail": "Many secreted and membrane proteins enter this route during synthesis."
+        },
+        {
+          "label": "Golgi apparatus",
+          "detail": "Cargo can be modified and sorted as it passes through the Golgi."
+        },
+        {
+          "label": "Destination",
+          "detail": "Transport vesicles deliver selected cargo to a membrane, organelle, or the cell exterior."
+        }
+      ],
+      "takeaway": "The route depends on signals that target the protein. Keep its synthesis, processing, and delivery separate."
+    },
+    "experiment": {
+      "goal": "Follow two proteins with the same starting building blocks and different destinations. Find where targeting, folding, sorting, and release make their routes diverge.",
+      "concepts": [
+        {
+          "title": "Entry to the secretory pathway",
+          "explanation": "Many proteins destined for secretion, membranes, or endomembrane organelles enter or insert into the rough endoplasmic reticulum with targeting signals."
+        },
+        {
+          "title": "Sorting uses signals",
+          "explanation": "Cargo can be modified in the Golgi and sorted into different transport carriers. Many lysosomal hydrolases depend on a mannose-6-phosphate marker for efficient targeting."
+        },
+        {
+          "title": "Shape and destination differ",
+          "explanation": "Folding changes a protein's structure. A targeting signal and selective trafficking determine where it can arrive. They solve different steps of the same process."
+        },
+        {
+          "title": "Track the membrane boundary",
+          "explanation": "The large ribosomal subunit faces the ER channel during cotranslational import. A soluble secretory protein can enter as it is made. Release into the ER lumen still leaves it inside the cell. Extracellular release requires subsequent membrane fusion."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "rough-er",
+          "label": "Zoom inside the rough ER",
+          "setup": "Start at the nuclear envelope of a secretory cell. Follow its outer membrane to a bound ribosome and watch a soluble secretory protein enter the endoplasmic reticulum (ER).",
+          "prediction": {
+            "prompt": "On which side of the ER does a bound ribosome read its messenger RNA?",
+            "choices": [
+              {
+                "text": "The ER lumen",
+                "feedback": "The new secretory protein enters the lumen through a channel. The ribosome reads the message on the opposite face."
+              },
+              {
+                "text": "The cytosolic face",
+                "feedback": "The ribosome and messenger RNA stay on the cytosolic side as the growing protein crosses the channel."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Find the continuous membrane",
+              "explanation": "The outer nuclear membrane extends into the rough ER. The space between the two nuclear membranes is continuous with the ER lumen.",
+              "labels": [
+                "Nucleus",
+                "Outer nuclear membrane",
+                "ER sheets"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Find the source of the rough texture",
+              "explanation": "The gold particles are ribosomes attached to the cytosolic surface. A ribosome translating an ER signal sequence can be brought to this membrane by a signal recognition particle and its receptor.",
+              "labels": [
+                "Cytosol",
+                "Signal sequence",
+                "Bound ribosome"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Move through the protein channel",
+              "explanation": "The ribosome docks at a Sec61 protein channel. It reads the messenger RNA in the cytosol. For this soluble secretory cargo, the growing polypeptide passes through the channel into the lumen.",
+              "labels": [
+                "Ribosome",
+                "Sec61 channel",
+                "Growing chain"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Release the cargo into the lumen",
+              "explanation": "At a stop codon, a release factor frees the completed chain from the ribosome. The soluble cargo finishes entering the lumen, where folding and quality control precede export to the Golgi.",
+              "labels": [
+                "Stop codon",
+                "Protein in ER lumen",
+                "Folding"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Ribosomes make the rough surface. A channel lets a growing chain cross the membrane while the ribosome and its messenger RNA stay in the cytosol.",
+          "visual": "rough-er",
+          "revisitSteps": []
+        },
+        {
+          "id": "secretion",
+          "label": "Deliver a secreted protein",
+          "setup": "A soluble protein enters the endoplasmic reticulum (ER) and is destined for release into extracellular fluid.",
+          "frames": [
+            {
+              "title": "The protein enters the ER",
+              "explanation": "A targeting signal can direct the translating complex to the rough ER and the cargo enters the secretory route.",
+              "effect": "move",
+              "labels": [
+                "Growing protein",
+                "Targeting signal",
+                "ER lumen"
+              ]
+            },
+            {
+              "title": "The Golgi sorts cargo",
+              "explanation": "Cargo moves through the Golgi and is routed to a carrier suited for secretion.",
+              "effect": "split",
+              "labels": [
+                "Secretory cargo",
+                "Golgi sorting",
+                "Outbound carrier"
+              ]
+            },
+            {
+              "title": "A carrier fuses at the surface",
+              "explanation": "The carrier membrane merges with the plasma membrane and its contents enter the extracellular space.",
+              "effect": "bind",
+              "labels": [
+                "Carrier membrane",
+                "Fusion",
+                "Plasma membrane"
+              ]
+            }
+          ],
+          "takeaway": "Trace the intermediate compartments. Presence in the Golgi alone does not establish release from the cell.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Which event actually releases the cargo from the cell?",
+            "choices": [
+              {
+                "text": "A secretory carrier fuses with the plasma membrane.",
+                "feedback": "Fusion connects the carrier lumen to the exterior so soluble cargo can leave."
+              },
+              {
+                "text": "RNA translation ends near the rough ER.",
+                "feedback": "Translation creates the protein. Delivery and release occur later."
+              }
+            ],
+            "answerIndex": 0
+          }
+        },
+        {
+          "id": "sorting",
+          "label": "Change a lysosome address",
+          "setup": "A soluble lysosomal hydrolase enters the ER normally, but its enzyme-specific lysosomal sorting tag is missing.",
+          "frames": [
+            {
+              "title": "ER entry succeeds",
+              "explanation": "The protein is made and reaches the early secretory compartment.",
+              "effect": "observe",
+              "labels": [
+                "New hydrolase",
+                "ER entry succeeds",
+                "Early secretory route"
+              ]
+            },
+            {
+              "title": "Selective capture fails",
+              "explanation": "Without the sorting marker, a receptor may fail to capture the hydrolase efficiently for the lysosomal route.",
+              "effect": "block",
+              "labels": [
+                "Untagged hydrolase",
+                "Capture reduced",
+                "Lysosomal route"
+              ]
+            },
+            {
+              "title": "The cargo can be misrouted",
+              "explanation": "Lysosomal concentration can fall while some cargo goes elsewhere, including secretion.",
+              "effect": "split",
+              "labels": [
+                "Less lysosomal cargo",
+                "Altered routing",
+                "More cargo elsewhere"
+              ]
+            }
+          ],
+          "takeaway": "A targeting defect can change a protein's location even when the amount synthesized stays the same.",
+          "prediction": {
+            "prompt": "Which step is most directly at risk?",
+            "choices": [
+              {
+                "text": "Translation of the polypeptide is automatically impossible.",
+                "feedback": "The setup already allows synthesis and ER entry. The missing tag affects a later step."
+              },
+              {
+                "text": "Recognition and sorting of that cargo in the Golgi",
+                "feedback": "Cargo can be synthesized normally and still fail to reach its designated compartment."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "quality-control",
+          "label": "Follow a misfolded secretory protein",
+          "setup": "A soluble enzyme enters the rough endoplasmic reticulum normally. Its exposed regions indicate incomplete folding. Follow what typically happens before the Golgi could modify the enzyme.",
+          "prediction": {
+            "prompt": "Where is failure most directly caught in the usual secretory route?",
+            "choices": [
+              {
+                "text": "In the endoplasmic reticulum during folding and quality control",
+                "feedback": "Endoplasmic reticulum chaperones can help folding. Quality control limits the forward traffic of proteins that repeatedly fail to fold."
+              },
+              {
+                "text": "In a secretory vesicle after normal passage through the Golgi",
+                "feedback": "Secretory vesicles carry downstream cargo. A checked, misfolded protein slows or fails before it reaches this stage."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Targeting brings the enzyme into the lumen",
+              "explanation": "Entry can work even when folding fails. Use the evidence that the enzyme has reached the rough endoplasmic reticulum.",
+              "effect": "move",
+              "labels": [
+                "Translating ribosome",
+                "Signal directs entry",
+                "ER lumen"
+              ]
+            },
+            {
+              "title": "Chaperones recognize folding intermediates",
+              "explanation": "The lumen supplies folding assistance. Some enzymes acquire disulfide bonds there before leaving for the Golgi.",
+              "effect": "bind",
+              "labels": [
+                "Immature protein",
+                "Folding help",
+                "ER chaperones"
+              ]
+            },
+            {
+              "title": "Quality control limits forward export",
+              "explanation": "A persistently misfolded protein can be retained and sent for degradation. Reduced arrival at the Golgi is a downstream consequence.",
+              "effect": "block",
+              "labels": [
+                "Misfolded cargo",
+                "Quality control",
+                "Golgi arrival falls"
+              ]
+            }
+          ],
+          "takeaway": "Locate the first failed event. Entry, folding, and destination sorting happen at different points on the route.",
+          "revisitSteps": [
+            "s3",
+            "s4",
+            "s4b",
+            "s5",
+            "s6",
+            "s6b"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Follow the same face of a membrane",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Targeting",
+            "An ER signal on a growing protein can recruit signal recognition particle and direct a translating ribosome to the ER."
+          ],
+          [
+            "Topology",
+            "A soluble ER-lumen protein stays inside transport vesicles. On exocytosis that space becomes continuous with extracellular fluid."
+          ],
+          [
+            "Folding and sorting",
+            "ER quality control can retain misfolded protein. A folded protein can still miss its final destination if its sorting signal or receptor is defective."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/alberts-12-32.webp",
+        "alt": "Side-by-side drawings of protein translocation into the ER during translation and after translation.",
+        "caption": "In the cotranslational example, the ribosome remains on the cytosolic side and the growing chain enters the lumen through a channel. Compare the timing in the adjacent example.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 12–32 · PDF p. 705",
+          "provided": true
+        },
+        "scenarioId": "rough-er"
+      },
+      {
+        "src": "/review/textbooks/campbell/page_0109_fig_1.webp",
+        "alt": "Cargo moves through the endoplasmic reticulum, Golgi, and vesicles toward its final location.",
+        "caption": "Follow the cargo from synthesis on the rough endoplasmic reticulum to a vesicle fusing with its target.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 6.15, p. 109"
+        },
+        "scenarioId": "secretion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 12–32 · PDF p. 705"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-er-disulfide",
+      "conceptIds": [
+        "ch06/endomembrane-system",
+        "ch05/protein-structure-levels"
+      ],
+      "linkedLabId": "lab-protein-processing",
+      "linkedQuestionIds": [
+        "2007-Q06",
+        "2014-Q04"
+      ],
+      "prompt": "Why do secreted antibodies contain stabilizing disulfide bridges while most cytosolic enzymes rarely form stable disulfide bonds?",
+      "relationship": "spatial",
+      "diagramSpecId": "macro-polymers-folding",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Disulfide bridges are catalyzed exclusively in the trans-Golgi network after proteins are packaged into vesicles.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Disulfide bond formation occurs inside the rough ER lumen during folding, not exclusively in the trans-Golgi."
+        },
+        {
+          "id": "b",
+          "text": "Cytosolic enzymes lack cysteine residues because peptide bonds replace R-group interactions in the cytosol.",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Cytosolic proteins contain cysteines, but the reducing cytosol keeps cysteine sulfhydryl groups unoxidized."
+        },
+        {
+          "id": "c",
+          "text": "The oxidizing rough ER lumen contains enzymes that oxidize cysteine pairs into disulfide bonds, unlike the reducing cytosol.",
+          "correct": true,
+          "explanation": "Spatial: protein disulfide isomerase in the oxidizing rough ER lumen forms tertiary and quaternary disulfide bridges."
+        },
+        {
+          "id": "d",
+          "text": "Ribosomes synthesize disulfide bridges directly alongside peptide bonds during translation elongation.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Ribosomes catalyze peptide bonds (primary structure); ER lumen enzymes catalyze covalent cysteine disulfide bridges."
+        }
+      ],
+      "takeaway": "Disulfide bridges stabilize secreted proteins inside the oxidizing rough ER lumen, whereas the cytosol remains reducing."
+    },
+    {
+      "id": "tp-er-m6p-lysosome",
+      "conceptIds": [
+        "ch06/endomembrane-system"
+      ],
+      "linkedLabId": "lab-protein-processing",
+      "linkedQuestionIds": [
+        "2014-Q04"
+      ],
+      "prompt": "In a genetic disorder lacking the Golgi enzyme that adds mannose-6-phosphate tags, where do newly synthesized lysosomal acid hydrolases accumulate?",
+      "relationship": "directional",
+      "diagramSpecId": "cell-secretory-er-golgi",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Retained unfolded inside the rough ER because mannose-6-phosphate is required for chaperone folding.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "ER folding and initial N-glycosylation finish normally before the Golgi adds the mannose-6-phosphate tag."
+        },
+        {
+          "id": "b",
+          "text": "Secreted into the extracellular fluid by default, leaving lysosomes deficient in hydrolytic enzymes.",
+          "correct": true,
+          "explanation": "Directional: without M6P to bind trans-Golgi receptors, soluble hydrolases follow default constitutive secretion out of the cell."
+        },
+        {
+          "id": "c",
+          "text": "Returned permanently to cytosolic ribosomes via COPI retrograde vesicles.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "COPI vesicles retrieve ER-resident proteins from the Golgi back to the ER, not to cytosolic ribosomes."
+        },
+        {
+          "id": "d",
+          "text": "Delivered normally to lysosomes because low lysosomal pH pulls enzymes directly across the Golgi membrane.",
+          "correct": false,
+          "trap": "skipped_step",
+          "explanation": "Soluble hydrolases require M6P recognition by trans-Golgi receptors to be packaged into lysosome-directed vesicles."
+        }
+      ],
+      "takeaway": "Without Golgi mannose-6-phosphate tags, soluble lysosomal hydrolases are secreted by default instead of entering lysosomes."
+    },
+    {
+      "id": "tp-er-smooth-lipids",
+      "conceptIds": [
+        "ch06/endomembrane-system"
+      ],
+      "linkedLabId": "lab-protein-processing",
+      "linkedQuestionIds": [
+        "2014-Q04"
+      ],
+      "prompt": "A steroid-secreting adrenal cortex cell contains abundant smooth ER and modest rough ER. Which organelle division of labor explains this?",
+      "relationship": "functional",
+      "diagramSpecId": "cell-organelles-cytoskeleton",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Smooth ER enzymes synthesize cholesterol-derived steroid hormones and lipids, whereas rough ER specializes in secretory and membrane proteins.",
+          "correct": true,
+          "explanation": "Functional: smooth ER carries out lipid and steroid synthesis, detoxification, and Ca2+ storage rather than protein folding."
+        },
+        {
+          "id": "b",
+          "text": "Smooth ER folds peptide hormones and adds mannose-6-phosphate tags for plasma membrane secretion.",
+          "correct": false,
+          "trap": "wrong_attribution",
+          "explanation": "Peptide folding happens in the rough ER and mannose-6-phosphate tagging happens in the Golgi for lysosomes."
+        },
+        {
+          "id": "c",
+          "text": "Steroid hormones are small polypeptides translated directly by smooth ER membranes without ribosomes.",
+          "correct": false,
+          "trap": "wrong_category",
+          "explanation": "Steroids are cholesterol-derived lipids rather than polypeptides, and every polypeptide requires ribosomes for translation."
+        },
+        {
+          "id": "d",
+          "text": "Smooth ER receives finished steroid hormones from the Golgi and converts them into membrane phospholipids.",
+          "correct": false,
+          "trap": "reversed_direction",
+          "explanation": "Smooth ER synthesizes steroid precursors from cholesterol; it does not import finished steroids from the Golgi."
+        }
+      ],
+      "takeaway": "Smooth ER synthesizes lipids and steroids, detoxifies drugs, and stores Ca2+, distinct from rough ER protein folding."
+    }
+  ]
+}

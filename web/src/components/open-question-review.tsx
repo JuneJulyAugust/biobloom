@@ -1,7 +1,12 @@
 import { ArrowLeft, ArrowRight, BookOpen, Check, Lightbulb, ListChecks } from 'lucide-react'
-import { useEffect, useMemo, useRef, useState, type Ref } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
+import { ReviewQuestionCard } from '@/components/december-review/review-card'
 import { MarkdownContent } from '@/components/markdown-content'
+import { conceptLessonFor, type ConceptCatalog, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
+import { reviewDateInEasternTime } from '@/lib/review/december-inputs'
+import type { HistoricalAttempt } from '@/lib/review/postgres-review'
+import { REVIEW_START_DATE } from '@/lib/review/scheduler'
 import {
   decemberReviewAreas,
   openQuestionsForReview,
@@ -10,7 +15,7 @@ import {
 } from '@/lib/study/open-question-review'
 import type { ChapterDetail, QuestionAttempt } from '@/lib/study/types'
 
-type ReviewProps = {
+export type QuestionBrowserProps = {
   chapters: ChapterDetail[]
   attempts: Record<string, QuestionAttempt>
   newIncorrectAttempts: Record<string, QuestionAttempt>
@@ -24,19 +29,21 @@ const statusLabels = {
   incorrect: 'Still incorrect',
   corrected: 'Corrected after a miss',
   unsubmitted: 'Unsubmitted',
+  solved: 'Solved',
 }
 
 const reviewFilters = [
   { id: 'all', label: 'All' },
   { id: 'missed', label: 'Missed' },
   { id: 'unsubmitted', label: 'Unsubmitted' },
+  { id: 'guided', label: 'Guided lessons' },
 ] as const
 
 function reviewKey(item: ReviewItem) {
   const miss = item.incorrectAttempt
   return miss
     ? `${item.question.id}:${miss.id}:${miss.attemptNumber}`
-    : `${item.question.id}:unsubmitted`
+    : `${item.question.id}:${item.status}`
 }
 
 function readReviewed(storageKey: string): string[] {
@@ -49,8 +56,17 @@ function readReviewed(storageKey: string): string[] {
 }
 
 export function OpenQuestionReview({
-  chapters, attempts, newIncorrectAttempts, guideHref, studentId,
-}: ReviewProps) {
+  chapters, attempts, newIncorrectAttempts, guideHref, studentId, guided,
+}: QuestionBrowserProps & {
+  guided?: {
+    cardsById: Record<string, ReviewCard>
+    concepts: ConceptCatalog
+    labsById?: ReadonlyMap<string, GuidedLab>
+    attemptHistory: Record<string, HistoricalAttempt[]>
+    labTitles: Record<string, string>
+    onOpenLab?: (id: string) => void
+  }
+}) {
   const storageKey = `biobloom.reviewedOpenQuestions.${studentId}`
   const areaStorageKey = `biobloom.openReviewArea.${studentId}`
   const [reviewed, setReviewed] = useState(() => readReviewed(storageKey))
@@ -65,17 +81,23 @@ export function OpenQuestionReview({
   })
   const [filter, setFilter] = useState<typeof reviewFilters[number]['id']>('all')
   const [showReviewed, setShowReviewed] = useState(false)
+  const [topic, setTopic] = useState('all')
   const [position, setPosition] = useState(0)
-  const questionHeading = useRef<HTMLHeadingElement>(null)
+  const questionReader = useRef<HTMLDivElement>(null)
   const moveFocus = useRef(false)
 
+  const includePlantUnsubmitted = reviewDateInEasternTime(new Date()) >= REVIEW_START_DATE
+  const guidedCards = guided?.cardsById
+  const guidedQuestionIds = useMemo(() => guidedCards ? new Set(Object.keys(guidedCards)) : undefined, [guidedCards])
   const queue = useMemo(
-    () => openQuestionsForReview(chapters, attempts, newIncorrectAttempts, area),
-    [chapters, attempts, newIncorrectAttempts, area],
+    () => openQuestionsForReview(chapters, attempts, newIncorrectAttempts, area, includePlantUnsubmitted, filter === 'guided' ? guidedQuestionIds : undefined),
+    [chapters, attempts, newIncorrectAttempts, area, includePlantUnsubmitted, filter, guidedQuestionIds],
   )
-  const filtered = queue.filter((item) => filter === 'all' || (
+  const matchesFilter = queue.filter((item) => filter === 'all' || filter === 'guided' || (
     filter === 'unsubmitted' ? item.status === 'unsubmitted' : item.status !== 'unsubmitted'
   ))
+  const topics = [...new Set(matchesFilter.map((item) => item.recurringConceptId ?? ''))]
+  const filtered = topic === 'all' ? matchesFilter : matchesFilter.filter((item) => (item.recurringConceptId ?? '') === topic)
   const remaining = filtered.filter((item) => !reviewed.includes(reviewKey(item)))
   const unsubmittedCount = remaining.filter((item) => item.status === 'unsubmitted').length
   const reviewedCount = filtered.length - remaining.length
@@ -92,7 +114,7 @@ export function OpenQuestionReview({
   useEffect(() => {
     if (!moveFocus.current) return
     moveFocus.current = false
-    questionHeading.current?.focus()
+    questionReader.current?.querySelector('h3')?.focus()
   }, [item])
 
   function goToQuestion(nextIndex: number) {
@@ -105,6 +127,7 @@ export function OpenQuestionReview({
     if (area === nextArea) return
     setArea(nextArea)
     setFilter('all')
+    setTopic('all')
     setPosition(0)
     try {
       window.localStorage.setItem(areaStorageKey, nextArea)
@@ -152,6 +175,8 @@ export function OpenQuestionReview({
   }
 
   const otherArea = otherReviewAreas.find(({ id }) => id === area)
+  const card = item && guided?.cardsById[item.question.id]
+  const isReviewed = item ? reviewed.includes(reviewKey(item)) : false
   const recurringConcept = item?.recurringConceptId ? tagLabel(item.recurringConceptId) : undefined
   const readingIds = item ? [...new Set([...item.question.explanation.readMore, ...item.question.conceptIds])] : []
   const reading = readingIds.flatMap((id) => {
@@ -166,17 +191,16 @@ export function OpenQuestionReview({
   }
 
   return (
-    <section className="prepWorkspace reviewWorkspace" aria-labelledby="open-review-title">
-      <header className="prepHero prepHeroArtwork reviewHero">
-        <div>
-          <h2 id="open-review-title">Review Open questions</h2>
-          <p>Revisit missed and unsubmitted questions from past Open exams.</p>
-        </div>
-      </header>
+    <section className="prepWorkspace reviewWorkspace" aria-label="Question browser">
       {storageError && <p className="prepNotice" role="alert">Your browser could not save review progress. Progress will last until you leave this view.</p>}
-      <section className="prepSurface reviewAreas" aria-labelledby="december-review-title">
-        <div className="reviewAreasHeader">
+      <section className="prepSurface reviewBrowserControls" aria-label="Browse questions">
+        <div className="reviewBrowserAreas">
           <h3 id="december-review-title">Focus areas</h3>
+          <div className="reviewFocusAreas" role="group" aria-labelledby="december-review-title">
+            {decemberReviewAreas.map(({ id, name }) => (
+              <button key={id} aria-pressed={area === id} onClick={() => selectArea(id)} type="button">{name}</button>
+            ))}
+          </div>
           <select aria-label="Other review areas" value={otherArea?.id ?? ''} onChange={(event) => {
             const nextArea = otherReviewAreas.find(({ id }) => id === event.target.value)
             if (nextArea) selectArea(nextArea.id)
@@ -185,38 +209,26 @@ export function OpenQuestionReview({
             {otherReviewAreas.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
           </select>
         </div>
-        <div className="reviewFocusAreas" role="group" aria-labelledby="december-review-title">
-          {decemberReviewAreas.map(({ id, name }) => (
-            <button key={id} aria-pressed={area === id} onClick={() => selectArea(id)} type="button">
-              {name}
-            </button>
-          ))}
-        </div>
-      </section>
-      <section className="prepSurface reviewQueue" aria-label="Review queue">
-        <div className="reviewProgress">
-          <p role="status">{remaining.length} to review · {reviewedCount} reviewed</p>
-          <progress aria-label="Review progress" max={Math.max(filtered.length, 1)} value={reviewedCount} />
-          {unsubmittedCount > 0 && <p>{unsubmittedCount} unsubmitted in this selection</p>}
-        </div>
-        <div className="reviewFilters">
+        <div className="reviewFilters reviewBrowserFilters">
           <div className="reviewTypeFilters" role="group" aria-label="Question type">
-            {reviewFilters.map(({ id, label }) => (
-              <button key={id} type="button" aria-pressed={filter === id} onClick={() => { setFilter(id); setPosition(0) }}>
+            {reviewFilters.filter(({ id }) => id !== 'guided' || guidedQuestionIds?.size).map(({ id, label }) => (
+              <button key={id} type="button" aria-pressed={filter === id} onClick={() => { setFilter(id); setTopic('all'); setPosition(0) }}>
                 {label}
               </button>
             ))}
           </div>
+          {topics.length > 1 && <select aria-label="Topic" value={topic} onChange={(event) => { setTopic(event.target.value); setPosition(0) }}>
+            <option value="all">All topics</option>
+            {topics.map((id) => <option key={id} value={id}>{tagLabel(id)}</option>)}
+          </select>}
           <label className="reviewShowReviewed">
             <input type="checkbox" checked={showReviewed} onChange={(event) => { setShowReviewed(event.target.checked); setPosition(0) }} />
             Show reviewed
           </label>
         </div>
-      </section>
-      <div className="reviewReader">
-        {item ? (
-          <>
-            <nav className="prepSurface reviewNavigator" aria-label="Review question navigation">
+        <div className="reviewBrowserReaderBar">
+          {item && (
+            <nav className="reviewNavigator" aria-label="Review question navigation">
               <label className="prepSelectLabel">
                 <span>Question</span>
                 <select aria-label="Question" value={index} onChange={(event) => goToQuestion(Number(event.target.value))}>
@@ -240,20 +252,42 @@ export function OpenQuestionReview({
                 </button>
               </div>
             </nav>
+          )}
+          <div className="reviewBrowserProgress">
+            <p role="status">{remaining.length} to review · {reviewedCount} reviewed</p>
+            {unsubmittedCount > 0 && <p>{unsubmittedCount} unsubmitted in this selection</p>}
+          </div>
+        </div>
+      </section>
+      <div ref={questionReader} className="reviewReader">
+        {item ? (card && guided ? (
+            <ReviewQuestionCard
+              key={reviewKey(item)}
+              question={item.question}
+              card={card}
+              concept={conceptLessonFor(card, guided.concepts)}
+              labsById={guided.labsById}
+              history={guided.attemptHistory[card.questionId] ?? (item.incorrectAttempt ? [item.incorrectAttempt] : [])}
+              labTitles={guided.labTitles}
+              needsJustification={false}
+              allowReveal
+              isReviewed={isReviewed}
+              onToggleReviewed={() => toggleReviewed(item)}
+              handlers={{ onOpenLab: guided.onOpenLab }}
+            />
+          ) : (
             <ReviewQuestion
               key={reviewKey(item)}
-              headingRef={questionHeading}
               item={item}
-              isReviewed={reviewed.includes(reviewKey(item))}
+              isReviewed={isReviewed}
               onToggleReviewed={() => toggleReviewed(item)}
               recurringConcept={recurringConcept}
               reading={reading}
             />
-          </>
-        ) : (
+          )) : (
           <div className="prepSurface prepEmpty">
             {filtered.length ? <Check aria-hidden="true" size={24} /> : <ListChecks aria-hidden="true" size={24} />}
-            <h3 ref={questionHeading} tabIndex={-1}>{filtered.length ? 'You reviewed every question in this selection.' : 'No Open questions match this selection.'}</h3>
+            <h3 tabIndex={-1}>{filtered.length ? 'You reviewed every question in this selection.' : 'No Open questions match this selection.'}</h3>
           </div>
         )}
       </div>
@@ -261,8 +295,7 @@ export function OpenQuestionReview({
   )
 }
 
-function ReviewQuestion({ headingRef, item, isReviewed, onToggleReviewed, recurringConcept, reading }: {
-  headingRef: Ref<HTMLHeadingElement>
+function ReviewQuestion({ item, isReviewed, onToggleReviewed, recurringConcept, reading }: {
   item: ReviewItem
   isReviewed: boolean
   onToggleReviewed: () => void
@@ -298,7 +331,7 @@ function ReviewQuestion({ headingRef, item, isReviewed, onToggleReviewed, recurr
       <header className="prepQuestionHeader">
         <div>
           <div className="prepQuestionMeta">Chapter {chapter.number} · {chapter.title}</div>
-          <h3 ref={headingRef} tabIndex={-1}>{question.id}</h3>
+          <h3 tabIndex={-1}>{question.id}</h3>
         </div>
         <span className="prepBadge" data-tone={status === 'incorrect' ? 'amber' : status === 'corrected' ? 'green' : 'neutral'}>{statusLabels[status]}</span>
       </header>

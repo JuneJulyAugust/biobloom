@@ -1,0 +1,3188 @@
+[
+  {
+    "questionId": "2003-Q06",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "c6e6326a4885",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Affected recessives are q^2: q^2 = 1/4 gives q = 1/2, p = 1/2, so carriers are 2pq = 50%.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Frequency of heterozygous carriers (2pq) when the affected aa frequency (q^2) is 1/4.",
+      "entities": ["affected aa individuals (q^2)", "recessive allele frequency q", "dominant allele frequency p = 1 - q", "heterozygous carriers (2pq)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Carrier frequency 2pq with p = q = 1/2",
+            "relation": "equals",
+            "object": "12.5%",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "2pq = 2 × 1/2 × 1/2 = 1/2 = 50%; 12.5% halves the answer twice too often.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Arithmetic slip: with p = q = 1/2, 2pq = 1/2, not 1/8.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The 25% value",
+            "relation": "measures",
+            "object": "heterozygous carriers",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "25% is q^2, the affected aa homozygotes given in the stem; carriers are the separate 2pq class.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype class: 25% is q^2, the affected homozygotes, not the heterozygous carriers (2pq).",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Affected frequency q^2 = 1/4",
+            "relation": "gives",
+            "object": "q = sqrt(1/4) = 1/2 and p = 1 - q = 1/2",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Carrier frequency 2pq",
+            "relation": "equals",
+            "object": "2 × 1/2 × 1/2 = 50%",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Holds only if the population is in Hardy-Weinberg equilibrium (random mating, no selection, drift, mutation, or gene flow).",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: square-root q^2 to get q = 1/2, then carriers are 2pq = 50%.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Every individual in the population",
+            "relation": "is",
+            "object": "a heterozygous carrier",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "p^2 + 2pq + q^2 = 1: 25% are AA, 50% Aa, 25% aa, so only half are carriers.",
+            "trap": "scope_overreach",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: genotype frequencies sum to 1, and 25% affected plus 25% AA leave only 50% carriers.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Affected aa = q^2 = 1/4, so q = 1/2 and p = 1/2; carriers Aa = 2pq = 1/2.", "kind": "proves" },
+        { "id": "j2", "text": "Carriers of a recessive disorder show no symptoms because one dominant allele masks the recessive allele.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "In Hardy-Weinberg equilibrium, p + q = 1.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Carrier frequency equals affected frequency because each carrier mating yields one affected child in four.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2003-Q15",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "f65915149b67",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["b"]],
+    "keyAudit": {
+      "storedKey": ["b"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Key B is intended because sexual selection is not one of the three distribution-shape modes (directional, stabilizing, disruptive). Biologically, sexual selection is still a form of natural selection acting on mating success."
+    },
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Three modes describe how selection reshapes a trait distribution; sexual selection is selection on mating success, not a mode.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "Which term is NOT one of the three classic modes describing how selection shifts a phenotype distribution?",
+      "entities": ["directional selection", "stabilizing selection", "disruptive (diversifying) selection", "sexual selection"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Stabilizing selection",
+            "relation": "favors intermediate phenotypes and narrows",
+            "object": "the trait distribution around its mean",
+            "kind": "mechanistic",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True mode: stabilizing selection removes both extremes, so it cannot be the NOT answer.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Sexual selection",
+            "relation": "is one of",
+            "object": "the three distribution-shape modes (directional, stabilizing, disruptive)",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Sexual selection favors traits that raise mating success (mate choice or male-male competition); it can act in any of the three modes.",
+            "trap": "wrong_category",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "b2",
+            "subject": "Sexual selection",
+            "relation": "is a form of",
+            "object": "natural selection acting on mating success",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_category",
+        "rowSummary": "Key: sexual selection is selection on mating success, not a distribution-shape mode, though it is still natural selection.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Directional selection",
+            "relation": "favors one extreme phenotype and shifts",
+            "object": "the trait distribution mean toward that extreme",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True mode: directional selection shifts the mean toward one extreme, so it is not the exception.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Diversifying selection",
+            "relation": "is another name for disruptive selection, which favors",
+            "object": "both extremes over intermediate phenotypes",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True mode: diversifying equals disruptive selection, favoring both extremes; it is a classic mode.",
+        "diagramFocus": "selection"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option B?",
+      "choices": [
+        { "id": "j1", "text": "The three modes name how a distribution changes; sexual selection names the fitness component (mating success), not a distribution shape.", "kind": "proves" },
+        { "id": "j2", "text": "Sexual selection can produce sexual dimorphism, such as showy male plumage.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Natural selection acts on heritable variation in phenotype.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Sexual selection is not natural selection because it does not affect reproductive success.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2004-Q21",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "566285be6e4c",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Dominance describes heterozygote phenotype, not allele abundance; Hardy-Weinberg never assumes dominant alleles are commoner.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Which statement is NOT an assumption or consequence of the Hardy-Weinberg principle?",
+      "entities": ["allele frequencies p and q", "genotype frequencies p^2, 2pq, q^2", "Mendelian segregation and recombination", "dominance"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Allele proportions in a Hardy-Weinberg population",
+            "relation": "remain",
+            "object": "constant from generation to generation",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Only while no selection, drift, mutation, or gene flow acts and mating is random.",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: stable allele frequencies are the defining result of Hardy-Weinberg equilibrium.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Dominant and recessive allele frequencies in a large gene pool",
+            "relation": "can be calculated as",
+            "object": "p and q, with p + q = 1",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: the model is mathematical; p and q are computed from allele counts or from q^2.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Mendelian segregation and recombination alone",
+            "relation": "do not change",
+            "object": "genotype frequencies in a large randomly mating population",
+            "kind": "causal",
+            "truth": "true_with_condition",
+            "condition": "Genotype frequencies reach p^2, 2pq, q^2 after one generation of random mating and then stay there.",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: reshuffling alleles by meiosis and fertilization leaves equilibrium genotype frequencies unchanged.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The dominant allele for a trait",
+            "relation": "must be more frequent than",
+            "object": "the recessive allele",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Dominance only means the allele's phenotype shows in heterozygotes; a dominant allele can be rare (p < q), as for Huntington's disease.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "wrong_attribution",
+        "rowSummary": "Key: dominance governs phenotype in heterozygotes, not allele frequency; p can be smaller than q.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Heterozygote frequency",
+            "relation": "can be calculated as",
+            "object": "2pq",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: heterozygotes are predicted mathematically as 2pq; the pasted answer text in this option is ignored.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "Dominance is a phenotype relationship within heterozygotes; nothing in p^2 + 2pq + q^2 requires p > q.", "kind": "proves" },
+        { "id": "j2", "text": "Many recessive disease alleles persist hidden in heterozygous carriers.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Hardy-Weinberg describes a population that is not evolving.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Dominant alleles increase each generation because their phenotype is expressed more often.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2004-Q46",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "86b22186bc57",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Count alleles, not people: a = (25 Aa + 2 × 10 aa) / (2 × 50) = 45/100 = 0.45.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Frequency of the a allele among all 100 alleles carried by 50 diploid individuals.",
+      "entities": ["15 AA (0 a alleles each)", "25 Aa (1 a allele each)", "10 aa (2 a alleles each)", "100 total alleles"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Fraction of individuals that are aa (10/50 = 0.20)",
+            "relation": "equals",
+            "object": "the a allele frequency",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.20 is a genotype frequency; a alleles also sit in the 25 heterozygotes, giving 45/100 = 0.45.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Genotype, not allele: 0.20 counts aa people and ignores the a alleles inside 25 heterozygotes.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 0.30",
+            "relation": "equals",
+            "object": "the a allele frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "0.30 is 15/50, the AA genotype frequency; the a allele frequency is 45/100 = 0.45.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Genotype, not allele: 0.30 is the AA fraction of individuals (15/50), not an allele count.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Number of a alleles",
+            "relation": "equals",
+            "object": "25 (one per Aa) + 20 (two per aa) = 45",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Frequency of a",
+            "relation": "equals",
+            "object": "45 / (2 × 50 individuals) = 0.45",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 45 a alleles out of 100 diploid alleles gives q = 0.45; no equilibrium assumption needed.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value 0.50",
+            "relation": "equals",
+            "object": "the a allele frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "0.50 is 25/50, the Aa genotype frequency; A has 55 copies and a has 45, so they are not equal.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Genotype, not allele: 0.50 is the heterozygote fraction; allele counts are 55 A versus 45 a.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value 0.55",
+            "relation": "is the frequency of",
+            "object": "the a allele",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.55 = (30 + 25)/100 is p, the A allele frequency; q = 1 - p = 0.45.",
+            "trap": "polarity_slip",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Wrong allele: 0.55 is p for A (55/100); the stem asks for q, the a allele.",
+        "diagramFocus": "alleles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Each Aa carries one a and each aa carries two, so 25 + 20 = 45 of 100 alleles are a.", "kind": "proves" },
+        { "id": "j2", "text": "Under Hardy-Weinberg, the expected heterozygote frequency would be 2pq.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Allele frequencies at a two-allele locus sum to 1.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The a allele frequency is the square root of the aa genotype frequency, sqrt(0.20).", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2005-Q02",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "12f8b276d36b",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Black (aa) = q^2 = 0.49, so q = 0.7, p = 0.3, and heterozygotes 2pq = 0.42.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Percentage of Aa heterozygotes given 49% black (aa) rats in a randomly mating population.",
+      "entities": ["black aa rats (q^2 = 0.49)", "q = 0.7", "p = 0.3", "Aa heterozygotes (2pq)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The value 7%",
+            "relation": "equals",
+            "object": "the heterozygote frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "7% misplaces the decimal of q = 0.7; heterozygotes are 2pq = 2 × 0.3 × 0.7 = 42%.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Decimal slip on q = 0.7; the heterozygote class still needs 2pq = 0.42.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 30%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "30% is p, the A allele frequency; heterozygote genotype frequency is 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 30% is p; heterozygotes require 2pq = 42%.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Black phenotype frequency 0.49",
+            "relation": "equals q^2, giving",
+            "object": "q = 0.7 and p = 0.3",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Heterozygote frequency 2pq",
+            "relation": "equals",
+            "object": "2 × 0.3 × 0.7 = 0.42",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Relies on Hardy-Weinberg equilibrium, supported here by random mating, a large population, and the unchanged 49% black frequency.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: q^2 = 0.49 gives q = 0.7, p = 0.3, and 2pq = 42% heterozygotes.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value 49%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "49% is q^2, the black aa homozygotes given in the stem; heterozygotes are 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: 49% is the black aa class (q^2), not heterozygotes.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value 70%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "70% is q, the a allele frequency; heterozygote genotype frequency is 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 70% is q, the a allele frequency, not the Aa class.",
+        "diagramFocus": "alleles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Only aa shows black, so q^2 = 0.49, q = 0.7, p = 0.3, and 2pq = 0.42.", "kind": "proves" },
+        { "id": "j2", "text": "Agouti heterozygotes cannot be identified by fur color because A is completely dominant.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "A stable phenotype frequency over generations is consistent with equilibrium.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Heterozygotes equal 1 minus the recessive frequency, 1 - 0.49 = 0.51.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2005-Q48",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "d35e9f544f83",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Meiosis and fertilization reshuffle existing alleles into new genotypes; only selection, drift, mutation, and gene flow change allele frequencies.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "The direct effect of meiosis and fertilization themselves on allele frequencies in a gene pool.",
+      "entities": ["meiosis (segregation, independent assortment, crossing over)", "fertilization", "allele frequencies", "evolutionary agents: selection, drift, mutation, gene flow"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Meiosis and fertilization",
+            "relation": "reduce the frequency of",
+            "object": "deleterious alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Natural selection lowers deleterious alleles through lower survival or reproduction; segregation passes every allele on with equal probability.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: removing deleterious alleles is natural selection; fair segregation transmits each allele equally.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Meiosis and fertilization",
+            "relation": "increase the frequency of",
+            "object": "advantageous alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Advantageous alleles rise because their carriers leave more offspring (selection), not because meiosis favors them.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: advantageous alleles rise by differential reproduction, which is selection, not meiosis.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Meiosis and fertilization",
+            "relation": "leave unchanged",
+            "object": "overall allele frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Meiosis and fertilization",
+            "relation": "selectively combine",
+            "object": "favorable alleles into the same zygote",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Segregation, independent assortment, and random fertilization combine alleles by chance, without regard to their fitness effects.",
+            "trap": "partial_truth",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: frequencies are unchanged, but allele combination is random, not selective for favorable alleles.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Meiosis and fertilization",
+            "relation": "increase new alleles and decrease",
+            "object": "old alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "New alleles arise by mutation; meiosis and fertilization only recombine existing alleles without changing their frequencies.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: new alleles come from mutation; sexual processes only recombine alleles already present.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Meiosis and fertilization",
+            "relation": "reshuffle existing alleles into new genotypes without changing",
+            "object": "allele frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: sexual processes create new allele combinations but leave the gene pool's allele frequencies unchanged.",
+        "diagramFocus": "assumptions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Fair segregation gives each allele a 1/2 chance per gamete, so random fertilization regenerates the same p and q.", "kind": "proves" },
+        { "id": "j2", "text": "Sexual reproduction increases genetic variation among offspring through crossing over and independent assortment.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Evolution is a change in allele frequencies over generations.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Crossing over preferentially links favorable alleles, so sex raises their frequency each generation.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2006-Q13",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "90c33cdbd201",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Start from the recessive class: white = 448/2800 = 0.16 = q^2, so q = 0.4, p = 0.6, 2pq = 0.48.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Heterozygote (Rr) frequency in a population of 2800 flowers with 2352 red, in Hardy-Weinberg equilibrium.",
+      "entities": ["448 white rr flowers (q^2)", "2352 red RR + Rr flowers (p^2 + 2pq)", "q = 0.4, p = 0.6", "Rr heterozygotes (2pq)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The value .03",
+            "relation": "equals",
+            "object": "the Rr frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "No Hardy-Weinberg term gives .03 here; q^2 = 0.16 yields 2pq = 2 × 0.6 × 0.4 = 0.48.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Not derivable: q^2 = 0.16 yields q = 0.4 and 2pq = 0.48, nowhere near .03.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value .16",
+            "relation": "is the frequency of",
+            "object": "Rr heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": ".16 = 448/2800 is q^2, the white rr homozygotes; heterozygotes are 2pq = 0.48.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: .16 is the white rr class (q^2), the starting point, not heterozygotes.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "White flowers 2800 - 2352 = 448",
+            "relation": "give",
+            "object": "q^2 = 448/2800 = 0.16, so q = 0.4 and p = 0.6",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          },
+          {
+            "id": "c2",
+            "subject": "Heterozygote frequency 2pq",
+            "relation": "equals",
+            "object": "2 × 0.6 × 0.4 = 0.48",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: subtract to get 448 white, q^2 = 0.16, q = 0.4, then 2pq = 0.48.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value .71",
+            "relation": "equals",
+            "object": "the Rr frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": ".71 is roughly sqrt(0.5), not a genotype term; starting from the red count by mistake does not give 2pq = 0.48.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Not a genotype term: only the recessive white class equals a single square, q^2 = 0.16.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value .84",
+            "relation": "is the frequency of",
+            "object": "Rr heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": ".84 = 2352/2800 is all red flowers, p^2 + 2pq; it includes the 0.36 RR homozygotes.",
+            "trap": "partial_truth",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Lumped classes: .84 is every red flower, RR (0.36) plus Rr (0.48), not heterozygotes alone.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Only rr is white, so q^2 = 448/2800 = 0.16, q = 0.4, p = 0.6, and 2pq = 0.48.", "kind": "proves" },
+        { "id": "j2", "text": "Red RR and Rr flowers look identical because R is completely dominant.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Genotype frequencies p^2 + 2pq + q^2 sum to 1.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "p^2 = 2352/2800 = 0.84 because all red flowers are homozygous RR.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2006-Q22",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "040cff5eaad4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first"],
+    "takeaway": "Cold favors one extreme, thicker coats, so directional selection; drift and bottlenecks are random, not adaptive.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "The evolutionary process most likely to produce an adaptive thicker coat in colder mountain goats.",
+      "entities": ["coat thickness distribution", "cold mountain climate as selective agent", "directional selection", "genetic drift and bottleneck effect"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Allopathic selection",
+            "relation": "is",
+            "object": "a recognized mode of natural selection",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "No such mode exists; the term mimics allopatric (geographically separated) speciation, which describes isolation, not coat adaptation.",
+            "trap": "wrong_category",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Not a selection mode: the term imitates allopatric speciation, which concerns geographic isolation, not cold adaptation.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Bottleneck effect",
+            "relation": "adapts a population to",
+            "object": "its cold environment",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "A bottleneck is drift after a sudden population crash; surviving alleles are a chance sample, not ones matched to climate.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "purpose_for_mechanism",
+        "rowSummary": "Random, not adaptive: a bottleneck keeps a chance sample of alleles regardless of their fit to cold.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Cold mountain climate",
+            "relation": "gives higher relative fitness to",
+            "object": "goats with heritably thicker coats",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "c2",
+            "subject": "Directional selection",
+            "relation": "shifts",
+            "object": "the coat-thickness distribution toward the thicker extreme",
+            "kind": "directional",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: cold consistently favors one extreme, thicker hair, shifting the population mean by directional selection.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Genetic drift",
+            "relation": "consistently produces",
+            "object": "traits matched to the environment",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Drift changes allele frequencies by chance sampling; only natural selection consistently increases adaptive traits.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "purpose_for_mechanism",
+        "rowSummary": "Random, not adaptive: drift shifts allele frequencies by chance and cannot reliably build cold tolerance.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Stabilizing selection",
+            "relation": "favors",
+            "object": "the thicker-coat extreme",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Stabilizing selection favors intermediate phenotypes and narrows variance; favoring one extreme is directional selection.",
+            "trap": "wrong_category",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong mode: stabilizing selection favors intermediates; a shift toward thicker coats is directional.",
+        "diagramFocus": "selection"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Cold gives thicker-coated goats higher survival and reproduction, so the trait mean shifts toward one extreme.", "kind": "proves" },
+        { "id": "j2", "text": "Mountain and lowland goats may experience different amounts of gene flow.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Natural selection acts on heritable phenotypic variation.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Individual goats grow thicker coats in the cold and pass the acquired trait to offspring.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2007-Q02",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "660ad96ed1a8",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Recessive phenotype gives q^2 directly: 0.49 means q = 0.7, p = 0.3, heterozygotes 2pq = 42%.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Percentage of Aa heterozygotes when 49% of rats show the recessive black phenotype.",
+      "entities": ["black aa rats (q^2 = 0.49)", "a allele frequency q = 0.7", "A allele frequency p = 0.3", "agouti Aa heterozygotes (2pq)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The value 7%",
+            "relation": "equals",
+            "object": "the Aa frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "7% misreads q = 0.7 as 0.07; heterozygotes are 2pq = 2 × 0.3 × 0.7 = 42%.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Decimal slip on q = 0.7, and it skips the 2pq step entirely.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 30%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "30% is p, the A allele frequency; the Aa genotype frequency is 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 30% is p for A; heterozygotes are 2pq = 42%.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Black (aa) frequency 0.49",
+            "relation": "equals q^2, so",
+            "object": "q = 0.7 and p = 0.3",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Aa frequency 2pq",
+            "relation": "equals",
+            "object": "2 × 0.3 × 0.7 = 0.42",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Requires Hardy-Weinberg equilibrium, which the large, randomly breeding, unchanging population supports.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: q^2 = 0.49 yields q = 0.7, p = 0.3, and 2pq = 42% heterozygotes.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value 49%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "49% is the black aa class, q^2; heterozygotes are 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: 49% is the given black aa frequency (q^2), not the heterozygotes.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value 70%",
+            "relation": "is the frequency of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "70% is q, the a allele frequency; heterozygote genotype frequency is 2pq = 42%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 70% is q, the a allele frequency.",
+        "diagramFocus": "alleles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Black rats are aa, so q^2 = 0.49 gives q = 0.7 and p = 0.3; 2pq = 0.42.", "kind": "proves" },
+        { "id": "j2", "text": "The black frequency stayed at 49%, so neither phenotype appears strongly favored in the lab.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Agouti rats include both AA and Aa genotypes.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Agouti frequency 0.51 equals 2pq because every agouti rat is heterozygous.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2007-Q34",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "6e343e8302a9",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "baseline-then-perturb"],
+    "takeaway": "In a large, closed population, a phenotype declines when its relative fitness falls; dominance alone never raises allele frequency.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "Best explanation for white rabbits becoming rarer and black rabbits commoner over 10 years in a large, contained population.",
+      "entities": ["white-fur phenotype", "black-fur phenotype", "relative fitness", "large contained population (little drift, no gene flow)"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A lower mutation rate in black rabbits",
+            "relation": "increases",
+            "object": "the black-fur frequency within 10 years",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Mutation rates are tiny per generation and a lower rate would add fewer variants; rapid phenotype shifts come from selection.",
+            "trap": "wrong_attribution",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: mutation is too slow to shift a phenotype in a decade, and lower mutation adds nothing.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An increased advantage of white fur",
+            "relation": "would decrease",
+            "object": "the frequency of white rabbits",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Higher relative fitness of white fur would make white rabbits more common, the opposite of the observed decline.",
+            "trap": "sign_flip",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: a greater white-fur advantage would raise white frequency, opposite to the observed shift.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A decreased advantage of white fur",
+            "relation": "lowers the relative fitness of",
+            "object": "white rabbits, so they leave fewer offspring than black rabbits",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "c2",
+            "subject": "A large, contained population",
+            "relation": "rules out",
+            "object": "gene flow and strong drift as explanations",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Assumes the figure shows white decreasing and black increasing, as the summary describes.",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: lower white-fur fitness means fewer white offspring, shifting a closed, large population toward black.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An increase in chromosome number",
+            "relation": "explains",
+            "object": "the rise of black fur",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Fur color is a single-locus allele difference; changing chromosome number usually causes aneuploidy or polyploidy, not a coat-color shift.",
+            "trap": "wrong_attribution",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong mechanism: coat color changes by allele frequency, not by changing the chromosome number.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Dominance of the black allele",
+            "relation": "causes it to increase in",
+            "object": "frequency over generations",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Dominance controls heterozygote phenotype only; without a fitness difference, Hardy-Weinberg keeps allele frequencies constant.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Dominance is not fitness: a dominant allele stays at constant frequency unless selection or another agent acts.",
+        "diagramFocus": "selection"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "In a large closed population, a steady shift away from white means white rabbits had lower relative fitness.", "kind": "proves" },
+        { "id": "j2", "text": "Predators often detect prey whose coat color contrasts with the background.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Phenotype frequencies can change across generations.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Dominant alleles always spread through a population until they replace recessive alleles.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2008-Q17",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "ad68086ffbdc",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Sex shuffles alleles into new genotypes but leaves allele frequencies unchanged; evolutionary agents change them.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "What meiosis and fertilization by themselves do to allele frequencies in a population.",
+      "entities": ["meiosis (fair segregation)", "random fertilization", "allele frequencies p and q", "selection, drift, mutation, gene flow"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Meiosis and fertilization",
+            "relation": "reduce the frequency of",
+            "object": "deleterious alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Selection removes deleterious alleles via reduced survival or reproduction of carriers; meiosis transmits them faithfully.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: selection, not meiosis, lowers deleterious alleles; segregation passes them on fairly.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Meiosis and fertilization",
+            "relation": "increase the frequency of",
+            "object": "advantageous alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Advantageous alleles increase only if carriers reproduce more, which is natural selection.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: raising advantageous alleles requires differential reproduction, which is natural selection.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Meiosis and fertilization",
+            "relation": "leave unchanged",
+            "object": "overall allele frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Meiosis and fertilization",
+            "relation": "selectively combine",
+            "object": "favorable alleles into the same zygote",
+            "kind": "mechanistic",
+            "truth": "false",
+            "correction": "Allele combinations form by chance through segregation, independent assortment, and random fertilization.",
+            "trap": "partial_truth",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: allele frequencies stay constant, but combining alleles is random, not selective.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Meiosis and fertilization",
+            "relation": "increase new alleles and decrease",
+            "object": "old alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Mutation is the only source of new alleles; meiosis and fertilization recombine existing alleles.",
+            "trap": "wrong_attribution",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: mutation creates new alleles; sexual processes only recombine existing ones.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Meiosis and fertilization",
+            "relation": "have no direct effect on",
+            "object": "allele frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: fair segregation and random union of gametes regenerate the same p and q each generation.",
+        "diagramFocus": "assumptions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Each allele has an equal chance of entering a gamete, so random fertilization reproduces the parental p and q.", "kind": "proves" },
+        { "id": "j2", "text": "Crossing over creates new combinations of alleles on the same chromosome.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Allele frequencies change through natural selection, genetic drift, mutation, and gene flow.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Meiosis preferentially packages dominant alleles into gametes, slowly raising their frequency.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2008-Q32",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "f8b120878266",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["baseline-then-perturb"],
+    "takeaway": "An unchanged recessive frequency in a large random-mating population signals no fitness difference between phenotypes.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "The most reasonable conclusion from a constant 49% black (recessive) frequency in a large, randomly breeding lab rat population.",
+      "entities": ["black aa phenotype held at 49%", "agouti AA and Aa phenotypes", "relative fitness", "drift, mutation, sexual selection"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Genetic drift",
+            "relation": "is indicated by",
+            "object": "an unchanged recessive frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Drift produces random fluctuations, strongest in small populations; a large population holding steady at 49% shows the opposite.",
+            "trap": "reversed_direction",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed: drift makes frequencies wander randomly; a constant 49% in a large population argues against drift.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "AA lethality",
+            "relation": "is consistent with",
+            "object": "stable genotype frequencies under random mating",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "If AA died, A alleles would be removed every generation and the black (aa) frequency would rise.",
+            "trap": "scope_overreach",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Unsupported: AA lethality is strong selection against A and would raise the black frequency, not hold it constant.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A constant black frequency in a large random-mating population",
+            "relation": "indicates no detectable selection between",
+            "object": "black and agouti phenotypes",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Holds when other agents (drift, mutation, gene flow) are negligible, as in a large closed lab colony.",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: with drift and gene flow negligible, a steady phenotype frequency means equal relative fitness in the lab.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A high A-to-a mutation rate",
+            "relation": "is consistent with",
+            "object": "an unchanged black frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Frequent A-to-a mutation would steadily raise q and the black frequency; no increase was observed.",
+            "trap": "sign_flip",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Contradicted: heavy A-to-a mutation would raise q and black fur, but the frequency stayed at 49%.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Sexual selection",
+            "relation": "has increased",
+            "object": "the recessive allele frequency",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "The recessive frequency did not change; sexual selection favoring black mates would have raised it.",
+            "trap": "scope_overreach",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Contradicted by data: the recessive frequency did not rise, so no sexual selection favored black rats.",
+        "diagramFocus": "assumptions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "In a large closed colony, only fitness differences could shift the frequency; none occurred, so phenotypes are equally fit.", "kind": "proves" },
+        { "id": "j2", "text": "Agouti heterozygotes hide the recessive a allele from selection.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Hardy-Weinberg equilibrium describes a population that is not evolving at a locus.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "A constant recessive frequency proves the recessive phenotype is favored by selection.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2008-Q33",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "d430483bb70f",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Recessive phenotype frequency is q^2, not q: sqrt(0.49) = 0.7 is the a allele frequency.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Estimated frequency q of the recessive a allele when 49% of rats are black (aa).",
+      "entities": ["black aa rats (q^2 = 0.49)", "a allele frequency q", "A allele frequency p", "heterozygotes 2pq"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The value 0.07",
+            "relation": "equals",
+            "object": "the a allele frequency",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "sqrt(0.49) = 0.7, not 0.07; the decimal place is misplaced.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Decimal slip: the square root of 0.49 is 0.7, not 0.07.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 0.3",
+            "relation": "is the frequency of",
+            "object": "the a allele",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.3 is p = 1 - q, the dominant A allele frequency; q = 0.7.",
+            "trap": "polarity_slip",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Wrong allele: 0.3 is p for A, found only after q = 0.7 is known.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The value 0.42",
+            "relation": "is the frequency of",
+            "object": "the a allele",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.42 is 2pq, the heterozygote genotype frequency; the a allele frequency is q = 0.7.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Genotype, not allele: 0.42 is 2pq, the heterozygote frequency.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The black phenotype frequency 0.49",
+            "relation": "equals",
+            "object": "the a allele frequency",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Black rats are aa, so 0.49 = q^2; the allele frequency is q = sqrt(0.49) = 0.7.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Genotype, not allele: 0.49 is q^2 for aa rats; take the square root to get q.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Black (aa) frequency q^2 = 0.49",
+            "relation": "gives",
+            "object": "q = sqrt(0.49) = 0.7",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Valid only under Hardy-Weinberg equilibrium, so that aa frequency equals q^2.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: aa frequency is q^2 = 0.49, so q = 0.7 under random mating.",
+        "diagramFocus": "alleles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Only aa rats are black, so q^2 = 0.49 and q = 0.7 under Hardy-Weinberg equilibrium.", "kind": "proves" },
+        { "id": "j2", "text": "The black frequency did not change across the breeding cycles.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "p + q = 1 at a two-allele locus.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "The recessive allele frequency equals the recessive phenotype frequency, 0.49.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2008-Q34",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "f250963fb4f4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["a"]],
+    "keyAudit": {
+      "storedKey": ["a"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Choices are printed with a stray percent sign. The correct heterozygote proportion is 2pq = 0.42 (42%); option A is keyed because it is the only choice matching 0.42. Literally, 0.42% would be wrong."
+    },
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "With q = 0.7 and p = 0.3, heterozygotes are 2pq = 0.42, meaning 42% of rats.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Proportion of Aa heterozygotes in the rat population with 49% black (aa).",
+      "entities": ["q^2 = 0.49 black rats", "q = 0.7", "p = 0.3", "Aa heterozygotes 2pq"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Heterozygote proportion 2pq",
+            "relation": "equals",
+            "object": "2 × 0.3 × 0.7 = 0.42",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          },
+          {
+            "id": "a2",
+            "subject": "The printed value 0.42%",
+            "relation": "matches",
+            "object": "the heterozygote proportion",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Only when read as the proportion 0.42 (42%); a literal 0.42% is 100 times too small.",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Keyed: 2pq = 0.42; the percent sign is a printing error for the proportion 0.42, or 42%.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 0.07",
+            "relation": "equals",
+            "object": "the heterozygote proportion",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "0.07 is a decimal slip on q = 0.7; heterozygotes are 2pq = 0.42.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Decimal slip on q = 0.7; no genotype term equals 0.07.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "The value 0.3",
+            "relation": "is the proportion of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.3 is p, the A allele frequency; the Aa genotype proportion is 2pq = 0.42.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 0.3 is p for the A allele.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value 0.49",
+            "relation": "is the proportion of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.49 is q^2, the black aa homozygotes; heterozygotes are 2pq = 0.42.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: 0.49 is the black aa class, q^2.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value 0.7",
+            "relation": "is the proportion of",
+            "object": "Aa heterozygotes",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "0.7 is q, the a allele frequency; heterozygotes are 2pq = 0.42.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 0.7 is q for the a allele.",
+        "diagramFocus": "alleles"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option A?",
+      "choices": [
+        { "id": "j1", "text": "q = sqrt(0.49) = 0.7 and p = 0.3, so 2pq = 0.42; only option A shows 0.42.", "kind": "proves" },
+        { "id": "j2", "text": "Heterozygous agouti rats look identical to AA rats.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Genotype frequencies sum to 1 in Hardy-Weinberg equilibrium.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Heterozygote proportion equals p × q = 0.21, since each heterozygote carries one of each allele.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2009-Q48",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "441b648a78b4",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["d"]],
+    "polarity": "positive",
+    "tactics": ["read-question-first", "baseline-then-perturb"],
+    "takeaway": "aa rising over generations means allele a gained relative fitness; population size and mutation rate do not explain it.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "Probable explanation for the aa phenotype becoming more frequent over 10 generations in an insect population.",
+      "entities": ["aa phenotype frequency", "allele a", "relative fitness (adaptive value)", "population size N"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "A decrease in insect population size",
+            "relation": "directionally raises",
+            "object": "the frequency of aa",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Population size changes abundance, not phenotype proportions; a smaller population adds random drift, not a consistent rise in aa.",
+            "trap": "wrong_category",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Abundance is not frequency: shrinking N adds random drift but gives no consistent direction toward aa.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An increase in insect population size",
+            "relation": "directionally raises",
+            "object": "the frequency of aa",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Growth multiplies all genotypes; only differential survival or reproduction changes their proportions.",
+            "trap": "wrong_category",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Abundance is not frequency: growth enlarges every genotype class without favoring aa.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A decrease in the adaptive value of allele a",
+            "relation": "increases",
+            "object": "the frequency of aa",
+            "kind": "directional",
+            "truth": "false",
+            "correction": "Lower relative fitness of a would shrink aa over generations, opposite to the observed rise.",
+            "trap": "sign_flip",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "sign_flip",
+        "rowSummary": "Sign flip: reduced fitness of allele a would make aa rarer, not commoner.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "An increased adaptive value of allele a",
+            "relation": "gives aa insects higher relative fitness, raising",
+            "object": "the frequency of a and of aa over generations",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: higher relative fitness of allele a means aa insects leave more offspring each generation.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "A lower A-to-a mutation rate",
+            "relation": "rapidly raises",
+            "object": "the frequency of aa",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Mutation rates are far too low to shift frequencies within 10 generations, and fewer A-to-a mutations would not add a alleles.",
+            "trap": "wrong_attribution",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_attribution",
+        "rowSummary": "Wrong agent: mutation is too slow for a 10-generation shift; selection on existing variation explains it.",
+        "diagramFocus": "selection"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option D?",
+      "choices": [
+        { "id": "j1", "text": "A consistent rise of aa over generations means aa individuals out-reproduced others, so allele a gained relative fitness.", "kind": "proves" },
+        { "id": "j2", "text": "Insect generations are short, so evolution can be observed over a few years.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Evolution is a change in allele frequencies across generations.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Traits become common because they benefit the species as a whole, regardless of individual reproduction.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q02",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "ac38693c9a04",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "Hardy-Weinberg equilibrium means stable allele and genotype frequencies; it says nothing about population size or purging harmful alleles.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Which property holds for a population in Hardy-Weinberg equilibrium?",
+      "entities": ["allele frequencies p, q", "genotype frequencies p^2, 2pq, q^2", "population size N", "mutation and selection"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Hardy-Weinberg equilibrium",
+            "relation": "eliminates",
+            "object": "all recessive lethal alleles",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Equilibrium means no change, so recessive alleles persist at constant q, mostly hidden in 2pq heterozygous carriers.",
+            "trap": "scope_overreach",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: equilibrium preserves q, so recessive lethal alleles persist hidden in heterozygous carriers.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Hardy-Weinberg equilibrium",
+            "relation": "requires",
+            "object": "constant population size, dN/dt = 0",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Hardy-Weinberg concerns allele and genotype proportions; a large population can grow or shrink while proportions stay constant.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong concept: dN/dt is population growth; Hardy-Weinberg tracks proportions, which can be stable while N changes.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Hardy-Weinberg equilibrium",
+            "relation": "requires elevated mutation rates to offset",
+            "object": "natural selection",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "The model assumes no mutation and no selection; neither force is present to be balanced.",
+            "trap": "reversed_direction",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "reversed_direction",
+        "rowSummary": "Reversed assumption: the model assumes no mutation and no selection, not a fivefold mutation rate.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Allele frequencies in a Hardy-Weinberg population",
+            "relation": "change",
+            "object": "over time",
+            "kind": "temporal",
+            "truth": "false",
+            "correction": "Changing allele frequencies is evolution; equilibrium is defined by constant p and q across generations.",
+            "trap": "polarity_slip",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Polarity slip: changing allele frequencies defines evolution, the opposite of Hardy-Weinberg equilibrium.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Genotype frequencies p^2, 2pq, q^2",
+            "relation": "remain stable",
+            "object": "from generation to generation",
+            "kind": "temporal",
+            "truth": "true_with_condition",
+            "condition": "Requires random mating as well as constant allele frequencies; inbreeding alters genotype frequencies even when p and q are constant.",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: with constant p and q and random mating, genotype frequencies stay at p^2, 2pq, q^2.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "With no evolutionary agents and random mating, p and q are constant and each generation re-forms p^2, 2pq, q^2.", "kind": "proves" },
+        { "id": "j2", "text": "Real populations rarely meet all Hardy-Weinberg conditions, so the model serves as a null hypothesis.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Hardy-Weinberg equilibrium requires a large population.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Equilibrium is reached when harmful recessive alleles have been purged by selection.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2010-Q17",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "1fa96eac1c14",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["verify-every-clause"],
+    "takeaway": "Genetic drift is chance change in allele frequencies; it has no purpose and need not benefit anyone.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "The best definition of genetic drift.",
+      "entities": ["genetic drift", "random sampling of gametes and survivors", "natural selection", "small population size"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Genetic drift",
+            "relation": "is",
+            "object": "a random change in allele frequencies",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          },
+          {
+            "id": "a2",
+            "subject": "Genetic drift",
+            "relation": "benefits",
+            "object": "the population",
+            "kind": "functional",
+            "truth": "false",
+            "correction": "Drift is blind to fitness; it can fix harmful alleles and erode genetic variation.",
+            "trap": "purpose_for_mechanism",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "purpose_for_mechanism",
+        "rowSummary": "Partial truth with purpose added: drift is random, but it can fix harmful alleles rather than benefit the population.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Random mating",
+            "relation": "changes",
+            "object": "the proportion of homozygous recessives",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Random mating maintains Hardy-Weinberg genotype proportions; drift is chance change in allele frequencies from sampling.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong concept: random mating preserves Hardy-Weinberg genotype proportions; drift is chance sampling of alleles.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Genetic drift",
+            "relation": "is",
+            "object": "evolutionary change due to natural selection",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Selection is nonrandom, favoring higher-fitness alleles; drift changes frequencies by chance, regardless of fitness.",
+            "trap": "wrong_category",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong agent: selection is fitness-based and nonrandom; drift is a separate, chance-based agent.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Genetic drift",
+            "relation": "is driven by",
+            "object": "non-random events",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "Drift is driven by random sampling, such as which individuals happen to reproduce or survive a disaster.",
+            "trap": "polarity_slip",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "polarity_slip",
+        "rowSummary": "Polarity slip: drift is the random agent; non-random change describes selection.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Genetic drift",
+            "relation": "is",
+            "object": "evolutionary change in allele frequencies due to random events",
+            "kind": "classification",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          },
+          {
+            "id": "e2",
+            "subject": "Drift's effect on allele frequencies",
+            "relation": "is strongest in",
+            "object": "small populations",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: drift is chance change in allele frequencies, strongest in small populations.",
+        "diagramFocus": "drift"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Drift arises from random sampling of which alleles reach the next generation, independent of fitness.", "kind": "proves" },
+        { "id": "j2", "text": "Founder and bottleneck effects are special cases of genetic drift.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Several agents, including drift, change allele frequencies.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Drift steadily increases alleles that improve survival in small populations.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2011-Q35",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "f2cdfe7ff746",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Heterozygotes = 1 - sum of p_i^2 = 1 - (1/4 + 1/(4n)) = (3n - 1)/(4n).",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Total heterozygote frequency at a locus with one allele at 1/2 and n alleles each at 1/(2n).",
+      "entities": ["allele 1 frequency 1/2", "n alleles each at 1/(2n)", "homozygote total = sum of p_i^2", "heterozygote total = 1 - sum of p_i^2"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Total heterozygote frequency",
+            "relation": "equals",
+            "object": "(n - 1)/(2n)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Homozygotes sum to 1/4 + n × 1/(4n^2) = 1/4 + 1/(4n); the complement is (3n - 1)/(4n).",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Incomplete complement: 1 - [1/4 + 1/(4n)] gives (3n - 1)/(4n), not (n - 1)/(2n).",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Total heterozygote frequency",
+            "relation": "equals",
+            "object": "(2n - 1)/(3n)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "The homozygote sum has denominator 4n, so the heterozygote total is (3n - 1)/(4n); no term produces 3n.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Wrong denominator: squaring 1/2 and 1/(2n) gives quarters, so the answer has denominator 4n.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Total homozygote frequency",
+            "relation": "equals",
+            "object": "(1/2)^2 + n × (1/(2n))^2 = 1/4 + 1/(4n)",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          },
+          {
+            "id": "c2",
+            "subject": "Total heterozygote frequency",
+            "relation": "equals",
+            "object": "1 - 1/4 - 1/(4n) = (3n - 1)/(4n)",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Under Hardy-Weinberg equilibrium, each homozygote frequency is p_i^2.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: subtract total homozygotes, 1/4 + 1/(4n), from 1 to get (3n - 1)/(4n).",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Total heterozygote frequency",
+            "relation": "equals",
+            "object": "(4n - 1)/(5n)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "No allele frequency gives fifths; 1 - [1/4 + 1/(4n)] = (3n - 1)/(4n).",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Wrong denominator: squared frequencies produce quarters, not fifths; the result is (3n - 1)/(4n).",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Total heterozygote frequency",
+            "relation": "equals",
+            "object": "(5n - 1)/(6n)",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "No allele frequency gives sixths; check with n = 1: p = q = 1/2 gives 2pq = 1/2 = (3 - 1)/4.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Fails the n = 1 check: two alleles at 1/2 give 2pq = 1/2, but this formula gives 2/3.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "Homozygotes total 1/4 + n/(4n^2) = 1/4 + 1/(4n); heterozygotes are the complement, (3n - 1)/(4n).", "kind": "proves" },
+        { "id": "j2", "text": "Loci with more alleles tend to have higher heterozygosity.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "All allele frequencies at a locus sum to 1: 1/2 + n × 1/(2n) = 1.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Heterozygote total is 2 × (1/2) × (1/(2n)) = 1/(2n), counting only one pair of alleles.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2011-Q36",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "25dc547fbdad",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "keyAudit": {
+      "storedKey": ["e"],
+      "disposition": "intended_answer_with_caveat",
+      "note": "Options A-C are true of natural selection, and D is sometimes true, but drift, gene flow, and mutation share those effects. Only E names what selection uniquely does: it raises mean fitness, producing adaptation."
+    },
+    "polarity": "positive",
+    "tactics": ["read-question-first", "verify-every-clause"],
+    "takeaway": "Drift and gene flow also change allele frequencies; only selection consistently increases mean fitness, producing adaptation.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "The property that makes natural selection uniquely effective as an adaptive evolutionary process.",
+      "entities": ["natural selection", "genetic drift and gene flow", "allele and genotype frequencies", "mean population fitness"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Natural selection",
+            "relation": "causes",
+            "object": "evolution",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "a2",
+            "subject": "Causing evolution",
+            "relation": "distinguishes selection from",
+            "object": "drift, gene flow, and mutation",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Drift, gene flow, and mutation also cause evolution; only selection does so in an adaptive direction.",
+            "trap": "scope_overreach",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "a2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "True but not distinctive: all four agents cause evolution; only selection makes it adaptive.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Natural selection",
+            "relation": "changes",
+            "object": "allele frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "b2",
+            "subject": "Changing allele frequencies",
+            "relation": "explains why selection is uniquely",
+            "object": "effective at producing adaptation",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Drift and gene flow also change allele frequencies, often maladaptively; selection's distinctive effect is raising mean fitness.",
+            "trap": "scope_overreach",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "True but shared: drift and gene flow also shift allele frequencies, often without improving fitness.",
+        "diagramFocus": "flow"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Natural selection",
+            "relation": "changes",
+            "object": "genotype frequencies",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "c2",
+            "subject": "Changing genotype frequencies",
+            "relation": "is unique to",
+            "object": "natural selection",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Inbreeding changes genotype frequencies without changing allele frequencies, and drift changes both; neither raises fitness.",
+            "trap": "scope_overreach",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "True but shared: inbreeding alone shifts genotype frequencies toward homozygotes without any adaptive effect.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Natural selection",
+            "relation": "always leads to",
+            "object": "fixation or loss of particular alleles",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "Balancing selection, such as heterozygote advantage for sickle-cell alleles where malaria is common, maintains both alleles indefinitely.",
+            "trap": "scope_overreach",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "scope_overreach",
+        "rowSummary": "Overreach: heterozygote advantage maintains both alleles, and drift can also fix or lose alleles.",
+        "diagramFocus": "selection"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Natural selection",
+            "relation": "consistently increases",
+            "object": "the frequency of heritable traits that raise reproductive success",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          },
+          {
+            "id": "e2",
+            "subject": "Mean fitness of the population",
+            "relation": "rises under",
+            "object": "natural selection in the current environment",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Holds for a stable environment; if conditions change, previously favored traits may lose fitness.",
+            "source": "ch23/natural-selection-relative-fitness-and-modes"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: selection alone consistently favors higher-fitness variants, raising mean fitness and producing adaptation.",
+        "diagramFocus": "selection"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Only selection changes frequencies in proportion to reproductive success, so it alone consistently increases mean fitness.", "kind": "proves" },
+        { "id": "j2", "text": "Heterozygote advantage can maintain two alleles in a population.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Natural selection changes allele and genotype frequencies.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Natural selection works by producing the new mutations that an environment requires.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2011-Q37",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "ee313fb53543",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "positive",
+    "tactics": ["judge-each-statement"],
+    "takeaway": "Closest to Hardy-Weinberg: very large (little drift), isolated (no gene flow), stable habitat (little selection), random mating.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Which population best satisfies the Hardy-Weinberg assumptions?",
+      "entities": ["population size (drift)", "nearby populations (gene flow)", "environmental stability (selection)", "mating pattern"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The human population of Toronto",
+            "relation": "meets",
+            "object": "the no-gene-flow and random-mating assumptions",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "A major city has heavy immigration (gene flow) and nonrandom, assortative mating, both violating Hardy-Weinberg.",
+            "trap": "wrong_condition",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Violates assumptions: immigration brings gene flow and human mate choice is nonrandom.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "An isolated population of 100 flies",
+            "relation": "is free of",
+            "object": "gene flow",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          },
+          {
+            "id": "b2",
+            "subject": "A population of 100 flies",
+            "relation": "avoids",
+            "object": "significant genetic drift",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Small populations sample alleles with large random error each generation, so drift is strong.",
+            "trap": "partial_truth",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "b2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: isolation removes gene flow, but only 100 flies leaves strong genetic drift.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "A population of 1 million flies",
+            "relation": "minimizes",
+            "object": "genetic drift",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          },
+          {
+            "id": "c2",
+            "subject": "Many nearby fly populations",
+            "relation": "leave intact",
+            "object": "the no-gene-flow assumption",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "Nearby populations exchange migrants, and gene flow alters allele frequencies.",
+            "trap": "partial_truth",
+            "source": "ch23/allele-frequency-change-mechanisms"
+          }
+        ],
+        "decisiveClaimId": "c2",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "partial_truth",
+        "rowSummary": "Partial truth: large size limits drift, but nearby populations supply gene flow.",
+        "diagramFocus": "flow"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "A population of 100 flies with many nearby populations",
+            "relation": "satisfies",
+            "object": "the large-size and no-gene-flow assumptions",
+            "kind": "conditional",
+            "truth": "false",
+            "correction": "It violates both: 100 flies means strong drift, and nearby populations supply gene flow.",
+            "trap": "wrong_condition",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_condition",
+        "rowSummary": "Worst case: small size invites drift and nearby populations invite gene flow.",
+        "diagramFocus": "assumptions"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "One million isolated flies in a stable habitat",
+            "relation": "minimize",
+            "object": "drift, gene flow, and fluctuating selection simultaneously",
+            "kind": "conditional",
+            "truth": "true_with_condition",
+            "condition": "Still assumes random mating and no mutation at the locus; no real population meets every condition exactly.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: large size limits drift, isolation removes gene flow, and stability limits shifting selection.",
+        "diagramFocus": "assumptions"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Only E is both very large and isolated, removing drift and gene flow while the stable habitat limits selection.", "kind": "proves" },
+        { "id": "j2", "text": "Fruit flies have short generation times, which makes allele frequency changes easy to track.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Hardy-Weinberg equilibrium requires the absence of evolutionary agents.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Gene flow from nearby populations stabilizes allele frequencies and helps maintain equilibrium.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2012-Q40",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "c815d0b442ef",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["e"]],
+    "polarity": "negative",
+    "tactics": ["mark-polarity-first", "judge-each-statement"],
+    "takeaway": "Drift makes allele frequencies fluctuate randomly, can fix harmful alleles, and erodes variation, especially in small populations.",
+    "diagramSpecId": "evo-selection-drift-flow",
+    "verifySteps": {
+      "askedFor": "Which statement about genetic drift is NOT true?",
+      "entities": ["genetic drift", "small population size", "fixation and loss of alleles", "genetic variation"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "Genetic drift",
+            "relation": "can fix",
+            "object": "harmful alleles",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: drift ignores fitness, so chance sampling can carry a harmful allele to fixation.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "Genetic drift",
+            "relation": "changes",
+            "object": "allele frequencies at random",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: random allele frequency change is the definition of genetic drift.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Genetic drift",
+            "relation": "is strongest in",
+            "object": "small populations",
+            "kind": "conditional",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: sampling error is largest when few individuals breed, as in founder and bottleneck events.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "Genetic drift",
+            "relation": "can reduce",
+            "object": "genetic variation within a population",
+            "kind": "causal",
+            "truth": "true",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": true,
+        "isKeyChoice": false,
+        "rowSummary": "True: drift eventually fixes or loses alleles, lowering within-population variation, as after a bottleneck.",
+        "diagramFocus": "drift"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "Genetic drift",
+            "relation": "prevents",
+            "object": "allele frequencies from fluctuating over time",
+            "kind": "causal",
+            "truth": "false",
+            "correction": "Drift causes random generation-to-generation fluctuations; large size, not drift, damps them.",
+            "trap": "reversed_direction",
+            "source": "ch23/genetic-drift-founder-and-bottleneck-effects"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": true,
+        "trap": "reversed_direction",
+        "rowSummary": "Key: drift causes random fluctuations in allele frequencies; it never prevents them.",
+        "diagramFocus": "drift"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option E?",
+      "choices": [
+        { "id": "j1", "text": "Drift is random sampling error in allele transmission, which by definition makes frequencies fluctuate.", "kind": "proves" },
+        { "id": "j2", "text": "Northern elephant seals lost most genetic variation after a hunting bottleneck.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Drift is one of several agents that change allele frequencies.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Drift holds allele frequencies steady in small populations by removing rare alleles.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": [],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  },
+  {
+    "questionId": "2013-Q41",
+    "chapterNumber": 23,
+    "version": 1,
+    "sourceQuestionHash": "624176cf1eab",
+    "status": "verified",
+    "responseFormat": "single",
+    "acceptedChoiceSets": [["c"]],
+    "polarity": "positive",
+    "tactics": ["draw-before-calculating"],
+    "takeaway": "Allele frequencies given directly: p = 0.9, q = 0.1, so heterozygotes 2pq = 0.18 = 18%.",
+    "diagramSpecId": "evo-hardy-weinberg",
+    "verifySteps": {
+      "askedFor": "Percentage of heterozygous squirrels when 10% of alleles are albino and 90% are gray.",
+      "entities": ["gray allele p = 0.9", "albino allele q = 0.1", "gray homozygotes p^2 = 0.81", "heterozygotes 2pq", "albino homozygotes q^2 = 0.01"]
+    },
+    "options": [
+      {
+        "choiceId": "a",
+        "claims": [
+          {
+            "id": "a1",
+            "subject": "The value 90",
+            "relation": "is the percentage of",
+            "object": "heterozygous squirrels",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "90% is p, the gray allele frequency; heterozygotes are 2pq = 18%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "a1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Allele, not genotype: 90% is p, the gray allele frequency.",
+        "diagramFocus": "alleles"
+      },
+      {
+        "choiceId": "b",
+        "claims": [
+          {
+            "id": "b1",
+            "subject": "The value 81",
+            "relation": "is the percentage of",
+            "object": "heterozygous squirrels",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "81% is p^2, the homozygous gray class; heterozygotes are 2pq = 18%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "b1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: 81% is p^2, the homozygous gray squirrels.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "c",
+        "claims": [
+          {
+            "id": "c1",
+            "subject": "Heterozygote frequency 2pq",
+            "relation": "equals",
+            "object": "2 × 0.9 × 0.1 = 0.18 = 18%",
+            "kind": "logical",
+            "truth": "true_with_condition",
+            "condition": "Holds only if the stem's Hardy-Weinberg assumptions are true; inbreeding would lower heterozygotes without changing p or q.",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          },
+          {
+            "id": "c2",
+            "subject": "Genotype check",
+            "relation": "sums to 1 as",
+            "object": "0.81 + 0.18 + 0.01",
+            "kind": "logical",
+            "truth": "true",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "c1",
+        "statementTruth": true,
+        "isKeyChoice": true,
+        "rowSummary": "Correct: 2pq = 2 × 0.9 × 0.1 = 18%, and 81 + 18 + 1 = 100 checks.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "d",
+        "claims": [
+          {
+            "id": "d1",
+            "subject": "The value 9",
+            "relation": "is the percentage of",
+            "object": "heterozygous squirrels",
+            "kind": "logical",
+            "truth": "false",
+            "correction": "9% is p × q without the factor 2; heterozygotes arise two ways (gray sperm + albino egg, or reverse), so 2pq = 18%.",
+            "trap": "skipped_step",
+            "source": "ch23/hardy-weinberg-testing-and-applications"
+          }
+        ],
+        "decisiveClaimId": "d1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "skipped_step",
+        "rowSummary": "Missing factor 2: heterozygotes form two ways, so pq = 9% doubles to 18%.",
+        "diagramFocus": "genotypes"
+      },
+      {
+        "choiceId": "e",
+        "claims": [
+          {
+            "id": "e1",
+            "subject": "The value 1",
+            "relation": "is the percentage of",
+            "object": "heterozygous squirrels",
+            "kind": "classification",
+            "truth": "false",
+            "correction": "1% is q^2, the albino homozygotes; heterozygotes are 2pq = 18%.",
+            "trap": "wrong_category",
+            "source": "ch23/gene-pools-and-hardy-weinberg"
+          }
+        ],
+        "decisiveClaimId": "e1",
+        "statementTruth": false,
+        "isKeyChoice": false,
+        "trap": "wrong_category",
+        "rowSummary": "Wrong genotype: 1% is q^2, the albino homozygotes.",
+        "diagramFocus": "genotypes"
+      }
+    ],
+    "justification": {
+      "prompt": "Which reasoning proves option C?",
+      "choices": [
+        { "id": "j1", "text": "With p = 0.9 and q = 0.1, heterozygotes form from either gamete pairing: 2pq = 0.18.", "kind": "proves" },
+        { "id": "j2", "text": "Albino squirrels are rare because they need two copies of the recessive allele.", "kind": "related_not_proving" },
+        { "id": "j3", "text": "Allele frequencies at a two-allele locus sum to 1.", "kind": "true_insufficient" },
+        { "id": "j4", "text": "Heterozygote frequency equals q, since every albino allele sits in a heterozygote.", "kind": "false" }
+      ]
+    },
+    "transferProbeIds": [],
+    "labIds": ["lab-population-genetics"],
+    "provenance": { "generatedBy": "biobloom-author", "reviewedBy": ["science-check"], "reviewedAt": "2026-11-27" }
+  }
+]

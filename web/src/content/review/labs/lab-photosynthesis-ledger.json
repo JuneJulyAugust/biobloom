@@ -1,0 +1,822 @@
+{
+  "lab": {
+    "id": "lab-photosynthesis-ledger",
+    "number": 23,
+    "version": 1,
+    "title": "Photosystems and the Calvin cycle budget",
+    "week": 1,
+    "supplemental": true,
+    "conceptIds": [
+      "ch10/calvin-cycle",
+      "ch10/light-reactions-and-photosystems",
+      "ch10/photosynthesis-overview-and-chloroplasts",
+      "ch10/chemiosmosis-chloroplast-vs-mitochondria"
+    ],
+    "linkedQuestionIds": [
+      "2010-Q28",
+      "2021-Q12",
+      "2003-Q33",
+      "2004-Q30"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which molecule supplies oxygen atoms in photosynthetic O₂?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Carbon dioxide",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Water",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Distinguish electron donation from carbon fixation.",
+        "feedback": {
+          "correct": "The oxygen-evolving complex oxidizes two waters per oxygen molecule.",
+          "incorrect": "Distinguish electron donation from carbon fixation."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Which pigment donates the electron in photosystem II charge separation?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Reaction-center chlorophyll",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Any antenna carotenoid directly",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Identify where the primary acceptor lies.",
+        "feedback": {
+          "correct": "Excitation is collected by the antenna and directed to the reaction center.",
+          "incorrect": "Identify where the primary acceptor lies."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Which carrier leaves photosystem I on its stromal side?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Reduced plastocyanin",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Reduced ferredoxin",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Plastocyanin delivers electrons to P700 on the lumen side.",
+        "feedback": {
+          "correct": "Ferredoxin receives high-energy electrons downstream of photosystem I.",
+          "incorrect": "Plastocyanin delivers electrons to P700 on the lumen side."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which way do protons flow during chloroplast ATP synthesis?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Lumen to stroma",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Stroma to lumen",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Follow the concentration gradient.",
+        "feedback": {
+          "correct": "ATP synthase taps the high proton concentration inside the lumen.",
+          "incorrect": "Follow the concentration gradient."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "Which reducing equivalent normally supplies the Calvin cycle?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "NADH",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "NADPH",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Identify the product of ferredoxin–NADP⁺ reductase.",
+        "feedback": {
+          "correct": "NADPH supplies electrons for reduction of carbon intermediates in the stroma.",
+          "incorrect": "Identify the product of ferredoxin–NADP⁺ reductase."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "Where is ATP used to restore the CO₂ acceptor?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Phosphoribulokinase step",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Rubisco step",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Rubisco consumes RuBP in carboxylation.",
+        "feedback": {
+          "correct": "Phosphoribulokinase phosphorylates ribulose 5-phosphate to regenerate RuBP.",
+          "incorrect": "Rubisco consumes RuBP in carboxylation."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "How much ATP buys one net G3P from three CO₂?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "6 ATP",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "9 ATP",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Count both ATP-consuming stages.",
+        "feedback": {
+          "correct": "Reduction costs six ATP and regeneration costs three more.",
+          "incorrect": "Count both ATP-consuming stages."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "What can increase during cyclic flow alone?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Proton motive force",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Net NADPH production",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Trace where the electrons end up.",
+        "feedback": {
+          "correct": "Returning electrons to the transport chain supports proton transfer.",
+          "incorrect": "Trace where the electrons end up."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Order the carriers for a linear electron path beginning at photosystem II.",
+        "relationship": "temporal",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Plastocyanin",
+            "Photosystem I",
+            "Ferredoxin",
+            "Plastoquinone",
+            "Cytochrome b₆f"
+          ],
+          "expectedOrder": [
+            "Plastoquinone",
+            "Cytochrome b₆f",
+            "Plastocyanin",
+            "Photosystem I",
+            "Ferredoxin"
+          ]
+        },
+        "feedback": {
+          "correct": "Plastoquinone feeds b₆f. Plastocyanin feeds photosystem I, whose electron is re-excited before reaching ferredoxin.",
+          "incorrect": "Plastocyanin is the lumen-facing donor to photosystem I."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Sort these chloroplast events by their immediate location.",
+        "kind": "classify",
+        "relationship": "classification",
+        "response": {
+          "bins": [
+            "Lumen-facing side",
+            "Stromal side"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Water oxidation",
+              "expectedBin": "Lumen-facing side"
+            },
+            {
+              "id": "item1",
+              "label": "NADP⁺ reduction",
+              "expectedBin": "Stromal side"
+            },
+            {
+              "id": "item2",
+              "label": "Calvin cycle reduction",
+              "expectedBin": "Stromal side"
+            },
+            {
+              "id": "item3",
+              "label": "Protons accumulating during linear flow",
+              "expectedBin": "Lumen-facing side"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Location explains why NADPH is available for stromal carbon reduction.",
+          "incorrect": "Distinguish the enclosed lumen from the surrounding stroma."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Water is labeled with heavy oxygen. Which early product carries the label?",
+        "choices": [
+          {
+            "text": "The carbon backbone of G3P",
+            "feedback": "Follow the donor at photosystem II.",
+            "followUp": {
+              "prompt": "Which molecule supplies oxygen atoms in photosynthetic O₂?",
+              "choices": [
+                {
+                  "text": "Carbon dioxide",
+                  "feedback": "Distinguish electron donation from carbon fixation."
+                },
+                {
+                  "text": "Water",
+                  "feedback": "The oxygen-evolving complex oxidizes two waters per oxygen molecule."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Oxygen gas",
+            "feedback": "Released oxygen atoms come from oxidized water."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Follow the donor at photosystem II."
+      },
+      {
+        "prompt": "Light excites P700, but reduced plastocyanin cannot reach photosystem I. After charge separation, which state accumulates when no alternative donor can act?",
+        "choices": [
+          {
+            "text": "Oxidized P700⁺",
+            "feedback": "P700 transfers an electron to its acceptor. Reduced plastocyanin normally supplies a replacement on the lumen side."
+          },
+          {
+            "text": "Persistently reduced P700",
+            "feedback": "Excitation and charge separation remove an electron. Blocking its replacement favors the oxidized state.",
+            "followUp": {
+              "prompt": "What crosses from plastocyanin to P700⁺?",
+              "choices": [
+                {
+                  "text": "An electron",
+                  "feedback": "Electron transfer restores P700 to its reduced ground state."
+                },
+                {
+                  "text": "Excitation energy from an antenna pigment",
+                  "feedback": "Antenna transfer precedes charge separation and cannot replace the lost electron."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Trace the donor that refills the chlorophyll pair."
+      },
+      {
+        "prompt": "Six CO₂ are fixed. How many NADPH are spent for two net G3P?",
+        "choices": [
+          {
+            "text": "18",
+            "feedback": "Scale from three CO₂.",
+            "followUp": {
+              "prompt": "Which reducing equivalent normally supplies the Calvin cycle?",
+              "choices": [
+                {
+                  "text": "NADH",
+                  "feedback": "Identify the product of ferredoxin–NADP⁺ reductase."
+                },
+                {
+                  "text": "NADPH",
+                  "feedback": "NADPH supplies electrons for reduction of carbon intermediates in the stroma."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "12",
+            "feedback": "The reduction step uses two NADPH per carbon fixed."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Scale from three CO₂."
+      },
+      {
+        "prompt": "The stroma has excess NADPH relative to ATP. Which route addresses the imbalance?",
+        "choices": [
+          {
+            "text": "More fixation without ATP",
+            "feedback": "Follow the return path from ferredoxin.",
+            "followUp": {
+              "prompt": "What can increase during cyclic flow alone?",
+              "choices": [
+                {
+                  "text": "Net NADPH production",
+                  "feedback": "Trace where the electrons end up."
+                },
+                {
+                  "text": "Proton motive force",
+                  "feedback": "Returning electrons to the transport chain supports proton transfer."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Cyclic electron flow",
+            "feedback": "Cyclic flow contributes to the proton gradient without net NADPH production."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Follow the return path from ferredoxin."
+      },
+      {
+        "prompt": "A proton leak connects lumen and stroma. Which output falls directly?",
+        "choices": [
+          {
+            "text": "Photons absorbed by chlorophyll",
+            "feedback": "Distinguish charge separation from chemiosmosis.",
+            "followUp": {
+              "prompt": "Which way do protons flow during chloroplast ATP synthesis?",
+              "choices": [
+                {
+                  "text": "Lumen to stroma",
+                  "feedback": "ATP synthase taps the high proton concentration inside the lumen."
+                },
+                {
+                  "text": "Stroma to lumen",
+                  "feedback": "Follow the concentration gradient."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "ATP per electron transported",
+            "feedback": "The leak reduces energy available to ATP synthase."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Distinguish charge separation from chemiosmosis."
+      },
+      {
+        "answerIndex": 0,
+        "prompt": "Light drives electrons from photosystem I to ferredoxin and back through cytochrome b₆f. With only this cyclic route operating, what can be produced?",
+        "hint": "Follow whether an electron returns to its starting photosystem.",
+        "choices": [
+          {
+            "text": "ATP, with no net NADPH or oxygen from this route",
+            "feedback": "Electrons return to photosystem I. Proton movement supports ATP synthesis without reducing NADP⁺ overall or splitting water."
+          },
+          {
+            "text": "ATP and NADPH in the same proportion as linear flow",
+            "feedback": "Net NADPH requires electrons to leave the loop for NADP⁺.",
+            "followUp": {
+              "prompt": "Where does the oxygen released by linear electron flow originate?",
+              "choices": [
+                {
+                  "text": "Water oxidation at photosystem II",
+                  "feedback": "Electrons from water replace those lost by P680."
+                },
+                {
+                  "text": "Oxidation of carbon dioxide at photosystem I",
+                  "feedback": "Carbon dioxide supplies carbon for fixation."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-photosynthesis-ledger-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Follow a photon, an electron and a carbon atom on three different paths through the chloroplast.",
+      "concepts": [
+        {
+          "title": "Pigment versus carrier",
+          "explanation": "Antenna pigments pass excitation energy to the reaction center. Charge separation sends an electron to the primary acceptor. The oxidized donor needs a replacement electron."
+        },
+        {
+          "title": "Gas and sugar have different origins",
+          "explanation": "Splitting water releases oxygen. The Calvin cycle incorporates carbon dioxide into organic molecules. Labeling water oxygen and labeling carbon dioxide carbon follow different paths."
+        },
+        {
+          "title": "Why ATP demand differs",
+          "explanation": "Fixing three CO₂ costs nine ATP and six NADPH. Cyclic electron flow can supplement ATP when the stroma has enough reducing power."
+        },
+        {
+          "title": "Account for all six trioses",
+          "explanation": "For three carboxylations, six three-carbon acids enter the reduction phase. Six ATP and six NADPH yield six triose phosphates. Five are retained, and three additional ATP regenerate three RuBP. The single exported triose accounts for the three carbons gained."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "antenna",
+          "label": "Harvest one photon",
+          "setup": "Follow a photon absorbed by an antenna pigment in photosystem II.",
+          "prediction": {
+            "prompt": "What passes from pigment to pigment before charge separation?",
+            "choices": [
+              {
+                "text": "An electron travelling across the whole antenna",
+                "feedback": "Track an electron only after the donor and acceptor separate charge."
+              },
+              {
+                "text": "Excitation energy",
+                "feedback": "Resonance transfer delivers excitation to the reaction center."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Absorb a photon",
+              "explanation": "A pigment absorbs light of an appropriate wavelength. An electron within that pigment reaches an excited state.",
+              "labels": [
+                "Photon",
+                "Antenna",
+                "Excitation"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Relay the excitation",
+              "explanation": "Neighboring pigments couple energetically. Excitation reaches the reaction-center chlorophylls.",
+              "labels": [
+                "Antenna pigments",
+                "Resonance transfer",
+                "P680"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Separate charge",
+              "explanation": "The excited reaction center transfers an electron to the primary acceptor. Water oxidation replenishes the donor through a redox relay.",
+              "labels": [
+                "P680*",
+                "Electron transfer",
+                "Primary acceptor"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Energy passes along the antenna. Electron flow begins at charge separation.",
+          "visual": "photosystem",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "id": "fixation",
+          "label": "Balance three carbon inputs",
+          "setup": "Follow three CO₂ molecules entering the stroma while both ATP and NADPH are available.",
+          "prediction": {
+            "prompt": "How many of the six G3P produced can leave while RuBP is regenerated?",
+            "choices": [
+              {
+                "text": "Three",
+                "feedback": "Count the carbons needed to regenerate three five-carbon acceptors."
+              },
+              {
+                "text": "One",
+                "feedback": "Five three-carbon trioses supply the fifteen carbons in three RuBP."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Fix three carbons",
+              "explanation": "Rubisco adds three CO₂ to three RuBP. The unstable products split into six 3-PGA.",
+              "labels": [
+                "3 CO₂",
+                "Rubisco",
+                "6 × 3-PGA"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Reduce six products",
+              "explanation": "Six ATP activate the acids and six NADPH reduce the intermediates to six trioses.",
+              "labels": [
+                "6 × 3-PGA",
+                "6 ATP + 6 NADPH",
+                "6 G3P"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Regenerate the acceptor",
+              "explanation": "One triose leaves. Rearrangements of five trioses and three ATP regenerate three RuBP.",
+              "labels": [
+                "5 G3P",
+                "3 ATP",
+                "3 RuBP"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "Budget the regeneration cost as well as the reduction cost.",
+          "visual": "calvin",
+          "revisitSteps": [
+            "s5",
+            "s6",
+            "s7"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Linear electron flow · four electrons from two water molecules",
+        "headers": [
+          "Location and catalyst",
+          "What moves",
+          "Energy account"
+        ],
+        "rows": [
+          [
+            "Lumen side of photosystem II · oxygen-evolving complex",
+            "2 H₂O → O₂ + 4 H⁺ + 4 electrons",
+            "Electrons replace those lost by P680"
+          ],
+          [
+            "Photosystem II → plastoquinone",
+            "Two electrons and two stromal protons reduce each plastoquinone",
+            "Light energizes electrons · no direct ATP"
+          ],
+          [
+            "Cytochrome b₆f → plastocyanin",
+            "Oxidation of plastoquinol and Q cycle build lumenal H⁺",
+            "Energy conserved as a gradient"
+          ],
+          [
+            "Photosystem I → ferredoxin",
+            "P700 absorbs light and electrons reach ferredoxin",
+            "A second light input lifts electron energy"
+          ],
+          [
+            "Ferredoxin–NADP⁺ reductase · stromal side",
+            "4 electrons reduce 2 NADP⁺ to 2 NADPH",
+            "+2 NADPH per O₂"
+          ],
+          [
+            "ATP synthase",
+            "Protons flow from lumen to stroma",
+            "ATP made in stroma · yield depends on proton coupling"
+          ],
+          [
+            "Cyclic electron flow around photosystem I",
+            "Electrons return toward b₆f instead of NADP⁺",
+            "Supports extra ATP without net NADPH or O₂"
+          ]
+        ]
+      },
+      {
+        "title": "Calvin cycle · three CO₂ fixed for one net triose",
+        "headers": [
+          "Step",
+          "Carbon balance",
+          "ATP and reducing power"
+        ],
+        "rows": [
+          [
+            "Carboxylation · Rubisco",
+            "3 RuBP (5C) + 3 CO₂ → 6 × 3-phosphoglycerate",
+            "0"
+          ],
+          [
+            "Phosphorylation · phosphoglycerate kinase",
+            "6 × 3-PGA → 6 × 1,3-bisphosphoglycerate",
+            "−6 ATP"
+          ],
+          [
+            "Reduction · NADP-dependent G3P dehydrogenase",
+            "6 × 1,3-BPG → 6 G3P",
+            "−6 NADPH"
+          ],
+          [
+            "Triose withdrawal",
+            "1 G3P (3C) net available for sugars",
+            "0"
+          ],
+          [
+            "Regeneration · rearrangements and phosphoribulokinase",
+            "5 G3P (15C) → 3 RuBP (15C)",
+            "−3 ATP"
+          ],
+          [
+            "Net for one hexose equivalent",
+            "6 CO₂ → 2 net G3P",
+            "−18 ATP and −12 NADPH"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 14–41 · PDF p. 821"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/campbell/page_0196_fig_1.webp",
+        "alt": "A photosystem embedded in a thylakoid membrane",
+        "caption": "Follow excitation from an antenna pigment toward the reaction center. The first electron acceptor lies next to the special pair.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · p. 196"
+        },
+        "scenarioId": "antenna"
+      },
+      {
+        "src": "/review/textbooks/alberts-14-41.webp",
+        "alt": "The carbon-fixation cycle with ATP, NADPH, three-carbon products and regeneration of ribulose bisphosphate.",
+        "caption": "Count three fixed carbons per net triose phosphate. Six NADPH and six ATP support reduction, then three more ATP restore the acceptor pool.",
+        "source": {
+          "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 14–41 · PDF p. 821",
+          "provided": true
+        },
+        "scenarioId": "fixation"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-photosynthesis-ledger-application",
+      "conceptIds": [
+        "ch10/calvin-cycle",
+        "ch10/light-reactions-and-photosystems",
+        "ch10/photosynthesis-overview-and-chloroplasts",
+        "ch10/chemiosmosis-chloroplast-vs-mitochondria"
+      ],
+      "linkedLabId": "lab-photosynthesis-ledger",
+      "linkedQuestionIds": [
+        "2010-Q28",
+        "2021-Q12",
+        "2003-Q33",
+        "2004-Q30"
+      ],
+      "prompt": "Nine CO₂ enter the Calvin cycle. What is the ATP cost for three net G3P?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "27 ATP",
+          "explanation": "Three net trioses require three sets of nine ATP.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "18 ATP",
+          "explanation": "Include RuBP regeneration.",
+          "correct": false
+        }
+      ],
+      "takeaway": "Three net trioses require three sets of nine ATP."
+    }
+  ]
+}

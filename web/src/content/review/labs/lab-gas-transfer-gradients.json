@@ -1,0 +1,744 @@
+{
+  "lab": {
+    "id": "lab-gas-transfer-gradients",
+    "number": 13,
+    "version": 2,
+    "title": "Oxygen transfer and unloading",
+    "week": 3,
+    "conceptIds": [
+      "ch42/gas-exchange",
+      "ch42/circulation"
+    ],
+    "linkedQuestionIds": [
+      "2012-Q10",
+      "2023-Q26",
+      "2021-Q19",
+      "2021-Q26"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "reversed_direction",
+      "wrong_attribution"
+    ],
+    "estimatedMinutes": 12,
+    "entryStepId": "s1",
+    "introduction": "Follow oxygen from an exchange surface into blood and then into a working tissue. Decide separately what drives diffusion and what changes how tightly hemoglobin holds oxygen.",
+    "model": {
+      "id": "lab-gas-transfer-gradients-model",
+      "title": "Three relationships explain oxygen delivery",
+      "layout": "comparison",
+      "nodes": [
+        {
+          "label": "Diffusion",
+          "detail": "At a surface, oxygen moves down its partial-pressure gradient. Large area and a short path help."
+        },
+        {
+          "label": "Hemoglobin binding",
+          "detail": "At the same oxygen pressure, a right shift means lower hemoglobin saturation."
+        },
+        {
+          "label": "Flow arrangement",
+          "detail": "Countercurrent flow can maintain a favorable gradient along more of an exchange surface."
+        }
+      ],
+      "takeaway": "Partial pressure drives diffusion. Hemoglobin saturation describes binding, and blood flow carries the bound and dissolved oxygen."
+    },
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "An exchange membrane becomes thinner. Area and the oxygen partial-pressure difference stay constant. Predict oxygen transfer.",
+        "relationship": "causal",
+        "kind": "perturbation",
+        "response": {
+          "variables": [
+            {
+              "id": "a",
+              "label": "Diffusion rate across the membrane",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The shorter diffusion path increases transfer with the driving gradient unchanged.",
+          "incorrect": "Greater thickness resists diffusion. Reducing thickness does the opposite."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s2",
+        "prompt": "Match each observation to the relationship it illustrates.",
+        "relationship": "functional",
+        "kind": "classify",
+        "response": {
+          "bins": [
+            "Diffusion",
+            "Binding",
+            "Blood flow"
+          ],
+          "items": [
+            {
+              "id": "item0",
+              "label": "Oxygen crosses into a cell down a partial-pressure gradient",
+              "expectedBin": "Diffusion"
+            },
+            {
+              "id": "item1",
+              "label": "Hemoglobin saturation falls at fixed oxygen pressure",
+              "expectedBin": "Binding"
+            },
+            {
+              "id": "item2",
+              "label": "Circulation carries oxygen from lungs to muscle",
+              "expectedBin": "Blood flow"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "Movement across a membrane, binding, and movement of blood have different direct causes.",
+          "incorrect": "Classify the immediate action rather than the shared purpose of oxygen delivery."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s3",
+        "prompt": "At a gill, why can opposite water and blood flow support exchange along the surface?",
+        "relationship": "directional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Opposite flow reverses the oxygen gradient at each position.",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "Blood can encounter water with a higher oxygen partial pressure at successive positions.",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Local differences can keep oxygen moving into blood along the surface.",
+          "incorrect": "Water and blood move opposite ways, while oxygen still diffuses down its own gradient."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s4",
+        "prompt": "At the same partial pressure of oxygen, hemoglobin is less saturated on a right-shifted curve.",
+        "relationship": "conditional",
+        "kind": "claim_check",
+        "response": {
+          "expected": "true"
+        },
+        "feedback": {
+          "correct": "A right shift means that more oxygen pressure is needed to reach the same hemoglobin saturation.",
+          "incorrect": "A right shift means that more oxygen pressure is needed to reach the same hemoglobin saturation."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s5",
+        "prompt": "A working muscle becomes more acidic at a fixed oxygen partial pressure. What effect of the Bohr shift can help it get oxygen?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "Blood switches to carrying only dissolved oxygen.",
+              "kind": "false"
+            },
+            {
+              "id": "b",
+              "text": "Hemoglobin releases oxygen more readily.",
+              "kind": "proves"
+            },
+            {
+              "id": "c",
+              "text": "Hemoglobin binds oxygen more tightly.",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Lower pH reduces hemoglobin oxygen affinity and favors unloading at that pressure.",
+          "incorrect": "Compare saturation at the same pressure rather than jumping to a change in blood flow."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s6",
+        "prompt": "Oxygen is moving between external fluid and blood. Which measurement directly tells you the direction of net diffusion?",
+        "relationship": "functional",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The difference in oxygen partial pressure across the surface",
+              "kind": "proves"
+            },
+            {
+              "id": "b",
+              "text": "The number of hemoglobin molecules in the blood",
+              "kind": "related_not_proving"
+            }
+          ],
+          "correctChoiceId": "a"
+        },
+        "feedback": {
+          "correct": "Net oxygen diffusion depends on the oxygen partial-pressure difference.",
+          "incorrect": "Hemoglobin quantity influences carrying capacity. To find direction, compare the dissolved gas pressures."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s7",
+        "prompt": "At a new exchange surface, area increases while membrane thickness and pressure difference stay fixed. Predict total oxygen transfer.",
+        "relationship": "causal",
+        "kind": "perturbation",
+        "response": {
+          "variables": [
+            {
+              "id": "a",
+              "label": "Total oxygen flux across the surface",
+              "expected": "up"
+            }
+          ]
+        },
+        "feedback": {
+          "correct": "The same driving force acts over a larger area, increasing total transfer.",
+          "incorrect": "The per-area flux can stay the same while total flux rises because there is more area."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 1
+      },
+      {
+        "id": "s8",
+        "prompt": "Hemoglobin saturation increases, but blood speed in the tissue remains unchanged. Which quantity is directly shown to be different?",
+        "relationship": "logical",
+        "kind": "justification",
+        "response": {
+          "choices": [
+            {
+              "id": "a",
+              "text": "The velocity of blood at the site",
+              "kind": "related_not_proving"
+            },
+            {
+              "id": "b",
+              "text": "The fraction of oxygen-binding sites occupied",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "b"
+        },
+        "feedback": {
+          "correct": "Saturation reports the occupancy of oxygen-binding sites.",
+          "incorrect": "Reading the saturation of a molecule does not determine the speed of the fluid carrying it."
+        },
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 1
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Two exchanges have equal oxygen gradients. One has twice the area with the same barrier. Which transfers more oxygen per unit time?",
+        "hint": "The question asks about total transfer.",
+        "choices": [
+          {
+            "text": "The larger surface",
+            "feedback": "More area allows more total diffusion under otherwise equal conditions."
+          },
+          {
+            "text": "The smaller surface",
+            "followUp": {
+              "prompt": "At equal flux per square centimeter, what happens when there are more square centimeters?",
+              "choices": [
+                {
+                  "text": "Total transfer falls"
+                },
+                {
+                  "text": "Total transfer rises",
+                  "feedback": "Total rate equals rate per area times area."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Oxygen partial pressure is higher in blood than in tissue. Where does dissolved oxygen diffuse?",
+        "hint": "Compare the two partial pressures.",
+        "choices": [
+          {
+            "text": "From tissue into blood",
+            "followUp": {
+              "prompt": "Which side supplies the net flow of dissolved oxygen?",
+              "choices": [
+                {
+                  "text": "The side with higher oxygen partial pressure",
+                  "feedback": "Oxygen moves down its own partial-pressure gradient."
+                },
+                {
+                  "text": "The side with lower oxygen partial pressure"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "From blood into tissue",
+            "feedback": "Net diffusion follows the partial-pressure gradient."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Can high total oxygen content alone tell us which way dissolved oxygen diffuses at a barrier?",
+        "hint": "Distinguish bound oxygen from dissolved oxygen.",
+        "choices": [
+          {
+            "text": "Yes. Total content always identifies the higher partial pressure.",
+            "followUp": {
+              "prompt": "Which oxygen contributes directly to partial pressure?",
+              "choices": [
+                {
+                  "text": "Oxygen attached to hemoglobin"
+                },
+                {
+                  "text": "Dissolved oxygen",
+                  "feedback": "Bound oxygen affects the store rather than exerting the dissolved gas pressure."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "No. Compare the oxygen partial pressures.",
+            "feedback": "Bound oxygen contributes to content, and diffusion depends on partial pressure."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "At a tissue’s oxygen pressure, which curve favors greater unloading from hemoglobin?",
+        "hint": "Read both curves at the same horizontal coordinate.",
+        "choices": [
+          {
+            "text": "The left-shifted curve",
+            "followUp": {
+              "prompt": "On the vertical axis, what does a lower point mean?",
+              "choices": [
+                {
+                  "text": "A smaller fraction of binding sites holds oxygen",
+                  "feedback": "The vertical axis represents hemoglobin saturation."
+                },
+                {
+                  "text": "More binding sites hold oxygen"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The right-shifted curve",
+            "feedback": "The right-shifted curve has lower saturation at the same tissue pressure."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two streams reach nearly equal oxygen pressures halfway along a co-current exchanger. What happens to net diffusion there?",
+        "hint": "Compare the two sides at the same place.",
+        "choices": [
+          {
+            "text": "It speeds up because the streams are closer in pressure.",
+            "followUp": {
+              "prompt": "What is the net diffusion at identical partial pressures?",
+              "choices": [
+                {
+                  "text": "Maximal"
+                },
+                {
+                  "text": "Zero",
+                  "feedback": "Equal opposing fluxes give zero net transfer."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "It slows as the driving gradient shrinks.",
+            "feedback": "Near equal pressures give little net transfer."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two blood samples have the same oxygen partial pressure. One has half the hemoglobin concentration. Across identical barriers to identical tissue, which initial property is the same?",
+        "hint": "Distinguish dissolved gas from the oxygen reservoir.",
+        "choices": [
+          {
+            "text": "The diffusion driving pressure",
+            "feedback": "Dissolved oxygen sets the partial pressure. Hemoglobin changes the reserve of bound oxygen and thus total content."
+          },
+          {
+            "text": "The total amount of oxygen per milliliter",
+            "feedback": "With similar saturation, the sample with less hemoglobin holds less bound oxygen.",
+            "followUp": {
+              "prompt": "As tissue extracts oxygen, what can hemoglobin release?",
+              "choices": [
+                {
+                  "text": "Oxygen previously bound at heme sites",
+                  "feedback": "That reserve replenishes dissolved oxygen."
+                },
+                {
+                  "text": "Extra dissolved oxygen without releasing any bound oxygen",
+                  "feedback": "The reservoir contributes by releasing its bound oxygen."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A membrane thickens while area and oxygen partial-pressure difference stay fixed. What happens to transfer per unit area?",
+        "hint": "Hold the other variables fixed in the comparison.",
+        "choices": [
+          {
+            "text": "It must rise to preserve the same total flux.",
+            "followUp": {
+              "prompt": "Which change would have the opposite effect?",
+              "choices": [
+                {
+                  "text": "Shortening the path",
+                  "feedback": "A shorter path reduces resistance to exchange."
+                },
+                {
+                  "text": "Increasing the diffusion distance further"
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It tends to fall.",
+            "feedback": "A longer diffusion path adds resistance at the same driving difference."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A left shift raises hemoglobin saturation at the same tissue oxygen partial pressure. What tendency follows at that pressure?",
+        "hint": "Use equal partial pressure before comparing occupancy.",
+        "choices": [
+          {
+            "text": "Oxygen is held more tightly, so unloading can decrease.",
+            "feedback": "Higher affinity favors holding oxygen at a given pressure."
+          },
+          {
+            "text": "More oxygen is necessarily released by the same blood sample.",
+            "followUp": {
+              "prompt": "Does a higher saturation mean more binding sites are occupied or fewer?",
+              "choices": [
+                {
+                  "text": "Fewer are occupied."
+                },
+                {
+                  "text": "More are occupied.",
+                  "feedback": "Saturation is the fraction of sites occupied."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-gas-transfer-gradients-1",
+      "tp-gas-transfer-gradients-2"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-11-27"
+    },
+    "experiment": {
+      "goal": "Compare exchange surfaces and read hemoglobin at the same partial pressure. Separate diffusion, binding, and delivery by blood flow.",
+      "concepts": [
+        {
+          "title": "Diffusion driving force",
+          "explanation": "A gas moves down its local partial-pressure gradient. Greater area and a shorter path can improve transfer at a fixed gradient."
+        },
+        {
+          "title": "Countercurrent exchange",
+          "explanation": "Opposite flows can preserve a favorable local gradient along more of the exchanger. Flow direction and diffusion direction describe different movements."
+        },
+        {
+          "title": "Saturation and affinity",
+          "explanation": "Hemoglobin saturation is the fraction of sites occupied. A right shift gives lower saturation at the same oxygen partial pressure, often aiding unloading in active tissue."
+        },
+        {
+          "title": "Local pressure and oxygen content",
+          "explanation": "For each location along an exchange surface, compare the local partial pressures. Their difference drives passive gas movement. A favorable pressure difference does not directly tell you the total oxygen content of blood, which also depends on hemoglobin."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "exchange",
+          "label": "Reverse an exchanger stream",
+          "setup": "A model exchanger keeps the same area and input concentrations but switches from parallel to opposite flow.",
+          "frames": [
+            {
+              "title": "Each location has two pressures",
+              "explanation": "Compare water and blood across the surface at one position, not only the values where the streams enter.",
+              "effect": "observe",
+              "labels": [
+                "Water oxygen pressure",
+                "Compare locally",
+                "Blood oxygen pressure"
+              ]
+            },
+            {
+              "title": "The streams pass in opposite directions",
+              "explanation": "Blood encounters neighboring water with a higher oxygen partial pressure at many positions along the exchange surface.",
+              "effect": "move",
+              "labels": [
+                "Water one way",
+                "Across gill surface",
+                "Blood the other way"
+              ]
+            },
+            {
+              "title": "Transfer is supported along more of the bed",
+              "explanation": "A favorable local gradient can persist rather than quickly fading to near equilibrium.",
+              "effect": "rise",
+              "labels": [
+                "Local gradient",
+                "More exchange length",
+                "Oxygen uptake"
+              ]
+            }
+          ],
+          "takeaway": "Trace flow along a vessel and diffusion across a surface as separate arrows.",
+          "revisitSteps": [
+            "s1",
+            "s2"
+          ],
+          "prediction": {
+            "prompt": "Which property can improve with opposite flow?",
+            "choices": [
+              {
+                "text": "The barrier becomes thinner merely because one stream reverses.",
+                "feedback": "Flow arrangement changes how the streams are paired across the barrier, not barrier thickness."
+              },
+              {
+                "text": "A useful gradient persists along more of the surface.",
+                "feedback": "Countercurrent layout helps preserve local differences along the exchange surface."
+              }
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "unload",
+          "label": "Raise acidity in tissue",
+          "setup": "Compare hemoglobin in two tissue conditions at the same oxygen partial pressure. One is more acidic.",
+          "frames": [
+            {
+              "title": "Pick one partial pressure",
+              "explanation": "Use the same horizontal coordinate on both saturation curves.",
+              "effect": "observe",
+              "labels": [
+                "Usual curve",
+                "Same oxygen pressure",
+                "Right-shifted curve"
+              ]
+            },
+            {
+              "title": "Compare binding along the vertical axis",
+              "explanation": "The right-shifted curve has a lower fraction of occupied sites there.",
+              "effect": "fall",
+              "labels": [
+                "Usual saturation",
+                "Fraction bound",
+                "Lower saturation"
+              ]
+            },
+            {
+              "title": "Oxygen is more readily unloaded",
+              "explanation": "Lower affinity can favor release at the active tissue. The blood flow rate is a separate quantity.",
+              "effect": "move",
+              "labels": [
+                "Hemoglobin",
+                "Oxygen unloads",
+                "Active tissue"
+              ]
+            }
+          ],
+          "takeaway": "Hold partial pressure fixed when interpreting a shift in hemoglobin affinity.",
+          "prediction": {
+            "prompt": "On a right-shifted curve, what is the saturation at that pressure?",
+            "choices": [
+              {
+                "text": "Lower",
+                "feedback": "A right shift means less oxygen remains bound at the chosen partial pressure."
+              },
+              {
+                "text": "Higher",
+                "feedback": "Higher saturation at a given partial pressure corresponds to a left shift."
+              }
+            ],
+            "answerIndex": 0
+          }
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Compare gases at the same place and pressure",
+        "headers": [
+          "Observation",
+          "Mechanism and inference"
+        ],
+        "rows": [
+          [
+            "Fick comparison",
+            "With permeability and thickness fixed, doubling area doubles total diffusion rate. Oxygen moves according to partial pressure, even when total oxygen content differs."
+          ],
+          [
+            "Countercurrent exchange",
+            "Compare water and blood directly across each part of the lamella. Opposite flow can maintain favorable local gradients along its length."
+          ],
+          [
+            "Bohr shift",
+            "At the same tissue PO₂, increased CO₂ or lower pH tends to decrease hemoglobin saturation. This favors unloading without requiring more hemoglobin molecules."
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/campbell/page_0948_fig_2.webp",
+        "alt": "Hemoglobin saturation changes with oxygen partial pressure and shifts with pH.",
+        "caption": "Compare the traces at one fixed oxygen pressure. A lower saturation means more oxygen was released.",
+        "source": {
+          "label": "Campbell Biology, 12th ed. · Figure 42.31, p. 948"
+        },
+        "scenarioId": "unload"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 4.3 · PDF p. 123"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-gas-transfer-gradients-1",
+      "conceptIds": [
+        "ch42/gas-exchange",
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-gas-transfer-gradients",
+      "linkedQuestionIds": [
+        "2012-Q10",
+        "2023-Q26",
+        "2021-Q19",
+        "2021-Q26"
+      ],
+      "prompt": "Across a small amphibian's skin, surface area and oxygen pressure difference stay fixed. Mucus doubles the effective diffusion distance. How does oxygen transfer change?",
+      "relationship": "causal",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It speeds up.",
+          "correct": false,
+          "explanation": "Increasing distance does not strengthen the pressure gradient."
+        },
+        {
+          "id": "b",
+          "text": "It slows.",
+          "correct": true,
+          "explanation": "A longer pathway increases resistance to diffusion."
+        }
+      ],
+      "takeaway": "Area, driving gradient, and thickness affect oxygen transfer independently."
+    },
+    {
+      "id": "tp-gas-transfer-gradients-2",
+      "conceptIds": [
+        "ch42/gas-exchange",
+        "ch42/circulation"
+      ],
+      "linkedLabId": "lab-gas-transfer-gradients",
+      "linkedQuestionIds": [
+        "2012-Q10",
+        "2023-Q26",
+        "2021-Q19",
+        "2021-Q26"
+      ],
+      "prompt": "An oxygen-binding curve shifts left. At the same tissue oxygen pressure, does the molecule hold a larger or smaller fraction of oxygen binding sites occupied?",
+      "relationship": "conditional",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Smaller",
+          "correct": false,
+          "explanation": "Lower saturation at a matched pressure describes a right shift."
+        },
+        {
+          "id": "b",
+          "text": "Larger",
+          "correct": true,
+          "explanation": "A left shift indicates higher affinity at that same pressure."
+        }
+      ],
+      "takeaway": "Compare saturation at a fixed partial pressure to read affinity."
+    }
+  ]
+}

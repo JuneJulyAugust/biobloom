@@ -1,0 +1,901 @@
+{
+  "lab": {
+    "id": "lab-heart-vessel-atlas",
+    "number": 27,
+    "version": 1,
+    "title": "Trace blood through the heart and great vessels",
+    "week": 3,
+    "supplemental": true,
+    "conceptIds": [
+      "ch42/circulatory-systems",
+      "ch42/blood-vessel-pressure",
+      "ch42/mammalian-heart",
+      "ch42/gas-exchange-surfaces"
+    ],
+    "linkedQuestionIds": [
+      "2014-Q29",
+      "2009-Q18",
+      "2009-Q41"
+    ],
+    "targetTraps": [
+      "wrong_condition",
+      "partial_truth"
+    ],
+    "estimatedMinutes": 20,
+    "entryStepId": "s1",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Which chamber receives blood from the pulmonary veins?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Right atrium",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Left atrium",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Start at the gas-exchange bed.",
+        "feedback": {
+          "correct": "Pulmonary venous blood returns from the lungs to the left atrium.",
+          "incorrect": "Start at the gas-exchange bed."
+        },
+        "next": {
+          "correct": "s2",
+          "incorrect": "s2"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s2",
+        "prompt": "Which valve separates the left atrium and ventricle?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Mitral",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Aortic",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Identify the valve before ventricular ejection.",
+        "feedback": {
+          "correct": "The mitral valve is the left atrioventricular valve.",
+          "incorrect": "Identify the valve before ventricular ejection."
+        },
+        "next": {
+          "correct": "s3",
+          "incorrect": "s3"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s3",
+        "prompt": "Which vessel carries oxygen-poor blood away from the heart?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Pulmonary vein",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Pulmonary artery",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Use direction to name a vessel.",
+        "feedback": {
+          "correct": "The pulmonary arteries carry blood from the right ventricle to the lungs.",
+          "incorrect": "Use direction to name a vessel."
+        },
+        "next": {
+          "correct": "s4",
+          "incorrect": "s4"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s4",
+        "prompt": "Which chamber has the thickest normal ventricular wall?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Left ventricle",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Right ventricle",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Compare pressures, not normal long-term flow rates.",
+        "feedback": {
+          "correct": "The left ventricle pumps against higher systemic pressure.",
+          "incorrect": "Compare pressures, not normal long-term flow rates."
+        },
+        "next": {
+          "correct": "s5",
+          "incorrect": "s5"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s5",
+        "prompt": "Which vessel supplies the coronary arteries?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Pulmonary trunk",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Ascending aorta at its root",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Locate the first branches of the systemic outflow.",
+        "feedback": {
+          "correct": "Coronary ostia arise just beyond the aortic valve.",
+          "incorrect": "Locate the first branches of the systemic outflow."
+        },
+        "next": {
+          "correct": "s6",
+          "incorrect": "s6"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s6",
+        "prompt": "Where does a liver sinusoid receive portal blood from?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Digestive-organ veins",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Pulmonary veins",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Track the capillary beds in series.",
+        "feedback": {
+          "correct": "Portal blood travels from gut capillaries to a second capillary bed in the liver.",
+          "incorrect": "Track the capillary beds in series."
+        },
+        "next": {
+          "correct": "s7",
+          "incorrect": "s7"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s7",
+        "prompt": "What opens a semilunar valve?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Papillary muscles pulling it open",
+              "kind": "false"
+            },
+            {
+              "id": "v1",
+              "text": "Ventricular pressure exceeding downstream arterial pressure",
+              "kind": "proves"
+            }
+          ],
+          "correctChoiceId": "v1"
+        },
+        "teachNote": "Compare pressure immediately across the valve.",
+        "feedback": {
+          "correct": "Valves move passively under a pressure difference.",
+          "incorrect": "Compare pressure immediately across the valve."
+        },
+        "next": {
+          "correct": "s8",
+          "incorrect": "s8"
+        },
+        "maxRetries": 2
+      },
+      {
+        "id": "s8",
+        "prompt": "Where does pressure rise immediately upstream of a stenotic mitral valve?",
+        "kind": "justification",
+        "relationship": "mechanistic",
+        "response": {
+          "choices": [
+            {
+              "id": "v0",
+              "text": "Left atrium",
+              "kind": "proves"
+            },
+            {
+              "id": "v1",
+              "text": "Aorta",
+              "kind": "false"
+            }
+          ],
+          "correctChoiceId": "v0"
+        },
+        "teachNote": "Trace backward one compartment.",
+        "feedback": {
+          "correct": "Obstructed flow from atrium to ventricle raises left atrial pressure.",
+          "incorrect": "Trace backward one compartment."
+        },
+        "next": {
+          "correct": "s9",
+          "incorrect": "s9"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Build the route from systemic venous return to the beginning of pulmonary circulation.",
+        "relationship": "temporal",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Tricuspid valve",
+            "Right ventricle",
+            "Pulmonary valve",
+            "Pulmonary trunk",
+            "Vena cava",
+            "Right atrium"
+          ],
+          "expectedOrder": [
+            "Vena cava",
+            "Right atrium",
+            "Tricuspid valve",
+            "Right ventricle",
+            "Pulmonary valve",
+            "Pulmonary trunk"
+          ]
+        },
+        "feedback": {
+          "correct": "The two right-heart valves are crossed in different phases of the cardiac cycle.",
+          "incorrect": "Start at the chamber that receives the vena cava."
+        },
+        "id": "s9",
+        "next": {
+          "correct": "s10",
+          "incorrect": "s10"
+        },
+        "maxRetries": 2
+      },
+      {
+        "prompt": "Build the route from pulmonary venous return to the systemic arterial tree.",
+        "relationship": "temporal",
+        "kind": "chain",
+        "response": {
+          "items": [
+            "Mitral valve",
+            "Left ventricle",
+            "Aortic valve",
+            "Aorta",
+            "Pulmonary vein",
+            "Left atrium"
+          ],
+          "expectedOrder": [
+            "Pulmonary vein",
+            "Left atrium",
+            "Mitral valve",
+            "Left ventricle",
+            "Aortic valve",
+            "Aorta"
+          ]
+        },
+        "feedback": {
+          "correct": "Oxygenated blood enters the left atrium and exits the left ventricle through the aortic valve.",
+          "incorrect": "Trace inflow, atrioventricular valve, pump and outflow valve."
+        },
+        "id": "s10",
+        "next": {
+          "correct": "complete",
+          "incorrect": "complete"
+        },
+        "maxRetries": 2
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "An embolus leaves the left atrium through a normal mitral valve. Which outflow does it enter next?",
+        "choices": [
+          {
+            "text": "Aorta",
+            "feedback": "Blood traverses the left ventricle before entering systemic arteries."
+          },
+          {
+            "text": "Pulmonary trunk",
+            "feedback": "Trace normal forward flow.",
+            "followUp": {
+              "prompt": "Which valve separates the left atrium and ventricle?",
+              "choices": [
+                {
+                  "text": "Aortic",
+                  "feedback": "Identify the valve before ventricular ejection."
+                },
+                {
+                  "text": "Mitral",
+                  "feedback": "The mitral valve is the left atrioventricular valve."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Trace normal forward flow."
+      },
+      {
+        "prompt": "Which vessels normally have oxygen content most similar to aortic blood?",
+        "choices": [
+          {
+            "text": "Venae cavae",
+            "feedback": "Follow oxygen gain through the lungs.",
+            "followUp": {
+              "prompt": "Which chamber receives blood from the pulmonary veins?",
+              "choices": [
+                {
+                  "text": "Right atrium",
+                  "feedback": "Start at the gas-exchange bed."
+                },
+                {
+                  "text": "Left atrium",
+                  "feedback": "Pulmonary venous blood returns from the lungs to the left atrium."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Pulmonary veins",
+            "feedback": "Pulmonary venous blood has just equilibrated with alveolar gas."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Follow oxygen gain through the lungs."
+      },
+      {
+        "prompt": "A blockage in the left anterior descending coronary artery reduces blood supply most directly to which tissue?",
+        "choices": [
+          {
+            "text": "The left atrial chamber’s incoming oxygenated blood",
+            "feedback": "Oxygenated blood enters that chamber through the pulmonary veins.",
+            "followUp": {
+              "prompt": "Where does normal coronary arterial blood enter the coronary circulation?",
+              "choices": [
+                {
+                  "text": "The left ventricular chamber through the mitral valve",
+                  "feedback": "The mitral valve connects the left atrium to the ventricle."
+                },
+                {
+                  "text": "The aortic root just above the aortic valve",
+                  "feedback": "The coronary arteries arise from the aortic sinuses."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Anterior left ventricular muscle and much of the anterior interventricular septum",
+            "feedback": "This coronary branch supplies myocardium. Blood in a chamber does not replace coronary perfusion of its wall."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Trace the arterial branch serving the wall."
+      },
+      {
+        "prompt": "Which venous route carries absorbed glucose toward the liver first?",
+        "choices": [
+          {
+            "text": "Hepatic portal vein",
+            "feedback": "The portal vein brings gut blood into liver sinusoids."
+          },
+          {
+            "text": "Hepatic veins",
+            "feedback": "Distinguish inflow from outflow of the liver.",
+            "followUp": {
+              "prompt": "Where does a liver sinusoid receive portal blood from?",
+              "choices": [
+                {
+                  "text": "Digestive-organ veins",
+                  "feedback": "Portal blood travels from gut capillaries to a second capillary bed in the liver."
+                },
+                {
+                  "text": "Pulmonary veins",
+                  "feedback": "Track the capillary beds in series."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0,
+        "hint": "Distinguish inflow from outflow of the liver."
+      },
+      {
+        "prompt": "Right ventricular pressure drops below pulmonary arterial pressure. What occurs?",
+        "choices": [
+          {
+            "text": "Pulmonary valve opens",
+            "feedback": "Compare the two sides of that valve.",
+            "followUp": {
+              "prompt": "What opens a semilunar valve?",
+              "choices": [
+                {
+                  "text": "Papillary muscles pulling it open",
+                  "feedback": "Compare pressure immediately across the valve."
+                },
+                {
+                  "text": "Ventricular pressure exceeding downstream arterial pressure",
+                  "feedback": "Valves move passively under a pressure difference."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Pulmonary valve closes",
+            "feedback": "The reversed pressure difference closes the semilunar valve."
+          }
+        ],
+        "answerIndex": 1,
+        "hint": "Compare the two sides of that valve."
+      },
+      {
+        "answerIndex": 0,
+        "prompt": "Trace most venous blood draining the left ventricular myocardium. Which chamber receives it before it reaches a pulmonary artery?",
+        "hint": "Separate blood inside a chamber from blood that perfused its muscular wall.",
+        "choices": [
+          {
+            "text": "Right atrium",
+            "feedback": "Most coronary venous blood drains through cardiac veins and the coronary sinus into the right atrium."
+          },
+          {
+            "text": "Left atrium",
+            "feedback": "The left atrium receives pulmonary veins returning oxygenated blood from the lungs.",
+            "followUp": {
+              "prompt": "Which vessel supplies the wall before that venous return?",
+              "choices": [
+                {
+                  "text": "A coronary artery branching from the aortic root",
+                  "feedback": "Its branches deliver blood to myocardial capillaries."
+                },
+                {
+                  "text": "A pulmonary vein draining into the left atrium",
+                  "feedback": "This supplies blood to the chamber rather than directly perfusing the ventricular wall."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ]
+      }
+    ],
+    "heldOutTransferProbeIds": [
+      "tp-heart-vessel-atlas-application"
+    ],
+    "provenance": {
+      "generatedBy": "codex",
+      "reviewedBy": [],
+      "reviewedAt": "2026-11-28"
+    },
+    "experiment": {
+      "goal": "Track a single parcel through both circuits, then locate the first vessel or chamber affected by an obstruction.",
+      "concepts": [
+        {
+          "title": "Direction names the vessel",
+          "explanation": "Arteries leave the heart and veins return. Pulmonary vessels demonstrate why oxygen content alone gives the wrong name."
+        },
+        {
+          "title": "Valves follow pressure",
+          "explanation": "An atrioventricular valve opens when atrial pressure exceeds ventricular pressure. Semilunar valves open when ventricular pressure exceeds arterial pressure."
+        },
+        {
+          "title": "Localize a blockage",
+          "explanation": "Trace downstream to find tissue losing inflow. Trace upstream to find a compartment where pressure or fluid can build up."
+        },
+        {
+          "title": "Connect electrical and mechanical events",
+          "explanation": "Excitation precedes contraction. P marks atrial depolarization. QRS marks ventricular depolarization and T ventricular repolarization. To decide whether blood is being ejected, compare ventricular pressure with pressure beyond the semilunar valve."
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "pulmonary",
+          "label": "Follow a venous parcel",
+          "setup": "Follow one red blood cell from a leg vein to a lung, through the left heart and aorta, and back from a systemic tissue.",
+          "prediction": {
+            "prompt": "Which valve does it pass immediately before the pulmonary trunk?",
+            "choices": [
+              {
+                "text": "Tricuspid",
+                "feedback": "The tricuspid valve leads into the right ventricle."
+              },
+              {
+                "text": "Pulmonary semilunar",
+                "feedback": "The right ventricle ejects through the pulmonary valve."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Enter the right heart",
+              "explanation": "The inferior vena cava empties into the right atrium. The tricuspid valve leads to the ventricle.",
+              "labels": [
+                "Vena cava",
+                "Tricuspid",
+                "Right ventricle"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Leave for a lung",
+              "explanation": "Right ventricular pressure opens the pulmonary valve. The trunk divides into two pulmonary arteries.",
+              "labels": [
+                "Right ventricle",
+                "Pulmonary valve",
+                "Pulmonary arteries"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Return after exchange",
+              "explanation": "In pulmonary capillaries blood gains oxygen. Pulmonary veins return it to the left atrium.",
+              "labels": [
+                "Lung capillary",
+                "Pulmonary veins",
+                "Left atrium"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Fill the left ventricle",
+              "explanation": "When left atrial pressure exceeds left ventricular pressure, the mitral valve opens. The parcel crosses it during ventricular filling.",
+              "labels": [
+                "Left atrium",
+                "Mitral valve",
+                "Left ventricle"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Eject into the aorta",
+              "explanation": "The mitral valve closes as ventricular pressure rises. Once ventricular pressure exceeds aortic pressure, the aortic valve opens and the parcel enters the ascending aorta, then the arch and systemic arteries.",
+              "labels": [
+                "Left ventricle",
+                "Aortic valve",
+                "Aorta"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Exchange in the body and return",
+              "explanation": "A systemic arteriole delivers the parcel to a tissue capillary bed. Oxygen diffuses into the tissue. The parcel returns through venules, systemic veins and the inferior vena cava to begin another circuit.",
+              "labels": [
+                "Systemic capillaries",
+                "Systemic veins",
+                "Inferior vena cava"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "The same red cell passes four valves and two capillary beds in one circuit. It gains oxygen in the lungs and gives up oxygen in systemic tissue.",
+          "visual": "pulmonary",
+          "revisitSteps": [
+            "s1",
+            "s2",
+            "s3",
+            "s9",
+            "s10"
+          ]
+        },
+        {
+          "id": "excitation",
+          "label": "Follow one electrical heartbeat",
+          "setup": "Look at the yellow myocardium and the electrocardiogram together. One tracks which cells are depolarized, the other records electrical activity at the body surface.",
+          "prediction": {
+            "prompt": "The QRS complex is beginning. Which event does the tracing directly record?",
+            "choices": [
+              {
+                "text": "Ventricular depolarization",
+                "feedback": "The electrical wave spreads through ventricular myocardium. Ventricular pressure rises after activation."
+              },
+              {
+                "text": "Opening of the aortic valve",
+                "feedback": "The aortic valve opens when left ventricular pressure exceeds aortic pressure. The electrocardiogram measures electrical activity."
+              }
+            ],
+            "answerIndex": 0
+          },
+          "frames": [
+            {
+              "title": "Start at the sinoatrial node",
+              "explanation": "The sinoatrial (SA) node initiates the impulse. Atrial depolarization spreads from the right atrium. The P wave reflects activation of atrial muscle.",
+              "labels": [
+                "SA node",
+                "Right atrium",
+                "P wave begins"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Delay at the atrioventricular node",
+              "explanation": "The atria finish depolarizing. Slow conduction at the atrioventricular (AV) node gives atrial contraction time to assist ventricular filling. The PR segment follows the P wave.",
+              "labels": [
+                "Atrial myocardium",
+                "AV node",
+                "PR segment"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Carry the impulse toward the apex",
+              "explanation": "The AV bundle, bundle branches and Purkinje network rapidly distribute excitation. Ventricular depolarization produces the QRS complex. Atrial repolarization is usually obscured by it.",
+              "labels": [
+                "AV bundle",
+                "Bundle branches",
+                "QRS begins"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Activate ventricular muscle",
+              "explanation": "The excitation wave spreads through ventricular myocardium. By the end of QRS, most ventricular muscle is depolarized. Contraction and rising pressure follow the electrical signal.",
+              "labels": [
+                "Purkinje fibers",
+                "Ventricular muscle",
+                "QRS ends"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Recover for the next beat",
+              "explanation": "The T wave reflects ventricular repolarization. Mechanical relaxation follows. Valve opening and closure depend on pressure differences across each valve.",
+              "labels": [
+                "Repolarization",
+                "T wave",
+                "Relaxation"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "P, QRS and T identify electrical events. To locate a valve event, compare the pressures on its two sides.",
+          "visual": "excitation",
+          "revisitSteps": []
+        },
+        {
+          "id": "coronary",
+          "label": "Feed the heart wall",
+          "setup": "Oxygen-rich blood in the aortic root now enters the vessels supplying the heart itself.",
+          "prediction": {
+            "prompt": "Where does most coronary venous blood return?",
+            "choices": [
+              {
+                "text": "Left ventricle through the aortic valve",
+                "feedback": "Trace the venous end of the myocardial bed."
+              },
+              {
+                "text": "Right atrium through the coronary sinus",
+                "feedback": "Most cardiac veins drain to the coronary sinus and right atrium."
+              }
+            ],
+            "answerIndex": 1
+          },
+          "frames": [
+            {
+              "title": "Leave the aortic root",
+              "explanation": "Right and left coronary arteries take blood from just beyond the aortic valve.",
+              "labels": [
+                "Aorta",
+                "Coronary ostia",
+                "Coronary arteries"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Exchange in the wall",
+              "explanation": "Myocardial capillaries deliver oxygen to contracting cells.",
+              "labels": [
+                "Arterioles",
+                "Heart muscle",
+                "Capillaries"
+              ],
+              "effect": "observe"
+            },
+            {
+              "title": "Return to the right atrium",
+              "explanation": "Cardiac veins converge on the coronary sinus, which empties into the right atrium.",
+              "labels": [
+                "Cardiac veins",
+                "Coronary sinus",
+                "Right atrium"
+              ],
+              "effect": "observe"
+            }
+          ],
+          "takeaway": "The heart wall has its own systemic capillary bed.",
+          "visual": "coronary",
+          "revisitSteps": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    "referenceTables": [
+      {
+        "title": "Routes in normal postnatal circulation",
+        "headers": [
+          "Vessel or valve",
+          "From → to",
+          "What the route explains"
+        ],
+        "rows": [
+          [
+            "Superior vena cava",
+            "Head, neck and upper body → right atrium",
+            "Brachiocephalic veins collect jugular and subclavian venous blood."
+          ],
+          [
+            "Inferior vena cava",
+            "Lower body → right atrium",
+            "Hepatic and renal veins join the systemic venous return."
+          ],
+          [
+            "Coronary sinus",
+            "Cardiac veins → right atrium",
+            "Returns most venous blood from the myocardium."
+          ],
+          [
+            "Tricuspid valve",
+            "Right atrium → right ventricle",
+            "Closes as ventricular pressure exceeds atrial pressure."
+          ],
+          [
+            "Pulmonary valve and trunk",
+            "Right ventricle → right and left pulmonary arteries",
+            "These arteries carry oxygen-poor blood toward the lungs."
+          ],
+          [
+            "Pulmonary veins",
+            "Lungs → left atrium",
+            "Typically four veins carry oxygen-rich blood from the lungs."
+          ],
+          [
+            "Mitral valve",
+            "Left atrium → left ventricle",
+            "Stenosis raises upstream atrial and pulmonary venous pressures."
+          ],
+          [
+            "Aortic valve and ascending aorta",
+            "Left ventricle → systemic circulation",
+            "High pressure supplies systemic organs. The coronary arteries arise at the aortic root."
+          ],
+          [
+            "Right and left coronary arteries",
+            "Aorta → myocardium",
+            "The left commonly branches into anterior interventricular (LAD) and circumflex arteries."
+          ],
+          [
+            "Aortic arch branches",
+            "Brachiocephalic trunk, left common carotid, left subclavian",
+            "Supply the upper limbs and head. Descending aorta supplies thorax, abdomen and legs."
+          ],
+          [
+            "Hepatic portal vein",
+            "Gut capillaries → liver sinusoids",
+            "Portal venous blood crosses a second capillary bed before returning via hepatic veins."
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Figure 12.14, p. 374"
+      }
+    ],
+    "figures": [
+      {
+        "src": "/review/textbooks/vander-12-9.webp",
+        "alt": "A heart cutaway labeled with the four chambers, valves, venae cavae, pulmonary vessels and aorta.",
+        "caption": "Trace the contour from pulmonary veins into the left atrium, through the mitral valve and left ventricle, and out of the aortic valve. The pulmonary circuit and systemic circuit are in series.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Fig. 12.9 · PDF p. 396",
+          "provided": true
+        },
+        "scenarioId": "pulmonary"
+      },
+      {
+        "src": "/review/physiology/vander-12-14-cardiac-excitation.webp",
+        "alt": "Five heart cutaways with corresponding ECG traces show the SA node, atrial depolarization, AV conduction, ventricular depolarization and repolarization.",
+        "caption": "Read the five hearts from left to right. Yellow shows depolarized tissue. Align atrial activation with P, ventricular activation with QRS, and ventricular recovery with T.",
+        "source": {
+          "label": "Vander’s Human Physiology, 16th ed. · Figure 12.14, p. 374",
+          "provided": true
+        },
+        "scenarioId": "excitation"
+      }
+    ]
+  },
+  "transferProbes": [
+    {
+      "id": "tp-heart-vessel-atlas-application",
+      "conceptIds": [
+        "ch42/circulatory-systems",
+        "ch42/blood-vessel-pressure",
+        "ch42/mammalian-heart",
+        "ch42/gas-exchange-surfaces"
+      ],
+      "linkedLabId": "lab-heart-vessel-atlas",
+      "linkedQuestionIds": [
+        "2014-Q29",
+        "2009-Q18",
+        "2009-Q41"
+      ],
+      "prompt": "If left atrial pressure stays elevated, which vessels immediately upstream also face back pressure?",
+      "relationship": "mechanistic",
+      "choices": [
+        {
+          "id": "v1",
+          "text": "Pulmonary veins",
+          "explanation": "Pulmonary veins empty into the left atrium.",
+          "correct": true
+        },
+        {
+          "id": "v0",
+          "text": "Venae cavae",
+          "explanation": "Trace the vessel entering that chamber.",
+          "correct": false
+        }
+      ],
+      "takeaway": "Pulmonary veins empty into the left atrium."
+    }
+  ]
+}

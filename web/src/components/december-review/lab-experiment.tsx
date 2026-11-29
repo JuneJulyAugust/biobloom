@@ -1,0 +1,314 @@
+import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
+import { useEffect, useId, useRef, useState } from 'react'
+
+import type { ChoiceQuestion, GuidedLab, LabExperiment, LabScenario } from '@/lib/review/content-schema'
+import { MechanismScene } from './lab-mechanisms'
+import { ReviewFigure } from './review-figure'
+import type { LabSound } from './lab-sound'
+
+const FRAME_MS = 5200
+
+export function LabExperimentPlayer({
+  lab,
+  experiment,
+  scenarioId,
+  active,
+  nextLabel,
+  onSelect,
+  onStartChallenges,
+  playSound,
+}: {
+  lab: GuidedLab
+  experiment: LabExperiment
+  scenarioId: string
+  active: boolean
+  nextLabel: string
+  onSelect: (id: string) => void
+  onStartChallenges: () => void
+  playSound: (cue: LabSound) => void
+}) {
+  const sections = useRef(new Map<string, HTMLElement>())
+  const lastScenario = useRef(scenarioId)
+  useEffect(() => {
+    if (active && lastScenario.current !== scenarioId) {
+      sections.current.get(scenarioId)?.scrollIntoView?.({ block: 'start' })
+      lastScenario.current = scenarioId
+    }
+  }, [active, scenarioId])
+  return (
+    <section className="labExperiment" aria-label="Explore the model">
+      <header className="labExperimentHeader">
+        <div>
+          <h4 data-lab-heading tabIndex={-1}>
+            Explore the model
+          </h4>
+          <p>{experiment.goal}</p>
+        </div>
+        <button className="primaryAction" type="button" onClick={onStartChallenges}>
+          {nextLabel} <ArrowRight size={16} />
+        </button>
+      </header>
+      <nav className="labScenarioPicker" aria-label="Jump to a case">
+        {experiment.scenarios.map(({ id, label }) => (
+          <button
+            type="button"
+            key={id}
+            onClick={() => {
+              onSelect(id)
+              sections.current.get(id)?.scrollIntoView?.({ block: 'start' })
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </nav>
+      {experiment.scenarios.map((scenario) => (
+        <section
+          className="labExploreCase"
+          key={scenario.id}
+          ref={(el) => {
+            if (el) sections.current.set(scenario.id, el)
+            else sections.current.delete(scenario.id)
+          }}
+          aria-label={scenario.label}
+        >
+          <header>
+            <h5>{scenario.label}</h5>
+            <p>{scenario.setup}</p>
+          </header>
+          <div className="labExperimentStage">
+            <MechanismPlayer
+              scenario={scenario}
+              active={active && scenarioId === scenario.id}
+              onActivate={() => onSelect(scenario.id)}
+            />
+            <Prediction question={scenario.prediction} playSound={playSound} />
+          </div>
+          <ol className="labFrameGuide">
+            {scenario.frames.map((frame) => (
+              <li key={frame.title}>
+                <strong>{frame.title}</strong>
+                <p>{frame.explanation}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="labCaseTakeaway">{scenario.takeaway}</p>
+          {lab.figures
+            ?.filter((figure) => figure.scenarioId === scenario.id)
+            .map((figure) => (
+              <ReviewFigure key={figure.src} figure={figure} className="labTextbookPlate" />
+            ))}
+        </section>
+      ))}
+      <section className="labConceptIndex" aria-label="Key concepts">
+        <h5>What connects these cases</h5>
+        <div className="labConceptTiles">
+          {experiment.concepts.map(({ title, explanation }) => (
+            <section key={title}>
+              <h6>{title}</h6>
+              <p>{explanation}</p>
+            </section>
+          ))}
+        </div>
+      </section>
+      {lab.referenceTables?.map((table) => (
+        <section key={table.title} className="labReferenceTable">
+          <h5>{table.title}</h5>
+          <div tabIndex={0} role="region" aria-label={table.title}>
+            <table>
+              <thead>
+                <tr>
+                  {table.headers.map((h) => (
+                    <th scope="col" key={h}>
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {table.rows.map(([heading, ...values]) => (
+                  <tr key={heading}>
+                    <th scope="row">{heading}</th>
+                    {values.map((v, i) => (
+                      <td key={i}>{v}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))}
+      {lab.figures
+        ?.filter((figure) => !figure.scenarioId)
+        .map((figure) => (
+          <ReviewFigure key={figure.src} figure={figure} className="labTextbookPlate" />
+        ))}
+      {lab.supplemental && (
+        <p className="labExamReferences">Related Open questions · {lab.linkedQuestionIds.join(' · ')}</p>
+      )}
+      {lab.sources?.length ? (
+        <div className="labSources">
+          <strong>Sources</strong>
+          {lab.sources.map((s) =>
+            s.url ? (
+              <a key={s.url} href={s.url}>
+                {s.label}
+              </a>
+            ) : (
+              <span key={s.label}>{s.label}</span>
+            )
+          )}
+        </div>
+      ) : null}
+    </section>
+  )
+}
+
+export function Prediction({ question, playSound }: { question: ChoiceQuestion; playSound?: (cue: LabSound) => void }) {
+  const [picked, setPicked] = useState<number | null>(null)
+  const { prompt, choices, answerIndex } = question
+  const correct = picked === answerIndex
+  return (
+    <section className="labScenarioTask">
+      <h5>{prompt}</h5>
+      <div className="labAnswerPicks" role="group" aria-label="Make a prediction">
+        {choices.map((choice, i) => (
+          <button
+            type="button"
+            key={choice.text}
+            aria-pressed={picked === i}
+            data-model-answer={picked === i ? correct : undefined}
+            onClick={() => {
+              setPicked(i)
+              playSound?.(i === answerIndex ? 'correct' : 'retry')
+            }}
+          >
+            <span aria-hidden="true">{String.fromCharCode(65 + i)}</span>
+            {choice.text}
+          </button>
+        ))}
+      </div>
+      {picked !== null && (
+        <div role="status" className="labPredictionResult" data-correct={correct}>
+          <strong>{correct ? 'Correct' : 'Incorrect · try again'}</strong>
+          <p>{choices[picked]?.feedback || choices[answerIndex]?.feedback}</p>
+        </div>
+      )}
+    </section>
+  )
+}
+
+export function MechanismPlayer({
+  scenario,
+  active,
+  onActivate,
+  showExplanation = false,
+}: {
+  scenario: LabScenario
+  active: boolean
+  onActivate: () => void
+  showExplanation?: boolean
+}) {
+  const [elapsed, setElapsed] = useState(() =>
+    globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? FRAME_MS - 1 : 0
+  )
+  const [playing, setPlaying] = useState(
+    () => !globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+  )
+  const total = scenario.frames.length * FRAME_MS
+  const stage = Math.floor(elapsed / FRAME_MS),
+    frame = scenario.frames[stage]!
+  const playbackId = useId()
+  useEffect(() => {
+    if (!active || !playing) return
+    let previous = performance.now()
+    const resetTime = () => {
+      previous = performance.now()
+    }
+    document.addEventListener('visibilitychange', resetTime)
+    const timer = window.setInterval(() => {
+      const now = performance.now(),
+        delta = now - previous
+      previous = now
+      if (!document.hidden) setElapsed((time) => (time + delta) % total)
+    }, 50)
+    return () => {
+      window.clearInterval(timer)
+      document.removeEventListener('visibilitychange', resetTime)
+    }
+  }, [active, playing, total])
+  function step(direction: number) {
+    setPlaying(false)
+    setElapsed(((stage + direction + scenario.frames.length) % scenario.frames.length) * FRAME_MS + FRAME_MS - 1)
+  }
+  function play() {
+    onActivate()
+    setPlaying(true)
+  }
+  return (
+    <div className="labModel" role="group" aria-label={scenario.label + ' animation'}>
+      <figure className="labModelScene" id={playbackId}>
+        <MechanismScene
+          id={scenario.visual ?? scenario.id}
+          stage={stage}
+          progress={(elapsed % FRAME_MS) / FRAME_MS}
+          title={frame.title + '. ' + frame.explanation}
+        />
+        <figcaption className="labModelLabels">
+          {frame.labels.map((v, i) => (
+            <span key={i}>{v}</span>
+          ))}
+        </figcaption>
+      </figure>
+      <div className="labModelNarration">
+        <p className="labModelCounter">
+          Stage {stage + 1} of {scenario.frames.length}
+        </p>
+        <h6>{frame.title}</h6>
+        {showExplanation && <p>{frame.explanation}</p>}
+      </div>
+      <div className="labModelControls" role="group" aria-label="Playback controls" aria-controls={playbackId}>
+        <button
+          type="button"
+          className="secondaryAction compact"
+          aria-label="Previous frame"
+          onClick={() => step(-1)}
+        >
+          <ChevronLeft size={16} />
+        </button>
+        <button
+          type="button"
+          className="secondaryAction compact"
+          onClick={() => (active && playing ? setPlaying(false) : play())}
+        >
+          {active && playing ? (
+            <>
+              <Pause size={15} />
+              Pause
+            </>
+          ) : (
+            <>
+              <Play size={15} />
+              Play
+            </>
+          )}
+        </button>
+        <button type="button" className="secondaryAction compact" aria-label="Next frame" onClick={() => step(1)}>
+          <ChevronRight size={16} />
+        </button>
+        <button
+          type="button"
+          className="secondaryAction compact"
+          onClick={() => {
+            setElapsed(0)
+            play()
+          }}
+        >
+          <RotateCcw size={15} />
+          Replay
+        </button>
+      </div>
+    </div>
+  )
+}

@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 
-const allowedAssetRoots = ['raw/usabo-open-exam/markdown']
+const examAssetRoot = 'raw/usabo-open-exam/markdown'
 
 export async function GET(
   _request: Request,
@@ -9,15 +9,13 @@ export async function GET(
 ) {
   const params = await context.params
   const requestedPath = params.path.join('/')
-  const allowedRoot = allowedAssetRoots.find((root) => requestedPath.startsWith(`${root}/`))
-
-  if (!allowedRoot) {
+  if (!requestedPath.startsWith(`${examAssetRoot}/`)) {
     return new Response('Not found', { status: 404 })
   }
 
-  const relativeAssetPath = requestedPath.slice(allowedRoot.length + 1)
+  const relativeAssetPath = requestedPath.slice(examAssetRoot.length + 1)
 
-  for (const assetRoot of assetRootCandidates(allowedRoot)) {
+  for (const assetRoot of assetRootCandidates(examAssetRoot)) {
     const assetPath = path.resolve(/* turbopackIgnore: true */ assetRoot, relativeAssetPath)
 
     if (!isInsidePath(assetPath, assetRoot)) {
