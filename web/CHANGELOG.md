@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.4.0 - 2026-11-28
+
+### Added
+
+- Added a guided December Review with concept lessons, multiple-choice transfer practice, and option-by-option explanations.
+- Added interactive biology labs with mechanism animations, checkpoints, and saved progress.
+- Added optional tutor follow-ups alongside the authored transfer questions.
+
+### Changed
+
+- Bumped the web package version to `1.4.0`.
+
+### Fixed
+
+- Packaged textbook and reference figures as deployable images so they render on hosted review and lab pages.
+
 ## v1.3.0 - 2026-11-26
 
 ### Added
