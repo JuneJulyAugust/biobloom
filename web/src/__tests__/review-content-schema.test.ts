@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import path from 'node:path'
 
 import {
   RELATIONSHIP_KINDS,
@@ -6,12 +7,14 @@ import {
   validateDiagramSpec,
   validateGuidedLab,
   validateReviewCard,
+  validateReviewCorpus,
   validateTransferProbe,
   type DiagramSpec,
   type GuidedLab,
   type ReviewCard,
   type TransferProbe,
 } from '@/lib/review/content-schema'
+import { loadReviewCorpus } from '@/lib/review/load-review-corpus'
 
 function validDiagram(): DiagramSpec {
   return {
@@ -304,5 +307,195 @@ describe('Review content schema validation', () => {
     const card = validCard()
     card.takeaway = 'Cindy should remember complement activates on bacteria.'
     expect(validateReviewCard(card).some((error) => error.toLowerCase().includes('personal'))).toBe(true)
+  })
+
+  it('accepts the shipped curriculum and checks its cross-references', async () => {
+    const corpus = await loadReviewCorpus(path.join(process.cwd(), 'src/content/review'))
+    expect(validateReviewCorpus(corpus)).toEqual([])
+    const diagram = corpus.diagrams[0]!
+    const card = corpus.cards[0]!
+    const lab = corpus.labs[0]!
+    const probe = corpus.transferProbes[0]!
+    corpus.diagrams.push(diagram)
+    corpus.cards.push(card)
+    corpus.labs.push(lab)
+    corpus.transferProbes.push(probe)
+    card.diagramSpecId = 'missing-diagram'
+    card.labIds = ['missing-lab']
+    card.transferProbeIds = ['missing-probe']
+    lab.steps[0]!.diagramSpecId = 'missing-diagram'
+    lab.heldOutTransferProbeIds = ['missing-probe']
+    probe.diagramSpecId = 'missing-diagram'
+    corpus.concepts.assignments['missing-card'] = 'missing-lesson'
+    const lesson = Object.values(corpus.concepts.lessons)[0]!
+    lesson.workedCase = { labId: 'missing-lab', scenarioId: 'missing-scenario' }
+    expect(validateReviewCorpus(corpus)).toEqual(expect.arrayContaining([
+      'concept assignment missing-card: unknown card',
+      'concept assignment missing-card: unknown lesson missing-lesson',
+      'duplicate diagram id ' + diagram.id,
+      'duplicate card questionId ' + card.questionId,
+      'duplicate lab id ' + lab.id,
+      'duplicate lab number ' + lab.number,
+      'duplicate transferProbe id ' + probe.id,
+      'transferProbe ' + probe.id + ': unknown diagramSpecId missing-diagram',
+      'lab ' + lab.id + ': unknown heldOutTransferProbeId missing-probe',
+      'card ' + card.questionId + ': unknown diagramSpecId missing-diagram',
+      'card ' + card.questionId + ': unknown labId missing-lab',
+      'card ' + card.questionId + ': unknown transferProbeId missing-probe',
+    ]))
+    expect(validateReviewCorpus(corpus)).toContainEqual(expect.stringContaining('unknown worked lab case'))
+    expect(validateReviewCorpus(corpus)).toContainEqual(expect.stringContaining('unknown diagramSpecId missing-diagram'))
+  })
+
+  it('identifies invalid diagrams and transfer questions before publication', () => {
+    expect(validateDiagramSpec({
+      ...validDiagram(), id: '', title: '', caption: '', altText: '', regions: [],
+    })).toEqual(expect.arrayContaining([
+      'diagram: missing id', ': missing title', ': missing caption', ': missing altText',
+      ': must include at least one region',
+    ]))
+    const diagram = validDiagram()
+    diagram.regions.push({ ...diagram.regions[0]!, label: '' })
+    diagram.arrows[0]!.from = 'unknown-start'
+    diagram.arrows[0]!.to = 'unknown-end'
+    expect(validateDiagramSpec(diagram)).toEqual(expect.arrayContaining([
+      diagram.id + ': duplicate region id blood',
+      diagram.id + ': region blood missing label',
+      diagram.id + ': arrow a1 references unknown from unknown-start',
+      diagram.id + ': arrow a1 references unknown to unknown-end',
+    ]))
+    const probe: TransferProbe = {
+      ...validTransferProbe(), id: '', relationship: '' as TransferProbe['relationship'],
+      choices: [validTransferProbe().choices[0]!], takeaway: '',
+    }
+    expect(validateTransferProbe(probe)).toEqual([
+      'transferProbe: missing id',
+      'transferProbe : invalid relationship',
+      'transferProbe : needs at least 2 choices',
+      'transferProbe : must have exactly 1 correct choice',
+      'transferProbe : takeaway must be 1-26 words',
+    ])
+  })
+
+  it('rejects conflicting keys, missing source claims, and empty question cards', () => {
+    const card = validCard()
+    const option = card.options[0]!
+    option.isKeyChoice = true
+    option.decisiveClaimId = 'undefined'
+    option.rowSummary = ''
+    const claim = option.claims[0]!
+    claim.kind = '' as typeof claim.kind
+    claim.subject = ''
+    claim.source = ''
+    card.options[1]!.isKeyChoice = false
+    card.options[1]!.trap = '' as never
+    expect(validateReviewCard(card)).toEqual(expect.arrayContaining([
+      expect.stringContaining('invalid relationship kind'),
+      expect.stringContaining('subject, relation, and object are required'),
+      expect.stringContaining('source is required'),
+      expect.stringContaining('decisiveClaimId undefined'),
+      expect.stringContaining('statementTruth'),
+      expect.stringContaining('isKeyChoice must match'),
+      expect.stringContaining('rowSummary word count'),
+    ]))
+    expect(validateReviewCard({
+      ...card, questionId: '', sourceQuestionHash: '', acceptedChoiceSets: [], diagramSpecId: '',
+      takeaway: '', verifySteps: { askedFor: '', entities: [] }, options: [],
+    })).toEqual(expect.arrayContaining([
+      'card: missing questionId',
+      expect.stringContaining('missing sourceQuestionHash'),
+      expect.stringContaining('acceptedChoiceSets must not be empty'),
+      expect.stringContaining('missing diagramSpecId'),
+      expect.stringContaining('takeaway word count'),
+      expect.stringContaining('verifySteps.askedFor required'),
+      expect.stringContaining('verifySteps.entities required'),
+      expect.stringContaining('options must not be empty'),
+    ]))
+  })
+
+  it('rejects incomplete walkthroughs, answer leaks, and missing misconception branches', async () => {
+    const corpus = await loadReviewCorpus(path.join(process.cwd(), 'src/content/review'))
+    const [lessonId, lesson] = Object.entries(corpus.concepts.lessons)[0]!
+    lesson.title = ''
+    lesson.foundations = ''
+    lesson.figure.src = 'https://example.invalid/external.png'
+    lesson.practice = lesson.practice.slice(0, 2)
+    const [first, second] = lesson.practice
+    first.hint = ''
+    first.relationship = undefined
+    first.mapId = 'other-map'
+    const correct = first.choices[first.answerIndex]!
+    correct.followUp = {
+      prompt: first.prompt, choices: [{ text: 'First', feedback: 'Reason' }, { text: 'Second', feedback: 'Reason' }],
+      answerIndex: 0,
+    }
+    const distractor = first.choices.find((_, index) => index !== first.answerIndex)!
+    distractor.followUp = {
+      ...correct.followUp, choices: [{ ...correct.followUp.choices[0]!, followUp: correct.followUp }, correct.followUp.choices[1]!],
+    } as typeof distractor.followUp
+    second.prompt = first.prompt
+    for (const choice of second.choices) delete choice.followUp
+    lesson.figureCheck = undefined as never
+    expect(validateReviewCorpus(corpus)).toEqual(expect.arrayContaining([
+      'concept ' + lessonId + ': missing title or concepts',
+      'concept ' + lessonId + ': missing figure check',
+      'concept ' + lessonId + ': unknown practice map other-map',
+      expect.stringContaining('illustration needs a local asset'),
+      expect.stringContaining('guided practice needs 5–10 questions'),
+      expect.stringContaining('missing hint'),
+      expect.stringContaining('needs a valid relationship kind'),
+      expect.stringContaining('duplicate prompt'),
+      expect.stringContaining('the correct choice cannot start a follow-up'),
+      expect.stringContaining('follow-up must ask a different question'),
+      expect.stringContaining('follow-up choices must end the branch'),
+      expect.stringContaining('missing a misconception follow-up'),
+    ]))
+  })
+
+  it('rejects inconsistent lab scenarios, invalid citations, and missing reference cells', async () => {
+    const corpus = await loadReviewCorpus(path.join(process.cwd(), 'src/content/review'))
+    const lab = corpus.labs.find(lab => lab.experiment && lab.figures?.length)!
+    const experiment = lab.experiment!
+    experiment.goal = ''
+    experiment.concepts[0]!.explanation = ''
+    const first = experiment.scenarios[0]!
+    const second = experiment.scenarios[1]!
+    second.id = first.id
+    first.prediction = undefined as never
+    first.frames = first.frames.slice(0, 2)
+    first.revisitSteps = ['missing-stage']
+    lab.number = 0
+    lab.title = ''
+    lab.entryStepId = 'missing-step'
+    lab.figures![0]!.scenarioId = 'missing-scenario'
+    lab.referenceTables = [{ title: 'Transport', headers: ['From', 'To'], rows: [['One cell']] }]
+    lab.sources = [{ label: 'Book', url: 'http://example.invalid' }]
+    lab.targetTraps = ['invalid' as never]
+    const step = lab.steps[0]!
+    step.relationship = '' as never
+    step.prompt = ''
+    step.feedback.correct = ''
+    step.feedback.incorrect = ''
+    step.maxRetries = 4
+    expect(validateGuidedLab(lab)).toEqual(expect.arrayContaining([
+      expect.stringContaining('positive lab number'),
+      expect.stringContaining('missing title'),
+      expect.stringContaining('unknown figure scenario'),
+      expect.stringContaining('complete rows'),
+      expect.stringContaining('invalid source citation'),
+      expect.stringContaining('invalid targetTraps'),
+      expect.stringContaining('entryStepId missing-step'),
+      expect.stringContaining('an experiment needs a goal'),
+      expect.stringContaining('missing explained concepts'),
+      expect.stringContaining('unique id'),
+      expect.stringContaining('missing prediction'),
+      expect.stringContaining('needs at least three explained model frames'),
+      expect.stringContaining('unknown challenge missing-stage'),
+      expect.stringContaining('invalid relationship'),
+      expect.stringContaining('prompt word count'),
+      expect.stringContaining('correct feedback word count'),
+      expect.stringContaining('incorrect feedback word count'),
+      expect.stringContaining('maxRetries must be 1-3'),
+    ]))
   })
 })

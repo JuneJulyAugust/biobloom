@@ -10,7 +10,7 @@ import { TransferProbeCard } from '@/components/december-review/transfer-probe-c
 import { GuidedLabPlayer } from '@/components/december-review/guided-lab-player'
 import { useLabSound } from '@/components/december-review/lab-sound'
 import { ReviewQuestionCard } from '@/components/december-review/review-card'
-import { verifyTargetChoiceId } from '@/components/december-review/verify-mode'
+import { VerifyMode, verifyTargetChoiceId } from '@/components/december-review/verify-mode'
 import immuneCards from '@/content/review/cards/batch-01-ch43-immune.json'
 import conceptData from '@/content/review/concept-lessons.json'
 import inflammationLab from '@/content/review/labs/lab-acute-inflammation.json'
@@ -520,4 +520,236 @@ it('revisits saved questions and probes without moving the saved deck position o
   await user.click(screen.getByRole('button', { name: 'Guided lessons' }))
   await user.click(screen.getByRole('button', { name: 'Show card without answering' }))
   expect(screen.getByRole('tab', { name: '2 Transfer questions' })).toBeVisible()
+})
+
+const emptyReviewSnapshot = {
+  states: {}, dailyAnswers: {}, events: [], attemptHistory: {}, labCompletionDates: {}, session: null,
+}
+
+function renderDecemberWorkspace() {
+  return render(<DecemberReviewWorkspace
+    chapters={[{ ...mockChapters[0], id: 'ch43', number: 43, officialQuestions: [question] }]}
+    studentId="release-review-test"
+    questionBrowser={{ attempts: {}, newIncorrectAttempts: {}, guideHref: () => '/' }}
+  />)
+}
+
+describe('December review journeys', () => {
+  it.each([
+    ['2026-12-26', 'Timed Open mocks · Dec 26', '2020 Open mock', '/?study=mock&year=2020'],
+    ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'https://springlighteducation.com/biology-new/'],
+  ])('pauses the daily deck on %s', async (date, heading, label, href) => {
+    vi.setSystemTime(new Date(date + 'T14:00:00Z'))
+    try {
+      vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [], diagrams: [], transferProbes: [] })
+      vi.mocked(fetchReviewSnapshot).mockResolvedValue(emptyReviewSnapshot)
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('heading', { name: heading })).toBeVisible()
+      expect(screen.getByRole('link', { name: label })).toHaveAttribute('href', href)
+      expect(screen.queryByRole('progressbar')).toBeNull()
+      expect(fetchReviewSnapshot).toHaveBeenCalledWith('release-review-test', date)
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('reports a failed load with the original error and keeps the browser tab available', async () => {
+    const user = userEvent.setup()
+    vi.mocked(fetchReviewCorpus).mockRejectedValueOnce(new Error('Review unavailable'))
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue(emptyReviewSnapshot)
+    renderDecemberWorkspace()
+    expect(await screen.findByRole('alert')).toHaveTextContent('December review could not load: Review unavailable')
+    await user.click(screen.getByRole('button', { name: 'Question browser' }))
+    expect(screen.queryByRole('alert')).toBeNull()
+  })
+
+  it('opens a linked lab, distinguishes topic labs, and shows historical completion', async () => {
+    const user = userEvent.setup()
+    const lab = inflammationLab.lab as GuidedLab
+    const extraLab = { ...complementLab.lab, supplemental: true } as GuidedLab
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], concepts, labs: [lab, extraLab], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({ ...emptyReviewSnapshot, labCompletionDates: { [lab.id]: '2026-11-30' } })
+    const original = window.location.href
+    window.history.replaceState(null, '', '?lab=' + lab.id)
+    try {
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('heading', { name: labTitleWithNumber(lab) })).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'Close lab' }))
+      const library = screen.getByRole('region', { name: 'Lab library' })
+      await user.click(within(library).getByRole('button', { name: /^Week 1/ }))
+      expect(within(library).getByRole('button', { name: /Inflammation at a wound/ })).toHaveTextContent('Completed')
+      await user.click(within(library).getByRole('button', { name: /Topic labs/ }))
+      const topic = within(library).getByRole('button', { name: /Antibody recognition/ })
+      expect(topic).toHaveTextContent('Additional practice')
+      await user.click(topic)
+      expect(screen.getByRole('heading', { name: labTitleWithNumber(extraLab) })).toBeVisible()
+    } finally {
+      window.history.replaceState(null, '', original)
+    }
+  })
+
+  it('keeps a transfer response available and reports a failed save on the same day', async () => {
+    const user = userEvent.setup()
+    const probe = inflammationLab.transferProbes[0] as TransferProbe
+    const date = '2026-11-30'
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: probe.id, kind: 'transfer_probe', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], diagrams: [], labs: [], concepts, transferProbes: [probe] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, session: { id: 'existing', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockRejectedValueOnce(new Error('Network unavailable'))
+    vi.mocked(postReviewSession).mockResolvedValue(undefined)
+    vi.setSystemTime(new Date(date + 'T14:00:00Z'))
+    try {
+      renderDecemberWorkspace()
+      const answer = probe.choices.find(choice => !choice.correct)!
+      await user.click(await screen.findByRole('button', { name: answer.text }))
+      await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+      expect(await screen.findByRole('alert')).toHaveTextContent('Some progress could not be saved')
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'transfer_probe', correct: false }))
+      await user.click(screen.getByRole('button', { name: 'See deck summary' }))
+      expect(screen.getByRole('region', { name: 'Day summary' })).toHaveTextContent('0 of 1 answered correctly.')
+      expect(screen.getByRole('button', { name: 'Summary' })).toBeVisible()
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('copies the learning packet when supported and exposes the text after a clipboard error', async () => {
+    const user = userEvent.setup()
+    const lab = inflammationLab.lab as GuidedLab
+    const date = '2026-11-30'
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [lab], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot,
+      session: {
+        id: 'packet', studentId: 'release-review-test', localDate: date, dayType: 'weekday', cursor: 0,
+        completedAt: null, labRuns: {}, deck: { localDate: date, dayPlan: decemberDayPlan(date), items: [],
+          recommendedLabIds: [lab.id] },
+      },
+    })
+    const clip = vi.spyOn(navigator.clipboard, 'writeText').mockResolvedValueOnce(undefined).mockRejectedValueOnce(new Error('Denied'))
+    vi.setSystemTime(new Date(date + 'T14:00:00Z'))
+    try {
+      renderDecemberWorkspace()
+      await user.click(await screen.findByText('Learning packet for ChatGPT'))
+      const copy = screen.getByRole('button', { name: 'Copy learning packet' })
+      await user.click(copy)
+      expect(await screen.findByText('Packet copied.')).toBeVisible()
+      expect(clip).toHaveBeenCalledWith(expect.stringContaining(labTitleWithNumber(lab)))
+      await user.click(copy)
+      expect(await screen.findByText('Copy unavailable. Select and copy the text below.')).toBeVisible()
+      expect(screen.getByText('Preview packet').closest('details')).toHaveAttribute('open')
+    } finally {
+      clip.mockRestore()
+      vi.useRealTimers()
+    }
+  })
+})
+
+it('skips a missing question, returns from the plan to Today, and persists a lab challenge', async () => {
+  const user = userEvent.setup()
+  const date = '2026-11-30'
+  const first = inflammationLab.lab.steps[0]!
+  const lab: GuidedLab = {
+    ...inflammationLab.lab,
+    experiment: undefined,
+    steps: [{
+      id: first.id, kind: 'claim_check', prompt: 'Is this the source of the signal?',
+      relationship: 'causal', maxRetries: 1, response: { expected: 'true' },
+      feedback: { correct: 'The source released the signal.', incorrect: 'The source is documented.' },
+      next: { correct: 'complete', incorrect: 'complete' },
+    }],
+  } as GuidedLab
+  const deck: DailyDeck = {
+    localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [lab.id],
+    items: [{ id: 'missing-question', kind: 'question', segment: 'warmup', sitting: 'A', reason: 'Due', conceptKey: 'signaling' }],
+  }
+  vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], diagrams: [], labs: [lab], concepts, transferProbes: [] })
+  vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+    ...emptyReviewSnapshot,
+    session: { id: 'existing', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+      deck, cursor: 0, labRuns: {}, completedAt: null },
+  })
+  vi.mocked(postReviewSession).mockRejectedValueOnce(new Error('Network session save failed')).mockResolvedValue(undefined)
+  const newState = {
+    questionId: 'confirmed-state', status: 'learning' as const, dueOn: date,
+    intervalDays: 1, independentSuccessDates: [], justified: true, lastEventAt: date + 'T14:00:00Z',
+  }
+  vi.mocked(postReviewEvent).mockResolvedValueOnce({ duplicate: false, state: newState })
+  vi.setSystemTime(new Date(date + 'T14:00:00Z'))
+  try {
+    renderDecemberWorkspace()
+    await user.click(await screen.findByRole('button', { name: 'Skip' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent('Some progress could not be saved')
+    expect(screen.getByRole('heading', { name: 'Deck complete' })).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Summary' }))
+    const panel = screen.getByRole('region', { name: "Today's labs" })
+    await user.click(within(panel).getByRole('button', { name: /Inflammation at a wound/ }))
+    await user.click(screen.getByRole('button', { name: 'True' }))
+    expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({
+      eventType: 'lab_step', correct: true, independent: true, labId: lab.id,
+    }))
+    expect(postReviewSession).toHaveBeenCalledWith(expect.objectContaining({
+      labRuns: { [lab.id]: expect.objectContaining({ completed: true }) },
+    }))
+    await user.click(screen.getByRole('button', { name: 'Restart' }))
+    expect(screen.getByRole('button', { name: 'True' })).toBeEnabled()
+    await user.click(screen.getByRole('button', { name: 'Close lab' }))
+    await user.click(screen.getByRole('button', { name: 'December plan' }))
+    await user.click(screen.getByRole('button', { name: /Tue Dec 1/ }))
+    expect(await screen.findByRole('combobox', { name: 'Review date' })).toHaveValue('2026-12-01')
+    expect(fetchReviewSnapshot).toHaveBeenCalledWith('release-review-test', '2026-12-01')
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
+it('checks claims, explains a flagged key, and starts a worked mechanism when it enters view', async () => {
+  const user = userEvent.setup()
+  const onVerifyClaim = vi.fn()
+  const scenario = (complementLab.lab as GuidedLab).experiment!.scenarios[0]!
+  const spec: ReviewCard = {
+    ...card, polarity: 'negative', status: 'flagged', lesson: undefined,
+    keyAudit: { storedKey: ['b'], disposition: 'flagged', note: 'The wording admits both interpretations.' },
+  }
+  let intersect: IntersectionObserverCallback | undefined
+  const disconnect = vi.fn()
+  vi.stubGlobal('IntersectionObserver', class {
+    constructor(callback: IntersectionObserverCallback) { intersect = callback }
+    observe = vi.fn()
+    disconnect = disconnect
+  })
+  try {
+    const { unmount } = render(<VerifyMode
+      card={spec} question={question} workedCase={scenario} pickedChoiceIds={['a']} missedChoiceIds={['a']}
+      originalChoices={() => <aside>Original stem</aside>} optionRows={<p>Read each choice.</p>}
+      onVerifyClaim={onVerifyClaim}
+    />)
+    const playback = within(screen.getByRole('group', { name: scenario.label + ' animation' }))
+    expect(playback.getByRole('button', { name: 'Play' })).toBeVisible()
+    act(() => intersect?.([{ isIntersecting: true } as IntersectionObserverEntry], {} as IntersectionObserver))
+    expect(playback.getByRole('button', { name: 'Pause' })).toBeVisible()
+    const conceptTab = screen.getByRole('tab', { name: /Question & concepts/ })
+    await user.keyboard('{End}')
+    expect(screen.getByRole('heading', { name: /Stored key under review/ })).toBeVisible()
+    expect(screen.getByText(spec.keyAudit!.note)).toBeVisible()
+    await user.keyboard('{Home}')
+    expect(conceptTab).toHaveFocus()
+    await user.click(screen.getByRole('tab', { name: '3 Options' }))
+    expect(screen.getByText(/stem asks for the exception/)).toBeVisible()
+    await user.click(screen.getByText(/Check a claim from option/))
+    const verifyClaim = within(screen.getAllByRole('group', { name: 'Is this claim true?' })[0]!)
+    await user.click(verifyClaim.getByRole('button', { name: 'True' }))
+    expect(onVerifyClaim).toHaveBeenCalledTimes(1)
+    expect(screen.getByText('Read each choice.')).toBeVisible()
+    unmount()
+    expect(disconnect).toHaveBeenCalledTimes(1)
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

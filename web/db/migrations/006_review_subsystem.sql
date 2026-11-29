@@ -55,3 +55,8 @@ create table if not exists review_sessions (
   updated_at timestamptz not null default now(),
   unique (student_id, local_date)
 );
+
+-- Lock down fresh installations within the same transaction as table creation.
+alter table review_events enable row level security;
+alter table review_states enable row level security;
+alter table review_sessions enable row level security;
