@@ -1468,7 +1468,6 @@
 .labMatchTargets button[aria-pressed="true"] { border-style: solid; }
 .labSelectedClause { align-items: center; display: flex; flex-wrap: wrap; gap: 7px 10px; justify-content: space-between; }
 .labSelectedClause p,
-.labContextNote,
 .labHint p { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0; }
 .labHint { border-top: 1px solid var(--border); padding-top: 9px; }
 .labHint p { margin-top: 5px; max-width: 75ch; }
@@ -1790,6 +1789,16 @@
 .labReferenceTable table { border-collapse: collapse; font-size: .9rem; line-height: 1.5; width: 100%; }
 .labReferenceTable :is(th,td) { border-bottom: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
 .labReferenceTable thead { background: var(--accent-soft); }
+.labReferenceTable h5 { scroll-margin-top: 24px; }
+.labColumnLabel { display: none; }
+@media (max-width: 640px) {
+  .labReferenceTable[data-worked] thead { clip-path: inset(50%); height: 1px; position: absolute; width: 1px; }
+  .labReferenceTable[data-worked] :is(table, tbody, tr, th, td) { display: block; }
+  .labReferenceTable[data-worked] tbody th { background: var(--accent-soft); font-size: 1rem; }
+  .labReferenceTable[data-worked] td { border: 0; padding: 8px 8px 4px; }
+  .labReferenceTable[data-worked] tr { margin-bottom: 14px; }
+  .labColumnLabel { color: var(--accent-strong); display: block; font-size: .85rem; font-weight: 600; }
+}
 .labTextbookPlate { margin: 8px auto; width: min(100%,720px); }
 .labTextbookPlate img { max-height: 540px; max-width: 100%; object-fit: contain; }
 .labTextbookPlate figcaption { color: var(--muted); font-size: .88rem; line-height: 1.4; }

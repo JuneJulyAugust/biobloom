@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-brain-function-atlas",
     "number": 28,
-    "version": 1,
+    "version": 2,
     "title": "Locate a function in the brain",
     "week": 3,
     "supplemental": true,
@@ -32,14 +32,19 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "Temporal",
+              "kind": "proves"
+            },
+            {
               "id": "v0",
               "text": "Occipital",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "Temporal",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Parietal",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -47,7 +52,7 @@
         "teachNote": "Identify the modality of the stimulus.",
         "feedback": {
           "correct": "The primary auditory cortex lies in the temporal lobe.",
-          "incorrect": "Identify the modality of the stimulus."
+          "incorrect": "Match the sound pathway to the cortex near the lateral sulcus."
         },
         "next": {
           "correct": "s2",
@@ -63,14 +68,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Occipital",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Temporal",
+              "kind": "false"
             },
             {
               "id": "v1",
               "text": "Parietal",
               "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Occipital",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -78,7 +88,7 @@
         "teachNote": "Distinguish vision from body sensation.",
         "feedback": {
           "correct": "Occipital cortex receives visual input through thalamic relays.",
-          "incorrect": "Distinguish vision from body sensation."
+          "incorrect": "Object recognition later recruits other areas. Find the first cortical destination of the main visual pathway."
         },
         "next": {
           "correct": "s3",
@@ -102,6 +112,11 @@
               "id": "v1",
               "text": "Hippocampus",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Primary motor cortex",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -109,7 +124,7 @@
         "teachNote": "Separate learning an event from learning a motor skill.",
         "feedback": {
           "correct": "The hippocampus supports encoding of new declarative memories.",
-          "incorrect": "Separate learning an event from learning a motor skill."
+          "incorrect": "Remembering yesterday’s episode is different from executing a practiced movement."
         },
         "next": {
           "correct": "s4",
@@ -119,19 +134,24 @@
       },
       {
         "id": "s4",
-        "prompt": "Which structure sets circadian phase in response to retinal input?",
+        "prompt": "Which structure acts as the central circadian clock that light can reset through direct retinal input?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v1",
+              "text": "Medullary respiratory network",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Hypothalamic suprachiasmatic nucleus",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "Medullary respiratory network",
+              "id": "v2",
+              "text": "Pineal gland",
               "kind": "false"
             }
           ],
@@ -140,7 +160,7 @@
         "teachNote": "Identify the kind of timing involved.",
         "feedback": {
           "correct": "The suprachiasmatic nucleus entrains circadian rhythms.",
-          "incorrect": "Identify the kind of timing involved."
+          "incorrect": "The gland releases melatonin. Which neural clock receives direct information about environmental light?"
         },
         "next": {
           "correct": "s5",
@@ -155,6 +175,11 @@
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Cerebellum",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Corpus callosum",
@@ -171,7 +196,7 @@
         "teachNote": "Distinguish a sensory relay from interhemispheric fibers.",
         "feedback": {
           "correct": "Most sensory pathways relay through thalamic nuclei.",
-          "incorrect": "Distinguish a sensory relay from interhemispheric fibers."
+          "incorrect": "Before reaching primary cortex, most ascending sensory pathways make a synapse in a relay nucleus."
         },
         "next": {
           "correct": "s6",
@@ -195,6 +220,11 @@
               "id": "v1",
               "text": "Loss of auditory detection",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Inability to form new episodic memories",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v0"
@@ -202,7 +232,7 @@
         "teachNote": "Compare motor precision with sensory modality.",
         "feedback": {
           "correct": "Cerebellar circuits help refine timing and accuracy.",
-          "incorrect": "Compare motor precision with sensory modality."
+          "incorrect": "Check whether the target can be detected and the limb can generate force before assigning an error of timing."
         },
         "next": {
           "correct": "s7",
@@ -223,6 +253,11 @@
               "kind": "false"
             },
             {
+              "id": "v2",
+              "text": "Thalamus",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Medulla",
               "kind": "proves"
@@ -233,7 +268,7 @@
         "teachNote": "Consider autonomic function.",
         "feedback": {
           "correct": "Medullary networks regulate respiratory and cardiovascular activity.",
-          "incorrect": "Consider autonomic function."
+          "incorrect": "The relevant networks integrate respiratory rhythm and cardiovascular reflexes near the spinal cord."
         },
         "next": {
           "correct": "s8",
@@ -243,7 +278,7 @@
       },
       {
         "id": "s8",
-        "prompt": "Which fibers connect the cerebral hemispheres?",
+        "prompt": "Which large commissural bundle connects corresponding cortical areas across the two cerebral hemispheres?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -252,6 +287,11 @@
               "id": "v0",
               "text": "Corpus callosum",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Optic tract",
+              "kind": "false"
             },
             {
               "id": "v1",
@@ -264,7 +304,7 @@
         "teachNote": "Trace the endpoints of the fiber bundle.",
         "feedback": {
           "correct": "The corpus callosum links regions across the hemispheres.",
-          "incorrect": "Trace the endpoints of the fiber bundle."
+          "incorrect": "Look for a commissure linking left and right cortical areas rather than a bundle carrying visual input."
         },
         "next": {
           "correct": "s9",
@@ -379,14 +419,17 @@
           }
         ],
         "answerIndex": 0,
-        "hint": "Name the impaired ability separately from the spared ability."
+        "hint": "Name the impaired ability separately from the spared ability.",
+        "reviewsSteps": [
+          "s3"
+        ]
       },
       {
         "prompt": "A lesion just behind the central sulcus most directly affects what?",
         "choices": [
           {
             "text": "Primary visual input",
-            "feedback": "Locate the boundary between frontal and parietal lobes.",
+            "feedback": "The visual cortex lies farther back in the occipital lobe. Find the strip just behind the central sulcus.",
             "followUp": {
               "prompt": "A probe is just posterior to the central sulcus. Which cortical strip lies beneath it?",
               "choices": [
@@ -419,17 +462,17 @@
           },
           {
             "text": "Loss of the clock",
-            "feedback": "Identify the phase-setting pathway.",
+            "feedback": "The rhythm persists. Light changed when it occurs.",
             "followUp": {
-              "prompt": "Which structure sets circadian phase in response to retinal input?",
+              "prompt": "After a light pulse, activity still recurs daily but begins two hours earlier. Which feature changed?",
               "choices": [
                 {
-                  "text": "Medullary respiratory network",
-                  "feedback": "Identify the kind of timing involved."
+                  "text": "The existence of a rhythm",
+                  "feedback": "Activity still repeats daily."
                 },
                 {
-                  "text": "Hypothalamic suprachiasmatic nucleus",
-                  "feedback": "The suprachiasmatic nucleus entrains circadian rhythms."
+                  "text": "Phase",
+                  "feedback": "The rhythm shifted relative to external time."
                 }
               ],
               "answerIndex": 1
@@ -444,20 +487,20 @@
         "choices": [
           {
             "text": "Occipital cortex",
-            "feedback": "Distinguish initiation, strength and precision.",
+            "feedback": "The target is seen accurately. The error appears while controlling the reach.",
             "followUp": {
-              "prompt": "Which movement deficit points most strongly to cerebellar dysfunction?",
+              "prompt": "The subject can see and name the target. Which observation specifically tests movement correction?",
               "choices": [
                 {
-                  "text": "Loss of auditory detection",
-                  "feedback": "Compare motor precision with sensory modality."
+                  "text": "Error in the endpoint of a reach",
+                  "feedback": "Overshooting concerns the accuracy of movement."
                 },
                 {
-                  "text": "Poorly coordinated reaching",
-                  "feedback": "Cerebellar circuits help refine timing and accuracy."
+                  "text": "Identification of a printed word",
+                  "feedback": "That mainly tests visual and language processing."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -477,17 +520,17 @@
           },
           {
             "text": "Hearing",
-            "feedback": "Recall the exception to most sensory relays.",
+            "feedback": "Auditory signals normally relay through the medial geniculate nucleus before reaching their primary cortex.",
             "followUp": {
-              "prompt": "Which structure is a major relay for most modalities before cortex?",
+              "prompt": "Which primary cortical destination receives direct input from the olfactory bulb?",
               "choices": [
                 {
-                  "text": "Corpus callosum",
-                  "feedback": "Distinguish a sensory relay from interhemispheric fibers."
+                  "text": "Primary auditory cortex",
+                  "feedback": "Auditory input normally reaches it through the medial geniculate nucleus."
                 },
                 {
-                  "text": "Thalamus",
-                  "feedback": "Most sensory pathways relay through thalamic nuclei."
+                  "text": "Primary olfactory cortex",
+                  "feedback": "Odor information can arrive there before a thalamic relay."
                 }
               ],
               "answerIndex": 1
@@ -495,7 +538,11 @@
           }
         ],
         "answerIndex": 0,
-        "hint": "Recall the exception to most sensory relays."
+        "hint": "Recall the exception to most sensory relays.",
+        "reviewsSteps": [
+          "s1",
+          "s5"
+        ]
       },
       {
         "answerIndex": 0,
@@ -524,7 +571,112 @@
               "answerIndex": 1
             }
           }
+        ],
+        "reviewsSteps": [
+          "s7"
         ]
+      },
+      {
+        "prompt": "After switching shifts, a volunteer stays alert during a bright night. The next day in dim light, the volunteer’s normal melatonin rise still begins at the old time. What does this show?",
+        "hint": "Distinguish a response during the stimulus from a change that persists after it.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s2",
+          "s4",
+          "s10"
+        ],
+        "choices": [
+          {
+            "text": "The clock reset because the volunteer stayed awake.",
+            "feedback": "Being awake can reflect a direct effect of light or a decision to remain active.",
+            "followUp": {
+              "prompt": "Which observation is stronger evidence for a phase shift?",
+              "choices": [
+                {
+                  "text": "The person completes a task faster in bright light",
+                  "feedback": "This measures immediate performance."
+                },
+                {
+                  "text": "The melatonin rise moves later under the same dim conditions",
+                  "feedback": "This compares timing after the light is removed."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "An immediate alerting effect is possible. The timing measurement gives no evidence of a lasting shift.",
+            "feedback": "Light can change current alertness without shifting the measurable onset of melatonin release. Compare timing on subsequent days under the same dim conditions."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A swimmer recalls the coach’s instructions, sees the target and produces normal peak force. The hand still overshoots during a new stroke. Which comparison best tests a coordination problem?",
+        "hint": "Use the abilities that are preserved to choose the most informative new measurement.",
+        "relationship": "functional",
+        "reviewsSteps": [
+          "s6",
+          "s9"
+        ],
+        "choices": [
+          {
+            "text": "Measure the timing of opposing muscles during repeated reaches.",
+            "feedback": "For accurate braking, opposing muscles must act at the right moment. Normal force does not establish normal timing. The cerebellum helps refine this coordination."
+          },
+          {
+            "text": "Ask the swimmer to repeat the instructions again.",
+            "feedback": "Recall is already preserved in the example.",
+            "followUp": {
+              "prompt": "What can change even if muscle strength is identical?",
+              "choices": [
+                {
+                  "text": "Peak force under the same strength test",
+                  "feedback": "That measurement is held constant here."
+                },
+                {
+                  "text": "When contraction begins",
+                  "feedback": "Timing affects where the limb stops."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A diagram shows a tract connecting the left and right cerebral cortices. A different structure contains crossing fibers from the two retinas. Which connection would let the two cortical hemispheres share information directly?",
+        "hint": "Trace the endpoints of each bundle before using the fact that fibers cross.",
+        "relationship": "spatial",
+        "reviewsSteps": [
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Optic chiasm",
+            "feedback": "Crossing the midline alone does not identify the origin and destination.",
+            "followUp": {
+              "prompt": "Where do the axons passing through the optic chiasm originate?",
+              "choices": [
+                {
+                  "text": "Retinal ganglion cells",
+                  "feedback": "They carry input from the eyes toward brain targets."
+                },
+                {
+                  "text": "Cortical cells in the opposite hemisphere",
+                  "feedback": "Those cells can send axons through the corpus callosum."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Corpus callosum",
+            "feedback": "Callosal axons connect cortical areas across hemispheres. Partial crossing at the optic chiasm instead sorts visual information by visual field."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -532,11 +684,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Use a preserved function alongside a disrupted function to localize a circuit.",
+      "goal": "A night-shift worker can see a lamp clearly but has trouble adapting to the new sleep schedule. Does seeing light establish that the internal clock has reset? Trace where the same sensory input goes for vision, timing and movement.",
       "concepts": [
         {
           "title": "Distinguish detection from interpretation",
@@ -741,11 +895,40 @@
             "White-matter fibers relay information between cortical regions."
           ]
         ]
+      },
+      {
+        "title": "Use a preserved ability to narrow the possibilities",
+        "headers": [
+          "Observation",
+          "What still works",
+          "What to investigate next"
+        ],
+        "rows": [
+          [
+            "Sees objects but adjusts slowly to a new light schedule",
+            "Retinal signals can reach visual cortex.",
+            "Check the timing of light exposure and changes in the internal clock’s phase. Slow adjustment alone cannot localize a lesion."
+          ],
+          [
+            "Identifies a target but repeatedly overshoots it",
+            "Object recognition and enough muscle force to reach it are present.",
+            "Compare coordination and error correction with strength. The cerebellum helps adjust the timing of movement."
+          ],
+          [
+            "Improves at a task but forgets practicing",
+            "Some forms of skill learning remain possible.",
+            "Test memory for recent events separately. Forming new episodic memories depends strongly on the hippocampus."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
       {
         "label": "Vander’s Human Physiology, 16th ed. · Fig. 6.38 · PDF p. 198"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Chs. 8 and 10 · Circadian timing and coordinated movement, PDF pp. 263–265 and 336–337"
       }
     ],
     "figures": [

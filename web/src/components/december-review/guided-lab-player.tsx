@@ -209,6 +209,10 @@ function LabSummary({ lab, run }: { lab: GuidedLab; run: LabRunState }) {
     byRelationship.set(record.relationship, entry)
   }
   const toRevisit = lab.steps.filter((step) => firstMisses.has(step.id))
+  // Start with the case covering the most first-pass misses. Saved answers use the original numbering.
+  const relevance = (question: NonNullable<GuidedLab['practice']>[number]) =>
+    question.reviewsSteps?.filter(id => firstMisses.has(id)).length ?? 0
+  const practice = lab.practice?.slice().sort((a, b) => relevance(b) - relevance(a))
   return (
     <section className="decemberLabSummary">
       <div className="labCompleteHeading">
@@ -226,10 +230,10 @@ function LabSummary({ lab, run }: { lab: GuidedLab; run: LabRunState }) {
           <ul>{toRevisit.map((step) => <li key={step.id}><strong>{step.prompt}</strong><p>{step.feedback.correct}</p></li>)}</ul>
         </section>
       )}
-      {lab.practice && (
+      {practice && (
         <div className="decemberLabTransfer">
           <h5>Apply what you learned</h5>
-          <GuidedPractice setId={`lab/${lab.id}`} questions={lab.practice} maps={lab.model ? [lab.model] : undefined} />
+          <GuidedPractice setId={`lab/${lab.id}`} questions={practice} canonicalQuestions={lab.practice} maps={lab.model ? [lab.model] : undefined} />
         </div>
       )}
     </section>
@@ -275,10 +279,9 @@ function LabStepView({ step, active, mechanism, workedCase, stepNumber, diagram,
         <div className="labChallengeResult">
           <div className="labResultMessage" data-outcome={feedback.outcome} role="status">
             <strong>{feedback.outcome === 'correct' ? 'Correct' : feedback.retrying ? 'Take another look' : 'Worked answer'}</strong>
-            <p>{feedback.text}</p>
+            <p>{feedback.retrying ? feedback.text : step.feedback.correct}</p>
           </div>
           <LabResponseReview step={step} response={feedback.response} retrying={feedback.retrying} />
-          {step.teachNote && !feedback.retrying && <p className="labContextNote">{step.teachNote}</p>}
           <div className="reviewActions">
             <button ref={action} className="primaryAction" onClick={onContinue} type="button">
               {feedback.retrying ? 'Try this challenge again' : showTransfer ? 'Go to transfer practice' : 'Next challenge'} <ArrowRight size={16} aria-hidden="true" />

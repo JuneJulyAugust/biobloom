@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { GET as getCorpus } from '@/app/api/study/review/content/route'
 import { POST as tutorRoute } from '@/app/api/study/review/tutor/route'
 import { createTransferMcpServer } from '@/lib/review/transfer-mcp-server'
+import type { ReviewCorpus } from '@/lib/review/content-schema'
 import { indexTransferSets } from '@/lib/review/transfer-ladder'
 import { requestTransferRung } from '@/lib/review/transfer-mcp-client'
 import { fetchReviewCorpus, fetchReviewSnapshot, postReviewEvent, postReviewSession } from '@/lib/review/review-client'
@@ -16,6 +17,29 @@ afterEach(() => {
 })
 
 describe('authored transfer tutor', () => {
+  it('covers every challenge in labs 13–30 with indexed practice and distinct follow-ups', async () => {
+    const corpus: ReviewCorpus = await (await getCorpus()).json()
+    const sets = indexTransferSets(corpus)
+    const labs = corpus.labs.filter(lab => lab.number >= 13 && lab.number <= 30)
+    expect(labs).toHaveLength(18)
+    for (const lab of labs) {
+      const set = sets.get('lab/' + lab.id)!
+      const prompts = new Set(lab.steps.map(step => step.prompt))
+      const covered = new Set(lab.practice!.flatMap(question => question.reviewsSteps ?? []))
+      expect(lab.steps.filter(step => !covered.has(step.id)), lab.id).toEqual([])
+      for (const [index, question] of set.questions.entries()) {
+        const label = lab.id + '#' + (index + 1)
+        expect(set.skills[index].size, label).toBeGreaterThan(0)
+        for (const choice of question.choices) {
+          expect(choice.feedback?.trim(), label).toBeTruthy()
+          if (!choice.followUp) continue
+          expect(prompts.has(choice.followUp.prompt), label).toBe(false)
+          expect(choice.followUp.choices.every(option => option.feedback?.trim()), label).toBe(true)
+        }
+      }
+    }
+  })
+
   it('withholds the key, follows a misconception branch, and offers distinct related practice', async () => {
     const corpus = await (await getCorpus()).json()
     const sets = indexTransferSets(corpus)

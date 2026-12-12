@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-histology-atlas",
     "number": 26,
-    "version": 1,
+    "version": 2,
     "title": "Identify cells in blood, organs and leaves",
     "week": 3,
     "supplemental": true,
@@ -39,6 +39,11 @@
               "id": "v1",
               "text": "Erythrocyte",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Neutrophil",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -46,7 +51,7 @@
         "teachNote": "Look for an actual nucleus.",
         "feedback": {
           "correct": "The thinner center of a biconcave disc stains more lightly.",
-          "incorrect": "Look for an actual nucleus."
+          "incorrect": "Central pallor is a lighter region in a thin disc. A leukocyte has a stained nucleus."
         },
         "next": {
           "correct": "s2",
@@ -56,15 +61,20 @@
       },
       {
         "id": "s2",
-        "prompt": "Which feature favors a neutrophil?",
+        "prompt": "In a normal peripheral smear, which nuclear pattern most strongly favors a mature neutrophil over a small lymphocyte or a monocyte?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
             {
               "id": "v0",
-              "text": "Connected nuclear lobes",
+              "text": "Three to five connected nuclear lobes",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "One large kidney-shaped nucleus",
+              "kind": "false"
             },
             {
               "id": "v1",
@@ -77,7 +87,7 @@
         "teachNote": "Inspect nuclear shape before judging color.",
         "feedback": {
           "correct": "A segmented nucleus is typical of mature neutrophils.",
-          "incorrect": "Inspect nuclear shape before judging color."
+          "incorrect": "A mature neutrophil has several lobes linked by thin chromatin strands."
         },
         "next": {
           "correct": "s3",
@@ -94,12 +104,17 @@
           "choices": [
             {
               "id": "v0",
-              "text": "Yes",
+              "text": "Yes, T cells uniquely have round nuclei.",
+              "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Yes, the largest lymphocytes are always B cells.",
               "kind": "false"
             },
             {
               "id": "v1",
-              "text": "No",
+              "text": "No, the two populations overlap in appearance.",
               "kind": "proves"
             }
           ],
@@ -108,7 +123,7 @@
         "teachNote": "Separate a visible cell class from a molecular subtype.",
         "feedback": {
           "correct": "Morphology overlaps. Immunophenotyping can distinguish these lineages.",
-          "incorrect": "Separate a visible cell class from a molecular subtype."
+          "incorrect": "Distinguishing subtypes requires evidence beyond the usual smear features."
         },
         "next": {
           "correct": "s4",
@@ -124,14 +139,19 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "The layer with the greatest number of cells",
+              "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "The deepest layer containing dividing cells",
+              "kind": "false"
+            },
+            {
               "id": "v0",
               "text": "Exposed surface",
               "kind": "proves"
-            },
-            {
-              "id": "v1",
-              "text": "Basement membrane side",
-              "kind": "false"
             }
           ],
           "correctChoiceId": "v0"
@@ -139,7 +159,7 @@
         "teachNote": "Inspect the cells touching the free surface.",
         "feedback": {
           "correct": "Surface-cell shape determines the squamous, cuboidal or columnar label.",
-          "incorrect": "Inspect the cells touching the free surface."
+          "incorrect": "Count layers first, then name the tissue by the shape of cells facing the lumen or the outside."
         },
         "next": {
           "correct": "s5",
@@ -155,14 +175,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Striations alone",
+              "id": "v2",
+              "text": "Long unbranched fibers with many peripheral nuclei",
               "kind": "false"
             },
             {
               "id": "v1",
               "text": "Branches and intercalated discs",
               "kind": "proves"
+            },
+            {
+              "id": "v0",
+              "text": "Striations alone",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -170,7 +195,7 @@
         "teachNote": "Find a feature distinguishing the two striated tissues.",
         "feedback": {
           "correct": "Both cardiac and skeletal muscle have striations.",
-          "incorrect": "Find a feature distinguishing the two striated tissues."
+          "incorrect": "Both tissues have sarcomeres. Look for junctions between neighboring branched cells."
         },
         "next": {
           "correct": "s6",
@@ -186,13 +211,18 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "Phloem sieve-tube elements",
+              "kind": "false"
+            },
+            {
               "id": "v0",
               "text": "Xylem vessel elements",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "Phloem sieve-tube elements",
+              "id": "v2",
+              "text": "Phloem companion cells",
               "kind": "false"
             }
           ],
@@ -201,7 +231,7 @@
         "teachNote": "Enucleate sieve tubes still contain living cytoplasm.",
         "feedback": {
           "correct": "Mature vessel elements form hollow conducting tubes.",
-          "incorrect": "Enucleate sieve tubes still contain living cytoplasm."
+          "incorrect": "Loss of a nucleus and loss of all living contents are different observations."
         },
         "next": {
           "correct": "s7",
@@ -211,7 +241,7 @@
       },
       {
         "id": "s7",
-        "prompt": "Which leaf tissue commonly has large connected air spaces?",
+        "prompt": "In a typical broad leaf with palisade tissue above, which region has the largest connected internal air spaces?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -219,6 +249,11 @@
             {
               "id": "v0",
               "text": "Upper epidermis",
+              "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Palisade mesophyll",
               "kind": "false"
             },
             {
@@ -232,7 +267,7 @@
         "teachNote": "Trace a path inward from a stoma.",
         "feedback": {
           "correct": "Air spaces allow internal diffusion of gases.",
-          "incorrect": "Trace a path inward from a stoma."
+          "incorrect": "Follow air from a stoma to the region with the largest spaces between cells."
         },
         "next": {
           "correct": "s8",
@@ -253,6 +288,11 @@
               "kind": "proves"
             },
             {
+              "id": "v2",
+              "text": "Thin-walled storage parenchyma",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Mature sclerenchyma fibers",
               "kind": "false"
@@ -263,7 +303,7 @@
         "teachNote": "Distinguish a primary wall from a lignified secondary wall.",
         "feedback": {
           "correct": "Collenchyma supports organs that continue growing.",
-          "incorrect": "Distinguish a primary wall from a lignified secondary wall."
+          "incorrect": "Look for flexible support in a growing organ before secondary wall deposition."
         },
         "next": {
           "correct": "s9",
@@ -368,20 +408,20 @@
         "choices": [
           {
             "text": "Simple cuboidal",
-            "feedback": "The basal cells alone cannot identify the surface shape.",
+            "feedback": "Check two independent features. How many layers are visible, and which cells touch the free surface?",
             "followUp": {
-              "prompt": "Which layer determines the shape name of stratified epithelium?",
+              "prompt": "A section has many stacked cell layers. Which word already follows from that observation?",
               "choices": [
                 {
-                  "text": "Exposed surface",
-                  "feedback": "Surface-cell shape determines the squamous, cuboidal or columnar label."
+                  "text": "Simple",
+                  "feedback": "Simple epithelia have one layer."
                 },
                 {
-                  "text": "Basement membrane side",
-                  "feedback": "Inspect the cells touching the free surface."
+                  "text": "Stratified",
+                  "feedback": "Layer count supplies the first part of the name."
                 }
               ],
-              "answerIndex": 0
+              "answerIndex": 1
             }
           },
           {
@@ -390,7 +430,10 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "The basal cells alone cannot identify the surface shape."
+        "hint": "The basal cells alone cannot identify the surface shape.",
+        "reviewsSteps": [
+          "s4"
+        ]
       },
       {
         "prompt": "Which evidence best separates a lymphocyte from an erythrocyte in a human smear?",
@@ -401,17 +444,17 @@
           },
           {
             "text": "An approximately round outline",
-            "feedback": "Compare internal features.",
+            "feedback": "Both cells can look round in a smear. A nucleus is stronger evidence.",
             "followUp": {
-              "prompt": "Which human blood cell normally has central pallor and no nucleus?",
+              "prompt": "Which feature could rule out a normal mature human red cell?",
               "choices": [
                 {
-                  "text": "Erythrocyte",
-                  "feedback": "The thinner center of a biconcave disc stains more lightly."
+                  "text": "A large stained nucleus",
+                  "feedback": "Human red cells lose their nuclei as they mature."
                 },
                 {
-                  "text": "Small lymphocyte",
-                  "feedback": "Look for an actual nucleus."
+                  "text": "A diameter near 8 micrometers",
+                  "feedback": "The size ranges of red cells and small lymphocytes can overlap."
                 }
               ],
               "answerIndex": 0
@@ -455,20 +498,20 @@
         "choices": [
           {
             "text": "Xylem vessel element",
-            "feedback": "Look beyond nuclear absence.",
+            "feedback": "A mature vessel element would have lost its living cytoplasm. The companion cell is another clue.",
             "followUp": {
-              "prompt": "Which plant conducting cells usually lack a living protoplast at functional maturity?",
+              "prompt": "Which feature indicates that the conducting element is still living?",
               "choices": [
                 {
-                  "text": "Phloem sieve-tube elements",
-                  "feedback": "Enucleate sieve tubes still contain living cytoplasm."
+                  "text": "A cytoplasmic lining",
+                  "feedback": "An intact sieve element retains reduced cytoplasm."
                 },
                 {
-                  "text": "Xylem vessel elements",
-                  "feedback": "Mature vessel elements form hollow conducting tubes."
+                  "text": "The absence of a nucleus",
+                  "feedback": "A dead vessel element also lacks a nucleus."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -477,27 +520,30 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Look beyond nuclear absence."
+        "hint": "Look beyond nuclear absence.",
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "prompt": "What confirms cardiac muscle more directly than color?",
         "choices": [
           {
             "text": "Intense red staining",
-            "feedback": "Staining intensity depends on preparation.",
+            "feedback": "Dye intensity varies with section thickness and staining. Compare how the cells connect.",
             "followUp": {
-              "prompt": "Which evidence identifies cardiac muscle?",
+              "prompt": "Both fibers have aligned sarcomeres. Which additional feature shows specialized connections between cardiac cells?",
               "choices": [
                 {
-                  "text": "Striations alone",
-                  "feedback": "Find a feature distinguishing the two striated tissues."
+                  "text": "Intercalated discs",
+                  "feedback": "They connect adjacent cardiac muscle cells."
                 },
                 {
-                  "text": "Branches and intercalated discs",
-                  "feedback": "Both cardiac and skeletal muscle have striations."
+                  "text": "Alternating light and dark bands",
+                  "feedback": "Skeletal muscle also shows those bands."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -535,7 +581,113 @@
               "answerIndex": 0
             }
           }
+        ],
+        "reviewsSteps": [
+          "s7",
+          "s10"
         ]
+      },
+      {
+        "prompt": "A report identifies a cell as a leukocyte. The smear shows four connected nuclear lobes and fine granules. What can you conclude?",
+        "hint": "Use the broad category first, then the feature that selects a member.",
+        "relationship": "classification",
+        "reviewsSteps": [
+          "s1",
+          "s2",
+          "s3",
+          "s9"
+        ],
+        "choices": [
+          {
+            "text": "It must be a lymphocyte because all leukocytes belong to that group.",
+            "feedback": "Try naming a white blood cell outside the lymphocyte group.",
+            "followUp": {
+              "prompt": "Which group includes both monocytes and B cells?",
+              "choices": [
+                {
+                  "text": "Leukocytes",
+                  "feedback": "B cells also belong to the narrower lymphocyte group."
+                },
+                {
+                  "text": "Lymphocytes",
+                  "feedback": "Monocytes fall outside this group."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It fits a neutrophil, so it need not be a lymphocyte.",
+            "feedback": "Leukocytes include granulocytes, monocytes and lymphocytes. A segmented neutrophil is a granulocyte. These observations alone do not demonstrate what it has ingested."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A branched striated fiber has intercalated discs. During shortening its Z lines approach each other. Which other observation agrees with sliding filaments?",
+        "hint": "The A band spans the length of the thick filaments. Track their ends.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s5"
+        ],
+        "choices": [
+          {
+            "text": "The A band stays the same width while the I band narrows.",
+            "feedback": "Cardiac and skeletal sarcomeres shorten through increased overlap. The thin-only region shrinks, but the thick filaments retain their length."
+          },
+          {
+            "text": "Both bands narrow as the filaments contract.",
+            "feedback": "That would require a change in the length of the thick filaments.",
+            "followUp": {
+              "prompt": "Which feature defines the A band?",
+              "choices": [
+                {
+                  "text": "The distance between two Z lines",
+                  "feedback": "That distance defines a whole sarcomere."
+                },
+                {
+                  "text": "The full length of a thick filament",
+                  "feedback": "Overlap can change inside that length."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "A bending leaf stalk is still lengthening. Living cells beneath the epidermis have thick corners, and those walls can extend as the stalk grows. What provides the support?",
+        "hint": "Look for support compatible with continued elongation.",
+        "relationship": "functional",
+        "reviewsSteps": [
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Mature sclerenchyma fibers with lignified secondary walls",
+            "feedback": "Lignified walls give strength but make extension difficult.",
+            "followUp": {
+              "prompt": "Which observation favors sclerenchyma?",
+              "choices": [
+                {
+                  "text": "A thick, rigid secondary wall deposited after elongation",
+                  "feedback": "This fits permanent support in a mature region."
+                },
+                {
+                  "text": "Flexible primary walls at the corners of growing cells",
+                  "feedback": "That combination favors collenchyma."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Collenchyma with unevenly thickened primary walls",
+            "feedback": "Hydrated primary walls can resist bending without preventing elongation. The position and uneven thickening support this identification."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -543,11 +695,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Identify a tissue from visible evidence and give a second feature that would distinguish its nearest look-alike.",
+      "goal": "A round cell on a blood smear might be a red cell or a small lymphocyte. Use one feature to narrow the family, then find a second that distinguishes the closest alternative. Try the same method on muscle and plant sections.",
       "concepts": [
         {
           "title": "Read the preparation",
@@ -756,6 +910,32 @@
             "Supports growing shoots. Sclerenchyma has thick secondary walls."
           ]
         ]
+      },
+      {
+        "title": "What the microscope lets you conclude",
+        "headers": [
+          "First observation",
+          "Check next",
+          "Limit of that evidence"
+        ],
+        "rows": [
+          [
+            "One large, round nucleus and a thin rim of cytoplasm",
+            "A small lymphocyte fits. A mature human red cell has no nucleus. A typical neutrophil has connected nuclear lobes.",
+            "Lymphocytes are one type of leukocyte. A routine smear rarely settles whether a lymphocyte is a B, T or natural killer cell."
+          ],
+          [
+            "Repeated bands in muscle",
+            "Look for branching fibers and intercalated discs. These support a cardiac origin.",
+            "Both cardiac and skeletal muscle use sarcomeres. During shortening, overlap grows while thick filament length stays constant."
+          ],
+          [
+            "A long cell with no visible nucleus",
+            "Look for cytoplasm and a companion cell in phloem, or a lignified wall and hollow lumen in xylem.",
+            "A mature sieve-tube element lacks a nucleus but remains alive. A vessel element conducts after losing its protoplast."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
@@ -765,6 +945,12 @@
       {
         "label": "Histology Guide · peripheral blood virtual slide",
         "url": "https://histologyguide.com/slideview/MH-033hr-blood-smear/07-slide-1.html"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Chs. 9 and 18 · Muscle bands and leukocytes, PDF pp. 292 and 685–687"
+      },
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 35, plant cell types and support tissues"
       }
     ],
     "figures": [

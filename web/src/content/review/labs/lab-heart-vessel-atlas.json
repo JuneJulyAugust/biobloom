@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-heart-vessel-atlas",
     "number": 27,
-    "version": 1,
+    "version": 2,
     "title": "Trace blood through the heart and great vessels",
     "week": 3,
     "supplemental": true,
@@ -37,6 +37,11 @@
               "kind": "false"
             },
             {
+              "id": "v2",
+              "text": "Left ventricle",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Left atrium",
               "kind": "proves"
@@ -47,7 +52,7 @@
         "teachNote": "Start at the gas-exchange bed.",
         "feedback": {
           "correct": "Pulmonary venous blood returns from the lungs to the left atrium.",
-          "incorrect": "Start at the gas-exchange bed."
+          "incorrect": "Trace the vessel returning from the lung to the chamber immediately before the mitral valve."
         },
         "next": {
           "correct": "s2",
@@ -68,6 +73,11 @@
               "kind": "proves"
             },
             {
+              "id": "v2",
+              "text": "Tricuspid",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Aortic",
               "kind": "false"
@@ -75,10 +85,10 @@
           ],
           "correctChoiceId": "v0"
         },
-        "teachNote": "Identify the valve before ventricular ejection.",
+        "teachNote": "Find the inlet from the left atrium, then distinguish it from the outlet to the aorta.",
         "feedback": {
           "correct": "The mitral valve is the left atrioventricular valve.",
-          "incorrect": "Identify the valve before ventricular ejection."
+          "incorrect": "Keep the side and the type of valve separate. Each side has an inlet valve and an outlet valve."
         },
         "next": {
           "correct": "s3",
@@ -88,7 +98,7 @@
       },
       {
         "id": "s3",
-        "prompt": "Which vessel carries oxygen-poor blood away from the heart?",
+        "prompt": "In normal postnatal circulation, which vessel carries oxygen-poor blood away from the heart?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -102,6 +112,11 @@
               "id": "v1",
               "text": "Pulmonary artery",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Aorta",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -109,7 +124,7 @@
         "teachNote": "Use direction to name a vessel.",
         "feedback": {
           "correct": "The pulmonary arteries carry blood from the right ventricle to the lungs.",
-          "incorrect": "Use direction to name a vessel."
+          "incorrect": "Name a vessel by direction first, then locate it before or after the lung capillaries."
         },
         "next": {
           "correct": "s4",
@@ -119,19 +134,24 @@
       },
       {
         "id": "s4",
-        "prompt": "Which chamber has the thickest normal ventricular wall?",
+        "prompt": "Which chamber normally has the thickest muscular wall?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v1",
+              "text": "Right ventricle",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Left ventricle",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "Right ventricle",
+              "id": "v2",
+              "text": "Right atrium",
               "kind": "false"
             }
           ],
@@ -140,7 +160,7 @@
         "teachNote": "Compare pressures, not normal long-term flow rates.",
         "feedback": {
           "correct": "The left ventricle pumps against higher systemic pressure.",
-          "incorrect": "Compare pressures, not normal long-term flow rates."
+          "incorrect": "The circuits carry equal average flow, but the systemic circuit normally offers more resistance."
         },
         "next": {
           "correct": "s5",
@@ -156,14 +176,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Pulmonary trunk",
-              "kind": "false"
-            },
-            {
               "id": "v1",
               "text": "Ascending aorta at its root",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Pulmonary vein",
+              "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Pulmonary trunk",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -171,7 +196,7 @@
         "teachNote": "Locate the first branches of the systemic outflow.",
         "feedback": {
           "correct": "Coronary ostia arise just beyond the aortic valve.",
-          "incorrect": "Locate the first branches of the systemic outflow."
+          "incorrect": "Follow oxygen-rich blood immediately after it crosses the left ventricular outlet."
         },
         "next": {
           "correct": "s6",
@@ -181,7 +206,7 @@
       },
       {
         "id": "s6",
-        "prompt": "Where does a liver sinusoid receive portal blood from?",
+        "prompt": "After glucose enters intestinal capillaries, which veins feed the portal route that carries it to liver sinusoids?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -195,6 +220,11 @@
               "id": "v1",
               "text": "Pulmonary veins",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Hepatic veins",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v0"
@@ -202,7 +232,7 @@
         "teachNote": "Track the capillary beds in series.",
         "feedback": {
           "correct": "Portal blood travels from gut capillaries to a second capillary bed in the liver.",
-          "incorrect": "Track the capillary beds in series."
+          "incorrect": "Portal veins feed the sinusoids. Find the veins that drain the liver after exchange."
         },
         "next": {
           "correct": "s7",
@@ -212,7 +242,7 @@
       },
       {
         "id": "s7",
-        "prompt": "What opens a semilunar valve?",
+        "prompt": "In a normal heart, what pressure change opens a semilunar valve?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -220,6 +250,11 @@
             {
               "id": "v0",
               "text": "Papillary muscles pulling it open",
+              "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Atrial pressure exceeding ventricular pressure",
               "kind": "false"
             },
             {
@@ -232,8 +267,8 @@
         },
         "teachNote": "Compare pressure immediately across the valve.",
         "feedback": {
-          "correct": "Valves move passively under a pressure difference.",
-          "incorrect": "Compare pressure immediately across the valve."
+          "correct": "The valve opens passively as ventricular pressure exceeds arterial pressure. Papillary muscles stabilize the atrioventricular valves during contraction.",
+          "incorrect": "Compare the ventricle with its outgoing artery. An atrial comparison concerns the inlet."
         },
         "next": {
           "correct": "s8",
@@ -248,6 +283,11 @@
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Left ventricle",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Left atrium",
@@ -264,7 +304,7 @@
         "teachNote": "Trace backward one compartment.",
         "feedback": {
           "correct": "Obstructed flow from atrium to ventricle raises left atrial pressure.",
-          "incorrect": "Trace backward one compartment."
+          "incorrect": "A narrowing increases the pressure difference needed for forward flow. Find the chamber before that narrowing."
         },
         "next": {
           "correct": "s9",
@@ -349,17 +389,17 @@
           },
           {
             "text": "Pulmonary trunk",
-            "feedback": "Trace normal forward flow.",
+            "feedback": "The pulmonary trunk is the outlet of the right ventricle. Stay on the side entered through the mitral valve.",
             "followUp": {
-              "prompt": "Which valve separates the left atrium and ventricle?",
+              "prompt": "Which ventricle receives blood crossing the mitral valve?",
               "choices": [
                 {
-                  "text": "Aortic",
-                  "feedback": "Identify the valve before ventricular ejection."
+                  "text": "Right ventricle",
+                  "feedback": "That chamber fills through the tricuspid valve."
                 },
                 {
-                  "text": "Mitral",
-                  "feedback": "The mitral valve is the left atrioventricular valve."
+                  "text": "Left ventricle",
+                  "feedback": "Its outlet leads to the systemic circuit."
                 }
               ],
               "answerIndex": 1
@@ -374,20 +414,20 @@
         "choices": [
           {
             "text": "Venae cavae",
-            "feedback": "Follow oxygen gain through the lungs.",
+            "feedback": "The venae cavae return from tissues that extracted oxygen. Find the vessels returning from the lungs.",
             "followUp": {
-              "prompt": "Which chamber receives blood from the pulmonary veins?",
+              "prompt": "Which vessels have just passed a gas-exchange bed that added oxygen?",
               "choices": [
                 {
-                  "text": "Right atrium",
-                  "feedback": "Start at the gas-exchange bed."
+                  "text": "Pulmonary veins",
+                  "feedback": "Blood has just left lung capillaries."
                 },
                 {
-                  "text": "Left atrium",
-                  "feedback": "Pulmonary venous blood returns from the lungs to the left atrium."
+                  "text": "Pulmonary arteries",
+                  "feedback": "These are carrying blood toward the lungs."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -436,17 +476,17 @@
           },
           {
             "text": "Hepatic veins",
-            "feedback": "Distinguish inflow from outflow of the liver.",
+            "feedback": "Hepatic veins drain blood after it passes through liver sinusoids.",
             "followUp": {
-              "prompt": "Where does a liver sinusoid receive portal blood from?",
+              "prompt": "An absorbed sugar is in the portal vein. Which capillary bed lies ahead?",
               "choices": [
                 {
-                  "text": "Digestive-organ veins",
-                  "feedback": "Portal blood travels from gut capillaries to a second capillary bed in the liver."
+                  "text": "Liver sinusoids",
+                  "feedback": "Exchange there precedes drainage through hepatic veins."
                 },
                 {
-                  "text": "Pulmonary veins",
-                  "feedback": "Track the capillary beds in series."
+                  "text": "Lung capillaries",
+                  "feedback": "Blood still has to pass the liver and the right heart."
                 }
               ],
               "answerIndex": 0
@@ -454,27 +494,30 @@
           }
         ],
         "answerIndex": 0,
-        "hint": "Distinguish inflow from outflow of the liver."
+        "hint": "Distinguish inflow from outflow of the liver.",
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "prompt": "Right ventricular pressure drops below pulmonary arterial pressure. What occurs?",
         "choices": [
           {
             "text": "Pulmonary valve opens",
-            "feedback": "Compare the two sides of that valve.",
+            "feedback": "If arterial pressure exceeds ventricular pressure, the driving force for forward ejection is gone.",
             "followUp": {
-              "prompt": "What opens a semilunar valve?",
+              "prompt": "Pulmonary arterial pressure is 20 mmHg and right ventricular pressure is 10. Which way would blood move across an unguarded opening?",
               "choices": [
                 {
-                  "text": "Papillary muscles pulling it open",
-                  "feedback": "Compare pressure immediately across the valve."
+                  "text": "From artery back toward ventricle",
+                  "feedback": "That pressure difference favors closure of the pulmonary valve."
                 },
                 {
-                  "text": "Ventricular pressure exceeding downstream arterial pressure",
-                  "feedback": "Valves move passively under a pressure difference."
+                  "text": "From ventricle toward artery",
+                  "feedback": "That would require the opposite pressure difference."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -513,6 +556,129 @@
             }
           }
         ]
+      },
+      {
+        "prompt": "Just after the QRS complex, left ventricular pressure rises from 20 to 60 mmHg. Left atrial pressure stays at 10 and aortic pressure at 85. Which valves are open during this interval?",
+        "hint": "The QRS marks electrical activation. Use the pressure on each side of each valve to infer flow.",
+        "relationship": "temporal",
+        "reviewsSteps": [
+          "s2",
+          "s7",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Only the aortic valve",
+            "feedback": "Ventricular contraction can start before the outlet opens.",
+            "followUp": {
+              "prompt": "Which pressure must the ventricle exceed to open the outlet here?",
+              "choices": [
+                {
+                  "text": "10 mmHg",
+                  "feedback": "This pressure acts across the inlet."
+                },
+                {
+                  "text": "85 mmHg",
+                  "feedback": "That is the arterial pressure opposing ejection."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Only the mitral valve",
+            "feedback": "Blood would have to flow from lower to higher pressure during filling.",
+            "followUp": {
+              "prompt": "Which pressure favors mitral opening?",
+              "choices": [
+                {
+                  "text": "Left ventricular pressure above left atrial pressure",
+                  "feedback": "That favors closure."
+                },
+                {
+                  "text": "Left atrial pressure above left ventricular pressure",
+                  "feedback": "That pushes blood into the ventricle."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Neither the mitral nor the aortic valve",
+            "feedback": "The ventricle exceeds the atrium but remains below the aorta. Pressure rises without ejection. This is isovolumetric contraction."
+          }
+        ],
+        "answerIndex": 2
+      },
+      {
+        "prompt": "A red cell has just delivered oxygen to the heart wall. It enters a vein that drains to the coronary sinus. Which sequence must occur before it next reaches the aorta in normal circulation?",
+        "hint": "Start with the drainage of the heart wall. Cross the lung capillaries exactly once.",
+        "relationship": "directional",
+        "reviewsSteps": [
+          "s1",
+          "s3",
+          "s5",
+          "s9",
+          "s10"
+        ],
+        "choices": [
+          {
+            "text": "Right atrium → right ventricle → lungs → left atrium → left ventricle",
+            "feedback": "The heart wall drains to the right side. The pulmonary arteries take the cell to the lungs. Pulmonary veins return it to the left side."
+          },
+          {
+            "text": "Left atrium → left ventricle → lungs → right atrium → right ventricle",
+            "feedback": "This sends the left ventricle into the pulmonary circuit.",
+            "followUp": {
+              "prompt": "Which chamber receives the coronary sinus?",
+              "choices": [
+                {
+                  "text": "Right atrium",
+                  "feedback": "The coronary sinus carries systemic venous blood from the myocardium."
+                },
+                {
+                  "text": "Left atrium",
+                  "feedback": "Its normal inflow is from the lungs."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Each ventricle ejects 70 mL per beat at rest. Why does one have a thicker muscular wall even with equal stroke volumes?",
+        "hint": "Compare the pressure needed to push the same flow through each circuit.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s4"
+        ],
+        "choices": [
+          {
+            "text": "The left ventricle generates a larger pressure difference against greater systemic resistance.",
+            "feedback": "The circuits are in series. Their average flows match, while the left ventricle does more pressure–volume work per beat."
+          },
+          {
+            "text": "The right ventricle needs more force because its blood contains less oxygen.",
+            "feedback": "The oxygen content identifies a location in the circuit. It does not specify the resistance downstream.",
+            "followUp": {
+              "prompt": "If flow is fixed, which circuit requires a larger pressure drop?",
+              "choices": [
+                {
+                  "text": "The circuit with higher resistance",
+                  "feedback": "Pressure drop equals flow multiplied by resistance."
+                },
+                {
+                  "text": "The circuit with lower resistance",
+                  "feedback": "A lower resistance permits that flow at a smaller pressure drop."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -520,11 +686,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Track a single parcel through both circuits, then locate the first vessel or chamber affected by an obstruction.",
+      "goal": "Lab 12 traced a route through the heart. Now freeze the beat. Use three pressures to decide which valves permit flow, then use the electrical trace to explain why ventricular pressure is changing.",
       "concepts": [
         {
           "title": "Direction names the vessel",
@@ -831,6 +999,37 @@
             "Portal venous blood crosses a second capillary bed before returning via hepatic veins."
           ]
         ]
+      },
+      {
+        "title": "Can blood leave the left ventricle yet? Four snapshots of one beat",
+        "headers": [
+          "Phase",
+          "Left atrium / ventricle / aorta in mmHg",
+          "Valve state and flow"
+        ],
+        "rows": [
+          [
+            "Filling",
+            "10 / 6 / 80",
+            "Atrial pressure exceeds ventricular pressure. The mitral valve is open, and the aortic valve is closed."
+          ],
+          [
+            "Early contraction",
+            "9 / 40 / 80, ventricular pressure rising",
+            "The mitral valve has closed. The aortic valve has yet to open. Pressure increases at constant ventricular volume."
+          ],
+          [
+            "Ejection",
+            "8 / 120 / 110",
+            "The ventricle now exceeds aortic pressure. Blood moves through the aortic valve into the systemic circuit."
+          ],
+          [
+            "Early relaxation",
+            "9 / 40 / 90, ventricular pressure falling",
+            "Both valves are closed again. A single pressure ranking cannot distinguish the two closed-valve phases without the direction of change."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
@@ -839,6 +1038,9 @@
       },
       {
         "label": "Vander’s Human Physiology, 16th ed. · Figure 12.14, p. 374"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Ch. 12 · Electrical excitation and the cardiac cycle, PDF pp. 400–408"
       }
     ],
     "figures": [

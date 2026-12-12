@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-amino-acid-chemistry",
     "number": 24,
-    "version": 1,
+    "version": 2,
     "title": "Amino acids, charge and protein structure",
     "week": 2,
     "supplemental": true,
@@ -28,20 +28,25 @@
     "steps": [
       {
         "id": "s1",
-        "prompt": "Which side chain helps a peptide bind a negatively charged surface?",
+        "prompt": "Near pH 7, which exposed side chain would favor an electrostatic attraction to a negatively charged surface?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v1",
+              "text": "Lysine",
+              "kind": "proves"
+            },
             {
               "id": "v0",
               "text": "Leucine",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "Lysine",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Glutamate",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -49,7 +54,7 @@
         "teachNote": "Compare a terminal amino group with a hydrocarbon.",
         "feedback": {
           "correct": "Lysine normally carries a positive side-chain charge near neutral pH.",
-          "incorrect": "Compare a terminal amino group with a hydrocarbon."
+          "incorrect": "Opposite charges attract. Look for a side chain carrying a protonated amino group."
         },
         "next": {
           "correct": "s2",
@@ -59,20 +64,25 @@
       },
       {
         "id": "s2",
-        "prompt": "Which residue forms a covalent bridge with a second copy under oxidizing conditions?",
+        "prompt": "Which two identical residues can form a disulfide link under oxidizing conditions?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Cysteine",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Serine",
+              "kind": "false"
             },
             {
               "id": "v1",
               "text": "Methionine",
               "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Cysteine",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -80,7 +90,7 @@
         "teachNote": "Inspect how sulfur is bonded.",
         "feedback": {
           "correct": "Cysteine has a thiol that can form a disulfide.",
-          "incorrect": "Inspect how sulfur is bonded."
+          "incorrect": "Sulfur must be in a free thiol to form this common protein crosslink."
         },
         "next": {
           "correct": "s3",
@@ -104,6 +114,11 @@
               "id": "v1",
               "text": "Glycine",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Threonine",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -111,7 +126,7 @@
         "teachNote": "Look for four distinct substituents.",
         "feedback": {
           "correct": "Glycine has two hydrogens attached to the alpha carbon.",
-          "incorrect": "Look for four distinct substituents."
+          "incorrect": "Focus on the four groups bonded directly to the alpha carbon, even if the side chain has another stereocenter."
         },
         "next": {
           "correct": "s4",
@@ -121,20 +136,25 @@
       },
       {
         "id": "s4",
-        "prompt": "Which is more likely buried in a soluble protein?",
+        "prompt": "Which side chain is most likely buried in a soluble protein’s nonpolar core near neutral pH?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Isoleucine",
-              "kind": "proves"
-            },
-            {
               "id": "v1",
               "text": "Aspartate",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Arginine",
+              "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Isoleucine",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -142,7 +162,7 @@
         "teachNote": "Think about the solvent around the folded protein.",
         "feedback": {
           "correct": "A nonpolar branched side chain is often buried away from water.",
-          "incorrect": "Think about the solvent around the folded protein."
+          "incorrect": "An ionized side chain often interacts favorably with water at a protein surface."
         },
         "next": {
           "correct": "s5",
@@ -158,14 +178,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Glycine",
-              "kind": "false"
-            },
-            {
               "id": "v1",
               "text": "Proline",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "Valine",
+              "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Glycine",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -173,7 +198,7 @@
         "teachNote": "Compare ring closure with a single hydrogen.",
         "feedback": {
           "correct": "The proline side chain loops back to the backbone nitrogen.",
-          "incorrect": "Compare ring closure with a single hydrogen."
+          "incorrect": "Check whether the side chain attaches back to the backbone nitrogen."
         },
         "next": {
           "correct": "s6",
@@ -189,14 +214,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Tyrosine",
-              "kind": "proves"
-            },
-            {
               "id": "v1",
               "text": "Phenylalanine",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "Tryptophan",
+              "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "Tyrosine",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -204,7 +234,7 @@
         "teachNote": "Identify the ring with a hydroxyl.",
         "feedback": {
           "correct": "The tyrosine phenolic hydroxyl can accept a phosphate.",
-          "incorrect": "Identify the ring with a hydroxyl."
+          "incorrect": "An aromatic ring alone cannot supply the hydroxyl used by a tyrosine kinase."
         },
         "next": {
           "correct": "s7",
@@ -228,6 +258,11 @@
               "id": "v1",
               "text": "One half",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "About one tenth",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -235,7 +270,7 @@
         "teachNote": "Insert zero for pH minus pKa.",
         "feedback": {
           "correct": "Equal acid and base concentrations define the midpoint.",
-          "incorrect": "Insert zero for pH minus pKa."
+          "incorrect": "At the midpoint, the neutral and protonated forms are equally abundant."
         },
         "next": {
           "correct": "s8",
@@ -250,6 +285,11 @@
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Arginine",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Glutamine",
@@ -266,7 +306,7 @@
         "teachNote": "Check the functional group at the end of the side chain.",
         "feedback": {
           "correct": "Glutamine contains an amide while glutamate has a carboxylate.",
-          "incorrect": "Check the functional group at the end of the side chain."
+          "incorrect": "An amide and a carboxylic acid behave differently near neutral pH."
         },
         "next": {
           "correct": "s9",
@@ -398,20 +438,20 @@
         "choices": [
           {
             "text": "Two methionines",
-            "feedback": "Find the sulfur-bearing residue with a free thiol.",
+            "feedback": "Methionine has sulfur, but each sulfur is bonded to two carbons.",
             "followUp": {
-              "prompt": "Which residue forms a covalent bridge with a second copy under oxidizing conditions?",
+              "prompt": "Which sulfur group can lose hydrogen as a disulfide forms?",
               "choices": [
                 {
-                  "text": "Methionine",
-                  "feedback": "Inspect how sulfur is bonded."
+                  "text": "A thiol, –SH",
+                  "feedback": "Two such groups can oxidize to –S–S–."
                 },
                 {
-                  "text": "Cysteine",
-                  "feedback": "Cysteine has a thiol that can form a disulfide."
+                  "text": "A thioether, –S– between carbons",
+                  "feedback": "It has no sulfur-bound hydrogen to remove."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -427,17 +467,17 @@
         "choices": [
           {
             "text": "About 2",
-            "feedback": "Start from equal populations at the midpoint.",
+            "feedback": "The difference of two pH units is the exponent of ten in the ratio.",
             "followUp": {
-              "prompt": "For histidine at its side-chain pKa, what fraction is neutral?",
+              "prompt": "One pH unit above pKa, how much more abundant is the deprotonated form?",
               "choices": [
                 {
-                  "text": "Nearly all",
-                  "feedback": "Insert zero for pH minus pKa."
+                  "text": "Twofold",
+                  "feedback": "A pH difference is an exponent, not the abundance ratio."
                 },
                 {
-                  "text": "One half",
-                  "feedback": "Equal acid and base concentrations define the midpoint."
+                  "text": "Tenfold",
+                  "feedback": "The scale is logarithmic. Each additional unit multiplies the ratio by ten."
                 }
               ],
               "answerIndex": 1
@@ -456,20 +496,20 @@
         "choices": [
           {
             "text": "Isoleucine",
-            "feedback": "Compare side-chain bulk.",
+            "feedback": "A branched side chain leaves less room for tight backbone angles.",
             "followUp": {
-              "prompt": "Which residue lacks a chiral alpha carbon?",
+              "prompt": "Which side chain leaves the most room for an unusual turn?",
               "choices": [
                 {
-                  "text": "Alanine",
-                  "feedback": "Look for four distinct substituents."
+                  "text": "A single hydrogen",
+                  "feedback": "Less bulk reduces steric clashes."
                 },
                 {
-                  "text": "Glycine",
-                  "feedback": "Glycine has two hydrogens attached to the alpha carbon."
+                  "text": "A branched hydrocarbon",
+                  "feedback": "Branching near the backbone can restrict the available angles."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -478,24 +518,28 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Compare side-chain bulk."
+        "hint": "Compare side-chain bulk.",
+        "reviewsSteps": [
+          "s3",
+          "s5"
+        ]
       },
       {
         "prompt": "Which substitution removes a hydroxyl while retaining an aromatic ring?",
         "choices": [
           {
             "text": "Tyrosine to serine",
-            "feedback": "Track the ring and hydroxyl independently.",
+            "feedback": "Serine keeps the hydroxyl group and loses the ring. Check both requirements again.",
             "followUp": {
-              "prompt": "Which aromatic residue offers a common phosphorylation site?",
+              "prompt": "If a substitution must preserve an aromatic ring, which side chain could replace tyrosine?",
               "choices": [
                 {
-                  "text": "Tyrosine",
-                  "feedback": "The tyrosine phenolic hydroxyl can accept a phosphate."
+                  "text": "A benzyl group",
+                  "feedback": "Phenylalanine keeps the ring and lacks the hydroxyl."
                 },
                 {
-                  "text": "Phenylalanine",
-                  "feedback": "Identify the ring with a hydroxyl."
+                  "text": "A hydroxymethyl group",
+                  "feedback": "Serine keeps a hydroxyl but loses the ring."
                 }
               ],
               "answerIndex": 0
@@ -507,7 +551,10 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Track the ring and hydroxyl independently."
+        "hint": "Track the ring and hydroxyl independently.",
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "answerIndex": 0,
@@ -536,7 +583,80 @@
               "answerIndex": 1
             }
           }
+        ],
+        "reviewsSteps": [
+          "s4"
         ]
+      },
+      {
+        "prompt": "A secreted antibody loses one interchain disulfide when a cysteine becomes serine. The new residue still has a polar side chain. Why might assembly fail in the endoplasmic reticulum?",
+        "hint": "Name the bond that must form before considering where the protein travels next.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s2",
+          "s10"
+        ],
+        "choices": [
+          {
+            "text": "The Golgi normally adds the missing sulfur to serine.",
+            "feedback": "A change in location cannot replace the original residue.",
+            "followUp": {
+              "prompt": "Which feature is already specified by the translated sequence?",
+              "choices": [
+                {
+                  "text": "The position of cysteine residues",
+                  "feedback": "Folding brings selected pairs together."
+                },
+                {
+                  "text": "The exact pairing of every disulfide before folding",
+                  "feedback": "Pairing depends on which groups meet during folding."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "The hydroxyl can hydrogen-bond but cannot supply the missing sulfur.",
+            "feedback": "The original two thiols formed a covalent link. Serine can retain polarity without restoring that connection between chains."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Two histidines lie in different binding sites. One has a side-chain pKa of 6 and the other 8. At pH 7, which is more likely to attract a negatively charged ligand?",
+        "hint": "For each site, compare the pH with its own pKa.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s1",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "choices": [
+          {
+            "text": "The site with pKa 8",
+            "feedback": "At pH 7 this site is about 91% protonated. The site with pKa 6 is only about 9% protonated. Protonated histidine is positive."
+          },
+          {
+            "text": "The site with pKa 6",
+            "feedback": "At a pH above its pKa, histidine is predominantly neutral.",
+            "followUp": {
+              "prompt": "If pH falls below pKa, which state becomes more common?",
+              "choices": [
+                {
+                  "text": "Deprotonated",
+                  "feedback": "That form becomes more common as pH rises."
+                },
+                {
+                  "text": "Protonated",
+                  "feedback": "A greater availability of protons favors this form."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -544,11 +664,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Predict what changes when a side chain moves into water, changes protonation state, or is replaced by another residue.",
+      "goal": "A secreted antibody folds in the endoplasmic reticulum before it reaches the Golgi. Which side chains hold its chains together, and which can change how it binds a charged surface? Separate covalent links from attractions that change with pH.",
       "concepts": [
         {
           "title": "Free amino acid versus residue",
@@ -794,11 +916,40 @@
             "Nonpolar branched side chain · replaces glutamate in sickle hemoglobin"
           ]
         ]
+      },
+      {
+        "title": "Three changes to a folded protein",
+        "headers": [
+          "Observation",
+          "Chemical explanation",
+          "A useful comparison"
+        ],
+        "rows": [
+          [
+            "Reduction separates two chains",
+            "A disulfide between two cysteines can be reduced to two thiols.",
+            "Methionine also contains sulfur, but its sulfur has two carbon neighbors and lacks a free thiol."
+          ],
+          [
+            "Binding weakens as pH rises",
+            "A histidine side chain with pKa 6 is about half protonated at pH 6. At pH 7 the neutral form outnumbers the positive form ten to one.",
+            "Ask whether the binding partner was negative. Loss of positive charge can weaken that attraction."
+          ],
+          [
+            "An exposed patch becomes less soluble",
+            "Replacing glutamate with valine removes a negative group and adds a nonpolar surface near neutral pH.",
+            "Check the location. Nonpolar side chains can be favorable inside a soluble protein yet promote aggregation when exposed."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
       {
         "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Fig. 3–2 · PDF p. 145"
+      },
+      {
+        "label": "Alberts et al., Molecular Biology of the Cell, 6th ed. · Ch. 3 · Protein structure and disulfide bonds, Fig. 3–25, PDF p. 162"
       }
     ],
     "figures": [

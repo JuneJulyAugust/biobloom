@@ -443,6 +443,56 @@ describe('December review card', () => {
     expect(screen.getByRole('status')).toHaveTextContent(first.choices[first.answerIndex].feedback!)
   })
 
+  it('coaches a retry and explains the answer once the last try is spent', async () => {
+    const user = userEvent.setup()
+    const lab = inflammationLab.lab as GuidedLab
+    const step = lab.steps.find(s => s.kind === 'justification' && s.maxRetries === 2)!
+    if (step.kind !== 'justification') throw new Error('Expected a two-try choice question')
+    const wrong = step.response.choices.find(c => c.id !== step.response.correctChoiceId)!
+    function Player() {
+      const [run, setRun] = useState({ ...createLabRun(lab), currentStepId: step.id })
+      return <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={setRun} />
+    }
+    render(<Player />)
+    await user.click(screen.getByRole('button', { name: 'Challenges' }))
+    const challenge = () => within(screen.getByRole('region', { name: 'Current challenge' }))
+    await user.click(challenge().getByRole('button', { name: wrong.text }))
+    expect(challenge().getByRole('status')).toHaveTextContent(step.feedback.incorrect)
+    await user.click(challenge().getByRole('button', { name: 'Try this challenge again' }))
+    await user.click(challenge().getByRole('button', { name: wrong.text }))
+    expect(challenge().getByRole('status')).toHaveTextContent(step.feedback.correct)
+  })
+
+  it('revisits a first-pass lab miss without renumbering the question or losing its follow-up', async () => {
+    const user = userEvent.setup()
+    const lab = structuredClone(inflammationLab.lab) as GuidedLab
+    const firstStep = lab.steps[0]
+    const targeted = lab.practice![1]
+    targeted.reviewsSteps = [firstStep.id]
+    const record = vi.fn()
+    const scope = { studentId: 'lab-targeted', date: '2026-12-12', record, onError: vi.fn() }
+    const run: LabRunState = {
+      ...createLabRun(lab), currentStepId: 'complete', completed: true, history: [
+        { stepId: firstStep.id, relationship: firstStep.relationship, outcome: 'incorrect', attemptsOnStep: 1 },
+        { stepId: firstStep.id, relationship: firstStep.relationship, outcome: 'correct', attemptsOnStep: 2 },
+      ],
+    }
+    const mount = () => render(<ReviewDrafts.Provider value={scope}>
+      <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={vi.fn()} />
+    </ReviewDrafts.Provider>)
+    const view = mount()
+    expect(screen.getByRole('heading', { name: targeted.prompt })).toBeVisible()
+    const wrong = targeted.choices.find(c => c.followUp)!
+    await user.click(screen.getByRole('button', { name: wrong.text }))
+    expect(record).toHaveBeenCalledWith(expect.objectContaining({
+      questionId: 'lab/' + lab.id + '#2', stepId: 'first', correct: false,
+    }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    view.unmount()
+    mount()
+    expect(screen.getByRole('heading', { name: wrong.followUp!.prompt })).toBeVisible()
+  })
+
   it('keeps model predictions ungraded and carries the challenge through a worked retry', async () => {
     const user = userEvent.setup()
     const lab = complementLab.lab as GuidedLab
