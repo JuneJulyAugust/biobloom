@@ -18,6 +18,7 @@ export type ReviewMetricEvent = {
   questionId: string
   localDate?: string
   selectedChoiceIds?: string[]
+  confidence?: 'sure' | 'unsure'
   correct: boolean
   independent: boolean
   relationship?: RelationshipKind
@@ -34,6 +35,10 @@ export type TrapMetricSummary = {
 }
 
 export type ReviewMetricsReport = {
+  firstAttempts: { correct: number; total: number }
+  repeatAttempts: { correct: number; total: number }
+  sureAttempts: { correct: number; total: number }
+  selectAll: { correct: number; total: number; omissions: number }
   traps: Record<TrapTag, TrapMetricSummary>
   verifyFalseClaimAccuracy: { correct: number; total: number }
   justification: { proves: number; relatedNotProving: number; total: number }
@@ -52,6 +57,7 @@ function deriveEvidenceState(
   return 'suspected'
 }
 
+/** Events arrive in submission order, including any locally pending answers. */
 export function computeTrapMetrics(
   events: ReviewMetricEvent[],
   cardsById: Record<string, ReviewCard>,
@@ -78,6 +84,11 @@ export function computeTrapMetrics(
     RELATIONSHIP_KINDS.map((kind) => [kind, { correct: 0, total: 0 }]),
   ) as Record<RelationshipKind, { correct: number; total: number }>
 
+  const seen = new Set<string>()
+  const firstAttempts = { correct: 0, total: 0 }
+  const repeatAttempts = { correct: 0, total: 0 }
+  const sureAttempts = { correct: 0, total: 0 }
+  const selectAll = { correct: 0, total: 0, omissions: 0 }
   const verifyFalseClaimAccuracy = { correct: 0, total: 0 }
   const justification = { proves: 0, relatedNotProving: 0, total: 0 }
   const transferAccuracy = { correct: 0, total: 0 }
@@ -88,6 +99,21 @@ export function computeTrapMetrics(
     if (isFlagged) continue
 
     if (event.eventType === 'card_attempt' && event.independent && card?.status === 'verified') {
+      const attempts = seen.has(event.questionId) ? repeatAttempts : firstAttempts
+      seen.add(event.questionId)
+      attempts.total++
+      if (event.correct) attempts.correct++
+      if (event.confidence === 'sure') {
+        sureAttempts.total++
+        if (event.correct) sureAttempts.correct++
+      }
+      if (card.responseFormat === 'select_all') {
+        selectAll.total++
+        if (event.correct) selectAll.correct++
+        else if (event.selectedChoiceIds?.length && card.acceptedChoiceSets.every(set =>
+          set.some(id => !event.selectedChoiceIds?.includes(id)))) selectAll.omissions++
+      }
+
       const exposedTraps = new Set<TrapTag>()
       for (const option of card.options) {
         if (!option.isKeyChoice && option.trap) exposedTraps.add(option.trap)
@@ -142,6 +168,10 @@ export function computeTrapMetrics(
   ) as Record<TrapTag, TrapMetricSummary>
 
   return {
+    firstAttempts,
+    repeatAttempts,
+    sureAttempts,
+    selectAll,
     traps,
     verifyFalseClaimAccuracy,
     justification,

@@ -21,7 +21,14 @@ const exportNamesByChapter = {
 }
 
 function renderQuestions(name, questions) {
-  return `export const ${name}: StudyQuestion[] = ${JSON.stringify(questions, null, 2)}\n`
+  // The import pipeline uses these fields to place each question in its chapter.
+  const fixtures = questions.map((question) => {
+    const fixture = { ...question }
+    delete fixture.chapterId
+    delete fixture.sourceOrder
+    return fixture
+  })
+  return `export const ${name}: StudyQuestion[] = ${JSON.stringify(fixtures, null, 2)}\n`
 }
 
 function chapterProgress(chapter) {

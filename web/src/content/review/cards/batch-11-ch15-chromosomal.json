@@ -2,7 +2,7 @@
   {
     "questionId": "2005-Q26",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "16437bbfe34e",
     "status": "verified",
     "responseFormat": "single",
@@ -12,7 +12,7 @@
     "takeaway": "Affected son proves parents Ii and carrier mother; daughter type O normal-vision = 1/2 × 1/4 × 1 = 1/8.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Probability that the next child is simultaneously a daughter, blood type O, and normal-sighted.",
+      "askedFor": "The first son’s type O proves that each parent can pass O. His color blindness identifies his mother as a carrier. A daughter receives a normal X from her father. Multiply the probability of a daughter by the probability of type O.",
       "entities": ["I^A i type A parents", "X^B X^b carrier mother", "X^B Y normal father", "ii X^b Y son"]
     },
     "options": [
@@ -138,7 +138,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Overreach: both parents carry recessive i and the father passes X^B, so an ii normal-vision daughter occurs at 1/8.",
+        "rowSummary": "Both parents carry recessive i and the father passes X^B, so an ii normal-vision daughter occurs at 1/8.",
         "diagramFocus": "prob"
       }
     ],
@@ -158,7 +158,7 @@
   {
     "questionId": "2006-Q19",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "7d4638981ba7",
     "status": "verified",
     "responseFormat": "single",
@@ -168,7 +168,7 @@
     "takeaway": "Carrier mother × unaffected father: daughters get father's normal X (0% affected); sons get mother's X (50%).",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Disease risk for the child of individuals 1 and 2, conditioned separately on the child being a girl or a boy.",
+      "askedFor": "Use the pedigree to determine which X each parent can transmit. An unaffected father passes his normal X to every daughter. A son receives his X from the carrier mother, so the risk depends on which of her two copies he inherits.",
       "entities": ["carrier mother X^A X^a", "unaffected father X^A Y", "daughter", "son"]
     },
     "options": [
@@ -314,7 +314,7 @@
   {
     "questionId": "2008-Q12",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "76e9297c3f59",
     "status": "verified",
     "responseFormat": "single",
@@ -324,7 +324,7 @@
     "takeaway": "An affected girl needs a mutant X from her father, but affected boys die before reproducing.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Why homozygous affected females almost never occur for a recessive X-linked allele that kills boys before puberty.",
+      "askedFor": "Under the simple recessive model a girl would need an altered X from each parent. The stated early mortality makes transmission from an affected father unlikely. The rarity follows from that reproductive constraint.",
       "entities": ["X-linked recessive allele", "hemizygous affected boys", "carrier mothers", "X^d X^d daughters"]
     },
     "options": [
@@ -347,7 +347,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: fathers cannot pass an X to sons, but mothers pass an X to every daughter, carriers half the time.",
+        "rowSummary": "Fathers cannot pass an X to sons, but mothers pass an X to every daughter, carriers half the time.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -391,7 +391,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Overreach: homozygous females do express X-linked recessive traits; this disorder is rare in girls only because affected fathers die.",
+        "rowSummary": "Homozygous females do express X-linked recessive traits; this disorder is rare in girls only because affected fathers die.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -419,7 +419,7 @@
         "decisiveClaimId": "d2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: the father's X must carry the allele, yet affected males die before reproducing, so X^d X^d daughters almost never arise.",
+        "rowSummary": "The father's X must carry the allele, yet affected males die before reproducing, so X^d X^d daughters almost never arise.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -461,7 +461,7 @@
   {
     "questionId": "2009-Q50",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d6e9751265e5",
     "status": "verified",
     "responseFormat": "single",
@@ -476,7 +476,7 @@
     "takeaway": "With an X^A Y father, daughters cannot be affected; sons inherit the carrier mother's X^a half the time.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Risk that the child of individuals 1 and 2 is affected, given separately that it is a girl or a boy.",
+      "askedFor": "For each child, separate the chance of being a son from the chance of inheriting the maternal variant. If the question already specifies a son, the first condition has been met. An unaffected father supplies his normal X to daughters.",
       "entities": ["carrier mother X^A X^a", "unaffected father X^A Y", "daughter X^A X^-", "son X^- Y"]
     },
     "options": [
@@ -613,7 +613,7 @@
   {
     "questionId": "2010-Q12",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c0270099be4d",
     "status": "verified",
     "responseFormat": "single",
@@ -623,7 +623,7 @@
     "takeaway": "Score only the eye/coat pair: recombinant brown-eye white-coat plus black-eye brown-coat = 150/1000 = 15%.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Recombination frequency between the eye-color and coat-color genes only, ignoring hair length.",
+      "askedFor": "Ignore hair length because only eye and coat color are being mapped. Pool the two hair classes within each recombinant combination. The four relevant counts add to 150 out of 1,000 offspring, giving a recombination frequency of 15%.",
       "entities": ["parental black-eye white-coat", "parental brown-eye brown-coat", "recombinant brown-eye white-coat (49 + 36)", "recombinant black-eye brown-coat (42 + 23)", "1000 total progeny"]
     },
     "options": [
@@ -760,7 +760,7 @@
   {
     "questionId": "2011-Q33",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "85a48d5415c1",
     "status": "verified",
     "responseFormat": "single",
@@ -770,7 +770,7 @@
     "takeaway": "Symptom-free parents can still have a hemophilic son, because an asymptomatic carrier mother passes her mutant X.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which statement about X-linked recessive hemophilia is INCORRECT?",
+      "askedFor": "Someone can carry an altered X without showing the recessive trait. A son receives his X from his mother and his Y from his father. Two parents with no symptoms can therefore have an affected son.",
       "entities": ["X^h Y affected father", "X^H X^H noncarrier mother", "X^H X^h carrier daughter", "hemizygous males"]
     },
     "options": [
@@ -790,7 +790,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: sons inherit the father's Y, never his X, so a noncarrier mother guarantees an unaffected son.",
+        "rowSummary": "Sons inherit the father's Y, never his X, so a noncarrier mother guarantees an unaffected son.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -809,7 +809,7 @@
         "decisiveClaimId": "b1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: every daughter receives the father's only X, X^h, plus a normal maternal X^H, making her a carrier.",
+        "rowSummary": "Every daughter receives the father's only X, X^h, plus a normal maternal X^H, making her a carrier.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -828,7 +828,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: males carry one X, so they have a single copy of each X-linked gene.",
+        "rowSummary": "Males carry one X, so they have a single copy of each X-linked gene.",
         "diagramFocus": "pedigrees"
       },
       {
@@ -890,7 +890,7 @@
   {
     "questionId": "2012-Q37",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "65f59413ebda",
     "status": "verified",
     "responseFormat": "single",
@@ -900,7 +900,7 @@
     "takeaway": "X^c X^c Y son from normal parents: carrier mother's sister X^c chromatids failed to separate in meiosis II.",
     "diagramSpecId": "genetics-meiosis-nondisjunction",
     "verifySteps": {
-      "askedFor": "Which meiotic error yields a color-blind XXY son when both parents have normal vision?",
+      "askedFor": "The father supplies the Y. His normal X cannot account for either altered X in the child. A carrier mother can supply two copies of her altered X if the sister chromatids travel together during the second meiotic division.",
       "entities": ["X^C Y normal father", "X^C X^c carrier mother", "X^c X^c Y Klinefelter son", "meiosis I homolog separation", "meiosis II sister-chromatid separation"]
     },
     "options": [
@@ -932,7 +932,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: a meiosis I error makes an X^C X^c egg, but the son then carries a dominant normal allele.",
+        "rowSummary": "A meiosis I error makes an X^C X^c egg, but the son then carries a dominant normal allele.",
         "diagramFocus": "nd1"
       },
       {
@@ -969,7 +969,7 @@
         "decisiveClaimId": "b2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: sister X^c chromatids stay together in meiosis II, and a Y sperm completes a color-blind X^c X^c Y son.",
+        "rowSummary": "Sister X^c chromatids stay together in meiosis II, and a Y sperm completes a color-blind X^c X^c Y son.",
         "diagramFocus": "nd2"
       },
       {
@@ -1000,7 +1000,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: a paternal meiosis I error yields X^C Y sperm, but the father's X^C gives the son normal vision.",
+        "rowSummary": "A paternal meiosis I error yields X^C Y sperm, but the father's X^C gives the son normal vision.",
         "diagramFocus": "nd1"
       },
       {
@@ -1031,7 +1031,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Fails: paternal meiosis II errors yield X^C X^C or YY sperm, producing XXX or XYY, never X^c X^c Y.",
+        "rowSummary": "Paternal meiosis II errors yield X^C X^C or YY sperm, producing XXX or XYY, never X^c X^c Y.",
         "diagramFocus": "nd2"
       },
       {
@@ -1053,7 +1053,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: X inactivation silences existing X chromosomes; it cannot create XXY or supply two recessive alleles."
+        "rowSummary": "X inactivation silences existing X chromosomes; it cannot create XXY or supply two recessive alleles."
       }
     ],
     "justification": {
@@ -1072,7 +1072,7 @@
   {
     "questionId": "2012-Q41",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b0ee536e581d",
     "status": "verified",
     "responseFormat": "single",
@@ -1082,7 +1082,7 @@
     "takeaway": "Turner syndrome is 45,XO monosomy X: one X, no second sex chromosome, female development without SRY.",
     "diagramSpecId": "genetics-meiosis-nondisjunction",
     "verifySteps": {
-      "askedFor": "Which sex-chromosome karyotype defines Turner syndrome?",
+      "askedFor": "Count sex chromosomes separately from the 44 autosomes. One X and no second sex chromosome gives 45 chromosomes in total. The symbol 0 in older notation stands for an absence, rather than another chromosome.",
       "entities": ["XO monosomy X", "XXYY and XXXXY male variants", "YO", "XXX trisomy X", "SRY on the Y chromosome"]
     },
     "options": [
@@ -1102,7 +1102,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: Turner individuals have one X and no second sex chromosome (45,X), developing as sterile females.",
+        "rowSummary": "Turner individuals have one X and no second sex chromosome (45,X), developing as sterile females.",
         "diagramFocus": "nd1"
       },
       {
@@ -1124,7 +1124,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: XXYY carries SRY plus extra X and Y chromosomes, a male Klinefelter variant, not a monosomy.",
+        "rowSummary": "XXYY carries SRY plus extra X and Y chromosomes, a male Klinefelter variant, not a monosomy.",
         "diagramFocus": "nd1"
       },
       {
@@ -1146,7 +1146,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: XXXXY is a male with three extra X chromosomes, the opposite of a missing sex chromosome.",
+        "rowSummary": "XXXXY is a male with three extra X chromosomes, the opposite of a missing sex chromosome.",
         "diagramFocus": "nd1"
       },
       {
@@ -1190,7 +1190,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: XXX is trisomy X with an extra chromosome, whereas Turner syndrome lacks one sex chromosome.",
+        "rowSummary": "XXX is trisomy X with an extra chromosome, whereas Turner syndrome lacks one sex chromosome.",
         "diagramFocus": "nd1"
       }
     ],
@@ -1210,7 +1210,7 @@
   {
     "questionId": "2013-Q34",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3afeceafa4c5",
     "status": "verified",
     "responseFormat": "single",
@@ -1220,7 +1220,7 @@
     "takeaway": "Morgan chose Drosophila for fast, prolific, cheap breeding and few visible chromosomes, not genetic engineering.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Which listed trait was NOT a reason Morgan originally adopted Drosophila melanogaster?",
+      "askedFor": "Place yourself in an early genetics laboratory. Short generations, many offspring and visible traits make crosses informative quickly. A method invented much later cannot explain the original choice of organism.",
       "entities": ["two-week generation time", "hundreds of offspring per mating", "four chromosome pairs", "spontaneous white-eye mutant", "later transgenic tools"]
     },
     "options": [
@@ -1335,7 +1335,7 @@
   {
     "questionId": "2013-Q40",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2ae3e29f5d43",
     "status": "verified",
     "responseFormat": "single",
@@ -1345,7 +1345,7 @@
     "takeaway": "Place genes by distance from E (H 12, G 17, F 22); intervals H-G 5, G-F 5 confirm EHGF.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Which linear gene order makes all six pairwise crossover frequencies additive?",
+      "askedFor": "Put E at zero and place the other genes tentatively at 12, 17 and 22 map units. The two five-unit gaps give a way to check the order against distances that do not involve E.",
       "entities": ["E-H 12", "E-G 17", "E-F 22", "H-G 5", "G-F 5", "H-F 10"]
     },
     "options": [
@@ -1491,7 +1491,7 @@
   {
     "questionId": "2015-Q35",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e4a2c982ab44",
     "status": "verified",
     "responseFormat": "single",
@@ -1501,7 +1501,7 @@
     "takeaway": "Two independent loci give 1/4; the partially linked pair gives 1/4 to 1/2; product lies between 1/16 and 1/8.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Range of probability that a selfed F1 seed is heterozygous at all four loci when two loci are partially linked.",
+      "askedFor": "Test the extremes. If all four loci assort independently, the chance of four heterozygotes is (1/2)⁴. If two move together as one block, it is (1/2)³. Partial linkage places the answer between those two limits.",
       "entities": ["two unlinked Aa loci (1/2 each)", "linked pair with recombination frequency r", "P(double heterozygote) = [(1 − r)^2 + r^2]/2", "F2 seed"]
     },
     "options": [
@@ -1524,7 +1524,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Far too high: even complete linkage caps the four-locus probability at 1/2 × 1/4 = 1/8."
+        "rowSummary": "Even a perfectly linked pair acts as just one block alongside two independent loci. Three one-half factors give at most one eighth."
       },
       {
         "choiceId": "b",
@@ -1545,7 +1545,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Skipped step: 1/4 to 1/2 is the linked pair alone; the two unlinked loci contribute another factor of 1/4."
+        "rowSummary": "This interval fits the linked pair alone. Two more independent loci must also remain heterozygous."
       },
       {
         "choiceId": "c",
@@ -1566,7 +1566,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Too high: complete linkage gives the ceiling 1/2 × 1/4 = 1/8, so values above 1/8 are impossible."
+        "rowSummary": "One eighth is the maximum at complete linkage. Partial linkage gives a smaller probability because some gametes are recombinant."
       },
       {
         "choiceId": "d",
@@ -1602,7 +1602,7 @@
         "decisiveClaimId": "d3",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: 1/4 from the unlinked loci times 1/4 to 1/2 from the linked pair gives 1/16 to 1/8."
+        "rowSummary": "The linked pair contributes between one quarter and one half. Multiply by one quarter for the two independent loci to get this interval."
       },
       {
         "choiceId": "e",
@@ -1623,7 +1623,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Reversed effect: partial linkage raises the linked pair's heterozygote probability above 1/4, so the total exceeds 1/16."
+        "rowSummary": "One sixteenth is the independent limit. Linkage favors the parental combinations and raises the chance of restoring both heterozygous loci together."
       }
     ],
     "justification": {
@@ -1642,7 +1642,7 @@
   {
     "questionId": "2018-Q35",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "77586c55474a",
     "status": "verified",
     "responseFormat": "single",
@@ -1652,7 +1652,7 @@
     "takeaway": "Prader-Willi/Angelman and mouse Igf2 show genomic imprinting: allele expression depends on which parent transmitted it.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Which inheritance example shares the parent-of-origin (genomic imprinting) pattern of Prader-Willi and Angelman syndromes?",
+      "askedFor": "Follow the same deletion through the mother and then through the father. If the outcome changes, ask which parental copy normally supplies the active gene product. An imprinted copy can be present in DNA yet silent in the relevant tissue.",
       "entities": ["imprinted 15q11-q13 region", "paternally expressed Igf2", "maternal Igf2 silenced by methylation", "complete and incomplete dominance", "X-linked transmission"]
     },
     "options": [
@@ -1675,7 +1675,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: pea flower color is complete Mendelian dominance; reciprocal crosses give identical results.",
+        "rowSummary": "Pea flower color is complete Mendelian dominance; reciprocal crosses give identical results.",
         "diagramFocus": "special"
       },
       {
@@ -1697,7 +1697,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: snapdragon pink flowers reflect incomplete dominance, identical in reciprocal crosses.",
+        "rowSummary": "Snapdragon pink flowers reflect incomplete dominance, identical in reciprocal crosses.",
         "diagramFocus": "special"
       },
       {
@@ -1716,7 +1716,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: only the paternal Igf2 allele is expressed, so a mutant allele's effect depends on parent of origin.",
+        "rowSummary": "Only the paternal Igf2 allele is expressed, so a mutant allele's effect depends on parent of origin.",
         "diagramFocus": "special"
       },
       {
@@ -1760,7 +1760,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: height is a polygenic, environment-influenced trait with continuous variation, not imprinting.",
+        "rowSummary": "Height is a polygenic, environment-influenced trait with continuous variation, not imprinting.",
         "diagramFocus": "special"
       }
     ],
@@ -1780,7 +1780,7 @@
   {
     "questionId": "2018-Q43",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cb192dadf34a",
     "status": "verified",
     "responseFormat": "single",
@@ -1790,7 +1790,7 @@
     "takeaway": "Rarest classes (3, 5) flip only ct versus parentals, so ct is middle: v–ct 13.2, ct–cv 6.4 cM.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Gene order and map distances in centimorgans for v, cv, and ct from the trihybrid testcross counts.",
+      "askedFor": "Compare the two rarest classes with the two most frequent parental classes. A double crossover can leave the outside markers in their original combination while switching the middle one. Here that marker is ct.",
       "entities": ["parentals v cv+ ct+ (580) and v+ cv ct (592)", "double crossovers v cv+ ct (3) and v+ cv ct+ (5)", "v–ct single crossovers 89 + 94", "ct–cv single crossovers 45 + 40", "1448 total progeny"]
     },
     "options": [
@@ -1945,7 +1945,7 @@
   {
     "questionId": "2020-Q42",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6b622ba85b67",
     "status": "verified",
     "responseFormat": "single",
@@ -1955,7 +1955,7 @@
     "takeaway": "Maternal effect: offspring coiling follows the mother's genotype, so a Dd mother gives all dextral offspring.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Which statement about maternal-effect shell coiling in Lymnaea peregra is FALSE?",
+      "askedFor": "The mother loads gene products into each egg before the embryo begins its own development. Her genotype therefore predicts the direction of coiling in this brood. The offspring’s own genotype becomes relevant when it supplies eggs to the next generation.",
       "entities": ["dd sinistral mother", "DD dextral father", "Dd F1", "maternal gene products in the egg", "F2 1 DD : 2 Dd : 1 dd"]
     },
     "options": [
@@ -1975,7 +1975,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: all-sinistral F1 from a dd mother and all-dextral F2 from Dd mothers show the maternal genotype controls coiling.",
+        "rowSummary": "All-sinistral F1 from a dd mother and all-dextral F2 from Dd mothers show the maternal genotype controls coiling.",
         "diagramFocus": "special"
       },
       {
@@ -2044,7 +2044,7 @@
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: sperm contribute no coiling determinants; the F1 is sinistral despite a DD dextral father.",
+        "rowSummary": "Sperm contribute no coiling determinants; the F1 is sinistral despite a DD dextral father.",
         "diagramFocus": "special"
       },
       {
@@ -2063,7 +2063,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": false,
-        "rowSummary": "True: the F2 is 1 DD : 2 Dd : 1 dd; only dd mothers, one quarter, give all-sinistral broods.",
+        "rowSummary": "The F2 is 1 DD : 2 Dd : 1 dd; only dd mothers, one quarter, give all-sinistral broods.",
         "diagramFocus": "special"
       }
     ],
@@ -2083,7 +2083,7 @@
   {
     "questionId": "2021-Q36",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c90f6038a06c",
     "status": "verified",
     "responseFormat": "single",
@@ -2098,7 +2098,7 @@
     "takeaway": "Equal parental and nonparental ditypes mean independent assortment; no tetratypes means both genes sit beside their centromeres.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "What the tetrad counts imply about linkage between the leucine and amphotericin genes and between each gene and its centromere.",
+      "askedFor": "Separate the evidence for assortment from the evidence for crossing over. Equal parental and nonparental ditypes suggest independent assortment. No tetratypes in the sample is consistent with both markers being near their centromeres, although it cannot give an exact distance.",
       "entities": ["leucine-independent amphotericin-resistant haploid", "leucine-requiring amphotericin-sensitive haploid", "parental and nonparental ditype tetrads", "tetratype tetrads", "centromeres"]
     },
     "options": [
@@ -2121,7 +2121,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Fails: linkage would make parental combinations dominate; equal frequencies of all four classes show independent assortment."
+        "rowSummary": "Linkage would make parental combinations dominate; equal frequencies of all four classes show independent assortment."
       },
       {
         "choiceId": "b",
@@ -2142,7 +2142,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Fails: tight linkage would make parental ditypes greatly outnumber nonparental ditypes, but both total 53."
+        "rowSummary": "Tight linkage would make parental ditypes greatly outnumber nonparental ditypes, but both total 53."
       },
       {
         "choiceId": "c",
@@ -2172,7 +2172,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: separate chromosomes fit, but genes far from centromeres would create tetratypes, which the data lack."
+        "rowSummary": "Separate chromosomes fit, but genes far from centromeres would create tetratypes, which the data lack."
       },
       {
         "choiceId": "d",
@@ -2248,7 +2248,7 @@
   {
     "questionId": "2021-Q39",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e96a6e1556c1",
     "status": "verified",
     "responseFormat": "single",
@@ -2258,7 +2258,7 @@
     "takeaway": "Place B 5 and D 11 from A on one side, C 17 from B opposite: CABD sums C-D to 23.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Which order makes A-B 5, A-D 11, B-C 17, and C-D 23 additive along one line?",
+      "askedFor": "Put A at zero and D at 11. B at 5 and C at −12 satisfy both remaining distances. Reading the coordinates in order gives C, A, B, D. Reversing the entire map describes the same arrangement.",
       "entities": ["A-B 5%", "A-D 11%", "B-C 17%", "C-D 23%"]
     },
     "options": [
@@ -2281,7 +2281,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Fails: treating every given pair as adjacent makes A-D = 45, contradicting the measured 11.",
+        "rowSummary": "Treating every given pair as adjacent makes A-D = 45, contradicting the measured 11.",
         "diagramFocus": "sco"
       },
       {
@@ -2303,7 +2303,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Fails: C cannot sit inside a 5-unit A-B interval while lying 17 units from B.",
+        "rowSummary": "C cannot sit inside a 5-unit A-B interval while lying 17 units from B.",
         "diagramFocus": "sco"
       },
       {
@@ -2325,7 +2325,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Fails: with C between B and A, A-B would exceed 17, contradicting the measured 5.",
+        "rowSummary": "With C between B and A, A-B would exceed 17, contradicting the measured 5.",
         "diagramFocus": "sco"
       },
       {
@@ -2362,7 +2362,7 @@
         "decisiveClaimId": "d3",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: intervals C-A 12, A-B 5, B-D 6 reproduce all four measured distances, including C-D 23.",
+        "rowSummary": "Intervals C-A 12, A-B 5, B-D 6 reproduce all four measured distances, including C-D 23.",
         "diagramFocus": "sco"
       },
       {
@@ -2384,7 +2384,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Fails: CBAD stacks 17 + 5 + 11 = 33 for C-D, contradicting the measured 23.",
+        "rowSummary": "CBAD stacks 17 + 5 + 11 = 33 for C-D, contradicting the measured 23.",
         "diagramFocus": "sco"
       }
     ],
@@ -2404,7 +2404,7 @@
   {
     "questionId": "2021-Q41",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "fff0d4be3f97",
     "status": "verified",
     "responseFormat": "single",
@@ -2414,7 +2414,7 @@
     "takeaway": "Affected brother makes her mother a carrier; risk = 1/2 carrier × 1/2 son × 1/2 mutant X = 1/8.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Probability that the first child, sex unknown, of a possible carrier woman and a normal man has Lesch-Nyhan syndrome.",
+      "askedFor": "An affected brother points to a carrier mother under the pedigree assumptions. For an affected son, three events must occur. The woman inherits the altered X, the child is male and the woman passes that X. Each contributes one half.",
       "entities": ["affected brother X^a Y", "obligate carrier mother X^A X^a", "woman with 1/2 carrier probability", "normal husband X^A Y"]
     },
     "options": [
@@ -2437,7 +2437,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Skipped step: her brother's disease makes her mother a carrier, so the woman herself is a carrier with probability 1/2.",
+        "rowSummary": "Her brother's disease makes her mother a carrier, so the woman herself is a carrier with probability 1/2.",
         "diagramFocus": "prob"
       },
       {
@@ -2560,7 +2560,7 @@
   {
     "questionId": "2022-Q39",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6dab701ba429",
     "status": "verified",
     "responseFormat": "single",
@@ -2570,7 +2570,7 @@
     "takeaway": "Tortoiseshell needs two different X alleles plus X inactivation; rare XXY or chimeric males can show it.",
     "diagramSpecId": "genetics-linkage-mapping",
     "verifySteps": {
-      "askedFor": "Whether phenotypically male cats can be tortoiseshell or calico, and how common such males are.",
+      "askedFor": "Coat patches arise when neighboring cell lineages express different X chromosomes. A typical XY male has only one X, but an XXY male can have two color alleles. A chimera can also contain two genetically distinct cell populations.",
       "entities": ["X-linked orange allele", "X-linked black allele", "random X inactivation", "XY males", "XXY, chimeric, and XX sex-reversed males"]
     },
     "options": [
@@ -2602,7 +2602,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: male tortoiseshells exist, but they are so rare that females far exceed three-quarters of tortoiseshells.",
+        "rowSummary": "Male tortoiseshells exist, but they are so rare that females far exceed three-quarters of tortoiseshells.",
         "diagramFocus": "special"
       },
       {
@@ -2633,7 +2633,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Overreach: typical XY males cannot be tortoiseshell, but XXY or chimeric males with two X alleles can.",
+        "rowSummary": "Typical XY males cannot be tortoiseshell, but XXY or chimeric males with two X alleles can.",
         "diagramFocus": "special"
       },
       {
@@ -2670,7 +2670,7 @@
         "decisiveClaimId": "c2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Correct: rare males with two different X color alleles undergo random X inactivation and show mottled coat patches.",
+        "rowSummary": "Rare males with two different X color alleles undergo random X inactivation and show mottled coat patches.",
         "diagramFocus": "special"
       },
       {
@@ -2701,7 +2701,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Overreach: the right mechanisms, but XXY, chimerism, and XX sex reversal are rare, not common, in male cats.",
+        "rowSummary": "The right mechanisms, but XXY, chimerism, and XX sex reversal are rare, not common, in male cats.",
         "diagramFocus": "special"
       },
       {
@@ -2743,7 +2743,7 @@
   {
     "questionId": "2023-Q34",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "5af28ebfc89c",
     "status": "verified",
     "responseFormat": "single",
@@ -2753,7 +2753,7 @@
     "takeaway": "Microdeletions fall below karyotype banding resolution; fluorescence in situ hybridization reveals the missing locus by an absent probe signal.",
     "diagramSpecId": "biotech-methods-comparison",
     "verifySteps": {
-      "askedFor": "Which chromosomal abnormality is too small for a standard karyotype and needs fluorescence in situ hybridization (FISH) to diagnose?",
+      "askedFor": "A deletion can be biologically important even if it is too small to change visible chromosome bands. A targeted probe can reveal whether a particular region is present, provided the missing segment overlaps the probe.",
       "entities": ["G-banded karyotype resolution of several megabases", "locus-specific FISH probe", "microdeletion", "monosomy and trisomy", "Robertsonian translocation", "pericentric inversion"]
     },
     "options": [
@@ -3047,7 +3047,7 @@
   {
     "questionId": "2023-Q37",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "5f458ec2813d",
     "status": "verified",
     "responseFormat": "combination",
@@ -3057,7 +3057,7 @@
     "takeaway": "An X^H X^H Y son needs two maternal X^H, or one maternal X^H plus paternal X^H Y; cross I has neither.",
     "diagramSpecId": "genetics-meiosis-nondisjunction",
     "verifySteps": {
-      "askedFor": "Which parental crosses could NOT produce both a hemophilic X^H X^H Y son and an unaffected XY son? Each option names the set of impossible crosses (X^H = hemophilia allele).",
+      "askedFor": "Account for both X chromosomes and the Y. A normal sperm can supply the Y to an egg containing two X chromosomes. Alternatively a sperm carrying X and Y can join a normal egg. Check the allele labels before accepting either route.",
       "entities": ["X^H X^H Y hemophilic Klinefelter son", "XY unaffected son", "cross I: XX × X^H Y", "cross II: X^H X × X^H Y", "cross III: X^H X × XY"]
     },
     "options": [
@@ -3214,7 +3214,7 @@
   {
     "questionId": "2023-Q39",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2e582670fd62",
     "status": "verified",
     "responseFormat": "single",
@@ -3224,7 +3224,7 @@
     "takeaway": "Homologous recombination between two direct repeats on one DNA molecule loops out and deletes the intervening segment.",
     "diagramSpecId": "genomes-evolution-elements",
     "verifySteps": {
-      "askedFor": "Which rearrangement is promoted by flanking an E. coli region with two direct copies of GTGGTGTAA?",
+      "askedFor": "Draw the repeated sequences as arrows on the same DNA molecule. When arrows point the same way, alignment can loop out the intervening segment. The orientation of the repeats determines whether recombination removes or reverses that segment.",
       "entities": ["direct repeats", "intramolecular homologous recombination", "excised circular segment", "inverted repeats", "unequal exchange between sister chromosomes"]
     },
     "options": [
@@ -3519,7 +3519,7 @@
   {
     "questionId": "2024-Q35",
     "chapterNumber": 15,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "60337100457f",
     "status": "verified",
     "responseFormat": "single",
@@ -3529,7 +3529,7 @@
     "takeaway": "The mother got X^c from her color-blind father; a known son receives her normal X with probability 1/2.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Probability that the known male fetus will NOT be color blind.",
+      "askedFor": "The color-blind grandfather gave his X to his daughter. A known son receives one of her X chromosomes and a Y from his father. The probability now depends only on which of the maternal copies he receives.",
       "entities": ["mother X^C X^c (color-blind father)", "color-blind husband X^c Y", "normal-vision daughter X^C X^c", "son receives Y from father"]
     },
     "options": [

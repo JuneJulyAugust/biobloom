@@ -2,7 +2,7 @@
   {
     "questionId": "2005-Q13",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "162bf8affbad",
     "status": "verified",
     "responseFormat": "single",
@@ -19,7 +19,7 @@
     "takeaway": "Two affected recessive parents have unaffected children only if their mutations lie in different genes and complement.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What sequencing result guarantees that two parents affected by the same recessive phenotype have only unaffected children?",
+      "askedFor": "Suppose either of two genes can fail and cause the same recessive trait. One parent can supply the working copy missing in the other. A child with one working copy at each locus then escapes both defects. This is complementation.",
       "entities": [
         "father's mutant gene",
         "mother's mutant gene",
@@ -141,7 +141,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Overreach: identical phenotypes can come from different genes, and complementation then yields unaffected children.",
+        "rowSummary": "Identical phenotypes can come from different genes, and complementation then yields unaffected children.",
         "diagramFocus": "pedigrees"
       }
     ],
@@ -185,7 +185,7 @@
   {
     "questionId": "2009-Q17",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "91e514ca563f",
     "status": "verified",
     "responseFormat": "single",
@@ -201,7 +201,7 @@
     "takeaway": "Dominant epistasis: B_ masks A, so AaBb self yields white 12/16 + aabb 1/16 = 13 white : 3 black.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What F2 white-to-black ratio results from selfing AaBb when dominant B masks gene A?",
+      "askedFor": "Start with the masking allele. Any offspring with B is white, accounting for twelve of sixteen. Among the four remaining bb offspring, aabb is also white. Only the three with A and bb show black.",
       "entities": [
         "gene A (black A, white a)",
         "gene B (dominant white B)",
@@ -367,7 +367,7 @@
   {
     "questionId": "2009-Q45",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "073e91316586",
     "status": "verified",
     "responseFormat": "single",
@@ -391,7 +391,7 @@
     "takeaway": "Use Joan's 2/3 carrier risk and obligate-carrier Claude: P(AA son) = 1/3 × 1/2 = 1/6.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What is the probability that Joan and Claude have a son who is homozygous non-carrier (AA) for cystic fibrosis?",
+      "askedFor": "Separate the printed key from the probability model. Assume the adults are unaffected. Claude must be a carrier. Joan has a two-thirds chance of being a carrier. Include both possibilities for Joan, then multiply by the chance of having a son. That calculation yields D despite the published B.",
       "entities": [
         "Claude (obligate carrier Aa)",
         "Joan (2/3 carrier risk)",
@@ -576,7 +576,7 @@
   {
     "questionId": "2010-Q32",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b2e63ae0d618",
     "status": "verified",
     "responseFormat": "single",
@@ -592,7 +592,7 @@
     "takeaway": "Affected fathers passing the trait to every daughter and no son mark X-linked dominant inheritance.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which inheritance mode best explains this rare-disease pedigree?",
+      "askedFor": "An affected father passes his X chromosome to every daughter and his Y chromosome to every son. If a single altered X is sufficient for the trait, the daughters show it. Compare that prediction across families in the pedigree.",
       "entities": [
         "affected fathers",
         "daughters versus sons of affected fathers",
@@ -767,7 +767,7 @@
   {
     "questionId": "2014-Q37",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3d2b089eab11",
     "status": "verified",
     "responseFormat": "single",
@@ -783,7 +783,7 @@
     "takeaway": "Sum relatedness over every independent path: each meiosis halves sharing, so 1/4 + 1/8 = 3/8.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What is the coefficient of relatedness between A and B when B's mother is both A's daughter and A's son's daughter?",
+      "askedFor": "Trace one connection at a time through the pedigree. Each parent–child link halves the expected contribution. Here the independent paths contribute one quarter and one eighth. Add those contributions because either route can account for shared ancestry.",
       "entities": [
         "A",
         "A's son",
@@ -958,7 +958,7 @@
   {
     "questionId": "2014-Q39",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cd382336b753",
     "status": "verified",
     "responseFormat": "select_all",
@@ -975,7 +975,7 @@
     "takeaway": "Two recessive-thick parents producing all short puppies means different loci: aaBB × AAbb gives complementing AaBb.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Judge each statement: what follows when two thick-coated (recessive) dogs produce only short-haired puppies?",
+      "askedFor": "Two parents can look alike because different genes interrupt the same process. If each parent supplies the working allele missing from the other, the offspring can restore both steps. That is complementation.",
       "entities": [
         "thick-coated parents (homozygous recessive)",
         "short-haired puppies",
@@ -1120,7 +1120,7 @@
   {
     "questionId": "2014-Q42",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f956c736a434",
     "status": "verified",
     "responseFormat": "single",
@@ -1136,7 +1136,7 @@
     "takeaway": "Yellow × yellow giving 2 yellow : 1 gray means yellow heterozygotes and lethal yellow homozygotes.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which genetic model explains about 66.5% yellow and 33.5% gray offspring from yellow × yellow mouse crosses?",
+      "askedFor": "Start with four equally likely offspring of two heterozygotes. If one homozygous class dies before counting, only three survivors remain in the ratio. Two heterozygotes for every surviving homozygote explain the unexpected colors.",
       "entities": [
         "yellow allele Y",
         "gray homozygotes yy",
@@ -1522,7 +1522,7 @@
   {
     "questionId": "2015-Q39",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "babb727a5410",
     "status": "verified",
     "responseFormat": "single",
@@ -1538,7 +1538,7 @@
     "takeaway": "A 1:1 dominant-to-recessive offspring ratio comes from a heterozygote crossed with a homozygous recessive (Tt × tt).",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which parental genotypes produce 50% tall and 50% short offspring when T is completely dominant?",
+      "askedFor": "The recessive offspring must receive a recessive allele from both parents. A one-to-one split means one parent supplies it every time and the other half the time. Check the genotypes against both facts.",
       "entities": [
         "T (tall, dominant)",
         "t (short, recessive)",
@@ -1705,7 +1705,7 @@
   {
     "questionId": "2017-Q43",
     "chapterNumber": 13,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6e25f08a7ec0",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1730,10 +1730,10 @@
       "judge-each-statement",
       "draw-before-calculating"
     ],
-    "takeaway": "Trace each allele: ACC needs AC from father meiosis I or CC from mother meiosis II.",
+    "takeaway": "An AC sperm or a CC egg can produce ACC. Paternal meiosis II needs a crossover to yield AC.",
     "diagramSpecId": "genetics-meiosis-nondisjunction",
     "verifySteps": {
-      "askedFor": "Which parental meiotic division, by nondisjunction, can produce a trisomy-21 child with genotype ACC from an AC father and BC mother?",
+      "askedFor": "Build ACC by assigning one allele to the normal gamete and two to the other. A paternal AC pair or a maternal CC pair works directly. The additional paternal meiosis II route in the key needs a crossover between the marker and centromere.",
       "entities": [
         "father AC",
         "mother BC",
@@ -1881,7 +1881,7 @@
       "choices": [
         {
           "id": "j1",
-          "text": "ACC needs both paternal homologs (A and C) plus maternal C, or two identical maternal C chromatids plus paternal A.",
+          "text": "Paternal meiosis I can give AC and maternal meiosis II can give CC. A crossover between the marker and centromere can also make paternal sister chromatids differ at the marker, allowing AC at meiosis II.",
           "kind": "proves"
         },
         {
@@ -1916,7 +1916,7 @@
   {
     "questionId": "2021-Q34",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "11d24821a844",
     "status": "verified",
     "responseFormat": "single",
@@ -1933,7 +1933,7 @@
     "takeaway": "1300:300 ≈ 13:3; a recessive suppressor (ss) restoring attentiveness in ww animals produces exactly that F2 ratio.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which mechanism explains 1300 attentive : 300 non-attentive F2 bison from a true-breeding attentive × non-attentive cross?",
+      "askedFor": "Three hundred of 1,600 offspring fail to respond, or 3/16. An ordinary recessive cross predicts 4/16. A second locus can restore the response in the 1/16 that are recessive at both loci, leaving exactly 3/16.",
       "entities": [
         "W/w whistle-attentive gene",
         "second modifier gene",
@@ -2108,7 +2108,7 @@
   {
     "questionId": "2022-Q40",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2ee20d781246",
     "status": "verified",
     "responseFormat": "single",
@@ -2124,7 +2124,7 @@
     "takeaway": "Condition on white: aabb is 1 of 7 white sixteenths in a 9 blue : 7 white F2, so 1/7.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Among white offspring of AaBb × AaBb, where blue requires A_B_, what fraction is aabb?",
+      "askedFor": "Write the counts out of sixteen first. Seven offspring shares are white, and one of those seven is the double recessive. Once the question specifies white offspring, divide by seven rather than by sixteen.",
       "entities": [
         "blue A_B_ (9/16)",
         "white A_bb, aaB_, aabb (7/16)",
@@ -2291,7 +2291,7 @@
   {
     "questionId": "2023-Q36",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "1e31bb7621f2",
     "status": "verified",
     "responseFormat": "single",
@@ -2307,7 +2307,7 @@
     "takeaway": "A rare dominant-trait father is heterozygous (confirmed by an unaffected son), so each child has 50% risk.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What is the probability that the affected man's daughter is susceptible to autosomal dominant malignant hyperthermia?",
+      "askedFor": "An unaffected child rules out a father carrying two copies of a fully penetrant dominant allele when the other parent is unaffected. A heterozygous father passes the allele to half his children on average. Earlier births supply information about him without changing later segregation.",
       "entities": [
         "affected father (Mm)",
         "unaffected mother (mm)",
@@ -2473,7 +2473,7 @@
   {
     "questionId": "2023-Q40",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "7ee741db22b8",
     "status": "verified",
     "responseFormat": "single",
@@ -2489,7 +2489,7 @@
     "takeaway": "Weight each genotype's cancer risk: 3/4 × 70% + 1/4 × 4% = 53.5% lifetime risk.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What is the lifetime colorectal cancer probability for a child of two heterozygous AFAP (Attenuated Familial Adenomatous Polyposis) parents?",
+      "askedFor": "Separate the chance of inheriting a genotype from the chance of developing cancer given that genotype. Weight each risk by its genotype frequency. Both groups contribute cases, giving 0.75 × 0.70 + 0.25 × 0.04 = 0.535.",
       "entities": [
         "Aa × Aa cross",
         "AFAP carriers A_ (3/4, 70% risk)",
@@ -2866,7 +2866,7 @@
   {
     "questionId": "2024-Q37",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "490b52d36e4e",
     "status": "verified",
     "responseFormat": "combination",
@@ -2882,7 +2882,7 @@
     "takeaway": "A type A mother's type B child needs paternal I^B; only a type O (ii) man cannot supply it.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which candidate fathers certainly cannot father a type B child with a type A mother?",
+      "askedFor": "A type B child needs a B allele. A type A mother can pass A or, if heterozygous, O. Under ordinary ABO inheritance the B must therefore come from the father. Check which candidate has no B to pass.",
       "entities": [
         "mother type A (I^A I^A or I^A i)",
         "child type B (I^B i)",
@@ -3089,7 +3089,7 @@
   {
     "questionId": "2024-Q38",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "33f428de680e",
     "status": "verified",
     "responseFormat": "single",
@@ -3106,7 +3106,7 @@
     "takeaway": "Sex-influenced: condition II-3 as 1/3 AA, 2/3 Aa; with aa II-4, P(unaffected child) = 2/3.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "What is the probability that II-3 (affected male) and II-4 (aa, no family history) have a child who does not express SABOU?",
+      "askedFor": "II-3 is an affected son of two heterozygotes. Among affected sons, one third are AA and two thirds Aa. If II-4 is aa, all daughters are unaffected. Sons are unaffected only when their father passes a. Add those sons to the daughters.",
       "entities": [
         "I-1 Aa and I-2 Aa",
         "II-3 affected male (1/3 AA, 2/3 Aa)",
@@ -3291,7 +3291,7 @@
   {
     "questionId": "2024-Q40",
     "chapterNumber": 14,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2d8d1aeb86e6",
     "status": "verified",
     "responseFormat": "single",
@@ -3308,7 +3308,7 @@
     "takeaway": "X-linked recessive fails here: an affected daughter with an unaffected husband would have carrier, not affected, daughters.",
     "diagramSpecId": "genetics-mendel-pedigree-epistasis",
     "verifySteps": {
-      "askedFor": "Which listed disease's inheritance pattern cannot produce this pedigree: affected father, two affected daughters, and an affected daughter whose unaffected husband fathers two affected daughters?",
+      "askedFor": "Try the X-linked recessive model on a single informative couple. An affected mother passes an altered X to every daughter. An unaffected father gives each daughter a normal X. An affected daughter would contradict that prediction under the simple model.",
       "entities": [
         "affected father (generation I)",
         "unaffected mother (generation I)",

@@ -12,6 +12,7 @@ import { GuidedLabPlayer } from '@/components/december-review/guided-lab-player'
 import { useLabSound } from '@/components/december-review/lab-sound'
 import { ReviewQuestionCard } from '@/components/december-review/review-card'
 import { VerifyMode, verifyTargetChoiceId } from '@/components/december-review/verify-mode'
+import circulationCards from '@/content/review/cards/batch-03-ch42-circulation.json'
 import immuneCards from '@/content/review/cards/batch-01-ch43-immune.json'
 import conceptData from '@/content/review/concept-lessons.json'
 import inflammationLab from '@/content/review/labs/lab-acute-inflammation.json'
@@ -71,6 +72,20 @@ describe('December review card', () => {
     renderCard(true)
     expect(screen.queryByText(card.takeaway)).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Submit · sure' })).toBeDisabled()
+  })
+
+  it('shows an extra choice and a missing choice and starts with their contrasting mechanism', async () => {
+    const user = userEvent.setup()
+    const spec = (circulationCards as ReviewCard[]).find(entry => entry.questionId === '2017-Q27')!
+    renderCard(false, spec, [{ selectedChoiceIds: ['a', 'b', 'd', 'e'], isCorrect: false, attemptNumber: 1, submittedAt: '2026-12-07' }])
+    expect(screen.queryByText(/A\+B\+D\+E/)).not.toBeInTheDocument()
+    for (const letter of ['a', 'b', 'd', 'e']) await user.click(screen.getByRole('checkbox', { name: new RegExp('Choice ' + letter) }))
+    await user.click(screen.getByRole('button', { name: 'Submit · sure' }))
+    expect(screen.getByText('You chose B.')).toBeVisible()
+    expect(screen.getByText('You left out C.')).toBeVisible()
+    expect(verifyTargetChoiceId(spec, ['a', 'd', 'e'])).toBe('c')
+    await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
+    expect(screen.getByRole('heading', { name: /Two capillary beds/ })).toBeVisible()
   })
 
   it('opens any step immediately and keeps the choices and transfer progress across tabs', async () => {
@@ -149,7 +164,7 @@ describe('December review card', () => {
     expect(within(conclusion).getByText(distractorClaim.correction!)).toBeVisible()
     await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
     const lesson = conceptLessonFor(spec, concepts)!
-    expect(screen.getByText('Question 1 of 6')).toBeVisible()
+    expect(screen.getByText(`Question 1 of ${lesson.practice.length}`)).toBeVisible()
     expect(screen.getByRole('heading', { name: lesson.practice[0].prompt })).toBeVisible()
     expect(screen.queryByRole('textbox')).not.toBeInTheDocument()
     const first = lesson.practice[0]

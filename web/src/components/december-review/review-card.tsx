@@ -119,7 +119,7 @@ export function ReviewQuestionCard({
         <div>
           <div className="prepQuestionMeta">
             Chapter {card.chapterNumber}
-            {misses.length > 0 && ` · missed ${misses.length}× (${misses.map((attempt) => choiceLabels(question, attempt.selectedChoiceIds)).join(', then ')})`}
+            {verifyOpen && misses.length > 0 && ` · missed ${misses.length}× (${misses.map((attempt) => choiceLabels(question, attempt.selectedChoiceIds)).join(', then ')})`}
             {reason && ` · ${reason}`}
           </div>
           <h3 tabIndex={-1}>{question.id}</h3>
@@ -144,6 +144,15 @@ export function ReviewQuestionCard({
       {!verifyOpen && <MarkdownContent markdown={question.promptMarkdown} />}
       {!showFeedback && <fieldset className="prepChoices">
         <legend>{FORMAT_LEGENDS[card.responseFormat]}</legend>
+        <p className="decemberQuestionTask">
+          {isMulti
+            ? 'Check every choice separately. Before submitting, give a reason for each box you left empty.'
+            : card.polarity === 'negative'
+              ? 'You need the exception. Which part of your choice contradicts the rule?'
+              : card.responseFormat === 'combination'
+                ? 'Decide which statements hold before comparing the combinations. Check that your choice includes every one.'
+                : 'Before choosing “sure”, name the clue that rules out your closest alternative.'}
+        </p>
         {question.choices.map((choice) => {
           const isSelected = selected.includes(choice.id)
           return (
@@ -271,7 +280,7 @@ function OptionRows({ card, question, history, todaySelection }: {
               <span className="prepChoiceLetter">{choice.label}</span>
               <MarkdownContent className="decemberOptionText" markdown={choice.markdown} />
               <span className="decemberOptionBadges">
-                {card.status !== 'flagged' && <span className="decemberOptionVerdict" data-keep={option.isKeyChoice}>{option.isKeyChoice ? 'Keep' : 'Eliminate'} {choice.label}</span>}
+                {card.status !== 'flagged' && <span className="decemberOptionVerdict" data-keep={option.isKeyChoice}>{option.isKeyChoice ? card.acceptedChoiceSets.length > 1 ? 'Accept' : 'Keep' : 'Eliminate'} {choice.label}</span>}
                 {picks.map((pick) => <span className="prepBadge" data-tone="amber" key={pick}>{pick}</span>)}
               </span>
             </div>

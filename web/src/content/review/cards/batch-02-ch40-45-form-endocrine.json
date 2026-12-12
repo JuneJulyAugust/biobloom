@@ -221,7 +221,7 @@
   {
     "questionId": "2005-Q34",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "4d67859624ba",
     "status": "verified",
     "responseFormat": "single",
@@ -237,7 +237,7 @@
     "takeaway": "At equal body mass, an endothermic bird expends far more energy per kilogram than an ectothermic reptile.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "How daily mass-specific energy expenditure (kcal/kg/day) compares between an equal-sized penguin and python",
+      "askedFor": "The two animals have the same mass. A bird must generate heat internally to maintain a high body temperature, whereas a reptile can obtain much of that heat from its surroundings. Compare the energy spent per kilogram under comparable resting conditions.",
       "entities": [
         "penguin (endothermic bird)",
         "python (ectothermic reptile)",
@@ -401,7 +401,7 @@
   {
     "questionId": "2005-Q38",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3c5923e9eeee",
     "status": "verified",
     "responseFormat": "single",
@@ -410,14 +410,21 @@
         "d"
       ]
     ],
+    "keyAudit": {
+      "storedKey": [
+        "d"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "D is a conventional example. Near the bladder there is urothelium, columnar linings occur along the tract and stratified squamous epithelium occurs near the outlet. The stem omits the region."
+    },
     "polarity": "positive",
     "tactics": [
       "verify-every-clause"
     ],
-    "takeaway": "Stratified columnar epithelium lines the main urethral shaft, providing multilayer protection and mucus secretion along the urinary duct.",
+    "takeaway": "The urethra changes lining along its length. Identify the region before assigning an epithelial type.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which epithelial tissue type characteristically lines the inner surface of the urethra",
+      "askedFor": "A tube can change its lining along its length. Near the bladder, the lining can stretch. Farther along, columnar regions occur, and the outlet has squamous cells. The key uses a common textbook example of stratified columnar tissue. The unspecified location matters.",
       "entities": [
         "urethral lumen",
         "stratified columnar epithelium",
@@ -498,18 +505,17 @@
           {
             "id": "d1",
             "subject": "Stratified columnar epithelium",
-            "relation": "lines the inner surface of",
-            "object": "the main urethral lumen to provide multilayer protection and secretion",
+            "relation": "can line",
+            "object": "parts of the urethra",
             "kind": "classification",
-            "truth": "true_with_condition",
-            "condition": "Characteristic of the main membranous and spongy urethral segments; transitional epithelium lines the proximal bladder neck and stratified squamous lines the distal orifice.",
+            "truth": "true",
             "source": "ch40/animal-tissues"
           }
         ],
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Stratified columnar epithelium is the classic multilayered protective and mucus-secreting lining of the main urethral conduit.",
+        "rowSummary": "Some stretches have multiple cell layers with columnar surface cells. This describes one region of the urethra.",
         "diagramFocus": "tissues"
       },
       {
@@ -522,7 +528,7 @@
             "object": "the main inner shaft of the urethra",
             "kind": "classification",
             "truth": "false",
-            "correction": "Stratified squamous epithelium protects high-abrasion surfaces like epidermis and esophagus and appears only at the very distal urethral orifice; stratified columnar lines the main shaft.",
+            "correction": "Stratified squamous tissue occurs near the outlet. Other regions can have urothelium, pseudostratified columnar or stratified columnar linings.",
             "trap": "scope_overreach",
             "source": "ch40/animal-tissues"
           }
@@ -531,7 +537,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: stratified squamous lines skin, esophagus, and only the distal orifice, not the main inner urethra.",
+        "rowSummary": "Stratified squamous epithelium does occur near the outlet. The question leaves that location unspecified, which makes this option defensible there.",
         "diagramFocus": "tissues"
       }
     ],
@@ -550,7 +556,7 @@
         },
         {
           "id": "j3",
-          "text": "The main membranous and spongy urethral lumen is lined by multilayered columnar cells (stratified columnar epithelium) combining protection with mucus secretion.",
+          "text": "Stratified columnar epithelium occurs in parts of the urethra, making D a standard example. Other regions have different linings.",
           "kind": "proves"
         },
         {
@@ -573,7 +579,7 @@
   {
     "questionId": "2008-Q07",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "eb7a087d331b",
     "status": "verified",
     "responseFormat": "combination",
@@ -590,7 +596,7 @@
     "takeaway": "Glucose oscillates around 1.0 mg/mL; hyperglycemic peaks B and E trigger insulin, while hypoglycemic trough D triggers glucagon.",
     "diagramSpecId": "endocrine-glucose-homeostasis",
     "verifySteps": {
-      "askedFor": "Which subset of statements I–IV accurately interprets the 5-hour blood glucose oscillation graph",
+      "askedFor": "Find the baseline on the vertical axis. Follow each excursion away from it and ask which hormone would push glucose back. Absorption after a meal tends to raise blood glucose first. Insulin helps reverse the rise, while glucagon helps reverse a fall.",
       "entities": [
         "1.0 mg/mL glucose setpoint",
         "pancreatic beta-cell insulin",
@@ -814,7 +820,7 @@
   {
     "questionId": "2008-Q37",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a69c26c38129",
     "status": "verified",
     "responseFormat": "single",
@@ -831,7 +837,7 @@
     "takeaway": "Parathyroid hormone raises blood Ca2+ via bone resorption, renal Ca2+ reabsorption, and active vitamin D intestinal uptake.",
     "diagramSpecId": "endocrine-calcium-thyroid",
     "verifySteps": {
-      "askedFor": "Which physiological response results directly from an increase in plasma parathyroid hormone (PTH)",
+      "askedFor": "The body can raise blood calcium by recovering filtered calcium, mobilizing bone mineral or absorbing more from the gut. Parathyroid hormone acts on the kidneys and bone. Its intestinal effect depends on the kidneys making more active vitamin D.",
       "entities": [
         "parathyroid hormone (PTH)",
         "renal Ca2+ reabsorption",
@@ -944,7 +950,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: PTH raises calcitriol levels, which increases rather than decreases intestinal Ca2+ absorption.",
+        "rowSummary": "PTH raises calcitriol levels, which increases rather than decreases intestinal Ca2+ absorption.",
         "diagramFocus": "pth"
       }
     ],
@@ -988,7 +994,7 @@
   {
     "questionId": "2009-Q12",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a640c44584b4",
     "status": "verified",
     "responseFormat": "single",
@@ -1005,7 +1011,7 @@
     "takeaway": "In diabetic ketoacidosis, insulin suppresses lipolysis and ketogenesis so blood pH rises rather than decreases.",
     "diagramSpecId": "endocrine-glucose-homeostasis",
     "verifySteps": {
-      "askedFor": "Which listed physiological change does NOT occur after an emergency insulin injection in untreated type I diabetes",
+      "askedFor": "Start with a shortage of insulin. Fat breakdown supplies the liver with fatty acids, and ketone acids accumulate. Restoring insulin slows that supply. Now follow acidity and pH in opposite directions and choose the one change that contradicts recovery.",
       "entities": [
         "emergency insulin injection",
         "diabetic ketoacidosis (DKA)",
@@ -1031,7 +1037,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True effect (not the EXCEPT): insulin drops blood glucose below the renal spilling threshold, reducing glucose clearance.",
+        "rowSummary": "As blood glucose falls below the renal threshold, less escapes into urine. The exam assumes substantial glucose loss before insulin.",
         "diagramFocus": "insulin-targets"
       },
       {
@@ -1051,7 +1057,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True effect (not the EXCEPT): insulin stimulates Na+/K+-ATPase to drive K+ into cells, lowering plasma K+.",
+        "rowSummary": "Insulin promotes potassium uptake into cells. Plasma potassium can therefore fall even without an immediate change in total body potassium.",
         "diagramFocus": "insulin-targets"
       },
       {
@@ -1072,7 +1078,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": false,
         "isKeyChoice": true,
-        "rowSummary": "False claim (EXCEPT key): insulin suppresses ketogenesis and corrects ketoacidosis, so blood pH rises instead of falling.",
+        "rowSummary": "Less ketone production helps reverse acidosis. Blood pH rises toward normal, making a further decrease the exception.",
         "diagramFocus": "insulin-targets"
       },
       {
@@ -1092,7 +1098,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True effect (not the EXCEPT): insulin inhibits hormone-sensitive lipase in adipose tissue, decreasing lipolysis.",
+        "rowSummary": "Insulin inhibits the release of fatty acids from adipose tissue. This reduces the supply of substrate for ketone production.",
         "diagramFocus": "insulin-targets"
       },
       {
@@ -1112,7 +1118,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True effect (not the EXCEPT): as blood pH rises toward normal, compensatory hyperventilation subsides and respiratory rate falls.",
+        "rowSummary": "As acidosis resolves, there is less need for compensatory deep, rapid breathing. The change takes time.",
         "diagramFocus": "insulin-targets"
       }
     ],
@@ -1156,7 +1162,7 @@
   {
     "questionId": "2009-Q44",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "bb35b8a3191f",
     "status": "verified",
     "responseFormat": "single",
@@ -1173,7 +1179,7 @@
     "takeaway": "Bleeding and edema inside inelastic lower-leg fascial sheaths build pressure over hours, causing ischemic compartment syndrome.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which condition explains overnight worsening severe pain, swelling, and discoloration localized to the lateral lower leg after a fall",
+      "askedFor": "Picture a muscle swelling inside a tough sleeve of fascia. As pressure builds, small vessels are compressed. Reduced blood flow then limits oxygen delivery to the very tissue that needs to recover.",
       "entities": [
         "dense connective-tissue fascia",
         "lateral lower-leg muscle compartment",
@@ -1337,7 +1343,7 @@
   {
     "questionId": "2011-Q25",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "42d9c66ed6e5",
     "status": "verified",
     "responseFormat": "combination",
@@ -1355,7 +1361,7 @@
     "takeaway": "All three 'because' clauses fail: cartilage is avascular, intestines use villi/microvilli (not cilia), and connective tissue classification rests on ECM/lineage.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which combination correctly identifies ALL incorrect causal 'because' statements among #1, #2, and #3",
+      "askedFor": "Test each explanation separately from the observation it tries to explain. Cartilage gets nutrients by diffusion. The intestine increases absorptive area with folds and villi. A plausible outcome still needs the right anatomical cause.",
       "entities": [
         "avascular cartilage vs skin",
         "intestinal villi and microvilli vs cilia",
@@ -1554,7 +1560,7 @@
   {
     "questionId": "2012-Q19",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cbd14eaf969e",
     "status": "verified",
     "responseFormat": "single",
@@ -1571,7 +1577,7 @@
     "takeaway": "ACTH stimulates the adrenal cortex to secrete cortisol; sympathetic neurons—not ACTH—stimulate the adrenal medulla.",
     "diagramSpecId": "endocrine-hpa-feedback",
     "verifySteps": {
-      "askedFor": "Which stress-hormone pairing is NOT correctly matched between hormone and target/effect",
+      "askedFor": "A stress response has two routes. A sympathetic nerve can rapidly stimulate the adrenal medulla. The pituitary releases ACTH into blood, which stimulates the adrenal cortex. Check the destination of each signal before judging the whole statement.",
       "entities": [
         "ACTH",
         "adrenal cortex vs adrenal medulla",
@@ -1722,7 +1728,7 @@
   {
     "questionId": "2016-Q02",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "8162f6eb87b4",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1741,7 +1747,7 @@
     "takeaway": "Beta-endorphin inhibits pain (ACTH drives adrenal glucocorticoids), and leptin comes from adipose tissue rather than anterior pituitary.",
     "diagramSpecId": "endocrine-hpa-feedback",
     "verifySteps": {
-      "askedFor": "ALL hormone-target-effect rows that are FALSE regarding anterior pituitary hormone secretion",
+      "askedFor": "Read each row as a proposed path from a gland to a hormone to an effect. One broken link makes the row false. For example, ACTH stimulates adrenal steroid secretion, while beta-endorphin affects pain signaling. Also check where leptin originates.",
       "entities": [
         "anterior pituitary hormones",
         "beta-endorphin vs corticotropin (ACTH)",
@@ -1923,7 +1929,7 @@
   {
     "questionId": "2017-Q24",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "def2664ab669",
     "status": "verified",
     "responseFormat": "single",
@@ -1940,7 +1946,7 @@
     "takeaway": "The nocturnal hormone peaking near 4 AM as core body temperature troughs is melatonin, secreted by the pineal gland.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which endocrine gland secretes the circadian blood hormone peaking during darkness (~4 AM) opposite core body temperature",
+      "askedFor": "Read both curves against the clock. A signal rising during darkness and peaking near the low point of core temperature is consistent with melatonin. The timing identifies a candidate. Its source, the pineal gland, checks the match.",
       "entities": [
         "melatonin nocturnal peak",
         "pineal gland",
@@ -2113,7 +2119,7 @@
   {
     "questionId": "2017-Q25",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "82b93853a697",
     "status": "verified",
     "responseFormat": "select_all",
@@ -2132,7 +2138,7 @@
     "takeaway": "TSH-receptor autoantibodies cause thyroid enlargement, high thyroxine, and hypermetabolism, which negatively suppress both TRH and TSH.",
     "diagramSpecId": "endocrine-calcium-thyroid",
     "verifySteps": {
-      "askedFor": "ALL symptoms and hormone levels expected in advanced Graves' disease caused by TSH-receptor-activating autoantibodies",
+      "askedFor": "Imagine an antibody that keeps the thyroid receptor switched on. The thyroid continues to release hormone even while the brain and pituitary sense the excess and reduce their signals. Judge gland size, thyroid output and pituitary output separately.",
       "entities": [
         "TSH-receptor-activating antibodies",
         "thyroid follicular hypertrophy",
@@ -2283,7 +2289,7 @@
   {
     "questionId": "2019-Q26",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "53c7387b1ed4",
     "status": "verified",
     "responseFormat": "single",
@@ -2300,7 +2306,7 @@
     "takeaway": "Low adrenal cortical hormones remove HPA negative feedback, disinhibiting hypothalamus and pituitary so CRH and ACTH rise.",
     "diagramSpecId": "endocrine-hpa-feedback",
     "verifySteps": {
-      "askedFor": "What happens along the HPA negative-feedback axis when adrenal cortical hormone levels are low",
+      "askedFor": "Start with low cortisol at the end of the pathway. Less cortisol reaches the hypothalamus and pituitary, so both lose an inhibitory signal. A failing adrenal cortex can therefore coexist with strong stimulation from upstream.",
       "entities": [
         "low adrenal cortical hormones (cortisol)",
         "hypothalamic CRH",
@@ -2457,7 +2463,7 @@
   {
     "questionId": "2020-Q23",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e9f2289c7715",
     "status": "verified",
     "responseFormat": "single",
@@ -2474,7 +2480,7 @@
     "takeaway": "Excess parathyroid hormone drives bone resorption (fragility hip fracture) and hypercalcemia (fatigue, nausea, thirst, headaches, muscle pain).",
     "diagramSpecId": "endocrine-calcium-thyroid",
     "verifySteps": {
-      "askedFor": "Which endocrine organ is malfunctioning given a young adult's hip fracture plus fatigue, nausea, thirst, headaches, and muscle pain",
+      "askedFor": "Look for one mineral imbalance that can connect a fragile bone to changes elsewhere. Sustained excess parathyroid hormone can increase bone resorption and raise blood calcium. Those two consequences explain why skeletal and systemic clues appear together.",
       "entities": [
         "parathyroid gland (excess PTH)",
         "osteoclast bone resorption and fragility fracture",
@@ -2649,7 +2655,7 @@
   {
     "questionId": "2020-Q28",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "77b966ae3153",
     "status": "verified",
     "responseFormat": "single",
@@ -2666,7 +2672,7 @@
     "takeaway": "Elastin is a dermal connective-tissue extracellular matrix protein, whereas the epithelial epidermis is rich in keratin.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which protein-to-tissue/cell pairing is INCORRECTLY matched",
+      "askedFor": "Work from the skin surface inward. Epidermal keratinocytes use keratin for strength. The connective tissue underneath uses extracellular elastic fibers for recoil. Naming the correct protein still leaves the question of which layer contains it.",
       "entities": [
         "spectrin in erythrocytes",
         "MHC II on dendritic cells",
@@ -2815,7 +2821,7 @@
   {
     "questionId": "2021-Q23",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2c065009952c",
     "status": "verified",
     "responseFormat": "single",
@@ -2832,7 +2838,7 @@
     "takeaway": "Primary cortisol failure removes HPA negative feedback so BOTH CRH and ACTH rise while physiological stress tolerance falls.",
     "diagramSpecId": "endocrine-hpa-feedback",
     "verifySteps": {
-      "askedFor": "Expected ACTH level, CRH level, and stress tolerance in primary adrenal insufficiency (adrenal cortisol failure)",
+      "askedFor": "Put cortisol at the end of the chain. When the adrenal cortex fails, cortisol falls and its inhibitory feedback weakens. The hypothalamus and pituitary respond with stronger signals, even if the adrenal output stays low.",
       "entities": [
         "primary adrenal cortisol deficiency",
         "hypothalamic CRH",
@@ -3081,7 +3087,7 @@
   {
     "questionId": "2021-Q30",
     "chapterNumber": 45,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "24c74e03d71c",
     "status": "verified",
     "responseFormat": "single",
@@ -3098,7 +3104,7 @@
     "takeaway": "Primary hyperaldosteronism drives distal Na+/water retention, hypertension, and K+ loss while volume expansion negatively suppresses plasma renin.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Find the cause that explains the high blood pressure, low potassium, and suppressed renin together.",
+      "askedFor": "The low potassium fits more than one mechanism. Ask what the kidney senses. A salt-wasting tubule tends to raise renin. Excess adrenal aldosterone instead retains sodium and expands volume, so renin falls even while aldosterone stays high.",
       "entities": [
         "primary hyperaldosteronism",
         "distal tubule Na+ reabsorption and K+ secretion",
@@ -3623,7 +3629,7 @@
   {
     "questionId": "2022-Q24",
     "chapterNumber": 40,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "cc66baa0b49e",
     "status": "verified",
     "responseFormat": "single",
@@ -3637,17 +3643,17 @@
         "e"
       ],
       "disposition": "intended_answer_with_caveat",
-      "note": "Stored key E (162 kcal/day) assumes constant mass-specific rate (linear scaling: 20 kcal/kg/day x 8.16 kg = 163.2 kcal/day, or 36 x 4.5 = 162). Biological Kleiber allometric scaling (BMR proportional to M^0.75) lowers per-kg BMR with growth and yields ~111.8 kcal/day, which is not among the choices."
+      "note": "The answer assumes the rate per kilogram stays constant during growth. A different scaling rule changes the result. No choice gives the exact product."
     },
     "polarity": "positive",
     "tactics": [
       "draw-before-calculating",
       "verify-every-clause"
     ],
-    "takeaway": "Key E scales linearly (20 kcal/kg/day x 8.16 kg ~ 162 kcal/day), whereas biological allometric scaling (M^0.75) yields ~111.8 kcal/day.",
+    "takeaway": "At a constant 20 kcal per kilogram per day, 8.16 kg gives 163.2 kcal per day. Choose the nearest value.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Theoretical total basal metabolic rate (kcal/day) at 8.16 kg given 20 kcal/kg/day at 1.8 kg (and the scaling assumption used)",
+      "askedFor": "Read the units before using the starting mass. Holding the rate per kilogram fixed gives 20 × 8.16 = 163.2 kcal per day. The nearest option is 162. A different assumption about how metabolism scales with growth would give a different estimate.",
       "entities": [
         "initial mass 1.8 kg and rate 20 kcal/kg/day",
         "target mass 8.16 kg",
@@ -3749,19 +3755,18 @@
         "claims": [
           {
             "id": "e1",
-            "subject": "Multiplying the constant mass-specific rate (20 kcal/kg/day) by 8.16 kg",
-            "relation": "gives a linearly scaled total BMR closest to",
-            "object": "162 kcal/day (exact product 163.2; 36 x 4.5 = 162)",
+            "subject": "At a fixed 20 kcal per kilogram per day, an 8.16 kg infant",
+            "relation": "uses",
+            "object": "163.2 kcal per day",
             "kind": "conditional",
-            "truth": "true_with_condition",
-            "condition": "Holds only under linear mass scaling (constant 20 kcal/kg/day); biologically, Kleiber allometric scaling (BMR ~ M^0.75) lowers per-kg rate with mass and predicts ~111.8 kcal/day.",
+            "truth": "true",
             "source": "ch40/bioenergetics"
           }
         ],
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Intended key under linear scaling (20 x 8.16 = 163.2 ~ 162 kcal/day); caveat: true M^0.75 allometry yields ~111.8 kcal/day.",
+        "rowSummary": "The units cancel when you multiply 20 by 8.16. The result is 163.2 kcal per day, closest to 162.",
         "diagramFocus": "scaling"
       }
     ],
@@ -3780,7 +3785,7 @@
         },
         {
           "id": "j3",
-          "text": "Under the item's linear unit-conversion assumption, 20 kcal/kg/day x 8.16 kg = 163.2 kcal/day (closest to 162, E), whereas Kleiber M^0.75 allometry gives ~111.8 kcal/day (not listed).",
+          "text": "Multiply the rate per kilogram by the new mass. The kilograms cancel, leaving 163.2 kcal per day. The closest option is 162.",
           "kind": "proves"
         },
         {

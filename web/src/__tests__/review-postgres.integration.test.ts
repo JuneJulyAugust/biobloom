@@ -206,6 +206,7 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     expect(snapshot.attemptHistory['2022-Q27']).toMatchObject([
       { attemptNumber: 1, isCorrect: false }, { attemptNumber: 2, isCorrect: true },
     ])
+    expect(snapshot.events).toContainEqual(expect.objectContaining({ eventType: 'transfer_probe', confidence: 'unsure' }))
     expect(snapshot.events.map((event: { eventType: string }) => event.eventType))
       .toEqual(['justification_probe', 'card_attempt', 'justification_probe', 'transfer_probe', 'lab_step', 'verify_claim'])
     expect(snapshot.labCompletionDates).toEqual({ 'lab-test': earlyDate })

@@ -7,25 +7,26 @@ import { MechanismPlayer, Prediction } from '@/components/december-review/lab-ex
 import { ReviewFigure } from '@/components/december-review/review-figure'
 import { MarkdownContent } from '@/components/markdown-content'
 import { TRAP_LABELS, isCampbellTextbookFigure, type Claim, type ConceptLesson, type GuidedQuestion, type LabScenario, type ReviewCard } from '@/lib/review/content-schema'
+import { gradeSelection } from '@/lib/review/grading'
 import type { StudyQuestion } from '@/lib/study/types'
 
 const STEPS = ['Question & concepts', 'Transfer questions', 'Options', 'Conclusion & traps'] as const
 
 export function verifyTargetChoiceId(card: ReviewCard, pickedChoiceIds: string[]): string {
-  const wrongPick = card.options.find((option) => pickedChoiceIds.includes(option.choiceId) && !option.isKeyChoice)
-  return (wrongPick ?? card.options.find((option) => option.isKeyChoice) ?? card.options[0]!).choiceId
+  const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, pickedChoiceIds)
+  return grade.extraChoiceIds[0] ?? grade.missingChoiceIds[0] ?? grade.matchedSet?.[0] ?? card.options[0]!.choiceId
 }
 
 function startWithMissedRelationship(card: ReviewCard, questions: GuidedQuestion[], missedChoiceIds: string[]): GuidedQuestion[] {
-  if (!missedChoiceIds.length || card.status === 'flagged' || (card.keyAudit && card.keyAudit.disposition !== 'verified')) {
-    return questions
-  }
-  const distractors = card.options.filter((option) => !option.isKeyChoice && missedChoiceIds.includes(option.choiceId))
-  const missed = !distractors.length && card.responseFormat === 'select_all'
-    ? card.options.filter((option) => option.isKeyChoice && !missedChoiceIds.includes(option.choiceId))
-    : distractors
+  if (!missedChoiceIds.length || card.status !== 'verified') return questions
+  const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, missedChoiceIds)
+  if (grade.isCorrect) return questions
+  const targeted = questions.find(question => question.reviewsQuestionId === card.questionId)
+  if (targeted) return [targeted, ...questions.filter(question => question !== targeted)]
+  if (card.keyAudit && card.keyAudit.disposition !== 'verified') return questions
+  const missed = card.options.filter(option => grade.extraChoiceIds.includes(option.choiceId) || grade.missingChoiceIds.includes(option.choiceId))
   const relationshipKinds = new Set(missed.map((option) => option.claims.find((claim) => claim.id === option.decisiveClaimId)?.kind))
-  const specific = questions.findIndex((question) => question.reviewsChoices?.some((choiceId) => missedChoiceIds.includes(choiceId)))
+  const specific = questions.findIndex((question) => question.reviewsChoices?.some((choiceId) => grade.extraChoiceIds.includes(choiceId)))
   const first = specific >= 0 ? specific : questions.findIndex((question) => question.relationship && relationshipKinds.has(question.relationship))
   return first > 0 ? [questions[first], ...questions.slice(0, first), ...questions.slice(first + 1)] : questions
 }
@@ -47,6 +48,10 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
   const tabs = useRef<Array<HTMLButtonElement | null>>([])
   const id = useId()
   const target = card.options.find((option) => option.choiceId === verifyTargetChoiceId(card, pickedChoiceIds))!
+  const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, pickedChoiceIds)
+  const differences = card.status === 'verified' && pickedChoiceIds.length
+    ? [...grade.extraChoiceIds, ...grade.missingChoiceIds]
+    : []
   const answerLabels = card.acceptedChoiceSets.map((set) => choiceLabels(question, set)).join(' or ')
   const caveat = card.keyAudit?.disposition === 'intended_answer_with_caveat'
   const distractors = card.options.filter((option) => !option.isKeyChoice)
@@ -82,6 +87,12 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
       <header className="decemberConceptIntro">
         <h4>{concept?.title ?? 'Question and concepts'}</h4>
         <p>{card.verifySteps.askedFor}</p>
+        {differences.map(choiceId => (
+          <p key={choiceId}>
+            <strong>{grade.extraChoiceIds.includes(choiceId) ? 'You chose' : 'You left out'} {choiceLabels(question, [choiceId])}. </strong>
+            {card.options.find(option => option.choiceId === choiceId)?.rowSummary}
+          </p>
+        ))}
       </header>
       <div className="decemberConceptModels">
         {maps.map((map) => <ConceptStructure key={map.id} map={map} />)}
@@ -122,6 +133,7 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
               {claim.id in judgments ? <ClaimChain claims={[claim]} /> : (
                 <>
                   <p className="decemberClaimText">{claim.subject} <em>{claim.relation}</em> {claim.object}</p>
+                  {claim.truth === 'true_with_condition' && <p>Assume this condition holds. {claim.condition}</p>}
                   <div className="decemberSegmented" role="group" aria-label="Is this claim true?">
                     {[true, false].map((answer) => (
                       <button type="button" key={String(answer)} onClick={() => {
