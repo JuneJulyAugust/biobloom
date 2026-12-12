@@ -93,6 +93,70 @@ describe('December 2026 review scheduler', () => {
     }
   })
 
+  it.each([
+    ['2026-12-14', 16],
+    ['2026-12-20', 31],
+  ] as const)('fills the %s deck after the unsubmitted pool runs out', (localDate, target) => {
+    const candidates = [
+      ...Array.from({ length: 6 }, (_, index) => candidate({ questionId: `incorrect-${index}` })),
+      ...Array.from({ length: 32 }, (_, index) =>
+        candidate({ questionId: `corrected-${index}`, status: 'corrected' })),
+    ]
+    const { items } = buildDailyDeck({ localDate, candidates, states: {}, transferProbes: [], availableLabs: [] })
+    expect(items).toHaveLength(target)
+    expect(new Set(items.map(item => item.id)).size).toBe(target)
+    expect(items.filter(item => item.segment === 'repair')).toHaveLength(6)
+    expect(items.filter(item => item.segment === 'retention')).toHaveLength(target - 6)
+  })
+
+  it('keeps first-pass coverage and caps retrieval while unused questions can fill the deck', () => {
+    const localDate = '2026-12-14'
+    const due = Array.from({ length: 12 }, (_, index) =>
+      candidate({ questionId: `due-${index}`, stemWordCount: 200 }))
+    const fresh = Array.from({ length: 16 }, (_, index) =>
+      candidate({ questionId: `fresh-${index}` }))
+    const blank = candidate({ questionId: 'first-pass', status: 'unsubmitted', chapterNumber: 42 })
+    const states: Record<string, ReviewState> = Object.fromEntries(due.map(({ questionId }) => [
+      questionId,
+      { questionId, status: 'repair', dueOn: localDate, intervalDays: 1,
+        independentSuccessDates: [], justified: false, lastEventAt: localDate + 'T12:00:00Z' },
+    ]))
+    const { items } = buildDailyDeck({ localDate, candidates: [...due, ...fresh, blank], states,
+      transferProbes: [{ id: 'delayed', conceptIds: [], dueOn: localDate }], availableLabs: [] })
+    expect(items).toHaveLength(16)
+    expect(items[0]?.id).toBe('delayed')
+    expect(items.filter(item => item.reason === 'Due spaced retrieval')).toHaveLength(5)
+    expect(items.filter(item => item.id.startsWith('fresh-'))).toHaveLength(9)
+    expect(items.find(item => item.id === 'first-pass')?.segment).toBe('coverage')
+  })
+
+  it('borrows due retrievals while leaving flagged, mastered, and not-yet-due questions out', () => {
+    const localDate = '2026-12-14'
+    const state = { status: 'learning', dueOn: localDate, intervalDays: 7,
+      independentSuccessDates: [], justified: false, lastEventAt: localDate + 'T12:00:00Z' } as const
+    const states: Record<string, ReviewState> = {}
+    for (const questionId of ['due-a', 'due-b', 'future', 'mastered', 'pending-key']) {
+      states[questionId] = { ...state, independentSuccessDates: [], questionId }
+    }
+    states.future!.dueOn = '2026-12-15'
+    states.mastered!.status = 'mastered'
+    states['pending-key']!.status = 'flagged'
+    const candidates = [
+      ...Object.keys(states).map(questionId => candidate({ questionId, status: 'unsubmitted' })),
+      candidate({ questionId: 'flagged-card', cardStatus: 'flagged' }),
+    ]
+    const deck = buildDailyDeck({ localDate, candidates, states, transferProbes: [], availableLabs: [], targetOverride: 4 })
+    expect(deck.items.map(item => item.id)).toEqual(['due-a', 'due-b'])
+    expect(deck.items.every(item => item.reason === 'Due spaced retrieval')).toBe(true)
+  })
+
+  it('keeps delayed probes inside the encounter limit for a shortened sitting', () => {
+    const localDate = '2026-12-14'
+    const deck = buildDailyDeck({ localDate, candidates: [], states: {}, availableLabs: [], targetOverride: 1,
+      transferProbes: ['a', 'b', 'c'].map(id => ({ id, conceptIds: [], dueOn: localDate })) })
+    expect(deck.items.map(item => item.id)).toEqual(['a'])
+  })
+
   it('excludes flagged keys, prioritizes due probes and long stems, and interleaves concepts', () => {
     const candidates: QuestionScheduleCandidate[] = [
       candidate({ questionId: '2024-Q26', cardStatus: 'flagged', chapterNumber: 49 }),

@@ -232,8 +232,12 @@ export function buildDailyDeck(input: {
   if (!dayPlan.targetEncounters) {
     return { localDate: dayPlan.localDate, dayPlan, items: [], recommendedLabIds: [] }
   }
-  const totalSlots = input.targetOverride ?? dayPlan.targetEncounters
-  const eligible = input.candidates.filter((candidate) => candidate.cardStatus === 'verified')
+  const totalSlots = Math.max(0, input.targetOverride ?? dayPlan.targetEncounters)
+  const eligible = input.candidates.filter((candidate) => {
+    const state = input.states[candidate.questionId]
+    return candidate.cardStatus === 'verified' &&
+      (!state || (state.status !== 'mastered' && state.status !== 'flagged' && state.dueOn <= input.localDate))
+  })
 
   const usedIds = new Set<string>()
   const warmupItems: DailyDeckItem[] = []
@@ -242,7 +246,7 @@ export function buildDailyDeck(input: {
   const dueProbes = input.transferProbes
     .filter((probe) => probe.dueOn <= input.localDate)
     .sort((left, right) => left.dueOn.localeCompare(right.dueOn) || left.id.localeCompare(right.id))
-    .slice(0, dayPlan.warmupSlots)
+    .slice(0, Math.min(dayPlan.warmupSlots, totalSlots))
 
   for (const probe of dueProbes) {
     warmupItems.push({
@@ -258,10 +262,7 @@ export function buildDailyDeck(input: {
   // 2. Due spaced-retrieval questions (reserve up to 40% of slots)
   const maxDueQuestionSlots = Math.max(0, Math.floor(totalSlots * 0.4) - warmupItems.length)
   const dueQuestions = eligible
-    .filter((candidate) => {
-      const state = input.states[candidate.questionId]
-      return state !== undefined && state.status !== 'mastered' && state.status !== 'flagged' && state.dueOn <= input.localDate
-    })
+    .filter((candidate) => input.states[candidate.questionId] !== undefined)
     .sort((left, right) => {
       const leftState = input.states[left.questionId]!
       const rightState = input.states[right.questionId]!
@@ -271,10 +272,9 @@ export function buildDailyDeck(input: {
         left.questionId.localeCompare(right.questionId)
       )
     })
-    .slice(0, maxDueQuestionSlots)
 
   const dueRepairEntries: (DailyDeckItem & { passageGroupId?: string; stemWordCount: number })[] = []
-  for (const candidate of dueQuestions) {
+  function addDueQuestion(candidate: QuestionScheduleCandidate) {
     usedIds.add(candidate.questionId)
     dueRepairEntries.push({
       kind: 'question',
@@ -287,6 +287,9 @@ export function buildDailyDeck(input: {
       stemWordCount: candidate.stemWordCount,
     })
   }
+  dueQuestions.slice(0, maxDueQuestionSlots).forEach(addDueQuestion)
+
+  const newToReview = eligible.filter((candidate) => input.states[candidate.questionId] === undefined)
 
   // 3. Repair block: latest-incorrect items (twice-wrong first, week affinity, longest stem first)
   const remainingSlotsAfterDue = Math.max(0, totalSlots - warmupItems.length - dueRepairEntries.length)
@@ -295,13 +298,8 @@ export function buildDailyDeck(input: {
     Math.max(0, dayPlan.repairSlots - dueRepairEntries.length),
   )
 
-  const incorrectPool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state && (state.status === 'mastered' || state.dueOn > input.localDate)) return false
-      return candidate.status === 'incorrect'
-    })
+  const incorrectPool = newToReview
+    .filter((candidate) => candidate.status === 'incorrect')
     .sort((left, right) =>
       weekAffinityScore(left.chapterNumber, dayPlan.week) - weekAffinityScore(right.chapterNumber, dayPlan.week) ||
       right.attemptCount - left.attemptCount ||
@@ -309,13 +307,8 @@ export function buildDailyDeck(input: {
       left.questionId.localeCompare(right.questionId),
     )
 
-  const correctedPool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state && (state.status === 'mastered' || state.dueOn > input.localDate)) return false
-      return candidate.status === 'corrected'
-    })
+  const correctedPool = newToReview
+    .filter((candidate) => candidate.status === 'corrected')
     .sort((left, right) =>
       weekAffinityScore(left.chapterNumber, dayPlan.week) - weekAffinityScore(right.chapterNumber, dayPlan.week) ||
       (left.lastAttemptDate ?? '').localeCompare(right.lastAttemptDate ?? '') ||
@@ -331,17 +324,17 @@ export function buildDailyDeck(input: {
   const retentionSelected = correctedPool.slice(0, retentionTarget)
   for (const candidate of retentionSelected) usedIds.add(candidate.questionId)
 
-  // Fill any leftover repair/retention from whichever pool still has items
-  const leftoverRepair = desiredRepairAndRetention - repairSelected.length - retentionSelected.length
-  if (leftoverRepair > 0) {
+  // Borrow across the two pools when one runs out.
+  function fillRepairAndRetention(target: number) {
     for (const candidate of [...incorrectPool, ...correctedPool]) {
-      if (repairSelected.length + retentionSelected.length >= desiredRepairAndRetention) break
+      if (repairSelected.length + retentionSelected.length >= target) break
       if (usedIds.has(candidate.questionId)) continue
       usedIds.add(candidate.questionId)
       if (candidate.status === 'incorrect') repairSelected.push(candidate)
       else retentionSelected.push(candidate)
     }
   }
+  fillRepairAndRetention(desiredRepairAndRetention)
 
   // 4. Coverage block: active-chapter blanks first (Ch8, Ch15, Ch42), then expansion (Ch23, Ch53-55)
   const slotsLeftForCoverage = Math.max(
@@ -349,13 +342,8 @@ export function buildDailyDeck(input: {
     totalSlots - warmupItems.length - dueRepairEntries.length - repairSelected.length - retentionSelected.length,
   )
 
-  const coveragePool = eligible
-    .filter((candidate) => {
-      if (usedIds.has(candidate.questionId)) return false
-      const state = input.states[candidate.questionId]
-      if (state) return false
-      return candidate.status === 'unsubmitted'
-    })
+  const coveragePool = newToReview
+    .filter((candidate) => candidate.status === 'unsubmitted')
     .sort((left, right) => {
       const leftActive = ACTIVE_COVERAGE_CHAPTERS.has(left.chapterNumber) ? 0 : EXPANSION_COVERAGE_CHAPTERS.has(left.chapterNumber) ? 1 : 2
       const rightActive = ACTIVE_COVERAGE_CHAPTERS.has(right.chapterNumber) ? 0 : EXPANSION_COVERAGE_CHAPTERS.has(right.chapterNumber) ? 1 : 2
@@ -405,6 +393,12 @@ export function buildDailyDeck(input: {
       }
     }
   }
+
+  // Empty coverage slots go to questions new to Review first, then to additional due retrieval.
+  fillRepairAndRetention(totalSlots - warmupItems.length - dueRepairEntries.length - coverageEntries.length)
+  const remainingSlots = totalSlots - warmupItems.length - dueRepairEntries.length -
+    repairSelected.length - retentionSelected.length - coverageEntries.length
+  dueQuestions.slice(maxDueQuestionSlots, maxDueQuestionSlots + remainingSlots).forEach(addDueQuestion)
 
   // Order repair entries with longest stem first, then interleave by concept
   const repairItemsRaw = [
