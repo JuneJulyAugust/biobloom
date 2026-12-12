@@ -9,7 +9,7 @@ export function Biochemistry({ id, stage, progress }: Scene) {
       <>
         {label(35, 33, 'mRNA · 5′ to 3′', ink, 16, 'start')}
         {series(3, (i) => (
-          <g opacity={i === stage ? 1 : 0.53}>
+          <g>
             <rect
               x={36 + 162 * i}
               y="95"
@@ -19,13 +19,14 @@ export function Biochemistry({ id, stage, progress }: Scene) {
               fill={i === stage ? '#d2eddd' : '#e5ebe4'}
               stroke={i === stage ? teal : '#acbcb4'}
             />
-            {label(107 + 162 * i, 129, triplets[i], ink, 25)}
+            {label(107 + 162 * i, 129, triplets[i], i === stage ? teal : ink, 25)}
+            {id === 'code-change' && <path d={`M${116 + i*162} 137 h19`} stroke={rose} strokeWidth="3" />}
             {label(107 + 162 * i, 181, products[i])}
           </g>
         ))}
         {id === 'codon' ? (
           <g transform={`translate(${36 + stage * 162},${26 - 7 * progress})`}>
-            <path d="M-6 62 q7 -47 51 -39 35 -22 80 3 26 15 24 37Z" fill="#a68dbb" />
+            <path d="M-6 62 q7 -47 51 -39 35 -22 80 3 26 15 24 37Z" fill="#765898" />
             {label(69, 50, 'Ribosome', '#fff', 13)}
             {stage === 2 && <path d="M94 64 q-7 -12 3 -17 q10 -5 12 6 l-4 12Z" fill={teal} />}
             {stage === 2 && (
@@ -164,6 +165,8 @@ export function MembraneEnergy({ id, stage, progress }: Scene) {
   return (
     <>
       {label(16, 28, chloroplast ? 'Thylakoid lumen' : 'Intermembrane space', ink, 15, 'start')}
+      {dot(358, 23, 6, gold)}{label(380, 28, 'H⁺', ink, 14)}
+      {leak && <>{dot(444, 23, 6, blue)}{label(467, 28, 'e⁻', ink, 14)}</>}
       {bilayer(113)}
       {series(3, (i) => (
         <g>
@@ -173,7 +176,7 @@ export function MembraneEnergy({ id, stage, progress }: Scene) {
             width="42"
             height="93"
             rx="15"
-            fill={['#a291b8', '#b5796a', '#76a5ad'][i]}
+            fill={['#725b8b', '#924e3f', '#32626e'][i]}
           />
           {label(79 + i * 85, 143, (chloroplast ? ['PSII', 'b₆f', 'PSI'] : ['I', 'III', 'IV'])[i]!, '#fff', 14)}
         </g>
@@ -201,7 +204,7 @@ export function MembraneEnergy({ id, stage, progress }: Scene) {
           {label(260, 203, 'O₂ → H₂O', teal, 13)}
         </>
       )}
-      {leak && stage === 2 && label(461, 73, 'Lower ATP yield', teal, 13, 'end')}
+      {leak && stage === 2 && label(519, 73, 'Lower ATP yield', teal, 13, 'end')}
       {blocked && stage === 2 && label(275, 205, 'Smaller lumen–stroma pH difference', ink, 13)}
       {leak && stage > 0 && (
         <>

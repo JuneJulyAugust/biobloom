@@ -3286,9 +3286,9 @@
       ],
       "map": {
         "id": "filtration-and-excretion",
-        "title": "Follow a solute from blood to urine",
-        "layout": "sequence",
-        "takeaway": "Follow direction before doing arithmetic, just as in a circulation route. Subtract recovery and add secretion.",
+        "title": "How much of the filtered solute reaches the urine?",
+        "layout": "comparison",
+        "takeaway": "Reabsorption and secretion can occur at the same time. Subtract the amount returned to blood and add the amount secreted into the tubule.",
         "nodes": [
           {
             "label": "Filtration",
@@ -4548,7 +4548,7 @@
           },
           {
             "label": "Red-cell count",
-            "detail": "Depends on cell number and average cell size."
+            "detail": "Counts red cells per unit of blood. At the same count, larger cells raise the hematocrit."
           },
           {
             "label": "Steady abundance",
@@ -8066,8 +8066,8 @@
       ],
       "map": {
         "id": "neuro-action-potential-synapse",
-        "title": "Store the gradient, then use it to conduct",
-        "layout": "sequence",
+        "title": "How pumps and channels shape a nerve impulse",
+        "layout": "comparison",
         "takeaway": "The sodium–potassium pump maintains a gradient over time. Channels directly produce rapid currents. This also matters in coupled transport.",
         "nodes": [
           {
@@ -14017,9 +14017,9 @@
       ],
       "map": {
         "id": "resp-glycolysis-fermentation",
-        "title": "Follow carbon, electron carriers, and ATP separately",
-        "layout": "sequence",
-        "takeaway": "Regenerating an ATP-producing pathway is different from producing ATP in the regeneration step.",
+        "title": "Where can pyruvate go after glycolysis?",
+        "layout": "comparison",
+        "takeaway": "Converting pyruvate to lactate regenerates NAD⁺ so glycolysis can continue making ATP. In a different pathway, pyruvate loses one carbon as CO₂ and contributes two to acetyl CoA.",
         "nodes": [
           {
             "label": "Glycolysis",
