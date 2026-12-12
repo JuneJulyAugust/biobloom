@@ -110,7 +110,7 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     const get = (studentId: string, date?: string) =>
       GET(new Request(endpoint + '?studentId=' + studentId + (date ? '&date=' + date : ''))).then(response => response.json())
     expect(await get(fakeStudent)).toEqual({
-      states: {}, session: null, events: [], dailyAnswers: {}, attemptHistory: {}, labCompletionDates: {}, savedSizes: {},
+      states: {}, session: null, events: [], dailyAnswers: {}, attemptHistory: {}, labCompletionDates: {}, savedSizes: {}, priorLabRuns: {},
     })
     const attempt = {
       action: 'record_event', studentId: fakeStudent, questionId: '2022-Q27',
@@ -119,6 +119,8 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     }
     expect(await post({ ...attempt, clientEventId: 'early-justification', eventType: 'justification_probe' }))
       .toEqual({ duplicate: false, state: null })
+    const syncedLate = await post({ ...attempt, studentId: 'delayed-write', answeredAt: '2026-12-02T02:00:00.000Z' })
+    expect(syncedLate.state.lastMissDate).toBe('2026-12-01')
     const today = (await database.query("select (now() at time zone 'America/New_York')::date::text as date")).rows[0].date
     expect(await post(attempt)).toMatchObject({
       duplicate: false, state: { questionId: '2022-Q27', lastMissDate: today, justified: false },
@@ -161,6 +163,26 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
       labRuns: { 'lab-test': completed },
     })
 
+    const partial = { ...completed, labId: 'lab-incomplete', completed: false,
+      currentStepId: 's2', history: [{ stepId: 's1', response: { choiceId: 'b' } }] }
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: { 'lab-incomplete': partial } })
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: {
+      'lab-incomplete': { ...partial, history: [], currentStepId: 's1' },
+    } })
+    expect((await get(fakeStudent, laterDate)).priorLabRuns['lab-incomplete']).toEqual(partial)
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: {
+      'lab-incomplete': { ...partial, restart: 1, history: [], currentStepId: 's1' },
+    } })
+    expect((await get(fakeStudent, laterDate)).priorLabRuns['lab-incomplete'].history).toEqual([])
+    for (const stepId of ['first', 'follow-up/1', 'retry', 'prediction']) {
+      const choice = { ...attempt, clientEventId: 'pick-' + stepId, independent: false,
+        eventType: stepId === 'prediction' ? 'lab_prediction' : 'practice_choice',
+        questionId: 'lab/lab-test#1', labId: 'lab-test', stepId, selectedChoiceIds: ['b'] }
+      expect(await post(choice)).toEqual({ duplicate: false, state: null })
+      expect(await post(choice)).toEqual({ duplicate: true, state: null })
+    }
+    const saved = await database.query("select step_id, selected_choice_ids from review_events where question_id = 'lab/lab-test#1' order by id")
+    expect(saved.rows).toEqual(['first', 'follow-up/1', 'retry', 'prediction'].map(step_id => ({ step_id, selected_choice_ids: ['b'] })))
     await database.query("insert into chapters (id, number, title, focus) values ('migration-chapter', 1, 'Test chapter', '')")
     await database.query(`
       insert into questions (

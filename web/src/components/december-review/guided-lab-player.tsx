@@ -1,6 +1,7 @@
 import { ArrowRight, Headphones, Lightbulb, RotateCcw, Volume2, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
+import { ChallengeDraft, useChallengeDraft, useReviewDraft } from './review-drafts'
 import { ConceptStructure } from '@/components/december-review/concept-structure'
 import { GuidedPractice } from '@/components/december-review/guided-practice'
 import { CHALLENGE_ACTIONS, LabChallenge, LabResponseReview } from '@/components/december-review/lab-challenge'
@@ -46,9 +47,14 @@ export function GuidedLabPlayer({ lab, diagramsById, membraneAttack, run, onRunC
 }) {
   const activeRun = run ?? createLabRun(lab)
   const experiment = lab.experiment
-  const [phase, setPhase] = useState<LabPhase>(() => activeRun.completed ? 'transfer' : experiment && !activeRun.history.length ? 'explore' : 'challenges')
-  const [scenarioId, setScenarioId] = useState(experiment?.scenarios[0]?.id ?? '')
-  const [feedback, setFeedback] = useState<StepFeedback | null>(null)
+  const draft = 'lab/' + lab.id + '/v' + lab.version
+  const [savedFeedback, setFeedback] = useReviewDraft<(StepFeedback & { count: number }) | null>(draft + '/feedback', null)
+  const feedback = savedFeedback?.count === activeRun.history.length &&
+    savedFeedback.stepId === activeRun.history.at(-1)?.stepId ? savedFeedback : null
+  const [savedPhase, setPhase] = useReviewDraft<LabPhase>(draft + '/phase', activeRun.completed ? 'transfer' :
+    experiment && !activeRun.history.length ? 'explore' : 'challenges')
+  const phase = savedPhase === 'transfer' && (!activeRun.completed || feedback) ? 'challenges' : savedPhase
+  const [scenarioId, setScenarioId] = useReviewDraft(draft + '/scenario', experiment?.scenarios[0]?.id ?? '')
   const [reviewId, setReviewId] = useState<string | null>(null)
   const sound = useLabSound()
   const heading = useRef<HTMLHeadingElement>(null)
@@ -85,7 +91,7 @@ export function GuidedLabPlayer({ lab, diagramsById, membraneAttack, run, onRunC
     if (feedback || activeRun.completed || activeRun.currentStepId !== step.id) return
     const evaluation = evaluateLabStep(step, response)
     const next = advanceLabRun(lab, activeRun, response)
-    setFeedback({ stepId: step.id, outcome: evaluation.outcome, text: evaluation.feedback, retrying: next.currentStepId === step.id, response })
+    setFeedback({ count: next.history.length, stepId: step.id, outcome: evaluation.outcome, text: evaluation.feedback, retrying: next.currentStepId === step.id, response })
     sound.play(next.completed ? 'complete' : evaluation.outcome === 'correct' ? 'correct' : 'retry')
     onRunChange(next)
     onStep?.(step, evaluation.outcome, { hintUsed, independent: !hintUsed && activeRun.attemptsOnCurrentStep === 0 && evaluation.outcome !== 'unsure' })
@@ -101,7 +107,7 @@ export function GuidedLabPlayer({ lab, diagramsById, membraneAttack, run, onRunC
     setReviewId(null)
     setScenarioId(experiment?.scenarios[0]?.id ?? '')
     selectPhase(experiment ? 'explore' : 'challenges', true)
-    onRunChange(createLabRun(lab))
+    onRunChange({ ...createLabRun(lab), restart: (activeRun.restart ?? 0) + 1 })
   }
 
   return (
@@ -158,22 +164,24 @@ export function GuidedLabPlayer({ lab, diagramsById, membraneAttack, run, onRunC
         </section>}
         {shownStep && !readyForTransfer && (
           <div hidden={phase !== 'challenges' || Boolean(reviewing)}>
-            <LabStepView
-              key={`${shownStep.id}:${feedback ? 'feedback' : activeRun.attemptsOnCurrentStep}`}
-              step={shownStep}
-              active={phase === 'challenges' && !reviewing}
-              mechanism={/membrane.attack|\bMAC\b|C5b|complement/i.test(JSON.stringify(shownStep)) ? membraneAttack ?? experiment?.scenarios.find(s => s.id === 'pore') : undefined}
-              stepNumber={completedChallenges + (feedback && !feedback.retrying ? 0 : 1)}
-              diagram={shownStep.diagramSpecId ? diagramsById.get(shownStep.diagramSpecId) : undefined}
-              feedback={feedback}
-              showTransfer={activeRun.completed}
-              workedCase={recap || undefined}
-              recapLabel={recap ? recap.label : undefined}
-              onRecap={recap ? () => { setScenarioId(recap.id); selectPhase('explore', true) } : undefined}
-              onRespond={(response, hintUsed) => respond(shownStep, response, hintUsed)}
-              onContinue={continueLab}
-              playSound={sound.play}
-            />
+            <ChallengeDraft.Provider value={draft + '/' + (activeRun.restart ?? 0) + '/' + activeRun.history.length + '/' + shownStep.id}>
+              <LabStepView
+                key={`${activeRun.restart}:${shownStep.id}:${feedback ? 'feedback' : activeRun.attemptsOnCurrentStep}`}
+                step={shownStep}
+                active={phase === 'challenges' && !reviewing}
+                mechanism={/membrane.attack|\bMAC\b|C5b|complement/i.test(JSON.stringify(shownStep)) ? membraneAttack ?? experiment?.scenarios.find(s => s.id === 'pore') : undefined}
+                stepNumber={completedChallenges + (feedback && !feedback.retrying ? 0 : 1)}
+                diagram={shownStep.diagramSpecId ? diagramsById.get(shownStep.diagramSpecId) : undefined}
+                feedback={feedback}
+                showTransfer={activeRun.completed}
+                workedCase={recap || undefined}
+                recapLabel={recap ? recap.label : undefined}
+                onRecap={recap ? () => { setScenarioId(recap.id); selectPhase('explore', true) } : undefined}
+                onRespond={(response, hintUsed) => respond(shownStep, response, hintUsed)}
+                onContinue={continueLab}
+                playSound={sound.play}
+              />
+            </ChallengeDraft.Provider>
           </div>
         )}
         {readyForTransfer && <div hidden={phase !== 'transfer'}><LabSummary lab={lab} run={activeRun} /></div>}
@@ -244,7 +252,7 @@ function LabStepView({ step, active, mechanism, workedCase, stepNumber, diagram,
   playSound: (cue: LabSound) => void
 }) {
   const [watching, setWatching] = useState(false)
-  const [hintUsed, setHintUsed] = useState(false)
+  const [hintUsed, setHintUsed] = useChallengeDraft('hint', false)
   const [hintOpen, setHintOpen] = useState(false)
   const action = useRef<HTMLButtonElement>(null)
   const prompt = useRef<HTMLHeadingElement>(null)

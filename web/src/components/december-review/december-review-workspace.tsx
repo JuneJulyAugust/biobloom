@@ -24,7 +24,9 @@ import {
 import { chapterPracticeCandidates, questionReviewStatus, defaultDecemberDate, reviewDateInEasternTime, reviewDateLabel, scheduleCandidates, scheduledTransferProbes } from '@/lib/review/december-inputs'
 import type { LabRunState } from '@/lib/review/lab-engine'
 import type { HistoricalAttempt, RecordReviewEventInput, StudentReviewSnapshot } from '@/lib/review/postgres-review'
-import { fetchReviewCorpus, fetchReviewSnapshot, postReviewEvent, postReviewSession } from '@/lib/review/review-client'
+import { reviewSaves, type SaveStatus } from '@/lib/review/review-saves'
+import { ReviewDrafts } from './review-drafts'
+import { fetchReviewCorpus, fetchReviewSnapshot } from '@/lib/review/review-client'
 import {
   addCalendarDays,
   applyJustification,
@@ -86,6 +88,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
 }) {
   const [corpus, setCorpus] = useState<ReviewCorpus | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [retryLoad, setRetryLoad] = useState(0)
   const [date, setDate] = useState(() => defaultDecemberDate(reviewDateInEasternTime(new Date())))
   const [tab, setTab] = useState<Tab>('today')
   const [loaded, setLoaded] = useState<LoadedSnapshot | null>(null)
@@ -95,22 +98,34 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const [reviewingIndex, setReviewingIndex] = useState<number | null>(null)
   const [openLabId, setOpenLabId] = useState<string | null>(null)
   const [practiceRun, setPracticeRun] = useState<LabRunState | null>(null)
-  const [saveError, setSaveError] = useState(false)
-  const pendingSessionSave = useRef(Promise.resolve())
-  const pendingEvents = useRef(Promise.resolve())
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>('idle')
+  const [storageError, setStorageError] = useState(false)
+  const saves = useMemo(() => reviewSaves(studentId, setSaveStatus,
+    state => setStates(previous => ({ ...previous, [state.questionId]: state })),
+    () => setStorageError(true)), [studentId])
   const [newEvents, setNewEvents] = useState<StudentReviewSnapshot['events']>([])
   const questionNavigator = useRef<HTMLElement>(null)
   const focusPosition = useRef(false)
   const labTrigger = useRef<HTMLElement | null>(null)
   const initialLabLink = useRef(true)
+  const activeLabKey = 'biobloom.activeLab.v1.' + encodeURIComponent(studentId)
+
+  function retryLoading() {
+    setLoadError(null)
+    setRetryLoad(value => value + 1)
+  }
 
   useEffect(() => {
+    if (corpus) return
     fetchReviewCorpus().then(setCorpus, (error: Error) => setLoadError(error.message))
-  }, [])
+  }, [corpus, retryLoad])
 
   useEffect(() => {
     let cancelled = false
-    Promise.all([pendingEvents.current, pendingSessionSave.current]).then(() => fetchReviewSnapshot(studentId, date)).then((value) => {
+    saves.flush().then(saved => {
+      if (!saved) throw new Error('Sync pending answers before loading this day.')
+      return fetchReviewSnapshot(studentId, date)
+    }).then((value) => {
       if (cancelled) return
       setLoaded({ date, value })
       setPracticeRun(null)
@@ -121,13 +136,33 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         : null)
       setResults(value?.dailyAnswers ?? {})
       setReviewingIndex(null)
-      const linkedLab = initialLabLink.current ? new URLSearchParams(window.location.search).get('lab') : null
+      let linkedLab = initialLabLink.current ? new URLSearchParams(window.location.search).get('lab') : null
+      try {
+        if (initialLabLink.current) linkedLab ??= sessionStorage.getItem(activeLabKey)
+        else sessionStorage.removeItem(activeLabKey)
+      } catch { setStorageError(true) }
       initialLabLink.current = false
       if (linkedLab?.startsWith('lab-')) setTab('labs')
       setOpenLabId(linkedLab)
     }, (error: Error) => !cancelled && setLoadError(error.message))
     return () => { cancelled = true }
-  }, [studentId, date])
+  }, [studentId, date, saves, activeLabKey, retryLoad])
+
+  useEffect(() => {
+    function resume() {
+      if (document.visibilityState !== 'visible') return
+      if (loadError) retryLoading()
+      else void saves.flush()
+    }
+    window.addEventListener('online', resume)
+    window.addEventListener('pageshow', resume)
+    document.addEventListener('visibilitychange', resume)
+    return () => {
+      window.removeEventListener('online', resume)
+      window.removeEventListener('pageshow', resume)
+      document.removeEventListener('visibilitychange', resume)
+    }
+  }, [saves, loadError])
 
   const questionsById = useMemo(
     () => new Map(chapters.flatMap((chapter) => chapter.officialQuestions.map((question) => [question.id, question] as const))),
@@ -196,7 +231,10 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const viewedItem = deck?.items[viewedIndex]
   const visibleLinkedLabs = viewedItem?.kind === 'question' && (viewedIndex < cursor || results[viewedItem.id])
     ? lookups?.cardsById[viewedItem.id]?.labIds ?? [] : []
-  const labRuns = session?.labRuns ?? {}
+  const labRuns = { ...snapshot?.priorLabRuns, ...session?.labRuns }
+  for (const [id, run] of Object.entries(snapshot?.priorLabRuns ?? {})) {
+    if (run.completed) labRuns[id] = run
+  }
 
   useEffect(() => {
     if (!focusPosition.current) return
@@ -211,18 +249,24 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
 
   function openLabFromButton(labId: string) {
     labTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    try { sessionStorage.setItem(activeLabKey, labId) } catch { setStorageError(true) }
     setOpenLabId(labId)
+  }
+
+  function closeLab() {
+    try { sessionStorage.removeItem(activeLabKey) } catch { setStorageError(true) }
+    setOpenLabId(null)
   }
 
   /** The first interaction freezes today's deck so later state changes cannot reshuffle it mid-day. */
   function currentSession(): ReviewSession {
-    return { deck: deck!, cursor, labRuns, completedAt: session?.completedAt ?? null }
+    return { deck: deck!, cursor, labRuns: session?.labRuns ?? {}, completedAt: session?.completedAt ?? null }
   }
 
   function persist(next: ReviewSession) {
     setSession(next)
     if (isOffline || finishedEarlier) return
-    pendingSessionSave.current = pendingSessionSave.current.then(() => postReviewSession({
+    void saves.enqueue({
       id: sessionId(studentId, date),
       studentId,
       localDate: date,
@@ -231,25 +275,20 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
       cursor: next.cursor,
       labRuns: next.labRuns,
       completedAt: next.completedAt,
-    })).catch(() => setSaveError(true))
+    })
   }
 
   function record(details: EventDetails) {
     const { eventType } = details
-    if (eventType !== 'skip' && eventType !== 'reveal') {
+    if (eventType !== 'skip' && eventType !== 'reveal' && eventType !== 'practice_choice' && eventType !== 'lab_prediction') {
       setNewEvents(previous => [...previous, {
-        ...details, eventType, questionId: details.questionId ?? '', relationship: details.relationshipKind,
+        ...details, eventType, localDate: date, questionId: details.questionId ?? '', relationship: details.relationshipKind,
       }])
     }
     if (isOffline) return
-    const input = { ...details, studentId, clientEventId: crypto.randomUUID(), sessionId: sessionId(studentId, date), localDate: date }
-    // A reason may be selected before the answer request returns. Persist in submission order.
-    pendingEvents.current = pendingEvents.current.then(() => postReviewEvent(input))
-      .then((response) => {
-        const state = response.state
-        if (state) setStates((previous) => ({ ...previous, [state.questionId]: state }))
-      })
-      .catch(() => setSaveError(true))
+    const input = { ...details, studentId, clientEventId: crypto.randomUUID(), sessionId: sessionId(studentId, date),
+      localDate: date, answeredAt: new Date().toISOString() }
+    void saves.enqueue(input)
   }
 
   function deckCardHandlers(card: ReviewCard): ReviewCardHandlers {
@@ -341,11 +380,12 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         hintUsed: evidence.hintUsed,
         contentVersion: openLab.version,
       })}
-      onClose={() => setOpenLabId(null)}
+      onClose={closeLab}
     />
   ) : null
 
   return (
+    <ReviewDrafts.Provider value={{ studentId, date, record, onError: () => setStorageError(true) }}>
     <TransferNotebook key={studentId + date} studentId={studentId} date={date} corpus={corpus}>
     <section className="prepWorkspace decemberWorkspace" aria-labelledby="december-workspace-title">
       <header className="decemberWorkspaceHeader">
@@ -355,7 +395,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
           <button key={id} type="button" aria-current={tab === id ? 'page' : undefined} onClick={() => {
             if (tab !== id) {
               labTrigger.current = null
-              setOpenLabId(null)
+              closeLab()
             }
             setTab(id)
           }}>
@@ -365,7 +405,11 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         </nav>
       </header>
       {tab !== 'browser' && isOffline && <p className="prepNotice" role="status">Review progress is available for this visit only.</p>}
-      {saveError && <p className="prepNotice" role="alert">Some progress could not be saved. Keep this tab open and check the server.</p>}
+      {!loadError && saveStatus === 'retry' && <p className="prepNotice" role="alert">Some progress could not be saved to the server. {storageError ? 'Keep this page open.' : 'Your answers are queued on this device.'} <button type="button" className="secondaryAction compact" onClick={() => void saves.flush()}>Retry save</button></p>}
+      {storageError && <p className="prepNotice" role="alert">Browser storage is unavailable. Keep this page open until the server confirms your answers. Unfinished steps cannot be restored.</p>}
+      {openLab && !isOffline && saveStatus !== 'retry' && <small className="decemberPlanTotals" role="status">
+        {saveStatus === 'saving' ? 'Saving answers…' : saveStatus === 'saved' ? 'Answers synced' : 'Answers save automatically'}{!storageError && ' · Unfinished steps resume on this device'}
+      </small>}
       {tab === 'browser' ? (
         <>
           {labPlayer}
@@ -384,7 +428,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
           </div>
         </>
       ) : loadError ? (
-        <p className="prepNotice" role="alert">December review could not load: {loadError}</p>
+        <p className="prepNotice" role="alert">December review could not load: {loadError} <button type="button" className="secondaryAction compact" onClick={retryLoading}>Retry</button></p>
       ) : isLoading || !deck || !lookups || !corpus ? (
         <p className="prepSurface prepEmpty" role="status">Loading December review…</p>
       ) : tab === 'labs' ? (
@@ -482,6 +526,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
       )}
     </section>
     </TransferNotebook>
+    </ReviewDrafts.Provider>
   )
 }
 

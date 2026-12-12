@@ -16,6 +16,7 @@ export type PatternEvidenceState =
 export type ReviewMetricEvent = {
   eventType: 'card_attempt' | 'chapter_attempt' | 'browser_attempt' | 'verify_claim' | 'justification_probe' | 'lab_step' | 'transfer_probe'
   questionId: string
+  localDate?: string
   selectedChoiceIds?: string[]
   correct: boolean
   independent: boolean

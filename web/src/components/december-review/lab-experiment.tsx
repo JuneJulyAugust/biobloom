@@ -1,5 +1,6 @@
 import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
-import { useEffect, useId, useRef, useState } from 'react'
+import { useContext, useEffect, useId, useRef, useState } from 'react'
+import { ReviewDrafts, useReviewDraft } from './review-drafts'
 
 import type { ChoiceQuestion, GuidedLab, LabExperiment, LabScenario } from '@/lib/review/content-schema'
 import { MechanismScene } from './lab-mechanisms'
@@ -82,7 +83,7 @@ export function LabExperimentPlayer({
               active={active && scenarioId === scenario.id}
               onActivate={() => onSelect(scenario.id)}
             />
-            <Prediction question={scenario.prediction} playSound={playSound} />
+            <Prediction question={scenario.prediction} playSound={playSound} lab={lab} scenarioId={scenario.id} />
           </div>
           <ol className="labFrameGuide">
             {scenario.frames.map((frame) => (
@@ -165,8 +166,12 @@ export function LabExperimentPlayer({
   )
 }
 
-export function Prediction({ question, playSound }: { question: ChoiceQuestion; playSound?: (cue: LabSound) => void }) {
-  const [picked, setPicked] = useState<number | null>(null)
+export function Prediction({ question, playSound, lab, scenarioId }: {
+  question: ChoiceQuestion; playSound?: (cue: LabSound) => void; lab?: GuidedLab; scenarioId?: string
+}) {
+  const scope = useContext(ReviewDrafts)
+  const address = lab && scenarioId ? 'lab/' + lab.id + '/v' + lab.version + '/prediction/' + scenarioId : null
+  const [picked, setPicked] = useReviewDraft<number | null>(address, null)
   const { prompt, choices, answerIndex } = question
   const correct = picked === answerIndex
   return (
@@ -181,6 +186,10 @@ export function Prediction({ question, playSound }: { question: ChoiceQuestion; 
             data-model-answer={picked === i ? correct : undefined}
             onClick={() => {
               setPicked(i)
+              if (address && lab && scenarioId) scope?.record({
+                eventType: 'lab_prediction', questionId: address, labId: lab.id, stepId: scenarioId, contentVersion: lab.version,
+                selectedChoiceIds: [String.fromCharCode(97 + i)], correct: i === answerIndex, independent: false,
+              })
               playSound?.(i === answerIndex ? 'correct' : 'retry')
             }}
           >

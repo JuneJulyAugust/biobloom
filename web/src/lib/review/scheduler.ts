@@ -92,6 +92,7 @@ export type DailyDeck = {
 
 const WEEKDAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const
 export const REVIEW_START_DATE = '2026-11-30'
+export const DECEMBER_ACTIVITY_TARGET = 510
 export const REVISED_REVIEW_START = '2026-12-12'
 export const REVIEW_END_DATE = '2026-12-23'
 export const REVIEW_MOCK_DATE = '2026-12-26'
@@ -146,7 +147,7 @@ function isWeekend(localDate: string) {
 }
 
 function revisedWorkload(localDate: string, savedSizes: SavedDeckSizes) {
-  let remaining = 510
+  let remaining = DECEMBER_ACTIVITY_TARGET
   for (let date = REVIEW_START_DATE; date < REVISED_REVIEW_START; date = addCalendarDays(date, 1)) {
     remaining -= savedSizes[date] ?? (isWeekend(date) ? 32 : 16)
   }
@@ -298,10 +299,13 @@ export function buildDailyDeck(input: {
   // Leave room for previously missed chapter questions without treating them as audited guided cards.
   const chapterSlots = remainingBudget ? Math.min(target, Math.ceil(missed.length * target / remainingBudget)) : 0
   const totalSlots = target - chapterSlots
+  // Make a missing proof reachable in a regular retry slot, without changing saved decks.
+  const proofDue = (state: ReviewState) => Boolean(dayPlan.labNumbers && needsMasteryReason(state) &&
+    state.independentSuccessDates.every(date => date < input.localDate))
   const eligible = input.candidates.filter((candidate) => {
     const state = input.states[candidate.questionId]
     return candidate.cardStatus === 'verified' &&
-      (!state || (state.status !== 'mastered' && state.status !== 'flagged' && state.dueOn <= input.localDate))
+      (!state || (state.status !== 'mastered' && state.status !== 'flagged' && (state.dueOn <= input.localDate || proofDue(state))))
   })
 
   const usedIds = new Set<string>()
@@ -335,6 +339,7 @@ export function buildDailyDeck(input: {
       const leftState = input.states[left.questionId]!
       const rightState = input.states[right.questionId]!
       return (
+        Number(proofDue(rightState)) - Number(proofDue(leftState)) ||
         leftState.dueOn.localeCompare(rightState.dueOn) ||
         right.stemWordCount - left.stemWordCount ||
         left.questionId.localeCompare(right.questionId)
@@ -349,7 +354,7 @@ export function buildDailyDeck(input: {
       id: candidate.questionId,
       segment: candidate.status === 'corrected' ? 'retention' : 'repair',
       sitting: 'A',
-      reason: 'Due spaced retrieval',
+      reason: proofDue(input.states[candidate.questionId]!) ? 'Mastery check · answer and explain' : 'Due spaced retrieval',
       conceptKey: primaryConceptKey(candidate),
       passageGroupId: candidate.passageGroupId,
       stemWordCount: candidate.stemWordCount,
@@ -564,6 +569,11 @@ export function buildDailyDeck(input: {
     items,
     recommendedLabIds,
   }
+}
+
+export function needsMasteryReason(state: ReviewState) {
+  return state.status === 'learning' && !state.justified && state.intervalDays === 7 &&
+    retrievalComplete(state.independentSuccessDates, state.lastMissDate)
 }
 
 export function retrievalComplete(dates: string[], lastMiss?: string) {

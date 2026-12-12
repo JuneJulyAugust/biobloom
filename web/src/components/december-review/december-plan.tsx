@@ -4,7 +4,7 @@ import { TRAP_LABELS, TRAP_TAGS, type GuidedLab, type ReviewCard } from '@/lib/r
 import { reviewDateLabel } from '@/lib/review/december-inputs'
 import {
   decemberCalendarDays,
-  retrievalComplete,
+  needsMasteryReason,
   REVIEW_START_DATE,
   type SavedDeckSizes,
   type ReviewState,
@@ -61,8 +61,8 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
   const guided = Object.values(states).filter(state => state.status !== 'flagged' &&
     cardsById[state.questionId]?.status !== 'flagged' && cardsById[state.questionId]?.keyAudit?.disposition !== 'flagged')
   const learning = guided.filter(state => state.status === 'learning')
-  const needsReason = learning.filter(state => !state.justified && state.intervalDays === 7 &&
-    retrievalComplete(state.independentSuccessDates, state.lastMissDate))
+  const needsReason = learning.filter(needsMasteryReason)
+  const repeated = learning.filter(state => new Set(state.independentSuccessDates.filter(day => !state.lastMissDate || day > state.lastMissDate)).size >= 2)
   const guidedAttempts = events.filter(event => event.eventType === 'card_attempt' && event.independent &&
     cardsById[event.questionId]?.status === 'verified' && cardsById[event.questionId]?.keyAudit?.disposition !== 'flagged')
   const correct = guidedAttempts.filter(event => event.correct).length
@@ -141,8 +141,15 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
                 <div key={status}><dt>{stateLabels[status]}</dt><dd>{statusCounts.get(status) ?? 0}</dd></div>
               ))}
             </dl>
-            <p className="decemberPlanTotals">Needs repair means the latest attempt needs another try. Learning means you have a correct answer and still need a spaced check or a reason.</p>
-            {needsReason.length > 0 && <p className="decemberPlanTotals">{needsReason.length} met the spacing rule and still need a proving reason on a correct retry. {needsReason.map(state => state.questionId).join(', ')}</p>}
+            {learning.length > 0 && <>
+              <h4>Progress toward mastery</h4>
+              <p className="decemberPlanTotals">Of the {learning.length} still learning, {repeated.length} have correct answers on two or more days. {learning.length - repeated.length} need another day of practice.</p>
+              {needsReason.length > 0 && <p className="reviewReady"><strong>{needsReason.length} ready for a mastery check</strong><br />
+                {needsReason.map(state => state.questionId).join(', ')}<br />
+                You met the spacing rule. In Today, answer confidently and choose the reason that proves it. These questions get priority when a new deck is built.
+              </p>}
+            </>}
+            <p className="decemberPlanTotals">Needs repair means the latest attempt needs another try. A transfer question tests a related idea and is counted separately.</p>
           </> : <p className="decemberPlanTotals">Your mastery record begins after the first daily review.</p>}
           <h4>How to master a question</h4>
           <p className="decemberPlanTotals">Answer independently on two different days after a miss. Get a confident answer at least seven days after the miss, or seven days after the first success if you never missed it. Choose a reason that proves the answer.</p>
