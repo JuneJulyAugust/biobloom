@@ -4,7 +4,7 @@
 [![Web App CI](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web.yml)
 [![Web Coverage Gate](https://img.shields.io/badge/web%20branch%20coverage-91%25%2B-brightgreen)](web/vitest.config.ts)
 [![Web CodeQL Quality](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml/badge.svg)](https://github.com/JuneJulyAugust/biobloom/actions/workflows/web-codeql.yml)
-[![Release](https://img.shields.io/badge/release-v1.5.0-2f855a)](web/CHANGELOG.md)
+[![Release](https://img.shields.io/badge/release-v1.6.0-2f855a)](web/CHANGELOG.md)
 
 BioBloom is a private biology practice companion for building real USABO-style
 reasoning, one concept at a time.
