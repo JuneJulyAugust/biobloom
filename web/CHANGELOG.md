@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.6.0 - 2026-12-12
+
+### Added
+
+- Scheduled five 50-question BioBloom original mocks for January Sundays.
+- Added concept reviews, transfer questions with tailored feedback, original-question retries, and choice-by-choice explanations for all 250 original questions.
+- Added Mock review to track missed, unanswered, and flagged questions by subject. Practice history saves in the same browser as the timed attempt.
+
+### Changed
+
+- Aligned mock practice with the SpringLight schedule. The Open mock library now covers 2019–2026.
+- Added a timed answer sheet for the 2020 semifinal and labeled the five semifinal years that still need a verified paper and key.
+
 ## v1.5.0 - 2026-12-12
 
 ### Added
