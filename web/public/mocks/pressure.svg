@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 355" font-family="system-ui,sans-serif" fill="#19382e">
+<title>Pressures in the left heart</title>
+<rect x="1" y="1" width="598" height="353" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="23" y="26" font-size="17" text-anchor="start">Pressure (mmHg)</text>
+<text x="320" y="343" font-size="17" text-anchor="middle">Successive instants</text>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<text x="64" y="300" font-size="16" text-anchor="end">0</text>
+<path d="M76 262.9L570 262.9" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="267.9" font-size="16" text-anchor="end">20</text>
+<path d="M76 230.7L570 230.7" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="235.7" font-size="16" text-anchor="end">40</text>
+<path d="M76 198.6L570 198.6" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="203.6" font-size="16" text-anchor="end">60</text>
+<path d="M76 166.4L570 166.4" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="171.4" font-size="16" text-anchor="end">80</text>
+<path d="M76 134.3L570 134.3" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="139.3" font-size="16" text-anchor="end">100</text>
+<path d="M76 102.1L570 102.1" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="107.1" font-size="16" text-anchor="end">120</text>
+<path d="M76 70L570 70" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="75" font-size="16" text-anchor="end">140</text>
+<path d="M76 70L76 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L76 300" stroke="#587467" stroke-width="1.6"/>
+<text x="76" y="318" font-size="16" text-anchor="middle">I</text>
+<path d="M200 295L200 300" stroke="#587467" stroke-width="1.6"/>
+<text x="200" y="318" font-size="16" text-anchor="middle">II</text>
+<path d="M323 295L323 300" stroke="#587467" stroke-width="1.6"/>
+<text x="323" y="318" font-size="16" text-anchor="middle">III</text>
+<path d="M447 295L447 300" stroke="#587467" stroke-width="1.6"/>
+<text x="447" y="318" font-size="16" text-anchor="middle">IV</text>
+<path d="M570 295L570 300" stroke="#587467" stroke-width="1.6"/>
+<text x="570" y="318" font-size="16" text-anchor="middle">V</text>
+<path d="M60 48L88 48" stroke="#206094" stroke-width="1.6"/>
+<circle cx="74" cy="48" r="5" fill="#206094"/>
+<text x="96" y="53" font-size="16" text-anchor="start">Left atrium</text>
+<polyline stroke="#206094" stroke-width="3" fill="none" stroke-linejoin="round" points="76,274.1 200,280.5 323,282.1 447,277.3 570,274.1"/>
+<circle cx="76" cy="274.1" r="5" fill="#206094"/>
+<circle cx="200" cy="280.5" r="5" fill="#206094"/>
+<circle cx="323" cy="282.1" r="5" fill="#206094"/>
+<circle cx="447" cy="277.3" r="5" fill="#206094"/>
+<circle cx="570" cy="274.1" r="5" fill="#206094"/>
+<path d="M240 48L268 48" stroke="#b54427" stroke-width="1.6"/>
+<rect x="249" y="43" width="10" height="10" fill="#b54427"/>
+<text x="276" y="53" font-size="16" text-anchor="start">Left ventricle</text>
+<polyline stroke="#b54427" stroke-width="3" fill="none" stroke-linejoin="round" points="76,290.2 200,214.6 323,86.1 447,206.6 570,288.6"/>
+<rect x="71" y="285.2" width="10" height="10" fill="#b54427"/>
+<rect x="195" y="209.6" width="10" height="10" fill="#b54427"/>
+<rect x="318" y="81.1" width="10" height="10" fill="#b54427"/>
+<rect x="442" y="201.6" width="10" height="10" fill="#b54427"/>
+<rect x="565" y="283.6" width="10" height="10" fill="#b54427"/>
+<path d="M420 48L448 48" stroke="#19744e" stroke-width="1.6"/>
+<path d="M434 42l6 12h-12z" fill="#19744e"/>
+<text x="456" y="53" font-size="16" text-anchor="start">Aorta</text>
+<polyline stroke="#19744e" stroke-width="3" fill="none" stroke-linejoin="round" points="76,150.4 200,161.6 323,108.6 447,127.9 570,142.3"/>
+<path d="M76 144.4l6 12h-12z" fill="#19744e"/>
+<path d="M200 155.6l6 12h-12z" fill="#19744e"/>
+<path d="M323 102.6l6 12h-12z" fill="#19744e"/>
+<path d="M447 121.9l6 12h-12z" fill="#19744e"/>
+<path d="M570 136.3l6 12h-12z" fill="#19744e"/>
+</svg>

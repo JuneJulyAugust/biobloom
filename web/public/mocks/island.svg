@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 355" font-family="system-ui,sans-serif" fill="#19382e">
+<title>Annual turnover on an island</title>
+<rect x="1" y="1" width="598" height="353" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="23" y="26" font-size="17" text-anchor="start">Species per year</text>
+<text x="320" y="343" font-size="17" text-anchor="middle">Resident species</text>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<text x="64" y="300" font-size="16" text-anchor="end">0</text>
+<path d="M76 238.8L570 238.8" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="243.8" font-size="16" text-anchor="end">2</text>
+<path d="M76 182.5L570 182.5" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="187.5" font-size="16" text-anchor="end">4</text>
+<path d="M76 126.3L570 126.3" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="131.3" font-size="16" text-anchor="end">6</text>
+<path d="M76 70L570 70" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="75" font-size="16" text-anchor="end">8</text>
+<path d="M76 70L76 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L76 300" stroke="#587467" stroke-width="1.6"/>
+<text x="76" y="318" font-size="16" text-anchor="middle">0</text>
+<path d="M200 295L200 300" stroke="#587467" stroke-width="1.6"/>
+<text x="200" y="318" font-size="16" text-anchor="middle">20</text>
+<path d="M323 295L323 300" stroke="#587467" stroke-width="1.6"/>
+<text x="323" y="318" font-size="16" text-anchor="middle">40</text>
+<path d="M447 295L447 300" stroke="#587467" stroke-width="1.6"/>
+<text x="447" y="318" font-size="16" text-anchor="middle">60</text>
+<path d="M570 295L570 300" stroke="#587467" stroke-width="1.6"/>
+<text x="570" y="318" font-size="16" text-anchor="middle">80</text>
+<path d="M60 48L88 48" stroke="#206094" stroke-width="1.6"/>
+<circle cx="74" cy="48" r="5" fill="#206094"/>
+<text x="96" y="53" font-size="16" text-anchor="start">New establishments</text>
+<polyline stroke="#206094" stroke-width="3" fill="none" stroke-linejoin="round" points="76,70 200,126.3 323,182.5 447,238.8 570,295"/>
+<circle cx="76" cy="70" r="5" fill="#206094"/>
+<circle cx="200" cy="126.3" r="5" fill="#206094"/>
+<circle cx="323" cy="182.5" r="5" fill="#206094"/>
+<circle cx="447" cy="238.8" r="5" fill="#206094"/>
+<circle cx="570" cy="295" r="5" fill="#206094"/>
+<path d="M306 48L334 48" stroke="#b54427" stroke-width="1.6"/>
+<rect x="315" y="43" width="10" height="10" fill="#b54427"/>
+<text x="342" y="53" font-size="16" text-anchor="start">Extinctions</text>
+<polyline stroke="#b54427" stroke-width="3" fill="none" stroke-linejoin="round" points="76,295 200,238.8 323,182.5 447,126.3 570,70"/>
+<rect x="71" y="290" width="10" height="10" fill="#b54427"/>
+<rect x="195" y="233.8" width="10" height="10" fill="#b54427"/>
+<rect x="318" y="177.5" width="10" height="10" fill="#b54427"/>
+<rect x="442" y="121.3" width="10" height="10" fill="#b54427"/>
+<rect x="565" y="65" width="10" height="10" fill="#b54427"/>
+</svg>

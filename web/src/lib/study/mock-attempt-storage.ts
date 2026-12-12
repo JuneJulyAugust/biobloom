@@ -47,6 +47,10 @@ function isMockAttempt(value: unknown): value is MockAttempt {
     Number.isFinite(attempt.startedAt) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&
+    (attempt.review === undefined || (attempt.review && typeof attempt.review === 'object' && !Array.isArray(attempt.review) &&
+      Object.values(attempt.review).every(record => record && Array.isArray(record.transfer) &&
+        record.transfer.every(index => index === 0 || index === 1) &&
+        Array.isArray(record.retries) && record.retries.every(id => typeof id === 'string' && /^[a-e]$/.test(id))))) &&
     Array.isArray(attempt.flagged) && attempt.flagged.every(id => typeof id === 'string') &&
     Boolean(attempt.answers && typeof attempt.answers === 'object' && !Array.isArray(attempt.answers)) &&
     Object.values(attempt.answers ?? {}).every(answer =>
@@ -55,20 +59,20 @@ function isMockAttempt(value: unknown): value is MockAttempt {
 
 export function updateMockAttempt(
   studentId: string,
-  year: number,
+  paperId: string | number,
   update: (current: MockAttempt | undefined, changedAt: number) => MockAttempt | undefined,
 ) {
   const key = storageKey(studentId)
   const raw = window.localStorage.getItem(key) ?? emptySnapshot
-  // Preserve every other year's original record, even if the reader couldn't load it.
+  // Preserve every other paper’s original record, even if the reader couldn't load it.
   const stored: unknown = JSON.parse(raw)
   if (!stored || typeof stored !== 'object' || Array.isArray(stored)) throw new Error('Invalid saved mock exams')
-  const current = (stored as Record<string, unknown>)[year]
+  const current = (stored as Record<string, unknown>)[paperId]
   if (current !== undefined && !isMockAttempt(current)) throw new Error('Invalid saved mock exam')
   const changedAt = Date.now()
   const next = update(current, changedAt)
   if (next && next !== current) {
-    window.localStorage.setItem(key, JSON.stringify({ ...stored, [year]: next }))
+    window.localStorage.setItem(key, JSON.stringify({ ...stored, [paperId]: next }))
     window.dispatchEvent(new Event(changeEvent))
   }
   return changedAt

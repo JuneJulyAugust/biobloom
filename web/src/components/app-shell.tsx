@@ -29,7 +29,7 @@ type AppShellProps = {
   initialGuideId?: string
   initialQuestionId?: string
   initialStudyArea?: string
-  initialMockYear?: string
+  initialMockId?: string
   mockOnlyPapers?: MockOnlyPaper[]
   parentProgress: ParentProgress
 }
@@ -41,7 +41,7 @@ export function AppShell({
   initialGuideId,
   initialQuestionId,
   initialStudyArea,
-  initialMockYear,
+  initialMockId,
   mockOnlyPapers,
   parentProgress,
 }: AppShellProps) {
@@ -120,7 +120,7 @@ export function AppShell({
           initialGuideId={initialGuideId}
           initialQuestionId={initialQuestionId}
           initialStudyArea={initialStudyArea}
-          initialMockYear={initialMockYear}
+          initialMockId={initialMockId}
           mockOnlyPapers={mockOnlyPapers}
           key={initialGuideId ? `guide:${initialChapterId ?? ''}:${initialGuideId}` : 'workspace'}
           studentId={activeSession.id}

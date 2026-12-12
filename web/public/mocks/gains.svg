@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 324" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Mapping a trait on a tree</title>
+<rect x="1" y="1" width="578" height="322" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<path d="M34 184 H96 M96 82 V252 H309 M96 82 H309 M309 51 V113 M309 219 V285 M179 252 V166 H309 M309 149 V184" stroke="#163a34" stroke-width="2.5" fill="none" />
+<path d="M309 51 L453 51" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="51" r="10" fill="#127563" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="57" text-anchor="middle" fill="#163a34" font-size="17">A</text>
+<path d="M309 113 L453 113" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="113" r="10" fill="#127563" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="119" text-anchor="middle" fill="#163a34" font-size="17">B</text>
+<path d="M309 149 L453 149" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="149" r="10" fill="white" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="155" text-anchor="middle" fill="#163a34" font-size="17">C</text>
+<path d="M309 184 L453 184" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="184" r="10" fill="white" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="190" text-anchor="middle" fill="#163a34" font-size="17">D</text>
+<path d="M309 219 L453 219" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="219" r="10" fill="#127563" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="225" text-anchor="middle" fill="#163a34" font-size="17">E</text>
+<path d="M309 285 L453 285" stroke="#163a34" stroke-width="2.5" fill="none" />
+<circle cx="453" cy="285" r="10" fill="white" stroke="#163a34" stroke-width="2"/>
+<text x="487" y="291" text-anchor="middle" fill="#163a34" font-size="17">F</text>
+<text x="65" y="166" text-anchor="middle" fill="#163a34" font-size="17">Root</text>
+<text x="134" y="300" text-anchor="middle" fill="#127563" font-size="17">Filled = trait present</text>
+</svg>

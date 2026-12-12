@@ -10,6 +10,7 @@ type PageProps = {
     question?: string
     study?: string
     year?: string
+    paper?: string
   }>
 }
 
@@ -25,7 +26,7 @@ export default async function Page({ searchParams }: PageProps = {}) {
       initialGuideId={studyParams?.guide}
       initialQuestionId={studyParams?.question}
       initialStudyArea={studyParams?.study}
-      initialMockYear={studyParams?.year}
+      initialMockId={studyParams?.paper ?? studyParams?.year}
       mockOnlyPapers={appData.mockOnlyPapers}
       parentProgress={appData.parentProgress}
     />

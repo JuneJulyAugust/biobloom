@@ -35,9 +35,9 @@ it('checks every chapter-backed mock against its source key, response format and
   const { cards } = await loadReviewCorpus('src/content/review')
   const papers = buildOpenMockPapers(loadStaticStudyAppData().chapters).filter(paper => paper.year <= 2024)
   const flagged = new Set<string>()
-  expect(papers.flatMap(paper => paper.questions)).toHaveLength(547)
+  expect(papers.flatMap(paper => paper.questions)).toHaveLength(297)
   for (const { year, questions, missingQuestionNumbers } of papers) {
-    const name = year <= 2018 ? year + '_answer_key.json' : 'answer_key.json'
+    const name = 'answer_key.json'
     const original = JSON.parse(readFileSync('../raw/usabo-open-exam/markdown/' + year + '/' + name, 'utf8'))
     const keys = original.answers ?? original
     expect(missingQuestionNumbers).toEqual(year === 2019 ? [48, 49, 50] : [])

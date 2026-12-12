@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 324" font-family="system-ui,sans-serif" font-weight="550" stroke-linejoin="round" stroke-linecap="round">
+<title>Loading and unloading</title>
+<rect x="1" y="1" width="578" height="322" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="18" y="26" text-anchor="start" fill="#163a34" font-size="17">Saturation (%)</text>
+<text x="322" y="309" text-anchor="middle" fill="#163a34" font-size="17">Oxygen pressure (mmHg)</text>
+<path d="M68 252 L558 252" stroke="#dfe7df" stroke-width="1.3" fill="none" />
+<text x="56" y="258" text-anchor="end" fill="#163a34" font-size="16">0</text>
+<path d="M68 182 L558 182" stroke="#dfe7df" stroke-width="1.3" fill="none" />
+<text x="56" y="188" text-anchor="end" fill="#163a34" font-size="16">35</text>
+<path d="M68 102 L558 102" stroke="#dfe7df" stroke-width="1.3" fill="none" />
+<text x="56" y="108" text-anchor="end" fill="#163a34" font-size="16">75</text>
+<path d="M68 62 L558 62" stroke="#dfe7df" stroke-width="1.3" fill="none" />
+<text x="56" y="68" text-anchor="end" fill="#163a34" font-size="16">95</text>
+<path d="M68 252 L68 258" stroke="#163a34" stroke-width="2.5" fill="none" />
+<text x="68" y="277" text-anchor="middle" fill="#163a34" font-size="16">0</text>
+<path d="M156 252 L156 258" stroke="#163a34" stroke-width="2.5" fill="none" />
+<text x="156" y="277" text-anchor="middle" fill="#163a34" font-size="16">20</text>
+<path d="M332 252 L332 258" stroke="#163a34" stroke-width="2.5" fill="none" />
+<text x="332" y="277" text-anchor="middle" fill="#163a34" font-size="16">60</text>
+<path d="M508 252 L508 258" stroke="#163a34" stroke-width="2.5" fill="none" />
+<text x="508" y="277" text-anchor="middle" fill="#163a34" font-size="16">100</text>
+<path d="M68 44 V252 H558" stroke="#163a34" stroke-width="2" fill="none" />
+<path d="M156 48 L156 252" stroke="#163a34" stroke-width="1.6" fill="none" stroke-dasharray="5 5"/>
+<path d="M508 48 L508 252" stroke="#163a34" stroke-width="1.6" fill="none" stroke-dasharray="5 5"/>
+<path d="M68 252 C91 252 109 141 156 102 S338 52 508 52 H551" stroke="#385fa1" stroke-width="3.7" fill="none" />
+<path d="M68 252 C105 252 120 218 156 182 S260 74 508 62 L551 60" stroke="#b64930" stroke-width="3.7" fill="none" />
+<circle cx="156" cy="102" r="5" fill="#385fa1" stroke="none" stroke-width="2"/>
+<circle cx="156" cy="182" r="5" fill="#b64930" stroke="none" stroke-width="2"/>
+<circle cx="508" cy="52" r="5" fill="#385fa1" stroke="none" stroke-width="2"/>
+<circle cx="508" cy="62" r="5" fill="#b64930" stroke="none" stroke-width="2"/>
+<text x="135" y="86" text-anchor="middle" fill="#385fa1" font-size="17">P</text>
+<text x="191" y="185" text-anchor="middle" fill="#b64930" font-size="17">Q</text>
+<text x="531" y="40" text-anchor="middle" fill="#385fa1" font-size="17">100</text>
+<text x="529" y="89" text-anchor="middle" fill="#b64930" font-size="17">95</text>
+</svg>
