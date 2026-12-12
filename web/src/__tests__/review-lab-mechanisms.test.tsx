@@ -3,6 +3,9 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
+import { ConceptStructure } from '@/components/december-review/concept-structure'
+import { conceptExamples } from '@/components/december-review/concept-examples'
+import { ReviewDiagram } from '@/components/december-review/review-diagram'
 import { MechanismPlayer } from '@/components/december-review/lab-experiment'
 import { MechanismScene } from '@/components/december-review/lab-mechanisms'
 import { loadReviewCorpus } from '@/lib/review/load-review-corpus'
@@ -16,6 +19,31 @@ afterEach(() => {
 })
 
 describe('guided lab illustrations', () => {
+  it('pairs each concept node with a concrete example and retains each relationship in worked diagrams', async () => {
+    const { cards, concepts, labs, diagrams } = await loadReviewCorpus(path.resolve('src/content/review'))
+    const maps = [
+      ...Object.values(concepts.lessons).map(lesson => lesson.map),
+      ...cards.flatMap(card => card.lesson?.additionalMaps ?? []),
+      ...labs.flatMap(lab => lab.model ? [lab.model] : []),
+    ]
+    for (const map of maps) {
+      const cues = conceptExamples[map.id]!.cues
+      expect(cues, map.id).toHaveLength(map.nodes.length)
+      const view = renderToStaticMarkup(<ConceptStructure map={map} />)
+      expect(view).not.toMatch(/NaN|Infinity|undefined/)
+      expect(view.match(/class="conceptExample"/g)).toHaveLength(map.nodes.length)
+      const illustrations = view.match(/class="conceptIllustration"/g) ?? []
+      expect(illustrations, map.id).toHaveLength(map.nodes.length)
+      for (const cue of cues) expect(cue.trim(), map.id).not.toBe('')
+    }
+    for (const spec of diagrams) {
+      const html = renderToStaticMarkup(<ReviewDiagram spec={spec} compact />)
+      expect(html.match(/class="reviewRegion"/g), spec.id).toHaveLength(spec.regions.length)
+      expect(html.match(/class="reviewDiagramEdgeGlyph"/g) ?? [], spec.id).toHaveLength(spec.arrows.length)
+      expect(html).not.toContain('foreignObject')
+    }
+  })
+
   it('renders every authored stage, including both endpoints, with finite coordinates', async () => {
     const { cards, concepts, labs } = await loadReviewCorpus(path.resolve('src/content/review'))
     const assets = new Set(Object.values(concepts.lessons).map((lesson) => lesson.figure.src))

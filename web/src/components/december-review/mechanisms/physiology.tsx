@@ -1,4 +1,4 @@
-import { type Scene, ink, teal, blue, gold, rose, mix, phase, series, label, dot, arrow } from './drawing'
+import { type Scene, ink, teal, blue, gold, rose, mix, phase, series, label, leukocyte, dot, arrow } from './drawing'
 
 export function Neural({ id, stage, progress }: Scene) {
   const adrenal = id === 'adrenal'
@@ -83,33 +83,54 @@ export function Kidney({ id, stage, progress }: Scene) {
   )
 }
 
-export function Sarcomere({ stage, progress }: Scene) {
-  const shift = (stage + progress) * 11
+export function Sarcomere({ id, stage, progress }: Scene) {
+  const sliding = id === 'sliding'
+  // The thin filaments move only once binding sites are available. The thick filament stays fixed.
+  const contraction = sliding ? phase((stage - 1 + progress) / 2) : stage === 2 ? progress : 0
+  const leftDisc = 45 + 47 * contraction
+  const drawSpan = (start: number, end: number, y: number, name: string, color: string) => (
+    <g>
+      <path d={`M${start} ${y + 5} v-10 m0 5 H${end} m0 -5 v10`} stroke={color} strokeWidth="2" fill="none" />
+      {label((start + end) / 2, y - 10, name, color, 14)}
+    </g>
+  )
   return (
     <>
-      {label(270, 36, 'Sarcomere · viewed along the fiber')}
-      {series(2, (i) => {
-        const left = i === 0,
-          x = left ? 48 + shift : 492 - shift
+      {drawSpan(163, 377, 37, 'A band · myosin length', blue)}
+      {drawSpan(leftDisc, 163, 63, 'I band¹', teal)}
+      {drawSpan(leftDisc + 160, 540 - leftDisc - 160, 63, 'H zone', ink)}
+      {series(2, i => {
+        const x = i ? 540 - leftDisc : leftDisc
+        const inward = i ? -1 : 1
         return (
           <g>
-            <path d={`M${x} 66 v109`} stroke={rose} strokeWidth="7" />
-            {series(3, (j) => (
-              <path d={`M${x} ${82 + j * 34} h${(left ? 1 : -1) * 160}`} stroke={teal} strokeWidth="4" />
+            <path d={`M${x} 72 v93`} stroke={rose} strokeWidth={!sliding && stage === 1 ? 11 : 6} />
+            {series(3, j => (
+              <path d={`M${x} ${82 + j * 35} h${inward * 160}`} stroke={teal} strokeWidth="5" />
             ))}
-            {label(x, 204, 'Z disc', rose, 13)}
+            {sliding && stage === 0 && series(3, j =>
+              dot(x + inward * (122 + 15 * j), 68 + 13 * progress, 4, gold))}
+            {stage > 0 && contraction > 0 && arrow(x + inward * 22, 99, x + inward * 55, teal)}
+            {label(x, 184, 'Z disc', rose, 14)}
           </g>
         )
       })}
-      {series(2, (i) => (
+      {series(2, i => (
         <g>
-          <path d={`M163 ${97 + i * 34} h214`} stroke={blue} strokeWidth="9" />
-          {series(9, (j) => (
-            <path d={`M${175 + j * 23} ${97 + i * 34} l-6 -13`} stroke={blue} strokeWidth="4" />
-          ))}
+          <path d={`M163 ${99 + i * 35} h214`} stroke={blue} strokeWidth="9" />
+          {series(2, side => series(4, j => {
+            const x = side ? 371 - j * 21 : 169 + j * 21
+            const overlap = (side ? 540 - x : x) < leftDisc + 160
+            const angle = overlap && contraction > 0 ? -Math.cos(6 * Math.PI * contraction) * 6 : -6
+            return <path d={`M${x} ${99+i*35} l${side ? -angle : angle} ${overlap ? -15 : -9}`} stroke={blue} strokeWidth="4" />
+          }))}
         </g>
       ))}
-      {label(268, 230, 'Thick filament length stays constant', ink, 14)}
+      {label(270, 184, 'Actin · thin filaments', teal, 14)}
+      {label(270, 209, sliding
+        ? ['Ca²⁺ binds troponin and exposes actin sites', 'Actin slides toward the center', 'The H zone and I band narrow'][stage]!
+        : ['The A band spans the thick filament', 'α-actinin anchors actin at the Z disc', 'The A band stays the same length'][stage]!, ink, 15)}
+      {label(270, 233, '¹ Half of the I band lies inside this sarcomere.', ink, 13)}
     </>
   )
 }
@@ -238,15 +259,19 @@ export function ImmuneResponse({ id, stage, progress }: Scene) {
         {stage > 0 && <path d="M294 68 l-4 34 -11 18" fill="none" stroke="#a78bb5" strokeWidth="6" />}
         {stage === 2 && series(4, (i) => dot(224 + i * 14, 50 - 8 * progress, 3, gold))}
         <path
-          d={`M245 ${stage === 0 ? 65 : 77 + 6 * progress} l10 19 12 -19`}
+          d={`M256 66 V${stage === 0 ? 70 : 77 + 6 * progress} m-11 0 l11 18 11 -18`}
           stroke={blue}
           strokeWidth="11"
           fill="none"
         />
         <rect x="237" y="100" width="43" height="8" rx="4" fill={gold} />
+        {label(98, 61, 'Helper T cell', ink, 14)}
+        {label(131, 193, 'Antigen-presenting cell', ink, 14)}
+        <path d="M176 89 L234 80 M340 99 L280 104 M317 150 H277" stroke={ink} strokeWidth="1.5" fill="none" />
         {label(112, 91, 'T-cell receptor', blue)}
         {label(375, 99, 'Peptide', gold)}
         {label(380, 152, 'MHC class II', teal)}
+        {stage > 0 && <>{label(395, 126, 'CD4', '#705285')}<path d="M371 121 L294 103" stroke="#705285" strokeWidth="2" /></>}
         {label(
           270,
           226,
@@ -332,12 +357,13 @@ export function ImmuneResponse({ id, stage, progress }: Scene) {
   }
   return (
     <g>
-      {label(270, 31, 'Leukocytes · white blood cells')}
+      {label(270, 31, 'Leukocytes · examples from a blood smear')}
       {series(3, (i) => (
-        <g opacity={stage === 0 || i === (killer ? 2 : 0) ? 1 : 0.42}>
-          {cell(96 + i * 173, 115, ['#d2c5e4', '#d4dfbd', '#b7d4e5'][i]!)}
-          {i === 0 && series(3, (j) => dot(86 + j * 9, 114 + 4 * (j % 2), 7, '#756487'))}
-          {label(96 + i * 173, 177, ['Granulocyte', 'Monocyte', 'Lymphocyte'][i]!)}
+        <g transform={`translate(${11 + i * 173} 62)`}>
+          {stage === 1 && i === (killer ? 2 : 0) && <rect x="8" y="-11" width="154" height="147" rx="18" fill="#def1e8" stroke={teal} strokeWidth="2" />}
+          {leukocyte(i)}
+          {label(85, 96, ['Granulocyte', 'Monocyte', 'Lymphocyte'][i]!)}
+          {label(85, 119, ['Segmented nucleus', 'Indented nucleus', 'Large nucleus'][i]!, teal, 13)}
         </g>
       ))}
       {label(

@@ -1,10 +1,10 @@
 import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
-import { useContext, useEffect, useId, useRef, useState } from 'react'
+import { useContext, useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { ReviewDrafts, useReviewDraft } from './review-drafts'
 
 import type { ChoiceQuestion, GuidedLab, LabExperiment, LabScenario } from '@/lib/review/content-schema'
 import { MechanismScene } from './lab-mechanisms'
-import { ReviewFigure } from './review-figure'
+import { ReviewFigure, VisualViewer } from './review-figure'
 import type { LabSound } from './lab-sound'
 
 const FRAME_MS = 5200
@@ -84,22 +84,12 @@ export function LabExperimentPlayer({
             <h5>{scenario.label}</h5>
             <p>{scenario.setup}</p>
           </header>
-          <div className="labExperimentStage">
-            <MechanismPlayer
-              scenario={scenario}
-              active={active && scenarioId === scenario.id}
-              onActivate={() => onSelect(scenario.id)}
-            />
-            <Prediction question={scenario.prediction} playSound={playSound} lab={lab} scenarioId={scenario.id} />
-          </div>
-          <ol className="labFrameGuide">
-            {scenario.frames.map((frame) => (
-              <li key={frame.title}>
-                <strong>{frame.title}</strong>
-                <p>{frame.explanation}</p>
-              </li>
-            ))}
-          </ol>
+          <MechanismPlayer
+            scenario={scenario}
+            active={active && scenarioId === scenario.id}
+            onActivate={() => onSelect(scenario.id)}
+            prediction={<Prediction question={scenario.prediction} playSound={playSound} lab={lab} scenarioId={scenario.id} />}
+          />
           <p className="labCaseTakeaway">{scenario.takeaway}</p>
           {lab.figures
             ?.filter((figure) => figure.scenarioId === scenario.id)
@@ -223,11 +213,13 @@ export function MechanismPlayer({
   active,
   onActivate,
   showExplanation = false,
+  prediction,
 }: {
   scenario: LabScenario
   active: boolean
   onActivate: () => void
   showExplanation?: boolean
+  prediction?: ReactNode
 }) {
   const [elapsed, setElapsed] = useState(() =>
     globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? FRAME_MS - 1 : 0
@@ -239,6 +231,7 @@ export function MechanismPlayer({
   const stage = Math.floor(elapsed / FRAME_MS),
     frame = scenario.frames[stage]!
   const playbackId = useId()
+  const player = useRef<HTMLDivElement>(null)
   useEffect(() => {
     if (!active || !playing) return
     let previous = performance.now()
@@ -257,77 +250,77 @@ export function MechanismPlayer({
       document.removeEventListener('visibilitychange', resetTime)
     }
   }, [active, playing, total])
-  function step(direction: number) {
+  function seek(index: number) {
     setPlaying(false)
-    setElapsed(((stage + direction + scenario.frames.length) % scenario.frames.length) * FRAME_MS + FRAME_MS - 1)
+    setElapsed((index + 1) * FRAME_MS - 1)
   }
+
   function play() {
     onActivate()
     setPlaying(true)
   }
-  return (
-    <div className="labModel" role="group" aria-label={scenario.label + ' animation'}>
+
+  const controls = (
+    <div className="labModelControls" role="group" aria-label="Playback controls">
+      <button type="button" className="secondaryAction compact" aria-label="Previous frame"
+        onClick={() => seek((stage + scenario.frames.length - 1) % scenario.frames.length)}>
+        <ChevronLeft size={16} />
+      </button>
+      <button type="button" className="secondaryAction compact" onClick={() => (active && playing ? setPlaying(false) : play())}>
+        {active && playing ? <><Pause size={15} /> Pause</> : <><Play size={15} /> Play</>}
+      </button>
+      <button type="button" className="secondaryAction compact" aria-label="Next frame"
+        onClick={() => seek((stage + 1) % scenario.frames.length)}>
+        <ChevronRight size={16} />
+      </button>
+      <button type="button" className="secondaryAction compact" onClick={() => { setElapsed(0); play() }}>
+        <RotateCcw size={15} /> Replay
+      </button>
+    </div>
+  )
+  const model = (
+    <div ref={player} className="labModel" role="group" aria-label={scenario.label + ' animation'}>
       <figure className="labModelScene" id={playbackId}>
-        <MechanismScene
-          id={scenario.visual ?? scenario.id}
-          stage={stage}
-          progress={(elapsed % FRAME_MS) / FRAME_MS}
-          title={frame.title + '. ' + frame.explanation}
-        />
+        <VisualViewer label={scenario.label} controls={controls}
+          caption={<><strong>{stage + 1}. {frame.title}</strong> {frame.explanation}</>}>
+          <MechanismScene
+            id={scenario.visual ?? scenario.id}
+            stage={stage}
+            progress={(elapsed % FRAME_MS) / FRAME_MS}
+            title={frame.title + '. ' + frame.explanation}
+          />
+        </VisualViewer>
         <figcaption className="labModelLabels">
-          {frame.labels.map((v, i) => (
-            <span key={i}>{v}</span>
-          ))}
+          {frame.labels.map((v, i) => <span key={i}>{v}</span>)}
         </figcaption>
       </figure>
       <div className="labModelNarration">
-        <p className="labModelCounter">
-          Stage {stage + 1} of {scenario.frames.length}
-        </p>
+        <p className="labModelCounter">Stage {stage + 1} of {scenario.frames.length}</p>
         <h6>{frame.title}</h6>
         {showExplanation && <p>{frame.explanation}</p>}
       </div>
-      <div className="labModelControls" role="group" aria-label="Playback controls" aria-controls={playbackId}>
-        <button
-          type="button"
-          className="secondaryAction compact"
-          aria-label="Previous frame"
-          onClick={() => step(-1)}
-        >
-          <ChevronLeft size={16} />
-        </button>
-        <button
-          type="button"
-          className="secondaryAction compact"
-          onClick={() => (active && playing ? setPlaying(false) : play())}
-        >
-          {active && playing ? (
-            <>
-              <Pause size={15} />
-              Pause
-            </>
-          ) : (
-            <>
-              <Play size={15} />
-              Play
-            </>
-          )}
-        </button>
-        <button type="button" className="secondaryAction compact" aria-label="Next frame" onClick={() => step(1)}>
-          <ChevronRight size={16} />
-        </button>
-        <button
-          type="button"
-          className="secondaryAction compact"
-          onClick={() => {
-            setElapsed(0)
-            play()
-          }}
-        >
-          <RotateCcw size={15} />
-          Replay
-        </button>
-      </div>
+      {controls}
     </div>
+  )
+
+  if (!prediction) return model
+  return (
+    <>
+      <div className="labExperimentStage">{model}{prediction}</div>
+      <ol className="labFrameGuide" aria-label="Study one stage at a time">
+        {scenario.frames.map((item, index) => (
+          <li key={item.title}>
+            <button type="button" aria-controls={playbackId} aria-current={index === stage ? 'step' : undefined}
+              onClick={() => {
+                seek(index)
+                player.current?.scrollIntoView?.({ block: 'nearest' })
+              }}>
+              <span>{index + 1}</span> {item.title}
+            </button>
+            <p>{item.explanation}</p>
+          </li>
+        ))}
+      </ol>
+    </>
   )
 }

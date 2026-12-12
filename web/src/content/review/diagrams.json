@@ -2,8 +2,8 @@
   {
     "id": "immune-inflammation-route",
     "kind": "flow",
-    "title": "Acute inflammation trafficking vs lymphatic drainage",
-    "caption": "Circulating leukocytes leave blood across venules into infected tissue; lymphatics drain fluid and dendritic cells away to lymph nodes. Clotting runs in parallel.",
+    "title": "Three routes at a wound",
+    "caption": "Follow the cells arriving in blood, the fluid leaving through lymph and the clot forming at the damaged vessel. These events can overlap in time.",
     "altText": "Flow diagram showing blood vessels delivering neutrophils into infected tissue while lymphatic vessels drain fluid and antigen away to lymph nodes.",
     "regions": [
       { "id": "blood", "label": "Blood vessel", "sublabel": "Post-capillary venule", "tone": "blood", "badge": "Entry route" },
@@ -14,27 +14,27 @@
     ],
     "arrows": [
       { "id": "a1", "from": "blood", "to": "tissue", "label": "Neutrophils then monocytes enter", "style": "solid", "tone": "blood" },
-      { "id": "a2", "from": "blood", "to": "clot", "label": "Platelets & clotting factors seal vessel", "style": "dashed", "tone": "neutral" },
+      { "id": "a2", "from": "blood", "to": "clot", "label": "Platelets and fibrin help seal the break", "style": "dashed", "tone": "neutral" },
       { "id": "a3", "from": "tissue", "to": "lymph", "label": "Fluid & antigen drain away", "style": "solid", "tone": "lymph" },
       { "id": "a4", "from": "lymph", "to": "node", "label": "Present antigen to naive lymphocytes", "style": "solid", "tone": "lymph" }
     ],
     "annotations": [
-      { "id": "n1", "regionId": "clot", "text": "Clotting does NOT block leukocyte entry or start resolution.", "tone": "alert" }
+      { "id": "n1", "regionId": "clot", "text": "A plug can limit blood loss while nearby venules continue to deliver leukocytes.", "tone": "alert" }
     ]
   },
   {
     "id": "immune-cell-hierarchy",
     "kind": "hierarchy",
-    "title": "Immune cell identity (lineage) vs immune branch (innate/adaptive)",
-    "caption": "Cell identity and immune branch are two separate classifications: NK cells are lymphocytes by identity and innate by branch.",
+    "title": "Where do natural killer cells belong?",
+    "caption": "Start with the white blood cell family. Then read the immune role. A natural killer cell belongs to the lymphocyte family and acts in innate defense.",
     "altText": "Hierarchy showing leukocytes splitting into granulocytes, monocytes, and lymphocytes (B cells, T cells, NK cells), with innate and adaptive branch badges.",
     "regions": [
       { "id": "leukocytes", "label": "Leukocytes (white blood cells)", "sublabel": "Three major circulating groups shown", "tone": "cell", "group": "root" },
       { "id": "granulocytes", "label": "Granulocytes", "sublabel": "Neutrophil, eosinophil, basophil", "tone": "alert", "badge": "Innate", "group": "child" },
       { "id": "monocytes", "label": "Monocytes", "sublabel": "Circulating cells that can give rise to macrophages", "tone": "membrane", "badge": "Innate", "group": "child" },
       { "id": "lymphocytes", "label": "Lymphocytes", "sublabel": "B cells, T cells, NK cells", "tone": "lymph", "badge": "Both branches", "group": "child" },
-      { "id": "bt-cells", "label": "B & T lymphocytes", "sublabel": "Plasma cells, Th, Tc", "tone": "positive", "badge": "Adaptive", "group": "leaf" },
-      { "id": "nk-cells", "label": "Natural Killer (NK) cells", "sublabel": "Kill MHC-I-low / virus-infected cells", "tone": "hormone", "badge": "Innate lymphocyte", "group": "leaf" }
+      { "id": "bt-cells", "label": "B & T lymphocytes", "sublabel": "B cells can form plasma cells. T cells include helper and cytotoxic cells.", "tone": "positive", "badge": "Adaptive", "group": "leaf" },
+      { "id": "nk-cells", "label": "Natural Killer (NK) cells", "sublabel": "Can kill stressed cells when activating signals outweigh inhibitory signals", "tone": "hormone", "badge": "Innate lymphocyte", "group": "leaf" }
     ],
     "arrows": [
       { "id": "h1", "from": "leukocytes", "to": "granulocytes", "label": "Myeloid", "style": "solid", "tone": "cell" },
@@ -47,12 +47,12 @@
   {
     "id": "immune-complement-antibodies",
     "kind": "compare",
-    "title": "Complement effectors, antibody classes, and MHC restriction",
-    "caption": "Match each molecular effector to its exact target: C3b opsonizes, MAC lyses susceptible bacteria, IgM/IgG fix complement, IgA protects mucosa, CD8 binds MHC I, CD4 binds MHC II.",
+    "title": "Recognition, tagging and killing",
+    "caption": "An antibody can recognize a target and recruit complement. A complement protein can coat that target, attract cells or help form a pore. Identify which molecule performs the action.",
     "altText": "Comparison diagram of complement pathways, antibody classes (IgM, IgG, IgA, IgE), and MHC class I vs class II restriction.",
     "regions": [
-      { "id": "complement", "label": "Complement cascade", "sublabel": "C3a/C5a inflammation · C3b opsonin · MAC lysis", "tone": "alert", "items": ["Activated by microbe or IgM/IgG", "Does not accelerate marrow hematopoiesis"] },
-      { "id": "antibodies", "label": "Antibody classes", "sublabel": "Each molecule has one epitope specificity", "tone": "lymph", "items": ["IgM: pentamer + J chain, strong complement", "IgG: monomer, crosses placenta, opsonin", "IgA: dimer + J chain, mucosal secretions", "IgE: mast cells & allergies"] },
+      { "id": "complement", "label": "Complement cascade", "sublabel": "C3a/C5a inflammation · C3b opsonin · MAC lysis", "tone": "alert", "items": ["Microbial surfaces or certain bound antibodies can initiate complement activation.", "Recruiting existing neutrophils differs from making new blood cells."] },
+      { "id": "antibodies", "label": "Antibody classes", "sublabel": "Typical antibody binding sites recognize the same epitope.", "tone": "lymph", "items": ["Secreted IgM often forms a pentamer and efficiently activates complement.", "IgG: monomer, crosses placenta, opsonin", "Secretory IgA commonly forms a dimer at mucosal surfaces.", "IgE: mast cells & allergies"] },
       { "id": "mhc1", "label": "MHC class I → CD8 T cells", "sublabel": "Most nucleated cells", "tone": "blood", "items": ["Typically presents peptides from inside the cell", "Activated cytotoxic T cells can kill recognized targets"] },
       { "id": "mhc2", "label": "MHC class II → CD4 T cells", "sublabel": "Typical of professional antigen-presenting cells", "tone": "positive", "items": ["Typically presents peptides from internalized material", "Activated helper T cells can coordinate B cells and macrophages"] }
     ],
@@ -63,15 +63,15 @@
   {
     "id": "endocrine-glucose-homeostasis",
     "kind": "feedback",
-    "title": "Blood glucose homeostasis: insulin vs glucagon",
-    "caption": "Insulin increases glucose uptake in muscle and fat and reduces glucose output from the liver. Glucagon increases liver glucose output through glycogen breakdown and gluconeogenesis.",
+    "title": "How glucose returns toward its usual range",
+    "caption": "Read the two routes separately. After a meal, insulin promotes uptake and storage. During fasting, glucagon signals the liver to supply glucose.",
     "altText": "Feedback diagram contrasting pancreatic beta-cell insulin release during high glucose with alpha-cell glucagon release during low glucose.",
     "regions": [
       { "id": "high-glucose", "label": "High blood glucose", "sublabel": "Fed state", "tone": "alert" },
-      { "id": "beta-insulin", "label": "Pancreatic beta cells -> Insulin", "sublabel": "Anabolic signal", "tone": "positive" },
+      { "id": "beta-insulin", "label": "Pancreatic beta cells → Insulin", "sublabel": "Anabolic signal", "tone": "positive" },
       { "id": "insulin-targets", "label": "Muscle, adipose, liver", "sublabel": "Muscle and fat increase GLUT4 uptake. Liver favors storage and lowers glucose output.", "tone": "cell" },
       { "id": "low-glucose", "label": "Low blood glucose", "sublabel": "Fasting state", "tone": "energy" },
-      { "id": "alpha-glucagon", "label": "Pancreatic alpha cells -> Glucagon", "sublabel": "Catabolic signal", "tone": "hormone" },
+      { "id": "alpha-glucagon", "label": "Pancreatic alpha cells → Glucagon", "sublabel": "Catabolic signal", "tone": "hormone" },
       { "id": "glucagon-target", "label": "Liver", "sublabel": "Glycogen breakdown + gluconeogenesis up", "tone": "membrane" }
     ],
     "arrows": [
@@ -84,8 +84,8 @@
   {
     "id": "endocrine-hpa-feedback",
     "kind": "feedback",
-    "title": "Hypothalamic-pituitary-adrenal (HPA) negative feedback axis",
-    "caption": "CRH stimulates ACTH, ACTH stimulates cortisol, and cortisol inhibits both CRH and ACTH. Primary adrenal loss removes inhibition, so both CRH and ACTH rise.",
+    "title": "How cortisol limits its own release",
+    "caption": "Follow stimulation from the hypothalamus to the adrenal cortex. Then trace the two inhibitory signals back. If the cortex fails, both upstream signals tend to rise.",
     "altText": "Feedback loop showing hypothalamus secreting CRH to anterior pituitary, pituitary secreting ACTH to adrenal cortex, and cortisol negatively feeding back on both.",
     "regions": [
       { "id": "hypothalamus", "label": "Hypothalamus", "sublabel": "Secretes CRH", "tone": "hormone", "badge": "Top tier" },
@@ -102,13 +102,13 @@
   {
     "id": "endocrine-calcium-thyroid",
     "kind": "compare",
-    "title": "Calcium regulation (PTH vs calcitonin) and thyroid/tropic axes",
-    "caption": "Parathyroid hormone (PTH) raises blood Ca2+ via bone resorption, renal Ca2+ reabsorption, and vitamin D activation; calcitonin opposes bone resorption.",
+    "title": "Calcium balance and thyroid regulation",
+    "caption": "Low blood calcium stimulates parathyroid hormone. Thyroid hormones T₃ and T₄ belong to a separate feedback loop, even though the thyroid also makes calcitonin.",
     "altText": "Comparison of PTH raising blood calcium across bone, kidney, and intestine versus calcitonin lowering calcium and TRH-TSH-thyroid feedback.",
     "regions": [
-      { "id": "pth", "label": "Parathyroid hormone (PTH)", "sublabel": "Triggered by low blood Ca2+", "tone": "energy", "items": ["Bone: stimulates resorption (Ca2+ out)", "Kidney: increases Ca2+ reabsorption, activates vitamin D", "Gut (via vitamin D): increases Ca2+ uptake"] },
-      { "id": "calcitonin", "label": "Calcitonin (thyroid C cells)", "sublabel": "Triggered by high blood Ca2+", "tone": "lymph", "items": ["Bone: promotes Ca2+ deposition / slows resorption", "Kidney: reduces Ca2+ reabsorption"] },
-      { "id": "hpt", "label": "TRH -> TSH -> T3/T4 axis", "sublabel": "Negative feedback by T3/T4", "tone": "hormone", "items": ["Low iodine -> low T3/T4 -> high TSH -> goiter", "Lipid-soluble hormones bind intracellular receptors"] }
+      { "id": "pth", "label": "Parathyroid hormone (PTH)", "sublabel": "Triggered by low blood Ca²⁺", "tone": "energy", "items": ["Bone: stimulates resorption (Ca²⁺ out)", "Kidney: increases Ca²⁺ reabsorption, activates vitamin D", "Gut (via vitamin D): increases Ca²⁺ uptake"] },
+      { "id": "calcitonin", "label": "Calcitonin (thyroid C cells)", "sublabel": "Triggered by high blood Ca²⁺", "tone": "lymph", "items": ["Bone: promotes Ca²⁺ deposition / slows resorption", "Kidney: reduces Ca²⁺ reabsorption"] },
+      { "id": "hpt", "label": "TRH → TSH → T3/T4 axis", "sublabel": "Negative feedback by T3/T4", "tone": "hormone", "items": ["Low iodine → low T3/T4 → high TSH → goiter", "Lipid-soluble hormones bind intracellular receptors"] }
     ],
     "arrows": [
       { "id": "ca1", "from": "pth", "to": "calcitonin", "label": "Antagonistic pair", "style": "dashed", "direction": "bidirectional", "tone": "neutral" }
@@ -117,34 +117,34 @@
   {
     "id": "circ-double-circulation",
     "kind": "flow",
-    "title": "Mammalian double circulation, valves, and cardiac cycle",
-    "caption": "Right heart pumps deoxygenated blood to lungs; left heart pumps oxygenated blood to systemic organs. AV valves prevent backflow into atria; semilunar valves guard arteries.",
+    "title": "Follow one trip through both circuits",
+    "caption": "Start on the right side of the heart and follow the blood back to it. A vessel’s name tells you whether blood flows toward or away from the heart. Gas exchange determines its oxygen content.",
     "altText": "Flow diagram of mammalian double circulation from right atrium and ventricle through lungs to left atrium, left ventricle, and systemic capillaries.",
     "regions": [
-      { "id": "right-heart", "label": "Right atrium -> Right ventricle", "sublabel": "Deoxygenated venous return", "tone": "lymph" },
-      { "id": "lungs", "label": "Pulmonary capillaries", "sublabel": "O2 loaded · CO2 unloaded", "tone": "positive" },
-      { "id": "left-heart", "label": "Left atrium -> Left ventricle", "sublabel": "High-pressure systemic pump", "tone": "blood" },
-      { "id": "systemic", "label": "Systemic arteries -> Capillaries -> Veins", "sublabel": "High cross-sectional area = slowest velocity", "tone": "alert" }
+      { "id": "right-heart", "label": "Right atrium → Right ventricle", "sublabel": "Deoxygenated venous return", "tone": "lymph" },
+      { "id": "lungs", "label": "Pulmonary capillaries", "sublabel": "O₂ loaded · CO₂ unloaded", "tone": "positive" },
+      { "id": "left-heart", "label": "Left atrium → Left ventricle", "sublabel": "High-pressure systemic pump", "tone": "blood" },
+      { "id": "systemic", "label": "Systemic arteries → Capillaries → Veins", "sublabel": "Capillaries have the largest combined cross-sectional area and the lowest mean speed.", "tone": "alert" }
     ],
     "arrows": [
-      { "id": "dc1", "from": "right-heart", "to": "lungs", "label": "Pulmonary artery (semilunar valve)", "style": "solid", "tone": "lymph" },
-      { "id": "dc2", "from": "lungs", "to": "left-heart", "label": "Pulmonary vein", "style": "solid", "tone": "blood" },
-      { "id": "dc3", "from": "left-heart", "to": "systemic", "label": "Aorta (highest pressure)", "style": "solid", "tone": "blood" },
+      { "id": "dc1", "from": "right-heart", "to": "lungs", "label": "Through the pulmonary valve and pulmonary arteries", "style": "solid", "tone": "lymph" },
+      { "id": "dc2", "from": "lungs", "to": "left-heart", "label": "Through the pulmonary veins", "style": "solid", "tone": "blood" },
+      { "id": "dc3", "from": "left-heart", "to": "systemic", "label": "Through the aortic valve and aorta", "style": "solid", "tone": "blood" },
       { "id": "dc4", "from": "systemic", "to": "right-heart", "label": "Venae cavae (low pressure)", "style": "solid", "tone": "lymph" }
     ]
   },
   {
     "id": "circ-lymph-lipid-route",
     "kind": "flow",
-    "title": "Chylomicron lipid transport vs portal capillary route",
-    "caption": "Long-chain dietary fats enter lacteals as chylomicrons and reach venous blood via the thoracic duct; sugars and amino acids enter hepatic portal capillaries.",
+    "title": "Two routes out of an intestinal villus",
+    "caption": "Glucose enters blood capillaries and reaches the liver first. Most long-chain dietary fat leaves in chylomicrons through a lacteal and reaches venous blood via lymph.",
     "altText": "Flow diagram contrasting intestinal lacteals and thoracic duct carrying chylomicrons to the left subclavian vein against hepatic portal blood carrying sugars and amino acids to the liver.",
     "regions": [
       { "id": "enterocyte", "label": "Intestinal enterocyte", "sublabel": "Packages chylomicrons", "tone": "membrane" },
       { "id": "lacteal", "label": "Lymphatic lacteal", "sublabel": "In villus core", "tone": "lymph" },
       { "id": "thoracic", "label": "Thoracic duct", "sublabel": "Main lymphatic trunk", "tone": "lymph" },
-      { "id": "subclavian", "label": "Left subclavian vein", "sublabel": "Enters systemic venous blood", "tone": "blood" },
-      { "id": "portal", "label": "Hepatic portal vein -> Liver", "sublabel": "Sugars & amino acids only", "tone": "cell" }
+      { "id": "subclavian", "label": "Junction of the left subclavian and internal jugular veins", "sublabel": "Enters systemic venous blood", "tone": "blood" },
+      { "id": "portal", "label": "Hepatic portal vein → Liver", "sublabel": "Receives sugars, amino acids and other absorbed water-soluble nutrients", "tone": "cell" }
     ],
     "arrows": [
       { "id": "ll1", "from": "enterocyte", "to": "lacteal", "label": "Chylomicrons", "style": "solid", "tone": "lymph" },
@@ -156,30 +156,30 @@
   {
     "id": "circ-gas-exchange-bohr",
     "kind": "compare",
-    "title": "Hemoglobin O2 binding (Bohr shift), CO2 transport, and ventilation",
-    "caption": "Higher CO2, lower pH, or higher temperature shifts the O2-hemoglobin curve right (lower affinity, more unloading to active tissue). Most CO2 travels as plasma bicarbonate.",
+    "title": "Why active muscle receives more oxygen",
+    "caption": "At a fixed oxygen pressure, extra CO₂ and a lower pH reduce hemoglobin saturation. More of the oxygen carried into the tissue can then leave the blood.",
     "altText": "Comparison of left vs right shifts in the oxygen-hemoglobin dissociation curve, bicarbonate buffering in blood, and respiratory acid-base compensation.",
     "regions": [
-      { "id": "bohr-right", "label": "Right shift (lower O2 affinity)", "sublabel": "Active tissues", "tone": "alert", "items": ["Higher CO2, lower pH, higher T, higher 2,3-BPG", "Promotes O2 unloading"] },
-      { "id": "bohr-left", "label": "Left shift (higher O2 affinity)", "sublabel": "Lungs & fetal Hb", "tone": "positive", "items": ["Lower CO2, higher pH, fetal HbF, myoglobin", "Promotes O2 loading"] },
-      { "id": "bicarbonate", "label": "CO2 + H2O <-> H2CO3 <-> H+ + HCO3-", "sublabel": "Carbonic anhydrase in RBCs", "tone": "lymph", "items": ["Hyperventilation blows off CO2 -> pH rises (alkalosis)", "Hypoventilation retains CO2 -> pH drops (acidosis)"] }
+      { "id": "bohr-right", "label": "Right shift (lower O₂ affinity)", "sublabel": "Active tissues", "tone": "alert", "items": ["Higher CO₂, lower pH, higher temperature or more 2,3-BPG", "Promotes O₂ unloading"] },
+      { "id": "bohr-left", "label": "Left shift (higher O₂ affinity)", "sublabel": "Higher affinity at the same oxygen pressure", "tone": "positive", "items": ["Lower CO₂ or higher pH shifts the curve left. Fetal hemoglobin also binds oxygen more tightly than adult hemoglobin.", "Promotes O₂ loading"] },
+      { "id": "bicarbonate", "label": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻", "sublabel": "Carbonic anhydrase in RBCs", "tone": "lymph", "items": ["Hyperventilation blows off CO₂ → pH rises (alkalosis)", "Hypoventilation retains CO₂ → pH drops (acidosis)"] }
     ],
     "arrows": [
-      { "id": "bg1", "from": "bicarbonate", "to": "bohr-right", "label": "High CO2 lowers pH", "style": "solid", "tone": "alert" }
+      { "id": "bg1", "from": "bicarbonate", "to": "bohr-right", "label": "High CO₂ lowers pH", "style": "solid", "tone": "alert" }
     ]
   },
   {
     "id": "osmo-nephron-countercurrent",
     "kind": "compartment",
-    "title": "Nephron transport, countercurrent multiplier, and hormone control",
-    "caption": "Descending limb is water-permeable; ascending limb pumps NaCl out without water. ADH inserts aquaporins in the collecting duct; aldosterone boosts distal Na+ reabsorption and K+ secretion.",
+    "title": "Where water and salt leave the tubule",
+    "caption": "Trace the filtrate from the glomerulus. Water can leave the descending limb. Salt leaves the ascending limb while water stays behind. The collecting duct can use the resulting gradient.",
     "altText": "Compartment diagram of the nephron showing filtration at the glomerulus, reabsorption in the proximal tubule, water exit in the descending loop, salt pumping in the ascending loop, and ADH/aldosterone action in the distal tubule and collecting duct.",
     "regions": [
-      { "id": "glomerulus", "label": "Glomerulus -> Bowman's capsule", "sublabel": "Non-selective pressure filtration (no large proteins)", "tone": "blood" },
-      { "id": "pct", "label": "Proximal convoluted tubule", "sublabel": "Bulk glucose, amino acid, NaCl, H2O reabsorption", "tone": "cell" },
-      { "id": "descending", "label": "Descending Loop of Henle", "sublabel": "Aquaporins open: H2O leaves -> filtrate concentrates", "tone": "lymph" },
-      { "id": "ascending", "label": "Ascending Loop of Henle", "sublabel": "Water-impermeable: NaCl exits -> filtrate dilutes", "tone": "energy" },
-      { "id": "collecting", "label": "Distal tubule & Collecting duct", "sublabel": "Aldosterone (Na+ in, K+ out) · ADH (aquaporins)", "tone": "hormone" }
+      { "id": "glomerulus", "label": "Glomerulus → Bowman's capsule", "sublabel": "Pressure filters water and small solutes. Cells and most plasma proteins stay in blood.", "tone": "blood" },
+      { "id": "pct", "label": "Proximal convoluted tubule", "sublabel": "Bulk glucose, amino acid, NaCl, H₂O reabsorption", "tone": "cell" },
+      { "id": "descending", "label": "Descending Loop of Henle", "sublabel": "Water leaves by osmosis, concentrating the filtrate.", "tone": "lymph" },
+      { "id": "ascending", "label": "Ascending Loop of Henle", "sublabel": "Water-impermeable: NaCl exits → filtrate dilutes", "tone": "energy" },
+      { "id": "collecting", "label": "Distal tubule & Collecting duct", "sublabel": "Aldosterone promotes Na⁺ recovery and K⁺ secretion. ADH increases water permeability.", "tone": "hormone" }
     ],
     "arrows": [
       { "id": "np1", "from": "glomerulus", "to": "pct", "label": "Filtrate", "style": "solid", "tone": "blood" },
@@ -191,13 +191,13 @@
   {
     "id": "nutrition-digestion-compartments",
     "kind": "flow",
-    "title": "Digestive compartments, enzymes, and hormonal control",
-    "caption": "Match each enzyme and hormone to its exact compartment: amylase starts starch in mouth, pepsin starts protein in acidic stomach, bile emulsifies lipids and pancreatic enzymes finish digestion in duodenum.",
+    "title": "From a mouthful of food to absorption",
+    "caption": "Track where the meal moves, which gland supplies each secretion and where that secretion acts. A pancreatic enzyme acts in the small intestine.",
     "altText": "Flow diagram of the digestive tract from mouth to stomach, duodenum, small intestine, and large intestine with enzymes and regulating hormones.",
     "regions": [
       { "id": "mouth", "label": "Mouth", "sublabel": "Salivary amylase (starch)", "tone": "neutral" },
       { "id": "stomach", "label": "Stomach", "sublabel": "Parietal HCl · Chief pepsinogen · Gastrin", "tone": "alert" },
-      { "id": "duodenum", "label": "Duodenum", "sublabel": "Secretin (HCO3-) · CCK (bile + pancreatic enzymes)", "tone": "energy" },
+      { "id": "duodenum", "label": "Duodenum", "sublabel": "Secretin (HCO₃⁻) · CCK (bile + pancreatic enzymes)", "tone": "energy" },
       { "id": "jejunum-ileum", "label": "Small intestine villi", "sublabel": "Brush-border enzymes & nutrient absorption", "tone": "positive" },
       { "id": "colon", "label": "Large intestine", "sublabel": "Water recovery & vitamin K microbiota", "tone": "cell" }
     ],
@@ -211,11 +211,11 @@
   {
     "id": "animal-form-thermoregulation",
     "kind": "compare",
-    "title": "Animal tissues, scaling, and thermoregulation",
-    "caption": "Mass-specific metabolic rate scales negatively with body mass (BMR ~ M^0.75); countercurrent exchange conserves heat in extremities; endotherms regulate temperature metabolically.",
+    "title": "Body size, heat exchange and tissue function",
+    "caption": "Compare animals using the same units. A large mammal can consume more oxygen per day while consuming less oxygen per gram than a small mammal.",
     "altText": "Comparison of endotherm vs ectotherm energetics, allometric metabolic scaling, countercurrent heat exchange, and the four primary animal tissue types.",
     "regions": [
-      { "id": "scaling", "label": "Allometric scaling", "sublabel": "Total BMR ~ M^0.75 · per-gram BMR falls with size", "tone": "energy", "items": ["Small endotherms lose heat faster (high SA/V)", "Require higher mass-specific O2 intake"] },
+      { "id": "scaling", "label": "Allometric scaling", "sublabel": "Total BMR ~ M^0.75 · per-gram BMR falls with size", "tone": "energy", "items": ["Small endotherms lose heat faster (high SA/V)", "Require higher mass-specific O₂ intake"] },
       { "id": "thermo", "label": "Thermoregulation", "sublabel": "Endotherm vs ectotherm; homeotherm vs poikilotherm", "tone": "blood", "items": ["Countercurrent heat exchange keeps core warm", "Vasodilation & evaporative cooling shed heat"] },
       { "id": "tissues", "label": "Four animal tissues", "sublabel": "Structure matches function", "tone": "cell", "items": ["Epithelial: polarized sheets & exchange", "Connective: sparse cells in ECM (blood, bone, cartilage)", "Muscle & Nervous: contraction & signaling"] }
     ],
@@ -224,14 +224,14 @@
   {
     "id": "neuro-action-potential-synapse",
     "kind": "flow",
-    "title": "Action potential ion channels and synaptic transmission",
-    "caption": "Voltage-gated Na+ influx depolarizes; Na+ inactivation + K+ efflux repolarizes and creates the refractory period; presynaptic Ca2+ influx triggers neurotransmitter exocytosis.",
-    "altText": "Flow diagram of an action potential from resting potential through Na+ influx, K+ efflux, refractory period, presynaptic Ca2+ entry, and postsynaptic EPSP or IPSP.",
+    "title": "From an electrical impulse to a chemical signal",
+    "caption": "Follow which channel opens at each stage. Sodium entry depolarizes the axon. Calcium entry at the terminal triggers transmitter release.",
+    "altText": "Flow diagram of an action potential from resting potential through Na⁺ influx, K⁺ efflux, refractory period, presynaptic Ca²⁺ entry, and postsynaptic EPSP or IPSP.",
     "regions": [
-      { "id": "resting", "label": "Resting (-70 mV)", "sublabel": "K+ leak channels dominate; Na+/K+ pump sets gradients", "tone": "neutral" },
-      { "id": "depol", "label": "Depolarization", "sublabel": "Threshold -> voltage-gated Na+ channels open (Na+ in)", "tone": "alert" },
-      { "id": "repol", "label": "Repolarization & Refractory", "sublabel": "Na+ inactivated · voltage-gated K+ opens (K+ out)", "tone": "lymph" },
-      { "id": "synapse", "label": "Chemical synapse", "sublabel": "Voltage-gated Ca2+ enters -> vesicle fusion -> EPSP/IPSP", "tone": "positive" }
+      { "id": "resting", "label": "Resting (-70 mV)", "sublabel": "K⁺ leak channels dominate; Na⁺/K⁺ pump sets gradients", "tone": "neutral" },
+      { "id": "depol", "label": "Depolarization", "sublabel": "At threshold, voltage-gated Na⁺ channels open and Na⁺ enters.", "tone": "alert" },
+      { "id": "repol", "label": "Repolarization & Refractory", "sublabel": "Na⁺ inactivated · voltage-gated K⁺ opens (K⁺ out)", "tone": "lymph" },
+      { "id": "synapse", "label": "Chemical synapse", "sublabel": "Voltage-gated Ca²⁺ enters → vesicle fusion → EPSP/IPSP", "tone": "positive" }
     ],
     "arrows": [
       { "id": "ap1", "from": "resting", "to": "depol", "label": "Suprathreshold stimulus", "style": "solid", "tone": "alert" },
@@ -242,8 +242,8 @@
   {
     "id": "neuro-brain-autonomic",
     "kind": "compare",
-    "title": "Brain functional regions and autonomic divisions",
-    "caption": "Match brain structures to exact functions (temporal = auditory, occipital = visual, cerebellum = motor coordination, hypothalamus = homeostasis) and distinguish sympathetic vs parasympathetic pathways.",
+    "title": "Which part of the nervous system carries the signal?",
+    "caption": "First locate the task in the brain. For an involuntary motor response, trace the path from the central nervous system through a ganglion to the target.",
     "altText": "Comparison of cerebral lobes, cerebellum, brainstem, and sympathetic vs parasympathetic autonomic divisions.",
     "regions": [
       { "id": "cortex", "label": "Cerebral cortex lobes", "sublabel": "Localized processing", "tone": "cell", "items": ["Frontal: motor & executive", "Parietal: somatosensory", "Temporal: auditory & Wernicke language", "Occipital: visual cortex"] },
@@ -255,19 +255,19 @@
   {
     "id": "muscle-sarcomere-crossbridge",
     "kind": "cycle",
-    "title": "Sarcomere bands and myosin cross-bridge ATP cycle",
-    "caption": "ATP binding detaches myosin; ATP hydrolysis cocks the head; Pi release drives the power stroke. During contraction, Z-discs move closer and I/H zones shorten while the A-band stays constant.",
+    "title": "Why a sarcomere shortens",
+    "caption": "Calcium exposes sites on actin. A myosin head binds, pulls and releases as its nucleotide state changes. The filaments slide past each other and retain their lengths.",
     "altText": "Cycle diagram of the myosin-actin cross-bridge cycle alongside sarcomere geometry showing constant A-band and shortening I-band and H-zone.",
     "regions": [
       { "id": "detach", "label": "1. ATP binds myosin", "sublabel": "Releases myosin from actin", "tone": "energy" },
-      { "id": "cock", "label": "2. ATP -> ADP + Pi", "sublabel": "Cocks myosin into high-energy state", "tone": "hormone" },
-      { "id": "bind", "label": "3. Ca2+ -> Troponin -> Tropomyosin shifts", "sublabel": "Cross-bridge attaches to actin", "tone": "positive" },
+      { "id": "cock", "label": "2. ATP → ADP + Pi", "sublabel": "Cocks myosin into high-energy state", "tone": "hormone" },
+      { "id": "bind", "label": "3. Ca²⁺ → Troponin → Tropomyosin shifts", "sublabel": "Cross-bridge attaches to actin", "tone": "positive" },
       { "id": "power", "label": "4. Pi & ADP released", "sublabel": "Power stroke slides thin filaments inward", "tone": "blood" },
       { "id": "sarcomere", "label": "Sarcomere geometry", "sublabel": "A-band constant · H-zone & I-band shorten · alpha-actinin at Z-disc", "tone": "cell" }
     ],
     "arrows": [
       { "id": "mc1", "from": "detach", "to": "cock", "label": "Hydrolysis", "style": "solid", "tone": "energy" },
-      { "id": "mc2", "from": "cock", "to": "bind", "label": "Ca2+ exposed sites", "style": "solid", "tone": "positive" },
+      { "id": "mc2", "from": "cock", "to": "bind", "label": "Ca²⁺ exposed sites", "style": "solid", "tone": "positive" },
       { "id": "mc3", "from": "bind", "to": "power", "label": "Pi release", "style": "solid", "tone": "blood" },
       { "id": "mc4", "from": "power", "to": "detach", "label": "New ATP required", "style": "solid", "tone": "neutral" }
     ]
@@ -275,14 +275,14 @@
   {
     "id": "sensory-transduction",
     "kind": "flow",
-    "title": "Sensory transduction: photoreceptors, mechanoreceptors, chemoreceptors",
-    "caption": "In vertebrate rods, light isomerizes retinal -> transducin -> PDE lowers cGMP -> Na+ channels close -> photoreceptor HYPERPOLARIZES and releases LESS glutamate.",
-    "altText": "Flow diagram of vertebrate phototransduction hyperpolarization contrasted with hair-cell K+ influx depolarization in the cochlea.",
+    "title": "How sensory cells change their voltage",
+    "caption": "In a rod, light closes channels and reduces glutamate release. In an auditory hair cell, bending the bundle toward its tallest edge opens channels and can increase release.",
+    "altText": "Flow diagram of vertebrate phototransduction hyperpolarization contrasted with hair-cell K⁺ influx depolarization in the cochlea.",
     "regions": [
-      { "id": "light", "label": "Photon hits rhodopsin", "sublabel": "11-cis -> all-trans retinal", "tone": "energy" },
-      { "id": "cascade", "label": "Transducin -> PDE", "sublabel": "Hydrolyzes cGMP -> GMP", "tone": "hormone" },
-      { "id": "hyperpol", "label": "cGMP-gated Na+ channels close", "sublabel": "Rod hyperpolarizes -> less glutamate released", "tone": "lymph" },
-      { "id": "cochlea", "label": "Cochlear hair cells (contrast)", "sublabel": "Stereocilia bend -> endolymph K+ enters -> depolarize", "tone": "positive" }
+      { "id": "light", "label": "Photon hits rhodopsin", "sublabel": "11-cis → all-trans retinal", "tone": "energy" },
+      { "id": "cascade", "label": "Transducin → PDE", "sublabel": "Hydrolyzes cGMP → GMP", "tone": "hormone" },
+      { "id": "hyperpol", "label": "Cyclic GMP-gated cation channels close", "sublabel": "Rod hyperpolarizes → less glutamate released", "tone": "lymph" },
+      { "id": "cochlea", "label": "Cochlear hair cells (contrast)", "sublabel": "Bending toward the tallest stereocilia opens channels. K⁺ enters from endolymph and depolarizes the cell.", "tone": "positive" }
     ],
     "arrows": [
       { "id": "st1", "from": "light", "to": "cascade", "label": "G-protein cascade", "style": "solid", "tone": "energy" },
@@ -292,39 +292,39 @@
   {
     "id": "behavior-proximate-ultimate",
     "kind": "compare",
-    "title": "Animal behavior: proximate vs ultimate causes, learning, and kin selection",
-    "caption": "Proximate asks HOW (sign stimulus, hormones, development); ultimate asks WHY (fitness benefit, evolutionary history). Altruism evolves when rB > C.",
+    "title": "What kind of explanation does the question ask for?",
+    "caption": "A longer day can trigger song through hormonal changes. If singing helps secure a mate, that fitness effect can help explain why the response persisted.",
     "altText": "Comparison of proximate mechanisms (FAP, imprinting, classical/operant conditioning) versus ultimate evolutionary explanations (foraging, sexual selection, Hamilton's rule).",
     "regions": [
       { "id": "proximate", "label": "Proximate causes (HOW)", "sublabel": "Immediate stimulus & physiology", "tone": "lymph", "items": ["Fixed action pattern triggered by sign stimulus", "Sensory, neural, hormonal mechanism", "Imprinting during sensitive period"] },
-      { "id": "ultimate", "label": "Ultimate causes (WHY)", "sublabel": "Fitness & evolutionary history", "tone": "positive", "items": ["Increases survival or reproductive success", "Optimal foraging balances energy vs risk", "Hamilton's rule: rB > C (kin selection)"] },
-      { "id": "learning", "label": "Associative learning", "sublabel": "Conditioning distinctions", "tone": "hormone", "items": ["Classical: neutral stimulus paired with reflex", "Operant: voluntary behavior shaped by reward/punishment", "Habituation: ignoring repeated harmless stimulus"] }
+      { "id": "ultimate", "label": "Ultimate causes (WHY)", "sublabel": "Fitness & evolutionary history", "tone": "positive", "items": ["Examine reproductive success and evolutionary history.", "Optimal foraging balances energy vs risk", "Hamilton's rule: rB > C (kin selection)"] },
+      { "id": "learning", "label": "Associative learning", "sublabel": "Conditioning distinctions", "tone": "hormone", "items": ["Classical conditioning pairs a cue with a stimulus that evokes a response.", "Operant: voluntary behavior shaped by reward/punishment", "Habituation: ignoring repeated harmless stimulus"] }
     ],
     "arrows": []
   },
   {
     "id": "macro-polymers-folding",
     "kind": "compare",
-    "title": "Macromolecule bonds, polarity, and protein structure levels",
-    "caption": "Link each polymer to its exact covalent linkage and folding level: peptide/H-bonds/R-groups in proteins, glycosidic bonds in polysaccharides, phosphodiester 5'->3' in nucleic acids, ester bonds in lipids.",
+    "title": "Which bonds hold the structure together?",
+    "caption": "Distinguish the bonds joining neighboring subunits from interactions that give a chain its shape. A protein can unfold while the amino acid sequence stays intact.",
     "altText": "Comparison of protein primary through quaternary structure, carbohydrate alpha vs beta linkages, nucleic acid polarity, and lipid saturation.",
     "regions": [
       { "id": "protein-levels", "label": "Protein structure levels", "sublabel": "Bond determines level", "tone": "cell", "items": ["1°: peptide bonds (sequence)", "2°: backbone H-bonds (alpha helix, beta sheet)", "3°: R-group interactions (hydrophobic, ionic, disulfide)", "4°: multiple polypeptide subunits"] },
-      { "id": "carbs-lipids", "label": "Carbohydrates & Lipids", "sublabel": "Linkage governs digestibility & fluidity", "tone": "energy", "items": ["Alpha-1,4 (starch/glycogen) vs beta-1,4 (cellulose)", "Cis unsaturated fatty acids kink -> higher fluidity"] },
-      { "id": "nucleic", "label": "Nucleic acids", "sublabel": "Antiparallel 5'->3' strands", "tone": "gene", "items": ["Purines (A, G: 2 rings) pair with pyrimidines (C, T/U: 1 ring)", "G-C has 3 H-bonds (higher Tm); A-T has 2 H-bonds"] }
+      { "id": "carbs-lipids", "label": "Carbohydrates & Lipids", "sublabel": "Linkage governs digestibility & fluidity", "tone": "energy", "items": ["Alpha-1,4 (starch/glycogen) vs beta-1,4 (cellulose)", "Cis unsaturated fatty acids kink → higher fluidity"] },
+      { "id": "nucleic", "label": "Nucleic acids", "sublabel": "Antiparallel 5'→3' strands", "tone": "gene", "items": ["Purines (A, G: 2 rings) pair with pyrimidines (C, T/U: 1 ring)", "G-C has 3 H-bonds (higher Tm); A-T has 2 H-bonds"] }
     ],
     "arrows": []
   },
   {
     "id": "cell-secretory-er-golgi",
     "kind": "flow",
-    "title": "Secretory pathway: functional attribution of Rough ER vs Golgi",
-    "caption": "Protein folding, chaperones, disulfide bonds, initial N-glycosylation, and quality control happen in the Rough ER; the Golgi modifies glycans, sorts, and packages cargo.",
+    "title": "How a secreted protein reaches the cell surface",
+    "caption": "Follow the growing chain into the rough endoplasmic reticulum, then through the Golgi. At fusion, the vesicle interior opens to the outside of the cell.",
     "altText": "Flow diagram from ribosome to rough ER (folding, disulfide bonds, quality control) through transport vesicles to Golgi (glycan modification, sorting, packaging) and secretory vesicles.",
     "regions": [
-      { "id": "ribosome", "label": "SRP -> Bound ribosome", "sublabel": "Co-translational translocation", "tone": "neutral" },
+      { "id": "ribosome", "label": "SRP → Bound ribosome", "sublabel": "Co-translational translocation", "tone": "neutral" },
       { "id": "rough-er", "label": "Rough ER lumen", "sublabel": "Folding · chaperones · S-S bonds · initial N-glycan · QC", "tone": "positive", "badge": "Folding & QC" },
-      { "id": "golgi", "label": "Golgi apparatus (cis -> trans)", "sublabel": "Modifies glycans · O-glycosylation · sorts & packages", "tone": "hormone", "badge": "Modify & Sort" },
+      { "id": "golgi", "label": "Golgi apparatus (cis → trans)", "sublabel": "Modifies glycans · O-glycosylation · sorts & packages", "tone": "hormone", "badge": "Modify & Sort" },
       { "id": "vesicle", "label": "Secretory vesicle / Lysosome", "sublabel": "Plasma membrane secretion or M6P to lysosome", "tone": "cell" }
     ],
     "arrows": [
@@ -339,12 +339,12 @@
   {
     "id": "cell-organelles-cytoskeleton",
     "kind": "compare",
-    "title": "Cell organelles, cytoskeleton tracks, and cell junctions",
-    "caption": "Match each organelle and cytoskeletal polymer to its direct role: microtubules (tubulin, kinesin/dynein, cilia), microfilaments (actin, myosin, cleavage), intermediate filaments (structural tension).",
+    "title": "Cell structures and the jobs they perform",
+    "caption": "Separate three tasks. Filaments support and move cargo, organelles process it, and junctions connect or seal neighboring cells.",
     "altText": "Comparison of cytoskeleton filaments, endomembrane vs endosymbiotic organelles, and tight, desmosome, and gap junctions.",
     "regions": [
-      { "id": "cytoskeleton", "label": "Cytoskeleton", "sublabel": "Polymer -> motor -> function", "tone": "cell", "items": ["Microtubules (25 nm): tubulin, kinesin (+)/dynein (-), mitosis", "Microfilaments (7 nm): actin, myosin, muscle & cytokinesis", "Intermediate filaments (10 nm): keratin/lamins, tension"] },
-      { "id": "organelles", "label": "Organelle division of labor", "sublabel": "Membrane count & roles", "tone": "membrane", "items": ["Smooth ER: lipids, detox, Ca2+ storage", "Lysosome: acid hydrolases (pH ~5)", "Peroxisome: beta-oxidation & H2O2 catalase", "Mitochondria/Chloroplasts: double membrane, circular DNA"] },
+      { "id": "cytoskeleton", "label": "Cytoskeleton", "sublabel": "Polymer → motor → function", "tone": "cell", "items": ["Microtubules (25 nm): tubulin, kinesin (+)/dynein (-), mitosis", "Microfilaments (7 nm): actin, myosin, muscle & cytokinesis", "Intermediate filaments (10 nm): keratin/lamins, tension"] },
+      { "id": "organelles", "label": "Organelle division of labor", "sublabel": "Membrane count & roles", "tone": "membrane", "items": ["Smooth ER: lipids, detox, Ca²⁺ storage", "Lysosome: acid hydrolases (pH ~5)", "Peroxisome: beta-oxidation & H₂O₂ catalase", "Mitochondria/Chloroplasts: double membrane, circular DNA"] },
       { "id": "junctions", "label": "Intercellular junctions", "sublabel": "Seal vs anchor vs channel", "tone": "lymph", "items": ["Tight junctions: block paracellular leakage", "Desmosomes: anchor intermediate filaments", "Gap junctions / Plasmodesmata: cytoplasmic channels"] }
     ],
     "arrows": []
@@ -352,117 +352,118 @@
   {
     "id": "membrane-transport-osmosis",
     "kind": "compare",
-    "title": "Membrane transport mechanisms and water potential",
-    "caption": "Passive transport runs down an electrochemical gradient without ATP; primary active transport hydrolyzes ATP directly; secondary cotransport uses an ion gradient built by a primary pump. Water moves from higher to lower water potential.",
-    "altText": "Comparison of simple diffusion, facilitated diffusion, primary active Na+/K+ ATPase, secondary cotransport, and osmotic water movement.",
+    "title": "What drives movement across a membrane?",
+    "caption": "A protein can help a solute move downhill. For uphill transport, identify the energy source. For water, compare water potential on the two sides.",
+    "altText": "Comparison of simple diffusion, facilitated diffusion, primary active Na⁺/K⁺ ATPase, secondary cotransport, and osmotic water movement.",
     "regions": [
-      { "id": "passive", "label": "Passive transport", "sublabel": "Down gradient · no ATP", "tone": "positive", "items": ["Simple: small nonpolar (O2, CO2, steroids)", "Facilitated: polar/ions via channels or carriers (saturable)"] },
-      { "id": "active", "label": "Active transport", "sublabel": "Up gradient · energy required", "tone": "alert", "items": ["Primary: Na+/K+ ATPase (3 Na+ out, 2 K+ in, electrogenic)", "Secondary: H+/sucrose or Na+/glucose symport"] },
-      { "id": "osmosis", "label": "Osmosis & Water potential", "sublabel": "Psi = Psi_s + Psi_p", "tone": "lymph", "items": ["Water flows high Psi -> low Psi (hypotonic -> hypertonic)", "Plant cell wall builds +Psi_p (turgor) to prevent lysis"] }
+      { "id": "passive", "label": "Passive transport", "sublabel": "Down gradient · no ATP", "tone": "positive", "items": ["Simple: small nonpolar (O₂, CO₂, steroids)", "Facilitated: polar/ions via channels or carriers (saturable)"] },
+      { "id": "active", "label": "Active transport", "sublabel": "Up gradient · energy required", "tone": "alert", "items": ["Primary: Na⁺/K⁺ ATPase (3 Na⁺ out, 2 K⁺ in, electrogenic)", "Secondary: H⁺/sucrose or Na⁺/glucose symport"] },
+      { "id": "osmosis", "label": "Osmosis & Water potential", "sublabel": "Water potential = solute potential + pressure potential", "tone": "lymph", "items": ["Water moves from higher to lower water potential. Include pressure as well as dissolved solutes.", "Plant cell wall builds +Psi_p (turgor) to prevent lysis"] }
     ],
     "arrows": [
-      { "id": "mt1", "from": "active", "to": "passive", "label": "Primary pump fuels cotransport", "style": "dashed", "tone": "energy" }
+      { "id": "mt1", "from": "active", "to": "passive", "label": "Pumps maintain gradients that can drive downhill flow", "style": "dashed", "tone": "energy" }
     ]
   },
   {
     "id": "metabolism-enzyme-kinetics",
     "kind": "compare",
-    "title": "Thermodynamics and enzyme inhibition kinetics",
-    "caption": "Enzymes lower activation energy (Ea) without changing delta G or equilibrium. Competitive inhibitors raise apparent Km with unchanged Vmax; pure noncompetitive inhibitors lower Vmax with unchanged Km.",
+    "title": "What changes when an enzyme is inhibited?",
+    "caption": "Compare the maximum rate and the substrate concentration needed for half that rate. The two measurements distinguish inhibition models.",
     "altText": "Comparison of reaction free energy versus activation energy and competitive, noncompetitive, uncompetitive, and allosteric enzyme inhibition.",
     "regions": [
-      { "id": "thermo", "label": "Thermodynamics vs Kinetics", "sublabel": "Two independent properties", "tone": "cell", "items": ["delta G < 0 = exergonic (spontaneous); unchanged by enzyme", "Enzymes stabilize transition state -> lower Ea -> faster rate"] },
+      { "id": "thermo", "label": "Thermodynamics vs Kinetics", "sublabel": "Two independent properties", "tone": "cell", "items": ["delta G < 0 = exergonic (spontaneous); unchanged by enzyme", "Enzymes stabilize transition state → lower Ea → faster rate"] },
       { "id": "competitive", "label": "Competitive inhibitor", "sublabel": "Binds active site", "tone": "energy", "items": ["Apparent Km increases", "Vmax unchanged (overcome by excess [S])"] },
-      { "id": "noncompetitive", "label": "Noncompetitive & Allosteric", "sublabel": "Binds allosteric site", "tone": "hormone", "items": ["Noncompetitive: Vmax decreases, Km unchanged", "Uncompetitive: both Km and Vmax decrease", "Cooperative/allosteric: sigmoidal curve (R vs T state)"] }
+      { "id": "noncompetitive", "label": "Other kinetic patterns", "sublabel": "Binding site and kinetic pattern are different properties.", "tone": "hormone", "items": ["Pure noncompetitive inhibition lowers Vmax and leaves Km unchanged.", "Uncompetitive: both Km and Vmax decrease", "Positive cooperativity can give an S-shaped rate curve."] }
     ],
     "arrows": []
   },
   {
     "id": "resp-electron-transport",
     "kind": "flow",
-    "title": "Mitochondrial electron transport chain and chemiosmosis",
-    "caption": "NADH donates electrons to Complex I (not directly to O2). Electrons pass I -> Q -> III -> Cyt c -> IV -> O2 + 4e- + 4H+ -> 2H2O. Complexes I, III, IV pump H+ into the intermembrane space to drive ATP synthase.",
+    "title": "Two paths across the mitochondrial inner membrane",
+    "caption": "Follow electrons through carriers to oxygen. Then follow protons pumped out of the matrix at complexes I, III and IV. Their return through ATP synthase supplies energy for ATP formation.",
     "altText": "Flow diagram of mitochondrial electron transport from NADH through Complex I, ubiquinone, Complex III, cytochrome c, Complex IV, and oxygen, with proton pumping into the intermembrane space and flow back through ATP synthase.",
     "regions": [
-      { "id": "nadh", "label": "NADH / FADH2 (Matrix)", "sublabel": "NADH -> Complex I · FADH2 -> Complex II", "tone": "energy" },
-      { "id": "complex1", "label": "Complex I -> Ubiquinone (Q)", "sublabel": "Pumps H+ matrix -> IMS", "tone": "cell" },
-      { "id": "complex3", "label": "Complex III -> Cytochrome c", "sublabel": "Pumps H+ matrix -> IMS", "tone": "cell" },
-      { "id": "complex4", "label": "Complex IV -> O2 + 4H+ -> 2H2O", "sublabel": "Pumps H+; H+ comes from matrix water pool", "tone": "blood", "badge": "Terminal acceptor" },
-      { "id": "ims", "label": "Intermembrane space (low pH)", "sublabel": "High [H+] proton motive force", "tone": "alert" },
-      { "id": "atp-synthase", "label": "ATP synthase", "sublabel": "H+ flows IMS -> matrix -> makes ATP", "tone": "positive" }
+      { "id": "nadh", "label": "NADH in the matrix", "sublabel": "NADH gives two electrons to complex I.", "tone": "energy" },
+      { "id": "complex1", "label": "Complex I", "sublabel": "Pumps protons from the matrix into the intermembrane space.", "tone": "cell" },
+      { "id": "complex3", "label": "Complex III", "sublabel": "Pumps protons from the matrix into the intermembrane space.", "tone": "cell" },
+      { "id": "complex4", "label": "Complex IV reduces oxygen", "sublabel": "O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O. Other protons are pumped across the membrane.", "tone": "blood", "badge": "Oxygen accepts electrons" },
+      { "id": "ims", "label": "Intermembrane space (low pH)", "sublabel": "The pH difference and membrane voltage both contribute to the driving force.", "tone": "alert" },
+      { "id": "atp-synthase", "label": "ATP synthase", "sublabel": "As H⁺ returns to the matrix, ADP and phosphate combine to form ATP.", "tone": "positive" }
     ],
     "arrows": [
-      { "id": "et1", "from": "nadh", "to": "complex1", "label": "2 e-", "style": "solid", "tone": "energy" },
-      { "id": "et2", "from": "complex1", "to": "complex3", "label": "Via Q (also from II)", "style": "solid", "tone": "cell" },
+      { "id": "et1", "from": "nadh", "to": "complex1", "label": "2 e⁻", "style": "solid", "tone": "energy" },
+      { "id": "et2", "from": "complex1", "to": "complex3", "label": "Ubiquinone also collects electrons from complex II", "style": "solid", "tone": "cell" },
       { "id": "et3", "from": "complex3", "to": "complex4", "label": "Via Cyt c", "style": "solid", "tone": "cell" },
-      { "id": "et4", "from": "complex1", "to": "ims", "label": "H+ pumped", "style": "dashed", "tone": "alert" },
-      { "id": "et5", "from": "complex4", "to": "ims", "label": "H+ pumped", "style": "dashed", "tone": "alert" },
+      { "id": "et4", "from": "complex1", "to": "ims", "label": "H⁺ pumped", "style": "dashed", "tone": "alert" },
+      { "id": "et7", "from": "complex3", "to": "ims", "label": "H⁺ translocated", "style": "dashed", "tone": "alert" },
+      { "id": "et5", "from": "complex4", "to": "ims", "label": "H⁺ pumped", "style": "dashed", "tone": "alert" },
       { "id": "et6", "from": "ims", "to": "atp-synthase", "label": "Chemiosmosis", "style": "solid", "tone": "positive" }
     ]
   },
   {
     "id": "resp-glycolysis-fermentation",
     "kind": "flow",
-    "title": "Glycolysis, citric acid cycle, and fermentation acceptors vs products",
-    "caption": "Distinguish terminal electron acceptors (O2, pyruvate, acetaldehyde) from reduced products (H2O, lactate, ethanol). Fermentation regenerates NAD+ so glycolysis continues without O2.",
-    "altText": "Flow diagram showing glycolysis in cytosol, citric acid cycle in matrix, and anaerobic fermentation converting pyruvate or acetaldehyde into lactate or ethanol to regenerate NAD+.",
+    "title": "Where do the electrons from NADH go?",
+    "caption": "In fermentation, NADH gives electrons to an organic molecule. This restores NAD⁺ for glycolysis. In aerobic respiration, electrons ultimately reach oxygen through the respiratory chain.",
+    "altText": "Flow diagram showing glycolysis in cytosol, citric acid cycle in matrix, and anaerobic fermentation converting pyruvate or acetaldehyde into lactate or ethanol to regenerate NAD⁺.",
     "regions": [
-      { "id": "glycolysis", "label": "Glycolysis (Cytosol)", "sublabel": "Glucose -> 2 pyruvate + 2 ATP + 2 NADH", "tone": "cell" },
-      { "id": "krebs", "label": "Pyruvate oxidation + Citric acid cycle", "sublabel": "Matrix: CO2 released; NADH + FADH2 + 2 ATP", "tone": "energy" },
+      { "id": "glycolysis", "label": "Glycolysis (Cytosol)", "sublabel": "Per glucose, 2 pyruvate, 2 net ATP and 2 NADH.", "tone": "cell" },
+      { "id": "krebs", "label": "Pyruvate oxidation + Citric acid cycle", "sublabel": "Per glucose, these stages yield 6 CO₂, 8 NADH, 2 FADH₂ and 2 GTP or ATP.", "tone": "energy" },
       { "id": "ferment-acceptors", "label": "Fermentation electron acceptors", "sublabel": "Pyruvate (lactic) · Acetaldehyde (alcohol)", "tone": "positive", "badge": "Acceptors" },
-      { "id": "ferment-products", "label": "Reduced products (NOT acceptors)", "sublabel": "Lactate · Ethanol (already reduced!)", "tone": "alert", "badge": "Products" }
+      { "id": "ferment-products", "label": "Reduced products", "sublabel": "Pyruvate becomes lactate. Acetaldehyde becomes ethanol.", "tone": "alert", "badge": "Products" }
     ],
     "arrows": [
-      { "id": "gf1", "from": "glycolysis", "to": "krebs", "label": "With O2", "style": "solid", "tone": "energy" },
-      { "id": "gf2", "from": "glycolysis", "to": "ferment-acceptors", "label": "Without O2", "style": "dashed", "tone": "positive" },
-      { "id": "gf3", "from": "ferment-acceptors", "to": "ferment-products", "label": "NADH -> NAD+ (reduction)", "style": "solid", "tone": "alert" }
+      { "id": "gf1", "from": "glycolysis", "to": "krebs", "label": "Aerobic respiration", "style": "solid", "tone": "energy" },
+      { "id": "gf2", "from": "glycolysis", "to": "ferment-acceptors", "label": "Fermentation regenerates NAD⁺", "style": "dashed", "tone": "positive" },
+      { "id": "gf3", "from": "ferment-acceptors", "to": "ferment-products", "label": "NADH is oxidized to NAD⁺ as the acceptor is reduced", "style": "solid", "tone": "alert" }
     ]
   },
   {
     "id": "photo-light-reactions-calvin",
     "kind": "compartment",
-    "title": "Chloroplast light reactions, lumen pH, and Calvin cycle",
-    "caption": "In light, electron flow pumps H+ into the thylakoid lumen (lumen pH falls, stroma pH rises). Blocking PSII stops proton pumping, so lumen pH rises and stroma pH falls.",
-    "altText": "Compartment diagram of the chloroplast showing PSII water splitting, plastoquinone and cytochrome b6f pumping protons into the thylakoid lumen, PSI reducing NADP+ to NADPH, and ATP synthase feeding the stromal Calvin cycle.",
+    "title": "How light supplies energy for carbon fixation",
+    "caption": "Linear electron flow starts with water and ends with NADPH. Protons accumulate in the lumen and flow through ATP synthase toward the stroma. The Calvin cycle uses ATP and NADPH there.",
+    "altText": "Compartment diagram of the chloroplast showing PSII water splitting, plastoquinone and cytochrome b6f pumping protons into the thylakoid lumen, PSI reducing NADP⁺ to NADPH, and ATP synthase feeding the stromal Calvin cycle.",
     "regions": [
-      { "id": "ps2", "label": "Photosystem II (PSII)", "sublabel": "Splits H2O -> O2 + H+ (lumen) + e-", "tone": "plant" },
-      { "id": "b6f", "label": "PQ -> Cytochrome b6f -> PC", "sublabel": "Pumps H+ stroma -> thylakoid lumen", "tone": "energy" },
-      { "id": "ps1", "label": "Photosystem I -> Fd -> NADPH", "sublabel": "Reduces NADP+ in stroma (cyclic flow makes ATP only)", "tone": "positive" },
+      { "id": "ps2", "label": "Photosystem II (PSII)", "sublabel": "2 H₂O → O₂ + 4 H⁺ (lumen) + 4 e⁻", "tone": "plant" },
+      { "id": "b6f", "label": "PQ → Cytochrome b6f → PC", "sublabel": "Pumps H⁺ stroma → thylakoid lumen", "tone": "energy" },
+      { "id": "ps1", "label": "Photosystem I → Fd → NADPH", "sublabel": "In linear flow, ferredoxin supplies electrons for NADPH formation. Cyclic flow supports ATP production without net NADPH.", "tone": "positive" },
       { "id": "lumen", "label": "Thylakoid lumen", "sublabel": "Acidic (low pH) while light flow runs", "tone": "alert" },
-      { "id": "calvin", "label": "Stroma: ATP synthase -> Calvin cycle", "sublabel": "RuBisCO fixes CO2 -> G3P using ATP + NADPH", "tone": "cell" }
+      { "id": "calvin", "label": "Calvin cycle in the stroma", "sublabel": "Rubisco fixes CO₂. Reduction and regeneration together use 9 ATP and 6 NADPH per net G3P.", "tone": "cell" }
     ],
     "arrows": [
-      { "id": "ph1", "from": "ps2", "to": "b6f", "label": "e- flow", "style": "solid", "tone": "plant" },
-      { "id": "ph2", "from": "b6f", "to": "ps1", "label": "e- flow", "style": "solid", "tone": "energy" },
-      { "id": "ph3", "from": "b6f", "to": "lumen", "label": "H+ pumped in", "style": "dashed", "tone": "alert" },
-      { "id": "ph4", "from": "lumen", "to": "calvin", "label": "H+ exits via ATP synthase", "style": "solid", "tone": "positive" },
+      { "id": "ph1", "from": "ps2", "to": "b6f", "label": "e⁻ flow", "style": "solid", "tone": "plant" },
+      { "id": "ph2", "from": "b6f", "to": "ps1", "label": "e⁻ flow", "style": "solid", "tone": "energy" },
+      { "id": "ph3", "from": "b6f", "to": "lumen", "label": "H⁺ pumped in", "style": "dashed", "tone": "alert" },
+      { "id": "ph4", "from": "lumen", "to": "calvin", "label": "ATP from proton flow through ATP synthase", "style": "solid", "tone": "positive" },
       { "id": "ph5", "from": "ps1", "to": "calvin", "label": "NADPH", "style": "solid", "tone": "positive" }
     ]
   },
   {
     "id": "photo-c3-c4-cam",
     "kind": "compare",
-    "title": "Carbon fixation pathways: C3 vs C4 vs CAM",
-    "caption": "PEP carboxylase has no O2 affinity and prevents photorespiration by concentrating CO2 around RuBisCO — spatially in C4 bundle-sheath cells, temporally in CAM night-to-day storage.",
+    "title": "How leaves concentrate CO₂ near Rubisco",
+    "caption": "Use a C₃ leaf as the reference. A C₄ leaf separates early capture and release between cells. A CAM plant separates them between night and day.",
     "altText": "Comparison of C3 direct RuBisCO fixation, C4 mesophyll-to-bundle-sheath spatial separation, and CAM night-to-day temporal separation.",
     "regions": [
-      { "id": "c3", "label": "C3 plants", "sublabel": "RuBisCO directly in mesophyll", "tone": "neutral", "items": ["Hot/dry stomatal closure -> O2 rises -> photorespiration", "Lowest ATP cost per CO2 in cool/moist climates"] },
-      { "id": "c4", "label": "C4 plants (spatial)", "sublabel": "Mesophyll -> Bundle sheath", "tone": "plant", "items": ["Mesophyll PEP carboxylase makes 4C malate", "Malate releases CO2 to bundle-sheath RuBisCO"] },
-      { "id": "cam", "label": "CAM plants (temporal)", "sublabel": "Night -> Day in same cell", "tone": "energy", "items": ["Night: stomata open, malic acid stored in vacuole", "Day: stomata closed, CO2 released to Calvin cycle"] }
+      { "id": "c3", "label": "C3 plants", "sublabel": "RuBisCO directly in mesophyll", "tone": "neutral", "items": ["Closing stomata limits CO₂ entry, favoring photorespiration in hot conditions.", "Lowest ATP cost per CO₂ in cool/moist climates"] },
+      { "id": "c4", "label": "C4 plants (spatial)", "sublabel": "Mesophyll → Bundle sheath", "tone": "plant", "items": ["PEP carboxylase makes four-carbon oxaloacetate, which can become malate.", "Malate releases CO₂ to bundle-sheath RuBisCO"] },
+      { "id": "cam", "label": "CAM plants (temporal)", "sublabel": "Night → Day in same cell", "tone": "energy", "items": ["Night: stomata open, malic acid stored in vacuole", "Day: stomata closed, CO₂ released to Calvin cycle"] }
     ],
     "arrows": []
   },
   {
     "id": "genetics-meiosis-nondisjunction",
     "kind": "flow",
-    "title": "Meiosis I vs Meiosis II chromosome segregation and nondisjunction",
-    "caption": "Meiosis I separates homologous chromosomes (nondisjunction produces 100% aneuploid gametes); Meiosis II separates sister chromatids (nondisjunction affects 50% of gametes and gives identical sister alleles like X^c X^c).",
+    "title": "Which division failed to separate chromosomes?",
+    "caption": "Track one chromosome pair through four products. A single error in meiosis I can affect all four. A single error in one cell in meiosis II usually affects two.",
     "altText": "Flow diagram comparing normal meiosis with Meiosis I homologous nondisjunction versus Meiosis II sister-chromatid nondisjunction.",
     "regions": [
       { "id": "meiosis1", "label": "Meiosis I (Reductional)", "sublabel": "Crossing over in Prophase I; homologs split in Anaphase I", "tone": "gene" },
-      { "id": "nd1", "label": "Meiosis I nondisjunction", "sublabel": "Homologs stay together -> two (n+1) and two (n-1) gametes", "tone": "alert" },
+      { "id": "nd1", "label": "Meiosis I nondisjunction", "sublabel": "Homologs stay together → two (n+1) and two (n-1) gametes", "tone": "alert" },
       { "id": "meiosis2", "label": "Meiosis II (Equational)", "sublabel": "Sister chromatids split in Anaphase II", "tone": "positive" },
-      { "id": "nd2", "label": "Meiosis II nondisjunction", "sublabel": "Sisters stay together -> two (n), one (n+1 identical alleles), one (n-1)", "tone": "hormone" }
+      { "id": "nd2", "label": "Meiosis II nondisjunction", "sublabel": "One division fails. Two gametes have n, one n + 1 and one n − 1. Crossing over can make sisters genetically different.", "tone": "hormone" }
     ],
     "arrows": [
       { "id": "mn1", "from": "meiosis1", "to": "meiosis2", "label": "Normal segregation", "style": "solid", "tone": "positive" },
@@ -473,26 +474,26 @@
   {
     "id": "genetics-mendel-pedigree-epistasis",
     "kind": "compare",
-    "title": "Pedigree logic, conditional probability, and epistasis ratios",
-    "caption": "Condition probabilities on known surviving phenotypes (e.g., excluding lethal homozygotes changes 1/4 to 1/3 or 1/16 to 1/7). Test pedigree modes by looking for disqualifying parent-offspring pairs.",
+    "title": "Who belongs in the denominator?",
+    "caption": "If one quarter of offspring die before scoring, only three quarters remain. For an Aa × Aa cross with lethal aa, the carrier fraction among survivors is 2⁄3.",
     "altText": "Comparison of pedigree elimination rules, modified dihybrid epistasis ratios, and conditional probability denominators.",
     "regions": [
-      { "id": "pedigrees", "label": "Pedigree falsification rules", "sublabel": "Eliminate impossible modes first", "tone": "gene", "items": ["Unaffected parents -> affected child = recessive", "Affected father -> unaffected daughter rules out X-linked dominant", "Unaffected father -> affected daughter rules out X-linked recessive", "Father -> son rules out X-linked"] },
-      { "id": "epistasis", "label": "Modified F2 ratios (9:3:3:1)", "sublabel": "Two-gene interactions", "tone": "hormone", "items": ["9:3:4 recessive epistasis · 12:3:1 dominant epistasis", "9:7 complementary genes · 15:1 duplicate genes", "2:1 recessive lethal -> condition denominator on survivors"] },
-      { "id": "prob", "label": "Independent events & chi-square", "sublabel": "Multiply AND; add mutually exclusive OR", "tone": "positive", "items": ["Degrees of freedom = categories - 1", "p < 0.05 rejects null hypothesis"] }
+      { "id": "pedigrees", "label": "Simple inheritance with complete penetrance and no new mutations", "sublabel": "Eliminate impossible modes first", "tone": "gene", "items": ["Unaffected parents with an affected child suggest recessive inheritance.", "Affected father → unaffected daughter rules out X-linked dominant", "Unaffected father → affected daughter rules out X-linked recessive", "Direct father-to-son transmission excludes an X-linked allele. Both can be affected for other reasons."] },
+      { "id": "epistasis", "label": "Modified F2 ratios (9:3:3:1)", "sublabel": "Two-gene interactions", "tone": "hormone", "items": ["9:3:4 recessive epistasis · 12:3:1 dominant epistasis", "9:7 complementary genes · 15:1 duplicate genes", "2:1 recessive lethal → condition denominator on survivors"] },
+      { "id": "prob", "label": "Independent events & chi-square", "sublabel": "Multiply AND; add mutually exclusive OR", "tone": "positive", "items": ["For fixed expected proportions, degrees of freedom equal the number of categories minus one.", "With a preselected 5% threshold, reject the null when p < 0.05."] }
     ],
     "arrows": []
   },
   {
     "id": "genetics-linkage-mapping",
     "kind": "flow",
-    "title": "Genetic linkage, 3-point mapping, and chromosomal inheritance",
-    "caption": "In a 3-point testcross, the most frequent classes are parental, the rarest classes are double crossovers (revealing the middle gene), and map distance (cM) = recombinant % (max 50% unlinked).",
+    "title": "Find the middle gene before measuring intervals",
+    "caption": "In a typical three-point testcross, compare double crossovers with parental types. Count each double crossover in both intervals. Recombination fractions stop at 50%, but map distances can exceed 50 cM.",
     "altText": "Flow diagram for ordering three linked genes from parental, single-crossover, and double-crossover progeny classes.",
     "regions": [
-      { "id": "parental", "label": "1. Most frequent = Parental", "sublabel": "Identifies cis/trans allele phase", "tone": "positive" },
-      { "id": "dco", "label": "2. Rarest = Double crossovers", "sublabel": "The single allele that flipped relative to parental is in the MIDDLE", "tone": "alert" },
-      { "id": "sco", "label": "3. Calculate intervals", "sublabel": "RF(A-B) = (SCO1 + DCO) / total · RF(B-C) = (SCO2 + DCO) / total", "tone": "gene" },
+      { "id": "parental", "label": "1. Usually most frequent · parental types", "sublabel": "Identifies cis/trans allele phase", "tone": "positive" },
+      { "id": "dco", "label": "2. Usually rarest · double crossovers", "sublabel": "The single allele that flipped relative to parental is in the MIDDLE", "tone": "alert" },
+      { "id": "sco", "label": "3. Calculate intervals", "sublabel": "RF(A-B) = (SCO1 + DCO) / total · RF(B-C) = (SCO₂ + DCO) / total", "tone": "gene" },
       { "id": "special", "label": "Special chromosomal effects", "sublabel": "X-inactivation (Barr body) · Genomic imprinting · Maternal organelle DNA", "tone": "hormone" }
     ],
     "arrows": [
@@ -503,17 +504,17 @@
   {
     "id": "molgen-dna-replication",
     "kind": "flow",
-    "title": "DNA replication fork polarity and enzyme roles",
-    "caption": "All DNA polymerases synthesize strictly 5' -> 3' from an existing 3'-OH primer. Leading strand runs continuously toward the fork; lagging strand runs discontinuously away in Okazaki fragments.",
+    "title": "How both DNA strands grow in the same chemical direction",
+    "caption": "At a bacterial replication fork, each new strand grows at its 3′ end. The opposite orientations of the templates make one new strand continuous and the other discontinuous.",
     "altText": "Flow diagram of the DNA replication fork showing topoisomerase, helicase, primase, DNA polymerase III, DNA polymerase I, DNA ligase, and telomerase.",
     "regions": [
       { "id": "unwind", "label": "Topoisomerase & Helicase", "sublabel": "Relieve supercoils; unwind dsDNA; SSB stabilizes ssDNA", "tone": "neutral" },
       { "id": "prime", "label": "Primase", "sublabel": "Synthesizes short RNA primer with free 3'-OH", "tone": "energy" },
-      { "id": "elongate", "label": "DNA Polymerase III (5'->3')", "sublabel": "Continuous leading; Okazaki fragments on lagging; 3'->5' proofreading", "tone": "gene" },
+      { "id": "elongate", "label": "DNA Polymerase III (5'→3')", "sublabel": "Continuous leading; Okazaki fragments on lagging; 3'→5' proofreading", "tone": "gene" },
       { "id": "finish", "label": "DNA Pol I & Ligase", "sublabel": "Replaces RNA primer with DNA; seals phosphodiester nick", "tone": "positive" }
     ],
     "arrows": [
-      { "id": "dr1", "from": "unwind", "to": "prime", "label": "Expose 3'->5' template", "style": "solid", "tone": "neutral" },
+      { "id": "dr1", "from": "unwind", "to": "prime", "label": "Expose 3'→5' template", "style": "solid", "tone": "neutral" },
       { "id": "dr2", "from": "prime", "to": "elongate", "label": "Extend 3'-OH", "style": "solid", "tone": "gene" },
       { "id": "dr3", "from": "elongate", "to": "finish", "label": "Mature lagging strand", "style": "solid", "tone": "positive" }
     ]
@@ -521,13 +522,13 @@
   {
     "id": "molgen-transcription-translation",
     "kind": "flow",
-    "title": "Central dogma: transcription, RNA processing, and translation",
-    "caption": "RNA polymerase reads the 3'->5' template strand to build 5'->3' mRNA (matching coding strand with U for T). Eukaryotic mRNA receives a 5' cap, spliceosome intron removal, and 3' poly-A tail before translation.",
+    "title": "From DNA sequence to protein",
+    "caption": "Read the template strand in the 3′ to 5′ direction. The RNA sequence follows the coding strand with U in place of T, before RNA processing changes the transcript.",
     "altText": "Flow diagram from DNA template strand through transcription, eukaryotic mRNA splicing and capping, and ribosomal translation across A, P, and E sites.",
     "regions": [
-      { "id": "tx", "label": "Transcription (5'->3' mRNA)", "sublabel": "Reads 3'->5' template; no primer needed", "tone": "gene" },
+      { "id": "tx", "label": "Transcription (5'→3' mRNA)", "sublabel": "Reads 3'→5' template; no primer needed", "tone": "gene" },
       { "id": "proc", "label": "Eukaryotic RNA processing", "sublabel": "5' m7G cap · spliceosome removes introns · 3' poly-A tail", "tone": "hormone" },
-      { "id": "tl", "label": "Translation (Ribosome A/P/E)", "sublabel": "5'->3' mRNA read -> N- to C-terminus polypeptide", "tone": "positive" },
+      { "id": "tl", "label": "Translation (Ribosome A/P/E)", "sublabel": "5'→3' mRNA read → N- to C-terminus polypeptide", "tone": "positive" },
       { "id": "mut", "label": "Mutation consequences", "sublabel": "Silent · missense · nonsense (early stop) · frameshift (indel != 3n)", "tone": "alert" }
     ],
     "arrows": [
@@ -539,12 +540,12 @@
   {
     "id": "molgen-prokaryotic-operons",
     "kind": "feedback",
-    "title": "Prokaryotic operon logic: lac (inducible + CAP) vs trp (repressible)",
-    "caption": "High lac transcription needs BOTH lactose present (allolactose removes repressor) AND glucose absent (high cAMP activates CAP). cis-acting operator/promoter mutations affect only the same DNA molecule; trans-acting repressors diffuse.",
+    "title": "Two controls on the lac operon",
+    "caption": "Strong transcription normally needs both a free operator and an active positive regulator. Lactose availability and glucose availability affect different parts of this decision.",
     "altText": "Control diagram comparing lac operon dual regulation (repressor plus CAP-cAMP) with trp operon corepressor repression and attenuation.",
     "regions": [
-      { "id": "lac-neg", "label": "lac negative control (LacI)", "sublabel": "Allolactose inactivates repressor -> operator free", "tone": "gene" },
-      { "id": "lac-pos", "label": "lac positive control (CAP-cAMP)", "sublabel": "Low glucose -> high cAMP -> CAP boosts RNA Pol", "tone": "positive" },
+      { "id": "lac-neg", "label": "lac negative control (LacI)", "sublabel": "Allolactose inactivates repressor → operator free", "tone": "gene" },
+      { "id": "lac-pos", "label": "lac positive control (CAP-cAMP)", "sublabel": "Low glucose → high cAMP → CAP boosts RNA Pol", "tone": "positive" },
       { "id": "trp-op", "label": "trp operon (repressible)", "sublabel": "Tryptophan = corepressor activates TrpR; attenuation senses Trp-tRNA", "tone": "hormone" },
       { "id": "cistrans", "label": "cis vs trans in merozygotes", "sublabel": "O^c & P^- act cis only · I^- recessive, I^s trans-dominant", "tone": "alert" }
     ],
@@ -555,14 +556,14 @@
   {
     "id": "molgen-eukaryotic-regulation",
     "kind": "hierarchy",
-    "title": "Multi-layered eukaryotic gene regulation",
-    "caption": "Eukaryotic expression is controlled at chromatin accessibility (histone acetylation opens DNA), distal enhancers & mediator, alternative splicing, mRNA stability (miRNA/siRNA), and protein ubiquitination.",
+    "title": "Why a change in RNA need not predict a change in protein",
+    "caption": "An accessible gene can be transcribed, yet its RNA may be unstable or poorly translated. The lifetime of the protein also affects how much accumulates.",
     "altText": "Hierarchy of eukaryotic gene regulation from chromatin remodeling through transcriptional enhancers, RNA processing, miRNA silencing, and proteasome degradation.",
     "regions": [
-      { "id": "chromatin", "label": "1. Chromatin state", "sublabel": "Histone acetylation opens (euchromatin); DNA methylation silences", "tone": "gene" },
-      { "id": "enhancer", "label": "2. Transcriptional initiation", "sublabel": "Specific TFs bind distal enhancers -> DNA loops via Mediator", "tone": "positive" },
+      { "id": "chromatin", "label": "1. Chromatin state", "sublabel": "Histone acetylation often favors access. Promoter DNA methylation can reduce transcription.", "tone": "gene" },
+      { "id": "enhancer", "label": "2. Transcriptional initiation", "sublabel": "Specific TFs bind distal enhancers → DNA loops via Mediator", "tone": "positive" },
       { "id": "post-tx", "label": "3. Post-transcriptional", "sublabel": "Alternative splicing · mRNA export · miRNA/siRNA RISC silencing", "tone": "hormone" },
-      { "id": "post-tl", "label": "4. Translational & Post-translational", "sublabel": "Initiation factors · phosphorylation · ubiquitin -> proteasome", "tone": "energy" }
+      { "id": "post-tl", "label": "4. Translational & Post-translational", "sublabel": "Initiation factors · phosphorylation · ubiquitin → proteasome", "tone": "energy" }
     ],
     "arrows": [
       { "id": "eu1", "from": "chromatin", "to": "enhancer", "label": "Accessible promoter", "style": "solid", "tone": "gene" },
@@ -573,24 +574,24 @@
   {
     "id": "virus-replication-cycles",
     "kind": "compare",
-    "title": "Viral genome classes, phage cycles, and antigenic evolution",
-    "caption": "Match viral genome polarity to replication enzymes: +ssRNA serves directly as mRNA; -ssRNA requires packaged RdRp; retroviruses use reverse transcriptase to integrate proviral DNA.",
+    "title": "How viral genomes differ",
+    "caption": "Distinguish the genome carried by the particle from the message a ribosome reads. Different genome types require different routes to that message.",
     "altText": "Comparison of lytic vs lysogenic bacteriophage cycles and RNA/DNA/retrovirus replication strategies.",
     "regions": [
       { "id": "phage", "label": "Bacteriophage cycles", "sublabel": "Lytic vs Lysogenic", "tone": "alert", "items": ["Lytic: virulent, host lysis, generalized transduction", "Lysogenic: integrated prophage, specialized transduction"] },
-      { "id": "rna-viruses", "label": "RNA viruses", "sublabel": "Need RNA-dependent RNA polymerase", "tone": "hormone", "items": ["+ssRNA: directly translated as mRNA", "-ssRNA: must carry RdRp inside virion", "Segmented genomes (influenza): reassortment = antigenic shift"] },
-      { "id": "retrovirus", "label": "Retroviruses (e.g., HIV)", "sublabel": "ssRNA -> dsDNA -> provirus", "tone": "gene", "items": ["Reverse transcriptase lacks proofreading -> high mutation", "Integrase inserts provirus into host chromosome"] }
+      { "id": "rna-viruses", "label": "Nonretroviral RNA viruses", "sublabel": "Need RNA-dependent RNA polymerase", "tone": "hormone", "items": ["+ssRNA: directly translated as mRNA", "-ssRNA: must carry RdRp inside virion", "Reassortment can cause major antigen changes in influenza A."] },
+      { "id": "retrovirus", "label": "Retroviruses (e.g., HIV)", "sublabel": "ssRNA → dsDNA → provirus", "tone": "gene", "items": ["Reverse transcriptase lacks proofreading → high mutation", "Integrase inserts provirus into host chromosome"] }
     ],
     "arrows": []
   },
   {
     "id": "biotech-methods-comparison",
     "kind": "compare",
-    "title": "Molecular biotechnology methods: target molecule and readout",
-    "caption": "Match the assay to its exact target: Southern = DNA, Northern = RNA, Western = protein, RT-PCR = RNA -> cDNA, primer extension = exact 5' mRNA start, CRISPR-Cas9 = guide-RNA targeted DNA cleavage.",
+    "title": "What does the experiment actually detect?",
+    "caption": "A signal can indicate a DNA sequence, a transcript or a protein. Decide which molecule was measured before inferring how the gene is regulated.",
     "altText": "Comparison table diagram of blots, PCR/RT-qPCR, cloning, sequencing, and genome editing techniques.",
     "regions": [
-      { "id": "blots", "label": "Blotting & Hybridization", "sublabel": "SNOW DROP mnemonic", "tone": "gene", "items": ["Southern: DNA probe -> DNA", "Northern: DNA/RNA probe -> RNA", "Western: antibody -> protein"] },
+      { "id": "blots", "label": "Blotting & Hybridization", "sublabel": "SNOW DROP mnemonic", "tone": "gene", "items": ["Southern: DNA probe → DNA", "Northern: DNA/RNA probe → RNA", "Western: antibody → protein"] },
       { "id": "amplification", "label": "PCR, RT-PCR & Mapping", "sublabel": "Amplify or locate ends", "tone": "positive", "items": ["PCR: exponential dsDNA between 2 primers", "RT-PCR / cDNA: reverse-transcribe mRNA (no introns)", "Primer extension / 5'-RACE: maps exact 5' mRNA end"] },
       { "id": "editing", "label": "Cloning, Sequencing & CRISPR", "sublabel": "Cut, ligate, read, edit", "tone": "hormone", "items": ["Restriction enzymes + ligase; blue-white lacZ screening", "Sanger uses ddNTP chain terminators (no 3'-OH)", "Cas9 cuts dsDNA adjacent to PAM guided by sgRNA"] }
     ],
@@ -599,27 +600,27 @@
   {
     "id": "genomes-evolution-elements",
     "kind": "compare",
-    "title": "Genome architecture, mobile elements, and evo-devo",
-    "caption": "Eukaryotic genome size does not scale linearly with gene count (C-value paradox) due to introns and transposable elements. Retrotransposons copy-and-paste via RNA; DNA transposons usually cut-and-paste.",
+    "title": "How genomes acquire new functions",
+    "caption": "Duplication can preserve one working copy while another diverges. A change in a regulatory sequence can also alter where a gene is used without changing its protein.",
     "altText": "Comparison of retrotransposons vs DNA transposons, gene duplication/divergence, and conserved Hox developmental patterning.",
     "regions": [
       { "id": "transposons", "label": "Transposable elements", "sublabel": "Major fraction of human DNA", "tone": "hormone", "items": ["Retrotransposons (LINEs/SINEs): copy-paste via RNA + RT", "DNA transposons: transposase cut-and-paste"] },
-      { "id": "duplication", "label": "Gene duplication & families", "sublabel": "Source of new functions", "tone": "gene", "items": ["Unequal crossing over or polyploidy duplicates genes", "Paralogs diverge within species; orthologs diverge after speciation"] },
-      { "id": "evodevo", "label": "Hox & cis-regulatory evolution", "sublabel": "Body-plan modularity", "tone": "positive", "items": ["Hox colinearity along anterior-posterior axis", "Cis-regulatory changes avoid pleiotropic lethality"] }
+      { "id": "duplication", "label": "Gene duplication & families", "sublabel": "Source of new functions", "tone": "gene", "items": ["Unequal crossing over or polyploidy duplicates genes", "Duplication gives rise to paralogs. Speciation separates orthologs."] },
+      { "id": "evodevo", "label": "Hox & cis-regulatory evolution", "sublabel": "Body-plan modularity", "tone": "positive", "items": ["Hox colinearity along anterior-posterior axis", "Some regulatory changes affect only one tissue or developmental stage."] }
     ],
     "arrows": []
   },
   {
     "id": "plant-alternation-generations",
     "kind": "cycle",
-    "title": "Plant alternation of generations and evolutionary shift in dominance",
-    "caption": "Spores are made by meiosis in the 2n sporophyte; gametes are made by MITOSIS in the n gametophyte. Bryophytes are gametophyte-dominant; vascular plants are sporophyte-dominant.",
+    "title": "Where chromosome number changes in plants",
+    "caption": "Meiosis produces spores. Mitosis builds the haploid plant and produces its gametes. Fertilization brings two haploid sets together.",
     "altText": "Cycle diagram of plant alternation of generations showing 2n sporophyte producing haploid spores by meiosis and n gametophyte producing gametes by mitosis.",
     "regions": [
       { "id": "sporophyte", "label": "Sporophyte (2n)", "sublabel": "Dominant in ferns, gymnosperms, angiosperms", "tone": "plant", "badge": "2n" },
       { "id": "spores", "label": "Spores (n)", "sublabel": "Produced by MEIOSIS in sporangia", "tone": "energy", "badge": "n" },
       { "id": "gametophyte", "label": "Gametophyte (n)", "sublabel": "Dominant in bryophytes (mosses, liverworts)", "tone": "positive", "badge": "n" },
-      { "id": "gametes", "label": "Egg & Sperm (n)", "sublabel": "Produced by MITOSIS in archegonia/antheridia", "tone": "lymph", "badge": "n" }
+      { "id": "gametes", "label": "Egg & Sperm (n)", "sublabel": "Produced by mitosis in a haploid gametophyte", "tone": "lymph", "badge": "n" }
     ],
     "arrows": [
       { "id": "ag1", "from": "sporophyte", "to": "spores", "label": "Meiosis", "style": "solid", "tone": "alert" },
@@ -631,12 +632,12 @@
   {
     "id": "plant-anatomy-meristems",
     "kind": "compare",
-    "title": "Plant tissues, primary vs secondary growth, and monocot vs eudicot anatomy",
-    "caption": "Apical meristems lengthen shoots/roots; vascular cambium adds secondary xylem (wood) inward and secondary phloem outward. Parenchyma is living/metabolic, collenchyma gives flexible support, sclerenchyma is dead/lignified.",
+    "title": "Read a plant cross section",
+    "caption": "Locate the vascular tissue first. Then compare wall thickness and the position of dividing cells to infer support, transport and growth.",
     "altText": "Comparison of plant tissue cell types, apical vs lateral meristems, and monocot vs eudicot root and stem vascular bundle arrangements.",
     "regions": [
       { "id": "cell-types", "label": "Ground & Vascular cell types", "sublabel": "Living vs dead at maturity", "tone": "plant", "items": ["Parenchyma: living, thin walls, photosynthesis/storage", "Collenchyma: living, uneven primary walls, growing support", "Sclerenchyma & Xylem tracheids/vessels: dead, lignified", "Phloem sieve-tube elements: living, enucleate + companion cell"] },
-      { "id": "meristems", "label": "Primary vs Secondary growth", "sublabel": "Length vs girth", "tone": "cell", "items": ["Apical meristem -> protoderm, ground meristem, procambium", "Vascular cambium -> 2° xylem inward, 2° phloem outward", "Cork cambium -> phellem (cork) outward = periderm"] },
+      { "id": "meristems", "label": "Primary vs Secondary growth", "sublabel": "Length vs girth", "tone": "cell", "items": ["Apical meristem → protoderm, ground meristem, procambium", "Vascular cambium → 2° xylem inward, 2° phloem outward", "Cork cambium → phellem (cork) outward = periderm"] },
       { "id": "mono-eu", "label": "Monocot vs Eudicot", "sublabel": "Vascular layout", "tone": "energy", "items": ["Eudicot stem: vascular bundles in a ring; root: central xylem star", "Monocot stem: scattered bundles; root: ring around pith"] }
     ],
     "arrows": []
@@ -644,13 +645,13 @@
   {
     "id": "plant-water-phloem-transport",
     "kind": "compare",
-    "title": "Xylem tension, phloem pressure-flow, and guard-cell water potential",
-    "caption": "Same water-potential principle, opposite directions: ABA causes guard-cell K+ efflux -> water leaves -> stomata close; active sucrose loading into phloem lowers Psi_s -> water enters from xylem -> positive turgor pushes sap to sinks.",
+    "title": "Two transport systems connected by water",
+    "caption": "Evaporation helps pull water through xylem. Where sugar enters phloem, water can follow and raise pressure. Sap then moves toward a sink with lower pressure.",
     "altText": "Comparison of negative-pressure transpiration-cohesion-tension in xylem, positive-pressure Munch flow in phloem, and ABA-driven guard cell turgor loss.",
     "regions": [
-      { "id": "xylem", "label": "Xylem (Negative pressure)", "sublabel": "Dead conduits; root -> shoot only", "tone": "lymph", "items": ["Evaporation at leaf creates tension (negative Psi_p)", "Cohesion & adhesion pull water column upward", "Endodermis Casparian strip forces symplastic check"] },
-      { "id": "phloem", "label": "Phloem (Positive pressure)", "sublabel": "Living sieve tubes; source -> sink", "tone": "plant", "items": ["Active sucrose loading at source lowers Psi_s", "Water enters from xylem -> raises turgor (+Psi_p)", "Bulk flow moves sap down pressure gradient to sink"] },
-      { "id": "stomata", "label": "Guard cells (ABA bridge)", "sublabel": "Turgor controls aperture", "tone": "positive", "items": ["Light: H+ pump -> K+ in -> water enters -> opens", "Drought ABA: Ca2+ -> ion efflux -> water leaves -> closes"] }
+      { "id": "xylem", "label": "Xylem (Negative pressure)", "sublabel": "Dead conduits typically carry water from roots toward transpiring leaves.", "tone": "lymph", "items": ["Evaporation at leaf creates tension (negative Psi_p)", "Cohesion & adhesion pull water column upward", "The Casparian strip blocks flow through cell walls. Water must cross a membrane to enter the stele by this route."] },
+      { "id": "phloem", "label": "Phloem (Positive pressure)", "sublabel": "Living sieve tubes; source → sink", "tone": "plant", "items": ["Active sucrose loading at source lowers Psi_s", "Water enters from xylem → raises turgor (+Psi_p)", "Bulk flow moves sap down pressure gradient to sink"] },
+      { "id": "stomata", "label": "Guard cells (ABA bridge)", "sublabel": "Turgor controls aperture", "tone": "positive", "items": ["Light: H⁺ pump → K⁺ in → water enters → opens", "Drought ABA: Ca²⁺ → ion efflux → water leaves → closes"] }
     ],
     "arrows": [
       { "id": "pt1", "from": "xylem", "to": "phloem", "label": "Water enters sieve tube at source", "style": "solid", "tone": "lymph" }
@@ -659,28 +660,28 @@
   {
     "id": "evo-hardy-weinberg",
     "kind": "flow",
-    "title": "Hardy-Weinberg equilibrium and evolutionary agents",
-    "caption": "Use p + q = 1 for alleles and p^2 + 2pq + q^2 = 1 for diploid genotypes. Equilibrium holds only with no selection, no mutation, no gene flow, infinite population (no drift), and random mating.",
+    "title": "From allele frequencies to expected genotypes",
+    "caption": "Each diploid individual contributes two allele copies. Under random pairing, a heterozygote can arise in either parental order, giving the factor of two in 2pq.",
     "altText": "Flow diagram showing calculation of allele frequencies from genotype counts, Hardy-Weinberg expected proportions, and the five evolutionary forces that cause departures.",
     "regions": [
       { "id": "alleles", "label": "Allele frequencies", "sublabel": "p = f(A), q = f(a), p + q = 1", "tone": "gene" },
       { "id": "genotypes", "label": "Expected HWE genotypes", "sublabel": "AA = p^2 · Aa = 2pq · aa = q^2", "tone": "positive" },
-      { "id": "assumptions", "label": "5 HWE conditions", "sublabel": "Violation -> evolution or genotype shift", "tone": "energy", "items": ["No selection · No mutation · No gene flow", "Infinite N (no drift) · Random mating"] },
+      { "id": "assumptions", "label": "5 HWE conditions", "sublabel": "Violation → evolution or genotype shift", "tone": "energy", "items": ["No selection · No mutation · No gene flow", "Infinite N (no drift) · Random mating"] },
       { "id": "inbreeding", "label": "Nonrandom mating / Inbreeding", "sublabel": "Lowers heterozygotes (2pq(1-F)) without changing p or q alone", "tone": "alert" }
     ],
     "arrows": [
       { "id": "hw1", "from": "alleles", "to": "genotypes", "label": "One generation of random mating", "style": "solid", "tone": "positive" },
-      { "id": "hw2", "from": "genotypes", "to": "inbreeding", "label": "Inbreeding shifts genotypes only", "style": "dashed", "tone": "alert" }
+      { "id": "hw2", "from": "genotypes", "to": "inbreeding", "label": "Inbreeding increases homozygosity at fixed allele frequencies", "style": "dashed", "tone": "alert" }
     ]
   },
   {
     "id": "evo-selection-drift-flow",
     "kind": "compare",
-    "title": "Selection modes, genetic drift, gene flow, and heterozygote advantage",
-    "caption": "Only natural selection produces consistent adaptation; drift acts randomly (strongest at small effective population size Ne); gene flow homogenizes populations; heterozygote advantage maintains both alleles.",
+    "title": "Why an allele becomes more common",
+    "caption": "A change in frequency alone does not identify its cause. Look for evidence of unequal reproductive success, random sampling or movement between populations.",
     "altText": "Comparison of directional, stabilizing, disruptive, and balancing selection alongside genetic drift and gene flow.",
     "regions": [
-      { "id": "selection", "label": "Natural selection modes", "sublabel": "Non-random, adaptive", "tone": "positive", "items": ["Directional: shifts mean; Stabilizing: narrows variance", "Disruptive: favors both extremes", "Balancing: heterozygote advantage & negative freq-dependent"] },
+      { "id": "selection", "label": "Natural selection modes", "sublabel": "Reproductive success differs among heritable variants.", "tone": "positive", "items": ["Directional: shifts mean; Stabilizing: narrows variance", "Disruptive: favors both extremes", "Balancing: heterozygote advantage & negative freq-dependent"] },
       { "id": "drift", "label": "Genetic drift", "sublabel": "Random sampling error (small Ne)", "tone": "alert", "items": ["Bottleneck & founder events reduce variation", "Can fix deleterious alleles by chance", "Ne = 4 Nm Nf / (Nm + Nf)"] },
       { "id": "flow", "label": "Gene flow & Mutation", "sublabel": "New or migrating alleles", "tone": "lymph", "items": ["Gene flow reduces genetic differences between populations", "Mutation is ultimate source of new alleles (slow per locus)"] }
     ],
@@ -689,11 +690,11 @@
   {
     "id": "eco-population-growth",
     "kind": "compare",
-    "title": "Population growth models, survivorship, and life histories",
-    "caption": "Exponential dN/dt = rN assumes unlimited resources; logistic dN/dt = rN(K-N)/K peaks in total rate at N = K/2 while per-capita rate (r(1-N/K)) declines linearly with N.",
+    "title": "Which population growth rate is changing?",
+    "caption": "With logistic growth, the per-capita rate falls as density rises. Total growth first rises because more individuals reproduce, then falls as resources become limiting.",
     "altText": "Comparison of exponential and logistic growth equations, Type I/II/III survivorship curves, density-dependent factors, and mark-recapture estimation.",
     "regions": [
-      { "id": "growth", "label": "Growth equations", "sublabel": "Per-capita vs total rate", "tone": "ecology", "items": ["Exponential: dN/dt = rN (constant per-capita r)", "Logistic: dN/dt = rN(K-N)/K (max total growth at K/2)", "Mark-recapture: N = (marked x recaptured_total) / marked_recaptured"] },
+      { "id": "growth", "label": "Growth equations", "sublabel": "Per-capita vs total rate", "tone": "ecology", "items": ["Exponential: dN/dt = rN (constant per-capita r)", "Logistic: dN/dt = rN(K-N)/K (max total growth at K/2)", "For a closed, well-mixed population with equal catchability, estimate size as (initially marked × second catch) ÷ marked in the second catch."] },
       { "id": "life", "label": "Survivorship & Life history", "sublabel": "Trade-offs in reproduction", "tone": "plant", "items": ["Type I: late mortality; Type II: constant; Type III: high juvenile loss", "r-selected: fast, many offspring; K-selected: competitive near K"] },
       { "id": "reg", "label": "Population regulation", "sublabel": "Density-dependent vs independent", "tone": "energy", "items": ["Dependent: competition, disease, predation (sets K)", "Independent: weather, fire, flood (acts regardless of N)"] }
     ],
@@ -702,31 +703,31 @@
   {
     "id": "eco-community-interactions",
     "kind": "compare",
-    "title": "Community interactions, niches, diversity, and succession",
-    "caption": "Competitive exclusion prevents identical-niche coexistence; resource partitioning narrows fundamental to realized niche; keystone species exert disproportionate impact despite low biomass.",
+    "title": "From interactions to community diversity",
+    "caption": "First check how each partner fares. Then ask whether the change alters species counts, their relative abundance or both.",
     "altText": "Comparison of interspecific interactions, niche partitioning, trophic cascades, keystone species, succession, and island biogeography.",
     "regions": [
-      { "id": "interactions", "label": "Species interactions", "sublabel": "Fitness effect on each partner", "tone": "ecology", "items": ["Competition (-/-) -> character displacement / partitioning", "Predation, herbivory, parasitism (+/-)", "Mutualism (+/+) · Commensalism (+/0)"] },
+      { "id": "interactions", "label": "Species interactions", "sublabel": "Fitness effect on each partner", "tone": "ecology", "items": ["Competition (-/-) → character displacement / partitioning", "Predation, herbivory, parasitism (+/-)", "Mutualism (+/+) · Commensalism (+/0)"] },
       { "id": "structure", "label": "Community structure", "sublabel": "Top-down vs bottom-up control", "tone": "plant", "items": ["Keystone species: high impact / low biomass (e.g., Pisaster)", "Dominant species: highest biomass", "Shannon index H combines richness AND evenness"] },
-      { "id": "dynamics", "label": "Succession & Island biogeography", "sublabel": "Colonization vs extinction", "tone": "lymph", "items": ["Primary: bare rock (no soil); Secondary: intact soil remains", "Larger, closer islands -> higher equilibrium species richness"] }
+      { "id": "dynamics", "label": "Succession & Island biogeography", "sublabel": "Colonization vs extinction", "tone": "lymph", "items": ["Primary: bare rock (no soil); Secondary: intact soil remains", "Larger, closer islands → higher equilibrium species richness"] }
     ],
     "arrows": []
   },
   {
     "id": "eco-energy-nutrient-cycles",
     "kind": "flow",
-    "title": "Ecosystem energy flow vs biogeochemical nutrient cycling",
-    "caption": "Energy flows ONE WAY (sun -> producers -> consumers -> lost as heat; ~10% trophic efficiency; NPP = GPP - Ra). Matter (C, N, P) CYCLES via decomposers and microbial transformations.",
+    "title": "Where energy leaves and nutrients return",
+    "caption": "Only part of one level’s production becomes new biomass at the next level. Respiration releases heat. Decomposers return nutrients that producers can use again.",
     "altText": "Flow diagram contrasting unidirectional ecosystem energy flow and NPP with cyclic nitrogen, carbon, and phosphorus biogeochemical loops.",
     "regions": [
       { "id": "primary", "label": "Primary production", "sublabel": "NPP = GPP - Ra (autotroph respiration)", "tone": "plant", "badge": "Energy entry" },
-      { "id": "trophic", "label": "Trophic transfer (~10%)", "sublabel": "Production efficiency = net 2° prod / assimilated energy", "tone": "energy" },
+      { "id": "trophic", "label": "Trophic transfer (~10%)", "sublabel": "Transfer efficiency compares production at adjacent levels. Production efficiency compares growth to assimilated energy.", "tone": "energy" },
       { "id": "heat", "label": "Respiratory heat loss", "sublabel": "Energy does NOT recycle", "tone": "alert" },
-      { "id": "nitrogen", "label": "Nitrogen cycle (microbial)", "sublabel": "Fixation (N2->NH3) · Nitrification (NH4+->NO3-) · Denitrification (NO3-->N2)", "tone": "ecology", "badge": "Matter cycles" },
-      { "id": "decomposers", "label": "Decomposers & P/C cycles", "sublabel": "Return inorganic N, P, CO2; P has no major gas phase", "tone": "cell" }
+      { "id": "nitrogen", "label": "Nitrogen cycle (microbial)", "sublabel": "Fixation (N2→NH3) · Nitrification (NH4+→NO3-) · Denitrification (NO3-→N2)", "tone": "ecology", "badge": "Matter cycles" },
+      { "id": "decomposers", "label": "Decomposers & P/C cycles", "sublabel": "Return inorganic N, P, CO₂; P has no major gas phase", "tone": "cell" }
     ],
     "arrows": [
-      { "id": "ec1", "from": "primary", "to": "trophic", "label": "~10% biomass energy", "style": "solid", "tone": "energy" },
+      { "id": "ec1", "from": "primary", "to": "trophic", "label": "A fraction of production reaches the next level", "style": "solid", "tone": "energy" },
       { "id": "ec2", "from": "trophic", "to": "heat", "label": "Cellular respiration", "style": "dashed", "tone": "alert" },
       { "id": "ec3", "from": "trophic", "to": "decomposers", "label": "Detritus", "style": "solid", "tone": "cell" },
       { "id": "ec4", "from": "decomposers", "to": "primary", "label": "Recycled N & P", "style": "solid", "tone": "ecology" },
