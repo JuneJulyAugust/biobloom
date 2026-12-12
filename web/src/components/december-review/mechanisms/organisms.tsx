@@ -172,7 +172,8 @@ export function Ecology({ id, stage, progress }: Scene) {
         {series(3, (i) => {
           const h = (vals[i]! / 600) * 113
           return (
-            <g opacity={stage === i ? 1 : 0.62}>
+            <g>
+              {stage === i && <rect x={44 + i*155} width="120" y="37" height="172" rx="12" fill="#e1eee9" />}
               <rect x={76 + i * 155} y={175 - h} width="56" height={h} fill={[teal, rose, blue][i]} />
               {label(104 + i * 155, 164 - h, String(vals[i]), ink, 15)}
               {label(104 + i * 155, 198, names[i]!, ink, 13)}
@@ -188,7 +189,8 @@ export function Ecology({ id, stage, progress }: Scene) {
       <g>
         {label(270, 34, 'Does shelter change survival?')}
         {series(2, (i) => (
-          <g opacity={stage === 2 || stage === i ? 1 : 0.36}>
+          <g>
+            {(stage === 2 || stage === i) && <rect x={38+i*252} y="47" width="202" height="152" rx="10" fill="#e1eee9" />}
             {label(142 + 252 * i, 72, i ? 'Shelter provider' : 'Shelter user')}
             {series(2, (j) => {
               const h = i ? 57 : j ? 83 : 45

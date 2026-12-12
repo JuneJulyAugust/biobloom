@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-cell-chemistry-calculations",
     "number": 29,
-    "version": 1,
+    "version": 2,
     "title": "Cell chemistry with units and controls",
     "week": 2,
     "supplemental": true,
@@ -42,6 +42,11 @@
               "id": "v1",
               "text": "0.200 L",
               "kind": "proves"
+            },
+            {
+              "id": "v2",
+              "text": "2.00 L",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -49,7 +54,7 @@
         "teachNote": "Divide milliliters by one thousand.",
         "feedback": {
           "correct": "One liter contains one thousand milliliters.",
-          "incorrect": "Divide milliliters by one thousand."
+          "incorrect": "A milliliter is one thousandth of a liter. Check whether the result should be smaller than one liter."
         },
         "next": {
           "correct": "s2",
@@ -65,14 +70,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "3.2 g",
-              "kind": "proves"
+              "id": "v2",
+              "text": "0.32 g",
+              "kind": "false"
             },
             {
               "id": "v1",
               "text": "8 g",
               "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "3.2 g",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -80,7 +90,7 @@
         "teachNote": "Cancel the mole unit.",
         "feedback": {
           "correct": "Multiply moles by grams per mole.",
-          "incorrect": "Cancel the mole unit."
+          "incorrect": "Multiply the conversion factor by the amount. The mole units should cancel, leaving grams."
         },
         "next": {
           "correct": "s3",
@@ -96,14 +106,19 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "Moles of solute",
+              "kind": "proves"
+            },
+            {
               "id": "v0",
               "text": "Moles per liter",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "Moles of solute",
-              "kind": "proves"
+              "id": "v2",
+              "text": "Number of water molecules",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -111,7 +126,7 @@
         "teachNote": "Identify what the water contains.",
         "feedback": {
           "correct": "Added water increases the denominator of concentration.",
-          "incorrect": "Identify what the water contains."
+          "incorrect": "The original solute remains, while the added solvent changes both volume and concentration."
         },
         "next": {
           "correct": "s4",
@@ -127,14 +142,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "0.30 Osm/L",
-              "kind": "proves"
-            },
-            {
               "id": "v1",
               "text": "0.20 Osm/L",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "0.10 Osm/L",
+              "kind": "false"
+            },
+            {
+              "id": "v0",
+              "text": "0.30 Osm/L",
+              "kind": "proves"
             }
           ],
           "correctChoiceId": "v0"
@@ -142,7 +162,7 @@
         "teachNote": "Count particles per formula unit.",
         "feedback": {
           "correct": "Each formula unit yields one calcium and two chloride ions.",
-          "incorrect": "Count particles per formula unit."
+          "incorrect": "Use the subscripts to count how many independent ions come from each formula unit."
         },
         "next": {
           "correct": "s5",
@@ -158,14 +178,19 @@
         "response": {
           "choices": [
             {
-              "id": "v0",
-              "text": "Rises threefold",
+              "id": "v2",
+              "text": "Falls to one ninth",
               "kind": "false"
             },
             {
               "id": "v1",
               "text": "Falls to one third",
               "kind": "proves"
+            },
+            {
+              "id": "v0",
+              "text": "Rises threefold",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -173,7 +198,7 @@
         "teachNote": "Divide surface area by volume explicitly.",
         "feedback": {
           "correct": "The cube ratio equals six divided by edge length.",
-          "incorrect": "Divide surface area by volume explicitly."
+          "incorrect": "Area scales with the square of the edge and volume with the cube. Divide those two factors."
         },
         "next": {
           "correct": "s6",
@@ -183,7 +208,7 @@
       },
       {
         "id": "s6",
-        "prompt": "At substrate concentration equal to Km, what is the initial rate?",
+        "prompt": "For an enzyme obeying Michaelis–Menten kinetics, what is the initial rate at a substrate concentration equal to Kₘ?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -197,6 +222,11 @@
               "id": "v1",
               "text": "Vmax",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "One quarter of Vmax",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v0"
@@ -204,7 +234,7 @@
         "teachNote": "Use v/Vmax = S/(Km + S).",
         "feedback": {
           "correct": "The denominator Km plus substrate is then twice the substrate concentration.",
-          "incorrect": "Use v/Vmax = S/(Km + S)."
+          "incorrect": "Substitute the same value for substrate concentration and Kₘ, then simplify the ratio."
         },
         "next": {
           "correct": "s7",
@@ -220,14 +250,19 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "250 μm",
+              "kind": "proves"
+            },
+            {
               "id": "v0",
               "text": "25 μm",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "250 μm",
-              "kind": "proves"
+              "id": "v2",
+              "text": "2,500 μm",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -235,7 +270,7 @@
         "teachNote": "Write the conversion factor with units.",
         "feedback": {
           "correct": "Each millimeter contains one thousand micrometers.",
-          "incorrect": "Write the conversion factor with units."
+          "incorrect": "A quarter of a millimeter must be less than a thousand micrometers."
         },
         "next": {
           "correct": "s8",
@@ -245,11 +280,16 @@
       },
       {
         "id": "s8",
-        "prompt": "If thickness doubles with concentration difference fixed, how does simple diffusion rate change?",
+        "prompt": "A planar membrane doubles in thickness. Area, diffusivity and concentration difference stay fixed. What happens to the steady diffusion rate?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Stays unchanged",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Halves",
@@ -266,7 +306,7 @@
         "teachNote": "Place distance in the denominator.",
         "feedback": {
           "correct": "The gradient across the barrier is half as steep.",
-          "incorrect": "Place distance in the denominator."
+          "incorrect": "The same concentration difference now spans a longer distance. Compare the two slopes."
         },
         "next": {
           "correct": "s9",
@@ -354,17 +394,17 @@
         "choices": [
           {
             "text": "50 mL",
-            "feedback": "Match concentration units before using the volume ratio.",
+            "feedback": "Half the final volume would give half the stock concentration. Check the units on the stock.",
             "followUp": {
-              "prompt": "Which quantity stays fixed during dilution with pure water?",
+              "prompt": "How many millimoles per liter are in a 1.0 M solution?",
               "choices": [
                 {
-                  "text": "Moles of solute",
-                  "feedback": "Added water increases the denominator of concentration."
+                  "text": "1,000",
+                  "feedback": "The desired 50 mM is one twentieth of the stock concentration."
                 },
                 {
-                  "text": "Moles per liter",
-                  "feedback": "Identify what the water contains."
+                  "text": "100",
+                  "feedback": "Molar to millimolar uses a factor of one thousand."
                 }
               ],
               "answerIndex": 0
@@ -376,7 +416,13 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Match concentration units before using the volume ratio."
+        "hint": "Match concentration units before using the volume ratio.",
+        "reviewsSteps": [
+          "s1",
+          "s2",
+          "s3",
+          "s10"
+        ]
       },
       {
         "prompt": "A 0.4 mm field spans eight cell widths. Estimate one width.",
@@ -387,45 +433,48 @@
           },
           {
             "text": "5 μm",
-            "feedback": "Convert field diameter before dividing.",
+            "feedback": "Eight cells of that width span only 40 micrometers. Check the field diameter again.",
             "followUp": {
-              "prompt": "What is a 0.25 mm field diameter in micrometers?",
+              "prompt": "A 1 mm line contains 1,000 μm. How many micrometers span 0.4 mm?",
               "choices": [
                 {
-                  "text": "25 μm",
-                  "feedback": "Write the conversion factor with units."
+                  "text": "400",
+                  "feedback": "Divide that span by the number of cells across it."
                 },
                 {
-                  "text": "250 μm",
-                  "feedback": "Each millimeter contains one thousand micrometers."
+                  "text": "40",
+                  "feedback": "Forty micrometers would span just 0.04 mm."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           }
         ],
         "answerIndex": 0,
-        "hint": "Convert field diameter before dividing."
+        "hint": "Convert field diameter before dividing.",
+        "reviewsSteps": [
+          "s7"
+        ]
       },
       {
         "prompt": "Compare ideal solutions of glucose (0.10 M) and completely dissociated NaCl (0.05 M). How do their osmolarities compare?",
         "choices": [
           {
             "text": "Equal molarity",
-            "feedback": "Count dissolved particles.",
+            "feedback": "One mole of salt supplies more than one mole of particles after dissociation.",
             "followUp": {
-              "prompt": "What is ideal osmolarity of 0.10 M CaCl₂ after complete dissociation?",
+              "prompt": "For completely dissociated NaCl, how many dissolved particles does each formula unit supply?",
               "choices": [
                 {
-                  "text": "0.20 Osm/L",
-                  "feedback": "Count particles per formula unit."
+                  "text": "Two",
+                  "feedback": "One sodium ion plus one chloride ion."
                 },
                 {
-                  "text": "0.30 Osm/L",
-                  "feedback": "Each formula unit yields one calcium and two chloride ions."
+                  "text": "One",
+                  "feedback": "Counting units before dissociation gives molarity of salt added."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -445,25 +494,28 @@
           },
           {
             "text": "0.1",
-            "feedback": "Use the full denominator Km + S.",
+            "feedback": "This value uses Kₘ as the numerator. The rate fraction has substrate concentration on top.",
             "followUp": {
-              "prompt": "At substrate concentration equal to Km, what is the initial rate?",
+              "prompt": "At a substrate concentration of 9 Kₘ, what multiple of Kₘ appears in the denominator of the rate fraction?",
               "choices": [
                 {
-                  "text": "Vmax",
-                  "feedback": "Use v/Vmax = S/(Km + S)."
+                  "text": "10",
+                  "feedback": "Kₘ + 9 Kₘ is 10 Kₘ. The numerator is 9 Kₘ."
                 },
                 {
-                  "text": "Half Vmax",
-                  "feedback": "The denominator Km plus substrate is then twice the substrate concentration."
+                  "text": "9",
+                  "feedback": "That counts substrate alone."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           }
         ],
         "answerIndex": 0,
-        "hint": "Use the full denominator Km + S."
+        "hint": "Use the full denominator Km + S.",
+        "reviewsSteps": [
+          "s6"
+        ]
       },
       {
         "prompt": "A planar membrane’s area doubles and the concentration difference across it doubles. Thickness and diffusivity stay fixed. What happens to the total amount diffusing per second?",
@@ -522,6 +574,152 @@
             "feedback": "Area increases fourfold and volume eightfold, giving four eighths of the original area per unit volume."
           }
         ]
+      },
+      {
+        "prompt": "A membrane has twice its original area and twice its original thickness. Diffusivity and the concentration difference are unchanged. What happens to flux per unit area and total transfer per second?",
+        "hint": "Divide by thickness first. Multiply by area only when finding the total.",
+        "relationship": "directional",
+        "reviewsSteps": [
+          "s5",
+          "s8",
+          "s9"
+        ],
+        "choices": [
+          {
+            "text": "Both quantities stay unchanged.",
+            "feedback": "Area cancels thickness only in the total rate.",
+            "followUp": {
+              "prompt": "What units describe flux per area?",
+              "choices": [
+                {
+                  "text": "Moles per square meter per second",
+                  "feedback": "The area has already been divided out."
+                },
+                {
+                  "text": "Moles per second",
+                  "feedback": "Those units describe the whole membrane."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Flux per area halves and total transfer is unchanged.",
+            "feedback": "Twice the thickness halves the concentration gradient. Twice as many square centimeters then restore the original total."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A model cell contains 300 mOsm/L of trapped solute. Outside is 300 mOsm/L of urea alone. Both water and urea cross the membrane. What happens as urea enters?",
+        "hint": "Which particles can maintain an osmotic difference after urea equilibrates?",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s4"
+        ],
+        "choices": [
+          {
+            "text": "Water enters and the cell swells.",
+            "feedback": "Urea can distribute across both sides. The trapped solute remains inside and draws water in. Equal starting osmolarity can hide a difference in tonicity."
+          },
+          {
+            "text": "The volume stays fixed because the starting osmolarities match.",
+            "feedback": "That argument works only when the effective concentrations remain equal.",
+            "followUp": {
+              "prompt": "Which solute remains restricted to one side?",
+              "choices": [
+                {
+                  "text": "The cell’s initial solute",
+                  "feedback": "It continues to exert an inward osmotic effect."
+                },
+                {
+                  "text": "Urea",
+                  "feedback": "It can cross the membrane in this example."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Plasma albumin falls. Capillary hydrostatic pressure and barrier properties initially stay fixed. Which combination explains why tissue fluid can accumulate despite increased lymph flow?",
+        "hint": "Separate fluid entering the tissue from fluid leaving it.",
+        "relationship": "causal",
+        "choices": [
+          {
+            "text": "Plasma osmotic opposition rises, so more water leaves the capillary.",
+            "feedback": "Albumin contributes to the inward osmotic force.",
+            "followUp": {
+              "prompt": "Which compartment loses the protein here?",
+              "choices": [
+                {
+                  "text": "The tissue alone",
+                  "feedback": "The stated decrease is in circulating blood."
+                },
+                {
+                  "text": "Plasma",
+                  "feedback": "Its pull on water weakens."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Faster lymph flow adds fluid to the tissue.",
+            "feedback": "Follow the direction through a lymphatic vessel.",
+            "followUp": {
+              "prompt": "Where does lymph ultimately return fluid?",
+              "choices": [
+                {
+                  "text": "To the same interstitial space",
+                  "feedback": "That would fail to remove the excess."
+                },
+                {
+                  "text": "To the venous circulation",
+                  "feedback": "It drains interstitial fluid."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Plasma osmotic opposition falls. Filtration can exceed lymph drainage.",
+            "feedback": "Albumin helps retain water in the circulation. Less albumin favors outward filtration. Extra drainage compensates only until its capacity is exceeded."
+          }
+        ],
+        "answerIndex": 2
+      },
+      {
+        "prompt": "A model of ketoacidosis shows pH falling from 7.4 to 7.1. Which description of hydrogen ion activity is closest?",
+        "hint": "The pH scale is logarithmic. A decrease of one unit means a tenfold increase in hydrogen ion activity.",
+        "relationship": "mechanistic",
+        "choices": [
+          {
+            "text": "It falls by about half.",
+            "feedback": "The logarithm defining pH has a minus sign.",
+            "followUp": {
+              "prompt": "What happens to pH as hydrogen ion activity rises?",
+              "choices": [
+                {
+                  "text": "It falls",
+                  "feedback": "More available hydrogen ions mean greater acidity."
+                },
+                {
+                  "text": "It rises",
+                  "feedback": "A higher pH corresponds to lower hydrogen ion activity."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "It nearly doubles.",
+            "feedback": "10 raised to 0.3 is about 2. Extra ketoacids can consume bicarbonate as their released protons are buffered."
+          }
+        ],
+        "answerIndex": 1
       }
     ],
     "heldOutTransferProbeIds": [
@@ -529,11 +727,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Write the physical quantity first, convert its units, and predict the direction of the answer before calculating.",
+      "goal": "In Lab 12, blood slowed as the total cross-sectional area increased. In a cell, more membrane area can increase total diffusion. Why do these predictions differ? Write the units of the requested quantity before calculating.",
       "concepts": [
         {
           "title": "Keep the denominator",
@@ -721,11 +921,43 @@
             "Flux per unit area and total rate have different units."
           ]
         ]
+      },
+      {
+        "title": "When doubling area has three different effects",
+        "headers": [
+          "Question",
+          "What stays fixed",
+          "What doubles or halves?"
+        ],
+        "rows": [
+          [
+            "Blood speed in parallel vessels",
+            "Flow is 12 cm³/s. Total cross section increases from 3 to 6 cm².",
+            "Average speed is flow divided by area. It falls from 4 to 2 cm/s."
+          ],
+          [
+            "Diffusion across a membrane",
+            "Each cm² passes 4 nanomoles per second under a fixed gradient. Area increases from 3 to 6 cm².",
+            "Total transfer rises from 12 to 24 nanomoles per second. Transfer per unit area stays fixed."
+          ],
+          [
+            "Surface per unit cell volume",
+            "A cube grows from an edge of 3 μm to 6 μm.",
+            "Surface grows fourfold, but volume grows eightfold. Their ratio falls from 2 to 1 μm⁻¹."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
       {
         "label": "Vander’s Human Physiology, 16th ed. · Fig. 4.3 · PDF p. 123"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Chs. 4 and 12 · Osmolarity, tonicity and capillary exchange, PDF pp. 133–135 and 429–430"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Ch. 16 · Ketone production and acid balance, PDF p. 626"
       }
     ],
     "figures": [

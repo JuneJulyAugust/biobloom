@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-community-niches-evidence",
     "number": 20,
-    "version": 2,
+    "version": 3,
     "title": "Niches, interactions, and diversity",
     "week": 4,
     "conceptIds": [
@@ -240,7 +240,7 @@
         },
         "feedback": {
           "correct": "Replacing some individuals with individuals of previously absent species can increase richness without increasing total abundance.",
-          "incorrect": "Replacing some individuals with individuals of previously absent species can increase richness without increasing total abundance."
+          "incorrect": "Imagine a plot containing ten plants of one species. Replace one individual with a plant of another species, then count again."
         },
         "next": {
           "correct": "s8",
@@ -299,11 +299,13 @@
                   "feedback": "Abundance counts organisms. Richness counts distinct species."
                 },
                 {
-                  "text": "Different species"
+                  "text": "Different species",
+                  "feedback": "Thirty individuals of a single species contribute one to richness."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Thirty-two is the sum of all the individuals. Richness counts the different kinds present."
           },
           {
             "text": "3",
@@ -332,7 +334,7 @@
                 },
                 {
                   "text": "Yes, because it would have more individuals",
-                  "feedback": "Total abundance and evenness measure different properties."
+                  "feedback": "Multiplication of all counts by the same factor leaves their shares unchanged."
                 }
               ],
               "answerIndex": 0
@@ -359,11 +361,13 @@
                   "feedback": "Survival under matched physical conditions gives direct evidence about tolerance."
                 },
                 {
-                  "text": "Absence there when competitors are present"
+                  "text": "Absence there when competitors are present",
+                  "feedback": "A competitor can exclude a species from otherwise tolerable conditions."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Warm patches supported the species when its competitor was removed."
           }
         ],
         "answerIndex": 0
@@ -378,7 +382,8 @@
               "prompt": "What effect on B would have fit commensalism instead?",
               "choices": [
                 {
-                  "text": "A benefit of the same sign as A’s"
+                  "text": "A benefit of the same sign as A’s",
+                  "feedback": "If both effects are beneficial, the signs are +/+."
                 },
                 {
                   "text": "Little or no measurable effect",
@@ -386,7 +391,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "The second species gains food. Give that gain its own sign."
           },
           {
             "text": "Mutualism",
@@ -409,7 +415,8 @@
               "prompt": "What would help isolate a shade effect?",
               "choices": [
                 {
-                  "text": "Measure only the already-sunny plots"
+                  "text": "Measure only the already-sunny plots",
+                  "feedback": "A sample with no shade comparison cannot isolate the effect of shade."
                 },
                 {
                   "text": "Vary shade in comparable plots",
@@ -417,7 +424,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Other variables such as soil moisture may change with shade."
           }
         ],
         "answerIndex": 0
@@ -436,11 +444,13 @@
                   "feedback": "A combined change can leave more than one plausible explanation."
                 },
                 {
-                  "text": "Changing any number of variables always makes evidence stronger."
+                  "text": "Changing any number of variables always makes evidence stronger.",
+                  "feedback": "Two simultaneous changes leave competing explanations."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Both water availability and the presence of a neighbor changed."
           },
           {
             "text": "Matched plots with and without the neighbor at similar soil moisture",
@@ -463,7 +473,8 @@
               "prompt": "Which claim requires new evidence?",
               "choices": [
                 {
-                  "text": "Both partners benefited in the measured conditions."
+                  "text": "Both partners benefited in the measured conditions.",
+                  "feedback": "Both gains were measured in this environment."
                 },
                 {
                   "text": "The interaction has the same effects under every soil condition.",
@@ -471,7 +482,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Mineral uptake is a measured gain for the plant. Include it alongside the fungal gain."
           }
         ],
         "answerIndex": 0
@@ -490,11 +502,13 @@
                   "feedback": "Evenness depends on relative abundances."
                 },
                 {
-                  "text": "Only the list of species names"
+                  "text": "Only the list of species names",
+                  "feedback": "A name alone carries no abundance information."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Species counts alone give neither the number of individuals nor how those individuals are divided."
           },
           {
             "text": "The surveys have equal richness and different evenness.",
@@ -502,6 +516,96 @@
           }
         ],
         "answerIndex": 1
+      },
+      {
+        "prompt": "Removing a shrub both frees soil water and removes shade. Seedlings grow faster after removal. Which comparison tests whether loss of shade alone could explain the response?",
+        "hint": "Change light without restoring root competition.",
+        "relationship": "logical",
+        "reviewsSteps": [
+          "s1",
+          "s2",
+          "s5",
+          "s6"
+        ],
+        "choices": [
+          {
+            "text": "Compare seedlings under shrubs with those in naturally open plots.",
+            "feedback": "Naturally open plots can differ in water, nutrients and light.",
+            "followUp": {
+              "prompt": "Which treatment would restore light conditions without taking up water?",
+              "choices": [
+                {
+                  "text": "A living replacement shrub",
+                  "feedback": "Its roots would also compete for water."
+                },
+                {
+                  "text": "A shade screen",
+                  "feedback": "It restores shade while leaving roots absent."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Compare removed plots with and without artificial shade matched to the shrub.",
+            "feedback": "Both groups lack shrub roots. A shade treatment with matched support structures isolates the effect of reduced light more closely."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A pollinator doubles the fruit set of an existing plant species and gains nectar. The plot still contains the same five species. Which pair of statements fits both observations?",
+        "hint": "Score the partners separately, then count distinct species.",
+        "relationship": "classification",
+        "reviewsSteps": [
+          "s3",
+          "s4",
+          "s7",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Both partners benefit and richness stays constant.",
+            "feedback": "Fruit set and nectar are benefits under these conditions. Additional fruits do not introduce a new species."
+          },
+          {
+            "text": "Only the plant benefits and richness stays constant.",
+            "feedback": "That leaves out the pollinator’s food gain.",
+            "followUp": {
+              "prompt": "What would support a measured +/0 interaction?",
+              "choices": [
+                {
+                  "text": "One benefit and no detectable effect on the other partner",
+                  "feedback": "Each sign describes one partner."
+                },
+                {
+                  "text": "Two benefits of different sizes",
+                  "feedback": "Both signs are positive even when the magnitudes differ."
+                }
+              ],
+              "answerIndex": 0
+            }
+          },
+          {
+            "text": "Both partners benefit and richness increases.",
+            "feedback": "An increase in offspring can change abundance without changing the species list.",
+            "followUp": {
+              "prompt": "Which event would raise richness?",
+              "choices": [
+                {
+                  "text": "Ten new seedlings of one of the five species",
+                  "feedback": "They add individuals to a species already counted."
+                },
+                {
+                  "text": "Arrival of a sixth species",
+                  "feedback": "Count distinct species present."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -513,10 +617,10 @@
       "reviewedBy": [
         "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Read observations about where species occur. Test whether physical conditions or other organisms explain where a species is found.",
+      "goal": "Two species live on different parts of a shore. The pattern could reflect competition or different tolerances for drying. Decide which comparison separates those causes, then check the effect on each species.",
       "concepts": [
         {
           "title": "Potential versus observed range",
@@ -663,6 +767,32 @@
             "Mutualism, commensalism and parasitism depend on signs of effects on both partners. A failure to detect harm is limited by the sensitivity of the measurement."
           ]
         ]
+      },
+      {
+        "title": "Read a removal experiment in both directions",
+        "headers": [
+          "Comparison",
+          "Seedlings surviving out of 50",
+          "What the comparison tests"
+        ],
+        "rows": [
+          [
+            "Baseline",
+            "A with B nearby, 14. A after soil disturbance with B left in place, 15.",
+            "Disturbance alone makes little difference in this example. The second plot controls for handling."
+          ],
+          [
+            "Remove B",
+            "A without B, 39. A after the same disturbance with B present, 15.",
+            "A benefits when B is removed. Replicate across matched plots to assess variability."
+          ],
+          [
+            "Test the reverse",
+            "Measure B with and without A under matched conditions.",
+            "A negative effect on A tells us only half the interaction. Establish the effect on B before assigning both signs."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -673,6 +803,11 @@
         "source": {
           "label": "Campbell Biology, 12th ed. · p. 1216"
         }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 54 · Species interactions and niche limits, Concept 54.1"
       }
     ]
   },

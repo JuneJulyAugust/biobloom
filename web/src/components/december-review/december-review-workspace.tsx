@@ -8,7 +8,7 @@ import { ReviewQuestionCard, type ReviewCardHandlers } from '@/components/decemb
 import { LabCover } from '@/components/december-review/review-figure'
 import { TransferNotebook, useTransferNotes } from './transfer-reason'
 import { TransferProbeCard } from '@/components/december-review/transfer-probe-card'
-import { OpenQuestionReview, type QuestionBrowserProps } from '@/components/open-question-review'
+import { OpenQuestionReview, ReviewQuestion, type QuestionBrowserProps } from '@/components/open-question-review'
 import {
   TRAP_LABELS,
   conceptLessonFor,
@@ -21,15 +21,20 @@ import {
   type TransferProbe,
   type TrapTag,
 } from '@/lib/review/content-schema'
-import { defaultDecemberDate, reviewDateInEasternTime, reviewDateLabel, scheduleCandidates, scheduledTransferProbes } from '@/lib/review/december-inputs'
+import { chapterPracticeCandidates, questionReviewStatus, defaultDecemberDate, reviewDateInEasternTime, reviewDateLabel, scheduleCandidates, scheduledTransferProbes } from '@/lib/review/december-inputs'
 import type { LabRunState } from '@/lib/review/lab-engine'
 import type { HistoricalAttempt, RecordReviewEventInput, StudentReviewSnapshot } from '@/lib/review/postgres-review'
-import { fetchReviewCorpus, fetchReviewSnapshot, postReviewEvent, postReviewSession } from '@/lib/review/review-client'
+import { reviewSaves, type SaveStatus } from '@/lib/review/review-saves'
+import { ReviewDrafts } from './review-drafts'
+import { fetchReviewCorpus, fetchReviewSnapshot } from '@/lib/review/review-client'
 import {
   addCalendarDays,
+  applyJustification,
   buildDailyDeck,
   decemberCalendarDays,
   nextReviewState,
+  REVISED_REVIEW_START,
+  REVIEW_END_DATE,
   REVIEW_MOCK_DATE,
   REVIEW_MOCK_YEARS,
   SPRINGLIGHT_CLASS_END_DATE,
@@ -50,7 +55,7 @@ type ReviewSession = {
   completedAt: string | null
 }
 
-type DayResult = { correct: boolean; selectedChoiceIds: string[] }
+type DayResult = StudentReviewSnapshot['dailyAnswers'][string]
 
 type LoadedSnapshot = { date: string; value: StudentReviewSnapshot | null }
 
@@ -83,6 +88,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
 }) {
   const [corpus, setCorpus] = useState<ReviewCorpus | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [retryLoad, setRetryLoad] = useState(0)
   const [date, setDate] = useState(() => defaultDecemberDate(reviewDateInEasternTime(new Date())))
   const [tab, setTab] = useState<Tab>('today')
   const [loaded, setLoaded] = useState<LoadedSnapshot | null>(null)
@@ -91,35 +97,72 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const [results, setResults] = useState<Record<string, DayResult>>({})
   const [reviewingIndex, setReviewingIndex] = useState<number | null>(null)
   const [openLabId, setOpenLabId] = useState<string | null>(null)
-  const [saveError, setSaveError] = useState(false)
-  const pendingSessionSave = useRef(Promise.resolve())
+  const [practiceRun, setPracticeRun] = useState<LabRunState | null>(null)
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>('idle')
+  const [storageError, setStorageError] = useState(false)
+  const saves = useMemo(() => reviewSaves(studentId, setSaveStatus,
+    state => setStates(previous => ({ ...previous, [state.questionId]: state })),
+    () => setStorageError(true)), [studentId])
+  const [newEvents, setNewEvents] = useState<StudentReviewSnapshot['events']>([])
   const questionNavigator = useRef<HTMLElement>(null)
   const focusPosition = useRef(false)
   const labTrigger = useRef<HTMLElement | null>(null)
   const initialLabLink = useRef(true)
+  const activeLabKey = 'biobloom.activeLab.v1.' + encodeURIComponent(studentId)
+
+  function retryLoading() {
+    setLoadError(null)
+    setRetryLoad(value => value + 1)
+  }
 
   useEffect(() => {
+    if (corpus) return
     fetchReviewCorpus().then(setCorpus, (error: Error) => setLoadError(error.message))
-  }, [])
+  }, [corpus, retryLoad])
 
   useEffect(() => {
     let cancelled = false
-    fetchReviewSnapshot(studentId, date).then((value) => {
+    saves.flush().then(saved => {
+      if (!saved) throw new Error('Sync pending answers before loading this day.')
+      return fetchReviewSnapshot(studentId, date)
+    }).then((value) => {
       if (cancelled) return
       setLoaded({ date, value })
+      setPracticeRun(null)
       setStates(value?.states ?? {})
+      setNewEvents([])
       setSession(value?.session
         ? { deck: value.session.deck, cursor: value.session.cursor, labRuns: value.session.labRuns, completedAt: value.session.completedAt }
         : null)
       setResults(value?.dailyAnswers ?? {})
       setReviewingIndex(null)
-      const linkedLab = initialLabLink.current ? new URLSearchParams(window.location.search).get('lab') : null
+      let linkedLab = initialLabLink.current ? new URLSearchParams(window.location.search).get('lab') : null
+      try {
+        if (initialLabLink.current) linkedLab ??= sessionStorage.getItem(activeLabKey)
+        else sessionStorage.removeItem(activeLabKey)
+      } catch { setStorageError(true) }
       initialLabLink.current = false
       if (linkedLab?.startsWith('lab-')) setTab('labs')
       setOpenLabId(linkedLab)
     }, (error: Error) => !cancelled && setLoadError(error.message))
     return () => { cancelled = true }
-  }, [studentId, date])
+  }, [studentId, date, saves, activeLabKey, retryLoad])
+
+  useEffect(() => {
+    function resume() {
+      if (document.visibilityState !== 'visible') return
+      if (loadError) retryLoading()
+      else void saves.flush()
+    }
+    window.addEventListener('online', resume)
+    window.addEventListener('pageshow', resume)
+    document.addEventListener('visibilitychange', resume)
+    return () => {
+      window.removeEventListener('online', resume)
+      window.removeEventListener('pageshow', resume)
+      document.removeEventListener('visibilitychange', resume)
+    }
+  }, [saves, loadError])
 
   const questionsById = useMemo(
     () => new Map(chapters.flatMap((chapter) => chapter.officialQuestions.map((question) => [question.id, question] as const))),
@@ -138,8 +181,15 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   const isLoading = !corpus || loaded?.date !== date
   const isOffline = snapshot === null
   const attemptHistory = useMemo(() => snapshot?.attemptHistory ?? {}, [snapshot])
-  const labCompletionDates = useMemo(() => snapshot?.labCompletionDates ?? {}, [snapshot])
+  const labCompletionDates = useMemo(() => {
+    const dates = { ...snapshot?.labCompletionDates }
+    for (const run of Object.values(session?.labRuns ?? {})) {
+      if (run.completed) dates[run.labId] ??= date
+    }
+    return dates
+  }, [date, session, snapshot])
 
+  const events = useMemo(() => [...(snapshot?.events ?? []), ...newEvents], [snapshot, newEvents])
   const builtDeck = useMemo(() => {
     if (!corpus || snapshot === undefined) return null
     const answeredProbeIds = new Set(
@@ -148,24 +198,47 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
     return buildDailyDeck({
       localDate: date,
       candidates: scheduleCandidates(corpus.cards, questionsById, attemptHistory),
+      chapterPractice: chapterPracticeCandidates(chapters, corpus.cards, attemptHistory, snapshot?.events ?? []),
+      savedSizes: snapshot?.savedSizes,
       states,
       transferProbes: scheduledTransferProbes(corpus.labs, corpus.transferProbes, labCompletionDates, answeredProbeIds),
-      availableLabs: corpus.labs.filter(lab => !lab.supplemental).map((lab) => ({
+      availableLabs: corpus.labs.map((lab) => ({
+        number: lab.number,
+        supplemental: lab.supplemental,
         id: lab.id,
         week: lab.week,
         conceptIds: lab.conceptIds,
         completed: Boolean(labCompletionDates[lab.id]),
       })),
     })
-  }, [corpus, snapshot, date, questionsById, attemptHistory, states, labCompletionDates])
+  }, [chapters, corpus, snapshot, date, questionsById, attemptHistory, states, labCompletionDates])
 
-  const deck = session?.deck ?? builtDeck
-  const cursor = session?.cursor ?? 0
+  const deck = useMemo(() => {
+    if (!session) return builtDeck
+    const saved = session.deck
+    if (!builtDeck?.dayPlan.labNumbers || saved.dayPlan.labNumbers || session.completedAt ||
+      saved.items.every(item => snapshot?.dailyAnswers[item.id]) && saved.items.length > 0) return saved
+    // A deck started before the calendar change keeps its existing questions and order.
+    const previous = new Set(saved.items.map(item => item.id))
+    const additions = builtDeck.items.filter(item => !previous.has(item.id))
+    return { ...builtDeck, items: [...saved.items, ...additions.slice(0, Math.max(0, builtDeck.items.length - saved.items.length))] }
+  }, [session, builtDeck, snapshot])
+  // Older clients sometimes saved all answers and then a lab save reset the cursor.
+  const finishedEarlier = date < REVISED_REVIEW_START && deck && deck.items.length > 0 &&
+    deck.items.every(item => snapshot?.dailyAnswers[item.id])
+  const cursor = finishedEarlier ? deck.items.length : session?.cursor ?? 0
+  const currentItem = deck?.items[cursor]
+  const currentCard = currentItem?.kind === 'question' && lookups?.cardsById[currentItem.id]
+  const pendingRecheck = currentCard && currentCard.status === 'verified' && results[currentCard.questionId]?.correct === false &&
+    !results[currentCard.questionId]?.recheck ? currentCard.questionId : undefined
   const viewedIndex = reviewingIndex ?? cursor
   const viewedItem = deck?.items[viewedIndex]
   const visibleLinkedLabs = viewedItem?.kind === 'question' && (viewedIndex < cursor || results[viewedItem.id])
     ? lookups?.cardsById[viewedItem.id]?.labIds ?? [] : []
-  const labRuns = session?.labRuns ?? {}
+  const labRuns = { ...snapshot?.priorLabRuns, ...session?.labRuns }
+  for (const [id, run] of Object.entries(snapshot?.priorLabRuns ?? {})) {
+    if (run.completed) labRuns[id] = run
+  }
 
   useEffect(() => {
     if (!focusPosition.current) return
@@ -180,18 +253,24 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
 
   function openLabFromButton(labId: string) {
     labTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    try { sessionStorage.setItem(activeLabKey, labId) } catch { setStorageError(true) }
     setOpenLabId(labId)
+  }
+
+  function closeLab() {
+    try { sessionStorage.removeItem(activeLabKey) } catch { setStorageError(true) }
+    setOpenLabId(null)
   }
 
   /** The first interaction freezes today's deck so later state changes cannot reshuffle it mid-day. */
   function currentSession(): ReviewSession {
-    return session ?? { deck: builtDeck!, cursor: 0, labRuns: {}, completedAt: null }
+    return { deck: deck!, cursor, labRuns: session?.labRuns ?? {}, completedAt: session?.completedAt ?? null }
   }
 
   function persist(next: ReviewSession) {
     setSession(next)
-    if (isOffline) return
-    pendingSessionSave.current = pendingSessionSave.current.then(() => postReviewSession({
+    if (isOffline || finishedEarlier) return
+    void saves.enqueue({
       id: sessionId(studentId, date),
       studentId,
       localDate: date,
@@ -200,24 +279,29 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
       cursor: next.cursor,
       labRuns: next.labRuns,
       completedAt: next.completedAt,
-    })).catch(() => setSaveError(true))
+    })
   }
 
   function record(details: EventDetails) {
+    const { eventType } = details
+    const answeredAt = new Date()
+    if (eventType !== 'skip' && eventType !== 'reveal' && eventType !== 'practice_choice' && eventType !== 'lab_prediction') {
+      setNewEvents(previous => [...previous, {
+        ...details, eventType, localDate: date, studyDate: reviewDateInEasternTime(answeredAt),
+        questionId: details.questionId ?? '', relationship: details.relationshipKind,
+      }])
+    }
     if (isOffline) return
-    postReviewEvent({ ...details, studentId, clientEventId: crypto.randomUUID(), sessionId: sessionId(studentId, date), localDate: date })
-      .then((response) => {
-        const state = response.state
-        if (state) setStates((previous) => ({ ...previous, [state.questionId]: state }))
-      })
-      .catch(() => setSaveError(true))
+    const input = { ...details, studentId, clientEventId: crypto.randomUUID(), sessionId: sessionId(studentId, date),
+      localDate: date, answeredAt: answeredAt.toISOString() }
+    void saves.enqueue(input)
   }
 
   function deckCardHandlers(card: ReviewCard): ReviewCardHandlers {
     const questionId = card.questionId
     return {
       onAttempt: (attempt) => {
-        if (!session) persist(currentSession())
+        if (deck !== session?.deck) persist(currentSession())
         setResults((previous) => ({ ...previous, [questionId]: { correct: attempt.correct, selectedChoiceIds: attempt.selectedChoiceIds } }))
         setStates((previous) => ({
           ...previous,
@@ -230,7 +314,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
             confidence: attempt.confidence,
             justified: previous[questionId]?.justified ?? false,
             flaggedKey: card.status === 'flagged',
-          }, date),
+          }, reviewDateInEasternTime(new Date())),
         }))
         record({
           eventType: 'card_attempt',
@@ -243,10 +327,15 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
           contentVersion: card.version,
         })
       },
+      onRecheck: (recheck) => {
+        setResults(previous => ({ ...previous, [questionId]: { ...previous[questionId], recheck } }))
+        record({ eventType: 'post_transfer', questionId, ...recheck, independent: false, contentVersion: card.version })
+      },
       onJustify: (kind) => {
+        setResults(previous => ({ ...previous, [questionId]: { ...previous[questionId], reasonAnswered: true } }))
         setStates((previous) => {
           const current = previous[questionId]
-          return current ? { ...previous, [questionId]: { ...current, justified: current.justified || kind === 'proves' } } : previous
+          return current ? { ...previous, [questionId]: applyJustification(current, kind === 'proves', reviewDateInEasternTime(new Date())) } : previous
         })
         record({ eventType: 'justification_probe', questionId, correct: kind === 'proves', independent: true, justificationKind: kind })
       },
@@ -269,6 +358,10 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
   }
 
   function updateLabRun(run: LabRunState) {
+    if (labCompletionDates[run.labId] || finishedEarlier) {
+      setPracticeRun(run)
+      return
+    }
     const current = currentSession()
     persist({ ...current, labRuns: { ...current.labRuns, [run.labId]: run } })
   }
@@ -285,9 +378,9 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
       lab={openLab}
       membraneAttack={lookups.labsById.get('lab-complement-antibodies')?.experiment?.scenarios.find(s => s.id === 'pore')}
       diagramsById={lookups.diagramsById}
-      run={labRuns[openLab.id]}
+      run={practiceRun?.labId === openLab.id ? practiceRun : labRuns[openLab.id]}
       onRunChange={updateLabRun}
-      onStep={(step, outcome, evidence) => record({
+      onStep={(step, outcome, evidence) => !finishedEarlier && !labCompletionDates[openLab.id] && record({
         eventType: 'lab_step',
         labId: openLab.id,
         stepId: step.id,
@@ -297,11 +390,12 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         hintUsed: evidence.hintUsed,
         contentVersion: openLab.version,
       })}
-      onClose={() => setOpenLabId(null)}
+      onClose={closeLab}
     />
   ) : null
 
   return (
+    <ReviewDrafts.Provider value={{ studentId, date, record, onError: () => setStorageError(true) }}>
     <TransferNotebook key={studentId + date} studentId={studentId} date={date} corpus={corpus}>
     <section className="prepWorkspace decemberWorkspace" aria-labelledby="december-workspace-title">
       <header className="decemberWorkspaceHeader">
@@ -311,7 +405,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
           <button key={id} type="button" aria-current={tab === id ? 'page' : undefined} onClick={() => {
             if (tab !== id) {
               labTrigger.current = null
-              setOpenLabId(null)
+              closeLab()
             }
             setTab(id)
           }}>
@@ -321,7 +415,11 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         </nav>
       </header>
       {tab !== 'browser' && isOffline && <p className="prepNotice" role="status">Review progress is available for this visit only.</p>}
-      {saveError && <p className="prepNotice" role="alert">Some progress could not be saved. Keep this tab open and check the server.</p>}
+      {!loadError && saveStatus === 'retry' && <p className="prepNotice" role="alert">Some progress could not be saved to the server. {storageError ? 'Keep this page open.' : 'Your answers are queued on this device.'} <button type="button" className="secondaryAction compact" onClick={() => void saves.flush()}>Retry save</button></p>}
+      {storageError && <p className="prepNotice" role="alert">Browser storage is unavailable. Keep this page open until the server confirms your answers. Unfinished steps cannot be restored.</p>}
+      {openLab && !isOffline && saveStatus !== 'retry' && <small className="decemberPlanTotals" role="status">
+        {saveStatus === 'saving' ? 'Saving answers…' : saveStatus === 'saved' ? 'Answers synced' : 'Answers save automatically'}{!storageError && ' · Unfinished steps resume on this device'}
+      </small>}
       {tab === 'browser' ? (
         <>
           {labPlayer}
@@ -330,12 +428,21 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
               {...questionBrowser}
               chapters={chapters}
               studentId={studentId}
-              guided={lookups ? { ...lookups, attemptHistory, onOpenLab: deck ? openLabFromButton : undefined } : undefined}
+              guided={lookups ? {
+                ...lookups, attemptHistory, events, date, onOpenLab: deck ? openLabFromButton : undefined,
+                pendingRecheck, onResume: () => { setReviewingIndex(null); setTab('today') },
+                onRecheck: (questionId, recheck) => record({
+                  eventType: 'browser_recheck', questionId, ...recheck, independent: false,
+                }),
+                onPractice: (questionId, correct, selectedChoiceIds) => record({
+                  eventType: 'browser_attempt', questionId, correct, selectedChoiceIds, independent: false,
+                }),
+              } : undefined}
             />
           </div>
         </>
       ) : loadError ? (
-        <p className="prepNotice" role="alert">December review could not load: {loadError}</p>
+        <p className="prepNotice" role="alert">December review could not load: {loadError} <button type="button" className="secondaryAction compact" onClick={retryLoading}>Retry</button></p>
       ) : isLoading || !deck || !lookups || !corpus ? (
         <p className="prepSurface prepEmpty" role="status">Loading December review…</p>
       ) : tab === 'labs' ? (
@@ -356,15 +463,18 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
         <DecemberPlan
           selectedDate={date}
           states={states}
-          events={snapshot?.events ?? []}
+          events={events}
+          savedSizes={snapshot?.savedSizes}
+          labs={corpus.labs}
+          labCompletionDates={labCompletionDates}
           cardsById={lookups.cardsById}
           onSelectDate={selectDate}
         />
-      ) : date >= REVIEW_MOCK_DATE ? (
+      ) : date > REVIEW_END_DATE ? (
         <TodayHeader deck={deck} cursor={0} date={date} onSelectDate={setDate} />
       ) : (
         <>
-          <TodayHeader deck={deck} cursor={cursor + Number(Boolean(results[deck.items[cursor]?.id]))} date={date} onSelectDate={setDate}>
+          <TodayHeader deck={deck} cursor={cursor + Number(!pendingRecheck && Boolean(results[deck.items[cursor]?.id]))} date={date} onSelectDate={setDate}>
             {deck.items.length > 0 && (
               <nav ref={questionNavigator} hidden={Boolean(openLab)} className="decemberQuestionNavigator" aria-label="Today's questions">
                 <TodayQuestions deck={deck} cursor={cursor} viewedIndex={viewedIndex} results={results} onView={viewQuestion} />
@@ -383,9 +493,15 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
                 attemptHistory={attemptHistory}
                 states={states}
                 savedAnswer={results[deck.items[cursor]?.id]}
+                chapters={chapters}
                 handlersFor={deckCardHandlers}
+                onChapterAnswer={(questionId, correct, selectedChoiceIds) => {
+                  if (deck !== session?.deck) persist(currentSession())
+                  setResults(previous => ({ ...previous, [questionId]: { correct, selectedChoiceIds } }))
+                  record({ eventType: 'chapter_attempt', questionId, correct, selectedChoiceIds, independent: false })
+                }}
                 onProbeAnswer={(probeId, labId, correct, choiceId) => {
-                  if (!session) persist(currentSession())
+                  if (deck !== session?.deck) persist(currentSession())
                   setResults((previous) => ({ ...previous, [probeId]: { correct, selectedChoiceIds: [choiceId] } }))
                   record({ eventType: 'transfer_probe', questionId: probeId, labId, correct, independent: true, selectedChoiceIds: [choiceId] })
                 }}
@@ -405,6 +521,7 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
                 attemptHistory={attemptHistory}
                 states={states}
                 savedAnswer={results[deck.items[viewedIndex].id]}
+                chapters={chapters}
                 reviewOnly
                 onOpenLab={openLabFromButton}
                 onNext={() => { focusPosition.current = true; viewQuestion(viewedIndex + 1) }}
@@ -414,14 +531,16 @@ export function DecemberReviewWorkspace({ chapters, studentId, questionBrowser }
               labIds={deck.recommendedLabIds.filter((labId) => !visibleLinkedLabs.includes(labId))}
               labTitles={lookups.labTitles}
               labRuns={labRuns}
+              labCompletionDates={labCompletionDates}
               onOpen={openLabFromButton}
             />
           </div>
-          {!openLab && <TutorHandoff deck={deck} date={date} results={results} questionsById={questionsById} lookups={lookups} />}
+          {!openLab && <TutorHandoff pendingRecheck={pendingRecheck} deck={deck} date={date} results={results} questionsById={questionsById} lookups={lookups} />}
         </>
       )}
     </section>
     </TransferNotebook>
+    </ReviewDrafts.Provider>
   )
 }
 
@@ -432,6 +551,7 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
   onSelectDate: (date: string) => void
   children?: ReactNode
 }) {
+  const travelDay = date > REVIEW_END_DATE && date < REVIEW_MOCK_DATE
   const mockDay = date === REVIEW_MOCK_DATE
   const classHandoff = date === SPRINGLIGHT_CLASS_START_DATE
   return (
@@ -440,20 +560,22 @@ function TodayHeader({ deck, cursor, date, onSelectDate, children }: {
         <label className="decemberDateControl">
           <CalendarDays size={16} aria-hidden="true" />
           <select aria-label="Review date" value={date} onChange={(event) => onSelectDate(event.target.value)}>
-            {(mockDay || classHandoff) && <option value={date}>{reviewDateLabel(date)}</option>}
+            {(travelDay || mockDay || classHandoff) && <option value={date}>{reviewDateLabel(date)}</option>}
             {decemberCalendarDays().map((day) => (
               <option key={day.localDate} value={day.localDate}>{day.dayOfWeek} {reviewDateLabel(day.localDate)}</option>
             ))}
           </select>
         </label>
-        {!mockDay && !classHandoff && (
+        {!travelDay && !mockDay && !classHandoff && (
           <div className="decemberDayProgress">
-            <span>{cursor} of {deck.items.length} done</span>
+            <span>{cursor} of {deck.items.length} done{deck.dayPlan.labNumbers && deck.dayPlan.dayType === 'weekend' && cursor < deck.items.length && ' · Sitting ' + deck.items[cursor].sitting}</span>
             {deck.items.length > 0 && <progress aria-label="Deck progress" max={deck.items.length} value={cursor} />}
           </div>
         )}
       </div>
-      {mockDay ? (
+      {travelDay ? (
+        <p>Travel break · Daily review ended December 23. Use the date menu to revisit earlier work.</p>
+      ) : mockDay ? (
         <div className="decemberTodaySummary">
           <div>
             <h3>Timed Open mocks · {reviewDateLabel(REVIEW_MOCK_DATE)}</h3>
@@ -531,10 +653,12 @@ function TodayQuestions({ deck, cursor, viewedIndex, results, onView }: {
   )
 }
 
-function DeckItem({ deck, index, date, questionsById, lookups, attemptHistory, states, savedAnswer, reviewOnly, handlersFor, onOpenLab, onProbeAnswer, onNext }: {
+function DeckItem({ deck, index, date, chapters, onChapterAnswer, questionsById, lookups, attemptHistory, states, savedAnswer, reviewOnly, handlersFor, onOpenLab, onProbeAnswer, onNext }: {
   deck: DailyDeck
   index: number
   date: string
+  chapters: ChapterDetail[]
+  onChapterAnswer?: (id: string, correct: boolean, selected: string[]) => void
   questionsById: Map<string, StudyQuestion>
   lookups: CorpusLookups
   attemptHistory: Record<string, HistoricalAttempt[]>
@@ -573,6 +697,14 @@ function DeckItem({ deck, index, date, questionsById, lookups, attemptHistory, s
 
   const card = lookups.cardsById[item.id]
   const question = questionsById.get(item.id)
+  if (item.kind === 'chapter' && question) {
+    const chapter = chapters.find(entry => entry.officialQuestions.includes(question))
+    const history = attemptHistory[item.id]
+    if (chapter) return <ReviewQuestion key={key} chapter={chapter} question={question}
+      status={questionReviewStatus(history)} incorrectAttempt={history?.findLast(attempt => !attempt.isCorrect)}
+      savedAnswer={savedAnswer} onNext={onNext} nextLabel={nextLabel}
+      onAttempt={(correct, selected) => onChapterAnswer?.(question.id, correct, selected)} />
+  }
   if (!card || !question) return <MissingItem id={item.id} onNext={onNext} />
   return (
     <ReviewQuestionCard
@@ -584,7 +716,7 @@ function DeckItem({ deck, index, date, questionsById, lookups, attemptHistory, s
       history={attemptHistory[item.id] ?? []}
       labTitles={lookups.labTitles}
       scheduledLabIds={deck.recommendedLabIds}
-      needsJustification={!states[item.id]?.justified}
+      needsJustification={!states[item.id]?.justified && !savedAnswer?.reasonAnswered}
       positionLabel={positionLabel}
       reason={item.reason}
       learnFirst={item.learnFirst}
@@ -623,6 +755,7 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
 }) {
   const answered = deck.items.flatMap(({ id }) => results[id] ? [[id, results[id]] as const] : [])
   const misses = answered.filter(([, result]) => !result.correct)
+  const rechecked = misses.filter(([, result]) => result.recheck)
   const trapCounts = new Map<TrapTag, number>()
   for (const [questionId, result] of misses) {
     for (const trap of pickedTraps(cardsById[questionId], result.selectedChoiceIds)) {
@@ -636,8 +769,9 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
       <h3>{deck.items.length ? 'Deck complete' : 'No questions scheduled'}</h3>
       <p>
         {answered.length > 0 && `${answered.length - misses.length} of ${answered.length} answered correctly. `}
-        {dueTomorrow} due tomorrow.
+        {date === reviewDateInEasternTime(new Date()) && tomorrow <= REVIEW_END_DATE && `${dueTomorrow} due tomorrow.`}
       </p>
+      {rechecked.length > 0 && <p>After transfer practice, you corrected {rechecked.filter(([, result]) => result.recheck?.correct).length} of {rechecked.length} missed questions. Your original score stays the same.</p>}
       {misses.length > 0 && (
         <ul>
           {misses.map(([questionId, result]) => {
@@ -645,6 +779,7 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
             return (
               <li key={questionId}>
                 <strong>{questionId}</strong> picked {question ? choiceLabels(question, result.selectedChoiceIds) : result.selectedChoiceIds.join('+')}
+                {result.recheck && question && <> → {choiceLabels(question, result.recheck.selectedChoiceIds)} after practice · {result.recheck.correct ? 'Corrected' : 'Still missed'}</>}
                 {pickedTraps(cardsById[questionId], result.selectedChoiceIds).map((trap) => ` · ${TRAP_LABELS[trap]}`).join('')}
               </li>
             )
@@ -658,7 +793,8 @@ function DayClose({ deck, date, results, states, questionsById, cardsById }: {
   )
 }
 
-function RecommendedLabs({ labIds, labTitles, labRuns, onOpen }: {
+function RecommendedLabs({ labIds, labTitles, labRuns, labCompletionDates, onOpen }: {
+  labCompletionDates: Record<string, string>
   labIds: string[]
   labTitles: Record<string, string>
   labRuns: Record<string, LabRunState>
@@ -671,11 +807,12 @@ function RecommendedLabs({ labIds, labTitles, labRuns, onOpen }: {
       <div className="decemberLabButtons">
         {labIds.map((labId) => {
           const run = labRuns[labId]
+          const done = run?.completed || labCompletionDates[labId]
           return (
             <button key={labId} className="secondaryAction" onClick={() => onOpen(labId)} type="button">
               <FlaskConical aria-hidden="true" size={16} /> {labTitles[labId] ?? labId}
-              <span className="prepBadge" data-tone={run?.completed ? 'green' : run ? 'amber' : 'neutral'}>
-                {run?.completed ? 'done' : run ? 'in progress' : 'start'}
+              <span className="prepBadge" data-tone={done ? 'green' : run ? 'amber' : 'neutral'}>
+                {done ? 'done' : run ? 'in progress' : 'start'}
               </span>
             </button>
           )
@@ -713,6 +850,7 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
       <div className="decemberLabsGrid">
         {weeklyLabs.map((lab) => {
           const run = labRuns[lab.id]
+          const assignedDate = decemberCalendarDays().find(day => day.labNumbers?.includes(lab.number))?.localDate
           const done = run?.completed || Boolean(labCompletionDates[lab.id])
           return (
             <button key={lab.id} type="button" className="prepSurface decemberLabTile" onClick={() => onOpen(lab.id)}>
@@ -720,7 +858,9 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
               <span className="decemberLabTileBody">
                 <strong>{labTitleWithNumber(lab)}</strong>
                 <span className="decemberLabTileBadges">
-                  <span>{lab.supplemental ? 'Additional practice · ' : ''}~{lab.estimatedMinutes} min</span>
+                  <span>{assignedDate
+                    ? reviewDateLabel(assignedDate) + ' · '
+                    : lab.supplemental ? 'Additional practice · ' : ''}~{lab.estimatedMinutes} min</span>
                   {recommended.includes(lab.id) && <span className="prepBadge" data-tone="amber">Today&apos;s lab</span>}
                   {done && <span className="prepBadge" data-tone="green">Completed</span>}
                   {!done && run && <span className="prepBadge" data-tone="amber">In progress</span>}
@@ -734,7 +874,8 @@ function LabsGrid({ labs, activeWeek, labRuns, labCompletionDates, recommended, 
   )
 }
 
-function TutorHandoff({ deck, date, results, questionsById, lookups }: {
+function TutorHandoff({ deck, date, results, questionsById, lookups, pendingRecheck }: {
+  pendingRecheck?: string
   deck: DailyDeck
   date: string
   results: Record<string, DayResult>
@@ -743,7 +884,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
 }) {
   const { notes } = useTransferNotes()
   const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'error'>('idle')
-  const missedIds = deck.items.filter(({ id, kind }) => kind === 'question' && results[id]?.correct === false).map(({ id }) => id)
+  const missedIds = deck.items.filter(({ id, kind }) => kind !== 'transfer_probe' && results[id]?.correct === false).map(({ id }) => id)
   const itemIds = missedIds.length
     ? missedIds
     : deck.items.filter((item) => item.kind === 'question' && item.segment === 'repair').slice(0, 3).map((item) => item.id)
@@ -752,7 +893,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
     localDate: date,
     transferNotes: Object.values(notes),
     concepts: [...new Set(deck.items.map((item) => item.conceptKey))].slice(0, 6),
-    labTitle: lookups.labTitles[deck.recommendedLabIds[0]],
+    labTitle: deck.recommendedLabIds.map(id => lookups.labTitles[id]).filter(Boolean).join(' · '),
     items: itemIds.flatMap((questionId) => {
       const question = questionsById.get(questionId)
       if (!question) return []
@@ -765,7 +906,8 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
         stem: question.prompt,
         choices: question.choices.map((choice) => ({ label: choice.label, text: choice.text })),
         selectedChoiceLabels: question.choices.filter((choice) => selected.includes(choice.id)).map((choice) => choice.label),
-        answerRevealed: questionId in results,
+        answerRevealed: questionId in results && questionId !== pendingRecheck,
+        afterPractice: results[questionId]?.recheck?.selectedChoiceIds.map(id => id.toUpperCase()),
         openTraps: pickedTraps(card, selected),
         topic: concept?.title,
         figure: figure && { source: figure.source.label, caption: figure.caption },
@@ -777,7 +919,7 @@ function TutorHandoff({ deck, date, results, questionsById, lookups }: {
   return (
     <details className="prepSurface decemberTutor">
       <summary>Learning packet for ChatGPT</summary>
-      <p>Copy the packet to continue with the same four review steps and one short question at a time.</p>
+      <p>Continue with one question at a time. After transfer practice, try the exam question again before discussing the answer.</p>
       <button
         className="secondaryAction"
         onClick={async () => {

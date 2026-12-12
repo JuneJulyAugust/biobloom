@@ -6,6 +6,8 @@ import type {
 } from './postgres-review'
 import type { ReviewState } from './scheduler'
 
+// Let the queue retry a request that never received a reply after sleep.
+const SAVE_TIMEOUT_MS = 30_000
 const REVIEW_ENDPOINT = '/api/study/review'
 
 export async function fetchReviewCorpus(): Promise<ReviewCorpus> {
@@ -29,6 +31,7 @@ export async function postReviewEvent(
   const response = await fetch(REVIEW_ENDPOINT, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
+    signal: AbortSignal.timeout(SAVE_TIMEOUT_MS),
     body: JSON.stringify({ action: 'record_event', ...input }),
   })
   if (!response.ok) throw new Error(`Review event request failed with ${response.status}`)
@@ -39,6 +42,7 @@ export async function postReviewSession(input: SaveReviewSessionInput): Promise<
   const response = await fetch(REVIEW_ENDPOINT, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
+    signal: AbortSignal.timeout(SAVE_TIMEOUT_MS),
     body: JSON.stringify({ action: 'save_session', ...input }),
   })
   if (!response.ok) throw new Error(`Review session request failed with ${response.status}`)

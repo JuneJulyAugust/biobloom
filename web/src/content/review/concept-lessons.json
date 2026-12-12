@@ -196,6 +196,34 @@
           "answerIndex": 0,
           "hint": "Separate ingestion from antigen-specific recognition.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A blood smear contains neutrophils and natural killer cells. Both act early in infection. Which pair of labels fits the natural killer cell?",
+          "choices": [
+            {
+              "text": "Innate lymphocyte",
+              "feedback": "Lymphocyte describes the cell family. Natural killer cells can act without prior antigen-specific priming, so their usual role is innate."
+            },
+            {
+              "text": "Adaptive granulocyte",
+              "followUp": {
+                "prompt": "Which pair both belong to the lymphocyte family?",
+                "choices": [
+                  {
+                    "text": "B cells and natural killer cells",
+                    "feedback": "B cells, T cells and natural killer cells are all lymphocytes. Monocytes belong to another branch."
+                  },
+                  {
+                    "text": "Monocytes and natural killer cells"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate the family name from the response it carries out.",
+          "relationship": "classification"
         }
       ],
       "map": {
@@ -456,6 +484,34 @@
           "answerIndex": 0,
           "hint": "Follow a receptor through clonal differentiation.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "After a booster, many new plasma cells appear. Which observation would directly show their main output?",
+          "choices": [
+            {
+              "text": "More soluble antibody in the surrounding fluid",
+              "feedback": "Plasma cells secrete antibodies. A phagocyte can later engulf an antibody-coated particle, but a different cell performs that step."
+            },
+            {
+              "text": "More ingested particles inside each plasma cell",
+              "followUp": {
+                "prompt": "Which precursor gives rise to a plasma cell?",
+                "choices": [
+                  {
+                    "text": "An activated neutrophil"
+                  },
+                  {
+                    "text": "An activated B cell",
+                    "feedback": "A B cell can differentiate into a secretory plasma cell or a memory B cell."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Distinguish making a tag from eating the tagged particle.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -673,6 +729,34 @@
           "answerIndex": 0,
           "hint": "Keep the bacterium-binding and cell-recruiting ends distinct.",
           "relationship": "spatial"
+        },
+        {
+          "prompt": "A diagram shows an antibody attached to a surface and a ring of C9 in the membrane. Which structure directly lets ions cross?",
+          "choices": [
+            {
+              "text": "The completed complement pore",
+              "feedback": "Antibody binding can start the classical pathway. The membrane attack complex, assembled from C5b through C9, forms the opening."
+            },
+            {
+              "text": "The antibody binding site",
+              "followUp": {
+                "prompt": "Which complement product mainly tags a surface for engulfment?",
+                "choices": [
+                  {
+                    "text": "C3b",
+                    "feedback": "C3b stays attached as an opsonin. Soluble C5a helps attract inflammatory cells."
+                  },
+                  {
+                    "text": "C5a"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Find the part that physically crosses the lipid bilayer.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -894,6 +978,34 @@
           "answerIndex": 0,
           "hint": "Consider the defense between the pore and the membrane.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "A cell bears surface C3b and nearby immune cells follow a gradient of C5a. Which signal would guide their movement from a distance?",
+          "choices": [
+            {
+              "text": "Bound C3b",
+              "followUp": {
+                "prompt": "Which effect requires direct contact with the tagged surface?",
+                "choices": [
+                  {
+                    "text": "Movement along a soluble gradient"
+                  },
+                  {
+                    "text": "Binding of a phagocyte receptor to C3b",
+                    "feedback": "The receptor recognizes C3b where it is attached to the target."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Soluble C5a",
+              "feedback": "A gradient requires a diffusible cue. C5a can guide migration, while C3b helps phagocytes recognize a surface on contact."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Ask which molecule can reach cells some distance away.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -1114,6 +1226,34 @@
           "answerIndex": 1,
           "hint": "T-cell receptors read a combined surface.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A dendritic cell displays a peptide on class II major histocompatibility complex. Which T cell can recognize that combination through its usual coreceptor?",
+          "choices": [
+            {
+              "text": "A CD4 helper cell",
+              "feedback": "CD4 binds class II. A matching T cell receptor must also recognize the peptide in that complex."
+            },
+            {
+              "text": "A CD8 cytotoxic cell",
+              "followUp": {
+                "prompt": "Which class normally presents cytosolic peptides to CD8 cells?",
+                "choices": [
+                  {
+                    "text": "Class I",
+                    "feedback": "Class I is the usual partner for CD8, even on a cell capable of displaying both classes."
+                  },
+                  {
+                    "text": "Class II"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "The antigen alone does not specify the displaying molecule.",
+          "relationship": "classification"
         }
       ],
       "map": {
@@ -1331,6 +1471,63 @@
           "answerIndex": 0,
           "hint": "Identify the error signal in the feedback loop.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "During an overnight fast the liver releases glucose. Which change would support that response?",
+          "choices": [
+            {
+              "text": "A higher insulin to glucagon ratio",
+              "followUp": {
+                "prompt": "Which organ can export free glucose from stored glycogen during a fast?",
+                "choices": [
+                  {
+                    "text": "Liver",
+                    "feedback": "Liver has glucose-6-phosphatase. Skeletal muscle normally uses its glycogen locally."
+                  },
+                  {
+                    "text": "Skeletal muscle"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "A higher glucagon to insulin ratio",
+              "feedback": "Glucagon favors hepatic glycogen breakdown and glucose production. Insulin favors storage after a meal."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Decide whether the liver needs to add glucose to blood or remove it.",
+          "relationship": "causal"
+        },
+        {
+          "prompt": "A fasting model has excess ketoacids. After insulin signaling is restored, fat breakdown slows. Which change follows if acid removal continues normally?",
+          "choices": [
+            {
+              "text": "Ketone production falls and blood pH falls farther",
+              "followUp": {
+                "prompt": "When hydrogen ion concentration decreases, what happens to pH?",
+                "choices": [
+                  {
+                    "text": "It decreases"
+                  },
+                  {
+                    "text": "It increases",
+                    "feedback": "pH is the negative logarithm of hydrogen ion activity, so the directions are opposite."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Ketone production falls and blood pH rises toward normal",
+              "feedback": "Less fatty acid reaches the liver for ketone production. As the acid burden declines, hydrogen ion concentration falls and pH rises."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Write separate arrows for acid concentration and pH.",
+          "relationship": "directional",
+          "reviewsQuestionId": "2009-Q12"
         }
       ],
       "map": {
@@ -1552,6 +1749,34 @@
           "answerIndex": 0,
           "hint": "Distinguish adipose-derived signals from pituitary hormones.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A person with intact feedback receives cortisol from outside the body. What happens to pituitary ACTH and the adrenal gland’s own cortisol production?",
+          "choices": [
+            {
+              "text": "ACTH falls while adrenal production rises",
+              "followUp": {
+                "prompt": "Which hormone directly stimulates adrenal cortisol secretion?",
+                "choices": [
+                  {
+                    "text": "ACTH",
+                    "feedback": "ACTH is the pituitary signal to the adrenal cortex. TSH targets the thyroid."
+                  },
+                  {
+                    "text": "TSH"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Both fall",
+              "feedback": "External cortisol suppresses ACTH. With less ACTH stimulation, the adrenal cortex makes less cortisol even though total circulating cortisol can be high."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Keep the measured hormone pool separate from the gland’s output.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -1776,6 +2001,34 @@
           "answerIndex": 1,
           "hint": "Compare it with healthy feedback.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A fall in ionized calcium triggers a rapid hormone response. What should the kidney do with filtered calcium?",
+          "choices": [
+            {
+              "text": "Excrete a larger fraction",
+              "followUp": {
+                "prompt": "When a solute is reabsorbed, where does it go?",
+                "choices": [
+                  {
+                    "text": "From tubule toward blood",
+                    "feedback": "Reabsorption returns filtered material to the internal environment."
+                  },
+                  {
+                    "text": "From blood toward tubule"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Reabsorb a larger fraction",
+              "feedback": "Parathyroid hormone promotes renal calcium recovery while increasing phosphate excretion. The two ions need separate predictions."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Ask which direction moves calcium back into blood.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -2000,6 +2253,34 @@
           "answerIndex": 1,
           "hint": "Measure a driving signal and the target gland output.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "With severe iodine shortage, a thyroid enlarges even as thyroid hormone output falls. What sustains growth?",
+          "choices": [
+            {
+              "text": "High pituitary TSH",
+              "feedback": "Iodine limits hormone synthesis. Falling thyroid hormone weakens feedback, so rising TSH continues to stimulate growth."
+            },
+            {
+              "text": "High circulating thyroxine",
+              "followUp": {
+                "prompt": "What normally restrains TSH secretion?",
+                "choices": [
+                  {
+                    "text": "A shortage of thyroid hormones"
+                  },
+                  {
+                    "text": "Thyroid hormones",
+                    "feedback": "Circulating thyroid hormones inhibit the hypothalamus and pituitary."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate a signal to produce hormone from the materials needed to make it.",
+          "relationship": "causal"
         }
       ],
       "map": {
@@ -2216,6 +2497,34 @@
           "answerIndex": 0,
           "hint": "Distinguish a signal sent to a gland from secretion produced within it.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Aldosterone stays high after blood volume has expanded. Which renin result best supports an autonomous adrenal source?",
+          "choices": [
+            {
+              "text": "High renin",
+              "followUp": {
+                "prompt": "Which change normally stimulates renin release?",
+                "choices": [
+                  {
+                    "text": "Restored renal perfusion"
+                  },
+                  {
+                    "text": "Lower renal perfusion",
+                    "feedback": "Low perfusion activates renin release. Recovery reduces the stimulus."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Low renin",
+              "feedback": "Sodium retention expands volume and suppresses renin. Aldosterone that remains high despite that brake suggests secretion independent of renin."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Follow the feedback from the expanded volume back to the kidney.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -2436,6 +2745,34 @@
           "answerIndex": 0,
           "hint": "Find the transport step that depends on an ion gradient powered by ATP.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "The thick ascending limb stops moving salt into the medulla. Water channels still open in the collecting duct. What happens to maximal urine concentration?",
+          "choices": [
+            {
+              "text": "It falls",
+              "feedback": "Opening a water channel permits movement. Removing salt from the medulla weakens the osmotic driving force for water to leave the duct."
+            },
+            {
+              "text": "It rises",
+              "followUp": {
+                "prompt": "Which limb normally removes salt with little water following?",
+                "choices": [
+                  {
+                    "text": "Thin descending limb"
+                  },
+                  {
+                    "text": "Thick ascending limb",
+                    "feedback": "Salt leaves the thick ascending limb while water stays behind, diluting tubular fluid."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Treat permeability and driving force as separate requirements.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -2653,6 +2990,34 @@
           "answerIndex": 1,
           "hint": "The hormone concentration is already high.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Plasma becomes concentrated and ADH rises, but collecting duct cells cannot insert aquaporins. What urine pattern follows?",
+          "choices": [
+            {
+              "text": "A small volume of concentrated urine",
+              "followUp": {
+                "prompt": "Which change directly increases collecting duct water permeability?",
+                "choices": [
+                  {
+                    "text": "More apical aquaporins",
+                    "feedback": "Aquaporins create a pathway across the membrane. The osmotic gradient then determines net movement."
+                  },
+                  {
+                    "text": "More circulating water alone"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "A large volume of dilute urine",
+              "feedback": "The hormonal signal reaches the kidney, yet the apical membrane remains poorly permeable to water. Fluid stays in the duct."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Follow the signal one step beyond its release.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -2889,13 +3254,41 @@
           "answerIndex": 0,
           "hint": "Focus on size selectivity at the filter.",
           "relationship": "spatial"
+        },
+        {
+          "prompt": "A kidney filters 100 units of a solute per minute and excretes 120. What can you infer without knowing the two transport rates?",
+          "choices": [
+            {
+              "text": "Secretion exceeds reabsorption by 20",
+              "feedback": "Excretion equals filtration plus secretion minus reabsorption. Many pairs of rates could give the same net addition of 20."
+            },
+            {
+              "text": "Exactly 20 are secreted and none reabsorbed",
+              "followUp": {
+                "prompt": "If 30 units were secreted, how many were reabsorbed?",
+                "choices": [
+                  {
+                    "text": "10",
+                    "feedback": "Subtract 10 from the 130 units entering the tubule to leave 120 in urine."
+                  },
+                  {
+                    "text": "50"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Look for a difference between two rates rather than a single rate.",
+          "relationship": "logical"
         }
       ],
       "map": {
         "id": "filtration-and-excretion",
-        "title": "Follow a solute from blood to urine",
-        "layout": "sequence",
-        "takeaway": "Follow direction before doing arithmetic, just as in a circulation route. Subtract recovery and add secretion.",
+        "title": "How much of the filtered solute reaches the urine?",
+        "layout": "comparison",
+        "takeaway": "Reabsorption and secretion can occur at the same time. Subtract the amount returned to blood and add the amount secreted into the tubule.",
         "nodes": [
           {
             "label": "Filtration",
@@ -3109,6 +3502,34 @@
           "answerIndex": 1,
           "hint": "Separate the task of removing water from that of conserving it.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "A freshwater bony fish gains water across its gills. Which combination offsets that gain while preserving salts?",
+          "choices": [
+            {
+              "text": "Dilute urine and active ion uptake",
+              "feedback": "Fresh water is dilute relative to body fluids. The fish removes excess water and replaces ions lost to its surroundings."
+            },
+            {
+              "text": "Concentrated urine and active salt loss",
+              "followUp": {
+                "prompt": "Which side of the gill has the higher solute concentration here?",
+                "choices": [
+                  {
+                    "text": "The pond"
+                  },
+                  {
+                    "text": "The fish’s body fluids",
+                    "feedback": "Water tends to enter the more concentrated body fluids by osmosis."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Predict water and ion movement independently.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -3322,6 +3743,34 @@
           "answerIndex": 1,
           "hint": "Name the vessel leaving the right ventricle.",
           "relationship": "spatial"
+        },
+        {
+          "prompt": "Two pulmonary arteries deliver a total of 5 L/min. Four identical pulmonary veins share the return equally. How much passes through each vein at steady state?",
+          "choices": [
+            {
+              "text": "1.25 L/min",
+              "feedback": "The veins together return 5 L/min. Divide by the four parallel return paths. The number of arteries does not enter that division."
+            },
+            {
+              "text": "2.5 L/min",
+              "followUp": {
+                "prompt": "If the right ventricle ejects 5 L/min steadily, what is the total pulmonary venous return?",
+                "choices": [
+                  {
+                    "text": "10 L/min"
+                  },
+                  {
+                    "text": "5 L/min",
+                    "feedback": "Persistent unequal totals would change the volume of blood in the lungs."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Distinguish the total flow in a circuit from the flow in one branch.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -3559,6 +4008,34 @@
           "answerIndex": 1,
           "hint": "Remember the other factor in flow.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Left ventricular pressure has just risen above left atrial pressure but is still below aortic pressure. What is happening to ventricular volume?",
+          "choices": [
+            {
+              "text": "It stays constant",
+              "feedback": "The mitral valve has closed. The aortic valve opens only once ventricular pressure exceeds aortic pressure, so no blood leaves yet."
+            },
+            {
+              "text": "It begins to fall",
+              "followUp": {
+                "prompt": "What pressure difference opens the aortic valve?",
+                "choices": [
+                  {
+                    "text": "Ventricular pressure above aortic pressure",
+                    "feedback": "The aortic valve responds to the pressures immediately on its two sides."
+                  },
+                  {
+                    "text": "Ventricular pressure above atrial pressure alone"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Compare pressures at each valve separately.",
+          "relationship": "temporal"
         }
       ],
       "map": {
@@ -3779,6 +4256,35 @@
           "answerIndex": 0,
           "hint": "Use the total area at the same level of the circuit.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Two capillary beds have the same arterial and venous pressures. Only the outlet of bed X narrows. How does this change X compared with the other bed?",
+          "choices": [
+            {
+              "text": "Higher capillary pressure and more filtration",
+              "feedback": "Outflow resistance makes pressure build upstream. Flow can fall at the same time that capillary hydrostatic pressure rises and pushes more fluid out."
+            },
+            {
+              "text": "Lower capillary pressure and less filtration",
+              "followUp": {
+                "prompt": "If the inlet narrows instead, what happens to pressure just downstream in the capillary?",
+                "choices": [
+                  {
+                    "text": "It falls",
+                    "feedback": "More pressure is lost across the narrowed inlet, leaving less pressure inside the bed."
+                  },
+                  {
+                    "text": "It rises"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Locate the obstruction relative to the capillary before predicting pressure.",
+          "relationship": "directional",
+          "reviewsQuestionId": "2017-Q27"
         }
       ],
       "map": {
@@ -4000,6 +4506,34 @@
           "answerIndex": 0,
           "hint": "Multiply production by lifespan.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Red cells are being removed faster than normal. If oxygen delivery falls and the kidneys and marrow respond normally, what rises after a delay?",
+          "choices": [
+            {
+              "text": "Nuclei inside mature human red cells",
+              "followUp": {
+                "prompt": "Which tissue makes new red cells in a healthy adult?",
+                "choices": [
+                  {
+                    "text": "Renal cortex"
+                  },
+                  {
+                    "text": "Red bone marrow",
+                    "feedback": "The kidney supplies a signal. The marrow supplies the cells."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Circulating reticulocytes",
+              "feedback": "Renal erythropoietin increases production of new red cells. Reticulocytes are young red cells that still contain some RNA."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Distinguish replacing cells from repairing a mature cell.",
+          "relationship": "causal"
         }
       ],
       "map": {
@@ -4014,7 +4548,7 @@
           },
           {
             "label": "Red-cell count",
-            "detail": "Depends on cell number and average cell size."
+            "detail": "Counts red cells per unit of blood. At the same count, larger cells raise the hematocrit."
           },
           {
             "label": "Steady abundance",
@@ -4219,6 +4753,34 @@
           ],
           "answerIndex": 0,
           "hint": "Trace the major lymph duct to its venous junction.",
+          "relationship": "spatial"
+        },
+        {
+          "prompt": "After a meal, a long-chain dietary fat is packaged into a chylomicron. Which route carries it out of a small intestinal villus first?",
+          "choices": [
+            {
+              "text": "A lacteal",
+              "feedback": "Large chylomicrons enter lymphatic lacteals. Lymph returns them to venous blood near the neck before they reach the heart."
+            },
+            {
+              "text": "A blood capillary leading directly to the portal vein",
+              "followUp": {
+                "prompt": "Which nutrient normally enters portal blood directly from intestinal capillaries?",
+                "choices": [
+                  {
+                    "text": "An intact chylomicron"
+                  },
+                  {
+                    "text": "Glucose",
+                    "feedback": "Absorbed glucose reaches the liver through portal blood. Chylomicrons take the lymphatic route."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Trace the packaged particle rather than free fatty acids.",
           "relationship": "spatial"
         }
       ],
@@ -4441,6 +5003,34 @@
           "answerIndex": 0,
           "hint": "Consider the activation requirement.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A tissue becomes swollen as plasma proteins escape through its venules. How does that protein movement favor edema?",
+          "choices": [
+            {
+              "text": "It strengthens the osmotic pull inside the vessel",
+              "followUp": {
+                "prompt": "What normally removes excess protein from tissue fluid?",
+                "choices": [
+                  {
+                    "text": "Lymphatic vessels",
+                    "feedback": "Lymphatic capillaries return escaped proteins and fluid to the circulation."
+                  },
+                  {
+                    "text": "Red blood cells"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "It increases the osmotic pull of the tissue fluid",
+              "feedback": "Protein outside the vessel reduces the inward protein osmotic difference across the wall. More fluid can accumulate than lymphatics remove."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Track the protein across the wall before following water.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -4661,6 +5251,35 @@
           "answerIndex": 0,
           "hint": "One binds heme directly and the other changes blood chemistry.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "Two blood samples have the same oxygen pressure. One is warmer and more acidic. Which sample has the lower hemoglobin saturation in the steep part of the curve?",
+          "choices": [
+            {
+              "text": "The warmer, more acidic sample",
+              "feedback": "Heat and acidity favor unloading. At fixed pressure, a right shift puts the curve lower. At fixed saturation, it puts the intersection farther right."
+            },
+            {
+              "text": "The cooler, less acidic sample",
+              "followUp": {
+                "prompt": "If oxygen pressure stays fixed, which way do you move to compare two curves on a graph with pressure on the horizontal axis?",
+                "choices": [
+                  {
+                    "text": "Horizontally"
+                  },
+                  {
+                    "text": "Vertically",
+                    "feedback": "Points on a vertical line have the same horizontal coordinate."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Decide which axis is being held constant.",
+          "relationship": "directional",
+          "reviewsQuestionId": "2021-Q26"
         }
       ],
       "map": {
@@ -4885,6 +5504,34 @@
           "answerIndex": 0,
           "hint": "Look for the acidifying change in the gas controlled by ventilation.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Ventilation suddenly doubles while metabolic carbon dioxide production stays fixed. Before renal compensation, what happens to arterial pH?",
+          "choices": [
+            {
+              "text": "It rises",
+              "feedback": "More carbon dioxide leaves the lungs, shifting the bicarbonate buffer reaction toward carbon dioxide and consuming hydrogen ions."
+            },
+            {
+              "text": "It falls",
+              "followUp": {
+                "prompt": "What does increased alveolar ventilation do to arterial carbon dioxide at constant production?",
+                "choices": [
+                  {
+                    "text": "Lowers it",
+                    "feedback": "Faster ventilation removes carbon dioxide faster until a lower steady pressure is reached."
+                  },
+                  {
+                    "text": "Raises it"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Identify which reactant is being removed from blood.",
+          "relationship": "causal"
         }
       ],
       "map": {
@@ -5105,6 +5752,34 @@
           "answerIndex": 0,
           "hint": "Compare the directions of the two streams.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "At one end of a gill, water has an oxygen pressure of 95 and nearby blood 85. At the other, water is 35 and blood 25. Where can oxygen enter blood?",
+          "choices": [
+            {
+              "text": "At both ends",
+              "feedback": "Water exceeds adjacent blood by 10 at each end. Local differences drive diffusion, even if blood leaving the gill exceeds water leaving it."
+            },
+            {
+              "text": "Only at the end with water at 95",
+              "followUp": {
+                "prompt": "Which difference drives diffusion at the low-pressure end?",
+                "choices": [
+                  {
+                    "text": "35 minus 25",
+                    "feedback": "Diffusion occurs between adjacent fluids, so values from opposite ends cannot be paired."
+                  },
+                  {
+                    "text": "95 minus 25"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Compare neighbors at the same location.",
+          "relationship": "spatial"
         }
       ],
       "map": {
@@ -5325,6 +6000,34 @@
           "answerIndex": 0,
           "hint": "Check whether animal masses differ.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Two similar-shaped mammals have the same insulation and body temperature. In cold air, which must replace more lost heat per gram?",
+          "choices": [
+            {
+              "text": "The smaller mammal",
+              "feedback": "Surface area scales with length squared and mass roughly with length cubed. Smaller animals have more exposed area per gram."
+            },
+            {
+              "text": "The larger mammal",
+              "followUp": {
+                "prompt": "Doubling every linear dimension multiplies surface area by what factor?",
+                "choices": [
+                  {
+                    "text": "Eight"
+                  },
+                  {
+                    "text": "Four",
+                    "feedback": "An area has two length dimensions. Volume increases eightfold."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Check whether the question asks about total loss or loss per gram.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -5540,6 +6243,34 @@
           ],
           "answerIndex": 0,
           "hint": "Ask how many layers actually meet the basal membrane.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "A duct has several cell layers. Only the cells facing its lumen are tall. How should you name the lining?",
+          "choices": [
+            {
+              "text": "Stratified columnar",
+              "feedback": "Count the layers first, then use the shape of the surface cells. Deeper cells can have a different shape."
+            },
+            {
+              "text": "Simple columnar",
+              "followUp": {
+                "prompt": "Which feature makes an epithelium simple?",
+                "choices": [
+                  {
+                    "text": "Flat surface cells"
+                  },
+                  {
+                    "text": "One layer",
+                    "feedback": "Simple describes the number of layers. Squamous describes flat cells."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate the word for layers from the word for shape.",
           "relationship": "classification"
         }
       ],
@@ -5761,6 +6492,34 @@
           "answerIndex": 0,
           "hint": "Consider compliance changes with volume.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "Plasma albumin falls while capillary pressure initially stays constant. What happens to the tendency of fluid to move outward?",
+          "choices": [
+            {
+              "text": "It decreases",
+              "followUp": {
+                "prompt": "Which material normally contributes most to plasma oncotic pressure?",
+                "choices": [
+                  {
+                    "text": "Red cell nuclei"
+                  },
+                  {
+                    "text": "Plasma proteins",
+                    "feedback": "Proteins retained in plasma create an osmotic difference across the capillary wall."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "It increases",
+              "feedback": "Albumin provides much of the inward osmotic pull. Reducing it favors net filtration even at unchanged hydrostatic pressure."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Identify the force that opposes outward filtration.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -5977,6 +6736,63 @@
           "answerIndex": 0,
           "hint": "Name two glands supplying the enzyme.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Intrinsic factor is present and binds vitamin B12 normally, but the terminal ileum is missing. Which step fails?",
+          "choices": [
+            {
+              "text": "Uptake of the bound vitamin",
+              "feedback": "Parietal cells in the stomach can still secrete the binding protein. Its complex with B12 needs receptors in the terminal ileum."
+            },
+            {
+              "text": "Secretion of intrinsic factor",
+              "followUp": {
+                "prompt": "Where is intrinsic factor made?",
+                "choices": [
+                  {
+                    "text": "Stomach",
+                    "feedback": "Stomach parietal cells secrete intrinsic factor before the complex reaches the ileum."
+                  },
+                  {
+                    "text": "Ileum"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Follow the vitamin from its binding site to its uptake site.",
+          "relationship": "spatial"
+        },
+        {
+          "prompt": "Starch begins breaking down in the mouth before a meal reaches the small intestine. What secretion explains that early change?",
+          "choices": [
+            {
+              "text": "Saliva containing amylase",
+              "feedback": "Salivary glands release amylase into the mouth. The liver supplies bile, which helps disperse dietary fat in the intestine."
+            },
+            {
+              "text": "Bile from the liver",
+              "followUp": {
+                "prompt": "Which nutrient is the substrate for amylase?",
+                "choices": [
+                  {
+                    "text": "Starch",
+                    "feedback": "Amylase breaks particular bonds between glucose units in starch."
+                  },
+                  {
+                    "text": "Triacylglycerol"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Match the substrate and the compartment before naming the organ.",
+          "relationship": "functional",
+          "reviewsQuestionId": "2008-Q02"
         }
       ],
       "map": {
@@ -6193,6 +7009,34 @@
           "answerIndex": 0,
           "hint": "Compare motion with the figure.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A knee ligament tears, yet the articular cartilage remains intact. Which function is most directly impaired?",
+          "choices": [
+            {
+              "text": "Limiting excessive motion between bones",
+              "feedback": "Ligaments restrain abnormal joint movement. Articular cartilage still covers the bone ends and distributes load."
+            },
+            {
+              "text": "Providing a smooth surface over bone ends",
+              "followUp": {
+                "prompt": "Which structure connects muscle to bone?",
+                "choices": [
+                  {
+                    "text": "Tendon",
+                    "feedback": "A tendon transmits muscle force. A ligament generally connects bone to bone."
+                  },
+                  {
+                    "text": "Ligament"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Identify which structure attaches to two bones.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -6410,6 +7254,34 @@
           "answerIndex": 0,
           "hint": "Both pathways can use the same transmitter at an early step.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A reflex withdraws a hand from a hot surface while heart rate rises. Which output is somatic?",
+          "choices": [
+            {
+              "text": "Activation of skeletal muscle in the arm",
+              "feedback": "The effector defines the motor division. Skeletal muscle receives somatic output even in an involuntary withdrawal reflex."
+            },
+            {
+              "text": "Activation of cardiac muscle",
+              "followUp": {
+                "prompt": "Which muscle receives autonomic input?",
+                "choices": [
+                  {
+                    "text": "Cardiac muscle",
+                    "feedback": "Autonomic pathways regulate cardiac and smooth muscle and glands."
+                  },
+                  {
+                    "text": "Biceps brachii"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Use the target tissue instead of conscious intent.",
+          "relationship": "classification"
         }
       ],
       "map": {
@@ -6634,6 +7506,63 @@
           "answerIndex": 1,
           "hint": "Two outputs may share a clock.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "After an eastward flight, a traveler feels sleepy at local noon. What distinguishes clock resetting from simply becoming more alert after coffee?",
+          "choices": [
+            {
+              "text": "Attention improves for one hour",
+              "followUp": {
+                "prompt": "What environmental signal normally synchronizes the central clock most strongly?",
+                "choices": [
+                  {
+                    "text": "The number of time zones on a map"
+                  },
+                  {
+                    "text": "The light and dark cycle",
+                    "feedback": "Retinal light signals reach the suprachiasmatic nucleus and adjust the clock."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The daily melatonin rhythm shifts toward local time",
+              "feedback": "A circadian shift changes the timing of a repeating physiological rhythm. Alertness can change transiently without resetting that rhythm."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Look for a repeating measure of internal time.",
+          "relationship": "temporal"
+        },
+        {
+          "prompt": "A crew crosses several time zones and works during what its internal clock treats as night. Which observation connects the cause to a possible consequence?",
+          "choices": [
+            {
+              "text": "The new sunrise resets every internal rhythm immediately",
+              "followUp": {
+                "prompt": "Does resetting a watch instantly shift the usual timing of melatonin secretion?",
+                "choices": [
+                  {
+                    "text": "Yes"
+                  },
+                  {
+                    "text": "No",
+                    "feedback": "The display changes instantly. Physiological rhythms adjust to environmental time cues over repeated cycles."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Local daytime coincides with low alertness and more attention lapses",
+              "feedback": "External schedules can change abruptly. The internal clock shifts gradually, so tasks can fall during biological night and vigilance may decline."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Distinguish a changed schedule from a changed circadian phase.",
+          "relationship": "causal",
+          "reviewsQuestionId": "2014-Q32"
         }
       ],
       "map": {
@@ -6857,6 +7786,34 @@
           "answerIndex": 1,
           "hint": "Use the sulcus as the boundary between the two strips.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A person has normal muscle strength but consistently overshoots a target when reaching. Which region normally helps correct this error?",
+          "choices": [
+            {
+              "text": "Primary visual cortex",
+              "followUp": {
+                "prompt": "Which observation directly tests coordination?",
+                "choices": [
+                  {
+                    "text": "Accuracy of a finger reaching a target",
+                    "feedback": "Endpoint error measures how well movement is guided."
+                  },
+                  {
+                    "text": "Maximum grip strength"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Cerebellum",
+              "feedback": "The cerebellum uses sensory feedback and internal predictions to refine movement. The clue is inaccurate coordination despite available force."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Separate production of force from correction of a trajectory.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -7077,12 +8034,40 @@
           "answerIndex": 0,
           "hint": "Reduce the outward potassium gradient.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A second stimulus arrives just after an axon fires. Even a very strong stimulus fails. Which channel state best explains this interval?",
+          "choices": [
+            {
+              "text": "Voltage-gated sodium channels are inactivated",
+              "feedback": "Inactivated channels cannot immediately reopen. Repolarization permits recovery, ending the absolute refractory interval."
+            },
+            {
+              "text": "All sodium channels have recovered and are available",
+              "followUp": {
+                "prompt": "Which ion normally enters during the rapid rising phase of a neuronal spike?",
+                "choices": [
+                  {
+                    "text": "Sodium",
+                    "feedback": "The electrochemical gradient drives sodium inward through open channels."
+                  },
+                  {
+                    "text": "Potassium"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Ask whether the channel can respond to a new depolarization.",
+          "relationship": "causal"
         }
       ],
       "map": {
         "id": "neuro-action-potential-synapse",
-        "title": "Store the gradient, then use it to conduct",
-        "layout": "sequence",
+        "title": "How pumps and channels shape a nerve impulse",
+        "layout": "comparison",
         "takeaway": "The sodium–potassium pump maintains a gradient over time. Channels directly produce rapid currents. This also matters in coupled transport.",
         "nodes": [
           {
@@ -7296,6 +8281,34 @@
           "answerIndex": 1,
           "hint": "Consider exposure duration at the receptor.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A nerve terminal depolarizes normally, but its voltage-gated calcium channels remain closed. Which step is reduced first?",
+          "choices": [
+            {
+              "text": "Propagation of the arriving spike along the axon",
+              "followUp": {
+                "prompt": "Which event occurs immediately before transmitter crosses the cleft?",
+                "choices": [
+                  {
+                    "text": "Vesicle fusion with the presynaptic membrane",
+                    "feedback": "Fusion releases transmitter. Receptor binding follows diffusion across the cleft."
+                  },
+                  {
+                    "text": "Binding to postsynaptic receptors"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Fusion of synaptic vesicles",
+              "feedback": "The arriving spike normally opens calcium channels. Calcium entering the terminal triggers fusion and transmitter release."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Place the failed step after the signal that still arrives.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -7513,6 +8526,35 @@
           "answerIndex": 1,
           "hint": "Follow troponin’s effect on tropomyosin.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A muscle shortens while thick and thin filaments retain their lengths. Which pair can both be true?",
+          "choices": [
+            {
+              "text": "A band unchanged and I band narrower",
+              "feedback": "The A band spans a thick filament. The I band contains thin filaments without overlap, so it narrows as overlap increases."
+            },
+            {
+              "text": "A band narrower and I band unchanged",
+              "followUp": {
+                "prompt": "If overlap increases, what happens to the thick-only H zone?",
+                "choices": [
+                  {
+                    "text": "It narrows",
+                    "feedback": "More thin filament enters the central region, decreasing the space occupied only by thick filaments."
+                  },
+                  {
+                    "text": "It widens"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Distinguish a filament length from a region defined by overlap.",
+          "relationship": "spatial",
+          "reviewsQuestionId": "2017-Q26"
         }
       ],
       "map": {
@@ -7733,6 +8775,34 @@
           "answerIndex": 1,
           "hint": "Find the last signal holding tropomyosin aside.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "After stimulation stops, calcium is pumped into the sarcoplasmic reticulum. What happens next on the thin filament?",
+          "choices": [
+            {
+              "text": "Tropomyosin covers myosin-binding sites",
+              "feedback": "As cytosolic calcium falls, calcium dissociates from troponin. Tropomyosin returns to the blocking position."
+            },
+            {
+              "text": "More myosin-binding sites are exposed",
+              "followUp": {
+                "prompt": "What binds calcium on skeletal muscle thin filaments?",
+                "choices": [
+                  {
+                    "text": "Myosin heads"
+                  },
+                  {
+                    "text": "Troponin C",
+                    "feedback": "Calcium binding to troponin changes the position of tropomyosin."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Track free calcium in the cytosol rather than total calcium in the fiber.",
+          "relationship": "temporal"
         }
       ],
       "map": {
@@ -7949,6 +9019,34 @@
           "answerIndex": 1,
           "hint": "The effect depends on the receiving receptor.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Light closes cation channels in a rod while potassium continues to leave. How does the rod respond?",
+          "choices": [
+            {
+              "text": "It hyperpolarizes and releases less glutamate",
+              "feedback": "Less positive charge enters. The more negative voltage reduces calcium entry at the synapse, decreasing glutamate release."
+            },
+            {
+              "text": "It depolarizes and releases more glutamate",
+              "followUp": {
+                "prompt": "In darkness, what keeps the outer segment cation channels open?",
+                "choices": [
+                  {
+                    "text": "A fall in cyclic GMP"
+                  },
+                  {
+                    "text": "Cyclic GMP",
+                    "feedback": "Light lowers cyclic GMP, so the dark current decreases."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Track the sign of the charge still leaving.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -8165,6 +9263,34 @@
           "answerIndex": 0,
           "hint": "Match horizontal linear acceleration to the otolith organs.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A chair accelerates into a spin, then rotates at constant speed for a long time. What happens to the semicircular canal response during sustained rotation?",
+          "choices": [
+            {
+              "text": "It increases continuously",
+              "followUp": {
+                "prompt": "Which change causes the strongest new deflection after adaptation?",
+                "choices": [
+                  {
+                    "text": "Maintaining the same speed"
+                  },
+                  {
+                    "text": "A sudden stop",
+                    "feedback": "Inertia keeps the fluid moving briefly as the canal stops."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "It returns toward baseline",
+              "feedback": "As the endolymph catches up, the cupula bends less. Stopping abruptly causes a transient deflection in the opposite direction."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Compare the motion of the fluid with the canal wall.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -8381,6 +9507,34 @@
           "answerIndex": 1,
           "hint": "Consider the cost of fighting.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "Birdsong increases as day length changes. Which observation answers a question about evolutionary benefit?",
+          "choices": [
+            {
+              "text": "Singing males leave more surviving offspring",
+              "feedback": "Reproductive success addresses a possible fitness benefit. Hormone changes explain how the behavior is triggered."
+            },
+            {
+              "text": "Longer days change hormone secretion",
+              "followUp": {
+                "prompt": "Which is a proximate explanation?",
+                "choices": [
+                  {
+                    "text": "Singing improves mating success"
+                  },
+                  {
+                    "text": "A neural circuit initiates singing",
+                    "feedback": "Proximate explanations identify developmental or immediate mechanisms."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Ask whether the evidence measures inheritance of the behavior through reproductive success or its immediate trigger.",
+          "relationship": "classification"
         }
       ],
       "map": {
@@ -8601,6 +9755,34 @@
           "answerIndex": 1,
           "hint": "Distinguish locating the starting point from moving onward.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "A displaced animal can maintain a compass heading but fails to correct for its new location. What ability is still demonstrated?",
+          "choices": [
+            {
+              "text": "Determination of its position relative to home",
+              "followUp": {
+                "prompt": "What does a compass supply by itself?",
+                "choices": [
+                  {
+                    "text": "Direction",
+                    "feedback": "A direction alone cannot locate a particular destination."
+                  },
+                  {
+                    "text": "Distance to a nest"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Orientation in a direction",
+              "feedback": "A compass gives a heading. Choosing a new heading after displacement also requires information about current location relative to the goal."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Decide whether the animal must know where it is.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -8817,6 +9999,34 @@
           "answerIndex": 0,
           "hint": "Separate trigger and ability to modify the sequence.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A harmless sound repeatedly produces a weaker startle. A new sound still produces a strong startle. Which interpretation is better supported?",
+          "choices": [
+            {
+              "text": "General exhaustion of the response muscles",
+              "followUp": {
+                "prompt": "If the muscles were too fatigued to respond at all, what should the new sound produce?",
+                "choices": [
+                  {
+                    "text": "Little movement",
+                    "feedback": "Both sounds use the same output muscles, so exhaustion should affect both."
+                  },
+                  {
+                    "text": "A full startle"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Stimulus-specific habituation",
+              "feedback": "A response to the new sound shows that the muscles can still act. The decline is selective for the repeated signal."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Use the second sound as a control.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -9032,6 +10242,34 @@
           ],
           "answerIndex": 0,
           "hint": "Track contribution to the next generation.",
+          "relationship": "logical"
+        },
+        {
+          "prompt": "A bright tail attracts more mates but makes escape harder. Which measurement best assesses whether the trait is favored overall?",
+          "choices": [
+            {
+              "text": "Number of surviving offspring over a lifetime",
+              "feedback": "Extra matings may offset a survival cost. Lifetime reproductive output integrates both effects more directly than a display count."
+            },
+            {
+              "text": "Number of courtship displays per day",
+              "followUp": {
+                "prompt": "Which observation is direct evidence of mate choice?",
+                "choices": [
+                  {
+                    "text": "Females prefer bright males when given a choice",
+                    "feedback": "Predation measures a survival cost. Preference tests a route to mating success."
+                  },
+                  {
+                    "text": "Bright males experience more predation"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Include the cost and the benefit in the same measurement.",
           "relationship": "logical"
         }
       ],
@@ -9249,6 +10487,34 @@
           "answerIndex": 0,
           "hint": "Convert possible outcomes to an expected benefit.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "Helping costs one expected offspring and adds three offspring to a full sibling’s family. Under Hamilton’s rule, is helping favored?",
+          "choices": [
+            {
+              "text": "Yes, the weighted benefit is 1.5",
+              "feedback": "For full siblings the usual relatedness is one half. Multiply the benefit of three by one half and compare 1.5 with the cost of one."
+            },
+            {
+              "text": "No, the full cost is 3",
+              "followUp": {
+                "prompt": "Which term is multiplied by relatedness?",
+                "choices": [
+                  {
+                    "text": "Cost paid by the helper"
+                  },
+                  {
+                    "text": "Benefit to the recipient",
+                    "feedback": "The condition is rB greater than C. The helper’s own direct cost enters once."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Keep the helper’s cost separate from the relative’s benefit.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -9465,6 +10731,34 @@
           "answerIndex": 1,
           "hint": "Compare the next minute’s gain with the long-run rate.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "Two foods yield 8 and 12 energy units. Including search and handling, they take 2 and 4 minutes respectively. Which gives the higher rate?",
+          "choices": [
+            {
+              "text": "The 12-unit food",
+              "followUp": {
+                "prompt": "If search takes 1 minute and handling takes 3, what time belongs in the denominator?",
+                "choices": [
+                  {
+                    "text": "3 minutes"
+                  },
+                  {
+                    "text": "4 minutes",
+                    "feedback": "Both activities consume foraging time."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The 8-unit food",
+              "feedback": "The first yields 4 units per minute and the second 3. Total energy per item omits the time cost."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Use the same denominator for both foods.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -9681,6 +10975,34 @@
           "answerIndex": 1,
           "hint": "Picture two exposed nonpolar surfaces in water.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A soluble protein loses its folded shape while every peptide bond stays intact. Which feature necessarily remains?",
+          "choices": [
+            {
+              "text": "Native active-site geometry",
+              "followUp": {
+                "prompt": "What level of structure specifies residue order?",
+                "choices": [
+                  {
+                    "text": "Tertiary"
+                  },
+                  {
+                    "text": "Primary",
+                    "feedback": "Tertiary structure describes the three-dimensional arrangement of a chain."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Amino acid sequence",
+              "feedback": "Peptide bonds preserve residue order. Residues far apart in the sequence may move apart in space and disrupt the active site."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Distinguish the covalent chain from the folded arrangement.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -9898,6 +11220,34 @@
           "answerIndex": 1,
           "hint": "Consider where the charges are located.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "A side chain has a carboxyl group with pKa 4. At pH 7, which form predominates?",
+          "choices": [
+            {
+              "text": "Negatively charged carboxylate",
+              "feedback": "At pH three units above pKa, the deprotonated form exceeds the protonated form by about a thousand to one."
+            },
+            {
+              "text": "Neutral carboxylic acid",
+              "followUp": {
+                "prompt": "At pH equal to pKa, what is the ratio of the two forms?",
+                "choices": [
+                  {
+                    "text": "One to one",
+                    "feedback": "At the midpoint of titration, protonated and deprotonated forms are equally abundant."
+                  },
+                  {
+                    "text": "Ten to one"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Determine which form has lost a proton, then assign its charge.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -10118,6 +11468,63 @@
           "answerIndex": 1,
           "hint": "Consider both inheritance and independent origin.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Hydrolysis of a purified lipid yields glycerol and three fatty acids. Which starting molecule fits?",
+          "choices": [
+            {
+              "text": "A typical glycerophospholipid",
+              "followUp": {
+                "prompt": "Which functional group links a fatty acid to glycerol in a triglyceride?",
+                "choices": [
+                  {
+                    "text": "Ester",
+                    "feedback": "An ester joins the fatty acid carboxyl group to a glycerol hydroxyl group."
+                  },
+                  {
+                    "text": "Peptide"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Triacylglycerol",
+              "feedback": "A triacylglycerol has three fatty acid esters. A typical glycerophospholipid has two fatty acids and a phosphate-containing head group."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Count the attachments to glycerol.",
+          "relationship": "classification"
+        },
+        {
+          "prompt": "An unknown sugar gives a negative reducing-sugar test before hydrolysis and a positive one afterward. What does the change tell you?",
+          "choices": [
+            {
+              "text": "A bond had masked the reducing groups",
+              "feedback": "Free glucose would test positive from the start. Sucrose links both anomeric carbons. Cleavage releases glucose and fructose, which can both give a positive test under alkaline conditions."
+            },
+            {
+              "text": "Free glucose was present as the only sugar all along",
+              "followUp": {
+                "prompt": "Which observation rules out a solution of pure glucose?",
+                "choices": [
+                  {
+                    "text": "The initial negative result",
+                    "feedback": "Glucose already has an accessible reducing end before hydrolysis."
+                  },
+                  {
+                    "text": "The final positive result"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Any proposed identity must fit both observations.",
+          "relationship": "conditional",
+          "reviewsQuestionId": "2016-Q07"
         }
       ],
       "map": {
@@ -10333,6 +11740,34 @@
           ],
           "answerIndex": 1,
           "hint": "Compare its length with the membrane thickness.",
+          "relationship": "conditional"
+        },
+        {
+          "prompt": "Two membranes have equal chain lengths and cholesterol content. Which lipid change helps maintain fluidity during cooling?",
+          "choices": [
+            {
+              "text": "More fully saturated chains",
+              "followUp": {
+                "prompt": "Which chain is usually straighter?",
+                "choices": [
+                  {
+                    "text": "A chain with a central cis double bond"
+                  },
+                  {
+                    "text": "A saturated chain",
+                    "feedback": "The cis double bond imposes a bend."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "More cis double bonds",
+              "feedback": "Cis double bonds introduce bends that interfere with close packing. Looser packing helps the membrane remain mobile in the cold."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Visualize how neighboring chains fit together.",
           "relationship": "conditional"
         }
       ],
@@ -10550,6 +11985,34 @@
           "answerIndex": 1,
           "hint": "Trace the origin of the organelle.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A vesicle travels several micrometers along a radial track, then moves locally near the cell cortex. Which track best fits the long, radial movement in a typical animal cell?",
+          "choices": [
+            {
+              "text": "A microtubule",
+              "feedback": "Intracellular motors carry vesicles along microtubules. Collagen forms part of the extracellular matrix, outside the vesicle’s compartment."
+            },
+            {
+              "text": "A collagen fiber outside the cell",
+              "followUp": {
+                "prompt": "Which motor commonly carries cargo toward microtubule plus ends?",
+                "choices": [
+                  {
+                    "text": "Conventional kinesin",
+                    "feedback": "Conventional kinesin walks on microtubules. Myosin II acts on actin."
+                  },
+                  {
+                    "text": "Myosin II"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "First locate the cargo relative to the cell membrane.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -10774,6 +12237,34 @@
           "answerIndex": 0,
           "hint": "Consider which part faces lipid and which part faces water.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A dye leaks between adjacent intestinal cells while their membranes remain intact. Which junction normally limits this route?",
+          "choices": [
+            {
+              "text": "Gap junction",
+              "followUp": {
+                "prompt": "What does a gap junction directly connect?",
+                "choices": [
+                  {
+                    "text": "The lumen and bloodstream"
+                  },
+                  {
+                    "text": "Two cell interiors",
+                    "feedback": "Channels span adjacent cell membranes to connect the cytoplasms."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Tight junction",
+              "feedback": "Tight junctions seal the space between cells. Gap junctions connect neighboring cytoplasms, a different path for small molecules."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Trace whether the dye travels through cells or around them.",
+          "relationship": "functional"
         }
       ],
       "map": {
@@ -10991,6 +12482,34 @@
           "answerIndex": 1,
           "hint": "Substrate is already plentiful.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A sodium-driven glucose carrier still binds both solutes after the sodium pump stops. Why does uphill glucose uptake eventually slow?",
+          "choices": [
+            {
+              "text": "The carrier loses its direct supply of ATP",
+              "followUp": {
+                "prompt": "Which movement typically pays for glucose entry in this carrier?",
+                "choices": [
+                  {
+                    "text": "Sodium moving up its gradient"
+                  },
+                  {
+                    "text": "Sodium moving down its gradient",
+                    "feedback": "Favorable sodium entry can supply the energy for unfavorable glucose entry."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The sodium gradient dissipates",
+              "feedback": "The pump uses ATP to keep intracellular sodium low. The carrier uses that gradient, so transport can continue briefly until the gradient fades."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Identify which protein actually hydrolyzes ATP.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -11207,6 +12726,34 @@
           "answerIndex": 0,
           "hint": "Identify the urgent threat during water loss.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "A cell contains 300 mOsm of trapped solutes. Outside are 300 mOsm of trapped solutes plus 100 mOsm of freely permeating urea. After urea equilibrates, what is the approximate volume?",
+          "choices": [
+            {
+              "text": "The starting volume",
+              "feedback": "Urea initially raises external osmolarity. Once it equilibrates across the membrane, equal concentrations of trapped solutes support the starting volume."
+            },
+            {
+              "text": "A permanently smaller volume",
+              "followUp": {
+                "prompt": "Which solute can sustain an osmotic gradient at equilibrium in this example?",
+                "choices": [
+                  {
+                    "text": "Freely permeating urea"
+                  },
+                  {
+                    "text": "Trapped solute",
+                    "feedback": "Urea eventually contributes equally on both sides."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Compare the concentrations of solutes that cannot equilibrate.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -11423,6 +12970,34 @@
           "answerIndex": 0,
           "hint": "Compare random motion with net movement.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "A membrane is at −60 mV and potassium is at equilibrium at −90 mV. Only potassium conductance increases. Which way does voltage move initially?",
+          "choices": [
+            {
+              "text": "Toward −90 mV",
+              "feedback": "Opening potassium channels drives voltage toward the potassium equilibrium potential. Positive charge leaves, making the inside more negative."
+            },
+            {
+              "text": "Toward 0 mV",
+              "followUp": {
+                "prompt": "At the equilibrium potential for potassium, what is its net flux through open channels?",
+                "choices": [
+                  {
+                    "text": "Zero",
+                    "feedback": "Electrical and chemical driving forces balance for that ion."
+                  },
+                  {
+                    "text": "Maximal outward flux"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Compare the present voltage with the equilibrium voltage of the ion whose channel opens.",
+          "relationship": "directional"
         }
       ],
       "map": {
@@ -11640,6 +13215,34 @@
           "answerIndex": 1,
           "hint": "Compare making a protein with sending it.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A soluble protein enters the endoplasmic reticulum lumen and stays inside vesicles all the way to the cell surface. Where is it after fusion?",
+          "choices": [
+            {
+              "text": "Free in the cytosol",
+              "followUp": {
+                "prompt": "Before release, which side of the vesicle membrane faces cytosol?",
+                "choices": [
+                  {
+                    "text": "The outer surface",
+                    "feedback": "Budding and fusion preserve membrane orientation."
+                  },
+                  {
+                    "text": "The surface facing cargo"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Outside the cell",
+              "feedback": "Fusion makes the vesicle lumen continuous with extracellular fluid. The cargo never has to cross a lipid bilayer during release."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Follow the space enclosed by the vesicle membrane.",
+          "relationship": "spatial"
         }
       ],
       "map": {
@@ -11860,6 +13463,34 @@
           "answerIndex": 0,
           "hint": "Think about demand-based regulation.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "An enzyme follows Michaelis–Menten kinetics. At its original Km, the rate is 20 units. With twice as much enzyme and the same substrate concentration, what is the initial rate?",
+          "choices": [
+            {
+              "text": "40 units",
+              "feedback": "Doubling enzyme doubles maximal rate while Km stays fixed. Both measurements are at half their respective maximal rates."
+            },
+            {
+              "text": "20 units",
+              "followUp": {
+                "prompt": "At substrate concentration equal to Km, what fraction of maximal rate is reached?",
+                "choices": [
+                  {
+                    "text": "One half",
+                    "feedback": "The denominator is Km plus substrate concentration, twice the numerator’s concentration factor."
+                  },
+                  {
+                    "text": "All of it"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Identify which parameter depends on the number of active sites.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -12076,6 +13707,34 @@
           "answerIndex": 0,
           "hint": "Compare supply at the first step with removal at the last step.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Protons can now cross the inner mitochondrial membrane without passing through ATP synthase. With oxygen and fuel abundant, what can happen?",
+          "choices": [
+            {
+              "text": "Oxygen consumption rises while ATP yield per fuel falls",
+              "feedback": "Leakage relieves opposition to proton pumping, allowing faster electron transport. Fewer returning protons drive ATP synthesis per unit of fuel."
+            },
+            {
+              "text": "Oxygen consumption and ATP yield must rise together",
+              "followUp": {
+                "prompt": "Which energy store powers mitochondrial ATP synthase?",
+                "choices": [
+                  {
+                    "text": "The proton electrochemical gradient",
+                    "feedback": "Oxygen accepts electrons. Proton movement down the gradient drives the rotary enzyme."
+                  },
+                  {
+                    "text": "Oxygen concentration alone"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Distinguish the rate of electron flow from the useful work done per electron pair.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -12297,13 +13956,70 @@
           "answerIndex": 0,
           "hint": "Locate the ATP-producing steps in glycolysis.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "Two molecules of glyceraldehyde 3-phosphate enter the payoff phase of glycolysis. How much ATP is formed before subtracting the investment?",
+          "choices": [
+            {
+              "text": "Two",
+              "followUp": {
+                "prompt": "Which conversion directly makes ATP?",
+                "choices": [
+                  {
+                    "text": "Pyruvate to lactate"
+                  },
+                  {
+                    "text": "Phosphoenolpyruvate to pyruvate",
+                    "feedback": "Pyruvate kinase transfers phosphate to ADP. Lactate formation restores NAD⁺."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Four",
+              "feedback": "Each three-carbon molecule yields ATP twice. The four ATP formed leave a net gain of two per glucose after the earlier two are subtracted."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Count the three-carbon molecules and the ATP-producing reactions per molecule separately.",
+          "relationship": "logical"
+        },
+        {
+          "prompt": "A carbon label from glucose appears in alanine. Which intermediate can directly supply alanine’s three-carbon skeleton?",
+          "choices": [
+            {
+              "text": "Acetyl-CoA alone in one transamination",
+              "followUp": {
+                "prompt": "If the carbon skeleton is already present, what must be added to make alanine from pyruvate?",
+                "choices": [
+                  {
+                    "text": "An extra carbon atom"
+                  },
+                  {
+                    "text": "An amino group",
+                    "feedback": "A transamination exchanges the keto group for an amino group while preserving the three-carbon backbone."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Pyruvate",
+              "feedback": "Glycolysis makes pyruvate. Transfer of an amino group converts its three-carbon skeleton to alanine. This explains how sugar carbon can enter an amino acid."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Follow the number of carbons through the final reaction.",
+          "relationship": "mechanistic",
+          "reviewsQuestionId": "2014-Q06"
         }
       ],
       "map": {
         "id": "resp-glycolysis-fermentation",
-        "title": "Follow carbon, electron carriers, and ATP separately",
-        "layout": "sequence",
-        "takeaway": "Regenerating an ATP-producing pathway is different from producing ATP in the regeneration step.",
+        "title": "Where can pyruvate go after glycolysis?",
+        "layout": "comparison",
+        "takeaway": "Converting pyruvate to lactate regenerates NAD⁺ so glycolysis can continue making ATP. In a different pathway, pyruvate loses one carbon as CO₂ and contributes two to acetyl CoA.",
         "nodes": [
           {
             "label": "Glycolysis",
@@ -12518,6 +14234,34 @@
           "answerIndex": 1,
           "hint": "Track the carbon entering the Calvin cycle.",
           "relationship": "directional"
+        },
+        {
+          "prompt": "Linear electron flow has supplied enough NADPH, but the Calvin cycle still lacks ATP. What can cyclic flow around photosystem I provide?",
+          "choices": [
+            {
+              "text": "Extra NADPH without ATP",
+              "followUp": {
+                "prompt": "Does cyclic flow alone require fresh electrons from water splitting?",
+                "choices": [
+                  {
+                    "text": "Yes"
+                  },
+                  {
+                    "text": "No",
+                    "feedback": "In a complete cycle the electron returns, so there is no net electron loss to replace."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Extra ATP without net NADPH",
+              "feedback": "Electrons return through carriers that support a proton gradient. ATP synthase can use that gradient without a net reduction of NADP⁺."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Ask whether electrons finish on NADP⁺ or return to the same photosystem.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -12738,6 +14482,34 @@
           "answerIndex": 0,
           "hint": "A rate can depend on how many photons arrive.",
           "relationship": "conditional"
+        },
+        {
+          "prompt": "An antenna pigment absorbs a photon. What reaches a neighboring pigment before charge separation at the reaction center?",
+          "choices": [
+            {
+              "text": "The original pigment molecule",
+              "followUp": {
+                "prompt": "Where does the first stable separation of charge occur?",
+                "choices": [
+                  {
+                    "text": "Across every antenna pair"
+                  },
+                  {
+                    "text": "At the reaction center and its acceptor",
+                    "feedback": "A reaction-center electron passes to an acceptor, leaving a positive charge behind."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Excitation energy",
+              "feedback": "Excitation can move between pigments while the pigments remain bound in the complex. The excited reaction center can then donate an electron to an acceptor."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Distinguish movement of energy from movement of matter.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -12958,6 +14730,34 @@
           "answerIndex": 1,
           "hint": "A protective trait and a carbon-concentrating anatomy answer different questions.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A plant fixes carbon at night and releases stored carbon dioxide for the Calvin cycle by day in the same cells. What separates the two steps?",
+          "choices": [
+            {
+              "text": "Time, as in CAM",
+              "feedback": "Nighttime acid storage points to CAM. Typical C4 leaves instead move four-carbon acids between mesophyll and bundle sheath cells."
+            },
+            {
+              "text": "Cell type, as in typical C4 leaves",
+              "followUp": {
+                "prompt": "In typical C4 leaves, where does released carbon dioxide concentrate around Rubisco?",
+                "choices": [
+                  {
+                    "text": "Bundle sheath",
+                    "feedback": "Four-carbon compounds deliver carbon to bundle sheath cells, reducing oxygenation by Rubisco."
+                  },
+                  {
+                    "text": "Guard cell"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Identify what changed between the two observations.",
+          "relationship": "classification"
         }
       ],
       "map": {
@@ -13173,6 +14973,34 @@
           ],
           "answerIndex": 0,
           "hint": "Each bundle has its own pressure gradient.",
+          "relationship": "directional"
+        },
+        {
+          "prompt": "A source leaf loads sucrose into a sieve tube beside water-rich xylem. What happens locally before sap flows toward a sink?",
+          "choices": [
+            {
+              "text": "Water enters and pressure rises",
+              "feedback": "Added sucrose lowers solute potential. Water enters by osmosis, raising pressure at the source and driving bulk flow toward lower pressure."
+            },
+            {
+              "text": "Water leaves and pressure falls",
+              "followUp": {
+                "prompt": "At equal pressure, which side has lower water potential?",
+                "choices": [
+                  {
+                    "text": "The side with less dissolved sucrose"
+                  },
+                  {
+                    "text": "The side with more dissolved sucrose",
+                    "feedback": "More dissolved sucrose makes solute potential more negative."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Separate water crossing a membrane from sap moving along the tube.",
           "relationship": "directional"
         }
       ],
@@ -13394,6 +15222,34 @@
           "answerIndex": 0,
           "hint": "New layers are added on the outside of old xylem.",
           "relationship": "spatial"
+        },
+        {
+          "prompt": "A tree trunk increases in diameter beneath a mark made years ago. Which tissue makes new wood there?",
+          "choices": [
+            {
+              "text": "Shoot apical meristem",
+              "followUp": {
+                "prompt": "What tissue makes up most accumulated wood?",
+                "choices": [
+                  {
+                    "text": "Secondary phloem"
+                  },
+                  {
+                    "text": "Secondary xylem",
+                    "feedback": "Older secondary xylem persists inside the cambium."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Vascular cambium",
+              "feedback": "Vascular cambium forms secondary xylem inward and secondary phloem outward. Shoot tips add length to new growth."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "First distinguish thickening from elongation.",
+          "relationship": "spatial"
         }
       ],
       "map": {
@@ -13610,6 +15466,34 @@
           "answerIndex": 1,
           "hint": "Distinguish wall strength from internal pressure.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A young petiole bends while its supporting cells continue to elongate. Which feature fits those cells?",
+          "choices": [
+            {
+              "text": "Unevenly thickened primary walls",
+              "feedback": "Living collenchyma cells support growing organs while their primary walls can still expand. Mature sclerenchyma supplies more rigid support."
+            },
+            {
+              "text": "Rigid lignified secondary walls at maturity",
+              "followUp": {
+                "prompt": "Which tissue typically has lignified secondary walls?",
+                "choices": [
+                  {
+                    "text": "Sclerenchyma",
+                    "feedback": "Lignin reinforces secondary walls and limits further expansion."
+                  },
+                  {
+                    "text": "Collenchyma"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Match the wall to the need for further growth.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -13826,6 +15710,34 @@
           "answerIndex": 1,
           "hint": "Remaining expression domains may shift.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "In the simple ABC model, a flower loses B function but retains normal A and C domains. What replaces the third whorl of stamens?",
+          "choices": [
+            {
+              "text": "Petals",
+              "followUp": {
+                "prompt": "Which whorl normally has A and B together?",
+                "choices": [
+                  {
+                    "text": "Second",
+                    "feedback": "A and B specify petals in the second whorl. B and C specify stamens in the third."
+                  },
+                  {
+                    "text": "Third"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "Carpels",
+              "feedback": "Stamens require B and C. Removing B leaves C alone in the third whorl, specifying carpels."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Subtract only the lost function from the original combination.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -14046,6 +15958,34 @@
           "answerIndex": 0,
           "hint": "Join two cells, each with one set.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A fern spore grows into a gametophyte. Which event next changes chromosome number in the lineage leading to a new sporophyte?",
+          "choices": [
+            {
+              "text": "Fusion of gametes",
+              "feedback": "The spore and gametophyte are both haploid. The gametophyte makes haploid gametes by mitosis. Fusion restores diploidy."
+            },
+            {
+              "text": "Production of gametes by mitosis",
+              "followUp": {
+                "prompt": "Which product of meiosis develops into a fern gametophyte?",
+                "choices": [
+                  {
+                    "text": "A zygote"
+                  },
+                  {
+                    "text": "A spore",
+                    "feedback": "A haploid spore divides by mitosis. A diploid zygote develops into a sporophyte."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Write the ploidy before and after each event.",
+          "relationship": "temporal"
         }
       ],
       "map": {
@@ -14262,6 +16202,34 @@
           "answerIndex": 1,
           "hint": "Separate gene location from sex-dependent expression.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "Two heterozygotes produce offspring, but one homozygous genotype dies before birth. Among survivors, what fraction are heterozygotes if the other genotypes survive equally?",
+          "choices": [
+            {
+              "text": "Two thirds",
+              "feedback": "The original 1 to 2 to 1 ratio loses one group of one. The two heterozygote shares remain among three surviving shares."
+            },
+            {
+              "text": "One half",
+              "followUp": {
+                "prompt": "Among four equally likely fertilization outcomes, how many shares remain after one lethal share is removed?",
+                "choices": [
+                  {
+                    "text": "Four"
+                  },
+                  {
+                    "text": "Three",
+                    "feedback": "Sampling living offspring excludes the lethal outcome from the denominator."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Underline the population being sampled.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -14482,6 +16450,34 @@
           "answerIndex": 0,
           "hint": "The switch acts after the pigment allele is inherited.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A pigment requires two enzymes in sequence. Each gene has a functional dominant allele. In AaBb × AaBb with independent assortment, what fraction can make pigment?",
+          "choices": [
+            {
+              "text": "15/16",
+              "followUp": {
+                "prompt": "Does aaBB complete the first reaction if A supplies the first enzyme?",
+                "choices": [
+                  {
+                    "text": "Yes"
+                  },
+                  {
+                    "text": "No",
+                    "feedback": "Extra capacity at step two cannot restore the missing product of step one."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "9/16",
+              "feedback": "Both steps must work. The chance of at least one functional allele at each locus is three quarters, so multiply the two probabilities."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Decide whether the pathway needs either enzyme or both.",
+          "relationship": "causal"
         }
       ],
       "map": {
@@ -14698,6 +16694,34 @@
           ],
           "answerIndex": 1,
           "hint": "She has two copies of the locus.",
+          "relationship": "conditional"
+        },
+        {
+          "prompt": "A mother is heterozygous for an X-linked recessive trait and the father is unaffected. Among sons, what fraction are expected to express it?",
+          "choices": [
+            {
+              "text": "One half",
+              "feedback": "Given that the child is a son, count only which maternal X he receives. The factor of one half for sex belongs in a question about all children."
+            },
+            {
+              "text": "One quarter",
+              "followUp": {
+                "prompt": "Which sex chromosome does a typical XY son receive from his father?",
+                "choices": [
+                  {
+                    "text": "X"
+                  },
+                  {
+                    "text": "Y",
+                    "feedback": "The paternal Y leaves the mother as the source of his X."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Circle the words “among sons” before multiplying probabilities.",
           "relationship": "conditional"
         }
       ],
@@ -14916,6 +16940,34 @@
           "answerIndex": 0,
           "hint": "Crossovers can exchange distant segments.",
           "relationship": "causal"
+        },
+        {
+          "prompt": "A gamete has two different alleles at a marker on one chromosome pair. Why could an error at meiosis II still be possible?",
+          "choices": [
+            {
+              "text": "A crossover between the marker and centromere could make sisters differ there",
+              "feedback": "A crossover with a nonsister chromatid can change the marker on one sister. If those sisters then fail to separate, both alleles can enter one gamete."
+            },
+            {
+              "text": "Sister chromatids always have different alleles before crossing over",
+              "followUp": {
+                "prompt": "What normally separates during meiosis II?",
+                "choices": [
+                  {
+                    "text": "Sister chromatids",
+                    "feedback": "Homologs normally separate in the first division. Sisters separate in the second."
+                  },
+                  {
+                    "text": "Homologous chromosome pairs"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Check whether identical copies could have exchanged DNA before separation.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -15137,6 +17189,63 @@
           "answerIndex": 0,
           "hint": "Two exchanges can restore parental marker combinations.",
           "relationship": "mechanistic"
+        },
+        {
+          "prompt": "A testcross gives 410 AB, 390 ab, 110 Ab and 90 aB offspring. Which fraction estimates recombination?",
+          "choices": [
+            {
+              "text": "110/1000",
+              "followUp": {
+                "prompt": "Which pair differs from both parental combinations AB and ab?",
+                "choices": [
+                  {
+                    "text": "Ab and aB",
+                    "feedback": "Exchanging the association between loci produces both reciprocal combinations."
+                  },
+                  {
+                    "text": "AB and ab"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            },
+            {
+              "text": "200/1000",
+              "feedback": "The two abundant classes identify parental combinations here. Both reciprocal recombinant classes count, so add 110 and 90 before dividing."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Check that the reciprocal class is included.",
+          "relationship": "logical"
+        },
+        {
+          "prompt": "In a self-cross, the probability of retaining heterozygosity at both linked loci is 0.36. A third independent locus is heterozygous in the parent. What fraction retain heterozygosity at all three?",
+          "choices": [
+            {
+              "text": "0.18",
+              "feedback": "The linked pair has already been counted as one event. A heterozygote self-cross gives one half heterozygotes at the independent locus, so multiply 0.36 by 0.5."
+            },
+            {
+              "text": "0.36",
+              "followUp": {
+                "prompt": "If Aa self-fertilizes, how many of the four equally likely outcomes are Aa?",
+                "choices": [
+                  {
+                    "text": "Two",
+                    "feedback": "Aa and aA are two possible gamete orders yielding the same heterozygote."
+                  },
+                  {
+                    "text": "One"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Check which loci are already included in the given probability.",
+          "relationship": "logical",
+          "reviewsQuestionId": "2015-Q35"
         }
       ],
       "map": {
@@ -15358,6 +17467,34 @@
           "answerIndex": 1,
           "hint": "Compare otherwise equivalent allele pairs in both parental directions.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A gene is expressed only from its paternal copy. A healthy man carries a loss-of-function allele inherited from his mother. If he transmits it, which copy does his child receive from him?",
+          "choices": [
+            {
+              "text": "A permanently silenced maternal copy",
+              "followUp": {
+                "prompt": "Does resetting an imprint require changing the DNA sequence?",
+                "choices": [
+                  {
+                    "text": "Yes"
+                  },
+                  {
+                    "text": "No",
+                    "feedback": "An epigenetic mark can change while the allele sequence stays the same."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "A paternally marked mutant copy",
+              "feedback": "Imprints are reset during gamete formation. The variant was on the man’s silent maternal copy but becomes the paternal copy in his child."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Name the transmitting parent in each generation.",
+          "relationship": "conditional"
         }
       ],
       "map": {
@@ -15578,6 +17715,34 @@
           "answerIndex": 0,
           "hint": "Identify where the origin-dependent action occurs.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "A mother deposits a protein that sets early embryo polarity. Her embryos differ in their own genotype but start with the same polarity. Which genotype best predicts this early trait?",
+          "choices": [
+            {
+              "text": "The embryo’s alone",
+              "followUp": {
+                "prompt": "Which mechanism can place protein inside an unfertilized egg?",
+                "choices": [
+                  {
+                    "text": "Transcription by the later zygote"
+                  },
+                  {
+                    "text": "Production during egg development",
+                    "feedback": "The egg can contain stored maternal products before the zygote exists."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "The mother’s",
+              "feedback": "Maternal gene products enter the egg before the embryo expresses its own genes. Early polarity can therefore reflect the mother’s genotype."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Identify who made the protein before fertilization.",
+          "relationship": "temporal"
         }
       ],
       "map": {
@@ -15794,6 +17959,34 @@
           "answerIndex": 0,
           "hint": "Separate expression choice from origin.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A heterozygous female shows large patches expressing different alleles of an X-linked coat gene. Why do neighboring cells often share a color?",
+          "choices": [
+            {
+              "text": "They descend from a cell with the same X inactivated",
+              "feedback": "X inactivation is generally maintained through somatic divisions. Descendants of one precursor tend to express the same coat allele."
+            },
+            {
+              "text": "Each cell chooses a new active X every division",
+              "followUp": {
+                "prompt": "If a precursor inactivates its paternal X, which allele usually remains active for a gene subject to inactivation?",
+                "choices": [
+                  {
+                    "text": "Maternal",
+                    "feedback": "The inactivated chromosome contributes little expression of that gene."
+                  },
+                  {
+                    "text": "Paternal"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Explain why the pattern forms patches instead of independent speckles.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -16011,6 +18204,34 @@
           "answerIndex": 1,
           "hint": "Identify whether the protein already existed before the change.",
           "relationship": "classification"
+        },
+        {
+          "prompt": "Two tissues have equal amounts of the same mature messenger RNA but very different amounts of its protein. Which difference could directly explain the observation?",
+          "choices": [
+            {
+              "text": "Different numbers of introns in the same mature RNA",
+              "followUp": {
+                "prompt": "What does a ribosome synthesize from messenger RNA?",
+                "choices": [
+                  {
+                    "text": "A DNA copy"
+                  },
+                  {
+                    "text": "A polypeptide",
+                    "feedback": "Translation produces a polypeptide. Protein turnover then affects how much remains."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            },
+            {
+              "text": "Different rates of protein degradation",
+              "feedback": "Equal RNA abundance still allows differences in translation and protein lifetime. Faster breakdown lowers the protein pool at a given production rate."
+            }
+          ],
+          "answerIndex": 1,
+          "hint": "Compare production and removal of the product being measured.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -16228,6 +18449,34 @@
           "answerIndex": 1,
           "hint": "A small region can be marked directly.",
           "relationship": "functional"
+        },
+        {
+          "prompt": "Two tissues show the same DNA fragment pattern but one has much less transcript. Which measurement would test the RNA difference directly?",
+          "choices": [
+            {
+              "text": "A Northern blot",
+              "feedback": "A Northern blot detects RNA. A Southern blot detects DNA, so equal DNA bands can coexist with different levels of transcription."
+            },
+            {
+              "text": "A Southern blot",
+              "followUp": {
+                "prompt": "A Western blot detects which product?",
+                "choices": [
+                  {
+                    "text": "Protein",
+                    "feedback": "Antibody recognition on a Western blot reports the protein product."
+                  },
+                  {
+                    "text": "Genomic DNA"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Name the molecule whose abundance differs.",
+          "relationship": "logical"
         }
       ],
       "map": {
@@ -16444,6 +18693,34 @@
           "answerIndex": 1,
           "hint": "Check whether sequence was reversed or removed.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "A gene copy at a new site lacks the introns found in its parent gene. Which intermediate best explains that pattern?",
+          "choices": [
+            {
+              "text": "A spliced RNA copied back into DNA",
+              "feedback": "Splicing joins exons before reverse transcription. A copy of the processed RNA can therefore lack the original introns."
+            },
+            {
+              "text": "An unchanged segment of genomic DNA",
+              "followUp": {
+                "prompt": "What does ordinary duplication of the full genomic region copy?",
+                "choices": [
+                  {
+                    "text": "Only joined exons"
+                  },
+                  {
+                    "text": "Exons and introns",
+                    "feedback": "The genomic template still contains introns."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Find the stage when introns have already been removed.",
+          "relationship": "mechanistic"
         }
       ],
       "map": {
@@ -16660,6 +18937,35 @@
           "answerIndex": 1,
           "hint": "Subtract the expected homozygous fraction from one.",
           "relationship": "logical"
+        },
+        {
+          "prompt": "In a population at Hardy–Weinberg equilibrium, 36% show a recessive phenotype. What fraction are carriers?",
+          "choices": [
+            {
+              "text": "48%",
+              "feedback": "The recessive phenotype gives q² = 0.36, hence q = 0.6 and p = 0.4. Carriers have one of each allele, so 2pq = 0.48."
+            },
+            {
+              "text": "60%",
+              "followUp": {
+                "prompt": "What is the recessive allele frequency in this population?",
+                "choices": [
+                  {
+                    "text": "0.6",
+                    "feedback": "Two recessive copies are required for the phenotype. Take the square root to recover q."
+                  },
+                  {
+                    "text": "0.36"
+                  }
+                ],
+                "answerIndex": 0
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Write separate labels for the phenotype frequency, allele frequency and heterozygote frequency.",
+          "relationship": "logical",
+          "reviewsQuestionId": "2008-Q33"
         }
       ],
       "map": {
@@ -16875,6 +19181,34 @@
           ],
           "answerIndex": 0,
           "hint": "Consider whether chance can cause the same pattern.",
+          "relationship": "logical"
+        },
+        {
+          "prompt": "An allele stays at the same frequency for several generations. Can that observation alone exclude natural selection?",
+          "choices": [
+            {
+              "text": "No, opposing effects can balance",
+              "feedback": "At a balanced polymorphism, selection can maintain an intermediate frequency. Stability alone does not identify the mechanism."
+            },
+            {
+              "text": "Yes, any selection must change the frequency",
+              "followUp": {
+                "prompt": "If the allele increases survival but reduces mating success, what should you compare?",
+                "choices": [
+                  {
+                    "text": "Survival alone"
+                  },
+                  {
+                    "text": "Total reproductive success across genotypes",
+                    "feedback": "A gain at one life stage can be offset by a loss at another."
+                  }
+                ],
+                "answerIndex": 1
+              }
+            }
+          ],
+          "answerIndex": 0,
+          "hint": "Ask whether more than one process could produce the observation.",
           "relationship": "logical"
         }
       ],

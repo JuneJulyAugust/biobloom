@@ -7,7 +7,7 @@ import pg from 'pg'
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 
 import { GET, POST } from '@/app/api/study/review/route'
-import { recordReviewEvent } from '@/lib/review/postgres-review'
+import { loadStudentReviewSnapshot, recordReviewEvent } from '@/lib/review/postgres-review'
 import { REVIEW_START_DATE } from '@/lib/review/scheduler'
 
 const testDatabaseUrl = process.env.BIOBLOOM_REVIEW_TEST_DATABASE_URL
@@ -110,7 +110,7 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     const get = (studentId: string, date?: string) =>
       GET(new Request(endpoint + '?studentId=' + studentId + (date ? '&date=' + date : ''))).then(response => response.json())
     expect(await get(fakeStudent)).toEqual({
-      states: {}, session: null, events: [], dailyAnswers: {}, attemptHistory: {}, labCompletionDates: {},
+      states: {}, session: null, events: [], dailyAnswers: {}, attemptHistory: {}, labCompletionDates: {}, savedSizes: {}, priorLabRuns: {},
     })
     const attempt = {
       action: 'record_event', studentId: fakeStudent, questionId: '2022-Q27',
@@ -119,14 +119,34 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     }
     expect(await post({ ...attempt, clientEventId: 'early-justification', eventType: 'justification_probe' }))
       .toEqual({ duplicate: false, state: null })
+    const missed = { ...attempt, studentId: 'before-after', answeredAt: '2025-12-12T03:00:00.000Z' }
+    const original = await post(missed)
+    const check = { ...missed, eventType: 'post_transfer', independent: false, correct: true, selectedChoiceIds: ['a', 'c'], clientEventId: 'checked' }
+    for (const invalid of [{ independent: true }, { selectedChoiceIds: [] }, { selectedChoiceIds: ['a', 'a'] }]) {
+      const response = await POST(new Request(endpoint, { method: 'POST', body: JSON.stringify({ ...check, ...invalid }) }))
+      expect(response.status).toBe(400)
+    }
+    expect(await post(check)).toEqual({ duplicate: false, state: null })
+    expect(await post({ ...check, clientEventId: 'another-device', selectedChoiceIds: ['d'], correct: false })).toEqual({ duplicate: true, state: null })
+    const paired = await get('before-after', earlyDate)
+    expect(paired.dailyAnswers[attempt.questionId]).toEqual({
+      correct: false, selectedChoiceIds: ['a'], recheck: { correct: true, selectedChoiceIds: ['a', 'c'] },
+    })
+    expect(paired.states[attempt.questionId]).toEqual(original.state)
+    expect(paired.events).toHaveLength(2)
+    expect(paired.events[1].studyDate).toBe('2025-12-11')
+    expect((await get('before-after', laterDate)).dailyAnswers).toEqual({})
+    const syncedLate = await post({ ...attempt, studentId: 'delayed-write', answeredAt: '2026-12-02T02:00:00.000Z' })
+    expect(syncedLate.state.lastMissDate).toBe('2026-12-01')
+    const today = (await database.query("select (now() at time zone 'America/New_York')::date::text as date")).rows[0].date
     expect(await post(attempt)).toMatchObject({
-      duplicate: false, state: { questionId: '2022-Q27', lastMissDate: earlyDate, justified: false },
+      duplicate: false, state: { questionId: '2022-Q27', lastMissDate: today, justified: false },
     })
     expect(await post({ ...attempt, correct: true })).toEqual({ duplicate: true, state: null })
     expect(await post({
       ...attempt, clientEventId: 'reason', eventType: 'justification_probe', correct: true,
       justificationKind: 'proves', relationshipKind: 'causal',
-    })).toMatchObject({ state: { justified: true } })
+    })).toMatchObject({ state: { justified: false } })
     expect(await post({ ...attempt, clientEventId: 'show', eventType: 'reveal' })).toMatchObject({ duplicate: false })
     await post({
       ...attempt, clientEventId: 'transfer', eventType: 'transfer_probe', selectedChoiceIds: ['b'],
@@ -146,7 +166,7 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     const sessionInput = {
       action: 'save_session', id: 'first', studentId: fakeStudent,
       localDate: REVIEW_START_DATE, dayType: 'weekday',
-      deck: { localDate: earlyDate, items: [], recommendedLabIds: ['lab-test'] },
+      deck: { localDate: earlyDate, items: [{ id: 'one' }, { id: 'two' }], recommendedLabIds: ['lab-test'] },
     }
     await post({ ...sessionInput, cursor: 0, completedAt: null, labRuns: {} })
     expect(await get(fakeStudent)).toMatchObject({ session: { completedAt: null, cursor: 0 } })
@@ -156,9 +176,30 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     })
     await post({
       ...sessionInput, id: 'later', cursor: 1, localDate: laterDate, completedAt: null,
+      deck: { ...sessionInput.deck, localDate: laterDate },
       labRuns: { 'lab-test': completed },
     })
 
+    const partial = { ...completed, labId: 'lab-incomplete', completed: false,
+      currentStepId: 's2', history: [{ stepId: 's1', response: { choiceId: 'b' } }] }
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: { 'lab-incomplete': partial } })
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: {
+      'lab-incomplete': { ...partial, history: [], currentStepId: 's1' },
+    } })
+    expect((await get(fakeStudent, laterDate)).priorLabRuns['lab-incomplete']).toEqual(partial)
+    await post({ ...sessionInput, cursor: 2, completedAt: null, labRuns: {
+      'lab-incomplete': { ...partial, restart: 1, history: [], currentStepId: 's1' },
+    } })
+    expect((await get(fakeStudent, laterDate)).priorLabRuns['lab-incomplete'].history).toEqual([])
+    for (const stepId of ['first', 'follow-up/1', 'retry', 'prediction']) {
+      const choice = { ...attempt, clientEventId: 'pick-' + stepId, independent: false,
+        eventType: stepId === 'prediction' ? 'lab_prediction' : 'practice_choice',
+        questionId: 'lab/lab-test#1', labId: 'lab-test', stepId, selectedChoiceIds: ['b'] }
+      expect(await post(choice)).toEqual({ duplicate: false, state: null })
+      expect(await post(choice)).toEqual({ duplicate: true, state: null })
+    }
+    const saved = await database.query("select step_id, selected_choice_ids from review_events where question_id = 'lab/lab-test#1' order by id")
+    expect(saved.rows).toEqual(['first', 'follow-up/1', 'retry', 'prediction'].map(step_id => ({ step_id, selected_choice_ids: ['b'] })))
     await database.query("insert into chapters (id, number, title, focus) values ('migration-chapter', 1, 'Test chapter', '')")
     await database.query(`
       insert into questions (
@@ -172,16 +213,48 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
         ['2022-Q27', fakeStudent, [choice], correct, number],
       )
     }
+    // A delayed lab autosave cannot rewind a finished deck or erase a completed run.
+    await post({ ...sessionInput, cursor: 0, completedAt: null, labRuns: { 'lab-test': { ...completed, completed: false } } })
     const snapshot = await get(fakeStudent)
+    expect(snapshot.session.labRuns['lab-test'].completed).toBe(true)
+    expect(snapshot.savedSizes).toEqual({ [earlyDate]: 2, [laterDate]: 2 })
     expect(snapshot.session).toMatchObject({ id: 'first', cursor: 2, completedAt: '2026-11-30T14:00:00.000Z' })
     expect(snapshot.dailyAnswers).toEqual({ '2022-Q27': { correct: true, selectedChoiceIds: ['b'] } })
     expect(snapshot.attemptHistory['2022-Q27']).toMatchObject([
       { attemptNumber: 1, isCorrect: false }, { attemptNumber: 2, isCorrect: true },
     ])
+    expect(snapshot.events).toContainEqual(expect.objectContaining({ eventType: 'transfer_probe', confidence: 'unsure' }))
     expect(snapshot.events.map((event: { eventType: string }) => event.eventType))
       .toEqual(['justification_probe', 'card_attempt', 'justification_probe', 'transfer_probe', 'lab_step', 'verify_claim'])
     expect(snapshot.labCompletionDates).toEqual({ 'lab-test': earlyDate })
     expect(await get('other-student', laterDate)).toMatchObject({ events: [], states: {}, session: null, labCompletionDates: {} })
+  })
+
+  it('uses actual study dates for mastery and separates browser and chapter practice', async () => {
+    const studentId = 'study-dates'
+    const input = { studentId, questionId: 'spaced', correct: true, independent: true, localDate: earlyDate }
+    const submit = (clientEventId: string, localDate: string) => recordReviewEvent(databaseUrl, {
+      ...input, clientEventId, localDate, eventType: 'card_attempt',
+    })
+    await submit('first', earlyDate)
+    const second = await submit('second', '2026-12-23')
+    expect(second.state?.independentSuccessDates).toHaveLength(1)
+    await database.query(`update review_states set independent_success_dates =
+      array[((now() at time zone 'America/New_York')::date - 7)::text] where student_id = $1`, [studentId])
+    expect((await submit('third', laterDate)).state?.status).toBe('learning')
+    expect((await recordReviewEvent(databaseUrl, {
+      ...input, localDate: laterDate, clientEventId: 'justify', eventType: 'justification_probe', justificationKind: 'proves',
+    })).state?.status).toBe('mastered')
+    for (const eventType of ['chapter_attempt', 'browser_attempt'] as const) {
+      expect((await recordReviewEvent(databaseUrl, {
+        ...input, eventType, questionId: eventType, localDate: laterDate, clientEventId: eventType,
+      })).state).toBeNull()
+    }
+    const snapshot = await loadStudentReviewSnapshot(databaseUrl, studentId, laterDate)
+    expect(snapshot.dailyAnswers.spaced?.reasonAnswered).toBe(true)
+    expect(snapshot.dailyAnswers.chapter_attempt?.correct).toBe(true)
+    expect(snapshot.dailyAnswers.browser_attempt).toBeUndefined()
+    expect(Object.keys(snapshot.states)).toEqual(['spaced'])
   })
 
   it('rolls back the event when its mastery state cannot be written', async () => {

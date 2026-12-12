@@ -21,7 +21,7 @@ export function label(
   anchor: 'start' | 'middle' | 'end' = 'middle'
 ) {
   return (
-    <text x={x} y={y} fill={color} textAnchor={anchor} fontSize={size} fontWeight="600">
+    <text x={x} y={y} fill={color === gold ? '#855113' : color} textAnchor={anchor} fontSize={size} fontWeight="600">
       {text}
     </text>
   )
@@ -37,6 +37,20 @@ export function arrow(x: number, y: number, end: number, color = ink) {
     </g>
   )
 }
+export function leukocyte(i: number) {
+  const purple = '#725596'
+  return <>
+    <circle cx="85" cy="38" r="33" fill="#eeeaf7" stroke={teal} strokeWidth="1.5" />
+    {i === 0 && <>
+      {series(24, n => dot(85 + Math.sin(n * 1.7) * (18 + n % 12), 38 + Math.cos(n * 1.7) * (18 + n % 12), 1.4, '#c49bbf'))}
+      <path d="M71 32 Q78 56 99 32" fill="none" stroke={purple} strokeWidth="5" />
+      {dot(70, 31, 10, purple)}{dot(84, 49, 11, purple)}{dot(100, 30, 10, purple)}
+    </>}
+    {i === 1 && <path d="M94 16 C55 5 54 68 94 59 Q113 49 91 46 Q73 36 95 30 Q108 24 94 16" fill={purple} />}
+    {i === 2 && dot(81, 38, 26, purple)}
+  </>
+}
+
 export function bilayer(y: number, gap = 0) {
   return (
     <g>

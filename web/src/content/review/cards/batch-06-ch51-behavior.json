@@ -2,7 +2,7 @@
   {
     "questionId": "2003-Q31",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "ba96851f1081",
     "status": "verified",
     "responseFormat": "combination",
@@ -19,7 +19,7 @@
     "takeaway": "Migratory birds orient using multiple reference frameworks: a sun compass, nocturnal star patterns, and Earth's magnetic field.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which combination of environmental reference frameworks (sun, constellations, Earth's magnetic field) can migrating birds use for orientation?",
+      "askedFor": "A compass supplies a direction, even when it cannot give a position. A migrating bird may use the sun by day, the stars at night and magnetic information under cloud cover. Changing conditions make several reference systems useful.",
       "entities": [
         "migratory birds",
         "sun compass with circadian clock",
@@ -56,7 +56,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: diurnal birds use a sun compass (I), but nocturnal star patterns (II) and magnetoreception (III) also work.",
+        "rowSummary": "Diurnal birds use a sun compass (I), but nocturnal star patterns (II) and magnetoreception (III) also work.",
         "diagramFocus": "proximate"
       },
       {
@@ -87,7 +87,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: birds use the sun (I) and constellations (II), but this wrongly excludes magnetoreception of Earth's magnetic field (III).",
+        "rowSummary": "Birds use the sun (I) and constellations (II), but this wrongly excludes magnetoreception of Earth's magnetic field (III).",
         "diagramFocus": "proximate"
       },
       {
@@ -118,7 +118,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: sun (I) and magnetic cues (III) are real, but nocturnal migrants also orient using constellations (II).",
+        "rowSummary": "Sun (I) and magnetic cues (III) are real, but nocturnal migrants also orient using constellations (II).",
         "diagramFocus": "proximate"
       },
       {
@@ -197,7 +197,7 @@
   {
     "questionId": "2004-Q24",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "06a23d82acaa",
     "status": "verified",
     "responseFormat": "single",
@@ -214,7 +214,7 @@
     "takeaway": "Territory owners defend primarily against conspecifics sharing the same niche and typically retain territories through ritualized displays.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which statement accurately describes general principles of animal territorial defense and agonistic contests?",
+      "askedFor": "Ask which intruder wants the same nest sites, mates or food. Another member of the same species often competes for all three. Threat displays can settle the contest while avoiding the injury cost of a fight.",
       "entities": [
         "territory owners (residents)",
         "intruders",
@@ -265,7 +265,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: resident owners value the familiar territory more and defend aggressively, while intruders typically withdraw.",
+        "rowSummary": "Resident owners value the familiar territory more and defend aggressively, while intruders typically withdraw.",
         "diagramFocus": "ultimate"
       },
       {
@@ -337,7 +337,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: territorial contests are commonly ritualized through songs and displays to settle disputes without costly injury.",
+        "rowSummary": "Territorial contests are commonly ritualized through songs and displays to settle disputes without costly injury.",
         "diagramFocus": "proximate"
       }
     ],
@@ -379,7 +379,7 @@
   {
     "questionId": "2005-Q37",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "eda0a9137be6",
     "status": "verified",
     "responseFormat": "single",
@@ -396,7 +396,7 @@
     "takeaway": "In polygyny, males compete in displays or territories and females choose; female lek competition with male choice reverses sex roles.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which statement does NOT characterize a polygynous mating system (one male mating with multiple females)?",
+      "askedFor": "Polygyny means that one male can mate with several females. In a typical lek, males compete for display sites and females visit to choose. Keep track of who displays and who chooses before looking for the exception.",
       "entities": [
         "polygyny",
         "communal displays (leks)",
@@ -555,7 +555,7 @@
   {
     "questionId": "2008-Q09",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d72559545195",
     "status": "verified",
     "responseFormat": "single",
@@ -572,7 +572,7 @@
     "takeaway": "Tight spherical fish schools reduce individual predation via the confusion effect, preventing predators from isolating one moving target.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "What anti-predator advantage do small fish gain by packing into a tight spherical school upon encountering a predator?",
+      "askedFor": "A school can protect a fish in several ways. If the predator struggles to track one moving target among many, the mechanism is confusion. A smaller chance of being the individual caught simply because there are many fish is dilution.",
       "entities": [
         "schooling small fish",
         "predator encounter",
@@ -622,7 +622,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: a dense swirling school is highly conspicuous, not cryptic, so it does not attract less attention.",
+        "rowSummary": "A dense swirling school is highly conspicuous, not cryptic, so it does not attract less attention.",
         "diagramFocus": "ultimate"
       },
       {
@@ -644,7 +644,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong mechanism: balling up does not mimic a predator; it impairs predator targeting through sensory confusion.",
+        "rowSummary": "Balling up does not mimic a predator; it impairs predator targeting through sensory confusion.",
         "diagramFocus": "ultimate"
       },
       {
@@ -666,7 +666,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: packing into a swirling ball constrains straight-line fleeing rather than increasing rapid escape speed.",
+        "rowSummary": "Packing into a swirling ball constrains straight-line fleeing rather than increasing rapid escape speed.",
         "diagramFocus": "ultimate"
       },
       {
@@ -736,7 +736,7 @@
   {
     "questionId": "2009-Q27",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e58c18395655",
     "status": "verified",
     "responseFormat": "single",
@@ -753,7 +753,7 @@
     "takeaway": "A critical period for bird song learning is demonstrated when adult songs match those heard during juvenile exposure.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which empirical observation provides direct evidence for a developmental critical (sensitive) period for song learning in certain birds?",
+      "askedFor": "To test for a sensitive period, change when a bird hears a tutor and observe its song later. A lasting effect of juvenile exposure despite later alternatives is evidence that timing matters. Similar songs alone cannot establish the learning window.",
       "entities": [
         "critical (sensitive) period",
         "juvenile song exposure",
@@ -842,7 +842,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: singing normally without ever hearing the song indicates innate vocalization, not learned critical-period song.",
+        "rowSummary": "Singing normally without ever hearing the song indicates innate vocalization, not learned critical-period song.",
         "diagramFocus": "proximate"
       },
       {
@@ -873,7 +873,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: deafening tests sensorimotor auditory-feedback crystallization rather than directly showing juvenile tutor-song acquisition.",
+        "rowSummary": "Deafening tests sensorimotor auditory-feedback crystallization rather than directly showing juvenile tutor-song acquisition.",
         "diagramFocus": "proximate"
       },
       {
@@ -949,7 +949,7 @@
   {
     "questionId": "2012-Q47",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "43b4a83d94be",
     "status": "verified",
     "responseFormat": "single",
@@ -966,7 +966,7 @@
     "takeaway": "Conspicuous, risky male courtship displays evolve via intersexual selection when female mate choice rewards vigorous performance with more matings.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "What evolutionary explanation accounts for males performing conspicuous, predator-attracting courtship displays when males contribute only sperm?",
+      "askedFor": "A conspicuous male may attract both predators and mates. Selection depends on the descendants he leaves. If the gain in matings outweighs the survival cost, female preference can favor a risky display.",
       "entities": [
         "conspicuous male courtship displays",
         "female mate choice (intersexual selection)",
@@ -1139,7 +1139,7 @@
   {
     "questionId": "2013-Q45",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "1bf62886165e",
     "status": "verified",
     "responseFormat": "single",
@@ -1156,7 +1156,7 @@
     "takeaway": "Under Hamilton's rule (rB > C), maternal sacrifice with r=0.5, C=0.25, and B=p-0.25 requires baby escape probability p>75%.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "What minimum escape probability p for the baby antelope makes maternal self-sacrifice match or exceed baseline inclusive fitness under Hamilton's rule?",
+      "askedFor": "Compare rescue with the original chance of escape. The calf gains only the increase above 0.25. Weight that gain by one half for relatedness and compare it with the mother’s lost 0.25. Equality gives the threshold. A net benefit requires exceeding it.",
       "entities": [
         "mother-offspring relatedness (r = 0.5)",
         "baseline escape probability (0.25 for both)",
@@ -1322,7 +1322,7 @@
   {
     "questionId": "2015-Q40",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "91055ca11f0d",
     "status": "verified",
     "responseFormat": "single",
@@ -1339,7 +1339,7 @@
     "takeaway": "Haplodiploid full sisters share 100% of their paternal half (1/2) plus half of their maternal half (1/4), totaling 3/4.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "What average fraction of DNA is shared by descent between two diploid female worker bees with the same haploid drone father and diploid queen mother?",
+      "askedFor": "The father is haploid, so both daughters inherit the same paternal half. Their mother is diploid, so on average they also share half of the maternal half. Adding the two contributions gives 1/2 + 1/4.",
       "entities": [
         "haplodiploid sex determination",
         "haploid drone father (mitotic sperm)",
@@ -1512,7 +1512,7 @@
   {
     "questionId": "2016-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "a82df2ec8947",
     "status": "verified",
     "responseFormat": "single",
@@ -1529,7 +1529,7 @@
     "takeaway": "First cousins share r=0.125; expected indirect benefit rB=0.125(3.6)=0.45 is below cost C=1, so Hamilton's rule opposes rescue.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "What is the coefficient of relatedness r between first cousins A and B, and does Hamilton's rule (rB > C) favor A attempting a fatal rescue with 40% success?",
+      "askedFor": "First cousins share two grandparents. Each path contributes one sixteenth, for a total of one eighth. Multiply that by the expected additional offspring from rescue before comparing with the rescuer’s cost. This is a model of selection, not moral advice.",
       "entities": [
         "first cousins (r = 0.125)",
         "40% rescue probability",
@@ -1661,7 +1661,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: decision is right, but r = 0.0625 counts only one shared grandparent instead of two (r = 0.125).",
+        "rowSummary": "Decision is right, but r = 0.0625 counts only one shared grandparent instead of two (r = 0.125).",
         "diagramFocus": "ultimate"
       },
       {
@@ -1692,7 +1692,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: r = 0.125 is right, but omitting the 40% success probability wrongly makes rB look like 1.125 instead of 0.45.",
+        "rowSummary": "R = 0.125 is right, but omitting the 40% success probability wrongly makes rB look like 1.125 instead of 0.45.",
         "diagramFocus": "ultimate"
       }
     ],
@@ -1734,7 +1734,7 @@
   {
     "questionId": "2017-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "9654e6bbe874",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1754,7 +1754,7 @@
     "takeaway": "Optimal foraging lengthens patch time with greater travel distance and balances encounter rates against handling profitability, sometimes ignoring poor prey.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which statements accurately describe optimal foraging predictions when food densities, patch distances, and prey handling costs vary?",
+      "askedFor": "Compare food gained with total time spent traveling, searching and handling prey. Expensive travel makes it worthwhile to stay longer in a patch. Within a patch, handling a poor item can cost the chance to take a better one.",
       "entities": [
         "optimal foraging rate maximization",
         "marginal value theorem (patch residence vs travel distance)",
@@ -1830,7 +1830,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: lower handling time can give a rarer prey higher profitability (energy per handling time), making it preferred.",
+        "rowSummary": "Lower handling time can give a rarer prey higher profitability (energy per handling time), making it preferred.",
         "diagramFocus": "ultimate"
       },
       {
@@ -1849,7 +1849,7 @@
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: high encounter rate (low search time) or greater energy payoff can make a harder, abundant prey optimal.",
+        "rowSummary": "High encounter rate (low search time) or greater energy payoff can make a harder, abundant prey optimal.",
         "diagramFocus": "ultimate"
       },
       {
@@ -1868,7 +1868,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: optimal diet theory predicts ignoring prey whose handling profitability falls below the habitat's expected gain rate.",
+        "rowSummary": "Optimal diet theory predicts ignoring prey whose handling profitability falls below the habitat's expected gain rate.",
         "diagramFocus": "ultimate"
       }
     ],
@@ -1910,7 +1910,7 @@
   {
     "questionId": "2018-Q31",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d6969680e9e3",
     "status": "verified",
     "responseFormat": "single",
@@ -1927,7 +1927,7 @@
     "takeaway": "Increased herd survival and reproduction is an ultimate (evolutionary fitness) cause, whereas memory, recognition, and social bonds are proximate mechanisms.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which listed explanation for matriarchal herd leadership is an ultimate evolutionary fitness cause rather than a proximate mechanism?",
+      "askedFor": "Imagine filming the behavior. Recognition, memory and social cues can explain what makes an individual act now. A benefit to survival or reproduction answers a different question about why the behavior persisted over generations.",
       "entities": [
         "proximate causation (HOW: cognition, learning, development)",
         "ultimate causation (WHY: survival and reproductive fitness)",
@@ -2077,7 +2077,7 @@
   {
     "questionId": "2018-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6e4fe3fde479",
     "status": "verified",
     "responseFormat": "single",
@@ -2094,7 +2094,7 @@
     "takeaway": "Watching another female court a dull male guppy triggers social mate-choice copying, overriding innate preference for brighter unpaired males.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which of the three male guppies will the focal female prefer and what behavioral mechanism explains that preference?",
+      "askedFor": "The dull male’s appearance stays the same. What changes is the information another female provides by associating with him. A shift in preference after that observation is evidence for social learning.",
       "entities": [
         "female guppy (Poecilia reticulata)",
         "innate bright-coloration preference",
@@ -2131,7 +2131,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: dull color aids camouflage, but female guppies do not prefer unpaired dull males over bright or paired ones.",
+        "rowSummary": "Dull color aids camouflage, but female guppies do not prefer unpaired dull males over bright or paired ones.",
         "diagramFocus": "ultimate"
       },
       {
@@ -2287,7 +2287,7 @@
   {
     "questionId": "2020-Q33",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "9d3fe3991515",
     "status": "verified",
     "responseFormat": "combination",
@@ -2304,7 +2304,7 @@
     "takeaway": "Cooperative-breeding non-breeding males gain indirect fitness by helping kin and disperse when external breeding territories open, dissolving the family.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which conclusions (I-IV) follow from evolutionary theory of animal families and cooperative breeding when some mature males stay at the natal nest without breeding?",
+      "askedFor": "A helper can gain indirect fitness by raising relatives when independent breeding sites are scarce. Once sites open, the payoff from leaving changes. Compare that prediction with what happens to the family group.",
       "entities": [
         "non-breeding helpers at the nest",
         "kin selection (indirect fitness)",
@@ -2443,7 +2443,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: I and II hold, but IV fails because unrelated stepparents reduce relatedness and destabilize nest cooperation.",
+        "rowSummary": "I and II hold, but IV fails because unrelated stepparents reduce relatedness and destabilize nest cooperation.",
         "diagramFocus": "ultimate"
       },
       {
@@ -2474,7 +2474,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: includes both false predictions—natal food favors staying (III) and unrelated stepparents erode cooperation (IV).",
+        "rowSummary": "Includes both false predictions—natal food favors staying (III) and unrelated stepparents erode cooperation (IV).",
         "diagramFocus": "ultimate"
       }
     ],
@@ -2516,7 +2516,7 @@
   {
     "questionId": "2021-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f5d7b4d0749c",
     "status": "verified",
     "responseFormat": "single",
@@ -2533,7 +2533,7 @@
     "takeaway": "Coordinated schooling redistribution toward two newly released food patches demonstrates collective cognition emerging from local social interactions.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which behavioral category describes a fish school reorganizing collectively to exploit two newly introduced food locations?",
+      "askedFor": "Track how the distribution of the whole school changes when food appears at two sites. Local responses to neighbors can coordinate the group even if no single fish knows the full distribution. The photographs show the pattern more directly than the decision process.",
       "entities": [
         "Pagrus major fish school",
         "two time-released food locations",
@@ -2561,7 +2561,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: habituation reduces response to repeated harmless stimuli, whereas the school actively gathers at new food.",
+        "rowSummary": "Habituation reduces response to repeated harmless stimuli, whereas the school actively gathers at new food.",
         "diagramFocus": "learning"
       },
       {
@@ -2611,7 +2611,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: operant conditioning shapes individual behavior via trial-and-error reinforcement, not instant school coordination.",
+        "rowSummary": "Operant conditioning shapes individual behavior via trial-and-error reinforcement, not instant school coordination.",
         "diagramFocus": "learning"
       },
       {
@@ -2633,7 +2633,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: phenotypic plasticity alters phenotype across developmental environments, not instantaneous collective schooling patterns.",
+        "rowSummary": "Phenotypic plasticity alters phenotype across developmental environments, not instantaneous collective schooling patterns.",
         "diagramFocus": "proximate"
       },
       {
@@ -2655,7 +2655,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: redirected behavior shifts action onto an inappropriate substitute object, whereas the fish target real food.",
+        "rowSummary": "Redirected behavior shifts action onto an inappropriate substitute object, whereas the fish target real food.",
         "diagramFocus": "proximate"
       }
     ],
@@ -2699,7 +2699,7 @@
   {
     "questionId": "2021-Q33",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "087b62e2976b",
     "status": "verified",
     "responseFormat": "single",
@@ -2716,7 +2716,7 @@
     "takeaway": "Leave FOOD1 (3.33 cal/min): FOOD2's expected rate is 1000/274 = 3.65 cal/min, even though worst-case is 3.03 cal/min.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Should an Alces alces individual encountering FOOD1 eat it or leave to search for FOOD2 to maximize overall energy gain rate?",
+      "askedFor": "The abundant food yields 100/30 calories per minute. For the alternative, weight each search time by its probability to get 94 minutes, then add 180 minutes of eating. Compare 1,000/274 with 100/30 over repeated cycles.",
       "entities": [
         "FOOD1 rate (100 cal / 30 min = 3.33 cal/min)",
         "FOOD2 expected search time (0.8 x 80 + 0.2 x 150 = 94 min)",
@@ -2754,7 +2754,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: leaving is right, but worst-case FOOD2 (1000/330 = 3.03 cal/min) is lower than FOOD1 (3.33 cal/min).",
+        "rowSummary": "Leaving is right, but worst-case FOOD2 (1000/330 = 3.03 cal/min) is lower than FOOD1 (3.33 cal/min).",
         "diagramFocus": "ultimate"
       },
       {
@@ -2908,7 +2908,7 @@
   {
     "questionId": "2022-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "975b35210a98",
     "status": "verified",
     "responseFormat": "single",
@@ -2925,7 +2925,7 @@
     "takeaway": "Canaries remain open-ended seasonal song learners across life stages, whereas white-crowned sparrows permanently crystallize song after one juvenile period.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which statement about song learning in white-crowned sparrows versus canaries is FALSE?",
+      "askedFor": "Hearing a song, memorizing it and producing a stable adult version can occur at different ages. Compare a canary that can revise its song seasonally with a white-crowned sparrow that usually learns its local pattern during an early sensitive period.",
       "entities": [
         "white-crowned sparrow (closed-ended learner)",
         "canary (open-ended seasonal learner)",
@@ -2982,7 +2982,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True (not key): white-crowned sparrows deprived of early song cannot learn normal adult song after the critical window.",
+        "rowSummary": "White-crowned sparrows deprived of early song cannot learn normal adult song after the critical window.",
         "diagramFocus": "proximate"
       },
       {
@@ -3002,7 +3002,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True (not key): white-crowned sparrows combine an innate genetic preference for conspecific song with learned dialect details.",
+        "rowSummary": "White-crowned sparrows combine an innate genetic preference for conspecific song with learned dialect details.",
         "diagramFocus": "proximate"
       },
       {
@@ -3023,7 +3023,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True (not key): young white-crowned sparrows attend selectively to unfamiliar conspecific songs while sharpening their song.",
+        "rowSummary": "Young white-crowned sparrows attend selectively to unfamiliar conspecific songs while sharpening their song.",
         "diagramFocus": "proximate"
       },
       {
@@ -3052,7 +3052,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "True (not key): canaries stay seasonally plastic while white-crowned sparrows permanently crystallize their adult song.",
+        "rowSummary": "Canaries stay seasonally plastic while white-crowned sparrows permanently crystallize their adult song.",
         "diagramFocus": "proximate"
       }
     ],
@@ -3284,7 +3284,7 @@
   {
     "questionId": "2023-Q32",
     "chapterNumber": 51,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "251235537039",
     "status": "verified",
     "responseFormat": "single",
@@ -3301,7 +3301,7 @@
     "takeaway": "Using a map establishes spatial orientation relative to a reference frame, while following directions guides route-level navigation to a destination.",
     "diagramSpecId": "behavior-proximate-ultimate",
     "verifySteps": {
-      "askedFor": "Which ordered pair of spatial behavior terms matches (1) consulting a map and (2) following a local gentleman's directions, respectively?",
+      "askedFor": "A map can help you work out where you are and which way you face. A sequence of turns helps you reach a destination. The question separates establishing a reference direction from following a route.",
       "entities": [
         "using a map (spatial orientation)",
         "following route directions (navigation)",
@@ -3351,7 +3351,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: migration is regular seasonal long-distance movement, not obtaining local directions to a farm.",
+        "rowSummary": "Migration is regular seasonal long-distance movement, not obtaining local directions to a farm.",
         "diagramFocus": "proximate"
       },
       {
@@ -3432,7 +3432,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: reading a map is spatial orientation, not regular long-distance seasonal migration.",
+        "rowSummary": "Reading a map is spatial orientation, not regular long-distance seasonal migration.",
         "diagramFocus": "proximate"
       }
     ],

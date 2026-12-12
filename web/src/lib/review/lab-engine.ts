@@ -23,6 +23,7 @@ export type LabStepRecord = {
 }
 
 export type LabRunState = {
+  restart?: number
   labId: string
   currentStepId: string | 'complete'
   attemptsOnCurrentStep: number

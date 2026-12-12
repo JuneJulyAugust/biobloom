@@ -7,7 +7,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "immune-cell-hierarchy": [2, 1, 4],
       "2023-Q03": [1, 2, 5, 10],
       "lab-immune-cell-identity": [1, 4, 6],
-      "lab-histology-atlas": [2],
+      "lab-histology-atlas": [2, 7],
     },
   },
   "Antiviral signals and their recipients": {
@@ -54,6 +54,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "immune-inflammation-route": [3, 6],
       "2022-Q27": [3, 7],
       "lab-complement-antibodies": [4, 3, 6],
+      "lab-exam-disease-mechanisms": [7],
     },
   },
   "Who recognizes a target cell?": {
@@ -95,6 +96,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "endocrine-hpa-feedback": [1, 2, 3],
       "thyroid-feedback": [1, 2, 3, 4, 5, 6],
       "lab-hpa-endocrine-feedback": [2, 1, 3, 4, 5, 6],
+      "lab-exam-disease-mechanisms": [8],
     },
   },
   "Calcium balance across gut, bone and kidney": {
@@ -111,7 +113,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-nephron-salt-feedback-2": [1],
       "aldosterone-feedback": [1, 3, 2, 4, 5, 6],
       "2021-Q30": [1, 2, 3, 4, 5, 6, 7, 9],
-      "lab-nephron-salt-feedback": [1, 3, 5],
+      "lab-nephron-salt-feedback": [1, 3, 5, 9],
       "lab-exam-disease-mechanisms": [4],
     },
   },
@@ -122,7 +124,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "renal-water-control": [1, 2, 5, 3, 6],
       "osmo-nephron-countercurrent": [1, 2, 3, 4, 5, 6],
       "2021-Q30": [8],
-      "lab-nephron-salt-feedback": [2, 6, 4, 7, 8],
+      "lab-nephron-salt-feedback": [2, 6, 4, 7, 8, 10],
       "osmosis-cell-volume": [1, 2, 3],
     },
   },
@@ -141,7 +143,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-heart-vessel-atlas-application": [1],
       "circ-double-circulation": [3, 1, 2, 4, 5, 6],
       "lab-circulation-routes": [1, 2, 4],
-      "lab-heart-vessel-atlas": [1, 2],
+      "lab-heart-vessel-atlas": [1, 2, 8, 9],
     },
   },
   "Pressure changes and one-way valves": {
@@ -149,7 +151,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "cardiac-valves": [1, 2, 4],
       "lab-circulation-routes": [8],
-      "lab-heart-vessel-atlas": [1, 5],
+      "lab-heart-vessel-atlas": [1, 5, 7],
     },
   },
   "Volume flow, cross-sectional area and speed": {
@@ -167,6 +169,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "capillary-exchange": [1, 2, 3, 4],
       "tissue-pressure": [1, 2, 3, 4],
       "lab-acute-inflammation": [1],
+      "lab-cell-chemistry-calculations": [9],
     },
   },
   "Portal blood and lymph from the intestine": {
@@ -184,7 +187,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-gas-transfer-gradients-2": [1],
       "circ-gas-exchange-bohr": [1, 2, 3, 5, 4, 6],
-      "lab-gas-transfer-gradients": [2, 3, 4, 6, 8],
+      "lab-gas-transfer-gradients": [2, 3, 4, 6, 8, 9],
     },
   },
   "Carbon dioxide, ventilation and pH": {
@@ -201,7 +204,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-gas-transfer-gradients-1": [1],
       "countercurrent-exchange": [1, 2, 4, 5, 6],
-      "lab-gas-transfer-gradients": [1, 5, 7],
+      "lab-gas-transfer-gradients": [1, 5, 7, 10],
       "lab-histology-atlas": [3],
       "lab-cell-chemistry-calculations": [5],
     },
@@ -219,7 +222,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-autonomic-organ-responses-1": [1],
       "tp-autonomic-organ-responses-2": [1],
       "neuro-brain-autonomic": [5, 2, 1, 3, 4, 6],
-      "lab-autonomic-organ-responses": [1, 2, 5, 6, 3, 4, 7, 8],
+      "lab-autonomic-organ-responses": [1, 2, 5, 6, 3, 4, 7, 8, 9],
       "endocrine-hpa-feedback": [4],
     },
   },
@@ -227,14 +230,14 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "What observation would distinguish an internal rhythm from an immediate response to a cue?",
     members: {
       "circadian-clock": [1, 2, 4, 3, 5, 6],
-      "lab-brain-function-atlas": [3],
+      "lab-brain-function-atlas": [3, 7],
     },
   },
   "Sensory input, movement and cortical location": {
     reasonPrompt: "Which function is altered, which is spared, and where is the relevant pathway?",
     members: {
       "brain-localization": [3, 4, 5, 6],
-      "lab-brain-function-atlas": [2, 5, 4],
+      "lab-brain-function-atlas": [2, 5, 4, 8, 9],
     },
   },
   "Skill acquisition and explicit memory": {
@@ -266,6 +269,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-muscle-aband": [1],
       "muscle-sarcomere-crossbridge": [1, 2, 3],
       "lab-sarcomere-crossbridge": [4, 3, 8],
+      "lab-histology-atlas": [8],
     },
   },
   "A transmitter and its postsynaptic effect": {
@@ -281,7 +285,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-behavior-explanations-1": [1],
       "behavior-proximate-ultimate": [3, 1, 2, 4, 5, 6],
-      "lab-behavior-explanations": [1, 6, 4, 8, 5],
+      "lab-behavior-explanations": [1, 6, 4, 8, 5, 9],
     },
   },
   "Acquiring a behavior across development": {
@@ -289,7 +293,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-behavior-explanations-2": [1],
       "behavior-learning": [2, 3, 4, 5, 6],
-      "lab-behavior-explanations": [2, 3, 7],
+      "lab-behavior-explanations": [2, 3, 7, 10],
     },
   },
   "Ionizable side chains and binding": {
@@ -297,7 +301,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-amino-acid-chemistry-application": [1],
       "protein-charge": [1, 2, 3, 4, 5, 6],
-      "lab-amino-acid-chemistry": [1, 3],
+      "lab-amino-acid-chemistry": [1, 3, 8],
       "macro-polymers-folding": [3],
     },
   },
@@ -305,7 +309,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "What interaction can these particular side chains make in the surroundings described?",
     members: {
       "tp-er-disulfide": [1],
-      "lab-amino-acid-chemistry": [2, 4, 5],
+      "lab-amino-acid-chemistry": [2, 4, 5, 7],
       "lab-protein-processing": [1],
       "macro-polymers-folding": [1, 4, 5, 6],
     },
@@ -331,7 +335,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "osmosis-cell-volume": [2, 1, 3, 4],
       "fish-osmoregulation": [1, 2, 3, 4, 5, 6],
-      "lab-cell-chemistry-calculations": [3],
+      "lab-cell-chemistry-calculations": [3, 8],
     },
   },
   "Secretory cargo location and membrane topology": {
@@ -358,13 +362,14 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "resp-electron-transport": [1, 2, 3, 4, 5, 6],
       "lab-electron-transport": [3, 7, 2, 1, 4, 6, 8],
       "cell-organelles-cytoskeleton": [3],
+      "lab-respiration-ledger": [7],
     },
   },
   "Substrate-level ATP and NAD⁺ regeneration": {
     reasonPrompt: "Which molecule transfers a phosphate or accepts electrons at the particular reaction in the stem?",
     members: {
       "resp-glycolysis-fermentation": [2, 3, 1, 6],
-      "lab-respiration-ledger": [1, 4, 5],
+      "lab-respiration-ledger": [1, 4, 5, 8],
     },
   },
   "Tracking carbon and reducing equivalents in the citric acid cycle": {
@@ -381,7 +386,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-etc-ps2-dark": [1],
       "photo-light-reactions-calvin": [1, 2, 3, 5],
       "photosynthetic-pigments": [4],
-      "lab-photosynthesis-ledger": [1, 2, 4, 5],
+      "lab-photosynthesis-ledger": [1, 2, 4, 5, 7],
       "lab-electron-transport": [5],
     },
   },
@@ -391,7 +396,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-photosynthesis-ledger-application": [1],
       "photo-light-reactions-calvin": [4, 6, 5],
       "photo-c3-c4-cam": [1, 2, 4],
-      "lab-photosynthesis-ledger": [3],
+      "lab-photosynthesis-ledger": [3, 8],
     },
   },
   "Water potential and pressure flow in plants": {
@@ -401,7 +406,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-plant-xylem-cavitation": [1],
       "tp-plant-casparian": [1],
       "plant-water-phloem-transport": [1, 2, 3, 4, 5, 6],
-      "lab-phloem-water-potential": [3, 1, 2, 4, 5, 6, 7, 8],
+      "lab-phloem-water-potential": [3, 1, 2, 4, 5, 6, 7, 8, 9, 10],
       "lab-histology-atlas": [4],
     },
   },
@@ -410,7 +415,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "plant-anatomy-meristems": [2, 3, 4, 6],
       "plant-support-cells": [1, 2, 3, 4, 5, 6],
-      "lab-histology-atlas": [4],
+      "lab-histology-atlas": [4, 9],
     },
   },
   "Inheritance probabilities and conditioning": {
@@ -448,6 +453,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-exam-disease-mechanisms-application": [1],
       "genetics-meiosis-nondisjunction": [1, 2, 3, 4, 5, 6],
       "lab-chromosome-linkage": [5],
+      "lab-exam-disease-mechanisms": [9],
     },
   },
   "Recombination fractions and linkage phase": {
@@ -479,7 +485,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "Which triplet is read in this frame, and what is physically attached to the tRNA that pairs with it?",
     members: {
       "tp-codon-decoder-application": [1],
-      "lab-codon-decoder": [1, 2, 3, 4, 5],
+      "lab-codon-decoder": [1, 2, 3, 4, 5, 7],
     },
   },
   "Allele counts and genotype proportions": {
@@ -487,7 +493,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-popgen-inbreeding-p": [1],
       "evo-hardy-weinberg": [1, 2, 3, 4, 5, 6],
-      "lab-population-genetics": [1, 6, 3, 7],
+      "lab-population-genetics": [1, 6, 3, 7, 9],
     },
   },
   "Selection, migration and random sampling": {
@@ -496,7 +502,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "tp-popgen-het-advantage": [1],
       "tp-popgen-founder-drift": [1],
       "evo-selection-drift-flow": [1, 2, 3, 4, 5, 6],
-      "lab-population-genetics": [2, 4, 5, 8],
+      "lab-population-genetics": [2, 4, 5, 8, 10],
     },
   },
   "Community richness, evenness and species roles": {
@@ -504,7 +510,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-eco-keystone-vs-dominant": [1],
       "tp-community-niches-evidence-1": [1],
-      "lab-community-niches-evidence": [1, 2, 8, 4, 7],
+      "lab-community-niches-evidence": [1, 2, 8, 4, 7, 10],
       "lab-ecology-foundations": [5, 8, 3],
     },
   },
@@ -512,7 +518,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "What changed between treatments, and which organism’s response actually measures the proposed interaction?",
     members: {
       "tp-community-niches-evidence-2": [1],
-      "lab-community-niches-evidence": [3, 5, 6, 7],
+      "lab-community-niches-evidence": [3, 5, 6, 7, 9],
       "lab-ecology-foundations": [3],
     },
   },
@@ -521,7 +527,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     members: {
       "tp-ecosystem-energy-budgets-1": [1],
       "tp-ecosystem-energy-budgets-2": [1],
-      "lab-ecosystem-energy-budgets": [1, 2, 4, 5, 6, 7, 8],
+      "lab-ecosystem-energy-budgets": [1, 2, 4, 5, 6, 7, 8, 9, 10],
       "lab-ecology-foundations": [7],
     },
   },
@@ -552,7 +558,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "Which tissue releases the signal, and which target produces the measured change?",
     members: {
       "endocrine-hpa-feedback": [4, 5, 6],
-      "lab-autonomic-organ-responses": [3],
+      "lab-autonomic-organ-responses": [3, 10],
       "lab-brain-function-atlas": [6],
     },
   },
@@ -774,17 +780,30 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
       "genomes-evolution-elements": [1, 2, 4, 3, 5, 6],
     },
   },
+  "Estimating abundance from marked individuals": {
+    reasonPrompt: "Which fish count as recaptures, and how does that count enter the estimate?",
+    members: {
+      "lab-ecology-foundations": [10],
+    },
+  },
   "Population growth versus a change in census size": {
     reasonPrompt: "Which changes to the count come from births, deaths, immigration or emigration during this interval?",
     members: {
       "tp-eco-logistic-peak": [1],
-      "lab-ecology-foundations": [4, 6, 1],
+      "lab-ecology-foundations": [4, 6, 1, 9],
     },
   },
   "Coronary supply and venous return": {
     reasonPrompt: "Are you tracing oxygen delivery to the heart muscle or blood returning from that muscle?",
     members: {
       "lab-heart-vessel-atlas": [3, 6],
+    },
+  },
+  "Acidity and the logarithmic pH scale": {
+    reasonPrompt: "Which way did pH move? What factor does that change imply for hydrogen ion activity?",
+    members: {
+      "lab-cell-chemistry-calculations": [10],
+      "tp-glucose-dka-ph": [1],
     },
   },
   "Concentration, dilution and conserved amounts": {
@@ -803,7 +822,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "How does the substituted side chain affect interactions between hemoglobin molecules in the stated oxygen condition?",
     members: {
       "lab-amino-acid-chemistry": [6],
-      "lab-exam-disease-mechanisms": [3],
+      "lab-exam-disease-mechanisms": [3, 10],
     },
   },
   "Barrier defenses before antigen-specific expansion": {
@@ -831,7 +850,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
   "Reading frame and translation termination": {
     reasonPrompt: "From the specified start, which three bases fall together at the position you chose?",
     members: {
-      "lab-codon-decoder": [1, 4, 6],
+      "lab-codon-decoder": [1, 4, 6, 8],
     },
   },
   "Gas exchange surfaces in lungs and leaves": {
@@ -854,7 +873,7 @@ export const transferSkills: Record<string, { reasonPrompt: string; members: Rec
     reasonPrompt: "When length doubles, which factor applies to the measured quantity: length, area or volume?",
     members: {
       "tp-cell-chemistry-calculations-application": [1],
-      "lab-cell-chemistry-calculations": [2, 5, 6],
+      "lab-cell-chemistry-calculations": [2, 5, 6, 7],
       "animal-form-thermoregulation": [3],
     },
   },

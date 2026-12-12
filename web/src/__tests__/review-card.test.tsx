@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
 import { DecemberReviewWorkspace } from '@/components/december-review/december-review-workspace'
+import { ReviewDrafts } from '@/components/december-review/review-drafts'
 import { GuidedPractice } from '@/components/december-review/guided-practice'
 import { TransferNotebook } from '@/components/december-review/transfer-reason'
 import { TransferProbeCard } from '@/components/december-review/transfer-probe-card'
@@ -11,6 +12,7 @@ import { GuidedLabPlayer } from '@/components/december-review/guided-lab-player'
 import { useLabSound } from '@/components/december-review/lab-sound'
 import { ReviewQuestionCard } from '@/components/december-review/review-card'
 import { VerifyMode, verifyTargetChoiceId } from '@/components/december-review/verify-mode'
+import circulationCards from '@/content/review/cards/batch-03-ch42-circulation.json'
 import immuneCards from '@/content/review/cards/batch-01-ch43-immune.json'
 import conceptData from '@/content/review/concept-lessons.json'
 import inflammationLab from '@/content/review/labs/lab-acute-inflammation.json'
@@ -36,6 +38,7 @@ const question = {
   id: card.questionId,
   kind: 'official',
   title: card.questionId,
+  explanation: { ...ch05AuthoredQuestions[0].explanation, answer: 'B is the first event.' },
   prompt: 'Which molecular event will most likely occur?',
   promptMarkdown: 'Which molecular event will most likely occur?',
   choices: card.options.map((option) => ({
@@ -49,7 +52,7 @@ const question = {
 } as unknown as StudyQuestion
 
 function renderCard(needsJustification: boolean, spec = card, history: HistoricalAttempt[] = []) {
-  const handlers = { onAttempt: vi.fn(), onJustify: vi.fn(), onVerifyClaim: vi.fn(), onOpenLab: vi.fn() }
+  const handlers = { onAttempt: vi.fn(), onRecheck: vi.fn(), onJustify: vi.fn(), onVerifyClaim: vi.fn(), onOpenLab: vi.fn() }
   render(
     <ReviewQuestionCard
       question={question}
@@ -71,20 +74,49 @@ describe('December review card', () => {
     expect(screen.getByRole('button', { name: 'Submit · sure' })).toBeDisabled()
   })
 
-  it('opens any step immediately and keeps the choices and transfer progress across tabs', async () => {
+  it('shows an extra choice and a missing choice and starts with their contrasting mechanism', async () => {
     const user = userEvent.setup()
-    const handlers = renderCard(true)
+    const circulation = (circulationCards as ReviewCard[]).find(entry => entry.questionId === '2017-Q27')!
+    const check = conceptLessonFor(circulation, concepts)!.practice.find(item => item.reviewsQuestionId === '2017-Q27')!
+    const spec = { ...circulation, lesson: { ...card.lesson!, practice: [check] } }
+    const handlers = renderCard(false, spec, [{ selectedChoiceIds: ['a', 'b', 'd', 'e'], isCorrect: false, attemptNumber: 1, submittedAt: '2026-12-07' }])
+    expect(screen.queryByText(/A\+B\+D\+E/)).not.toBeInTheDocument()
+    for (const letter of ['a', 'b', 'd', 'e']) await user.click(screen.getByRole('checkbox', { name: new RegExp('Choice ' + letter) }))
+    await user.click(screen.getByRole('button', { name: 'Submit · sure' }))
+    expect(screen.queryByText('You chose B.')).toBeNull()
+    expect(screen.queryByText('You left out C.')).toBeNull()
+    expect(verifyTargetChoiceId(spec, ['a', 'd', 'e'])).toBe('c')
+    await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
+    expect(screen.getByRole('heading', { name: /Two capillary beds/ })).toBeVisible()
+    await user.click(screen.getByRole('button', { name: check.choices[check.answerIndex].text }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+    expect(screen.getByRole('button', { name: 'Check my answer' })).toBeDisabled()
+    for (const letter of ['a', 'b', 'd', 'e']) await user.click(screen.getByRole('checkbox', { name: new RegExp('Choice ' + letter) }))
+    await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+    expect(handlers.onRecheck).toHaveBeenCalledWith({ correct: false, selectedChoiceIds: ['a', 'b', 'd', 'e'] })
+    expect(screen.getByText('You chose B.')).toBeVisible()
+    expect(screen.getByText('You left out C.')).toBeVisible()
+    expect(screen.getByRole('tab', { name: '4 Options' })).toBeEnabled()
+  })
+
+  it('withholds solutions through a transfer retry and compares both answers before unlocking explanations', async () => {
+    const user = userEvent.setup()
+    const handlers = renderCard(true, { ...card, lesson: { ...card.lesson!, practice: card.lesson!.practice.slice(0, 2) } })
     await user.click(screen.getByRole('radio', { name: /Choice a/ }))
     await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
 
     expect(handlers.onAttempt).toHaveBeenCalledWith({ correct: false, selectedChoiceIds: ['a'], confidence: 'unsure' })
-    const [conceptsTab, transferTab, optionsTab, conclusionTab] = screen.getAllByRole('tab')
+    const [conceptsTab, transferTab, checkTab, optionsTab, conclusionTab] = screen.getAllByRole('tab')
     expect(conceptsTab).toHaveAccessibleName('1 Question & concepts')
     expect(transferTab).toHaveAccessibleName('2 Transfer questions')
-    expect(optionsTab).toHaveAccessibleName('3 Options')
-    expect(conclusionTab).toHaveAccessibleName('4 Conclusion & traps')
+    expect(checkTab).toHaveAccessibleName('3 Answer again')
+    expect(optionsTab).toHaveAccessibleName('4 Options')
+    expect(conclusionTab).toHaveAccessibleName('5 Conclusion & traps')
+    for (const tab of [checkTab, optionsTab, conclusionTab]) expect(tab).toBeDisabled()
     expect(conceptsTab).toHaveFocus()
-    expect(screen.getByText('Answer B.')).not.toBeVisible()
+    expect(screen.queryByText('Answer B.')).toBeNull()
+    expect(screen.queryByText('Keep B')).toBeNull()
     expect(screen.getByRole('figure', { name: 'Recruitment, drainage, and sealing at a wound' })).toBeVisible()
     expect(screen.getAllByRole('img')).toHaveLength(1)
     expect(screen.getByRole('img')).toBeVisible()
@@ -115,14 +147,10 @@ describe('December review card', () => {
     expect(within(practice).queryByText(correct.feedback!)).not.toBeInTheDocument()
     expect(within(practice).getByRole('figure', { name: 'Recruitment, drainage, and sealing at a wound' })).toBeVisible()
     await user.click(conclusionTab)
-    expect(screen.getByText('Answer B.')).toBeVisible()
-    expect(screen.getByText(card.lesson!.examTrap)).toBeVisible()
-    expectOriginalChoices()
-    await user.click(optionsTab)
-    expect(screen.getAllByRole('img')).toHaveLength(5)
-    expect(screen.getByText('Keep B')).toBeVisible()
-    expect(within(reference).queryByRole('list', { name: 'Original answer choices' })).not.toBeInTheDocument()
-    expect(screen.getByRole('tabpanel', { name: '3 Options' }).querySelector('.decemberOptions')?.children).toHaveLength(5)
+    expect(screen.queryByText('Answer B.')).toBeNull()
+    await user.click(conceptsTab)
+    await user.keyboard('{End}')
+    expect(transferTab).toHaveFocus()
     await user.click(transferTab)
     expect(within(practice).getByRole('heading', { name: followUp.prompt })).toBeVisible()
     await user.click(within(practice).getByRole('button', { name: followUp.choices[followUp.answerIndex].text }))
@@ -132,7 +160,34 @@ describe('December review card', () => {
     expect(within(practice).getByRole('status')).toHaveTextContent(correct.feedback!)
     await user.click(within(practice).getByRole('button', { name: 'Next practice question' }))
     expect(within(practice).getByRole('heading', { name: second.prompt })).toBeVisible()
+    await user.click(within(practice).getByRole('button', { name: second.choices[second.answerIndex].text }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+    expect(checkTab).toHaveFocus()
+    expect(optionsTab).toBeDisabled()
+    expect(conclusionTab).toBeDisabled()
+    expect(screen.getByText(question.prompt)).toBeVisible()
+    for (const radio of screen.getAllByRole('radio')) expect(radio).not.toBeChecked()
+    await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+    await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+    expect(screen.getByText('Before practice · A · Incorrect')).toBeVisible()
+    expect(screen.getByText('After practice · B · Correct')).toBeVisible()
+    expect(handlers.onRecheck).toHaveBeenCalledWith({ selectedChoiceIds: ['b'], correct: true })
+    expect(handlers.onAttempt).toHaveBeenCalledTimes(1)
     expect(handlers.onJustify).not.toHaveBeenCalled()
+    const restored = screen.getByRole('complementary', { name: 'Exam question' })
+    await user.click(conclusionTab)
+    expect(screen.getByRole('heading', { name: 'Answer B.' })).toBeVisible()
+    expect(screen.getByText(card.lesson!.examTrap)).toBeVisible()
+    expect(within(restored).getByRole('list')).toBeVisible()
+    await user.click(optionsTab)
+    expect(screen.getAllByRole('img')).toHaveLength(5)
+    expect(screen.getByText('Keep B')).toBeVisible()
+    expect(within(restored).queryByRole('list', { name: 'Original answer choices' })).not.toBeInTheDocument()
+    expect(screen.getByRole('tabpanel', { name: '4 Options' }).querySelector('.decemberOptions')?.children).toHaveLength(5)
+    await user.click(checkTab)
+    expect(screen.queryByRole('button', { name: 'Check my answer' })).toBeNull()
+    expect(handlers.onRecheck).toHaveBeenCalledTimes(1)
   })
 
   it('offers concept-matched choices and feedback when the card has no separate worked lesson', async () => {
@@ -141,13 +196,10 @@ describe('December review card', () => {
     renderCard(false, spec)
     await user.click(screen.getByRole('radio', { name: /Choice b/ }))
     await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
-    await user.click(screen.getByRole('tab', { name: '4 Conclusion & traps' }))
-    const distractorClaim = card.options[0].claims.find((claim) => claim.id === card.options[0].decisiveClaimId)!
-    const conclusion = screen.getByRole('tabpanel', { name: '4 Conclusion & traps' })
-    expect(within(conclusion).getByText(distractorClaim.correction!)).toBeVisible()
+    expect(screen.getByRole('tab', { name: '5 Conclusion & traps' })).toBeDisabled()
     await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
     const lesson = conceptLessonFor(spec, concepts)!
-    expect(screen.getByText('Question 1 of 6')).toBeVisible()
+    expect(screen.getByText(`Question 1 of ${lesson.practice.length}`)).toBeVisible()
     expect(screen.getByRole('heading', { name: lesson.practice[0].prompt })).toBeVisible()
     expect(screen.queryByRole('textbox')).not.toBeInTheDocument()
     const first = lesson.practice[0]
@@ -234,7 +286,7 @@ describe('December review card', () => {
       </TransferNotebook>)
       const wrong = probe.choices.find((choice) => !choice.correct)!
       await user.click(screen.getByRole('button', { name: wrong.text }))
-      expect(record).not.toHaveBeenCalled()
+      expect(record).toHaveBeenCalledWith(false, wrong.id)
       await user.click(screen.getByRole('button', { name: 'I used a clue' }))
       expect(record).toHaveBeenCalledWith(false, wrong.id)
       await user.click(screen.getByRole('button', { name: 'Practice this distinction' }))
@@ -293,6 +345,74 @@ describe('December review card', () => {
     expect(verifyTargetChoiceId(card, ['b'])).toBe('b')
   })
 
+  it('restores transfer picks before the reason, through a smaller check and retry, and after completing a round', async () => {
+    const user = userEvent.setup()
+    const record = vi.fn()
+    const scope = { studentId: 'transfer-restore', date: '2026-12-12', record, onError: vi.fn() }
+    const followUp = { prompt: 'Which group contains both?', answerIndex: 0, choices: [{ text: 'Leukocytes' }, { text: 'Lymphocytes' }] }
+    const first = { prompt: 'Which is a lymphocyte?', hint: 'Think about lineage', answerIndex: 1,
+      choices: [{ text: 'A neutrophil', followUp }, { text: 'A B cell' }] }
+    const mount = () => render(<ReviewDrafts.Provider value={scope}>
+      <GuidedPractice setId="lab/example" questions={[first]} />
+    </ReviewDrafts.Provider>)
+    let view = mount()
+    const click = (name: string) => user.click(screen.getByRole('button', { name }))
+    await click('A neutrophil')
+    view.unmount()
+    view = mount()
+    expect(screen.getByText('Why did you choose A?')).toBeVisible()
+    await click('I guessed')
+    await click('Leukocytes')
+    view.unmount()
+    view = mount()
+    await click('Try the original again')
+    await click('A B cell')
+    view.unmount()
+    view = mount()
+    await click('Finish practice')
+    view.unmount()
+    mount()
+    expect(screen.getByText(/0 of 1 correct on your first answer/)).toBeVisible()
+    expect(screen.getByText(/First choice — A neutrophil/)).toBeVisible()
+    expect(screen.getByText(/Retry — A B cell/)).toBeVisible()
+    expect(record.mock.calls.map(([entry]) => [entry.stepId, entry.selectedChoiceIds, entry.correct])).toEqual([
+      ['first', ['a'], false], ['follow-up/0', ['a'], true], ['retry', ['b'], true],
+    ])
+    await click('Practice again')
+    expect(screen.getByRole('button', { name: 'A neutrophil' })).toBeEnabled()
+  })
+
+  it('keeps lab predictions, partial matches and the current feedback after closing and reopening', async () => {
+    const user = userEvent.setup()
+    const lab = complementLab.lab as GuidedLab
+    const challenge = lab.steps.find(step => step.id === lab.entryStepId)!
+    if (challenge.kind !== 'classify') throw new Error('Expected a matching challenge')
+    const scenario = lab.experiment!.scenarios[0]
+    const record = vi.fn()
+    const scope = { studentId: 'lab-restore', date: '2026-12-12', record, onError: vi.fn() }
+    let run = createLabRun(lab)
+    const mount = (date: string) => render(<ReviewDrafts.Provider value={{ ...scope, date }}>
+      <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={next => { run = next }} />
+    </ReviewDrafts.Provider>)
+    let view = mount(scope.date)
+    const prediction = () => within(screen.getByRole('region', { name: scenario.label })).getByRole('button', { name: scenario.prediction.choices[0].text })
+    await user.click(prediction())
+    expect(record).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'lab_prediction', selectedChoiceIds: ['a'] }))
+    await user.click(screen.getByRole('button', { name: 'Go to challenges' }))
+    const match = (piece: { label: string; expectedBin: string }) => user.click(within(screen.getByRole('group', { name: 'Choices for ' + piece.label })).getByRole('button', { name: piece.expectedBin }))
+    await match(challenge.response.items[0])
+    view.unmount()
+    view = mount('2026-12-13')
+    for (const piece of challenge.response.items.slice(1)) await match(piece)
+    await user.click(screen.getByRole('button', { name: 'Check matches' }))
+    expect(run.history[0].outcome).toBe('correct')
+    view.unmount()
+    mount('2026-12-13')
+    expect(screen.getByRole('button', { name: 'Next challenge' })).toBeVisible()
+    await user.click(screen.getByRole('button', { name: 'Explore' }))
+    expect(prediction()).toHaveAttribute('aria-pressed', 'true')
+  })
+
   it('offers guided lab practice without counting a successful retry as a first-pass answer', async () => {
     const user = userEvent.setup()
     const lab = inflammationLab.lab as GuidedLab
@@ -321,6 +441,56 @@ describe('December review card', () => {
     await user.click(screen.getByRole('button', { name: first.choices[first.answerIndex].text }))
     await user.click(screen.getByRole('button', { name: 'I used a clue' }))
     expect(screen.getByRole('status')).toHaveTextContent(first.choices[first.answerIndex].feedback!)
+  })
+
+  it('coaches a retry and explains the answer once the last try is spent', async () => {
+    const user = userEvent.setup()
+    const lab = inflammationLab.lab as GuidedLab
+    const step = lab.steps.find(s => s.kind === 'justification' && s.maxRetries === 2)!
+    if (step.kind !== 'justification') throw new Error('Expected a two-try choice question')
+    const wrong = step.response.choices.find(c => c.id !== step.response.correctChoiceId)!
+    function Player() {
+      const [run, setRun] = useState({ ...createLabRun(lab), currentStepId: step.id })
+      return <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={setRun} />
+    }
+    render(<Player />)
+    await user.click(screen.getByRole('button', { name: 'Challenges' }))
+    const challenge = () => within(screen.getByRole('region', { name: 'Current challenge' }))
+    await user.click(challenge().getByRole('button', { name: wrong.text }))
+    expect(challenge().getByRole('status')).toHaveTextContent(step.feedback.incorrect)
+    await user.click(challenge().getByRole('button', { name: 'Try this challenge again' }))
+    await user.click(challenge().getByRole('button', { name: wrong.text }))
+    expect(challenge().getByRole('status')).toHaveTextContent(step.feedback.correct)
+  })
+
+  it('revisits a first-pass lab miss without renumbering the question or losing its follow-up', async () => {
+    const user = userEvent.setup()
+    const lab = structuredClone(inflammationLab.lab) as GuidedLab
+    const firstStep = lab.steps[0]
+    const targeted = lab.practice![1]
+    targeted.reviewsSteps = [firstStep.id]
+    const record = vi.fn()
+    const scope = { studentId: 'lab-targeted', date: '2026-12-12', record, onError: vi.fn() }
+    const run: LabRunState = {
+      ...createLabRun(lab), currentStepId: 'complete', completed: true, history: [
+        { stepId: firstStep.id, relationship: firstStep.relationship, outcome: 'incorrect', attemptsOnStep: 1 },
+        { stepId: firstStep.id, relationship: firstStep.relationship, outcome: 'correct', attemptsOnStep: 2 },
+      ],
+    }
+    const mount = () => render(<ReviewDrafts.Provider value={scope}>
+      <GuidedLabPlayer lab={lab} diagramsById={new Map()} run={run} onClose={vi.fn()} onRunChange={vi.fn()} />
+    </ReviewDrafts.Provider>)
+    const view = mount()
+    expect(screen.getByRole('heading', { name: targeted.prompt })).toBeVisible()
+    const wrong = targeted.choices.find(c => c.followUp)!
+    await user.click(screen.getByRole('button', { name: wrong.text }))
+    expect(record).toHaveBeenCalledWith(expect.objectContaining({
+      questionId: 'lab/' + lab.id + '#2', stepId: 'first', correct: false,
+    }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    view.unmount()
+    mount()
+    expect(screen.getByRole('heading', { name: wrong.followUp!.prompt })).toBeVisible()
   })
 
   it('keeps model predictions ungraded and carries the challenge through a worked retry', async () => {
@@ -509,15 +679,18 @@ it('revisits saved questions and probes without moving the saved deck position o
   expect(postReviewEvent).not.toHaveBeenCalled()
   expect(postReviewSession).not.toHaveBeenCalled()
 
+  await user.click(screen.getByRole('radio', { name: /Choice d/ }))
   await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
+  await user.click(screen.getByRole('button', { name: nextCard.justification.choices.find(choice => choice.kind === 'proves')!.text }))
   await user.click(screen.getByRole('button', { name: 'See deck summary' }))
   expect(screen.getByRole('heading', { name: 'Deck complete' })).toBeVisible()
-  expect(postReviewEvent).toHaveBeenCalledTimes(1)
+  expect(postReviewEvent).toHaveBeenCalledTimes(2)
   expect(postReviewSession).toHaveBeenCalledWith(expect.objectContaining({ cursor: 3 }))
 
   expect(screen.queryByRole('button', { name: /^Cards$/ })).not.toBeInTheDocument()
   await user.click(screen.getByRole('button', { name: 'Question browser' }))
   await user.click(screen.getByRole('button', { name: 'Guided lessons' }))
+  await user.click(screen.getByRole('button', { name: new RegExp(card.questionId) }))
   await user.click(screen.getByRole('button', { name: 'Show card without answering' }))
   expect(screen.getByRole('tab', { name: '2 Transfer questions' })).toBeVisible()
 })
@@ -535,6 +708,179 @@ function renderDecemberWorkspace() {
 }
 
 describe('December review journeys', () => {
+  it('restores a pending recheck, prevents a browser shortcut, and reports the correction without rewriting the miss', async () => {
+    const user = userEvent.setup()
+    const date = '2026-12-15'
+    const check = card.lesson!.practice[0]
+    const spec = { ...card, lesson: { ...card.lesson!, practice: [check] } }
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [spec], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: false, selectedChoiceIds: ['a'] } },
+      events: [{ eventType: 'card_attempt', independent: true, questionId: card.questionId, localDate: date, correct: false, selectedChoiceIds: ['a'] }],
+      states: { [card.questionId]: { questionId: card.questionId, status: 'repair', dueOn: date,
+        intervalDays: 1, independentSuccessDates: [], justified: false, lastEventAt: date + 'T12:00:00Z' } },
+      session: { id: 'paired', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockResolvedValue(undefined)
+    try {
+      const view = renderDecemberWorkspace()
+      expect(await screen.findByRole('tab', { name: '4 Options' })).toBeDisabled()
+      expect(screen.queryByRole('button', { name: 'See deck summary' })).toBeNull()
+      await user.click(screen.getByRole('button', { name: 'Question browser' }))
+      await user.click(screen.getByRole('button', { name: /2022-Q27.*Reviewed/ }))
+      expect(screen.queryByText('Show card without answering')).toBeNull()
+      await user.click(screen.getByRole('button', { name: 'Resume in Today' }))
+      await user.click(screen.getByRole('button', { name: 'Continue to transfer questions' }))
+      await user.click(screen.getByRole('button', { name: check.choices[check.answerIndex].text }))
+      await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+      await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+      await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+      view.unmount()
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('radio', { name: /Choice b/ })).toBeChecked()
+      await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({
+        eventType: 'post_transfer', questionId: card.questionId, correct: true, selectedChoiceIds: ['b'], independent: false,
+      }))
+      await user.click(screen.getByRole('button', { name: 'See deck summary' }))
+      expect(screen.getByRole('region', { name: 'Day summary' })).toHaveTextContent('0 of 1 answered correctly.')
+      expect(screen.getByText(/corrected 1 of 1 missed questions/)).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'Previous question' }))
+      expect(screen.getByRole('tab', { name: '4 Options' })).toBeEnabled()
+      await user.click(screen.getByRole('tab', { name: '3 Before & after' }))
+      expect(screen.getByText('After practice · B · Correct')).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText('First try').nextSibling).toHaveTextContent('0/1')
+      expect(screen.getByText(/missed questions corrected/)).toHaveTextContent('1 of 1')
+    } finally { vi.useRealTimers() }
+  })
+
+  it('resumes an unanswered reason and saves it before offering the next question', async () => {
+    const user = userEvent.setup()
+    const date = '2026-12-14'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: true, selectedChoiceIds: ['b'] } },
+      states: { [card.questionId]: { questionId: card.questionId, status: 'learning', dueOn: '2026-12-21',
+        intervalDays: 7, independentSuccessDates: ['2026-12-07', date], justified: false, lastEventAt: date + 'T12:00:00Z' } },
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    try {
+      renderDecemberWorkspace()
+      const reason = await screen.findByRole('button', { name: card.justification.choices.find(c => c.kind === 'proves')!.text })
+      expect(screen.queryByRole('button', { name: 'See deck summary' })).toBeNull()
+      await user.click(reason)
+      expect(screen.getByRole('button', { name: 'See deck summary' })).toBeVisible()
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'justification_probe', correct: true }))
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText('Mastered').nextSibling).toHaveTextContent('1')
+      expect(screen.getByText('Justified answers').nextSibling).toHaveTextContent('1/1')
+    } finally { vi.useRealTimers() }
+  })
+
+  it('records chapter and browser practice separately, with no change to mastery', async () => {
+    const user = userEvent.setup()
+    vi.setSystemTime(new Date('2026-12-12T16:00:00Z'))
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({ ...emptyReviewSnapshot, attemptHistory: {
+      [question.id]: [{ isCorrect: false, selectedChoiceIds: ['a'], attemptNumber: 1, submittedAt: '2026-11-11' }],
+    } })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockResolvedValue(undefined)
+    try {
+      renderDecemberWorkspace()
+      expect(await screen.findByText(/Chapter practice · Chapter 43/)).toBeVisible()
+      await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+      await user.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'chapter_attempt', correct: true }))
+      await user.click(screen.getByRole('button', { name: 'See deck summary' }))
+      await user.click(screen.getByRole('button', { name: 'Question browser' }))
+      await user.selectOptions(screen.getByLabelText('Review status'), 'new')
+      expect(screen.getByText(/No Open questions match/)).toBeVisible()
+      await user.selectOptions(screen.getByLabelText('Review status'), 'reviewed')
+      await user.type(screen.getByLabelText('Find questions'), 'Q27')
+      await user.click(screen.getByRole('button', { name: /2022-Q27.*Reviewed ×1/ }))
+      await user.click(screen.getByRole('radio', { name: /Choice a/ }))
+      await user.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'browser_attempt', correct: false }))
+      await user.click(screen.getByRole('button', { name: 'Overview' }))
+      expect(screen.getByRole('button', { name: /2022-Q27.*Reviewed ×2/ })).toHaveFocus()
+      expect(screen.getByRole('progressbar', { name: 'December activities answered' })).toHaveValue(1)
+      await user.click(screen.getByRole('button', { name: '0 unreviewed' }))
+      expect(screen.queryByRole('button', { name: /2022-Q27.*Reviewed/ })).toBeNull()
+      await user.click(screen.getByRole('button', { name: '1 reviewed' }))
+      expect(screen.getByRole('button', { name: /2022-Q27.*Reviewed/ })).toHaveAttribute('data-mark', 'done')
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText(/Your mastery record begins/)).toBeVisible()
+    } finally { vi.useRealTimers() }
+  })
+
+  it('keeps the original first question and persists added work when an old short deck resumes', async () => {
+    const date = '2026-12-12'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: { ...decemberDayPlan(date), labNumbers: undefined }, recommendedLabIds: [],
+      items: [{ id: question.id, kind: 'chapter', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    const other = { ...question, id: '2017-Q02' }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot,
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekend',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockClear().mockResolvedValue(undefined)
+    try {
+      render(<DecemberReviewWorkspace
+        chapters={[{ ...mockChapters[0], id: 'ch43', number: 43, officialQuestions: [other, question] }]}
+        studentId="release-review-test"
+        questionBrowser={{ attempts: {}, newIncorrectAttempts: {}, guideHref: () => '/' }}
+      />)
+      await userEvent.click(await screen.findByRole('radio', { name: /Choice b/ }))
+      await userEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(screen.getByRole('button', { name: 'Next question' })).toBeVisible()
+      expect(vi.mocked(postReviewSession).mock.calls[0]?.[0].deck.items.map(item => item.id)).toEqual([question.id, other.id])
+    } finally { vi.useRealTimers() }
+  })
+
+  it('uses a finished earlier deck as read-only even if a later lab save rewound its cursor', async () => {
+    const date = '2026-12-10'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: true, selectedChoiceIds: ['b'] } },
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewSession).mockClear()
+    try {
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('heading', { name: 'Deck complete' })).toBeVisible()
+      await userEvent.click(screen.getByRole('button', { name: 'Previous question' }))
+      expect(screen.getByText('Correct · Your answer B')).toBeVisible()
+      expect(postReviewSession).not.toHaveBeenCalled()
+    } finally { vi.useRealTimers() }
+  })
+
   it.each([
     ['2026-12-26', 'Timed Open mocks · Dec 26', '2020 Open mock', '/?study=mock&year=2020'],
     ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'https://springlighteducation.com/biology-new/'],
@@ -583,6 +929,7 @@ describe('December review journeys', () => {
       expect(topic).toHaveTextContent('Additional practice')
       await user.click(topic)
       expect(screen.getByRole('heading', { name: labTitleWithNumber(extraLab) })).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'Close lab' }))
     } finally {
       window.history.replaceState(null, '', original)
     }

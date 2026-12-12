@@ -37,6 +37,7 @@ function isSubmitBody(value: unknown): value is {
     typeof body.studentId === 'string' &&
     Array.isArray(body.selectedChoiceIds) &&
     body.selectedChoiceIds.length > 0 &&
+    new Set(body.selectedChoiceIds).size === body.selectedChoiceIds.length &&
     body.selectedChoiceIds.every((choiceId) => typeof choiceId === 'string')
   )
 }

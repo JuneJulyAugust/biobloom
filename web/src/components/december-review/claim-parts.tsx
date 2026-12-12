@@ -30,7 +30,14 @@ function stableHash(text: string): number {
 
 /** Deterministic order per question so the proving reason is not always first. */
 export function orderedJustificationChoices(seed: string, choices: JustificationChoice[]): JustificationChoice[] {
-  return [...choices].sort((left, right) => stableHash(`${seed}:${left.id}`) - stableHash(`${seed}:${right.id}`))
+  const result = [...choices]
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = stableHash(`${i}:${seed}`) % (i + 1)
+    const previous = result[i]
+    result[i] = result[j]
+    result[j] = previous
+  }
+  return result
 }
 
 export function ClaimChain({ claims, decisiveClaimId }: { claims: Claim[]; decisiveClaimId?: string }) {
@@ -84,7 +91,7 @@ export function JustificationProbe({ seed, probe, onAnswer }: {
         <p className="decemberStepFeedback" data-outcome={picked.kind === 'proves' ? 'correct' : 'incorrect'}>
           {picked.kind === 'proves'
             ? 'Yes. This reason proves the answer.'
-            : `${JUSTIFICATION_LABELS[picked.kind]}. Find the reason that proves the whole answer.`}
+            : `${JUSTIFICATION_LABELS[picked.kind]}. ${probe.choices.find(choice => choice.kind === 'proves')?.text}`}
         </p>
       )}
     </section>

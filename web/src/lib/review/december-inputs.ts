@@ -1,9 +1,12 @@
 import type { GuidedLab, ReviewCard, TransferProbe } from './content-schema'
+import type { ChapterDetail } from '../study/types'
+import type { ReviewMetricEvent } from './trap-metrics'
 import type { HistoricalAttempt } from './postgres-review'
 import {
   REVIEW_START_DATE,
   SPRINGLIGHT_CLASS_START_DATE,
   addCalendarDays,
+  type ChapterPractice,
   type QuestionScheduleCandidate,
   type ScheduledTransferProbe,
 } from './scheduler'
@@ -42,7 +45,7 @@ export function scheduleCandidates(
       chapterNumber: card.chapterNumber,
       conceptIds: question.conceptIds,
       status,
-      cardStatus: card.status,
+      cardStatus: card.keyAudit?.disposition === 'flagged' ? 'flagged' : card.status,
       attemptCount: misses,
       stemWordCount: question.prompt.trim().split(/\s+/).length,
       labIds: card.labIds,
@@ -50,6 +53,28 @@ export function scheduleCandidates(
       ...(lastAttempt ? { lastAttemptDate: lastAttempt.submittedAt.slice(0, 10) } : {}),
     }]
   })
+}
+
+/** Chapter practice has a worked explanation but no audited justification or trap tags. */
+export function chapterPracticeCandidates(
+  chapters: ChapterDetail[],
+  cards: ReviewCard[],
+  history: Record<string, HistoricalAttempt[]>,
+  events: ReviewMetricEvent[],
+): ChapterPractice[] {
+  const excluded = new Set(cards.map(card => card.questionId))
+  for (const event of events) {
+    if (event.eventType === 'chapter_attempt' || event.eventType === 'card_attempt') excluded.add(event.questionId)
+  }
+  return chapters.flatMap(chapter => chapter.officialQuestions.flatMap(question => {
+    const status = questionReviewStatus(history[question.id])
+    if (excluded.has(question.id) || status === 'solved' || !question.explanation.answer ||
+      !question.correctChoiceIds.length || !question.correctChoiceIds.every(id => question.choices.some(choice => choice.id === id))) return []
+    return [{
+      questionId: question.id, chapterNumber: chapter.number, status,
+      conceptKey: question.conceptIds[0] ?? chapter.id,
+    }]
+  }))
 }
 
 /** Held-out probes become due a fixed delay after their lab is completed and stay due until answered once. */

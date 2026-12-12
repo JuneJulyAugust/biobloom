@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-exam-disease-mechanisms",
     "number": 30,
-    "version": 1,
+    "version": 2,
     "title": "Disorders in the Open exam bank",
     "week": 4,
     "supplemental": true,
@@ -48,6 +48,11 @@
               "kind": "false"
             },
             {
+              "id": "v2",
+              "text": "Loss of all maternal chromosome 15 genes",
+              "kind": "false"
+            },
+            {
               "id": "v1",
               "text": "Paternal expression in the critical chromosome 15 region",
               "kind": "proves"
@@ -58,7 +63,7 @@
         "teachNote": "Compare parental origin for the two syndromes.",
         "feedback": {
           "correct": "The paternal expression program is required in this region.",
-          "incorrect": "Compare parental origin for the two syndromes."
+          "incorrect": "Ask which parental contribution normally supplies the active genes in the Prader–Willi region."
         },
         "next": {
           "correct": "s2",
@@ -73,6 +78,11 @@
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Crossing over alone",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Genomic imprinting",
@@ -89,7 +99,7 @@
         "teachNote": "Count active copies as well as physical copies.",
         "feedback": {
           "correct": "Imprinting makes expression depend on parental origin.",
-          "incorrect": "Count active copies as well as physical copies."
+          "incorrect": "A copy can be present but silent. Trace which parental allele is normally expressed."
         },
         "next": {
           "correct": "s3",
@@ -99,20 +109,25 @@
       },
       {
         "id": "s3",
-        "prompt": "What process uses HGPRT?",
+        "prompt": "Hypoxanthine–guanine phosphoribosyltransferase (HGPRT) attaches an existing purine base to a ribose phosphate donor. Which process is this?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v1",
+              "text": "Purine salvage",
+              "kind": "proves"
+            },
             {
               "id": "v0",
               "text": "Pyrimidine base excision",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "Purine salvage",
-              "kind": "proves"
+              "id": "v2",
+              "text": "De novo synthesis of the purine ring",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -120,7 +135,7 @@
         "teachNote": "Trace a free base into IMP or GMP.",
         "feedback": {
           "correct": "HGPRT recycles hypoxanthine and guanine into nucleotides.",
-          "incorrect": "Trace a free base into IMP or GMP."
+          "incorrect": "HGPRT starts with a preexisting purine base. Trace whether it is reused, built or degraded."
         },
         "next": {
           "correct": "s4",
@@ -130,19 +145,24 @@
       },
       {
         "id": "s4",
-        "prompt": "Which change promotes sickle hemoglobin polymerization?",
+        "prompt": "For red cells containing sickle hemoglobin (HbS), which change favors HbS polymer formation?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v1",
+              "text": "Binding more oxygen",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Deoxygenation",
               "kind": "proves"
             },
             {
-              "id": "v1",
-              "text": "Binding more oxygen",
+              "id": "v2",
+              "text": "Replacing HbS with fetal hemoglobin",
               "kind": "false"
             }
           ],
@@ -151,7 +171,7 @@
         "teachNote": "Distinguish the mutation from the condition promoting polymerization.",
         "feedback": {
           "correct": "Deoxygenation favors contacts involving the hydrophobic substitution in HbS.",
-          "incorrect": "Distinguish the mutation from the condition promoting polymerization."
+          "incorrect": "Distinguish the structural variant from the oxygen state that favors contacts between variant molecules."
         },
         "next": {
           "correct": "s5",
@@ -167,13 +187,18 @@
         "response": {
           "choices": [
             {
+              "id": "v2",
+              "text": "Unchanged from baseline",
+              "kind": "false"
+            },
+            {
               "id": "v0",
-              "text": "High",
+              "text": "Elevated",
               "kind": "false"
             },
             {
               "id": "v1",
-              "text": "Low",
+              "text": "Suppressed",
               "kind": "proves"
             }
           ],
@@ -182,7 +207,7 @@
         "teachNote": "Locate the primary source of aldosterone stimulation.",
         "feedback": {
           "correct": "Volume expansion feeds back to suppress renin.",
-          "incorrect": "Locate the primary source of aldosterone stimulation."
+          "incorrect": "Ask what expanded arterial volume does to the kidney’s upstream signal."
         },
         "next": {
           "correct": "s6",
@@ -192,7 +217,7 @@
       },
       {
         "id": "s6",
-        "prompt": "What is the usual chromosome complement in Turner syndrome?",
+        "prompt": "Which karyotype illustrates the classic monosomy associated with Turner syndrome?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
@@ -206,6 +231,11 @@
               "id": "v1",
               "text": "47,XXY",
               "kind": "false"
+            },
+            {
+              "id": "v2",
+              "text": "47,XXX",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v0"
@@ -213,7 +243,7 @@
         "teachNote": "Count the sex chromosomes separately.",
         "feedback": {
           "correct": "Turner syndrome classically involves one X chromosome.",
-          "incorrect": "Count the sex chromosomes separately."
+          "incorrect": "Count the X chromosomes in the classic monosomy."
         },
         "next": {
           "correct": "s7",
@@ -229,14 +259,19 @@
         "response": {
           "choices": [
             {
+              "id": "v1",
+              "text": "One pathogenic allele",
+              "kind": "proves"
+            },
+            {
               "id": "v0",
               "text": "Two pathogenic alleles",
               "kind": "false"
             },
             {
-              "id": "v1",
-              "text": "One pathogenic allele",
-              "kind": "proves"
+              "id": "v2",
+              "text": "No pathogenic alleles",
+              "kind": "false"
             }
           ],
           "correctChoiceId": "v1"
@@ -244,7 +279,7 @@
         "teachNote": "Separate affected status from carrier status.",
         "feedback": {
           "correct": "A carrier has one pathogenic allele and one functional copy in this model.",
-          "incorrect": "Separate affected status from carrier status."
+          "incorrect": "An unaffected person can still carry an allele capable of transmission."
         },
         "next": {
           "correct": "s8",
@@ -254,11 +289,16 @@
       },
       {
         "id": "s8",
-        "prompt": "At a centromere-near marker, two different homologs from one parent suggest which nondisjunction?",
+        "prompt": "A trisomic child has two distinct maternal alleles at a centromere marker with no crossover. Which segregation error best explains the maternal copies?",
         "kind": "justification",
         "relationship": "mechanistic",
         "response": {
           "choices": [
+            {
+              "id": "v2",
+              "text": "Normal separation in both divisions",
+              "kind": "false"
+            },
             {
               "id": "v0",
               "text": "Meiosis I",
@@ -275,7 +315,7 @@
         "teachNote": "Sister chromatids generally share the same centromere-near allele.",
         "feedback": {
           "correct": "Homologs normally separate at meiosis I.",
-          "incorrect": "Sister chromatids generally share the same centromere-near allele."
+          "incorrect": "Determine whether homologs or sister chromatids should have separated at the first division."
         },
         "next": {
           "correct": "s9",
@@ -292,13 +332,19 @@
             "Altered protein surface",
             "Autonomous hormone output",
             "Impaired purine salvage",
-            "Imprinting disorder"
+            "Imprinting disorder",
+            "Impaired membrane attack complex assembly"
           ],
           "items": [
             {
               "id": "item0",
               "label": "Low HGPRT activity",
               "expectedBin": "Impaired purine salvage"
+            },
+            {
+              "id": "item4",
+              "label": "C3b coating persists but the terminal complement pore fails to form",
+              "expectedBin": "Impaired membrane attack complex assembly"
             },
             {
               "id": "item1",
@@ -318,8 +364,8 @@
           ]
         },
         "feedback": {
-          "correct": "The biochemical or genetic signature can be more informative than a nonspecific symptom.",
-          "incorrect": "Use the named molecule, parental origin or feedback pair."
+          "correct": "C3b can mark a target even when terminal complement proteins fail to complete the pore. Follow the measured change to the affected step in each case.",
+          "incorrect": "Separate coating from pore formation. Then distinguish an altered protein surface, a lost enzyme activity, a silenced allele and an abnormal feedback signal."
         },
         "id": "s9",
         "next": {
@@ -379,20 +425,20 @@
         "choices": [
           {
             "text": "All maternally expressed genes",
-            "feedback": "Count functional paternal copies.",
+            "feedback": "Both copies are maternal. The missing contribution comes from the absent parent of origin.",
             "followUp": {
-              "prompt": "Which missing expression program causes Prader–Willi syndrome?",
+              "prompt": "In a cell with two maternal chromosome 15 copies, how many paternal copies of that chromosome are present?",
               "choices": [
                 {
-                  "text": "Maternal UBE3A alone",
-                  "feedback": "Compare parental origin for the two syndromes."
+                  "text": "Zero",
+                  "feedback": "Genes normally expressed only from the paternal copy can lose their output."
                 },
                 {
-                  "text": "Paternal expression in the critical chromosome 15 region",
-                  "feedback": "The paternal expression program is required in this region."
+                  "text": "One",
+                  "feedback": "Counting two copies does not establish one from each parent."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           },
           {
@@ -401,7 +447,11 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Count functional paternal copies."
+        "hint": "Count functional paternal copies.",
+        "reviewsSteps": [
+          "s1",
+          "s2"
+        ]
       },
       {
         "prompt": "Purine salvage via hypoxanthine–guanine phosphoribosyltransferase (HGPRT) is impaired. Which breakdown product tends to accumulate in humans?",
@@ -410,18 +460,18 @@
             "text": "Guanosine monophosphate produced by the missing salvage reaction",
             "feedback": "Less HGPRT activity impairs this salvage reaction. Purine bases can instead enter degradation.",
             "followUp": {
-              "prompt": "What process uses HGPRT?",
+              "prompt": "What happens to a purine base when salvage fails and the base enters breakdown instead?",
               "choices": [
                 {
-                  "text": "Purine salvage",
-                  "feedback": "HGPRT recycles hypoxanthine and guanine into nucleotides."
+                  "text": "It becomes a nucleotide by salvage",
+                  "feedback": "That route is impaired in the example."
                 },
                 {
-                  "text": "Pyrimidine base excision",
-                  "feedback": "Trace a free base into IMP or GMP."
+                  "text": "It contributes to uric acid formation in humans",
+                  "feedback": "The breakdown pathway degrades the base."
                 }
               ],
-              "answerIndex": 0
+              "answerIndex": 1
             }
           },
           {
@@ -430,7 +480,10 @@
           }
         ],
         "answerIndex": 1,
-        "hint": "Trace the product of purine catabolism."
+        "hint": "Trace the product of purine catabolism.",
+        "reviewsSteps": [
+          "s3"
+        ]
       },
       {
         "prompt": "At the same oxygen tension, red cells with more fetal hemoglobin sickle less readily. Which molecular event is reduced?",
@@ -470,7 +523,7 @@
           },
           {
             "text": "Down",
-            "feedback": "Trace volume before interpreting aldosterone.",
+            "feedback": "A fall in perfusion normally stimulates the kidney’s renin signal. Do not use the pattern for volume expansion.",
             "followUp": {
               "prompt": "Salt loss lowers effective circulating volume. At the kidney, which signal favors renin release?",
               "choices": [
@@ -499,25 +552,28 @@
           },
           {
             "text": "1/2",
-            "feedback": "Restrict the denominator to unaffected offspring.",
+            "feedback": "One half describes all offspring. The question has already excluded affected children.",
             "followUp": {
-              "prompt": "For autosomal recessive cystic fibrosis, what is the genotype of an unaffected obligate carrier?",
+              "prompt": "From Aa × Aa, which equally likely outcomes remain after excluding aa?",
               "choices": [
                 {
-                  "text": "Two pathogenic alleles",
-                  "feedback": "Separate affected status from carrier status."
+                  "text": "AA, Aa and aA",
+                  "feedback": "Two of these three outcomes are carriers."
                 },
                 {
-                  "text": "One pathogenic allele",
-                  "feedback": "A carrier has one pathogenic allele and one functional copy in this model."
+                  "text": "AA, Aa, aA and aa",
+                  "feedback": "This includes the excluded affected outcome."
                 }
               ],
-              "answerIndex": 1
+              "answerIndex": 0
             }
           }
         ],
         "answerIndex": 0,
-        "hint": "Restrict the denominator to unaffected offspring."
+        "hint": "Restrict the denominator to unaffected offspring.",
+        "reviewsSteps": [
+          "s7"
+        ]
       },
       {
         "answerIndex": 1,
@@ -547,6 +603,158 @@
             "feedback": "HGPRT uses PRPP to convert hypoxanthine to IMP. Purine degradation follows a different route."
           }
         ]
+      },
+      {
+        "prompt": "A model target has abundant C3b on its surface. Phagocytes bind it normally, but a defect prevents C9 assembly. Which response is most directly reduced?",
+        "hint": "Trace tagging, recruitment and membrane damage as separate outcomes.",
+        "relationship": "functional",
+        "reviewsSteps": [
+          "s9"
+        ],
+        "choices": [
+          {
+            "text": "Formation of a complete membrane attack pore",
+            "feedback": "C3b supports recognition by phagocytes. C9 normally assembles on C5b–8 to complete the membrane attack complex. A coating can remain visible while pore formation is impaired."
+          },
+          {
+            "text": "Recognition of C3b by phagocytes",
+            "feedback": "That recognition is already observed in the example.",
+            "followUp": {
+              "prompt": "What name describes coating a target to aid uptake?",
+              "choices": [
+                {
+                  "text": "Lysis",
+                  "feedback": "Lysis refers to disruption of the target."
+                },
+                {
+                  "text": "Opsonization",
+                  "feedback": "C3b can act as an opsonin."
+                }
+              ],
+              "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Iodine deficiency limits thyroid hormone synthesis. The thyroid enlarges even though its hormone output is low. Which pair of changes can explain this?",
+        "hint": "Trace thyroid hormone feedback to the pituitary and the effect of the returning signal.",
+        "relationship": "causal",
+        "reviewsSteps": [
+          "s5"
+        ],
+        "choices": [
+          {
+            "text": "More negative feedback and less thyroid-stimulating hormone",
+            "feedback": "That would reduce the stimulus for growth.",
+            "followUp": {
+              "prompt": "What is missing when thyroid hormone falls?",
+              "choices": [
+                {
+                  "text": "The pituitary’s ability to secrete its hormone",
+                  "feedback": "The initial defect affects thyroid hormone synthesis."
+                },
+                {
+                  "text": "Part of the inhibitory feedback signal",
+                  "feedback": "The pituitary can respond by increasing stimulation."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Less feedback and less stimulation of the gland",
+            "feedback": "Removing inhibition can raise secretion by the pituitary.",
+            "followUp": {
+              "prompt": "What would sustained excess cortisol do to pituitary release of adrenocorticotropic hormone (ACTH) in an intact feedback loop?",
+              "choices": [
+                {
+                  "text": "Increase it",
+                  "feedback": "This would amplify the rise instead of opposing it."
+                },
+                {
+                  "text": "Suppress it",
+                  "feedback": "High downstream hormone strengthens inhibition. Reverse the change for a hormone shortage."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Less negative feedback and more thyroid-stimulating hormone",
+            "feedback": "Low thyroid hormone reduces feedback inhibition. The pituitary sends a stronger growth stimulus to a gland that still lacks iodine."
+          }
+        ],
+        "answerIndex": 2
+      },
+      {
+        "prompt": "A trisomic child has two maternal copies carrying the same allele near the centromere. The mother is heterozygous there. With no recombination between marker and centromere and one meiotic error, which event fits?",
+        "hint": "Identify which copies share a centromere marker in the mother.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s6",
+          "s8",
+          "s10"
+        ],
+        "choices": [
+          {
+            "text": "Homologs failed to separate in meiosis I.",
+            "feedback": "That would retain both different maternal homologs in the gamete under these assumptions.",
+            "followUp": {
+              "prompt": "What would make the marker uninformative?",
+              "choices": [
+                {
+                  "text": "The mother has different alleles on the two homologs.",
+                  "feedback": "Distinct alleles let us follow which copies were inherited."
+                },
+                {
+                  "text": "The mother has the same allele on both homologs.",
+                  "feedback": "In that case the two homologs would also match."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Sister chromatids failed to separate in meiosis II.",
+            "feedback": "Homologs separated normally, then two maternal sisters entered one gamete. Their centromere markers match. The mother’s heterozygosity makes this marker informative."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "A sample containing sickle hemoglobin forms more polymers when oxygen falls. Which molecular explanation connects the amino acid change with this observation?",
+        "hint": "Separate a permanent change in sequence from a reversible change in protein conformation.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s4"
+        ],
+        "choices": [
+          {
+            "text": "Deoxygenation favors contacts between an exposed valine and a hydrophobic pocket on another hemoglobin molecule.",
+            "feedback": "The glutamate-to-valine substitution creates a nonpolar contact site. Deoxygenation favors assembly into fibers without changing the encoded sequence."
+          },
+          {
+            "text": "Low oxygen replaces glutamate with valine in mature circulating red cells.",
+            "feedback": "The substitution is already present in the protein before oxygen changes.",
+            "followUp": {
+              "prompt": "Which feature can change when the same red cell enters a lung capillary?",
+              "choices": [
+                {
+                  "text": "Oxygen occupancy of hemoglobin",
+                  "feedback": "Oxygen can bind and alter the protein’s conformation."
+                },
+                {
+                  "text": "The amino acid specified at the variant position",
+                  "feedback": "Oxygen binding does not rewrite the sequence."
+                }
+              ],
+              "answerIndex": 0
+            }
+          }
+        ],
+        "answerIndex": 0
       }
     ],
     "heldOutTransferProbeIds": [
@@ -554,11 +762,13 @@
     ],
     "provenance": {
       "generatedBy": "codex",
-      "reviewedBy": [],
-      "reviewedAt": "2026-11-28"
+      "reviewedBy": [
+        "codex"
+      ],
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Work backward from an exam observation to the protein, chromosome or feedback loop that accounts for it.",
+      "goal": "A symptom can be several steps away from the changed molecule. Work back from the observation, predict a second finding, then check whether a competing explanation predicts the same pair.",
       "concepts": [
         {
           "title": "Parent of origin is evidence",
@@ -744,6 +954,32 @@
             "Trisomy 21 can carry two different parental homologs after meiosis I nondisjunction. A centromere-near marker helps distinguish this from sister-chromatid errors."
           ]
         ]
+      },
+      {
+        "title": "Use a second observation to distinguish mechanisms",
+        "headers": [
+          "Shared clue",
+          "Discriminating evidence",
+          "Why it helps"
+        ],
+        "rows": [
+          [
+            "Two copies of chromosome 15",
+            "Determine which parent supplied them and which genes are expressed.",
+            "Two maternal copies can leave a region with no active paternal contribution. Copy number alone misses this."
+          ],
+          [
+            "A high hormone concentration",
+            "Ask whether the signal that normally drives secretion rose or fell.",
+            "Autonomous secretion can suppress the upstream signal through negative feedback. A high value alone cannot locate the source."
+          ],
+          [
+            "Weak complement-mediated lysis",
+            "Check C3b coating separately from pore assembly.",
+            "Tagging by C3b can persist despite a defect in terminal membrane attack complex assembly. A tagged target may still need a phagocyte for removal."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "sources": [
@@ -757,6 +993,12 @@
       {
         "label": "MedlinePlus Genetics · Lesch-Nyhan syndrome",
         "url": "https://medlineplus.gov/genetics/condition/lesch-nyhan-syndrome/"
+      },
+      {
+        "label": "Pierce, Genetics: A Conceptual Approach, 6th ed. · Ch. 21 · Parent of origin and expression, PDF pp. 1904–1906"
+      },
+      {
+        "label": "Vander’s Human Physiology, 16th ed. · Chs. 11 and 18 · Thyroid feedback and complement, PDF pp. 364–367 and 702–704"
       }
     ],
     "figures": [

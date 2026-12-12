@@ -2,7 +2,7 @@
   {
     "questionId": "2004-Q06",
     "chapterNumber": 49,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f628703caf05",
     "status": "verified",
     "responseFormat": "single",
@@ -19,7 +19,7 @@
     "takeaway": "Parasympathetic acetylcholine promotes rest-and-digest organ responses, whereas preganglionic sympathetic fibers stimulate adrenal medulla catecholamine release.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which autonomic physiological effect is NOT mediated by the parasympathetic division?",
+      "askedFor": "The autonomic system reaches organs by more than one route. Parasympathetic activity generally supports digestion. The adrenal medulla instead receives sympathetic input, even though that input also uses acetylcholine. Identify the target before inferring the branch.",
       "entities": [
         "parasympathetic division",
         "sympathetic division",
@@ -182,7 +182,7 @@
   {
     "questionId": "2005-Q05",
     "chapterNumber": 49,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "62e62e7a2e44",
     "status": "verified",
     "responseFormat": "single",
@@ -199,7 +199,7 @@
     "takeaway": "Brainstem respiratory control pairs the medulla oblongata rhythm generator and pH sensors with modulatory centers in the pons.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which pair of mammalian brainstem centers generates and modulates the breathing rhythm?",
+      "askedFor": "Breathing needs a rhythm, a way to adjust that rhythm and a signal about blood chemistry. Medullary networks generate the basic rhythm and respond to changes in acidity. Pontine circuits help shape the transition between breaths.",
       "entities": [
         "medulla oblongata",
         "pons",
@@ -237,7 +237,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: the medulla drives breathing rhythm, but the midbrain substantia nigra regulates basal-ganglia motor control, not respiration.",
+        "rowSummary": "The medulla drives breathing rhythm, but the midbrain substantia nigra regulates basal-ganglia motor control, not respiration.",
         "diagramFocus": "subcortical"
       },
       {
@@ -296,7 +296,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: the medulla controls breathing rhythm, but the midbrain red nucleus coordinates limb motor tone, not respiration.",
+        "rowSummary": "The medulla controls breathing rhythm, but the midbrain red nucleus coordinates limb motor tone, not respiration.",
         "diagramFocus": "subcortical"
       },
       {
@@ -360,7 +360,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: the pons modulates breathing, but the red nucleus is a midbrain motor relay rather than the medullary pacemaker.",
+        "rowSummary": "The pons modulates breathing, but the red nucleus is a midbrain motor relay rather than the medullary pacemaker.",
         "diagramFocus": "subcortical"
       }
     ],
@@ -402,7 +402,7 @@
   {
     "questionId": "2005-Q11",
     "chapterNumber": 49,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "531f0271fc4f",
     "status": "verified",
     "responseFormat": "single",
@@ -419,7 +419,7 @@
     "takeaway": "Within the autonomic nervous system, sympathetic signaling drives fight-or-flight mobilization; somatic motor control is non-autonomic.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which subdivision of the AUTONOMIC nervous system is most critical during acute predator escape?",
+      "askedFor": "Ask what the nerve controls. Skeletal muscle receives somatic motor input. A change in heart rate or gut movement points to autonomic control. Only then decide whether the pattern prepares the body for exertion or recovery.",
       "entities": [
         "autonomic nervous system",
         "sympathetic nervous system",
@@ -485,7 +485,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: the enteric subdivision controls digestive tract motility and secretion, not acute fight-or-flight cardiovascular mobilization.",
+        "rowSummary": "The enteric subdivision controls digestive tract motility and secretion, not acute fight-or-flight cardiovascular mobilization.",
         "diagramFocus": "autonomic"
       },
       {
@@ -538,7 +538,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: somatic motor neurons run skeletal muscles, but the stem asks specifically for an AUTONOMIC subdivision.",
+        "rowSummary": "Somatic motor neurons run skeletal muscles, but the stem asks specifically for an AUTONOMIC subdivision.",
         "diagramFocus": "autonomic"
       },
       {
@@ -604,7 +604,7 @@
   {
     "questionId": "2006-Q29",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "addbb26800c0",
     "status": "verified",
     "responseFormat": "single",
@@ -621,7 +621,7 @@
     "takeaway": "Synovial joints feature a fluid-filled cavity, articular cartilage, and a two-layered capsule; bones united by cartilage are cartilaginous joints.",
     "diagramSpecId": "animal-form-thermoregulation",
     "verifySteps": {
-      "askedFor": "Which structural or functional feature does NOT describe a synovial joint?",
+      "askedFor": "Picture two bone ends sliding past each other. Smooth cartilage covers the surfaces, fluid fills a space between them and a capsule encloses the joint. Cartilage joining the bones directly would remove the defining cavity.",
       "entities": [
         "synovial joint",
         "cartilaginous joint",
@@ -771,7 +771,7 @@
   {
     "questionId": "2006-Q30",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3f66f033fc6a",
     "status": "verified",
     "responseFormat": "single",
@@ -788,7 +788,7 @@
     "takeaway": "Skeletal muscle relaxation requires acetylcholinesterase to end end-plate excitation so SERCA pumps return Ca2+ to the sarcoplasmic reticulum.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which molecular event terminates contraction signaling and aids skeletal muscle relaxation?",
+      "askedFor": "Two events must end for muscle to relax. Acetylcholine must stop exciting the muscle membrane, and calcium must leave the cytosol. Acetylcholinesterase handles the first event. An ATP-driven pump returns calcium to storage.",
       "entities": [
         "acetylcholinesterase",
         "acetylcholine",
@@ -955,7 +955,7 @@
   {
     "questionId": "2009-Q14",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "942a0189850d",
     "status": "verified",
     "responseFormat": "single",
@@ -972,7 +972,7 @@
     "takeaway": "During forearm supination, the biceps brachii (aided by the supinator) pulls the radial tuberosity to rotate the radius laterally.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which forearm bone rotates and which muscle powers that rotation during anatomical supination?",
+      "askedFor": "Hold your elbow bent and turn the palm upward. The radius rotates relative to the ulna. Because the biceps tendon inserts on the radius, tension there can rotate the forearm as well as help bend the elbow.",
       "entities": [
         "supination",
         "radius",
@@ -1098,7 +1098,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: the supinator aids radial rotation, but coracobrachialis acts only at the shoulder humerus, not the forearm.",
+        "rowSummary": "The supinator aids radial rotation, but coracobrachialis acts only at the shoulder humerus, not the forearm.",
         "diagramFocus": "sarcomere"
       }
     ],
@@ -1328,7 +1328,7 @@
   {
     "questionId": "2014-Q32",
     "chapterNumber": 49,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b29bfa85e5cd",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1346,7 +1346,7 @@
     "takeaway": "Rapid transmeridian flights desynchronize the suprachiasmatic circadian clock from local zeitgebers, worsening west-to-east adjustment and raising piloting errors.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which statements accurately describe circadian desynchronization (jet lag) when flying rapidly across time zones?",
+      "askedFor": "Imagine arriving six hours east. Local daylight has advanced, but the internal clock still follows departure time. Light can gradually reset that clock. During the mismatch, impaired alertness can have consequences for pilots. Check both the mechanism and its consequences.",
       "entities": [
         "suprachiasmatic nucleus circadian clock",
         "local zeitgebers (light-dark cues)",
@@ -1372,7 +1372,7 @@
         "decisiveClaimId": "a1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: crossing time zones rapidly outpaces circadian entrainment, misaligning the internal hypothalamic clock with external time.",
+        "rowSummary": "The destination clock changes quickly. The internal rhythm adjusts gradually, leaving a temporary mismatch.",
         "diagramFocus": "subcortical"
       },
       {
@@ -1403,7 +1403,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Reversed effect: flying across time zones desynchronizes internal rhythms from local zeitgebers rather than synchronizing them.",
+        "rowSummary": "Local cues already follow the destination schedule. The traveler’s internal clock must adjust to those cues.",
         "diagramFocus": "subcortical"
       },
       {
@@ -1425,7 +1425,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "Reversed direction: west-to-east phase advances disrupt the slightly-over-24-hour human clock more severely than east-to-west delays.",
+        "rowSummary": "Eastward travel usually requires advancing sleep time. That is often harder than delaying sleep after a westward trip.",
         "diagramFocus": "subcortical"
       },
       {
@@ -1444,7 +1444,7 @@
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: circadian desynchronization and fatigue degrade reaction time and decision-making, increasing piloting error frequency and severity.",
+        "rowSummary": "Working during biological night can reduce alertness and increase error risk. Check this consequence separately from the clock mismatch in A.",
         "diagramFocus": "cortex"
       }
     ],
@@ -1486,7 +1486,7 @@
   {
     "questionId": "2015-Q20",
     "chapterNumber": 48,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "4cc71b7286a6",
     "status": "verified",
     "responseFormat": "combination",
@@ -1503,7 +1503,7 @@
     "takeaway": "Unmyelinated squid giant axons gain speed via wide diameter reducing axial resistance; myelinated vertebrate axons use nodal saltatory conduction.",
     "diagramSpecId": "neuro-action-potential-synapse",
     "verifySteps": {
-      "askedFor": "Which combination of statements (I-IV) accurately explains the 25 m/s squid giant axon and 145 m/s mouse CNS axon speeds?",
+      "askedFor": "A signal moves farther if it encounters less resistance along the axon or loses less current through the membrane. A wide squid axon uses the first advantage. Myelin gives the mouse axon the second, with spikes regenerated at nodes.",
       "entities": [
         "squid giant axon (unmyelinated, wide diameter)",
         "internal axial resistance",
@@ -1574,7 +1574,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: statement III is right about wide diameter, but statement I wrongly claims squid giant axons are myelinated.",
+        "rowSummary": "Statement III is right about wide diameter, but statement I wrongly claims squid giant axons are myelinated.",
         "diagramFocus": "depol"
       },
       {
@@ -1605,7 +1605,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: statement III is valid, but statement II misplaces voltage-gated ion channels inside myelinated internodes.",
+        "rowSummary": "Statement III is valid, but statement II misplaces voltage-gated ion channels inside myelinated internodes.",
         "diagramFocus": "depol"
       },
       {
@@ -1636,7 +1636,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: statement IV is true, but statement II falsely places voltage-gated ion channels throughout myelinated internodes.",
+        "rowSummary": "Statement IV is true, but statement II falsely places voltage-gated ion channels throughout myelinated internodes.",
         "diagramFocus": "depol"
       },
       {
@@ -1706,7 +1706,7 @@
   {
     "questionId": "2016-Q29",
     "chapterNumber": 49,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "0b85a8e96014",
     "status": "verified",
     "responseFormat": "combination",
@@ -1723,7 +1723,7 @@
     "takeaway": "Sympathetic fight-or-flight activation dilates pupils, relaxes bladder smooth muscle, inhibits digestion, and accelerates sinoatrial heart rate.",
     "diagramSpecId": "neuro-brain-autonomic",
     "verifySteps": {
-      "askedFor": "Which combination of listed visceral organ responses (I-IV) are produced by sympathetic fight-or-flight stimulation?",
+      "askedFor": "Imagine a sudden sprint. Heart rate and pupil diameter increase, digestion slows and the bladder wall relaxes to favor storage. Test each organ separately. The same sympathetic signal can have opposite effects on different muscles.",
       "entities": [
         "sympathetic stimulation",
         "pupil dilation (radial iris muscle)",
@@ -1926,7 +1926,7 @@
   {
     "questionId": "2017-Q26",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e29dd3a5af33",
     "status": "verified",
     "responseFormat": "single",
@@ -1943,7 +1943,7 @@
     "takeaway": "In sliding-filament sarcomeres, A-band length stays constant while I-bands narrow; actin and myosin do NOT overlap at every myofibril point.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which experimental observation would CONTRADICT the sliding-filament model of striated muscle contraction?",
+      "askedFor": "The stem asks for an observation that would break the model. If two fixed-length filaments slide farther over each other, the A band stays the same and the I band narrows. Look instead for an observation that would erase the regions containing only one filament type.",
       "entities": [
         "sliding-filament model",
         "sarcomere A-band (constant thick-filament length)",
@@ -1971,7 +1971,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Consistent with sliding filaments: as Z-discs pull closer, near-constant myofibril volume slightly widens filament spacing.",
+        "rowSummary": "As the ends move closer the sarcomere shortens. A small increase in width fits roughly constant volume.",
         "diagramFocus": "sarcomere"
       },
       {
@@ -1991,7 +1991,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Consistent with sliding filaments: in vitro motility assays prove myosin heads slide intact actin filaments using ATP.",
+        "rowSummary": "Actin moving past fixed myosin in the presence of ATP shows relative sliding directly.",
         "diagramFocus": "power"
       },
       {
@@ -2011,7 +2011,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Classic sliding-filament proof: I-bands shorten as overlap grows, whereas A-band width equals constant myosin length.",
+        "rowSummary": "The I band shrinks as overlap grows. The A band spans the unchanged thick filaments. This supports the model, so keep looking for the exception.",
         "diagramFocus": "sarcomere"
       },
       {
@@ -2031,7 +2031,7 @@
         "statementTruth": true,
         "isKeyChoice": false,
         "trap": "polarity_slip",
-        "rowSummary": "Consistent with sliding filaments: X-ray diffraction confirms thick and thin filaments form an interdigitated hexagonal array.",
+        "rowSummary": "A cross section through the overlap region can show two filament diameters in a regular array. It says little about the ends.",
         "diagramFocus": "sarcomere"
       },
       {
@@ -2052,7 +2052,7 @@
         "decisiveClaimId": "e1",
         "statementTruth": false,
         "isKeyChoice": true,
-        "rowSummary": "Contradicts sliding-filament geometry: I-bands lack myosin and relaxed H-zones lack actin, creating sarcomere striations.",
+        "rowSummary": "Continuous overlap everywhere would erase the thin-only I bands. Their existence rules out this observation and makes E the exception.",
         "diagramFocus": "sarcomere"
       }
     ],
@@ -2096,7 +2096,7 @@
   {
     "questionId": "2019-Q19",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "dcccb79e33ae",
     "status": "verified",
     "responseFormat": "single",
@@ -2113,7 +2113,7 @@
     "takeaway": "Both cardiac and skeletal muscle use sarcoplasmic reticulum ryanodine receptors for Ca2+ release; intercalated discs and central nuclei distinguish cardiac.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which listed feature is SHARED by both cardiac and skeletal muscle, and therefore does NOT distinguish them?",
+      "askedFor": "Both skeletal and cardiac muscle contract when calcium reaches the filaments. Both can release that calcium through ryanodine receptors. To tell the tissues apart, look for features tied to coordination between cells, such as intercalated discs.",
       "entities": [
         "cardiac muscle",
         "skeletal muscle",
@@ -2276,7 +2276,7 @@
   {
     "questionId": "2019-Q27",
     "chapterNumber": 48,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "55f95952dac3",
     "status": "verified",
     "responseFormat": "single",
@@ -2293,7 +2293,7 @@
     "takeaway": "Tranquilizers reduce arousal noradrenalin signaling; enhancing neuronal sensitivity to noradrenalin amplifies excitation instead of calming.",
     "diagramSpecId": "neuro-action-potential-synapse",
     "verifySteps": {
-      "askedFor": "Which synaptic mechanism would be LEAST effective (counterproductive) for a tranquilizer aiming to suppress noradrenalin arousal?",
+      "askedFor": "In the question’s simplified circuit, noradrenaline promotes arousal. Reducing synthesis, packaging, release or receptor binding weakens that signal. Increasing the response to each molecule moves arousal in the opposite direction.",
       "entities": [
         "noradrenalin (norepinephrine)",
         "postsynaptic adrenergic receptors",
@@ -2443,7 +2443,7 @@
   {
     "questionId": "2020-Q20",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "fd90ff31b567",
     "status": "verified",
     "responseFormat": "single",
@@ -2460,7 +2460,7 @@
     "takeaway": "Alpha-actinin anchors actin strictly at the Z-disc outside the A-band; tropomyosin, myomesin, titin, and nebulin all enter the A-band.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which sarcomeric protein is located strictly OUTSIDE the A-band in a relaxed striated muscle cell?",
+      "askedFor": "The A band spans the entire thick filament, including the region where thin filaments overlap it. A protein associated with actin can therefore lie inside the A band. Look for the anchor confined to the Z disc.",
       "entities": [
         "sarcomere A-band",
         "Z-disc",
@@ -2623,7 +2623,7 @@
   {
     "questionId": "2020-Q22",
     "chapterNumber": 48,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "7861b3fb9c88",
     "status": "verified",
     "responseFormat": "single",
@@ -2640,7 +2640,7 @@
     "takeaway": "Myelin increases internodal membrane resistance and prevents depolarizing Na+ current dissipation between Nodes of Ranvier, speeding saltatory conduction.",
     "diagramSpecId": "neuro-action-potential-synapse",
     "verifySteps": {
-      "askedFor": "Which biophysical mechanism explains why oligodendrocyte myelination accelerates CNS action potential propagation?",
+      "askedFor": "Depolarization at one node sends current along the axon. Myelin reduces leakage and the charge needed to change the intervening membrane voltage. The next node reaches threshold sooner and regenerates the action potential.",
       "entities": [
         "myelin sheath",
         "Nodes of Ranvier",
@@ -2669,7 +2669,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong mechanism: myelin curbs general internodal current leak, whereas K+ channels remain essential for repolarization near nodes.",
+        "rowSummary": "Myelin curbs general internodal current leak, whereas K+ channels remain essential for repolarization near nodes.",
         "diagramFocus": "repol"
       },
       {
@@ -2720,7 +2720,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong mechanism: autoimmune cells target myelin itself in multiple sclerosis; myelin speeds conduction through electrical insulation.",
+        "rowSummary": "Autoimmune cells target myelin itself in multiple sclerosis; myelin speeds conduction through electrical insulation.",
         "diagramFocus": "depol"
       },
       {
@@ -2742,7 +2742,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: lipid myelin INCREASES membrane resistance to stop radial current leakage; lower resistance would dissipate signals.",
+        "rowSummary": "Lipid myelin INCREASES membrane resistance to stop radial current leakage; lower resistance would dissipate signals.",
         "diagramFocus": "depol"
       },
       {
@@ -2773,7 +2773,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: myelin does insulate the axon, but it increases conduction velocity rather than all-or-none action potential magnitude.",
+        "rowSummary": "Myelin does insulate the axon, but it increases conduction velocity rather than all-or-none action potential magnitude.",
         "diagramFocus": "depol"
       }
     ],
@@ -2815,7 +2815,7 @@
   {
     "questionId": "2022-Q19",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2750e82f7803",
     "status": "verified",
     "responseFormat": "single",
@@ -2832,7 +2832,7 @@
     "takeaway": "In humans, gelatinous cupulae sit atop hair cells inside semicircular canal ampullae to transduce rotational head movement.",
     "diagramSpecId": "sensory-transduction",
     "verifySteps": {
-      "askedFor": "In which human anatomical structure is a gelatinous hair-cell cupula homologous to the fish lateral-line cupula located?",
+      "askedFor": "Start a turn and the fluid in a semicircular canal lags behind. That relative motion bends a gelatinous cupula in the widened end of the canal. The embedded hair bundles bend with it, changing sensory firing.",
       "entities": [
         "gelatinous cupula",
         "mechanosensory hair cells",
@@ -2935,7 +2935,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong region: the central sulcus is a cerebral cortical groove dividing motor and somatosensory lobes, not a vestibular organ.",
+        "rowSummary": "The central sulcus is a cerebral cortical groove dividing motor and somatosensory lobes, not a vestibular organ.",
         "diagramFocus": "cochlea"
       },
       {
@@ -2999,7 +2999,7 @@
   {
     "questionId": "2022-Q25",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "271775c9c924",
     "status": "verified",
     "responseFormat": "single",
@@ -3016,7 +3016,7 @@
     "takeaway": "Within the vestibular otolith organs, the vertically oriented saccule detects vertical linear acceleration such as climbing and jumping.",
     "diagramSpecId": "sensory-transduction",
     "verifySteps": {
-      "askedFor": "Which inner-ear vestibular structure detects vertical linear acceleration during ladder climbing and jumping?",
+      "askedFor": "A jump begins with vertical acceleration. The weighted layer over the hair cells shifts relative to the head, bending their bundles. The mainly vertical orientation of the saccular sensory surface makes it especially responsive to this movement.",
       "entities": [
         "saccule (vertical linear acceleration)",
         "utricle (horizontal linear acceleration)",
@@ -3357,7 +3357,7 @@
   {
     "questionId": "2023-Q29",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e53c46892a7d",
     "status": "verified",
     "responseFormat": "single",
@@ -3374,7 +3374,7 @@
     "takeaway": "The optic disk lacks rods and cones where ganglion-cell axons exit as the optic nerve, creating the visual blind spot.",
     "diagramSpecId": "sensory-transduction",
     "verifySteps": {
-      "askedFor": "Which ocular anatomical structure lacks photoreceptors and directly creates the human visual blind spot?",
+      "askedFor": "Trace a visual signal through the retina. Photoreceptors detect light and ganglion cells send the result to the brain. At the point where those axons leave the eye, there is no room for photoreceptors. Light falling there goes undetected.",
       "entities": [
         "optic disk (optic nerve exit)",
         "rod and cone photoreceptors",
@@ -3540,7 +3540,7 @@
   {
     "questionId": "2024-Q19",
     "chapterNumber": 50,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e56292f7eac1",
     "status": "verified",
     "responseFormat": "single",
@@ -3557,7 +3557,7 @@
     "takeaway": "ATP binding detaches myosin, ATP hydrolysis cocks the head, Ca2+ binds troponin, and Pi release drives the power stroke.",
     "diagramSpecId": "muscle-sarcomere-crossbridge",
     "verifySteps": {
-      "askedFor": "Which statement matches the exact nucleotide or calcium event to its step in the myosin cross-bridge cycle?",
+      "askedFor": "Start with myosin tightly attached to actin. Binding fresh ATP releases it. Splitting ATP prepares the head for another stroke. Calcium makes binding sites available, and phosphate release accompanies the force-producing transition after attachment.",
       "entities": [
         "ATP binding (detachment)",
         "ATP hydrolysis to ADP + Pi (cocking)",
@@ -3605,7 +3605,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "skipped_step",
-        "rowSummary": "Skipped step: ATP binding detaches myosin, whereas subsequent ATP hydrolysis into ADP + Pi cocks myosin into its high-energy state.",
+        "rowSummary": "ATP binding detaches myosin, whereas subsequent ATP hydrolysis into ADP + Pi cocks myosin into its high-energy state.",
         "diagramFocus": "cock"
       },
       {
@@ -3897,7 +3897,7 @@
   {
     "questionId": "2024-Q29",
     "chapterNumber": 48,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6382dcc9742a",
     "status": "verified",
     "responseFormat": "single",
@@ -3914,7 +3914,7 @@
     "takeaway": "The Na+/K+ ATPase builds the Na+ and K+ gradients forming resting potential; K+ leak channels express that gradient.",
     "diagramSpecId": "neuro-action-potential-synapse",
     "verifySteps": {
-      "askedFor": "Inhibiting which neuronal ion transporter most fundamentally abolishes formation of the resting membrane potential?",
+      "askedFor": "Distinguish what maintains an ion gradient over hours from what sets voltage now. The sodium–potassium pump keeps potassium concentrated inside. Potassium leak channels then let that gradient influence resting voltage immediately.",
       "entities": [
         "Na+/K+ ATPase (3 Na+ out, 2 K+ in)",
         "transmembrane K+ and Na+ concentration gradients",

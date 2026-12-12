@@ -1,6 +1,7 @@
 import { useContext, useState } from 'react'
 
 import { TransferCurriculum, TransferReason, TransferTutorLink, useTransferNotes } from './transfer-reason'
+import { useReviewDraft } from './review-drafts'
 import { GuidedPractice } from './guided-practice'
 import { ReviewDiagram } from '@/components/december-review/review-diagram'
 import { RELATIONSHIP_METADATA, TRAP_LABELS, type DiagramSpec, type TransferProbe } from '@/lib/review/content-schema'
@@ -18,14 +19,14 @@ export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, sav
   nextLabel?: string
 }) {
   const [choiceId, setPickedId] = useState<string | null>(null)
-  const [pending, setPending] = useState<number | null>(null)
   const setId = 'probe/' + probe.id
+  const [pending, setPending] = useReviewDraft<number | null>(reviewOnly ? null : setId + '/pending', null)
   const choices = probe.choices.map((choice) => choice.text)
   const pickedId = choiceId ?? savedChoiceId
   const { notes } = useTransferNotes()
   const aim: LadderAim = pickedId && !probe.choices.find((choice) => choice.id === pickedId)?.correct ? 'repair'
     : notes[setId + '#1']?.reasoning === 'I used a clue' ? 'extend' : 'confirm'
-  const showFeedback = Boolean(pickedId) || reviewOnly
+  const showFeedback = (Boolean(pickedId) && pending === null) || reviewOnly
   return (
     <article className="prepSurface prepQuestion decemberCard">
       <header className="prepQuestionHeader">
@@ -45,7 +46,11 @@ export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, sav
             type="button"
             disabled={showFeedback || pending !== null}
             data-outcome={showFeedback ? (choice.correct ? 'correct' : choice.id === pickedId ? 'incorrect' : undefined) : undefined}
-            onClick={() => setPending(index)}
+            onClick={() => {
+              setPending(index)
+              setPickedId(choice.id)
+              onAnswer?.(choice.correct, choice.id)
+            }}
           >
             <span>{choice.text}</span>
             {showFeedback && (choice.correct || choice.id === pickedId) && (
@@ -55,10 +60,7 @@ export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, sav
         ))}
       </div>
       {pending !== null && !showFeedback && <TransferReason setId={setId} questionNumber={1} prompt={probe.prompt} choices={choices} picked={pending} onContinue={() => {
-        const choice = probe.choices[pending]
-        setPickedId(choice.id)
         setPending(null)
-        onAnswer?.(choice.correct, choice.id)
       }} />}
       {(pending === null || showFeedback) && <TransferTutorLink setId={setId} questionNumber={1} prompt={probe.prompt} choices={choices} firstPick={pickedId ? probe.choices.findIndex((choice) => choice.id === pickedId) : undefined} />}
       {showFeedback && (
@@ -75,14 +77,14 @@ export function TransferProbeCard({ probe, diagram, labTitle, positionLabel, sav
 
 function ProbePractice({ setId, aim }: { setId: string; aim: LadderAim }) {
   const sets = useContext(TransferCurriculum)
-  const [rung, setRung] = useState<TransferAddress>()
+  const [rung, setRung] = useReviewDraft<TransferAddress | undefined>(setId + '/extra', undefined)
   const [loading, setLoading] = useState(false)
   if (!sets) return null
   const source = rung && sets.get(rung.set_id)
   const question = source && source.questions[rung!.question_number - 1]
   if (question && source && rung) return <section aria-label="Extra practice">
     <h4>Practice this distinction</h4>
-    <GuidedPractice setId={rung.set_id} canonicalQuestions={source.questions} questions={[question]} maps={source.maps} />
+    <GuidedPractice practiceId={setId + '/extra/' + rung.set_id + '#' + rung.question_number} setId={rung.set_id} canonicalQuestions={source.questions} questions={[question]} maps={source.maps} />
   </section>
   return <button type="button" className="secondaryAction compact" disabled={loading} onClick={async () => {
     setLoading(true)

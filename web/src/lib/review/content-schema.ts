@@ -189,6 +189,7 @@ export type GuidedQuestion = Omit<ChoiceQuestion, 'choices' | 'hint'> & {
   hint: string
   relationship?: RelationshipKind
   reviewsChoices?: string[]
+  reviewsQuestionId?: string
   choices: (ChoiceQuestion['choices'][number] & { followUp?: ChoiceQuestion })[]
 }
 
@@ -425,11 +426,11 @@ export type GuidedLab = {
   introduction?: string
   supplemental?: boolean
   figures?: (ReviewIllustration & { scenarioId?: string })[]
-  referenceTables?: { title: string; headers: string[]; rows: string[][] }[]
+  referenceTables?: { title: string; headers: string[]; rows: string[][]; workedExample?: boolean }[]
   sources?: { label: string; url?: string }[]
   experiment?: LabExperiment
   model?: ConceptMap
-  practice?: GuidedQuestion[]
+  practice?: (GuidedQuestion & { reviewsSteps?: string[] })[]
   heldOutTransferProbeIds: string[]
   provenance: {
     generatedBy: string
@@ -565,6 +566,15 @@ export function validateConceptCatalog(catalog: ConceptCatalog, cards?: ReviewCa
       if (lesson.figureCheck.choices.some((choice) => !choice.feedback?.trim())) errors.push(prefix + ': missing figure choice feedback')
     } else errors.push(prefix + ': missing figure check')
     validateGuidedPractice(lesson.practice, prefix, errors, true)
+    if (cards) {
+      for (const question of lesson.practice) {
+        if (!question.reviewsQuestionId) continue
+        const target = cards.find(card => card.questionId === question.reviewsQuestionId)
+        if (!target || target.lesson?.practice || conceptLessonFor(target, catalog) !== lesson) {
+          errors.push(`${prefix}: transfer question cannot reach ${question.reviewsQuestionId}`)
+        }
+      }
+    }
     if (lesson.map) validatePracticeMapReferences(lesson.practice, new Set([lesson.map.id]), prefix, errors)
     checkNoPersonalName(lesson, prefix, errors)
   }
@@ -737,6 +747,11 @@ export function validateGuidedLab(lab: GuidedLab): string[] {
   }
 
   const stepsById = new Map(lab.steps.map((step) => [step.id, step]))
+  for (const [index, question] of (lab.practice ?? []).entries()) {
+    for (const id of question.reviewsSteps ?? []) {
+      if (!stepsById.has(id)) errors.push(`${prefix}, practice question ${index + 1}: unknown challenge ${id}`)
+    }
+  }
   if (!stepsById.has(lab.entryStepId)) {
     errors.push(`${prefix}: entryStepId ${lab.entryStepId} not found in steps`)
   }

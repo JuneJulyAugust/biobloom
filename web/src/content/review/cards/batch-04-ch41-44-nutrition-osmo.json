@@ -2,7 +2,7 @@
   {
     "questionId": "2004-Q41",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2d331f45d0cf",
     "status": "verified",
     "responseFormat": "single",
@@ -17,7 +17,7 @@
     "takeaway": "Kidney failure disrupts nephron filtration and ion excretion, retaining electrolytes and urea while glucose remains mainly endocrine-regulated.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which physiological symptom directly follows from loss of renal filtration and solute-water regulation?",
+      "askedFor": "Filtration normally removes urea, and the tubules adjust how much salt and water return to blood. With less working kidney tissue, wastes can accumulate. Check which proposed change follows directly from reduced clearance.",
       "entities": ["nephrons", "blood salt concentration", "urea", "uric acid", "blood glucose", "amino acids"]
     },
     "options": [
@@ -49,7 +49,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: pancreatic hormones and liver regulate blood glucose; kidney failure does not cause glycemic collapse.",
+        "rowSummary": "Pancreatic hormones and liver regulate blood glucose; kidney failure does not cause glycemic collapse.",
         "diagramFocus": "pct"
       },
       {
@@ -202,7 +202,7 @@
   {
     "questionId": "2005-Q04",
     "chapterNumber": 41,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "2bce4ccea206",
     "status": "verified",
     "responseFormat": "single",
@@ -212,7 +212,7 @@
     "takeaway": "Fructose crosses apical enterocytes via passive GLUT5 facilitated diffusion, whereas glucose and amino acids require Na+-coupled secondary active cotransport.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "Which listed nutrient enters small-intestine epithelial cells down its concentration gradient without sodium-coupled active transport?",
+      "askedFor": "Picture the intestinal cell with its brush border facing the meal. Fructose can enter through a carrier down its gradient. Glucose can use downhill sodium movement to enter against its own gradient. Both routes use proteins, so the energy source is the deciding clue.",
       "entities": ["fructose", "GLUT5", "glucose", "SGLT1", "alanine", "glutamine", "Na+/K+-ATPase"]
     },
     "options": [
@@ -295,7 +295,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: basolateral exit uses GLUT2, but apical glucose uptake requires Na+-coupled SGLT1 secondary active transport.",
+        "rowSummary": "Basolateral exit uses GLUT2, but apical glucose uptake requires Na+-coupled SGLT1 secondary active transport.",
         "diagramFocus": "active"
       },
       {
@@ -339,7 +339,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: only fructose enters apically by passive facilitated diffusion; glucose and amino acids use Na+ cotransport.",
+        "rowSummary": "Only fructose enters apically by passive facilitated diffusion; glucose and amino acids use Na+ cotransport.",
         "diagramFocus": "active"
       }
     ],
@@ -379,7 +379,7 @@
   {
     "questionId": "2005-Q33",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d9a6f0cb480c",
     "status": "verified",
     "responseFormat": "single",
@@ -389,7 +389,7 @@
     "takeaway": "Bony fishes (Osteichthyes) lack loops of Henle and excrete dilute or isosmotic urine rather than concentrating urine for water conservation.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which vertebrate taxon does NOT rely on concentrating excreted urine to maintain water homeostasis?",
+      "askedFor": "Conserving water and making urine more concentrated than plasma are different abilities. A marine fish can limit urine volume and lose salt through its gills. It lacks the long nephron loops that let a mammalian kidney concentrate urine.",
       "entities": ["Osteichthyes", "Mammalia", "Aves", "Lepidosauria", "Testudines", "Loop of Henle", "cloaca"]
     },
     "options": [
@@ -533,7 +533,7 @@
   {
     "questionId": "2007-Q26",
     "chapterNumber": 41,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "5fb00a28d51d",
     "status": "verified",
     "responseFormat": "single",
@@ -543,7 +543,7 @@
     "takeaway": "Chylomicrons travel from intestinal lacteals through lymphatic vessels and the thoracic duct into the left subclavian vein.",
     "diagramSpecId": "circ-lymph-lipid-route",
     "verifySteps": {
-      "askedFor": "Which conduit delivers absorbed dietary fat from the digestive tract into the systemic venous bloodstream?",
+      "askedFor": "After digestion, intestinal cells repackage many long-chain fats into chylomicrons. These particles enter lymphatic capillaries in the villi. Follow the lymph through the thoracic duct to the junction of veins near the left shoulder.",
       "entities": ["chylomicrons", "intestinal enterocytes", "lacteals", "lymphatic vessels", "thoracic duct", "left subclavian vein", "hepatic portal vein"]
     },
     "options": [
@@ -736,7 +736,7 @@
   {
     "questionId": "2008-Q01",
     "chapterNumber": 41,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "39d57c2a07d7",
     "status": "verified",
     "responseFormat": "single",
@@ -746,7 +746,7 @@
     "takeaway": "Iron deficiency impairs hemoglobin oxygen transport and iron-dependent immune defenses, unlike goiter (iodine) or scurvy (vitamin C).",
     "diagramSpecId": "nutrition-digestion-compartments",
     "verifySteps": {
-      "askedFor": "Which clinical symptom accompanies iron-deficiency anemia because of iron's physiological roles?",
+      "askedFor": "The question already supplies iron deficiency. Beyond carrying oxygen in hemoglobin, iron supports enzymes involved in immune cell function. Compare each proposed symptom with the nutrient needed for that process.",
       "entities": ["iron", "hemoglobin", "immune function", "iodine", "goiter", "vitamin C", "scurvy", "blood glucose"]
     },
     "options": [
@@ -903,7 +903,7 @@
   {
     "questionId": "2008-Q02",
     "chapterNumber": 41,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c969acc2e3ed",
     "status": "verified",
     "responseFormat": "single",
@@ -913,7 +913,7 @@
     "takeaway": "Both pancreas and salivary glands synthesize amylase, so damage to either exocrine gland elevates serum amylase.",
     "diagramSpecId": "nutrition-digestion-compartments",
     "verifySteps": {
-      "askedFor": "Which other organ synthesizes amylase so its injury can also leak amylase into blood serum?",
+      "askedFor": "You already know that a damaged pancreas can release amylase into blood. Think about where starch digestion begins before food reaches the pancreas. The glands that secrete that first digestive enzyme are another possible source.",
       "entities": ["pancreas", "serum amylase", "salivary gland", "liver", "colon", "thyroid", "adrenal gland"]
     },
     "options": [
@@ -945,7 +945,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong enzyme attribution: the liver makes bile salts rather than digestive amylase.",
+        "rowSummary": "The liver makes bile, which helps disperse fat. Look for another organ that secretes the starch-digesting enzyme itself.",
         "diagramFocus": "duodenum"
       },
       {
@@ -967,7 +967,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong compartment function: the colon absorbs water and compacts feces rather than producing amylase.",
+        "rowSummary": "The colon absorbs water and electrolytes. It is not a major source of human amylase.",
         "diagramFocus": "colon"
       },
       {
@@ -989,7 +989,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong gland category: the thyroid is an endocrine gland secreting T3, T4, and calcitonin, not amylase.",
+        "rowSummary": "The thyroid releases hormones into blood. It does not supply digestive amylase.",
         "diagramFocus": "mouth"
       },
       {
@@ -1017,7 +1017,7 @@
         "decisiveClaimId": "d2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Salivary glands produce salivary amylase, so salivary injury elevates serum amylase just as pancreatitis does.",
+        "rowSummary": "Starch digestion begins in the mouth. Salivary glands make amylase, so injury there can also raise its concentration in blood.",
         "diagramFocus": "mouth"
       },
       {
@@ -1039,7 +1039,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong gland category: adrenal glands secrete endocrine hormones, not exocrine amylase.",
+        "rowSummary": "The adrenal glands release hormones such as cortisol. Similar gland names tell you little about the enzymes each organ makes.",
         "diagramFocus": "stomach"
       }
     ],
@@ -1079,17 +1079,17 @@
   {
     "questionId": "2012-Q27",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f029c2b6746d",
     "status": "verified",
     "responseFormat": "single",
     "acceptedChoiceSets": [["c"]],
     "polarity": "positive",
     "tactics": ["verify-every-clause", "judge-each-statement"],
-    "takeaway": "The thick ascending limb is water-impermeable and mitochondria-rich to fuel ATP-dependent active NaCl extrusion into the medulla.",
+    "takeaway": "The sodium pump spends ATP. The resulting sodium gradient powers salt uptake in the thick ascending limb.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "What cellular transport demand explains the thicker cuboidal epithelium of the ascending Loop of Henle?",
+      "askedFor": "The thick ascending limb reclaims salt while very little water follows. A sodium pump on the blood side consumes ATP and maintains the gradient used by the salt carrier on the tubular side. Supplying that ATP helps explain the many mitochondria.",
       "entities": ["thick ascending limb", "descending limb", "Na+/K+/2Cl- cotransporter", "Na+/K+-ATPase", "mitochondria", "aquaporins"]
     },
     "options": [
@@ -1142,28 +1142,18 @@
         "claims": [
           {
             "id": "c1",
-            "subject": "Thick ascending limb epithelial cells",
-            "relation": "actively extrude NaCl out of filtrate via",
-            "object": "apical Na+/K+/2Cl- cotransporters coupled to basolateral Na+/K+-ATPase",
+            "subject": "The basolateral sodium pump",
+            "relation": "supplies the gradient for",
+            "object": "secondary active salt uptake through the apical cotransporter",
             "kind": "mechanistic",
             "truth": "true",
             "source": "ch44/nephron-function"
-          },
-          {
-            "id": "c2",
-            "subject": "High ATP consumption for Na+/K+/Cl- reabsorption",
-            "relation": "requires dense mitochondria, making the ascending limb epithelium",
-            "object": "thicker than the passive thin descending limb",
-            "kind": "causal",
-            "truth": "true_with_condition",
-            "condition": "The apical Na+/K+/2Cl- cotransporter (NKCC2) is secondary active and depends on ATP hydrolyzed by abundant basolateral Na+/K+-ATPase pumps.",
-            "source": "ch44/nephron-function"
           }
         ],
-        "decisiveClaimId": "c2",
+        "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Active NaCl transport consumes heavy ATP via Na+/K+-ATPase, requiring mitochondria-packed cuboidal cells in the thick ascending limb.",
+        "rowSummary": "The sodium pump uses ATP. Its gradient powers the sodium, potassium and chloride carrier on the lumen side. Mitochondria meet the energy demand.",
         "diagramFocus": "ascending"
       },
       {
@@ -1231,7 +1221,7 @@
         },
         {
           "id": "j4",
-          "text": "The thick ascending limb actively transports NaCl (via apical Na+/K+/2Cl- symport driven by basolateral Na+/K+-ATPase), demanding abundant mitochondria that enlarge its epithelial cells.",
+          "text": "The basolateral sodium pump uses ATP to keep cellular sodium low. That drives salt entry from the lumen. Numerous mitochondria support the pump in these thick cells.",
           "kind": "proves"
         }
       ]
@@ -1249,7 +1239,7 @@
   {
     "questionId": "2012-Q30",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f296a335d983",
     "status": "verified",
     "responseFormat": "single",
@@ -1264,7 +1254,7 @@
     "takeaway": "Antidiuretic hormone (ADH) increases aquaporin-2 channels in late distal tubules and collecting ducts to recover water; aldosterone regulates Na+/K+.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "What is the primary renal mechanism by which antidiuretic hormone (ADH) increases water reabsorption?",
+      "askedFor": "Imagine concentrated tissue fluid surrounding a collecting duct. Water can leave the duct quickly only if its lining is permeable. Antidiuretic hormone places water channels in that lining. Aldosterone primarily changes sodium recovery and potassium secretion.",
       "entities": ["antidiuretic hormone (ADH)", "aquaporin-2", "distal tubule", "collecting duct", "aldosterone", "medullary osmotic gradient"]
     },
     "options": [
@@ -1774,17 +1764,25 @@
   {
     "questionId": "2017-Q30",
     "chapterNumber": 41,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "03d37d2823d4",
     "status": "verified",
     "responseFormat": "select_all",
     "acceptedChoiceSets": [["d", "e"]],
+    "keyAudit": {
+      "storedKey": [
+        "d",
+        "e"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "The key accepts D and E for impaired B12 absorption. Pernicious anemia specifically involves loss of intrinsic factor, usually from autoimmune injury. Ileal disease alone causes a different form of B12 deficiency."
+    },
     "polarity": "positive",
     "tactics": ["judge-each-statement", "verify-every-clause"],
-    "takeaway": "Vitamin B12 absorption requires gastric parietal-cell intrinsic factor and terminal-ileum uptake; damaging either causes pernicious/B12-deficiency anemia.",
+    "takeaway": "Parietal cells supply intrinsic factor. Ileal cells take up its B12 complex. Either failure can cause B12 deficiency.",
     "diagramSpecId": "nutrition-digestion-compartments",
     "verifySteps": {
-      "askedFor": "Which gastrointestinal cell or compartment defects impair vitamin B12 absorption and cause pernicious/B12-deficiency anemia?",
+      "askedFor": "Vitamin B12 needs a binding partner from stomach parietal cells and a site of uptake in the terminal ileum. Failure at either step can cause deficiency. The exam uses “pernicious anemia” broadly. In precise usage it refers to loss of intrinsic factor, usually from autoimmune disease.",
       "entities": ["vitamin B12", "intrinsic factor", "parietal cells", "chief cells", "duodenum", "ileum", "iron"]
     },
     "options": [
@@ -1908,7 +1906,7 @@
         "decisiveClaimId": "e2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "Ileal enterocytes absorb the vitamin B12-intrinsic factor complex, so ileal damage blocks B12 uptake.",
+        "rowSummary": "Ileal injury blocks uptake even when intrinsic factor is present. This causes B12 deficiency. The key uses “pernicious anemia” broadly.",
         "diagramFocus": "jejunum-ileum"
       }
     ],
@@ -1922,7 +1920,7 @@
         },
         {
           "id": "j2",
-          "text": "Vitamin B12 absorption requires both intrinsic factor secreted by gastric parietal cells (D) and receptor-mediated uptake of the B12-intrinsic factor complex by ileal enterocytes (E).",
+          "text": "The exam groups two routes to B12 deficiency. Parietal cells supply intrinsic factor, and terminal ileal cells absorb the bound vitamin.",
           "kind": "proves"
         },
         {
@@ -1948,7 +1946,7 @@
   {
     "questionId": "2019-Q21",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "dd866b69c212",
     "status": "verified",
     "responseFormat": "single",
@@ -1958,7 +1956,7 @@
     "takeaway": "Fractional Na+ excretion equals excreted over filtered load (150 / 25,200 ≈ 0.6%), showing >99% tubular Na+ reabsorption.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "What percentage of filtered Na+ ions per day leaves in final urine rather than being reabsorbed?",
+      "askedFor": "Start with the amount reaching the filtrate, then count how much of it appears in urine over the same interval. Divide 150 by 25,200 and multiply by 100 to express the small escaping fraction as a percent.",
       "entities": ["glomerular filtration rate (180 L/day)", "plasma Na+ (140 mM)", "urine volume (1.2 L/day)", "urine Na+ (125 mM)", "inulin"]
     },
     "options": [
@@ -2295,7 +2293,7 @@
   {
     "questionId": "2021-Q20",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "c4e3c675649c",
     "status": "verified",
     "responseFormat": "single",
@@ -2305,7 +2303,7 @@
     "takeaway": "Massive hemorrhage lowers blood pressure, triggering sympathetic vasoconstriction, tachycardia, lower GFR, and INCREASED renin-angiotensin-aldosterone secretion.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which physiological response goes in the WRONG direction during acute compensation for massive hemorrhage?",
+      "askedFor": "Blood loss reduces arterial stretch. Less input from pressure receptors increases sympathetic drive. Constriction can help restore pressure even while blood flow to some organs falls. Test each proposed effect against that sequence.",
       "entities": ["hemorrhage", "mean arterial pressure", "sympathetic nervous system", "renin", "aldosterone", "glomerular filtration rate"]
     },
     "options": [
@@ -2450,7 +2448,7 @@
   {
     "questionId": "2022-Q26",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "4ae0e694f0e1",
     "status": "verified",
     "responseFormat": "combination",
@@ -2460,7 +2458,7 @@
     "takeaway": "Marine bony fish conserve water, excrete Na+/Cl- across gills, and use kidneys mainly to secrete divalent Mg2+ and Ca2+.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which numbered functions are actually performed by the kidneys of a marine bony fish (barracuda)?",
+      "askedFor": "Seawater draws water out of the fish. Drinking replaces that loss but introduces salt. Gills remove much of the sodium and chloride, while a small urine volume carries away excess divalent ions such as magnesium.",
       "entities": ["marine bony fish", "hypoosmotic plasma", "gill chloride cells", "Na+ and Cl-", "Mg2+ and Ca2+", "scant isosmotic urine"]
     },
     "options": [
@@ -2575,7 +2573,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: III is correct for kidneys, but II belongs to gill chloride cells excreting Na+ and Cl-.",
+        "rowSummary": "III is correct for kidneys, but II belongs to gill chloride cells excreting Na+ and Cl-.",
         "diagramFocus": "pct"
       },
       {
@@ -2606,7 +2604,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: only III applies to marine fish kidneys; I is freshwater and II is a gill role.",
+        "rowSummary": "Only III applies to marine fish kidneys; I is freshwater and II is a gill role.",
         "diagramFocus": "collecting"
       }
     ],
@@ -2646,7 +2644,7 @@
   {
     "questionId": "2022-Q29",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "b0205f48929f",
     "status": "verified",
     "responseFormat": "single",
@@ -2656,7 +2654,7 @@
     "takeaway": "Hypertonic salt raises ADH and collecting-duct water reabsorption (least urine), while coffee's fluid load plus caffeine's diuretic action maximizes output.",
     "diagramSpecId": "osmo-nephron-countercurrent",
     "verifySteps": {
-      "askedFor": "Which group produces the largest urine volume and which produces the smallest over several hours?",
+      "askedFor": "Compare the drinks by how they change plasma concentration. A concentrated salt load promotes water conservation. Water alone reduces that signal. The predicted difference for coffee also assumes enough caffeine to affect urine output, which varies with dose and habituation.",
       "entities": ["pure water", "coffee (caffeine)", "concentrated salt solution", "plasma osmolarity", "antidiuretic hormone (ADH)", "collecting duct aquaporins"]
     },
     "options": [
@@ -2689,7 +2687,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: coffee yields the most urine, but pure water suppresses ADH whereas concentrated salt produces the least.",
+        "rowSummary": "Coffee yields the most urine, but pure water suppresses ADH whereas concentrated salt produces the least.",
         "diagramFocus": "collecting"
       },
       {
@@ -2835,7 +2833,7 @@
   {
     "questionId": "2023-Q44",
     "chapterNumber": 44,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d27a290d508f",
     "status": "verified",
     "responseFormat": "single",
@@ -2845,7 +2843,7 @@
     "takeaway": "Anhydrobiosis enters reversible dormancy with arrested cell division, low metabolism, antioxidant defenses, heat-shock chaperones, and membrane protectants like trehalose.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "Which cellular response does NOT occur when an organism enters dormant anhydrobiosis?",
+      "askedFor": "Distinguish reversible drying from active growth. A cell can survive water loss by sharply reducing metabolism and protecting its structures. Processes that require sustained synthesis or division are unlikely during the dry interval.",
       "entities": ["anhydrobiosis", "cell cycle", "metabolic dormancy", "oxidative stress response", "trehalose", "heat shock proteins"]
     },
     "options": [

@@ -2,7 +2,7 @@
   "lab": {
     "id": "lab-ecosystem-energy-budgets",
     "number": 21,
-    "version": 2,
+    "version": 3,
     "title": "Energy flow and ecosystem budgets",
     "week": 4,
     "conceptIds": [
@@ -120,7 +120,7 @@
         },
         "feedback": {
           "correct": "Fast producer turnover can support more standing grazer biomass while less production energy reaches grazers.",
-          "incorrect": "Fast producer turnover can support more standing grazer biomass while less production energy reaches grazers."
+          "incorrect": "Think of the same algal stock being consumed and replaced repeatedly between surveys. Which measurement captures that turnover?"
         },
         "next": {
           "correct": "s4",
@@ -296,11 +296,13 @@
                   "feedback": "Respiration uses some of the captured chemical energy."
                 },
                 {
-                  "text": "It adds to fixed energy"
+                  "text": "It adds to fixed energy",
+                  "feedback": "Respiration uses chemical energy already fixed."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "You added respiration. Producers use part of their own gross fixation to support metabolism."
           },
           {
             "text": "130",
@@ -323,7 +325,8 @@
               "prompt": "Which quantity measures production through time?",
               "choices": [
                 {
-                  "text": "Grams present today"
+                  "text": "Grams present today",
+                  "feedback": "A mass at one time says nothing about how quickly tissue was produced."
                 },
                 {
                   "text": "Grams produced per year",
@@ -331,7 +334,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "One measurement is a snapshot. Growth and removal can both be fast or both slow."
           }
         ],
         "answerIndex": 0
@@ -350,18 +354,24 @@
                   "feedback": "Heat transfers energy and contains no carbon atoms."
                 },
                 {
-                  "text": "Heat"
+                  "text": "Heat",
+                  "feedback": "Heat carries energy and contains no carbon atoms."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Follow a carbon atom separately from the energy released as heat."
           },
           {
             "text": "Yes. Carbon can cycle.",
             "feedback": "Respiration can return fixed carbon as carbon dioxide."
           }
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "reviewsSteps": [
+          "s5",
+          "s7"
+        ]
       },
       {
         "prompt": "Phytoplankton are eaten rapidly and replace themselves quickly. Can standing phytoplankton biomass stay small while production remains high?",
@@ -377,11 +387,13 @@
                   "feedback": "Fast outflow can balance fast inflow."
                 },
                 {
-                  "text": "Complete absence of losses"
+                  "text": "Complete absence of losses",
+                  "feedback": "Without removal, continuing production would build up the stock."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "Rapid grazing can remove new algae as soon as they form."
           },
           {
             "text": "Yes. Rapid turnover maintains a small stock despite high production.",
@@ -400,7 +412,8 @@
               "prompt": "Which quantity represents new grazer biomass?",
               "choices": [
                 {
-                  "text": "The 85 units that do not become biomass"
+                  "text": "The 85 units that do not become biomass",
+                  "feedback": "Those units include losses rather than new grazer tissue."
                 },
                 {
                   "text": "15 units",
@@ -408,7 +421,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "That is the fraction of intake outside the measured growth term."
           },
           {
             "text": "15%",
@@ -418,7 +432,7 @@
         "answerIndex": 1
       },
       {
-        "prompt": "A producer fixes 300 units, respires 120, and grazers eat 50 units from producer production during the interval. What is producer net production?",
+        "prompt": "Plants fix 300 energy units and respire 120. Grazers consume 50 units of new plant tissue. How much net primary production occurred during the interval?",
         "hint": "Distinguish calculating production from allocating it.",
         "choices": [
           {
@@ -431,7 +445,8 @@
               "prompt": "Which value belongs in the subtraction for net primary production?",
               "choices": [
                 {
-                  "text": "All consumer intake as an extra respiration term"
+                  "text": "All consumer intake as an extra respiration term",
+                  "feedback": "Consumer intake describes a transfer after plant production."
                 },
                 {
                   "text": "Producer respiration",
@@ -439,7 +454,8 @@
                 }
               ],
               "answerIndex": 1
-            }
+            },
+            "feedback": "Subtracting grazing gives a remaining amount after one loss, while the question asks how much the plant produced."
           }
         ],
         "answerIndex": 0
@@ -458,11 +474,13 @@
                   "feedback": "Ingested and assimilated refer to different points in the budget."
                 },
                 {
-                  "text": "Fraction of assimilated energy converted to production"
+                  "text": "Fraction of assimilated energy converted to production",
+                  "feedback": "Only 60 units entered the assimilated pool."
                 }
               ],
               "answerIndex": 0
-            }
+            },
+            "feedback": "That percentage uses food eaten as its base. The question starts with energy that crossed the gut."
           },
           {
             "text": "25 percent",
@@ -487,7 +505,7 @@
               "choices": [
                 {
                   "text": "The herbivores’ ingested energy alone",
-                  "feedback": "That denominator answers a feeding-efficiency question."
+                  "feedback": "Some new plant tissue is never eaten. Total transfer must include that portion in its denominator."
                 },
                 {
                   "text": "New plant production after plant respiration",
@@ -495,6 +513,94 @@
                 }
               ],
               "answerIndex": 1
+            }
+          }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "prompt": "Pond A has an average of 5 g of algal carbon per square meter and produces 100 g per square meter each year. Pond B averages 20 g and produces 200 g in the same units. Which replaces its stock faster?",
+        "hint": "Divide each annual production by its own mean stock.",
+        "relationship": "conditional",
+        "reviewsSteps": [
+          "s1",
+          "s3",
+          "s4",
+          "s8"
+        ],
+        "choices": [
+          {
+            "text": "Pond B",
+            "feedback": "The larger annual amount ignores the larger stock.",
+            "followUp": {
+              "prompt": "A population produces 50 g per year and averages 10 g. How many stocks is that?",
+              "choices": [
+                {
+                  "text": "One fifth per year",
+                  "feedback": "Stock divided by production gives the time per replacement, in years."
+                },
+                {
+                  "text": "Five per year",
+                  "feedback": "50 divided by 10 has units of inverse years."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "Pond A",
+            "feedback": "A produces the equivalent of 20 stocks per year. B produces 10. A smaller stock can be replaced faster even when absolute production is lower."
+          }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "prompt": "Plants fix 600 kJ and respire 240. Grazers ingest 180, assimilate 90 and respire 54. With no other losses, which percentage is the transfer from net plant production into new grazer biomass?",
+        "hint": "Compute both levels’ new biomass before forming the ratio.",
+        "relationship": "mechanistic",
+        "reviewsSteps": [
+          "s2",
+          "s6"
+        ],
+        "choices": [
+          {
+            "text": "10%",
+            "feedback": "Plants add 360 kJ. Grazers add 36 kJ. The ratio 36/360 compares production on both sides of the same trophic step."
+          },
+          {
+            "text": "40%",
+            "feedback": "36/90 compares growth to assimilated energy within the animal.",
+            "followUp": {
+              "prompt": "Which pool is the denominator for trophic transfer?",
+              "choices": [
+                {
+                  "text": "Energy absorbed by the grazer",
+                  "feedback": "That denominator gives production efficiency."
+                },
+                {
+                  "text": "Net production at the preceding level",
+                  "feedback": "It includes production that was never eaten."
+                }
+              ],
+              "answerIndex": 1
+            }
+          },
+          {
+            "text": "20%",
+            "feedback": "36/180 measures growth per unit eaten.",
+            "followUp": {
+              "prompt": "What happens to uneaten plant production in the calculation?",
+              "choices": [
+                {
+                  "text": "It remains in the starting pool",
+                  "feedback": "Net production includes food the grazer never takes."
+                },
+                {
+                  "text": "It is subtracted before computing transfer",
+                  "feedback": "That would measure a different fraction."
+                }
+              ],
+              "answerIndex": 0
             }
           }
         ],
@@ -510,10 +616,10 @@
       "reviewedBy": [
         "codex"
       ],
-      "reviewedAt": "2026-11-27"
+      "reviewedAt": "2026-12-12"
     },
     "experiment": {
-      "goal": "Calculate net production, trace energy loss to consumers, and explain how a biomass pyramid can differ from a production pyramid.",
+      "goal": "A grazing animal consumes only part of a plant’s production. It digests some of that food and respires some of what it digests. Which step should supply the denominator when someone says the animal is 25% efficient?",
       "concepts": [
         {
           "title": "Gross and net production",
@@ -660,6 +766,32 @@
             "Standing biomass is mass per area. Production is mass per area per time. Rapid phytoplankton turnover can support greater grazer standing biomass."
           ]
         ]
+      },
+      {
+        "title": "Follow 1,000 kJ of net plant production through one grazing season",
+        "headers": [
+          "Boundary",
+          "Energy accounting",
+          "Fraction of the starting quantity"
+        ],
+        "rows": [
+          [
+            "Plants to grazer",
+            "The grazer eats 200 kJ out of 1,000 kJ produced.",
+            "Consumption efficiency is 200/1,000 = 20%."
+          ],
+          [
+            "Gut to body",
+            "80 kJ leaves in feces. The remaining 120 kJ is assimilated.",
+            "Assimilation efficiency is 120/200 = 60%."
+          ],
+          [
+            "Body to growth",
+            "90 kJ goes to respiration and 30 kJ to new tissue, assuming no other losses.",
+            "Production efficiency is 30/120 = 25%. Transfer across the entire trophic step is 30/1,000 = 3%."
+          ]
+        ],
+        "workedExample": true
       }
     ],
     "figures": [
@@ -671,6 +803,11 @@
           "label": "Campbell Biology, 12th ed. · p. 1247"
         },
         "scenarioId": "inverted"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Campbell Biology, 12th ed. · Ch. 55 · Production efficiency and trophic transfer, Fig. 55.9"
       }
     ]
   },

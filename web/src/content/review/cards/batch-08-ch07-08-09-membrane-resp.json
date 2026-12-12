@@ -2,7 +2,7 @@
   {
     "questionId": "2005-Q50",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6cde82f7e72b",
     "status": "verified",
     "responseFormat": "single",
@@ -12,7 +12,7 @@
     "takeaway": "Carrier-mediated diffusion rises with substrate concentration until finite membrane carriers saturate at a maximum velocity (Vmax).",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "How does transport velocity behave as substrate concentration increases during carrier-mediated facilitated diffusion?",
+      "askedFor": "A carrier binds a solute, changes shape and releases it. At high concentrations most carriers are already cycling, so adding solute has little further effect. Look for a curve that approaches a maximum even though transport remains passive.",
       "entities": ["carrier protein", "facilitated diffusion", "substrate concentration", "carrier saturation", "maximum velocity (Vmax)", "simple diffusion"]
     },
     "options": [
@@ -73,7 +73,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Wrong condition: proportionality holds only at low substrate concentration and fails once carriers saturate near Vmax.",
+        "rowSummary": "Proportionality holds only at low substrate concentration and fails once carriers saturate near Vmax.",
         "diagramFocus": "passive"
       },
       {
@@ -104,7 +104,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: uniporter versus symporter defines solute coupling stoichiometry, not an inherently higher transport velocity.",
+        "rowSummary": "Uniporter versus symporter defines solute coupling stoichiometry, not an inherently higher transport velocity.",
         "diagramFocus": "passive"
       },
       {
@@ -126,7 +126,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: carrier saturation is the defining kinetic limit that caps carrier-mediated diffusion at Vmax.",
+        "rowSummary": "Carrier saturation is the defining kinetic limit that caps carrier-mediated diffusion at Vmax.",
         "diagramFocus": "passive"
       },
       {
@@ -157,7 +157,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: simple diffusion rises linearly without saturating, whereas carrier-mediated diffusion plateaus at Vmax.",
+        "rowSummary": "Simple diffusion rises linearly without saturating, whereas carrier-mediated diffusion plateaus at Vmax.",
         "diagramFocus": "passive"
       }
     ],
@@ -197,7 +197,7 @@
   {
     "questionId": "2006-Q09",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "dae88db5cc3c",
     "status": "verified",
     "responseFormat": "single",
@@ -207,7 +207,7 @@
     "takeaway": "Bulk fluids maintain macroscopic electroneutrality, so excess listed anions over listed cations implies unmeasured ions are present.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "Why do the listed positive ions (Na+, K+) not equal the listed negative ions (Cl-, HCO3-) in either amoeba cytoplasm or extracellular environment?",
+      "askedFor": "Add the positive charges in each column group and compare with the negative charges. Bulk solution is nearly electrically neutral. A large gap in a table of selected ions means the table is incomplete, even though a small separation of charge can sustain a membrane voltage.",
       "entities": ["Na+", "K+", "Cl-", "HCO3-", "bulk electroneutrality", "unlisted physiological ions"]
     },
     "options": [
@@ -239,7 +239,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: missing cations in a four-ion table reflect unmeasured physiological ions like Ca2+ or Mg2+, not extreme acidity.",
+        "rowSummary": "Missing cations in a four-ion table reflect unmeasured physiological ions like Ca2+ or Mg2+, not extreme acidity.",
         "diagramFocus": "passive"
       },
       {
@@ -261,7 +261,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: high OH- in a basic fluid adds negative charge, worsening rather than balancing the listed anion excess.",
+        "rowSummary": "High OH- in a basic fluid adds negative charge, worsening rather than balancing the listed anion excess.",
         "diagramFocus": "passive"
       },
       {
@@ -283,7 +283,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: alkali metal ions Na+ and K+ always have a fixed +1 valence in aqueous solution.",
+        "rowSummary": "Alkali metal ions Na+ and K+ always have a fixed +1 valence in aqueous solution.",
         "diagramFocus": "passive"
       },
       {
@@ -305,7 +305,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Wrong condition: partial sums across only four measured ions need not balance, so inequality does not imply measurement error.",
+        "rowSummary": "Partial sums across only four measured ions need not balance, so inequality does not imply measurement error.",
         "diagramFocus": "passive"
       },
       {
@@ -373,7 +373,7 @@
   {
     "questionId": "2006-Q10",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f5da473df3e7",
     "status": "verified",
     "responseFormat": "single",
@@ -383,7 +383,7 @@
     "takeaway": "Sustaining steep Na+ and K+ concentration gradients over prolonged time requires active transport pumps expending metabolic energy.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "What does maintaining sustained intracellular-versus-extracellular Na+ (1 vs 21) and K+ (42 vs 16) concentration differences over time demonstrate?",
+      "askedFor": "A channel can let ions move down a gradient, but leaks gradually reduce that gradient. Something must continually move sodium out and potassium in against their gradients. That ongoing work requires an energy source.",
       "entities": ["intracellular K+", "extracellular Na+", "passive leak diffusion", "active transport pumps", "ATP expenditure"]
     },
     "options": [
@@ -540,7 +540,7 @@
   {
     "questionId": "2007-Q17",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "7bf35f1b19e3",
     "status": "verified",
     "responseFormat": "single",
@@ -550,7 +550,7 @@
     "takeaway": "NH4Cl and bare F0 without F1 dissipate the inner-membrane proton gradient without synthesizing ATP, whereas neutral urea does not.",
     "diagramSpecId": "resp-electron-transport",
     "verifySteps": {
-      "askedFor": "Which listed chemical or protein complex dissipates the mitochondrial proton gradient so electron transport continues without ATP synthesis?",
+      "askedFor": "Separate the membrane channel of ATP synthase from its catalytic head. A return path for protons without a working head can dissipate the gradient without making ATP. Ask whether a proposed change opens such a path or blocks it.",
       "entities": ["NH4Cl (NH4+/NH3 shuttle)", "urea", "F0 proton channel without F1 catalytic head", "inner mitochondrial membrane proton motive force", "Complexes I-IV"]
     },
     "options": [
@@ -734,7 +734,7 @@
   {
     "questionId": "2009-Q07",
     "chapterNumber": 8,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "99edc9ce4965",
     "status": "verified",
     "responseFormat": "single",
@@ -744,7 +744,7 @@
     "takeaway": "Cooperative allosteric enzymes exhibit sigmoidal velocity-versus-substrate kinetics rather than hyperbolic Michaelis-Menten kinetics.",
     "diagramSpecId": "metabolism-enzyme-kinetics",
     "verifySteps": {
-      "askedFor": "Which statement is FALSE (NOT true) regarding classic allosterically regulated enzymes?",
+      "askedFor": "In the cooperative model used here, binding one substrate molecule affects later binding. The rate can rise slowly, then steeply, before leveling off. This S shape differs from the simple Michaelis–Menten curve. Allostery in general need not produce a sigmoid.",
       "entities": ["allosteric enzymes", "effector molecules", "cooperativity (T and R states)", "sigmoidal kinetics", "Michaelis-Menten hyperbolic kinetics"]
     },
     "options": [
@@ -887,7 +887,7 @@
   {
     "questionId": "2010-Q07",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f33552f4ab25",
     "status": "verified",
     "responseFormat": "combination",
@@ -897,7 +897,7 @@
     "takeaway": "Osmometry, aquaporins, ADH water recovery, and reverse osmosis are valid; plant membrane proton pumps are active, never passive.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "Which combination of numbered membrane-transport and osmosis statements (1-5) contains all and only the true statements?",
+      "askedFor": "Osmosis concerns net movement of water across a selective barrier. Water channels alter the rate. External pressure can even reverse the flow. Test each claim against the direction and the driving force it implies.",
       "entities": ["osmometry (molecular weight)", "aquaporins", "antidiuretic hormone (ADH)", "reverse osmosis", "active plant H+-ATPase pumps"]
     },
     "options": [
@@ -1099,7 +1099,7 @@
   {
     "questionId": "2010-Q41",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "114d7459f530",
     "status": "verified",
     "responseFormat": "single",
@@ -1109,7 +1109,7 @@
     "takeaway": "Without active pumps, passive Na+ and K+ fluxes stay coupled because both alter and respond to shared membrane potential.",
     "diagramSpecId": "membrane-transport-osmosis",
     "verifySteps": {
-      "askedFor": "When active transport is blocked, what shared physical variable couples passive Na+ influx and passive K+ efflux across the plasma membrane?",
+      "askedFor": "Imagine a positive ion crossing an otherwise isolated membrane. Its movement changes the voltage across that membrane, which changes the force on every other charged ion. Separate channels can therefore carry interacting currents even without a pump.",
       "entities": ["membrane potential (Vm)", "passive Na+ flux", "passive K+ flux", "electrochemical driving force (Vm - E_ion)", "inhibited Na+/K+-ATPase"]
     },
     "options": [
@@ -1191,7 +1191,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Wrong condition: the stem explicitly inhibits active transport, eliminating the Na+/K+-ATPase pumping ratio as a coupling factor.",
+        "rowSummary": "The stem explicitly inhibits active transport, eliminating the Na+/K+-ATPase pumping ratio as a coupling factor.",
         "diagramFocus": "active"
       },
       {
@@ -1213,7 +1213,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: cholesterol-to-phospholipid ratio regulates bilayer fluidity, not electrical coupling between passive Na+ and K+ currents.",
+        "rowSummary": "Cholesterol-to-phospholipid ratio regulates bilayer fluidity, not electrical coupling between passive Na+ and K+ currents.",
         "diagramFocus": "passive"
       },
       {
@@ -1235,7 +1235,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: separate concentration terms do not cross-couple ion currents; shared membrane voltage (Vm) links their driving forces.",
+        "rowSummary": "Separate concentration terms do not cross-couple ion currents; shared membrane voltage (Vm) links their driving forces.",
         "diagramFocus": "passive"
       }
     ],
@@ -1275,7 +1275,7 @@
   {
     "questionId": "2011-Q09",
     "chapterNumber": 8,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "66652f876d36",
     "status": "verified",
     "responseFormat": "single",
@@ -1285,7 +1285,7 @@
     "takeaway": "In feedback inhibition, final pathway product F inhibits early committed enzyme E1 to stop wasteful intermediate buildup.",
     "diagramSpecId": "metabolism-enzyme-kinetics",
     "verifySteps": {
-      "askedFor": "In the linear pathway A -(E1)-> B -(E2)-> C -(E3)-> D -(E4)-> F, which interaction represents classic metabolic feedback inhibition?",
+      "askedFor": "Trace the pathway backward from the abundant final product. Shutting down an early committed step prevents wasteful conversion of precursors. Inhibiting only the last reaction would let upstream intermediates accumulate.",
       "entities": ["final product F", "early enzyme E1", "intermediates B, C, D", "downstream enzyme E4", "feedback inhibition"]
     },
     "options": [
@@ -1442,7 +1442,7 @@
   {
     "questionId": "2011-Q10",
     "chapterNumber": 8,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "8871358915d9",
     "status": "verified",
     "responseFormat": "single",
@@ -1452,7 +1452,7 @@
     "takeaway": "Allosteric inhibitor D binds E2 away from the active site, shifting active-site conformation so substrate B cannot bind.",
     "diagramSpecId": "metabolism-enzyme-kinetics",
     "verifySteps": {
-      "askedFor": "If intermediate D acts as an allosteric inhibitor of enzyme E2 (which converts B to C), where does D bind and how does it inhibit E2?",
+      "askedFor": "Binding somewhere other than the active site can change an enzyme’s shape. A molecule at that second site can reduce catalysis even without occupying the place where substrate normally binds.",
       "entities": ["allosteric inhibitor D", "enzyme E2", "substrate B", "active site", "allosteric regulatory site"]
     },
     "options": [
@@ -1618,7 +1618,7 @@
   {
     "questionId": "2012-Q07",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "547f72c35975",
     "status": "verified",
     "responseFormat": "single",
@@ -1628,7 +1628,7 @@
     "takeaway": "A membrane lipid monolayer requires bipolar tetraether lipids with hydrophilic heads at both ends spanning a hydrophobic core.",
     "diagramSpecId": "macro-polymers-folding",
     "verifySteps": {
-      "askedFor": "Which drawn lipid structure can assemble into a single-layer cell membrane (lipid monolayer) with hydrophilic surfaces facing both aqueous sides?",
+      "askedFor": "A membrane has water on both faces. A single molecule spanning its full thickness needs a water-friendly group at each end and a hydrophobic middle. Two ordinary lipids can achieve the same arrangement by meeting tail to tail in a bilayer.",
       "entities": ["bipolar archaeal tetraether lipid", "hydrophilic head groups at both ends", "hydrophobic isoprenoid core", "monopolar diether bilayer lipid", "nonpolar hydrocarbon"]
     },
     "options": [
@@ -1660,7 +1660,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Structure A is a one-headed diether lipid that must pair tail-to-tail into a bilayer, not a monolayer.",
+        "rowSummary": "Structure A is a one-headed diether lipid that must pair tail-to-tail into a bilayer, not a monolayer.",
         "diagramFocus": "carbs-lipids"
       },
       {
@@ -1682,7 +1682,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Structure B is purely hydrophobic with no polar head groups at either end to face water.",
+        "rowSummary": "Structure B is purely hydrophobic with no polar head groups at either end to face water.",
         "diagramFocus": "carbs-lipids"
       },
       {
@@ -1704,7 +1704,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Structure C has polar groups on only one end and free hydrophobic tails on the other.",
+        "rowSummary": "Structure C has polar groups on only one end and free hydrophobic tails on the other.",
         "diagramFocus": "carbs-lipids"
       },
       {
@@ -1754,7 +1754,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Structure E clusters its diphosphate head on one end only, leaving free hydrophobic tails that require a bilayer.",
+        "rowSummary": "Structure E clusters its diphosphate head on one end only, leaving free hydrophobic tails that require a bilayer.",
         "diagramFocus": "carbs-lipids"
       }
     ],
@@ -1794,17 +1794,26 @@
   {
     "questionId": "2014-Q06",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f541a7dad5c0",
     "status": "verified",
     "responseFormat": "select_all",
     "acceptedChoiceSets": [["a", "c", "d"]],
+    "keyAudit": {
+      "storedKey": [
+        "a",
+        "c",
+        "d"
+      ],
+      "disposition": "intended_answer_with_caveat",
+      "note": "The key treats fat as even-chain fatty acids. A whole triglyceride also contains glycerol, which can enter gluconeogenesis. Odd-chain fatty acids yield some propionyl-CoA as well."
+    },
     "polarity": "positive",
     "tactics": ["judge-each-statement", "verify-every-clause"],
-    "takeaway": "Human cells interconvert sugars, non-essential amino acids, and fats except net fatty-acid-to-sugar synthesis across irreversible pyruvate dehydrogenase.",
+    "takeaway": "Even-chain fatty acids give no net glucose in humans. Glycerol and the final three-carbon fragment of odd chains can contribute.",
     "diagramSpecId": "resp-glycolysis-fermentation",
     "verifySteps": {
-      "askedFor": "Which interconversions among sugars, fats, and amino acids are TRUE metabolic capabilities of a nucleated human cell?",
+      "askedFor": "Trace the carbon atoms. Glucose can supply a carbon skeleton such as pyruvate. Adding an amino group makes alanine, which explains one easily missed conversion. For the reverse fat pathway, distinguish the glycerol backbone from the even-chain fatty acids attached to it.",
       "entities": ["glycolysis", "irreversible pyruvate dehydrogenase", "acetyl-CoA", "fatty acid synthesis", "gluconeogenesis", "transamination"]
     },
     "options": [
@@ -1833,7 +1842,7 @@
         "decisiveClaimId": "a2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: glucose forms pyruvate and acetyl-CoA (for fatty acids) plus DHAP (for glycerol), enabling sugar-to-fat conversion.",
+        "rowSummary": "Excess glucose supplies carbon for fatty acids and the glycerol backbone. Both can be assembled into triglycerides.",
         "diagramFocus": "glycolysis"
       },
       {
@@ -1855,7 +1864,7 @@
             "object": "fatty-acid-derived acetyl-CoA back into pyruvate and glucose (sugars)",
             "kind": "directional",
             "truth": "false",
-            "correction": "Pyruvate dehydrogenase (pyruvate -> acetyl-CoA + CO2) is irreversible and humans lack the glyoxylate cycle, so two carbons entering the citric acid cycle as acetyl-CoA leave as two CO2 with zero net sugar synthesis (only the minor glycerol backbone or rare odd-chain propionyl-CoA feeds gluconeogenesis).",
+            "correction": "Humans cannot reverse pyruvate dehydrogenase. The cycle consumes as much oxaloacetate as it regenerates, so acetyl-CoA alone supplies no net glucose.",
             "trap": "reversed_direction",
             "source": "ch09/metabolic-integration-and-regulation"
           }
@@ -1864,7 +1873,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "reversed_direction",
-        "rowSummary": "False: irreversible pyruvate dehydrogenase and lack of a glyoxylate cycle block net fatty-acid acetyl-CoA conversion into sugar.",
+        "rowSummary": "Even-chain fatty acids yield acetyl-CoA. The cycle regenerates its starting oxaloacetate without a surplus for glucose. Glycerol follows a different route.",
         "diagramFocus": "krebs"
       },
       {
@@ -1884,7 +1893,7 @@
         "decisiveClaimId": "c1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: glycolytic and citric acid cycle intermediates derived from sugars supply carbon skeletons for non-essential amino acids.",
+        "rowSummary": "Glycolysis makes pyruvate. Transfer an amino group to it and the carbon skeleton becomes alanine, a nonessential amino acid.",
         "diagramFocus": "krebs"
       },
       {
@@ -1904,7 +1913,7 @@
         "decisiveClaimId": "d1",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: glucogenic amino acids yield pyruvate or citric-acid-cycle intermediates that feed gluconeogenesis into sugars.",
+        "rowSummary": "Removing the amino group from alanine yields pyruvate. The liver can use it to make glucose, so this direction also works.",
         "diagramFocus": "krebs"
       }
     ],
@@ -1918,7 +1927,7 @@
         },
         {
           "id": "j2",
-          "text": "Sugars supply acetyl-CoA for fats and keto-acid skeletons for non-essential amino acids, and glucogenic amino acids enter gluconeogenesis, whereas irreversible pyruvate dehydrogenase and lack of the glyoxylate cycle prevent net fatty-acid-to-sugar conversion.",
+          "text": "Glucose supplies both fat precursors and amino acid skeletons. Glucogenic amino acids can return carbon to glucose. Even-chain fatty acids yield acetyl-CoA without a net gain of glucose precursors.",
           "kind": "proves"
         },
         {
@@ -1944,7 +1953,7 @@
   {
     "questionId": "2014-Q28",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "06b1daf1b579",
     "status": "verified",
     "responseFormat": "select_all",
@@ -1959,7 +1968,7 @@
     "takeaway": "Cyanide blocks Complex IV, arsenic disrupts mitochondrial ATP generation across multiple organs, and strychnine blocks spinal motor-neuron inhibition.",
     "diagramSpecId": "resp-electron-transport",
     "verifySteps": {
-      "askedFor": "Which of the four toxicology statements about cyanide, arsenic, and strychnine are TRUE?",
+      "askedFor": "The four statements concern different biological targets. Identify the normal job of each target first. In particular, distinguish interruption of electron flow from loss of the proton gradient and from loss of inhibitory signaling in a neuron.",
       "entities": ["cyanide (Complex IV inhibitor)", "cytochrome c oxidase", "arsenic (arsenite/arsenate)", "citric acid cycle dehydrogenases", "strychnine (spinal glycine receptor antagonist)"]
     },
     "options": [
@@ -2102,7 +2111,7 @@
   {
     "questionId": "2018-Q06",
     "chapterNumber": 7,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "61351a70bba0",
     "status": "verified",
     "responseFormat": "single",
@@ -2112,7 +2121,7 @@
     "takeaway": "Channel alpha helices avoid prolines and alternate nonpolar and polar pairs each 3.6-residue turn, facing lipids and aqueous pore separately.",
     "diagramSpecId": "macro-polymers-folding",
     "verifySteps": {
-      "askedFor": "Which amino-acid sequence can form a stable amphipathic alpha helix spanning a lipid bilayer while lining an aqueous channel pore?",
+      "askedFor": "Draw a helix viewed end-on. Residues about three or four positions apart tend to face the same direction. A pore can face polar groups toward water and nonpolar groups toward lipid. Look for that recurring pattern rather than counting polar residues alone.",
       "entities": ["alpha helix (3.6 residues per turn)", "amphipathic face periodicity", "hydrophobic lipid-facing residues", "polar pore-lining residues", "helix-breaking proline/glycine"]
     },
     "options": [
@@ -2172,7 +2181,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_condition",
-        "rowSummary": "Wrong condition: ALILALMWWLLF is entirely hydrophobic, suiting a simple membrane anchor rather than a polar channel-pore helix.",
+        "rowSummary": "ALILALMWWLLF is entirely hydrophobic, suiting a simple membrane anchor rather than a polar channel-pore helix.",
         "diagramFocus": "protein-levels"
       },
       {
@@ -2225,7 +2234,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: mixes hydrophobic and polar residues, but two internal prolines (positions 5 and 10) kink and break alpha helices.",
+        "rowSummary": "Mixes hydrophobic and polar residues, but two internal prolines (positions 5 and 10) kink and break alpha helices.",
         "diagramFocus": "protein-levels"
       },
       {
@@ -2296,7 +2305,7 @@
   {
     "questionId": "2018-Q08",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "6df21921b5fe",
     "status": "verified",
     "responseFormat": "single",
@@ -2306,7 +2315,7 @@
     "takeaway": "NADH enters at Complex I (I->Q->III->Cyt-c->IV->O2), whereas FADH2 enters at Complex II->Q, never directly at Complex III.",
     "diagramSpecId": "resp-electron-transport",
     "verifySteps": {
-      "askedFor": "Is the compound statement 'FADH2 adds its electrons to complex III while NADH adds its electrons in complex I' true or false?",
+      "askedFor": "Track where the electrons first enter the chain. NADH feeds complex I. Electrons from succinate reach the quinone pool through complex II, bypassing one proton pump. That difference explains their lower ATP yield.",
       "entities": ["NADH", "Complex I", "FADH2", "Complex II (succinate dehydrogenase)", "ubiquinone (Q)", "Complex III"]
     },
     "options": [
@@ -2569,7 +2578,7 @@
   {
     "questionId": "2020-Q09",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "877af663ddfd",
     "status": "verified",
     "responseFormat": "single",
@@ -2584,7 +2593,7 @@
     "takeaway": "The ATP synthase stator braces the F1 knob against rotor torque, directly enabling productive rotation that drives downstream ATP synthesis.",
     "diagramSpecId": "resp-electron-transport",
     "verifySteps": {
-      "askedFor": "Which mechanical function of ATP synthase is directly impacted first when the stator subunit gene is functionally removed?",
+      "askedFor": "A rotary enzyme needs one part to turn relative to another. The stator holds the catalytic head in place as the rotor turns. If both turned together, the conformational cycle would be disrupted.",
       "entities": ["ATP synthase stator", "Fo c-ring rotor", "internal gamma rod", "F1 catalytic knob", "two offset proton half-channels"]
     },
     "options": [
@@ -2760,7 +2769,7 @@
   {
     "questionId": "2021-Q09",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f19141b641d9",
     "status": "verified",
     "responseFormat": "combination",
@@ -2770,7 +2779,7 @@
     "takeaway": "Downstream blocks (cyanide at Complex IV, oligomycin at ATP synthase) reduce cytochrome c; low NADH plus high O2 oxidizes it.",
     "diagramSpecId": "resp-electron-transport",
     "verifySteps": {
-      "askedFor": "Which conditions make cytochrome c (between Complex III and Complex IV) MORE OXIDIZED compared to its normal resting state?",
+      "askedFor": "Treat cytochrome c as a carrier with an input and an output. Electrons arriving from complex III reduce it. Passing them on to complex IV oxidizes it. A blocked exit fills the carrier, whereas a weak supply with an open exit leaves it oxidized.",
       "entities": ["cytochrome c", "Complex IV inhibitor (KCN)", "decreased NADH + increased O2", "ATP synthase inhibitor (oligomycin)", "proton motive force backpressure"]
     },
     "options": [
@@ -2894,7 +2903,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: II oxidizes cytochrome c, but oligomycin (III) builds proton backpressure that slows ETC and reduces cytochrome c.",
+        "rowSummary": "II oxidizes cytochrome c, but oligomycin (III) builds proton backpressure that slows ETC and reduces cytochrome c.",
         "diagramFocus": "atp-synthase"
       },
       {
@@ -2916,7 +2925,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "sign_flip",
-        "rowSummary": "Sign flip: oligomycin traps H+ in the intermembrane space, slowing electron transport by backpressure and making cytochrome c more reduced.",
+        "rowSummary": "Oligomycin traps H+ in the intermembrane space, slowing electron transport by backpressure and making cytochrome c more reduced.",
         "diagramFocus": "atp-synthase"
       }
     ],
@@ -2956,7 +2965,7 @@
   {
     "questionId": "2023-Q05",
     "chapterNumber": 9,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3ee76cd222df",
     "status": "verified",
     "responseFormat": "single",
@@ -2966,7 +2975,7 @@
     "takeaway": "Lactate is an already-reduced fermentation product, whereas O2, sulfate, pyruvate, and acetaldehyde act as final electron acceptors.",
     "diagramSpecId": "resp-glycolysis-fermentation",
     "verifySteps": {
-      "askedFor": "Which listed molecule is NOT a final electron acceptor in aerobic respiration, anaerobic respiration, or fermentation?",
+      "askedFor": "Follow the electrons to the molecule that receives them. In lactic fermentation, pyruvate accepts electrons from NADH and becomes lactate. Under these conditions lactate is already the product of reduction. Other pathways can use different acceptors.",
       "entities": ["pyruvate (lactic fermentation acceptor)", "oxygen (Complex IV aerobic acceptor)", "acetaldehyde (alcohol fermentation acceptor)", "lactate (reduced product)", "sulfate (anaerobic respiration acceptor)"]
     },
     "options": [

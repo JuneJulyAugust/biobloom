@@ -2,7 +2,7 @@
   {
     "questionId": "2005-Q21",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "1ec7fa235dc9",
     "status": "verified",
     "responseFormat": "single",
@@ -19,7 +19,7 @@
     "takeaway": "Eosinophils release toxic granule enzymes against multicellular helminths like Schistosoma, not viruses or bacteria.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which listed pathogen is a multicellular parasite that elevates patient eosinophil counts?",
+      "askedFor": "Imagine a white blood cell trying to swallow its target. An entire parasitic worm is too large, so eosinophils attach and release granule proteins outside the cell. Which listed organism poses that size problem?",
       "entities": [
         "eosinophils",
         "Schistosoma (helminth)",
@@ -58,7 +58,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: HIV is a retrovirus targeted by antiviral lymphocytes and interferons, not anti-helminth eosinophils.",
+        "rowSummary": "HIV is a retrovirus targeted by antiviral lymphocytes and interferons, not anti-helminth eosinophils.",
         "diagramFocus": "granulocytes"
       },
       {
@@ -89,7 +89,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Salmonella is a bacterium cleared by phagocytes and antibodies, not eosinophil degranulation.",
+        "rowSummary": "Salmonella is a bacterium cleared by phagocytes and antibodies, not eosinophil degranulation.",
         "diagramFocus": "granulocytes"
       },
       {
@@ -148,7 +148,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Staphylococcus is a Gram-positive bacterium countered by neutrophils and complement, not eosinophils.",
+        "rowSummary": "Staphylococcus is a Gram-positive bacterium countered by neutrophils and complement, not eosinophils.",
         "diagramFocus": "granulocytes"
       },
       {
@@ -179,7 +179,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_category",
-        "rowSummary": "Wrong category: Vibrio cholerae is an intestinal bacterium countered by mucosal IgA, not eosinophils.",
+        "rowSummary": "Vibrio cholerae is an intestinal bacterium countered by mucosal IgA, not eosinophils.",
         "diagramFocus": "granulocytes"
       }
     ],
@@ -223,7 +223,7 @@
   {
     "questionId": "2006-Q23",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "11a51c5ec028",
     "status": "verified",
     "responseFormat": "single",
@@ -240,7 +240,7 @@
     "takeaway": "One antibody molecule has two identical antigen-binding sites, cross-linking multiple molecules of the same antigen.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "What can one single antibody molecule from a polyclonal antiserum simultaneously bind?",
+      "askedFor": "The word “polyclonal” describes the mixture in a sample. Zoom in to one ordinary IgG molecule. Its two matching arms can bridge two separate copies of the same antigen. The number of things bound and the number of shapes recognized are different counts.",
       "entities": [
         "single antibody molecule",
         "polyclonal antiserum",
@@ -350,7 +350,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "scope_overreach",
-        "rowSummary": "Scope overreach: a polyclonal serum recognizes multiple epitopes, but one single antibody molecule recognizes only one.",
+        "rowSummary": "A polyclonal serum recognizes multiple epitopes, but one single antibody molecule recognizes only one.",
         "diagramFocus": "antibodies"
       },
       {
@@ -416,7 +416,7 @@
   {
     "questionId": "2014-Q23",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "665f70bad1cc",
     "status": "verified",
     "responseFormat": "single",
@@ -432,7 +432,7 @@
     "takeaway": "IgG drives opsonization, neutralization, and antigen crosslinking, whereas IgE binds mast cells to mediate allergies.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which pairing accurately contrasts the effector roles of IgG versus the allergy-mediating antibody class?",
+      "askedFor": "A test can detect an antibody accurately and still answer the wrong question. Exposure to a food can leave IgG in the blood. An immediate allergic reaction usually involves IgE cross-linking on mast cells, so finding IgG alone cannot establish that reaction.",
       "entities": [
         "IgG",
         "IgE",
@@ -640,7 +640,7 @@
   {
     "questionId": "2014-Q27",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e8f6c93c94a8",
     "status": "verified",
     "responseFormat": "select_all",
@@ -658,7 +658,7 @@
     "takeaway": "J-chain knockout impairs polymeric IgA/IgM avidity while sparing monomeric IgG and membrane-bound B-cell receptors.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which statements are TRUE phenotypes of a homozygous J-chain knockout mouse?",
+      "askedFor": "Think of one binding site as one hand. The J chain helps secreted IgA and IgM assemble into larger units with more hands, increasing their combined grip, or avidity. Ask separately whether a membrane receptor needs that assembly step.",
       "entities": [
         "J chain",
         "dimeric IgA",
@@ -716,7 +716,7 @@
         "decisiveClaimId": "b2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: losing J-chain polymerization reduces binding valency on IgA and IgM, lowering their overall avidity.",
+        "rowSummary": "Losing J-chain polymerization reduces binding valency on IgA and IgM, lowering their overall avidity.",
         "diagramFocus": "antibodies"
       },
       {
@@ -744,7 +744,7 @@
         "decisiveClaimId": "c2",
         "statementTruth": true,
         "isKeyChoice": true,
-        "rowSummary": "True: membrane-bound B-cell receptors are monomers that do not require the J chain for assembly.",
+        "rowSummary": "Membrane-bound B-cell receptors are monomers that do not require the J chain for assembly.",
         "diagramFocus": "antibodies"
       },
       {
@@ -766,7 +766,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: secreted IgG is monomeric and independent of J chain, so its levels remain normal.",
+        "rowSummary": "Secreted IgG is monomeric and independent of J chain, so its levels remain normal.",
         "diagramFocus": "antibodies"
       }
     ],
@@ -810,7 +810,7 @@
   {
     "questionId": "2017-Q02",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "1d03f71064c6",
     "status": "verified",
     "responseFormat": "single",
@@ -826,7 +826,7 @@
     "takeaway": "Plasma cells—effector cells differentiated from activated B lymphocytes—secrete soluble antigen-specific antibodies.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which immune cell type synthesizes and secretes soluble antibodies during a humoral immune response?",
+      "askedFor": "Look for the cell that releases soluble antibody. A B cell recognizes antigen, and some of its descendants become plasma cells. Those descendants build and secrete large quantities of antibody. A macrophage can use the antibody later without having produced it.",
       "entities": [
         "plasma cells",
         "B lymphocytes",
@@ -1031,7 +1031,7 @@
   {
     "questionId": "2018-Q20",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f7d13d28ed3a",
     "status": "verified",
     "responseFormat": "single",
@@ -1048,7 +1048,7 @@
     "takeaway": "Fab variable tips (A) bind pathogen epitopes; macrophage Fc receptors recognize the exposed Fc stem (D).",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which labeled domain on a pathogen-bound antibody is recognized by macrophage Fc receptors during opsonization?",
+      "askedFor": "Start at the surface of the microbe. The tips of the Y recognize its antigen, leaving the stem exposed to a phagocyte. Follow the label that touches the macrophage receptor rather than the one touching the microbe.",
       "entities": [
         "Fab antigen-binding tips (A)",
         "light-chain constant domain (B)",
@@ -1086,7 +1086,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: Fab tips (A) attach to the pathogen epitope, leaving the Fc stem (D) for macrophages.",
+        "rowSummary": "Fab tips (A) attach to the pathogen epitope, leaving the Fc stem (D) for macrophages.",
         "diagramFocus": "antibodies"
       },
       {
@@ -1117,7 +1117,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong region: label B marks the light-chain constant arm, not the heavy-chain Fc stem recognized by macrophages.",
+        "rowSummary": "Label B marks the light-chain constant arm, not the heavy-chain Fc stem recognized by macrophages.",
         "diagramFocus": "antibodies"
       },
       {
@@ -1148,7 +1148,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong region: label C marks the central hinge, whereas phagocyte Fc receptors bind the Fc stem at D.",
+        "rowSummary": "Label C marks the central hinge, whereas phagocyte Fc receptors bind the Fc stem at D.",
         "diagramFocus": "antibodies"
       },
       {
@@ -1220,7 +1220,7 @@
   {
     "questionId": "2018-Q24",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "d6bac40e2df1",
     "status": "verified",
     "responseFormat": "single",
@@ -1237,7 +1237,7 @@
     "takeaway": "Neutrophils execute innate phagocytosis without MHC class II presentation to CD4+ helper T cells.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which immune cell type is LEAST disrupted when MHC class II antigen presentation to CD4+ helper T cells is blocked?",
+      "askedFor": "Blocking class II presentation cuts a specific conversation between an antigen-presenting cell and a helper T cell. For each candidate, imagine that conversation is silent. Which cell can still carry out its main job by engulfing a target directly?",
       "entities": [
         "CD4+ helper T cells",
         "MHC class II presentation",
@@ -1437,7 +1437,7 @@
   {
     "questionId": "2018-Q41",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "577853be2791",
     "status": "verified",
     "responseFormat": "single",
@@ -1454,7 +1454,7 @@
     "takeaway": "VPRNYELAD combines two mutations—including small nonpolar A5 to bulky aromatic Y5—most strongly disrupting antibody binding.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which functional mutant of epitope VPRNAELGD introduces the largest structural and chemical disruption to antibody recognition?",
+      "askedFor": "Line up the peptides one position at a time. A substitution that changes the size or chemistry of a contact can alter the fit. Replacing a small alanine with bulky tyrosine is a larger change than exchanging two similar residues. Actual binding also depends on which residues touch the antibody.",
       "entities": [
         "wild-type epitope VPRNAELGD",
         "antibody variable binding pocket",
@@ -1656,7 +1656,7 @@
   {
     "questionId": "2019-Q07",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "fd20a85f1607",
     "status": "verified",
     "responseFormat": "combination",
@@ -1673,7 +1673,7 @@
     "takeaway": "Superantigens are exotoxins that externally cross-link the TCR to a non-antigen-binding domain outside the MHC II groove.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which combination of Roman-numeral statements (I-IV) accurately describes superantigen identity and MHC class II binding?",
+      "askedFor": "Ordinarily, very few T cells have a receptor matching one displayed peptide. A superantigen bridges the outside of class II MHC and particular T-cell receptor families. That bypass explains how many T cells can respond at once.",
       "entities": [
         "superantigens",
         "exotoxins",
@@ -1711,7 +1711,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: I is true, but II wrongly places superantigens inside the MHC II antigen-binding domain.",
+        "rowSummary": "I is true, but II wrongly places superantigens inside the MHC II antigen-binding domain.",
         "diagramFocus": "mhc2"
       },
       {
@@ -1802,7 +1802,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: includes both false groove-binding statements (II and III) alongside true statements I and IV.",
+        "rowSummary": "Includes both false groove-binding statements (II and III) alongside true statements I and IV.",
         "diagramFocus": "mhc2"
       },
       {
@@ -1907,7 +1907,7 @@
   {
     "questionId": "2019-Q23",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f998ee87de03",
     "status": "verified",
     "responseFormat": "single",
@@ -1924,7 +1924,7 @@
     "takeaway": "Primed CD8+ cytotoxic T cells lyse any nucleated target—including CD4+ T cells—displaying viral antigen on self MHC I.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which experimental procedure matches the MHC class I restriction and antigen specificity of primed smallpox-specific CD8+ T cells?",
+      "askedFor": "Start with the target’s surface. A nucleated cell can display an internal peptide on class I molecules. A primed cytotoxic T cell that recognizes that combination can kill the target even if the target is itself a helper T cell.",
       "entities": [
         "primed CD8+ cytotoxic T cells",
         "self MHC class I",
@@ -2149,7 +2149,7 @@
   {
     "questionId": "2019-Q45",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "0211b7b22886",
     "status": "verified",
     "responseFormat": "single",
@@ -2165,7 +2165,7 @@
     "takeaway": "Vaccination primes adaptive memory B and T cells so later wild exposure triggers a stronger secondary immune response.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which immune mechanism does an anti-cancer vaccine enhance to protect reintroduced Tasmanian devils?",
+      "askedFor": "Compare the time needed to expand rare cells on first exposure with the time needed to reactivate memory cells. Vaccination changes that starting population, so later exposure can elicit a faster, larger response.",
       "entities": [
         "anti-cancer vaccine",
         "adaptive memory lymphocytes",
@@ -2368,7 +2368,7 @@
   {
     "questionId": "2020-Q29",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "f5659c91f5e0",
     "status": "verified",
     "responseFormat": "single",
@@ -2384,7 +2384,7 @@
     "takeaway": "Complement protein activation builds the C5b-C9 membrane attack complex in the outer membrane of Gram-negative bacteria.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "In which target cell membrane does the membrane attack complex (MAC) assemble, and what directly triggers its assembly?",
+      "askedFor": "A protein tag makes a target easier to engulf. A pore instead lets material cross its membrane. The clue is direct membrane damage, so follow the terminal complement proteins as they assemble on a susceptible surface.",
       "entities": [
         "membrane attack complex (C5b-C9)",
         "Gram-negative bacteria",
@@ -2490,7 +2490,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: complement activation correctly triggers MAC, but MAC forms in Gram-negative bacteria, not macrophages.",
+        "rowSummary": "Complement activation correctly triggers MAC, but MAC forms in Gram-negative bacteria, not macrophages.",
         "diagramFocus": "complement"
       },
       {
@@ -2521,7 +2521,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: Gram-negative bacteria are the right target, but complement activation—not neutralization—triggers MAC.",
+        "rowSummary": "Gram-negative bacteria are the right target, but complement activation—not neutralization—triggers MAC.",
         "diagramFocus": "complement"
       },
       {
@@ -2593,7 +2593,7 @@
   {
     "questionId": "2021-Q24",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "e2ee2b13cb3c",
     "status": "verified",
     "responseFormat": "single",
@@ -2610,7 +2610,7 @@
     "takeaway": "Clonal B-cell CLL retains CD19/CD20/CD22, aberrantly co-expresses CD5, and shows single light-chain restriction (kappa or lambda).",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "What surface immunophenotype reflects a clonal malignancy of mature rearranged B lymphocytes in CLL?",
+      "askedFor": "First use the surface markers to identify the cell family. Then ask whether the cells could all descend from one B cell. A population dominated by one light-chain type supports that inference more strongly than a B-cell marker alone.",
       "entities": [
         "Chronic Lymphocytic Leukemia (CLL)",
         "clonal expansion",
@@ -2648,7 +2648,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: CLL is clonal, but it retains B-cell markers and expresses one light chain—not zero markers.",
+        "rowSummary": "CLL is clonal, but it retains B-cell markers and expresses one light chain—not zero markers.",
         "diagramFocus": "bt-cells"
       },
       {
@@ -2690,7 +2690,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: CLL comes from B cells, but clonality gives one light chain and allows aberrant CD5.",
+        "rowSummary": "CLL comes from B cells, but clonality gives one light chain and allows aberrant CD5.",
         "diagramFocus": "bt-cells"
       },
       {
@@ -2721,7 +2721,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: CLL cells have surface immunoglobulins, but fluorescent antibody flow cytometry still accurately diagnoses them.",
+        "rowSummary": "CLL cells have surface immunoglobulins, but fluorescent antibody flow cytometry still accurately diagnoses them.",
         "diagramFocus": "bt-cells"
       },
       {
@@ -2780,7 +2780,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: CLL is clonal, but immunophenotyping for light-chain restriction and CD5 diagnoses it without DNA sequencing.",
+        "rowSummary": "CLL is clonal, but immunophenotyping for light-chain restriction and CD5 diagnoses it without DNA sequencing.",
         "diagramFocus": "bt-cells"
       }
     ],
@@ -2824,7 +2824,7 @@
   {
     "questionId": "2021-Q29",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "3fc1835052c4",
     "status": "verified",
     "responseFormat": "single",
@@ -2848,7 +2848,7 @@
     "takeaway": "Complement safeguards prevent premature activation and host lysis; C3/C4 multifunctionality is not a resource-saving hypersensitivity safeguard.",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which statement is NOT an evolved complement safeguard for efficiency and reducing hypersensitivity?",
+      "askedFor": "A useful protein can perform several jobs without acting as a safety switch. For each proposed safeguard, ask exactly how it would stop premature activation, limit the duration of the response or protect a host cell.",
       "entities": [
         "complement cascade",
         "regulatory proteins",
@@ -3012,7 +3012,7 @@
   {
     "questionId": "2022-Q27",
     "chapterNumber": 43,
-    "version": 2,
+    "version": 3,
     "sourceQuestionHash": "b2d7a8bfd0e3",
     "status": "verified",
     "responseFormat": "single",
@@ -3029,7 +3029,7 @@
     "takeaway": "Bacteria in a wound activate complement for C3b opsonization and MAC lysis; leukocytes enter from blood, not lymph.",
     "diagramSpecId": "immune-inflammation-route",
     "verifySteps": {
-      "askedFor": "Which molecular event is most likely after bacteria enter tissue through a puncture wound?",
+      "askedFor": "The puncture has already breached the skin. Now separate the events at the wound from the movement of cells toward it. Complement proteins can act on a microbial surface right away. Neutrophils arrive from blood, while lymph carries fluid away from the tissue.",
       "entities": [
         "bacterial pathogens",
         "complement system",
@@ -3566,7 +3566,7 @@
   {
     "questionId": "2023-Q03",
     "chapterNumber": 43,
-    "version": 2,
+    "version": 3,
     "sourceQuestionHash": "d14573877d9d",
     "status": "verified",
     "responseFormat": "single",
@@ -3590,7 +3590,7 @@
     "takeaway": "B and T lymphocytes drive adaptive immunity, whereas phagocytes, mucus, interferons, and innate NK lymphocytes are innate.",
     "diagramSpecId": "immune-cell-hierarchy",
     "verifySteps": {
-      "askedFor": "Which listed defense does the exam treat as outside innate immunity?",
+      "askedFor": "A neutrophil gives you a counterexample. It is a leukocyte but falls outside the lymphocyte family. Inside that family, B and T cells recognize specific antigens while natural killer cells use innate recognition. Now classify interferon by what it does when it reaches a neighboring cell.",
       "entities": [
         "phagocytes",
         "mucus",
@@ -4340,7 +4340,7 @@
   {
     "questionId": "2024-Q25",
     "chapterNumber": 43,
-    "version": 1,
+    "version": 2,
     "sourceQuestionHash": "fcc04ab98f61",
     "status": "verified",
     "responseFormat": "single",
@@ -4356,7 +4356,7 @@
     "takeaway": "CD8 is a conserved surface coreceptor glycoprotein marking cytotoxic T cells and binding MHC class I (not MHC II).",
     "diagramSpecId": "immune-complement-antibodies",
     "verifySteps": {
-      "askedFor": "Which structural or functional statement accurately describes the CD8 T-cell coreceptor?",
+      "askedFor": "A cytotoxic T cell must recognize a particular peptide and stabilize contact with the cell displaying it. The T-cell receptor supplies specificity. CD8 helps by binding a conserved part of class I MHC, so different clones can share the same coreceptor.",
       "entities": [
         "CD8 coreceptor",
         "cytotoxic T cells",
@@ -4395,7 +4395,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "partial_truth",
-        "rowSummary": "Partial truth: CD8 is a glycoprotein, but it sits on the plasma membrane surface—not intracellularly.",
+        "rowSummary": "CD8 is a glycoprotein, but it sits on the plasma membrane surface—not intracellularly.",
         "diagramFocus": "mhc1"
       },
       {
@@ -4467,7 +4467,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: MHC proteins are highly polymorphic, whereas the CD8 coreceptor is largely conserved.",
+        "rowSummary": "MHC proteins are highly polymorphic, whereas the CD8 coreceptor is largely conserved.",
         "diagramFocus": "mhc1"
       },
       {
@@ -4498,7 +4498,7 @@
         "statementTruth": false,
         "isKeyChoice": false,
         "trap": "wrong_attribution",
-        "rowSummary": "Wrong attribution: HIV targets CD4+ T cells and is screened via viral antigen/RNA or anti-HIV antibodies, not CD8.",
+        "rowSummary": "HIV targets CD4+ T cells and is screened via viral antigen/RNA or anti-HIV antibodies, not CD8.",
         "diagramFocus": "mhc2"
       }
     ],
