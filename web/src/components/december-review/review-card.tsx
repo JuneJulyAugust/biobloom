@@ -81,8 +81,10 @@ export function ReviewQuestionCard({
   const [selected, setSelected] = useState<string[]>([])
   const [result, setResult] = useState<CardAttemptResult | null>(null)
   const [revealed, setRevealed] = useState(false)
-  const [verifyOpen, setVerifyOpen] = useState(Boolean(savedAnswer) || reviewOnly)
-  const [askIndependentReason, setAskIndependentReason] = useState(false)
+  const resumeReason = Boolean(savedAnswer?.correct && needsJustification && !reviewOnly)
+  const [verifyOpen, setVerifyOpen] = useState((Boolean(savedAnswer) && !resumeReason) || reviewOnly)
+  const [askIndependentReason, setAskIndependentReason] = useState(resumeReason)
+  const [reasonAnswered, setReasonAnswered] = useState(false)
   const feedbackHeading = useRef<HTMLHeadingElement>(null)
   const isMulti = card.responseFormat === 'select_all' || card.acceptedChoiceSets.some((set) => set.length > 1)
   const misses = history.filter((attempt) => !attempt.isCorrect)
@@ -124,7 +126,7 @@ export function ReviewQuestionCard({
         </div>
         <div className="decemberCardStatus">
           {positionLabel && <span className="prepBadge" data-tone="neutral">{positionLabel}</span>}
-          {answer && verifyOpen && (
+          {answer && verifyOpen && card.status !== 'flagged' && (
             <p className="decemberAnswerStatus" data-correct={answer.correct}>
               {answer.correct ? 'Correct' : 'Incorrect'} · Your answer {choiceLabels(question, pickedIds)}
             </p>
@@ -185,10 +187,14 @@ export function ReviewQuestionCard({
           ) : askIndependentReason && (
             <>
               <h4 ref={feedbackHeading} tabIndex={-1} className="decemberVerdict" data-correct="true">Correct</h4>
-              <JustificationProbe seed={question.id} probe={card.justification} onAnswer={handlers.onJustify} />
+              <p>Choose the reason that proves your answer before continuing. This check counts toward mastery.</p>
+              <JustificationProbe seed={question.id} probe={card.justification} onAnswer={kind => {
+                setReasonAnswered(true)
+                handlers.onJustify?.(kind)
+              }} />
             </>
           )}
-          <div className="reviewActions">
+          {(verifyOpen || reasonAnswered) && <div className="reviewActions">
             {onNext && <button className="primaryAction" onClick={onNext} type="button">{nextLabel}</button>}
             {onToggleReviewed && (
               <button className="primaryAction" onClick={onToggleReviewed} type="button">{isReviewed ? 'Review again later' : 'Mark reviewed'}</button>
@@ -209,7 +215,7 @@ export function ReviewQuestionCard({
                 <ListChecks aria-hidden="true" size={16} /> Open guided review
               </button>
             )}
-          </div>
+          </div>}
         </section>
       )}
     </article>

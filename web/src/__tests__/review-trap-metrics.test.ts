@@ -52,6 +52,15 @@ function card(questionId: string, chapterNumber: number, status: 'verified' | 'f
 }
 
 describe('computeTrapMetrics', () => {
+  it('does not infer improvement from other questions or count guided retries', () => {
+    const cards = { a: card('a', 43, 'verified', 'partial_truth'), b: card('b', 45, 'verified', 'partial_truth') }
+    const hit = { eventType: 'card_attempt' as const, questionId: 'a', selectedChoiceIds: ['a'], correct: false, independent: true }
+    const pass = { ...hit, questionId: 'b', selectedChoiceIds: ['b'], correct: true }
+    const summary = computeTrapMetrics([hit, pass, pass, pass, { ...hit, independent: false }], cards)
+    expect(summary.traps.partial_truth).toMatchObject({ exposed: 4, selected: 1, evidenceState: 'suspected', questionIds: ['a'] })
+    expect(computeTrapMetrics([pass], cards).traps.partial_truth.evidenceState).toBe('no_selections')
+  })
+
   it('computes trap rates, verify step 4 accuracy, justification rates, and excludes flagged keys', () => {
     const cards = {
       '2022-Q27': card('2022-Q27', 43, 'verified', 'partial_truth'),

@@ -1815,3 +1815,47 @@
 .decemberFigureExercise .labScenarioTask { margin: 0; }
 .decemberTransferReason { justify-self: stretch; }
 .decemberPracticeProgress { flex-wrap: wrap; }
+
+.reviewBrowserFilters input[type="search"] {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  flex: 1 1 220px;
+  font-size: 16px;
+  min-height: 38px;
+  min-width: 0;
+  padding: 6px 10px;
+}
+.reviewAreaLinks { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+.reviewAreaLinks a { color: var(--accent-strong); text-underline-offset: 3px; }
+.reviewArea { padding: 16px; }
+.reviewArea .decemberPlanHeader { border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+.reviewArea h3 { font-size: 19px; margin: 0; scroll-margin-top: 80px; }
+.reviewArea header span { color: var(--muted); font-size: 14px; }
+.reviewTopic { margin-top: 14px; }
+.reviewTopic h4 { font-size: 14px; margin: 0 0 6px; }
+.reviewIdGrid { display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(min(144px, 100%), 1fr)); }
+.reviewIdGrid button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  cursor: pointer;
+  display: grid;
+  font-size: 14px;
+  gap: 3px;
+  padding: 8px 10px;
+  text-align: left;
+}
+.reviewIdGrid button[data-reviewed="true"] { background: var(--accent-soft); }
+.reviewIdGrid button:hover { border-color: var(--accent); }
+.reviewIdGrid :is(small, span) { color: var(--muted); font-size: 13px; }
+.reviewIdGrid [data-status="incorrect"] { color: var(--tone-alert); font-weight: 650; }
+.decemberPlanSection { min-width: 0; }
+.decemberPlanSection h4 { margin: 0; }
+.decemberPlanSection p { line-height: 1.5; }
+.decemberPlanDay { align-content: start; gap: 4px; }
+.planLab { font-weight: 650; }
+.decemberTrapTable summary { color: var(--accent-strong); cursor: pointer; }
+.decemberTrapTable small { display: block; margin-top: 4px; overflow-wrap: anywhere; }

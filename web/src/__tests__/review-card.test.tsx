@@ -36,6 +36,7 @@ const question = {
   id: card.questionId,
   kind: 'official',
   title: card.questionId,
+  explanation: { ...ch05AuthoredQuestions[0].explanation, answer: 'B is the first event.' },
   prompt: 'Which molecular event will most likely occur?',
   promptMarkdown: 'Which molecular event will most likely occur?',
   choices: card.options.map((option) => ({
@@ -518,6 +519,7 @@ it('revisits saved questions and probes without moving the saved deck position o
   expect(screen.queryByRole('button', { name: /^Cards$/ })).not.toBeInTheDocument()
   await user.click(screen.getByRole('button', { name: 'Question browser' }))
   await user.click(screen.getByRole('button', { name: 'Guided lessons' }))
+  await user.click(screen.getByRole('button', { name: new RegExp(card.questionId) }))
   await user.click(screen.getByRole('button', { name: 'Show card without answering' }))
   expect(screen.getByRole('tab', { name: '2 Transfer questions' })).toBeVisible()
 })
@@ -535,6 +537,120 @@ function renderDecemberWorkspace() {
 }
 
 describe('December review journeys', () => {
+  it('resumes an unanswered reason and saves it before offering the next question', async () => {
+    const user = userEvent.setup()
+    const date = '2026-12-14'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: true, selectedChoiceIds: ['b'] } },
+      states: { [card.questionId]: { questionId: card.questionId, status: 'learning', dueOn: '2026-12-21',
+        intervalDays: 7, independentSuccessDates: ['2026-12-07', date], justified: false, lastEventAt: date + 'T12:00:00Z' } },
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    try {
+      renderDecemberWorkspace()
+      const reason = await screen.findByRole('button', { name: card.justification.choices.find(c => c.kind === 'proves')!.text })
+      expect(screen.queryByRole('button', { name: 'See deck summary' })).toBeNull()
+      await user.click(reason)
+      expect(screen.getByRole('button', { name: 'See deck summary' })).toBeVisible()
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'justification_probe', correct: true }))
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText('Mastered').nextSibling).toHaveTextContent('1')
+      expect(screen.getByText('Justified answers').nextSibling).toHaveTextContent('1/1')
+    } finally { vi.useRealTimers() }
+  })
+
+  it('records chapter and browser practice separately, with no change to mastery', async () => {
+    const user = userEvent.setup()
+    vi.setSystemTime(new Date('2026-12-12T16:00:00Z'))
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({ ...emptyReviewSnapshot, attemptHistory: {
+      [question.id]: [{ isCorrect: false, selectedChoiceIds: ['a'], attemptNumber: 1, submittedAt: '2026-11-11' }],
+    } })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockResolvedValue(undefined)
+    try {
+      renderDecemberWorkspace()
+      expect(await screen.findByText(/Chapter practice · Chapter 43/)).toBeVisible()
+      await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+      await user.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'chapter_attempt', correct: true }))
+      await user.click(screen.getByRole('button', { name: 'See deck summary' }))
+      await user.click(screen.getByRole('button', { name: 'Question browser' }))
+      await user.selectOptions(screen.getByLabelText('Review status'), 'new')
+      expect(screen.getByText(/No Open questions match/)).toBeVisible()
+      await user.selectOptions(screen.getByLabelText('Review status'), 'reviewed')
+      await user.type(screen.getByLabelText('Find questions'), 'Q27')
+      await user.click(screen.getByRole('button', { name: /2022-Q27.*Reviewed ×1/ }))
+      await user.click(screen.getByRole('radio', { name: /Choice a/ }))
+      await user.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({ eventType: 'browser_attempt', correct: false }))
+      await user.click(screen.getByRole('button', { name: 'Overview' }))
+      expect(screen.getByRole('button', { name: /2022-Q27.*Reviewed ×2/ })).toHaveFocus()
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText(/Your mastery record begins/)).toBeVisible()
+    } finally { vi.useRealTimers() }
+  })
+
+  it('keeps the original first question and persists added work when an old short deck resumes', async () => {
+    const date = '2026-12-12'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: { ...decemberDayPlan(date), labNumbers: undefined }, recommendedLabIds: [],
+      items: [{ id: question.id, kind: 'chapter', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    const other = { ...question, id: '2017-Q02' }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot,
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekend',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockClear().mockResolvedValue(undefined)
+    try {
+      render(<DecemberReviewWorkspace
+        chapters={[{ ...mockChapters[0], id: 'ch43', number: 43, officialQuestions: [other, question] }]}
+        studentId="release-review-test"
+        questionBrowser={{ attempts: {}, newIncorrectAttempts: {}, guideHref: () => '/' }}
+      />)
+      await userEvent.click(await screen.findByRole('radio', { name: /Choice b/ }))
+      await userEvent.click(screen.getByRole('button', { name: 'Check answer' }))
+      expect(screen.getByRole('button', { name: 'Next question' })).toBeVisible()
+      expect(vi.mocked(postReviewSession).mock.calls[0]?.[0].deck.items.map(item => item.id)).toEqual([question.id, other.id])
+    } finally { vi.useRealTimers() }
+  })
+
+  it('uses a finished earlier deck as read-only even if a later lab save rewound its cursor', async () => {
+    const date = '2026-12-10'
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [card], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: true, selectedChoiceIds: ['b'] } },
+      session: { id: 'a', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewSession).mockClear()
+    try {
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('heading', { name: 'Deck complete' })).toBeVisible()
+      await userEvent.click(screen.getByRole('button', { name: 'Previous question' }))
+      expect(screen.getByText('Correct · Your answer B')).toBeVisible()
+      expect(postReviewSession).not.toHaveBeenCalled()
+    } finally { vi.useRealTimers() }
+  })
+
   it.each([
     ['2026-12-26', 'Timed Open mocks · Dec 26', '2020 Open mock', '/?study=mock&year=2020'],
     ['2026-12-27', 'SpringLight USABO Test Prep', 'SpringLight class schedule', 'https://springlighteducation.com/biology-new/'],
