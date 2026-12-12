@@ -66,6 +66,8 @@ export async function POST(request: Request) {
 
 const VALID_EVENTS = new Set([
   'card_attempt',
+  'post_transfer',
+  'browser_recheck',
   'chapter_attempt',
   'browser_attempt',
   'verify_claim',
@@ -94,6 +96,9 @@ function isRecordEventPayload(value: Record<string, unknown>): value is RecordRe
     (value.selectedChoiceIds === undefined || (Array.isArray(value.selectedChoiceIds) &&
       value.selectedChoiceIds.every(id => typeof id === 'string') &&
       new Set(value.selectedChoiceIds).size === value.selectedChoiceIds.length)) &&
+    (value.eventType !== 'post_transfer' && value.eventType !== 'browser_recheck' ||
+      (value.independent === false && Array.isArray(value.selectedChoiceIds) && value.selectedChoiceIds.length > 0 &&
+        value.selectedChoiceIds.every(id => id.trim().length > 0))) &&
     (value.eventType !== 'practice_choice' && value.eventType !== 'lab_prediction' ||
       (Array.isArray(value.selectedChoiceIds) && value.selectedChoiceIds.length === 1 &&
         typeof value.stepId === 'string' && value.independent === false)) &&

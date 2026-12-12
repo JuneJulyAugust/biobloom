@@ -80,6 +80,34 @@ describe('computeTrapMetrics', () => {
     expect(summary.selectAll).toEqual({ correct: 1, total: 3, omissions: 1 })
   })
 
+  it('pairs one immediate check per daily question and keeps first attempts, mastery evidence and lab checks separate', () => {
+    const cards = { a: card('a', 43, 'verified', 'partial_truth'), b: card('b', 43, 'flagged', 'partial_truth') }
+    const before: ReviewMetricEvent = { eventType: 'card_attempt', questionId: 'a', localDate: '2026-12-12', independent: true, correct: false }
+    const after: ReviewMetricEvent = { ...before, eventType: 'post_transfer', independent: false, correct: true }
+    const events: ReviewMetricEvent[] = [
+      after, before, { ...after, localDate: '2026-12-13' }, { ...after, eventType: 'browser_recheck' },
+      after, { ...after, correct: false }, { ...before, questionId: 'b' }, { ...after, questionId: 'b' },
+      { ...before, localDate: '2026-12-13', correct: true }, { ...after, localDate: '2026-12-13', correct: false },
+    ]
+    const report = computeTrapMetrics(events, cards)
+    expect(report.afterPractice).toEqual({ missed: 1, corrected: 1, initiallyCorrect: 1, stayedCorrect: 0, stillMissed: ['a'] })
+    expect(report.firstAttempts).toEqual({ correct: 0, total: 1 })
+    expect(report.repeatAttempts).toEqual({ correct: 1, total: 1 })
+    expect(report.transferAccuracy.total).toBe(0)
+    expect(computeTrapMetrics([...events, { ...before, localDate: '2026-12-14', correct: true }], cards).afterPractice.stillMissed).toEqual([])
+  })
+
+  it('counts only the first later independent answer after a correction, even when two decks were studied today', () => {
+    const cards = { a: card('a', 43, 'verified', 'partial_truth') }
+    const before: ReviewMetricEvent = { eventType: 'card_attempt', questionId: 'a', localDate: '2026-12-12', studyDate: '2026-12-12', independent: true, correct: false }
+    const corrected: ReviewMetricEvent = { ...before, eventType: 'post_transfer', independent: false, correct: true }
+    const ahead = { ...before, correct: true, localDate: '2026-12-13' }
+    const later = { ...before, localDate: '2026-12-14', studyDate: '2026-12-13' }
+    expect(computeTrapMetrics([before, corrected, ahead], cards).laterRecall.total).toBe(0)
+    expect(computeTrapMetrics([before, corrected, ahead, later, { ...later, correct: true }], cards).laterRecall).toEqual({ correct: 0, total: 1 })
+    expect(computeTrapMetrics([before, corrected, { ...later, correct: true }], cards).laterRecall).toEqual({ correct: 1, total: 1 })
+  })
+
   it('computes trap rates, verify step 4 accuracy, justification rates, and excludes flagged keys', () => {
     const cards = {
       '2022-Q27': card('2022-Q27', 43, 'verified', 'partial_truth'),

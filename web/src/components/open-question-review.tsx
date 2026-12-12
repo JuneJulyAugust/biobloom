@@ -6,7 +6,7 @@ import { MarkdownContent } from '@/components/markdown-content'
 import { conceptLessonFor, type ConceptCatalog, type GuidedLab, type ReviewCard } from '@/lib/review/content-schema'
 import { reviewDateInEasternTime } from '@/lib/review/december-inputs'
 import type { ReviewMetricEvent } from '@/lib/review/trap-metrics'
-import type { HistoricalAttempt } from '@/lib/review/postgres-review'
+import type { HistoricalAttempt, ReviewAnswer } from '@/lib/review/postgres-review'
 import { DECEMBER_ACTIVITY_TARGET, REVIEW_END_DATE, REVIEW_START_DATE } from '@/lib/review/scheduler'
 import {
   decemberReviewAreas,
@@ -72,6 +72,10 @@ export function OpenQuestionReview({
     labTitles: Record<string, string>
     onOpenLab?: (id: string) => void
     events?: ReviewMetricEvent[]
+    date?: string
+    pendingRecheck?: string
+    onResume?: () => void
+    onRecheck?: (id: string, answer: ReviewAnswer) => void
     onPractice?: (id: string, correct: boolean, selected: string[]) => void
   }
 }) {
@@ -335,6 +339,11 @@ export function OpenQuestionReview({
 
   const otherArea = otherReviewAreas.find(({ id }) => id === area)
   const card = item && guided?.cardsById[item.question.id]
+  const practiceEvents = guided?.events?.filter(event => event.questionId === card?.questionId &&
+    event.localDate === guided.date && (event.eventType === 'browser_attempt' || event.eventType === 'browser_recheck')) ?? []
+  const lastPractice = practiceEvents.at(-1)
+  const unfinished = lastPractice?.eventType === 'browser_attempt' && !lastPractice.correct && lastPractice.selectedChoiceIds
+    ? { correct: false, selectedChoiceIds: lastPractice.selectedChoiceIds } : undefined
   const isReviewed = item ? reviewed.includes(reviewKey(item)) : false
   const recurringConcept = item?.recurringConceptId ? tagLabel(item.recurringConceptId) : undefined
   const readingIds = item ? [...new Set([...item.question.explanation.readMore, ...item.question.conceptIds])] : []
@@ -420,7 +429,13 @@ export function OpenQuestionReview({
         </div>
       </section>
       <div ref={questionReader} className="reviewReader">
-        {item ? (card && guided ? (
+        {item && guided?.pendingRecheck === item.question.id ? (
+          <section className="prepSurface prepQuestion">
+            <h3>{item.question.id}</h3>
+            <p>Finish this question in Today to unlock its explanations.</p>
+            <button className="primaryAction" type="button" onClick={guided.onResume}>Resume in Today</button>
+          </section>
+        ) : item ? (card && guided ? (
             <ReviewQuestionCard
               key={reviewKey(item)}
               question={item.question}
@@ -431,9 +446,15 @@ export function OpenQuestionReview({
               labTitles={guided.labTitles}
               needsJustification={false}
               allowReveal
+              practiceId={`browser/${card.questionId}/${practiceEvents.filter(event => event.eventType === 'browser_attempt').length}`}
+              savedAnswer={unfinished}
               isReviewed={isReviewed}
               onToggleReviewed={() => toggleReviewed(item)}
-              handlers={{ onOpenLab: guided.onOpenLab, onAttempt: attempt => guided.onPractice?.(item.question.id, attempt.correct, attempt.selectedChoiceIds) }}
+              handlers={{
+                onOpenLab: guided.onOpenLab,
+                onAttempt: attempt => guided.onPractice?.(item.question.id, attempt.correct, attempt.selectedChoiceIds),
+                onRecheck: answer => guided.onRecheck?.(item.question.id, answer),
+              }}
             />
           ) : (
             <ReviewQuestion

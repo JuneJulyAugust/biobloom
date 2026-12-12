@@ -709,7 +709,10 @@
   width: 100%;
 }
 
-.decemberVerifySteps button:hover { background: var(--surface-muted); }
+.decemberVerifySteps[data-recheck="true"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.decemberVerifySteps button:disabled { color: var(--muted); background: transparent; opacity: 0.8; cursor: default; }
+.decemberVerifySteps svg { flex-shrink: 0; }
+.decemberVerifySteps button:enabled:hover { background: var(--surface-muted); }
 .decemberVerifySteps button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 
 .decemberVerifySteps button[aria-selected="true"] {
@@ -793,7 +796,7 @@
 
 @container (min-width: 740px) {
   .decemberReferenceJump { display: none; }
-  .decemberVerifyBody { grid-template-columns: minmax(0, 1fr) minmax(17rem, 29%); }
+  .decemberVerifyBody[data-reference="true"] { grid-template-columns: minmax(0, 1fr) minmax(17rem, 29%); }
 
   .decemberVerifyBody .decemberOriginalChoices {
     grid-column: 2;
@@ -805,6 +808,28 @@
   }
 
   .decemberPanel { grid-column: 1; grid-row: 1; }
+}
+
+.decemberRecheck, .decemberPracticeResults {
+  display: grid;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.decemberPracticeResults { border-left: 3px solid var(--accent); padding-left: 12px; }
+.decemberRecheck > :is(p, h4), .decemberPracticeResults p { margin: 0; }
+.decemberRecheck { min-width: 0; max-width: 76ch; }
+.decemberComparison { display: flex; flex-wrap: wrap; gap: 8px; }
+.decemberComparison p { font-size: 15px; font-weight: 600; }
+
+@container (max-width: 800px) {
+  .decemberVerifySteps[data-recheck="true"] {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .decemberVerifySteps[data-recheck="true"] button { grid-column: span 2; font-size: 13px; padding: 6px; gap: 4px; }
+  .decemberVerifySteps[data-recheck="true"] button:nth-child(-n+2) { grid-column: span 3; }
+  .decemberVerifySteps[data-recheck="true"] button:disabled span { position: absolute; clip-path: inset(50%); }
+  .decemberVerifySteps[data-recheck="true"] svg { order: -1; width: 12px; }
 }
 
 @container (max-width: 560px) {
@@ -1132,7 +1157,11 @@
   width: 100%;
 }
 
-.decemberOptionIllustration .decemberFigureTrigger img { max-height: 250px; }
+.decemberOptionIllustration .decemberFigureTrigger img {
+  /* Reserve the preview before lazy images load so the buttons below stay in place. */
+  aspect-ratio: 4 / 3;
+  max-height: 250px;
+}
 .decemberConceptFigure .decemberFigureTrigger img { max-height: 420px; }
 
 .decemberFigurePreview {

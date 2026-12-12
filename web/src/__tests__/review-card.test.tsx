@@ -52,7 +52,7 @@ const question = {
 } as unknown as StudyQuestion
 
 function renderCard(needsJustification: boolean, spec = card, history: HistoricalAttempt[] = []) {
-  const handlers = { onAttempt: vi.fn(), onJustify: vi.fn(), onVerifyClaim: vi.fn(), onOpenLab: vi.fn() }
+  const handlers = { onAttempt: vi.fn(), onRecheck: vi.fn(), onJustify: vi.fn(), onVerifyClaim: vi.fn(), onOpenLab: vi.fn() }
   render(
     <ReviewQuestionCard
       question={question}
@@ -76,32 +76,47 @@ describe('December review card', () => {
 
   it('shows an extra choice and a missing choice and starts with their contrasting mechanism', async () => {
     const user = userEvent.setup()
-    const spec = (circulationCards as ReviewCard[]).find(entry => entry.questionId === '2017-Q27')!
-    renderCard(false, spec, [{ selectedChoiceIds: ['a', 'b', 'd', 'e'], isCorrect: false, attemptNumber: 1, submittedAt: '2026-12-07' }])
+    const circulation = (circulationCards as ReviewCard[]).find(entry => entry.questionId === '2017-Q27')!
+    const check = conceptLessonFor(circulation, concepts)!.practice.find(item => item.reviewsQuestionId === '2017-Q27')!
+    const spec = { ...circulation, lesson: { ...card.lesson!, practice: [check] } }
+    const handlers = renderCard(false, spec, [{ selectedChoiceIds: ['a', 'b', 'd', 'e'], isCorrect: false, attemptNumber: 1, submittedAt: '2026-12-07' }])
     expect(screen.queryByText(/A\+B\+D\+E/)).not.toBeInTheDocument()
     for (const letter of ['a', 'b', 'd', 'e']) await user.click(screen.getByRole('checkbox', { name: new RegExp('Choice ' + letter) }))
     await user.click(screen.getByRole('button', { name: 'Submit · sure' }))
-    expect(screen.getByText('You chose B.')).toBeVisible()
-    expect(screen.getByText('You left out C.')).toBeVisible()
+    expect(screen.queryByText('You chose B.')).toBeNull()
+    expect(screen.queryByText('You left out C.')).toBeNull()
     expect(verifyTargetChoiceId(spec, ['a', 'd', 'e'])).toBe('c')
     await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
     expect(screen.getByRole('heading', { name: /Two capillary beds/ })).toBeVisible()
+    await user.click(screen.getByRole('button', { name: check.choices[check.answerIndex].text }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+    expect(screen.getByRole('button', { name: 'Check my answer' })).toBeDisabled()
+    for (const letter of ['a', 'b', 'd', 'e']) await user.click(screen.getByRole('checkbox', { name: new RegExp('Choice ' + letter) }))
+    await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+    expect(handlers.onRecheck).toHaveBeenCalledWith({ correct: false, selectedChoiceIds: ['a', 'b', 'd', 'e'] })
+    expect(screen.getByText('You chose B.')).toBeVisible()
+    expect(screen.getByText('You left out C.')).toBeVisible()
+    expect(screen.getByRole('tab', { name: '4 Options' })).toBeEnabled()
   })
 
-  it('opens any step immediately and keeps the choices and transfer progress across tabs', async () => {
+  it('withholds solutions through a transfer retry and compares both answers before unlocking explanations', async () => {
     const user = userEvent.setup()
-    const handlers = renderCard(true)
+    const handlers = renderCard(true, { ...card, lesson: { ...card.lesson!, practice: card.lesson!.practice.slice(0, 2) } })
     await user.click(screen.getByRole('radio', { name: /Choice a/ }))
     await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
 
     expect(handlers.onAttempt).toHaveBeenCalledWith({ correct: false, selectedChoiceIds: ['a'], confidence: 'unsure' })
-    const [conceptsTab, transferTab, optionsTab, conclusionTab] = screen.getAllByRole('tab')
+    const [conceptsTab, transferTab, checkTab, optionsTab, conclusionTab] = screen.getAllByRole('tab')
     expect(conceptsTab).toHaveAccessibleName('1 Question & concepts')
     expect(transferTab).toHaveAccessibleName('2 Transfer questions')
-    expect(optionsTab).toHaveAccessibleName('3 Options')
-    expect(conclusionTab).toHaveAccessibleName('4 Conclusion & traps')
+    expect(checkTab).toHaveAccessibleName('3 Answer again')
+    expect(optionsTab).toHaveAccessibleName('4 Options')
+    expect(conclusionTab).toHaveAccessibleName('5 Conclusion & traps')
+    for (const tab of [checkTab, optionsTab, conclusionTab]) expect(tab).toBeDisabled()
     expect(conceptsTab).toHaveFocus()
-    expect(screen.getByText('Answer B.')).not.toBeVisible()
+    expect(screen.queryByText('Answer B.')).toBeNull()
+    expect(screen.queryByText('Keep B')).toBeNull()
     expect(screen.getByRole('figure', { name: 'Recruitment, drainage, and sealing at a wound' })).toBeVisible()
     expect(screen.getAllByRole('img')).toHaveLength(1)
     expect(screen.getByRole('img')).toBeVisible()
@@ -132,14 +147,10 @@ describe('December review card', () => {
     expect(within(practice).queryByText(correct.feedback!)).not.toBeInTheDocument()
     expect(within(practice).getByRole('figure', { name: 'Recruitment, drainage, and sealing at a wound' })).toBeVisible()
     await user.click(conclusionTab)
-    expect(screen.getByText('Answer B.')).toBeVisible()
-    expect(screen.getByText(card.lesson!.examTrap)).toBeVisible()
-    expectOriginalChoices()
-    await user.click(optionsTab)
-    expect(screen.getAllByRole('img')).toHaveLength(5)
-    expect(screen.getByText('Keep B')).toBeVisible()
-    expect(within(reference).queryByRole('list', { name: 'Original answer choices' })).not.toBeInTheDocument()
-    expect(screen.getByRole('tabpanel', { name: '3 Options' }).querySelector('.decemberOptions')?.children).toHaveLength(5)
+    expect(screen.queryByText('Answer B.')).toBeNull()
+    await user.click(conceptsTab)
+    await user.keyboard('{End}')
+    expect(transferTab).toHaveFocus()
     await user.click(transferTab)
     expect(within(practice).getByRole('heading', { name: followUp.prompt })).toBeVisible()
     await user.click(within(practice).getByRole('button', { name: followUp.choices[followUp.answerIndex].text }))
@@ -149,7 +160,34 @@ describe('December review card', () => {
     expect(within(practice).getByRole('status')).toHaveTextContent(correct.feedback!)
     await user.click(within(practice).getByRole('button', { name: 'Next practice question' }))
     expect(within(practice).getByRole('heading', { name: second.prompt })).toBeVisible()
+    await user.click(within(practice).getByRole('button', { name: second.choices[second.answerIndex].text }))
+    await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+    await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+    expect(checkTab).toHaveFocus()
+    expect(optionsTab).toBeDisabled()
+    expect(conclusionTab).toBeDisabled()
+    expect(screen.getByText(question.prompt)).toBeVisible()
+    for (const radio of screen.getAllByRole('radio')) expect(radio).not.toBeChecked()
+    await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+    await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+    expect(screen.getByText('Before practice · A · Incorrect')).toBeVisible()
+    expect(screen.getByText('After practice · B · Correct')).toBeVisible()
+    expect(handlers.onRecheck).toHaveBeenCalledWith({ selectedChoiceIds: ['b'], correct: true })
+    expect(handlers.onAttempt).toHaveBeenCalledTimes(1)
     expect(handlers.onJustify).not.toHaveBeenCalled()
+    const restored = screen.getByRole('complementary', { name: 'Exam question' })
+    await user.click(conclusionTab)
+    expect(screen.getByRole('heading', { name: 'Answer B.' })).toBeVisible()
+    expect(screen.getByText(card.lesson!.examTrap)).toBeVisible()
+    expect(within(restored).getByRole('list')).toBeVisible()
+    await user.click(optionsTab)
+    expect(screen.getAllByRole('img')).toHaveLength(5)
+    expect(screen.getByText('Keep B')).toBeVisible()
+    expect(within(restored).queryByRole('list', { name: 'Original answer choices' })).not.toBeInTheDocument()
+    expect(screen.getByRole('tabpanel', { name: '4 Options' }).querySelector('.decemberOptions')?.children).toHaveLength(5)
+    await user.click(checkTab)
+    expect(screen.queryByRole('button', { name: 'Check my answer' })).toBeNull()
+    expect(handlers.onRecheck).toHaveBeenCalledTimes(1)
   })
 
   it('offers concept-matched choices and feedback when the card has no separate worked lesson', async () => {
@@ -158,10 +196,7 @@ describe('December review card', () => {
     renderCard(false, spec)
     await user.click(screen.getByRole('radio', { name: /Choice b/ }))
     await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
-    await user.click(screen.getByRole('tab', { name: '4 Conclusion & traps' }))
-    const distractorClaim = card.options[0].claims.find((claim) => claim.id === card.options[0].decisiveClaimId)!
-    const conclusion = screen.getByRole('tabpanel', { name: '4 Conclusion & traps' })
-    expect(within(conclusion).getByText(distractorClaim.correction!)).toBeVisible()
+    expect(screen.getByRole('tab', { name: '5 Conclusion & traps' })).toBeDisabled()
     await user.click(screen.getByRole('tab', { name: '2 Transfer questions' }))
     const lesson = conceptLessonFor(spec, concepts)!
     expect(screen.getByText(`Question 1 of ${lesson.practice.length}`)).toBeVisible()
@@ -594,10 +629,12 @@ it('revisits saved questions and probes without moving the saved deck position o
   expect(postReviewEvent).not.toHaveBeenCalled()
   expect(postReviewSession).not.toHaveBeenCalled()
 
+  await user.click(screen.getByRole('radio', { name: /Choice d/ }))
   await user.click(screen.getByRole('button', { name: 'Submit · unsure' }))
+  await user.click(screen.getByRole('button', { name: nextCard.justification.choices.find(choice => choice.kind === 'proves')!.text }))
   await user.click(screen.getByRole('button', { name: 'See deck summary' }))
   expect(screen.getByRole('heading', { name: 'Deck complete' })).toBeVisible()
-  expect(postReviewEvent).toHaveBeenCalledTimes(1)
+  expect(postReviewEvent).toHaveBeenCalledTimes(2)
   expect(postReviewSession).toHaveBeenCalledWith(expect.objectContaining({ cursor: 3 }))
 
   expect(screen.queryByRole('button', { name: /^Cards$/ })).not.toBeInTheDocument()
@@ -621,6 +658,60 @@ function renderDecemberWorkspace() {
 }
 
 describe('December review journeys', () => {
+  it('restores a pending recheck, prevents a browser shortcut, and reports the correction without rewriting the miss', async () => {
+    const user = userEvent.setup()
+    const date = '2026-12-15'
+    const check = card.lesson!.practice[0]
+    const spec = { ...card, lesson: { ...card.lesson!, practice: [check] } }
+    const deck: DailyDeck = {
+      localDate: date, dayPlan: decemberDayPlan(date), recommendedLabIds: [],
+      items: [{ id: card.questionId, kind: 'question', segment: 'repair', sitting: 'A', reason: 'Due', conceptKey: 'immunity' }],
+    }
+    vi.setSystemTime(new Date(date + 'T16:00:00Z'))
+    vi.mocked(fetchReviewCorpus).mockResolvedValue({ cards: [spec], concepts, labs: [], diagrams: [], transferProbes: [] })
+    vi.mocked(fetchReviewSnapshot).mockResolvedValue({
+      ...emptyReviewSnapshot, dailyAnswers: { [card.questionId]: { correct: false, selectedChoiceIds: ['a'] } },
+      events: [{ eventType: 'card_attempt', independent: true, questionId: card.questionId, localDate: date, correct: false, selectedChoiceIds: ['a'] }],
+      states: { [card.questionId]: { questionId: card.questionId, status: 'repair', dueOn: date,
+        intervalDays: 1, independentSuccessDates: [], justified: false, lastEventAt: date + 'T12:00:00Z' } },
+      session: { id: 'paired', studentId: 'release-review-test', localDate: date, dayType: 'weekday',
+        deck, cursor: 0, labRuns: {}, completedAt: null },
+    })
+    vi.mocked(postReviewEvent).mockResolvedValue({ duplicate: false, state: null })
+    vi.mocked(postReviewSession).mockResolvedValue(undefined)
+    try {
+      const view = renderDecemberWorkspace()
+      expect(await screen.findByRole('tab', { name: '4 Options' })).toBeDisabled()
+      expect(screen.queryByRole('button', { name: 'See deck summary' })).toBeNull()
+      await user.click(screen.getByRole('button', { name: 'Question browser' }))
+      await user.click(screen.getByRole('button', { name: /2022-Q27.*Reviewed/ }))
+      expect(screen.queryByText('Show card without answering')).toBeNull()
+      await user.click(screen.getByRole('button', { name: 'Resume in Today' }))
+      await user.click(screen.getByRole('button', { name: 'Continue to transfer questions' }))
+      await user.click(screen.getByRole('button', { name: check.choices[check.answerIndex].text }))
+      await user.click(screen.getByRole('button', { name: 'I used a clue' }))
+      await user.click(screen.getByRole('button', { name: 'Finish practice' }))
+      await user.click(screen.getByRole('radio', { name: /Choice b/ }))
+      view.unmount()
+      renderDecemberWorkspace()
+      expect(await screen.findByRole('radio', { name: /Choice b/ })).toBeChecked()
+      await user.click(screen.getByRole('button', { name: 'Check my answer' }))
+      expect(postReviewEvent).toHaveBeenCalledWith(expect.objectContaining({
+        eventType: 'post_transfer', questionId: card.questionId, correct: true, selectedChoiceIds: ['b'], independent: false,
+      }))
+      await user.click(screen.getByRole('button', { name: 'See deck summary' }))
+      expect(screen.getByRole('region', { name: 'Day summary' })).toHaveTextContent('0 of 1 answered correctly.')
+      expect(screen.getByText(/corrected 1 of 1 missed questions/)).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'Previous question' }))
+      expect(screen.getByRole('tab', { name: '4 Options' })).toBeEnabled()
+      await user.click(screen.getByRole('tab', { name: '3 Before & after' }))
+      expect(screen.getByText('After practice · B · Correct')).toBeVisible()
+      await user.click(screen.getByRole('button', { name: 'December plan' }))
+      expect(screen.getByText('First try').nextSibling).toHaveTextContent('0/1')
+      expect(screen.getByText(/missed questions corrected/)).toHaveTextContent('1 of 1')
+    } finally { vi.useRealTimers() }
+  })
+
   it('resumes an unanswered reason and saves it before offering the next question', async () => {
     const user = userEvent.setup()
     const date = '2026-12-14'

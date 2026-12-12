@@ -119,6 +119,23 @@ describe.skipIf(!testDatabaseUrl)('review migrations and PostgreSQL persistence'
     }
     expect(await post({ ...attempt, clientEventId: 'early-justification', eventType: 'justification_probe' }))
       .toEqual({ duplicate: false, state: null })
+    const missed = { ...attempt, studentId: 'before-after', answeredAt: '2025-12-12T03:00:00.000Z' }
+    const original = await post(missed)
+    const check = { ...missed, eventType: 'post_transfer', independent: false, correct: true, selectedChoiceIds: ['a', 'c'], clientEventId: 'checked' }
+    for (const invalid of [{ independent: true }, { selectedChoiceIds: [] }, { selectedChoiceIds: ['a', 'a'] }]) {
+      const response = await POST(new Request(endpoint, { method: 'POST', body: JSON.stringify({ ...check, ...invalid }) }))
+      expect(response.status).toBe(400)
+    }
+    expect(await post(check)).toEqual({ duplicate: false, state: null })
+    expect(await post({ ...check, clientEventId: 'another-device', selectedChoiceIds: ['d'], correct: false })).toEqual({ duplicate: true, state: null })
+    const paired = await get('before-after', earlyDate)
+    expect(paired.dailyAnswers[attempt.questionId]).toEqual({
+      correct: false, selectedChoiceIds: ['a'], recheck: { correct: true, selectedChoiceIds: ['a', 'c'] },
+    })
+    expect(paired.states[attempt.questionId]).toEqual(original.state)
+    expect(paired.events).toHaveLength(2)
+    expect(paired.events[1].studyDate).toBe('2025-12-11')
+    expect((await get('before-after', laterDate)).dailyAnswers).toEqual({})
     const syncedLate = await post({ ...attempt, studentId: 'delayed-write', answeredAt: '2026-12-02T02:00:00.000Z' })
     expect(syncedLate.state.lastMissDate).toBe('2026-12-01')
     const today = (await database.query("select (now() at time zone 'America/New_York')::date::text as date")).rows[0].date

@@ -1,16 +1,19 @@
-import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { LockKeyhole } from 'lucide-react'
+import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 
 import { ClaimChain, choiceLabels } from '@/components/december-review/claim-parts'
 import { ConceptStructure } from '@/components/december-review/concept-structure'
 import { GuidedPractice } from '@/components/december-review/guided-practice'
 import { MechanismPlayer, Prediction } from '@/components/december-review/lab-experiment'
+import type { ReviewAnswer } from '@/lib/review/postgres-review'
 import { ReviewFigure } from '@/components/december-review/review-figure'
 import { MarkdownContent } from '@/components/markdown-content'
 import { TRAP_LABELS, isCampbellTextbookFigure, type Claim, type ConceptLesson, type GuidedQuestion, type LabScenario, type ReviewCard } from '@/lib/review/content-schema'
 import { gradeSelection } from '@/lib/review/grading'
 import type { StudyQuestion } from '@/lib/study/types'
 
-const STEPS = ['Question & concepts', 'Transfer questions', 'Options', 'Conclusion & traps'] as const
+const LESSON = ['Question & concepts', 'Transfer questions']
+const EXPLANATION = ['Options', 'Conclusion & traps']
 
 export function verifyTargetChoiceId(card: ReviewCard, pickedChoiceIds: string[]): string {
   const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, pickedChoiceIds)
@@ -31,11 +34,14 @@ function startWithMissedRelationship(card: ReviewCard, questions: GuidedQuestion
   return first > 0 ? [questions[first], ...questions.slice(0, first), ...questions.slice(first + 1)] : questions
 }
 
-export function VerifyMode({ card, question, concept, workedCase, pickedChoiceIds, missedChoiceIds = [], originalChoices, optionRows, onVerifyClaim, focusOnOpen = true }: {
+export function VerifyMode({ card, question, concept, workedCase, practiceId, retryForm, recheck, pickedChoiceIds, missedChoiceIds = [], originalChoices, optionRows, onVerifyClaim, focusOnOpen = true }: {
   card: ReviewCard
   question: StudyQuestion
   concept?: ConceptLesson
   workedCase?: LabScenario
+  practiceId?: string
+  retryForm?: ReactNode
+  recheck?: ReviewAnswer
   pickedChoiceIds: string[]
   missedChoiceIds?: string[]
   originalChoices: (options: { id: string; showChoices: boolean }) => ReactNode
@@ -43,14 +49,22 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
   onVerifyClaim?: (claim: Claim, correct: boolean) => void
   focusOnOpen?: boolean
 }) {
+  const locked = Boolean(retryForm)
+  const withCheck = locked || Boolean(recheck)
+  const steps = withCheck ? [...LESSON, recheck ? 'Before & after' : 'Answer again', ...EXPLANATION] : [...LESSON, ...EXPLANATION]
   const [step, setStep] = useState(0)
+  const [practiceDone, setPracticeDone] = useState(false)
+  const available = locked ? (practiceDone ? 3 : 2) : steps.length
+  const checking = withCheck && step === 2
+  const showReference = !checking || !locked
   const [judgments, setJudgments] = useState<Record<string, boolean>>({})
   const tabs = useRef<Array<HTMLButtonElement | null>>([])
   const id = useId()
   const target = card.options.find((option) => option.choiceId === verifyTargetChoiceId(card, pickedChoiceIds))!
   const grade = gradeSelection(card.responseFormat, card.acceptedChoiceSets, pickedChoiceIds)
-  const differences = card.status === 'verified' && pickedChoiceIds.length
-    ? [...grade.extraChoiceIds, ...grade.missingChoiceIds]
+  const finalGrade = recheck ? gradeSelection(card.responseFormat, card.acceptedChoiceSets, recheck.selectedChoiceIds) : grade
+  const differences = !locked && card.status === 'verified' && pickedChoiceIds.length
+    ? [...finalGrade.extraChoiceIds, ...finalGrade.missingChoiceIds]
     : []
   const answerLabels = card.acceptedChoiceSets.map((set) => choiceLabels(question, set)).join(' or ')
   const caveat = card.keyAudit?.disposition === 'intended_answer_with_caveat'
@@ -65,21 +79,31 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
   const trapTag = trap?.trap ?? trapOption?.trap
   const examTrap = card.lesson?.examTrap ?? (caveat ? card.keyAudit?.note : trap?.correction ?? trapOption?.rowSummary)
 
+  const completePractice = useCallback(() => {
+    setPracticeDone(true)
+    setStep(2)
+  }, [])
+
   useEffect(() => {
-    if (focusOnOpen) tabs.current[0]?.focus({ preventScroll: true })
-  }, [focusOnOpen])
+    if (focusOnOpen && !recheck && step === 0) tabs.current[0]?.focus({ preventScroll: true })
+    if (checking) tabs.current[2]?.focus()
+  }, [focusOnOpen, checking, recheck, step])
+
+  function openStep(index: number) {
+    setStep(index)
+    tabs.current[index]?.focus()
+  }
 
   function navigateTabs(event: KeyboardEvent<HTMLButtonElement>) {
     const next = {
-      ArrowLeft: (step + STEPS.length - 1) % STEPS.length,
-      ArrowRight: (step + 1) % STEPS.length,
+      ArrowLeft: (step + available - 1) % available,
+      ArrowRight: (step + 1) % available,
       Home: 0,
-      End: STEPS.length - 1,
+      End: available - 1,
     }[event.key]
     if (next === undefined) return
     event.preventDefault()
-    setStep(next)
-    tabs.current[next]?.focus()
+    openStep(next)
   }
 
   const panels = [
@@ -87,7 +111,7 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
       <header className="decemberConceptIntro">
         <h4>{concept?.title ?? 'Question and concepts'}</h4>
         <p>{card.verifySteps.askedFor}</p>
-        {differences.map(choiceId => (
+        {!withCheck && differences.map(choiceId => (
           <p key={choiceId}>
             <strong>{grade.extraChoiceIds.includes(choiceId) ? 'You chose' : 'You left out'} {choiceLabels(question, [choiceId])}. </strong>
             {card.options.find(option => option.choiceId === choiceId)?.rowSummary}
@@ -116,8 +140,45 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
         )}
       </div>
       {workedCase && <WorkedConceptCase scenario={workedCase} active={step === 0} />}
+      {locked && <div className="reviewActions">
+        <button type="button" className="primaryAction" onClick={() => openStep(practiceDone ? 2 : 1)}>
+          {practiceDone ? 'Answer again' : 'Continue to transfer questions'}
+        </button>
+      </div>}
     </section>,
-    practice && <GuidedPractice setId={`review/${card.questionId}`} canonicalQuestions={practice} questions={startWithMissedRelationship(card, practice, missedChoiceIds)} maps={maps} />,
+    practice && <GuidedPractice setId={`review/${card.questionId}`} practiceId={practiceId} canonicalQuestions={practice}
+      questions={startWithMissedRelationship(card, practice, missedChoiceIds)} maps={maps}
+      onComplete={locked ? completePractice : undefined} />,
+    ...(withCheck ? [
+      <section key="recheck" className="decemberRecheck" aria-label="Answer again">
+        {recheck ? (
+          <>
+            <h4 role="status">{recheck.correct
+              ? grade.isCorrect ? 'Correct both times' : 'You corrected your answer'
+              : grade.isCorrect ? 'Your first answer was correct' : 'Still worth reviewing'}</h4>
+            <div className="decemberComparison">
+              <p className="decemberAnswerStatus" data-correct={grade.isCorrect}>Before practice · {choiceLabels(question, pickedChoiceIds)} · {grade.isCorrect ? 'Correct' : 'Incorrect'}</p>
+              <p className="decemberAnswerStatus" data-correct={recheck.correct}>After practice · {choiceLabels(question, recheck.selectedChoiceIds)} · {recheck.correct ? 'Correct' : 'Incorrect'}</p>
+            </div>
+            <p><strong>{caveat ? 'Intended answer' : 'Answer'} {answerLabels}.</strong> {card.lesson?.conclusion ?? card.takeaway}</p>
+            {differences.map(choiceId => (
+              <p key={choiceId}><strong>{finalGrade.extraChoiceIds.includes(choiceId) ? 'You chose' : 'You left out'} {choiceLabels(question, [choiceId])}. </strong>
+                {card.options.find(option => option.choiceId === choiceId)?.rowSummary}
+              </p>
+            ))}
+            <div className="reviewActions">
+              <button type="button" className="secondaryAction" onClick={() => openStep(3)}>Compare all options</button>
+            </div>
+          </>
+        ) : (
+          <>
+            <h4>Try the exam question again</h4>
+            <p>Use what you just practiced. Your first answer stays on record.</p>
+            {retryForm}
+          </>
+        )}
+      </section>,
+    ] : []),
     <>
       <h4 className="decemberOptionsTitle">Why each choice fits or fails</h4>
       {card.polarity === 'negative' && <p className="decemberQuestionTask">The stem asks for the exception. Check what each choice does before deciding whether it belongs.</p>}
@@ -166,10 +227,10 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
 
   return (
     <section className="decemberVerify" aria-label="Guided review">
-      <div className="decemberVerifySteps" role="tablist" aria-label="Review steps">
-        {STEPS.map((label, index) => (
+      <div className="decemberVerifySteps" data-recheck={withCheck} role="tablist" aria-label="Review steps">
+        {steps.map((label, index) => (
           <button
-            key={label}
+            key={index}
             type="button"
             role="tab"
             id={`${id}-tab-${index}`}
@@ -177,16 +238,23 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
             aria-selected={index === step}
             aria-controls={`${id}-panel-${index}`}
             tabIndex={index === step ? 0 : -1}
+            disabled={index >= available}
             onClick={() => setStep(index)}
             onKeyDown={navigateTabs}
           >
             <span>{index + 1}</span>{' '}{label}
+            {index >= available && <LockKeyhole size={14} aria-hidden="true" />}
           </button>
         ))}
       </div>
-      <a className="decemberReferenceJump" href={`#${id}-exam-reference`}>View exam question ↓</a>
-      <div className="decemberVerifyBody">
-        {STEPS.map((label, index) => (
+      {locked && !checking && <div className="decemberNotice">
+        {practiceDone
+          ? <button className="prepTextButton" type="button" onClick={() => openStep(2)}>Answer again to see the explanations</button>
+          : 'Finish the transfer questions, then answer the exam question again to unlock the explanations.'}
+      </div>}
+      {showReference && <a className="decemberReferenceJump" href={`#${id}-exam-reference`}>View exam question ↓</a>}
+      <div className="decemberVerifyBody" data-reference={showReference}>
+        {steps.map((label, index) => (
           <div
             key={label}
             className="decemberPanel"
@@ -197,11 +265,11 @@ export function VerifyMode({ card, question, concept, workedCase, pickedChoiceId
             hidden={step !== index}
           >
             <div className="decemberLesson">
-              {panels[index]}
+              {index < available && panels[index]}
             </div>
           </div>
         ))}
-        {originalChoices({ id: `${id}-exam-reference`, showChoices: step !== 2 })}
+        {showReference && originalChoices({ id: `${id}-exam-reference`, showChoices: step !== steps.length - 2 })}
       </div>
     </section>
   )
