@@ -174,6 +174,7 @@ function conceptsFromFrontMatter(frontMatter, chapterId) {
   return [...new Set(matches)]
 }
 
+/** @returns {{ prompt: string, promptMarkdown: string, choices: import('../../src/lib/study/types').Choice[] }} */
 function parseChoiceBlock(markdown, filePath, repoRoot) {
   const lines = markdown.split('\n')
   const promptLines = []
@@ -478,6 +479,7 @@ async function parseOfficialQuestion(filePath, chapterId, repoRoot) {
   }
 }
 
+/** @param {ReturnType<typeof parseChoiceBlock>} parsedQuestion */
 function addSyntheticVisualChoices(parsedQuestion, markdown, answerIds) {
   const choiceIds = new Set(parsedQuestion.choices.map((choice) => choice.id))
   const needsSyntheticChoices =
