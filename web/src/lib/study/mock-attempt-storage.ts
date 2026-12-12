@@ -47,6 +47,10 @@ function isMockAttempt(value: unknown): value is MockAttempt {
     Number.isFinite(attempt.startedAt) &&
     (attempt.submittedAt === undefined || Number.isFinite(attempt.submittedAt)) &&
     typeof attempt.currentQuestionId === 'string' &&
+    (attempt.review === undefined || (attempt.review && typeof attempt.review === 'object' && !Array.isArray(attempt.review) &&
+      Object.values(attempt.review).every(record => record && Array.isArray(record.transfer) &&
+        record.transfer.every(index => index === 0 || index === 1) &&
+        Array.isArray(record.retries) && record.retries.every(id => typeof id === 'string' && /^[a-e]$/.test(id))))) &&
     Array.isArray(attempt.flagged) && attempt.flagged.every(id => typeof id === 'string') &&
     Boolean(attempt.answers && typeof attempt.answers === 'object' && !Array.isArray(attempt.answers)) &&
     Object.values(attempt.answers ?? {}).every(answer =>

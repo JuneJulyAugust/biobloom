@@ -6,7 +6,15 @@ export const openMockDurationMs = openMockMinutes * 60_000
 export const openMockQuestionCount = 50
 export const openMockYears = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] as const
 
+export type OriginalLesson = {
+  concept: string
+  transfer: [prompt: string, choices: [string, string], correctIndex: 0 | 1, explanation: string]
+  // The worked solution explains the correct option. Each other option has its own reason.
+  reasons: [string | null, string | null, string | null, string | null, string | null]
+}
+
 export type MockQuestion = {
+  lesson?: OriginalLesson & { area: string }
   id: string
   number: number
   choices: Choice[]
@@ -32,7 +40,10 @@ export type MockPaper = {
   missingQuestionNumbers: number[]
 }
 
+export type MockReviewRecord = { transfer: number[]; retries: string[] }
+
 export type MockAttempt = {
+  review?: Record<string, MockReviewRecord>
   startedAt: number
   submittedAt?: number
   answers: Record<string, string[]>

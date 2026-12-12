@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 355" font-family="system-ui,sans-serif" fill="#19382e">
+<title>Two prey and one predator</title>
+<rect x="1" y="1" width="598" height="353" rx="10" fill="#fff" stroke="#dfe7df" stroke-width="2"/>
+<text x="23" y="26" font-size="17" text-anchor="start">Individuals counted</text>
+<text x="320" y="343" font-size="17" text-anchor="middle">Month</text>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<text x="64" y="300" font-size="16" text-anchor="end">0</text>
+<path d="M76 250L570 250" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="255" font-size="16" text-anchor="end">20</text>
+<path d="M76 205L570 205" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="210" font-size="16" text-anchor="end">40</text>
+<path d="M76 160L570 160" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="165" font-size="16" text-anchor="end">60</text>
+<path d="M76 115L570 115" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="120" font-size="16" text-anchor="end">80</text>
+<path d="M76 70L570 70" stroke="#dfe7e3" stroke-width="1.6"/>
+<text x="64" y="75" font-size="16" text-anchor="end">100</text>
+<path d="M76 70L76 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L570 295" stroke="#587467" stroke-width="1.6"/>
+<path d="M76 295L76 300" stroke="#587467" stroke-width="1.6"/>
+<text x="76" y="318" font-size="16" text-anchor="middle">0</text>
+<path d="M158 295L158 300" stroke="#587467" stroke-width="1.6"/>
+<text x="158" y="318" font-size="16" text-anchor="middle">1</text>
+<path d="M241 295L241 300" stroke="#587467" stroke-width="1.6"/>
+<text x="241" y="318" font-size="16" text-anchor="middle">2</text>
+<path d="M323 295L323 300" stroke="#587467" stroke-width="1.6"/>
+<text x="323" y="318" font-size="16" text-anchor="middle">3</text>
+<path d="M405 295L405 300" stroke="#587467" stroke-width="1.6"/>
+<text x="405" y="318" font-size="16" text-anchor="middle">4</text>
+<path d="M488 295L488 300" stroke="#587467" stroke-width="1.6"/>
+<text x="488" y="318" font-size="16" text-anchor="middle">5</text>
+<path d="M570 295L570 300" stroke="#587467" stroke-width="1.6"/>
+<text x="570" y="318" font-size="16" text-anchor="middle">6</text>
+<path d="M60 48L88 48" stroke="#206094" stroke-width="1.6"/>
+<circle cx="74" cy="48" r="5" fill="#206094"/>
+<text x="96" y="53" font-size="16" text-anchor="start">Prey X</text>
+<polyline stroke="#206094" stroke-width="3" fill="none" stroke-linejoin="round" points="76,295 158,295 241,193.8 323,142 405,103.8 488,92.5 570,88"/>
+<circle cx="76" cy="295" r="5" fill="#206094"/>
+<circle cx="158" cy="295" r="5" fill="#206094"/>
+<circle cx="241" cy="193.8" r="5" fill="#206094"/>
+<circle cx="323" cy="142" r="5" fill="#206094"/>
+<circle cx="405" cy="103.8" r="5" fill="#206094"/>
+<circle cx="488" cy="92.5" r="5" fill="#206094"/>
+<circle cx="570" cy="88" r="5" fill="#206094"/>
+<path d="M240 48L268 48" stroke="#b54427" stroke-width="1.6"/>
+<rect x="249" y="43" width="10" height="10" fill="#b54427"/>
+<text x="276" y="53" font-size="16" text-anchor="start">Prey Y</text>
+<polyline stroke="#b54427" stroke-width="3" fill="none" stroke-linejoin="round" points="76,115 158,110.5 241,112.8 323,126.3 405,157.8 488,200.5 570,236.5"/>
+<rect x="71" y="110" width="10" height="10" fill="#b54427"/>
+<rect x="153" y="105.5" width="10" height="10" fill="#b54427"/>
+<rect x="236" y="107.8" width="10" height="10" fill="#b54427"/>
+<rect x="318" y="121.3" width="10" height="10" fill="#b54427"/>
+<rect x="400" y="152.8" width="10" height="10" fill="#b54427"/>
+<rect x="483" y="195.5" width="10" height="10" fill="#b54427"/>
+<rect x="565" y="231.5" width="10" height="10" fill="#b54427"/>
+<path d="M420 48L448 48" stroke="#19744e" stroke-width="1.6"/>
+<path d="M434 42l6 12h-12z" fill="#19744e"/>
+<text x="456" y="53" font-size="16" text-anchor="start">Predator</text>
+<polyline stroke="#19744e" stroke-width="3" fill="none" stroke-linejoin="round" points="76,283.8 158,281.5 241,277 323,259 405,241 488,227.5 570,225.3"/>
+<path d="M76 277.8l6 12h-12z" fill="#19744e"/>
+<path d="M158 275.5l6 12h-12z" fill="#19744e"/>
+<path d="M241 271l6 12h-12z" fill="#19744e"/>
+<path d="M323 253l6 12h-12z" fill="#19744e"/>
+<path d="M405 235l6 12h-12z" fill="#19744e"/>
+<path d="M488 221.5l6 12h-12z" fill="#19744e"/>
+<path d="M570 219.3l6 12h-12z" fill="#19744e"/>
+</svg>

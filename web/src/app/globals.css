@@ -3706,3 +3706,139 @@ kbd {
     display: none;
   }
 }
+
+/* BioBloom original exam review */
+.originalShelf,
+.originalLesson,
+.originalConcept,
+.originalTransfer,
+.originalSolution,
+.originalRetry,
+.originalQueue {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.originalShelf {
+  padding: clamp(14px, 3vw, 26px);
+}
+
+.originalShelf article {
+  align-items: center;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  padding-top: 14px;
+}
+
+.originalShelf article > div {
+  display: grid;
+  gap: 4px;
+}
+
+.originalShelf p,
+.originalQueue p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.originalShelf h3,
+.originalShelf h4,
+.originalLesson h4,
+.originalLesson p {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.originalShelf h4,
+.originalLesson h4 {
+  color: var(--accent-strong);
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+
+.originalLesson {
+  font-size: 16px;
+  gap: 18px;
+}
+
+.originalConcept {
+  background: var(--accent-soft);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: 4px;
+  gap: 4px;
+  padding: 12px 16px;
+}
+
+.originalPair {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+}
+
+.originalPair button {
+  height: auto;
+  line-height: 1.4;
+  min-height: 44px;
+  padding: 10px;
+  text-align: left;
+  white-space: normal;
+}
+
+.originalLesson .prepMuted,
+.originalRetry .prepChoices legend {
+  font-size: 14px;
+}
+
+.originalLesson [data-outcome] {
+  border-radius: var(--radius);
+  opacity: 1;
+  padding: 10px 12px;
+}
+
+.originalLesson [data-outcome="right"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.originalLesson [data-outcome="wrong"] {
+  background: var(--review-soft);
+  color: var(--review-text);
+}
+
+.originalRetry,
+.originalSolution,
+.originalQueue {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+.originalSolution .prepChoiceText small {
+  color: var(--accent-strong);
+  display: block;
+  font-weight: 700;
+}
+
+.originalSolution .prepChoiceText p {
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+.originalQueue {
+  border-bottom: 1px solid var(--border);
+  border-top: 0;
+  gap: 6px;
+  padding: 0 0 14px;
+}
+
+.originalQueue button {
+  width: 100%;
+  font-size: 14px;
+  justify-content: space-between;
+  text-align: left;
+}

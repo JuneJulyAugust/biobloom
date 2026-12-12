@@ -1,6 +1,10 @@
-import type { MockQuestion } from '@/lib/study/open-mock'
+import type { OriginalId } from '@/lib/study/mock-schedule'
+import type { MockQuestion, OriginalLesson } from '@/lib/study/open-mock'
 import { formA } from './form-a'
 import { formB } from './form-b'
+import { formC } from './form-c'
+import { formD } from './form-d'
+import { formE } from './form-e'
 
 export type OriginalItem = [
   area: string,
@@ -8,11 +12,20 @@ export type OriginalItem = [
   options: [string, string, string, string, string],
   key: 'A' | 'B' | 'C' | 'D' | 'E',
   explanation: string,
+  lesson: OriginalLesson,
 ]
 
-export function originalQuestions(form: 'original-a' | 'original-b'): MockQuestion[] {
-  const items = form === 'original-a' ? formA : formB
-  return items.map(([area, promptMarkdown, options, key, explanation], index) => ({
+const forms: Record<OriginalId, OriginalItem[]> = {
+  'original-a': formA,
+  'original-b': formB,
+  'original-c': formC,
+  'original-d': formD,
+  'original-e': formE,
+}
+
+export function originalQuestions(form: OriginalId): MockQuestion[] {
+  return forms[form].map(([area, promptMarkdown, options, key, explanation, lesson], index) => ({
+    lesson: { ...lesson, area },
     id: `${form}-Q${String(index + 1).padStart(2, '0')}`,
     number: index + 1,
     format: 'single',
@@ -22,6 +35,6 @@ export function originalQuestions(form: 'original-a' | 'original-b'): MockQuesti
     })),
     correctChoiceIds: [key.toLowerCase()],
     hints: [],
-    explanation: `**${area}**\n\n${explanation}`,
+    explanation,
   }))
 }

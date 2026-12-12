@@ -97,7 +97,7 @@ export function DecemberPlan({ selectedDate, states, events, cardsById, onSelect
                       const day = Number(date.slice(-2))
                       return date.startsWith('2027-01') && start <= day && day <= end
                     })
-                      .map(({ id, date }) => <a key={id} href={mockHref(id)}>{reviewDateLabel(date)} · {mockTitle(id)}</a>)}
+                      .map(({ id, date, practiceNote }) => <a key={id} href={mockHref(id)}>{reviewDateLabel(date)} · {mockTitle(id)}{practiceNote && ' · ' + practiceNote}</a>)}
                   </div>
                 </div>
               </li>

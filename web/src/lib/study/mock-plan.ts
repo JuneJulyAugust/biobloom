@@ -1,6 +1,6 @@
 import { originalQuestions } from '@/content/mocks/originals'
 import { semifinal2020 } from '@/content/mocks/semifinal-2020'
-import { mockSchedule, mockTitle, type MockAssignment } from './mock-schedule'
+import { isOriginal, mockSchedule, mockTitle, type MockAssignment } from './mock-schedule'
 import { openMockMinutes, type MockPaper, type MockQuestion } from './open-mock'
 
 export type PlannedPaper = MockAssignment & {
@@ -15,7 +15,7 @@ export function buildMockPlan(opens: MockPaper[]): PlannedPaper[] {
   return mockSchedule.map(assignment => {
     const { id } = assignment
     const paper = { ...assignment, title: mockTitle(id), minutes: openMockMinutes }
-    if (id === 'original-a' || id === 'original-b') {
+    if (isOriginal(id)) {
       return { ...paper, questions: originalQuestions(id), playable: true }
     }
     if (id === 'semi-2020') {
